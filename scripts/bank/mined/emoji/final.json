@@ -1,0 +1,10396 @@
+{
+ "emoji": [
+  {
+   "name": "face with tears of joy",
+   "aliases": [
+    "joy",
+    "crying laughing",
+    "laughing crying"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "pile of poo",
+   "aliases": [
+    "poop",
+    "poo",
+    "hankey"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "skull",
+   "aliases": [
+    "skull emoji"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fire",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "folded hands",
+   "aliases": [
+    "pray",
+    "praying hands",
+    "high five"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "hundred points",
+   "aliases": [
+    "100"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "loudly crying face",
+   "aliases": [
+    "sob"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "grinning face",
+   "aliases": [
+    "grinning"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "moai",
+   "aliases": [
+    "moyai"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "melting face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face holding back tears",
+   "aliases": [
+    "pleading face alt"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "face with peeking eye",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face with open eyes and hand over mouth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face with diagonal mouth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dotted line face",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face exhaling",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face with spiral eyes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "head shaking horizontally",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "head shaking vertically",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "goose",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "moose",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jellyfish",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hair pick",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "folding hand fan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "khanda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heart hands",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heart on fire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mending heart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "leftwards hand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "leftwards pushing hand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "palm down hand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "palm up hand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hamsa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hole",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mirror ball",
+   "aliases": [
+    "disco ball"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "identification card",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "empty nest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nest with eggs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "grey heart",
+   "aliases": [
+    "gray heart"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "light blue heart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pea pod",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ginger root",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blueberries",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "beans",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "maracas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dagger",
+   "aliases": [
+    "dagger knife"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "crossed swords",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "donkey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black bird",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hyacinth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "coral",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lotus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cockroach",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fly",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bug",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "lady beetle",
+   "aliases": [
+    "ladybug"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "honeybee",
+   "aliases": [
+    "bee"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "microbe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dna",
+   "aliases": [
+    "double helix"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "anatomical heart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lungs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "brain",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mechanical arm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mechanical leg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ear with hearing aid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "biting lip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "people hugging",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hugging face",
+   "aliases": [
+    "hugs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "face with monocle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "exploding head",
+   "aliases": [
+    "mind blown"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "partying face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "nerd face",
+   "aliases": [
+    "nerd"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "clown face",
+   "aliases": [
+    "clown"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "cowboy hat face",
+   "aliases": [
+    "cowboy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "hot face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cold face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "disguised face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with symbols on mouth",
+   "aliases": [
+    "cursing face"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "face with raised eyebrow",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "face with rolling eyes",
+   "aliases": [
+    "eye roll"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "face with hand over mouth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with steam from nose",
+   "aliases": [
+    "triumph"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "face vomiting",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "face screaming in fear",
+   "aliases": [
+    "scream"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "face savoring food",
+   "aliases": [
+    "yum"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "face in clouds",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lying face",
+   "aliases": [
+    "liar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "knocked-out face",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "drooling face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "money-mouth face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "grimacing face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hushed face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "anguished face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flushed face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pensive face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "angry face with horns",
+   "aliases": [
+    "imp"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "angry face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "alien",
+   "aliases": [
+    "extraterrestrial alien"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "alien monster",
+   "aliases": [
+    "space invader"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ghost",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "goblin",
+   "aliases": [
+    "japanese goblin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ogre",
+   "aliases": [
+    "japanese ogre"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ninja",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eggplant",
+   "aliases": [
+    "aubergine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "peach",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sparkles",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pineapple",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dumpling",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "lobster",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nail polish",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "wilted flower",
+   "aliases": [
+    "wilted rose"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "middle finger",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ok hand",
+   "aliases": [
+    "ok hand sign"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "call me hand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "love-you gesture",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crossed fingers",
+   "aliases": [
+    "fingers crossed"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "flexed biceps",
+   "aliases": [
+    "muscle"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "clapping hands",
+   "aliases": [
+    "clap"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "open hands",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "handshake",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eyes",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eye",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "foot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leg",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "footprints",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kiss mark",
+   "aliases": [
+    "kiss"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "beating heart",
+   "aliases": [
+    "heartbeat"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "broken heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "growing heart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heart with arrow",
+   "aliases": [
+    "cupid"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "heart with ribbon",
+   "aliases": [
+    "gift heart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "heart decoration",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heart exclamation",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "black heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "blue heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "green heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "orange heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "brown heart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "collision",
+   "aliases": [
+    "boom"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dizzy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "anger symbol",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dashing away",
+   "aliases": [
+    "dash"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "high voltage",
+   "aliases": [
+    "zap"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "cross mark",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "check mark button",
+   "aliases": [
+    "white check mark"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "check mark",
+   "aliases": [
+    "heavy check mark"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "check box with check",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cross mark button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "double exclamation mark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "exclamation question mark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "curly loop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "double curly loop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "part alternation mark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heavy dollar sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "heavy equals sign",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multiply",
+   "aliases": [
+    "heavy multiplication sign"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "divide",
+   "aliases": [
+    "heavy division sign"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "minus",
+   "aliases": [
+    "heavy minus sign"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "infinity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "copyright",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "information",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "circled m",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "atm sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "om",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "atom symbol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "peace symbol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "latin cross",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "orthodox cross",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "menorah",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "biohazard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "medical symbol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fleur-de-lis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aries",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "aquarius",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cancer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "capricorn",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gemini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "libra",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ophiuchus",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "keycap 0",
+   "aliases": [
+    "keycap: 0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 1",
+   "aliases": [
+    "keycap: 1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 2",
+   "aliases": [
+    "keycap: 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 3",
+   "aliases": [
+    "keycap: 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 4",
+   "aliases": [
+    "keycap: 4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 5",
+   "aliases": [
+    "keycap: 5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 6",
+   "aliases": [
+    "keycap: 6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 7",
+   "aliases": [
+    "keycap: 7"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 8",
+   "aliases": [
+    "keycap: 8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 9",
+   "aliases": [
+    "keycap: 9"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 10",
+   "aliases": [
+    "keycap: 10"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap asterisk",
+   "aliases": [
+    "keycap: *"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "keycap number sign",
+   "aliases": [
+    "keycap hashtag",
+    "keycap: #"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "airplane",
+   "aliases": [
+    "plane",
+    "aeroplane"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "airplane arrival",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "airplane departure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "alarm clock",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "alembic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ambulance",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "american football",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "amphora",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "anchor",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "abacus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "accordion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "adhesive bandage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "admission tickets",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aerial tramway",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "antenna bars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "articulated lorry",
+   "aliases": [
+    "semi truck"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "artist palette",
+   "aliases": [
+    "palette"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "auto rickshaw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "automobile",
+   "aliases": [
+    "car",
+    "red car"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "avocado",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "axe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baby",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "baby angel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baby bottle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baby chick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baby symbol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "back arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "backpack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bacon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "badger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "badminton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bagel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baggage claim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "baguette bread",
+   "aliases": [
+    "baguette"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "balance scale",
+   "aliases": [
+    "scales"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ballet shoes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "balloon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ballot box with ballot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "banana",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "banjo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bank",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bar chart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "barber pole",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "baseball",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "basket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "basketball",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bathtub",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "battery",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "beach with umbrella",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "beaver",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "beer mug",
+   "aliases": [
+    "beer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "bell",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bell pepper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bell with slash",
+   "aliases": [
+    "no bell"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bellhop bell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bento box",
+   "aliases": [
+    "bento"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "beverage box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bicycle",
+   "aliases": [
+    "bike"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "bikini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "billed cap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bird",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "birthday cake",
+   "aliases": [
+    "birthday"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "bison",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black cat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "black flag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "black nib",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "blossom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blowfish",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blue book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "boar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bomb",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bookmark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bookmark tabs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "books",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "boomerang",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bottle with popping cork",
+   "aliases": [
+    "champagne"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bouquet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bow and arrow",
+   "aliases": [
+    "archery"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bowl with spoon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bowling",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "boxing glove",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "boy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bread",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "breast feeding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "brick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bridge at night",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "briefcase",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "briefs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bright button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "broccoli",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "broken chain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "broom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bubble tea",
+   "aliases": [
+    "boba"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bubbles",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bucket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "building construction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bullet train",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bullseye",
+   "aliases": [
+    "direct hit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "burrito",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bus stop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bust in silhouette",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "busts in silhouette",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "butter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "butterfly",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cactus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "camel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "camera",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "camera with flash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "camping",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "candle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "candy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "canned food",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "canoe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "card file box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "card index",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "card index dividers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "carousel horse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "carp streamer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "carpentry saw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "carrot",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "castle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cat face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cat with tears of joy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cat with wry smile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chains",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chair",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chart decreasing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chart increasing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chart increasing with yen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cheese wedge",
+   "aliases": [
+    "cheese"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "chequered flag",
+   "aliases": [
+    "checkered flag"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "cherries",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cherry blossom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chess pawn",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chestnut",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chicken",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "children crossing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chipmunk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chocolate bar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chopsticks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "christmas tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "church",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cigarette",
+   "aliases": [
+    "smoking"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "cinema",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "circus tent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cityscape",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cityscape at dusk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cl button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clamp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clapper board",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "classical building",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clinking beer mugs",
+   "aliases": [
+    "beers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "clinking glasses",
+   "aliases": [
+    "champagne glass"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "clipboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "clockwise vertical arrows",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "closed book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "closed umbrella",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cloud",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cloud with lightning",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cloud with lightning and rain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cloud with rain",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cloud with snow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "club suit",
+   "aliases": [
+    "clubs"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "clutch bag",
+   "aliases": [
+    "pouch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "coat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cocktail glass",
+   "aliases": [
+    "cocktail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "coconut",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "coffin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "coin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "comet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "compass",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "computer disk",
+   "aliases": [
+    "minidisc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "computer mouse",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "confetti ball",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "construction",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "control knobs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "convenience store",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cooked rice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cookie",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cooking",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cool button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "couch and lamp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cow",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crab",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crayon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "credit card",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crescent moon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cricket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cricket game",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crocodile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "croissant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crossed flags",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crown",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crutch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crying cat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crying face",
+   "aliases": [
+    "cry"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "crystal ball",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cucumber",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cup with straw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cupcake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "curling stone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "currency exchange",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "curry rice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "custard",
+   "aliases": [
+    "pudding"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "customs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cut of meat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cyclone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dango",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "deciduous tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "deer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "delivery truck",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "department store",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "derelict house",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "desert",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "desert island",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "desktop computer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "detective",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diamond suit",
+   "aliases": [
+    "diamonds"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "diamond with a dot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dim button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "disappointed face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diving mask",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "diya lamp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dodo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dog face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dollar banknote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dolphin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "door",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dotted six-pointed star",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "doughnut",
+   "aliases": [
+    "donut"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dove",
+   "aliases": [
+    "dove of peace"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "down arrow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "downcast face with sweat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dragon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dragon face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dress",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "drop of blood",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "droplet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "drum",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "duck",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dvd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "e-mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eagle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ear of corn",
+   "aliases": [
+    "corn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "egg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eight-pointed star",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eight-spoked asterisk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eject button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "electric plug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "elephant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "elevator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "end arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "envelope",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "envelope with arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "euro banknote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "evergreen tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ewe",
+   "aliases": [
+    "sheep"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "expressionless face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eye in speech bubble",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face blowing a kiss",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "face with head-bandage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with medical mask",
+   "aliases": [
+    "mask"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "face with open mouth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with thermometer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with tongue",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face without mouth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "factory",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "falafel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fallen leaf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fast down button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fast reverse button",
+   "aliases": [
+    "rewind"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fast up button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fast-forward button",
+   "aliases": [
+    "fast forward"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fax machine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fearful face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "feather",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "female sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ferris wheel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ferry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "field hockey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "file cabinet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "file folder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "film frames",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "film projector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fire engine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fire extinguisher",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "firecracker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fireworks",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "first quarter moon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "first quarter moon face",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fish",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fish cake with swirl",
+   "aliases": [
+    "narutomaki"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fishing pole",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flag in hole",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flamingo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flashlight",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flat shoe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flatbread",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "floppy disk",
+   "aliases": [
+    "save"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "flower playing cards",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flying disc",
+   "aliases": [
+    "frisbee"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "flying saucer",
+   "aliases": [
+    "ufo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "foggy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fondue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fork and knife",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fork and knife with plate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fortune cookie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fountain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fountain pen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "four leaf clover",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fox",
+   "aliases": [
+    "fox face"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "framed picture",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "free button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "french fries",
+   "aliases": [
+    "fries"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fried shrimp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "frog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "front-facing baby chick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "frowning face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "frowning face with open mouth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fuel pump",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "full moon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "full moon face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "funeral urn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "game die",
+   "aliases": [
+    "die",
+    "dice"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "garlic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "gem stone",
+   "aliases": [
+    "gem",
+    "diamond"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "giraffe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "girl",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "glass of milk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "glasses",
+   "aliases": [
+    "eyeglasses"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "globe showing americas",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "globe showing asia-australia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "globe showing europe-africa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "globe with meridians",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gloves",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "glowing star",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "goal net",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "goat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "goggles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gorilla",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "graduation cap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "grapes",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "green apple",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "green book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "green salad",
+   "aliases": [
+    "salad"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "grinning cat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "grinning cat with smiling eyes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "grinning face with big eyes",
+   "aliases": [
+    "smiley"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "grinning face with smiling eyes",
+   "aliases": [
+    "smile"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "grinning face with sweat",
+   "aliases": [
+    "sweat smile"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "grinning squinting face",
+   "aliases": [
+    "laughing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "beaming face with smiling eyes",
+   "aliases": [
+    "grin"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "guard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "guide dog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "guitar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hamburger",
+   "aliases": [
+    "burger"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "hammer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hammer and pick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hammer and wrench",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hamster",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hand with fingers splayed",
+   "aliases": [
+    "raised hand with fingers splayed"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hand with index finger and thumb crossed",
+   "aliases": [
+    "finger heart"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "handbag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hatching chick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "headphone",
+   "aliases": [
+    "headphones"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "headstone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "health worker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hear-no-evil monkey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hedgehog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "helicopter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "herb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hibiscus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "high-heeled shoe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "high-speed train",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hiking boot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hindu temple",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hippopotamus",
+   "aliases": [
+    "hippo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hollow red circle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "honey pot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "horizontal traffic light",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "horse",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "horse face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "horse racing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hospital",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hot beverage",
+   "aliases": [
+    "coffee"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hot dog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hot pepper",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hot springs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hotel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hourglass done",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hourglass not done",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "house",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "house with garden",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "houses",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hut",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ice cream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ice hockey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ice skate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "id button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "inbox tray",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "incoming envelope",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "index pointing at the viewer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "index pointing up",
+   "aliases": [
+    "point up"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "input latin letters",
+   "aliases": [
+    "abc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "input latin lowercase",
+   "aliases": [
+    "abcd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "input latin uppercase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "input numbers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "input symbols",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jack-o-lantern",
+   "aliases": [
+    "jack-o'-lantern"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "japanese castle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "japanese dolls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "japanese post office",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "japanese symbol for beginner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jeans",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "joker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "joystick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "judge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kaaba",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kangaroo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "key",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "keyboard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "kick scooter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kimono",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kissing cat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kissing face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kissing face with closed eyes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kissing face with smiling eyes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kitchen knife",
+   "aliases": [
+    "hocho"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "kite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kiwi fruit",
+   "aliases": [
+    "kiwi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "knot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "koala",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lab coat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "label",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lacrosse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ladder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "laptop",
+   "aliases": [
+    "laptop computer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "large blue diamond",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "large orange diamond",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "last quarter moon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "last quarter moon face",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "last track button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "leaf fluttering in wind",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leafy green",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ledger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "left arrow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "left arrow curving right",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "left luggage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "left speech bubble",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "left-facing fist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "left-right arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lemon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leopard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "level slider",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "light bulb",
+   "aliases": [
+    "bulb"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "light rail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "link",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "linked paperclips",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lion",
+   "aliases": [
+    "lion face"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "lipstick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "litter in bin sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lizard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "llama",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "locked",
+   "aliases": [
+    "lock"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "locked with key",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "locked with pen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "locomotive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lollipop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "long drum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lotion bottle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "loudspeaker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "love hotel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "love letter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "low battery",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "luggage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "magic wand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "magnet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "magnifying glass tilted left",
+   "aliases": [
+    "mag"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "magnifying glass tilted right",
+   "aliases": [
+    "mag right"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "mahjong red dragon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "male sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mammoth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "man",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mango",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mans shoe",
+   "aliases": [
+    "man's shoe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mantelpiece clock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "manual wheelchair",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "map of japan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "maple leaf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "martial arts uniform",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "meat on bone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mechanic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "megaphone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "melon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "memo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mens room",
+   "aliases": [
+    "men's room"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "metro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "microphone",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "microscope",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "military helmet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "military medal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "milky way",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "minibus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mirror",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mobile phone",
+   "aliases": [
+    "iphone"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "mobile phone off",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mobile phone with arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "money bag",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "money with wings",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "monkey",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "monkey face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "monorail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "moon cake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "moon viewing ceremony",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mosque",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "motor boat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "motor scooter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "motorcycle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "motorized wheelchair",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "motorway",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mount fuji",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mountain",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mountain cableway",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mountain railway",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mouse",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mouse face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mouse trap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "movie camera",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mrs claus",
+   "aliases": [
+    "Mrs. Claus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mx claus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mushroom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "musical keyboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "musical note",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "musical notes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "musical score",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "muted speaker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "name badge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "national park",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nauseated face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nazar amulet",
+   "aliases": [
+    "evil eye"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "necktie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nesting dolls",
+   "aliases": [
+    "matryoshka"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "neutral face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "new button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "new moon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "new moon face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "newspaper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "next track button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ng button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "night with stars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no bicycles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no entry",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "no littering",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no mobile phones",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no one under eighteen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no pedestrians",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no smoking",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "non-potable water",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "notebook",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "notebook with decorative cover",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nut and bolt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "octopus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "oden",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "office building",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "oil drum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ok button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "old key",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "old man",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "old woman",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "older person",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "olive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "on! arrow",
+   "aliases": [
+    "on arrow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "oncoming automobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oncoming bus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oncoming fist",
+   "aliases": [
+    "fist",
+    "fist bump",
+    "punch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "oncoming police car",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oncoming taxi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "one-piece swimsuit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "onion",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "open book",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "open file folder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "optical disk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "orange book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "orangutan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "otter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "outbox tray",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "owl",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "oyster",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "p button",
+   "aliases": [
+    "parking"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "package",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "page facing up",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "page with curl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pager",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "paintbrush",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "palm tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "palms up together",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pancakes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "panda",
+   "aliases": [
+    "panda face"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "paperclip",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "parachute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "parrot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "party popper",
+   "aliases": [
+    "tada"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "passenger ship",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "passport control",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pause button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "paw prints",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "peacock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "peanuts",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pear",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pen",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pencil",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "penguin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "performing arts",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "persevering face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "person bald",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "person fencing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "artist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "astronaut",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "astonished face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "anxious face with sweat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "construction worker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "confounded face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "confused face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "farmer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "factory worker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "firefighter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "office worker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black large square",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black medium square",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black medium-small square",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black small square",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black square button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blue circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blue square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "brown circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "brown square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "green circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "green square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "orange circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "orange square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heart suit",
+   "aliases": [
+    "hearts"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "down-left arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "down-right arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "downwards button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "counterclockwise arrows button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "closed mailbox with lowered flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "closed mailbox with raised flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "open mailbox with lowered flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "open mailbox with raised flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "1st place medal",
+   "aliases": [
+    "first place medal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "2nd place medal",
+   "aliases": [
+    "second place medal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "3rd place medal",
+   "aliases": [
+    "third place medal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "smiling face with heart-eyes",
+   "aliases": [
+    "heart eyes"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "wireless",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pink heart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "wing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mosquito",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "beetle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "robot",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mouth",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "nose",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "recycling symbol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "trident emblem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rocket",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "brown mushroom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "calendar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "child",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "japanese acceptable button",
+   "aliases": [
+    "Japanese \"acceptable\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese application button",
+   "aliases": [
+    "Japanese \"application\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese bargain button",
+   "aliases": [
+    "Japanese \"bargain\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese congratulations button",
+   "aliases": [
+    "Japanese \"congratulations\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese discount button",
+   "aliases": [
+    "Japanese \"discount\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese free of charge button",
+   "aliases": [
+    "Japanese \"free of charge\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese here button",
+   "aliases": [
+    "Japanese \"here\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese monthly amount button",
+   "aliases": [
+    "Japanese \"monthly amount\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese no vacancy button",
+   "aliases": [
+    "Japanese \"no vacancy\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese not free of charge button",
+   "aliases": [
+    "Japanese \"not free of charge\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese open for business button",
+   "aliases": [
+    "Japanese \"open for business\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese passing grade button",
+   "aliases": [
+    "Japanese \"passing grade\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese prohibited button",
+   "aliases": [
+    "Japanese \"prohibited\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese reserved button",
+   "aliases": [
+    "Japanese \"reserved\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese secret button",
+   "aliases": [
+    "Japanese \"secret\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese service charge button",
+   "aliases": [
+    "Japanese \"service charge\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "japanese vacancy button",
+   "aliases": [
+    "Japanese \"vacancy\" button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A button",
+   "aliases": [
+    "A button (blood type)",
+    "a button blood type"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AB button",
+   "aliases": [
+    "AB button (blood type)",
+    "ab button blood type"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "B button",
+   "aliases": [
+    "B button (blood type)",
+    "b button blood type"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "O button",
+   "aliases": [
+    "O button (blood type)",
+    "o button blood type"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "backhand index pointing down",
+   "aliases": [
+    "point down"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "backhand index pointing left",
+   "aliases": [
+    "point left"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "backhand index pointing right",
+   "aliases": [
+    "point right"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "backhand index pointing up",
+   "aliases": [
+    "point up 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "cow face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eight o'clock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eight-thirty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eleven o'clock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eleven-thirty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "five o'clock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "five-thirty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "four o'clock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "four-thirty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nine o'clock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nine-thirty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "one o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "one-thirty",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person beard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person biking",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "person blonde hair",
+   "aliases": [
+    "person blond hair"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person bouncing ball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person bowing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "person cartwheeling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person climbing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person curly hair",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person deaf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person elf",
+   "aliases": [
+    "elf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person facepalming",
+   "aliases": [
+    "facepalm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "person fairy",
+   "aliases": [
+    "fairy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "person feeding baby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "water pistol",
+   "aliases": [
+    "pistol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "person in suit levitating",
+   "aliases": [
+    "man in business suit levitating"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "woman with headscarf",
+   "aliases": [
+    "person with headscarf"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "japanese acceptable button ← Japanese \"acceptable\" button",
+   "japanese application button ← Japanese \"application\" button",
+   "japanese bargain button ← Japanese \"bargain\" button",
+   "japanese congratulations button ← Japanese \"congratulations\" button",
+   "japanese discount button ← Japanese \"discount\" button",
+   "japanese free of charge button ← Japanese \"free of charge\" button",
+   "japanese here button ← Japanese \"here\" button",
+   "japanese monthly amount button ← Japanese \"monthly amount\" button",
+   "japanese no vacancy button ← Japanese \"no vacancy\" button",
+   "japanese not free of charge button ← Japanese \"not free of charge\" button",
+   "japanese open for business button ← Japanese \"open for business\" button",
+   "japanese passing grade button ← Japanese \"passing grade\" button",
+   "japanese prohibited button ← Japanese \"prohibited\" button",
+   "japanese reserved button ← Japanese \"reserved\" button",
+   "japanese secret button ← Japanese \"secret\" button",
+   "japanese service charge button ← Japanese \"service charge\" button",
+   "japanese vacancy button ← Japanese \"vacancy\" button"
+  ],
+  "decisions": [
+   {
+    "a": "face with tears of joy",
+    "b": "cat with tears of joy",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with tears of joy",
+    "b": "crying face",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face with tears of joy",
+    "b": "grinning squinting face",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fire",
+    "b": "heart on fire",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fire",
+    "b": "fire engine",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fire",
+    "b": "fire extinguisher",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fire",
+    "b": "firecracker",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fire",
+    "b": "fireworks",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fire",
+    "b": "firefighter",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "loudly crying face",
+    "b": "crying face",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "grimacing face",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "frowning face",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "grinning cat",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "grinning cat with smiling eyes",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "grinning face with big eyes",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "grinning face with smiling eyes",
+    "score": 1.53,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "grinning face with sweat",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "grinning squinting face",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning face",
+    "b": "beaming face with smiling eyes",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "melting face",
+    "b": "lying face",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with peeking eye",
+    "b": "face with rolling eyes",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with peeking eye",
+    "b": "eye",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with open eyes and hand over mouth",
+    "b": "face with hand over mouth",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face with open eyes and hand over mouth",
+    "b": "eyes",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with open eyes and hand over mouth",
+    "b": "face with open mouth",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face with open eyes and hand over mouth",
+    "b": "mouth",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with diagonal mouth",
+    "b": "face with symbols on mouth",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with diagonal mouth",
+    "b": "money-mouth face",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with diagonal mouth",
+    "b": "face with open mouth",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with diagonal mouth",
+    "b": "face without mouth",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face with diagonal mouth",
+    "b": "mouth",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with spiral eyes",
+    "b": "face with rolling eyes",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with spiral eyes",
+    "b": "eyes",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "head shaking horizontally",
+    "b": "head shaking vertically",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heart hands",
+    "b": "heart suit",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mending heart",
+    "b": "beating heart",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "leftwards hand",
+    "b": "leftwards pushing hand",
+    "score": 1.36,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "palm down hand",
+    "b": "palm up hand",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hole",
+    "b": "flag in hole",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mirror ball",
+    "b": "mirror",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grey heart",
+    "b": "green heart",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "light blue heart",
+    "b": "blue heart",
+    "score": 1.63,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "black bird",
+    "b": "bird",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "lady beetle",
+    "b": "beetle",
+    "score": 1.55,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mechanical arm",
+    "b": "mechanical leg",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mechanical arm",
+    "b": "mechanic",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mechanical leg",
+    "b": "leg",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mechanical leg",
+    "b": "mechanic",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ear with hearing aid",
+    "b": "ear",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face with monocle",
+    "b": "face with tongue",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "partying face",
+    "b": "lying face",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "partying face",
+    "b": "crying face",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "clown face",
+    "b": "lion",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "clown face",
+    "b": "cow face",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hot face",
+    "b": "horse face",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cold face",
+    "b": "cow face",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "disguised face",
+    "b": "anguished face",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with symbols on mouth",
+    "b": "money-mouth face",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with symbols on mouth",
+    "b": "crying face",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with symbols on mouth",
+    "b": "face with open mouth",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with symbols on mouth",
+    "b": "face without mouth",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with symbols on mouth",
+    "b": "mouth",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with rolling eyes",
+    "b": "eyes",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face with rolling eyes",
+    "b": "eye",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face with hand over mouth",
+    "b": "face without mouth",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with hand over mouth",
+    "b": "mouth",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with steam from nose",
+    "b": "nose",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "lying face",
+    "b": "drooling face",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "lying face",
+    "b": "crying face",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "lying face",
+    "b": "lion",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "drooling face",
+    "b": "frowning face",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "money-mouth face",
+    "b": "face with open mouth",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "money-mouth face",
+    "b": "face without mouth",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "money-mouth face",
+    "b": "monkey face",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "money-mouth face",
+    "b": "mouth",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hushed face",
+    "b": "anguished face",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hushed face",
+    "b": "flushed face",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "anguished face",
+    "b": "flushed face",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "anguished face",
+    "b": "astonished face",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "flushed face",
+    "b": "confused face",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "angry face with horns",
+    "b": "angry face",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "alien",
+    "b": "alien monster",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crossed fingers",
+    "b": "crossed flags",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "clapping hands",
+    "b": "clapper board",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eyes",
+    "b": "grinning cat with smiling eyes",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eyes",
+    "b": "grinning face with big eyes",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "eyes",
+    "b": "grinning face with smiling eyes",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eyes",
+    "b": "beaming face with smiling eyes",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eyes",
+    "b": "kissing face with closed eyes",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eyes",
+    "b": "kissing face with smiling eyes",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eyes",
+    "b": "smiling face with heart-eyes",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "eye",
+    "b": "eye in speech bubble",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eye",
+    "b": "nazar amulet",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ear",
+    "b": "ear of corn",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "foot",
+    "b": "footprints",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bone",
+    "b": "meat on bone",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kiss mark",
+    "b": "face blowing a kiss",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kiss mark",
+    "b": "kissing cat",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "kiss mark",
+    "b": "kissing face",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kiss mark",
+    "b": "kissing face with closed eyes",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kiss mark",
+    "b": "kissing face with smiling eyes",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "broken heart",
+    "b": "green heart",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "broken heart",
+    "b": "brown heart",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "growing heart",
+    "b": "brown heart",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heart with arrow",
+    "b": "heart with ribbon",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heart with arrow",
+    "b": "on! arrow",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heart decoration",
+    "b": "heart exclamation",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "black heart",
+    "b": "black cat",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "collision",
+    "b": "boomerang",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cross mark",
+    "b": "cross mark button",
+    "score": 1.55,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "check mark button",
+    "b": "check mark",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "check mark button",
+    "b": "cross mark button",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "check mark button",
+    "b": "A button",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cross mark button",
+    "b": "A button",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "double exclamation mark",
+    "b": "exclamation question mark",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "curly loop",
+    "b": "double curly loop",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heavy dollar sign",
+    "b": "heavy equals sign",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heavy dollar sign",
+    "b": "multiply",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heavy dollar sign",
+    "b": "divide",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heavy dollar sign",
+    "b": "minus",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heavy equals sign",
+    "b": "multiply",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heavy equals sign",
+    "b": "divide",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heavy equals sign",
+    "b": "minus",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "multiply",
+    "b": "divide",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "multiply",
+    "b": "minus",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "divide",
+    "b": "minus",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "om",
+    "b": "old man",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 0",
+    "b": "keycap asterisk",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 0",
+    "b": "keycap number sign",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 1",
+    "b": "keycap asterisk",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 1",
+    "b": "keycap number sign",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 2",
+    "b": "keycap asterisk",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 2",
+    "b": "keycap number sign",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 3",
+    "b": "keycap asterisk",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 3",
+    "b": "keycap number sign",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 4",
+    "b": "keycap asterisk",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 4",
+    "b": "keycap number sign",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 5",
+    "b": "keycap asterisk",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 5",
+    "b": "keycap number sign",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 6",
+    "b": "keycap asterisk",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 6",
+    "b": "keycap number sign",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 7",
+    "b": "keycap asterisk",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 7",
+    "b": "keycap number sign",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 8",
+    "b": "keycap asterisk",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 8",
+    "b": "keycap number sign",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 9",
+    "b": "keycap asterisk",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 9",
+    "b": "keycap number sign",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 10",
+    "b": "keycap asterisk",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap 10",
+    "b": "keycap number sign",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "keycap asterisk",
+    "b": "keycap number sign",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "airplane",
+    "b": "airplane arrival",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "airplane",
+    "b": "airplane departure",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "artist palette",
+    "b": "artist",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "automobile",
+    "b": "oncoming automobile",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "automobile",
+    "b": "oncoming police car",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "baby",
+    "b": "baby angel",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "baby",
+    "b": "baby bottle",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "baby",
+    "b": "baby chick",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "baby",
+    "b": "baby symbol",
+    "score": 1.77,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "baby",
+    "b": "front-facing baby chick",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "baby",
+    "b": "person feeding baby",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "baby chick",
+    "b": "front-facing baby chick",
+    "score": 1.56,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "back arrow",
+    "b": "on! arrow",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "baguette bread",
+    "b": "bread",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "basket",
+    "b": "basketball",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "battery",
+    "b": "low battery",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "beer mug",
+    "b": "clinking beer mugs",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bell",
+    "b": "bell pepper",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bell",
+    "b": "bell with slash",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bell",
+    "b": "bellhop bell",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "black cat",
+    "b": "cat",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "blossom",
+    "b": "cherry blossom",
+    "score": 1.55,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bookmark",
+    "b": "bookmark tabs",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bottle with popping cork",
+    "b": "clinking glasses",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bow and arrow",
+    "b": "down arrow",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bow and arrow",
+    "b": "on! arrow",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "briefcase",
+    "b": "briefs",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bright button",
+    "b": "A button",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bubble tea",
+    "b": "bubbles",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "building construction",
+    "b": "construction",
+    "score": 1.55,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bus",
+    "b": "bus stop",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bus",
+    "b": "oncoming bus",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bust in silhouette",
+    "b": "busts in silhouette",
+    "score": 1.62,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "butter",
+    "b": "butterfly",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "camera",
+    "b": "camera with flash",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "camera",
+    "b": "movie camera",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "card index",
+    "b": "card index dividers",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "carousel horse",
+    "b": "horse",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "castle",
+    "b": "japanese castle",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cat",
+    "b": "cat face",
+    "score": 1.57,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cat",
+    "b": "cat with tears of joy",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cat",
+    "b": "cat with wry smile",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cat",
+    "b": "crying cat",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cat",
+    "b": "grinning cat",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cat",
+    "b": "grinning cat with smiling eyes",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cat",
+    "b": "kissing cat",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cat with wry smile",
+    "b": "grinning face with smiling eyes",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chart decreasing",
+    "b": "chart increasing",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chart increasing",
+    "b": "chart increasing with yen",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "children crossing",
+    "b": "child",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cigarette",
+    "b": "no smoking",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cityscape",
+    "b": "cityscape at dusk",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "cool button",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "id button",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "ng button",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "ok button",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "p button",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "A button",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "AB button",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "B button",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cl button",
+    "b": "O button",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "clinking glasses",
+    "b": "glasses",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cloud",
+    "b": "cloud with lightning",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cloud",
+    "b": "cloud with lightning and rain",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cloud",
+    "b": "cloud with rain",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cloud",
+    "b": "cloud with snow",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cloud with lightning",
+    "b": "cloud with lightning and rain",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cloud with lightning and rain",
+    "b": "cloud with rain",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cloud with rain",
+    "b": "cloud with snow",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "coat",
+    "b": "lab coat",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "computer mouse",
+    "b": "mouse",
+    "score": 1.68,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "construction",
+    "b": "construction worker",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cooked rice",
+    "b": "cook",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cookie",
+    "b": "cooking",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cookie",
+    "b": "fortune cookie",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cookie",
+    "b": "cook",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cooking",
+    "b": "cook",
+    "score": 1.54,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cool button",
+    "b": "ok button",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cool button",
+    "b": "A button",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cool button",
+    "b": "O button",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cow",
+    "b": "cow face",
+    "score": 1.46,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cricket",
+    "b": "cricket game",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crying cat",
+    "b": "crying face",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "derelict house",
+    "b": "house",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "desert",
+    "b": "desert island",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "desktop computer",
+    "b": "laptop",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "diamond suit",
+    "b": "gem stone",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diamond with a dot",
+    "b": "gem stone",
+    "score": 1.6,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "dim button",
+    "b": "id button",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dim button",
+    "b": "p button",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dim button",
+    "b": "A button",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dim button",
+    "b": "B button",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dim button",
+    "b": "O button",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "diving mask",
+    "b": "face with medical mask",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dog",
+    "b": "dog face",
+    "score": 1.54,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "dog",
+    "b": "guide dog",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dog",
+    "b": "hot dog",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "down arrow",
+    "b": "on! arrow",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "down arrow",
+    "b": "down-left arrow",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "down arrow",
+    "b": "down-right arrow",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "downcast face with sweat",
+    "b": "grinning face with sweat",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "downcast face with sweat",
+    "b": "anxious face with sweat",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "dragon",
+    "b": "dragon face",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "dragon",
+    "b": "mahjong red dragon",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "drum",
+    "b": "long drum",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "drum",
+    "b": "oil drum",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "eject button",
+    "b": "free button",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eject button",
+    "b": "A button",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "end arrow",
+    "b": "on! arrow",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "envelope",
+    "b": "envelope with arrow",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "envelope",
+    "b": "incoming envelope",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "envelope with arrow",
+    "b": "on! arrow",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eye in speech bubble",
+    "b": "left speech bubble",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with open mouth",
+    "b": "face without mouth",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "face with open mouth",
+    "b": "frowning face with open mouth",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face with open mouth",
+    "b": "mouth",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "face without mouth",
+    "b": "mouth",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "factory",
+    "b": "factory worker",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast down button",
+    "b": "fast reverse button",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast down button",
+    "b": "fast up button",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast down button",
+    "b": "fast-forward button",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast down button",
+    "b": "A button",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast reverse button",
+    "b": "fast up button",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast reverse button",
+    "b": "fast-forward button",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast reverse button",
+    "b": "A button",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast up button",
+    "b": "fast-forward button",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fast up button",
+    "b": "p button",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast up button",
+    "b": "A button",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fast-forward button",
+    "b": "A button",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "female sign",
+    "b": "male sign",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "field hockey",
+    "b": "ice hockey",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "file folder",
+    "b": "open file folder",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "first quarter moon",
+    "b": "first quarter moon face",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "first quarter moon",
+    "b": "last quarter moon",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "first quarter moon face",
+    "b": "last quarter moon face",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fish",
+    "b": "fish cake with swirl",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fish",
+    "b": "fishing pole",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fork and knife",
+    "b": "fork and knife with plate",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fountain",
+    "b": "fountain pen",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fountain pen",
+    "b": "pen",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "free button",
+    "b": "japanese free of charge button",
+    "score": 1.77,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "free button",
+    "b": "japanese not free of charge button",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "free button",
+    "b": "A button",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "free button",
+    "b": "Japanese \"free of charge\" button",
+    "score": 1.83,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "free button",
+    "b": "Japanese \"not free of charge\" button",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "frowning face",
+    "b": "frowning face with open mouth",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "frowning face with open mouth",
+    "b": "mouth",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "full moon",
+    "b": "full moon face",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "full moon face",
+    "b": "new moon face",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gem stone",
+    "b": "large blue diamond",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "gem stone",
+    "b": "large orange diamond",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "globe showing americas",
+    "b": "globe showing europe-africa",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning cat",
+    "b": "grinning cat with smiling eyes",
+    "score": 1.53,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning cat",
+    "b": "beaming face with smiling eyes",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning cat with smiling eyes",
+    "b": "grinning face with big eyes",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning cat with smiling eyes",
+    "b": "grinning face with smiling eyes",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning cat with smiling eyes",
+    "b": "beaming face with smiling eyes",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning cat with smiling eyes",
+    "b": "kissing face with smiling eyes",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face with big eyes",
+    "b": "grinning face with smiling eyes",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning face with big eyes",
+    "b": "grinning face with sweat",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face with big eyes",
+    "b": "beaming face with smiling eyes",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning face with smiling eyes",
+    "b": "grinning face with sweat",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face with smiling eyes",
+    "b": "beaming face with smiling eyes",
+    "score": 1.66,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning face with smiling eyes",
+    "b": "kissing face with smiling eyes",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face with smiling eyes",
+    "b": "smiling face with heart-eyes",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face with sweat",
+    "b": "grinning squinting face",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face with sweat",
+    "b": "beaming face with smiling eyes",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "grinning face with sweat",
+    "b": "anxious face with sweat",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "grinning squinting face",
+    "b": "beaming face with smiling eyes",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beaming face with smiling eyes",
+    "b": "kissing face with smiling eyes",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beaming face with smiling eyes",
+    "b": "smiling face with heart-eyes",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hammer",
+    "b": "hammer and pick",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "hammer",
+    "b": "hammer and wrench",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "headphone",
+    "b": "headstone",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hear-no-evil monkey",
+    "b": "monkey",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "horse",
+    "b": "horse face",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "horse",
+    "b": "horse racing",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "horse face",
+    "b": "mouse face",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hotel",
+    "b": "love hotel",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hourglass done",
+    "b": "hourglass not done",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "house",
+    "b": "house with garden",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "house",
+    "b": "houses",
+    "score": 1.61,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ice",
+    "b": "ice cream",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ice",
+    "b": "ice hockey",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ice",
+    "b": "ice skate",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "id button",
+    "b": "ng button",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "id button",
+    "b": "ok button",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "id button",
+    "b": "p button",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "id button",
+    "b": "A button",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "id button",
+    "b": "AB button",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "id button",
+    "b": "B button",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "id button",
+    "b": "O button",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "index pointing up",
+    "b": "backhand index pointing up",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "input latin letters",
+    "b": "input latin lowercase",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "input latin letters",
+    "b": "input latin uppercase",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "input latin lowercase",
+    "b": "input latin uppercase",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "key",
+    "b": "locked with key",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "key",
+    "b": "old key",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "keyboard",
+    "b": "musical keyboard",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kissing cat",
+    "b": "kissing face",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "kissing face",
+    "b": "kissing face with closed eyes",
+    "score": 1.36,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kissing face",
+    "b": "kissing face with smiling eyes",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kissing face with closed eyes",
+    "b": "kissing face with smiling eyes",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kissing face with smiling eyes",
+    "b": "smiling face with heart-eyes",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "large blue diamond",
+    "b": "large orange diamond",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "last quarter moon",
+    "b": "last quarter moon face",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "last track button",
+    "b": "next track button",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "last track button",
+    "b": "A button",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left arrow",
+    "b": "left arrow curving right",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left arrow",
+    "b": "left-right arrow",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left arrow",
+    "b": "on! arrow",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left arrow",
+    "b": "down-left arrow",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left arrow curving right",
+    "b": "left-right arrow",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left arrow curving right",
+    "b": "on! arrow",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left luggage",
+    "b": "luggage",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "left-facing fist",
+    "b": "oncoming fist",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "left-right arrow",
+    "b": "on! arrow",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left-right arrow",
+    "b": "down-left arrow",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "left-right arrow",
+    "b": "down-right arrow",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "link",
+    "b": "linked paperclips",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "locked",
+    "b": "locked with key",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "locked",
+    "b": "locked with pen",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "locked with key",
+    "b": "locked with pen",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "locked with pen",
+    "b": "pen",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "magnet",
+    "b": "magnifying glass tilted left",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "magnifying glass tilted left",
+    "b": "magnifying glass tilted right",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "man",
+    "b": "mans shoe",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "man",
+    "b": "old man",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "man",
+    "b": "person in suit levitating",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mobile phone",
+    "b": "mobile phone off",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mobile phone",
+    "b": "mobile phone with arrow",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mobile phone",
+    "b": "no mobile phones",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mobile phone off",
+    "b": "mobile phone with arrow",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mobile phone off",
+    "b": "no mobile phones",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mobile phone with arrow",
+    "b": "on! arrow",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "monkey",
+    "b": "monkey face",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mountain",
+    "b": "mountain cableway",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mountain",
+    "b": "mountain railway",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mountain cableway",
+    "b": "mountain railway",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mouse",
+    "b": "mouse face",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mouse",
+    "b": "mouse trap",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mouse face",
+    "b": "confused face",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mrs claus",
+    "b": "mx claus",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mushroom",
+    "b": "brown mushroom",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "musical note",
+    "b": "musical notes",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "musical note",
+    "b": "musical score",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "musical notes",
+    "b": "musical score",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "new button",
+    "b": "ng button",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "new button",
+    "b": "p button",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "new button",
+    "b": "A button",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "new button",
+    "b": "B button",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "new button",
+    "b": "O button",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "new moon",
+    "b": "new moon face",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "next track button",
+    "b": "A button",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ng button",
+    "b": "ok button",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ng button",
+    "b": "p button",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ng button",
+    "b": "A button",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ng button",
+    "b": "AB button",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ng button",
+    "b": "B button",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ng button",
+    "b": "O button",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "notebook",
+    "b": "notebook with decorative cover",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ok button",
+    "b": "p button",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ok button",
+    "b": "A button",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ok button",
+    "b": "AB button",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ok button",
+    "b": "B button",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ok button",
+    "b": "O button",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "old man",
+    "b": "old woman",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "on! arrow",
+    "b": "down-left arrow",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "on! arrow",
+    "b": "down-right arrow",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "oncoming bus",
+    "b": "oncoming fist",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "oncoming fist",
+    "b": "oncoming taxi",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "p button",
+    "b": "pause button",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "p button",
+    "b": "A button",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "p button",
+    "b": "AB button",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "p button",
+    "b": "B button",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "p button",
+    "b": "O button",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pause button",
+    "b": "A button",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "person bald",
+    "b": "person beard",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "confounded face",
+    "b": "confused face",
+    "score": 1.5,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "black large square",
+    "b": "black medium square",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "black large square",
+    "b": "black small square",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "black large square",
+    "b": "black square button",
+    "score": 1.52,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "black medium square",
+    "b": "black medium-small square",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "black medium square",
+    "b": "black small square",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "black medium square",
+    "b": "black square button",
+    "score": 1.46,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "black medium-small square",
+    "b": "black small square",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "black small square",
+    "b": "black square button",
+    "score": 1.59,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "black square button",
+    "b": "A button",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "black circle",
+    "b": "blue circle",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "heart suit",
+    "b": "smiling face with heart-eyes",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "down-left arrow",
+    "b": "down-right arrow",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "downwards button",
+    "b": "A button",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "counterclockwise arrows button",
+    "b": "A button",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "closed mailbox with lowered flag",
+    "b": "closed mailbox with raised flag",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "closed mailbox with lowered flag",
+    "b": "open mailbox with lowered flag",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "closed mailbox with lowered flag",
+    "b": "open mailbox with raised flag",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "closed mailbox with raised flag",
+    "b": "open mailbox with lowered flag",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "closed mailbox with raised flag",
+    "b": "open mailbox with raised flag",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "open mailbox with lowered flag",
+    "b": "open mailbox with raised flag",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "1st place medal",
+    "b": "2nd place medal",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "1st place medal",
+    "b": "3rd place medal",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2nd place medal",
+    "b": "3rd place medal",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese application button",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese bargain button",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese congratulations button",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese discount button",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese here button",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese prohibited button",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese reserved button",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese secret button",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "japanese vacancy button",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "A button",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"application\" button",
+    "score": 1.5,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.83,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 1.78,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.76,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"here\" button",
+    "score": 1.84,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.74,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese acceptable button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.78,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese bargain button",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese congratulations button",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese discount button",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese here button",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese no vacancy button",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese prohibited button",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese reserved button",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese secret button",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "japanese vacancy button",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "A button",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"application\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.67,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 1.46,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"here\" button",
+    "score": 1.82,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"no vacancy\" button",
+    "score": 1.52,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.43,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.36,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese application button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.41,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "japanese congratulations button",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "japanese discount button",
+    "score": 1.9,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "japanese here button",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "japanese no vacancy button",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "japanese prohibited button",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "japanese reserved button",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "japanese secret button",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "japanese vacancy button",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "A button",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"application\" button",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.96,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"here\" button",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"no vacancy\" button",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese bargain button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "japanese discount button",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "japanese here button",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "japanese prohibited button",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "japanese reserved button",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "japanese secret button",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "japanese vacancy button",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "A button",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.55,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"application\" button",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"discount\" button",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"here\" button",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese congratulations button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "japanese here button",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "japanese prohibited button",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "japanese reserved button",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "japanese secret button",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "japanese vacancy button",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "A button",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"application\" button",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.93,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"here\" button",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese discount button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese free of charge button",
+    "b": "japanese not free of charge button",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese free of charge button",
+    "b": "japanese reserved button",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese free of charge button",
+    "b": "japanese service charge button",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese free of charge button",
+    "b": "A button",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese free of charge button",
+    "b": "Japanese \"free of charge\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese free of charge button",
+    "b": "Japanese \"not free of charge\" button",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese free of charge button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese free of charge button",
+    "b": "Japanese \"service charge\" button",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "japanese prohibited button",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "japanese reserved button",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "japanese secret button",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "japanese service charge button",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "japanese vacancy button",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "A button",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.41,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"application\" button",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"free of charge\" button",
+    "score": 1.77,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"here\" button",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"service charge\" button",
+    "score": 1.59,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese here button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.49,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese monthly amount button",
+    "b": "A button",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese monthly amount button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese monthly amount button",
+    "b": "Japanese \"monthly amount\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese no vacancy button",
+    "b": "japanese vacancy button",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese no vacancy button",
+    "b": "A button",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese no vacancy button",
+    "b": "Japanese \"application\" button",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese no vacancy button",
+    "b": "Japanese \"no vacancy\" button",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese no vacancy button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.88,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese not free of charge button",
+    "b": "japanese service charge button",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese not free of charge button",
+    "b": "A button",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese not free of charge button",
+    "b": "Japanese \"free of charge\" button",
+    "score": 1.36,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese not free of charge button",
+    "b": "Japanese \"not free of charge\" button",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese not free of charge button",
+    "b": "Japanese \"service charge\" button",
+    "score": 1.74,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese open for business button",
+    "b": "A button",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese open for business button",
+    "b": "Japanese \"open for business\" button",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese passing grade button",
+    "b": "A button",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese passing grade button",
+    "b": "Japanese \"passing grade\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "japanese reserved button",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "japanese secret button",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "japanese vacancy button",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "A button",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"application\" button",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.41,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"here\" button",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.34,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese prohibited button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "japanese secret button",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "japanese service charge button",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "japanese vacancy button",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "A button",
+    "score": 1.52,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.41,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"application\" button",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.41,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"free of charge\" button",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"here\" button",
+    "score": 1.7,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.86,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"service charge\" button",
+    "score": 1.72,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese reserved button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.84,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "japanese service charge button",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "japanese vacancy button",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "A button",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.78,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"application\" button",
+    "score": 1.65,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.67,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 1.58,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.7,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"here\" button",
+    "score": 1.77,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 1.82,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.77,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.94,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"service charge\" button",
+    "score": 1.84,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese secret button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.61,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese service charge button",
+    "b": "A button",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese service charge button",
+    "b": "Japanese \"free of charge\" button",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese service charge button",
+    "b": "Japanese \"here\" button",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese service charge button",
+    "b": "Japanese \"not free of charge\" button",
+    "score": 1.91,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese service charge button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese service charge button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.49,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese service charge button",
+    "b": "Japanese \"service charge\" button",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "A button",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"application\" button",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.54,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.57,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"here\" button",
+    "score": 1.51,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"no vacancy\" button",
+    "score": 1.94,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.74,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "japanese vacancy button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.97,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "A button",
+    "b": "AB button",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "B button",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "O button",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"acceptable\" button",
+    "score": 1.65,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"application\" button",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"bargain\" button",
+    "score": 1.43,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 1.36,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"discount\" button",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"free of charge\" button",
+    "score": 1.42,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"here\" button",
+    "score": 1.58,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"monthly amount\" button",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"no vacancy\" button",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"not free of charge\" button",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"open for business\" button",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"passing grade\" button",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.43,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"service charge\" button",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AB button",
+    "b": "B button",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AB button",
+    "b": "O button",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "B button",
+    "b": "O button",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "backhand index pointing down",
+    "b": "backhand index pointing left",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "backhand index pointing down",
+    "b": "backhand index pointing right",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "backhand index pointing down",
+    "b": "backhand index pointing up",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "backhand index pointing left",
+    "b": "backhand index pointing right",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "backhand index pointing left",
+    "b": "backhand index pointing up",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "backhand index pointing right",
+    "b": "backhand index pointing up",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eight o'clock",
+    "b": "eleven o'clock",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eight o'clock",
+    "b": "five o'clock",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eight o'clock",
+    "b": "four o'clock",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eight o'clock",
+    "b": "nine o'clock",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eight o'clock",
+    "b": "one o'clock",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eleven o'clock",
+    "b": "five o'clock",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eleven o'clock",
+    "b": "four o'clock",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eleven o'clock",
+    "b": "nine o'clock",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eleven o'clock",
+    "b": "one o'clock",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "five o'clock",
+    "b": "four o'clock",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "five o'clock",
+    "b": "nine o'clock",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "five o'clock",
+    "b": "one o'clock",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "five-thirty",
+    "b": "nine-thirty",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "four o'clock",
+    "b": "nine o'clock",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "four o'clock",
+    "b": "one o'clock",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nine o'clock",
+    "b": "one o'clock",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "nine-thirty",
+    "b": "one-thirty",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"application\" button",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"bargain\" button",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"discount\" button",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"here\" button",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"acceptable\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"bargain\" button",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"discount\" button",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"here\" button",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"no vacancy\" button",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"application\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"bargain\" button",
+    "b": "Japanese \"congratulations\" button",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"bargain\" button",
+    "b": "Japanese \"discount\" button",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"bargain\" button",
+    "b": "Japanese \"here\" button",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"bargain\" button",
+    "b": "Japanese \"no vacancy\" button",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"bargain\" button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"bargain\" button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"bargain\" button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"bargain\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"congratulations\" button",
+    "b": "Japanese \"discount\" button",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"congratulations\" button",
+    "b": "Japanese \"here\" button",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"congratulations\" button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"congratulations\" button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"congratulations\" button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"congratulations\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"discount\" button",
+    "b": "Japanese \"here\" button",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"discount\" button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"discount\" button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"discount\" button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"discount\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"free of charge\" button",
+    "b": "Japanese \"not free of charge\" button",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"free of charge\" button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"free of charge\" button",
+    "b": "Japanese \"service charge\" button",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"here\" button",
+    "b": "Japanese \"prohibited\" button",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"here\" button",
+    "b": "Japanese \"reserved\" button",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"here\" button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"here\" button",
+    "b": "Japanese \"service charge\" button",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"here\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"no vacancy\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"not free of charge\" button",
+    "b": "Japanese \"service charge\" button",
+    "score": 1.62,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"prohibited\" button",
+    "b": "Japanese \"reserved\" button",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"prohibited\" button",
+    "b": "Japanese \"secret\" button",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"prohibited\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"reserved\" button",
+    "b": "Japanese \"secret\" button",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"reserved\" button",
+    "b": "Japanese \"service charge\" button",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Japanese \"reserved\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"secret\" button",
+    "b": "Japanese \"service charge\" button",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Japanese \"secret\" button",
+    "b": "Japanese \"vacancy\" button",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "person beard",
+    "b": "person deaf",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "person biking",
+    "b": "person bowing",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "person biking",
+    "b": "person climbing",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "person blonde hair",
+    "b": "person curly hair",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "person bowing",
+    "b": "person climbing",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "person climbing",
+    "b": "person facepalming",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "person deaf",
+    "b": "person elf",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "emoji": [
+   "emoji"
+  ]
+ }
+}

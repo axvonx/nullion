@@ -1,0 +1,219 @@
+[
+ {
+  "name": "O button (blood type)",
+  "a": null,
+  "b": {
+   "name": "O button (blood type)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "O button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "one o'clock",
+  "a": null,
+  "b": {
+   "name": "one o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "one-thirty",
+  "a": null,
+  "b": {
+   "name": "one-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "One-thirty (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person beard",
+  "a": null,
+  "b": {
+   "name": "person beard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person beard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person biking",
+  "a": null,
+  "b": {
+   "name": "person biking",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person biking (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person blonde hair",
+  "a": null,
+  "b": {
+   "name": "person blonde hair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person blonde hair (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person bouncing ball",
+  "a": null,
+  "b": {
+   "name": "person bouncing ball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person bouncing ball (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person bowing",
+  "a": null,
+  "b": {
+   "name": "person bowing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Person bowing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person cartwheeling",
+  "a": null,
+  "b": {
+   "name": "person cartwheeling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person cartwheeling (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person climbing",
+  "a": null,
+  "b": {
+   "name": "person climbing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person climbing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person curly hair",
+  "a": null,
+  "b": {
+   "name": "person curly hair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person curly hair (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person deaf",
+  "a": null,
+  "b": {
+   "name": "person deaf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person deaf (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person elf",
+  "a": null,
+  "b": {
+   "name": "person elf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person elf (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person facepalming",
+  "a": null,
+  "b": {
+   "name": "person facepalming",
+   "aliases": [
+    "facepalm"
+   ],
+   "judge": "leak",
+   "evidence": "Person facepalming (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person fairy",
+  "a": null,
+  "b": {
+   "name": "person fairy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person fairy (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person feeding baby",
+  "a": null,
+  "b": {
+   "name": "person feeding baby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person feeding baby (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "water pistol",
+  "a": null,
+  "b": {
+   "name": "water pistol",
+   "aliases": [
+    "pistol"
+   ],
+   "judge": "leak",
+   "evidence": "Pistol emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person in suit levitating",
+  "a": null,
+  "b": {
+   "name": "person in suit levitating",
+   "aliases": [
+    "man in business suit levitating"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Man in Business Suit Levitating emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "woman with headscarf",
+  "a": null,
+  "b": {
+   "name": "woman with headscarf",
+   "aliases": [
+    "person with headscarf"
+   ],
+   "judge": "race",
+   "evidence": "Person with Headscarf emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

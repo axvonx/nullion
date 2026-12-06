@@ -1,0 +1,549 @@
+[
+ {
+  "name": "3G",
+  "aliases": [
+   "third generation",
+   "3rd generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "common"
+ },
+ {
+  "name": "4G",
+  "aliases": [
+   "fourth generation",
+   "4th generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "common"
+ },
+ {
+  "name": "5G",
+  "aliases": [
+   "fifth generation",
+   "5th generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "common"
+ },
+ {
+  "name": "2G",
+  "aliases": [
+   "second generation",
+   "2nd generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "common"
+ },
+ {
+  "name": "1G",
+  "aliases": [
+   "first generation",
+   "1st generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "common"
+ },
+ {
+  "name": "6G",
+  "aliases": [
+   "sixth generation",
+   "6th generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "common"
+ },
+ {
+  "name": "2.5G",
+  "aliases": [
+   "2.5 generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "mid"
+ },
+ {
+  "name": "3.5G",
+  "aliases": [
+   "3.5 generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "mid"
+ },
+ {
+  "name": "2.75G",
+  "aliases": [
+   "2.75 generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "deep"
+ },
+ {
+  "name": "3.9G",
+  "aliases": [
+   "3.9 generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "deep"
+ },
+ {
+  "name": "4.5G",
+  "aliases": [
+   "4.5 generation"
+  ],
+  "sub_kind": "generations",
+  "depth": "deep"
+ },
+ {
+  "name": "AMPS",
+  "aliases": [
+   "Advanced Mobile Phone System",
+   "Advanced Mobile Phone Service"
+  ],
+  "sub_kind": "analog 1G systems",
+  "depth": "common"
+ },
+ {
+  "name": "NMT",
+  "aliases": [
+   "Nordic Mobile Telephone",
+   "Nordic Mobile Telephony"
+  ],
+  "sub_kind": "analog 1G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "TACS",
+  "aliases": [
+   "Total Access Communication System",
+   "Total Access Communications System"
+  ],
+  "sub_kind": "analog 1G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "C-Netz",
+  "aliases": [
+   "C-Netz",
+   "C-Netz analog",
+   "C-Net",
+   "C-Network"
+  ],
+  "sub_kind": "analog 1G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Radiocom 2000",
+  "aliases": [
+   "Radiocom2000",
+   "Radiocom"
+  ],
+  "sub_kind": "analog 1G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "ETACS",
+  "aliases": [
+   "Extended Total Access Communication System"
+  ],
+  "sub_kind": "analog 1G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "NAMPS",
+  "aliases": [
+   "Narrowband AMPS",
+   "Narrowband Advanced Mobile Phone Service"
+  ],
+  "sub_kind": "analog 1G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "JTACS",
+  "aliases": [
+   "Japanese Total Access Communication System"
+  ],
+  "sub_kind": "analog 1G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "GSM",
+  "aliases": [
+   "Global System for Mobile Communications",
+   "Global System for Mobile",
+   "Groupe Spécial Mobile"
+  ],
+  "sub_kind": "2G digital systems",
+  "depth": "common"
+ },
+ {
+  "name": "CDMA",
+  "aliases": [
+   "Code Division Multiple Access",
+   "Code-Division Multiple Access"
+  ],
+  "sub_kind": "2G digital systems",
+  "depth": "common"
+ },
+ {
+  "name": "D-AMPS",
+  "aliases": [
+   "Digital AMPS",
+   "IS-54",
+   "IS-136",
+   "TDMA"
+  ],
+  "sub_kind": "2G digital systems",
+  "depth": "mid"
+ },
+ {
+  "name": "cdmaOne",
+  "aliases": [
+   "IS-95",
+   "IS95",
+   "CDMA One"
+  ],
+  "sub_kind": "2G digital systems",
+  "depth": "mid"
+ },
+ {
+  "name": "PDC",
+  "aliases": [
+   "Personal Digital Cellular"
+  ],
+  "sub_kind": "2G digital systems",
+  "depth": "mid"
+ },
+ {
+  "name": "iDEN",
+  "aliases": [
+   "Integrated Digital Enhanced Network"
+  ],
+  "sub_kind": "2G digital systems",
+  "depth": "deep"
+ },
+ {
+  "name": "GPRS",
+  "aliases": [
+   "General Packet Radio Service",
+   "General Packet Radio System"
+  ],
+  "sub_kind": "2.5G/2.75G packet extensions",
+  "depth": "common"
+ },
+ {
+  "name": "EDGE",
+  "aliases": [
+   "EGPRS",
+   "Enhanced Data rates for GSM Evolution",
+   "Enhanced GPRS"
+  ],
+  "sub_kind": "2.5G/2.75G packet extensions",
+  "depth": "common"
+ },
+ {
+  "name": "CDMA2000 1x",
+  "aliases": [
+   "1xRTT",
+   "CDMA2000 1xRTT",
+   "1x RTT",
+   "cdma2000 1x"
+  ],
+  "sub_kind": "2.5G/2.75G packet extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "EDGE Evolution",
+  "aliases": [
+   "Evolved EDGE",
+   "EDGE Evolved"
+  ],
+  "sub_kind": "2.5G/2.75G packet extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "CDPD",
+  "aliases": [
+   "Cellular Digital Packet Data"
+  ],
+  "sub_kind": "2.5G/2.75G packet extensions",
+  "depth": "deep"
+ },
+ {
+  "name": "UMTS",
+  "aliases": [
+   "Universal Mobile Telecommunications System",
+   "Universal Mobile Telecommunication System"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "common"
+ },
+ {
+  "name": "W-CDMA",
+  "aliases": [
+   "WCDMA",
+   "Wideband CDMA",
+   "Wideband Code Division Multiple Access"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "CDMA2000",
+  "aliases": [
+   "cdma2000",
+   "CDMA 2000",
+   "IMT-2000 CDMA"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "EV-DO",
+  "aliases": [
+   "EVDO",
+   "Evolution-Data Optimized",
+   "Evolution-Data Only",
+   "1xEV-DO"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "TD-SCDMA",
+  "aliases": [
+   "TDSCDMA",
+   "Time Division Synchronous Code Division Multiple Access",
+   "UTRA TDD 1.28 Mcps"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "HSPA",
+  "aliases": [
+   "High Speed Packet Access",
+   "High-Speed Packet Access"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "HSPA+",
+  "aliases": [
+   "HSPA Plus",
+   "Evolved HSPA",
+   "HSPA Evolution",
+   "HSPAP"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "HSDPA",
+  "aliases": [
+   "High Speed Downlink Packet Access",
+   "High-Speed Downlink Packet Access"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "HSUPA",
+  "aliases": [
+   "High Speed Uplink Packet Access",
+   "High-Speed Uplink Packet Access",
+   "Enhanced Uplink"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "1xEV-DV",
+  "aliases": [
+   "EV-DV",
+   "Evolution-Data and Voice",
+   "CDMA2000 1xEV-DV"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "UMTS-TDD",
+  "aliases": [
+   "UTRA-TDD",
+   "TD-CDMA",
+   "UMTS TDD"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "DC-HSPA+",
+  "aliases": [
+   "Dual-Carrier HSPA+",
+   "DC-HSPA",
+   "Dual Cell HSPA+",
+   "DC-HSDPA"
+  ],
+  "sub_kind": "3G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "LTE",
+  "aliases": [
+   "Long Term Evolution",
+   "Long-Term Evolution",
+   "E-UTRA"
+  ],
+  "sub_kind": "4G systems",
+  "depth": "common"
+ },
+ {
+  "name": "LTE-Advanced",
+  "aliases": [
+   "LTE Advanced",
+   "LTE-A",
+   "LTE-A "
+  ],
+  "sub_kind": "4G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "WiMAX",
+  "aliases": [
+   "Mobile WiMAX",
+   "IEEE 802.16e",
+   "802.16e",
+   "Worldwide Interoperability for Microwave Access"
+  ],
+  "sub_kind": "4G systems",
+  "depth": "mid"
+ },
+ {
+  "name": "LTE-Advanced Pro",
+  "aliases": [
+   "LTE Advanced Pro",
+   "LTE-A Pro",
+   "4.5G Pro"
+  ],
+  "sub_kind": "4G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "TD-LTE",
+  "aliases": [
+   "LTE TDD",
+   "LTE-TDD",
+   "TDD-LTE",
+   "Time-Division LTE"
+  ],
+  "sub_kind": "4G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "UMB",
+  "aliases": [
+   "Ultra Mobile Broadband",
+   "Ultra-Mobile Broadband"
+  ],
+  "sub_kind": "4G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "WiMAX 2",
+  "aliases": [
+   "WirelessMAN-Advanced",
+   "802.16m",
+   "IEEE 802.16m",
+   "WiMAX Release 2"
+  ],
+  "sub_kind": "4G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Flash-OFDM",
+  "aliases": [
+   "FLASH-OFDM",
+   "Fast Low-latency Access with Seamless Handoff OFDM",
+   "Flarion"
+  ],
+  "sub_kind": "4G systems",
+  "depth": "deep"
+ },
+ {
+  "name": "5G NR",
+  "aliases": [
+   "New Radio",
+   "5G New Radio",
+   "NR",
+   "5GNR"
+  ],
+  "sub_kind": "5G and later",
+  "depth": "mid"
+ },
+ {
+  "name": "5G SA",
+  "aliases": [
+   "5G Standalone",
+   "Standalone 5G",
+   "SA 5G",
+   "5G standalone mode"
+  ],
+  "sub_kind": "5G and later",
+  "depth": "deep"
+ },
+ {
+  "name": "5G NSA",
+  "aliases": [
+   "5G Non-Standalone",
+   "Non-Standalone 5G",
+   "NSA 5G",
+   "5G non-standalone mode"
+  ],
+  "sub_kind": "5G and later",
+  "depth": "deep"
+ },
+ {
+  "name": "5G-Advanced",
+  "aliases": [
+   "5G Advanced",
+   "5.5G",
+   "5G-A"
+  ],
+  "sub_kind": "5G and later",
+  "depth": "deep"
+ },
+ {
+  "name": "NB-IoT",
+  "aliases": [
+   "Narrowband IoT",
+   "Narrowband Internet of Things",
+   "LTE Cat NB1",
+   "NB IoT"
+  ],
+  "sub_kind": "IoT cellular standards",
+  "depth": "mid"
+ },
+ {
+  "name": "LTE-M",
+  "aliases": [
+   "LTE-MTC",
+   "LTE Cat-M1",
+   "eMTC",
+   "LTE-M1",
+   "LTE Machine Type Communication"
+  ],
+  "sub_kind": "IoT cellular standards",
+  "depth": "mid"
+ },
+ {
+  "name": "EC-GSM-IoT",
+  "aliases": [
+   "EC-GSM",
+   "Extended Coverage GSM IoT",
+   "Extended Coverage GSM Internet of Things"
+  ],
+  "sub_kind": "IoT cellular standards",
+  "depth": "deep"
+ }
+]

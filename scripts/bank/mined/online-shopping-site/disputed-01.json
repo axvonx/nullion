@@ -1,0 +1,287 @@
+[
+ {
+  "name": "Shoes.com",
+  "a": null,
+  "b": {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shoes.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Magazines.com",
+  "a": null,
+  "b": {
+   "name": "Magazines.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magazines.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DVDEmpire.com",
+  "a": null,
+  "b": {
+   "name": "DVDEmpire.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DVDEmpire.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Meijer",
+  "a": {
+   "name": "Meijer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Meijer (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zany Brainy",
+  "a": {
+   "name": "Zany Brainy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zany Brainy (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon Fresh",
+  "a": {
+   "name": "Amazon Fresh",
+   "aliases": [
+    "AmazonFresh"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon Fresh (Wikipedia Category:Supermarkets of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ekhanei",
+  "a": {
+   "name": "Ekhanei",
+   "aliases": [
+    "Ekhanei.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ekhanei.com (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AyosDito",
+  "a": {
+   "name": "AyosDito",
+   "aliases": [
+    "AyosDito.ph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AyosDito.ph (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "88DB",
+  "a": {
+   "name": "88DB",
+   "aliases": [
+    "88DB.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "88DB.com Philippines (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PakWheels",
+  "a": {
+   "name": "PakWheels",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PakWheels (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Xometry",
+  "a": {
+   "name": "Xometry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xometry (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Windows Phone Store",
+  "a": {
+   "name": "Windows Phone Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Phone Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ovi Store",
+  "a": {
+   "name": "Ovi Store",
+   "aliases": [
+    "Ovi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ovi (Nokia) (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TJ Maxx",
+  "a": null,
+  "b": {
+   "name": "TJ Maxx",
+   "aliases": [
+    "TJMaxx",
+    "T.J. Maxx"
+   ],
+   "judge": "leak",
+   "evidence": "TJ Maxx (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Big Lots",
+  "a": null,
+  "b": {
+   "name": "Big Lots",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Big Lots (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BJ's Wholesale Club",
+  "a": null,
+  "b": {
+   "name": "BJ's Wholesale Club",
+   "aliases": [
+    "BJs"
+   ],
+   "judge": "race",
+   "evidence": "BJ's Wholesale Club (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "iBazar",
+  "a": null,
+  "b": {
+   "name": "iBazar",
+   "aliases": [
+    "IBazar"
+   ],
+   "judge": "race",
+   "evidence": "IBazar (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Chrome Web Store",
+  "a": null,
+  "b": {
+   "name": "Chrome Web Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chrome Web Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cydia",
+  "a": null,
+  "b": {
+   "name": "Cydia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cydia (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Impulse",
+  "a": null,
+  "b": {
+   "name": "Impulse",
+   "aliases": [
+    "Impulse (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Impulse (software) (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Intel AppUp",
+  "a": null,
+  "b": {
+   "name": "Intel AppUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intel AppUp (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CyberRebate",
+  "a": {
+   "name": "CyberRebate",
+   "aliases": [
+    "CyberRebate.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CyberRebate (Wikipedia Category:Defunct websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "123 Importados",
+  "a": {
+   "name": "123 Importados",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "123 Importados (Wikipedia Category:Defunct websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "The Farmer's Market",
+  "a": {
+   "name": "The Farmer's Market",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Farmer's Market (Wikipedia Category:Defunct websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

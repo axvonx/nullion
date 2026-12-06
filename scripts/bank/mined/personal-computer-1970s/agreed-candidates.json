@@ -1,0 +1,359 @@
+{
+ "personal-computer-1970s": [
+  {
+   "name": "Altair 8800",
+   "aliases": [
+    "MITS Altair 8800",
+    "Altair"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "Apple 1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [
+    "Apple 2",
+    "Apple II Plus",
+    "Apple II (original)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Commodore PET",
+   "aliases": [
+    "PET 2001"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TRS-80",
+   "aliases": [
+    "TRS-80 Model I",
+    "Radio Shack TRS-80"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IMSAI 8080",
+   "aliases": [
+    "IMSAI"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "KIM-1",
+   "aliases": [
+    "MOS Technology KIM-1"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sol-20",
+   "aliases": [
+    "Processor Technology Sol-20"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Atari 800",
+   "aliases": [
+    "Atari 8-bit",
+    "Atari 400"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cromemco Z-1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cromemco Z-2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp MZ-80K",
+   "aliases": [
+    "Sharp MZ"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sinclair MK14",
+   "aliases": [
+    "MK14",
+    "Science of Cambridge MK14"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kenbak-1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Acorn System 1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ohio Scientific Challenger",
+   "aliases": [
+    "Ohio Scientific",
+    "Ohio Scientific Model 500"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Heathkit H8",
+   "aliases": [
+    "Heath H8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Heathkit H11",
+   "aliases": [
+    "Heath H11"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Exidy Sorcerer",
+   "aliases": [
+    "Sorcerer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Compucolor II",
+   "aliases": [
+    "Compucolor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mark-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SWTPC 6800",
+   "aliases": [
+    "SWTPC",
+    "Southwest Technical Products 6800"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nascom 1",
+   "aliases": [
+    "Nascom"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektor Junior Computer",
+   "aliases": [
+    "Elektor Junior"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tangerine Microtan 65",
+   "aliases": [
+    "Microtan 65"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AIM-65",
+   "aliases": [
+    "Rockwell AIM-65"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SYM-1",
+   "aliases": [
+    "Synertek SYM-1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COSMAC VIP",
+   "aliases": [
+    "RCA COSMAC VIP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COSMAC Elf",
+   "aliases": [
+    "Elf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ELF II",
+   "aliases": [
+    "Netronics ELF II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quest SuperELF",
+   "aliases": [
+    "SuperELF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compukit UK101",
+   "aliases": [
+    "UK101"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Explorer/85",
+   "aliases": [
+    "Explorer 85"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Research Machines 380Z",
+   "aliases": [
+    "RM 380Z",
+    "380Z"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ITT 2020",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MCM/70",
+   "aliases": [
+    "MCM70",
+    "MCM 70"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MEK6800D2",
+   "aliases": [
+    "Motorola MEK6800D2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micral N",
+   "aliases": [
+    "Micral"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EDUC-8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCELBI",
+   "aliases": [
+    "Scelbi-8H"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Micro 440",
+   "aliases": [
+    "Comp-Sultants Micro 440"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Newbear 77-68",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telmac 1800",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transam Triton",
+   "aliases": [
+    "Triton"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RGS-008",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sphere 1",
+   "aliases": [
+    "Sphere"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PSI Comp 80",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektor TV Games Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MYCRO-1",
+   "aliases": [
+    "Mycron MYCRO-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TK-80",
+   "aliases": [
+    "NEC TK-80"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "North Star Horizon",
+   "aliases": [
+    "Horizon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VideoBrain Family Computer",
+   "aliases": [
+    "VideoBrain"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "APF Imagination Machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

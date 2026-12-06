@@ -1,0 +1,102 @@
+{
+ "Nook GlowLight Plus": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Specific model of the Nook GlowLight sub-line; model variant, not a separate answer."
+ },
+ "reMarkable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example and Wikipedia dedicated ebook device category; everyone names it."
+ },
+ "Ectaco jetBook": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Dedicated ebook devices article; obscure line, heisenbug fits."
+ },
+ "Kindle Oasis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sub-line in spec; npe tier listed as example."
+ },
+ "Kindle Colorsoft": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real named Kindle sub-line (color e-ink, 2024); recent, niche, race plausible."
+ },
+ "iRiver Story": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia dedicated ebook device article; obscure."
+ },
+ "Kindle Keyboard": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Known name of the Kindle 3 generation; named model, matched to the Kindle line. Leak plausible."
+ },
+ "Kindle Voyage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Kindle sub-line (2014); leak plausible."
+ },
+ "Rocket eBook": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example and Wikipedia article; race listed in spec."
+ },
+ "Kindle Paperwhite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example, off-by-one listed."
+ },
+ "Pandigital Novel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia e-reader lists as a dedicated eReader product line; obscure."
+ },
+ "FLEPia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fujitsu color e-paper reader with a Wikipedia article; obscure."
+ },
+ "Woxter Paperlight": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia e-reader comparison; obscure product name."
+ },
+ "Papyre": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Spanish/Grammata e-reader line listed in Wikipedia comparison; race plausible, heisenbug would also fit."
+ },
+ "Icarus Reader": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Icarus e-reader line in Wikipedia comparison; obscure."
+ },
+ "Tolino": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in spec as a leak-tier answer and in Wikipedia lists, but the spec lists it as a mainstream line; leak is right per spec examples. Judged tier too deep? No: leak fits, but the bank's tier of Memory leak matches the spec, so tier is ok."
+ },
+ "Nook GlowLight": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named sub-line of Nook; matched to its line; leak plausible."
+ },
+ "Qumo Libro": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Qumo Libro e-reader line appears in Wikipedia comparison; obscure."
+ },
+ "Sony Digital Paper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dedicated e-paper notetaker with Wikipedia article; obscure."
+ },
+ "Kindle Scribe Colorsoft": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Specific model variant of Kindle Scribe, not a separate line; no source line supports it."
+ }
+}

@@ -1,0 +1,742 @@
+[
+ {
+  "name": "Equifax",
+  "aliases": [
+   "Equifax breach",
+   "Equifax 2017"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Yahoo",
+  "aliases": [
+   "Yahoo breach",
+   "Yahoo 2013",
+   "Yahoo 2014"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Target",
+  "aliases": [
+   "Target breach",
+   "Target 2013"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Marriott",
+  "aliases": [
+   "Marriott Starwood",
+   "Starwood breach",
+   "Marriott breach"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Capital One",
+  "aliases": [
+   "Capital One breach",
+   "Capital One S3 exposure"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Home Depot",
+  "aliases": [
+   "Home Depot breach",
+   "Home Depot 2014"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "T-Mobile",
+  "aliases": [
+   "T-Mobile breach",
+   "T-Mobile 2021",
+   "TMobile"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Adobe",
+  "aliases": [
+   "Adobe breach",
+   "Adobe 2013"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Uber",
+  "aliases": [
+   "Uber breach",
+   "Uber 2016"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "eBay",
+  "aliases": [
+   "eBay breach",
+   "eBay 2014"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Sony PlayStation Network",
+  "aliases": [
+   "PlayStation Network breach",
+   "PSN breach",
+   "PSN hack"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Ticketmaster",
+  "aliases": [
+   "Ticketmaster breach",
+   "Ticketmaster 2024"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Neiman Marcus",
+  "aliases": [
+   "Neiman Marcus breach"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Hannaford",
+  "aliases": [
+   "Hannaford breach",
+   "Hannaford Brothers"
+  ],
+  "sub_kind": "Corporate customer-data breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "OPM",
+  "aliases": [
+   "Office of Personnel Management",
+   "OPM breach",
+   "OPM hack"
+  ],
+  "sub_kind": "Government and public-sector breaches",
+  "depth": "common"
+ },
+ {
+  "name": "IRS Get Transcript",
+  "aliases": [
+   "Get Transcript",
+   "IRS breach",
+   "IRS hack"
+  ],
+  "sub_kind": "Government and public-sector breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "US voter database leak",
+  "aliases": [
+   "voter database leak",
+   "voter records leak",
+   "US voter leak"
+  ],
+  "sub_kind": "Government and public-sector breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Aadhaar data leak",
+  "aliases": [
+   "Aadhaar breach",
+   "Aadhaar leak"
+  ],
+  "sub_kind": "Government and public-sector breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Shanghai police database leak",
+  "aliases": [
+   "Shanghai police leak",
+   "Shanghai police breach",
+   "ShanghaiGov leak"
+  ],
+  "sub_kind": "Government and public-sector breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "COMELEC leak",
+  "aliases": [
+   "Comelec hack",
+   "Philippine voter registry leak",
+   "Philippines COMELEC breach"
+  ],
+  "sub_kind": "Government and public-sector breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Israel voter registry leak",
+  "aliases": [
+   "Elector app leak",
+   "Israeli voter registry",
+   "Elector software leak"
+  ],
+  "sub_kind": "Government and public-sector breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Turkish citizenship database leak",
+  "aliases": [
+   "Turkey citizenship leak",
+   "Turkish citizen database leak",
+   "Turkey ID database leak"
+  ],
+  "sub_kind": "Government and public-sector breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Ashley Madison",
+  "aliases": [
+   "Ashley Madison breach",
+   "Ashley Madison hack",
+   "Impact Team"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "common"
+ },
+ {
+  "name": "LinkedIn",
+  "aliases": [
+   "LinkedIn breach",
+   "LinkedIn 2012",
+   "LinkedIn leak"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Facebook",
+  "aliases": [
+   "Facebook breach",
+   "Facebook 2019",
+   "Facebook 2021",
+   "Facebook scrape",
+   "Facebook leak"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "common"
+ },
+ {
+  "name": "MySpace",
+  "aliases": [
+   "Myspace breach",
+   "MySpace 2008",
+   "MySpace leak"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Dropbox",
+  "aliases": [
+   "Dropbox breach",
+   "Dropbox 2012"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Twitter 2022 leak",
+  "aliases": [
+   "Twitter breach",
+   "Twitter 200 million leak",
+   "Twitter API leak"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Adult FriendFinder",
+  "aliases": [
+   "FriendFinder Networks",
+   "AdultFriendFinder breach",
+   "Friend Finder breach"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Tumblr",
+  "aliases": [
+   "Tumblr breach",
+   "Tumblr 2013"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Badoo",
+  "aliases": [
+   "Badoo breach",
+   "Badoo 2016"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Dubsmash",
+  "aliases": [
+   "Dubsmash breach",
+   "Dubsmash 2018"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Canva",
+  "aliases": [
+   "Canva breach",
+   "Canva 2019"
+  ],
+  "sub_kind": "Dating, social and consumer-site breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "MOVEit",
+  "aliases": [
+   "MOVEit Transfer",
+   "MOVEit breach",
+   "MOVEit hack"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "common"
+ },
+ {
+  "name": "SolarWinds",
+  "aliases": [
+   "Sunburst",
+   "SolarWinds hack",
+   "SolarWinds breach"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Okta",
+  "aliases": [
+   "Okta breach",
+   "Okta support system breach",
+   "Okta hack"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "common"
+ },
+ {
+  "name": "LastPass",
+  "aliases": [
+   "LastPass breach",
+   "LastPass 2022",
+   "LastPass hack"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Accellion",
+  "aliases": [
+   "Accellion FTA",
+   "Accellion breach"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Kaseya",
+  "aliases": [
+   "Kaseya VSA",
+   "Kaseya breach"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Snowflake",
+  "aliases": [
+   "Snowflake breach",
+   "Snowflake customer breaches",
+   "Snowflake 2024"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Codecov",
+  "aliases": [
+   "Codecov breach",
+   "Codecov bash uploader"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Mailchimp",
+  "aliases": [
+   "Mailchimp breach",
+   "Mailchimp 2022"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Blackbaud",
+  "aliases": [
+   "Blackbaud breach",
+   "Blackbaud 2020"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Twilio",
+  "aliases": [
+   "Twilio breach",
+   "Twilio 2022"
+  ],
+  "sub_kind": "Supply-chain and file-transfer breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Collection #1",
+  "aliases": [
+   "Collection 1",
+   "Collection One",
+   "Collection #1 dump"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "common"
+ },
+ {
+  "name": "RockYou2021",
+  "aliases": [
+   "RockYou 2021",
+   "rockyou2021.txt"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "common"
+ },
+ {
+  "name": "RockYou",
+  "aliases": [
+   "RockYou 2009",
+   "RockYou breach",
+   "Rockyou.txt"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "mid"
+ },
+ {
+  "name": "Anti Public",
+  "aliases": [
+   "AntiPublic",
+   "Anti Public Combo List"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "mid"
+ },
+ {
+  "name": "Exploit.in",
+  "aliases": [
+   "Exploit in",
+   "Exploit.in combo list"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "mid"
+ },
+ {
+  "name": "BreachCompilation",
+  "aliases": [
+   "Breach Compilation",
+   "Breach Compilation 2017"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "mid"
+ },
+ {
+  "name": "Mother of All Breaches",
+  "aliases": [
+   "MOAB",
+   "MOAB leak"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "mid"
+ },
+ {
+  "name": "Collections #2-5",
+  "aliases": [
+   "Collection #2",
+   "Collection 2-5",
+   "Collections 2 to 5"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "deep"
+ },
+ {
+  "name": "Naz.API",
+  "aliases": [
+   "NazAPI",
+   "Naz API"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "deep"
+ },
+ {
+  "name": "Cit0day",
+  "aliases": [
+   "Cit0Day breach",
+   "Citoday"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "deep"
+ },
+ {
+  "name": "ALIEN TXTBASE",
+  "aliases": [
+   "Alien TxtBase",
+   "ALIEN TXTBASE stealer logs"
+  ],
+  "sub_kind": "Credential dumps and compilations",
+  "depth": "deep"
+ },
+ {
+  "name": "Panama Papers",
+  "aliases": [
+   "Mossack Fonseca leak",
+   "Mossack Fonseca",
+   "Panama leak"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "common"
+ },
+ {
+  "name": "Snowden NSA leaks",
+  "aliases": [
+   "Snowden leaks",
+   "Edward Snowden",
+   "NSA leaks",
+   "Snowden documents"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "common"
+ },
+ {
+  "name": "Cambridge Analytica",
+  "aliases": [
+   "Cambridge Analytica scandal",
+   "Facebook Cambridge Analytica"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "common"
+ },
+ {
+  "name": "Sony Pictures hack",
+  "aliases": [
+   "Sony Pictures breach",
+   "Sony Pictures leak",
+   "Sony hack 2014"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "common"
+ },
+ {
+  "name": "Paradise Papers",
+  "aliases": [
+   "Paradise Papers leak",
+   "Appleby leak"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "mid"
+ },
+ {
+  "name": "Pandora Papers",
+  "aliases": [
+   "Pandora Papers leak"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "mid"
+ },
+ {
+  "name": "DNC email leak",
+  "aliases": [
+   "DNC hack",
+   "DNC emails",
+   "Podesta emails"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "mid"
+ },
+ {
+  "name": "Swiss Leaks",
+  "aliases": [
+   "SwissLeaks",
+   "HSBC Swiss leak"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "deep"
+ },
+ {
+  "name": "Hacking Team",
+  "aliases": [
+   "Hacking Team leak",
+   "HackingTeam breach"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "deep"
+ },
+ {
+  "name": "Stratfor",
+  "aliases": [
+   "Stratfor hack",
+   "Stratfor breach",
+   "Stratfor 2011"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "deep"
+ },
+ {
+  "name": "Exactis",
+  "aliases": [
+   "Exactis leak",
+   "Exactis exposure"
+  ],
+  "sub_kind": "Leaks by insiders, whistleblowers or misconfiguration",
+  "depth": "deep"
+ },
+ {
+  "name": "Anthem",
+  "aliases": [
+   "Anthem breach",
+   "Anthem hack",
+   "Anthem 2015"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Change Healthcare",
+  "aliases": [
+   "Change Healthcare breach",
+   "Change Healthcare hack",
+   "UnitedHealth breach"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "common"
+ },
+ {
+  "name": "23andMe",
+  "aliases": [
+   "23andMe breach",
+   "23andMe leak",
+   "23 and Me"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "common"
+ },
+ {
+  "name": "JPMorgan Chase",
+  "aliases": [
+   "JPMorgan breach",
+   "JPMorgan hack",
+   "Chase breach"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "common"
+ },
+ {
+  "name": "Heartland Payment Systems",
+  "aliases": [
+   "Heartland breach",
+   "Heartland hack",
+   "Heartland"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Premera",
+  "aliases": [
+   "Premera Blue Cross",
+   "Premera breach"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "TJX",
+  "aliases": [
+   "TJX breach",
+   "TJX 2007",
+   "TJ Maxx breach"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "mid"
+ },
+ {
+  "name": "Experian 2015 T-Mobile",
+  "aliases": [
+   "Experian T-Mobile breach",
+   "Experian breach",
+   "Experian 2015"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "CardSystems",
+  "aliases": [
+   "CardSystems Solutions",
+   "CardSystems 2005"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "ChoicePoint",
+  "aliases": [
+   "ChoicePoint breach",
+   "ChoicePoint 2005"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Community Health Systems",
+  "aliases": [
+   "CHS breach",
+   "Community Health Systems hack"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "deep"
+ },
+ {
+  "name": "Global Payments",
+  "aliases": [
+   "Global Payments breach",
+   "Global Payments 2012"
+  ],
+  "sub_kind": "Healthcare and financial-record breaches",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "name": "AccuRadio",
+  "a": {
+   "name": "AccuRadio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AccuRadio (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spinner",
+  "a": {
+   "name": "Spinner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spinner (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Batanga Radio",
+  "a": {
+   "name": "Batanga Radio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Batanga Radio (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Radical.fm",
+  "a": {
+   "name": "Radical.fm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radical.fm (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Turntable.fm",
+  "a": null,
+  "b": {
+   "name": "Turntable.fm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aftown",
+  "a": null,
+  "b": {
+   "name": "Aftown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aftown (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GYROstream",
+  "a": null,
+  "b": {
+   "name": "GYROstream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GYROstream (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GhostTunes",
+  "a": null,
+  "b": {
+   "name": "GhostTunes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GhostTunes (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mixcrate",
+  "a": null,
+  "b": {
+   "name": "Mixcrate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mixcrate (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Murfie",
+  "a": null,
+  "b": {
+   "name": "Murfie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Murfie (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PeopleSound",
+  "a": null,
+  "b": {
+   "name": "PeopleSound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PeopleSound (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SoundClick",
+  "a": null,
+  "b": {
+   "name": "SoundClick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoundClick (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Style Jukebox",
+  "a": null,
+  "b": {
+   "name": "Style Jukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Style Jukebox (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wowloud",
+  "a": null,
+  "b": {
+   "name": "Wowloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wowloud (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zedwap",
+  "a": null,
+  "b": {
+   "name": "Zedwap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zedwap (Wikipedia Category:Music streaming services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Baboom",
+  "a": null,
+  "b": {
+   "name": "Baboom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baboom (Wikipedia Category:Online music database clients (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

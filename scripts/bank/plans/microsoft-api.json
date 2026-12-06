@@ -1,0 +1,78 @@
+{
+ "heads": [
+  "API",
+  "APIs",
+  "Framework",
+  "Foundation",
+  "Library"
+ ],
+ "trees": [
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/microsoft-terminal"
+ ],
+ "wiki": [
+  "Category:Microsoft application programming interfaces",
+  "Category:Windows APIs",
+  "Category:DirectX",
+  "Category:.NET terminology",
+  "Category:ASP.NET",
+  "Category:Microsoft free software",
+  "Category:Windows-only free software",
+  "Category:SQL data access",
+  "Category:Database APIs",
+  "Category:Device drivers",
+  "Category:3D graphics APIs",
+  "Category:Graphics libraries"
+ ],
+ "context": [
+  "Microsoft",
+  "Windows",
+  ".NET",
+  "DirectX",
+  "Win32"
+ ],
+ "covers": {
+  "Windows platform APIs": [
+   "Category:Microsoft application programming interfaces",
+   "Category:Windows APIs",
+   "Category:Microsoft free software",
+   "Category:Windows-only free software",
+   "src/win32",
+   "src/microsoft-terminal"
+  ],
+  ".NET family": [
+   "Category:Microsoft free software",
+   "Category:Microsoft application programming interfaces",
+   "Category:Windows-only free software",
+   "Category:ASP.NET",
+   "Category:.NET terminology"
+  ],
+  "DirectX family": [
+   "Category:DirectX",
+   "Category:Graphics libraries",
+   "Category:3D graphics APIs",
+   "Category:Microsoft application programming interfaces",
+   "src/win32"
+  ],
+  "Component and legacy frameworks": [
+   "Category:Microsoft application programming interfaces",
+   "Category:Windows-only free software",
+   "Category:Microsoft free software",
+   "src/win32"
+  ],
+  "Data access": [
+   "Category:SQL data access",
+   "Category:Database APIs",
+   "Category:Microsoft application programming interfaces",
+   "src/win32"
+  ],
+  "Driver frameworks": [
+   "Category:Device drivers",
+   "Category:Microsoft free software",
+   "Category:Windows-only free software",
+   "Category:Microsoft application programming interfaces",
+   "src/windows-driver-docs"
+  ]
+ }
+}

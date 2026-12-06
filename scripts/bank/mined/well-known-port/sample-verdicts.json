@@ -1,0 +1,102 @@
+{
+ "125": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port with IANA service locus-map (nmap-services); obscure, so Heisenbug fits."
+ },
+ "4317": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IANA-registered OTLP gRPC port, well known among observability/devops people; specialist tier fits."
+ },
+ "642": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, esro-emsdp per nmap-services; obscure."
+ },
+ "574": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, ftp-agent per nmap-services; obscure."
+ },
+ "604": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port 604 (TUNNEL) on the Wikipedia port list; obscure."
+ },
+ "25565": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Unregistered application default port, not IANA-assigned and not among the widely known registered ports; Minecraft evidence is only third-party mentions."
+ },
+ "193": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, srmp per nmap-services; obscure."
+ },
+ "1935": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RTMP's well-known registered port, widely recognised by streaming specialists; Race fits."
+ },
+ "364": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, aurora-cmgr per nmap-services; obscure."
+ },
+ "96": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, DIXIE protocol, on the Wikipedia list and in nmap-services; obscure."
+ },
+ "555": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, dsf per nmap-services; obscure."
+ },
+ "694": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, ha-cluster (Linux-HA heartbeat), on the Wikipedia list and in nmap-services; obscure."
+ },
+ "27": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, nsw-fe per Wikipedia list and nmap-services; obscure."
+ },
+ "713": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, iris-xpc per nmap-services; obscure."
+ },
+ "652": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, hello-port per nmap-services; obscure."
+ },
+ "716": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, PANA per nmap-services; obscure."
+ },
+ "51820": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Falls in the dynamic range (49152-65535), which is out of scope, and is not IANA-assigned to WireGuard."
+ },
+ "516": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, videotex per nmap-services; obscure."
+ },
+ "5984": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CouchDB's registered default port, known among database people; Race fits."
+ },
+ "211": {
+  "member": true,
+  "tier_ok": true,
+  "why": "System-range port, 914c-g per nmap-services; obscure."
+ }
+}

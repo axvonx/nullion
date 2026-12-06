@@ -1,0 +1,798 @@
+[
+ {
+  "name": "Xbox controller",
+  "aliases": [
+   "Xbox gamepad",
+   "Xbox 360 controller",
+   "Xbox One controller",
+   "Xbox Wireless Controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "DualShock",
+  "aliases": [
+   "DualShock 4",
+   "DualShock 2",
+   "PS4 controller",
+   "PlayStation controller",
+   "PS controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Joy-Con",
+  "aliases": [
+   "Joy Con",
+   "JoyCon",
+   "Joycons",
+   "Switch Joy-Con"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "DualSense",
+  "aliases": [
+   "PS5 controller",
+   "DualSense controller",
+   "PlayStation 5 controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Joystick",
+  "aliases": [
+   "joy stick",
+   "arcade joystick"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Pro Controller",
+  "aliases": [
+   "Switch Pro Controller",
+   "Nintendo Switch Pro Controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "GameCube controller",
+  "aliases": [
+   "GC controller",
+   "Nintendo GameCube controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Nintendo 64 controller",
+  "aliases": [
+   "N64 controller",
+   "N64 pad",
+   "three-pronged controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Xbox Elite Controller",
+  "aliases": [
+   "Elite Controller",
+   "Xbox Elite Wireless Controller",
+   "Elite Series 2"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Atari CX40",
+  "aliases": [
+   "CX40 joystick",
+   "Atari 2600 joystick",
+   "Atari joystick",
+   "CX-40"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "NES Advantage",
+  "aliases": [
+   "NES Advantage joystick",
+   "NES arcade stick"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Xbox Adaptive Controller",
+  "aliases": [
+   "Adaptive Controller",
+   "XAC"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "WaveBird",
+  "aliases": [
+   "Wave Bird",
+   "GameCube WaveBird",
+   "WaveBird Wireless Controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Saturn 3D Control Pad",
+  "aliases": [
+   "3D Control Pad",
+   "Saturn analog controller",
+   "NiGHTS controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Atari Jaguar ProController",
+  "aliases": [
+   "Jaguar ProController",
+   "Jaguar controller",
+   "Atari Jaguar controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "CD-i Gamepad",
+  "aliases": [
+   "Philips CD-i controller",
+   "CD-i controller",
+   "CD-i remote"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Intellivision controller",
+  "aliases": [
+   "Intellivision disc controller",
+   "Intellivision hand controller",
+   "Mattel Intellivision controller"
+  ],
+  "sub_kind": "gamepads and standard controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Wii Remote",
+  "aliases": [
+   "Wiimote",
+   "Wii controller",
+   "Wii Remote Plus"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Zapper",
+  "aliases": [
+   "NES Zapper",
+   "Nintendo Zapper",
+   "NES Light Gun",
+   "Wii Zapper"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "common"
+ },
+ {
+  "name": "PlayStation Move",
+  "aliases": [
+   "PS Move",
+   "Move controller",
+   "PlayStation Move Motion Controller"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Nunchuk",
+  "aliases": [
+   "Wii Nunchuk",
+   "Wii Nunchuck",
+   "Nunchuck"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Super Scope",
+  "aliases": [
+   "SNES Super Scope",
+   "Nintendo Scope",
+   "Super Scope 6"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Light Phaser",
+  "aliases": [
+   "Sega Light Phaser",
+   "Master System Light Phaser"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Wii MotionPlus",
+  "aliases": [
+   "MotionPlus",
+   "Motion Plus",
+   "Wii Motion Plus"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Sega Menacer",
+  "aliases": [
+   "Menacer",
+   "Genesis Menacer"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "GunCon",
+  "aliases": [
+   "Guncon",
+   "G-Con 45",
+   "Namco GunCon"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Konami Justifier",
+  "aliases": [
+   "Justifier",
+   "Lethal Enforcers gun"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "PlayStation Aim Controller",
+  "aliases": [
+   "Aim Controller",
+   "PS4 Aim Controller",
+   "PSVR Aim"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sega Activator",
+  "aliases": [
+   "Activator",
+   "Genesis Activator"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "U-Force",
+  "aliases": [
+   "Nintendo U-Force",
+   "Brøderbund U-Force",
+   "UForce"
+  ],
+  "sub_kind": "motion and gun controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Kinect",
+  "aliases": [
+   "Xbox Kinect",
+   "Kinect sensor",
+   "Xbox 360 Kinect",
+   "Project Natal"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "common"
+ },
+ {
+  "name": "EyeToy",
+  "aliases": [
+   "Eye Toy",
+   "PS2 EyeToy",
+   "PlayStation EyeToy"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "common"
+ },
+ {
+  "name": "Balance Board",
+  "aliases": [
+   "Wii Balance Board",
+   "Wii Fit Balance Board",
+   "Wii Fit board"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "common"
+ },
+ {
+  "name": "Power Glove",
+  "aliases": [
+   "Nintendo Power Glove",
+   "NES Power Glove",
+   "Mattel Power Glove"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "common"
+ },
+ {
+  "name": "Power Pad",
+  "aliases": [
+   "Family Trainer mat",
+   "Family Fun Fitness",
+   "Nintendo Power Pad"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "mid"
+ },
+ {
+  "name": "Ring-Con",
+  "aliases": [
+   "Ring Con",
+   "Ring Fit Ring-Con",
+   "Ring Fit Adventure ring"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "mid"
+ },
+ {
+  "name": "PlayStation Eye",
+  "aliases": [
+   "PS Eye",
+   "PS3 Eye",
+   "PlayStation 3 Eye camera"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "mid"
+ },
+ {
+  "name": "Wii Vitality Sensor",
+  "aliases": [
+   "Vitality Sensor",
+   "Nintendo Vitality Sensor"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "deep"
+ },
+ {
+  "name": "Atari Mindlink",
+  "aliases": [
+   "Mindlink",
+   "Atari Mind Link"
+  ],
+  "sub_kind": "body and camera sensors",
+  "depth": "deep"
+ },
+ {
+  "name": "Guitar Hero guitar",
+  "aliases": [
+   "guitar controller",
+   "Guitar Hero controller",
+   "Rock Band guitar",
+   "plastic guitar"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Dance pad",
+  "aliases": [
+   "dance mat",
+   "DDR pad",
+   "Dance Dance Revolution pad",
+   "dance platform"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Steering wheel",
+  "aliases": [
+   "racing wheel",
+   "wheel controller",
+   "driving wheel",
+   "force feedback wheel"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Atari paddle",
+  "aliases": [
+   "paddle controller",
+   "Atari paddles",
+   "Pong paddle",
+   "paddle"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Arcade stick",
+  "aliases": [
+   "fight stick",
+   "fightstick",
+   "arcade fightstick"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "common"
+ },
+ {
+  "name": "Rock Band drum kit",
+  "aliases": [
+   "drum controller",
+   "Rock Band drums",
+   "Guitar Hero drums"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Taiko drum controller",
+  "aliases": [
+   "Taiko no Tatsujin drum",
+   "TaTaCon",
+   "Taiko drum",
+   "Taiko Drum Master drum"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Donkey Konga bongos",
+  "aliases": [
+   "DK Bongos",
+   "DK bongo controller",
+   "bongo controller"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Nintendo Mouse",
+  "aliases": [
+   "SNES Mouse",
+   "Super NES Mouse",
+   "Mario Paint mouse"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "mid"
+ },
+ {
+  "name": "Namco NeGcon",
+  "aliases": [
+   "NeGcon",
+   "Namco twist controller"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Atari Driving Controller",
+  "aliases": [
+   "Atari driving paddle",
+   "Atari 2600 driving controller"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Thrustmaster HOTAS Warthog",
+  "aliases": [
+   "HOTAS Warthog",
+   "Warthog HOTAS",
+   "Warthog joystick"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Samba de Amigo maracas",
+  "aliases": [
+   "maracas controller",
+   "Dreamcast maracas",
+   "Samba maracas"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Dreamcast Fishing Controller",
+  "aliases": [
+   "Sega Bass Fishing rod",
+   "Bass Fishing controller",
+   "fishing rod controller"
+  ],
+  "sub_kind": "specialty and genre controllers",
+  "depth": "deep"
+ },
+ {
+  "name": "Rumble Pak",
+  "aliases": [
+   "Rumble Pack",
+   "N64 Rumble Pak",
+   "Nintendo 64 Rumble Pak"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "common"
+ },
+ {
+  "name": "Memory Card",
+  "aliases": [
+   "memory card",
+   "PlayStation Memory Card",
+   "PS1 memory card",
+   "GameCube memory card"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "common"
+ },
+ {
+  "name": "Controller Pak",
+  "aliases": [
+   "N64 Controller Pak",
+   "Nintendo 64 Controller Pak",
+   "Memory Pak"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "common"
+ },
+ {
+  "name": "VMU",
+  "aliases": [
+   "Visual Memory Unit",
+   "Dreamcast VMU",
+   "Visual Memory System"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "Transfer Pak",
+  "aliases": [
+   "N64 Transfer Pak",
+   "Nintendo 64 Transfer Pak"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "Expansion Pak",
+  "aliases": [
+   "N64 Expansion Pak",
+   "Nintendo 64 Expansion Pak",
+   "RAM Expansion Pak"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "Game Boy Printer",
+  "aliases": [
+   "Pocket Printer",
+   "Game Boy thermal printer"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Xbox Memory Unit",
+  "aliases": [
+   "Xbox 360 Memory Unit",
+   "Xbox memory card"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "NES Four Score",
+  "aliases": [
+   "Four Score",
+   "Nintendo Four Score"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Dreamcast Jump Pack",
+  "aliases": [
+   "Jump Pack",
+   "Dreamcast Vibration Pack",
+   "Purupuru Pack"
+  ],
+  "sub_kind": "add-on and memory accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Game Genie",
+  "aliases": [
+   "Galoob Game Genie",
+   "NES Game Genie",
+   "Game Genie cheat cartridge"
+  ],
+  "sub_kind": "cheat and utility devices",
+  "depth": "common"
+ },
+ {
+  "name": "GameShark",
+  "aliases": [
+   "Game Shark",
+   "Gameshark",
+   "Mad Catz GameShark"
+  ],
+  "sub_kind": "cheat and utility devices",
+  "depth": "common"
+ },
+ {
+  "name": "Action Replay",
+  "aliases": [
+   "Pro Action Replay",
+   "Datel Action Replay",
+   "Action Replay cartridge"
+  ],
+  "sub_kind": "cheat and utility devices",
+  "depth": "common"
+ },
+ {
+  "name": "CodeBreaker",
+  "aliases": [
+   "Code Breaker",
+   "Pelican CodeBreaker"
+  ],
+  "sub_kind": "cheat and utility devices",
+  "depth": "mid"
+ },
+ {
+  "name": "Xploder",
+  "aliases": [
+   "X-Ploder",
+   "Xploder cheat cartridge",
+   "Blaze Xploder"
+  ],
+  "sub_kind": "cheat and utility devices",
+  "depth": "mid"
+ },
+ {
+  "name": "Action Replay DS",
+  "aliases": [
+   "Datel Action Replay DS",
+   "Action Replay DSi"
+  ],
+  "sub_kind": "cheat and utility devices",
+  "depth": "deep"
+ },
+ {
+  "name": "Xbox Live headset",
+  "aliases": [
+   "Xbox headset",
+   "Xbox 360 headset",
+   "Xbox chat headset"
+  ],
+  "sub_kind": "audio and communication accessories",
+  "depth": "common"
+ },
+ {
+  "name": "Wii Speak",
+  "aliases": [
+   "Wii Speak Channel",
+   "Wii Speak microphone"
+  ],
+  "sub_kind": "audio and communication accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "Nintendo Headset",
+  "aliases": [
+   "Wii headset",
+   "Nintendo Wii headset",
+   "Wii Bluetooth headset"
+  ],
+  "sub_kind": "audio and communication accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "Nintendo 64 Voice Recognition Unit",
+  "aliases": [
+   "VRU",
+   "N64 VRU",
+   "Voice Recognition Unit",
+   "Hey You Pikachu microphone"
+  ],
+  "sub_kind": "audio and communication accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Dreamcast Microphone",
+  "aliases": [
+   "Dreamcast mic",
+   "Seaman microphone",
+   "Sega Dreamcast Microphone"
+  ],
+  "sub_kind": "audio and communication accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "R.O.B.",
+  "aliases": [
+   "ROB",
+   "Robotic Operating Buddy",
+   "Family Computer Robot",
+   "NES Robot"
+  ],
+  "sub_kind": "toy and robot peripherals",
+  "depth": "common"
+ },
+ {
+  "name": "amiibo",
+  "aliases": [
+   "Amiibo",
+   "Nintendo amiibo",
+   "amiibo figures"
+  ],
+  "sub_kind": "toy and robot peripherals",
+  "depth": "common"
+ },
+ {
+  "name": "Skylanders Portal of Power",
+  "aliases": [
+   "Portal of Power",
+   "Skylanders portal",
+   "Skylanders Traptanium Portal"
+  ],
+  "sub_kind": "toy and robot peripherals",
+  "depth": "mid"
+ },
+ {
+  "name": "LEGO Dimensions Toy Pad",
+  "aliases": [
+   "Toy Pad",
+   "LEGO Toy Pad",
+   "Lego Dimensions portal"
+  ],
+  "sub_kind": "toy and robot peripherals",
+  "depth": "deep"
+ },
+ {
+  "name": "Pokéwalker",
+  "aliases": [
+   "Pokewalker",
+   "Pokemon Pokewalker",
+   "HeartGold Pokewalker"
+  ],
+  "sub_kind": "toy and robot peripherals",
+  "depth": "deep"
+ },
+ {
+  "name": "Nintendo Labo Toy-Con",
+  "aliases": [
+   "Toy-Con",
+   "Labo",
+   "Labo Toy Con",
+   "Nintendo Labo"
+  ],
+  "sub_kind": "toy and robot peripherals",
+  "depth": "deep"
+ }
+]

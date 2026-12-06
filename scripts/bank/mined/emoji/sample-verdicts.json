@@ -1,0 +1,103 @@
+{
+ "mosque": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🕌 mosque is a real emoji (fluentui-emoji dir). Specialist-level tier fits."
+ },
+ "fountain": {
+  "member": true,
+  "tier_ChatGPT": false,
+  "tier_ok": true,
+  "why": "⛲ fountain is a real emoji (fluentui-emoji dir). Mid-obscure tier is plausible."
+ },
+ "first quarter moon face": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🌛 first quarter moon face is a CLDR name (fluentui-emoji dir). Specialist tier fits."
+ },
+ "brick": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🧱 brick is a real emoji (fluentui-emoji dir). Moderately known, so leak is fine."
+ },
+ "bell": {
+  "member": true,
+  "tier_ok": false,
+  "why": "🔔 bell is a real emoji (fluentui-emoji dir), but it is a common emoji that many people would name, so the tier is probably too high; leak or npe at most is plausible."
+ },
+ "badger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🦡 badger is a real emoji (fluentui-emoji dir). Less commonly named, so race fits."
+ },
+ "pineapple": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🍍 pineapple is a real emoji with a Wikipedia article on it (Category:Individual emoji). Many know it, so npe fits."
+ },
+ "orangutan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🦧 orangutan is a real emoji (fluentui-emoji dir). Leak tier is plausible."
+ },
+ "id button": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🆔 ID button is a real emoji (fluentui-emoji dir). Specialist tier fits."
+ },
+ "pizza": {
+  "member": true,
+  "tier_ok": false,
+  "why": "🍕 pizza is a real emoji, named in the scope spec. Very commonly named, but off-by-one is reserved for the top few; npe is more fitting."
+ },
+ "leopard": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🐆 leopard is a real emoji (fluentui-emoji dir). Leak tier is plausible."
+ },
+ "admission tickets": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🎟️ admission tickets is a real CLDR name (fluentui-emoji dir). Race tier fits."
+ },
+ "mosquito": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🦟 mosquito is a real emoji (fluentui-emoji dir). Reasonably well known, npe is acceptable."
+ },
+ "loudly crying face": {
+  "member": true,
+  "tier_ok": true,
+  "why": "😭 loudly crying face is a real emoji (fluentui-emoji dir), and the spec lists 😭 as npe."
+ },
+ "cowboy hat face": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🤠 cowboy hat face is a real emoji (fluentui-emoji dir). Many know it, so npe fits."
+ },
+ "kissing face": {
+  "member": true,
+  "tier_ok": true,
+  "why": "😗 kissing face is a real emoji (fluentui-emoji dir). Less commonly named than its siblings, so leak fits."
+ },
+ "office worker": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🧑‍💼 office worker is a real emoji (fluentui-emoji dir). Gender variants count as base; specialist tier fits."
+ },
+ "B button": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🅱️ B button (blood type) is a real emoji (fluentui-emoji dir). Specialist tier fits."
+ },
+ "face with monocle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🧐 face with monocle is a real emoji (fluentui-emoji dir). Many know it, so npe fits."
+ },
+ "flag: Japan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "🇯🇵 flag: Japan is a real emoji from the spec's flags sub-kind, kept from memory. The spec lists 🇫🇷 as leak, so a common flag like Japan sits between npe and leak; npe is acceptable."
+ }
+}

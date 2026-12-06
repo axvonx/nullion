@@ -1,0 +1,224 @@
+{
+ "ruby-gem": [
+  {
+   "name": "crack",
+   "aliases": [],
+   "judge": "race",
+   "why": "httparty dependency, very high downloads"
+  },
+  {
+   "name": "linecache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "old debugger dependency, cap unclear"
+  },
+  {
+   "name": "columnize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "debugger dependency, cap unclear"
+  },
+  {
+   "name": "equalizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtus/rom dependency, cap unclear"
+  },
+  {
+   "name": "memoizable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "twitter dependency, cap unclear"
+  },
+  {
+   "name": "version_gem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "oauth2 dependency, cap unclear"
+  },
+  {
+   "name": "snaky_hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "oauth2 dependency, cap unclear"
+  },
+  {
+   "name": "rack-test",
+   "aliases": [
+    "rack_test"
+   ],
+   "judge": "leak",
+   "why": "named in scope, high downloads"
+  },
+  {
+   "name": "bigdecimal",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bundled gem named in scope"
+  },
+  {
+   "name": "csv",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bundled gem named in scope"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "in scope; evidence line mismatched"
+  },
+  {
+   "name": "hiredis",
+   "aliases": [],
+   "judge": "race",
+   "why": "redis C driver, high downloads"
+  },
+  {
+   "name": "bootsnap",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Rails default boot cache"
+  },
+  {
+   "name": "ruby-prof",
+   "aliases": [
+    "ruby_prof"
+   ],
+   "judge": "race",
+   "why": "well-known Ruby profiler"
+  },
+  {
+   "name": "erubi",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails ERB engine, huge downloads"
+  },
+  {
+   "name": "erubis",
+   "aliases": [],
+   "judge": "race",
+   "why": "old Rails ERB engine"
+  },
+  {
+   "name": "rouge",
+   "aliases": [],
+   "judge": "race",
+   "why": "Jekyll syntax highlighter"
+  },
+  {
+   "name": "slim",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular template engine"
+  },
+  {
+   "name": "execjs",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Rails JS runtime bridge"
+  },
+  {
+   "name": "flexmock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "mocking library, cap unclear"
+  },
+  {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "race",
+   "why": "bundled web server gem"
+  },
+  {
+   "name": "rb-fsevent",
+   "aliases": [
+    "rb_fsevent"
+   ],
+   "judge": "race",
+   "why": "listen dependency, high downloads"
+  },
+  {
+   "name": "spring",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails app preloader"
+  },
+  {
+   "name": "warden",
+   "aliases": [],
+   "judge": "race",
+   "why": "devise's rack auth base"
+  },
+  {
+   "name": "octokit",
+   "aliases": [],
+   "judge": "race",
+   "why": "GitHub API client"
+  },
+  {
+   "name": "diff-lcs",
+   "aliases": [
+    "diff_lcs"
+   ],
+   "judge": "race",
+   "why": "rspec dependency, huge downloads"
+  },
+  {
+   "name": "docile",
+   "aliases": [],
+   "judge": "race",
+   "why": "simplecov dependency"
+  },
+  {
+   "name": "terminal-table",
+   "aliases": [
+    "terminal_table"
+   ],
+   "judge": "race",
+   "why": "cocoapods/rubocop dependency, high downloads"
+  },
+  {
+   "name": "pastel",
+   "aliases": [],
+   "judge": "race",
+   "why": "tty gem family, high downloads"
+  },
+  {
+   "name": "domain_name",
+   "aliases": [
+    "domain-name"
+   ],
+   "judge": "race",
+   "why": "http-cookie dependency, high downloads"
+  },
+  {
+   "name": "mini_portile2",
+   "aliases": [
+    "mini-portile2"
+   ],
+   "judge": "race",
+   "why": "nokogiri build dependency"
+  },
+  {
+   "name": "ox",
+   "aliases": [],
+   "judge": "race",
+   "why": "fast XML gem, high downloads"
+  },
+  {
+   "name": "loofah",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails sanitizer dependency"
+  }
+ ]
+}

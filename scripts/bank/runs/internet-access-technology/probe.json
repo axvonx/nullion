@@ -1,0 +1,628 @@
+[
+ {
+  "name": "dial-up",
+  "aliases": [
+   "dialup",
+   "dial up",
+   "dial-up internet"
+  ],
+  "sub_kind": "dial-up and ISDN: dial-up",
+  "depth": "common"
+ },
+ {
+  "name": "56k dial-up",
+  "aliases": [
+   "56k modem",
+   "56k",
+   "V.90"
+  ],
+  "sub_kind": "dial-up and ISDN: dial-up",
+  "depth": "mid"
+ },
+ {
+  "name": "ISDN",
+  "aliases": [
+   "Integrated Services Digital Network"
+  ],
+  "sub_kind": "dial-up and ISDN: ISDN",
+  "depth": "common"
+ },
+ {
+  "name": "Basic Rate ISDN",
+  "aliases": [
+   "BRI",
+   "ISDN BRI",
+   "ISDN2"
+  ],
+  "sub_kind": "dial-up and ISDN: ISDN",
+  "depth": "mid"
+ },
+ {
+  "name": "Primary Rate ISDN",
+  "aliases": [
+   "PRI",
+   "ISDN PRI",
+   "ISDN30"
+  ],
+  "sub_kind": "dial-up and ISDN: ISDN",
+  "depth": "mid"
+ },
+ {
+  "name": "DSL",
+  "aliases": [
+   "digital subscriber line",
+   "xDSL"
+  ],
+  "sub_kind": "DSL: ADSL family",
+  "depth": "common"
+ },
+ {
+  "name": "ADSL",
+  "aliases": [
+   "asymmetric digital subscriber line"
+  ],
+  "sub_kind": "DSL: ADSL family",
+  "depth": "common"
+ },
+ {
+  "name": "ADSL2+",
+  "aliases": [
+   "ADSL2 plus",
+   "ADSL2Plus"
+  ],
+  "sub_kind": "DSL: ADSL family",
+  "depth": "mid"
+ },
+ {
+  "name": "ADSL2",
+  "aliases": [
+   "ADSL 2",
+   "G.992.3"
+  ],
+  "sub_kind": "DSL: ADSL family",
+  "depth": "deep"
+ },
+ {
+  "name": "VDSL",
+  "aliases": [
+   "very high bit rate DSL",
+   "very-high-bit-rate digital subscriber line"
+  ],
+  "sub_kind": "DSL: VDSL family",
+  "depth": "common"
+ },
+ {
+  "name": "G.fast",
+  "aliases": [
+   "G.fast DSL",
+   "Gfast",
+   "G.9701"
+  ],
+  "sub_kind": "DSL: VDSL family",
+  "depth": "common"
+ },
+ {
+  "name": "VDSL2",
+  "aliases": [
+   "VDSL 2",
+   "G.993.2"
+  ],
+  "sub_kind": "DSL: VDSL family",
+  "depth": "mid"
+ },
+ {
+  "name": "SDSL",
+  "aliases": [
+   "symmetric DSL",
+   "symmetric digital subscriber line"
+  ],
+  "sub_kind": "DSL: symmetric and legacy DSL",
+  "depth": "mid"
+ },
+ {
+  "name": "HDSL",
+  "aliases": [
+   "high bit rate DSL",
+   "high-bit-rate digital subscriber line"
+  ],
+  "sub_kind": "DSL: symmetric and legacy DSL",
+  "depth": "deep"
+ },
+ {
+  "name": "HDSL2",
+  "aliases": [
+   "HDSL 2"
+  ],
+  "sub_kind": "DSL: symmetric and legacy DSL",
+  "depth": "deep"
+ },
+ {
+  "name": "SHDSL",
+  "aliases": [
+   "G.shdsl",
+   "single-pair high-speed DSL"
+  ],
+  "sub_kind": "DSL: symmetric and legacy DSL",
+  "depth": "deep"
+ },
+ {
+  "name": "IDSL",
+  "aliases": [
+   "ISDN DSL",
+   "ISDN digital subscriber line"
+  ],
+  "sub_kind": "DSL: symmetric and legacy DSL",
+  "depth": "deep"
+ },
+ {
+  "name": "RADSL",
+  "aliases": [
+   "rate-adaptive DSL",
+   "rate adaptive digital subscriber line"
+  ],
+  "sub_kind": "DSL: symmetric and legacy DSL",
+  "depth": "deep"
+ },
+ {
+  "name": "cable",
+  "aliases": [
+   "cable internet",
+   "cable broadband",
+   "cable modem internet"
+  ],
+  "sub_kind": "cable",
+  "depth": "common"
+ },
+ {
+  "name": "DOCSIS",
+  "aliases": [
+   "Data Over Cable Service Interface Specification"
+  ],
+  "sub_kind": "cable",
+  "depth": "common"
+ },
+ {
+  "name": "DOCSIS 3.1",
+  "aliases": [
+   "DOCSIS3.1"
+  ],
+  "sub_kind": "cable",
+  "depth": "mid"
+ },
+ {
+  "name": "HFC",
+  "aliases": [
+   "hybrid fibre-coaxial",
+   "hybrid fiber-coaxial",
+   "hybrid fiber coax"
+  ],
+  "sub_kind": "cable",
+  "depth": "mid"
+ },
+ {
+  "name": "DOCSIS 3.0",
+  "aliases": [
+   "DOCSIS3.0",
+   "DOCSIS 3"
+  ],
+  "sub_kind": "cable",
+  "depth": "deep"
+ },
+ {
+  "name": "DOCSIS 4.0",
+  "aliases": [
+   "DOCSIS4.0",
+   "DOCSIS 4"
+  ],
+  "sub_kind": "cable",
+  "depth": "deep"
+ },
+ {
+  "name": "fibre",
+  "aliases": [
+   "fiber",
+   "fibre optic",
+   "fiber optic",
+   "fibre internet",
+   "fiber internet"
+  ],
+  "sub_kind": "fibre: FTTx premises",
+  "depth": "common"
+ },
+ {
+  "name": "FTTH",
+  "aliases": [
+   "fiber to the home",
+   "fibre to the home"
+  ],
+  "sub_kind": "fibre: FTTx premises",
+  "depth": "common"
+ },
+ {
+  "name": "FTTP",
+  "aliases": [
+   "fiber to the premises",
+   "fibre to the premises"
+  ],
+  "sub_kind": "fibre: FTTx premises",
+  "depth": "common"
+ },
+ {
+  "name": "FTTC",
+  "aliases": [
+   "fiber to the cabinet",
+   "fibre to the cabinet",
+   "fiber to the curb",
+   "fibre to the kerb"
+  ],
+  "sub_kind": "fibre: FTTx premises",
+  "depth": "common"
+ },
+ {
+  "name": "FTTB",
+  "aliases": [
+   "fiber to the building",
+   "fibre to the building"
+  ],
+  "sub_kind": "fibre: FTTx premises",
+  "depth": "mid"
+ },
+ {
+  "name": "FTTN",
+  "aliases": [
+   "fiber to the node",
+   "fibre to the node"
+  ],
+  "sub_kind": "fibre: FTTx premises",
+  "depth": "mid"
+ },
+ {
+  "name": "FTTx",
+  "aliases": [
+   "fiber to the x",
+   "fibre to the x"
+  ],
+  "sub_kind": "fibre: FTTx premises",
+  "depth": "mid"
+ },
+ {
+  "name": "GPON",
+  "aliases": [
+   "gigabit passive optical network",
+   "G-PON"
+  ],
+  "sub_kind": "fibre: PON",
+  "depth": "mid"
+ },
+ {
+  "name": "EPON",
+  "aliases": [
+   "Ethernet passive optical network",
+   "Ethernet PON"
+  ],
+  "sub_kind": "fibre: PON",
+  "depth": "mid"
+ },
+ {
+  "name": "XG-PON",
+  "aliases": [
+   "XGPON",
+   "10G-PON"
+  ],
+  "sub_kind": "fibre: PON",
+  "depth": "deep"
+ },
+ {
+  "name": "XGS-PON",
+  "aliases": [
+   "XGSPON",
+   "10G symmetric PON"
+  ],
+  "sub_kind": "fibre: PON",
+  "depth": "deep"
+ },
+ {
+  "name": "NG-PON2",
+  "aliases": [
+   "NGPON2",
+   "TWDM-PON"
+  ],
+  "sub_kind": "fibre: PON",
+  "depth": "deep"
+ },
+ {
+  "name": "10G-EPON",
+  "aliases": [
+   "10GEPON",
+   "10G EPON"
+  ],
+  "sub_kind": "fibre: PON",
+  "depth": "deep"
+ },
+ {
+  "name": "satellite",
+  "aliases": [
+   "satellite internet",
+   "satellite broadband",
+   "sat internet"
+  ],
+  "sub_kind": "satellite: geostationary",
+  "depth": "common"
+ },
+ {
+  "name": "geostationary satellite",
+  "aliases": [
+   "GEO satellite",
+   "geostationary satellite internet"
+  ],
+  "sub_kind": "satellite: geostationary",
+  "depth": "mid"
+ },
+ {
+  "name": "Starlink",
+  "aliases": [
+   "SpaceX Starlink"
+  ],
+  "sub_kind": "satellite: LEO",
+  "depth": "common"
+ },
+ {
+  "name": "LEO satellite",
+  "aliases": [
+   "low Earth orbit satellite",
+   "LEO satellite internet",
+   "low earth orbit"
+  ],
+  "sub_kind": "satellite: LEO",
+  "depth": "mid"
+ },
+ {
+  "name": "Project Kuiper",
+  "aliases": [
+   "Amazon Kuiper",
+   "Kuiper"
+  ],
+  "sub_kind": "satellite: LEO",
+  "depth": "deep"
+ },
+ {
+  "name": "fixed wireless",
+  "aliases": [
+   "fixed wireless access",
+   "FWA",
+   "fixed wireless internet"
+  ],
+  "sub_kind": "fixed and local wireless: fixed wireless",
+  "depth": "common"
+ },
+ {
+  "name": "WiMAX",
+  "aliases": [
+   "IEEE 802.16",
+   "802.16"
+  ],
+  "sub_kind": "fixed and local wireless: fixed wireless",
+  "depth": "common"
+ },
+ {
+  "name": "Mobile WiMAX",
+  "aliases": [
+   "802.16e",
+   "IEEE 802.16e"
+  ],
+  "sub_kind": "fixed and local wireless: fixed wireless",
+  "depth": "deep"
+ },
+ {
+  "name": "LMDS",
+  "aliases": [
+   "local multipoint distribution service"
+  ],
+  "sub_kind": "fixed and local wireless: fixed wireless",
+  "depth": "deep"
+ },
+ {
+  "name": "MMDS",
+  "aliases": [
+   "multichannel multipoint distribution service",
+   "wireless cable"
+  ],
+  "sub_kind": "fixed and local wireless: fixed wireless",
+  "depth": "deep"
+ },
+ {
+  "name": "Wi-Fi",
+  "aliases": [
+   "WiFi",
+   "wi fi",
+   "WLAN",
+   "wireless LAN"
+  ],
+  "sub_kind": "fixed and local wireless: Wi-Fi and balloon or metro",
+  "depth": "common"
+ },
+ {
+  "name": "Ricochet",
+  "aliases": [
+   "Metricom Ricochet",
+   "Ricochet wireless"
+  ],
+  "sub_kind": "fixed and local wireless: Wi-Fi and balloon or metro",
+  "depth": "deep"
+ },
+ {
+  "name": "Project Loon",
+  "aliases": [
+   "Loon",
+   "Google Loon"
+  ],
+  "sub_kind": "fixed and local wireless: Wi-Fi and balloon or metro",
+  "depth": "deep"
+ },
+ {
+  "name": "2G",
+  "aliases": [
+   "second generation",
+   "2G data"
+  ],
+  "sub_kind": "cellular: 2G",
+  "depth": "common"
+ },
+ {
+  "name": "GPRS",
+  "aliases": [
+   "general packet radio service",
+   "2.5G"
+  ],
+  "sub_kind": "cellular: 2G",
+  "depth": "common"
+ },
+ {
+  "name": "EDGE",
+  "aliases": [
+   "Enhanced Data rates for GSM Evolution",
+   "2.75G"
+  ],
+  "sub_kind": "cellular: 2G",
+  "depth": "mid"
+ },
+ {
+  "name": "CDPD",
+  "aliases": [
+   "cellular digital packet data"
+  ],
+  "sub_kind": "cellular: 2G",
+  "depth": "deep"
+ },
+ {
+  "name": "CDMA2000 1xRTT",
+  "aliases": [
+   "1xRTT",
+   "CDMA 1xRTT"
+  ],
+  "sub_kind": "cellular: 2G",
+  "depth": "deep"
+ },
+ {
+  "name": "3G",
+  "aliases": [
+   "third generation",
+   "3G data"
+  ],
+  "sub_kind": "cellular: 3G",
+  "depth": "common"
+ },
+ {
+  "name": "HSPA",
+  "aliases": [
+   "high speed packet access"
+  ],
+  "sub_kind": "cellular: 3G",
+  "depth": "mid"
+ },
+ {
+  "name": "HSPA+",
+  "aliases": [
+   "HSPA plus",
+   "evolved HSPA",
+   "HSPAP"
+  ],
+  "sub_kind": "cellular: 3G",
+  "depth": "mid"
+ },
+ {
+  "name": "HSDPA",
+  "aliases": [
+   "high-speed downlink packet access",
+   "3.5G"
+  ],
+  "sub_kind": "cellular: 3G",
+  "depth": "deep"
+ },
+ {
+  "name": "HSUPA",
+  "aliases": [
+   "high-speed uplink packet access"
+  ],
+  "sub_kind": "cellular: 3G",
+  "depth": "deep"
+ },
+ {
+  "name": "UMTS",
+  "aliases": [
+   "universal mobile telecommunications system",
+   "WCDMA"
+  ],
+  "sub_kind": "cellular: 3G",
+  "depth": "deep"
+ },
+ {
+  "name": "EV-DO",
+  "aliases": [
+   "EVDO",
+   "evolution-data optimized"
+  ],
+  "sub_kind": "cellular: 3G",
+  "depth": "deep"
+ },
+ {
+  "name": "4G",
+  "aliases": [
+   "LTE",
+   "long term evolution",
+   "4G LTE",
+   "fourth generation"
+  ],
+  "sub_kind": "cellular: 4G and 5G",
+  "depth": "common"
+ },
+ {
+  "name": "5G",
+  "aliases": [
+   "5G NR",
+   "5G New Radio",
+   "fifth generation"
+  ],
+  "sub_kind": "cellular: 4G and 5G",
+  "depth": "common"
+ },
+ {
+  "name": "LTE-Advanced",
+  "aliases": [
+   "LTE Advanced",
+   "LTE-A"
+  ],
+  "sub_kind": "cellular: 4G and 5G",
+  "depth": "deep"
+ },
+ {
+  "name": "Ethernet",
+  "aliases": [
+   "wired Ethernet",
+   "Ethernet internet",
+   "wired connection"
+  ],
+  "sub_kind": "wired Ethernet access",
+  "depth": "common"
+ },
+ {
+  "name": "Metro Ethernet",
+  "aliases": [
+   "metropolitan Ethernet",
+   "Metro-E",
+   "carrier Ethernet"
+  ],
+  "sub_kind": "wired Ethernet access",
+  "depth": "mid"
+ },
+ {
+  "name": "Ethernet in the First Mile",
+  "aliases": [
+   "EFM",
+   "IEEE 802.3ah",
+   "802.3ah"
+  ],
+  "sub_kind": "wired Ethernet access",
+  "depth": "mid"
+ }
+]

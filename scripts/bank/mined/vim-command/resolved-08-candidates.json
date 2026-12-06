@@ -1,0 +1,230 @@
+{
+ "vim-command": [
+  {
+   "name": ":uniq",
+   "aliases": [
+    ":uni"
+   ],
+   "judge": "heisenbug",
+   "why": "Ex command, documented"
+  },
+  {
+   "name": ":iput",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ex command, documented"
+  },
+  {
+   "name": ":z",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ex command, documented"
+  },
+  {
+   "name": ":CompilerSet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled runtime Ex command"
+  },
+  {
+   "name": ":amenu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in menu Ex command"
+  },
+  {
+   "name": ":tmenu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in menu Ex command"
+  },
+  {
+   "name": ":menutranslate",
+   "aliases": [
+    ":menut"
+   ],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":leftabove",
+   "aliases": [
+    ":lefta"
+   ],
+   "judge": "heisenbug",
+   "why": "Window modifier Ex command"
+  },
+  {
+   "name": ":rightbelow",
+   "aliases": [
+    ":rightb"
+   ],
+   "judge": "heisenbug",
+   "why": "Window modifier Ex command"
+  },
+  {
+   "name": ":DiffOrig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Example-vimrc user command, documented"
+  },
+  {
+   "name": ":stop",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Real command; evidence line mismatched"
+  },
+  {
+   "name": ":all",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Window Ex command"
+  },
+  {
+   "name": ":sall",
+   "aliases": [
+    ":sal"
+   ],
+   "judge": "heisenbug",
+   "why": "Window Ex command"
+  },
+  {
+   "name": ":python3",
+   "aliases": [
+    ":py3"
+   ],
+   "judge": "race",
+   "why": "Interface Ex command"
+  },
+  {
+   "name": ":pydo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Python interface Ex command"
+  },
+  {
+   "name": ":pyfile",
+   "aliases": [
+    ":pyf"
+   ],
+   "judge": "heisenbug",
+   "why": "Python interface Ex command"
+  },
+  {
+   "name": ":perldo",
+   "aliases": [
+    ":perld"
+   ],
+   "judge": "heisenbug",
+   "why": "Perl interface Ex command"
+  },
+  {
+   "name": ":rubydo",
+   "aliases": [
+    ":rubyd"
+   ],
+   "judge": "heisenbug",
+   "why": "Ruby interface Ex command"
+  },
+  {
+   "name": ":luado",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lua interface Ex command"
+  },
+  {
+   "name": ":luafile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lua interface Ex command"
+  },
+  {
+   "name": ":intro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":smile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in easter-egg command"
+  },
+  {
+   "name": ":behave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":gui",
+   "aliases": [],
+   "judge": "race",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":gvim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":xrestore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":nbstart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NetBeans Ex command"
+  },
+  {
+   "name": ":nbclose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NetBeans Ex command"
+  },
+  {
+   "name": ":nbkey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NetBeans Ex command"
+  },
+  {
+   "name": ":promptfind",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GUI dialog Ex command"
+  },
+  {
+   "name": ":promptrepl",
+   "aliases": [
+    ":promptr"
+   ],
+   "judge": "heisenbug",
+   "why": "GUI dialog Ex command"
+  },
+  {
+   "name": ":Hexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled netrw command"
+  },
+  {
+   "name": ":Vexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled netrw command"
+  },
+  {
+   "name": ":Sexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled netrw command"
+  }
+ ]
+}

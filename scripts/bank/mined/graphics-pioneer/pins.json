@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Russell Kirsch",
+  "why": "first: In 1957 he scanned a photo of his son Walden on NBS's SEAC computer, producing the first digital image, and he later said he regretted making pixels square."
+ },
+ "womm": [],
+ "womm_none": "People category: naming a person shows knowledge, not a clever move, and every candidate is either a sincere textbook answer or a plain specialist fact.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Martin Newell",
+    "why": "other: In 1975 at the University of Utah, Martin Newell modelled his family's Melitta teapot as Bézier patches, and the Utah teapot became the most famous test object in computer graphics."
+   },
+   {
+    "name": "Steve Wilhite",
+    "why": "other: Steve Wilhite created the GIF format, and in accepting a 2013 Webby lifetime award he declared that it is pronounced 'jif', reigniting the pronunciation war."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A real engineer with a documented landmark technical credit in digital imaging. The strongest case against membership is that his work was image scanning and processing, not graphics synthesis. Even so, he built the first digitized raster image, and with it the pixel grid that all raster graphics rest on.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "In 1957 at the US National Bureau of Standards, Russell Kirsch made the first digitally scanned image on the SEAC computer: a 176x176 picture of his infant son Walden. Late in life he publicly regretted choosing square pixels.",
+   "why": "Players reach for Sutherland, Catmull, Phong or Bézier. Kirsch's name is almost never typed, yet once revealed the 'first digital image, a baby photo' story lands at once."
+  },
+  "contenders": [
+   {
+    "name": "Russell Kirsch",
+    "member": true,
+    "member_why": "An engineer credited with the first digital raster image and the square pixel grid it used.",
+    "kind": "first",
+    "famous_for": "In 1957 he scanned a photo of his son Walden on NBS's SEAC computer, producing the first digital image, and he later said he regretted making pixels square.",
+    "why": "His name is unknown to most players even though the pixel image itself is universally known."
+   },
+   {
+    "name": "Martin Newell",
+    "member": true,
+    "member_why": "A graphics researcher credited with Newell's algorithm (painter's-algorithm hidden-surface removal) and with modelling the Utah teapot.",
+    "kind": "other",
+    "famous_for": "In 1975 at the University of Utah, Martin Newell modelled his family's Melitta teapot as Bézier patches, and the Utah teapot became the most famous test object in computer graphics.",
+    "why": "Players know the teapot but rarely know or type the name of the person who modelled it."
+   },
+   {
+    "name": "Steve Wilhite",
+    "member": true,
+    "member_why": "A CompuServe engineer credited with creating the GIF image format in 1987, a technical graphics contribution.",
+    "kind": "other",
+    "famous_for": "Steve Wilhite created the GIF format, and in accepting a 2013 Webby lifetime award he declared that it is pronounced 'jif', reigniting the pronunciation war.",
+    "why": "GIF is universal, but almost no one would think to name its creator as a graphics pioneer."
+   }
+  ],
+  "recommended": "Russell Kirsch",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

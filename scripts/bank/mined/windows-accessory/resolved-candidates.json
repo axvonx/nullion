@@ -1,0 +1,421 @@
+{
+ "windows-accessory": [
+  {
+   "name": "Windows Backup",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled backup utility"
+  },
+  {
+   "name": "Cortana",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled Windows 10 assistant app"
+  },
+  {
+   "name": "Outlook for Windows",
+   "aliases": [],
+   "judge": "race",
+   "why": "Windows 11 bundled mail app"
+  },
+  {
+   "name": "Windows File Recovery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Store download, not truly bundled"
+  },
+  {
+   "name": "System Information",
+   "aliases": [
+    "msinfo32"
+   ],
+   "judge": "race",
+   "why": "Bundled msinfo32 utility"
+  },
+  {
+   "name": "Media Player",
+   "aliases": [
+    "mplay32"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Old mplay32; may duplicate WMP"
+  },
+  {
+   "name": "Font Viewer",
+   "aliases": [
+    "fontview"
+   ],
+   "judge": "heisenbug",
+   "why": "Bundled font viewer"
+  },
+  {
+   "name": "Windows Update Standalone Installer",
+   "aliases": [
+    "wusa"
+   ],
+   "judge": "heisenbug",
+   "why": "Bundled wusa command-line tool"
+  },
+  {
+   "name": "3D Maze",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Screensaver, not launched program"
+  },
+  {
+   "name": "COMMAND.COM",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Shell shipped with Windows 9x"
+  },
+  {
+   "name": "net",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled net command-line tool"
+  },
+  {
+   "name": "find",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "more",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "sort",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "fc",
+   "aliases": [
+    "File Compare"
+   ],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "comp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "diskcopy",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "diskcomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "exe2bin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS-era tool, Windows shipping unsure"
+  },
+  {
+   "name": "chcp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "clip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "wscript",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled Windows Script Host"
+  },
+  {
+   "name": "eventcreate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "hostname",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "label",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "mode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "reg",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled registry command-line tool"
+  },
+  {
+   "name": "replace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "at",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled scheduler command-line tool"
+  },
+  {
+   "name": "sc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled service control tool"
+  },
+  {
+   "name": "timeout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "where",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "extrac32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled cabinet extractor"
+  },
+  {
+   "name": "deltree",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled Win9x command-line tool"
+  },
+  {
+   "name": "ftype",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cmd built-in, not own program"
+  },
+  {
+   "name": "Minesweeper",
+   "aliases": [
+    "Microsoft Minesweeper"
+   ],
+   "judge": "off-by-one",
+   "why": "Classic bundled game"
+  },
+  {
+   "name": "FreeCell",
+   "aliases": [
+    "Microsoft FreeCell"
+   ],
+   "judge": "npe",
+   "why": "Classic bundled game"
+  },
+  {
+   "name": "Hearts",
+   "aliases": [
+    "Microsoft Hearts"
+   ],
+   "judge": "leak",
+   "why": "Classic bundled game"
+  },
+  {
+   "name": "Spider Solitaire",
+   "aliases": [
+    "Microsoft Spider Solitaire"
+   ],
+   "judge": "leak",
+   "why": "Bundled game since XP"
+  },
+  {
+   "name": "Space Cadet Pinball",
+   "aliases": [
+    "Full Tilt! Pinball",
+    "3D Pinball for Windows"
+   ],
+   "judge": "race",
+   "why": "Bundled pinball game"
+  },
+  {
+   "name": "Mahjong Titans",
+   "aliases": [
+    "Microsoft Mahjong"
+   ],
+   "judge": "race",
+   "why": "Vista bundled game"
+  },
+  {
+   "name": "Hyperbowl Plus! Edition",
+   "aliases": [
+    "Hyperbowl"
+   ],
+   "judge": "heisenbug",
+   "why": "Plus! pack game"
+  },
+  {
+   "name": "HTML Help",
+   "aliases": [
+    "hh.exe",
+    "Microsoft Compiled HTML Help"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Help viewer or format?"
+  },
+  {
+   "name": "Briefcase",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Shell feature, not program"
+  },
+  {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled accessory"
+  },
+  {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled terminal accessory"
+  },
+  {
+   "name": "Phone Dialer",
+   "aliases": [
+    "dialer.exe"
+   ],
+   "judge": "heisenbug",
+   "why": "Bundled accessory"
+  },
+  {
+   "name": "Backup and Restore",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows 7 backup utility"
+  },
+  {
+   "name": "System Restore",
+   "aliases": [],
+   "judge": "leak",
+   "why": "User-launched system utility"
+  },
+  {
+   "name": "Recovery Console",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Setup-disc console, borderline"
+  },
+  {
+   "name": "Mshta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure bundled executable"
+  },
+  {
+   "name": "Net",
+   "aliases": [
+    "Net (command)"
+   ],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Route",
+   "aliases": [
+    "Route (command)"
+   ],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Comp",
+   "aliases": [
+    "File Compare"
+   ],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Convert",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Find",
+   "aliases": [
+    "Find (Windows)"
+   ],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Ftype",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cmd built-in, not own program"
+  },
+  {
+   "name": "Tree",
+   "aliases": [
+    "Tree (command)"
+   ],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "OpenSSH",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled with Windows 10/11"
+  },
+  {
+   "name": "Windows Backup",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Overlaps Backup and Restore"
+  }
+ ]
+}

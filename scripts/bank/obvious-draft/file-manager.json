@@ -1,0 +1,174 @@
+[
+ {
+  "name": "File Explorer",
+  "aliases": [
+   "Windows Explorer",
+   "Explorer",
+   "explorer.exe",
+   "Microsoft File Explorer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Finder",
+  "aliases": [
+   "Mac Finder",
+   "macOS Finder"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Nautilus",
+  "aliases": [
+   "GNOME Files",
+   "GNOME Nautilus",
+   "Files"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Dolphin",
+  "aliases": [
+   "KDE Dolphin"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thunar",
+  "aliases": [
+   "Xfce Thunar"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Konqueror",
+  "aliases": [
+   "KDE Konqueror"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nemo",
+  "aliases": [
+   "Cinnamon Nemo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Total Commander",
+  "aliases": [
+   "Windows Commander",
+   "TotalCmd"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Midnight Commander",
+  "aliases": [
+   "mc",
+   "GNU Midnight Commander"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Double Commander",
+  "aliases": [
+   "DoubleCmd"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Krusader",
+  "aliases": [
+   "KDE Krusader"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Far Manager",
+  "aliases": [
+   "FAR",
+   "Far",
+   "FarManager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Directory Opus",
+  "aliases": [
+   "DOpus",
+   "Dopus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ranger",
+  "aliases": [
+   "ranger file manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Norton Commander",
+  "aliases": [
+   "NC",
+   "Norton Cmdr"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DOS Shell",
+  "aliases": [
+   "MS-DOS Shell",
+   "DOSSHELL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Files by Google",
+  "aliases": [
+   "Google Files",
+   "Files Go"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Files (iOS)",
+  "aliases": [
+   "Files app",
+   "iOS Files",
+   "iPhone Files"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ES File Explorer",
+  "aliases": [
+   "ES File Manager",
+   "ES Explorer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Solid Explorer",
+  "aliases": [
+   "Solid File Explorer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "My Files",
+  "aliases": [
+   "Samsung My Files"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Astro File Manager",
+  "aliases": [
+   "ASTRO",
+   "Astro Explorer"
+  ],
+  "tier": "npe"
+ }
+]

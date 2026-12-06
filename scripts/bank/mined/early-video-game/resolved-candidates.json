@@ -1,0 +1,160 @@
+{
+ "early-video-game": [
+  {
+   "name": "FreeCell",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "1978 PLATO original; evidence is solver package"
+  },
+  {
+   "name": "Star Traders",
+   "aliases": [
+    "star_traders"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "1970s mainframe game; date uncertain"
+  },
+  {
+   "name": "Lunar Lander",
+   "aliases": [],
+   "judge": "race",
+   "why": "1969-73 text/graphic original"
+  },
+  {
+   "name": "Blast Off",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Namco 1977 arcade"
+  },
+  {
+   "name": "F-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Namco 1976; may be electromechanical"
+  },
+  {
+   "name": "Basketball",
+   "aliases": [
+    "Atari Basketball",
+    "Basketball (Atari)"
+   ],
+   "judge": "race",
+   "why": "Atari 1978-79 arcade/2600"
+  },
+  {
+   "name": "Quiz Show",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 1976 arcade"
+  },
+  {
+   "name": "Deep Scan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sega 1979 arcade"
+  },
+  {
+   "name": "Blackjack",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "2600 launch 1977; generic name"
+  },
+  {
+   "name": "Bowling",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "2600 1978; generic name"
+  },
+  {
+   "name": "Home Run",
+   "aliases": [
+    "Home Run Baseball"
+   ],
+   "judge": "race",
+   "why": "Atari 2600 1978"
+  },
+  {
+   "name": "Slot Machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 1978"
+  },
+  {
+   "name": "Math Gran Prix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 1978"
+  },
+  {
+   "name": "Basic Math",
+   "aliases": [
+    "Fun with Numbers"
+   ],
+   "judge": "heisenbug",
+   "why": "Atari 2600 launch era 1977"
+  },
+  {
+   "name": "Backgammon",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "2600 1978; board game name"
+  },
+  {
+   "name": "Flag Capture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 1978"
+  },
+  {
+   "name": "Hangman",
+   "aliases": [
+    "Spelling"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "2600 1978; generic name"
+  },
+  {
+   "name": "Superman",
+   "aliases": [],
+   "judge": "race",
+   "why": "Atari 2600 1978"
+  },
+  {
+   "name": "Sea Wolf",
+   "aliases": [
+    "Seawolf"
+   ],
+   "judge": "race",
+   "why": "Midway 1976 arcade"
+  },
+  {
+   "name": "Video Olympics",
+   "aliases": [
+    "Pong Sports"
+   ],
+   "judge": "race",
+   "why": "Atari 2600 1977 launch"
+  },
+  {
+   "name": "3-D Tic-Tac-Toe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 1978"
+  },
+  {
+   "name": "Pong",
+   "aliases": [
+    "Arcade Pong"
+   ],
+   "judge": "off-by-one",
+   "why": "1972 Atari arcade"
+  }
+ ]
+}

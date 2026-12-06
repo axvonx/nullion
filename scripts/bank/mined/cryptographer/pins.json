@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Giovan Battista Bellaso",
+  "why": "other: He invented in 1553 the cipher now called the Vigenère cipher, which was misattributed to Blaise de Vigenère in the 19th century."
+ },
+ "womm": [],
+ "womm_none": "People category: naming a person shows knowledge, not a clever move. Nakamoto, Vigenère, Zimmermann and Shannon are answers an ordinary tech-literate player gives sincerely, so none passes the sincere-answer test.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Frank Miller",
+    "why": "first: Sacramento banker Frank Miller described the one-time pad in an 1882 telegraph codebook, 35 years before Vernam and Mauborgne; Steven Bellovin rediscovered this in 2011."
+   },
+   {
+    "name": "Clifford Cocks",
+    "why": "first: Cocks devised an equivalent of RSA at GCHQ in 1973, four years before Rivest, Shamir and Adleman, but it stayed classified until 1997."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Renaissance cipher designer: he devised the polyalphabetic keyed cipher published in his 1553 booklet La cifra del Sig. Giovan Battista Bellaso.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Bellaso published the polyalphabetic cipher in 1553 that history later misattributed to Blaise de Vigenère, so the 'Vigenère cipher' is really Bellaso's.",
+   "why": "The strongest case against him is that he is a footnote, and players who know the misattribution trivia might type him. In practice almost everyone types Vigenère, and Bellaso's name is rarely known, so he is rare. He is clearly a member, and the misattribution is a well-retold, checkable story."
+  },
+  "contenders": [
+   {
+    "name": "Giovan Battista Bellaso",
+    "member": true,
+    "member_why": "Designer of a historical polyalphabetic cipher.",
+    "kind": "other",
+    "famous_for": "He invented in 1553 the cipher now called the Vigenère cipher, which was misattributed to Blaise de Vigenère in the 19th century.",
+    "why": "Players type Vigenère, not the man who actually invented the cipher."
+   },
+   {
+    "name": "Frank Miller",
+    "member": true,
+    "member_why": "Cipher designer: he devised a one-time pad scheme for telegraph codes.",
+    "kind": "first",
+    "famous_for": "Sacramento banker Frank Miller described the one-time pad in an 1882 telegraph codebook, 35 years before Vernam and Mauborgne; Steven Bellovin rediscovered this in 2011.",
+    "why": "Almost unknown; players credit the one-time pad to Vernam or Shannon."
+   },
+   {
+    "name": "Clifford Cocks",
+    "member": true,
+    "member_why": "Public-key scheme designer at GCHQ.",
+    "kind": "first",
+    "famous_for": "Cocks devised an equivalent of RSA at GCHQ in 1973, four years before Rivest, Shamir and Adleman, but it stayed classified until 1997.",
+    "why": "Players type Rivest, Shamir or Adleman; the secret GCHQ inventor is rarely named."
+   }
+  ],
+  "recommended": "Giovan Battista Bellaso",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

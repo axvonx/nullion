@@ -1,0 +1,456 @@
+[
+ {
+  "name": "crack",
+  "a": null,
+  "b": {
+   "name": "crack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-crack (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "linecache",
+  "a": null,
+  "b": {
+   "name": "linecache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-linecache (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "columnize",
+  "a": null,
+  "b": {
+   "name": "columnize",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-columnize (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "gli",
+  "a": null,
+  "b": {
+   "name": "gli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-gli (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "hirb",
+  "a": null,
+  "b": {
+   "name": "hirb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb19-hirb (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "equalizer",
+  "a": null,
+  "b": {
+   "name": "equalizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-equalizer (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "memoizable",
+  "a": null,
+  "b": {
+   "name": "memoizable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-memoizable (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "toml-rb",
+  "a": null,
+  "b": {
+   "name": "toml-rb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-toml-rb (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "version_gem",
+  "a": null,
+  "b": {
+   "name": "version_gem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-version_gem (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "snaky_hash",
+  "a": null,
+  "b": {
+   "name": "snaky_hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-snaky_hash (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "simple_oauth",
+  "a": null,
+  "b": {
+   "name": "simple_oauth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-simple_oauth (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "wisper",
+  "a": null,
+  "b": {
+   "name": "wisper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-wisper (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "text",
+  "a": null,
+  "b": {
+   "name": "text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-text (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "heroku",
+  "a": null,
+  "b": {
+   "name": "heroku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-heroku (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "rack-test",
+  "a": {
+   "name": "rack-test",
+   "aliases": [
+    "rack_test"
+   ],
+   "judge": "leak",
+   "evidence": "gem-rack-test (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "bigdecimal",
+  "a": {
+   "name": "bigdecimal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-bigdecimal (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "csv",
+  "a": {
+   "name": "csv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-csv (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "set",
+  "a": {
+   "name": "set",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-character-set (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "hiredis",
+  "a": {
+   "name": "hiredis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-hiredis (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "bootsnap",
+  "a": {
+   "name": "bootsnap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-bootsnap (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "ruby-prof",
+  "a": {
+   "name": "ruby-prof",
+   "aliases": [
+    "ruby_prof"
+   ],
+   "judge": "race",
+   "evidence": "gem-ruby-prof (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "erubi",
+  "a": {
+   "name": "erubi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-erubi (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "erubis",
+  "a": {
+   "name": "erubis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-erubis (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "rouge",
+  "a": {
+   "name": "rouge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-rouge (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "slim",
+  "a": {
+   "name": "slim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-slim (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "execjs",
+  "a": {
+   "name": "execjs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-execjs (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "flexmock",
+  "a": {
+   "name": "flexmock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-flexmock (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "webrick",
+  "a": {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-webrick (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "rb-fsevent",
+  "a": {
+   "name": "rb-fsevent",
+   "aliases": [
+    "rb_fsevent"
+   ],
+   "judge": "race",
+   "evidence": "gem-rb-fsevent (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "spring",
+  "a": {
+   "name": "spring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-spring (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "warden",
+  "a": {
+   "name": "warden",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-warden (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "octokit",
+  "a": {
+   "name": "octokit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-octokit (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "diff-lcs",
+  "a": {
+   "name": "diff-lcs",
+   "aliases": [
+    "diff_lcs"
+   ],
+   "judge": "race",
+   "evidence": "gem-diff-lcs (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "docile",
+  "a": {
+   "name": "docile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-docile (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "terminal-table",
+  "a": {
+   "name": "terminal-table",
+   "aliases": [
+    "terminal_table"
+   ],
+   "judge": "race",
+   "evidence": "gem-terminal-table (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "pastel",
+  "a": {
+   "name": "pastel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-pastel (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "domain_name",
+  "a": {
+   "name": "domain_name",
+   "aliases": [
+    "domain-name"
+   ],
+   "judge": "race",
+   "evidence": "gem-domain-name (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "mini_portile2",
+  "a": {
+   "name": "mini_portile2",
+   "aliases": [
+    "mini-portile2"
+   ],
+   "judge": "race",
+   "evidence": "gem-mini-portile2 (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "ox",
+  "a": {
+   "name": "ox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-ox (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "loofah",
+  "a": {
+   "name": "loofah",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-loofah (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

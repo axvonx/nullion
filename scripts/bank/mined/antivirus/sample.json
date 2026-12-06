@@ -1,0 +1,136 @@
+[
+ {
+  "name": "DriveSentry",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MacScan",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kaspersky Anti-Virus",
+  "aliases": [
+   "Kaspersky",
+   "Kaspersky Internet Security",
+   "Kaspersky Lab"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Windows Live OneCare",
+  "aliases": [
+   "OneCare"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Dr Solomon's Antivirus",
+  "aliases": [
+   "Dr Solomon's"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IObit Malware Fighter",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SUPERAntiSpyware",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AOL Active Virus Shield",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Norton AntiBot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Prevx",
+  "aliases": [
+   "Prevx CSI"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "360 Total Security",
+  "aliases": [
+   "Qihoo 360"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ClamAV",
+  "aliases": [
+   "Clam AntiVirus",
+   "clamscan"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ThunderByte Antivirus",
+  "aliases": [
+   "Thunderbyte",
+   "TBAV"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Webroot",
+  "aliases": [
+   "Webroot SecureAnywhere"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Microsoft Defender Antivirus",
+  "aliases": [
+   "Windows Defender",
+   "Microsoft Defender",
+   "Windows Security"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ClamWin Free Antivirus",
+  "aliases": [
+   "ClamWin"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Dr.Web",
+  "aliases": [
+   "Doctor Web"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SpySubtract",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Malwarebytes",
+  "aliases": [
+   "Malwarebytes Anti-Malware",
+   "MBAM",
+   "Malwarebytes Premium"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Immunet",
+  "aliases": [
+   "Immunet Protect"
+  ],
+  "tier": "Race condition"
+ }
+]

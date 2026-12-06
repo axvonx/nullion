@@ -1,0 +1,279 @@
+{
+ "graphics-pioneer": [
+  {
+   "name": "Edwin Catmull",
+   "aliases": [
+    "Ed Catmull",
+    "Catmull"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Edwin Catmull (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Ivan Sutherland",
+   "aliases": [
+    "Sutherland"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ivan Sutherland (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [
+    "Warnock"
+   ],
+   "judge": "npe",
+   "evidence": "John Warnock (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Loren Carpenter",
+   "aliases": [
+    "Carpenter"
+   ],
+   "judge": "leak",
+   "evidence": "Loren Carpenter (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [
+    "Hanrahan"
+   ],
+   "judge": "leak",
+   "evidence": "Pat Hanrahan (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Charles Geschke",
+   "aliases": [
+    "Chuck Geschke",
+    "Geschke"
+   ],
+   "judge": "leak",
+   "evidence": "Charles Geschke (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "James D. Foley",
+   "aliases": [
+    "Jim Foley",
+    "Foley"
+   ],
+   "judge": "leak",
+   "evidence": "James D. Foley (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Andries van Dam",
+   "aliases": [
+    "Andy van Dam",
+    "van Dam"
+   ],
+   "judge": "leak",
+   "evidence": "Andries van Dam (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Robert L. Cook",
+   "aliases": [
+    "Rob Cook",
+    "Robert Cook"
+   ],
+   "judge": "race",
+   "evidence": "Robert L. Cook (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Kurt Akeley",
+   "aliases": [
+    "Akeley"
+   ],
+   "judge": "race",
+   "evidence": "Kurt Akeley (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Henry Fuchs",
+   "aliases": [
+    "Fuchs"
+   ],
+   "judge": "race",
+   "evidence": "Henry Fuchs (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Donald P. Greenberg",
+   "aliases": [
+    "Don Greenberg",
+    "Greenberg"
+   ],
+   "judge": "race",
+   "evidence": "Donald P. Greenberg (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Marc Levoy",
+   "aliases": [
+    "Levoy"
+   ],
+   "judge": "race",
+   "evidence": "Marc Levoy (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Michael F. Cohen",
+   "aliases": [
+    "Michael Cohen"
+   ],
+   "judge": "race",
+   "evidence": "Michael F. Cohen (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Michael Kass",
+   "aliases": [
+    "Kass"
+   ],
+   "judge": "race",
+   "evidence": "Michael Kass (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Demetri Terzopoulos",
+   "aliases": [
+    "Terzopoulos"
+   ],
+   "judge": "race",
+   "evidence": "Demetri Terzopoulos (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Thomas A. DeFanti",
+   "aliases": [
+    "Tom DeFanti",
+    "DeFanti"
+   ],
+   "judge": "race",
+   "evidence": "Thomas A. DeFanti (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Holly Rushmeier",
+   "aliases": [
+    "Rushmeier"
+   ],
+   "judge": "race",
+   "evidence": "Holly Rushmeier (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Jessica Hodgins",
+   "aliases": [
+    "Hodgins"
+   ],
+   "judge": "race",
+   "evidence": "Jessica Hodgins (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Arie E. Kaufman",
+   "aliases": [
+    "Arie Kaufman",
+    "Kaufman"
+   ],
+   "judge": "race",
+   "evidence": "Arie E. Kaufman (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Hanspeter Pfister",
+   "aliases": [
+    "Pfister"
+   ],
+   "judge": "race",
+   "evidence": "Hanspeter Pfister (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Markus Gross",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Markus Gross (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Dinesh Manocha",
+   "aliases": [
+    "Manocha"
+   ],
+   "judge": "race",
+   "evidence": "Dinesh Manocha (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Ming C. Lin",
+   "aliases": [
+    "Ming Lin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ming C. Lin (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Wolfgang Heidrich",
+   "aliases": [
+    "Heidrich"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wolfgang Heidrich (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Peter Schröder",
+   "aliases": [
+    "Peter Schroder",
+    "Schröder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter Schröder (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Kavita Bala",
+   "aliases": [
+    "Bala"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kavita Bala (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Marc Alexa",
+   "aliases": [
+    "Alexa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marc Alexa (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Olga Sorkine-Hornung",
+   "aliases": [
+    "Olga Sorkine",
+    "Sorkine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Olga Sorkine-Hornung (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Alla Sheffer",
+   "aliases": [
+    "Sheffer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alla Sheffer (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Herbert Freeman",
+   "aliases": [
+    "Freeman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Herbert Freeman (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  },
+  {
+   "name": "Steven K. Feiner",
+   "aliases": [
+    "Steven Feiner",
+    "Feiner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Steven K. Feiner (Wikipedia Category:Fellows of the Association for Computing Machinery (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "John Warnock",
+  "Pat Hanrahan",
+  "Loren Carpenter"
+ ],
+ "bitflip_candidates": [
+  "Herbert Freeman",
+  "Thomas A. DeFanti",
+  "Marc Alexa"
+ ]
+}

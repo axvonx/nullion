@@ -1,0 +1,733 @@
+{
+ "subkinds": [
+  {
+   "name": "commercial consumer suites",
+   "answers": [
+    {
+     "name": "Norton",
+     "aliases": [
+      "Norton AntiVirus",
+      "Norton 360",
+      "Symantec",
+      "Norton Internet Security"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "McAfee",
+     "aliases": [
+      "McAfee VirusScan",
+      "McAfee Total Protection",
+      "VirusScan"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Kaspersky",
+     "aliases": [
+      "Kaspersky Anti-Virus",
+      "Kaspersky Lab",
+      "Kaspersky Internet Security"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bitdefender",
+     "aliases": [
+      "Bitdefender Antivirus",
+      "Bitdefender Total Security"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ESET NOD32",
+     "aliases": [
+      "NOD32",
+      "ESET",
+      "ESET Smart Security"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Trend Micro",
+     "aliases": [
+      "PC-cillin",
+      "Trend Micro Maximum Security",
+      "Trend Micro Antivirus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sophos",
+     "aliases": [
+      "Sophos Home",
+      "Sophos Anti-Virus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "F-Secure",
+     "aliases": [
+      "F-Secure Anti-Virus",
+      "F-Secure SAFE",
+      "Data Fellows"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Panda",
+     "aliases": [
+      "Panda Security",
+      "Panda Antivirus",
+      "Panda Dome"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Webroot",
+     "aliases": [
+      "Webroot SecureAnywhere",
+      "Webroot Antivirus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "G Data",
+     "aliases": [
+      "G DATA Antivirus",
+      "G Data Internet Security"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quick Heal",
+     "aliases": [
+      "Quick Heal Total Security",
+      "Seqrite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dr.Web",
+     "aliases": [
+      "Doctor Web",
+      "Dr Web",
+      "DrWeb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VIPRE",
+     "aliases": [
+      "Vipre Antivirus",
+      "Sunbelt VIPRE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "360 Total Security",
+     "aliases": [
+      "Qihoo 360",
+      "360 Safe Guard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Norman Virus Control",
+     "aliases": [
+      "Norman Antivirus",
+      "Norman Security Suite"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eTrust Antivirus",
+     "aliases": [
+      "CA Anti-Virus",
+      "eTrust EZ Antivirus",
+      "InoculateIT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AVP",
+     "aliases": [
+      "Antiviral Toolkit Pro",
+      "AVP Toolkit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Antivirus software",
+     "why": "main antivirus product category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_antivirus_software",
+     "why": "table of commercial antivirus products"
+    }
+   ]
+  },
+  {
+   "name": "free and freemium products",
+   "answers": [
+    {
+     "name": "Avast",
+     "aliases": [
+      "Avast Free Antivirus",
+      "Avast Antivirus",
+      "avast!"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AVG",
+     "aliases": [
+      "AVG AntiVirus",
+      "AVG Free",
+      "AVG Technologies"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Avira",
+     "aliases": [
+      "Avira Antivirus",
+      "Avira Free Security",
+      "AntiVir"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Malwarebytes",
+     "aliases": [
+      "Malwarebytes Anti-Malware",
+      "MBAM",
+      "Malwarebytes Premium"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Comodo",
+     "aliases": [
+      "Comodo Antivirus",
+      "Comodo Internet Security",
+      "Comodo Free Antivirus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Immunet",
+     "aliases": [
+      "Immunet Antivirus",
+      "Immunet Protect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ad-Aware",
+     "aliases": [
+      "Adaware",
+      "Lavasoft Ad-Aware",
+      "Ad-Aware Free"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Emsisoft Anti-Malware",
+     "aliases": [
+      "Emsisoft",
+      "A-squared",
+      "a-squared Anti-Malware"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Baidu Antivirus",
+     "aliases": [
+      "Baidu Anti-Virus",
+      "百度杀毒"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free antivirus software",
+     "why": "free antivirus products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_antivirus_software",
+     "why": "lists free and freemium products"
+    }
+   ]
+  },
+  {
+   "name": "OS-bundled protection",
+   "answers": [
+    {
+     "name": "Windows Defender",
+     "aliases": [
+      "Microsoft Defender",
+      "Microsoft Defender Antivirus",
+      "Windows Security"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Microsoft Security Essentials",
+     "aliases": [
+      "MSE",
+      "Security Essentials",
+      "Morro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "XProtect",
+     "aliases": [
+      "Apple XProtect",
+      "macOS XProtect",
+      "File Quarantine XProtect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Malicious Software Removal Tool",
+     "aliases": [
+      "MSRT",
+      "Malicious Software Removal Tool",
+      "MRT.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Live OneCare",
+     "aliases": [
+      "Microsoft OneCare",
+      "OneCare",
+      "Windows OneCare"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Anti-Virus",
+     "aliases": [
+      "MSAV",
+      "MS-DOS Anti-Virus",
+      "MSAV for DOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Forefront Client Security",
+     "aliases": [
+      "Microsoft Forefront",
+      "Forefront Endpoint Protection"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows security software",
+     "why": "Microsoft bundled security tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS security software",
+     "why": "macOS security tools such as XProtect"
+    }
+   ]
+  },
+  {
+   "name": "open-source engines and scanners",
+   "answers": [
+    {
+     "name": "ClamAV",
+     "aliases": [
+      "Clam AntiVirus",
+      "Clam Antivirus",
+      "clamscan"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ClamWin",
+     "aliases": [
+      "ClamWin Free Antivirus",
+      "Clam Win"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ClamTk",
+     "aliases": [
+      "Clam Tk",
+      "ClamTK"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ClamXAV",
+     "aliases": [
+      "Clam XAV",
+      "ClamXAV Mac"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clam Sentinel",
+     "aliases": [
+      "ClamSentinel",
+      "Clam Sentinel ClamWin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sophie",
+     "aliases": [
+      "Sophie daemon",
+      "Sophie virus scanner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Linux Malware Detect",
+     "aliases": [
+      "maldet",
+      "LMD",
+      "Linux Malware Detect LMD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Moon Secure Antivirus",
+     "aliases": [
+      "Moon Secure AV",
+      "MoonSecure"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linux security software",
+     "why": "open-source and Linux scanners"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ClamAV",
+     "why": "ClamAV article, lists front-ends and derived tools"
+    }
+   ]
+  },
+  {
+   "name": "historical and DOS-era scanners",
+   "answers": [
+    {
+     "name": "Dr Solomon's Anti-Virus Toolkit",
+     "aliases": [
+      "Dr Solomon's",
+      "Dr. Solomon's",
+      "Dr Solomons",
+      "Solomon's Anti-Virus Toolkit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "F-PROT",
+     "aliases": [
+      "F-Prot Antivirus",
+      "FRISK F-PROT",
+      "FPROT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Central Point Anti-Virus",
+     "aliases": [
+      "CPAV",
+      "Central Point Antivirus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thunderbyte Anti-Virus",
+     "aliases": [
+      "ThunderBYTE",
+      "TBAV",
+      "Thunderbyte Antivirus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM AntiVirus",
+     "aliases": [
+      "IBM Anti-Virus",
+      "IBM AV",
+      "IBM PC DOS AntiVirus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vet",
+     "aliases": [
+      "Cybec Vet",
+      "VET Anti-Virus",
+      "Vet Antivirus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Virex",
+     "aliases": [
+      "Virex for Mac",
+      "Datawatch Virex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Integrity Master",
+     "aliases": [
+      "Stiller Integrity Master",
+      "Integrity Master antivirus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Disinfectant",
+     "aliases": [
+      "Disinfectant Mac",
+      "John Norstad Disinfectant"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VirusChecker",
+     "aliases": [
+      "Virus Checker",
+      "Virus Checker Amiga",
+      "VirusChecker Amiga"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VirusZ",
+     "aliases": [
+      "Virus Z",
+      "VirusZ Amiga"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VirusBarrier",
+     "aliases": [
+      "Intego VirusBarrier",
+      "Virus Barrier"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Antivirus software",
+     "why": "includes discontinued and DOS-era products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_antivirus_software",
+     "why": "includes discontinued products"
+    }
+   ]
+  },
+  {
+   "name": "on-demand and second-opinion scanners",
+   "answers": [
+    {
+     "name": "HitmanPro",
+     "aliases": [
+      "Hitman Pro",
+      "HitmanPro.Alert",
+      "Hitman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Spybot Search & Destroy",
+     "aliases": [
+      "Spybot",
+      "Spybot S&D",
+      "Spybot Search and Destroy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SUPERAntiSpyware",
+     "aliases": [
+      "Super Anti Spyware",
+      "SAS",
+      "SUPERAntiSpyware Free"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AdwCleaner",
+     "aliases": [
+      "Adw Cleaner",
+      "Malwarebytes AdwCleaner"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Safety Scanner",
+     "aliases": [
+      "MSERT",
+      "Safety Scanner",
+      "Microsoft Standalone System Sweeper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kaspersky Virus Removal Tool",
+     "aliases": [
+      "KVRT",
+      "Kaspersky Removal Tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dr.Web CureIt!",
+     "aliases": [
+      "CureIt",
+      "Dr.Web CureIt",
+      "Dr Web CureIt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "McAfee Stinger",
+     "aliases": [
+      "Stinger",
+      "Stinger McAfee"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Norton Power Eraser",
+     "aliases": [
+      "Power Eraser",
+      "NPE Norton"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trend Micro HouseCall",
+     "aliases": [
+      "HouseCall",
+      "Housecall Trend Micro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Emsisoft Emergency Kit",
+     "aliases": [
+      "EEK",
+      "Emsisoft Emergency",
+      "Emergency Kit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Spyware removal",
+     "why": "anti-spyware and second-opinion scanners"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_antivirus_software",
+     "why": "includes standalone scanners"
+    }
+   ]
+  },
+  {
+   "name": "mobile antivirus",
+   "answers": [
+    {
+     "name": "Lookout",
+     "aliases": [
+      "Lookout Mobile Security",
+      "Lookout Security",
+      "Lookout Mobile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Avast Mobile Security",
+     "aliases": [
+      "Avast Android",
+      "Avast Antivirus Mobile"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kaspersky Mobile Security",
+     "aliases": [
+      "Kaspersky Android",
+      "Kaspersky Internet Security for Android"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CM Security",
+     "aliases": [
+      "Clean Master Security",
+      "Cheetah Mobile Security",
+      "CM Security Master"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Norton Mobile Security",
+     "aliases": [
+      "Norton Android",
+      "Norton Mobile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dr.Web Light",
+     "aliases": [
+      "Dr Web Light",
+      "Dr.Web for Android",
+      "Dr.Web Mobile Security"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile security",
+     "why": "mobile security apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_antivirus_software",
+     "why": "lists platforms including Android"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

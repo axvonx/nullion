@@ -1,0 +1,626 @@
+[
+ {
+  "name": "Get-ChildItem",
+  "aliases": [
+   "gci",
+   "ls",
+   "dir",
+   "childitem"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-Content",
+  "aliases": [
+   "cat",
+   "type"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Set-Location",
+  "aliases": [
+   "chdir"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Copy-Item",
+  "aliases": [
+   "copy",
+   "cpi"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Remove-Item",
+  "aliases": [
+   "del",
+   "erase",
+   "rmdir"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-Item",
+  "aliases": [],
+  "sub_kind": "core cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "New-Item",
+  "aliases": [],
+  "sub_kind": "core cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Test-Path",
+  "aliases": [],
+  "sub_kind": "core cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Move-Item",
+  "aliases": [
+   "move"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Rename-Item",
+  "aliases": [
+   "ren",
+   "rni"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Set-Content",
+  "aliases": [],
+  "sub_kind": "core cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-Location",
+  "aliases": [
+   "pwd"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-ItemPropertyValue",
+  "aliases": [],
+  "sub_kind": "core cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Clear-RecycleBin",
+  "aliases": [],
+  "sub_kind": "core cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-Acl",
+  "aliases": [],
+  "sub_kind": "core cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Convert-Path",
+  "aliases": [
+   "cvpa"
+  ],
+  "sub_kind": "core cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Where-Object",
+  "aliases": [
+   "where"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "ForEach-Object",
+  "aliases": [
+   "foreach"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Select-Object",
+  "aliases": [
+   "select"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Sort-Object",
+  "aliases": [
+   "sort"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Measure-Object",
+  "aliases": [
+   "measure"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Group-Object",
+  "aliases": [
+   "group"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Compare-Object",
+  "aliases": [
+   "compare",
+   "diff"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Select-String",
+  "aliases": [
+   "sls"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Tee-Object",
+  "aliases": [
+   "tee"
+  ],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Add-Member",
+  "aliases": [],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Register-ObjectEvent",
+  "aliases": [],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-Unique",
+  "aliases": [],
+  "sub_kind": "pipeline and object cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Write-Host",
+  "aliases": [],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Out-File",
+  "aliases": [],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Format-Table",
+  "aliases": [],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "ConvertTo-Json",
+  "aliases": [],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Export-Csv",
+  "aliases": [],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Write-Output",
+  "aliases": [
+   "echo"
+  ],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Import-Csv",
+  "aliases": [
+   "ipcsv"
+  ],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Out-GridView",
+  "aliases": [
+   "ogv"
+  ],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Read-Host",
+  "aliases": [],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Format-Custom",
+  "aliases": [],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "ConvertFrom-StringData",
+  "aliases": [],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Out-Printer",
+  "aliases": [
+   "lp"
+  ],
+  "sub_kind": "output and formatting cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-Process",
+  "aliases": [
+   "gps",
+   "ps"
+  ],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Stop-Process",
+  "aliases": [
+   "kill",
+   "spps"
+  ],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-Service",
+  "aliases": [
+   "gsv"
+  ],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Start-Process",
+  "aliases": [
+   "saps",
+   "start"
+  ],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Restart-Computer",
+  "aliases": [],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-Date",
+  "aliases": [],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-WmiObject",
+  "aliases": [
+   "gwmi"
+  ],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-EventLog",
+  "aliases": [],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Start-Service",
+  "aliases": [
+   "sasv"
+  ],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-CimInstance",
+  "aliases": [
+   "gcim"
+  ],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-WinEvent",
+  "aliases": [],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-HotFix",
+  "aliases": [],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Checkpoint-Computer",
+  "aliases": [],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-ControlPanelItem",
+  "aliases": [
+   "gcpi"
+  ],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Register-WmiEvent",
+  "aliases": [],
+  "sub_kind": "process, service and system cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Invoke-WebRequest",
+  "aliases": [
+   "iwr"
+  ],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Invoke-RestMethod",
+  "aliases": [
+   "irm"
+  ],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Test-NetConnection",
+  "aliases": [],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Enter-PSSession",
+  "aliases": [
+   "etsn"
+  ],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Invoke-Command",
+  "aliases": [
+   "icm"
+  ],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-NetAdapter",
+  "aliases": [],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Test-Connection",
+  "aliases": [],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Resolve-DnsName",
+  "aliases": [],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "New-PSSession",
+  "aliases": [
+   "nsn"
+  ],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Enable-PSRemoting",
+  "aliases": [],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Register-PSSessionConfiguration",
+  "aliases": [],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Send-MailMessage",
+  "aliases": [],
+  "sub_kind": "web, network and remoting cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-AppxPackage",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Remove-AppxPackage",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-Disk",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-Volume",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-MpComputerStatus",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-NetIPAddress",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-StoragePool",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-NetEventSession",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-DeliveryOptimizationStatus",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-BitLockerVolume",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-PnpDevice",
+  "aliases": [],
+  "sub_kind": "in-box Windows module cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-Command",
+  "aliases": [
+   "gcm"
+  ],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-Help",
+  "aliases": [],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-Member",
+  "aliases": [],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Import-Module",
+  "aliases": [
+   "ipmo"
+  ],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Set-ExecutionPolicy",
+  "aliases": [],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "common"
+ },
+ {
+  "name": "Get-Verb",
+  "aliases": [],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-Alias",
+  "aliases": [
+   "gal"
+  ],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Invoke-Expression",
+  "aliases": [
+   "iex"
+  ],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "mid"
+ },
+ {
+  "name": "Get-PSCallStack",
+  "aliases": [],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Trace-Command",
+  "aliases": [],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "deep"
+ },
+ {
+  "name": "Get-PSSnapin",
+  "aliases": [],
+  "sub_kind": "session, help and discovery cmdlets",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,1154 @@
+{
+ "dir": {
+  "score": 5.62,
+  "confidence": 0.68
+ },
+ "type": {
+  "score": 3.96,
+  "confidence": 0.33
+ },
+ "time": {
+  "score": 2.91,
+  "confidence": 0.3
+ },
+ "set": {
+  "score": 3.42,
+  "confidence": 0.46
+ },
+ "for": {
+  "score": 3.29,
+  "confidence": 0.52
+ },
+ "more": {
+  "score": 3.18,
+  "confidence": 0.45
+ },
+ "cd": {
+  "score": 5.5,
+  "confidence": 0.66
+ },
+ "cls": {
+  "score": 4.96,
+  "confidence": 0.62
+ },
+ "echo": {
+  "score": 4.91,
+  "confidence": 0.53
+ },
+ "copy": {
+  "score": 4.64,
+  "confidence": 0.5
+ },
+ "del": {
+  "score": 4.59,
+  "confidence": 0.56
+ },
+ "md": {
+  "score": 4.41,
+  "confidence": 0.46
+ },
+ "move": {
+  "score": 4.08,
+  "confidence": 0.36
+ },
+ "ipconfig": {
+  "score": 4.73,
+  "confidence": 0.62
+ },
+ "tasklist": {
+  "score": 3.07,
+  "confidence": 0.66
+ },
+ "xcopy": {
+  "score": 3.18,
+  "confidence": 0.6
+ },
+ "attrib": {
+  "score": 2.39,
+  "confidence": 0.59
+ },
+ "format": {
+  "score": 4.37,
+  "confidence": 0.4
+ },
+ "help": {
+  "score": 5.03,
+  "confidence": 0.38
+ },
+ "date": {
+  "score": 4.3,
+  "confidence": 0.4
+ },
+ "exit": {
+  "score": 4.55,
+  "confidence": 0.22
+ },
+ "color": {
+  "score": 2.86,
+  "confidence": 0.4
+ },
+ "title": {
+  "score": 2.36,
+  "confidence": 0.28
+ },
+ "tree": {
+  "score": 3.76,
+  "confidence": 0.45
+ },
+ "tracert": {
+  "score": 4.43,
+  "confidence": 0.55
+ },
+ "if": {
+  "score": 3.3,
+  "confidence": 0.38
+ },
+ "call": {
+  "score": 2.82,
+  "confidence": 0.53
+ },
+ "start": {
+  "score": 4.07,
+  "confidence": 0.31
+ },
+ "path": {
+  "score": 3.79,
+  "confidence": 0.21
+ },
+ "prompt": {
+  "score": 3.25,
+  "confidence": 0.24
+ },
+ "sort": {
+  "score": 3.72,
+  "confidence": 0.4
+ },
+ "find": {
+  "score": 3.43,
+  "confidence": 0.42
+ },
+ "mode": {
+  "score": 2.15,
+  "confidence": 0.39
+ },
+ "label": {
+  "score": 2.16,
+  "confidence": 0.46
+ },
+ "net": {
+  "score": 3.32,
+  "confidence": 0.63
+ },
+ "route": {
+  "score": 3.22,
+  "confidence": 0.66
+ },
+ "sc": {
+  "score": 2.66,
+  "confidence": 0.63
+ },
+ "shift": {
+  "score": 2.4,
+  "confidence": 0.47
+ },
+ "choice": {
+  "score": 1.98,
+  "confidence": 0.46
+ },
+ "clip": {
+  "score": 2.5,
+  "confidence": 0.5
+ },
+ "where": {
+  "score": 3.04,
+  "confidence": 0.59
+ },
+ "cipher": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "convert": {
+  "score": 2.15,
+  "confidence": 0.39
+ },
+ "compact": {
+  "score": 1.45,
+  "confidence": 0.6
+ },
+ "expand": {
+  "score": 1.96,
+  "confidence": 0.46
+ },
+ "print": {
+  "score": 2.32,
+  "confidence": 0.23
+ },
+ "replace": {
+  "score": 1.45,
+  "confidence": 0.51
+ },
+ "recover": {
+  "score": 1.3,
+  "confidence": 0.36
+ },
+ "verify": {
+  "score": 1.5,
+  "confidence": 0.55
+ },
+ "break": {
+  "score": 2.29,
+  "confidence": 0.25
+ },
+ "edit": {
+  "score": 2.65,
+  "confidence": 0.13
+ },
+ "debug": {
+  "score": 2.44,
+  "confidence": 0.19
+ },
+ "mem": {
+  "score": 2.28,
+  "confidence": 0.31
+ },
+ "rd": {
+  "score": 3.49,
+  "confidence": 0.49
+ },
+ "ren": {
+  "score": 3.63,
+  "confidence": 0.44
+ },
+ "ping": {
+  "score": 5.85,
+  "confidence": 0.76
+ },
+ "ver": {
+  "score": 2.27,
+  "confidence": 0.33
+ },
+ "cmd": {
+  "score": 5.16,
+  "confidence": 0.48
+ },
+ "pause": {
+  "score": 3.9,
+  "confidence": 0.3
+ },
+ "shutdown": {
+  "score": 4.44,
+  "confidence": 0.43
+ },
+ "goto": {
+  "score": 2.95,
+  "confidence": 0.34
+ },
+ "rem": {
+  "score": 3.13,
+  "confidence": 0.29
+ },
+ "vol": {
+  "score": 2.03,
+  "confidence": 0.42
+ },
+ "fc": {
+  "score": 2.05,
+  "confidence": 0.62
+ },
+ "comp": {
+  "score": 1.65,
+  "confidence": 0.4
+ },
+ "chkdsk": {
+  "score": 3.62,
+  "confidence": 0.54
+ },
+ "robocopy": {
+  "score": 2.93,
+  "confidence": 0.66
+ },
+ "netstat": {
+  "score": 3.97,
+  "confidence": 0.44
+ },
+ "taskkill": {
+  "score": 3.23,
+  "confidence": 0.62
+ },
+ "findstr": {
+  "score": 3.0,
+  "confidence": 0.61
+ },
+ "systeminfo": {
+  "score": 2.88,
+  "confidence": 0.66
+ },
+ "nslookup": {
+  "score": 3.53,
+  "confidence": 0.57
+ },
+ "whoami": {
+  "score": 3.92,
+  "confidence": 0.38
+ },
+ "gpupdate": {
+  "score": 2.17,
+  "confidence": 0.54
+ },
+ "diskpart": {
+  "score": 2.42,
+  "confidence": 0.65
+ },
+ "sfc": {
+  "score": 2.94,
+  "confidence": 0.69
+ },
+ "subst": {
+  "score": 1.89,
+  "confidence": 0.62
+ },
+ "doskey": {
+  "score": 2.1,
+  "confidence": 0.6
+ },
+ "ftp": {
+  "score": 3.75,
+  "confidence": 0.43
+ },
+ "arp": {
+  "score": 3.03,
+  "confidence": 0.68
+ },
+ "netsh": {
+  "score": 2.66,
+  "confidence": 0.7
+ },
+ "schtasks": {
+  "score": 2.14,
+  "confidence": 0.54
+ },
+ "reg": {
+  "score": 2.78,
+  "confidence": 0.57
+ },
+ "ftype": {
+  "score": 1.68,
+  "confidence": 0.54
+ },
+ "mklink": {
+  "score": 2.55,
+  "confidence": 0.62
+ },
+ "pushd": {
+  "score": 2.65,
+  "confidence": 0.56
+ },
+ "popd": {
+  "score": 2.15,
+  "confidence": 0.6
+ },
+ "setlocal": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "endlocal": {
+  "score": 1.7,
+  "confidence": 0.55
+ },
+ "timeout": {
+  "score": 3.35,
+  "confidence": 0.53
+ },
+ "chcp": {
+  "score": 1.99,
+  "confidence": 0.47
+ },
+ "diskcopy": {
+  "score": 1.89,
+  "confidence": 0.51
+ },
+ "diskcomp": {
+  "score": 1.23,
+  "confidence": 0.69
+ },
+ "fdisk": {
+  "score": 3.12,
+  "confidence": 0.6
+ },
+ "scandisk": {
+  "score": 2.8,
+  "confidence": 0.52
+ },
+ "undelete": {
+  "score": 2.0,
+  "confidence": 0.42
+ },
+ "unformat": {
+  "score": 1.28,
+  "confidence": 0.55
+ },
+ "sys": {
+  "score": 1.65,
+  "confidence": 0.16
+ },
+ "wmic": {
+  "score": 2.32,
+  "confidence": 0.6
+ },
+ "runas": {
+  "score": 2.6,
+  "confidence": 0.64
+ },
+ "msg": {
+  "score": 2.18,
+  "confidence": 0.52
+ },
+ "append": {
+  "score": 1.24,
+  "confidence": 0.55
+ },
+ "msd": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "hostname": {
+  "score": 3.68,
+  "confidence": 0.54
+ },
+ "defrag": {
+  "score": 3.59,
+  "confidence": 0.5
+ },
+ "telnet": {
+  "score": 3.56,
+  "confidence": 0.51
+ },
+ "assoc": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "icacls": {
+  "score": 2.27,
+  "confidence": 0.57
+ },
+ "bcdedit": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "gpresult": {
+  "score": 1.87,
+  "confidence": 0.5
+ },
+ "certutil": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "driverquery": {
+  "score": 1.94,
+  "confidence": 0.5
+ },
+ "getmac": {
+  "score": 1.89,
+  "confidence": 0.52
+ },
+ "nbtstat": {
+  "score": 2.41,
+  "confidence": 0.64
+ },
+ "msiexec": {
+  "score": 2.56,
+  "confidence": 0.64
+ },
+ "regsvr32": {
+  "score": 2.35,
+  "confidence": 0.57
+ },
+ "rundll32": {
+  "score": 2.39,
+  "confidence": 0.5
+ },
+ "forfiles": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "waitfor": {
+  "score": 1.48,
+  "confidence": 0.59
+ },
+ "setx": {
+  "score": 2.03,
+  "confidence": 0.64
+ },
+ "wevtutil": {
+  "score": 1.61,
+  "confidence": 0.58
+ },
+ "eventcreate": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "vssadmin": {
+  "score": 1.57,
+  "confidence": 0.59
+ },
+ "wbadmin": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "dism": {
+  "score": 2.04,
+  "confidence": 0.46
+ },
+ "bitsadmin": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "cmdkey": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "klist": {
+  "score": 1.51,
+  "confidence": 0.59
+ },
+ "quser": {
+  "score": 2.08,
+  "confidence": 0.51
+ },
+ "qwinsta": {
+  "score": 1.22,
+  "confidence": 0.64
+ },
+ "logoff": {
+  "score": 3.21,
+  "confidence": 0.54
+ },
+ "query": {
+  "score": 2.11,
+  "confidence": 0.45
+ },
+ "openfiles": {
+  "score": 1.23,
+  "confidence": 0.64
+ },
+ "manage-bde": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "pnputil": {
+  "score": 1.78,
+  "confidence": 0.53
+ },
+ "secedit": {
+  "score": 1.41,
+  "confidence": 0.61
+ },
+ "auditpol": {
+  "score": 1.33,
+  "confidence": 0.59
+ },
+ "mountvol": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "chkntfs": {
+  "score": 1.6,
+  "confidence": 0.58
+ },
+ "bcdboot": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "makecab": {
+  "score": 1.04,
+  "confidence": 0.68
+ },
+ "typeperf": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "logman": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "tzutil": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "assign": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "join": {
+  "score": 1.68,
+  "confidence": 0.45
+ },
+ "share": {
+  "score": 1.95,
+  "confidence": 0.39
+ },
+ "graphics": {
+  "score": 1.46,
+  "confidence": 0.25
+ },
+ "graftabl": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "backup": {
+  "score": 2.61,
+  "confidence": 0.42
+ },
+ "restore": {
+  "score": 1.8,
+  "confidence": 0.42
+ },
+ "msbackup": {
+  "score": 1.0,
+  "confidence": 0.65
+ },
+ "keyb": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "loadhigh": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "memmaker": {
+  "score": 1.2,
+  "confidence": 0.6
+ },
+ "smartdrv": {
+  "score": 1.11,
+  "confidence": 0.65
+ },
+ "emm386": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "msav": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "vsafe": {
+  "score": 0.52,
+  "confidence": 0.71
+ },
+ "drvspace": {
+  "score": 1.01,
+  "confidence": 0.69
+ },
+ "finger": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "bootcfg": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "certreq": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "dcdiag": {
+  "score": 1.71,
+  "confidence": 0.53
+ },
+ "dcpromo": {
+  "score": 1.71,
+  "confidence": 0.5
+ },
+ "dnscmd": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "lpr": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "netdom": {
+  "score": 1.63,
+  "confidence": 0.56
+ },
+ "ntbackup": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "setspn": {
+  "score": 1.56,
+  "confidence": 0.57
+ },
+ "mscdex": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "at": {
+  "score": 2.19,
+  "confidence": 0.52
+ },
+ "cleanmgr": {
+  "score": 2.35,
+  "confidence": 0.57
+ },
+ "cacls": {
+  "score": 2.18,
+  "confidence": 0.52
+ },
+ "pathping": {
+  "score": 2.31,
+  "confidence": 0.58
+ },
+ "fsutil": {
+  "score": 1.72,
+  "confidence": 0.57
+ },
+ "takeown": {
+  "score": 1.84,
+  "confidence": 0.53
+ },
+ "atmadm": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "autochk": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "autoconv": {
+  "score": 0.32,
+  "confidence": 0.88
+ },
+ "autofmt": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "bdehdcfg": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "change": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "cmstp": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "dcgpofix": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "dfsdiag": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "dfsrmig": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "dfsutil": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "diskperf": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "diskraid": {
+  "score": 1.41,
+  "confidence": 0.3
+ },
+ "diskshadow": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "dispdiag": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "dtrace": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "evntcmd": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "extract": {
+  "score": 1.84,
+  "confidence": 0.38
+ },
+ "flattemp": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "fondue": {
+  "score": 1.09,
+  "confidence": 0.47
+ },
+ "freedisk": {
+  "score": 1.22,
+  "confidence": 0.4
+ },
+ "fveupdate": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "gpfixup": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ipxroute": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "ksetup": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "ktmutil": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "ktpass": {
+  "score": 1.04,
+  "confidence": 0.63
+ },
+ "lodctr": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "unlodctr": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "lpq": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "macfile": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "mapadmin": {
+  "score": 1.03,
+  "confidence": 0.51
+ },
+ "mofcomp": {
+  "score": 0.88,
+  "confidence": 0.66
+ },
+ "mqbkup": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "netcfg": {
+  "score": 1.24,
+  "confidence": 0.6
+ },
+ "nfsadmin": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "nfsshare": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "nfsstat": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "ntfrsutl": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "pagefileconfig": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "pbadmin": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "pktmon": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "pnpunattend": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "prncnfg": {
+  "score": 1.03,
+  "confidence": 0.49
+ },
+ "prndrvr": {
+  "score": 1.27,
+  "confidence": 0.35
+ },
+ "prnjobs": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "prnmngr": {
+  "score": 1.17,
+  "confidence": 0.58
+ },
+ "prnport": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "prnqctl": {
+  "score": 1.24,
+  "confidence": 0.4
+ },
+ "pubprn": {
+  "score": 0.86,
+  "confidence": 0.55
+ },
+ "pushprinterconnections": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "pwlauncher": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "qappsrv": {
+  "score": 0.75,
+  "confidence": 0.66
+ },
+ "qprocess": {
+  "score": 1.53,
+  "confidence": 0.5
+ },
+ "rdpsign": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "refsutil": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "regini": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "relog": {
+  "score": 1.27,
+  "confidence": 0.35
+ },
+ "rexec": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "risetup": {
+  "score": 1.49,
+  "confidence": 0.28
+ },
+ "rpcinfo": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "rpcping": {
+  "score": 1.26,
+  "confidence": 0.63
+ },
+ "rsh": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "rwinsta": {
+  "score": 0.97,
+  "confidence": 0.51
+ },
+ "scwcmd": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "serverceipoptin": {
+  "score": 1.18,
+  "confidence": 0.4
+ },
+ "servermanagercmd": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "serverweroptin": {
+  "score": 0.75,
+  "confidence": 0.61
+ },
+ "showmount": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "sxstrace": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "sysocmgr": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "tapicfg": {
+  "score": 1.64,
+  "confidence": 0.19
+ },
+ "tcmsetup": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "tftp": {
+  "score": 2.16,
+  "confidence": 0.51
+ },
+ "tlntadmn": {
+  "score": 1.07,
+  "confidence": 0.65
+ },
+ "tpmtool": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "tpmvscmgr": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "tracerpt": {
+  "score": 1.42,
+  "confidence": 0.6
+ },
+ "tscon": {
+  "score": 1.14,
+  "confidence": 0.64
+ },
+ "tsdiscon": {
+  "score": 1.49,
+  "confidence": 0.58
+ },
+ "tsecimp": {
+  "score": 1.58,
+  "confidence": 0.24
+ },
+ "tskill": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "tsprof": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "verifier": {
+  "score": 1.21,
+  "confidence": 0.56
+ },
+ "wdsutil": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "wecutil": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ "winnt": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "winnt32": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "winrs": {
+  "score": 1.31,
+  "confidence": 0.65
+ },
+ "winsat": {
+  "score": 1.01,
+  "confidence": 0.69
+ },
+ "ctty": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "exe2bin": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "fastopen": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "fasthelp": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "fakemous": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "interlnk": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "loadfix": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "mirror": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "msherc": {
+  "score": 1.24,
+  "confidence": 0.4
+ },
+ "nlsfunc": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "printfix": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "setver": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ "truename": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "deltree": {
+  "score": 2.63,
+  "confidence": 0.54
+ },
+ "adprep": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "irftp": {
+  "score": 1.44,
+  "confidence": 0.28
+ },
+ "jetpack": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "ntcmdprompt": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "repair-bde": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "shadow": {
+  "score": 1.53,
+  "confidence": 0.48
+ },
+ "kill": {
+  "score": 2.01,
+  "confidence": 0.33
+ }
+}

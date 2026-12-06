@@ -1,0 +1,17 @@
+{
+ "antivirus": [
+  {
+   "name": "Symantec Endpoint Protection",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "AV suite, but enterprise-edge"
+  },
+  {
+   "name": "Norton AntiBot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Symantec anti-malware product, listed in category"
+  }
+ ]
+}

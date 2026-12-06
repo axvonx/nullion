@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "YOYOW",
+  "why": "first: YOYOW ('You own your own words') was the founding principle of The WELL, the pioneering 1985 online community co-founded by Stewart Brand."
+ },
+ "womm": [],
+ "womm_none": "The proposed IANAL, ZOMG, ACAB and ROFLOL all fail: tech-literate players type IANAL and ZOMG sincerely, ACAB is a political slogan rather than a field in-joke, and ROFLOL is just a plain LOL variant with no nameable reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "ZOMG",
+    "why": "oddity: ZOMG is commonly explained as a typo turned meme: the Z comes from hitting the key next to Shift while excitedly typing OMG, much like '!!!1' from releasing Shift too early."
+   },
+   {
+    "name": "IANAL",
+    "why": "other: IANAL became the standard disclaimer that opens amateur legal opinions on Slashdot and Usenet, and is often followed by 'but...'."
+   }
+  ],
+  "womm": [
+   {
+    "name": "IANAL",
+    "kind": "insider",
+    "why": "Slashdot and Reddit commenters use \"I am not a lawyer\" as a ritual disclaimer before legal opinions, but most tech-literate players would type it sincerely, so it nearly fails."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An online-coined slang acronym ('You Own Your Own Words') used in posts on The WELL and wider online-community discussion, not a technical acronym or brand name.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "'You own your own words' was the founding user-agreement principle of The WELL, the 1985 online community started by Stewart Brand and Larry Brilliant, and it shaped early debates on online speech and responsibility.",
+   "why": "Strongest case against: it is a community motto, not everyday chat slang, and could be called merely obscure. But it was used as an acronym online and has a documented origin story, so it is a member with a real story. Almost no player would type it."
+  },
+  "contenders": [
+   {
+    "name": "YOYOW",
+    "member": true,
+    "member_why": "An online slang acronym from The WELL's community culture.",
+    "kind": "first",
+    "famous_for": "YOYOW ('You own your own words') was the founding principle of The WELL, the pioneering 1985 online community co-founded by Stewart Brand.",
+    "why": "Rare outside early-internet history; ordinary players reach for LOL or BRB."
+   },
+   {
+    "name": "ZOMG",
+    "member": true,
+    "member_why": "A chat and forum intensifier variant of OMG.",
+    "kind": "oddity",
+    "famous_for": "ZOMG is commonly explained as a typo turned meme: the Z comes from hitting the key next to Shift while excitedly typing OMG, much like '!!!1' from releasing Shift too early.",
+    "why": "Players type OMG; the Z variant is rarely offered."
+   },
+   {
+    "name": "IANAL",
+    "member": true,
+    "member_why": "A Usenet- and Slashdot-era disclaimer initialism ('I am not a lawyer').",
+    "kind": "other",
+    "famous_for": "IANAL became the standard disclaimer that opens amateur legal opinions on Slashdot and Usenet, and is often followed by 'but...'.",
+    "why": "Known to forum veterans but rarely typed; its story is thinner than YOYOW's."
+   }
+  ],
+  "recommended": "YOYOW",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

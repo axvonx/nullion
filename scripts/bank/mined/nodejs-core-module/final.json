@@ -1,0 +1,636 @@
+{
+ "nodejs-core-module": [
+  {
+   "name": "fs",
+   "aliases": [
+    "node:fs",
+    "fs/promises"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "path",
+   "aliases": [
+    "node:path",
+    "path/posix",
+    "path/win32"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "http",
+   "aliases": [
+    "node:http"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "os",
+   "aliases": [
+    "node:os"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "events",
+   "aliases": [
+    "node:events"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "crypto",
+   "aliases": [
+    "node:crypto"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "util",
+   "aliases": [
+    "node:util",
+    "util/types"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "stream",
+   "aliases": [
+    "node:stream",
+    "stream/promises",
+    "stream/web",
+    "stream/consumers"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "child_process",
+   "aliases": [
+    "node:child_process"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "url",
+   "aliases": [
+    "node:url"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "https",
+   "aliases": [
+    "node:https"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "assert",
+   "aliases": [
+    "node:assert",
+    "assert/strict"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "buffer",
+   "aliases": [
+    "node:buffer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "console",
+   "aliases": [
+    "node:console"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "process",
+   "aliases": [
+    "node:process"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "timers",
+   "aliases": [
+    "node:timers",
+    "timers/promises"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "module",
+   "aliases": [
+    "node:module"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "v8",
+   "aliases": [
+    "node:v8"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "vm",
+   "aliases": [
+    "node:vm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "http2",
+   "aliases": [
+    "node:http2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "test",
+   "aliases": [
+    "node:test",
+    "test/reporters"
+   ],
+   "judge": "leak",
+   "pin": "bitflip"
+  },
+  {
+   "name": "net",
+   "aliases": [
+    "node:net"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "zlib",
+   "aliases": [
+    "node:zlib"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "readline",
+   "aliases": [
+    "node:readline",
+    "readline/promises"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "worker_threads",
+   "aliases": [
+    "node:worker_threads"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "querystring",
+   "aliases": [
+    "node:querystring"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "tty",
+   "aliases": [
+    "node:tty"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dgram",
+   "aliases": [
+    "node:dgram"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dns",
+   "aliases": [
+    "node:dns",
+    "dns/promises"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tls",
+   "aliases": [
+    "node:tls"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "string_decoder",
+   "aliases": [
+    "node:string_decoder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cluster",
+   "aliases": [
+    "node:cluster"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "perf_hooks",
+   "aliases": [
+    "node:perf_hooks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "async_hooks",
+   "aliases": [
+    "node:async_hooks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "inspector",
+   "aliases": [
+    "node:inspector",
+    "inspector/promises"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "repl",
+   "aliases": [
+    "node:repl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "trace_events",
+   "aliases": [
+    "node:trace_events"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wasi",
+   "aliases": [
+    "node:wasi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sea",
+   "aliases": [
+    "node:sea"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sqlite",
+   "aliases": [
+    "node:sqlite"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "punycode",
+   "aliases": [
+    "node:punycode"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "domain",
+   "aliases": [
+    "node:domain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sys",
+   "aliases": [
+    "node:sys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "constants",
+   "aliases": [
+    "node:constants"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diagnostics_channel",
+   "aliases": [
+    "node:diagnostics_channel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "_http_agent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "_http_client",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "_http_common",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "_http_incoming",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "_http_outgoing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "_http_server",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "fs",
+    "b": "os",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fs",
+    "b": "stream",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fs",
+    "b": "timers",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fs",
+    "b": "dns",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fs",
+    "b": "tls",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fs",
+    "b": "sea",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fs",
+    "b": "sys",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "https",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "http2",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "test",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "tty",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "_http_agent",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "_http_client",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "_http_common",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "_http_incoming",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "_http_outgoing",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "_http_server",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "os",
+    "b": "dns",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "os",
+    "b": "tls",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "os",
+    "b": "sea",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "os",
+    "b": "sys",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "events",
+    "b": "trace_events",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "util",
+    "b": "url",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "util",
+    "b": "tls",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "stream",
+    "b": "sea",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "child_process",
+    "b": "process",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "url",
+    "b": "repl",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "https",
+    "b": "http2",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "https",
+    "b": "tty",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "https",
+    "b": "tls",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "https",
+    "b": "_http_server",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "timers",
+    "b": "test",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "v8",
+    "b": "vm",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http2",
+    "b": "tty",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "test",
+    "b": "tty",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "test",
+    "b": "tls",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "perf_hooks",
+    "b": "async_hooks",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "nodejs-core-module": [
+   "Node.js",
+   "module",
+   "require"
+  ]
+ }
+}

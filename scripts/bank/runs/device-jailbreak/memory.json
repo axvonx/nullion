@@ -1,0 +1,576 @@
+{
+ "subkinds": [
+  {
+   "name": "iOS bootrom and low-level exploits",
+   "answers": [
+    {
+     "name": "checkm8",
+     "aliases": [
+      "checkmate",
+      "check m8"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "limera1n",
+     "aliases": [
+      "limerain",
+      "limera1n bootrom"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SHAtter",
+     "aliases": [
+      "shatter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "24Kpwn",
+     "aliases": [
+      "24k pwn",
+      "24kpwn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "steaks4uce",
+     "aliases": [
+      "steaks for you",
+      "steaks4uce"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "alloc8",
+     "aliases": [
+      "alloc 8"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pwnage",
+     "aliases": [
+      "pwnage bootrom"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://theapplewiki.com/wiki/Bootrom_Exploits",
+     "why": "Apple Wiki list of bootrom exploits"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS jailbreaking",
+     "why": "iOS jailbreak articles"
+    }
+   ]
+  },
+  {
+   "name": "iOS jailbreak tools",
+   "answers": [
+    {
+     "name": "unc0ver",
+     "aliases": [
+      "uncover",
+      "unc0ver jailbreak"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "checkra1n",
+     "aliases": [
+      "checkrain",
+      "checkra1n jailbreak"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "evasi0n",
+     "aliases": [
+      "evasion",
+      "evasi0n jailbreak"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pangu",
+     "aliases": [
+      "pangu jailbreak",
+      "pangu8",
+      "pangu9"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "palera1n",
+     "aliases": [
+      "palerain",
+      "palera1n jailbreak"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JailbreakMe",
+     "aliases": [
+      "jailbreak me",
+      "jailbreakme.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Taurine",
+     "aliases": [
+      "taurine jailbreak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "redsn0w",
+     "aliases": [
+      "redsnow",
+      "red snow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Absinthe",
+     "aliases": [
+      "absinthe jailbreak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Electra",
+     "aliases": [
+      "electra jailbreak",
+      "electra1131"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chimera",
+     "aliases": [
+      "chimera jailbreak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Odyssey",
+     "aliases": [
+      "odyssey jailbreak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TaiG",
+     "aliases": [
+      "taig jailbreak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "greenpois0n",
+     "aliases": [
+      "greenpoison",
+      "green poison"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "blackra1n",
+     "aliases": [
+      "blackrain",
+      "black rain"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yalu",
+     "aliases": [
+      "yalu102",
+      "yalu jailbreak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Meridian",
+     "aliases": [
+      "meridian jailbreak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dopamine",
+     "aliases": [
+      "dopamine jailbreak"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS jailbreaking",
+     "why": "jailbreak tool articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IOS_jailbreaking",
+     "why": "history and tool list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://theapplewiki.com/wiki/Jailbreak",
+     "why": "Apple Wiki jailbreak index"
+    }
+   ]
+  },
+  {
+   "name": "Android named root exploits",
+   "answers": [
+    {
+     "name": "Towelroot",
+     "aliases": [
+      "towel root",
+      "towelroot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dirty COW",
+     "aliases": [
+      "dirtycow",
+      "dirty cow",
+      "CVE-2016-5195"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KingRoot",
+     "aliases": [
+      "king root",
+      "kingroot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Framaroot",
+     "aliases": [
+      "frama root"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zergRush",
+     "aliases": [
+      "zerg rush"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GingerBreak",
+     "aliases": [
+      "ginger break"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RageAgainstTheCage",
+     "aliases": [
+      "rage against the cage",
+      "adb setuid exploit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Exploid",
+     "aliases": [
+      "exploid root"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mtk-su",
+     "aliases": [
+      "mtk su",
+      "mtksu"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Rooting_(Android)",
+     "why": "rooting methods and tools"
+    }
+   ]
+  },
+  {
+   "name": "Console boot and firmware exploits",
+   "answers": [
+    {
+     "name": "Fusée Gelée",
+     "aliases": [
+      "fusee gelee",
+      "Fusee Gelee",
+      "fusée gelée",
+      "fusee"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PSJailbreak",
+     "aliases": [
+      "ps jailbreak",
+      "PS3 jailbreak",
+      "psjailbreak"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Henkaku",
+     "aliases": [
+      "henkaku vita",
+      "HENkaku"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ninjhax",
+     "aliases": [
+      "ninjhax 3ds",
+      "ninja hax"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sighax",
+     "aliases": [
+      "sig hax",
+      "sighax 3ds"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ShofEL2",
+     "aliases": [
+      "shofel2",
+      "shofel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ntrboot",
+     "aliases": [
+      "ntr boot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PPPwn",
+     "aliases": [
+      "pppwn ps4",
+      "ppp wn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Byepervisor",
+     "aliases": [
+      "bye pervisor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PSGroove",
+     "aliases": [
+      "ps groove",
+      "psfreedom"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Homebrew_(video_games)",
+     "why": "console homebrew and exploit history"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.3dbrew.org/wiki/Homebrew_Exploits",
+     "why": "3DS exploit list"
+    }
+   ]
+  },
+  {
+   "name": "Console game, save, and media exploits",
+   "answers": [
+    {
+     "name": "Twilight Hack",
+     "aliases": [
+      "twilight princess hack",
+      "twilighthack"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Letterbomb",
+     "aliases": [
+      "letter bomb",
+      "LetterBomb"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Smash Stack",
+     "aliases": [
+      "smashstack",
+      "smash stack wii"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bannerbomb",
+     "aliases": [
+      "banner bomb",
+      "BannerBomb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Indiana Pwns",
+     "aliases": [
+      "indiana pwn",
+      "indianapwns"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wilbrand",
+     "aliases": [
+      "wilbrand wii"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HEN",
+     "aliases": [
+      "PS3HEN",
+      "ps3 hen",
+      "homebrew enabler",
+      "PS4 HEN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tonyhax International",
+     "aliases": [
+      "tonyhax",
+      "tonyhax int"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Soundhax",
+     "aliases": [
+      "sound hax"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "King Kong exploit",
+     "aliases": [
+      "king kong hack",
+      "kingkong exploit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Return of the Jodi",
+     "aliases": [
+      "the return of the jodi",
+      "jodi exploit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Haxchi",
+     "aliases": [
+      "coldboot haxchi",
+      "haxchi wii u"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.3dbrew.org/wiki/Homebrew_Exploits",
+     "why": "3DS game and save exploits"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Homebrew_(video_games)",
+     "why": "Wii and console exploit mentions"
+    }
+   ]
+  },
+  {
+   "name": "Hardware glitch hacks",
+   "answers": [
+    {
+     "name": "Reset Glitch Hack",
+     "aliases": [
+      "RGH",
+      "rgh xbox 360",
+      "reset glitch",
+      "RGH1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JTAG hack",
+     "aliases": [
+      "JTAG",
+      "xbox 360 jtag",
+      "jtag exploit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RGH3",
+     "aliases": [
+      "rgh 3",
+      "reset glitch hack 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xbox 360 Timing Attack",
+     "aliases": [
+      "timing attack xbox 360",
+      "360 timing attack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bliss",
+     "aliases": [
+      "bliss xbox one",
+      "bliss glitch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

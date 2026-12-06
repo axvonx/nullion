@@ -1,0 +1,747 @@
+[
+ {
+  "name": "Groupon",
+  "a": {
+   "name": "Groupon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Groupon (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shutterfly",
+  "a": {
+   "name": "Shutterfly",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shutterfly (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nordstrom Rack",
+  "a": {
+   "name": "Nordstrom Rack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nordstrom Rack (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "J.Crew",
+  "a": {
+   "name": "J.Crew",
+   "aliases": [
+    "J Crew"
+   ],
+   "judge": "leak",
+   "evidence": "J.Crew (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bass Pro Shops",
+  "a": {
+   "name": "Bass Pro Shops",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bass Pro Shops (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System76",
+  "a": {
+   "name": "System76",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "System76 (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Framework",
+  "a": {
+   "name": "Framework",
+   "aliases": [
+    "Framework Computer"
+   ],
+   "judge": "race",
+   "evidence": "Framework Computer (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TeePublic",
+  "a": {
+   "name": "TeePublic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TeePublic (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Thrive Market",
+  "a": {
+   "name": "Thrive Market",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thrive Market (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Garden.com",
+  "a": {
+   "name": "Garden.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Boo.com",
+  "a": {
+   "name": "Boo.com",
+   "aliases": [
+    "Boo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NetMarket",
+  "a": {
+   "name": "NetMarket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetMarket (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ZipZoomfly",
+  "a": {
+   "name": "ZipZoomfly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZipZoomfly (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fancy.com",
+  "a": {
+   "name": "Fancy.com",
+   "aliases": [
+    "Fancy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fancy.com (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wanelo",
+  "a": {
+   "name": "Wanelo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wanelo (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bodybuilding.com",
+  "a": null,
+  "b": {
+   "name": "Bodybuilding.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bodybuilding.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Montgomery Ward",
+  "a": null,
+  "b": {
+   "name": "Montgomery Ward",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Montgomery Ward (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Circuit City",
+  "a": null,
+  "b": {
+   "name": "Circuit City",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Circuit City (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CompUSA",
+  "a": null,
+  "b": {
+   "name": "CompUSA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompUSA (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fry's Electronics",
+  "a": null,
+  "b": {
+   "name": "Fry's Electronics",
+   "aliases": [
+    "Fry's"
+   ],
+   "judge": "race",
+   "evidence": "Fry's Electronics (Wikipedia Category:Consumer electronics retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ProFlowers",
+  "a": null,
+  "b": {
+   "name": "ProFlowers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ProFlowers (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Whatnot",
+  "a": null,
+  "b": {
+   "name": "Whatnot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Whatnot (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blue Nile",
+  "a": null,
+  "b": {
+   "name": "Blue Nile",
+   "aliases": [
+    "Blue Nile Inc."
+   ],
+   "judge": "race",
+   "evidence": "Blue Nile Inc. (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Drizly",
+  "a": null,
+  "b": {
+   "name": "Drizly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Drizly (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gopuff",
+  "a": null,
+  "b": {
+   "name": "Gopuff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gopuff (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Future Shop",
+  "a": null,
+  "b": {
+   "name": "Future Shop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Future Shop (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UBid",
+  "a": null,
+  "b": {
+   "name": "UBid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UBid (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QuiBids",
+  "a": null,
+  "b": {
+   "name": "QuiBids",
+   "aliases": [
+    "QuiBids.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QuiBids.com (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DealDash",
+  "a": null,
+  "b": {
+   "name": "DealDash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DealDash (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GunBroker.com",
+  "a": null,
+  "b": {
+   "name": "GunBroker.com",
+   "aliases": [
+    "GunBroker"
+   ],
+   "judge": "race",
+   "evidence": "GunBroker.com (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vroom",
+  "a": null,
+  "b": {
+   "name": "Vroom",
+   "aliases": [
+    "Vroom, Inc."
+   ],
+   "judge": "race",
+   "evidence": "Vroom, Inc. (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Teachers Pay Teachers",
+  "a": null,
+  "b": {
+   "name": "Teachers Pay Teachers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Teachers Pay Teachers (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Creative Market",
+  "a": null,
+  "b": {
+   "name": "Creative Market",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Creative Market (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Brandless",
+  "a": null,
+  "b": {
+   "name": "Brandless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brandless (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Eyebuydirect",
+  "a": null,
+  "b": {
+   "name": "Eyebuydirect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eyebuydirect (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dermstore",
+  "a": null,
+  "b": {
+   "name": "Dermstore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dermstore (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lillian Vernon",
+  "a": null,
+  "b": {
+   "name": "Lillian Vernon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lillian Vernon (company) (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Entertainment Earth",
+  "a": null,
+  "b": {
+   "name": "Entertainment Earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Entertainment Earth (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Funagain Games",
+  "a": null,
+  "b": {
+   "name": "Funagain Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Funagain Games (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eBags.com",
+  "a": null,
+  "b": {
+   "name": "eBags.com",
+   "aliases": [
+    "EBags.com"
+   ],
+   "judge": "race",
+   "evidence": "EBags.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shoes.com",
+  "a": null,
+  "b": {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shoes.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Magazines.com",
+  "a": null,
+  "b": {
+   "name": "Magazines.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magazines.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DVDEmpire.com",
+  "a": null,
+  "b": {
+   "name": "DVDEmpire.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DVDEmpire.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Meijer",
+  "a": {
+   "name": "Meijer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Meijer (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zany Brainy",
+  "a": {
+   "name": "Zany Brainy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zany Brainy (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon Fresh",
+  "a": {
+   "name": "Amazon Fresh",
+   "aliases": [
+    "AmazonFresh"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon Fresh (Wikipedia Category:Supermarkets of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ekhanei",
+  "a": {
+   "name": "Ekhanei",
+   "aliases": [
+    "Ekhanei.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ekhanei.com (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AyosDito",
+  "a": {
+   "name": "AyosDito",
+   "aliases": [
+    "AyosDito.ph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AyosDito.ph (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "88DB",
+  "a": {
+   "name": "88DB",
+   "aliases": [
+    "88DB.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "88DB.com Philippines (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PakWheels",
+  "a": {
+   "name": "PakWheels",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PakWheels (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Xometry",
+  "a": {
+   "name": "Xometry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xometry (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Windows Phone Store",
+  "a": {
+   "name": "Windows Phone Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Phone Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ovi Store",
+  "a": {
+   "name": "Ovi Store",
+   "aliases": [
+    "Ovi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ovi (Nokia) (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TJ Maxx",
+  "a": null,
+  "b": {
+   "name": "TJ Maxx",
+   "aliases": [
+    "TJMaxx",
+    "T.J. Maxx"
+   ],
+   "judge": "leak",
+   "evidence": "TJ Maxx (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Big Lots",
+  "a": null,
+  "b": {
+   "name": "Big Lots",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Big Lots (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BJ's Wholesale Club",
+  "a": null,
+  "b": {
+   "name": "BJ's Wholesale Club",
+   "aliases": [
+    "BJs"
+   ],
+   "judge": "race",
+   "evidence": "BJ's Wholesale Club (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "iBazar",
+  "a": null,
+  "b": {
+   "name": "iBazar",
+   "aliases": [
+    "IBazar"
+   ],
+   "judge": "race",
+   "evidence": "IBazar (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Chrome Web Store",
+  "a": null,
+  "b": {
+   "name": "Chrome Web Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chrome Web Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cydia",
+  "a": null,
+  "b": {
+   "name": "Cydia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cydia (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Impulse",
+  "a": null,
+  "b": {
+   "name": "Impulse",
+   "aliases": [
+    "Impulse (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Impulse (software) (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Intel AppUp",
+  "a": null,
+  "b": {
+   "name": "Intel AppUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intel AppUp (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CyberRebate",
+  "a": {
+   "name": "CyberRebate",
+   "aliases": [
+    "CyberRebate.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CyberRebate (Wikipedia Category:Defunct websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "123 Importados",
+  "a": {
+   "name": "123 Importados",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "123 Importados (Wikipedia Category:Defunct websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "The Farmer's Market",
+  "a": {
+   "name": "The Farmer's Market",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Farmer's Market (Wikipedia Category:Defunct websites (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

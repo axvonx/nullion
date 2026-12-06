@@ -1,0 +1,711 @@
+{
+ "subkinds": [
+  {
+   "name": "Geek and tech gag strips",
+   "answers": [
+    {
+     "name": "xkcd",
+     "aliases": [
+      "XKCD"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Penny Arcade",
+     "aliases": [
+      "Penny-Arcade"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dinosaur Comics",
+     "aliases": [
+      "Qwantz",
+      "T-Rex comic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Saturday Morning Breakfast Cereal",
+     "aliases": [
+      "SMBC",
+      "Saturday Morning Breakfast Cereal comic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Geek and Poke",
+     "aliases": [
+      "Geek & Poke",
+      "Geekandpoke"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Abstruse Goose",
+     "aliases": [
+      "AbstruseGoose"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dresden Codak",
+     "aliases": [
+      "Dresden Codak comic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The Joy of Tech",
+     "aliases": [
+      "Joy of Tech",
+      "Joyoftech"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sheldon",
+     "aliases": [
+      "Sheldon comic",
+      "Sheldon by Dave Kellett"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Applegeeks",
+     "aliases": [
+      "Apple Geeks"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web Cartoonists' Choice Award winners",
+     "why": "award-winning webcomics, many geek strips"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2000 webcomic debuts",
+     "why": "early 2000s web-first comics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_webcomics",
+     "why": "master list of webcomics"
+    }
+   ]
+  },
+  {
+   "name": "Gaming and fandom comics",
+   "answers": [
+    {
+     "name": "Ctrl+Alt+Del",
+     "aliases": [
+      "Control Alt Delete",
+      "Ctrl Alt Del",
+      "CTRL+ALT+DEL",
+      "Ctrl-Alt-Del"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VG Cats",
+     "aliases": [
+      "Video Game Cats",
+      "VGCats"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Least I Could Do",
+     "aliases": [
+      "LICD",
+      "Least I Could Do comic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PvP",
+     "aliases": [
+      "Player vs Player",
+      "PvP Online"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Looking for Group",
+     "aliases": [
+      "LFG comic",
+      "Looking For Group"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Awkward Zombie",
+     "aliases": [
+      "Awkward Zombie comic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mac Hall",
+     "aliases": [
+      "MacHall"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Little Gamers",
+     "aliases": [
+      "Little Gamers comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chainsawsuit",
+     "aliases": [
+      "Chainsawsuit comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shortpacked!",
+     "aliases": [
+      "Shortpacked",
+      "Short Packed"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_webcomics",
+     "why": "list includes gaming and fandom comics by genre"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Webcomics",
+     "why": "top-level webcomic category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2000s webcomics",
+     "why": "most gaming webcomics date from the 2000s"
+    }
+   ]
+  },
+  {
+   "name": "Story-driven serials",
+   "answers": [
+    {
+     "name": "Homestuck",
+     "aliases": [
+      "MS Paint Adventures",
+      "MSPA",
+      "Homestuck comic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Questionable Content",
+     "aliases": [
+      "QC comic",
+      "Questionable Content comic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Order of the Stick",
+     "aliases": [
+      "The Order of the Stick",
+      "OOTS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Megatokyo",
+     "aliases": [
+      "Mega Tokyo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gunnerkrigg Court",
+     "aliases": [
+      "Gunnerkrigg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lore Olympus",
+     "aliases": [
+      "Lore Olympus webtoon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tower of God",
+     "aliases": [
+      "Sin-ui Tap",
+      "Tower of God webtoon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Unordinary",
+     "aliases": [
+      "unOrdinary",
+      "Unordinary webtoon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "True Beauty",
+     "aliases": [
+      "True Beauty webtoon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lackadaisy",
+     "aliases": [
+      "Lackadaisy Cats"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Schlock Mercenary",
+     "aliases": [
+      "Schlock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "El Goonish Shive",
+     "aliases": [
+      "EGS",
+      "Goonish Shive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kill Six Billion Demons",
+     "aliases": [
+      "KSBD",
+      "Kill 6 Billion Demons"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Check, Please!",
+     "aliases": [
+      "Check Please",
+      "Check Please webcomic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cursed Princess Club",
+     "aliases": [
+      "CPC webcomic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nimona",
+     "aliases": [
+      "Nimona webcomic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Goblins",
+     "aliases": [
+      "Goblins: Life Through Their Eyes",
+      "Goblins comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digger",
+     "aliases": [
+      "Digger webcomic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FreakAngels",
+     "aliases": [
+      "Freak Angels",
+      "Freakangels"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Strong Female Protagonist",
+     "aliases": [
+      "SFP comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Skin Horse",
+     "aliases": [
+      "Skin Horse comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rice Boy",
+     "aliases": [
+      "RiceBoy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cucumber Quest",
+     "aliases": [
+      "Cucumber Quest comic"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Long-form webcomics",
+     "why": "story-driven serial webcomics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Coming-of-age webcomics",
+     "why": "story serials of one genre"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_webcomics",
+     "why": "master list with genre tables"
+    }
+   ]
+  },
+  {
+   "name": "Humor and essay comics",
+   "answers": [
+    {
+     "name": "Cyanide and Happiness",
+     "aliases": [
+      "Cyanide & Happiness",
+      "Explosm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The Oatmeal",
+     "aliases": [
+      "Oatmeal",
+      "theoatmeal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hyperbole and a Half",
+     "aliases": [
+      "Hyperbole & a Half"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nedroid Picture Diary",
+     "aliases": [
+      "Nedroid",
+      "Nedroid Diary"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hark! A Vagrant",
+     "aliases": [
+      "Hark A Vagrant",
+      "Hark Vagrant"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sarah's Scribbles",
+     "aliases": [
+      "Sarahs Scribbles",
+      "Sarah Scribbles"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wondermark",
+     "aliases": [
+      "Wondermark comic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Existential Comics",
+     "aliases": [
+      "Existential Comic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Toothpaste for Dinner",
+     "aliases": [
+      "TFD comic",
+      "Toothpaste For Dinner"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Oglaf",
+     "aliases": [
+      "Oglaf comic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Buttersafe",
+     "aliases": [
+      "Buttersafe comic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Axe Cop",
+     "aliases": [
+      "AxeCop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Poorly Drawn Lines",
+     "aliases": [
+      "PDL comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cat and Girl",
+     "aliases": [
+      "Cat & Girl",
+      "Catandgirl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Married to the Sea",
+     "aliases": [
+      "Married To The Sea"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Octopus Pie",
+     "aliases": [
+      "Octopus Pie comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Subnormality",
+     "aliases": [
+      "Subnormality comic",
+      "Winston Rowntree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "A Softer World",
+     "aliases": [
+      "Softer World",
+      "asofterworld"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Short form webcomics",
+     "why": "gag and essay-style webcomics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Web Cartoonists' Choice Award winners",
+     "why": "award winners, many humor comics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_webcomics",
+     "why": "master list of webcomics"
+    }
+   ]
+  },
+  {
+   "name": "Academic and workplace comics",
+   "answers": [
+    {
+     "name": "PhD Comics",
+     "aliases": [
+      "Piled Higher and Deeper",
+      "PHD Comics",
+      "Ph.D. Comics"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "User Friendly",
+     "aliases": [
+      "User Friendly comic",
+      "Illiad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CommitStrip",
+     "aliases": [
+      "Commit Strip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Savage Chickens",
+     "aliases": [
+      "SavageChickens"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bug Martini",
+     "aliases": [
+      "BugMartini"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Help Desk",
+     "aliases": [
+      "Help Desk webcomic",
+      "Helpdesk comic"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_webcomics",
+     "why": "list includes workplace and academic comics"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Webcomics",
+     "why": "top-level category covering these strips"
+    }
+   ]
+  },
+  {
+   "name": "Ended or archived webcomics",
+   "answers": [
+    {
+     "name": "Sluggy Freelance",
+     "aliases": [
+      "Sluggy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Achewood",
+     "aliases": [
+      "Achewood comic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Diesel Sweeties",
+     "aliases": [
+      "Diesel Sweeties comic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sinfest",
+     "aliases": [
+      "Sin Fest"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "8-Bit Theater",
+     "aliases": [
+      "8 Bit Theater",
+      "Eight Bit Theater",
+      "8-Bit Theatre"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Doctor Fun",
+     "aliases": [
+      "Dr. Fun",
+      "Doctor Fun comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Narbonic",
+     "aliases": [
+      "Narbonic comic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Penny and Aggie",
+     "aliases": [
+      "Penny & Aggie"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Casey and Andy",
+     "aliases": [
+      "Casey & Andy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bob and George",
+     "aliases": [
+      "Bob & George"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:1990s webcomics",
+     "why": "early webcomics, many now ended"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:2000 webcomic debuts",
+     "why": "early 2000s debuts, many ended"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_webcomics",
+     "why": "master list noting ended comics"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

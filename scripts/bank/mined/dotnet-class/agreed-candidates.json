@@ -1,0 +1,1517 @@
+{
+ "dotnet-class": [
+  {
+   "name": "Activator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AppContext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AppDomain",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AppDomainSetup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ApplicationId",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Array",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ArraySegment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AssemblyLoadEventArgs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attribute",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AttributeUsageAttribute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BitConverter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Boolean",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Buffer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Byte",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CLSCompliantAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Char",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CharEnumerator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Convert",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DBNull",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DateOnly",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DateTime",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DateTimeOffset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Decimal",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Delegate",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Double",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Enum",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Environment",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EventArgs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FlagsAttribute",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FormattableString",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GCMemoryInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guid",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Half",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HashCode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Index",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Int128",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Int16",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Int32",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Int64",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IntPtr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lazy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LocalDataStoreSlot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MarshalByRefObject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Math",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MathF",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Memory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryExtensions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MulticastDelegate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NonSerializedAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nullable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Object",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ObsoleteAttribute",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OperatingSystem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ParamArrayAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Progress",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Random",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Range",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReadOnlyMemory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReadOnlySpan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ResolveEventArgs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SByte",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SerializableAttribute",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Single",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Span",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "String",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "StringComparer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ThreadStaticAttribute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TimeOnly",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TimeSpan",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TimeZone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TimeZoneInfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tuple",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Type",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TypedReference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UInt128",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UInt16",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UInt32",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UInt64",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UIntPtr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ValueTuple",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Version",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Void",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WeakReference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BinaryReader",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BinaryWriter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BufferedStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Directory",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DirectoryInfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EnumerationOptions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "File",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FileInfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FileStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FileStreamOptions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FileSystemInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Path",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RandomAccess",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StreamReader",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "StreamWriter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "StringReader",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StringWriter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TextReader",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TextWriter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnmanagedMemoryAccessor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnmanagedMemoryStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comparer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CollectionExtensions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dictionary",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EqualityComparer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HashSet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "KeyValuePair",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "List",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Queue",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ReferenceEqualityComparer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinkedList",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OrderedDictionary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PriorityQueue",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SortedDictionary",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SortedList",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SortedSet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ImmutableArray",
+   "aliases": [
+    "ImmutableArray_1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ImmutableDictionary",
+   "aliases": [
+    "ImmutableDictionary_2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ImmutableHashSet",
+   "aliases": [
+    "ImmutableHashSet_1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ImmutableInterlocked",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImmutableList",
+   "aliases": [
+    "ImmutableList_1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ImmutableQueue",
+   "aliases": [
+    "ImmutableQueue_1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ImmutableSortedDictionary",
+   "aliases": [
+    "ImmutableSortedDictionary_2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImmutableSortedSet",
+   "aliases": [
+    "ImmutableSortedSet_1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImmutableStack",
+   "aliases": [
+    "ImmutableStack_1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AsyncLocal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AutoResetEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CancellationToken",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CancellationTokenRegistration",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CancellationTokenSource",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CompressedStack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EventWaitHandle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ExecutionContext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Interlocked",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LazyInitializer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ManualResetEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ManualResetEventSlim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mutex",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Overlapped",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NativeOverlapped",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PeriodicTimer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReaderWriterLockSlim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Semaphore",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SemaphoreSlim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SpinLock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SpinWait",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SynchronizationContext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Thread",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ThreadLocal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Timeout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Timer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Volatile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WaitHandle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConcurrentExclusiveSchedulerPair",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Task",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TaskCompletionSource",
+   "aliases": [
+    "TaskCompletionSource_T"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TaskExtensions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TaskFactory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TaskScheduler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ValueTask",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ASCIIEncoding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ascii",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CompositeFormat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Decoder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DecoderFallback",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DecoderReplacementFallback",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Encoder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EncoderFallback",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EncoderReplacementFallback",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EncodingInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EncodingProvider",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rune",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StringBuilder",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "UTF32Encoding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UTF7Encoding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UTF8Encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnicodeEncoding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ArrayPool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MemoryHandle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MemoryManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StandardFormat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calendar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CharUnicodeInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ChineseLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CompareInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CultureInfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DateTimeFormatInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DaylightTime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EastAsianLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GlobalizationExtensions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GregorianCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HebrewCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HijriCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IdnMapping",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JapaneseCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JapaneseLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JulianCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KoreanCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KoreanLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NumberFormatInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PersianCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RegionInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SortKey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SortVersion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StringInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TaiwanCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TaiwanLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TextElementEnumerator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TextInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ThaiBuddhistCalendar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UmAlQuraCalendar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArrayWithOffset",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BStrWrapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLong",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CULong",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CollectionsMarshal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ComWrappers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CriticalHandle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CurrencyWrapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DispatchWrapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ErrorWrapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GCHandle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HandleRef",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marshal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryMarshal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFloat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NativeLibrary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NativeMemory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSPlatform",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PosixSignalRegistration",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RuntimeInformation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SafeBuffer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SafeHandle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UnknownWrapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VariantWrapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DllImportAttribute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StructLayoutAttribute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MarshalAsAttribute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FieldOffsetAttribute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GuidAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OutAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OptionalAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LibraryImportAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnmanagedCallersOnlyAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ComVisibleAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PreserveSigAttribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ByteArrayContent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DelegatingHandler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FormUrlEncodedContent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HttpClient",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HttpClientHandler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HttpContent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HttpMessageHandler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HttpMessageInvoker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HttpMethod",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HttpRequestMessage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HttpRequestOptions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HttpResponseMessage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MessageProcessingHandler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultipartContent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultipartFormDataContent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReadOnlyMemoryContent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StreamContent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StringContent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LingerOption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MulticastOption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetworkStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SafeSocketHandle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SendPacketsElement",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SocketAsyncEventArgs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SocketTaskExtensions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TcpClient",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TcpListener",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UdpClient",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnixDomainSocketEndPoint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Capture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CaptureCollection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeneratedRegexAttribute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Group",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GroupCollection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Match",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MatchCollection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Regex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RegexCompilationInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RegexRunner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RegexRunnerFactory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ValueMatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "error": "hardware-flaw: only 5 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "heads": [
+   "erratum",
+   "errata",
+   "bug",
+   "flaw",
+   "quirk",
+   "bumpgate",
+   "gate"
+  ],
+  "trees": [
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/illumos-gate",
+   "src/llvm"
+  ],
+  "wiki": [
+   "Category:Hardware bugs"
+  ],
+  "context": [
+   "erratum",
+   "errata",
+   "hardware bug",
+   "silicon",
+   "defect",
+   "recall"
+  ],
+  "covers": {
+   "CPU and chip errata": [
+    "Category:Hardware bugs",
+    "kernel",
+    "src/linux",
+    "src/freebsd",
+    "src/xnu",
+    "src/illumos-gate",
+    "src/llvm"
+   ],
+   "Solder, packaging and thermal failures": [
+    "Category:Hardware bugs",
+    "kernel",
+    "src/linux",
+    "src/freebsd"
+   ],
+   "Battery and power faults": [
+    "Category:Hardware bugs",
+    "kernel",
+    "src/linux",
+    "src/xnu"
+   ],
+   "Mechanical and structural flaws": [
+    "Category:Hardware bugs",
+    "kernel",
+    "src/linux",
+    "src/xnu"
+   ],
+   "Radio and antenna design flaws": [
+    "Category:Hardware bugs",
+    "kernel",
+    "src/linux",
+    "src/freebsd"
+   ],
+   "Memory and storage cell flaws": [
+    "Category:Hardware bugs",
+    "kernel",
+    "src/linux",
+    "src/freebsd",
+    "src/illumos-gate"
+   ]
+  }
+ }
+}

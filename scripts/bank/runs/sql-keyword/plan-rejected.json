@@ -1,0 +1,61 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py sql-keyword` exited 1: ee']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 337, in extract\n    raise RuntimeError(f\"extract {where}: not a whole-file registry ({f.suffix or 'no suffix'}), so the plan must say \"\n                       f\"\\\"partial\\\": <why the regex takes only some of its lines>\")\nRuntimeError: extract src/postgres-kw/src/include/parser/kwlist.h: not a whole-file registry (.h), so the plan must say \"partial\": <why the regex takes only some of its lines>",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "postgres/postgres",
+    "dir": "postgres-kw",
+    "paths": [
+     "src/include/parser"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/postgres-kw",
+    "file": "src/include/parser/kwlist.h",
+    "regex": "^PG_KEYWORD\\(\"([a-z_0-9]+)\""
+   }
+  ],
+  "wiki": [
+   "Category:SQL keywords"
+  ],
+  "context": [
+   "SQL"
+  ],
+  "covers": {
+   "query clauses": [
+    "src/postgres-kw",
+    "Category:SQL keywords"
+   ],
+   "joins and set operations": [
+    "src/postgres-kw",
+    "Category:SQL keywords"
+   ],
+   "data manipulation": [
+    "src/postgres-kw",
+    "Category:SQL keywords"
+   ],
+   "data definition": [
+    "src/postgres-kw",
+    "Category:SQL keywords"
+   ],
+   "constraints and keys": [
+    "src/postgres-kw",
+    "Category:SQL keywords"
+   ],
+   "predicates and operators": [
+    "src/postgres-kw",
+    "Category:SQL keywords"
+   ],
+   "expressions and conditionals": [
+    "src/postgres-kw",
+    "Category:SQL keywords"
+   ],
+   "transactions and access control": [
+    "src/postgres-kw",
+    "Category:SQL keywords"
+   ]
+  }
+ }
+}

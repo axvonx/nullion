@@ -1,0 +1,125 @@
+[
+ {
+  "name": "transistor",
+  "aliases": [
+   "trancitor",
+   "transistors"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "tunnel diode",
+  "aliases": [
+   "Esaki diode"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "rotary switch",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "voltage-regulator tube",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "niobium capacitor",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "rheostat",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IGBT",
+  "aliases": [
+   "insulated-gate bipolar transistor"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Crookes tube",
+  "aliases": [
+   "Crookes-Hittorf tube"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MOSFET",
+  "aliases": [
+   "Power MOSFET",
+   "metal-oxide-semiconductor field-effect transistor"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "thermistor",
+  "aliases": [
+   "sensistor",
+   "NTC thermistor",
+   "NTC",
+   "PTC thermistor"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "film capacitor",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "beam deflection tube",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "floating-gate MOSFET",
+  "aliases": [
+   "FGMOS"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ribbon microphone",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Avalanche transistor",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "motorized potentiometer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "double diode triode",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "magic eye tube",
+  "aliases": [
+   "magic eye"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mercury switch",
+  "aliases": [
+   "tilt switch"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "static induction thyristor",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

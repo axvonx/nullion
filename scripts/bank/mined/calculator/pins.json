@@ -1,0 +1,58 @@
+{
+ "bitflip": {
+  "name": "Elektronika B3-34",
+  "why": "other: The B3-34 started Soviet 'eggogology', a hobbyist hunt for undocumented calculator behaviour named after its ЕГГОГ error display."
+ },
+ "womm": [],
+ "womm_none": "Pascaline and Napier's bones are textbook history answers that ordinary tech-literate players type sincerely, and Programma 101 and HP-41C are admired but no in-joke or shibboleth reputation clearly attaches to them.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "HP-01",
+    "why": "oddity: The HP-01 (1977) was Hewlett-Packard's calculator wristwatch, whose tiny keys were pressed with a stylus stored in the watch band."
+   },
+   {
+    "name": "The Millionaire",
+    "why": "first: Otto Steiger's Millionaire (patented 1893) was the first commercially successful mechanical calculator to multiply directly rather than by repeated addition."
+   }
+  ],
+  "womm": [
+   {
+    "name": "HP-41C",
+    "kind": "insider",
+    "why": "HP fans type it to show deep-cut knowledge of the expandable alphanumeric programmable, but it is well known enough that it likely fails the test of being clever for nobody."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "The Elektronika B3-34 and its Soviet successors became the core of 'eggogology', a hobbyist subculture that explored undocumented behaviour behind the calculator's ЕГГОГ ('error') display, with programs and games circulated in Soviet popular-science magazines.",
+   "why": "Strongest case against: few Western players know it, and its siblings (MK-61, MK-54) are the better-known face of the same eggogology story, so the story is not exclusive to this model. Still, almost nobody types a Soviet model number for 'name a calculator', and the B3-34 is where the scene began, so a knowledgeable player enjoys the reveal."
+  },
+  "contenders": [
+   {
+    "name": "Elektronika B3-34",
+    "kind": "other",
+    "famous_for": "The B3-34 started Soviet 'eggogology', a hobbyist hunt for undocumented calculator behaviour named after its ЕГГОГ error display.",
+    "why": "A Soviet model number that is essentially never typed, unlike TI or HP names."
+   },
+   {
+    "name": "HP-01",
+    "kind": "oddity",
+    "famous_for": "The HP-01 (1977) was Hewlett-Packard's calculator wristwatch, whose tiny keys were pressed with a stylus stored in the watch band.",
+    "why": "Players reach for HP's desktop and pocket models, not a watch."
+   },
+   {
+    "name": "The Millionaire",
+    "kind": "first",
+    "famous_for": "Otto Steiger's Millionaire (patented 1893) was the first commercially successful mechanical calculator to multiply directly rather than by repeated addition.",
+    "why": "Mechanical answers default to Curta, Pascaline or Comptometer, and this one is rarely named."
+   }
+  ],
+  "recommended": "Elektronika B3-34",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

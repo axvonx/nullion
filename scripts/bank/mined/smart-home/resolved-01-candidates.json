@@ -1,0 +1,254 @@
+{
+ "smart-home": [
+  {
+   "name": "Sensi",
+   "aliases": [
+    "Emerson Sensi"
+   ],
+   "judge": "race",
+   "why": "Emerson smart thermostat line"
+  },
+  {
+   "name": "Rachio",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart sprinkler controller brand"
+  },
+  {
+   "name": "OpenSprinkler",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open irrigation controller, network-controlled"
+  },
+  {
+   "name": "Gardena Smart System",
+   "aliases": [
+    "Gardena"
+   ],
+   "judge": "race",
+   "why": "Garden automation ecosystem"
+  },
+  {
+   "name": "Orbit B-hyve",
+   "aliases": [
+    "B-hyve"
+   ],
+   "judge": "race",
+   "why": "Smart irrigation controller line"
+  },
+  {
+   "name": "Hydrawise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hunter smart irrigation platform"
+  },
+  {
+   "name": "Yandex Alice",
+   "aliases": [
+    "Yandex Station",
+    "Yandex Smart Home"
+   ],
+   "judge": "heisenbug",
+   "why": "Voice assistant and smart home"
+  },
+  {
+   "name": "LG ThinQ",
+   "aliases": [
+    "ThinQ",
+    "SmartThinQ"
+   ],
+   "judge": "race",
+   "why": "LG appliance smart platform"
+  },
+  {
+   "name": "Home Connect",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bosch/Siemens appliance platform"
+  },
+  {
+   "name": "Hunter Douglas PowerView",
+   "aliases": [
+    "PowerView"
+   ],
+   "judge": "heisenbug",
+   "why": "Smart motorized shades system"
+  },
+  {
+   "name": "Tellstick",
+   "aliases": [
+    "Telldus"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation gateway brand"
+  },
+  {
+   "name": "pilight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open-source home automation software"
+  },
+  {
+   "name": "Verisure",
+   "aliases": [],
+   "judge": "race",
+   "why": "Connected home alarm system"
+  },
+  {
+   "name": "DoorBird",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart IP video doorbell"
+  },
+  {
+   "name": "Bond Home",
+   "aliases": [
+    "Bond Bridge"
+   ],
+   "judge": "heisenbug",
+   "why": "Fan/shade smart bridge"
+  },
+  {
+   "name": "Broadlink",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart plug/IR remote brand"
+  },
+  {
+   "name": "Mi-Light",
+   "aliases": [
+    "MiLight",
+    "LimitlessLED"
+   ],
+   "judge": "race",
+   "why": "Smart LED bulb line"
+  },
+  {
+   "name": "HomeWizard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart energy/plug brand"
+  },
+  {
+   "name": "OpenWebNet",
+   "aliases": [
+    "BTicino MyHome",
+    "MyHome"
+   ],
+   "judge": "heisenbug",
+   "why": "BTicino home automation protocol"
+  },
+  {
+   "name": "Rademacher HomePilot",
+   "aliases": [
+    "HomePilot"
+   ],
+   "judge": "heisenbug",
+   "why": "Shutter automation hub"
+  },
+  {
+   "name": "Elro Connects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart home alarm system"
+  },
+  {
+   "name": "Orvibo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart plug/hub brand"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [
+    "Apple HomePod",
+    "Siri"
+   ],
+   "judge": "npe",
+   "why": "Apple smart speaker/home hub"
+  },
+  {
+   "name": "WiZ",
+   "aliases": [
+    "Wiz Connected"
+   ],
+   "judge": "race",
+   "why": "Signify smart lighting brand"
+  },
+  {
+   "name": "WLED",
+   "aliases": [],
+   "judge": "race",
+   "why": "LED controller firmware for home"
+  },
+  {
+   "name": "Velux",
+   "aliases": [
+    "Velux Active"
+   ],
+   "judge": "race",
+   "why": "Smart skylight/blind system"
+  },
+  {
+   "name": "HomeView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; unsure of product"
+  },
+  {
+   "name": "HomeOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Research home OS, unclear branding"
+  },
+  {
+   "name": "homee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart home hub brand"
+  },
+  {
+   "name": "Aladdin Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart garage door opener"
+  },
+  {
+   "name": "Konnected",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Alarm panel smart retrofit"
+  },
+  {
+   "name": "Awair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Air monitor; borderline smart home"
+  },
+  {
+   "name": "Abode",
+   "aliases": [
+    "Abode Systems"
+   ],
+   "judge": "race",
+   "why": "DIY smart security system"
+  },
+  {
+   "name": "Cync",
+   "aliases": [
+    "GE Cync"
+   ],
+   "judge": "race",
+   "why": "Smart lighting platform"
+  },
+  {
+   "name": "Deako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart light switches"
+  }
+ ]
+}

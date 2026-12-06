@@ -1,0 +1,986 @@
+[
+ {
+  "name": "Kevin Mitnick",
+  "aliases": [
+   "Mitnick",
+   "Condor",
+   "Kevin David Mitnick"
+  ],
+  "sub_kind": "intruders",
+  "depth": "common"
+ },
+ {
+  "name": "Kevin Poulsen",
+  "aliases": [
+   "Poulsen",
+   "Dark Dante"
+  ],
+  "sub_kind": "intruders",
+  "depth": "common"
+ },
+ {
+  "name": "Adrian Lamo",
+  "aliases": [
+   "Lamo"
+  ],
+  "sub_kind": "intruders",
+  "depth": "common"
+ },
+ {
+  "name": "Robert Tappan Morris",
+  "aliases": [
+   "Robert Morris",
+   "Morris",
+   "RTM"
+  ],
+  "sub_kind": "intruders",
+  "depth": "common"
+ },
+ {
+  "name": "Gary McKinnon",
+  "aliases": [
+   "McKinnon",
+   "Solo"
+  ],
+  "sub_kind": "intruders",
+  "depth": "common"
+ },
+ {
+  "name": "Albert Gonzalez",
+  "aliases": [
+   "Gonzalez",
+   "soupnazi"
+  ],
+  "sub_kind": "intruders",
+  "depth": "mid"
+ },
+ {
+  "name": "Jonathan James",
+  "aliases": [
+   "c0mrade",
+   "James"
+  ],
+  "sub_kind": "intruders",
+  "depth": "mid"
+ },
+ {
+  "name": "Vladimir Levin",
+  "aliases": [
+   "Levin"
+  ],
+  "sub_kind": "intruders",
+  "depth": "mid"
+ },
+ {
+  "name": "Markus Hess",
+  "aliases": [
+   "Hess"
+  ],
+  "sub_kind": "intruders",
+  "depth": "mid"
+ },
+ {
+  "name": "Mafiaboy",
+  "aliases": [
+   "Michael Calce",
+   "Calce"
+  ],
+  "sub_kind": "intruders",
+  "depth": "mid"
+ },
+ {
+  "name": "Kevin Lee Poulsen",
+  "aliases": [
+   "Kevin L. Poulsen"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Max Butler",
+  "aliases": [
+   "Max Vision",
+   "Max Ray Butler",
+   "Iceman"
+  ],
+  "sub_kind": "intruders",
+  "depth": "mid"
+ },
+ {
+  "name": "Julian Assange hacking",
+  "aliases": [
+   "Mendax"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Tsutomu Shimomura",
+  "aliases": [
+   "Shimomura"
+  ],
+  "sub_kind": "intruders",
+  "depth": "mid"
+ },
+ {
+  "name": "Ehud Tenenbaum",
+  "aliases": [
+   "The Analyzer",
+   "Tenenbaum"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Jeanson James Ancheta",
+  "aliases": [
+   "Ancheta"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Raphael Gray",
+  "aliases": [
+   "Curador"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Kevin Mitnick's associate Lewis De Payne",
+  "aliases": [
+   "Lewis De Payne",
+   "Roscoe"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Ian Murphy",
+  "aliases": [
+   "Captain Zap"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Robert Schifreen",
+  "aliases": [
+   "Schifreen"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Steve Gold",
+  "aliases": [
+   "Gold"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Matthew Bevan",
+  "aliases": [
+   "Kuji",
+   "Bevan"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Richard Pryce",
+  "aliases": [
+   "Datastream Cowboy",
+   "Pryce"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Nahshon Even-Chaim",
+  "aliases": [
+   "Phoenix",
+   "Even-Chaim"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Dmitry Sklyarov",
+  "aliases": [
+   "Sklyarov"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "Jeremy Hammond",
+  "aliases": [
+   "Hammond",
+   "sup_g"
+  ],
+  "sub_kind": "intruders",
+  "depth": "mid"
+ },
+ {
+  "name": "Gary Bowser",
+  "aliases": [
+   "Bowser"
+  ],
+  "sub_kind": "intruders",
+  "depth": "deep"
+ },
+ {
+  "name": "John Draper",
+  "aliases": [
+   "Captain Crunch",
+   "Cap'n Crunch",
+   "Draper",
+   "Captain Crunch Draper"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "common"
+ },
+ {
+  "name": "Steve Wozniak",
+  "aliases": [
+   "Woz",
+   "Wozniak",
+   "Berkeley Blitz"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "common"
+ },
+ {
+  "name": "Joybubbles",
+  "aliases": [
+   "Joe Engressia",
+   "Engressia",
+   "Joybubbles Engressia"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Steve Jobs",
+  "aliases": [
+   "Jobs"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Captain Crunch",
+  "aliases": [
+   "Cap'n Crunch"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "common"
+ },
+ {
+  "name": "Mark Bernay",
+  "aliases": [
+   "Bernay"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Bill Acker",
+  "aliases": [
+   "Acker"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Ron Rosenbaum",
+  "aliases": [
+   "Rosenbaum"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Evan Doorbell",
+  "aliases": [
+   "Doorbell"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Cheshire Catalyst",
+  "aliases": [
+   "Richard Cheshire"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Lee Felsenstein",
+  "aliases": [
+   "Felsenstein"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Phiber Optik",
+  "aliases": [
+   "Mark Abene",
+   "Abene"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Kevin Mitnick phreaking",
+  "aliases": [
+   "Mitnick phreak"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Susan Thunder",
+  "aliases": [
+   "Susan Headley",
+   "Headley"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Karl Koscher",
+  "aliases": [
+   "Koscher"
+  ],
+  "sub_kind": "phreakers",
+  "depth": "deep"
+ },
+ {
+  "name": "George Hotz",
+  "aliases": [
+   "geohot",
+   "Hotz",
+   "George Francis Hotz"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "common"
+ },
+ {
+  "name": "Jon Lech Johansen",
+  "aliases": [
+   "DVD Jon",
+   "Johansen",
+   "DeCSS Johansen"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "common"
+ },
+ {
+  "name": "Jay Freeman",
+  "aliases": [
+   "saurik",
+   "Freeman"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "mid"
+ },
+ {
+  "name": "Marcan",
+  "aliases": [
+   "Hector Martin",
+   "Hector Martin Marcan"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "mid"
+ },
+ {
+  "name": "Comex",
+  "aliases": [
+   "Nicholas Allegra",
+   "Allegra"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "mid"
+ },
+ {
+  "name": "Fail0verflow",
+  "aliases": [],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Ryan Petrich",
+  "aliases": [
+   "Petrich"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Luca Todesco",
+  "aliases": [
+   "qwertyoruiop",
+   "Todesco"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Stefan Esser",
+  "aliases": [
+   "i0n1c",
+   "Esser"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Andrew Huang",
+  "aliases": [
+   "bunnie",
+   "bunnie Huang"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Joe Grand",
+  "aliases": [
+   "Kingpin",
+   "Grand"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Chris Wade",
+  "aliases": [
+   "Wade"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Pwn20wnd",
+  "aliases": [
+   "Pwn20wnd Jailbreak"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Nicholas Allegra",
+  "aliases": [
+   "comex"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sven Peter",
+  "aliases": [
+   "Peter"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sergey Bratus",
+  "aliases": [
+   "Bratus"
+  ],
+  "sub_kind": "jailbreakers and device hackers",
+  "depth": "deep"
+ },
+ {
+  "name": "Dan Kaminsky",
+  "aliases": [
+   "Kaminsky"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "common"
+ },
+ {
+  "name": "Charlie Miller",
+  "aliases": [
+   "Miller"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Barnaby Jack",
+  "aliases": [
+   "Jack"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Ken Thompson",
+  "aliases": [
+   "Thompson",
+   "Kenneth Thompson"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "common"
+ },
+ {
+  "name": "Aleph One",
+  "aliases": [
+   "Elias Levy",
+   "Levy"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Chris Valasek",
+  "aliases": [
+   "Valasek"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Tavis Ormandy",
+  "aliases": [
+   "Ormandy"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Mudge",
+  "aliases": [
+   "Peiter Zatko",
+   "Zatko"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "HD Moore",
+  "aliases": [
+   "H. D. Moore",
+   "Moore"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Theo de Raadt",
+  "aliases": [
+   "de Raadt"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Halvar Flake",
+  "aliases": [
+   "Thomas Dullien",
+   "Dullien"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Joanna Rutkowska",
+  "aliases": [
+   "Rutkowska"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Alex Stamos",
+  "aliases": [
+   "Stamos"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Bruce Schneier",
+  "aliases": [
+   "Schneier"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Samy Kamkar",
+  "aliases": [
+   "Kamkar",
+   "samy"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Jann Horn",
+  "aliases": [
+   "Horn"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Daniel Gruss",
+  "aliases": [
+   "Gruss"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Yuval Yarom",
+  "aliases": [
+   "Yarom"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Paul Kocher",
+  "aliases": [
+   "Kocher"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Moxie Marlinspike",
+  "aliases": [
+   "Marlinspike",
+   "Matthew Rosenfeld"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Jeff Moss",
+  "aliases": [
+   "Dark Tangent",
+   "Moss"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Solar Designer",
+  "aliases": [
+   "Alexander Peslyak",
+   "Peslyak"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Dino Dai Zovi",
+  "aliases": [
+   "Dai Zovi"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Mark Dowd",
+  "aliases": [
+   "Dowd"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Rafal Wojtczuk",
+  "aliases": [
+   "Wojtczuk"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Georgi Guninski",
+  "aliases": [
+   "Guninski"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Nate Lawson",
+  "aliases": [
+   "Lawson"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Itzik Kotler",
+  "aliases": [
+   "Kotler"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Meredith Patterson",
+  "aliases": [
+   "Patterson"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Katie Moussouris",
+  "aliases": [
+   "Moussouris"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Ang Cui",
+  "aliases": [
+   "Cui"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Nitay Artenstein",
+  "aliases": [
+   "Artenstein"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Ian Beer",
+  "aliases": [
+   "Beer"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "mid"
+ },
+ {
+  "name": "Natalie Silvanovich",
+  "aliases": [
+   "Silvanovich"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Mathy Vanhoef",
+  "aliases": [
+   "Vanhoef"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Brian Krebs",
+  "aliases": [
+   "Krebs"
+  ],
+  "sub_kind": "exploit researchers",
+  "depth": "deep"
+ },
+ {
+  "name": "Edward Snowden",
+  "aliases": [
+   "Snowden",
+   "Ed Snowden"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "common"
+ },
+ {
+  "name": "Julian Assange",
+  "aliases": [
+   "Assange"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "common"
+ },
+ {
+  "name": "Chelsea Manning",
+  "aliases": [
+   "Manning",
+   "Bradley Manning"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "common"
+ },
+ {
+  "name": "Aaron Swartz",
+  "aliases": [
+   "Swartz"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "common"
+ },
+ {
+  "name": "Reality Winner",
+  "aliases": [
+   "Winner"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Daniel Ellsberg",
+  "aliases": [
+   "Ellsberg"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Peter Zatko",
+  "aliases": [
+   "Zatko",
+   "Mudge"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Hervé Falciani",
+  "aliases": [
+   "Falciani"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Christopher Wylie",
+  "aliases": [
+   "Wylie"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Frances Haugen",
+  "aliases": [
+   "Haugen"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Joshua Schulte",
+  "aliases": [
+   "Schulte"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sarah Harrison",
+  "aliases": [
+   "Harrison"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Daniel Domscheit-Berg",
+  "aliases": [
+   "Domscheit-Berg"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Jacob Appelbaum",
+  "aliases": [
+   "Appelbaum",
+   "ioerror"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Mark Klein",
+  "aliases": [
+   "Klein"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Thomas Drake",
+  "aliases": [
+   "Drake"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "William Binney",
+  "aliases": [
+   "Binney"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Jack Teixeira",
+  "aliases": [
+   "Teixeira"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Harold Martin",
+  "aliases": [
+   "Hal Martin"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Rui Pinto",
+  "aliases": [
+   "Pinto"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Guccifer",
+  "aliases": [
+   "Marcel Lazar Lehel",
+   "Lazar"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Phineas Fisher",
+  "aliases": [
+   "Phineas",
+   "Fisher"
+  ],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Wikileaks founder Julian Assange",
+  "aliases": [],
+  "sub_kind": "whistleblowers and leakers",
+  "depth": "deep"
+ }
+]

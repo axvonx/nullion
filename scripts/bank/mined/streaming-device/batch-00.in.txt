@@ -1,0 +1,545 @@
+## source: torvalds/linux/arch/arm64/boot/dts/amlogic (file names)
+amlogic-a4
+amlogic-a4-a113l2-ba400
+amlogic-a4-common
+amlogic-a4-reset
+amlogic-a5
+amlogic-a5-a113x2-av400
+amlogic-a5-reset
+amlogic-a9
+amlogic-a9-a311y3-by401
+amlogic-c3
+amlogic-c3-c302x-aw409
+amlogic-c3-c308l-aw419
+amlogic-s6
+amlogic-s6-s905x5-bl209
+amlogic-s7
+amlogic-s7-s805x3-bp201
+amlogic-s7d
+amlogic-s7d-s905x5m-bm202
+amlogic-t7
+amlogic-t7-a311d2-an400
+amlogic-t7-a311d2-khadas-vim4
+amlogic-t7-reset
+meson-a1
+meson-a1-ad401
+meson-a1-ad402
+meson-axg
+meson-axg-jethome-jethub-j100
+meson-axg-jethome-jethub-j110-rev-2
+meson-axg-jethome-jethub-j110-rev-3
+meson-axg-jethome-jethub-j1xx
+meson-axg-s400
+meson-g12
+meson-g12-common
+meson-g12a
+meson-g12a-fbx8am
+meson-g12a-fbx8am-brcm
+meson-g12a-fbx8am-realtek
+meson-g12a-radxa-zero
+meson-g12a-sei510
+meson-g12a-u200
+meson-g12a-x96-max
+meson-g12b
+meson-g12b-a311d
+meson-g12b-a311d-bananapi-m2s
+meson-g12b-a311d-khadas-vim3
+meson-g12b-a311d-libretech-cc
+meson-g12b-bananapi
+meson-g12b-bananapi-cm4
+meson-g12b-bananapi-cm4-cm4io
+meson-g12b-bananapi-cm4-mnt-reform2
+meson-g12b-dreambox
+meson-g12b-dreambox-one
+meson-g12b-dreambox-two
+meson-g12b-gsking-x
+meson-g12b-gtking
+meson-g12b-gtking-pro
+meson-g12b-khadas-vim3
+meson-g12b-odroid
+meson-g12b-odroid-go-ultra
+meson-g12b-odroid-n2
+meson-g12b-odroid-n2-plus
+meson-g12b-odroid-n2l
+meson-g12b-radxa-zero2
+meson-g12b-s922x
+meson-g12b-s922x-bananapi-m2s
+meson-g12b-s922x-khadas-vim3
+meson-g12b-ugoos-am6
+meson-g12b-w400
+meson-gx
+meson-gx-libretech-pc
+meson-gx-mali450
+meson-gx-p23x-q20x
+meson-gxbb
+meson-gxbb-kii-pro
+meson-gxbb-nanopi-k2
+meson-gxbb-nexbox-a95x
+meson-gxbb-odroidc2
+meson-gxbb-p200
+meson-gxbb-p201
+meson-gxbb-p20x
+meson-gxbb-vega-s95
+meson-gxbb-vega-s95-meta
+meson-gxbb-vega-s95-pro
+meson-gxbb-vega-s95-telos
+meson-gxbb-wetek
+meson-gxbb-wetek-hub
+meson-gxbb-wetek-play2
+meson-gxl
+meson-gxl-mali
+meson-gxl-s805x
+meson-gxl-s805x-libretech-ac
+meson-gxl-s805x-p241
+meson-gxl-s805y
+meson-gxl-s805y-xiaomi-aquaman
+meson-gxl-s905d
+meson-gxl-s905d-libretech-pc
+meson-gxl-s905d-mecool-kii-pro
+meson-gxl-s905d-p230
+meson-gxl-s905d-p231
+meson-gxl-s905d-phicomm-n1
+meson-gxl-s905d-sml5442tw
+meson-gxl-s905d-vero4k-plus
+meson-gxl-s905w-jethome-jethub-j80
+meson-gxl-s905w-p281
+meson-gxl-s905w-tx3-mini
+meson-gxl-s905x
+meson-gxl-s905x-hwacom-amazetv
+meson-gxl-s905x-khadas-vim
+meson-gxl-s905x-libretech-cc
+meson-gxl-s905x-libretech-cc-v2
+meson-gxl-s905x-nexbox-a95x
+meson-gxl-s905x-p212
+meson-gxl-s905x-vero4k
+meson-gxlx-s905l-p271
+meson-gxm
+meson-gxm-gt1-ultimate
+meson-gxm-khadas-vim2
+meson-gxm-mecool-kiii-pro
+meson-gxm-minix-neo-u9h
+meson-gxm-nexbox-a1
+meson-gxm-q200
+meson-gxm-q201
+meson-gxm-rbox-pro
+meson-gxm-s912-libretech-pc
+meson-gxm-tx9-pro
+meson-gxm-ugoos-am3
+meson-gxm-vega-s96
+meson-gxm-wetek-core2
+meson-khadas-vim3
+meson-khadas-vim3-ts050
+meson-libretech-cottonwood
+meson-s4
+meson-s4-s805x2-aq222
+meson-s4-s905y4-khadas-vim1s
+meson-sm1
+meson-sm1-a95xf3-air
+meson-sm1-a95xf3-air-gbit
+meson-sm1-ac2xx
+meson-sm1-bananapi
+meson-sm1-bananapi-m2-pro
+meson-sm1-bananapi-m5
+meson-sm1-h96-max
+meson-sm1-khadas-vim3l
+meson-sm1-odroid
+meson-sm1-odroid-c4
+meson-sm1-odroid-hc4
+meson-sm1-s905d3-libretech-cc
+meson-sm1-sei610
+meson-sm1-x96-air
+meson-sm1-x96-air-gbit
+## source: Wikipedia Category:Streaming media systems (article titles)
+123Movies
+8tracks.com
+ALLPlayer
+Ace Stream
+Acetrax
+Acorn TV
+Acquisition of DirecTV by AT&T
+Adaptive bitrate streaming
+Aftown
+Altair Digital Communication
+Amazon Fire TV
+Amkette EvoTV
+Android TV
+Apple TV (device)
+Astro Go
+Audiomack
+BBC Player
+Babelgum
+Beeline (brand)
+Bitmovin
+Boxee
+Broadcatching
+Busou Shinki
+CBS Innertube
+CazéTV
+Chromecast
+Clicker.com
+Content delivery network
+Coocaa
+DI.FM
+Didiom
+Digital distribution
+Digital5
+DigitalCurriculum
+Dropout (streaming service)
+Electric Jukebox
+Electronic sell-through
+Encrypted Media Extensions
+Facebook Watch
+Fate/stay tune
+Free ad-supported streaming television
+FreeCast
+Funshion
+Global Buddhist Network
+GoMedia
+Golden Telecom
+Google Cast
+Google TV (2010–2014)
+HTTP Live Streaming
+High Efficiency Streaming Protocol
+Hongguo (software)
+IStreamPlanet
+IZZY – Stream Israel
+Internet Cat Video Festival
+Internet Protocol television
+Internet Video Coding
+Internet radio
+Internet radio audience measurement
+Internet radio licensing
+Internet talk radio
+Jellyfin
+KORTV
+Kanopy
+Kaon Media
+Kerbango
+Key Net Radio
+Klikk
+Kulabyte
+LG L9
+LIVE555
+Livestreamed news
+MEO (telecommunication company)
+Manbang
+Media Delivery Index
+Media Source Extensions
+Mediaroom
+Megogo
+Mewatch
+Mobile IPTV
+Motovlog
+Movies Anywhere
+Mukbang
+Musicovery
+MyCujoo
+MyTV Super
+MyTuner Radio
+NEW ID
+NWA All Access
+National Streaming Day
+NetCast
+Nexus Player
+Nexus Q
+Now TV (Hong Kong)
+Open Connect
+Open IPTV Forum
+OpenBroadcaster
+Original programming
+Over-the-top media service
+P2PTV
+PPS.tv
+PULSE (P2PTV)
+Phantom Entertainment
+Playworks Digital
+Plex
+PokerGO
+Popcorn Time
+Porn Time
+Praiseworld Radio
+RTMKlik
+Radical.fm
+Radio Garden
+Radio music ripping
+Radionomy
+Rainway
+Rakuten TV
+Redmi
+Roku
+Rostelecom
+SamyGO
+Shift72
+Showself
+Skytide
+Smart TV
+Smart speaker
+Snapchat
+Social television
+Soop (service)
+Soundiiz
+Spoon Radio
+Stick PC
+Stream ripping
+Streaming media
+Streaming television
+SurroRTG
+Sweet.tv
+Swell Radio
+Switched video
+TDtv
+TV Site
+TV advertising platform
+TV gateway
+Tamil radio on internet
+The First TV
+The Screening Room
+Timed comments
+Tizen
+Tonton (streaming service)
+Tribler
+Triller Inc.
+Triller TV
+Turkmenistan State News Agency
+TvOS
+UTStarcom
+VLC media player
+VMix
+ViaStreaming
+Vision+
+Viu (streaming service)
+Vlog
+Voxound
+Web audience measurement
+Web-to-TV
+WebOS
+Webcast
+Webisode
+WhereverTV
+Wirecast
+Xfinity Streampix
+Yahoo Screen
+Zona (streaming video software)
+## source: Wikipedia Category:Digital media players (article titles)
+Amazon Fire TV
+Amkette EvoTV
+Apple Pippin
+Apple TV (device)
+Archos
+Archos AV series
+Archos Generation 4
+Archos Generation 5
+Archos Generation 6
+Archos Gmini
+Archos Jukebox
+Archos PMA400
+Asus Fonepad
+Asus Memo Pad 7
+Asus Memo Pad 8
+Asus Memo Pad HD 7
+BlackBerry Style
+BlackBerry Tour
+Chromecast
+Cowon D2
+Cowon S9
+Creative MuVo
+Creative Zen
+DigEplayer
+Digital media player
+Electric Jukebox
+Fly (pentop computer)
+Gigabeat
+Groove Music
+H2O Audio
+HP MediaSmart Connect
+Hauppauge MediaMVP
+Helio Ocean
+IAUDIO
+IPod
+IPod Classic
+IPod Nano
+IRiver Clix
+IRiver E100
+IRiver H300 series
+IRiver P7
+IRiver Spinn
+IRiver X20
+IXI (digital audio player)
+JXD S5100
+Jewel Pod
+K-PEX 100
+LG GD510 Pop
+LG Prada
+LG Prada II
+LG Voyager
+LG Vu
+LG enV Touch
+Livestreamed news
+Madplayer
+Manbang
+Meizu M3 Music Card
+Meizu M6 miniPlayer
+Meizu M8
+Microsoft Points
+Motorola Zine ZN5
+Mpio
+Netgear Digital Entertainer
+Nexus 10
+Nexus 7 (2013)
+Nexus 9
+Nexus Player
+Nexus Q
+Nokia 5230
+Nokia 5250
+Nokia 5320 XpressMusic
+Nokia 5510
+Nokia 5530 XpressMusic
+Nokia 5800 XpressMusic
+Nokia C5-00
+Nokia C5-03
+Notel
+Nvidia Shield Portable
+Nvidia Shield TV
+Nvidia Shield Tablet
+Palm (device line)
+Palm TX
+Play-Yan
+PlayStation Portable
+PlayStation Vita
+PonoPlayer
+Portable Media Center
+Portable media player
+RCA Lyra
+ROXi
+Rockbox
+Roku
+Samsung Galaxy (2009 smartphone)
+Samsung M7500 Emporio Armani
+Samsung M800 Instinct
+Samsung P2
+Samsung SCH-U470
+Samsung T10
+Samsung YEPP
+Samsung YP-R0
+Samsung YP-R1
+Samsung YP-S3
+Samsung i8000 Omnia II
+Samsung i8910 Omnia HD
+SanDisk portable media players
+Sansa Fuze
+Sansa Fuze+
+Sansa c200 series
+Sansa e200 series
+Sirius Stiletto
+Sony Multimedia CD-ROM Player
+Sony NW-A810
+Sony TC-50
+Stereobelt
+Stick PC
+TV gateway
+Tekpix
+Tonies
+Walkman
+Walkman A Series
+Walkman DD series
+Walkman E Series
+Walkman F Series
+Walkman S Series
+Walkman X series
+Walkman ZX Series
+Windows Media Center Extender
+ZEN V
+ZEN Vision W
+ZEN Vision:M
+Zen (portable media player)
+Zii EGG
+Zune
+Zune 30
+Zune 4, 8, 16
+Zune 80, 120
+Zune HD
+Zune Social
+Zune software
+Zune software version history
+Zvue
+## source: Wikipedia Category:Microconsoles (article titles)
+Amazon Fire TV
+Fuze Tomahawk F1
+GameStick
+Microconsole
+Mojo (microconsole)
+Nexus Player
+Nvidia Shield TV
+OnLive
+Ouya
+PlayStation TV
+## source: Wikipedia Category:Google hardware (article titles)
+Android Dev Phone
+Chromebit
+Chromebox
+Chromecast
+FASTER (cable system)
+Google Axion
+Google Beam
+Google Cardboard
+Google Clips
+Google Contact Lens
+Google Daydream
+Google Glass
+Google Nest
+Google Nest (smart speakers)
+Google Nexus
+Google OnHub
+Google Pixel
+Google Search Appliance
+Google Silicon Initiative
+Google Tensor
+Jamboard
+Nest Thermostat
+Nest Wifi
+Pixel (1st generation)
+Pixel 10
+Pixel 10 Pro
+Pixel 10 Pro Fold
+Pixel 10a
+Pixel 11 Pro Fold
+Pixel 2
+Pixel 3
+Pixel 3a
+Pixel 4
+Pixel 4a
+Pixel 5
+Pixel 5a
+Pixel 6
+Pixel 6a
+Pixel 7
+Pixel 7a
+Pixel 8
+Pixel 8a
+Pixel 9
+Pixel 9 Pro Fold
+Pixel 9a
+Pixel Buds
+Pixel C
+Pixel Fold
+Pixel Slate
+Pixel Tablet
+Pixel Visual Core
+Pixel Watch
+Pixel Watch 2
+Pixel Watch 3
+Pixel Watch 4
+Pixel Watch 5
+Pixelbook
+Pixelbook Go
+Project Ara
+Project Iris
+Sycamore (processor)
+Tango (platform)
+Tensor Processing Unit
+Titan Security Key
+Unity (cable system)
+Willow processor
+## source: kernel (head nouns: Chromecast, Fire TV, Apple TV, Roku, TiVo, Shield, Mi Box)
+## source: src/linux (head nouns: Chromecast, Fire TV, Apple TV, Roku, TiVo, Shield, Mi Box)
+## source: src/xnu (head nouns: Chromecast, Fire TV, Apple TV, Roku, TiVo, Shield, Mi Box)

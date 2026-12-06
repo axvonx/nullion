@@ -1,0 +1,631 @@
+{
+ "subkinds": [
+  {
+   "name": "Native Unix and Linux loader formats",
+   "answers": [
+    {
+     "name": "ELF",
+     "aliases": [
+      "Executable and Linkable Format",
+      ".elf",
+      "elf binary"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "a.out",
+     "aliases": [
+      "aout",
+      "assembler output",
+      ".out"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".so",
+     "aliases": [
+      "shared object",
+      "shared library",
+      "so file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "COFF",
+     "aliases": [
+      "Common Object File Format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XCOFF",
+     "aliases": [
+      "Extended COFF",
+      "AIX XCOFF"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ECOFF",
+     "aliases": [
+      "Extended COFF Ultrix",
+      "MIPS ECOFF"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bFLT",
+     "aliases": [
+      "FLAT",
+      "binary flat format",
+      "flat binary executable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FDPIC",
+     "aliases": [
+      "ELF FDPIC",
+      "FDPIC ELF"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SOM",
+     "aliases": [
+      "System Object Model",
+      "HP-UX SOM"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Executable file formats",
+     "why": "core category listing"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/fs",
+     "why": "binfmt_elf, binfmt_flat, binfmt_elf_fdpic loaders"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_executable_file_formats",
+     "why": "comparison table of formats"
+    }
+   ]
+  },
+  {
+   "name": "Windows and DOS formats",
+   "answers": [
+    {
+     "name": "PE",
+     "aliases": [
+      "Portable Executable",
+      "PE32",
+      "PE32+"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".exe",
+     "aliases": [
+      "exe",
+      "exe file",
+      "executable file"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".dll",
+     "aliases": [
+      "dll",
+      "dynamic link library"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "COM",
+     "aliases": [
+      ".com",
+      "com file",
+      "DOS COM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MZ",
+     "aliases": [
+      "DOS MZ",
+      "DOS EXE",
+      "MZ executable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NE",
+     "aliases": [
+      "New Executable",
+      "NE executable",
+      "Win16 NE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LX",
+     "aliases": [
+      "Linear Executable",
+      "OS/2 LX",
+      "LX executable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LE",
+     "aliases": [
+      "LE executable",
+      "Linear Executable LE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".sys",
+     "aliases": [
+      "sys driver",
+      "sys file",
+      "Windows driver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PIF",
+     "aliases": [
+      "Program Information File",
+      ".pif"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VxD",
+     "aliases": [
+      "Virtual Device Driver",
+      ".vxd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EFI application",
+     "aliases": [
+      ".efi",
+      "UEFI executable",
+      "EFI executable"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Executable file formats",
+     "why": "includes PE, NE, MZ, LE"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_executable_file_formats",
+     "why": "lists DOS and Windows formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/DROID_SignatureFile_V125.xml",
+     "why": "PRONOM signatures name Windows executable formats"
+    }
+   ]
+  },
+  {
+   "name": "Apple formats",
+   "answers": [
+    {
+     "name": "Mach-O",
+     "aliases": [
+      "Mach object",
+      "Mach-O binary",
+      "macho"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": ".dylib",
+     "aliases": [
+      "dylib",
+      "dynamic library",
+      "Mach-O dylib"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PEF",
+     "aliases": [
+      "Preferred Executable Format",
+      "Classic Mac PEF"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CFM",
+     "aliases": [
+      "Code Fragment Manager",
+      "CFM executable"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/xnu/EXTERNAL_HEADERS/mach-o",
+     "why": "Mach-O loader.h and fat.h headers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Executable file formats",
+     "why": "lists Mach-O and PEF"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mach-O",
+     "why": "Mach-O file types and variants"
+    }
+   ]
+  },
+  {
+   "name": "Other legacy and platform formats",
+   "answers": [
+    {
+     "name": "Hunk",
+     "aliases": [
+      "Amiga Hunk",
+      "AmigaOS Hunk",
+      "Amiga executable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VMS image",
+     "aliases": [
+      "OpenVMS image",
+      "VMS EXE",
+      "VMS executable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Atari TOS PRG",
+     "aliases": [
+      "GEMDOS PRG",
+      "TOS executable",
+      ".prg Atari"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CP/M COM",
+     "aliases": [
+      "CP/M .COM",
+      "CP/M executable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AIF",
+     "aliases": [
+      "ARM Image Format",
+      "Acorn AIF"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OS/360 load module",
+     "aliases": [
+      "MVS load module",
+      "IBM load module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DOL",
+     "aliases": [
+      "GameCube DOL",
+      "Dolphin executable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XBE",
+     "aliases": [
+      "Xbox executable",
+      "Xbox XBE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XEX",
+     "aliases": [
+      "Xbox 360 executable",
+      "Xbox 360 XEX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SELF",
+     "aliases": [
+      "Signed ELF",
+      "PlayStation SELF"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NSO",
+     "aliases": [
+      "Nintendo Switch NSO",
+      "Switch executable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NRO",
+     "aliases": [
+      "Nintendo Switch NRO",
+      "Homebrew NRO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PS-X EXE",
+     "aliases": [
+      "PSX EXE",
+      "PlayStation EXE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PRC",
+     "aliases": [
+      "Palm OS PRC",
+      "Palm resource",
+      "Palm executable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "E32Image",
+     "aliases": [
+      "Symbian E32",
+      "Symbian executable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NLM",
+     "aliases": [
+      "NetWare Loadable Module",
+      "NetWare NLM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OS-9 module",
+     "aliases": [
+      "OS-9 executable",
+      "Microware OS-9 module"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Commodore PRG",
+     "aliases": [
+      "C64 PRG",
+      "PRG file Commodore"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari binary load file",
+     "aliases": [
+      "Atari DOS binary",
+      "Atari 8-bit binary load"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RT-11 SAV",
+     "aliases": [
+      "RT-11 save image",
+      "SAV file"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Executable file formats",
+     "why": "includes legacy and console formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "file format list with executables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_executable_file_formats",
+     "why": "covers Hunk, AIF, VMS and others"
+    }
+   ]
+  },
+  {
+   "name": "Bytecode and VM executable formats",
+   "answers": [
+    {
+     "name": ".class",
+     "aliases": [
+      "Java class",
+      "class file",
+      "Java class file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".wasm",
+     "aliases": [
+      "WebAssembly",
+      "wasm",
+      "WebAssembly binary"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": ".dex",
+     "aliases": [
+      "Dalvik Executable",
+      "DEX",
+      "Dalvik bytecode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CIL assembly",
+     "aliases": [
+      "CIL",
+      "MSIL",
+      "managed assembly",
+      ".NET assembly"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".oat",
+     "aliases": [
+      "OAT",
+      "ART OAT",
+      "Android OAT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": ".vdex",
+     "aliases": [
+      "VDEX",
+      "ART vdex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CAP file",
+     "aliases": [
+      "Java Card CAP",
+      "Converted Applet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://webassembly.github.io/spec/core/binary/index.html",
+     "why": "WebAssembly binary format spec"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-4.html",
+     "why": "Java class file format spec"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_executable_file_formats",
+     "why": "VM formats alongside native"
+    }
+   ]
+  },
+  {
+   "name": "Multi-architecture containers",
+   "answers": [
+    {
+     "name": "Universal binary",
+     "aliases": [
+      "Universal Mach-O",
+      "universal executable",
+      "Apple universal binary"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fat binary",
+     "aliases": [
+      "fat binaries",
+      "fat executable",
+      "multi-architecture binary"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "APE",
+     "aliases": [
+      "Actually Portable Executable",
+      "Cosmopolitan APE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fat ELF",
+     "aliases": [
+      "FatELF",
+      "fat ELF binary"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Fat_binary",
+     "why": "fat binary formats overview"
+    },
+    {
+     "kind": "local",
+     "ref": "src/xnu/EXTERNAL_HEADERS/mach-o",
+     "why": "fat.h universal binary header"
+    }
+   ]
+  },
+  {
+   "name": "Android and mobile application binaries",
+   "answers": [
+    {
+     "name": "APK",
+     "aliases": [
+      ".apk",
+      "Android Package",
+      "Android application"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/core/runtime/dex-format",
+     "why": "Android executable format docs"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "lists mobile app formats"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

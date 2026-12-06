@@ -1,0 +1,5588 @@
+{
+ "emoji": [
+  {
+   "name": "face with tears of joy",
+   "aliases": [
+    "joy",
+    "crying laughing",
+    "laughing crying"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cat with tears of joy (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pile of poo",
+   "aliases": [
+    "poop",
+    "poo"
+   ],
+   "judge": "npe",
+   "evidence": "Poop emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  {
+   "name": "skull",
+   "aliases": [
+    "skull emoji"
+   ],
+   "judge": "npe",
+   "evidence": "Skull emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  {
+   "name": "fire",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Fire (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "folded hands",
+   "aliases": [
+    "pray",
+    "praying hands"
+   ],
+   "judge": "npe",
+   "evidence": "Folded hands (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hundred points",
+   "aliases": [
+    "100"
+   ],
+   "judge": "npe",
+   "evidence": "Hundred points (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "loudly crying face",
+   "aliases": [
+    "sob"
+   ],
+   "judge": "npe",
+   "evidence": "Loudly crying face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grinning face",
+   "aliases": [
+    "grinning"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Grinning cat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "smiling face with heart-eyes",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "moai",
+   "aliases": [
+    "moyai"
+   ],
+   "judge": "npe",
+   "evidence": "Moai (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "melting face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Melting face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face holding back tears",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face holding back tears (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with peeking eye",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Face with peeking eye (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with open eyes and hand over mouth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Face with open eyes and hand over mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with diagonal mouth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Face with diagonal mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dotted line face",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dotted line face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face exhaling",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Face exhaling (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with spiral eyes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Face with spiral eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "head shaking horizontally",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Head shaking horizontally (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "head shaking vertically",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Head shaking vertically (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "goose",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Goose (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "moose",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moose (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "jellyfish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jellyfish (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hair pick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hair pick (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "folding hand fan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Folding hand fan (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "khanda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Khanda (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "wireless",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "heart hands",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Heart hands (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "heart on fire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Heart on fire (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mending heart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mending heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "leftwards hand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leftwards hand (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "leftwards pushing hand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leftwards pushing hand (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "palm down hand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palm down hand (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "palm up hand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palm up hand (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hamsa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hamsa (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hole",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flag in hole (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mirror ball",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mirror ball (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "identification card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Identification card (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "empty nest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Empty nest (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "nest with eggs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nest with eggs (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grey heart",
+   "aliases": [
+    "gray heart"
+   ],
+   "judge": "race",
+   "evidence": "Grey heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "light blue heart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Light blue heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pink heart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "pea pod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pea pod (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ginger root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ginger root (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "jar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jar (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "blueberries",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blueberries (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "beans",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Beans (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flute (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "maracas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Maracas (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "khanda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Khanda (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dagger",
+   "aliases": [
+    "dagger knife"
+   ],
+   "judge": "npe",
+   "evidence": "Dagger (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crossed swords",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crossed swords (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "moose",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moose (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "donkey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Donkey (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "wing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "black bird",
+   "aliases": [
+    "blackbird"
+   ],
+   "judge": "race",
+   "evidence": "Blackbird (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hyacinth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hyacinth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "coral",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coral (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lotus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lotus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mosquito",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Mosquito (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cockroach",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cockroach (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "beetle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Beetle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fly",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Fly (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ant",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ant (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bug",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bug (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lady beetle",
+   "aliases": [
+    "ladybug"
+   ],
+   "judge": "npe",
+   "evidence": "Lady beetle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "honeybee",
+   "aliases": [
+    "bee"
+   ],
+   "judge": "npe",
+   "evidence": "Honeybee (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "microbe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microbe (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dna",
+   "aliases": [
+    "double helix"
+   ],
+   "judge": "leak",
+   "evidence": "Dna (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "anatomical heart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Anatomical heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lungs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lungs (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "brain",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Brain (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mechanical arm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mechanical arm (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mechanical leg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mechanical leg (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ear with hearing aid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ear with hearing aid (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "biting lip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Biting lip (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "people hugging",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "People hugging (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hugging face",
+   "aliases": [
+    "hugs"
+   ],
+   "judge": "npe",
+   "evidence": "Hugging face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with monocle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face with monocle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "exploding head",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Exploding head (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "partying face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Partying face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "nerd face",
+   "aliases": [
+    "nerd"
+   ],
+   "judge": "npe",
+   "evidence": "Nerd face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clown face",
+   "aliases": [
+    "clown"
+   ],
+   "judge": "npe",
+   "evidence": "Clown face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cowboy hat face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cowboy hat face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hot face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hot face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cold face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cold face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "disguised face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Disguised face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with symbols on mouth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face with symbols on mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with raised eyebrow",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face with raised eyebrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with rolling eyes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face with rolling eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with hand over mouth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face with hand over mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with steam from nose",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face with steam from nose (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face vomiting",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face vomiting (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face screaming in fear",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face screaming in fear (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face savoring food",
+   "aliases": [
+    "yum"
+   ],
+   "judge": "leak",
+   "evidence": "Face savoring food (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face in clouds",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Face in clouds (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lying face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lying face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "knocked-out face",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Knocked-out face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "drooling face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Drooling face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "money-mouth face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Money-mouth face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grimacing face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Grimacing face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hushed face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hushed face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "anguished face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Anguished face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flushed face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Flushed face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pensive face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pensive face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "angry face with horns",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Angry face with horns (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "angry face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Angry face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "alien",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Alien (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "alien monster",
+   "aliases": [
+    "space invader"
+   ],
+   "judge": "leak",
+   "evidence": "Alien monster (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ghost",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ghost (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "robot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "goblin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Goblin (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ogre",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ogre (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ninja",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ninja (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "eggplant",
+   "aliases": [
+    "aubergine"
+   ],
+   "judge": "npe",
+   "evidence": "Eggplant (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "peach",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Peach (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "sparkles",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sparkles emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  {
+   "name": "pineapple",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pineapple emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  {
+   "name": "dumpling",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dumpling (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lobster",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lobster (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "nail polish",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nail polish (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "wilted flower",
+   "aliases": [
+    "wilted rose"
+   ],
+   "judge": "leak",
+   "evidence": "Wilted rose emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  {
+   "name": "dinosaur",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dinosaur emojis (Wikipedia Category:Emoji (article titles))"
+  },
+  {
+   "name": "middle finger",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Middle finger (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ok hand",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ok hand (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "call me hand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Call me hand (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "love-you gesture",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Love-you gesture (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crossed fingers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Crossed fingers (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flexed biceps",
+   "aliases": [
+    "muscle"
+   ],
+   "judge": "npe",
+   "evidence": "Flexed biceps (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clapping hands",
+   "aliases": [
+    "clap"
+   ],
+   "judge": "npe",
+   "evidence": "Clapping hands (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "open hands",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Open hands (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "handshake",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Handshake (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "eyes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Beaming face with smiling eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "eye",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Eye (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mouth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face with diagonal mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "nose",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face with steam from nose (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ear",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ear (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "foot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Foot (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "leg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Leg (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "footprints",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Footprints (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kiss mark",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Kiss mark (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "beating heart",
+   "aliases": [
+    "heartbeat"
+   ],
+   "judge": "npe",
+   "evidence": "Beating heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "broken heart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Broken heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "growing heart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Growing heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "heart with arrow",
+   "aliases": [
+    "cupid"
+   ],
+   "judge": "leak",
+   "evidence": "Heart with arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "heart with ribbon",
+   "aliases": [
+    "gift heart"
+   ],
+   "judge": "leak",
+   "evidence": "Heart with ribbon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "heart decoration",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Heart decoration (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "heart exclamation",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Heart exclamation (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black heart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Black heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "blue heart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Blue heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "green heart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Green heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "orange heart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Orange heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "brown heart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brown heart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "collision",
+   "aliases": [
+    "boom"
+   ],
+   "judge": "npe",
+   "evidence": "Collision (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dizzy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dizzy (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "anger symbol",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Anger symbol (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dashing away",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dashing away (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "high voltage",
+   "aliases": [
+    "zap"
+   ],
+   "judge": "npe",
+   "evidence": "High voltage (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cross mark",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cross mark (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "check mark button",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Check mark button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "check mark",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Check mark (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "check box with check",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Check box with check (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cross mark button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cross mark button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "double exclamation mark",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Double exclamation mark (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "exclamation question mark",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Exclamation question mark (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "curly loop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Curly loop (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "double curly loop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Double curly loop (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "part alternation mark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Part alternation mark (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "heavy dollar sign",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Heavy dollar sign (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "heavy equals sign",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heavy equals sign (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "multiply",
+   "aliases": [
+    "heavy multiplication sign"
+   ],
+   "judge": "race",
+   "evidence": "Multiply (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "divide",
+   "aliases": [
+    "heavy division sign"
+   ],
+   "judge": "race",
+   "evidence": "Divide (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "minus",
+   "aliases": [
+    "heavy minus sign"
+   ],
+   "judge": "race",
+   "evidence": "Minus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "infinity",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infinity (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "recycling symbol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "copyright",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Copyright (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "information",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Information (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "circled m",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Circled m (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "atm sign",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atm sign (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "om",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Om (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "atom symbol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Atom symbol (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "peace symbol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Peace symbol (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "latin cross",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Latin cross (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "orthodox cross",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Orthodox cross (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "menorah",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Menorah (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "biohazard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Biohazard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "medical symbol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Medical symbol (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fleur-de-lis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fleur-de-lis (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "trident emblem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "aries",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Aries (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "aquarius",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Aquarius (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cancer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cancer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "capricorn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Capricorn (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "gemini",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gemini (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "leo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Leo (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "libra",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Libra (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ophiuchus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ophiuchus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 0",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 0 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 1 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 2 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 3 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 4 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 5 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 6",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 6 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 7",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 7 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 8",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 8 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 9",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 9 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap 10",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keycap 10 (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap asterisk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keycap asterisk (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keycap number sign",
+   "aliases": [
+    "keycap hashtag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Keycap hashtag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "sparkles",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sparkles emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  {
+   "name": "rocket",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "airplane",
+   "aliases": [
+    "plane"
+   ],
+   "judge": "npe",
+   "evidence": "Airplane (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "airplane arrival",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Airplane arrival (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "airplane departure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Airplane departure (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "alarm clock",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Alarm clock (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "alembic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alembic (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ambulance",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ambulance (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "american football",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "American football (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "amphora",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amphora (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "anchor",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Anchor (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "abacus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Abacus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "accordion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Accordion (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "adhesive bandage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Adhesive bandage (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "admission tickets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Admission tickets (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "aerial tramway",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Aerial tramway (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "antenna bars",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Antenna bars (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "articulated lorry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Articulated lorry (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "artist palette",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Artist palette (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "auto rickshaw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Auto rickshaw (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "automobile",
+   "aliases": [
+    "car"
+   ],
+   "judge": "npe",
+   "evidence": "Automobile (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "avocado",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Avocado (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "axe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Axe (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "baby",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Baby (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "baby angel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Baby angel (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "baby bottle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Baby bottle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "baby chick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Baby chick (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "baby symbol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Baby symbol (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "back arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Back arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "backpack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Backpack (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bacon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bacon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "badger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Badger (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "badminton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Badminton (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bagel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bagel (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "baggage claim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Baggage claim (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "baguette bread",
+   "aliases": [
+    "baguette"
+   ],
+   "judge": "leak",
+   "evidence": "Baguette bread (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "balance scale",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Balance scale (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ballet shoes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ballet shoes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "balloon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Balloon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ballot box with ballot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ballot box with ballot (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "banana",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Banana (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "banjo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Banjo (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bank",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bank (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bar chart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bar chart (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "barber pole",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Barber pole (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "baseball",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Baseball (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "basket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Basket (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "basketball",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Basketball (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bathtub",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bathtub (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "battery",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Battery (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "beach with umbrella",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Beach with umbrella (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bear",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bear (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "beaver",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Beaver (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bed (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "beer mug",
+   "aliases": [
+    "beer"
+   ],
+   "judge": "npe",
+   "evidence": "Beer mug (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bell (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bell pepper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bell pepper (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bell with slash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bell with slash (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bellhop bell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bellhop bell (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bento box",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bento box (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "beverage box",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beverage box (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bicycle",
+   "aliases": [
+    "bike"
+   ],
+   "judge": "npe",
+   "evidence": "Bicycle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bikini",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bikini (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "billed cap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Billed cap (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bird",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bird (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "birthday cake",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Birthday cake (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bison",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bison (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black cat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Black cat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black flag",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Black flag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black nib",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Black nib (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "blossom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blossom (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "blowfish",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blowfish (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "blue book",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blue book (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "boar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Boar (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bomb",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bomb (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bookmark",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bookmark (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bookmark tabs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bookmark tabs (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "books",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Books (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "boomerang",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Boomerang (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bottle with popping cork",
+   "aliases": [
+    "champagne"
+   ],
+   "judge": "leak",
+   "evidence": "Bottle with popping cork (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bouquet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bouquet (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bow and arrow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bow and arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bowl with spoon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bowl with spoon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bowling",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bowling (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "boxing glove",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Boxing glove (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "boy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Boy (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bread",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Baguette bread (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "breast feeding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Breast feeding (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "brick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brick (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bridge at night",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bridge at night (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "briefcase",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Briefcase (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "briefs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Briefs (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bright button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bright button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "broccoli",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Broccoli (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "broken chain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Broken chain (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "broom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Broom (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "brown mushroom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brown mushroom (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bubble tea",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bubble tea (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bubbles",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bubbles (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bucket",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bucket (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "building construction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Building construction (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bullet train",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bullet train (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bullseye",
+   "aliases": [
+    "direct hit"
+   ],
+   "judge": "leak",
+   "evidence": "Bullseye (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "burrito",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Burrito (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bus stop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bus stop (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "bust in silhouette",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bust in silhouette (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "busts in silhouette",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Busts in silhouette (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "butter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Butter (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "butterfly",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Butterfly (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cactus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cactus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "calendar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Calendar (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "camel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Camel (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "camera",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Camera (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "camera with flash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Camera with flash (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "camping",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Camping (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "candle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Candle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "candy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Candy (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "canned food",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Canned food (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "canoe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Canoe (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "card file box",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Card file box (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "card index",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Card index (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "card index dividers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Card index dividers (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "carousel horse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carousel horse (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "carp streamer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carp streamer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "carpentry saw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carpentry saw (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "carrot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Carrot (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "castle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Castle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Black cat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cat face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cat face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cat with tears of joy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cat with tears of joy (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cat with wry smile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cat with wry smile (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chains",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chains (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chair",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chair (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chart decreasing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chart decreasing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chart increasing",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chart increasing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chart increasing with yen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chart increasing with yen (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cheese wedge",
+   "aliases": [
+    "cheese"
+   ],
+   "judge": "npe",
+   "evidence": "Cheese wedge (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chequered flag",
+   "aliases": [
+    "checkered flag"
+   ],
+   "judge": "leak",
+   "evidence": "Chequered flag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cherries",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cherries (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cherry blossom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cherry blossom (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chess pawn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chess pawn (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chestnut",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chestnut (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chicken",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Chicken (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "child",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Child (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "children crossing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Children crossing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chipmunk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chipmunk (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chocolate bar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chocolate bar (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "chopsticks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chopsticks (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "christmas tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Christmas tree (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "church",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Church (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cigarette",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cigarette (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cinema",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cinema (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "circus tent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Circus tent (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cityscape",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cityscape (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cityscape at dusk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cityscape at dusk (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cl button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cl button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clamp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clamp (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clapper board",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clapper board (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "classical building",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Classical building (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clinking beer mugs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clinking beer mugs (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clinking glasses",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clinking glasses (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clipboard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clipboard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clockwise vertical arrows",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clockwise vertical arrows (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "closed book",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Closed book (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "closed umbrella",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Closed umbrella (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cloud",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cloud (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cloud with lightning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cloud with lightning (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cloud with lightning and rain",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cloud with lightning and rain (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cloud with rain",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cloud with rain (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cloud with snow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cloud with snow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "club suit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Club suit (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "clutch bag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clutch bag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "coat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cocktail glass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cocktail glass (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "coconut",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coconut (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "coffin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coffin (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "coin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Coin (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "comet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Comet (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "compass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Compass (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "computer disk",
+   "aliases": [
+    "minidisc"
+   ],
+   "judge": "race",
+   "evidence": "Computer disk (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "computer mouse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Computer mouse (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "confetti ball",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Confetti ball (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "construction",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Building construction (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "control knobs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Control knobs (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "convenience store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Convenience store (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cooked rice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cooked rice (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cookie",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cookie (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cooking",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cooking (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cool button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cool button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "couch and lamp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Couch and lamp (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cow",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crab",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Crab (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crayon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crayon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "credit card",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Credit card (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crescent moon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crescent moon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cricket",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cricket (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cricket game",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cricket game (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crocodile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crocodile (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "croissant",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Croissant (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crossed flags",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Crossed flags (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crown",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Crown (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crutch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Crutch (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crying cat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crying cat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crying face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Crying face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "crystal ball",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crystal ball (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cucumber",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cucumber (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cup with straw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cup with straw (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cupcake",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cupcake (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "curling stone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Curling stone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "currency exchange",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Currency exchange (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "curry rice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Curry rice (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "custard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Custard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "customs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Customs (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cut of meat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cut of meat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cyclone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cyclone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dango",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dango (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "deciduous tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Deciduous tree (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "deer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Deer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "delivery truck",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Delivery truck (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "department store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Department store (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "derelict house",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Derelict house (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "desert",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Desert (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "desert island",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Desert island (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "desktop computer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Desktop computer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "detective",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Detective (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "diamond suit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Diamond suit (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "diamond with a dot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diamond with a dot (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dim button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dim button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "disappointed face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Disappointed face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "diving mask",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diving mask (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "diya lamp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diya lamp (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dodo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dodo (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dog",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dog (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dog face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dog face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dollar banknote",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dollar banknote (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dolphin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dolphin (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "door",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Door (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dotted six-pointed star",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dotted six-pointed star (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "doughnut",
+   "aliases": [
+    "donut"
+   ],
+   "judge": "npe",
+   "evidence": "Doughnut (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dove",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dove (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "down arrow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Down arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "downcast face with sweat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Downcast face with sweat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dragon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dragon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dragon face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dragon face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dress",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dress (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "drop of blood",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Drop of blood (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "droplet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Droplet (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "drum",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Drum (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "duck",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Duck (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dvd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dvd (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "e-mail",
+   "aliases": [
+    "email"
+   ],
+   "judge": "leak",
+   "evidence": "E-mail (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "eagle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Eagle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ear of corn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ear of corn (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "egg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Egg (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "eight-pointed star",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eight-pointed star (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "eight-spoked asterisk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eight-spoked asterisk (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "eject button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Eject button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "electric plug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Electric plug (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "elephant",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Elephant (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "elevator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elevator (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "end arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "End arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "envelope",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Envelope (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "envelope with arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Envelope with arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "euro banknote",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Euro banknote (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "evergreen tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Evergreen tree (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ewe",
+   "aliases": [
+    "sheep"
+   ],
+   "judge": "leak",
+   "evidence": "Ewe (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "expressionless face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Expressionless face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "eye in speech bubble",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eye in speech bubble (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face blowing a kiss",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face blowing a kiss (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with head-bandage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face with head-bandage (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with medical mask",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face with medical mask (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with open mouth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face with open mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with thermometer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face with thermometer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face with tongue",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face with tongue (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "face without mouth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Face without mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "factory",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Factory (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "falafel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Falafel (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fallen leaf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fallen leaf (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fast down button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fast down button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fast reverse button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fast reverse button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fast up button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fast up button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fast-forward button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fast-forward button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fax machine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fax machine (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fearful face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fearful face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "feather",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Feather (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "female sign",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Female sign (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ferris wheel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ferris wheel (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ferry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ferry (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "field hockey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Field hockey (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "file cabinet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "File cabinet (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "file folder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "File folder (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "film frames",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Film frames (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "film projector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Film projector (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fire engine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fire engine (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fire extinguisher",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fire extinguisher (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "firecracker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Firecracker (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fireworks",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Fireworks (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "first quarter moon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "First quarter moon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "first quarter moon face",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "First quarter moon face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fish",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Fish (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fish cake with swirl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fish cake with swirl (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fishing pole",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fishing pole (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flag in hole",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flag in hole (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flamingo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flamingo (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flashlight",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flashlight (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flat shoe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flat shoe (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flatbread",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flatbread (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "floppy disk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Floppy disk (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flower playing cards",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flower playing cards (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flying disc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flying disc (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "flying saucer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flying saucer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fog (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "foggy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Foggy (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fondue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fondue (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fork and knife",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fork and knife (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fork and knife with plate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fork and knife with plate (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fortune cookie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fortune cookie (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fountain",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fountain (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fountain pen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fountain pen (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "four leaf clover",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Four leaf clover (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fox",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Fox (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "framed picture",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Framed picture (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "free button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Free button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "french fries",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "French fries (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fried shrimp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fried shrimp (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "frog",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Frog (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "front-facing baby chick",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Front-facing baby chick (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "frowning face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Frowning face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "frowning face with open mouth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frowning face with open mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "fuel pump",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fuel pump (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "full moon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Full moon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "full moon face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Full moon face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "funeral urn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Funeral urn (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "game die",
+   "aliases": [
+    "die"
+   ],
+   "judge": "leak",
+   "evidence": "Game die (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "garlic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Garlic (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "gear",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Gear (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "gem stone",
+   "aliases": [
+    "gem"
+   ],
+   "judge": "leak",
+   "evidence": "Gem stone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "giraffe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Giraffe (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "girl",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Girl (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "glass of milk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Glass of milk (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "glasses",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Clinking glasses (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "globe showing americas",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Globe showing americas (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "globe showing asia-australia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Globe showing asia-australia (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "globe showing europe-africa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Globe showing europe-africa (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "globe with meridians",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Globe with meridians (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "gloves",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gloves (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "glowing star",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Glowing star (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "goal net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Goal net (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "goat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Goat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "goggles",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Goggles (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "gorilla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gorilla (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "graduation cap",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Graduation cap (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grapes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Grapes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "green apple",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Green apple (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "green book",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Green book (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "green salad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Green salad (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grinning cat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Grinning cat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grinning cat with smiling eyes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Grinning cat with smiling eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grinning face with big eyes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Grinning face with big eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grinning face with smiling eyes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Grinning face with smiling eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grinning face with sweat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Grinning face with sweat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "grinning squinting face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Grinning squinting face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "beaming face with smiling eyes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Beaming face with smiling eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "guard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Guard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "guide dog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Guide dog (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "guitar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Guitar (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hamburger",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hamburger (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hammer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hammer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hammer and pick",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hammer and pick (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hammer and wrench",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hammer and wrench (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hamster",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hamster (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hand with fingers splayed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hand with fingers splayed (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hand with index finger and thumb crossed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hand with index finger and thumb crossed (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "handbag",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Handbag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hatching chick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hatching chick (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "headphone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Headphone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "headstone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Headstone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "health worker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Health worker (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hear-no-evil monkey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hear-no-evil monkey (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hedgehog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hedgehog (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "helicopter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Helicopter (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "herb",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Herb (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hibiscus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hibiscus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "high-heeled shoe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "High-heeled shoe (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "high-speed train",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "High-speed train (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hiking boot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hiking boot (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hindu temple",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hindu temple (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hippopotamus",
+   "aliases": [
+    "hippo"
+   ],
+   "judge": "leak",
+   "evidence": "Hippopotamus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hollow red circle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hollow red circle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "honey pot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Honey pot (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hook (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "horizontal traffic light",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Horizontal traffic light (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "horse",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Carousel horse (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "horse face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Horse face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "horse racing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Horse racing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hospital",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hospital (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hot beverage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hot beverage (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hot dog",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hot dog (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hot pepper",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hot pepper (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hot springs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hot springs (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hotel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hotel (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hourglass done",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hourglass done (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hourglass not done",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hourglass not done (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "house",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Derelict house (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "house with garden",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "House with garden (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "houses",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Houses (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hut",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hut (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ice (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ice cream",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ice cream (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ice hockey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ice hockey (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ice skate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ice skate (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "id button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Id button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "inbox tray",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Inbox tray (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "incoming envelope",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Incoming envelope (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "index pointing at the viewer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Index pointing at the viewer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "index pointing up",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Backhand index pointing up (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "input latin letters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Input latin letters (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "input latin lowercase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Input latin lowercase (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "input latin uppercase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Input latin uppercase (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "input numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Input numbers (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "input symbols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Input symbols (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "jack-o-lantern",
+   "aliases": [
+    "jack-o'-lantern"
+   ],
+   "judge": "npe",
+   "evidence": "Jack-o-lantern (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese castle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Japanese castle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese dolls",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Japanese dolls (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese post office",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Japanese post office (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese symbol for beginner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Japanese symbol for beginner (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese acceptable button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese acceptable button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese application button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese application button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese bargain button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese bargain button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese congratulations button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese congratulations button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese discount button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese discount button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese free of charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese free of charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese here button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese here button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese monthly amount button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese monthly amount button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese no vacancy button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese no vacancy button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese not free of charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese not free of charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese open for business button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese open for business button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese passing grade button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese passing grade button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese prohibited button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese prohibited button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese reserved button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese reserved button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese secret button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese secret button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese service charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese service charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "japanese vacancy button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese vacancy button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "jeans",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jeans (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "joker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Joker (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "joystick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Joystick (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "judge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Judge (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kaaba",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kaaba (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kangaroo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kangaroo (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "key",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Key (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "keyboard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Keyboard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kick scooter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kick scooter (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kimono",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kimono (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kissing cat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kissing cat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kissing face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kissing face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kissing face with closed eyes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kissing face with closed eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kissing face with smiling eyes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kissing face with smiling eyes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kitchen knife",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kitchen knife (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kite",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kite (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "kiwi fruit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kiwi fruit (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "knot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Knot (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "koala",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Koala (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lab coat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lab coat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "label",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Label (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lacrosse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lacrosse (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ladder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ladder (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "laptop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Laptop (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "large blue diamond",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Large blue diamond (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "large orange diamond",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Large orange diamond (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "last quarter moon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Last quarter moon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "last quarter moon face",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Last quarter moon face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "last track button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Last track button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "leaf fluttering in wind",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Leaf fluttering in wind (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "leafy green",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leafy green (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ledger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ledger (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "left arrow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Down-left arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "left arrow curving right",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Left arrow curving right (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "left luggage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Left luggage (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "left speech bubble",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Left speech bubble (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "left-facing fist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Left-facing fist (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "left-right arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Left-right arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lemon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lemon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "leopard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Leopard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "level slider",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Level slider (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "light bulb",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Light bulb (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "light rail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Light rail (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lime (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "link",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Link (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "linked paperclips",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linked paperclips (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lion",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lion (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lipstick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lipstick (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "litter in bin sign",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Litter in bin sign (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lizard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lizard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "llama",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Llama (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lobster",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lobster (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "locked",
+   "aliases": [
+    "lock"
+   ],
+   "judge": "npe",
+   "evidence": "Locked (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "locked with key",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Locked with key (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "locked with pen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Locked with pen (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "locomotive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Locomotive (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lollipop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lollipop (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "long drum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Long drum (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "lotion bottle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lotion bottle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "loudspeaker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Loudspeaker (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "love hotel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Love hotel (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "love letter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Love letter (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "low battery",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Low battery (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "luggage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Left luggage (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "magic wand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Magic wand (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "magnet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Magnet (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "magnifying glass tilted left",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Magnifying glass tilted left (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "magnifying glass tilted right",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Magnifying glass tilted right (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mahjong red dragon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mahjong red dragon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "male sign",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Male sign (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mammoth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mammoth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "man",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Man (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mango",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mango (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mans shoe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mans shoe (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mantelpiece clock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mantelpiece clock (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "manual wheelchair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Man in manual wheelchair (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "map of japan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Map of japan (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "maple leaf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Maple leaf (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "martial arts uniform",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Martial arts uniform (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mate (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "meat on bone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Meat on bone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mechanic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Man mechanic (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "megaphone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Megaphone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "melon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Melon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "memo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Memo (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mens room",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mens room (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "metro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Metro (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "microphone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Microphone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "microscope",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microscope (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "military helmet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Military helmet (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "military medal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Military medal (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "milky way",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Milky way (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "minibus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Minibus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mirror",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mirror (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mobile phone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Mobile phone (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mobile phone off",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mobile phone off (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mobile phone with arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mobile phone with arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "money bag",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Money bag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "money with wings",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Money with wings (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "monkey",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hear-no-evil monkey (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "monkey face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Monkey face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "monorail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Monorail (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "moon cake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moon cake (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "moon viewing ceremony",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moon viewing ceremony (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mosque",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mosque (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "motor boat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Motor boat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "motor scooter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Motor scooter (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "motorcycle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Motorcycle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "motorized wheelchair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Man in motorized wheelchair (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "motorway",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Motorway (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mount fuji",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mount fuji (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mountain",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Man mountain biking (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mountain cableway",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mountain cableway (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mountain railway",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mountain railway (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mouse",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Computer mouse (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mouse face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Mouse face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mouse trap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mouse trap (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "movie camera",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Movie camera (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mrs claus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mrs claus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mx claus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mx claus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "mushroom",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Brown mushroom (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "musical keyboard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Musical keyboard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "musical note",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Musical note (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "musical notes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Musical notes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "musical score",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Musical score (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "muted speaker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Muted speaker (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "name badge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Name badge (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "national park",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "National park (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "nauseated face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nauseated face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "nazar amulet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nazar amulet (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "necktie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Necktie (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "nesting dolls",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nesting dolls (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "neutral face",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Neutral face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "new button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "new moon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New moon (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "new moon face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New moon face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "newspaper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Newspaper (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "next track button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Next track button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ng button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ng button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "night with stars",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Night with stars (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "no bicycles",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "No bicycles (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "no entry",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "No entry (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "no littering",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "No littering (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "no mobile phones",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "No mobile phones (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "no one under eighteen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "No one under eighteen (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "no pedestrians",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "No pedestrians (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "no smoking",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "No smoking (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "non-potable water",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Non-potable water (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "notebook",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Notebook (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "notebook with decorative cover",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Notebook with decorative cover (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "nut and bolt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nut and bolt (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "octopus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Octopus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "oden",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oden (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "office building",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Office building (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "oil drum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oil drum (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ok button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ok button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "old key",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Old key (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "old man",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Old man (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "old woman",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Old woman (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "older person",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Older person (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "olive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Olive (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "on! arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "On! arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "oncoming automobile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oncoming automobile (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "oncoming bus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oncoming bus (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "oncoming fist",
+   "aliases": [
+    "fist"
+   ],
+   "judge": "leak",
+   "evidence": "Left-facing fist (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "oncoming police car",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oncoming police car (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "oncoming taxi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oncoming taxi (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "one-piece swimsuit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "One-piece swimsuit (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "onion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Onion (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "open book",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Open book (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "open file folder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Open file folder (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "optical disk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Optical disk (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "orange book",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Orange book (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "orangutan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Orangutan (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "otter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Otter (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "outbox tray",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Outbox tray (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "owl",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Owl (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ox (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "oyster",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oyster (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "p button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "P button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "package",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Package (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "page facing up",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Page facing up (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "page with curl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Page with curl (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pager",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pager (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "paintbrush",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paintbrush (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "palm tree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Palm tree (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "palms up together",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palms up together (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pancakes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pancakes (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "panda",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Panda (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "paperclip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paperclip (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "parachute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Parachute (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "parrot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Parrot (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "party popper",
+   "aliases": [
+    "tada"
+   ],
+   "judge": "npe",
+   "evidence": "Party popper (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "passenger ship",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Passenger ship (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "passport control",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Passport control (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pause button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pause button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "paw prints",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paw prints (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "peacock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Peacock (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "peanuts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Peanuts (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pear",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pear (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pen",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fountain pen (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "pencil",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pencil (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "penguin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Penguin (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "performing arts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Performing arts (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "persevering face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Persevering face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "person bald",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Person bald (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "person fencing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Person fencing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "artist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Artist (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "astronaut",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Astronaut (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "astonished face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Astonished face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "anxious face with sweat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Anxious face with sweat (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "construction worker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Construction worker (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "cook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cook (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "confounded face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Confounded face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "confused face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Confused face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "farmer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Farmer (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "factory worker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Factory worker (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "firefighter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Firefighter (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "office worker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Man office worker (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "dove of peace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "black large square",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Black large square (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black medium square",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Black medium square (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black medium-small square",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Black medium-small square (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black small square",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Black small square (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black square button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Black square button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "black circle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Black circle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "blue circle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blue circle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "blue square",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blue square (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "brown circle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brown circle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "brown square",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brown square (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "green circle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Green circle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "green square",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Green square (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "orange circle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Orange circle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "orange square",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Orange square (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "heart suit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Heart suit (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hyacinth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hyacinth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "hamsa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hamsa (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "down-left arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Down-left arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "down-right arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Down-right arrow (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "downwards button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Downwards button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "counterclockwise arrows button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Counterclockwise arrows button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "closed mailbox with lowered flag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Closed mailbox with lowered flag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "closed mailbox with raised flag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Closed mailbox with raised flag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "open mailbox with lowered flag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Open mailbox with lowered flag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "open mailbox with raised flag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Open mailbox with raised flag (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "a button blood type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "ab button blood type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ab button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "b button blood type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "B button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "o button blood type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "O button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "1st place medal",
+   "aliases": [
+    "first place medal"
+   ],
+   "judge": "leak",
+   "evidence": "1st place medal (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "2nd place medal",
+   "aliases": [
+    "second place medal"
+   ],
+   "judge": "leak",
+   "evidence": "2nd place medal (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "3rd place medal",
+   "aliases": [
+    "third place medal"
+   ],
+   "judge": "leak",
+   "evidence": "3rd place medal (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  {
+   "name": "regional indicator symbol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "hamsa",
+  "oncoming fist",
+  "moai"
+ ],
+ "bitflip_candidates": [
+  "head shaking horizontally",
+  "mx claus",
+  "japanese acceptable button"
+ ]
+}

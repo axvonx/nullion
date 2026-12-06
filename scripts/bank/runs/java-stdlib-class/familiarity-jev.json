@@ -1,0 +1,3114 @@
+{
+ "Number": {
+  "score": 2.31,
+  "confidence": 0.31
+ },
+ "Object": {
+  "score": 4.61,
+  "confidence": 0.2
+ },
+ "System": {
+  "score": 5.8,
+  "confidence": 0.59
+ },
+ "HashMap": {
+  "score": 5.37,
+  "confidence": 0.66
+ },
+ "Map": {
+  "score": 4.95,
+  "confidence": 0.55
+ },
+ "Set": {
+  "score": 4.38,
+  "confidence": 0.43
+ },
+ "Function": {
+  "score": 3.11,
+  "confidence": 0.32
+ },
+ "Method": {
+  "score": 2.7,
+  "confidence": 0.06
+ },
+ "Point": {
+  "score": 2.33,
+  "confidence": 0.48
+ },
+ "Boolean": {
+  "score": 3.54,
+  "confidence": 0.07
+ },
+ "Byte": {
+  "score": 3.52,
+  "confidence": 0.08
+ },
+ "Character": {
+  "score": 3.08,
+  "confidence": 0.28
+ },
+ "Class": {
+  "score": 3.09,
+  "confidence": 0.23
+ },
+ "Comparable": {
+  "score": 3.69,
+  "confidence": 0.2
+ },
+ "Double": {
+  "score": 4.06,
+  "confidence": 0.26
+ },
+ "Float": {
+  "score": 3.29,
+  "confidence": 0.18
+ },
+ "Integer": {
+  "score": 4.82,
+  "confidence": 0.32
+ },
+ "Iterable": {
+  "score": 2.7,
+  "confidence": 0.37
+ },
+ "Long": {
+  "score": 4.27,
+  "confidence": 0.29
+ },
+ "Math": {
+  "score": 6.01,
+  "confidence": 0.64
+ },
+ "Package": {
+  "score": 1.48,
+  "confidence": 0.29
+ },
+ "Record": {
+  "score": 2.88,
+  "confidence": 0.36
+ },
+ "Runtime": {
+  "score": 3.16,
+  "confidence": 0.34
+ },
+ "Short": {
+  "score": 2.96,
+  "confidence": 0.28
+ },
+ "String": {
+  "score": 6.63,
+  "confidence": 0.84
+ },
+ "StringBuffer": {
+  "score": 3.72,
+  "confidence": 0.08
+ },
+ "StringBuilder": {
+  "score": 4.47,
+  "confidence": 0.55
+ },
+ "Thread": {
+  "score": 4.66,
+  "confidence": 0.48
+ },
+ "ArrayList": {
+  "score": 5.63,
+  "confidence": 0.72
+ },
+ "Arrays": {
+  "score": 4.91,
+  "confidence": 0.51
+ },
+ "Collection": {
+  "score": 4.21,
+  "confidence": 0.34
+ },
+ "Collections": {
+  "score": 4.28,
+  "confidence": 0.41
+ },
+ "Comparator": {
+  "score": 4.03,
+  "confidence": 0.38
+ },
+ "Date": {
+  "score": 4.93,
+  "confidence": 0.42
+ },
+ "Enumeration": {
+  "score": 2.08,
+  "confidence": 0.42
+ },
+ "HashSet": {
+  "score": 4.62,
+  "confidence": 0.62
+ },
+ "Hashtable": {
+  "score": 3.2,
+  "confidence": 0.29
+ },
+ "Iterator": {
+  "score": 4.39,
+  "confidence": 0.51
+ },
+ "LinkedHashMap": {
+  "score": 2.58,
+  "confidence": 0.57
+ },
+ "LinkedList": {
+  "score": 4.6,
+  "confidence": 0.57
+ },
+ "List": {
+  "score": 4.83,
+  "confidence": 0.47
+ },
+ "Observable": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "Observer": {
+  "score": 2.63,
+  "confidence": 0.4
+ },
+ "Optional": {
+  "score": 3.88,
+  "confidence": 0.34
+ },
+ "PriorityQueue": {
+  "score": 3.66,
+  "confidence": 0.27
+ },
+ "Properties": {
+  "score": 3.07,
+  "confidence": 0.52
+ },
+ "Queue": {
+  "score": 3.55,
+  "confidence": 0.18
+ },
+ "Random": {
+  "score": 4.38,
+  "confidence": 0.46
+ },
+ "Scanner": {
+  "score": 4.95,
+  "confidence": 0.6
+ },
+ "Stack": {
+  "score": 3.82,
+  "confidence": 0.24
+ },
+ "TreeMap": {
+  "score": 2.87,
+  "confidence": 0.5
+ },
+ "TreeSet": {
+  "score": 2.98,
+  "confidence": 0.44
+ },
+ "UUID": {
+  "score": 3.24,
+  "confidence": 0.32
+ },
+ "Vector": {
+  "score": 3.21,
+  "confidence": 0.3
+ },
+ "BufferedReader": {
+  "score": 3.93,
+  "confidence": 0.4
+ },
+ "File": {
+  "score": 5.05,
+  "confidence": 0.57
+ },
+ "FileInputStream": {
+  "score": 3.12,
+  "confidence": 0.36
+ },
+ "FileOutputStream": {
+  "score": 3.26,
+  "confidence": 0.51
+ },
+ "FileReader": {
+  "score": 3.41,
+  "confidence": 0.26
+ },
+ "FileWriter": {
+  "score": 3.33,
+  "confidence": 0.31
+ },
+ "InputStream": {
+  "score": 3.98,
+  "confidence": 0.36
+ },
+ "InputStreamReader": {
+  "score": 2.22,
+  "confidence": 0.61
+ },
+ "OutputStream": {
+  "score": 3.66,
+  "confidence": 0.42
+ },
+ "PrintStream": {
+  "score": 3.62,
+  "confidence": 0.19
+ },
+ "PrintWriter": {
+  "score": 3.56,
+  "confidence": 0.22
+ },
+ "Reader": {
+  "score": 2.99,
+  "confidence": 0.4
+ },
+ "Writer": {
+  "score": 2.95,
+  "confidence": 0.42
+ },
+ "Files": {
+  "score": 3.96,
+  "confidence": 0.36
+ },
+ "Path": {
+  "score": 3.42,
+  "confidence": 0.49
+ },
+ "Paths": {
+  "score": 2.5,
+  "confidence": 0.5
+ },
+ "Channel": {
+  "score": 2.56,
+  "confidence": 0.36
+ },
+ "Future": {
+  "score": 3.39,
+  "confidence": 0.52
+ },
+ "Stream": {
+  "score": 3.84,
+  "confidence": 0.32
+ },
+ "Consumer": {
+  "score": 2.33,
+  "confidence": 0.54
+ },
+ "Predicate": {
+  "score": 3.02,
+  "confidence": 0.34
+ },
+ "Clock": {
+  "score": 2.37,
+  "confidence": 0.27
+ },
+ "Duration": {
+  "score": 2.96,
+  "confidence": 0.42
+ },
+ "LocalDate": {
+  "score": 3.49,
+  "confidence": 0.22
+ },
+ "LocalDateTime": {
+  "score": 3.37,
+  "confidence": 0.26
+ },
+ "Month": {
+  "score": 2.42,
+  "confidence": 0.23
+ },
+ "Period": {
+  "score": 1.74,
+  "confidence": 0.55
+ },
+ "SimpleDateFormat": {
+  "score": 3.06,
+  "confidence": 0.4
+ },
+ "URL": {
+  "score": 4.21,
+  "confidence": 0.44
+ },
+ "Array": {
+  "score": 2.41,
+  "confidence": 0.12
+ },
+ "Modifier": {
+  "score": 1.71,
+  "confidence": 0.53
+ },
+ "Color": {
+  "score": 3.06,
+  "confidence": 0.33
+ },
+ "Component": {
+  "score": 2.33,
+  "confidence": 0.28
+ },
+ "Container": {
+  "score": 1.37,
+  "confidence": 0.31
+ },
+ "Dimension": {
+  "score": 1.95,
+  "confidence": 0.47
+ },
+ "Frame": {
+  "score": 2.64,
+  "confidence": 0.4
+ },
+ "Graphics": {
+  "score": 2.62,
+  "confidence": 0.45
+ },
+ "Label": {
+  "score": 1.83,
+  "confidence": 0.42
+ },
+ "Panel": {
+  "score": 2.06,
+  "confidence": 0.36
+ },
+ "Polygon": {
+  "score": 1.76,
+  "confidence": 0.5
+ },
+ "Rectangle": {
+  "score": 2.67,
+  "confidence": 0.4
+ },
+ "Shape": {
+  "score": 2.26,
+  "confidence": 0.31
+ },
+ "Window": {
+  "score": 2.53,
+  "confidence": 0.16
+ },
+ "JButton": {
+  "score": 2.89,
+  "confidence": 0.27
+ },
+ "JFrame": {
+  "score": 2.91,
+  "confidence": 0.34
+ },
+ "JLabel": {
+  "score": 2.31,
+  "confidence": 0.53
+ },
+ "JPanel": {
+  "score": 2.97,
+  "confidence": 0.32
+ },
+ "JTextField": {
+  "score": 2.42,
+  "confidence": 0.54
+ },
+ "AtomicInteger": {
+  "score": 2.48,
+  "confidence": 0.62
+ },
+ "BigDecimal": {
+  "score": 3.2,
+  "confidence": 0.34
+ },
+ "Appendable": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "AutoCloseable": {
+  "score": 2.6,
+  "confidence": 0.49
+ },
+ "CharSequence": {
+  "score": 2.36,
+  "confidence": 0.28
+ },
+ "ClassLoader": {
+  "score": 2.94,
+  "confidence": 0.57
+ },
+ "Cloneable": {
+  "score": 2.59,
+  "confidence": 0.43
+ },
+ "Deprecated": {
+  "score": 1.92,
+  "confidence": 0.38
+ },
+ "Enum": {
+  "score": 3.07,
+  "confidence": 0.2
+ },
+ "FunctionalInterface": {
+  "score": 1.64,
+  "confidence": 0.53
+ },
+ "Override": {
+  "score": 1.69,
+  "confidence": 0.35
+ },
+ "Process": {
+  "score": 2.57,
+  "confidence": 0.42
+ },
+ "ProcessBuilder": {
+  "score": 2.39,
+  "confidence": 0.6
+ },
+ "Runnable": {
+  "score": 3.89,
+  "confidence": 0.29
+ },
+ "SecurityManager": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "SuppressWarnings": {
+  "score": 2.29,
+  "confidence": 0.21
+ },
+ "ThreadLocal": {
+  "score": 2.56,
+  "confidence": 0.56
+ },
+ "AbstractList": {
+  "score": 1.52,
+  "confidence": 0.63
+ },
+ "AbstractMap": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "ArrayDeque": {
+  "score": 2.35,
+  "confidence": 0.6
+ },
+ "Calendar": {
+  "score": 3.61,
+  "confidence": 0.15
+ },
+ "Currency": {
+  "score": 1.76,
+  "confidence": 0.52
+ },
+ "EnumMap": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "EnumSet": {
+  "score": 1.92,
+  "confidence": 0.54
+ },
+ "GregorianCalendar": {
+  "score": 2.27,
+  "confidence": 0.62
+ },
+ "LinkedHashSet": {
+  "score": 2.11,
+  "confidence": 0.68
+ },
+ "ListIterator": {
+  "score": 2.26,
+  "confidence": 0.56
+ },
+ "Locale": {
+  "score": 2.67,
+  "confidence": 0.53
+ },
+ "Objects": {
+  "score": 3.14,
+  "confidence": 0.19
+ },
+ "ResourceBundle": {
+  "score": 2.11,
+  "confidence": 0.67
+ },
+ "SortedMap": {
+  "score": 2.53,
+  "confidence": 0.52
+ },
+ "SortedSet": {
+  "score": 2.44,
+  "confidence": 0.56
+ },
+ "StringJoiner": {
+  "score": 1.75,
+  "confidence": 0.61
+ },
+ "StringTokenizer": {
+  "score": 1.94,
+  "confidence": 0.51
+ },
+ "TimeZone": {
+  "score": 2.8,
+  "confidence": 0.5
+ },
+ "Timer": {
+  "score": 2.87,
+  "confidence": 0.46
+ },
+ "TimerTask": {
+  "score": 2.02,
+  "confidence": 0.66
+ },
+ "BufferedInputStream": {
+  "score": 2.65,
+  "confidence": 0.54
+ },
+ "BufferedOutputStream": {
+  "score": 2.67,
+  "confidence": 0.52
+ },
+ "BufferedWriter": {
+  "score": 3.38,
+  "confidence": 0.5
+ },
+ "ByteArrayInputStream": {
+  "score": 2.17,
+  "confidence": 0.6
+ },
+ "ByteArrayOutputStream": {
+  "score": 2.55,
+  "confidence": 0.54
+ },
+ "Closeable": {
+  "score": 2.85,
+  "confidence": 0.39
+ },
+ "Console": {
+  "score": 1.93,
+  "confidence": 0.4
+ },
+ "DataInputStream": {
+  "score": 2.41,
+  "confidence": 0.6
+ },
+ "DataOutputStream": {
+  "score": 2.47,
+  "confidence": 0.59
+ },
+ "FileFilter": {
+  "score": 1.79,
+  "confidence": 0.58
+ },
+ "FilenameFilter": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "ObjectInputStream": {
+  "score": 1.83,
+  "confidence": 0.55
+ },
+ "ObjectOutputStream": {
+  "score": 2.21,
+  "confidence": 0.64
+ },
+ "OutputStreamWriter": {
+  "score": 2.11,
+  "confidence": 0.62
+ },
+ "RandomAccessFile": {
+  "score": 1.91,
+  "confidence": 0.53
+ },
+ "Serializable": {
+  "score": 3.01,
+  "confidence": 0.23
+ },
+ "StringReader": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "StringWriter": {
+  "score": 2.04,
+  "confidence": 0.64
+ },
+ "FileSystem": {
+  "score": 2.5,
+  "confidence": 0.18
+ },
+ "FileSystems": {
+  "score": 2.34,
+  "confidence": 0.56
+ },
+ "Selector": {
+  "score": 1.76,
+  "confidence": 0.5
+ },
+ "BlockingQueue": {
+  "score": 2.5,
+  "confidence": 0.61
+ },
+ "ConcurrentHashMap": {
+  "score": 3.17,
+  "confidence": 0.51
+ },
+ "Executor": {
+  "score": 2.97,
+  "confidence": 0.52
+ },
+ "ExecutorService": {
+  "score": 3.21,
+  "confidence": 0.58
+ },
+ "Executors": {
+  "score": 3.21,
+  "confidence": 0.55
+ },
+ "Semaphore": {
+  "score": 2.46,
+  "confidence": 0.54
+ },
+ "TimeUnit": {
+  "score": 2.7,
+  "confidence": 0.57
+ },
+ "Collector": {
+  "score": 2.29,
+  "confidence": 0.26
+ },
+ "Collectors": {
+  "score": 2.53,
+  "confidence": 0.54
+ },
+ "IntStream": {
+  "score": 2.56,
+  "confidence": 0.56
+ },
+ "BiConsumer": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "BiFunction": {
+  "score": 2.06,
+  "confidence": 0.58
+ },
+ "BinaryOperator": {
+  "score": 1.93,
+  "confidence": 0.48
+ },
+ "Supplier": {
+  "score": 2.19,
+  "confidence": 0.56
+ },
+ "UnaryOperator": {
+  "score": 1.71,
+  "confidence": 0.57
+ },
+ "DayOfWeek": {
+  "score": 2.4,
+  "confidence": 0.54
+ },
+ "Instant": {
+  "score": 2.65,
+  "confidence": 0.48
+ },
+ "LocalTime": {
+  "score": 3.09,
+  "confidence": 0.35
+ },
+ "ZoneId": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "ZonedDateTime": {
+  "score": 2.35,
+  "confidence": 0.58
+ },
+ "Collator": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "DateFormat": {
+  "score": 3.43,
+  "confidence": 0.26
+ },
+ "DecimalFormat": {
+  "score": 2.34,
+  "confidence": 0.62
+ },
+ "NumberFormat": {
+  "score": 2.48,
+  "confidence": 0.58
+ },
+ "HttpURLConnection": {
+  "score": 2.82,
+  "confidence": 0.48
+ },
+ "InetAddress": {
+  "score": 2.71,
+  "confidence": 0.62
+ },
+ "InetSocketAddress": {
+  "score": 2.14,
+  "confidence": 0.62
+ },
+ "ServerSocket": {
+  "score": 2.49,
+  "confidence": 0.62
+ },
+ "Socket": {
+  "score": 3.41,
+  "confidence": 0.52
+ },
+ "URI": {
+  "score": 2.97,
+  "confidence": 0.43
+ },
+ "URLConnection": {
+  "score": 2.52,
+  "confidence": 0.58
+ },
+ "URLDecoder": {
+  "score": 2.28,
+  "confidence": 0.66
+ },
+ "URLEncoder": {
+  "score": 2.72,
+  "confidence": 0.53
+ },
+ "MessageDigest": {
+  "score": 1.94,
+  "confidence": 0.66
+ },
+ "SecureRandom": {
+  "score": 2.38,
+  "confidence": 0.6
+ },
+ "Constructor": {
+  "score": 1.08,
+  "confidence": 0.6
+ },
+ "Field": {
+  "score": 2.01,
+  "confidence": 0.35
+ },
+ "BorderLayout": {
+  "score": 2.23,
+  "confidence": 0.6
+ },
+ "Button": {
+  "score": 3.0,
+  "confidence": 0.25
+ },
+ "Canvas": {
+  "score": 1.7,
+  "confidence": 0.45
+ },
+ "Checkbox": {
+  "score": 1.65,
+  "confidence": 0.53
+ },
+ "Cursor": {
+  "score": 1.76,
+  "confidence": 0.41
+ },
+ "Dialog": {
+  "score": 1.89,
+  "confidence": 0.39
+ },
+ "FlowLayout": {
+  "score": 1.75,
+  "confidence": 0.62
+ },
+ "Font": {
+  "score": 2.55,
+  "confidence": 0.51
+ },
+ "Graphics2D": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "GridBagLayout": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "GridLayout": {
+  "score": 2.05,
+  "confidence": 0.66
+ },
+ "Image": {
+  "score": 2.55,
+  "confidence": 0.38
+ },
+ "LayoutManager": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "Menu": {
+  "score": 1.82,
+  "confidence": 0.42
+ },
+ "MenuBar": {
+  "score": 1.55,
+  "confidence": 0.65
+ },
+ "MenuItem": {
+  "score": 2.0,
+  "confidence": 0.45
+ },
+ "Paint": {
+  "score": 2.01,
+  "confidence": 0.38
+ },
+ "Stroke": {
+  "score": 1.81,
+  "confidence": 0.45
+ },
+ "TextArea": {
+  "score": 2.01,
+  "confidence": 0.61
+ },
+ "TextField": {
+  "score": 1.81,
+  "confidence": 0.51
+ },
+ "BorderFactory": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "BoxLayout": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "ButtonGroup": {
+  "score": 1.71,
+  "confidence": 0.62
+ },
+ "DefaultListModel": {
+  "score": 1.04,
+  "confidence": 0.79
+ },
+ "Icon": {
+  "score": 2.1,
+  "confidence": 0.0
+ },
+ "ImageIcon": {
+  "score": 2.03,
+  "confidence": 0.62
+ },
+ "JCheckBox": {
+  "score": 2.38,
+  "confidence": 0.57
+ },
+ "JComboBox": {
+  "score": 2.12,
+  "confidence": 0.6
+ },
+ "JComponent": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "JDialog": {
+  "score": 1.83,
+  "confidence": 0.57
+ },
+ "JFileChooser": {
+  "score": 2.4,
+  "confidence": 0.6
+ },
+ "JList": {
+  "score": 1.88,
+  "confidence": 0.66
+ },
+ "JMenu": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "JMenuBar": {
+  "score": 1.68,
+  "confidence": 0.64
+ },
+ "JMenuItem": {
+  "score": 1.94,
+  "confidence": 0.62
+ },
+ "JOptionPane": {
+  "score": 3.01,
+  "confidence": 0.4
+ },
+ "JPasswordField": {
+  "score": 1.87,
+  "confidence": 0.56
+ },
+ "JProgressBar": {
+  "score": 1.88,
+  "confidence": 0.53
+ },
+ "JRadioButton": {
+  "score": 2.48,
+  "confidence": 0.56
+ },
+ "JScrollPane": {
+  "score": 2.01,
+  "confidence": 0.6
+ },
+ "JSlider": {
+  "score": 1.75,
+  "confidence": 0.59
+ },
+ "JTabbedPane": {
+  "score": 1.76,
+  "confidence": 0.59
+ },
+ "JTable": {
+  "score": 2.13,
+  "confidence": 0.53
+ },
+ "JTextArea": {
+  "score": 2.08,
+  "confidence": 0.61
+ },
+ "JTree": {
+  "score": 1.84,
+  "confidence": 0.69
+ },
+ "KeyStroke": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "SwingUtilities": {
+  "score": 1.89,
+  "confidence": 0.64
+ },
+ "UIManager": {
+  "score": 1.55,
+  "confidence": 0.68
+ },
+ "IO": {
+  "score": 2.24,
+  "confidence": 0.26
+ },
+ "Module": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "ProcessHandle": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "SafeVarargs": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "ScopedValue": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "StackTraceElement": {
+  "score": 1.83,
+  "confidence": 0.55
+ },
+ "StrictMath": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "ThreadGroup": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "Void": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ "AbstractCollection": {
+  "score": 1.3,
+  "confidence": 0.71
+ },
+ "AbstractQueue": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "AbstractSet": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "Base64": {
+  "score": 3.0,
+  "confidence": 0.36
+ },
+ "BitSet": {
+  "score": 1.96,
+  "confidence": 0.66
+ },
+ "Deque": {
+  "score": 2.41,
+  "confidence": 0.58
+ },
+ "Dictionary": {
+  "score": 1.31,
+  "confidence": 0.62
+ },
+ "DoubleSummaryStatistics": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "EventListener": {
+  "score": 3.17,
+  "confidence": 0.26
+ },
+ "EventObject": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "Formattable": {
+  "score": 0.82,
+  "confidence": 0.71
+ },
+ "Formatter": {
+  "score": 2.14,
+  "confidence": 0.6
+ },
+ "HexFormat": {
+  "score": 0.94,
+  "confidence": 0.75
+ },
+ "IdentityHashMap": {
+  "score": 1.21,
+  "confidence": 0.77
+ },
+ "IntSummaryStatistics": {
+  "score": 1.0,
+  "confidence": 0.77
+ },
+ "ListResourceBundle": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "LongSummaryStatistics": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "NavigableMap": {
+  "score": 1.8,
+  "confidence": 0.56
+ },
+ "NavigableSet": {
+  "score": 1.76,
+  "confidence": 0.59
+ },
+ "OptionalDouble": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "OptionalInt": {
+  "score": 1.58,
+  "confidence": 0.68
+ },
+ "OptionalLong": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "RandomAccess": {
+  "score": 1.92,
+  "confidence": 0.4
+ },
+ "SequencedCollection": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "SequencedMap": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "SequencedSet": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ServiceLoader": {
+  "score": 1.52,
+  "confidence": 0.65
+ },
+ "Spliterator": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "WeakHashMap": {
+  "score": 1.57,
+  "confidence": 0.68
+ },
+ "CharArrayReader": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "CharArrayWriter": {
+  "score": 1.21,
+  "confidence": 0.75
+ },
+ "DataInput": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "DataOutput": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "Externalizable": {
+  "score": 1.27,
+  "confidence": 0.73
+ },
+ "FileDescriptor": {
+  "score": 1.18,
+  "confidence": 0.69
+ },
+ "FilterInputStream": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "FilterOutputStream": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "Flushable": {
+  "score": 1.85,
+  "confidence": 0.46
+ },
+ "LineNumberReader": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "ObjectInput": {
+  "score": 1.0,
+  "confidence": 0.73
+ },
+ "ObjectOutput": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "PipedInputStream": {
+  "score": 1.22,
+  "confidence": 0.73
+ },
+ "PipedOutputStream": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "PipedReader": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "PipedWriter": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "PushbackInputStream": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "PushbackReader": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "SequenceInputStream": {
+  "score": 0.86,
+  "confidence": 0.77
+ },
+ "StreamTokenizer": {
+  "score": 1.0,
+  "confidence": 0.77
+ },
+ "CopyOption": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "DirectoryStream": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "FileVisitResult": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "FileVisitor": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "OpenOption": {
+  "score": 1.78,
+  "confidence": 0.53
+ },
+ "PathMatcher": {
+  "score": 1.49,
+  "confidence": 0.67
+ },
+ "SimpleFileVisitor": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "StandardCopyOption": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "StandardOpenOption": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "WatchEvent": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "WatchKey": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "WatchService": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "AsynchronousFileChannel": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "ByteChannel": {
+  "score": 1.72,
+  "confidence": 0.56
+ },
+ "Channels": {
+  "score": 1.42,
+  "confidence": 0.28
+ },
+ "CompletionHandler": {
+  "score": 1.11,
+  "confidence": 0.72
+ },
+ "DatagramChannel": {
+  "score": 1.7,
+  "confidence": 0.59
+ },
+ "FileChannel": {
+  "score": 2.11,
+  "confidence": 0.66
+ },
+ "FileLock": {
+  "score": 1.66,
+  "confidence": 0.63
+ },
+ "Pipe": {
+  "score": 1.3,
+  "confidence": 0.34
+ },
+ "ReadableByteChannel": {
+  "score": 1.19,
+  "confidence": 0.69
+ },
+ "SeekableByteChannel": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "SelectableChannel": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "SelectionKey": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "ServerSocketChannel": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "SocketChannel": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "WritableByteChannel": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "ArrayBlockingQueue": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "BlockingDeque": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "Callable": {
+  "score": 2.17,
+  "confidence": 0.64
+ },
+ "CompletableFuture": {
+  "score": 2.75,
+  "confidence": 0.51
+ },
+ "CompletionStage": {
+  "score": 1.86,
+  "confidence": 0.55
+ },
+ "ConcurrentLinkedDeque": {
+  "score": 1.48,
+  "confidence": 0.69
+ },
+ "ConcurrentLinkedQueue": {
+  "score": 1.78,
+  "confidence": 0.57
+ },
+ "ConcurrentMap": {
+  "score": 2.63,
+  "confidence": 0.5
+ },
+ "CopyOnWriteArrayList": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "CountDownLatch": {
+  "score": 1.95,
+  "confidence": 0.65
+ },
+ "CyclicBarrier": {
+  "score": 1.53,
+  "confidence": 0.65
+ },
+ "ForkJoinPool": {
+  "score": 1.83,
+  "confidence": 0.56
+ },
+ "ForkJoinTask": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "FutureTask": {
+  "score": 1.75,
+  "confidence": 0.59
+ },
+ "LinkedBlockingDeque": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "LinkedBlockingQueue": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "PriorityBlockingQueue": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "RecursiveAction": {
+  "score": 1.22,
+  "confidence": 0.72
+ },
+ "RecursiveTask": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "RejectedExecutionHandler": {
+  "score": 1.15,
+  "confidence": 0.71
+ },
+ "ScheduledExecutorService": {
+  "score": 1.99,
+  "confidence": 0.62
+ },
+ "ScheduledFuture": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "ScheduledThreadPoolExecutor": {
+  "score": 2.06,
+  "confidence": 0.64
+ },
+ "SynchronousQueue": {
+  "score": 1.46,
+  "confidence": 0.65
+ },
+ "ThreadFactory": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "ThreadLocalRandom": {
+  "score": 1.63,
+  "confidence": 0.63
+ },
+ "ThreadPoolExecutor": {
+  "score": 2.58,
+  "confidence": 0.58
+ },
+ "DoubleStream": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "LongStream": {
+  "score": 1.81,
+  "confidence": 0.56
+ },
+ "BiPredicate": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "BooleanSupplier": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "IntBinaryOperator": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "IntConsumer": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "IntFunction": {
+  "score": 1.65,
+  "confidence": 0.57
+ },
+ "IntPredicate": {
+  "score": 1.86,
+  "confidence": 0.5
+ },
+ "IntSupplier": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "IntUnaryOperator": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "ToDoubleFunction": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "ToIntFunction": {
+  "score": 1.24,
+  "confidence": 0.69
+ },
+ "ToLongFunction": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "MonthDay": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "OffsetDateTime": {
+  "score": 1.92,
+  "confidence": 0.64
+ },
+ "OffsetTime": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "Year": {
+  "score": 2.8,
+  "confidence": 0.01
+ },
+ "YearMonth": {
+  "score": 1.95,
+  "confidence": 0.49
+ },
+ "ZoneOffset": {
+  "score": 1.23,
+  "confidence": 0.75
+ },
+ "BreakIterator": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "ChoiceFormat": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "DecimalFormatSymbols": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "Format": {
+  "score": 2.48,
+  "confidence": 0.19
+ },
+ "MessageFormat": {
+  "score": 1.85,
+  "confidence": 0.56
+ },
+ "Normalizer": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "Authenticator": {
+  "score": 1.66,
+  "confidence": 0.58
+ },
+ "CookieManager": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "DatagramPacket": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "DatagramSocket": {
+  "score": 2.03,
+  "confidence": 0.66
+ },
+ "HttpCookie": {
+  "score": 1.35,
+  "confidence": 0.74
+ },
+ "IDN": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Inet4Address": {
+  "score": 2.01,
+  "confidence": 0.48
+ },
+ "Inet6Address": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "MulticastSocket": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "NetworkInterface": {
+  "score": 1.7,
+  "confidence": 0.6
+ },
+ "Proxy": {
+  "score": 2.5,
+  "confidence": 0.53
+ },
+ "ProxySelector": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "SocketAddress": {
+  "score": 2.15,
+  "confidence": 0.59
+ },
+ "URLClassLoader": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "AccessController": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "Certificate": {
+  "score": 1.64,
+  "confidence": 0.52
+ },
+ "Key": {
+  "score": 1.87,
+  "confidence": 0.32
+ },
+ "KeyFactory": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "KeyPair": {
+  "score": 1.53,
+  "confidence": 0.56
+ },
+ "KeyPairGenerator": {
+  "score": 1.65,
+  "confidence": 0.64
+ },
+ "Permission": {
+  "score": 1.93,
+  "confidence": 0.4
+ },
+ "Policy": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "Principal": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "PrivateKey": {
+  "score": 2.04,
+  "confidence": 0.6
+ },
+ "PrivilegedAction": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "PrivilegedExceptionAction": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Provider": {
+  "score": 1.7,
+  "confidence": 0.46
+ },
+ "PublicKey": {
+  "score": 2.1,
+  "confidence": 0.61
+ },
+ "Security": {
+  "score": 1.69,
+  "confidence": 0.45
+ },
+ "Signature": {
+  "score": 1.55,
+  "confidence": 0.54
+ },
+ "AccessibleObject": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "AnnotatedElement": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "InvocationHandler": {
+  "score": 1.42,
+  "confidence": 0.68
+ },
+ "Member": {
+  "score": 1.46,
+  "confidence": 0.28
+ },
+ "Parameter": {
+  "score": 1.65,
+  "confidence": 0.37
+ },
+ "ParameterizedType": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "Type": {
+  "score": 2.16,
+  "confidence": 0.19
+ },
+ "TypeVariable": {
+  "score": 0.84,
+  "confidence": 0.69
+ },
+ "AWTEvent": {
+  "score": 1.02,
+  "confidence": 0.77
+ },
+ "AlphaComposite": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "BasicStroke": {
+  "score": 0.89,
+  "confidence": 0.79
+ },
+ "CardLayout": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "CheckboxGroup": {
+  "score": 1.0,
+  "confidence": 0.78
+ },
+ "CheckboxMenuItem": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "Choice": {
+  "score": 1.16,
+  "confidence": 0.6
+ },
+ "Composite": {
+  "score": 1.6,
+  "confidence": 0.43
+ },
+ "Desktop": {
+  "score": 1.71,
+  "confidence": 0.59
+ },
+ "Event": {
+  "score": 3.11,
+  "confidence": 0.16
+ },
+ "EventQueue": {
+  "score": 1.52,
+  "confidence": 0.67
+ },
+ "FileDialog": {
+  "score": 1.38,
+  "confidence": 0.69
+ },
+ "FontMetrics": {
+  "score": 1.44,
+  "confidence": 0.73
+ },
+ "GradientPaint": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "GraphicsDevice": {
+  "score": 0.99,
+  "confidence": 0.76
+ },
+ "GraphicsEnvironment": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "GridBagConstraints": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "MediaTracker": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "MenuComponent": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "PopupMenu": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "RenderingHints": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "Robot": {
+  "score": 1.46,
+  "confidence": 0.72
+ },
+ "ScrollPane": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "SystemTray": {
+  "score": 1.25,
+  "confidence": 0.77
+ },
+ "TextComponent": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "Toolkit": {
+  "score": 1.38,
+  "confidence": 0.69
+ },
+ "TrayIcon": {
+  "score": 0.88,
+  "confidence": 0.8
+ },
+ "AbstractAction": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "AbstractButton": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "AbstractListModel": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "Action": {
+  "score": 2.42,
+  "confidence": 0.21
+ },
+ "ActionMap": {
+  "score": 1.11,
+  "confidence": 0.78
+ },
+ "Box": {
+  "score": 1.61,
+  "confidence": 0.2
+ },
+ "ButtonModel": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "ComboBoxModel": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "DefaultComboBoxModel": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "DefaultListCellRenderer": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "GroupLayout": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "InputMap": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "InputVerifier": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "JCheckBoxMenuItem": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "JColorChooser": {
+  "score": 1.68,
+  "confidence": 0.64
+ },
+ "JDesktopPane": {
+  "score": 0.99,
+  "confidence": 0.78
+ },
+ "JEditorPane": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "JFormattedTextField": {
+  "score": 1.31,
+  "confidence": 0.73
+ },
+ "JInternalFrame": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "JLayeredPane": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "JPopupMenu": {
+  "score": 1.86,
+  "confidence": 0.64
+ },
+ "JRadioButtonMenuItem": {
+  "score": 1.28,
+  "confidence": 0.75
+ },
+ "JRootPane": {
+  "score": 0.75,
+  "confidence": 0.75
+ },
+ "JScrollBar": {
+  "score": 1.82,
+  "confidence": 0.56
+ },
+ "JSeparator": {
+  "score": 0.87,
+  "confidence": 0.55
+ },
+ "JSpinner": {
+  "score": 1.57,
+  "confidence": 0.68
+ },
+ "JSplitPane": {
+  "score": 1.57,
+  "confidence": 0.68
+ },
+ "JTextPane": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "JToggleButton": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "JToolBar": {
+  "score": 1.63,
+  "confidence": 0.66
+ },
+ "JViewport": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "JWindow": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "ListCellRenderer": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "ListModel": {
+  "score": 1.93,
+  "confidence": 0.5
+ },
+ "ListSelectionModel": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "LookAndFeel": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "Painter": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "RepaintManager": {
+  "score": 0.91,
+  "confidence": 0.75
+ },
+ "SpinnerNumberModel": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "SpringLayout": {
+  "score": 1.06,
+  "confidence": 0.77
+ },
+ "SwingConstants": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "SwingWorker": {
+  "score": 1.69,
+  "confidence": 0.64
+ },
+ "ClassValue": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "InheritableThreadLocal": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "ModuleLayer": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "Readable": {
+  "score": 1.72,
+  "confidence": 0.5
+ },
+ "RuntimePermission": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "StackWalker": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "AbstractSequentialList": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "EventListenerProxy": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "FormattableFlags": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "PrimitiveIterator": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "PropertyPermission": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "PropertyResourceBundle": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "SimpleTimeZone": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "Spliterators": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "SplittableRandom": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "FilePermission": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "FilterReader": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "FilterWriter": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "LineNumberInputStream": {
+  "score": 1.04,
+  "confidence": 0.75
+ },
+ "ObjectInputFilter": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "ObjectInputValidation": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "ObjectStreamClass": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "ObjectStreamConstants": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "ObjectStreamField": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Serial": {
+  "score": 1.83,
+  "confidence": 0.31
+ },
+ "SerializablePermission": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "AccessMode": {
+  "score": 1.24,
+  "confidence": 0.59
+ },
+ "FileStore": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "FileVisitOption": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "LinkOption": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "LinkPermission": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "SecureDirectoryStream": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "StandardWatchEventKinds": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Watchable": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "AsynchronousByteChannel": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "AsynchronousChannel": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "AsynchronousChannelGroup": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "AsynchronousServerSocketChannel": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "AsynchronousSocketChannel": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "GatheringByteChannel": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "InterruptibleChannel": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "MembershipKey": {
+  "score": 0.23,
+  "confidence": 0.92
+ },
+ "MulticastChannel": {
+  "score": 0.65,
+  "confidence": 0.72
+ },
+ "NetworkChannel": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "ScatteringByteChannel": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "AbstractExecutorService": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "CompletionService": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "ConcurrentNavigableMap": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "ConcurrentSkipListMap": {
+  "score": 1.76,
+  "confidence": 0.56
+ },
+ "ConcurrentSkipListSet": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "CopyOnWriteArraySet": {
+  "score": 1.13,
+  "confidence": 0.75
+ },
+ "CountedCompleter": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "DelayQueue": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "Delayed": {
+  "score": 1.46,
+  "confidence": 0.6
+ },
+ "Exchanger": {
+  "score": 1.18,
+  "confidence": 0.71
+ },
+ "ExecutorCompletionService": {
+  "score": 0.93,
+  "confidence": 0.75
+ },
+ "Flow": {
+  "score": 1.93,
+  "confidence": 0.38
+ },
+ "ForkJoinWorkerThread": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "LinkedTransferQueue": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "Phaser": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "RunnableFuture": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "RunnableScheduledFuture": {
+  "score": 1.4,
+  "confidence": 0.55
+ },
+ "StructuredTaskScope": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "SubmissionPublisher": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "TransferQueue": {
+  "score": 1.19,
+  "confidence": 0.71
+ },
+ "BaseStream": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Gatherer": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Gatherers": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "StreamSupport": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "DoubleBinaryOperator": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "DoubleConsumer": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "DoubleFunction": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "DoublePredicate": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "DoubleSupplier": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "DoubleToIntFunction": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "DoubleToLongFunction": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "DoubleUnaryOperator": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "IntToDoubleFunction": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "IntToLongFunction": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "LongBinaryOperator": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "LongConsumer": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "LongFunction": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "LongPredicate": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "LongSupplier": {
+  "score": 1.12,
+  "confidence": 0.66
+ },
+ "LongToDoubleFunction": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "LongToIntFunction": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "LongUnaryOperator": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "ObjDoubleConsumer": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "ObjIntConsumer": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "ObjLongConsumer": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ToDoubleBiFunction": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "ToIntBiFunction": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "ToLongBiFunction": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "InstantSource": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Annotation": {
+  "score": 1.89,
+  "confidence": 0.44
+ },
+ "AttributedCharacterIterator": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "AttributedString": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Bidi": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "CharacterIterator": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "CollationElementIterator": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "CollationKey": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "CompactNumberFormat": {
+  "score": 0.79,
+  "confidence": 0.78
+ },
+ "DateFormatSymbols": {
+  "score": 1.09,
+  "confidence": 0.79
+ },
+ "FieldPosition": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ParsePosition": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "RuleBasedCollator": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "StringCharacterIterator": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "CacheRequest": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "CacheResponse": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ "ContentHandler": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "ContentHandlerFactory": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "CookieHandler": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "CookiePolicy": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "CookieStore": {
+  "score": 1.07,
+  "confidence": 0.69
+ },
+ "DatagramSocketImpl": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "DatagramSocketImplFactory": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "FileNameMap": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "InterfaceAddress": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "JarURLConnection": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "NetPermission": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "PasswordAuthentication": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "ProtocolFamily": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "ResponseCache": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "SecureCacheResponse": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "SocketImpl": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "SocketImplFactory": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "SocketOption": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "SocketOptions": {
+  "score": 1.34,
+  "confidence": 0.65
+ },
+ "SocketPermission": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "StandardProtocolFamily": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "StandardSocketOptions": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "URLPermission": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "URLStreamHandler": {
+  "score": 0.78,
+  "confidence": 0.75
+ },
+ "URLStreamHandlerFactory": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "UnixDomainSocketAddress": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "AccessControlContext": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "AlgorithmConstraints": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "AlgorithmParameterGenerator": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "AlgorithmParameterGeneratorSpi": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "AlgorithmParameters": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "AlgorithmParametersSpi": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "AllPermission": {
+  "score": 0.8,
+  "confidence": 0.58
+ },
+ "AsymmetricKey": {
+  "score": 1.06,
+  "confidence": 0.5
+ },
+ "AuthProvider": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "BasicPermission": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "CodeSigner": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "CodeSource": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "CryptoPrimitive": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "DigestInputStream": {
+  "score": 1.2,
+  "confidence": 0.73
+ },
+ "DigestOutputStream": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "DomainCombiner": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "DomainLoadStoreParameter": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "DrbgParameters": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Guard": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "GuardedObject": {
+  "score": 0.38,
+  "confidence": 0.84
+ },
+ "Identity": {
+  "score": 1.26,
+  "confidence": 0.38
+ },
+ "IdentityScope": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "KeyFactorySpi": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "KeyPairGeneratorSpi": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "KeyRep": {
+  "score": 0.36,
+  "confidence": 0.85
+ },
+ "KeyStore": {
+  "score": 1.86,
+  "confidence": 0.66
+ },
+ "KeyStoreSpi": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "MessageDigestSpi": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "PKCS12Attribute": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "PermissionCollection": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Permissions": {
+  "score": 1.07,
+  "confidence": 0.5
+ },
+ "PolicySpi": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "ProtectionDomain": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "SecureClassLoader": {
+  "score": 0.84,
+  "confidence": 0.69
+ },
+ "SecureRandomParameters": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "SecureRandomSpi": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "SecurityPermission": {
+  "score": 1.05,
+  "confidence": 0.7
+ },
+ "SignatureSpi": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SignedObject": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Signer": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "Timestamp": {
+  "score": 2.44,
+  "confidence": 0.22
+ },
+ "URIParameter": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "UnresolvedPermission": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "AccessFlag": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "AnnotatedArrayType": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "AnnotatedParameterizedType": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "AnnotatedType": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "AnnotatedTypeVariable": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "AnnotatedWildcardType": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "ClassFileFormatVersion": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Executable": {
+  "score": 1.48,
+  "confidence": 0.43
+ },
+ "GenericArrayType": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "GenericDeclaration": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "RecordComponent": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "ReflectPermission": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "WildcardType": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "AWTEventMulticaster": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "AWTKeyStroke": {
+  "score": 1.0,
+  "confidence": 0.78
+ },
+ "AWTPermission": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ActiveEvent": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Adjustable": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "BufferCapabilities": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "ComponentOrientation": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "CompositeContext": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "ContainerOrderFocusTraversalPolicy": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "DefaultFocusTraversalPolicy": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "DefaultKeyboardFocusManager": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "DisplayMode": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "FocusTraversalPolicy": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "GraphicsConfigTemplate": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "GraphicsConfiguration": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "ImageCapabilities": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Insets": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "ItemSelectable": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "JobAttributes": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "KeyEventDispatcher": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "KeyEventPostProcessor": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "KeyboardFocusManager": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "LayoutManager2": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "LinearGradientPaint": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "MenuContainer": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "MenuShortcut": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "MouseInfo": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "MultipleGradientPaint": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "PageAttributes": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "PaintContext": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "PointerInfo": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "PrintGraphics": {
+  "score": 1.88,
+  "confidence": 0.41
+ },
+ "PrintJob": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "RadialGradientPaint": {
+  "score": 0.73,
+  "confidence": 0.75
+ },
+ "Scrollbar": {
+  "score": 1.53,
+  "confidence": 0.62
+ },
+ "SecondaryLoop": {
+  "score": 0.14,
+  "confidence": 0.96
+ },
+ "SplashScreen": {
+  "score": 1.01,
+  "confidence": 0.8
+ },
+ "SystemColor": {
+  "score": 1.26,
+  "confidence": 0.63
+ },
+ "Taskbar": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "TexturePaint": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "Transparency": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "AbstractCellEditor": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "AbstractSpinnerModel": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "BoundedRangeModel": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "CellEditor": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "CellRendererPane": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "ComboBoxEditor": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "ComponentInputMap": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "DebugGraphics": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "DefaultBoundedRangeModel": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "DefaultButtonModel": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "DefaultCellEditor": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "DefaultDesktopManager": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "DefaultFocusManager": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "DefaultListSelectionModel": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "DefaultRowSorter": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "DefaultSingleSelectionModel": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "DesktopManager": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ "DropMode": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "FocusManager": {
+  "score": 0.91,
+  "confidence": 0.75
+ },
+ "GrayFilter": {
+  "score": 0.56,
+  "confidence": 0.7
+ },
+ "JLayer": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "JToolTip": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "LayoutFocusTraversalPolicy": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "LayoutStyle": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "MenuElement": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "MenuSelectionManager": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "MutableComboBoxModel": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "OverlayLayout": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Popup": {
+  "score": 2.15,
+  "confidence": 0.32
+ },
+ "PopupFactory": {
+  "score": 0.68,
+  "confidence": 0.75
+ },
+ "ProgressMonitor": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "ProgressMonitorInputStream": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Renderer": {
+  "score": 0.86,
+  "confidence": 0.59
+ },
+ "RootPaneContainer": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "RowFilter": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RowSorter": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "ScrollPaneConstants": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "ScrollPaneLayout": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "Scrollable": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "SingleSelectionModel": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "SizeRequirements": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "SizeSequence": {
+  "score": 0.15,
+  "confidence": 0.96
+ },
+ "SortOrder": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "SortingFocusTraversalPolicy": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SpinnerDateModel": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "SpinnerListModel": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "SpinnerModel": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Spring": {
+  "score": 1.48,
+  "confidence": 0.49
+ },
+ "SwingContainer": {
+  "score": 0.59,
+  "confidence": 0.74
+ },
+ "ToolTipManager": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "TransferHandler": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "UIDefaults": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "ViewportLayout": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ "WindowConstants": {
+  "score": 1.6,
+  "confidence": 0.48
+ },
+ "ListFormat": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "ScrollPaneAdjustable": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "InternalFrameFocusTraversalPolicy": {
+  "score": 0.23,
+  "confidence": 0.89
+ }
+}

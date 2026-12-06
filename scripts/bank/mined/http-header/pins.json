@@ -1,0 +1,59 @@
+{
+ "bitflip": {
+  "name": "P3P",
+  "why": "cautionary: Google sent the P3P header 'CP=\"This is not a P3P policy!\"' to defeat Internet Explorer's cookie blocking, and IE accepted it because it ignored tokens it did not recognise."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: X-Powered-By, Pragma, Warning and Expect-CT are ordinary textbook or MDN answers that players type sincerely, or mid-depth ones that signal nothing, and none has a nameable in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Public-Key-Pins",
+    "why": "cautionary: HTTP Public Key Pinning (HPKP) was deprecated and removed from Chrome because a mistaken or hijacked pin could make a site unreachable for returning visitors for the whole pin lifetime, a failure mode nicknamed 'HPKP suicide'."
+   },
+   {
+    "name": "Sec-CH-UA",
+    "why": "oddity: Chrome deliberately adds fake 'GREASE' brands such as 'Not A;Brand' to the Sec-CH-UA list so that servers cannot rely on exact brand matching."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Referer",
+    "kind": "insider",
+    "why": "The misspelling of 'referrer' baked into the spec is the field's best-known header in-joke, but many players would type it sincerely as a common header."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "To get past Internet Explorer's P3P-based third-party cookie blocking, Google sent the P3P header 'CP=\"This is not a P3P policy!\"' and Facebook sent a similar non-policy; IE accepted both because it ignored unrecognised policy tokens, which Microsoft publicly called out in 2012.",
+   "why": "The strongest case against it is that P3P is just a dead W3C privacy spec that few players remember. The Google and Facebook bypass still gives it a concrete, retold story. Almost no player would type a header retired since IE's decline, so it is rare, and the bypass makes it more than merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "P3P",
+    "kind": "cautionary",
+    "famous_for": "Google sent the P3P header 'CP=\"This is not a P3P policy!\"' to defeat Internet Explorer's cookie blocking, and IE accepted it because it ignored tokens it did not recognise.",
+    "why": "This is a long-dead header from the IE era that players never reach for, and the cookie-bypass story is memorable once revealed."
+   },
+   {
+    "name": "Public-Key-Pins",
+    "kind": "cautionary",
+    "famous_for": "HTTP Public Key Pinning (HPKP) was deprecated and removed from Chrome because a mistaken or hijacked pin could make a site unreachable for returning visitors for the whole pin lifetime, a failure mode nicknamed 'HPKP suicide'.",
+    "why": "It is a removed security header that only security specialists recall. Its self-bricking risk is a well-known lesson among them."
+   },
+   {
+    "name": "Sec-CH-UA",
+    "kind": "oddity",
+    "famous_for": "Chrome deliberately adds fake 'GREASE' brands such as 'Not A;Brand' to the Sec-CH-UA list so that servers cannot rely on exact brand matching.",
+    "why": "Client-hint headers are rarely typed, and the deliberately fake brand entry is a surprising detail for those who know of it."
+   }
+  ],
+  "recommended": "P3P",
+  "tricky": false,
+  "tricky_why": ""
+ },
+ "womm_dropped": []
+}

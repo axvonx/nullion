@@ -1,0 +1,802 @@
+{
+ "web-api": [
+  {
+   "name": "Web Audio API",
+   "aliases": [
+    "AudioWorkletNode",
+    "AudioBufferSourceNode",
+    "BiquadFilterNode",
+    "ConvolverNode",
+    "PannerNode",
+    "AudioListener",
+    "AudioWorkletProcessor",
+    "PeriodicWave",
+    "DelayNode",
+    "StereoPannerNode",
+    "ChannelMergerNode",
+    "ChannelSplitterNode",
+    "ConstantSourceNode",
+    "DynamicsCompressorNode",
+    "IIRFilterNode",
+    "ScriptProcessorNode",
+    "AudioParamMap",
+    "AudioDestinationNode"
+   ],
+   "judge": "leak",
+   "evidence": "audiobuffersourcenode (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "WebRTC",
+   "aliases": [
+    "RTCDtlsTransport",
+    "RTCDTMFSender",
+    "RTCIceTransport",
+    "RTCRtpReceiver",
+    "RTCRtpTransceiver",
+    "RTCSctpTransport",
+    "RTCStatsReport",
+    "RTCCertificate",
+    "RTCTrackEvent",
+    "RTCError",
+    "RTCDataChannelEvent",
+    "RTCPeerConnectionIceEvent"
+   ],
+   "judge": "leak",
+   "evidence": "rtccertificate (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "WebGPU API",
+   "aliases": [
+    "GPU",
+    "GPUCommandEncoder",
+    "GPUBindGroup",
+    "GPUShaderModule",
+    "GPUComputePipeline",
+    "GPURenderPipeline",
+    "GPUQuerySet",
+    "GPUSampler",
+    "GPUCanvasContext",
+    "GPUAdapterInfo"
+   ],
+   "judge": "leak",
+   "evidence": "gpu (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "WebGL",
+   "aliases": [
+    "ANGLE_instanced_arrays",
+    "EXT_color_buffer_float",
+    "OES_vertex_array_object",
+    "EXT_texture_filter_anisotropic",
+    "OES_texture_float",
+    "EXT_disjoint_timer_query",
+    "KHR_parallel_shader_compile"
+   ],
+   "judge": "npe",
+   "evidence": "angle_instanced_arrays (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Web Crypto API",
+   "aliases": [
+    "AesCbcParams",
+    "AesGcmParams",
+    "AesCtrParams",
+    "EcdsaParams",
+    "HkdfParams",
+    "Pbkdf2Params",
+    "RsaOaepParams",
+    "RsaPssParams",
+    "HmacKeyGenParams",
+    "EcKeyGenParams"
+   ],
+   "judge": "leak",
+   "evidence": "aescbcparams (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Web Speech API",
+   "aliases": [
+    "SpeechRecognitionResult",
+    "SpeechRecognitionEvent",
+    "SpeechSynthesisVoice",
+    "SpeechSynthesisEvent",
+    "SpeechGrammar",
+    "SpeechGrammarList",
+    "SpeechRecognitionAlternative",
+    "SpeechRecognitionErrorEvent"
+   ],
+   "judge": "leak",
+   "evidence": "speechgrammar (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Web MIDI API",
+   "aliases": [
+    "MIDIConnectionEvent",
+    "MIDIMessageEvent",
+    "MIDIInputMap",
+    "MIDIOutputMap"
+   ],
+   "judge": "race",
+   "evidence": "midiconnectionevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "WebHID API",
+   "aliases": [
+    "HIDConnectionEvent",
+    "HIDInputReportEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hidconnectionevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Web Bluetooth API",
+   "aliases": [
+    "BluetoothUUID",
+    "BluetoothRemoteGATTService",
+    "BluetoothRemoteGATTDescriptor",
+    "BluetoothCharacteristicProperties"
+   ],
+   "judge": "race",
+   "evidence": "bluetoothcharacteristicproperties (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Web NFC API",
+   "aliases": [
+    "NDEFReadingEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ndefreadingevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Reporting API",
+   "aliases": [
+    "CrashReport",
+    "DeprecationReport",
+    "InterventionReport",
+    "CSPViolationReport",
+    "COEPViolationReport",
+    "IntegrityViolationReport",
+    "PermissionsPolicyViolationReport"
+   ],
+   "judge": "race",
+   "evidence": "coepviolationreport (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Presentation API",
+   "aliases": [
+    "Presentation",
+    "PresentationAvailability",
+    "PresentationReceiver",
+    "PresentationConnectionList"
+   ],
+   "judge": "heisenbug",
+   "evidence": "presentation (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Sanitizer API",
+   "aliases": [
+    "SanitizerConfig"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sanitizerconfig (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Shared Storage API",
+   "aliases": [
+    "SharedStorageWorkletGlobalScope",
+    "SharedStorageOperation",
+    "SharedStorageRunOperation",
+    "SharedStorageSelectURLOperation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sharedstorageoperation (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Navigation API",
+   "aliases": [
+    "NavigationActivation",
+    "NavigationTransition",
+    "NavigationPrecommitController",
+    "NavigationCurrentEntryChangeEvent"
+   ],
+   "judge": "race",
+   "evidence": "navigationactivation (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Web Animations API",
+   "aliases": [
+    "AnimationEffect",
+    "AnimationPlaybackEvent",
+    "CSSAnimation",
+    "CSSTransition"
+   ],
+   "judge": "leak",
+   "evidence": "animationeffect (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Background Fetch API",
+   "aliases": [
+    "BackgroundFetchEvent",
+    "BackgroundFetchUpdateUIEvent"
+   ],
+   "judge": "race",
+   "evidence": "backgroundfetchevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Periodic Background Sync API",
+   "aliases": [
+    "PeriodicSyncEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "periodicsyncevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Content Index API",
+   "aliases": [
+    "ContentIndexEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "contentindexevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Service Worker API",
+   "aliases": [
+    "ExtendableEvent",
+    "ExtendableMessageEvent",
+    "Clients",
+    "Client",
+    "InstallEvent",
+    "NavigationPreloadManager"
+   ],
+   "judge": "npe",
+   "evidence": "client (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Encrypted Media Extensions",
+   "aliases": [
+    "MediaKeySystemAccess",
+    "MediaKeyMessageEvent",
+    "MediaEncryptedEvent",
+    "MediaKeyStatusMap"
+   ],
+   "judge": "race",
+   "evidence": "mediaencryptedevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Media Source Extensions",
+   "aliases": [
+    "ManagedMediaSource",
+    "ManagedSourceBuffer",
+    "SourceBufferList",
+    "MediaSourceHandle",
+    "BufferedChangeEvent"
+   ],
+   "judge": "race",
+   "evidence": "bufferedchangeevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Web Authentication API",
+   "aliases": [
+    "AuthenticatorResponse",
+    "PublicKeyCredentialCreationOptions",
+    "PublicKeyCredentialRequestOptions"
+   ],
+   "judge": "leak",
+   "evidence": "authenticatorresponse (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Credential Management API",
+   "aliases": [
+    "Credential",
+    "PasswordCredentialInit"
+   ],
+   "judge": "race",
+   "evidence": "credential (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Federated Credential Management API",
+   "aliases": [
+    "FederatedCredentialInit",
+    "IdentityCredentialError",
+    "IdentityCredentialRequestOptions",
+    "NavigatorLogin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "federatedcredentialinit (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Payment Request API",
+   "aliases": [
+    "PaymentAddress",
+    "PaymentMethodChangeEvent",
+    "MerchantValidationEvent"
+   ],
+   "judge": "race",
+   "evidence": "merchantvalidationevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Secure Payment Confirmation API",
+   "aliases": [
+    "SecurePaymentConfirmationRequest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "securepaymentconfirmationrequest (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Performance API",
+   "aliases": [
+    "PerformanceNavigation",
+    "PerformanceObserverEntryList",
+    "EventCounts",
+    "PerformanceScriptTiming"
+   ],
+   "judge": "leak",
+   "evidence": "eventcounts (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Layout Instability API",
+   "aliases": [
+    "LayoutShiftAttribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "layoutshiftattribution (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Streams API",
+   "aliases": [
+    "ByteLengthQueuingStrategy",
+    "ReadableStreamDefaultController",
+    "ReadableByteStreamController",
+    "ReadableStreamBYOBRequest"
+   ],
+   "judge": "leak",
+   "evidence": "bytelengthqueuingstrategy (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "IndexedDB",
+   "aliases": [
+    "IDBCursorWithValue",
+    "IDBOpenDBRequest",
+    "IDBVersionChangeEvent"
+   ],
+   "judge": "npe",
+   "evidence": "idbcursorwithvalue (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "File System API",
+   "aliases": [
+    "FileSystem",
+    "FileSystemDirectoryReader",
+    "FileSystemObserver",
+    "FileSystemChangeRecord",
+    "FileSystemSync",
+    "FileEntrySync",
+    "DirectoryEntrySync",
+    "DirectoryReaderSync"
+   ],
+   "judge": "leak",
+   "evidence": "directoryentrysync (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Clipboard API",
+   "aliases": [
+    "ClipboardChangeEvent"
+   ],
+   "judge": "leak",
+   "evidence": "clipboardchangeevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Picture-in-Picture API",
+   "aliases": [
+    "PictureInPictureEvent",
+    "DocumentPictureInPictureEvent"
+   ],
+   "judge": "race",
+   "evidence": "documentpictureinpictureevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "WebCodecs API",
+   "aliases": [
+    "EncodedAudioChunk",
+    "ImageTrack",
+    "ImageTrackList"
+   ],
+   "judge": "race",
+   "evidence": "encodedaudiochunk (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Media Capture and Streams API",
+   "aliases": [
+    "MediaStreamEvent",
+    "MediaStreamTrackEvent",
+    "MediaTrackConstraints",
+    "OverconstrainedError",
+    "InputDeviceInfo"
+   ],
+   "judge": "leak",
+   "evidence": "inputdeviceinfo (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Region Capture API",
+   "aliases": [
+    "BrowserCaptureMediaStreamTrack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "browsercapturemediastreamtrack (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Canvas API",
+   "aliases": [
+    "ImageData",
+    "ImageBitmap",
+    "ImageBitmapRenderingContext",
+    "CanvasCaptureMediaStreamTrack"
+   ],
+   "judge": "off-by-one",
+   "evidence": "canvascapturemediastreamtrack (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Storage Access API",
+   "aliases": [
+    "StorageAccessHandle"
+   ],
+   "judge": "race",
+   "evidence": "storageaccesshandle (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Prioritized Task Scheduling API",
+   "aliases": [
+    "TaskPriorityChangeEvent",
+    "Scheduling",
+    "TaskAttributionTiming"
+   ],
+   "judge": "race",
+   "evidence": "scheduling (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "View Transition API",
+   "aliases": [
+    "PageRevealEvent",
+    "PageSwapEvent",
+    "CSSViewTransitionRule"
+   ],
+   "judge": "race",
+   "evidence": "cssviewtransitionrule (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Fenced Frame API",
+   "aliases": [
+    "Fence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fence (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Ink API",
+   "aliases": [
+    "Ink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ink (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Gamepad API",
+   "aliases": [
+    "GamepadPose"
+   ],
+   "judge": "leak",
+   "evidence": "gamepadpose (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Geolocation API",
+   "aliases": [
+    "GeolocationPositionError",
+    "HTMLGeolocationElement"
+   ],
+   "judge": "npe",
+   "evidence": "geolocationpositionerror (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Generic Sensor API",
+   "aliases": [
+    "SensorErrorEvent"
+   ],
+   "judge": "race",
+   "evidence": "sensorerrorevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Device Orientation and Motion Events",
+   "aliases": [
+    "DeviceMotionEventAcceleration",
+    "DeviceMotionEventRotationRate"
+   ],
+   "judge": "race",
+   "evidence": "devicemotioneventacceleration (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "WebVTT API",
+   "aliases": [
+    "DataCue",
+    "AudioTrack",
+    "AudioTrackList"
+   ],
+   "judge": "race",
+   "evidence": "audiotrack (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "CSS Typed OM",
+   "aliases": [
+    "CSSMathSum",
+    "CSSMathProduct",
+    "CSSKeywordValue",
+    "CSSUnparsedValue",
+    "CSSNumericValue",
+    "CSSTranslate",
+    "CSSRotate",
+    "CSSScale",
+    "CSSSkew",
+    "CSSPerspective",
+    "StylePropertyMapReadOnly",
+    "CSSTransformValue"
+   ],
+   "judge": "race",
+   "evidence": "csskeywordvalue (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "CSS Object Model",
+   "aliases": [
+    "CSSRuleList",
+    "CSSMediaRule",
+    "CSSKeyframesRule",
+    "CSSImportRule",
+    "CSSFontFaceRule",
+    "CSSPageRule",
+    "StyleSheet",
+    "StyleSheetList",
+    "MediaList",
+    "CSSSupportsRule",
+    "CSSLayerBlockRule",
+    "CSSContainerRule",
+    "CSSCounterStyleRule",
+    "CSSNamespaceRule",
+    "CSSScopeRule",
+    "CSSStartingStyleRule",
+    "CSS",
+    "MediaQueryList"
+   ],
+   "judge": "leak",
+   "evidence": "css (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "DOM",
+   "aliases": [
+    "Event",
+    "EventTarget",
+    "CustomEvent",
+    "DocumentType",
+    "DOMImplementation",
+    "DOMException",
+    "CharacterData",
+    "Comment",
+    "CDATASection",
+    "ProcessingInstruction",
+    "NamedNodeMap",
+    "NodeIterator",
+    "DOMStringList",
+    "DOMStringMap",
+    "Attr",
+    "DOMError",
+    "ProgressEvent",
+    "ErrorEvent",
+    "MutationEvent",
+    "Text",
+    "RadioNodeList"
+   ],
+   "judge": "off-by-one",
+   "evidence": "attr (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "HTML DOM API",
+   "aliases": [
+    "HTMLElement",
+    "HTMLDocument",
+    "HTMLCollection",
+    "HTMLAllCollection",
+    "HTMLFormControlsCollection",
+    "HTMLOptionsCollection",
+    "HTMLInputElement",
+    "HTMLFormElement",
+    "HTMLAnchorElement",
+    "HTMLImageElement",
+    "HTMLVideoElement",
+    "HTMLAudioElement",
+    "HTMLMediaElement",
+    "HTMLDialogElement",
+    "HTMLTemplateElement",
+    "HTMLSlotElement",
+    "HTMLIFrameElement",
+    "HTMLSelectElement",
+    "HTMLTableElement",
+    "HTMLScriptElement",
+    "HTMLTextAreaElement",
+    "HTMLButtonElement",
+    "HTMLDetailsElement",
+    "HTMLCanvasElement"
+   ],
+   "judge": "npe",
+   "evidence": "htmlallcollection (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "UI Events",
+   "aliases": [
+    "MouseEvent",
+    "KeyboardEvent",
+    "FocusEvent",
+    "InputEvent",
+    "CompositionEvent",
+    "GestureEvent",
+    "MouseScrollEvent",
+    "HashChangeEvent",
+    "SubmitEvent",
+    "FormDataEvent",
+    "BeforeUnloadEvent",
+    "PageTransitionEvent",
+    "ErrorEvent"
+   ],
+   "judge": "npe",
+   "evidence": "beforeunloadevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Web Components",
+   "aliases": [
+    "ElementInternals",
+    "CustomStateSet"
+   ],
+   "judge": "leak",
+   "evidence": "customstateset (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "SVG API",
+   "aliases": [
+    "SVGAngle",
+    "SVGLength",
+    "SVGLengthList",
+    "SVGNumber",
+    "SVGPoint",
+    "SVGRect",
+    "SVGTransformList",
+    "SVGPreserveAspectRatio",
+    "SVGAnimatedLength",
+    "SVGElement",
+    "SVGGraphicsElement",
+    "SVGGeometryElement",
+    "SVGPathElement",
+    "SVGCircleElement",
+    "SVGRectElement",
+    "SVGTextElement",
+    "SVGFilterElement",
+    "SVGGradientElement",
+    "SVGUseElement",
+    "SVGSymbolElement",
+    "SVGForeignObjectElement",
+    "SVGMarkerElement",
+    "SVGPatternElement",
+    "SVGMaskElement",
+    "SVGClipPathElement"
+   ],
+   "judge": "leak",
+   "evidence": "svgangle (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "MathML DOM",
+   "aliases": [
+    "MathMLElement",
+    "MathMLAnchorElement"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mathmlanchorelement (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Geometry Interfaces",
+   "aliases": [
+    "DOMMatrixReadOnly",
+    "DOMPointReadOnly",
+    "DOMRectReadOnly",
+    "DOMRectList"
+   ],
+   "judge": "race",
+   "evidence": "dommatrixreadonly (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "History API",
+   "aliases": [
+    "Location",
+    "PageTransitionEvent"
+   ],
+   "judge": "npe",
+   "evidence": "location (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Screen API",
+   "aliases": [
+    "Screen"
+   ],
+   "judge": "npe",
+   "evidence": "screen (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Navigator",
+   "aliases": [
+    "Navigator",
+    "MimeType",
+    "MimeTypeArray",
+    "Plugin",
+    "PluginArray"
+   ],
+   "judge": "npe",
+   "evidence": "mimetype (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Resize Observer API",
+   "aliases": [
+    "ResizeObserverSize"
+   ],
+   "judge": "leak",
+   "evidence": "resizeobserversize (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Back/forward cache NotRestoredReasons API",
+   "aliases": [
+    "NotRestoredReasons",
+    "NotRestoredReasonDetails"
+   ],
+   "judge": "heisenbug",
+   "evidence": "notrestoredreasondetails (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Compute Pressure API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Security Policy Violation Events",
+   "aliases": [
+    "SecurityPolicyViolationEvent"
+   ],
+   "judge": "race",
+   "evidence": "securitypolicyviolationevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Beforeinstallprompt",
+   "aliases": [
+    "BeforeInstallPromptEvent"
+   ],
+   "judge": "race",
+   "evidence": "beforeinstallpromptevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Push API",
+   "aliases": [
+    "PushSubscriptionOptions"
+   ],
+   "judge": "npe",
+   "evidence": "pushsubscriptionoptions (mdn/content/files/en-us/web/api (dir names))"
+  },
+  {
+   "name": "Remote Playback API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Fetch API",
+   "aliases": [
+    "RequestInit",
+    "DeferredRequestInit",
+    "FetchLaterResult"
+   ],
+   "judge": "off-by-one",
+   "evidence": "deferredrequestinit (mdn/content/files/en-us/web/api (dir names))"
+  }
+ ]
+}

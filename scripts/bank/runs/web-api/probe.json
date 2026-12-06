@@ -1,0 +1,1082 @@
+[
+ {
+  "name": "Fetch API",
+  "aliases": [
+   "fetch",
+   "Fetch",
+   "Request",
+   "Response"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "common"
+ },
+ {
+  "name": "XMLHttpRequest",
+  "aliases": [
+   "XHR",
+   "AJAX",
+   "xhr request"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "common"
+ },
+ {
+  "name": "WebSocket",
+  "aliases": [
+   "WebSockets",
+   "WebSocket API",
+   "websockets api"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "common"
+ },
+ {
+  "name": "Server-Sent Events",
+  "aliases": [
+   "EventSource",
+   "SSE",
+   "server sent events"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "mid"
+ },
+ {
+  "name": "Beacon API",
+  "aliases": [
+   "sendBeacon",
+   "navigator beacon"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "mid"
+ },
+ {
+  "name": "Broadcast Channel API",
+  "aliases": [
+   "BroadcastChannel",
+   "broadcast channel"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "mid"
+ },
+ {
+  "name": "Channel Messaging API",
+  "aliases": [
+   "MessageChannel",
+   "MessagePort",
+   "message channel"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "mid"
+ },
+ {
+  "name": "Streams API",
+  "aliases": [
+   "ReadableStream",
+   "WritableStream",
+   "web streams"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "mid"
+ },
+ {
+  "name": "WebTransport",
+  "aliases": [
+   "WebTransport API",
+   "web transport"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "deep"
+ },
+ {
+  "name": "Network Information API",
+  "aliases": [
+   "NetworkInformation",
+   "navigator connection"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "deep"
+ },
+ {
+  "name": "Reporting API",
+  "aliases": [
+   "ReportingObserver",
+   "reporting observer"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "deep"
+ },
+ {
+  "name": "Compression Streams API",
+  "aliases": [
+   "CompressionStream",
+   "DecompressionStream"
+  ],
+  "sub_kind": "networking and messaging",
+  "depth": "deep"
+ },
+ {
+  "name": "Web Storage API",
+  "aliases": [
+   "localStorage",
+   "sessionStorage",
+   "web storage",
+   "Storage"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "common"
+ },
+ {
+  "name": "IndexedDB",
+  "aliases": [
+   "IndexedDB API",
+   "indexed db",
+   "IDBDatabase",
+   "IDBFactory"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "common"
+ },
+ {
+  "name": "Cache API",
+  "aliases": [
+   "CacheStorage",
+   "caches"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "common"
+ },
+ {
+  "name": "File API",
+  "aliases": [
+   "FileReader",
+   "Blob",
+   "File"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "common"
+ },
+ {
+  "name": "Cookie Store API",
+  "aliases": [
+   "CookieStore",
+   "cookie store"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "mid"
+ },
+ {
+  "name": "File System API",
+  "aliases": [
+   "FileSystemHandle",
+   "FileSystemFileHandle",
+   "filesystem api"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "mid"
+ },
+ {
+  "name": "File System Access API",
+  "aliases": [
+   "showOpenFilePicker",
+   "native file system api"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "mid"
+ },
+ {
+  "name": "Storage API",
+  "aliases": [
+   "StorageManager",
+   "storage manager"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "mid"
+ },
+ {
+  "name": "Origin Private File System",
+  "aliases": [
+   "OPFS",
+   "origin private filesystem"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "deep"
+ },
+ {
+  "name": "Storage Access API",
+  "aliases": [
+   "requestStorageAccess",
+   "storage access"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "deep"
+ },
+ {
+  "name": "Storage Buckets API",
+  "aliases": [
+   "StorageBucket",
+   "storage buckets"
+  ],
+  "sub_kind": "storage and caching",
+  "depth": "deep"
+ },
+ {
+  "name": "Web Workers API",
+  "aliases": [
+   "Web Workers",
+   "Web Worker",
+   "Worker",
+   "dedicated worker"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "common"
+ },
+ {
+  "name": "Service Worker API",
+  "aliases": [
+   "Service Worker",
+   "Service Workers",
+   "ServiceWorker",
+   "serviceworker"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "common"
+ },
+ {
+  "name": "Push API",
+  "aliases": [
+   "PushManager",
+   "web push",
+   "push notifications api"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "common"
+ },
+ {
+  "name": "Shared Workers",
+  "aliases": [
+   "SharedWorker",
+   "shared worker"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "mid"
+ },
+ {
+  "name": "Background Sync API",
+  "aliases": [
+   "background sync",
+   "SyncManager"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "deep"
+ },
+ {
+  "name": "Background Fetch API",
+  "aliases": [
+   "background fetch",
+   "BackgroundFetchManager"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "deep"
+ },
+ {
+  "name": "Periodic Background Sync API",
+  "aliases": [
+   "periodic background sync",
+   "PeriodicSyncManager"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "deep"
+ },
+ {
+  "name": "Background Tasks API",
+  "aliases": [
+   "requestIdleCallback",
+   "cooperative scheduling"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "deep"
+ },
+ {
+  "name": "Content Index API",
+  "aliases": [
+   "ContentIndex",
+   "content index"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "deep"
+ },
+ {
+  "name": "CSS Painting API",
+  "aliases": [
+   "Houdini paint worklet",
+   "PaintWorklet",
+   "Worklet"
+  ],
+  "sub_kind": "workers and background",
+  "depth": "deep"
+ },
+ {
+  "name": "DOM",
+  "aliases": [
+   "Document Object Model",
+   "DOM API",
+   "Document",
+   "Window",
+   "Element"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "common"
+ },
+ {
+  "name": "Clipboard API",
+  "aliases": [
+   "Clipboard",
+   "navigator clipboard",
+   "ClipboardItem"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "common"
+ },
+ {
+  "name": "History API",
+  "aliases": [
+   "History",
+   "pushState",
+   "session history"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "common"
+ },
+ {
+  "name": "MutationObserver",
+  "aliases": [
+   "Mutation Observer",
+   "mutation observer api"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "common"
+ },
+ {
+  "name": "Intersection Observer API",
+  "aliases": [
+   "IntersectionObserver",
+   "intersection observer"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "common"
+ },
+ {
+  "name": "Drag and Drop API",
+  "aliases": [
+   "HTML Drag and Drop",
+   "DataTransfer",
+   "drag and drop",
+   "dragdrop"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "common"
+ },
+ {
+  "name": "Resize Observer API",
+  "aliases": [
+   "ResizeObserver",
+   "resize observer"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "mid"
+ },
+ {
+  "name": "Pointer Events",
+  "aliases": [
+   "Pointer Events API",
+   "PointerEvent"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "mid"
+ },
+ {
+  "name": "Selection API",
+  "aliases": [
+   "Selection",
+   "getSelection"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "deep"
+ },
+ {
+  "name": "Range",
+  "aliases": [
+   "Range API",
+   "DOM Range"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "deep"
+ },
+ {
+  "name": "Pointer Lock API",
+  "aliases": [
+   "pointer lock",
+   "requestPointerLock"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "deep"
+ },
+ {
+  "name": "View Transition API",
+  "aliases": [
+   "view transitions",
+   "ViewTransition"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "deep"
+ },
+ {
+  "name": "Popover API",
+  "aliases": [
+   "popover",
+   "HTMLElement popover"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "deep"
+ },
+ {
+  "name": "Navigation API",
+  "aliases": [
+   "navigation",
+   "window.navigation"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "deep"
+ },
+ {
+  "name": "CSS Custom Highlight API",
+  "aliases": [
+   "Highlight API",
+   "custom highlight"
+  ],
+  "sub_kind": "DOM and document",
+  "depth": "deep"
+ },
+ {
+  "name": "Canvas API",
+  "aliases": [
+   "Canvas",
+   "canvas element",
+   "CanvasRenderingContext2D",
+   "2D canvas"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "common"
+ },
+ {
+  "name": "WebGL",
+  "aliases": [
+   "WebGL API",
+   "WebGL2",
+   "WebGLRenderingContext"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "common"
+ },
+ {
+  "name": "Web Audio API",
+  "aliases": [
+   "AudioContext",
+   "web audio"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "common"
+ },
+ {
+  "name": "WebRTC",
+  "aliases": [
+   "WebRTC API",
+   "RTCPeerConnection",
+   "web real-time communication"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "common"
+ },
+ {
+  "name": "Web Speech API",
+  "aliases": [
+   "SpeechRecognition",
+   "SpeechSynthesis",
+   "speech synthesis"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "common"
+ },
+ {
+  "name": "WebGPU",
+  "aliases": [
+   "WebGPU API",
+   "web gpu",
+   "GPUDevice"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "mid"
+ },
+ {
+  "name": "Media Capture and Streams API",
+  "aliases": [
+   "getUserMedia",
+   "MediaStream",
+   "media streams",
+   "Media Streams API"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "mid"
+ },
+ {
+  "name": "MediaRecorder API",
+  "aliases": [
+   "MediaRecorder",
+   "media recorder"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "mid"
+ },
+ {
+  "name": "Web Animations API",
+  "aliases": [
+   "Animation",
+   "WAAPI",
+   "element animate"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "mid"
+ },
+ {
+  "name": "Media Session API",
+  "aliases": [
+   "MediaSession",
+   "media session"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Picture-in-Picture API",
+  "aliases": [
+   "PiP API",
+   "picture in picture"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Encrypted Media Extensions",
+  "aliases": [
+   "EME",
+   "Encrypted Media Extensions API"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Media Source Extensions",
+  "aliases": [
+   "MSE",
+   "MediaSource",
+   "Media Source API"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "WebCodecs API",
+  "aliases": [
+   "WebCodecs",
+   "VideoDecoder",
+   "VideoEncoder"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Screen Capture API",
+  "aliases": [
+   "getDisplayMedia",
+   "screen capture"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "OffscreenCanvas",
+  "aliases": [
+   "OffscreenCanvas API",
+   "offscreen canvas"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Image Capture API",
+  "aliases": [
+   "ImageCapture",
+   "image capture"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "WebVTT API",
+  "aliases": [
+   "VTTCue",
+   "TextTrack",
+   "Web Video Text Tracks"
+  ],
+  "sub_kind": "graphics, audio and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Geolocation API",
+  "aliases": [
+   "Geolocation",
+   "navigator.geolocation",
+   "geolocation"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "common"
+ },
+ {
+  "name": "Gamepad API",
+  "aliases": [
+   "Gamepad",
+   "gamepads"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "common"
+ },
+ {
+  "name": "Web Bluetooth API",
+  "aliases": [
+   "Web Bluetooth",
+   "Bluetooth API",
+   "navigator bluetooth"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "mid"
+ },
+ {
+  "name": "WebUSB API",
+  "aliases": [
+   "WebUSB",
+   "Web USB",
+   "USB API"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "mid"
+ },
+ {
+  "name": "Web Serial API",
+  "aliases": [
+   "Web Serial",
+   "WebSerial",
+   "serial api"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "mid"
+ },
+ {
+  "name": "WebXR Device API",
+  "aliases": [
+   "WebXR",
+   "WebXR API",
+   "XRSession"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "mid"
+ },
+ {
+  "name": "Battery Status API",
+  "aliases": [
+   "Battery API",
+   "getBattery",
+   "BatteryManager"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "mid"
+ },
+ {
+  "name": "Vibration API",
+  "aliases": [
+   "navigator vibrate",
+   "Vibration"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "mid"
+ },
+ {
+  "name": "Device Orientation Events",
+  "aliases": [
+   "DeviceOrientationEvent",
+   "DeviceMotionEvent",
+   "device orientation"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "mid"
+ },
+ {
+  "name": "Web MIDI API",
+  "aliases": [
+   "Web MIDI",
+   "MIDIAccess",
+   "MIDI API"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "mid"
+ },
+ {
+  "name": "WebHID API",
+  "aliases": [
+   "WebHID",
+   "Web HID",
+   "HID API"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "deep"
+ },
+ {
+  "name": "Web NFC API",
+  "aliases": [
+   "Web NFC",
+   "NDEFReader",
+   "NFC API"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "deep"
+ },
+ {
+  "name": "Generic Sensor API",
+  "aliases": [
+   "Sensor APIs",
+   "Accelerometer",
+   "Gyroscope",
+   "sensor api"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "deep"
+ },
+ {
+  "name": "Ambient Light Sensor",
+  "aliases": [
+   "AmbientLightSensor",
+   "ambient light api"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "deep"
+ },
+ {
+  "name": "Compute Pressure API",
+  "aliases": [
+   "PressureObserver",
+   "compute pressure"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "deep"
+ },
+ {
+  "name": "Screen Orientation API",
+  "aliases": [
+   "ScreenOrientation",
+   "screen orientation"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "deep"
+ },
+ {
+  "name": "Barcode Detection API",
+  "aliases": [
+   "BarcodeDetector",
+   "barcode detector"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "deep"
+ },
+ {
+  "name": "EyeDropper API",
+  "aliases": [
+   "EyeDropper",
+   "eye dropper"
+  ],
+  "sub_kind": "device and hardware access",
+  "depth": "deep"
+ },
+ {
+  "name": "Web Crypto API",
+  "aliases": [
+   "SubtleCrypto",
+   "crypto.subtle",
+   "WebCrypto",
+   "web cryptography api"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "common"
+ },
+ {
+  "name": "Web Authentication API",
+  "aliases": [
+   "WebAuthn",
+   "web authn",
+   "passkeys api"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "mid"
+ },
+ {
+  "name": "Credential Management API",
+  "aliases": [
+   "CredentialsContainer",
+   "credential management",
+   "navigator credentials"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "mid"
+ },
+ {
+  "name": "Payment Request API",
+  "aliases": [
+   "PaymentRequest",
+   "payment request"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "mid"
+ },
+ {
+  "name": "Permissions API",
+  "aliases": [
+   "Permissions",
+   "navigator permissions"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "mid"
+ },
+ {
+  "name": "Trusted Types API",
+  "aliases": [
+   "Trusted Types",
+   "TrustedHTML"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "deep"
+ },
+ {
+  "name": "Federated Credential Management API",
+  "aliases": [
+   "FedCM",
+   "FedCM API"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "deep"
+ },
+ {
+  "name": "Digital Credentials API",
+  "aliases": [
+   "digital credentials",
+   "DigitalCredential"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "deep"
+ },
+ {
+  "name": "Secure Payment Confirmation API",
+  "aliases": [
+   "SPC",
+   "secure payment confirmation"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "deep"
+ },
+ {
+  "name": "Payment Handler API",
+  "aliases": [
+   "payment handler",
+   "PaymentRequestEvent"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "deep"
+ },
+ {
+  "name": "HTML Sanitizer API",
+  "aliases": [
+   "Sanitizer API",
+   "Sanitizer"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "deep"
+ },
+ {
+  "name": "Idle Detection API",
+  "aliases": [
+   "IdleDetector",
+   "idle detection"
+  ],
+  "sub_kind": "security, identity and payments",
+  "depth": "deep"
+ },
+ {
+  "name": "Notifications API",
+  "aliases": [
+   "Notification",
+   "web notifications",
+   "notification api"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "common"
+ },
+ {
+  "name": "Fullscreen API",
+  "aliases": [
+   "requestFullscreen",
+   "fullscreen"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "common"
+ },
+ {
+  "name": "Console API",
+  "aliases": [
+   "console",
+   "Console"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "common"
+ },
+ {
+  "name": "Performance API",
+  "aliases": [
+   "Performance",
+   "performance.now",
+   "PerformanceObserver"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "common"
+ },
+ {
+  "name": "Web Locks API",
+  "aliases": [
+   "Web Locks",
+   "LockManager",
+   "navigator locks"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "mid"
+ },
+ {
+  "name": "Page Visibility API",
+  "aliases": [
+   "Page Visibility",
+   "visibilitychange",
+   "document visibility"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "mid"
+ },
+ {
+  "name": "Web Share API",
+  "aliases": [
+   "navigator share",
+   "Web Share",
+   "share api"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "mid"
+ },
+ {
+  "name": "Screen Wake Lock API",
+  "aliases": [
+   "Wake Lock API",
+   "WakeLock",
+   "wake lock"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "mid"
+ },
+ {
+  "name": "Resource Timing API",
+  "aliases": [
+   "PerformanceResourceTiming",
+   "resource timing"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ },
+ {
+  "name": "Navigation Timing API",
+  "aliases": [
+   "PerformanceNavigationTiming",
+   "navigation timing"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ },
+ {
+  "name": "User Timing API",
+  "aliases": [
+   "performance.mark",
+   "performance.measure",
+   "user timing"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ },
+ {
+  "name": "Long Tasks API",
+  "aliases": [
+   "PerformanceLongTaskTiming",
+   "long tasks"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ },
+ {
+  "name": "Badging API",
+  "aliases": [
+   "setAppBadge",
+   "badging"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ },
+ {
+  "name": "Window Management API",
+  "aliases": [
+   "getScreenDetails",
+   "multi-screen window placement"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ },
+ {
+  "name": "Keyboard API",
+  "aliases": [
+   "Keyboard Lock",
+   "navigator keyboard",
+   "keyboard map"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ },
+ {
+  "name": "Visual Viewport API",
+  "aliases": [
+   "VisualViewport",
+   "visual viewport"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ },
+ {
+  "name": "Prioritized Task Scheduling API",
+  "aliases": [
+   "Scheduler API",
+   "scheduler.postTask",
+   "task scheduling"
+  ],
+  "sub_kind": "platform and performance",
+  "depth": "deep"
+ }
+]

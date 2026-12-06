@@ -1,0 +1,268 @@
+{
+ "archive-file-format": [
+  {
+   "name": "ZIP",
+   "aliases": [
+    "PKZIP",
+    "Info-ZIP",
+    "zipx"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tar",
+   "aliases": [
+    "tape archive",
+    "tarball",
+    "bsdtar",
+    "gtar",
+    "Tape Archive",
+    "tar archive"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RAR",
+   "aliases": [
+    "WinRAR",
+    "RAR5",
+    "rar5",
+    "WinRAR archive"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "7z",
+   "aliases": [
+    "7zip",
+    "7-Zip",
+    "p7zip",
+    "7-Zip format"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tar.gz",
+   "aliases": [
+    "tgz",
+    "tar.gzip"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tar.bz2",
+   "aliases": [
+    "tbz2",
+    "tar.bzip2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "tar.xz",
+   "aliases": [
+    "txz"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "cpio",
+   "aliases": [
+    "gcpio",
+    "bsdcpio"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ar",
+   "aliases": [
+    "Unix ar",
+    "ar archive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CAB",
+   "aliases": [
+    "Cabinet",
+    "cabinet file",
+    "InstallShield CAB",
+    "Microsoft Cabinet"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "StuffIt",
+   "aliases": [
+    "SIT",
+    "StuffIt archive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LHA",
+   "aliases": [
+    "LZH",
+    "lharc",
+    "LHarc"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "JAR",
+   "aliases": [
+    "Java Archive"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "deb",
+   "aliases": [
+    "Debian package"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ARJ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "shar",
+   "aliases": [
+    "shell archive",
+    "sharutils"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "pax",
+   "aliases": [
+    "extended tar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ZOO",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ARC",
+   "aliases": [
+    "SEA ARC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WAR",
+   "aliases": [
+    "Web Archive",
+    "web application archive",
+    "Web Application Archive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ACE",
+   "aliases": [
+    "unace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WIM",
+   "aliases": [
+    "Windows Imaging Format",
+    "wimlib",
+    "Windows Image"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "xar",
+   "aliases": [
+    "eXtensible ARchive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WARC",
+   "aliases": [
+    "Web ARChive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EAR",
+   "aliases": [
+    "Enterprise Archive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PHAR",
+   "aliases": [
+    "PHP Archive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LBR",
+   "aliases": [
+    "CP/M library"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "makeself",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LZX",
+   "aliases": [
+    "unlzx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALZ",
+   "aliases": [
+    "ALZip",
+    "unalz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HA",
+   "aliases": [
+    "ha archiver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DAR",
+   "aliases": [
+    "Disk ARchive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "B1",
+   "aliases": [
+    "B1 archive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZPAQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ustar",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

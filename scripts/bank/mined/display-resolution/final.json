@@ -1,0 +1,565 @@
+{
+ "display-resolution": [
+  {
+   "name": "VGA",
+   "aliases": [
+    "Video Graphics Array",
+    "standard vga"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "1080p",
+   "aliases": [
+    "Full HD",
+    "FHD",
+    "1920x1080p"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "720p",
+   "aliases": [
+    "HD Ready",
+    "High-definition television",
+    "HD",
+    "High Definition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "4K",
+   "aliases": [
+    "4K UHD",
+    "UHD",
+    "Ultra HD",
+    "2160p",
+    "Ultra-high-definition television"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SVGA",
+   "aliases": [
+    "Super VGA",
+    "Super Video Graphics Array"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "XGA",
+   "aliases": [
+    "Extended Graphics Array"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "1440p",
+   "aliases": [
+    "QHD",
+    "WQHD",
+    "Quad HD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CGA",
+   "aliases": [
+    "Color Graphics Adapter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WUXGA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SXGA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "8K",
+   "aliases": [
+    "8K UHD",
+    "4320p"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "1080i",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "480p",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "480i",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WXGA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "QVGA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EGA",
+   "aliases": [
+    "Enhanced Graphics Adapter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UXGA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hercules",
+   "aliases": [
+    "Hercules Graphics Card"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5K",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "576i",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "576p",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QXGA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WSXGA+",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SXGA+",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WXGA+",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XGA+",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WVGA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WSVGA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HD+",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QHD+",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DCI 4K",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DCI 2K",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "16K",
+   "aliases": [
+    "16K resolution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WSXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WQXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WQXGA+",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QUXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WQUXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QSXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QSXGA+",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WQSXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QWXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FWXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TXGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MCGA",
+   "aliases": [
+    "Multi-Color Graphics Array"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 8514/A",
+   "aliases": [
+    "8514/A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Extended Video Graphics Array",
+   "aliases": [
+    "EVGA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QQVGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HQVGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WQVGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HVGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FWVGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DVGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuadVGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UWFHD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UWQHD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DFHD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DQHD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DUHD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3K",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mode 13h",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Mode X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Tandy Graphics Adapter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plantronics Colorplus",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "VGA",
+    "b": "SVGA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "XGA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VGA",
+    "b": "Extended Video Graphics Array",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "1080p",
+    "b": "1080i",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "1080p",
+    "b": "HD+",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "720p",
+    "b": "4K",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "720p",
+    "b": "HD+",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "4K",
+    "b": "HD+",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "4K",
+    "b": "DCI 4K",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SVGA",
+    "b": "Extended Video Graphics Array",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XGA",
+    "b": "EGA",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XGA",
+    "b": "XGA+",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "XGA",
+    "b": "Extended Video Graphics Array",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "1440p",
+    "b": "HD+",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "1440p",
+    "b": "QHD+",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CGA",
+    "b": "EGA",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CGA",
+    "b": "MCGA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CGA",
+    "b": "Tandy Graphics Adapter",
+    "score": 1.41,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SXGA",
+    "b": "SXGA+",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WXGA",
+    "b": "WXGA+",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "EGA",
+    "b": "Extended Video Graphics Array",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "EGA",
+    "b": "Tandy Graphics Adapter",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WSXGA+",
+    "b": "WSXGA",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WQXGA",
+    "b": "WQXGA+",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "QSXGA",
+    "b": "QSXGA+",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "display-resolution": [
+   "resolution",
+   "display",
+   "graphics",
+   "video mode"
+  ]
+ }
+}

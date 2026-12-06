@@ -1,0 +1,105 @@
+[
+ {
+  "name": "vsafe",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "dfsdiag",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "pktmon",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mountvol",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "bdehdcfg",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "diskshadow",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "wdsutil",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "cacls",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ntbackup",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pathping",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sfc",
+  "aliases": [
+   "System File Checker",
+   "scannow"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "tscon",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ftp",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "rpcping",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "fastopen",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "dcdiag",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "manage-bde",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "lpq",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "fondue",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "bootcfg",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": "compress/lzw",
+  "why": "cautionary: Unisys's LZW patent and its demand for GIF license fees around the end of 1994 led directly to the creation of PNG."
+ },
+ "womm": [],
+ "womm_none": "the sceptic dropped every proposed pick (below)",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "crypto/des",
+    "why": "cautionary: In 1998 the EFF's purpose-built machine Deep Crack recovered a DES key in 56 hours, showing that DES's 56-bit key was too short to be secure."
+   },
+   {
+    "name": "crypto/rc4",
+    "why": "other: RC4 was designed by Ron Rivest in 1987 as an RSA Security trade secret, and its source was anonymously posted to the Cypherpunks mailing list in 1994."
+   }
+  ],
+  "womm": [
+   {
+    "name": "plugin",
+    "kind": "insider",
+    "why": "Go developers know it for its many caveats (Linux-only in practice, exact toolchain match required), but few would type it just to show off."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "compress/lzw is an importable package listed on pkg.go.dev/std; it implements Lempel-Ziv-Welch compression and is used by image/gif.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "LZW was patented (Welch, US 4,558,302, assigned to Unisys), and Unisys's announcement around the end of 1994 that it would charge license fees for GIF software caused a backlash that directly prompted the creation of the PNG format.",
+   "why": "The strongest case against it is that the story belongs to the LZW algorithm rather than to the Go package, and that Go programmers may know it from image/gif. Still, players naming Go packages reach for fmt, net/http, encoding/json or compress/gzip, not lzw. Once revealed, the GIF patent war is a story the field widely retells. It is a member, rare, and has a real story, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "compress/lzw",
+    "member": true,
+    "member_why": "A standard-library package implementing LZW compression, listed on pkg.go.dev/std.",
+    "kind": "cautionary",
+    "famous_for": "Unisys's LZW patent and its demand for GIF license fees around the end of 1994 led directly to the creation of PNG.",
+    "why": "It sits in the shadow of compress/gzip and compress/flate, and almost nobody types it."
+   },
+   {
+    "name": "crypto/des",
+    "member": true,
+    "member_why": "A standard-library package implementing DES and Triple DES, listed on pkg.go.dev/std.",
+    "kind": "cautionary",
+    "famous_for": "In 1998 the EFF's purpose-built machine Deep Crack recovered a DES key in 56 hours, showing that DES's 56-bit key was too short to be secure.",
+    "why": "It is a legacy cipher package; players naming crypto packages reach for crypto/tls, crypto/sha256 or crypto/rand first."
+   },
+   {
+    "name": "crypto/rc4",
+    "member": true,
+    "member_why": "A standard-library package implementing the RC4 stream cipher, listed on pkg.go.dev/std.",
+    "kind": "other",
+    "famous_for": "RC4 was designed by Ron Rivest in 1987 as an RSA Security trade secret, and its source was anonymously posted to the Cypherpunks mailing list in 1994.",
+    "why": "It is a broken legacy cipher that Go's own documentation warns against using, so few players think of it as a Go package."
+   }
+  ],
+  "recommended": "compress/lzw",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "container/ring",
+   "kind": "insider",
+   "why": "Go developers joke that it is the container package nobody uses, so naming it shows you know the library past container/list and heap.",
+   "sceptic": "Strongest case: it is an obscure, mid-depth package that few players would type sincerely or on purpose, and although Go folk do occasionally tease that container/ring and container/list go unused, that is a minor aside rather than a widely recognised in-joke or shibboleth, so it has no reputation I can name as THE clever answer; dropped."
+  }
+ ]
+}

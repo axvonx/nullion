@@ -1,0 +1,52 @@
+{
+ "bitflip": {
+  "name": "QOA",
+  "why": "feat: QOA, created in 2023 by QOI author Dominic Szablewski, fits a complete lossy audio codec into a roughly 400-line single-header C implementation."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: Speex, ATRAC, aptX, Monkey's Audio and Musepack are sincere answers for tech-literate players or merely expert favourites, and none has a named in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "TSAC",
+    "why": "other: TSAC is a neural, very-low-bitrate audio codec released in 2024 by Fabrice Bellard, creator of FFmpeg and QEMU."
+   },
+   {
+    "name": "DFPWM",
+    "why": "oddity: DFPWM is a 1-bit-per-sample audio codec best known for playing sound on in-game computers and tapes in Minecraft mods such as ComputerCraft and Computronics."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "QOA (Quite OK Audio), released in 2023 by Dominic Szablewski as the audio sibling of his QOI image format, is a fast lossy codec whose single-header C reference implementation is only about 400 lines.",
+   "why": "Case against: it is a young hobbyist codec, and 'it is small' could be read as mere minimalism rather than a story. Its rarity is not in doubt, since almost no player would type it over MP3 or FLAC. The tiny-codec feat and its link to QOI are well known among developers, so it is recognisable once revealed and passes, if narrowly."
+  },
+  "contenders": [
+   {
+    "name": "QOA",
+    "kind": "feat",
+    "famous_for": "QOA, created in 2023 by QOI author Dominic Szablewski, fits a complete lossy audio codec into a roughly 400-line single-header C implementation.",
+    "why": "It is a recent niche format that players reaching for mainstream codecs never type."
+   },
+   {
+    "name": "TSAC",
+    "kind": "other",
+    "famous_for": "TSAC is a neural, very-low-bitrate audio codec released in 2024 by Fabrice Bellard, creator of FFmpeg and QEMU.",
+    "why": "It is an experimental codec distributed only from Bellard's site, and almost nobody knows it as an audio format."
+   },
+   {
+    "name": "DFPWM",
+    "kind": "oddity",
+    "famous_for": "DFPWM is a 1-bit-per-sample audio codec best known for playing sound on in-game computers and tapes in Minecraft mods such as ComputerCraft and Computronics.",
+    "why": "It exists outside mainstream audio tooling, so only modding enthusiasts would think of it."
+   }
+  ],
+  "recommended": "QOA",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

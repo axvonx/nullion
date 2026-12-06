@@ -1,0 +1,2110 @@
+{
+ "MOV": {
+  "score": 4.5,
+  "confidence": 0.48
+ },
+ "LDR": {
+  "score": 3.16,
+  "confidence": 0.68
+ },
+ "CMP": {
+  "score": 3.18,
+  "confidence": 0.67
+ },
+ "AND": {
+  "score": 3.6,
+  "confidence": 0.43
+ },
+ "ADD": {
+  "score": 4.64,
+  "confidence": 0.45
+ },
+ "B": {
+  "score": 3.33,
+  "confidence": 0.56
+ },
+ "SUB": {
+  "score": 3.63,
+  "confidence": 0.46
+ },
+ "STR": {
+  "score": 2.64,
+  "confidence": 0.66
+ },
+ "BL": {
+  "score": 2.45,
+  "confidence": 0.59
+ },
+ "PUSH": {
+  "score": 3.06,
+  "confidence": 0.26
+ },
+ "POP": {
+  "score": 2.58,
+  "confidence": 0.12
+ },
+ "NOP": {
+  "score": 3.29,
+  "confidence": 0.34
+ },
+ "RET": {
+  "score": 2.76,
+  "confidence": 0.07
+ },
+ "MUL": {
+  "score": 3.16,
+  "confidence": 0.6
+ },
+ "ORR": {
+  "score": 2.26,
+  "confidence": 0.56
+ },
+ "EOR": {
+  "score": 2.15,
+  "confidence": 0.58
+ },
+ "BIC": {
+  "score": 1.42,
+  "confidence": 0.64
+ },
+ "LSL": {
+  "score": 2.77,
+  "confidence": 0.69
+ },
+ "LSR": {
+  "score": 2.41,
+  "confidence": 0.58
+ },
+ "ASR": {
+  "score": 2.02,
+  "confidence": 0.46
+ },
+ "ROR": {
+  "score": 2.57,
+  "confidence": 0.6
+ },
+ "CBZ": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "CBNZ": {
+  "score": 1.48,
+  "confidence": 0.65
+ },
+ "ADR": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "ADRP": {
+  "score": 1.4,
+  "confidence": 0.66
+ },
+ "CSEL": {
+  "score": 1.19,
+  "confidence": 0.68
+ },
+ "BX": {
+  "score": 1.86,
+  "confidence": 0.49
+ },
+ "BLX": {
+  "score": 1.66,
+  "confidence": 0.59
+ },
+ "BLR": {
+  "score": 1.46,
+  "confidence": 0.64
+ },
+ "BR": {
+  "score": 2.16,
+  "confidence": 0.34
+ },
+ "LDRB": {
+  "score": 2.21,
+  "confidence": 0.53
+ },
+ "STRB": {
+  "score": 2.36,
+  "confidence": 0.6
+ },
+ "LDRH": {
+  "score": 2.03,
+  "confidence": 0.48
+ },
+ "STRH": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "MVN": {
+  "score": 1.8,
+  "confidence": 0.52
+ },
+ "TST": {
+  "score": 2.18,
+  "confidence": 0.61
+ },
+ "SVC": {
+  "score": 2.11,
+  "confidence": 0.52
+ },
+ "LDM": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ "STM": {
+  "score": 1.79,
+  "confidence": 0.53
+ },
+ "SDIV": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "UDIV": {
+  "score": 1.31,
+  "confidence": 0.66
+ },
+ "MLA": {
+  "score": 1.64,
+  "confidence": 0.58
+ },
+ "RSB": {
+  "score": 1.64,
+  "confidence": 0.58
+ },
+ "ADC": {
+  "score": 2.49,
+  "confidence": 0.58
+ },
+ "SBC": {
+  "score": 2.13,
+  "confidence": 0.56
+ },
+ "NEG": {
+  "score": 2.07,
+  "confidence": 0.44
+ },
+ "SXTB": {
+  "score": 1.04,
+  "confidence": 0.68
+ },
+ "UXTB": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "FADD": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ "FSUB": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "FMUL": {
+  "score": 1.08,
+  "confidence": 0.6
+ },
+ "FDIV": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "FMOV": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "MOVZ": {
+  "score": 1.75,
+  "confidence": 0.53
+ },
+ "MOVK": {
+  "score": 2.25,
+  "confidence": 0.57
+ },
+ "MOVN": {
+  "score": 1.99,
+  "confidence": 0.45
+ },
+ "MOVT": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "LDP": {
+  "score": 1.78,
+  "confidence": 0.56
+ },
+ "STP": {
+  "score": 1.93,
+  "confidence": 0.63
+ },
+ "TEQ": {
+  "score": 1.64,
+  "confidence": 0.57
+ },
+ "CMN": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "MRS": {
+  "score": 1.87,
+  "confidence": 0.48
+ },
+ "ABS": {
+  "score": 2.19,
+  "confidence": 0.28
+ },
+ "MLS": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "FSQRT": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "MOVW": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "BKPT": {
+  "score": 1.86,
+  "confidence": 0.52
+ },
+ "WFI": {
+  "score": 1.53,
+  "confidence": 0.58
+ },
+ "WFE": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "YIELD": {
+  "score": 1.46,
+  "confidence": 0.48
+ },
+ "MSR": {
+  "score": 1.64,
+  "confidence": 0.57
+ },
+ "DMB": {
+  "score": 1.36,
+  "confidence": 0.6
+ },
+ "DSB": {
+  "score": 1.24,
+  "confidence": 0.58
+ },
+ "ISB": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "VMOV": {
+  "score": 1.44,
+  "confidence": 0.65
+ },
+ "VLDR": {
+  "score": 1.23,
+  "confidence": 0.62
+ },
+ "VSTR": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "VMRS": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "VMSR": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "AESD": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "AESE": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "BFI": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "BRK": {
+  "score": 1.96,
+  "confidence": 0.4
+ },
+ "CLREX": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "CLS": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "CLZ": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "CSET": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "CSINC": {
+  "score": 0.77,
+  "confidence": 0.69
+ },
+ "CSINV": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "CSNEG": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "DUP": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "ERET": {
+  "score": 1.42,
+  "confidence": 0.57
+ },
+ "FABS": {
+  "score": 1.19,
+  "confidence": 0.59
+ },
+ "FCMP": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "FCVT": {
+  "score": 1.03,
+  "confidence": 0.66
+ },
+ "FCVTZS": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "FCVTZU": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "FMAX": {
+  "score": 1.0,
+  "confidence": 0.52
+ },
+ "FMIN": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "FNEG": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "HLT": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "LD1": {
+  "score": 1.3,
+  "confidence": 0.57
+ },
+ "LDAR": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "LDAXR": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "LDRSB": {
+  "score": 1.48,
+  "confidence": 0.6
+ },
+ "LDRSH": {
+  "score": 1.53,
+  "confidence": 0.62
+ },
+ "LDRSW": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "LDUR": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "LDXR": {
+  "score": 1.37,
+  "confidence": 0.64
+ },
+ "MADD": {
+  "score": 1.37,
+  "confidence": 0.57
+ },
+ "MOVI": {
+  "score": 2.43,
+  "confidence": 0.19
+ },
+ "MSUB": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "PRFM": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "RBIT": {
+  "score": 1.3,
+  "confidence": 0.68
+ },
+ "SCVTF": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SMC": {
+  "score": 1.12,
+  "confidence": 0.6
+ },
+ "SMLAL": {
+  "score": 0.72,
+  "confidence": 0.63
+ },
+ "SMULH": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "SMULL": {
+  "score": 0.8,
+  "confidence": 0.71
+ },
+ "ST1": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "STLR": {
+  "score": 1.0,
+  "confidence": 0.63
+ },
+ "STLXR": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "STUR": {
+  "score": 1.65,
+  "confidence": 0.57
+ },
+ "STXR": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "SXTH": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "SXTW": {
+  "score": 0.99,
+  "confidence": 0.68
+ },
+ "SYS": {
+  "score": 1.4,
+  "confidence": 0.58
+ },
+ "UCVTF": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "UMLAL": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "UMULH": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "UMULL": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "UXTH": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "LDRD": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "LDREX": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "PLD": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "STRD": {
+  "score": 1.66,
+  "confidence": 0.57
+ },
+ "STREX": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "SWP": {
+  "score": 1.46,
+  "confidence": 0.61
+ },
+ "SEV": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "SEVL": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "ADDHN": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "ADDP": {
+  "score": 2.01,
+  "confidence": 0.35
+ },
+ "ADDV": {
+  "score": 1.02,
+  "confidence": 0.64
+ },
+ "AESIMC": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "AESMC": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "AT": {
+  "score": 0.9,
+  "confidence": 0.53
+ },
+ "BFC": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "BFM": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "BFXIL": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "BIF": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "BIT": {
+  "score": 1.5,
+  "confidence": 0.48
+ },
+ "BSL": {
+  "score": 1.23,
+  "confidence": 0.39
+ },
+ "CCMN": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "CCMP": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "CINC": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "CINV": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "CMEQ": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "CMGE": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "CMGT": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "CMHI": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "CMHS": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "CMLE": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "CMLT": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "CMTST": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CNEG": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "CNT": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "CRC32B": {
+  "score": 0.96,
+  "confidence": 0.69
+ },
+ "CRC32H": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "CRC32W": {
+  "score": 0.91,
+  "confidence": 0.69
+ },
+ "CRC32X": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "CRC32CB": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "CRC32CH": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "CRC32CW": {
+  "score": 0.82,
+  "confidence": 0.69
+ },
+ "CRC32CX": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "CSETM": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "DBG": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "DC": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "DCPS1": {
+  "score": 0.29,
+  "confidence": 0.85
+ },
+ "DCPS2": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "DCPS3": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DRPS": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "EON": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "EXT": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "EXTR": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "FABD": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "FACGE": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "FACGT": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ "FADDP": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "FCCMP": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "FCCMPE": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "FCMEQ": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "FCMGE": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "FCMGT": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "FCMLE": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "FCMLT": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "FCMPE": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "FCSEL": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "FCVTAS": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "FCVTAU": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "FCVTL": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "FCVTMS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "FCVTMU": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "FCVTN": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "FCVTNS": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "FCVTNU": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "FCVTPS": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "FCVTPU": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "FCVTXN": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "FMADD": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "FMAXNM": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "FMAXNMP": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "FMAXNMV": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "FMAXP": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "FMAXV": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "FMINNM": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "FMINNMP": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "FMINNMV": {
+  "score": 0.17,
+  "confidence": 0.91
+ },
+ "FMINP": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "FMINV": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "FMLA": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "FMLS": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "FMSUB": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "FMULX": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "FNMADD": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "FNMSUB": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "FNMUL": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "FRECPE": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "FRECPS": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "FRECPX": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "FRINTA": {
+  "score": 0.51,
+  "confidence": 0.78
+ },
+ "FRINTI": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "FRINTM": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "FRINTN": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "FRINTP": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "FRINTX": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "FRINTZ": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "FRSQRTE": {
+  "score": 0.59,
+  "confidence": 0.74
+ },
+ "FRSQRTS": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "HINT": {
+  "score": 1.65,
+  "confidence": 0.48
+ },
+ "HVC": {
+  "score": 1.03,
+  "confidence": 0.64
+ },
+ "IC": {
+  "score": 1.18,
+  "confidence": 0.41
+ },
+ "INS": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "LD1R": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "LD2": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "LD2R": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "LD3": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "LD3R": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "LD4": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "LD4R": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "LDARB": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "LDARH": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "LDAXP": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "LDAXRB": {
+  "score": 0.32,
+  "confidence": 0.88
+ },
+ "LDAXRH": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "LDNP": {
+  "score": 1.08,
+  "confidence": 0.64
+ },
+ "LDPSW": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "LDTR": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "LDTRB": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "LDTRH": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "LDTRSB": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "LDTRSH": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "LDTRSW": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "LDURB": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "LDURH": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "LDURSB": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "LDURSH": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "LDURSW": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "LDXP": {
+  "score": 1.06,
+  "confidence": 0.64
+ },
+ "LDXRB": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "LDXRH": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "LSLV": {
+  "score": 1.18,
+  "confidence": 0.4
+ },
+ "LSRV": {
+  "score": 1.33,
+  "confidence": 0.34
+ },
+ "ASRV": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "RORV": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "MNEG": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "MVNI": {
+  "score": 1.28,
+  "confidence": 0.64
+ },
+ "NGC": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "NOT": {
+  "score": 2.0,
+  "confidence": 0.31
+ },
+ "ORN": {
+  "score": 1.79,
+  "confidence": 0.46
+ },
+ "PMUL": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "PMULL": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "PRFUM": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "RADDHN": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "REV": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "REV16": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "REV32": {
+  "score": 0.87,
+  "confidence": 0.69
+ },
+ "REV64": {
+  "score": 0.92,
+  "confidence": 0.7
+ },
+ "RSHRN": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "RSUBHN": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "SABA": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "SABAL": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "SABD": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "SABDL": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "SADALP": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "SADDL": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SADDLP": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SADDLV": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SADDW": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "SBFIZ": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "SBFM": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "SBFX": {
+  "score": 0.67,
+  "confidence": 0.65
+ },
+ "SHA1C": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "SHA1H": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "SHA1M": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SHA1P": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "SHA1SU0": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "SHA1SU1": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "SHA256H": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "SHA256H2": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "SHA256SU0": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "SHA256SU1": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "SHADD": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "SHL": {
+  "score": 2.3,
+  "confidence": 0.22
+ },
+ "SHLL": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "SHRN": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "SHSUB": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "SLI": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "SMADDL": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "SMAX": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "SMAXP": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "SMAXV": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "SMIN": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "SMINP": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "SMINV": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "SMLSL": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SMNEGL": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "SMOV": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "SMSUBL": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "SQABS": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "SQADD": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SQDMLAL": {
+  "score": 0.25,
+  "confidence": 0.87
+ },
+ "SQDMLSL": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "SQDMULH": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "SQDMULL": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "SQNEG": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "SQRDMULH": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "SQRSHL": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "SQRSHRN": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "SQRSHRUN": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "SQSHL": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "SQSHLU": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "SQSHRN": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "SQSHRUN": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "SQSUB": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "SQXTN": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "SQXTUN": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "SRHADD": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "SRI": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "SRSHL": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "SRSHR": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "SRSRA": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "SSHL": {
+  "score": 1.49,
+  "confidence": 0.26
+ },
+ "SSHLL": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SSHR": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "SSRA": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "SSUBL": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "SSUBW": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "ST2": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "ST3": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "ST4": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "STLRB": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "STLRH": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "STLXP": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "STLXRB": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "STLXRH": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "STNP": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "STTR": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "STTRB": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "STTRH": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "STURB": {
+  "score": 1.19,
+  "confidence": 0.63
+ },
+ "STURH": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "STXP": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "STXRB": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "STXRH": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "SUBHN": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "SUQADD": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "SXTL": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "SYSL": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "TBL": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "TBNZ": {
+  "score": 1.02,
+  "confidence": 0.73
+ },
+ "TBX": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "TBZ": {
+  "score": 1.23,
+  "confidence": 0.69
+ },
+ "TLBI": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "TRN1": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "TRN2": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "UABA": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "UABAL": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "UABD": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "UABDL": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "UADALP": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "UADDL": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "UADDLP": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "UADDLV": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "UADDW": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "UBFIZ": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "UBFM": {
+  "score": 1.03,
+  "confidence": 0.69
+ },
+ "UBFX": {
+  "score": 0.76,
+  "confidence": 0.69
+ },
+ "UHADD": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "UHSUB": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "UMADDL": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "UMAX": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "UMAXP": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "UMAXV": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "UMIN": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "UMINP": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "UMINV": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "UMLSL": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "UMNEGL": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "UMOV": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "UMSUBL": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "UQADD": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "UQRSHL": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "UQRSHRN": {
+  "score": 0.22,
+  "confidence": 0.88
+ },
+ "UQSHL": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "UQSHRN": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "UQSUB": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "UQXTN": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "URECPE": {
+  "score": 0.36,
+  "confidence": 0.86
+ },
+ "URHADD": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "URSHL": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "URSHR": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "URSQRTE": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "URSRA": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "USHL": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "USHLL": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "USHR": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "USQADD": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "USRA": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "USUBL": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "USUBW": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "UXTL": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "UZP1": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "UZP2": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "XTN": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "ZIP1": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "ZIP2": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "LDRBT": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "LDREXB": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "LDREXD": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "LDREXH": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "LDRHT": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "LDRSBT": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "LDRSHT": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "LDRT": {
+  "score": 1.15,
+  "confidence": 0.62
+ },
+ "PKHBT": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "PKHTB": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "PLI": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "QADD": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "QADD16": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "QADD8": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "QASX": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "QDADD": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "QDSUB": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "QSAX": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "QSUB": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "QSUB16": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "QSUB8": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "REVSH": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "RRX": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "RSC": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "SADD16": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SADD8": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "SASX": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "SEL": {
+  "score": 1.11,
+  "confidence": 0.66
+ },
+ "SETEND": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "SHADD16": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SHADD8": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "SHASX": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SHSAX": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "SHSUB16": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "SHSUB8": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "SMLABB": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "SMLAD": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "SMLALBB": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "SMLALD": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "SMLAWB": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "SMLSD": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "SMLSLD": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "SMMLA": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "SMMLS": {
+  "score": 0.28,
+  "confidence": 0.85
+ },
+ "SMMUL": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "SMUAD": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "SMULBB": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "SMULWB": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "SMUSD": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "SSAT": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "SSAT16": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "SSAX": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "SSUB16": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "SSUB8": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "STRBT": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "STREXB": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "STREXD": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "STREXH": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "STRHT": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "STRT": {
+  "score": 1.45,
+  "confidence": 0.25
+ },
+ "SXTAB": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "SXTAB16": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "SXTAH": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "SXTB16": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "UADD16": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "UADD8": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "UASX": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "UHADD16": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "UHADD8": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "UHASX": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "UHSAX": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "UHSUB16": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "UHSUB8": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "UMAAL": {
+  "score": 0.25,
+  "confidence": 0.9
+ },
+ "UQADD16": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "UQADD8": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "UQASX": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "UQSAX": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "UQSUB16": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "UQSUB8": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "USAD8": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "USADA8": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "USAT": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "USAT16": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "USAX": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "USUB16": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "USUB8": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "UXTAB": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "UXTAB16": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "UXTAH": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "UXTB16": {
+  "score": 0.46,
+  "confidence": 0.77
+ }
+}

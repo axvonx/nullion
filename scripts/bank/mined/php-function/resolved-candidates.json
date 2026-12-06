@@ -1,0 +1,17 @@
+{
+ "php-function": [
+  {
+   "name": "diskfreespace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented alias of disk_free_space"
+  },
+  {
+   "name": "stream_notification_callback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Callback prototype page, not real function"
+  }
+ ]
+}

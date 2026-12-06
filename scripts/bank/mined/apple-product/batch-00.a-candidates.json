@@ -1,0 +1,621 @@
+{
+ "apple-product": [
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Early iPhone systems-on-chip (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPad",
+   "aliases": [
+    "Apple iPad"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IPad (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPod",
+   "aliases": [
+    "Apple iPod"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IPod (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Watch",
+   "aliases": [
+    "Apple Watch Series"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple Watch (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AirPods",
+   "aliases": [
+    "Air Pods"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AirPods (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPad mini",
+   "aliases": [
+    "iPad Mini"
+   ],
+   "judge": "npe",
+   "evidence": "IPad Mini (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPad Air",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPad Air (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPad Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPad Pro (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPod Classic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPod Classic (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPod nano",
+   "aliases": [
+    "iPod Nano"
+   ],
+   "judge": "npe",
+   "evidence": "IPod Nano (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPod shuffle",
+   "aliases": [
+    "iPod Shuffle"
+   ],
+   "judge": "npe",
+   "evidence": "IPod Shuffle (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPod touch",
+   "aliases": [
+    "iPod Touch"
+   ],
+   "judge": "npe",
+   "evidence": "IPod Touch (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPod mini",
+   "aliases": [
+    "iPod Mini"
+   ],
+   "judge": "leak",
+   "evidence": "IPod Mini (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPhone SE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone SE (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPhone X",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone X (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone Air (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPhone 3G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 3G (Wikipedia Category:Discontinued Apple Inc. products (article titles))"
+  },
+  {
+   "name": "Apple Watch SE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple Watch SE (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Watch Ultra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple Watch Ultra (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AirPods Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AirPods Pro (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AirPods Max",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AirPods Max (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "EarPods",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EarPods (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV box"
+   ],
+   "judge": "npe",
+   "evidence": "Apple TV (device) (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HomePod (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "HomePod mini",
+   "aliases": [
+    "HomePod Mini"
+   ],
+   "judge": "leak",
+   "evidence": "HomePod Mini (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Vision Pro",
+   "aliases": [
+    "Vision Pro"
+   ],
+   "judge": "npe",
+   "evidence": "Apple Vision Pro (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Pencil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple Pencil (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AirTag",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AirTag (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AirPower",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AirPower (Apple) (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "MagSafe charger",
+   "aliases": [
+    "MagSafe"
+   ],
+   "judge": "leak",
+   "evidence": "MagSafe (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Magic Mouse",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Magic Keyboard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Magic Trackpad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Magic Trackpad (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Smart Keyboard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Apple Remote",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Remote (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Siri Remote",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Siri Remote (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iPod Hi-Fi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "AirPort",
+   "aliases": [
+    "AirPort Base Station"
+   ],
+   "judge": "leak",
+   "evidence": "AirPort (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AirPort Express",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AirPort Express (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AirPort Extreme",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AirPort Extreme (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AirPort Time Capsule",
+   "aliases": [
+    "Time Capsule"
+   ],
+   "judge": "leak",
+   "evidence": "AirPort Time Capsule (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "Apple 1"
+   ],
+   "judge": "leak",
+   "evidence": "Apple I (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [
+    "Apple 2",
+    "Apple ][",
+    "Apple II (original)"
+   ],
+   "judge": "leak",
+   "evidence": "AirPower (Apple) (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple II Plus",
+   "aliases": [
+    "Apple II+"
+   ],
+   "judge": "race",
+   "evidence": "Apple II (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple IIe",
+   "aliases": [
+    "Apple 2e"
+   ],
+   "judge": "race",
+   "evidence": "Apple IIe (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple IIc",
+   "aliases": [
+    "Apple 2c"
+   ],
+   "judge": "race",
+   "evidence": "Apple IIc (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple IIc Plus",
+   "aliases": [
+    "Apple IIc+"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple IIc (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple IIGS",
+   "aliases": [
+    "Apple IIgs",
+    "Apple 2GS"
+   ],
+   "judge": "race",
+   "evidence": "Apple IIGS (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple IIe Card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple IIe Card (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple III",
+   "aliases": [
+    "Apple 3"
+   ],
+   "judge": "race",
+   "evidence": "Apple III (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Lisa",
+   "aliases": [
+    "Apple Lisa"
+   ],
+   "judge": "race",
+   "evidence": "lisa (mamedev/mame/src/mame/apple (file names))"
+  },
+  {
+   "name": "Newton MessagePad",
+   "aliases": [
+    "Newton",
+    "Apple Newton",
+    "MessagePad"
+   ],
+   "judge": "leak",
+   "evidence": "newton (mamedev/mame/src/mame/apple (file names))"
+  },
+  {
+   "name": "eMate 300",
+   "aliases": [
+    "eMate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EMate 300 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Pippin",
+   "aliases": [
+    "Apple Pippin",
+    "Pippin Atmark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pippin (mamedev/mame/src/mame/apple (file names))"
+  },
+  {
+   "name": "QuickTake",
+   "aliases": [
+    "Apple QuickTake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple QuickTake (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "iSight",
+   "aliases": [
+    "Apple iSight"
+   ],
+   "judge": "race",
+   "evidence": "ISight (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Interactive Television Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Interactive Television Box (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Network Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Network Server (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "LaserWriter",
+   "aliases": [
+    "Apple LaserWriter"
+   ],
+   "judge": "race",
+   "evidence": "Color LaserWriter (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Color LaserWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Color LaserWriter (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "ImageWriter",
+   "aliases": [
+    "Apple ImageWriter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ImageWriter (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "StyleWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StyleWriter (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Silentype",
+   "aliases": [
+    "Silentype"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Silentype (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Daisy Wheel Printer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Daisy Wheel Printer (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Dot Matrix Printer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Dot Matrix Printer (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple 410 Color Plotter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple 410 Color Plotter (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Disk II",
+   "aliases": [
+    "Apple Disk II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Disk II (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple ProFile",
+   "aliases": [
+    "ProFile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple ProFile (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Hard Disk 20",
+   "aliases": [
+    "Hard Disk 20SC",
+    "Apple Hard Disk 20"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hard Disk 20SC (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Tape Backup 40SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Tape Backup 40SC (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "AppleCD",
+   "aliases": [
+    "AppleCD SC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AppleCD (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "PowerCD",
+   "aliases": [
+    "Apple PowerCD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PowerCD (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple FileWare",
+   "aliases": [
+    "FileWare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple FileWare (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Macintosh External Disk Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh External Disk Drive (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Scanner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Scanner (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple OneScanner",
+   "aliases": [
+    "OneScanner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple OneScanner (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple USB Modem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple USB Modem (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Battery Charger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Battery Charger (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Monitor II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Monitor II (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Monitor III",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Monitor III (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple AudioVision 14 Display",
+   "aliases": [
+    "AudioVision 14"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple AudioVision 14 Display (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Cinema Display",
+   "aliases": [
+    "Cinema Display"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Cinema Display (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Studio Display",
+   "aliases": [
+    "Studio Display"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Studio Display (1998–2004) (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Apple Thunderbolt Display",
+   "aliases": [
+    "Thunderbolt Display"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Thunderbolt Display (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  {
+   "name": "Pro Display XDR",
+   "aliases": [
+    "Apple Pro Display XDR"
+   ],
+   "judge": "leak",
+   "evidence": "Pro Display XDR (Wikipedia Category:Apple Inc. hardware (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Pippin",
+  "Newton MessagePad",
+  "Lisa"
+ ],
+ "bitflip_candidates": [
+  "Apple Silentype",
+  "Apple Interactive Television Box",
+  "eMate 300"
+ ]
+}

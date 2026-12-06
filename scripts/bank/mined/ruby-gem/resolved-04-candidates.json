@@ -1,0 +1,201 @@
+{
+ "ruby-gem": [
+  {
+   "name": "descendants_tracker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "high-download dependency, cap unsure"
+  },
+  {
+   "name": "ice_nine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "dependency gem, cap unsure"
+  },
+  {
+   "name": "async",
+   "aliases": [],
+   "judge": "race",
+   "why": "socketry core gem, high downloads"
+  },
+  {
+   "name": "console",
+   "aliases": [],
+   "judge": "race",
+   "why": "socketry logging gem, high downloads"
+  },
+  {
+   "name": "io-event",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "async dependency, high downloads"
+  },
+  {
+   "name": "fiber-local",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "console dependency, high downloads"
+  },
+  {
+   "name": "traces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "async dependency, high downloads"
+  },
+  {
+   "name": "timers",
+   "aliases": [],
+   "judge": "race",
+   "why": "async-era dependency, high downloads"
+  },
+  {
+   "name": "cri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "nanoc CLI lib, cap unsure"
+  },
+  {
+   "name": "haml",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known template gem"
+  },
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scope example, tier per spec"
+  },
+  {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "race",
+   "why": "PEG parser gem, high downloads"
+  },
+  {
+   "name": "protobuf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "downloads below google-protobuf, unsure"
+  },
+  {
+   "name": "rb-inotify",
+   "aliases": [
+    "inotify"
+   ],
+   "judge": "race",
+   "why": "listen dependency, high downloads"
+  },
+  {
+   "name": "curb",
+   "aliases": [],
+   "judge": "race",
+   "why": "libcurl binding, notable downloads"
+  },
+  {
+   "name": "i18n-tasks",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real gem, no source line"
+  },
+  {
+   "name": "http-accept",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "rest-client dependency, high downloads"
+  },
+  {
+   "name": "tty-color",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tty toolkit dependency, high downloads"
+  },
+  {
+   "name": "tty-cursor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tty toolkit dependency, high downloads"
+  },
+  {
+   "name": "tty-reader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tty toolkit dependency, high downloads"
+  },
+  {
+   "name": "tty-screen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tty toolkit dependency, high downloads"
+  },
+  {
+   "name": "ruby2ruby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cap unsure"
+  },
+  {
+   "name": "locale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "gettext dependency, high downloads"
+  },
+  {
+   "name": "terminal-notifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cap unsure"
+  },
+  {
+   "name": "xml-simple",
+   "aliases": [],
+   "judge": "race",
+   "why": "widely depended XML gem"
+  },
+  {
+   "name": "drb",
+   "aliases": [],
+   "judge": "race",
+   "why": "bundled gem on RubyGems"
+  },
+  {
+   "name": "observable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled gem on RubyGems"
+  },
+  {
+   "name": "factory_girl",
+   "aliases": [],
+   "judge": "race",
+   "why": "factory_bot predecessor, high downloads"
+  },
+  {
+   "name": "gherkin",
+   "aliases": [],
+   "judge": "race",
+   "why": "cucumber parser, high downloads"
+  },
+  {
+   "name": "reek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "code smell tool, cap unsure"
+  },
+  {
+   "name": "authlogic",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "auth gem, cap unsure"
+  }
+ ]
+}

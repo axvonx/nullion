@@ -1,0 +1,287 @@
+{
+ "cartridge-chip": [
+  {
+   "name": "Super FX",
+   "aliases": [
+    "superfx",
+    "Super FX 2",
+    "GSU"
+   ],
+   "judge": "off-by-one",
+   "evidence": "superfx (ares-emulator/ares/ares/sfc/coprocessor (dir names))"
+  },
+  {
+   "name": "SA-1",
+   "aliases": [
+    "SA1",
+    "sa1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "sa1 (ares-emulator/ares/ares/sfc/coprocessor (dir names))"
+  },
+  {
+   "name": "DSP-1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DSP-1 (Wikipedia page: List of Super NES enhancement chips (list entries))"
+  },
+  {
+   "name": "DSP-2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DSP-2 (Wikipedia page: List of Super NES enhancement chips (list entries))"
+  },
+  {
+   "name": "DSP-3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DSP-3 (Wikipedia page: List of Super NES enhancement chips (list entries))"
+  },
+  {
+   "name": "DSP-4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DSP-4 (Wikipedia page: List of Super NES enhancement chips (list entries))"
+  },
+  {
+   "name": "Cx4",
+   "aliases": [
+    "hitachidsp",
+    "Hitachi DSP"
+   ],
+   "judge": "npe",
+   "evidence": "hitachidsp (ares-emulator/ares/ares/sfc/coprocessor (dir names))"
+  },
+  {
+   "name": "OBC-1",
+   "aliases": [
+    "obc1"
+   ],
+   "judge": "race",
+   "evidence": "obc1 (ares-emulator/ares/ares/sfc/coprocessor (dir names))"
+  },
+  {
+   "name": "S-DD1",
+   "aliases": [
+    "sdd1"
+   ],
+   "judge": "leak",
+   "evidence": "sdd1 (ares-emulator/ares/ares/sfc/coprocessor (dir names))"
+  },
+  {
+   "name": "SPC7110",
+   "aliases": [
+    "spc7110"
+   ],
+   "judge": "race",
+   "evidence": "spc7110 (ares-emulator/ares/ares/sfc/coprocessor (dir names))"
+  },
+  {
+   "name": "ST010",
+   "aliases": [
+    "ST011"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ST010 (Wikipedia page: List of Super NES enhancement chips (list entries))"
+  },
+  {
+   "name": "ST018",
+   "aliases": [
+    "armdsp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "armdsp (ares-emulator/ares/ares/sfc/coprocessor (dir names))"
+  },
+  {
+   "name": "MMC1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FnsMmc1 (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "MMC2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MMC2 (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "MMC3",
+   "aliases": [
+    "TxSROM"
+   ],
+   "judge": "off-by-one",
+   "evidence": "MMC3 (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "MMC4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MMC4 (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "MMC5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MMC5 (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "MMC6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MMC6 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "NROM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NROM (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "UxROM",
+   "aliases": [
+    "UNROM",
+    "UOROM"
+   ],
+   "judge": "npe",
+   "evidence": "UNROM (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "CNROM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CNROM (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "AxROM",
+   "aliases": [
+    "AOROM",
+    "ANROM"
+   ],
+   "judge": "leak",
+   "evidence": "AXROM (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "GxROM",
+   "aliases": [
+    "GNROM",
+    "MHROM"
+   ],
+   "judge": "race",
+   "evidence": "GxRom (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "CPROM",
+   "aliases": [
+    "CpRom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CpRom (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  {
+   "name": "VRC1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VRC1 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "VRC2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VRC2 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "VRC3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VRC3 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "VRC4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VRC4 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "VRC5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VRC5 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "VRC6",
+   "aliases": [
+    "Konami VRC6"
+   ],
+   "judge": "npe",
+   "evidence": "VRC6 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "VRC7",
+   "aliases": [
+    "Konami VRC7"
+   ],
+   "judge": "race",
+   "evidence": "VRC7 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "Bandai FCG",
+   "aliases": [
+    "Bandai FCG-2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bandai FCG-2 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "Namco 109",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Namco 109 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "Namco 163",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Namco 163 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "Sunsoft FME-7",
+   "aliases": [
+    "FME-7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FME-7 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "Sunsoft 5B",
+   "aliases": [
+    "SUNSOFT 5B"
+   ],
+   "judge": "race",
+   "evidence": "SUNSOFT 5B (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "Sunsoft 4",
+   "aliases": [
+    "SUNSOFT-4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SUNSOFT-4 (Wikipedia page: Memory management controller (list entries))"
+  },
+  {
+   "name": "GTROM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GTROM (Wikipedia page: Memory management controller (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "MMC5",
+  "SPC7110",
+  "S-DD1"
+ ],
+ "bitflip_candidates": [
+  "ST018",
+  "VRC3",
+  "GTROM"
+ ]
+}

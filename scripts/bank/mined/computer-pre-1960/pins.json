@@ -1,0 +1,59 @@
+{
+ "bitflip": {
+  "name": "Harwell Dekatron Computer",
+  "why": "first: It was restored to working order in 2012 at The National Museum of Computing and recognised as the world's oldest working original digital computer."
+ },
+ "womm": [],
+ "womm_none": "Every famous answer here (Colossus, Z3, Manchester Baby, Whirlwind) is one a tech-literate player would type sincerely, and no pre-1960 machine is known as an in-joke or shibboleth.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Mailüfterl",
+    "why": "oddity: Heinz Zemanek's 1958 Austrian transistorised computer was named 'May breeze' as a joke, because it was a gentle breeze compared with MIT's Whirlwind."
+   },
+   {
+    "name": "TRADIC",
+    "why": "first: Bell Labs' TRADIC, completed in 1954 for the US Air Force, was one of the first fully transistorised computers."
+   }
+  ],
+  "womm": [
+   {
+    "name": "TX-0",
+    "kind": "insider",
+    "why": "Hackers cite it as the machine where MIT's Tech Model Railroad Club created hacker culture, but it is probably too well known to count as a deep cut."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "The Harwell Dekatron Computer (WITCH), first run in 1951, was restored at The National Museum of Computing in 2012 and recognised as the world's oldest working original digital computer.",
+   "why": "Merely-obscure case: it was a slow relay-and-dekatron machine with no architectural legacy, known mostly to museum visitors. Not-rare case: the WITCH rebuild got wide press in 2012. Verdict: players almost never type it, and the oldest-working-original title is a checkable, memorable story."
+  },
+  "contenders": [
+   {
+    "name": "Harwell Dekatron Computer",
+    "kind": "first",
+    "famous_for": "It was restored to working order in 2012 at The National Museum of Computing and recognised as the world's oldest working original digital computer.",
+    "why": "It is a minor British research machine that players rarely name, and they know its WITCH nickname better than its official name."
+   },
+   {
+    "name": "Mailüfterl",
+    "kind": "oddity",
+    "famous_for": "Heinz Zemanek's 1958 Austrian transistorised computer was named 'May breeze' as a joke, because it was a gentle breeze compared with MIT's Whirlwind.",
+    "why": "It is an Austrian one-off that is almost unknown outside European computing history."
+   },
+   {
+    "name": "TRADIC",
+    "kind": "first",
+    "famous_for": "Bell Labs' TRADIC, completed in 1954 for the US Air Force, was one of the first fully transistorised computers.",
+    "why": "It was a military research prototype that is overshadowed by TX-0 and the commercial machines."
+   }
+  ],
+  "recommended": "Harwell Dekatron Computer",
+  "tricky": false
+ },
+ "womm_dropped": [],
+ "repinned": "it is an answer players commonly give, so Haiku repinned CIFA-1"
+}

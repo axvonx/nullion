@@ -1,0 +1,73 @@
+{
+ "mobile-network-standard": [
+  {
+   "name": "AMR radiotelephone network",
+   "aliases": [
+    "AMR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Czechoslovak analog network; regional, obscure"
+  },
+  {
+   "name": "IMT-2000",
+   "aliases": [],
+   "judge": "race",
+   "why": "ITU 3G umbrella standard family"
+  },
+  {
+   "name": "IMT-2020",
+   "aliases": [],
+   "judge": "race",
+   "why": "ITU 5G umbrella standard"
+  },
+  {
+   "name": "IMT-Advanced",
+   "aliases": [
+    "IMT Advanced"
+   ],
+   "judge": "race",
+   "why": "ITU 4G umbrella standard"
+  },
+  {
+   "name": "Hicap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly NTT analog 1G system"
+  },
+  {
+   "name": "iDEN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named 2G system in scope"
+  },
+  {
+   "name": "TD-SCDMA",
+   "aliases": [],
+   "judge": "race",
+   "why": "Chinese 3G standard in scope"
+  },
+  {
+   "name": "MulteFire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "LTE-based unlicensed-spectrum standard; borderline"
+  },
+  {
+   "name": "0G",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Pre-cellular label; not cellular"
+  },
+  {
+   "name": "1.5G",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Intermediate generation label; rarely used"
+  }
+ ]
+}

@@ -1,0 +1,936 @@
+{
+ "soviet-computer": [
+  {
+   "name": "Agat",
+   "aliases": [
+    "Agat (computer)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ATM",
+   "aliases": [
+    "ATM Turbo",
+    "ATM (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aragats",
+   "aliases": [
+    "Aragats (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M-1",
+   "aliases": [
+    "Automatic Digital Computer M-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "M-2",
+   "aliases": [
+    "Fast Universal Digital Computer M-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BESM",
+   "aliases": [
+    "BESM-6"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Besta",
+   "aliases": [
+    "Besta (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Corvette",
+   "aliases": [
+    "Korvet",
+    "Corvette (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DVK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dubna 48K",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ES EVM",
+   "aliases": [
+    "EC EVM",
+    "Unified System of Computers"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ES PEVM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elbrus",
+   "aliases": [
+    "Elbrus (computer)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Electronika BK",
+   "aliases": [
+    "BK-0010"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Elektronika 60",
+   "aliases": [
+    "Electronika 60"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Elektronika MS 1504",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hobbit",
+   "aliases": [
+    "Hobbit (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Iskra-1030",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Juku E5101",
+   "aliases": [
+    "Juku"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kronos",
+   "aliases": [
+    "Kronos (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MESM",
+   "aliases": [
+    "Small Electronic Calculating Machine"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "MIR",
+   "aliases": [
+    "MIR (computer)",
+    "MIR-2",
+    "MIR-3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Micro-80",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Minsk",
+   "aliases": [
+    "Minsk family of computers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nairi",
+   "aliases": [
+    "Nairi (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Orion-128",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PS-2000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pentagon",
+   "aliases": [
+    "Pentagon (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Poisk",
+   "aliases": [
+    "Poisk (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Radio-86RK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Razdan",
+   "aliases": [
+    "Razdan (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Robik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SM EVM",
+   "aliases": [
+    "SM-1420"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SM-4",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Setun",
+   "aliases": [
+    "Setun-70"
+   ],
+   "judge": "npe",
+   "pin": "womm"
+  },
+  {
+   "name": "Specialist",
+   "aliases": [
+    "Specialist (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Strela",
+   "aliases": [
+    "Strela computer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UKNC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UT-88",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ural",
+   "aliases": [
+    "Ural (computer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Uzel",
+   "aliases": [
+    "Uzel (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vector-06C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Didaktik",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IQ 151",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMD 85",
+   "aliases": [
+    "Tesla PMD 85"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pravetz",
+   "aliases": [
+    "Pravetz (computer)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pravetz 82",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IMKO-1",
+   "aliases": [
+    "IMKO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HC-85",
+   "aliases": [
+    "HC (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Robotron",
+   "aliases": [
+    "VEB Robotron"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Robotron KC 87",
+   "aliases": [
+    "KC 87"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KC 85",
+   "aliases": [
+    "Robotron KC 85"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Robotron Z1013",
+   "aliases": [
+    "Z1013"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Robotron K 1820",
+   "aliases": [
+    "K 1820"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Robotron K 1840",
+   "aliases": [
+    "K 1840"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A 5120",
+   "aliases": [
+    "Robotron A 5120"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EC 1834",
+   "aliases": [
+    "Robotron EC 1834"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PC 1715",
+   "aliases": [
+    "Robotron PC 1715"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "P8000",
+   "aliases": [
+    "Robotron P8000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LC80",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mera-Elzab Meritum",
+   "aliases": [
+    "Meritum"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Videoton TV-Computer",
+   "aliases": [
+    "TV-Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HRS-100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "M-20",
+   "aliases": [
+    "M series",
+    "M series (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MAŤO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interak",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Agat",
+    "b": "ATM",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Agat",
+    "b": "Aragats",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Agat",
+    "b": "Razdan",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Agat",
+    "b": "Ural",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Agat",
+    "b": "Videoton TV-Computer",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM",
+    "b": "Aragats",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM",
+    "b": "Besta",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM",
+    "b": "MIR",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM",
+    "b": "Nairi",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM",
+    "b": "Ural",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM",
+    "b": "Pravetz",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM",
+    "b": "HC-85",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATM",
+    "b": "Videoton TV-Computer",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aragats",
+    "b": "Razdan",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "M-2",
+    "b": "MIR",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Besta",
+    "b": "Pentagon",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Besta",
+    "b": "Strela",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Besta",
+    "b": "Videoton TV-Computer",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Corvette",
+    "b": "Pravetz",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ES EVM",
+    "b": "ES PEVM",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ES EVM",
+    "b": "SM EVM",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elbrus",
+    "b": "Uzel",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elbrus",
+    "b": "M-20",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Electronika BK",
+    "b": "Elektronika 60",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elektronika 60",
+    "b": "Elektronika MS 1504",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hobbit",
+    "b": "HC-85",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hobbit",
+    "b": "Videoton TV-Computer",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIR",
+    "b": "Nairi",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIR",
+    "b": "Poisk",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIR",
+    "b": "Ural",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIR",
+    "b": "HC-85",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIR",
+    "b": "Videoton TV-Computer",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIR",
+    "b": "M-20",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Razdan",
+    "b": "Ural",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Razdan",
+    "b": "Pravetz",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Strela",
+    "b": "Ural",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Strela",
+    "b": "Uzel",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Strela",
+    "b": "Videoton TV-Computer",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Strela",
+    "b": "M-20",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ural",
+    "b": "Uzel",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pravetz",
+    "b": "Pravetz 82",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HC-85",
+    "b": "KC 85",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HC-85",
+    "b": "Videoton TV-Computer",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "Robotron KC 87",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "KC 85",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "Robotron Z1013",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "Robotron K 1820",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "Robotron K 1840",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "A 5120",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "EC 1834",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "PC 1715",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron",
+    "b": "P8000",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Robotron KC 87",
+    "b": "KC 85",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron KC 87",
+    "b": "Robotron K 1820",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron KC 87",
+    "b": "Robotron K 1840",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron KC 87",
+    "b": "EC 1834",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron KC 87",
+    "b": "PC 1715",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KC 85",
+    "b": "Robotron K 1820",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KC 85",
+    "b": "Robotron K 1840",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KC 85",
+    "b": "EC 1834",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KC 85",
+    "b": "PC 1715",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron Z1013",
+    "b": "Robotron K 1820",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron Z1013",
+    "b": "Robotron K 1840",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron Z1013",
+    "b": "A 5120",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron K 1820",
+    "b": "A 5120",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron K 1820",
+    "b": "P8000",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron K 1840",
+    "b": "A 5120",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron K 1840",
+    "b": "EC 1834",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Robotron K 1840",
+    "b": "P8000",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "soviet-computer": [
+   "Soviet",
+   "USSR",
+   "Eastern Bloc",
+   "East Germany",
+   "Czechoslovakia",
+   "Bulgaria",
+   "Poland",
+   "Romania",
+   "Hungary",
+   "computer"
+  ]
+ }
+}

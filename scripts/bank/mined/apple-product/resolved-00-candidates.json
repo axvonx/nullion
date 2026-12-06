@@ -1,0 +1,260 @@
+{
+ "apple-product": [
+  {
+   "name": "eMate 300",
+   "aliases": [
+    "eMate"
+   ],
+   "judge": "heisenbug",
+   "why": "Apple Newton-based education computer"
+  },
+  {
+   "name": "Apple FileWare",
+   "aliases": [
+    "FileWare"
+   ],
+   "judge": "heisenbug",
+   "why": "Apple floppy drive hardware"
+  },
+  {
+   "name": "Apple Performa Plus Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded display"
+  },
+  {
+   "name": "SuperDrive",
+   "aliases": [
+    "Apple SuperDrive",
+    "USB SuperDrive"
+   ],
+   "judge": "race",
+   "why": "Apple optical drive peripheral"
+  },
+  {
+   "name": "Xserve RAID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple storage hardware"
+  },
+  {
+   "name": "Apple 80-Column Text Card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II peripheral card"
+  },
+  {
+   "name": "DOS Compatibility Card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-made expansion card"
+  },
+  {
+   "name": "Nike+iPod",
+   "aliases": [
+    "Nike+iPod Sport Kit"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Apple/Nike co-branded sensor kit"
+  },
+  {
+   "name": "iPod Socks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded iPod accessory"
+  },
+  {
+   "name": "Power Cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple external power accessory"
+  },
+  {
+   "name": "iPad 2",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPad model"
+  },
+  {
+   "name": "iPhone 3GS",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 4",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 4s",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 5",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 5c",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 5s",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 6",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 6s",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 7",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 8",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone XR",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone XS",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 11",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 12",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 13",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 14",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 15",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 16",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 16e",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "iPhone 17",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named iPhone model"
+  },
+  {
+   "name": "AirPods",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Apple wireless earbuds"
+  },
+  {
+   "name": "iPad Air 2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named iPad model"
+  },
+  {
+   "name": "iPad mini 2",
+   "aliases": [
+    "iPad Mini 2"
+   ],
+   "judge": "leak",
+   "why": "named iPad model"
+  },
+  {
+   "name": "iPad mini 3",
+   "aliases": [
+    "iPad Mini 3"
+   ],
+   "judge": "leak",
+   "why": "named iPad model"
+  },
+  {
+   "name": "iPad mini 4",
+   "aliases": [
+    "iPad Mini 4"
+   ],
+   "judge": "leak",
+   "why": "named iPad model"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Apple set-top box"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Apple smart speaker"
+  },
+  {
+   "name": "Apple Pencil",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Apple stylus accessory"
+  },
+  {
+   "name": "Magic Mouse",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Apple mouse peripheral"
+  }
+ ]
+}

@@ -1,0 +1,2063 @@
+{
+ "c-stdlib-function": [
+  {
+   "name": "clearerr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fclose",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "feof",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ferror",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fflush",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fgetc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fgetpos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fgets",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "fopen",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fprintf",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fputc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fputs",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fread",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "freopen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fscanf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fseek",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fsetpos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ftell",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fwrite",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "getc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "getchar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "perror",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "printf",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "putc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "putchar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "puts",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "remove",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rename",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rewind",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "scanf",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "setbuf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "setvbuf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "snprintf",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sprintf",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sscanf",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tmpfile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tmpnam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ungetc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "vfprintf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vfscanf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vprintf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vscanf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vsnprintf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vsprintf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vsscanf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "offsetof",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "_Exit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "abort",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "abs",
+   "aliases": [
+    "labs",
+    "llabs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "aligned_alloc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "at_quick_exit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "atexit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "atof",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "atoi",
+   "aliases": [
+    "atol",
+    "atoll"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bsearch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "calloc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "div",
+   "aliases": [
+    "ldiv",
+    "lldiv"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "free",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "getenv",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "malloc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mblen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mbstowcs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mbtowc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qsort",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "quick_exit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "realloc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "srand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "strfromd",
+   "aliases": [
+    "strfromf",
+    "strfroml"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strtod",
+   "aliases": [
+    "strtof",
+    "strtold"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "strtol",
+   "aliases": [
+    "strtoll"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "strtoul",
+   "aliases": [
+    "strtoull"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "system",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "wcstombs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wctomb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "memccpy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "memchr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "memcmp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "memcpy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "memmove",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "memset",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "memset_explicit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "strcat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "strchr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "strcmp",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "strcoll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strcpy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "strcspn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "strerror",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "strlen",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "strncat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "strncmp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "strncpy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "strpbrk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "strrchr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "strspn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "strstr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "strtok",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "strxfrm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strnlen_s",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "isalnum",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "isalpha",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "isblank",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iscntrl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "isdigit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "isgraph",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "islower",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "isprint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ispunct",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "isspace",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "isupper",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "isxdigit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tolower",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "toupper",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "asctime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ctime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "difftime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gmtime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "localtime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mktime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strftime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "timespec_get",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "timegm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "call_once",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cnd_broadcast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cnd_destroy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cnd_init",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cnd_signal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cnd_timedwait",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cnd_wait",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mtx_destroy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mtx_init",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mtx_lock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mtx_timedlock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mtx_trylock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mtx_unlock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thrd_create",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thrd_current",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thrd_detach",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thrd_equal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thrd_exit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thrd_join",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thrd_sleep",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thrd_yield",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tss_create",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tss_delete",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tss_get",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tss_set",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "acos",
+   "aliases": [
+    "acosf",
+    "acosl"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "acosh",
+   "aliases": [
+    "acoshf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "acospi",
+   "aliases": [
+    "acospif"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "asin",
+   "aliases": [
+    "asinf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "asinh",
+   "aliases": [
+    "asinhf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "asinpi",
+   "aliases": [
+    "asinpif"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "atan",
+   "aliases": [
+    "atanf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "atan2",
+   "aliases": [
+    "atan2f",
+    "atan2l"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "atanh",
+   "aliases": [
+    "atanhf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "atanpi",
+   "aliases": [
+    "atanpif16"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cbrt",
+   "aliases": [
+    "cbrtf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "canonicalize",
+   "aliases": [
+    "canonicalizef",
+    "canonicalizel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ceil",
+   "aliases": [
+    "ceilf",
+    "ceill"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "copysign",
+   "aliases": [
+    "copysignf",
+    "copysignl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cos",
+   "aliases": [
+    "cosf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "cosh",
+   "aliases": [
+    "coshf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "cospi",
+   "aliases": [
+    "cospif"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "erf",
+   "aliases": [
+    "erff"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "exp",
+   "aliases": [
+    "expf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "exp2",
+   "aliases": [
+    "exp2f"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "exp10",
+   "aliases": [
+    "exp10f"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "exp2m1",
+   "aliases": [
+    "exp2m1f"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "exp10m1",
+   "aliases": [
+    "exp10m1f"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "expm1",
+   "aliases": [
+    "expm1f"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fabs",
+   "aliases": [
+    "fabsf",
+    "fabsl"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fdim",
+   "aliases": [
+    "fdimf",
+    "fdiml"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "floor",
+   "aliases": [
+    "floorf",
+    "floorl"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fma",
+   "aliases": [
+    "fmaf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fmax",
+   "aliases": [
+    "fmaxf",
+    "fmaxl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fmin",
+   "aliases": [
+    "fminf",
+    "fminl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fmaximum",
+   "aliases": [
+    "fmaximumf",
+    "fmaximuml"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fmaximum_mag",
+   "aliases": [
+    "fmaximum_magf",
+    "fmaximum_magl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fmaximum_num",
+   "aliases": [
+    "fmaximum_numf",
+    "fmaximum_numl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fmaximum_mag_num",
+   "aliases": [
+    "fmaximum_mag_numf",
+    "fmaximum_mag_numl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fminimum",
+   "aliases": [
+    "fminimumf",
+    "fminimuml"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fminimum_mag",
+   "aliases": [
+    "fminimum_magf",
+    "fminimum_magl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fminimum_num",
+   "aliases": [
+    "fminimum_numf",
+    "fminimum_numl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fminimum_mag_num",
+   "aliases": [
+    "fminimum_mag_numf",
+    "fminimum_mag_numl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fmod",
+   "aliases": [
+    "fmodf",
+    "fmodl"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "frexp",
+   "aliases": [
+    "frexpf",
+    "frexpl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fromfp",
+   "aliases": [
+    "fromfpf",
+    "fromfpl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fromfpx",
+   "aliases": [
+    "fromfpxf",
+    "fromfpxl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ufromfp",
+   "aliases": [
+    "ufromfpf",
+    "ufromfpl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ufromfpx",
+   "aliases": [
+    "ufromfpxf",
+    "ufromfpxl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "getpayload",
+   "aliases": [
+    "getpayloadf",
+    "getpayloadl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hypot",
+   "aliases": [
+    "hypotf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ilogb",
+   "aliases": [
+    "ilogbf",
+    "ilogbl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iscanonical",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "isnan",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "issignaling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ldexp",
+   "aliases": [
+    "ldexpf",
+    "ldexpl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lgamma",
+   "aliases": [
+    "lgammaf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "llogb",
+   "aliases": [
+    "llogbf",
+    "llogbl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "llrint",
+   "aliases": [
+    "llrintf",
+    "llrintl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "llround",
+   "aliases": [
+    "llroundf",
+    "llroundl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "log",
+   "aliases": [
+    "logf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "log10",
+   "aliases": [
+    "log10f"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "log10p1",
+   "aliases": [
+    "log10p1f16"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "log1p",
+   "aliases": [
+    "log1pf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "log2",
+   "aliases": [
+    "log2f"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "log2p1",
+   "aliases": [
+    "log2p1f16"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "logb",
+   "aliases": [
+    "logbf",
+    "logbl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lrint",
+   "aliases": [
+    "lrintf",
+    "lrintl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lround",
+   "aliases": [
+    "lroundf",
+    "lroundl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "modf",
+   "aliases": [
+    "modff",
+    "modfl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "nan",
+   "aliases": [
+    "nanf",
+    "nanl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "nearbyint",
+   "aliases": [
+    "nearbyintf",
+    "nearbyintl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "nextafter",
+   "aliases": [
+    "nextafterf",
+    "nextafterl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "nextdown",
+   "aliases": [
+    "nextdownf",
+    "nextdownl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nexttoward",
+   "aliases": [
+    "nexttowardf",
+    "nexttowardl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nextup",
+   "aliases": [
+    "nextupf",
+    "nextupl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pow",
+   "aliases": [
+    "powf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "remainder",
+   "aliases": [
+    "remainderf",
+    "remainderl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "remquo",
+   "aliases": [
+    "remquof",
+    "remquol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rint",
+   "aliases": [
+    "rintf",
+    "rintl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "round",
+   "aliases": [
+    "roundf",
+    "roundl"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "roundeven",
+   "aliases": [
+    "roundevenf",
+    "roundevenl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rsqrt",
+   "aliases": [
+    "rsqrtf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scalbln",
+   "aliases": [
+    "scalblnf",
+    "scalblnl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scalbn",
+   "aliases": [
+    "scalbnf",
+    "scalbnl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "setpayload",
+   "aliases": [
+    "setpayloadf",
+    "setpayloadl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "setpayloadsig",
+   "aliases": [
+    "setpayloadsigf",
+    "setpayloadsigl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sin",
+   "aliases": [
+    "sinf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "sinh",
+   "aliases": [
+    "sinhf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sinpi",
+   "aliases": [
+    "sinpif"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sqrt",
+   "aliases": [
+    "sqrtf",
+    "sqrtl"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tan",
+   "aliases": [
+    "tanf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "tanh",
+   "aliases": [
+    "tanhf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tanpi",
+   "aliases": [
+    "tanpif"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tgamma",
+   "aliases": [
+    "tgammaf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "totalorder",
+   "aliases": [
+    "totalorderf",
+    "totalorderl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "totalordermag",
+   "aliases": [
+    "totalordermagf",
+    "totalordermagl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trunc",
+   "aliases": [
+    "truncf",
+    "truncl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fadd",
+   "aliases": [
+    "faddl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fsub",
+   "aliases": [
+    "fsubl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fmul",
+   "aliases": [
+    "fmull"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fdiv",
+   "aliases": [
+    "fdivl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ffma",
+   "aliases": [
+    "ffmal"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fsqrt",
+   "aliases": [
+    "fsqrtl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "memalignment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strndup",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "fgetc",
+    "b": "fgets",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fgetpos",
+    "b": "fgets",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fputc",
+    "b": "fputs",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "getc",
+    "b": "getchar",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "putc",
+    "b": "putchar",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "_Exit",
+    "b": "at_quick_exit",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "_Exit",
+    "b": "quick_exit",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "_Exit",
+    "b": "thrd_exit",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "at_quick_exit",
+    "b": "quick_exit",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "calloc",
+    "b": "call_once",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strtod",
+    "b": "strtol",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strtod",
+    "b": "strtoul",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strtod",
+    "b": "strtok",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strtol",
+    "b": "strtoul",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strtol",
+    "b": "strtok",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strtoul",
+    "b": "strtok",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "memccpy",
+    "b": "memcmp",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "memccpy",
+    "b": "memcpy",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "memcmp",
+    "b": "memcpy",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "memset",
+    "b": "memset_explicit",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "strcmp",
+    "b": "strcpy",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strcmp",
+    "b": "strcspn",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strcpy",
+    "b": "strcspn",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "strncmp",
+    "b": "strncpy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "time",
+    "b": "timespec_get",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "time",
+    "b": "timegm",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mtx_lock",
+    "b": "mtx_trylock",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "mtx_lock",
+    "b": "mtx_unlock",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "thrd_create",
+    "b": "thrd_current",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tss_get",
+    "b": "tss_set",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "acos",
+    "b": "acosh",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "acos",
+    "b": "acospi",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "acosh",
+    "b": "acospi",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "asin",
+    "b": "asinh",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "asin",
+    "b": "asinpi",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "asinh",
+    "b": "asinpi",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "atan",
+    "b": "atan2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "atan",
+    "b": "atanh",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "atan",
+    "b": "atanpi",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "atan2",
+    "b": "atanh",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exp2",
+    "b": "exp2m1",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "exp10",
+    "b": "exp10m1",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmax",
+    "b": "fmaximum",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fmax",
+    "b": "fmaximum_mag",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmax",
+    "b": "fmaximum_num",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmax",
+    "b": "fmaximum_mag_num",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmin",
+    "b": "fminimum",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fmin",
+    "b": "fminimum_mag",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmin",
+    "b": "fminimum_num",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmin",
+    "b": "fminimum_mag_num",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmaximum",
+    "b": "fmaximum_mag",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmaximum",
+    "b": "fmaximum_num",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmaximum",
+    "b": "fmaximum_mag_num",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmaximum_mag",
+    "b": "fmaximum_num",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmaximum_mag",
+    "b": "fmaximum_mag_num",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fmaximum_mag",
+    "b": "fminimum_mag",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmaximum_num",
+    "b": "fmaximum_mag_num",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmaximum_num",
+    "b": "fminimum_num",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fmaximum_mag_num",
+    "b": "fminimum_mag_num",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fminimum",
+    "b": "fminimum_mag",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fminimum",
+    "b": "fminimum_num",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fminimum",
+    "b": "fminimum_mag_num",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fminimum_mag",
+    "b": "fminimum_num",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fminimum_mag",
+    "b": "fminimum_mag_num",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fminimum_num",
+    "b": "fminimum_mag_num",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fromfp",
+    "b": "fromfpx",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ufromfp",
+    "b": "ufromfpx",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "log10",
+    "b": "log10p1",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log10",
+    "b": "log1p",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log10p1",
+    "b": "log1p",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log2",
+    "b": "log2p1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "round",
+    "b": "roundeven",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "scalbln",
+    "b": "scalbn",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "setpayload",
+    "b": "setpayloadsig",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "totalorder",
+    "b": "totalordermag",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "c-stdlib-function": [
+   "C standard library",
+   "libc",
+   "stdlib"
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "ZTreeWin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and file manager categories; obscure ZTree clone, deep tier fits."
+ },
+ "XYplorer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In Comparison of file managers; specialist Windows file manager, race fits."
+ },
+ "Xplorer2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as heisenbug example; Wikipedia orthodox file manager."
+ },
+ "ForkLift": {
+  "member": true,
+  "tier_ok": true,
+  "why": "macOS dual-pane file manager in Comparison list; specialist tier fits."
+ },
+ "Nomad.NET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In Comparison of file managers; very obscure, heisenbug fits."
+ },
+ "Norton Commander": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, npe tier. Aliases NC is under 3 chars but the entry itself is valid."
+ },
+ "gentoo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gentoo (file manager) GTK orthodox file manager per Wikipedia; obscure, deep tier fits."
+ },
+ "Finder": {
+  "member": true,
+  "tier_ok": true,
+  "why": "macOS file manager, scope off-by-one example; in Comparison list."
+ },
+ "Winfile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows File Manager is in scope as historical; scope lists Winfile as heisenbug."
+ },
+ "lf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Terminal file manager named in scope as a TUI manager and heisenbug example; 2 chars but it is the entry name, not an alias."
+ },
+ "muCommander": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Java dual-pane file manager with Wikipedia article and package listings; race fits."
+ },
+ "Krusader": {
+  "member": true,
+  "tier_ok": true,
+  "why": "KDE dual-pane manager, scope leak example; evidence supports it. Memory leak tier matches."
+ },
+ "Files": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Files (iOS) as mobile file manager and Files for GNOME Files as alias; widely known, npe plausible."
+ },
+ "Konqueror": {
+  "member": true,
+  "tier_ok": true,
+  "why": "KDE browser that is also a file manager; in Comparison of file managers; leak tier plausible."
+ },
+ "Nemo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cinnamon file manager, scope leak example."
+ },
+ "Astro File Manager": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Android file manager app (Astro), marketed as one, but from memory only with no source line; it was popular in the early Android era, yet npe is too common for it, so race fits better."
+ },
+ "Double Commander": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope race example; Wikipedia article and package listings."
+ },
+ "ES File Explorer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope race example; marketed mobile file manager with Wikipedia article."
+ },
+ "DiskMaster": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AmigaOS file manager (DiskMaster2) in os4depot filetool category; obscure, heisenbug fits."
+ },
+ "Simple File Manager": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Generic descriptive name; F-Droid listing is for the Simple Mobile Tools app, now Fossify, so it reads as a generic description rather than a distinct named program."
+ }
+}

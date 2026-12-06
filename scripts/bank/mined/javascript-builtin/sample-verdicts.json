@@ -1,0 +1,102 @@
+{
+ "decodeURI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Global function in ECMA-262; test262 dir name. Scope lists it explicitly. Leak tier is plausible."
+ },
+ "WeakMap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Global constructor in the spec; test262 dir. Specialist-ish, leak tier fits."
+ },
+ "Object.create": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Static method on Object; test262 'create'. Widely known, npe fits."
+ },
+ "URIError": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Error type listed in scope; real built-in. Fairly well known alongside other errors; race is too deep, leak fits better."
+ },
+ "copyWithin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Array.prototype.copyWithin exists; scope example lists copyWithin at heisenbug."
+ },
+ "AggregateError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Error type in spec; scope example lists it at heisenbug."
+ },
+ "getUTCSeconds": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Date.prototype method per test262; obscure but leak is plausible."
+ },
+ "Object.getOwnPropertyNames": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Static method on Object per test262; leak tier fits."
+ },
+ "getTimezoneOffset": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Date.prototype method per test262; fairly known, leak is acceptable."
+ },
+ "DataView": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Global constructor listed in scope; test262 dir. Leak fits."
+ },
+ "Math.pow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Static method on Math per test262; well known, npe fits."
+ },
+ "Reflect.preventExtensions": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Reflect static method in ECMA-262; deep internals, heisenbug fits."
+ },
+ "getSeconds": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Date.prototype method per test262; npe is plausible."
+ },
+ "Reflect.ownKeys": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Reflect static method per test262; race tier fits specialists."
+ },
+ "sup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Annex B String.prototype.sup per test262 annexB; heisenbug fits."
+ },
+ "Math.PI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Value property on Math in the spec; scope counts built-in values. Well known, npe fits."
+ },
+ "push": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Array.prototype.push; scope lists push at npe."
+ },
+ "toUpperCase": {
+  "member": true,
+  "tier_ok": true,
+  "why": "String.prototype.toUpperCase per test262; commonly known, npe fits."
+ },
+ "setUTCDate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Date.prototype method per test262; obscure, race fits."
+ },
+ "Math.ceil": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Static method on Math per test262; well known, npe fits."
+ }
+}

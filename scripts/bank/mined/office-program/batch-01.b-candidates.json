@@ -1,0 +1,311 @@
+{
+ "office-program": [
+  {
+   "name": "Word",
+   "aliases": [
+    "Microsoft Word"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Office Remote is an application that turns the mobile device into a remote control for desktop versions of Word, Excel and PowerPoint. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Excel",
+   "aliases": [
+    "Microsoft Excel"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Office Remote is an application that turns the mobile device into a remote control for desktop versions of Word, Excel and PowerPoint. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "PowerPoint",
+   "aliases": [
+    "Microsoft PowerPoint"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Office Remote is an application that turns the mobile device into a remote control for desktop versions of Word, Excel and PowerPoint. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Outlook",
+   "aliases": [
+    "Microsoft Outlook"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Outlook.com is a free webmail with a user interface similar to Microsoft Outlook. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Access",
+   "aliases": [
+    "Microsoft Access"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft OneDrive is a file hosting service that allows users to sync files and later access them from a web browser or mobile device. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "OneNote",
+   "aliases": [
+    "Microsoft OneNote"
+   ],
+   "judge": "npe",
+   "evidence": "OneNote for iOS (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Publisher",
+   "aliases": [
+    "Microsoft Publisher"
+   ],
+   "judge": "npe",
+   "evidence": "Publisher (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  {
+   "name": "Visio",
+   "aliases": [
+    "Microsoft Visio"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Visio is a diagram and flowcharting app for Windows not bundled in any Office suite. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Project",
+   "aliases": [
+    "Microsoft Project"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Project Server is a project management server similar to Microsoft Project. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Teams",
+   "aliases": [
+    "Microsoft Teams"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Teams is a platform that combines workplace chat, meetings, notes, and attachments. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Planner",
+   "aliases": [
+    "Microsoft Planner"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Planner is a planning application available on the Microsoft Office 365 platform. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Forms",
+   "aliases": [
+    "Microsoft Forms"
+   ],
+   "judge": "leak",
+   "evidence": "InfoPath Forms Services is a form distribution server similar to Microsoft InfoPath. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Clipchamp",
+   "aliases": [
+    "Microsoft Clipchamp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Clipchamp (formerly Stream) (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  {
+   "name": "Sway",
+   "aliases": [
+    "Microsoft Sway"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Sway is a presentation web app released in October 2014. It also has a native app for iOS and Windows 10. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Delve",
+   "aliases": [
+    "Microsoft Delve"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Delve (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  {
+   "name": "Loop",
+   "aliases": [
+    "Microsoft Loop"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "To Do",
+   "aliases": [
+    "Microsoft To Do"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft To Do is a task management service. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Bookings",
+   "aliases": [
+    "Microsoft Bookings"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Bookings is an appointment booking application on the Microsoft Office 365 platform. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Binder",
+   "aliases": [
+    "Microsoft Binder",
+    "Office Binder"
+   ],
+   "judge": "leak",
+   "evidence": "Unbind is a program that can extract the contents of a Binder file. Unbind can be installed from the Office XP CD-ROM. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "FrontPage",
+   "aliases": [
+    "Microsoft FrontPage"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft FrontPage (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  {
+   "name": "InfoPath",
+   "aliases": [
+    "Microsoft InfoPath"
+   ],
+   "judge": "leak",
+   "evidence": "InfoPath Forms Services is a form distribution server similar to Microsoft InfoPath. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Groove",
+   "aliases": [
+    "Microsoft Office Groove",
+    "Office Groove",
+    "SharePoint Workspace",
+    "Microsoft SharePoint Workspace"
+   ],
+   "judge": "race",
+   "evidence": "Groove was centrally managing all deployments of Microsoft Office Groove in the enterprise. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Photo Editor",
+   "aliases": [
+    "Microsoft Photo Editor"
+   ],
+   "judge": "race",
+   "evidence": "Picture Manager was a basic photo management software (similar to Google's Picasa or Adobe's Photoshop Elements), that replaced Microsoft Photo Editor. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Office Document Imaging",
+   "aliases": [
+    "Microsoft Office Document Imaging",
+    "Document Imaging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Document Imaging was an application that supports editing scanned documents. Discontinued Office 2010. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Document Scanning",
+   "aliases": [
+    "Microsoft Office Document Scanning",
+    "Office Document Scanning"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Document Scanning was a scanning and OCR application. Discontinued Office 2010. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Picture Manager",
+   "aliases": [
+    "Office Picture Manager",
+    "Microsoft Office Picture Manager"
+   ],
+   "judge": "race",
+   "evidence": "Picture Manager was a basic photo management software (similar to Google's Picasa or Adobe's Photoshop Elements), that replaced Microsoft Photo Editor. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Clip Organizer",
+   "aliases": [
+    "Microsoft Clip Organizer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Clip Organizer (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  {
+   "name": "SharePoint Designer",
+   "aliases": [
+    "Microsoft SharePoint Designer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft SharePoint Designer (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  {
+   "name": "Entourage",
+   "aliases": [
+    "Microsoft Entourage"
+   ],
+   "judge": "race",
+   "evidence": "Entourage was an Outlook counterpart on macOS, Microsoft discontinued it in favor of extending the Outlook brand name. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Skype for Business",
+   "aliases": [
+    "Lync",
+    "Microsoft Lync",
+    "Office Communicator",
+    "Communicator"
+   ],
+   "judge": "leak",
+   "evidence": "Skype for Business Server is a real-time communications server for instant messaging and video-conferencing. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Office Lens",
+   "aliases": [
+    "Microsoft Lens"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Schedule+",
+   "aliases": [
+    "Schedule Plus",
+    "Microsoft Schedule+"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mail was a mail client (in old versions of Office, later replaced by Microsoft Schedule Plus and subsequently Microsoft Outlook). (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "Microsoft Mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Mail (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  {
+   "name": "PhotoDraw",
+   "aliases": [
+    "Microsoft PhotoDraw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft PhotoDraw (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  {
+   "name": "Data Analyzer",
+   "aliases": [
+    "Microsoft Data Analyzer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Data Analyzer was a business intelligence program for graphical visualization of data and its analysis. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  {
+   "name": "InterConnect",
+   "aliases": [
+    "Microsoft InterConnect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InterConnect was a business-relationship database available only in Japan. (Wikipedia page: Microsoft Office (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Entourage",
+  "FrontPage",
+  "Groove"
+ ],
+ "bitflip_candidates": [
+  "PhotoDraw",
+  "Schedule+",
+  "InterConnect"
+ ]
+}

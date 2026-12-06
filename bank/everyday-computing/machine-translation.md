@@ -1,0 +1,88 @@
+# Name a machine translation system
+id: machine-translation · domain: everyday-computing · status: draft
+> A machine translation product, service or system (Google Translate, DeepL, Babel Fish, SYSTRAN, Apertium, METEO), rule-based, statistical or neural, but not general chatbots or LLMs that can also translate, or human translation services.
+
+## Off-by-one
+- Google Translate | Google Translator | translate.google.com (auto)
+- Microsoft Translator | Bing Translator | Bing Microsoft Translator | Bing Translate | Microsoft Bing Translator | MS Translator | Microsoft Translate (auto)
+
+## Null pointer exception
+- Naver Papago | Papago (auto)
+- Reverso | Reverso (language tools) | Reverso Translate | Reverso Context (auto)
+- Yandex Translate | Yandex.Translate | Yandex Translator (auto)
+- Translate | Translate (Apple) | Apple Translate | Apple Translator | iOS Translate (auto)
+- Moses | Moses (machine translation) (auto)
+- Amazon Translate | AWS Translate (auto)
+- OpenNMT (auto)
+- DeepL Translator | DeepL | DeepL Translate (auto)
+- Babel Fish | Babel Fish (website) | AltaVista Babel Fish | Yahoo Babel Fish (auto)
+- SYSTRAN | Systran Translate (auto)
+- Google Neural Machine Translation | GNMT (auto)
+- Skype Translator | Microsoft Skype Translator | Skype Translate (auto)
+- Baidu Fanyi | Baidu Translate (auto)
+- Babylon | Babylon (software) | Babylon Translator (auto)
+- IBM Watson Language Translator | Watson Language Translator (auto)
+- NLLB | No Language Left Behind (auto)
+
+## Race condition
+- Apertium | Apertium MT (auto)
+
+## Heisenbug
+- OpenLogos | Logos (auto)
+- Georgetown–IBM experiment | Georgetown-IBM experiment (auto)
+- Eurotra (auto)
+- METAL MT | METAL (auto)
+- ETAP-3 | ETAP (auto)
+- Verbmobil (auto)
+- Anusaaraka (auto)
+- Adi Vaani (auto)
+- GramTrans (auto)
+- Moses for Mere Mortals (auto)
+- Caitra (auto)
+- Weidner Multi-Lingual Word Processing System | Weidner (auto)
+- MedSLT (auto)
+- Distributed Language Translation | DLT (auto)
+- Internettolken (auto)
+- Talkman | Talkman (Sony) (auto)
+- iTranslate | iTranslate Translator | iTranslate Voice (auto)
+- METEO System | METEO | TAUM-METEO | TAUM system | TAUM (auto)
+- NiuTrans (auto)
+- Marian | Marian NMT (auto)
+- PROMT | PROMT Translator (auto)
+- Phraselator (auto)
+- Project Bergamot | Bergamot | Firefox Translations (auto)
+
+## Bit Flip
+- AN/GSQ-16 Automatic Language Translator | AN/GSQ-16
+
+## Inbox
+- Youdao Translate (suggested: leak)
+- LibreTranslate (suggested: leak)
+- Argos Translate (suggested: race)
+- Sogou Translate (suggested: race)
+- WorldLingo (suggested: race)
+- Tencent TranSmart (suggested: race)
+- Google Cloud Translation (suggested: npe)
+- Azure Translator (suggested: npe)
+- ModernMT (suggested: race)
+- Lilt (suggested: race)
+- Language Weaver (suggested: race)
+- KantanMT (suggested: heisenbug)
+- Lucy KWS (suggested: heisenbug)
+- Ariane-78 (suggested: heisenbug)
+- Joshua (suggested: heisenbug)
+- cdec (suggested: heisenbug)
+- Phrasal (suggested: heisenbug)
+- Pharaoh (suggested: heisenbug)
+- M2M-100 (suggested: race)
+- Sockeye (suggested: race)
+- Fairseq (suggested: race)
+- Tensor2Tensor (suggested: heisenbug)
+- Nematus (suggested: heisenbug)
+- Neural Monkey (suggested: heisenbug)
+- THUMT (suggested: heisenbug)
+- SeamlessM4T (suggested: race)
+- SayHi (suggested: race)
+- Jibbigo (suggested: heisenbug)
+- Pocketalk (suggested: race)
+- Timekettle (suggested: race)

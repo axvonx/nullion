@@ -1,0 +1,123 @@
+[
+ {
+  "name": "SMLABT",
+  "a": {
+   "name": "SMLABT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLABT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMLALBT",
+  "a": {
+   "name": "SMLALBT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLALBT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMLALTB",
+  "a": {
+   "name": "SMLALTB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLALTB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMLALTT",
+  "a": {
+   "name": "SMLALTT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLALTT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMLATB",
+  "a": {
+   "name": "SMLATB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLATB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMLATT",
+  "a": {
+   "name": "SMLATT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLATT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMLAWT",
+  "a": {
+   "name": "SMLAWT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLAWT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMULBT",
+  "a": {
+   "name": "SMULBT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMULBT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMULTB",
+  "a": {
+   "name": "SMULTB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMULTB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMULTT",
+  "a": {
+   "name": "SMULTT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMULTT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SMULWT",
+  "a": {
+   "name": "SMULWT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMULWT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

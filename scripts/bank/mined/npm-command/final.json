@@ -1,0 +1,434 @@
+{
+ "npm-command": [
+  {
+   "name": "access",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "approve-scripts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "audit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bugs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cache",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ci",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "completion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "config",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dedupe",
+   "aliases": [
+    "ddp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "deny-scripts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "deprecate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "diff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dist-tag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "docs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "doctor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "edit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "exec",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "explain",
+   "aliases": [
+    "why"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "explore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "find-dupes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fund",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "get",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "help",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "help-search",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "init",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "install",
+   "aliases": [
+    "add",
+    "isntall"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "install-ci-test",
+   "aliases": [
+    "cit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "install-scripts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "install-test",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "link",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "list",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "login",
+   "aliases": [
+    "adduser"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "logout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "org",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "outdated",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "owner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "patch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ping",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pkg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prefix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "profile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prune",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "publish",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "query",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rebuild",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "repo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "restart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "root",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "run",
+   "aliases": [
+    "run-script"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sbom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "search",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "start",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "stop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "team",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "test",
+   "aliases": [
+    "tst"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "token",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "undeprecate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uninstall",
+   "aliases": [
+    "remove",
+    "unlink"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "unpublish",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "bitflip"
+  },
+  {
+   "name": "update",
+   "aliases": [
+    "upgrade"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "version",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "view",
+   "aliases": [
+    "info",
+    "show"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "whoami",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "ci",
+    "b": "install-ci-test",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "help",
+    "b": "help-search",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "help-search",
+    "b": "search",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "install",
+    "b": "install-ci-test",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "install",
+    "b": "install-scripts",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "install",
+    "b": "install-test",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "install-ci-test",
+    "b": "install-scripts",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "install-ci-test",
+    "b": "install-test",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "install-ci-test",
+    "b": "test",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "install-test",
+    "b": "test",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "npm-command": [
+   "npm"
+  ]
+ }
+}

@@ -1,0 +1,838 @@
+## source: aws/aws-cdk/packages/aws-cdk-lib (dir names)
+alexa-ask
+assertions
+assets
+aws-accessanalyzer
+aws-accountaccess
+aws-acmpca
+aws-agentregistry
+aws-aiops
+aws-amazonmq
+aws-amplify
+aws-amplifyuibuilder
+aws-apigateway
+aws-apigatewayv2
+aws-apigatewayv2-authorizers
+aws-apigatewayv2-integrations
+aws-apiportal
+aws-appconfig
+aws-appfabric
+aws-appflow
+aws-appintegrations
+aws-applicationautoscaling
+aws-applicationinsights
+aws-applicationsignals
+aws-appmesh
+aws-apprunner
+aws-appstream
+aws-appsync
+aws-apptest
+aws-aps
+aws-arcregionswitch
+aws-arczonalshift
+aws-athena
+aws-auditmanager
+aws-autoscaling
+aws-autoscaling-common
+aws-autoscaling-hooktargets
+aws-autoscalingplans
+aws-awsexternalanthropic
+aws-b2bi
+aws-backup
+aws-backupgateway
+aws-batch
+aws-bcm
+aws-bcmdataexports
+aws-bcmpricingcalculator
+aws-bedrock
+aws-bedrockagentcore
+aws-bedrockmantle
+aws-billing
+aws-billingconductor
+aws-braket
+aws-budgets
+aws-cases
+aws-cassandra
+aws-ce
+aws-certificatemanager
+aws-chatbot
+aws-chime
+aws-cleanrooms
+aws-cleanroomsml
+aws-cloud9
+aws-cloudformation
+aws-cloudfront
+aws-cloudfront-origins
+aws-cloudhsm
+aws-cloudtrail
+aws-cloudwatch
+aws-cloudwatch-actions
+aws-codeartifact
+aws-codebuild
+aws-codecommit
+aws-codeconnections
+aws-codedeploy
+aws-codeguruprofiler
+aws-codegurureviewer
+aws-codepipeline
+aws-codepipeline-actions
+aws-codestar
+aws-codestarconnections
+aws-codestarnotifications
+aws-cognito
+aws-cognito-identitypool
+aws-comprehend
+aws-computeoptimizer
+aws-config
+aws-connect
+aws-connectcampaigns
+aws-connectcampaignsv2
+aws-controltower
+aws-credentialbroker
+aws-cur
+aws-customerprofiles
+aws-databrew
+aws-dataexchange
+aws-datapipeline
+aws-datasync
+aws-datazone
+aws-dax
+aws-deadline
+aws-detective
+aws-devicefarm
+aws-devopsagent
+aws-devopsguru
+aws-directconnect
+aws-directoryservice
+aws-dlm
+aws-dms
+aws-docdb
+aws-docdbelastic
+aws-drs
+aws-dsql
+aws-dynamodb
+aws-ec2
+aws-ecr
+aws-ecr-assets
+aws-ecs
+aws-ecs-patterns
+aws-efs
+aws-eks
+aws-eks-v2
+aws-elasticache
+aws-elasticbeanstalk
+aws-elasticloadbalancing
+aws-elasticloadbalancingproxy
+aws-elasticloadbalancingv2
+aws-elasticloadbalancingv2-actions
+aws-elasticloadbalancingv2-targets
+aws-elasticsearch
+aws-elementalinference
+aws-emr
+aws-emrcontainers
+aws-emrserverless
+aws-entityresolution
+aws-events
+aws-events-targets
+aws-eventschemas
+aws-eventsv2
+aws-evidently
+aws-evs
+aws-finspace
+aws-fis
+aws-fms
+aws-forecast
+aws-frauddetector
+aws-fsx
+aws-gamelift
+aws-gameliftstreams
+aws-globalaccelerator
+aws-globalaccelerator-endpoints
+aws-glue
+aws-grafana
+aws-greengrass
+aws-greengrassv2
+aws-groundstation
+aws-guardduty
+aws-healthagent
+aws-healthimaging
+aws-healthlake
+aws-iam
+aws-identitystore
+aws-imagebuilder
+aws-inspector
+aws-inspectorv2
+aws-interconnect
+aws-internetmonitor
+aws-invoicing
+aws-iot
+aws-iotanalytics
+aws-iotcoredeviceadvisor
+aws-iotevents
+aws-iotfleethub
+aws-iotfleetwise
+aws-iotsecuretunneling
+aws-iotsitewise
+aws-iotthingsgraph
+aws-iottwinmaker
+aws-iotwireless
+aws-ivs
+aws-ivschat
+aws-kafkaconnect
+aws-kendra
+aws-kendraranking
+aws-kinesis
+aws-kinesisanalytics
+aws-kinesisanalyticsv2
+aws-kinesisfirehose
+aws-kinesisvideo
+aws-kms
+aws-lakeformation
+aws-lambda
+aws-lambda-destinations
+aws-lambda-event-sources
+aws-lambda-nodejs
+aws-launchwizard
+aws-lex
+aws-licensemanager
+aws-licensemanagerlinuxsubscriptions
+aws-licensemanagerusersubscriptions
+aws-lightsail
+aws-location
+aws-logs
+aws-logs-destinations
+aws-lookoutequipment
+aws-lookoutmetrics
+aws-lookoutvision
+aws-m2
+aws-macie
+aws-managedblockchain
+aws-mediaconnect
+aws-mediaconvert
+aws-medialive
+aws-mediapackage
+aws-mediapackagev2
+aws-mediastore
+aws-mediatailor
+aws-memorydb
+aws-mgn
+aws-mpa
+aws-msk
+aws-mwaa
+aws-mwaaserverless
+aws-neptune
+aws-neptunegraph
+aws-networkfirewall
+aws-networkflowmonitor
+aws-networkmanager
+aws-networkmonitor
+aws-networksecuritymanager
+aws-nimblestudio
+aws-notifications
+aws-notificationscontacts
+aws-novaact
+aws-oam
+aws-observabilityadmin
+aws-odb
+aws-omics
+aws-opensearch
+aws-opensearchmemory
+aws-opensearchserverless
+aws-opensearchservice
+aws-opsworks
+aws-opsworkscm
+aws-organizations
+aws-osis
+aws-outposts
+aws-panorama
+aws-paymentcryptography
+aws-pcaconnectorad
+aws-pcaconnectorscep
+aws-pcs
+aws-personalize
+aws-pi
+aws-pinpoint
+aws-pinpointemail
+aws-pipes
+aws-polly
+aws-pricingplanmanager
+aws-proton
+aws-qbusiness
+aws-qldb
+aws-quicksight
+aws-ram
+aws-rbin
+aws-rds
+aws-redshift
+aws-redshiftserverless
+aws-refactorspaces
+aws-rekognition
+aws-resiliencehub
+aws-resiliencehubv2
+aws-resourceexplorer2
+aws-resourcegroups
+aws-robomaker
+aws-rolesanywhere
+aws-route53
+aws-route53-patterns
+aws-route53-targets
+aws-route53globalresolver
+aws-route53profiles
+aws-route53recoverycontrol
+aws-route53recoveryreadiness
+aws-route53resolver
+aws-rtbfabric
+aws-rum
+aws-s3
+aws-s3-assets
+aws-s3-deployment
+aws-s3-notifications
+aws-s3express
+aws-s3files
+aws-s3objectlambda
+aws-s3outposts
+aws-s3tables
+aws-s3vectors
+aws-sagemaker
+aws-sam
+aws-scheduler
+aws-scheduler-targets
+aws-scn
+aws-sdb
+aws-secretsmanager
+aws-securityagent
+aws-securityhub
+aws-securitylake
+aws-serverlessrepo
+aws-servicecatalog
+aws-servicecatalogappregistry
+aws-servicediscovery
+aws-ses
+aws-ses-actions
+aws-shield
+aws-signer
+aws-simspaceweaver
+aws-smsvoice
+aws-sns
+aws-sns-subscriptions
+aws-sqs
+aws-ssm
+aws-ssmcontacts
+aws-ssmguiconnect
+aws-ssmincidents
+aws-ssmquicksetup
+aws-sso
+aws-stepfunctions
+aws-stepfunctions-tasks
+aws-storagegateway
+aws-supportapp
+aws-supportauthz
+aws-synthetics
+aws-systemsmanagersap
+aws-textract
+aws-timestream
+aws-transcribe
+aws-transfer
+aws-translate
+aws-uxc
+aws-verifiedpermissions
+aws-voiceid
+aws-vpclattice
+aws-waf
+aws-wafregional
+aws-wafv2
+aws-wellarchitected
+aws-wickr
+aws-wisdom
+aws-workspaces
+aws-workspacesinstances
+aws-workspacesthinclient
+aws-workspacesweb
+aws-xray
+cloud-assembly-schema
+cloudformation-include
+core
+custom-resource-handlers
+custom-resources
+cx-api
+interfaces
+lambda-layer-awscli
+lambda-layer-node-proxy-agent
+matching
+pipelines
+product-stack-snapshots
+region-info
+rosetta
+scripts
+testhelpers
+triggers
+## source: Wikipedia Category:Amazon Web Services (article titles)
+AWS App Runner
+AWS Cloud Development Kit
+AWS CloudFormation
+AWS Elastic Beanstalk
+AWS Glue
+AWS Graviton
+AWS Lambda
+AZ64
+Amazon Alexa
+Amazon Aurora
+Amazon Bedrock
+Amazon CloudFront
+Amazon DocumentDB
+Amazon DynamoDB
+Amazon ElastiCache
+Amazon Elastic Compute Cloud
+Amazon Elastic File System
+Amazon Kinesis
+Amazon Lumberyard
+Amazon Machine Image
+Amazon Neptune
+Amazon Polly
+Amazon Redshift
+Amazon Rekognition
+Amazon Relational Database Service
+Amazon Route 53
+Amazon S3
+Amazon S3 Glacier
+Amazon SageMaker
+Amazon Simple Notification Service
+Amazon Simple Queue Service
+Amazon SimpleDB
+Amazon Storywriter
+Amazon Virtual Private Cloud
+Amazon Web Services
+Firecracker (software)
+FreeRTOS
+Next Gen Stats
+Project Nimbus
+Sqrrl
+Stackdriver
+Thumbor
+## source: Wikipedia Category:Cloud databases (article titles)
+Amazon Aurora
+Amazon DocumentDB
+Amazon DynamoDB
+Amazon ElastiCache
+Amazon Neptune
+Amazon Redshift
+Amazon Relational Database Service
+Amazon SimpleDB
+BigQuery
+Bigtable
+Cloud database
+CockroachDB
+Firestore
+Google Cloud Datastore
+ScyllaDB
+Silk Technologies
+Snowflake Inc.
+Sophia Genetics
+Spanner (database)
+TiDB
+YugabyteDB
+## source: Wikipedia Category:Cloud storage (article titles)
+2014 celebrity nude photo leak
+Ace Stream
+Adaptive quality of service multi-hop routing
+Aftown
+Alibaba Cloud
+Amazon Aurora
+Amazon DocumentDB
+Amazon Drive
+Amazon DynamoDB
+Amazon ElastiCache
+Amazon Elastic File System
+Amazon Neptune
+Amazon Redshift
+Amazon Relational Database Service
+Amazon S3
+Amazon S3 Glacier
+Amazon SimpleDB
+Archival Disc
+Avere Systems
+BOSH (software)
+Backblaze
+Baidu Netdisk
+BigQuery
+Bigtable
+Bitcasa
+Block-level storage
+CTERA Networks
+Carbonite, Inc.
+Chomikuj.pl
+Client-side encryption
+Cloud Data Management Interface
+Cloud Foundry
+Cloud database
+Cloud storage
+Cloud storage gateway
+CloudBees
+CloudMe
+Cloudian
+CockroachDB
+Content delivery network
+Content delivery network interconnection
+Cooperative storage cloud
+Cryptee
+Customs4U
+Cyberduck
+Darwin Streaming Server
+Data center
+Data center management
+Data lake
+DigitalOcean
+Diino
+Distributed file system for cloud
+DocumentCloud
+Drop.io
+Dropbox
+EMC Atmos
+Egnyte
+Electronic sell-through
+ElephantDrive
+Emerald Program
+Emulex
+Enstratius
+EtherDrive
+Evernote
+Everpure
+Ezmo
+Firestore
+FlowVella
+Fluidinfo
+Frank Karlitschek
+Free Haven Project
+FuseBase
+Gladinet
+Gluster
+Google Cloud Datastore
+Google Cloud Storage
+Google Drive
+Google One
+GreenButton
+HP Cloud
+Heroku
+High Definition Earth Viewing cameras
+Humyo
+I-drive
+ICloud
+Iland
+Infomaniak
+Internet radio
+Iron Mountain (company)
+Jan-Christoph Borchardt
+Jelastic
+Jungle Disk
+KeepVault
+Kubity
+Kuvva
+LIBOX
+Lifestreaming
+Live streaming
+Livestreaming e-commerce in China
+Low-latency queuing
+MOD Technology
+MObStor
+Media-on-demand
+Mega (service)
+Memonic
+MiMedia
+Microsoft Azure
+Microsoft Media Server
+MinIO
+Mobile cloud storage
+MobileMe
+Moozone
+Movies Anywhere
+Mozy
+Music Fights Fraud Alliance
+Music Modernization Act
+Nasuni
+Nextcloud
+Nirvanix
+Node stream
+Non-linear media
+NordLocker
+Norton Zone
+Official Audio Streaming Chart
+OneDrive
+Open Compute Project
+OpenAutonomy
+OpenIO
+OpenShift
+Oracle Cloud
+Ovi (Nokia)
+OwnCloud
+P2PTV
+PCloud
+Panzura
+Perspecsys
+Priority Matrix
+Proton Drive
+Pydio
+QNAP Systems
+Quality of service
+RTP Control Protocol
+Rackspace Cloud
+Rclone
+Real Data Transport
+Real-time Transport Protocol
+Recovery as a service
+Remote backup service
+Riak
+RushTera
+SAP BTP
+Scaleway
+Scality
+Scan-Optics
+ScyllaDB
+Secure Reliable Transport
+SecureSafe
+Silk Technologies
+SlideRocket
+Smash (file transfer service)
+Snowflake Inc.
+Software-defined storage
+Sophia Genetics
+Spanner (database)
+SpiderOak
+StorSimple
+Stratoscale
+Stream Control Transmission Protocol
+Streaming media
+Summit (company)
+Sun Cloud
+Syncdocs
+Syncplicity
+THG Ingenuity Cloud Services
+Tahoe-LAFS
+Tarsnap
+The Linkup
+TiDB
+Traffic flow (computer networking)
+Tresorit
+Tuxedo Computers
+Ubuntu One
+Unisys
+ViaStreaming
+Video advertising
+VideoLAN
+Wasabi Technologies
+WeTransfer
+Web series
+Webcam model
+Webcast
+Windows Live Mesh
+Xeround
+Yahoo Briefcase
+YugabyteDB
+Zadara
+Zettabox
+Zettabyte Era
+ZumoDrive
+## source: Wikipedia Category:Cloud infrastructure (article titles)
+AWS App Runner
+AWS Cloud Development Kit
+AWS CloudFormation
+AWS Elastic Beanstalk
+AWS Glue
+AWS Graviton
+AWS Lambda
+AZ64
+Abiquo Enterprise Edition
+Alibaba Cloud
+Amazon Alexa
+Amazon Aurora
+Amazon Bedrock
+Amazon CloudFront
+Amazon DocumentDB
+Amazon DynamoDB
+Amazon ElastiCache
+Amazon Elastic Compute Cloud
+Amazon Elastic File System
+Amazon Kinesis
+Amazon Lumberyard
+Amazon Machine Image
+Amazon Neptune
+Amazon Polly
+Amazon Redshift
+Amazon Rekognition
+Amazon Relational Database Service
+Amazon Route 53
+Amazon S3
+Amazon S3 Glacier
+Amazon SageMaker
+Amazon Simple Notification Service
+Amazon Simple Queue Service
+Amazon SimpleDB
+Amazon Storywriter
+Amazon Virtual Private Cloud
+Amazon Web Services
+Animoto
+Apache CloudStack
+Apache Drill
+Apache Hama
+Apache Mesos
+Apache Storm
+Apigee
+AppSheet
+Aptum Technologies
+Azure Cognitive Search
+Azure Data Lake
+Azure Kinect
+Azure Maps
+Azure Stream Analytics
+Azure Virtual Desktop
+Azure Web Apps
+Bare-metal server
+Basho Technologies
+BigCouch
+Bitium
+Bitnami
+Bright Computing
+Bring your own encryption
+Cascading (software)
+Citrix Cloud
+Cloud Foundry
+Cloud computing
+Cloud computing issues
+Cloud-native network function
+CloudBees
+CloudBolt
+CloudKit
+CloudSim
+Cloudant
+Cloudbleed
+Cloudera
+Cloudian
+Cloudways
+Cosmos DB
+DDoS attacks on Dyn
+Ekco Cloud
+ElasticHosts
+Enomaly
+Enstratius
+Eucalyptus (software)
+FUJITSU Cloud IaaS Trusted Public S5
+Firebase Cloud Messaging
+Firebase Studio
+Firecracker (software)
+FlexiScale
+FreeRTOS
+Google Cloud Connect
+Google Cloud Dataflow
+Google Cloud Datastore
+Google Cloud Messaging
+Google Cloud Platform
+Google Cloud Print
+Google Compute Engine
+Google Hangouts
+Google Meet
+Google Security Operations
+Google Workspace
+GreenButton
+GreenQloud
+Groove Music
+HP Cloud
+Heroku
+Hybrid cloud storage
+IBM Blueworks Live
+IBM Cloud
+IBM Cloud Video
+IBM Quantum Platform
+IBM Watson
+IBM Watsonx
+IBM/Google Cloud Computing University Initiative
+IEEE Cloud Computing
+Iland
+InfiniDB
+Jelastic
+Kaavo
+Kaggle
+Key Management Interoperability Protocol
+Kubeflow
+Kubernetes
+LingCloud
+Linode
+Logicworks
+Looker (company)
+LotusLive
+Lumen Technologies
+MLab
+MaaS360
+Mandiant
+MapR
+Media Temple
+Microsoft 365
+Microsoft AI for Earth
+Microsoft Advertising
+Microsoft Azure
+Microsoft Azure Quantum
+Microsoft Azure SQL Database
+Microsoft Dynamics 365
+Microsoft Entra Connect
+Microsoft Entra ID
+Microsoft Intune
+Microsoft Teams
+Microsoft To Do
+MinIO
+MongoDB Inc.
+Music Kickup
+My Phone
+My Windows Phone
+NATS Messaging
+Netlify
+Next Gen Stats
+Nimbula
+Nimbus (cloud computing)
+Nutanix
+OnApp
+OpSource
+OpenQRM
+OpenSAF
+OpenStack
+OpenTofu
+Oracle Advertising and Customer Experience
+Oracle Cloud
+Oracle Cloud Platform
+Oracle Database
+Orbitera
+OrionVM
+Project Nightingale
+Project Nimbus
+Promo.com
+Qstack
+Rclone
+Riak
+RightScale
+SAP BTP
+SAP Cloud Infrastructure
+Scaleway
+Sector/Sphere
+Silverpop
+Skytap
+Software-defined data center
+Sqrrl
+StackPath
+Stackdriver
+StorSimple
+Stratoscale
+Sun Cloud
+Synnefo
+System Center Advisor
+THG Ingenuity Cloud Services
+Tahoe-LAFS
+Terraform (software)
+Thumbor
+Turbot (business)
+TurnKey Linux Virtual Appliance Library
+Vercel
+VirtualBox
+Virtustream
+Vultr
+Wakame-vdc
+Weather Underground (weather service)
+Windows Azure Caching
+Xbox Cloud Gaming
+Yandex Cloud

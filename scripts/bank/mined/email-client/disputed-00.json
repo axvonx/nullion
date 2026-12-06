@@ -1,0 +1,96 @@
+[
+ {
+  "name": "Insight",
+  "a": {
+   "name": "Insight",
+   "aliases": [
+    "Insight (email client)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Insight (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Mail",
+  "a": {
+   "name": "Windows Mail",
+   "aliases": [
+    "Mail (Windows)"
+   ],
+   "judge": "npe",
+   "evidence": "Mail (Windows) (Wikipedia Category:Email clients (article titles))"
+  },
+  "b": {
+   "name": "Mail (Windows)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mail (Windows) (Wikipedia Category:Email clients (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Outlook on the web",
+  "a": {
+   "name": "Outlook on the web",
+   "aliases": [
+    "Outlook Web App",
+    "Outlook Web Access",
+    "OWA"
+   ],
+   "judge": "leak",
+   "evidence": "Outlook on the web (Wikipedia Category:Email clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hotmail",
+  "a": {
+   "name": "Hotmail",
+   "aliases": [
+    "MSN Hotmail"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SIGAINT",
+  "a": {
+   "name": "SIGAINT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SIGAINT (Wikipedia Category:Email clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kolab Now",
+  "a": {
+   "name": "Kolab Now",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kolab Now (Wikipedia Category:Email clients (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Titan",
+  "a": null,
+  "b": {
+   "name": "Titan",
+   "aliases": [
+    "Titan Mail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Titan (email) (Wikipedia Category:Email clients (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

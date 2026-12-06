@@ -1,0 +1,536 @@
+{
+ "hacker-group": [
+  {
+   "name": "Anonymous",
+   "aliases": [
+    "Anonymous (hacker group)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Anonymous (hacker group) (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Anonymous Sudan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Anonymous Sudan (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "AntiSec",
+   "aliases": [
+    "Antisec Movement"
+   ],
+   "judge": "race",
+   "evidence": "Antisec Movement (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Berserk Bear",
+   "aliases": [
+    "Dragonfly",
+    "Energetic Bear",
+    "Crouching Yeti"
+   ],
+   "judge": "race",
+   "evidence": "Berserk Bear (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Charming Kitten",
+   "aliases": [
+    "APT35",
+    "Phosphorus",
+    "Mint Sandstorm"
+   ],
+   "judge": "leak",
+   "evidence": "Charming Kitten (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Cozy Bear",
+   "aliases": [
+    "APT29",
+    "Midnight Blizzard",
+    "The Dukes"
+   ],
+   "judge": "npe",
+   "evidence": "Cozy Bear (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Fancy Bear",
+   "aliases": [
+    "APT28",
+    "Sofacy",
+    "Strontium",
+    "Forest Blizzard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Fancy Bear (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Killnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Killnet (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Lazarus Group",
+   "aliases": [
+    "Hidden Cobra",
+    "Zinc"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Lazarus Group (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Lizard Squad",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lizard Squad (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Sandworm",
+   "aliases": [
+    "Sandworm (hacker group)",
+    "Voodoo Bear",
+    "APT44"
+   ],
+   "judge": "npe",
+   "evidence": "Sandworm (hacker group) (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Scattered Spider",
+   "aliases": [
+    "UNC3944",
+    "Octo Tempest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scattered Spider (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Syrian Electronic Army",
+   "aliases": [
+    "SEA"
+   ],
+   "judge": "leak",
+   "evidence": "Syrian Electronic Army (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "The Dark Overlord",
+   "aliases": [
+    "The Dark Overlord (hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "The Dark Overlord (hacker group) (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "The Shadow Brokers",
+   "aliases": [
+    "Shadow Brokers"
+   ],
+   "judge": "leak",
+   "evidence": "The Shadow Brokers (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Telecomix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Telecomix (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Predatory Sparrow",
+   "aliases": [
+    "Gonjeshke Darande"
+   ],
+   "judge": "race",
+   "evidence": "Predatory Sparrow (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Noname057(16)",
+   "aliases": [
+    "NoName057"
+   ],
+   "judge": "race",
+   "evidence": "Noname057(16) (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Dark Storm Team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dark Storm Team (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Elfin Team",
+   "aliases": [
+    "APT33",
+    "Refined Kitten"
+   ],
+   "judge": "race",
+   "evidence": "Elfin Team (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Rocket Kitten",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rocket Kitten (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Ricochet Chollima",
+   "aliases": [
+    "APT37",
+    "ScarCruft"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ricochet Chollima (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Numbered Panda",
+   "aliases": [
+    "APT12",
+    "DynCalc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Numbered Panda (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Wizard Spider",
+   "aliases": [
+    "UNC1878"
+   ],
+   "judge": "race",
+   "evidence": "Wizard Spider (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Qilin",
+   "aliases": [
+    "Qilin (cybercrime group)",
+    "Agenda"
+   ],
+   "judge": "race",
+   "evidence": "Qilin (cybercrime group) (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Void Manticore",
+   "aliases": [
+    "Handala Hack Team",
+    "Banished Kitten",
+    "Storm-0842"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Handala Hack Team (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "LightBasin",
+   "aliases": [
+    "UNC1945"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LightBasin (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Lords of Dharmaraja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lords of Dharmaraja (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Jewish Internet Defense Force",
+   "aliases": [
+    "JIDF"
+   ],
+   "judge": "race",
+   "evidence": "Jewish Internet Defense Force (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Yemen Cyber Army",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yemen Cyber Army (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "CyberBerkut",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CyberBerkut (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Cyber Jihad Movement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyber Jihad Movement (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Infraud Organization",
+   "aliases": [
+    "Infraud"
+   ],
+   "judge": "race",
+   "evidence": "Infraud Organization (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Dark Basin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dark Basin (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "GoldenJackal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GoldenJackal (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Gamaredon",
+   "aliases": [
+    "Primitive Bear",
+    "Armageddon"
+   ],
+   "judge": "race",
+   "evidence": "Gamaredon (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "Carbanak",
+   "aliases": [
+    "Anunak"
+   ],
+   "judge": "race",
+   "evidence": "Carbanak (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "DarkHotel",
+   "aliases": [
+    "Dark Hotel"
+   ],
+   "judge": "race",
+   "evidence": "DarkHotel (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "Double Dragon",
+   "aliases": [
+    "APT41",
+    "Winnti Group",
+    "Barium"
+   ],
+   "judge": "leak",
+   "evidence": "Double Dragon (hacking group) (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "Project Sauron",
+   "aliases": [
+    "ProjectSauron",
+    "Strider"
+   ],
+   "judge": "race",
+   "evidence": "Project Sauron (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Turla",
+   "aliases": [
+    "Snake",
+    "Venomous Bear",
+    "Uroburos",
+    "Waterbug"
+   ],
+   "judge": "leak",
+   "evidence": "Snake oil (cryptography) (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Team Jorge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Team Jorge (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Ghost Squad Hackers",
+   "aliases": [
+    "GSH"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ghost Squad Hackers (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  {
+   "name": "Crime Boys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crime Boys (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  {
+   "name": "Insanity Zine Corp.",
+   "aliases": [
+    "Insanity Zine Corp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Insanity Zine Corp. (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  {
+   "name": "Prime Suspectz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prime Suspectz (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  {
+   "name": "RedHack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RedHack (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  {
+   "name": "Team Xecuter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Team Xecuter (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  {
+   "name": "World of Hell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World of Hell (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Ghost Security",
+   "aliases": [
+    "GhostSec"
+   ],
+   "judge": "race",
+   "evidence": "Ghost Security (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "GnosticPlayers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GnosticPlayers (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "DCLeaks",
+   "aliases": [
+    "DC Leaks"
+   ],
+   "judge": "race",
+   "evidence": "DCLeaks (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "Celeb Jihad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Celeb Jihad (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "Iranian Cyber Army",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iranian Cyber Army (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "OurMine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OurMine (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "LulzSecPeru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LulzSecPeru (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "The Binary Guardians",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Binary Guardians (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "Xbox Underground",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xbox Underground (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "Anonymous International",
+   "aliases": [
+    "Shaltai Boltai",
+    "Shaltay Boltay"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Anonymous International (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "PLATINUM",
+   "aliases": [
+    "PLATINUM (cybercrime group)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PLATINUM (cybercrime group) (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  {
+   "name": "LulzRaft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LulzRaft (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Zeroday Emergency Response Team",
+   "aliases": [
+    "ZERT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zeroday Emergency Response Team (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Pakbugs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pakbugs (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Voiceless Victims",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voiceless Victims (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Red Apollo",
+   "aliases": [
+    "APT10",
+    "Stone Panda",
+    "Cicada"
+   ],
+   "judge": "race",
+   "evidence": "Red Apollo (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  {
+   "name": "CyberResistance",
+   "aliases": [
+    "Cyber Resistance",
+    "InformNapalm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CyberResistance (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Bureau 121",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bureau 121 (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Spies for Peace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spies for Peace (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  {
+   "name": "Jabber Zeus",
+   "aliases": [
+    "Jabber Zeus crew"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jabber Zeus (Wikipedia Category:Cyberwarfare (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Lizard Squad",
+  "The Shadow Brokers",
+  "Syrian Electronic Army"
+ ],
+ "bitflip_candidates": [
+  "Insanity Zine Corp.",
+  "Spies for Peace",
+  "Lords of Dharmaraja"
+ ]
+}

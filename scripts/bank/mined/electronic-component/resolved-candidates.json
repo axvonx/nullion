@@ -1,0 +1,566 @@
+{
+ "electronic-component": [
+  {
+   "name": "bleeder resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "resistor role, not distinct part"
+  },
+  {
+   "name": "pull-up resistor",
+   "aliases": [
+    "pull-down resistor"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "resistor role, widely named"
+  },
+  {
+   "name": "photoflash capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real capacitor subtype"
+  },
+  {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "capacitor role, common name"
+  },
+  {
+   "name": "Tesla coil",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "resonant transformer, more device"
+  },
+  {
+   "name": "flyback diode",
+   "aliases": [
+    "freewheeling diode"
+   ],
+   "judge": "race",
+   "why": "named diode type"
+  },
+  {
+   "name": "SCR",
+   "aliases": [
+    "silicon controlled rectifier"
+   ],
+   "judge": "race",
+   "why": "listed thyristor abbreviation"
+  },
+  {
+   "name": "Williams tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CRT memory tube"
+  },
+  {
+   "name": "Audion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early triode vacuum tube"
+  },
+  {
+   "name": "quartz crystal",
+   "aliases": [
+    "crystal"
+   ],
+   "judge": "race",
+   "why": "listed electromechanical part"
+  },
+  {
+   "name": "synchro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "electromechanical rotary transducer"
+  },
+  {
+   "name": "resolver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "rotary position transformer"
+  },
+  {
+   "name": "thermophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure sound source"
+  },
+  {
+   "name": "rheostat",
+   "aliases": [],
+   "judge": "leak",
+   "why": "listed resistor variant"
+  },
+  {
+   "name": "photoreflector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "reflective optical sensor part"
+  },
+  {
+   "name": "neutristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, rarely sold"
+  },
+  {
+   "name": "oscillistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure semiconductor device"
+  },
+  {
+   "name": "string potentiometer",
+   "aliases": [
+    "string pot"
+   ],
+   "judge": "heisenbug",
+   "why": "potentiometer subtype sensor"
+  },
+  {
+   "name": "motorized potentiometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "potentiometer subtype"
+  },
+  {
+   "name": "trimmer capacitor",
+   "aliases": [],
+   "judge": "race",
+   "why": "variable capacitor subtype"
+  },
+  {
+   "name": "voltage transformer",
+   "aliases": [
+    "potential transformer"
+   ],
+   "judge": "race",
+   "why": "transformer subtype"
+  },
+  {
+   "name": "magnetic amplifier",
+   "aliases": [
+    "transductor"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "device; amplifier borderline"
+  },
+  {
+   "name": "Helmholtz coil",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "coil pair, more apparatus"
+  },
+  {
+   "name": "trigger transformer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "transformer subtype"
+  },
+  {
+   "name": "monoscope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "camera tube"
+  },
+  {
+   "name": "backward-wave oscillator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "microwave vacuum tube"
+  },
+  {
+   "name": "Barkhausen–Kurz tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "vacuum tube type"
+  },
+  {
+   "name": "Buchholz relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named relay type"
+  },
+  {
+   "name": "centrifugal switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "cam switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "touch switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "switch subtype"
+  },
+  {
+   "name": "key switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "switch subtype"
+  },
+  {
+   "name": "piezo switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "electric bell",
+   "aliases": [],
+   "judge": "race",
+   "why": "electromechanical sounder"
+  },
+  {
+   "name": "ambient light sensor",
+   "aliases": [],
+   "judge": "race",
+   "why": "sensor part"
+  },
+  {
+   "name": "stretch sensor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "sensor, part status unclear"
+  },
+  {
+   "name": "force-sensing capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "capacitive sensor part"
+  },
+  {
+   "name": "piezoelectric accelerometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "sensor, but maybe a module"
+  },
+  {
+   "name": "analogue switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "single-function IC part"
+  },
+  {
+   "name": "metal rectifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "old diode type"
+  },
+  {
+   "name": "rectifier",
+   "aliases": [],
+   "judge": "leak",
+   "why": "common diode-family part name"
+  },
+  {
+   "name": "electrical ballast",
+   "aliases": [
+    "ballast"
+   ],
+   "judge": "race",
+   "why": "lamp-circuit part"
+  },
+  {
+   "name": "power MOSFET",
+   "aliases": [],
+   "judge": "leak",
+   "why": "MOSFET subtype"
+  },
+  {
+   "name": "floating-gate MOSFET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "transistor subtype"
+  },
+  {
+   "name": "Schottky transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "transistor subtype"
+  },
+  {
+   "name": "pentode transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure transistor type"
+  },
+  {
+   "name": "chemical field-effect transistor",
+   "aliases": [
+    "ChemFET"
+   ],
+   "judge": "heisenbug",
+   "why": "FET subtype, sensor"
+  },
+  {
+   "name": "resistive opto-isolator",
+   "aliases": [
+    "vactrol"
+   ],
+   "judge": "heisenbug",
+   "why": "optocoupler variant"
+  },
+  {
+   "name": "tetrode",
+   "aliases": [],
+   "judge": "race",
+   "why": "vacuum tube family"
+  },
+  {
+   "name": "crossatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "exotic plasma switch tube"
+  },
+  {
+   "name": "twystron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "microwave tube"
+  },
+  {
+   "name": "crossed-field amplifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "microwave tube"
+  },
+  {
+   "name": "inductive output tube",
+   "aliases": [
+    "IOT"
+   ],
+   "judge": "heisenbug",
+   "why": "commercial vacuum tube"
+  },
+  {
+   "name": "pseudospark switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "gas-discharge switch, exotic"
+  },
+  {
+   "name": "integrated gate-commutated thyristor",
+   "aliases": [
+    "IGCT"
+   ],
+   "judge": "heisenbug",
+   "why": "thyristor subtype"
+  },
+  {
+   "name": "emitter turn-off thyristor",
+   "aliases": [
+    "ETO"
+   ],
+   "judge": "heisenbug",
+   "why": "thyristor subtype"
+  },
+  {
+   "name": "VMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MOSFET subtype"
+  },
+  {
+   "name": "sensistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "resistor type"
+  },
+  {
+   "name": "Golay cell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "detector, not common part"
+  },
+  {
+   "name": "latching switch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "switch subtype"
+  },
+  {
+   "name": "touch switch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "switch subtype"
+  },
+  {
+   "name": "key switch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "switch subtype"
+  },
+  {
+   "name": "piezo switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "centrifugal switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "inertial switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "miniature snap-action switch",
+   "aliases": [
+    "microswitch"
+   ],
+   "judge": "race",
+   "why": "switch subtype"
+  },
+  {
+   "name": "cam switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "protective relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "relay subtype"
+  },
+  {
+   "name": "safety relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "relay subtype"
+  },
+  {
+   "name": "piezoelectric sensor",
+   "aliases": [],
+   "judge": "race",
+   "why": "sensor part"
+  },
+  {
+   "name": "photodetector",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "generic sensor class, not a part"
+  },
+  {
+   "name": "crystal detector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "historic cat's-whisker diode"
+  },
+  {
+   "name": "ultrasonic transducer",
+   "aliases": [],
+   "judge": "race",
+   "why": "sold sensor part"
+  },
+  {
+   "name": "passive infrared sensor",
+   "aliases": [
+    "PIR sensor"
+   ],
+   "judge": "race",
+   "why": "common sensor part"
+  },
+  {
+   "name": "thermopile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence names thermopile sensor"
+  },
+  {
+   "name": "thermostat",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "temperature switch, maybe whole device"
+  },
+  {
+   "name": "OLED",
+   "aliases": [
+    "organic light-emitting diode"
+   ],
+   "judge": "leak",
+   "why": "LED subtype"
+  },
+  {
+   "name": "rocker switch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "switch subtype"
+  },
+  {
+   "name": "analog switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "single-function IC part"
+  },
+  {
+   "name": "operational transconductance amplifier",
+   "aliases": [
+    "OTA"
+   ],
+   "judge": "heisenbug",
+   "why": "single-function linear IC"
+  },
+  {
+   "name": "load cell",
+   "aliases": [],
+   "judge": "race",
+   "why": "strain-gauge sensor part"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "npe",
+   "why": "core electromechanical part"
+  },
+  {
+   "name": "chemical field-effect transistor",
+   "aliases": [
+    "ChemFET"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "FET subtype sensor, obscure"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Operation Match",
+  "why": "first: In 1965, Harvard students Jeff Tarr and Vaughan Morrill launched Operation Match, which matched students by running mailed-in personality questionnaires through an IBM 7090; it is widely cited as the first computer dating service in the US."
+ },
+ "womm": [],
+ "womm_none": "No candidate is a famous in-joke or shibboleth that players type to seem clever. Feeld, Raya, Badoo and Meetic are sincere or mid-depth answers, and Sniffies has no reputation as a clever pick.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Maple Match",
+    "why": "oddity: Maple Match launched in 2016 to pair Americans with Canadians, and went viral as a way for Americans to 'marry their way' out of the US after Donald Trump's election."
+   },
+   {
+    "name": "Bristlr",
+    "why": "oddity: Bristlr is a UK dating app launched in 2014 by John Kershaw that connects bearded people with people who want to stroke beards."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A computer-based dating service. The scope lists defunct computer-based services as In, and names Operation Match explicitly. Strongest case against membership: it was a mailed questionnaire processed in batch, not an online service.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "In 1965, Harvard students Jeff Tarr and Vaughan Morrill launched Operation Match, which matched students by running mailed-in personality questionnaires through an IBM 7090; it is widely cited as the first computer dating service in the US.",
+   "why": "Players reach for Tinder, Match.com and other apps. Almost nobody types a 1960s punch-card service, but knowledgeable players recognise it once it is revealed as the origin of computer dating."
+  },
+  "contenders": [
+   {
+    "name": "Operation Match",
+    "member": true,
+    "member_why": "A computer-based dating service. The scope names it as In.",
+    "kind": "first",
+    "famous_for": "In 1965, Harvard students Jeff Tarr and Vaughan Morrill launched Operation Match, which matched students by running mailed-in personality questionnaires through an IBM 7090; it is widely cited as the first computer dating service in the US.",
+    "why": "It predates the internet, so app-minded players almost never think of it."
+   },
+   {
+    "name": "Maple Match",
+    "member": true,
+    "member_why": "A dating site and app.",
+    "kind": "oddity",
+    "famous_for": "Maple Match launched in 2016 to pair Americans with Canadians, and went viral as a way for Americans to 'marry their way' out of the US after Donald Trump's election.",
+    "why": "It was a short-lived novelty site, remembered only from the news coverage."
+   },
+   {
+    "name": "Bristlr",
+    "member": true,
+    "member_why": "A dating app.",
+    "kind": "oddity",
+    "famous_for": "Bristlr is a UK dating app launched in 2014 by John Kershaw that connects bearded people with people who want to stroke beards.",
+    "why": "It is a tiny niche app that almost nobody would type."
+   }
+  ],
+  "recommended": "Operation Match",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

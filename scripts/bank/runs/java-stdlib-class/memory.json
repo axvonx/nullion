@@ -1,0 +1,1495 @@
+{
+ "subkinds": [
+  {
+   "name": "java.lang basics",
+   "answers": [
+    {
+     "name": "Object",
+     "aliases": [
+      "java.lang.Object"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "String",
+     "aliases": [
+      "java.lang.String"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "System",
+     "aliases": [
+      "java.lang.System"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Math",
+     "aliases": [
+      "java.lang.Math"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Integer",
+     "aliases": [
+      "java.lang.Integer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "StringBuilder",
+     "aliases": [
+      "string builder"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Thread",
+     "aliases": [
+      "java.lang.Thread"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Runnable",
+     "aliases": [
+      "java.lang.Runnable"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Comparable",
+     "aliases": [
+      "java.lang.Comparable"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Character",
+     "aliases": [
+      "java.lang.Character"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "StringBuffer",
+     "aliases": [
+      "string buffer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ThreadLocal",
+     "aliases": [
+      "thread local"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Runtime",
+     "aliases": [
+      "java.lang.Runtime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ProcessBuilder",
+     "aliases": [
+      "process builder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Enum",
+     "aliases": [
+      "java.lang.Enum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Iterable",
+     "aliases": [
+      "java.lang.Iterable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AutoCloseable",
+     "aliases": [
+      "auto closeable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "StackWalker",
+     "aliases": [
+      "stack walker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cleaner",
+     "aliases": [
+      "java.lang.ref.Cleaner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ProcessHandle",
+     "aliases": [
+      "process handle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StrictMath",
+     "aliases": [
+      "strict math"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "InheritableThreadLocal",
+     "aliases": [
+      "inheritable thread local"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StackTraceElement",
+     "aliases": [
+      "stack trace element"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang",
+     "why": "java.lang type files"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/ref",
+     "why": "Reference types, Cleaner"
+    }
+   ]
+  },
+  {
+   "name": "collections and utilities",
+   "answers": [
+    {
+     "name": "ArrayList",
+     "aliases": [
+      "array list"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HashMap",
+     "aliases": [
+      "hash map"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "List",
+     "aliases": [
+      "java.util.List"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Map",
+     "aliases": [
+      "java.util.Map"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Set",
+     "aliases": [
+      "java.util.Set"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HashSet",
+     "aliases": [
+      "hash set"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LinkedList",
+     "aliases": [
+      "linked list"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Optional",
+     "aliases": [
+      "java.util.Optional"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Random",
+     "aliases": [
+      "java.util.Random"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arrays",
+     "aliases": [
+      "java.util.Arrays"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Collections",
+     "aliases": [
+      "java.util.Collections"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scanner",
+     "aliases": [
+      "java.util.Scanner"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TreeMap",
+     "aliases": [
+      "tree map"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LinkedHashMap",
+     "aliases": [
+      "linked hash map"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PriorityQueue",
+     "aliases": [
+      "priority queue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ArrayDeque",
+     "aliases": [
+      "array deque"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Iterator",
+     "aliases": [
+      "java.util.Iterator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Objects",
+     "aliases": [
+      "java.util.Objects"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UUID",
+     "aliases": [
+      "java.util.UUID"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Properties",
+     "aliases": [
+      "java.util.Properties"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "StringJoiner",
+     "aliases": [
+      "string joiner"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BitSet",
+     "aliases": [
+      "bit set"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WeakHashMap",
+     "aliases": [
+      "weak hash map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IdentityHashMap",
+     "aliases": [
+      "identity hash map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spliterator",
+     "aliases": [
+      "java.util.Spliterator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ServiceLoader",
+     "aliases": [
+      "service loader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SplittableRandom",
+     "aliases": [
+      "splittable random"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HexFormat",
+     "aliases": [
+      "hex format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RandomAccess",
+     "aliases": [
+      "random access"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util",
+     "why": "java.util type files"
+    }
+   ]
+  },
+  {
+   "name": "I/O and NIO",
+   "answers": [
+    {
+     "name": "File",
+     "aliases": [
+      "java.io.File"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "InputStream",
+     "aliases": [
+      "input stream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BufferedReader",
+     "aliases": [
+      "buffered reader"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Files",
+     "aliases": [
+      "java.nio.file.Files"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Path",
+     "aliases": [
+      "java.nio.file.Path"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Paths",
+     "aliases": [
+      "java.nio.file.Paths"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ByteBuffer",
+     "aliases": [
+      "byte buffer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FileReader",
+     "aliases": [
+      "file reader"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PrintWriter",
+     "aliases": [
+      "print writer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ObjectOutputStream",
+     "aliases": [
+      "object output stream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Serializable",
+     "aliases": [
+      "java.io.Serializable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FileChannel",
+     "aliases": [
+      "file channel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Selector",
+     "aliases": [
+      "java.nio.channels.Selector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AsynchronousFileChannel",
+     "aliases": [
+      "asynchronous file channel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WatchService",
+     "aliases": [
+      "watch service"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RandomAccessFile",
+     "aliases": [
+      "random access file"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PipedInputStream",
+     "aliases": [
+      "piped input stream"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MappedByteBuffer",
+     "aliases": [
+      "mapped byte buffer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Console",
+     "aliases": [
+      "java.io.Console"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/io",
+     "why": "java.io type files"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/file",
+     "why": "NIO.2 file types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/channels",
+     "why": "NIO channels"
+    }
+   ]
+  },
+  {
+   "name": "concurrency",
+   "answers": [
+    {
+     "name": "ExecutorService",
+     "aliases": [
+      "executor service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ConcurrentHashMap",
+     "aliases": [
+      "concurrent hash map"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AtomicInteger",
+     "aliases": [
+      "atomic integer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CompletableFuture",
+     "aliases": [
+      "completable future"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ReentrantLock",
+     "aliases": [
+      "reentrant lock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Future",
+     "aliases": [
+      "java.util.concurrent.Future"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Executors",
+     "aliases": [
+      "java.util.concurrent.Executors"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CountDownLatch",
+     "aliases": [
+      "count down latch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Semaphore",
+     "aliases": [
+      "java.util.concurrent.Semaphore"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlockingQueue",
+     "aliases": [
+      "blocking queue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ForkJoinPool",
+     "aliases": [
+      "fork join pool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phaser",
+     "aliases": [
+      "java.util.concurrent.Phaser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StampedLock",
+     "aliases": [
+      "stamped lock",
+      "StampedeLock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LongAdder",
+     "aliases": [
+      "long adder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Exchanger",
+     "aliases": [
+      "java.util.concurrent.Exchanger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DelayQueue",
+     "aliases": [
+      "delay queue"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ConcurrentSkipListMap",
+     "aliases": [
+      "concurrent skip list map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CyclicBarrier",
+     "aliases": [
+      "cyclic barrier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VarHandle",
+     "aliases": [
+      "var handle"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/concurrent",
+     "why": "concurrency types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/concurrent/atomic",
+     "why": "atomics"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/concurrent/locks",
+     "why": "locks"
+    }
+   ]
+  },
+  {
+   "name": "streams and functional interfaces",
+   "answers": [
+    {
+     "name": "Stream",
+     "aliases": [
+      "java.util.stream.Stream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Collectors",
+     "aliases": [
+      "java.util.stream.Collectors"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Function",
+     "aliases": [
+      "java.util.function.Function"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Supplier",
+     "aliases": [
+      "java.util.function.Supplier"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Predicate",
+     "aliases": [
+      "java.util.function.Predicate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Consumer",
+     "aliases": [
+      "java.util.function.Consumer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IntStream",
+     "aliases": [
+      "int stream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BiFunction",
+     "aliases": [
+      "bi function"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UnaryOperator",
+     "aliases": [
+      "unary operator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BinaryOperator",
+     "aliases": [
+      "binary operator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Collector",
+     "aliases": [
+      "java.util.stream.Collector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BaseStream",
+     "aliases": [
+      "base stream"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StreamSupport",
+     "aliases": [
+      "stream support"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gatherer",
+     "aliases": [
+      "java.util.stream.Gatherer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ToIntFunction",
+     "aliases": [
+      "to int function"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/stream",
+     "why": "stream types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/util/function",
+     "why": "functional interfaces"
+    }
+   ]
+  },
+  {
+   "name": "time, text and math",
+   "answers": [
+    {
+     "name": "LocalDate",
+     "aliases": [
+      "local date"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BigDecimal",
+     "aliases": [
+      "big decimal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LocalDateTime",
+     "aliases": [
+      "local date time"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Duration",
+     "aliases": [
+      "java.time.Duration"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Instant",
+     "aliases": [
+      "java.time.Instant"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DateTimeFormatter",
+     "aliases": [
+      "date time formatter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BigInteger",
+     "aliases": [
+      "big integer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NumberFormat",
+     "aliases": [
+      "number format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SimpleDateFormat",
+     "aliases": [
+      "simple date format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZonedDateTime",
+     "aliases": [
+      "zoned date time"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DecimalFormat",
+     "aliases": [
+      "decimal format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MathContext",
+     "aliases": [
+      "math context"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clock",
+     "aliases": [
+      "java.time.Clock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TemporalAdjusters",
+     "aliases": [
+      "temporal adjusters"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Collator",
+     "aliases": [
+      "java.text.Collator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BreakIterator",
+     "aliases": [
+      "break iterator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MessageFormat",
+     "aliases": [
+      "message format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ChoiceFormat",
+     "aliases": [
+      "choice format"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time",
+     "why": "java.time types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/text",
+     "why": "text formatting"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/math",
+     "why": "BigDecimal etc."
+    }
+   ]
+  },
+  {
+   "name": "networking, security and reflection",
+   "answers": [
+    {
+     "name": "URL",
+     "aliases": [
+      "java.net.URL"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Class",
+     "aliases": [
+      "java.lang.Class"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Socket",
+     "aliases": [
+      "java.net.Socket"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HttpClient",
+     "aliases": [
+      "http client"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ServerSocket",
+     "aliases": [
+      "server socket"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "URI",
+     "aliases": [
+      "java.net.URI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HttpURLConnection",
+     "aliases": [
+      "http url connection"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MessageDigest",
+     "aliases": [
+      "message digest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SecureRandom",
+     "aliases": [
+      "secure random"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Method",
+     "aliases": [
+      "java.lang.reflect.Method"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Field",
+     "aliases": [
+      "java.lang.reflect.Field"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "InetAddress",
+     "aliases": [
+      "inet address"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cipher",
+     "aliases": [
+      "javax.crypto.Cipher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Constructor",
+     "aliases": [
+      "java.lang.reflect.Constructor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Proxy",
+     "aliases": [
+      "java.lang.reflect.Proxy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "InvocationHandler",
+     "aliases": [
+      "invocation handler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MethodHandle",
+     "aliases": [
+      "method handle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MethodHandles",
+     "aliases": [
+      "method handles"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetworkInterface",
+     "aliases": [
+      "network interface"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "URLClassLoader",
+     "aliases": [
+      "url class loader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KeyStore",
+     "aliases": [
+      "key store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KeyPairGenerator",
+     "aliases": [
+      "key pair generator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SSLContext",
+     "aliases": [
+      "ssl context"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DatagramSocket",
+     "aliases": [
+      "datagram socket"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/net",
+     "why": "networking types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/security",
+     "why": "security types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/reflect",
+     "why": "reflection types"
+    }
+   ]
+  },
+  {
+   "name": "GUI, desktop and other javax types",
+   "answers": [
+    {
+     "name": "JFrame",
+     "aliases": [
+      "javax.swing.JFrame"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JButton",
+     "aliases": [
+      "javax.swing.JButton"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JPanel",
+     "aliases": [
+      "javax.swing.JPanel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JLabel",
+     "aliases": [
+      "javax.swing.JLabel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JTextField",
+     "aliases": [
+      "javax.swing.JTextField"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Graphics2D",
+     "aliases": [
+      "java.awt.Graphics2D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BufferedImage",
+     "aliases": [
+      "buffered image"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Color",
+     "aliases": [
+      "java.awt.Color"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robot",
+     "aliases": [
+      "java.awt.Robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JTable",
+     "aliases": [
+      "javax.swing.JTable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SwingUtilities",
+     "aliases": [
+      "swing utilities"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DataSource",
+     "aliases": [
+      "javax.sql.DataSource"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SwingWorker",
+     "aliases": [
+      "swing worker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GridBagLayout",
+     "aliases": [
+      "grid bag layout"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UIManager",
+     "aliases": [
+      "javax.swing.UIManager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Toolkit",
+     "aliases": [
+      "java.awt.Toolkit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ImageIO",
+     "aliases": [
+      "javax.imageio.ImageIO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JTree",
+     "aliases": [
+      "javax.swing.JTree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Connection",
+     "aliases": [
+      "java.sql.Connection"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PreparedStatement",
+     "aliases": [
+      "prepared statement"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/java/awt",
+     "why": "AWT types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.desktop/share/classes/javax/swing",
+     "why": "Swing types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.sql/share/classes/java/sql",
+     "why": "JDBC types"
+    }
+   ]
+  },
+  {
+   "name": "enums, records and annotations",
+   "answers": [
+    {
+     "name": "Override",
+     "aliases": [
+      "java.lang.Override"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TimeUnit",
+     "aliases": [
+      "time unit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "StandardCharsets",
+     "aliases": [
+      "standard charsets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FunctionalInterface",
+     "aliases": [
+      "functional interface"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Thread.State",
+     "aliases": [
+      "thread state"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Deprecated",
+     "aliases": [
+      "java.lang.Deprecated"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SuppressWarnings",
+     "aliases": [
+      "suppress warnings"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ChronoUnit",
+     "aliases": [
+      "chrono unit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DayOfWeek",
+     "aliases": [
+      "day of week"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RoundingMode",
+     "aliases": [
+      "rounding mode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Retention",
+     "aliases": [
+      "java.lang.annotation.Retention"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RetentionPolicy",
+     "aliases": [
+      "retention policy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ElementType",
+     "aliases": [
+      "element type"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StandardOpenOption",
+     "aliases": [
+      "standard open option"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SafeVarargs",
+     "aliases": [
+      "safe varargs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Month",
+     "aliases": [
+      "java.time.Month"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Record",
+     "aliases": [
+      "java.lang.Record"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/lang/annotation",
+     "why": "annotation enums and meta-annotations"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/nio/charset",
+     "why": "StandardCharsets and charset types"
+    },
+    {
+     "kind": "github",
+     "ref": "openjdk/jdk",
+     "path": "src/java.base/share/classes/java/time/temporal",
+     "why": "ChronoUnit and temporal types"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "name": "WinSCP",
+  "a": {
+   "name": "WinSCP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WinSCP (Wikipedia Category:Free file managers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Files (Apple)",
+  "a": {
+   "name": "Files (Apple)",
+   "aliases": [
+    "Files (iOS)"
+   ],
+   "judge": "npe",
+   "evidence": "Files (Apple) (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  "b": {
+   "name": "Files (Apple)",
+   "aliases": [
+    "Files app"
+   ],
+   "judge": "race",
+   "evidence": "Files (Apple) (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "File System Visualizer",
+  "a": null,
+  "b": {
+   "name": "File System Visualizer",
+   "aliases": [
+    "fsv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "File System Visualizer (Wikipedia Category:Free file managers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Little File Explorer",
+  "a": null,
+  "b": {
+   "name": "Little File Explorer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Little File Explorer (Repology fdroid category File Manager (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Voyager",
+  "a": null,
+  "b": {
+   "name": "Voyager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voyager (Repology fdroid category File Manager (package names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

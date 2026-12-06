@@ -1,0 +1,955 @@
+## source: Repology freebsd category x11-toolkits (package names)
+x11-toolkits/Xmt
+x11-toolkits/amtk
+x11-toolkits/aquamarine
+x11-toolkits/blt
+x11-toolkits/bwidget
+x11-toolkits/como
+x11-toolkits/copperspice
+x11-toolkits/ctk
+x11-toolkits/fltk
+x11-toolkits/fox16
+x11-toolkits/fox17
+x11-toolkits/fxscintilla
+x11-toolkits/gdl
+x11-toolkits/girara
+x11-toolkits/gnome-pty-helper
+x11-toolkits/gnustep-back
+x11-toolkits/gnustep-gui
+x11-toolkits/granite
+x11-toolkits/granite7
+x11-toolkits/gstreamer1-plugins-gtk
+x11-toolkits/gstreamer1-plugins-pango
+x11-toolkits/gstreamer1-plugins-qt5
+x11-toolkits/gstreamer1-plugins-qt6
+x11-toolkits/gtk-layer-shell
+x11-toolkits/gtk-session-lock
+x11-toolkits/gtk-sharp-beans
+x11-toolkits/gtk-sharp20
+x11-toolkits/gtk-sharp30
+x11-toolkits/gtk20
+x11-toolkits/gtk30
+x11-toolkits/gtk4-layer-shell
+x11-toolkits/gtk40
+x11-toolkits/gtkada3
+x11-toolkits/gtkd
+x11-toolkits/gtkdatabox
+x11-toolkits/gtkextra
+x11-toolkits/gtkglarea2
+x11-toolkits/gtkglext
+x11-toolkits/gtkglextmm
+x11-toolkits/gtkimageview
+x11-toolkits/gtkmm24
+x11-toolkits/gtkmm30
+x11-toolkits/gtkmm40
+x11-toolkits/gtksourceview2
+x11-toolkits/gtksourceview3
+x11-toolkits/gtksourceview4
+x11-toolkits/gtksourceview5
+x11-toolkits/gtksourceviewmm3
+x11-toolkits/guile-gnome-platform
+x11-toolkits/hyprland-qt-support
+x11-toolkits/hyprtoolkit
+x11-toolkits/imgui
+x11-toolkits/irrlicht
+x11-toolkits/itk
+x11-toolkits/iwidgets
+x11-toolkits/kddockwidgets
+x11-toolkits/kf5-attica
+x11-toolkits/kf5-kcompletion
+x11-toolkits/kf5-kconfigwidgets
+x11-toolkits/kf5-kdesignerplugin
+x11-toolkits/kf5-kguiaddons
+x11-toolkits/kf5-kirigami2
+x11-toolkits/kf5-kitemviews
+x11-toolkits/kf5-kjobwidgets
+x11-toolkits/kf5-ktextwidgets
+x11-toolkits/kf5-kwidgetsaddons
+x11-toolkits/kf5-kxmlgui
+x11-toolkits/kf6-attica
+x11-toolkits/kf6-kcompletion
+x11-toolkits/kf6-kconfigwidgets
+x11-toolkits/kf6-kguiaddons
+x11-toolkits/kf6-kirigami
+x11-toolkits/kf6-kitemviews
+x11-toolkits/kf6-kjobwidgets
+x11-toolkits/kf6-ktextwidgets
+x11-toolkits/kf6-kwidgetsaddons
+x11-toolkits/kf6-kxmlgui
+x11-toolkits/kirigami-addons-qt6
+x11-toolkits/kirigami-app-components
+x11-toolkits/kproperty
+x11-toolkits/lesstif
+x11-toolkits/libXaw
+x11-toolkits/libXaw3d
+x11-toolkits/libXmu
+x11-toolkits/libXt
+x11-toolkits/libadwaita
+x11-toolkits/libdazzle
+x11-toolkits/libdecor
+x11-toolkits/libgdiplus
+x11-toolkits/libgedit-gtksourceview
+x11-toolkits/libhandy
+x11-toolkits/libhandy0
+x11-toolkits/libpanel
+x11-toolkits/libshumate
+x11-toolkits/libspelling
+x11-toolkits/libunique3
+x11-toolkits/libwnck
+x11-toolkits/libwnck3
+x11-toolkits/libxaw3dxft
+x11-toolkits/linux-c7-gtk2
+x11-toolkits/linux-c7-gtk3
+x11-toolkits/linux-c7-openmotif
+x11-toolkits/linux-c7-pango
+x11-toolkits/linux-c7-qt-x11
+x11-toolkits/linux-c7-tk85
+x11-toolkits/linux-rl9-gtk2
+x11-toolkits/linux-rl9-gtk3
+x11-toolkits/linux-rl9-pango
+x11-toolkits/linux-rl9-qt5-qtdeclarative
+x11-toolkits/linux-rl9-qt5-qtquickcontrols
+x11-toolkits/linux-rl9-tk86
+x11-toolkits/linux-rl9-vte291
+x11-toolkits/movingmotif
+x11-toolkits/mowitz
+x11-toolkits/mygui
+x11-toolkits/mygui-dummy
+x11-toolkits/mygui-ogre
+x11-toolkits/mygui-opengl
+x11-toolkits/mygui-opengl3
+x11-toolkits/mygui-opengles
+x11-toolkits/nanogui
+x11-toolkits/neXtaw
+x11-toolkits/ntk
+x11-toolkits/nuklear
+x11-toolkits/ocaml-graphics
+x11-toolkits/ocaml-lablgtk2
+x11-toolkits/ocaml-lablgtk3
+x11-toolkits/ocaml-labltk
+x11-toolkits/open-motif
+x11-toolkits/open-motif-devel
+x11-toolkits/osm-gps-map
+x11-toolkits/otk
+x11-toolkits/p5-Alien-wxWidgets
+x11-toolkits/p5-Gtk2
+x11-toolkits/p5-Gtk2-Chmod
+x11-toolkits/p5-Gtk2-Ex-FormFactory
+x11-toolkits/p5-Gtk2-Ex-PodViewer
+x11-toolkits/p5-Gtk2-Ex-Simple-List
+x11-toolkits/p5-Gtk2-Ex-Utils
+x11-toolkits/p5-Gtk2-ImageView
+x11-toolkits/p5-Gtk2-PathButtonBar
+x11-toolkits/p5-Gtk3
+x11-toolkits/p5-Gtk3-ImageView
+x11-toolkits/p5-Gtk3-SimpleList
+x11-toolkits/p5-Pango
+x11-toolkits/p5-Prima
+x11-toolkits/p5-Test-Tk
+x11-toolkits/p5-Tk
+x11-toolkits/p5-Tk-Action
+x11-toolkits/p5-Tk-Autoscroll
+x11-toolkits/p5-Tk-ColourChooser
+x11-toolkits/p5-Tk-Contrib
+x11-toolkits/p5-Tk-CursorControl
+x11-toolkits/p5-Tk-DKW
+x11-toolkits/p5-Tk-Date
+x11-toolkits/p5-Tk-DynaTabFrame
+x11-toolkits/p5-Tk-Enscript
+x11-toolkits/p5-Tk-FontDialog
+x11-toolkits/p5-Tk-GBARR
+x11-toolkits/p5-Tk-Getopt
+x11-toolkits/p5-Tk-HistEntry
+x11-toolkits/p5-Tk-JComboBox
+x11-toolkits/p5-Tk-ResizeButton
+x11-toolkits/p5-Tk-Role-Dialog
+x11-toolkits/p5-Tk-Role-HasWidgets
+x11-toolkits/p5-Tk-Splashscreen
+x11-toolkits/p5-Tk-Sugar
+x11-toolkits/p5-Tk-TableMatrix
+x11-toolkits/p5-Tk-ToolBar
+x11-toolkits/p5-Tk-WaitBox
+x11-toolkits/pango
+x11-toolkits/pangolin
+x11-toolkits/pangomm
+x11-toolkits/pangomm24
+x11-toolkits/pangox-compat
+x11-toolkits/plasma6-kdeplasma-addons
+x11-toolkits/plasma6lts-kdeplasma-addons
+x11-toolkits/plib
+x11-toolkits/py-AnyQt
+x11-toolkits/py-Pmw
+x11-toolkits/py-awesometkinter
+x11-toolkits/py-customtkinter
+x11-toolkits/py-easygui
+x11-toolkits/py-fonticon-fontawesome6
+x11-toolkits/py-kivy
+x11-toolkits/py-magicgui
+x11-toolkits/py-pangocffi
+x11-toolkits/py-pyfltk
+x11-toolkits/py-python-xlib
+x11-toolkits/py-qt5-charts
+x11-toolkits/py-qt5-datavis3d
+x11-toolkits/py-qt6-charts
+x11-toolkits/py-qt6-datavis3d
+x11-toolkits/py-qt6-graphs
+x11-toolkits/py-superqt
+x11-toolkits/py-tkinter
+x11-toolkits/py-tktreectrl
+x11-toolkits/py-wxpython
+x11-toolkits/pythonqt
+x11-toolkits/qhotkey
+x11-toolkits/qml-box2d
+x11-toolkits/qt-color-widgets
+x11-toolkits/qt5-charts
+x11-toolkits/qt5-datavis3d
+x11-toolkits/qt5-declarative
+x11-toolkits/qt5-declarative-test
+x11-toolkits/qt5-gamepad
+x11-toolkits/qt5-gui
+x11-toolkits/qt5-quick3d
+x11-toolkits/qt5-quickcontrols
+x11-toolkits/qt5-quickcontrols2
+x11-toolkits/qt5-quicktimeline
+x11-toolkits/qt5-uiplugin
+x11-toolkits/qt5-virtualkeyboard
+x11-toolkits/qt5-widgets
+x11-toolkits/qt5pas
+x11-toolkits/qt6-canvaspainter
+x11-toolkits/qt6-charts
+x11-toolkits/qt6-datavis3d
+x11-toolkits/qt6-declarative
+x11-toolkits/qt6-graphs
+x11-toolkits/qt6-quick3d
+x11-toolkits/qt6-quicktimeline
+x11-toolkits/qt6-shadertools
+x11-toolkits/qt6-virtualkeyboard
+x11-toolkits/qt6pas
+x11-toolkits/qtermwidget
+x11-toolkits/qtermwidget-qt5
+x11-toolkits/qwt5-qt5
+x11-toolkits/qwt6
+x11-toolkits/redkite
+x11-toolkits/rep-gtk2
+x11-toolkits/rubygem-gdk3
+x11-toolkits/rubygem-gdk4
+x11-toolkits/rubygem-gsk4
+x11-toolkits/rubygem-gtk2
+x11-toolkits/rubygem-gtk3
+x11-toolkits/rubygem-gtk4
+x11-toolkits/rubygem-gtksourceview3
+x11-toolkits/rubygem-gtksourceview4
+x11-toolkits/rubygem-pango
+x11-toolkits/rubygem-poppler
+x11-toolkits/rubygem-tk
+x11-toolkits/rubygem-uh
+x11-toolkits/rubygem-vte3
+x11-toolkits/rubygem-vte4
+x11-toolkits/scenefx04
+x11-toolkits/scenefx05
+x11-toolkits/sdl2_pango
+x11-toolkits/sdl_pango
+x11-toolkits/skinlf
+x11-toolkits/soqt
+x11-toolkits/swt
+x11-toolkits/tepl6
+x11-toolkits/termit
+x11-toolkits/thentenaar-motif
+x11-toolkits/thentenaar-motif-devel
+x11-toolkits/tix
+x11-toolkits/tk
+x11-toolkits/tk-wrapper
+x11-toolkits/tk86
+x11-toolkits/tkdnd
+x11-toolkits/tkshape
+x11-toolkits/tktable
+x11-toolkits/tktray
+x11-toolkits/tktreectrl
+x11-toolkits/unique
+x11-toolkits/viewklass
+x11-toolkits/vte
+x11-toolkits/vte3
+x11-toolkits/wlroots015
+x11-toolkits/wlroots017
+x11-toolkits/wlroots018
+x11-toolkits/wlroots019
+x11-toolkits/wlroots020
+x11-toolkits/wmapp
+x11-toolkits/wxgtk30
+x11-toolkits/wxgtk32
+x11-toolkits/xbae
+x11-toolkits/xforms
+x11-toolkits/xmhtml
+x11-toolkits/xwallpaper
+x11-toolkits/ztoolkit
+## source: Wikipedia Category:Widget toolkits (article titles)
+A-Frame (software)
+Abstract Window Toolkit
+Accessibility Toolkit
+Adobe AIR
+Allegro (software library)
+Apache Cordova
+Apache Flex
+AppJar
+Aqua (user interface)
+Avalonia (software framework)
+BOOPSI
+Bindows
+Bundle (macOS)
+CDK (programming library)
+CEGUI
+Cairo (graphics)
+Cocoa text system
+CocoonJS
+Curl (programming language)
+Defaults (software)
+Dialog (software)
+Dojo (web framework)
+Echo (framework)
+Enlightened Sound Daemon
+Enlightenment (window manager)
+Enlightenment Foundation Libraries
+Expect
+FHTML
+FLTK
+FLUID
+Fox toolkit
+Fudgets
+Fyne (software)
+GDK
+GIO (software)
+GLib
+GNOME Devhelp
+GNUstep
+GObject
+GPlates
+GTK
+GTK Scene Graph Kit
+GTK-server
+Glade Interface Designer
+Google Web Toolkit
+Graphics Environment for Multimedia
+Harmony (toolkit)
+HiAsm
+Hildon
+IAd Producer
+IUP (software)
+Internet Foundation Classes
+Ionic (mobile app framework)
+JUCE
+JWt (Java web toolkit)
+JavaFX
+Knockout (web framework)
+Layout manager
+LessTif
+Libart
+Lightweight User Interface Toolkit
+Lively Kernel
+Magic User Interface
+Meta-object System
+MetaCard
+Meteor (web framework)
+Microsoft Foundation Class Library
+Microsoft Silverlight
+MoOLIT
+Motif (software)
+Motif Window Manager
+NativeScript
+Newt (programming library)
+OLIT
+OPEN LOOK
+Objective-C
+Open Interface
+OpenLaszlo
+PHP-GTK
+Pango
+Peter Mattis
+Pluggable look and feel
+Polymer (library)
+PowerPlant
+Property list
+PyGTK
+PyQt
+PySide
+Q Public License
+QGtkStyle
+QML
+Qbs (build tool)
+Qooxdoo
+Qt (software)
+Qt Creator
+Qt Group
+Qt Project
+Qt Quick
+QtJambi
+QtScript
+Quasar Framework
+ReAction GUI
+Serverless Framework
+Services menu
+Sharp Zaurus
+Signals and slots
+Spencer Kimball (computer programmer)
+SproutCore
+Standard Widget Toolkit
+SunView
+SwellRT
+Swing (Java)
+Synth Look and Feel
+Titanium SDK
+Tk (software)
+Tkinter
+Ultimate++
+User Interface Toolkit
+WaveMaker
+Widget toolkit
+Widgetset
+Window Maker
+Windows Forms
+Windows Presentation Foundation
+Windows UI Library
+Wt (web toolkit)
+WxBasic
+WxFormBuilder
+WxHaskell
+WxPHP
+WxPython
+WxSQLite3
+WxWidgets
+X Athena Widgets
+XML Resource
+XVT
+XView
+ZK (framework)
+Zenity
+Zinc Application Framework
+Zune (widget toolkit)
+## source: Wikipedia Category:X-based libraries (article titles)
+ARts
+Accessibility Toolkit
+Akonadi
+Cairo (graphics)
+EXA
+FLTK
+FLUID
+Flake (software)
+Fudgets
+GDK
+GIO (software)
+GLX
+GLib
+GNOME Devhelp
+GObject
+GPlates
+GTK
+GTK Scene Graph Kit
+GTK-server
+Glade Interface Designer
+Harmony (toolkit)
+HiAsm
+Hildon
+KDE Frameworks
+KDE Image Plugin Interface
+KDE Linux
+KDE Platform 4
+KDE neon
+KHTML
+KIO
+KXMLGUI
+Kross (software)
+LessTif
+Libart
+Meta-object System
+Motif (software)
+NEPOMUK (software)
+OLIT
+PHIGS
+Pango
+Peter Mattis
+Phonon (software)
+PyQt
+PySide
+Q Public License
+QGtkStyle
+QML
+Qbs (build tool)
+Qt (software)
+Qt Creator
+Qt Group
+Qt Project
+Qt Quick
+QtJambi
+QtScript
+SNA (computer graphics)
+Sharp Zaurus
+Signals and slots
+Sonnet (software)
+Spencer Kimball (computer programmer)
+ThreadWeaver
+UIMX
+UMA Acceleration Architecture
+Ultimate++
+WxBasic
+WxFormBuilder
+WxHaskell
+WxPHP
+WxPython
+WxSQLite3
+WxWidgets
+X Athena Widgets
+X Toolkit Intrinsics
+XML Resource
+XView
+Xft
+Zenity
+## source: Wikipedia Category:Free computer libraries (article titles)
+.NET Micro Framework
+ADMIXTOOLS
+AMR (R package)
+ARts
+Abseil (C++ libraries)
+Accessibility Toolkit
+Adept (C++ library)
+Adminer
+Adventure Game Studio
+Akonadi
+Alien Arena
+Apache Portable Runtime
+Armadillo (C++ library)
+AssaultCube
+Autoconf
+Away3D
+Binary File Descriptor library
+Bioconductor
+Bitpit
+Blender Game Engine
+Blitz BASIC
+Boost (C++ libraries)
+Brotli
+CAPD library
+CEGUI
+CGAL
+Cairo (graphics)
+CakePHP
+CherryPy
+Chipmunk (software)
+ClanLib
+Cocos2d
+Crypto++
+Crystal Space
+Cube (video game)
+Cube 2: Sauerbraten
+Database Workbench
+Deal.II
+Defold
+Delta3D
+Dietlibc
+Dim3
+DimensioneX Multiplayer Engine
+DirectFB
+Dplyr
+ERuby
+Easystats
+Eigen (C++ library)
+Emacs Speaks Statistics
+FFmpeg
+FLTK
+FLUID
+Flake (software)
+Fontconfig
+FreeBASIC
+GDAL
+GDK
+GDevelop
+GEGL
+GIO (software)
+GLib
+GNOME Devhelp
+GNU Libtool
+GNU Scientific Library
+GNet
+GObject
+GPlates
+GStreamer
+GTK
+GTK Scene Graph Kit
+GTK-server
+Game Editor
+Game-Maker
+General Architecture for Text Engineering
+General Graphics Interface
+Generic Image Library
+GeoPackage
+Ggplot2
+Glade Interface Designer
+Glest
+Glibc
+Gnulib
+Godot (game engine)
+Gtkmm
+H2 Database Engine
+Haml
+HarfBuzz
+Haskell Platform
+HiAsm
+Hildon
+IDLE
+IUP (software)
+Id Tech 3
+Id Tech 4
+Inform
+Insight Segmentation and Registration Toolkit
+International Components for Unicode
+JMonkeyEngine
+JUCE
+Jamovi
+Java GUI for R
+Julia (programming language)
+KDE Frameworks
+KDE Image Plugin Interface
+KDE Linux
+KDE Platform 4
+KDE neon
+KH Coder
+KHTML
+KIO
+KXMLGUI
+Klibc
+Knitr
+Kross (software)
+LWJGL
+LZFSE
+Laminas
+Lavaan
+Lazarus (software)
+Less (style sheet language)
+LessTif
+Li3 (software)
+LibGDX
+LibLAS
+LibRaw
+LibSBML
+Libart
+Libavcodec
+Libcamera
+Libdash
+Libdca
+Libdvdcss
+Libevent
+Libffi
+Libfixmath
+Libhybris
+Libsndfile
+Libusb
+Libuv
+Libvpx
+Llama.cpp
+Lua
+Lumi (software)
+Löve (game framework)
+MOEA Framework
+Merb
+Mesa (computer graphics)
+Meta-object System
+MicroG
+Midgard (software)
+Mlpack
+MonoGame
+MonoRail (software)
+MuJoCo
+Multiverse Foundation
+Multiverse Network
+Musl
+Mustache (template system)
+NEPOMUK (software)
+Nettle (cryptographic library)
+Newlib
+ORX
+Official Hamster Republic Role Playing Game Construction Engine
+Open 3D Engine
+Open Dynamics Engine
+Open Source Physics
+Open Wonderland
+OpenFrameworks
+OpenMW
+OpenSimulator
+OpenWire (library)
+Orfeo toolbox
+PROJ
+Panda3D
+Pango
+Papervision3D
+Parsec (parser)
+Peter Mattis
+Phonon (software)
+PlayCanvas
+Plotutils
+Polymer (library)
+Poppler (software)
+Processing
+PyDev
+PyQt
+PySide
+Pygame
+Python-Ogre
+Q Public License
+QGtkStyle
+QML
+Qbs (build tool)
+Qt (software)
+Qt Creator
+Qt Group
+Qt Project
+Qt Quick
+QtJambi
+QtScript
+Quake II engine
+Quake engine
+QuantLib
+Quantitative Discourse Analysis Package
+QuickCheck
+R Commander
+RGtk2
+RKWard
+RQDA
+RStudio
+Rarian
+Rattle GUI
+Ren'Py
+Rhea (pipeline)
+RiTa
+Rmetrics
+Rnn (software)
+Ruby on Rails
+S&box
+SQLite
+SVGALib
+Sass (style sheet language)
+Scintilla (software)
+ScummVM
+Seed (programming)
+Sharp Zaurus
+Shiny (web framework)
+Shogun (toolbox)
+Signals and slots
+Snappy (compression)
+Sonnet (software)
+Source (programming language)
+Spencer Kimball (computer programmer)
+Spring Roo
+Squirrel (programming language)
+Standard ML of New Jersey
+Standard Widget Toolkit
+Starling Framework
+Statcheck
+State Threads
+StepMania
+Storm (software)
+Stratagus
+Stride (game engine)
+Stylus (style sheet language)
+TerraLib
+Thousand Parsec
+ThreadWeaver
+Tidyverse
+Tk (software)
+Tokio (software)
+Torque (game engine)
+Turbulenz
+Twine (software)
+UClibc
+UMFPACK
+Ultimate++
+Vert.x
+Wargroove
+Windows Template Library
+Wintermute Engine
+Wiring (software)
+WxBasic
+WxFormBuilder
+WxHaskell
+WxPHP
+WxPython
+WxSQLite3
+WxWidgets
+XCB
+XForms (toolkit)
+XML Resource
+Zenity
+Zig (programming language)
+Zlib
+Zopfli
+## source: Wikipedia Category:C++ libraries (article titles)
+ANGLE (software)
+ATL Server
+Abseil (C++ libraries)
+Active Template Library
+Adaptive Communication Environment
+Adept (C++ library)
+Advanced Simulation Library
+Akonadi
+Algorithm (C++)
+Algorithmic skeleton
+Allocator (C++)
+Apache Xerces
+Aphelion (software)
+Armadillo (C++ library)
+Asio (C++ library)
+Associative containers (C++)
+Auto ptr
+BALL
+Blitz++
+Boehm garbage collector
+Boost (C++ libraries)
+Borland Graphics Interface
+Botan (programming library)
+C++ AMP
+C++ Standard Library
+C++ Technical Report 1
+C++ input/output library
+C++ string handling
+C++/WinRT
+C3D Toolkit
+CAPD library
+CGAL
+CLAM (audio software)
+Cassowary (software)
+Cinder (programming library)
+ClanLib
+Class Library for Numbers
+CodeSynthesis XSD
+CodeSynthesis XSD/e
+Confidential Consortium Framework
+CppUnit
+Crypto++
+D-Bus
+DCMTK
+DaviX
+Deal.II
+DeepSpeed
+Dlib
+Drogon (software)
+Dune (mathematics software)
+Eigen (C++ library)
+FLTK
+Flake (software)
+Functional (C++)
+GDAL
+GPhoto
+GPlates
+GetFEM++
+GiNaC
+Google Test
+Graphics Environment for Multimedia
+Grok (JPEG 2000)
+Gtkmm
+HOOPS Visualize
+HPX
+HiAsm
+IBM Open Class
+IML++
+IT++
+Integrated Performance Primitives
+Intel Array Building Blocks
+JAMA (numerical linear algebra library)
+JUCE
+KDE Frameworks
+KFRlib
+KHTML
+KIO
+KXMLGUI
+Kakadu (software)
+Kross (software)
+LAPACK++
+LEMON (C++ library)
+LIBSVM
+LIVE555
+LevelDB
+LibLAS
+LibRaw
+LibSBML
+Libdash
+Libsigc++
+Libx (graphics library)
+MFEM
+Math Kernel Library
+Matrix Template Library
+MeshInspector
+MeshLib
+Meta-object System
+Metakit
+Microsoft Detours
+Microsoft Foundation Class Library
+Mlpack
+Mobile Robot Programming Toolkit
+NEPOMUK (software)
+Number Theory Library
+Object Windows Library
+Open Asset Import Library
+Open Inventor
+OpenCV
+OpenFOAM
+OpenH264
+OpenImageIO
+OpenNN
+OpenVDB
+Oracle Template Library
+Orfeo toolbox
+PAM library
+POCO C++ Libraries
+Parallel Patterns Library
+Phonon (software)
+Poppler (software)
+Portable, Extensible Toolkit for Scientific Computation
+PyQt
+PySide
+Q Public License
+QGtkStyle
+QML
+QOCA
+Qbs (build tool)
+Qt (software)
+Qt Creator
+Qt Group
+Qt Project
+Qt Quick
+QtJambi
+QtScript
+ROOT
+RealSense
+RocksDB
+Scintilla (software)
+Seekg
+Sequence container (C++)
+Sharp Zaurus
+Shogun (toolbox)
+Signals and slots
+Simple and Fast Multimedia Library
+Snappy (compression)
+Sonnet (software)
+Sort (C++)
+Sound Object Library
+Standard Template Library
+Stapl
+SymbolicC++
+Template Numerical Toolkit
+Thor Vector Graphics
+ThreadWeaver
+Threading Building Blocks
+Tkrzw
+Trilinos
+Ultimate++
+Unordered associative containers (C++)
+Utility (C++)
+VTD-XML
+Windows Template Library
+WxBasic
+WxFormBuilder
+WxHaskell
+WxPHP
+WxPython
+WxSQLite3
+WxWidgets
+X265
+XML Resource
+Xcas

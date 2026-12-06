@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "blink",
+  "why": "oddity: The spec mandates String.prototype.blink, which wraps a string in the Netscape <blink> tag that modern browsers no longer animate."
+ },
+ "womm": [],
+ "womm_none": "Proxy, Reflect, WeakRef and WeakMap are admired and well known, so typing them signals nothing, and Atomics has no named in-joke reputation; nothing clearly passes all three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "flat",
+    "why": "other: It was meant to be named flatten, but MooTools' incompatible Array.prototype.flatten broke websites, so TC39 renamed it flat after the 'smooshgate' joke proposal to call it smoosh (2018)."
+   },
+   {
+    "name": "getYear",
+    "why": "cautionary: Date.prototype.getYear returns the year minus 1900, so it returns 100 for the year 2000, which made it a classic Y2K bug source and led to getFullYear replacing it."
+   }
+  ],
+  "womm": [
+   {
+    "name": "NaN",
+    "kind": "joke",
+    "why": "The NaN !== NaN meme is the crowd's favourite JavaScript joke, but most tech-literate players would type it sincerely as a global value."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "String.prototype.blink is an ECMA-262 Annex B legacy string HTML method, so it is a spec built-in.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "ECMA-262 Annex B still requires every engine to implement \"x\".blink(), which returns \"<blink>x</blink>\": markup for the Netscape <blink> tag that no current browser renders as blinking.",
+   "why": "Strongest case against: as a member it is solid, being a named Annex B item like anchor; obscurity is the only real risk, but the blink-tag link gives it a genuine story. Not rare: only a player who has read Annex B would type it, and the HTML string methods are a forgotten corner of the language."
+  },
+  "contenders": [
+   {
+    "name": "blink",
+    "member": true,
+    "member_why": "Annex B String.prototype method defined in ECMA-262.",
+    "kind": "oddity",
+    "famous_for": "The spec mandates String.prototype.blink, which wraps a string in the Netscape <blink> tag that modern browsers no longer animate.",
+    "why": "Almost no one knows the string HTML methods exist; players recognise the <blink> tag instantly once it is revealed."
+   },
+   {
+    "name": "flat",
+    "member": true,
+    "member_why": "Array.prototype.flat is an ES2019 prototype method in ECMA-262.",
+    "kind": "other",
+    "famous_for": "It was meant to be named flatten, but MooTools' incompatible Array.prototype.flatten broke websites, so TC39 renamed it flat after the 'smooshgate' joke proposal to call it smoosh (2018).",
+    "why": "Less common than map or filter, but some players will type it, so it is weaker on rarity than blink."
+   },
+   {
+    "name": "getYear",
+    "member": true,
+    "member_why": "Annex B Date.prototype method defined in ECMA-262.",
+    "kind": "cautionary",
+    "famous_for": "Date.prototype.getYear returns the year minus 1900, so it returns 100 for the year 2000, which made it a classic Y2K bug source and led to getFullYear replacing it.",
+    "why": "It is deprecated and rarely typed, since players reach for getFullYear instead."
+   }
+  ],
+  "recommended": "blink",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

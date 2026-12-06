@@ -1,0 +1,604 @@
+{
+ "emoji": [
+  {
+   "name": "smiling face with heart-eyes",
+   "aliases": [
+    "heart eyes",
+    "heart_eyes"
+   ],
+   "judge": "off-by-one",
+   "why": "CLDR name, 😍"
+  },
+  {
+   "name": "wireless",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR name, 🛜"
+  },
+  {
+   "name": "pink heart",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CLDR name, 🩷"
+  },
+  {
+   "name": "khanda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🪯"
+  },
+  {
+   "name": "moose",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR name, 🫎"
+  },
+  {
+   "name": "wing",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR name, 🪽"
+  },
+  {
+   "name": "mosquito",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CLDR name, 🦟"
+  },
+  {
+   "name": "beetle",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CLDR name, 🪲"
+  },
+  {
+   "name": "robot",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CLDR name, 🤖"
+  },
+  {
+   "name": "mouth",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CLDR name, 👄"
+  },
+  {
+   "name": "nose",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CLDR name, 👃"
+  },
+  {
+   "name": "recycling symbol",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CLDR name, ♻️"
+  },
+  {
+   "name": "trident emblem",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR name, 🔱"
+  },
+  {
+   "name": "sparkles",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CLDR name, ✨"
+  },
+  {
+   "name": "rocket",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "CLDR name, 🚀"
+  },
+  {
+   "name": "brown mushroom",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR name, Emoji 15.1"
+  },
+  {
+   "name": "calendar",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CLDR name, 📅"
+  },
+  {
+   "name": "child",
+   "aliases": [],
+   "judge": "npe",
+   "why": "CLDR name, 🧒"
+  },
+  {
+   "name": "japanese acceptable button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🉑"
+  },
+  {
+   "name": "japanese application button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈸"
+  },
+  {
+   "name": "japanese bargain button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🉐"
+  },
+  {
+   "name": "japanese congratulations button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, ㊗️"
+  },
+  {
+   "name": "japanese discount button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈹"
+  },
+  {
+   "name": "japanese free of charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈚"
+  },
+  {
+   "name": "japanese here button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈁"
+  },
+  {
+   "name": "japanese monthly amount button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈷️"
+  },
+  {
+   "name": "japanese no vacancy button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈵"
+  },
+  {
+   "name": "japanese not free of charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈶"
+  },
+  {
+   "name": "japanese open for business button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈺"
+  },
+  {
+   "name": "japanese passing grade button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈴"
+  },
+  {
+   "name": "japanese prohibited button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈲"
+  },
+  {
+   "name": "japanese reserved button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈯"
+  },
+  {
+   "name": "japanese secret button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, ㊙️"
+  },
+  {
+   "name": "japanese service charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈂️"
+  },
+  {
+   "name": "japanese vacancy button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈳"
+  },
+  {
+   "name": "lobster",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CLDR name, 🦞"
+  },
+  {
+   "name": "dove of peace",
+   "aliases": [
+    "dove"
+   ],
+   "judge": "race",
+   "why": "Unicode name of 🕊️"
+  },
+  {
+   "name": "hyacinth",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR name, 🪻"
+  },
+  {
+   "name": "hamsa",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR name, 🪬"
+  },
+  {
+   "name": "A button (blood type)",
+   "aliases": [
+    "a button blood type"
+   ],
+   "judge": "race",
+   "why": "CLDR name, 🅰️"
+  },
+  {
+   "name": "AB button (blood type)",
+   "aliases": [
+    "ab button blood type"
+   ],
+   "judge": "race",
+   "why": "CLDR name, 🆎"
+  },
+  {
+   "name": "B button (blood type)",
+   "aliases": [
+    "b button blood type"
+   ],
+   "judge": "race",
+   "why": "CLDR name, 🅱️"
+  },
+  {
+   "name": "O button (blood type)",
+   "aliases": [
+    "o button blood type"
+   ],
+   "judge": "race",
+   "why": "CLDR name, 🅾️"
+  },
+  {
+   "name": "backhand index pointing down",
+   "aliases": [
+    "point down"
+   ],
+   "judge": "leak",
+   "why": "CLDR name, 👇"
+  },
+  {
+   "name": "backhand index pointing left",
+   "aliases": [
+    "point left"
+   ],
+   "judge": "leak",
+   "why": "CLDR name, 👈"
+  },
+  {
+   "name": "backhand index pointing right",
+   "aliases": [
+    "point right"
+   ],
+   "judge": "npe",
+   "why": "CLDR name, 👉"
+  },
+  {
+   "name": "backhand index pointing up",
+   "aliases": [
+    "point up 2"
+   ],
+   "judge": "leak",
+   "why": "CLDR name, 👆"
+  },
+  {
+   "name": "cow face",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CLDR name, 🐮"
+  },
+  {
+   "name": "eight o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕗"
+  },
+  {
+   "name": "eight-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕣"
+  },
+  {
+   "name": "eleven o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕚"
+  },
+  {
+   "name": "eleven-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕦"
+  },
+  {
+   "name": "five o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕔"
+  },
+  {
+   "name": "five-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕠"
+  },
+  {
+   "name": "four o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕓"
+  },
+  {
+   "name": "four-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕟"
+  },
+  {
+   "name": "nine o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕘"
+  },
+  {
+   "name": "nine-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕤"
+  },
+  {
+   "name": "Japanese \"acceptable\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🉑"
+  },
+  {
+   "name": "Japanese \"application\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈸"
+  },
+  {
+   "name": "Japanese \"bargain\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🉐"
+  },
+  {
+   "name": "Japanese \"congratulations\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, ㊗️"
+  },
+  {
+   "name": "Japanese \"discount\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈹"
+  },
+  {
+   "name": "Japanese \"free of charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈚"
+  },
+  {
+   "name": "Japanese \"here\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈁"
+  },
+  {
+   "name": "Japanese \"monthly amount\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈷️"
+  },
+  {
+   "name": "Japanese \"no vacancy\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈵"
+  },
+  {
+   "name": "Japanese \"not free of charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈶"
+  },
+  {
+   "name": "Japanese \"open for business\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈺"
+  },
+  {
+   "name": "Japanese \"passing grade\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈴"
+  },
+  {
+   "name": "Japanese \"prohibited\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈲"
+  },
+  {
+   "name": "Japanese \"reserved\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈯"
+  },
+  {
+   "name": "Japanese \"secret\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, ㊙️"
+  },
+  {
+   "name": "Japanese \"service charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈂️"
+  },
+  {
+   "name": "Japanese \"vacancy\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈳"
+  },
+  {
+   "name": "O button (blood type)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji, evidence line"
+  },
+  {
+   "name": "one o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real emoji, no evidence line"
+  },
+  {
+   "name": "one-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR clock emoji"
+  },
+  {
+   "name": "person beard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real emoji, person: beard"
+  },
+  {
+   "name": "person biking",
+   "aliases": [],
+   "judge": "race",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person blonde hair",
+   "aliases": [
+    "person blond hair"
+   ],
+   "judge": "heisenbug",
+   "why": "real emoji, CLDR spells blond"
+  },
+  {
+   "name": "person bouncing ball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person bowing",
+   "aliases": [],
+   "judge": "race",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person cartwheeling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person climbing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person curly hair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real listed ZWJ emoji"
+  },
+  {
+   "name": "person deaf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person elf",
+   "aliases": [
+    "elf"
+   ],
+   "judge": "heisenbug",
+   "why": "real emoji, CLDR name elf"
+  },
+  {
+   "name": "person facepalming",
+   "aliases": [
+    "facepalm"
+   ],
+   "judge": "leak",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person fairy",
+   "aliases": [
+    "fairy"
+   ],
+   "judge": "heisenbug",
+   "why": "real emoji, CLDR name fairy"
+  },
+  {
+   "name": "person feeding baby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real Emoji 15 emoji"
+  },
+  {
+   "name": "water pistol",
+   "aliases": [
+    "pistol"
+   ],
+   "judge": "leak",
+   "why": "real emoji, CLDR water pistol"
+  },
+  {
+   "name": "person in suit levitating",
+   "aliases": [
+    "man in business suit levitating"
+   ],
+   "judge": "heisenbug",
+   "why": "real emoji, old name alias"
+  },
+  {
+   "name": "woman with headscarf",
+   "aliases": [
+    "person with headscarf"
+   ],
+   "judge": "race",
+   "why": "real CLDR emoji"
+  }
+ ]
+}

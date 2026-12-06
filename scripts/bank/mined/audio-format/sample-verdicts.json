@@ -1,0 +1,102 @@
+{
+ "W64": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sony Wave64 audio container; in libsndfile and FFmpeg sources. Deep tier fits."
+ },
+ "WVE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Psion Series 3 sound format, in libsndfile sources; obscure."
+ },
+ "G.727": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ITU embedded ADPCM speech codec, listed in Wikipedia comparison of audio coding formats."
+ },
+ "SMV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Selectable Mode Vocoder, a Wikipedia audio codec article; obscure."
+ },
+ "µ-law": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope (µ-law, G.711); leak tier plausible."
+ },
+ "SAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Atari SAP music format, in Wikipedia audio file formats category; obscure."
+ },
+ "Sound Designer II": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Digidesign audio file format, sd2 in libsndfile; obscure."
+ },
+ "MOD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tracker module format named in scope; race tier fits."
+ },
+ "MLP": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Meridian Lossless Packing/TrueHD is real, but it is known mainly to audio specialists, so race fits better than npe."
+ },
+ "HTK": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HTK audio file format in libsndfile; obscure."
+ },
+ "OMA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sony OpenMG audio container, in FFmpeg libavformat; obscure."
+ },
+ "FS-1016": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CELP speech codec standard, Wikipedia audio codecs category; obscure."
+ },
+ "MPEG-1 Audio Layer I": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MP1, a real lossy codec; specialist knowledge."
+ },
+ "AMBE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Digital Voice Systems speech vocoder, listed in Wikipedia comparison; obscure."
+ },
+ "G.719": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ITU-T wideband codec, Wikipedia article; obscure."
+ },
+ "RealAudio Lossless": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RealNetworks lossless codec, listed in Wikipedia comparison; obscure."
+ },
+ "Perceptual Audio Coder": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Lucent PAC codec, Wikipedia article; obscure."
+ },
+ "BRSTM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nintendo Revolution stream audio format, in FFmpeg; obscure."
+ },
+ "XMF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Extensible Music Format, MIDI-related container; obscure."
+ },
+ "aptX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a race-tier example; FFmpeg aptx source."
+ }
+}

@@ -1,0 +1,188 @@
+[
+ {
+  "name": "rails",
+  "aliases": [
+   "ruby on rails",
+   "ror"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "sinatra",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "activerecord",
+  "aliases": [
+   "active record"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "actionpack",
+  "aliases": [
+   "action pack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "activesupport",
+  "aliases": [
+   "active support"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "puma",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "unicorn",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "thin",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "rack",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "rspec",
+  "aliases": [
+   "r spec"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "minitest",
+  "aliases": [
+   "mini test"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "capybara",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "factory_bot",
+  "aliases": [
+   "factorybot",
+   "factory girl",
+   "factory_girl"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rubocop",
+  "aliases": [
+   "ruby cop"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nokogiri",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "json",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "faraday",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "httparty",
+  "aliases": [
+   "http party"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pg",
+  "aliases": [
+   "postgres",
+   "postgresql"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mysql2",
+  "aliases": [
+   "mysql"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sqlite3",
+  "aliases": [
+   "sqlite"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "redis",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "devise",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "bcrypt",
+  "aliases": [
+   "bcrypt-ruby"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sidekiq",
+  "aliases": [
+   "side kiq"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "bundler",
+  "aliases": [
+   "bundle"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "rake",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "jekyll",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "pry",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "cocoapods",
+  "aliases": [
+   "cocoa pods"
+  ],
+  "tier": "npe"
+ }
+]

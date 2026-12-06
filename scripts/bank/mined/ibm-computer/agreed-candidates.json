@@ -1,0 +1,2535 @@
+{
+ "ibm-computer": [
+  {
+   "name": "IBM 5100",
+   "aliases": [
+    "5100",
+    "IBM 5100 Portable Computer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 5550",
+   "aliases": [
+    "5550",
+    "IBM 5550 Multistation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Displaywriter System",
+   "aliases": [
+    "Displaywriter",
+    "IBM Displaywriter",
+    "IBM 6580",
+    "ibm6580"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Palm Top PC 110",
+   "aliases": [
+    "Palm Top PC 110",
+    "ptpc110",
+    "PC110"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM RT PC",
+   "aliases": [
+    "rtpc",
+    "RT PC",
+    "IBM RT",
+    "RT/PC",
+    "RTPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM RS/6000",
+   "aliases": [
+    "RS/6000",
+    "RS6000",
+    "rs6000_type7xxx"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AN/FSQ-31 SAC Data Processing System",
+   "aliases": [
+    "AN/FSQ-31"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AN/FSQ-32",
+   "aliases": [
+    "IBM AN/FSQ-32",
+    "AN/FSQ-32 SAGE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AN/FSQ-7 Combat Direction Central",
+   "aliases": [
+    "AN/FSQ-7",
+    "FSQ-7",
+    "SAGE computer",
+    "AN/FSQ-7 SAGE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AN/FSQ-8 Combat Control Central",
+   "aliases": [
+    "AN/FSQ-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASC Purple",
+   "aliases": [
+    "ASC Purple supercomputer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ASCI Blue Pacific",
+   "aliases": [
+    "Blue Pacific"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASCI White",
+   "aliases": [
+    "IBM ASCI White"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aquasar",
+   "aliases": [
+    "IBM Aquasar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bluefire",
+   "aliases": [
+    "Bluefire Supercomputer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deep Blue",
+   "aliases": [
+    "Deep Blue (chess computer)",
+    "IBM Deep Blue"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Deep Thought",
+   "aliases": [
+    "Deep Thought (chess computer)",
+    "IBM Deep Thought"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fermi",
+   "aliases": [
+    "Fermi (supercomputer)",
+    "CINECA Fermi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Galileo",
+   "aliases": [
+    "Galileo (supercomputer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gemini Guidance Computer",
+   "aliases": [
+    "Gemini Spacecraft On-Board Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harvard Mark I",
+   "aliases": [
+    "ASCC",
+    "Mark I",
+    "IBM ASCC",
+    "Automatic Sequence Controlled Calculator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 1130",
+   "aliases": [
+    "1130"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1500",
+   "aliases": [
+    "1500",
+    "IBM 1500 Instructional System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1620",
+   "aliases": [
+    "1620",
+    "IBM 1620 CADET"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 1800 Data Acquisition and Control System",
+   "aliases": [
+    "IBM 1800",
+    "1800"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 305 RAMAC",
+   "aliases": [
+    "IBM 305",
+    "RAMAC",
+    "IBM RAMAC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 4020 Military Computer",
+   "aliases": [
+    "IBM 4020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5110",
+   "aliases": [
+    "5110"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5120",
+   "aliases": [
+    "5120"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5280 Distributed Data System",
+   "aliases": [
+    "IBM 5280"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5520",
+   "aliases": [
+    "5520",
+    "IBM 5520 Administrative System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 603",
+   "aliases": [
+    "603",
+    "603 Electronic Multiplier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 604",
+   "aliases": [
+    "604",
+    "IBM 604 Electronic Calculating Punch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 608",
+   "aliases": [
+    "608"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 610",
+   "aliases": [
+    "610",
+    "IBM 610 Auto-Point Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 650",
+   "aliases": [
+    "650",
+    "IBM 650 Magnetic Drum Data-Processing Machine"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 701",
+   "aliases": [
+    "701",
+    "IBM 701 Defense Calculator",
+    "Defense Calculator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IBM 702",
+   "aliases": [
+    "702"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 7030 Stretch",
+   "aliases": [
+    "Stretch",
+    "IBM Stretch",
+    "7030",
+    "7030 Stretch",
+    "IBM 7030"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 704",
+   "aliases": [
+    "704"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 7040",
+   "aliases": [
+    "7040"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7070",
+   "aliases": [
+    "7070"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 7080",
+   "aliases": [
+    "7080"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 709",
+   "aliases": [
+    "709"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 7090",
+   "aliases": [
+    "7090"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 7700 Data Acquisition System",
+   "aliases": [
+    "IBM 7700"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7950 Harvest",
+   "aliases": [
+    "Harvest",
+    "IBM Harvest",
+    "IBM 7950"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 8000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 801",
+   "aliases": [
+    "801",
+    "801 minicomputer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 8100",
+   "aliases": [
+    "8100"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM AS/400",
+   "aliases": [
+    "AS/400",
+    "AS400"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IBM Advanced/36",
+   "aliases": [
+    "Advanced/36",
+    "AS/Entry"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM BladeCenter",
+   "aliases": [
+    "BladeCenter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM CPC",
+   "aliases": [
+    "Card Programmed Calculator",
+    "CPC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM IntelliStation",
+   "aliases": [
+    "IntelliStation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM M44/44X",
+   "aliases": [
+    "M44/44X"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Naval Ordnance Research Calculator",
+   "aliases": [
+    "NORC",
+    "IBM NORC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Power Systems",
+   "aliases": [
+    "Power Systems"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM Q System One",
+   "aliases": [
+    "Q System One"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Q System Two",
+   "aliases": [
+    "Q System Two"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM RAD6000",
+   "aliases": [
+    "RAD6000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM SSEC",
+   "aliases": [
+    "SSEC",
+    "Selective Sequence Electronic Calculator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Series/1",
+   "aliases": [
+    "Series/1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System 9000",
+   "aliases": [
+    "System 9000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System p",
+   "aliases": [
+    "System p",
+    "pSeries",
+    "p Series",
+    "IBM pSeries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM System/23 Datamaster",
+   "aliases": [
+    "Datamaster",
+    "System/23",
+    "IBM Datamaster"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/3",
+   "aliases": [
+    "System/3",
+    "S/3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/32",
+   "aliases": [
+    "System/32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/34",
+   "aliases": [
+    "System/34"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/36",
+   "aliases": [
+    "System/36"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/38",
+   "aliases": [
+    "System/38",
+    "S/38"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/4 Pi",
+   "aliases": [
+    "System/4 Pi",
+    "AP-101"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/7",
+   "aliases": [
+    "System/7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Watson",
+   "aliases": [
+    "Watson"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM Z",
+   "aliases": [
+    "IBM zSeries",
+    "zSeries",
+    "System z",
+    "IBM System z"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM eServer",
+   "aliases": [
+    "eServer",
+    "e-server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JUGENE",
+   "aliases": [
+    "Blue Gene/P JUGENE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JUQUEEN",
+   "aliases": [
+    "Blue Gene/Q JUQUEEN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Launch Vehicle Digital Computer",
+   "aliases": [
+    "LVDC",
+    "Saturn V LVDC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System x",
+   "aliases": [
+    "Lenovo System x",
+    "System x",
+    "xSeries",
+    "IBM xSeries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Magerit",
+   "aliases": [
+    "Magerit supercomputer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MareNostrum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mira",
+   "aliases": [
+    "Mira (supercomputer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pico",
+   "aliases": [
+    "Pico (supercomputer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PureSystems",
+   "aliases": [
+    "PureSystems",
+    "PureFlex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Roadrunner",
+   "aliases": [
+    "Roadrunner (supercomputer)",
+    "IBM Roadrunner"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sequoia",
+   "aliases": [
+    "Sequoia (supercomputer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shaheen",
+   "aliases": [
+    "Shaheen (supercomputer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sierra",
+   "aliases": [
+    "Sierra (supercomputer)",
+    "IBM Sierra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Summit",
+   "aliases": [
+    "Summit (supercomputer)",
+    "IBM Summit",
+    "OLCF-4"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SuperMUC",
+   "aliases": [
+    "SuperMUC Phase 1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yellowstone",
+   "aliases": [
+    "Yellowstone (supercomputer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM z10",
+   "aliases": [
+    "System z10",
+    "IBM System z10",
+    "z10"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM z13",
+   "aliases": [
+    "z13"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM z14",
+   "aliases": [
+    "z14"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM z15",
+   "aliases": [
+    "z15"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM z196",
+   "aliases": [
+    "zEnterprise 196",
+    "z196"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM zEC12",
+   "aliases": [
+    "zEnterprise EC12",
+    "zEC12"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System z9",
+   "aliases": [
+    "System z9"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 3270 PC",
+   "aliases": [
+    "3270 PC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Aptiva",
+   "aliases": [
+    "Aptiva"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM JX",
+   "aliases": [
+    "PC JX",
+    "PCjr JX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM NetVista",
+   "aliases": [
+    "NetVista"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM PC Convertible",
+   "aliases": [
+    "PC Convertible",
+    "IBM 5140"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM PCjr",
+   "aliases": [
+    "PCjr",
+    "PC Junior"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM PCradio",
+   "aliases": [
+    "PCradio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PS/1",
+   "aliases": [
+    "PS/1",
+    "Personal System/1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM PS/2",
+   "aliases": [
+    "PS/2",
+    "PS2",
+    "Personal System/2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM PS/2 Model 25",
+   "aliases": [
+    "PS/2 Model 25"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PS/2 Model 30",
+   "aliases": [
+    "PS/2 Model 30"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM PS/2 Model 80",
+   "aliases": [
+    "PS/2 Model 80"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PS/55",
+   "aliases": [
+    "PS/55"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PS/ValuePoint",
+   "aliases": [
+    "PS/ValuePoint",
+    "ValuePoint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PC",
+   "aliases": [
+    "IBM Personal Computer",
+    "Personal Computer",
+    "IBM 5150",
+    "IBM PC 5150",
+    "IBM PC Series"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IBM PC AT",
+   "aliases": [
+    "IBM Personal Computer AT",
+    "PC AT",
+    "IBM 5170"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM PC XT",
+   "aliases": [
+    "IBM Personal Computer XT",
+    "PC XT",
+    "IBM 5160"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM Portable Personal Computer",
+   "aliases": [
+    "IBM Portable PC",
+    "IBM 5155"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ThinkPad",
+   "aliases": [
+    "IBM ThinkPad"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ThinkPad 560",
+   "aliases": [
+    "IBM ThinkPad 560"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThinkPad 600",
+   "aliases": [
+    "IBM ThinkPad 600"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ThinkPad 700",
+   "aliases": [
+    "IBM ThinkPad 700"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ThinkPad 701",
+   "aliases": [
+    "ThinkPad 701C",
+    "IBM ThinkPad 701",
+    "Butterfly ThinkPad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ThinkPad 750",
+   "aliases": [
+    "IBM ThinkPad 750"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThinkPad 770",
+   "aliases": [
+    "IBM ThinkPad 770"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThinkPad A series",
+   "aliases": [
+    "ThinkPad A",
+    "ThinkPad A30"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ThinkPad Power Series",
+   "aliases": [
+    "ThinkPad 850"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThinkPad R series",
+   "aliases": [
+    "ThinkPad R",
+    "ThinkPad R50"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ThinkPad T series",
+   "aliases": [
+    "ThinkPad T",
+    "ThinkPad T30",
+    "ThinkPad T40"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ThinkPad TransNote",
+   "aliases": [
+    "TransNote"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThinkPad X series",
+   "aliases": [
+    "ThinkPad X",
+    "ThinkPad X40"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ThinkPad i Series",
+   "aliases": [
+    "ThinkPad i",
+    "ThinkPad 1400"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 303X",
+   "aliases": [
+    "IBM 3033",
+    "IBM 3030",
+    "303X series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 308X",
+   "aliases": [
+    "IBM 3081",
+    "308X series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 3090",
+   "aliases": [
+    "3090"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 4300",
+   "aliases": [
+    "4300",
+    "IBM 4341"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 9020",
+   "aliases": [
+    "9020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 9370",
+   "aliases": [
+    "9370"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Multiprise",
+   "aliases": [
+    "Multiprise",
+    "Multiprise 3000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/360",
+   "aliases": [
+    "System/360",
+    "IBM 360",
+    "the 360",
+    "S/360"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IBM System/360 Model 195",
+   "aliases": [
+    "System/360 Model 195",
+    "360/195"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/360 Model 20",
+   "aliases": [
+    "System/360 Model 20",
+    "360/20"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/360 Model 22",
+   "aliases": [
+    "System/360 Model 22",
+    "360/22"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/360 Model 25",
+   "aliases": [
+    "System/360 Model 25",
+    "360/25"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/360 Model 30",
+   "aliases": [
+    "System/360 Model 30",
+    "360/30"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/360 Model 40",
+   "aliases": [
+    "System/360 Model 40",
+    "360/40"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/360 Model 44",
+   "aliases": [
+    "System/360 Model 44",
+    "360/44"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/360 Model 50",
+   "aliases": [
+    "System/360 Model 50",
+    "360/50"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/360 Model 65",
+   "aliases": [
+    "System/360 Model 65",
+    "360/65"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/360 Model 67",
+   "aliases": [
+    "System/360 Model 67",
+    "360/67"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/360 Model 75",
+   "aliases": [
+    "System/360 Model 75",
+    "360/75"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/360 Model 85",
+   "aliases": [
+    "System/360 Model 85",
+    "360/85"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/360 Model 91",
+   "aliases": [
+    "System/360 Model 91",
+    "360/91"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/370",
+   "aliases": [
+    "System/370",
+    "IBM 370",
+    "S/370"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM System/370 Model 115",
+   "aliases": [
+    "System/370 Model 115",
+    "370/115"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/370 Model 135",
+   "aliases": [
+    "System/370 Model 135",
+    "370/135"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/370 Model 145",
+   "aliases": [
+    "System/370 Model 145",
+    "370/145"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/370 Model 148",
+   "aliases": [
+    "System/370 Model 148",
+    "370/148"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/370 Model 155",
+   "aliases": [
+    "System/370 Model 155",
+    "370/155"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/370 Model 165",
+   "aliases": [
+    "System/370 Model 165",
+    "370/165"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/370 Model 168",
+   "aliases": [
+    "System/370 Model 168",
+    "370/168"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/390",
+   "aliases": [
+    "System/390",
+    "S/390"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM Blue Gene",
+   "aliases": [
+    "Blue Gene",
+    "Blue Gene/L",
+    "Blue Gene/P",
+    "Blue Gene/Q"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM Intelligent Cluster",
+   "aliases": [
+    "Intelligent Cluster"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM RS/6000 SP",
+   "aliases": [
+    "RS/6000 SP",
+    "IBM SP",
+    "SP2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 701",
+   "aliases": [
+    "701",
+    "Defense Calculator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IBM 702",
+   "aliases": [
+    "702"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 704",
+   "aliases": [
+    "704"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 705",
+   "aliases": [
+    "705"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 709",
+   "aliases": [
+    "709"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 650",
+   "aliases": [
+    "650"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 305 RAMAC",
+   "aliases": [
+    "IBM 305",
+    "RAMAC",
+    "305 RAMAC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 610",
+   "aliases": [
+    "610 Automatic Decimal Point Computer",
+    "610",
+    "Automatic Decimal Point Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1401",
+   "aliases": [
+    "1401"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM 1410",
+   "aliases": [
+    "1410"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 1440",
+   "aliases": [
+    "1440"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 1450",
+   "aliases": [
+    "1450"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1460",
+   "aliases": [
+    "1460"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 1240",
+   "aliases": [
+    "1240"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1420",
+   "aliases": [
+    "1420"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7010",
+   "aliases": [
+    "7010"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1620",
+   "aliases": [
+    "1620"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 7030 Stretch",
+   "aliases": [
+    "7030",
+    "IBM 7030",
+    "Stretch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 7070",
+   "aliases": [
+    "7070"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7072",
+   "aliases": [
+    "7072"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7074",
+   "aliases": [
+    "7074"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7080",
+   "aliases": [
+    "7080"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7040",
+   "aliases": [
+    "7040"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7044",
+   "aliases": [
+    "7044"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7090",
+   "aliases": [
+    "7090"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 7094",
+   "aliases": [
+    "7094"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 7094 II",
+   "aliases": [
+    "7094 II",
+    "7094-II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1130",
+   "aliases": [
+    "1130"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 604",
+   "aliases": [
+    "604",
+    "IBM 604 Electronic Calculating Punch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 605",
+   "aliases": [
+    "605"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 607",
+   "aliases": [
+    "607"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 608",
+   "aliases": [
+    "608"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 609",
+   "aliases": [
+    "609"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM CPC",
+   "aliases": [
+    "Card Programmed Calculator",
+    "Card Programmed Electronic Calculator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 628",
+   "aliases": [
+    "628 Magnetic Core Calculator",
+    "628"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/360",
+   "aliases": [
+    "IBM System/360",
+    "S/360",
+    "360",
+    "IBM 360"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "System/360 Model 20",
+   "aliases": [
+    "IBM 2020",
+    "360/20"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/360 Model 22",
+   "aliases": [
+    "IBM 2022",
+    "360/22"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/360 Model 25",
+   "aliases": [
+    "IBM 2025",
+    "360/25"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/360 Model 30",
+   "aliases": [
+    "IBM 2030",
+    "360/30"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/360 Model 40",
+   "aliases": [
+    "IBM 2040",
+    "360/40"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/360 Model 44",
+   "aliases": [
+    "IBM 2044",
+    "360/44"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/360 Model 50",
+   "aliases": [
+    "IBM 2050",
+    "360/50"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/360 Model 65",
+   "aliases": [
+    "IBM 2065",
+    "360/65"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/360 Model 67",
+   "aliases": [
+    "IBM 2067",
+    "360/67"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/360 Model 75",
+   "aliases": [
+    "IBM 2075",
+    "360/75"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/360 Model 85",
+   "aliases": [
+    "IBM 2085",
+    "360/85"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/360 Model 91",
+   "aliases": [
+    "IBM 2091",
+    "360/91"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/360 Model 95",
+   "aliases": [
+    "IBM 2095",
+    "360/95"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/360 Model 195",
+   "aliases": [
+    "IBM 2195",
+    "360/195"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/370",
+   "aliases": [
+    "IBM System/370",
+    "S/370",
+    "370",
+    "IBM 370"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "System/370 Model 115",
+   "aliases": [
+    "IBM 3115",
+    "370/115"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/370 Model 125",
+   "aliases": [
+    "IBM 3125",
+    "370/125"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/370 Model 135",
+   "aliases": [
+    "IBM 3135",
+    "370/135"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/370 Model 145",
+   "aliases": [
+    "IBM 3145",
+    "370/145"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/370 Model 155",
+   "aliases": [
+    "IBM 3155",
+    "370/155"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/370 Model 165",
+   "aliases": [
+    "IBM 3165",
+    "370/165"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/370 Model 138",
+   "aliases": [
+    "IBM 3138",
+    "370/138"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/370 Model 148",
+   "aliases": [
+    "IBM 3148",
+    "370/148"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/370 Model 158",
+   "aliases": [
+    "IBM 3158",
+    "370/158"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/370 Model 168",
+   "aliases": [
+    "IBM 3168",
+    "370/168"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/370 Model 195",
+   "aliases": [
+    "IBM 3195",
+    "370/195"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 3081",
+   "aliases": [
+    "3081"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 3083",
+   "aliases": [
+    "3083"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 4300",
+   "aliases": [
+    "4300 series",
+    "IBM 4300 series",
+    "4300"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 4321",
+   "aliases": [
+    "4321"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 4331",
+   "aliases": [
+    "4331"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 4341",
+   "aliases": [
+    "4341"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 4361",
+   "aliases": [
+    "4361"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 4381",
+   "aliases": [
+    "4381"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 3790",
+   "aliases": [
+    "3790"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5100",
+   "aliases": [
+    "5100",
+    "IBM 5100 Portable Computer",
+    "SCAMP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 5110",
+   "aliases": [
+    "5110"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5120",
+   "aliases": [
+    "5120"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5520",
+   "aliases": [
+    "5520",
+    "IBM 5520 Administrative System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/32",
+   "aliases": [
+    "IBM System/32",
+    "IBM 5320",
+    "S/32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System/34",
+   "aliases": [
+    "IBM System/34",
+    "IBM 5340",
+    "S/34"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/36",
+   "aliases": [
+    "IBM System/36",
+    "S/36",
+    "IBM 5360"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/38",
+   "aliases": [
+    "IBM System/38",
+    "S/38",
+    "IBM 5381"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/3",
+   "aliases": [
+    "IBM System/3",
+    "S/3",
+    "IBM 5410"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Series/1",
+   "aliases": [
+    "Series/1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/23 Datamaster",
+   "aliases": [
+    "IBM System/23",
+    "Datamaster",
+    "IBM Datamaster"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AS/400",
+   "aliases": [
+    "IBM AS/400",
+    "Application System/400",
+    "AS400",
+    "IBM 9406"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IBM 8100",
+   "aliases": [
+    "8100"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 9370",
+   "aliases": [
+    "9370"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ES/9000",
+   "aliases": [
+    "IBM ES/9000",
+    "ES9000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System/390",
+   "aliases": [
+    "IBM System/390",
+    "S/390"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 9672",
+   "aliases": [
+    "9672",
+    "S/390 Parallel Enterprise Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Multiprise",
+   "aliases": [
+    "Multiprise 2000",
+    "Multiprise 3000",
+    "Multiprise"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zSeries",
+   "aliases": [
+    "IBM zSeries",
+    "z900",
+    "z990",
+    "z800",
+    "z890"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "System z9",
+   "aliases": [
+    "IBM System z9",
+    "z9 EC",
+    "z9 BC",
+    "System z",
+    "IBM System z",
+    "System z10",
+    "z10 EC",
+    "z10 BC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "zEnterprise 196",
+   "aliases": [
+    "z196",
+    "IBM z196",
+    "zEnterprise",
+    "z114",
+    "zEC12",
+    "zBC12"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM z13",
+   "aliases": [
+    "z13",
+    "IBM z Systems z13"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM PC",
+   "aliases": [
+    "IBM Personal Computer",
+    "IBM 5150",
+    "5150"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IBM PC XT",
+   "aliases": [
+    "PC XT",
+    "IBM Personal Computer XT",
+    "IBM 5160"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM PC XT/286",
+   "aliases": [
+    "IBM 5162",
+    "XT/286"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 3270 PC",
+   "aliases": [
+    "3270 PC",
+    "IBM 5271"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Portable Personal Computer",
+   "aliases": [
+    "IBM Portable PC",
+    "IBM 5155",
+    "IBM Portable"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM PCjr",
+   "aliases": [
+    "PCjr",
+    "PC Junior",
+    "IBM 4860"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM PC AT",
+   "aliases": [
+    "PC AT",
+    "IBM Personal Computer/AT",
+    "IBM 5170",
+    "IBM AT",
+    "PC/AT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM PC Convertible",
+   "aliases": [
+    "IBM Convertible",
+    "IBM 5140"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM JX",
+   "aliases": [
+    "IBM 5510",
+    "IBM 5511"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5550",
+   "aliases": [
+    "5550",
+    "IBM Multistation 5550",
+    "Multistation 5550"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PS/2",
+   "aliases": [
+    "PS/2",
+    "Personal System/2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM PS/1",
+   "aliases": [
+    "PS/1",
+    "Personal System/1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Aptiva",
+   "aliases": [
+    "Aptiva"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM PS/ValuePoint",
+   "aliases": [
+    "PS/ValuePoint",
+    "ValuePoint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM RT PC",
+   "aliases": [
+    "RT PC",
+    "IBM 6150",
+    "IBM RT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/88",
+   "aliases": [
+    "System/88"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System 9000",
+   "aliases": [
+    "System 9000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PCradio",
+   "aliases": [
+    "PCradio",
+    "IBM 9075"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM PC Series",
+   "aliases": [
+    "IBM PC300",
+    "IBM PC 300GL",
+    "IBM PC 300PL",
+    "IBM PC700",
+    "IBM PC 300",
+    "IBM PC 700",
+    "PC300GL",
+    "PC300PL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM NetVista",
+   "aliases": [
+    "NetVista"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM ThinkCentre",
+   "aliases": [
+    "ThinkCentre"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM ThinkPad",
+   "aliases": [
+    "ThinkPad"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IBM IntelliStation",
+   "aliases": [
+    "IntelliStation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System p",
+   "aliases": [
+    "System p",
+    "System p5",
+    "pSeries",
+    "RS/6000",
+    "IBM pSeries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM System x",
+   "aliases": [
+    "System x",
+    "xSeries",
+    "Netfinity",
+    "IBM PC Server",
+    "IBM xSeries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iSeries",
+   "aliases": [
+    "IBM iSeries",
+    "System i",
+    "IBM System i",
+    "IBM i"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM Power Systems",
+   "aliases": [
+    "Power Systems"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM PureSystems",
+   "aliases": [
+    "PureSystems",
+    "PureFlex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System Cluster 1350",
+   "aliases": [
+    "Cluster 1350"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM BladeCenter",
+   "aliases": [
+    "BladeCenter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM OpenPower",
+   "aliases": [
+    "OpenPower"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blue Gene",
+   "aliases": [
+    "IBM Blue Gene"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM Kittyhawk",
+   "aliases": [
+    "Kittyhawk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Displaywriter System",
+   "aliases": [
+    "Displaywriter",
+    "IBM Displaywriter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Office System/6",
+   "aliases": [
+    "Office System/6",
+    "IBM 6/420",
+    "IBM 6/430",
+    "IBM 6/440",
+    "IBM 6/442",
+    "IBM 6/450",
+    "IBM 6/452"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM NORC",
+   "aliases": [
+    "Naval Ordnance Research Calculator",
+    "NORC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AN/FSQ-7",
+   "aliases": [
+    "SAGE computer",
+    "IBM AN/FSQ-7",
+    "FSQ-7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AN/FSQ-8",
+   "aliases": [
+    "AN/FSQ-8 Combat Control Central"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AN/FSQ-31V",
+   "aliases": [
+    "IBM 4020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AN/FSQ-32",
+   "aliases": [
+    "SAGE Solid State Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Relay Calculator",
+   "aliases": [
+    "Aberdeen Machine",
+    "IBM Pluggable Sequence Relay Calculator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASC-15 Titan II Guidance Computer",
+   "aliases": [
+    "ASC-15"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gemini Guidance Computer",
+   "aliases": [
+    "Gemini Digital Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Saturn Guidance Computer",
+   "aliases": [
+    "Saturn instrument unit computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM System/4 Pi",
+   "aliases": [
+    "System/4 Pi",
+    "IBM 4 Pi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skylab Onboard Computers",
+   "aliases": [
+    "Skylab computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Space Shuttle General Purpose Computer",
+   "aliases": [
+    "Shuttle GPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AN/ASQ-155",
+   "aliases": [
+    "AN/ASQ-155 computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM RAD6000",
+   "aliases": [
+    "RAD6000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 7950",
+   "aliases": [
+    "IBM Harvest",
+    "Harvest",
+    "IBM 7951",
+    "IBM 7952",
+    "IBM 7955",
+    "IBM 7959"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 9020",
+   "aliases": [
+    "IBM 9020D",
+    "IBM 9020E",
+    "9020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1500",
+   "aliases": [
+    "IBM 1500 Instructional System"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1620",
+   "aliases": [
+    "1620"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 1710",
+   "aliases": [
+    "IBM 1711",
+    "IBM 1712",
+    "1710"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1720",
+   "aliases": [
+    "1720"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 1800",
+   "aliases": [
+    "1800"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Series/1",
+   "aliases": [
+    "Series/1",
+    "IBM 4953",
+    "IBM 4954",
+    "IBM 4955",
+    "IBM 4956"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM System/7",
+   "aliases": [
+    "System/7",
+    "IBM 5010"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 5531",
+   "aliases": [
+    "IBM 5531 Industrial Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 7531",
+   "aliases": [
+    "IBM 7531 Industrial Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM ASCC",
+   "aliases": [
+    "Harvard Mark I",
+    "Automatic Sequence Controlled Calculator",
+    "ASCC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM SSEC",
+   "aliases": [
+    "Selective Sequence Electronic Calculator",
+    "SSEC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Deep Blue",
+   "aliases": [
+    "Deep Blue"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM TouchMobile",
+   "aliases": [
+    "TouchMobile"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

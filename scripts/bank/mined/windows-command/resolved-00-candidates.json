@@ -1,0 +1,157 @@
+{
+ "windows-command": [
+  {
+   "name": "edlin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DOS line editor, scope example"
+  },
+  {
+   "name": "deltree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DOS command, scope example"
+  },
+  {
+   "name": "command.com",
+   "aliases": [
+    "command"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Shell itself; evidence weak"
+  },
+  {
+   "name": "at",
+   "aliases": [],
+   "judge": "race",
+   "why": "Deprecated scheduler command"
+  },
+  {
+   "name": "adprep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented AD prep command"
+  },
+  {
+   "name": "chglogon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented RDS command"
+  },
+  {
+   "name": "chgport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented RDS command"
+  },
+  {
+   "name": "chgusr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented RDS command"
+  },
+  {
+   "name": "cleanmgr",
+   "aliases": [],
+   "judge": "race",
+   "why": "Documented disk cleanup command"
+  },
+  {
+   "name": "irftp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented infrared transfer command"
+  },
+  {
+   "name": "jetpack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented database compaction command"
+  },
+  {
+   "name": "ntcmdprompt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented cmd.exe launcher"
+  },
+  {
+   "name": "repair-bde",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented BitLocker repair command"
+  },
+  {
+   "name": "shadow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented RDS command"
+  },
+  {
+   "name": "dpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure DOS-variant command"
+  },
+  {
+   "name": "diantz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented cabinet maker command"
+  },
+  {
+   "name": "kill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Resource kit command"
+  },
+  {
+   "name": "sleep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Resource kit tool, uncertain"
+  },
+  {
+   "name": "tee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Resource kit or PowerShell"
+  },
+  {
+   "name": "uptime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Resource kit tool, uncertain"
+  },
+  {
+   "name": "dblspace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DOS disk compression command"
+  },
+  {
+   "name": "intersvr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DOS link server command"
+  },
+  {
+   "name": "power",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS 6 power command; evidence mismatch"
+  },
+  {
+   "name": "dosshell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS GUI shell launcher"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+[
+ {
+  "name": "robibyte",
+  "aliases": [
+   "RiB",
+   "robi"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "trit",
+  "aliases": [
+   "ternary digit",
+   "trinary digit"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "yottabyte",
+  "aliases": [
+   "ybyte",
+   "yotta"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "halfword",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "nat",
+  "aliases": [
+   "nit",
+   "nepit"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "hextet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gibibyte",
+  "aliases": [
+   "GiB",
+   "gibi",
+   "gibibytes"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "petabit",
+  "aliases": [
+   "pbit"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "terabyte",
+  "aliases": [
+   "tbyte",
+   "tera",
+   "terabytes"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "kilobit",
+  "aliases": [
+   "kbit",
+   "kilobits"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "zebibyte",
+  "aliases": [
+   "ZiB",
+   "zebi"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "nibble",
+  "aliases": [
+   "nybble",
+   "nyble",
+   "half byte"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ronnabyte",
+  "aliases": [
+   "ronna"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "byte",
+  "aliases": [
+   "B",
+   "bytes"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "mebibit",
+  "aliases": [
+   "Mibit"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gigabit",
+  "aliases": [
+   "gbit"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "exbibyte",
+  "aliases": [
+   "EiB",
+   "exbi"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "dword",
+  "aliases": [
+   "double word"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "exabit",
+  "aliases": [
+   "ebit"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "longword",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

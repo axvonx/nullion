@@ -1,0 +1,515 @@
+{
+ "barcode-symbology": [
+  {
+   "name": "QR Code",
+   "aliases": [
+    "QR",
+    "QrCode",
+    "Micro QR",
+    "MicroQrCode",
+    "rMQR",
+    "Rectangular Micro QR Code",
+    "SPARQCode",
+    "QR code"
+   ],
+   "judge": "off-by-one",
+   "evidence": "qr (zint/zint/backend (file names))"
+  },
+  {
+   "name": "UPC",
+   "aliases": [
+    "Universal Product Code",
+    "UPC-A",
+    "UPC-E",
+    "UPCA",
+    "UPCE",
+    "upcean"
+   ],
+   "judge": "off-by-one",
+   "evidence": "upcean (zint/zint/backend (file names))"
+  },
+  {
+   "name": "EAN",
+   "aliases": [
+    "EAN-13",
+    "EAN-8",
+    "EAN-2",
+    "EAN-5",
+    "EAN13",
+    "EAN8",
+    "International Article Number",
+    "JAN"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ean (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Code 128",
+   "aliases": [
+    "Code128",
+    "code128"
+   ],
+   "judge": "off-by-one",
+   "evidence": "code128 (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Code 39",
+   "aliases": [
+    "Code39",
+    "Code 3 of 9",
+    "Code3Of9",
+    "Code3Of9Extended",
+    "Extended Code 39",
+    "LOGMARS",
+    "Logmars"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Code3Of9 (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Data Matrix",
+   "aliases": [
+    "DataMatrix",
+    "dmatrix"
+   ],
+   "judge": "npe",
+   "evidence": "dmatrix (zint/zint/backend (file names))"
+  },
+  {
+   "name": "PDF417",
+   "aliases": [
+    "Pdf417",
+    "MicroPDF417"
+   ],
+   "judge": "npe",
+   "evidence": "pdf417 (zint/zint/backend (file names))"
+  },
+  {
+   "name": "POSTNET",
+   "aliases": [
+    "Postnet"
+   ],
+   "judge": "npe",
+   "evidence": "Postnet (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Aztec Code",
+   "aliases": [
+    "AztecCode",
+    "Aztec",
+    "Aztec Rune",
+    "AztecRune"
+   ],
+   "judge": "npe",
+   "evidence": "aztec (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Interleaved 2 of 5",
+   "aliases": [
+    "ITF",
+    "ITF-14",
+    "ITF-6",
+    "Code 25 Interleaved",
+    "2of5inter"
+   ],
+   "judge": "npe",
+   "evidence": "2of5inter (zint/zint/backend (file names))"
+  },
+  {
+   "name": "MaxiCode",
+   "aliases": [
+    "Maxicode",
+    "UPS Code"
+   ],
+   "judge": "leak",
+   "evidence": "maxicode (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Codabar",
+   "aliases": [
+    "CodaBar",
+    "NW-7",
+    "Code 2 of 7"
+   ],
+   "judge": "leak",
+   "evidence": "codabar (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Intelligent Mail barcode",
+   "aliases": [
+    "imail",
+    "UspsOneCode",
+    "USPS OneCode",
+    "OneCode",
+    "IMb"
+   ],
+   "judge": "leak",
+   "evidence": "imail (zint/zint/backend (file names))"
+  },
+  {
+   "name": "GS1 DataBar",
+   "aliases": [
+    "DataBar14",
+    "DataBarLimited",
+    "DataBarExpanded",
+    "RSS",
+    "RSS-14",
+    "Reduced Space Symbology",
+    "GS1 DataBar Coupon"
+   ],
+   "judge": "leak",
+   "evidence": "rss (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Code 93",
+   "aliases": [
+    "Code93"
+   ],
+   "judge": "leak",
+   "evidence": "Code93 (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Code 11",
+   "aliases": [
+    "Code11",
+    "USD-8"
+   ],
+   "judge": "leak",
+   "evidence": "code11 (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Industrial 2 of 5",
+   "aliases": [
+    "Standard 2 of 5",
+    "Two-out-of-five code",
+    "Code2Of5",
+    "2of5"
+   ],
+   "judge": "leak",
+   "evidence": "2of5 (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Royal Mail 4-State",
+   "aliases": [
+    "RM4SCC",
+    "RoyalMail4State",
+    "CBC"
+   ],
+   "judge": "race",
+   "evidence": "RoyalMail4State (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "MSI Plessey",
+   "aliases": [
+    "MSI",
+    "MSI Barcode",
+    "MsiPlessey",
+    "Modified Plessey"
+   ],
+   "judge": "race",
+   "evidence": "MsiPlessey (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Han Xin Code",
+   "aliases": [
+    "Han Xin",
+    "hanxin",
+    "Chinese Sensible Code"
+   ],
+   "judge": "race",
+   "evidence": "hanxin (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Pharmacode",
+   "aliases": [
+    "Pharmacode One-Track",
+    "Pharmacode Two-Track",
+    "Pharmacode2Track"
+   ],
+   "judge": "race",
+   "evidence": "Pharmacode (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Matrix 2 of 5",
+   "aliases": [
+    "Code 2 of 5 Matrix"
+   ],
+   "judge": "race",
+   "evidence": "Matrix 2 of 5 (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "GS1 Composite",
+   "aliases": [
+    "Composite",
+    "Composite Code",
+    "CC-A",
+    "CC-B",
+    "CC-C"
+   ],
+   "judge": "race",
+   "evidence": "composite (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Plessey",
+   "aliases": [
+    "Plessey Code"
+   ],
+   "judge": "race",
+   "evidence": "plessey (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Telepen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "telepen (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Australia Post 4-state",
+   "aliases": [
+    "AustraliaPost",
+    "auspost",
+    "Australia Post barcode"
+   ],
+   "judge": "race",
+   "evidence": "auspost (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Japan Post",
+   "aliases": [
+    "JapanPost",
+    "Japan Post 4-State"
+   ],
+   "judge": "race",
+   "evidence": "JapanPost (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Ultracode",
+   "aliases": [
+    "ultra"
+   ],
+   "judge": "race",
+   "evidence": "ultra (zint/zint/backend (file names))"
+  },
+  {
+   "name": "JAB Code",
+   "aliases": [
+    "Just Another Barcode"
+   ],
+   "judge": "race",
+   "evidence": "JAB Code (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "PLANET",
+   "aliases": [
+    "Postal Alpha Numeric Encoding Technique",
+    "PLANET Code"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Code 32",
+   "aliases": [
+    "Code32",
+    "Italian Pharmacode"
+   ],
+   "judge": "race",
+   "evidence": "Code32 (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Semacode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Semacode (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "Patch Code",
+   "aliases": [
+    "PatchCode"
+   ],
+   "judge": "race",
+   "evidence": "Patch Code (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "Facing Identification Mark",
+   "aliases": [
+    "FIM"
+   ],
+   "judge": "race",
+   "evidence": "Facing Identification Mark (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "Mailmark",
+   "aliases": [
+    "Royal Mail Mailmark"
+   ],
+   "judge": "race",
+   "evidence": "mailmark (zint/zint/backend (file names))"
+  },
+  {
+   "name": "DataGlyph",
+   "aliases": [
+    "Glyphs"
+   ],
+   "judge": "race",
+   "evidence": "DataGlyph (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "Code 49",
+   "aliases": [
+    "code49"
+   ],
+   "judge": "heisenbug",
+   "evidence": "code49 (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Codablock F",
+   "aliases": [
+    "Codablock",
+    "CodablockF",
+    "codablock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "codablock (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Code 16K",
+   "aliases": [
+    "Code16k",
+    "code16k"
+   ],
+   "judge": "heisenbug",
+   "evidence": "code16k (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Code One",
+   "aliases": [
+    "CodeOne",
+    "code1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "code1 (zint/zint/backend (file names))"
+  },
+  {
+   "name": "DotCode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dotcode (zint/zint/backend (file names))"
+  },
+  {
+   "name": "KIX",
+   "aliases": [
+    "KixCode",
+    "Klant Index",
+    "Dutch KIX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KixCode (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "Grid Matrix",
+   "aliases": [
+    "GridMatrix",
+    "gridmtx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gridmtx (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Channel Code",
+   "aliases": [
+    "ChannelCode",
+    "channel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "channel (zint/zint/backend (file names))"
+  },
+  {
+   "name": "DX Film Edge",
+   "aliases": [
+    "dxfilmedge",
+    "DX edge code",
+    "DX Film Edge barcode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dxfilmedge (zint/zint/backend (file names))"
+  },
+  {
+   "name": "BC412",
+   "aliases": [
+    "bc412",
+    "IBM BC412"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bc412 (zint/zint/backend (file names))"
+  },
+  {
+   "name": "Korea Post",
+   "aliases": [
+    "KoreaPost",
+    "Korea Post barcode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KoreaPost (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  {
+   "name": "PostBar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PostBar (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "PANet",
+   "aliases": [
+    "Postal Alpha Numeric Encoding Technique"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Postal Alpha Numeric Encoding Technique (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "ShotCode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShotCode (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "SnapTag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SnapTag (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "CyberCode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CyberCode (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "Cauzin Softstrip",
+   "aliases": [
+    "Softstrip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cauzin Softstrip (Wikipedia Category:Barcodes (article titles))"
+  },
+  {
+   "name": "High Capacity Color Barcode",
+   "aliases": [
+    "HCCB",
+    "Microsoft Tag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High Capacity Color Barcode (Wikipedia Category:Barcodes (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "MaxiCode",
+  "Codabar",
+  "Aztec Code"
+ ],
+ "bitflip_candidates": [
+  "Cauzin Softstrip",
+  "Channel Code",
+  "DX Film Edge"
+ ]
+}

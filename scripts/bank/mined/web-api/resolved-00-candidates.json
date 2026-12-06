@@ -1,0 +1,254 @@
+{
+ "web-api": [
+  {
+   "name": "File System API",
+   "aliases": [
+    "FileSystemObserver"
+   ],
+   "judge": "leak",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Cookie Store API",
+   "aliases": [],
+   "judge": "race",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "MediaRecorder API",
+   "aliases": [
+    "MediaRecorder"
+   ],
+   "judge": "race",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "WebXR Device API",
+   "aliases": [
+    "WebXR"
+   ],
+   "judge": "race",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Drag and Drop API",
+   "aliases": [
+    "DataTransfer"
+   ],
+   "judge": "npe",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "EditContext API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Layout Instability API",
+   "aliases": [
+    "LayoutShift"
+   ],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "WebVTT API",
+   "aliases": [
+    "VTTCue",
+    "VTTRegion",
+    "TextTrackCue"
+   ],
+   "judge": "race",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "History API",
+   "aliases": [],
+   "judge": "npe",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Screen API",
+   "aliases": [
+    "Screen"
+   ],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "interface, not clearly an API"
+  },
+  {
+   "name": "Navigator",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "interface, not named API"
+  },
+  {
+   "name": "Resize Observer API",
+   "aliases": [
+    "ResizeObserver"
+   ],
+   "judge": "leak",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Compute Pressure API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MDN API, scope example"
+  },
+  {
+   "name": "Push API",
+   "aliases": [
+    "PushSubscription"
+   ],
+   "judge": "npe",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Remote Playback API",
+   "aliases": [
+    "RemotePlayback"
+   ],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "WebGL",
+   "aliases": [
+    "WebGL API"
+   ],
+   "judge": "npe",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Web Animations API",
+   "aliases": [
+    "AnimationEffect"
+   ],
+   "judge": "race",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "CSS Font Loading API",
+   "aliases": [
+    "FontFaceSet"
+   ],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Picture-in-Picture API",
+   "aliases": [],
+   "judge": "race",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Login Status API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "HTML DOM API",
+   "aliases": [
+    "HTMLElement",
+    "HTMLCollection"
+   ],
+   "judge": "npe",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Ink API",
+   "aliases": [
+    "Ink"
+   ],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Fetch Later API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Performance API",
+   "aliases": [],
+   "judge": "leak",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Federated Credential Management API",
+   "aliases": [
+    "FedCM"
+   ],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Storage Access API",
+   "aliases": [],
+   "judge": "race",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Web Authentication API",
+   "aliases": [
+    "WebAuthn"
+   ],
+   "judge": "leak",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Payment Request API",
+   "aliases": [],
+   "judge": "race",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Shape Detection API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "WebVR API",
+   "aliases": [
+    "VRDisplayEvent",
+    "HMDVRDevice",
+    "VRFrameData"
+   ],
+   "judge": "heisenbug",
+   "why": "deprecated MDN API, allowed"
+  },
+  {
+   "name": "Media Capture from DOM Elements API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MDN API page exists"
+  },
+  {
+   "name": "Media Capture and Streams API",
+   "aliases": [],
+   "judge": "leak",
+   "why": "MDN API, listed in scope"
+  },
+  {
+   "name": "Web MIDI",
+   "aliases": [
+    "Web MIDI API"
+   ],
+   "judge": "race",
+   "why": "real MDN API, no batch line"
+  },
+  {
+   "name": "MathML DOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "interfaces, not clearly an API"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "OODT",
+  "why": "first: Apache OODT came from NASA's Jet Propulsion Laboratory and was the first NASA-developed project to become an Apache top-level project, in 2011."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: ZooKeeper, Pig, Wave and Mesos are sincere answers for tech-literate players, and Cocoon, Velocity and Harmony are mid-depth cuts with no in-joke or shibboleth reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Harmony",
+    "why": "other: Apache Harmony's class libraries formed the basis of Android's core Java libraries, and Sun's refusal to give Harmony an unrestricted Java TCK led the ASF to resign from the JCP Executive Committee in 2010."
+   },
+   {
+    "name": "Wave",
+    "why": "cautionary: Google Wave was launched with huge hype in 2009, abandoned by Google in 2010, donated to the Apache Incubator, and retired there in 2018."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Apache OODT (Object Oriented Data Technology) is an ASF top-level project, listed on projects.apache.org.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "OODT was data-management software built at NASA's Jet Propulsion Laboratory, and the ASF announced it in 2011 as the first NASA-developed project to become an Apache top-level project.",
+   "why": "Case against: it is an obscure acronym that most players have never seen, so it could look like obscurity with no story. Rebuttal: almost nobody types it, and the NASA JPL origin as the first NASA project to become an ASF top-level project is a checkable first that makes a knowledgeable player say 'oh, nice'."
+  },
+  "contenders": [
+   {
+    "name": "OODT",
+    "member": true,
+    "member_why": "ASF top-level project (data-management framework) listed on projects.apache.org.",
+    "kind": "first",
+    "famous_for": "Apache OODT came from NASA's Jet Propulsion Laboratory and was the first NASA-developed project to become an Apache top-level project, in 2011.",
+    "why": "It is an opaque acronym that players never reach for, unlike Kafka, Spark or Hadoop."
+   },
+   {
+    "name": "Harmony",
+    "member": true,
+    "member_why": "Retired ASF project (a clean-room Java SE implementation), now in the Apache Attic.",
+    "kind": "other",
+    "famous_for": "Apache Harmony's class libraries formed the basis of Android's core Java libraries, and Sun's refusal to give Harmony an unrestricted Java TCK led the ASF to resign from the JCP Executive Committee in 2010.",
+    "why": "It was retired in 2011, and players naming ASF projects think of active software rather than a defunct Java implementation."
+   },
+   {
+    "name": "Wave",
+    "member": true,
+    "member_why": "Retired ASF podling (Google Wave donated to the Apache Incubator), listed in the Attic.",
+    "kind": "cautionary",
+    "famous_for": "Google Wave was launched with huge hype in 2009, abandoned by Google in 2010, donated to the Apache Incubator, and retired there in 2018.",
+    "why": "Players remember Google Wave as a Google product and rarely think of it as an Apache project."
+   }
+  ],
+  "recommended": "OODT",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

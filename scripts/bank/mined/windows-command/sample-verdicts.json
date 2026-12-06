@@ -1,0 +1,102 @@
+{
+ "vsafe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MS-DOS external antivirus TSR command listed in Wikipedia's List of DOS commands; heisenbug-adjacent obscure, race is plausible."
+ },
+ "dfsdiag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows Server commands reference lists dfsdiag; DFS specialist tool, deep tier fits."
+ },
+ "pktmon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows command in docs reference (packet monitor); obscure, deep tier plausible."
+ },
+ "mountvol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Windows command; known to specialists, race fits."
+ },
+ "bdehdcfg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BitLocker drive prep command in docs; very obscure."
+ },
+ "diskshadow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Windows Server command (VSS); obscure, deep tier fits."
+ },
+ "wdsutil": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Windows Deployment Services command; very obscure."
+ },
+ "cacls": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real command and named in the scope's sub-kinds; but more widely known than heisenbug (icacls predecessor), leak/race fits better."
+ },
+ "ntbackup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Windows command (legacy backup); specialist, race plausible."
+ },
+ "pathping": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists pathping as heisenbug example."
+ },
+ "sfc": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists sfc as race example; memory leak is one tier too common."
+ },
+ "tscon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Remote Desktop Services command; obscure."
+ },
+ "ftp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Windows command-line FTP client; fairly known, leak plausible."
+ },
+ "rpcping": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Windows command; obscure."
+ },
+ "fastopen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MS-DOS external command listed on Wikipedia; obscure."
+ },
+ "dcdiag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented AD domain controller diagnostic command; specialist, race fits."
+ },
+ "manage-bde": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented BitLocker command; specialist, race fits."
+ },
+ "lpq": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Windows print queue command; obscure."
+ },
+ "fondue": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Features On Demand Helper, documented Windows command; very obscure."
+ },
+ "bootcfg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented Windows XP-era boot config command; specialist, race fits."
+ }
+}

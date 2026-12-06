@@ -1,0 +1,650 @@
+{
+ "modern-ai-system": [
+  {
+   "name": "DALL-E",
+   "aliases": [
+    "DALL·E"
+   ],
+   "judge": "leak",
+   "evidence": "DALL-E (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "Midjourney",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Midjourney (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "Stable Diffusion",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Stable Diffusion (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "Adobe Firefly",
+   "aliases": [
+    "Firefly"
+   ],
+   "judge": "race",
+   "evidence": "Adobe Firefly (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "Flux (text-to-image model)"
+   ],
+   "judge": "race",
+   "evidence": "Flux (text-to-image model) (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "Ideogram",
+   "aliases": [
+    "Ideogram (text-to-image model)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ideogram (text-to-image model) (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "Imagen",
+   "aliases": [
+    "Imagen (text-to-image model)"
+   ],
+   "judge": "race",
+   "evidence": "Imagen (text-to-image model) (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "Kandinsky",
+   "aliases": [
+    "Kandinsky (artificial intelligence)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kandinsky (artificial intelligence) (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "NovelAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NovelAI (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "Kling AI",
+   "aliases": [
+    "Kling"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kling AI (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "GPT-1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-1 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "BERT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BERT (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "T5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T5 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "XLNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XLNet (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "GPT-2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GPT-2 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "GPT-3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GPT-3 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "GPT-Neo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GPT-Neo (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "HyperCLOVA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HyperCLOVA (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Megatron-Turing NLG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Megatron-Turing NLG (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Ernie Bot",
+   "aliases": [
+    "Ernie",
+    "Ernie 3.0 Titan"
+   ],
+   "judge": "race",
+   "evidence": "Ernie 3.0 Titan (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Claude",
+   "aliases": [
+    "Claude 2",
+    "Claude 3",
+    "Claude 3.5",
+    "Claude 4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Claude (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "GLaM",
+   "aliases": [
+    "Generalist Language Model"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GLaM (Generalist Language Model) (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Gopher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gopher (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "LaMDA",
+   "aliases": [
+    "Language Models for Dialog Applications"
+   ],
+   "judge": "leak",
+   "evidence": "LaMDA (Language Models for Dialog Applications) (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "GPT-NeoX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GPT-NeoX (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "PaLM",
+   "aliases": [
+    "Pathways Language Model"
+   ],
+   "judge": "race",
+   "evidence": "PaLM (Pathways Language Model) (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "PaLM 2",
+   "aliases": [
+    "Pathways Language Model 2"
+   ],
+   "judge": "race",
+   "evidence": "PaLM 2 (Pathways Language Model 2) (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "OPT",
+   "aliases": [
+    "Open Pretrained Transformer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OPT (Open Pretrained Transformer) (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "YaLM 100B",
+   "aliases": [
+    "YaLM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "YaLM 100B (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Minerva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Minerva (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "BLOOM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BLOOM (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Galactica",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Galactica (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "AlexaTM",
+   "aliases": [
+    "AlexaTM 20B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AlexaTM (Teacher Models) (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Llama",
+   "aliases": [
+    "Llama (Meta)",
+    "LLaMA",
+    "Llama 2",
+    "Llama 3",
+    "Llama 4"
+   ],
+   "judge": "npe",
+   "evidence": "Llama (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Stanford Alpaca",
+   "aliases": [
+    "Alpaca"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stanford Alpaca (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "GPT-4",
+   "aliases": [
+    "GPT-4.5"
+   ],
+   "judge": "npe",
+   "evidence": "GPT-4 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "BloombergGPT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BloombergGPT (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "OpenAssistant",
+   "aliases": [
+    "Open Assistant"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OpenAssistant (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Vicuna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vicuna (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Jurassic-2",
+   "aliases": [
+    "Jurassic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jurassic-2 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "YandexGPT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YandexGPT (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Phi",
+   "aliases": [
+    "Phi-1",
+    "Phi-2",
+    "Phi-3",
+    "Phi-4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phi-1 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Mistral 7B",
+   "aliases": [
+    "Mistral Large"
+   ],
+   "judge": "race",
+   "evidence": "Mistral 7B (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Mixtral",
+   "aliases": [
+    "Mixtral 8x7B",
+    "Mixtral 8x22B"
+   ],
+   "judge": "race",
+   "evidence": "Mixtral 8x7B (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Gemini",
+   "aliases": [
+    "Gemini 1.5",
+    "Gemini 2.0",
+    "Gemini 2.5",
+    "Gemini 3",
+    "Gemini Ultra",
+    "Bard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Gemini 1.0 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Grok",
+   "aliases": [
+    "Grok-1",
+    "Grok-2",
+    "Grok 3",
+    "Grok 4"
+   ],
+   "judge": "leak",
+   "evidence": "Grok-1 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "DeepSeek",
+   "aliases": [
+    "DeepSeek-R1",
+    "DeepSeek-V3",
+    "DeepSeek-V2",
+    "DeepSeek-LLM"
+   ],
+   "judge": "npe",
+   "evidence": "DeepSeek-LLM (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Gemma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gemma (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "OLMo",
+   "aliases": [
+    "Olmo 3",
+    "OLMo 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OLMo (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "DBRX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DBRX (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Qwen",
+   "aliases": [
+    "Qwen2",
+    "Qwen2.5",
+    "Qwen3"
+   ],
+   "judge": "race",
+   "evidence": "Qwen2 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Falcon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Falcon (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Nemotron",
+   "aliases": [
+    "Nemotron-4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nemotron-4 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Kimi",
+   "aliases": [
+    "Kimi K2.5"
+   ],
+   "judge": "race",
+   "evidence": "Kimi K2.5 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "ChatGLM",
+   "aliases": [
+    "GLM-4.5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GLM-4.5 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Doubao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doubao (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "GigaChat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GigaChat (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Character.AI",
+   "aliases": [
+    "Character AI"
+   ],
+   "judge": "race",
+   "evidence": "Character.AI (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Perplexity",
+   "aliases": [
+    "Perplexity AI"
+   ],
+   "judge": "race",
+   "evidence": "Perplexity (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Copilot",
+   "aliases": [
+    "Microsoft Copilot",
+    "GitHub Copilot"
+   ],
+   "judge": "npe",
+   "evidence": "Copilot (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "ChatGPT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ChatGPT (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "GPT-4o",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GPT-4o (Wikipedia Category:AI art (article titles))"
+  },
+  {
+   "name": "OpenAI o1",
+   "aliases": [
+    "o1"
+   ],
+   "judge": "race",
+   "evidence": "OpenAI o1 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "GPT-5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "YandexGPT 5 Lite Pretrain and Pro (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Alexa",
+   "aliases": [
+    "Amazon Alexa"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AlexaTM (Teacher Models) (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Alice",
+   "aliases": [
+    "Yandex Alice"
+   ],
+   "judge": "race",
+   "evidence": "Alice AI LLM 1.0 (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "AliGenie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AliGenie (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Bixby",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bixby (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Google Assistant",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Assistant (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Cortana",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cortana (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eugene Goostman (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Evi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evi (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mycroft (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Tay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tay (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Zo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zo (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Kuki",
+   "aliases": [
+    "Mitsuku"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kuki (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sparrow (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Amazon Q",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amazon Q (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Meta AI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Meta AI (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Amazon Nova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amazon Nova (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Pixtral",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixtral (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Granite",
+   "aliases": [
+    "Granite 13b",
+    "IBM Granite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Granite 13b (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Fugaku-LLM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fugaku-LLM (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "GPT-OSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GPT-OSS (Wikipedia page: List of large language models (list entries))"
+  },
+  {
+   "name": "Braina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Braina (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Viv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Viv (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Celia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Celia (Wikipedia page: List of chatbots (list entries))"
+  },
+  {
+   "name": "Clova",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HyperCLOVA (Wikipedia page: List of large language models (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Tay",
+  "Eugene Goostman",
+  "BERT"
+ ],
+ "bitflip_candidates": [
+  "Mycroft",
+  "Galactica",
+  "Kuki"
+ ]
+}

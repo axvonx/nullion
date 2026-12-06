@@ -1,0 +1,102 @@
+{
+ "GoDaddy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as current CA; Wikipedia CA category line. Off-by-one matches example."
+ },
+ "StartCom": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distrusted CA, in CA categories; scope example leak tier."
+ },
+ "GlobalSign": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Current CA in category; scope example off-by-one."
+ },
+ "Let's Encrypt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Current CA in category; off-by-one example."
+ },
+ "Equifax": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Former CA (Equifax Secure CA, roots later GeoTrust) in Former CA category; obscure, heisenbug plausible."
+ },
+ "GeoTrust": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brand of DigiCert/Symantec, in category; scope lists as npe."
+ },
+ "Certum": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Current Polish CA named in scope; race example. Kept from memory but in scope spec as real."
+ },
+ "Amazon Trust Services": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cloud CA named in scope; leak example. Kept from memory, real."
+ },
+ "Verisign": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Renamed/former CA in category; npe plausible (scope lists VeriSign as npe)."
+ },
+ "Symantec": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distrusted CA named in scope; leak example. Norton SSL alias is acceptable."
+ },
+ "DigiNotar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distrusted CA in category; race example."
+ },
+ "PKIoverheid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dutch government PKI in CA categories; obscure, heisenbug plausible. PKIO alias is 4 chars, fine."
+ },
+ "Network Solutions": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CA brand in category; scope race example."
+ },
+ "Entrust": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Current CA in category; scope lists as npe."
+ },
+ "eMudhra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Indian CA with included roots (emSign), in category; obscure, heisenbug plausible."
+ },
+ "DigiCert": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Current major CA in category; off-by-one example."
+ },
+ "Google Trust Services": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tech-company CA named in scope; npe example. Kept from memory, real."
+ },
+ "Thawte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brand of DigiCert in category; npe example."
+ },
+ "Sectigo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Current CA (formerly Comodo) named in scope; off-by-one example. Kept from memory, real."
+ },
+ "WoSign": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distrusted CA named in scope; leak example. Wikipedia match is a namesake, but WoSign is real."
+ }
+}

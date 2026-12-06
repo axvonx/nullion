@@ -1,0 +1,4267 @@
+{
+ "aws-service": [
+  {
+   "name": "S3",
+   "aliases": [
+    "Simple Storage Service",
+    "Amazon S3",
+    "AWS S3",
+    "Amazon Simple Storage Service"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EC2",
+   "aliases": [
+    "Elastic Compute Cloud",
+    "Amazon EC2",
+    "AWS EC2",
+    "Amazon Elastic Compute Cloud"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lambda",
+   "aliases": [
+    "AWS Lambda",
+    "Amazon Lambda"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DynamoDB",
+   "aliases": [
+    "Amazon DynamoDB",
+    "AWS DynamoDB"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RDS",
+   "aliases": [
+    "Relational Database Service",
+    "Amazon RDS",
+    "AWS RDS",
+    "Amazon Relational Database Service"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SQS",
+   "aliases": [
+    "Simple Queue Service",
+    "Amazon SQS",
+    "AWS SQS",
+    "Amazon Simple Queue Service"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SNS",
+   "aliases": [
+    "Simple Notification Service",
+    "Amazon SNS",
+    "AWS SNS",
+    "Amazon Simple Notification Service"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CloudFront",
+   "aliases": [
+    "Amazon CloudFront",
+    "AWS CloudFront"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Route 53",
+   "aliases": [
+    "Amazon Route 53",
+    "AWS Route 53"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IAM",
+   "aliases": [
+    "Identity and Access Management",
+    "AWS IAM",
+    "AWS Identity and Access Management"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CloudWatch",
+   "aliases": [
+    "Amazon CloudWatch",
+    "AWS CloudWatch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CloudFormation",
+   "aliases": [
+    "AWS CloudFormation",
+    "Amazon CloudFormation"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "API Gateway",
+   "aliases": [
+    "Amazon API Gateway",
+    "AWS API Gateway"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "EBS",
+   "aliases": [
+    "Elastic Block Store",
+    "Amazon EBS",
+    "AWS EBS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ECS",
+   "aliases": [
+    "Elastic Container Service",
+    "Amazon ECS",
+    "AWS ECS",
+    "Amazon Elastic Container Service"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "EKS",
+   "aliases": [
+    "Elastic Kubernetes Service",
+    "Amazon EKS",
+    "AWS EKS",
+    "Amazon Elastic Kubernetes Service"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Elastic Load Balancing",
+   "aliases": [
+    "ELB",
+    "AWS Elastic Load Balancing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bedrock",
+   "aliases": [
+    "Amazon Bedrock",
+    "AWS Bedrock"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Redshift",
+   "aliases": [
+    "Amazon Redshift",
+    "AWS Redshift"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kinesis",
+   "aliases": [
+    "Amazon Kinesis",
+    "AWS Kinesis",
+    "Kinesis Data Streams"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Athena",
+   "aliases": [
+    "Amazon Athena",
+    "AWS Athena"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cognito",
+   "aliases": [
+    "Amazon Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Elastic Beanstalk",
+   "aliases": [
+    "Beanstalk",
+    "AWS Elastic Beanstalk"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SageMaker",
+   "aliases": [
+    "Amazon SageMaker",
+    "AWS SageMaker"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Secrets Manager",
+   "aliases": [
+    "AWS Secrets Manager"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "KMS",
+   "aliases": [
+    "Key Management Service",
+    "AWS KMS",
+    "AWS Key Management Service"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ECR",
+   "aliases": [
+    "Elastic Container Registry",
+    "Amazon ECR",
+    "AWS ECR",
+    "Amazon Elastic Container Registry"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EFS",
+   "aliases": [
+    "Elastic File System",
+    "Amazon EFS",
+    "AWS EFS",
+    "Amazon Elastic File System"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FSx",
+   "aliases": [
+    "Amazon FSx",
+    "AWS FSx"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Glacier",
+   "aliases": [
+    "Amazon Glacier",
+    "S3 Glacier",
+    "AWS Glacier",
+    "Amazon S3 Glacier"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ElastiCache",
+   "aliases": [
+    "Amazon ElastiCache",
+    "AWS ElastiCache"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DocumentDB",
+   "aliases": [
+    "docdb",
+    "Amazon DocumentDB",
+    "AWS DocumentDB",
+    "DocumentDB with MongoDB compatibility"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Neptune",
+   "aliases": [
+    "Amazon Neptune",
+    "AWS Neptune"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lightsail",
+   "aliases": [
+    "Amazon Lightsail",
+    "AWS Lightsail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CloudTrail",
+   "aliases": [
+    "AWS CloudTrail",
+    "Amazon CloudTrail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CodeBuild",
+   "aliases": [
+    "AWS CodeBuild",
+    "Amazon CodeBuild"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CodeCommit",
+   "aliases": [
+    "AWS CodeCommit",
+    "Amazon CodeCommit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CodeDeploy",
+   "aliases": [
+    "AWS CodeDeploy",
+    "Amazon CodeDeploy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CodePipeline",
+   "aliases": [
+    "AWS CodePipeline",
+    "Amazon CodePipeline"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Batch",
+   "aliases": [
+    "AWS Batch",
+    "Amazon Batch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Backup",
+   "aliases": [
+    "AWS Backup",
+    "Amazon Backup"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EMR",
+   "aliases": [
+    "Elastic MapReduce",
+    "Amazon EMR",
+    "AWS EMR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Firehose",
+   "aliases": [
+    "Kinesis Data Firehose",
+    "Amazon Data Firehose",
+    "Kinesis Firehose",
+    "Amazon Kinesis Data Firehose"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenSearch Service",
+   "aliases": [
+    "opensearch",
+    "Elasticsearch Service",
+    "Amazon OpenSearch Service",
+    "Amazon Elasticsearch Service",
+    "AWS Elasticsearch",
+    "Amazon OpenSearch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QuickSight",
+   "aliases": [
+    "Amazon QuickSight",
+    "AWS QuickSight"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Polly",
+   "aliases": [
+    "Amazon Polly",
+    "AWS Polly"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rekognition",
+   "aliases": [
+    "Amazon Rekognition",
+    "AWS Rekognition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Textract",
+   "aliases": [
+    "Amazon Textract",
+    "AWS Textract"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Transcribe",
+   "aliases": [
+    "Amazon Transcribe",
+    "AWS Transcribe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Translate",
+   "aliases": [
+    "Amazon Translate",
+    "AWS Translate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Comprehend",
+   "aliases": [
+    "Amazon Comprehend",
+    "AWS Comprehend"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SES",
+   "aliases": [
+    "Simple Email Service",
+    "sesv2",
+    "Amazon SES",
+    "AWS SES",
+    "Amazon Simple Email Service"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WorkSpaces",
+   "aliases": [
+    "Amazon WorkSpaces",
+    "AWS WorkSpaces"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ACM",
+   "aliases": [
+    "Certificate Manager",
+    "AWS Certificate Manager",
+    "Amazon Certificate Manager"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amplify",
+   "aliases": [
+    "AWS Amplify",
+    "Amazon Amplify"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Step Functions",
+   "aliases": [
+    "sfn",
+    "AWS Step Functions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EventBridge",
+   "aliases": [
+    "CloudWatch Events",
+    "Amazon EventBridge",
+    "AWS EventBridge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Glue",
+   "aliases": [
+    "AWS Glue",
+    "Amazon Glue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GuardDuty",
+   "aliases": [
+    "Amazon GuardDuty",
+    "AWS GuardDuty"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Systems Manager",
+   "aliases": [
+    "ssm",
+    "AWS Systems Manager",
+    "Amazon Systems Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Direct Connect",
+   "aliases": [
+    "AWS Direct Connect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Private CA",
+   "aliases": [
+    "acmpca",
+    "Private Certificate Authority",
+    "AWS Private CA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "App Mesh",
+   "aliases": [
+    "AWS App Mesh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "App Runner",
+   "aliases": [
+    "AWS App Runner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AppStream",
+   "aliases": [
+    "AppStream 2.0",
+    "Amazon AppStream",
+    "Amazon AppStream 2.0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AppSync",
+   "aliases": [
+    "AWS AppSync"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Audit Manager",
+   "aliases": [
+    "AWS Audit Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Budgets",
+   "aliases": [
+    "AWS Budgets"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chime",
+   "aliases": [
+    "Amazon Chime",
+    "AWS Chime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CloudHSM",
+   "aliases": [
+    "AWS CloudHSM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CodeArtifact",
+   "aliases": [
+    "AWS CodeArtifact"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Config",
+   "aliases": [
+    "AWS Config",
+    "Config Service",
+    "Amazon Config"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Connect",
+   "aliases": [
+    "Amazon Connect",
+    "AWS Connect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Control Tower",
+   "aliases": [
+    "AWS Control Tower"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cost Explorer",
+   "aliases": [
+    "AWS Cost Explorer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Database Migration Service",
+   "aliases": [
+    "DMS",
+    "AWS DMS",
+    "AWS Database Migration Service"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DataSync",
+   "aliases": [
+    "AWS DataSync"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DAX",
+   "aliases": [
+    "DynamoDB Accelerator",
+    "Amazon DynamoDB Accelerator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Detective",
+   "aliases": [
+    "Amazon Detective",
+    "AWS Detective"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Device Farm",
+   "aliases": [
+    "AWS Device Farm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Directory Service",
+   "aliases": [
+    "AWS Directory Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Firewall Manager",
+   "aliases": [
+    "fms",
+    "AWS Firewall Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GameLift",
+   "aliases": [
+    "Amazon GameLift",
+    "AWS GameLift"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Global Accelerator",
+   "aliases": [
+    "AWS Global Accelerator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Greengrass",
+   "aliases": [
+    "AWS Greengrass",
+    "IoT Greengrass",
+    "AWS IoT Greengrass"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IAM Identity Center",
+   "aliases": [
+    "AWS SSO",
+    "identitystore",
+    "AWS Single Sign-On",
+    "AWS IAM Identity Center"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Inspector",
+   "aliases": [
+    "inspector2",
+    "Amazon Inspector",
+    "AWS Inspector"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IoT Core",
+   "aliases": [
+    "iot",
+    "AWS IoT Core",
+    "AWS IoT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Managed Streaming for Apache Kafka",
+   "aliases": [
+    "MSK",
+    "kafka",
+    "Amazon MSK",
+    "Amazon Managed Streaming for Apache Kafka",
+    "Managed Streaming for Kafka"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lake Formation",
+   "aliases": [
+    "AWS Lake Formation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lex",
+   "aliases": [
+    "Amazon Lex",
+    "lexmodelsv2",
+    "AWS Lex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Macie",
+   "aliases": [
+    "macie2",
+    "Amazon Macie",
+    "AWS Macie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryDB",
+   "aliases": [
+    "Amazon MemoryDB",
+    "Amazon MemoryDB for Redis"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Migration Hub",
+   "aliases": [
+    "AWS Migration Hub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon MQ",
+   "aliases": [
+    "AWS MQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mechanical Turk",
+   "aliases": [
+    "mturk",
+    "Amazon Mechanical Turk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Network Firewall",
+   "aliases": [
+    "AWS Network Firewall"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Organizations",
+   "aliases": [
+    "AWS Organizations"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Outposts",
+   "aliases": [
+    "AWS Outposts",
+    "Amazon Outposts"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pinpoint",
+   "aliases": [
+    "Amazon Pinpoint",
+    "AWS Pinpoint"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Resource Access Manager",
+   "aliases": [
+    "RAM",
+    "AWS RAM",
+    "AWS Resource Access Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Security Hub",
+   "aliases": [
+    "AWS Security Hub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Service Catalog",
+   "aliases": [
+    "AWS Service Catalog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shield",
+   "aliases": [
+    "AWS Shield",
+    "Amazon Shield"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Snowball",
+   "aliases": [
+    "AWS Snowball"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Storage Gateway",
+   "aliases": [
+    "AWS Storage Gateway"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Simple Workflow Service",
+   "aliases": [
+    "SWF",
+    "Amazon SWF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Transfer Family",
+   "aliases": [
+    "AWS Transfer",
+    "transfer",
+    "AWS Transfer Family",
+    "AWS Transfer for SFTP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trusted Advisor",
+   "aliases": [
+    "AWS Trusted Advisor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WAF",
+   "aliases": [
+    "Web Application Firewall",
+    "wafv2",
+    "AWS WAF",
+    "AWS Web Application Firewall"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WorkMail",
+   "aliases": [
+    "Amazon WorkMail"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-Ray",
+   "aliases": [
+    "AWS X-Ray"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Braket",
+   "aliases": [
+    "Amazon Braket",
+    "AWS Braket"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ground Station",
+   "aliases": [
+    "AWS Ground Station"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimpleDB",
+   "aliases": [
+    "sdb",
+    "simpledbv2",
+    "Amazon SimpleDB",
+    "AWS SimpleDB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud9",
+   "aliases": [
+    "AWS Cloud9",
+    "Amazon Cloud9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Pipeline",
+   "aliases": [
+    "AWS Data Pipeline"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clean Rooms",
+   "aliases": [
+    "AWS Clean Rooms"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cloud Directory",
+   "aliases": [
+    "Amazon Cloud Directory"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CloudSearch",
+   "aliases": [
+    "Amazon CloudSearch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CodeCatalyst",
+   "aliases": [
+    "Amazon CodeCatalyst"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CodeGuru",
+   "aliases": [
+    "codeguruprofiler",
+    "codegurureviewer",
+    "Amazon CodeGuru",
+    "Amazon CodeGuru Profiler"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Compute Optimizer",
+   "aliases": [
+    "AWS Compute Optimizer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Data Exchange",
+   "aliases": [
+    "AWS Data Exchange"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DataZone",
+   "aliases": [
+    "Amazon DataZone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Deadline Cloud",
+   "aliases": [
+    "deadline",
+    "AWS Deadline Cloud"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DevOps Guru",
+   "aliases": [
+    "Amazon DevOps Guru"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aurora DSQL",
+   "aliases": [
+    "dsql",
+    "Amazon Aurora DSQL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elastic Disaster Recovery",
+   "aliases": [
+    "drs",
+    "AWS DRS",
+    "AWS Elastic Disaster Recovery"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Entity Resolution",
+   "aliases": [
+    "AWS Entity Resolution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fault Injection Service",
+   "aliases": [
+    "fis",
+    "AWS FIS",
+    "Fault Injection Simulator",
+    "AWS Fault Injection Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Forecast",
+   "aliases": [
+    "Amazon Forecast"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Managed Grafana",
+   "aliases": [
+    "grafana",
+    "Amazon Managed Grafana",
+    "aws-grafana"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HealthLake",
+   "aliases": [
+    "Amazon HealthLake",
+    "AWS HealthLake"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Image Builder",
+   "aliases": [
+    "EC2 Image Builder",
+    "AWS Image Builder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IoT FleetWise",
+   "aliases": [
+    "AWS IoT FleetWise",
+    "FleetWise"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IoT SiteWise",
+   "aliases": [
+    "AWS IoT SiteWise",
+    "SiteWise"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IoT TwinMaker",
+   "aliases": [
+    "AWS IoT TwinMaker",
+    "TwinMaker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IoT Things Graph",
+   "aliases": [
+    "AWS IoT Things Graph",
+    "Things Graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interactive Video Service",
+   "aliases": [
+    "IVS",
+    "Amazon IVS",
+    "Amazon Interactive Video Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kendra",
+   "aliases": [
+    "Amazon Kendra",
+    "AWS Kendra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Keyspaces",
+   "aliases": [
+    "Amazon Keyspaces",
+    "Amazon Keyspaces for Apache Cassandra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kinesis Video Streams",
+   "aliases": [
+    "kinesisvideo",
+    "Amazon Kinesis Video Streams"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "License Manager",
+   "aliases": [
+    "AWS License Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Location Service",
+   "aliases": [
+    "Amazon Location",
+    "Amazon Location Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lookout for Equipment",
+   "aliases": [
+    "lookoutequipment",
+    "Amazon Lookout for Equipment"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mainframe Modernization",
+   "aliases": [
+    "AWS Mainframe Modernization"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Machine Learning",
+   "aliases": [
+    "machinelearning",
+    "AWS Machine Learning"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Managed Blockchain",
+   "aliases": [
+    "Amazon Managed Blockchain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaConnect",
+   "aliases": [
+    "AWS Elemental MediaConnect",
+    "Elemental MediaConnect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaConvert",
+   "aliases": [
+    "AWS Elemental MediaConvert",
+    "Elemental MediaConvert"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaLive",
+   "aliases": [
+    "AWS Elemental MediaLive",
+    "Elemental MediaLive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaPackage",
+   "aliases": [
+    "AWS Elemental MediaPackage",
+    "Elemental MediaPackage"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaStore",
+   "aliases": [
+    "AWS Elemental MediaStore",
+    "Elemental MediaStore"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTailor",
+   "aliases": [
+    "AWS Elemental MediaTailor",
+    "Elemental MediaTailor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Application Migration Service",
+   "aliases": [
+    "mgn",
+    "AWS MGN",
+    "AWS Application Migration Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Managed Workflows for Apache Airflow",
+   "aliases": [
+    "MWAA",
+    "Amazon MWAA",
+    "Amazon Managed Workflows for Apache Airflow",
+    "Managed Airflow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Omics",
+   "aliases": [
+    "HealthOmics",
+    "Amazon Omics",
+    "AWS HealthOmics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Payment Cryptography",
+   "aliases": [
+    "AWS Payment Cryptography"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallel Computing Service",
+   "aliases": [
+    "pcs",
+    "AWS PCS",
+    "AWS Parallel Computing Service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Personalize",
+   "aliases": [
+    "Amazon Personalize"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Proton",
+   "aliases": [
+    "AWS Proton"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Managed Service for Prometheus",
+   "aliases": [
+    "amp",
+    "Amazon Managed Prometheus",
+    "Amazon Managed Service for Prometheus",
+    "Managed Prometheus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Resilience Hub",
+   "aliases": [
+    "AWS Resilience Hub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Security Lake",
+   "aliases": [
+    "Amazon Security Lake"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Serverless Application Repository",
+   "aliases": [
+    "AWS SAR",
+    "AWS Serverless Application Repository",
+    "serverlessrepo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cloud Map",
+   "aliases": [
+    "servicediscovery",
+    "AWS Cloud Map"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Supply Chain",
+   "aliases": [
+    "AWS Supply Chain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timestream",
+   "aliases": [
+    "timestreamwrite",
+    "timestreamquery",
+    "Amazon Timestream",
+    "AWS Timestream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VPC Lattice",
+   "aliases": [
+    "Amazon VPC Lattice"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wickr",
+   "aliases": [
+    "AWS Wickr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorkDocs",
+   "aliases": [
+    "Amazon WorkDocs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IAM Access Analyzer",
+   "aliases": [
+    "Access Analyzer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS AppConfig",
+   "aliases": [
+    "AppConfig"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon AppFlow",
+   "aliases": [
+    "AppFlow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS B2B Data Interchange",
+   "aliases": [
+    "b2bi",
+    "B2B Data Interchange"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Bedrock AgentCore",
+   "aliases": [
+    "AgentCore",
+    "bedrockagentcore"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Chatbot",
+   "aliases": [
+    "Chatbot",
+    "Organizations Chatbot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS CodeStar",
+   "aliases": [
+    "CodeStar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon FinSpace",
+   "aliases": [
+    "FinSpace"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Fraud Detector",
+   "aliases": [
+    "Fraud Detector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS HealthImaging",
+   "aliases": [
+    "HealthImaging"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS IoT Analytics",
+   "aliases": [
+    "IoT Analytics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS IoT Events",
+   "aliases": [
+    "IoT Events"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Lookout for Metrics",
+   "aliases": [
+    "Lookout for Metrics",
+    "lookoutmetrics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Lookout for Vision",
+   "aliases": [
+    "Lookout for Vision",
+    "lookoutvision"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Nimble Studio",
+   "aliases": [
+    "Nimble Studio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS OpsWorks",
+   "aliases": [
+    "OpsWorks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Panorama",
+   "aliases": [
+    "Panorama"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Q Business",
+   "aliases": [
+    "Q Business"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon QLDB",
+   "aliases": [
+    "QLDB",
+    "Quantum Ledger Database",
+    "Amazon Quantum Ledger Database"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Aurora",
+   "aliases": [
+    "Aurora",
+    "AWS Aurora"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS Migration Hub Refactor Spaces",
+   "aliases": [
+    "Refactor Spaces",
+    "Migration Hub Refactor Spaces"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS RoboMaker",
+   "aliases": [
+    "RoboMaker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Signer",
+   "aliases": [
+    "Signer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS SimSpace Weaver",
+   "aliases": [
+    "SimSpace Weaver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Verified Permissions",
+   "aliases": [
+    "Verified Permissions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Connect Voice ID",
+   "aliases": [
+    "Voice ID"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon VPC",
+   "aliases": [
+    "VPC",
+    "Amazon Virtual Private Cloud",
+    "Virtual Private Cloud"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Application Auto Scaling",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Auto Scaling",
+   "aliases": [
+    "EC2 Auto Scaling",
+    "Amazon EC2 Auto Scaling",
+    "AWS Auto Scaling"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Security Token Service",
+   "aliases": [
+    "STS",
+    "AWS STS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AppFabric",
+   "aliases": [
+    "AWS AppFabric"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Application Discovery Service",
+   "aliases": [
+    "AWS Application Discovery Service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Application Insights",
+   "aliases": [
+    "CloudWatch Application Insights"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Application Signals",
+   "aliases": [
+    "CloudWatch Application Signals"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Application Cost Profiler",
+   "aliases": [
+    "AWS Application Cost Profiler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Billing Conductor",
+   "aliases": [
+    "AWS Billing Conductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comprehend Medical",
+   "aliases": [
+    "Amazon Comprehend Medical"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataBrew",
+   "aliases": [
+    "Glue DataBrew",
+    "AWS Glue DataBrew"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Import/Export",
+   "aliases": [
+    "AWS Import/Export"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Monitor",
+   "aliases": [
+    "CloudWatch Internet Monitor",
+    "Amazon CloudWatch Internet Monitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kinesis Data Analytics",
+   "aliases": [
+    "Amazon Kinesis Data Analytics",
+    "Kinesis Analytics",
+    "Managed Service for Apache Flink"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Launch Wizard",
+   "aliases": [
+    "AWS Launch Wizard"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fargate",
+   "aliases": [
+    "AWS Fargate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Artifact",
+   "aliases": [
+    "AWS Artifact"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elastic Transcoder",
+   "aliases": [
+    "Amazon Elastic Transcoder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snowmobile",
+   "aliases": [
+    "AWS Snowmobile"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Nova Act",
+   "aliases": [
+    "Amazon Nova Act"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon EMR Serverless",
+   "aliases": [
+    "EMR Serverless"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Amazon CloudWatch Evidently",
+   "aliases": [
+    "CloudWatch Evidently"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS IoT Wireless",
+   "aliases": [
+    "IoT Core for LoRaWAN"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "AWS Network Manager",
+   "aliases": [
+    "Network Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon OpenSearch Serverless",
+   "aliases": [
+    "OpenSearch Serverless"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Amazon Redshift Serverless",
+   "aliases": [
+    "Redshift Serverless"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "AWS Resource Explorer",
+   "aliases": [
+    "Resource Explorer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Amazon Route 53 Application Recovery Controller",
+   "aliases": [
+    "Route 53 ARC",
+    "Route 53 Application Recovery Controller"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "AWS Well-Architected Tool",
+   "aliases": [
+    "Well-Architected Tool",
+    "wellarchitected"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Connect Wisdom",
+   "aliases": [
+    "Wisdom"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon WorkSpaces Web",
+   "aliases": [
+    "WorkSpaces Web",
+    "WorkSpaces Secure Browser"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon WorkSpaces Thin Client",
+   "aliases": [
+    "WorkSpaces Thin Client"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "S3",
+    "b": "RDS",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "SQS",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "SNS",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "EBS",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "ECS",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "EKS",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "EFS",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "FSx",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "Glacier",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "SES",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "Amazon MQ",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "Simple Workflow Service",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3",
+    "b": "Interactive Video Service",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "EBS",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "ECS",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "EKS",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "ECR",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "EFS",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "EMR",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "SES",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "Lex",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "Image Builder",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "Amazon VPC",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EC2",
+    "b": "Auto Scaling",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DynamoDB",
+    "b": "DAX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "SQS",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "SNS",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "EBS",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "ECS",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "EKS",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "Redshift",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "ECR",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "EFS",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "FSx",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "EMR",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "SES",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "Database Migration Service",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "Simple Workflow Service",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "Elastic Disaster Recovery",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "Interactive Video Service",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RDS",
+    "b": "WorkDocs",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "SNS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "EBS",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "ECS",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "EKS",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "EFS",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "FSx",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "SES",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "IAM Identity Center",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "Amazon MQ",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "Simple Workflow Service",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "Interactive Video Service",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQS",
+    "b": "Security Token Service",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "EBS",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "ECS",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "EKS",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "EFS",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "FSx",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "SES",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "IAM Identity Center",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "Simple Workflow Service",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "Interactive Video Service",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "Location Service",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "Amazon Q Business",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SNS",
+    "b": "Security Token Service",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudFront",
+    "b": "CloudWatch",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudFront",
+    "b": "CloudFormation",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudFront",
+    "b": "CloudTrail",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudFront",
+    "b": "Cloud9",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Route 53",
+    "b": "Amazon Route 53 Application Recovery Controller",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IAM",
+    "b": "Systems Manager",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IAM",
+    "b": "IAM Identity Center",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IAM",
+    "b": "Resource Access Manager",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IAM",
+    "b": "IAM Access Analyzer",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "CloudTrail",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "EventBridge",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "CloudHSM",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "Cloud9",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "CloudSearch",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "Cloud Map",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "Application Insights",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "Application Signals",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "Internet Monitor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CloudWatch",
+    "b": "Amazon CloudWatch Evidently",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CloudFormation",
+    "b": "CloudTrail",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudFormation",
+    "b": "Lake Formation",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudFormation",
+    "b": "Location Service",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "API Gateway",
+    "b": "Storage Gateway",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "ECS",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "EKS",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "ECR",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "EFS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "FSx",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "EMR",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "SES",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "Lex",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "Simple Workflow Service",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EBS",
+    "b": "Interactive Video Service",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "EKS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "ECR",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "EFS",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "FSx",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "EMR",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "SES",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Lex",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Simple Workflow Service",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Forecast",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Interactive Video Service",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Keyspaces",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Omics",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Parallel Computing Service",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Amazon VPC",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "KMS",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "ECR",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "EFS",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "FSx",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "EMR",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "SES",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "Lex",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "Simple Workflow Service",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EKS",
+    "b": "Interactive Video Service",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elastic Load Balancing",
+    "b": "EFS",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bedrock",
+    "b": "Amazon Bedrock AgentCore",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Redshift",
+    "b": "Amazon Redshift Serverless",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kinesis",
+    "b": "Firehose",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kinesis",
+    "b": "Kinesis Video Streams",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kinesis",
+    "b": "Amazon Q Business",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kinesis",
+    "b": "Kinesis Data Analytics",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Athena",
+    "b": "Batch",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Athena",
+    "b": "Kendra",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cognito",
+    "b": "Rekognition",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cognito",
+    "b": "Connect",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elastic Beanstalk",
+    "b": "EFS",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SageMaker",
+    "b": "EMR",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Secrets Manager",
+    "b": "ECR",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Secrets Manager",
+    "b": "ACM",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Secrets Manager",
+    "b": "Systems Manager",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Secrets Manager",
+    "b": "Audit Manager",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Secrets Manager",
+    "b": "Firewall Manager",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Secrets Manager",
+    "b": "License Manager",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Secrets Manager",
+    "b": "AWS Network Manager",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KMS",
+    "b": "Database Migration Service",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECR",
+    "b": "EFS",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECR",
+    "b": "EMR",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECR",
+    "b": "SES",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECR",
+    "b": "Inspector",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECR",
+    "b": "Lex",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECR",
+    "b": "Kendra",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECR",
+    "b": "Amazon VPC",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "FSx",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "EMR",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "SES",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "Lex",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "Simple Workflow Service",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "Elastic Disaster Recovery",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "Fault Injection Service",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "Interactive Video Service",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EFS",
+    "b": "Elastic Transcoder",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FSx",
+    "b": "SES",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FSx",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FSx",
+    "b": "Lex",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FSx",
+    "b": "Simple Workflow Service",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FSx",
+    "b": "Fault Injection Service",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FSx",
+    "b": "Interactive Video Service",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Glacier",
+    "b": "Glue",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Glacier",
+    "b": "Chime",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Glacier",
+    "b": "Macie",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ElastiCache",
+    "b": "Elastic Transcoder",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudTrail",
+    "b": "Cloud9",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudTrail",
+    "b": "Cloud Map",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CodeBuild",
+    "b": "CodeGuru",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CodeCommit",
+    "b": "Connect",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CodePipeline",
+    "b": "Data Pipeline",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batch",
+    "b": "Backup",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batch",
+    "b": "Braket",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backup",
+    "b": "Braket",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EMR",
+    "b": "SES",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EMR",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EMR",
+    "b": "Lex",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EMR",
+    "b": "MemoryDB",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EMR",
+    "b": "Amazon MQ",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EMR",
+    "b": "Kendra",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EMR",
+    "b": "Amazon EMR Serverless",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Firehose",
+    "b": "Kinesis Data Analytics",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenSearch Service",
+    "b": "Location Service",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenSearch Service",
+    "b": "Amazon OpenSearch Serverless",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Polly",
+    "b": "Amplify",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Transcribe",
+    "b": "Translate",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Transcribe",
+    "b": "Transfer Family",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Translate",
+    "b": "Transfer Family",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Comprehend",
+    "b": "Comprehend Medical",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SES",
+    "b": "Managed Streaming for Apache Kafka",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SES",
+    "b": "Lex",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SES",
+    "b": "Shield",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SES",
+    "b": "Simple Workflow Service",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SES",
+    "b": "Interactive Video Service",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SES",
+    "b": "Keyspaces",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SES",
+    "b": "Amazon Q Business",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WorkSpaces",
+    "b": "Keyspaces",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WorkSpaces",
+    "b": "Amazon WorkSpaces Web",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WorkSpaces",
+    "b": "Amazon WorkSpaces Thin Client",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ACM",
+    "b": "Systems Manager",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM",
+    "b": "Private CA",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM",
+    "b": "Audit Manager",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM",
+    "b": "Firewall Manager",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM",
+    "b": "License Manager",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM",
+    "b": "Cloud Map",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM",
+    "b": "Comprehend Medical",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACM",
+    "b": "AWS Network Manager",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amplify",
+    "b": "GameLift",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amplify",
+    "b": "Managed Service for Prometheus",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EventBridge",
+    "b": "Amazon CloudWatch Evidently",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Glue",
+    "b": "Lex",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Glue",
+    "b": "DataBrew",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Systems Manager",
+    "b": "Audit Manager",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Systems Manager",
+    "b": "Firewall Manager",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Systems Manager",
+    "b": "Resource Access Manager",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Systems Manager",
+    "b": "License Manager",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Systems Manager",
+    "b": "AWS Network Manager",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Direct Connect",
+    "b": "Connect",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "App Mesh",
+    "b": "App Runner",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AppStream",
+    "b": "Timestream",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AppSync",
+    "b": "DataSync",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Audit Manager",
+    "b": "Firewall Manager",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Audit Manager",
+    "b": "License Manager",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Audit Manager",
+    "b": "AWS Network Manager",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chime",
+    "b": "Macie",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chime",
+    "b": "Shield",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudHSM",
+    "b": "Cloud9",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudHSM",
+    "b": "Cloud Map",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CodeArtifact",
+    "b": "Artifact",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Config",
+    "b": "AWS AppConfig",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Connect",
+    "b": "MediaConnect",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Connect",
+    "b": "Amazon Connect Voice ID",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Connect",
+    "b": "Amazon Connect Wisdom",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Cost Explorer",
+    "b": "AWS Resource Explorer",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Database Migration Service",
+    "b": "Elastic Disaster Recovery",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Database Migration Service",
+    "b": "Application Migration Service",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Directory Service",
+    "b": "Service Catalog",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Firewall Manager",
+    "b": "Network Firewall",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Firewall Manager",
+    "b": "License Manager",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Firewall Manager",
+    "b": "AWS Network Manager",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greengrass",
+    "b": "IoT Core",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greengrass",
+    "b": "IoT FleetWise",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greengrass",
+    "b": "IoT SiteWise",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greengrass",
+    "b": "IoT TwinMaker",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greengrass",
+    "b": "AWS IoT Analytics",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greengrass",
+    "b": "AWS IoT Events",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Greengrass",
+    "b": "AWS IoT Wireless",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IAM Identity Center",
+    "b": "Security Token Service",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Inspector",
+    "b": "Amazon FinSpace",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT Core",
+    "b": "IoT FleetWise",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT Core",
+    "b": "IoT SiteWise",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT Core",
+    "b": "IoT TwinMaker",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT Core",
+    "b": "IoT Things Graph",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT Core",
+    "b": "AWS IoT Analytics",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT Core",
+    "b": "AWS IoT Events",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT Core",
+    "b": "AWS IoT Wireless",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Managed Streaming for Apache Kafka",
+    "b": "Amazon MQ",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Managed Streaming for Apache Kafka",
+    "b": "Simple Workflow Service",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Managed Streaming for Apache Kafka",
+    "b": "Interactive Video Service",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Managed Streaming for Apache Kafka",
+    "b": "Omics",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Macie",
+    "b": "Managed Workflows for Apache Airflow",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Migration Hub",
+    "b": "Security Hub",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Migration Hub",
+    "b": "Resilience Hub",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Migration Hub",
+    "b": "AWS Migration Hub Refactor Spaces",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amazon MQ",
+    "b": "Managed Workflows for Apache Airflow",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amazon MQ",
+    "b": "Amazon QLDB",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Network Firewall",
+    "b": "AWS Network Manager",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Organizations",
+    "b": "AWS Chatbot",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outposts",
+    "b": "Security Token Service",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Resource Access Manager",
+    "b": "X-Ray",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Resource Access Manager",
+    "b": "Mainframe Modernization",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Resource Access Manager",
+    "b": "AWS Panorama",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Security Hub",
+    "b": "Resilience Hub",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shield",
+    "b": "SimpleDB",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowball",
+    "b": "Snowmobile",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Simple Workflow Service",
+    "b": "Interactive Video Service",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SimpleDB",
+    "b": "Amazon QLDB",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cloud9",
+    "b": "CloudSearch",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cloud9",
+    "b": "Cloud Map",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Pipeline",
+    "b": "Data Exchange",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CodeCatalyst",
+    "b": "Forecast",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CodeGuru",
+    "b": "DevOps Guru",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Exchange",
+    "b": "AWS B2B Data Interchange",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Deadline Cloud",
+    "b": "Cloud Map",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aurora DSQL",
+    "b": "Amazon Aurora",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Managed Grafana",
+    "b": "Managed Blockchain",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Managed Grafana",
+    "b": "Managed Service for Prometheus",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT FleetWise",
+    "b": "IoT SiteWise",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT FleetWise",
+    "b": "IoT TwinMaker",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT FleetWise",
+    "b": "AWS IoT Analytics",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT FleetWise",
+    "b": "AWS IoT Events",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT FleetWise",
+    "b": "AWS IoT Wireless",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT SiteWise",
+    "b": "IoT TwinMaker",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT SiteWise",
+    "b": "AWS IoT Analytics",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT SiteWise",
+    "b": "AWS IoT Events",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT SiteWise",
+    "b": "AWS IoT Wireless",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT TwinMaker",
+    "b": "AWS IoT Analytics",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT TwinMaker",
+    "b": "AWS IoT Events",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoT TwinMaker",
+    "b": "AWS IoT Wireless",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Interactive Video Service",
+    "b": "Omics",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Interactive Video Service",
+    "b": "Amazon VPC",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyspaces",
+    "b": "Amazon FinSpace",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyspaces",
+    "b": "Amazon WorkSpaces Web",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "License Manager",
+    "b": "AWS Network Manager",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lookout for Equipment",
+    "b": "Amazon Lookout for Metrics",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lookout for Equipment",
+    "b": "Amazon Lookout for Vision",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Managed Blockchain",
+    "b": "Managed Service for Prometheus",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConnect",
+    "b": "MediaConvert",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConnect",
+    "b": "MediaLive",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConnect",
+    "b": "MediaPackage",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConnect",
+    "b": "MediaStore",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConnect",
+    "b": "MediaTailor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConvert",
+    "b": "MediaLive",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConvert",
+    "b": "MediaPackage",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConvert",
+    "b": "MediaStore",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaConvert",
+    "b": "MediaTailor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaLive",
+    "b": "MediaPackage",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaLive",
+    "b": "MediaStore",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaLive",
+    "b": "MediaTailor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaPackage",
+    "b": "MediaStore",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaPackage",
+    "b": "MediaTailor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MediaStore",
+    "b": "MediaTailor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Application Migration Service",
+    "b": "Application Discovery Service",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VPC Lattice",
+    "b": "Amazon VPC",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AWS IoT Analytics",
+    "b": "AWS IoT Events",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AWS IoT Analytics",
+    "b": "AWS IoT Wireless",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AWS IoT Events",
+    "b": "AWS IoT Wireless",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amazon Lookout for Metrics",
+    "b": "Amazon Lookout for Vision",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Application Auto Scaling",
+    "b": "Auto Scaling",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Application Insights",
+    "b": "Application Signals",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amazon EMR Serverless",
+    "b": "Amazon OpenSearch Serverless",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amazon EMR Serverless",
+    "b": "Amazon Redshift Serverless",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amazon OpenSearch Serverless",
+    "b": "Amazon Redshift Serverless",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amazon WorkSpaces Web",
+    "b": "Amazon WorkSpaces Thin Client",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "aws-service": [
+   "AWS",
+   "Amazon"
+  ]
+ }
+}

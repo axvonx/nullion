@@ -1,0 +1,1845 @@
+{
+ "smart-home": [
+  {
+   "name": "Amazon Alexa",
+   "aliases": [
+    "Alexa",
+    "alexa",
+    "alexa_devices",
+    "Echo",
+    "Echo Dot"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Home",
+   "aliases": [
+    "Google Nest",
+    "Nest",
+    "Google Assistant",
+    "nest",
+    "Nest Thermostat",
+    "Nest Protect"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Philips Hue",
+   "aliases": [
+    "Hue",
+    "hue",
+    "hue_ble",
+    "emulated_hue",
+    "Hue Bridge"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple HomeKit",
+   "aliases": [
+    "HomeKit",
+    "homekit",
+    "homekit_controller"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "Hass.io",
+    "Hassio",
+    "Home Assistant Green",
+    "Home Assistant Yellow",
+    "hassio",
+    "homeassistant_green",
+    "homeassistant_yellow"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Matter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ecobee",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ESPHome",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IFTTT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Control4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LIFX",
+   "aliases": [
+    "lifx_cloud"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nanoleaf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Blink",
+   "aliases": [
+    "Blink Cameras",
+    "Blink cameras"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Abode",
+   "aliases": [
+    "abode Security",
+    "abode security"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "August",
+   "aliases": [
+    "August Smart Lock",
+    "august_ble"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bond",
+   "aliases": [
+    "Bond Bridge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bosch Smart Home",
+   "aliases": [
+    "Bosch SHC",
+    "bosch_shc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Broadlink",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Canary",
+   "aliases": [
+    "Canary Security",
+    "Canary camera"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cync",
+   "aliases": [
+    "GE Cync"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "deCONZ",
+   "aliases": [
+    "ConBee",
+    "Phoscon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Devolo Home Control",
+   "aliases": [
+    "Devolo",
+    "devolo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DoorBird",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fibaro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Logitech Harmony",
+   "aliases": [
+    "Harmony Hub",
+    "Harmony",
+    "harmony"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hive",
+   "aliases": [
+    "Hive Active Heating",
+    "Hive Home"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Homematic",
+   "aliases": [
+    "Homematic IP",
+    "eQ-3",
+    "homematicip_cloud"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Homee",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HomeWizard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Honeywell Home",
+   "aliases": [
+    "Honeywell",
+    "Lyric",
+    "Evohome",
+    "Total Connect Comfort",
+    "honeywell",
+    "lyric",
+    "Honeywell Lyric"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hunter Douglas PowerView",
+   "aliases": [
+    "PowerView"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KNX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Konnected",
+   "aliases": [
+    "konnected_esphome"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lutron",
+   "aliases": [
+    "Lutron Caseta",
+    "Caseta",
+    "HomeWorks",
+    "lutron_caseta",
+    "homeworks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "myQ",
+   "aliases": [
+    "Chamberlain myQ",
+    "Chamberlain MyQ"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MySensors",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "myStrom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nature Remo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netatmo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nexia",
+   "aliases": [
+    "Trane Nexia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Niko Home Control",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nobø Hub",
+   "aliases": [
+    "Nobo Hub",
+    "nobo_hub"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nuki",
+   "aliases": [
+    "Nuki Smart Lock"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenGarage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dynalite",
+   "aliases": [
+    "Philips Dynalite"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eufy",
+   "aliases": [
+    "EufyLife",
+    "eufylife_ble",
+    "Eufy Security"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "igloohome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LCN",
+   "aliases": [
+    "Local Control Network"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Livisi",
+   "aliases": [
+    "Livisi Smart Home"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Loqed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crownstone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heatmiser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Genius Hub",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Devices ISY",
+   "aliases": [
+    "ISY994",
+    "ISY",
+    "isy994"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LiteJet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lightwave RF",
+   "aliases": [
+    "Lightwave",
+    "lightwave"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LimitlessLED",
+   "aliases": [
+    "MiLight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elk M1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iNELS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IHC Control",
+   "aliases": [
+    "IHC",
+    "ihc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Garadget",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hydrawise",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TP-Link Kasa",
+   "aliases": [
+    "Kasa",
+    "emulated_kasa"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Brunt",
+   "aliases": [
+    "Brunt Blind Engine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Alexa",
+   "aliases": [
+    "Alexa",
+    "Amazon Echo",
+    "Echo",
+    "Echo Dot"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Philips Hue",
+   "aliases": [
+    "Hue",
+    "Hue Bridge"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Nest",
+   "aliases": [
+    "Nest",
+    "Google Home",
+    "Nest Protect",
+    "Nest Thermostat"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple HomeKit",
+   "aliases": [
+    "HomeKit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ring",
+   "aliases": [
+    "Ring Doorbell"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SmartThings",
+   "aliases": [
+    "Samsung SmartThings"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ecobee",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Matter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [
+    "Z-Wave JS",
+    "zwavejs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sonos",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IKEA Tradfri",
+   "aliases": [
+    "Tradfri",
+    "IKEA Trådfri",
+    "Dirigera",
+    "IKEA Dirigera"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wemo",
+   "aliases": [
+    "Belkin Wemo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LIFX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wyze",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tasmota",
+   "aliases": [
+    "tasmotaplug"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tuya",
+   "aliases": [
+    "Tuya Smart",
+    "localtuya"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shelly",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nanoleaf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "X10",
+   "aliases": [
+    "CM11A"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TP-Link Tapo",
+   "aliases": [
+    "Tapo",
+    "TP-Link Kasa",
+    "Kasa",
+    "tplinksmarthome",
+    "tapocontrol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Roomba",
+   "aliases": [
+    "iRobot",
+    "irobot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Netatmo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tado",
+   "aliases": [
+    "tado°"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WLED",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Govee",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sonoff",
+   "aliases": [
+    "eWeLink",
+    "ewelink"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Yeelight",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Aqara",
+   "aliases": [
+    "Lumi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wiz",
+   "aliases": [
+    "WiZ Connected",
+    "Wiz Connected"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KNX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Control4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lutron",
+   "aliases": [
+    "Lutron Caseta",
+    "Caseta"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HomeSeer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Homematic",
+   "aliases": [
+    "HomeMatic IP",
+    "Homematic IP",
+    "homematicip_local"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zigbee2MQTT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Loxone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bosch Smart Home",
+   "aliases": [
+    "boschshc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Somfy",
+   "aliases": [
+    "Somfy TaHoma",
+    "TaHoma",
+    "somfytahoma",
+    "Somfy myLink"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nuki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meross",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sensibo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Plugwise",
+   "aliases": [
+    "plugwiseha"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zipato",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Niko Home Control",
+   "aliases": [
+    "Niko"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Velux Active",
+   "aliases": [
+    "Velux",
+    "Velux KLF",
+    "Velux KLF200"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [
+    "Clipsal C-Bus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hive",
+   "aliases": [
+    "Hive Active Heating",
+    "British Gas Hive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ajax Systems",
+   "aliases": [
+    "Ajax",
+    "ajax_online"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Valetudo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft AI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Neato",
+   "aliases": [
+    "Neato Botvac"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ecovacs",
+   "aliases": [
+    "Deebot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Roborock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mi Home",
+   "aliases": [
+    "Xiaomi Mi Home",
+    "Xiaomi Home",
+    "miio"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "free@home",
+   "aliases": [
+    "ABB free@home",
+    "Busch-Jaeger free@home",
+    "freeathome"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Homie",
+   "aliases": [
+    "Homie convention"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digitalstrom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Souliss",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Velbus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adorne",
+   "aliases": [
+    "Legrand Adorne"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UPB",
+   "aliases": [
+    "Universal Powerline Bus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ninja Blocks",
+   "aliases": [
+    "Ninja Sphere"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quirky",
+   "aliases": [
+    "Quirky Wink",
+    "Quirky Aros"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Iris",
+   "aliases": [
+    "Lowe's Iris"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LCN",
+   "aliases": [
+    "Local Control Network"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nikobus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Konnected",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Securifi Almond",
+   "aliases": [
+    "Securifi",
+    "Almond"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Alexa",
+   "aliases": [
+    "Alexa",
+    "Amazon Echo",
+    "Echo",
+    "Echo Dot",
+    "Amazon Astro"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Nest",
+   "aliases": [
+    "Nest",
+    "Nest Thermostat",
+    "Google Home",
+    "Google Assistant",
+    "Dropcam",
+    "Google Home (platform)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Philips Hue",
+   "aliases": [
+    "Hue",
+    "Hue Bridge"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple HomeKit",
+   "aliases": [
+    "HomeKit",
+    "Apple Home",
+    "HomePod"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ring",
+   "aliases": [
+    "Ring Doorbell",
+    "Ring (company)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [
+    "ZHA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [
+    "Z-Wave JS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Matter",
+   "aliases": [
+    "Matter standard",
+    "Matter (standard)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Thread",
+   "aliases": [
+    "Thread network protocol",
+    "Thread (network protocol)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "Hass.io",
+    "Home Assistant Green",
+    "Home Assistant Yellow",
+    "Home Assistant Sky Connect",
+    "HASS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SmartThings",
+   "aliases": [
+    "Aeotec",
+    "Samsung SmartThings"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ecobee",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Wyze",
+   "aliases": [
+    "Wyze Labs"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "openHAB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tasmota",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "X10",
+   "aliases": [
+    "X10 industry standard",
+    "X10 (industry standard)",
+    "Mochad"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Homebridge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wink",
+   "aliases": [
+    "Wink platform",
+    "Wink Hub",
+    "Wink (platform)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hubitat",
+   "aliases": [
+    "Hubitat Elevation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ESPHome",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Control4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crestron",
+   "aliases": [
+    "Crestron Electronics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KNX",
+   "aliases": [
+    "Instabus",
+    "EIB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lagotek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Domoticz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IFTTT",
+   "aliases": [
+    "If This Then That"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tuya",
+   "aliases": [
+    "Tuya Inc",
+    "Tuya Inc.",
+    "Tuya Smart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TP-Link Kasa",
+   "aliases": [
+    "Kasa",
+    "TP-Link",
+    "Tapo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LIFX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sonos",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Roomba",
+   "aliases": [
+    "iRobot",
+    "Scooba",
+    "Scooba (brand)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Roborock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ecovacs",
+   "aliases": [
+    "Deebot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Neato",
+   "aliases": [
+    "Neato Robotics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "August Home",
+   "aliases": [
+    "August",
+    "August lock"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Schlage",
+   "aliases": [
+    "Schlage Encode"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nuki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nanoleaf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Twinkly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yeelight",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Govee",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shelly",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SwitchBot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Netatmo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tado",
+   "aliases": [
+    "Tado°"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sensibo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arlo",
+   "aliases": [
+    "Arlo Technologies"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Blink",
+   "aliases": [
+    "Blink Home"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SimpliSafe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vivint",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Alarm.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Canary",
+   "aliases": [
+    "Canary camera"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Skybell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lutron",
+   "aliases": [
+    "Lutron Caseta",
+    "Caseta",
+    "HomeWorks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Somfy",
+   "aliases": [
+    "Somfy MyLink"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IKEA Tradfri",
+   "aliases": [
+    "Tradfri",
+    "IKEA Trådfri"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xiaomi Mi Home",
+   "aliases": [
+    "Xiaomi",
+    "Aqara",
+    "Xiaomi Aqara",
+    "Mi Home"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Eve Systems",
+   "aliases": [
+    "Eve",
+    "Eve Home"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wemo",
+   "aliases": [
+    "Belkin Wemo",
+    "Belkin WeMo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Logitech Harmony",
+   "aliases": [
+    "Harmony",
+    "Harmony Hub"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Homey",
+   "aliases": [
+    "Homey smart hub",
+    "Homey (smart hub)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HomeSeer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HomeRF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AllJoyn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft software",
+    "Mycroft (software)",
+    "Mycroft AI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rhasspy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MySensors",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ESP Easy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "deCONZ",
+   "aliases": [
+    "ConBee",
+    "Phoscon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fibaro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vera",
+   "aliases": [
+    "Vera Control",
+    "MiCasaVerde"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Homematic",
+   "aliases": [
+    "Homematic IP",
+    "HomematicIP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bosch Smart Home",
+   "aliases": [
+    "Bosch SHC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Devolo Home Control",
+   "aliases": [
+    "devolo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qivicon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Niko Home Control",
+   "aliases": [
+    "Niko"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Plugwise",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hive Connected Home",
+   "aliases": [
+    "Hive",
+    "Hive Active Heating"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nexia",
+   "aliases": [
+    "Trane Nexia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "myQ",
+   "aliases": [
+    "Chamberlain myQ",
+    "Chamberlain MyQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bond",
+   "aliases": [
+    "Bond Home",
+    "Bond Bridge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rachio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Myfox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dynalite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal powerline bus",
+   "aliases": [
+    "UPB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Velbus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [
+    "Clipsal C-Bus",
+    "C-Bus (protocol)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LonWorks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenWebNet",
+   "aliases": [
+    "MyHome",
+    "BTicino MyHome",
+    "Bticino",
+    "Bus SCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xPL Protocol",
+   "aliases": [
+    "xPL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "One-Net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinuxMCE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Echo",
+   "aliases": [
+    "Amazon Echo Show",
+    "Amazon Alexa",
+    "Echo Show",
+    "Echo",
+    "Echo Dot",
+    "Alexa"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Home",
+   "aliases": [
+    "Google Nest",
+    "Google Nest (smart speakers)",
+    "Google Home (platform)",
+    "Nest Thermostat"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "HASS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Matter",
+   "aliases": [
+    "Matter (standard)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Philips Hue",
+   "aliases": [
+    "Hue"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple HomeKit",
+   "aliases": [
+    "Apple Home",
+    "HomeKit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [
+    "HomePod Mini"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sonos",
+   "aliases": [
+    "Sonos One",
+    "Sonos Five",
+    "Play:1",
+    "Play:3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Thread",
+   "aliases": [
+    "Thread (network protocol)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "X10",
+   "aliases": [
+    "X10 (industry standard)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "openHAB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KNX",
+   "aliases": [
+    "Instabus",
+    "BatiBUS",
+    "EIB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bluetooth Mesh",
+   "aliases": [
+    "Bluetooth mesh networking"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tuya",
+   "aliases": [
+    "Tuya Inc."
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Somfy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tado",
+   "aliases": [
+    "Tado°"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WeMo",
+   "aliases": [
+    "Belkin Wemo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Qivicon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Myfox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Twine",
+   "aliases": [
+    "Twine (device)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinuxMCE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MySensors",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ESP Easy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Butler in a Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HomeOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universal Powerline Bus",
+   "aliases": [
+    "UPB"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [
+    "C-Bus (protocol)",
+    "Clipsal C-Bus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "European Home Systems Protocol",
+   "aliases": [
+    "EHS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenWebNet",
+   "aliases": [
+    "Bus SCS",
+    "MyHome"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XAP Home Automation protocol",
+   "aliases": [
+    "xAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "xPL Protocol",
+   "aliases": [
+    "xPL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ONE-NET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EEBUS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenTherm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Very Simple Control Protocol",
+   "aliases": [
+    "VSCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Samsung Galaxy Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Invoke",
+   "aliases": [
+    "Invoke (smart speaker)",
+    "Harman Kardon Invoke"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tmall Genie",
+   "aliases": [
+    "AliGenie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DingDong",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

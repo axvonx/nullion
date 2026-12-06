@@ -1,0 +1,96 @@
+[
+ {
+  "name": "Let's Encrypt",
+  "aliases": [
+   "LetsEncrypt",
+   "ISRG",
+   "Internet Security Research Group",
+   "ISRG Root X1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DigiCert",
+  "aliases": [
+   "Digicert Inc",
+   "DigiCert Global Root"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GoDaddy",
+  "aliases": [
+   "Go Daddy",
+   "GoDaddy.com",
+   "Go Daddy Secure Certificate Authority"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Sectigo",
+  "aliases": [
+   "Sectigo Limited",
+   "Sectigo RSA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GlobalSign",
+  "aliases": [
+   "Global Sign",
+   "GlobalSign nv-sa"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Entrust",
+  "aliases": [
+   "Entrust Datacard",
+   "Entrust Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Trust Services",
+  "aliases": [
+   "Google",
+   "GTS",
+   "Google CA",
+   "Google Trust Services LLC"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VeriSign",
+  "aliases": [
+   "Verisign Inc",
+   "Verisign Class 3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Comodo",
+  "aliases": [
+   "Comodo CA",
+   "Comodo Group",
+   "Comodo SSL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thawte",
+  "aliases": [
+   "Thawte Consulting",
+   "thawte Primary Root CA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GeoTrust",
+  "aliases": [
+   "Geo Trust",
+   "GeoTrust Global CA"
+  ],
+  "tier": "npe"
+ }
+]

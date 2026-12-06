@@ -1,0 +1,246 @@
+{
+ "apple-product": [
+  {
+   "name": "AirTag",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple tracker accessory"
+  },
+  {
+   "name": "AirPort Extreme",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Apple networking gear"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic non-Macintosh computer"
+  },
+  {
+   "name": "Newton MessagePad",
+   "aliases": [
+    "Newton",
+    "MessagePad"
+   ],
+   "judge": "leak",
+   "why": "Failed Apple PDA"
+  },
+  {
+   "name": "Lisa",
+   "aliases": [
+    "Apple Lisa"
+   ],
+   "judge": "race",
+   "why": "Historic non-Macintosh computer"
+  },
+  {
+   "name": "LaserWriter",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple printer line"
+  },
+  {
+   "name": "iPod Hi-Fi",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple speaker dock"
+  },
+  {
+   "name": "Pippin",
+   "aliases": [
+    "Apple Pippin",
+    "Apple Pippin Atmark"
+   ],
+   "judge": "heisenbug",
+   "why": "Failed Apple game console"
+  },
+  {
+   "name": "QuickTake",
+   "aliases": [
+    "Apple QuickTake"
+   ],
+   "judge": "heisenbug",
+   "why": "Apple digital camera"
+  },
+  {
+   "name": "ImageWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple dot-matrix printer"
+  },
+  {
+   "name": "AirPods",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Apple wireless earbuds"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Apple smart speaker"
+  },
+  {
+   "name": "Apple Pencil Pro",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named Pencil model"
+  },
+  {
+   "name": "iPod Classic",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named iPod model"
+  },
+  {
+   "name": "iPhone 3G",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named iPhone model"
+  },
+  {
+   "name": "iPhone 4S",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named iPhone model"
+  },
+  {
+   "name": "iPhone 5C",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named iPhone model"
+  },
+  {
+   "name": "iPhone XR",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named iPhone model"
+  },
+  {
+   "name": "Apple Watch Hermès",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Edition variant, maybe not distinct"
+  },
+  {
+   "name": "Apple Watch Edition",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named Apple Watch line"
+  },
+  {
+   "name": "Apple Color Plus 14 Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded historic display"
+  },
+  {
+   "name": "Apple High-Resolution Monochrome Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded historic display"
+  },
+  {
+   "name": "AppleColor Composite Monitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded historic monitor"
+  },
+  {
+   "name": "AppleColor High-Resolution RGB Monitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded historic monitor"
+  },
+  {
+   "name": "Apple Monochrome Monitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded historic monitor"
+  },
+  {
+   "name": "Apple ColorMonitor IIe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded historic monitor"
+  },
+  {
+   "name": "Apple ColorMonitor IIc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded historic monitor"
+  },
+  {
+   "name": "Apple IIe Platinum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Apple II model"
+  },
+  {
+   "name": "Apple IIc Memory Expansion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure expansion card accessory"
+  },
+  {
+   "name": "Apple III",
+   "aliases": [],
+   "judge": "race",
+   "why": "Historic non-Macintosh computer"
+  },
+  {
+   "name": "Power Cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple peripheral hardware"
+  },
+  {
+   "name": "LaserWriter IIg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named LaserWriter model"
+  },
+  {
+   "name": "LaserWriter Select",
+   "aliases": [
+    "LaserWriter Select 300",
+    "LaserWriter Select 310"
+   ],
+   "judge": "heisenbug",
+   "why": "Named LaserWriter model"
+  },
+  {
+   "name": "LaserWriter 16/600 PS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named LaserWriter model"
+  },
+  {
+   "name": "Color LaserWriter",
+   "aliases": [
+    "Color LaserWriter 12/600",
+    "Color LaserWriter 12/660 PS"
+   ],
+   "judge": "heisenbug",
+   "why": "Named LaserWriter model"
+  },
+  {
+   "name": "Apple Disk II",
+   "aliases": [
+    "Disk II"
+   ],
+   "judge": "race",
+   "why": "Apple floppy drive"
+  },
+  {
+   "name": "Apple 3.5 Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple floppy drive"
+  }
+ ]
+}

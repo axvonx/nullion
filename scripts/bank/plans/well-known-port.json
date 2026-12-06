@@ -1,0 +1,61 @@
+{
+ "sparse": [
+  {
+   "repo": "nmap/nmap",
+   "dir": "nmap",
+   "paths": [
+    "nmap-services"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/nmap",
+   "file": "nmap-services",
+   "regex": "^(\\S+)\\s+(\\d{1,4})/(?:tcp|udp)\\s",
+   "partial": "nmap-services also holds comment lines and 5-digit ports (10000-65535) in the dynamic and arbitrary-high range, which are out of scope; the regex takes only service lines with ports of 1 to 4 digits"
+  }
+ ],
+ "wikilist": [
+  "List of TCP and UDP port numbers"
+ ],
+ "context": [
+  "port",
+  "TCP",
+  "UDP"
+ ],
+ "covers": {
+  "web and transport security": [
+   "src/nmap",
+   "List of TCP and UDP port numbers"
+  ],
+  "remote access and shell": [
+   "src/nmap",
+   "List of TCP and UDP port numbers"
+  ],
+  "file transfer and sharing": [
+   "src/nmap",
+   "List of TCP and UDP port numbers"
+  ],
+  "mail": [
+   "src/nmap",
+   "List of TCP and UDP port numbers"
+  ],
+  "naming, addressing and time": [
+   "src/nmap",
+   "List of TCP and UDP port numbers"
+  ],
+  "network management and logging": [
+   "src/nmap",
+   "List of TCP and UDP port numbers"
+  ],
+  "databases and data stores": [
+   "src/nmap",
+   "List of TCP and UDP port numbers"
+  ],
+  "legacy and informational services": [
+   "src/nmap",
+   "List of TCP and UDP port numbers"
+  ]
+ }
+}

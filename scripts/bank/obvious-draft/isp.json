@@ -1,0 +1,260 @@
+[
+ {
+  "name": "Comcast",
+  "aliases": [
+   "Xfinity",
+   "Comcast Business",
+   "Comcast Cable"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AT&T",
+  "aliases": [
+   "ATT",
+   "AT and T",
+   "AT&T U-verse",
+   "U-verse"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Verizon",
+  "aliases": [
+   "Verizon Fios",
+   "Fios",
+   "Verizon Wireless"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Spectrum",
+  "aliases": [
+   "Charter",
+   "Charter Communications",
+   "Charter Spectrum"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CenturyLink",
+  "aliases": [
+   "Lumen",
+   "Lumen Technologies",
+   "CenturyTel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cox",
+  "aliases": [
+   "Cox Communications",
+   "Cox Cable"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Frontier",
+  "aliases": [
+   "Frontier Communications",
+   "Frontier FiberOptic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Optimum",
+  "aliases": [
+   "Altice",
+   "Altice USA",
+   "Cablevision"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Time Warner Cable",
+  "aliases": [
+   "TWC",
+   "Road Runner",
+   "Roadrunner"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Fiber",
+  "aliases": [
+   "GFiber",
+   "Google Fibre"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AOL",
+  "aliases": [
+   "America Online",
+   "AOL Dial-up"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EarthLink",
+  "aliases": [
+   "Earthlink",
+   "Earth Link"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NetZero",
+  "aliases": [
+   "Net Zero"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Prodigy",
+  "aliases": [
+   "Prodigy Internet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CompuServe",
+  "aliases": [
+   "Compu Serve",
+   "CIS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Juno",
+  "aliases": [
+   "Juno Online"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BT",
+  "aliases": [
+   "British Telecom",
+   "BT Broadband",
+   "BT Group"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Telstra",
+  "aliases": [
+   "Telstra BigPond",
+   "BigPond"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sky Broadband",
+  "aliases": [
+   "Sky",
+   "BSkyB"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Virgin Media",
+  "aliases": [
+   "Virgin Broadband",
+   "NTL",
+   "Telewest"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TalkTalk",
+  "aliases": [
+   "Talk Talk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Orange",
+  "aliases": [
+   "France Telecom",
+   "Wanadoo",
+   "Orange France"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rogers",
+  "aliases": [
+   "Rogers Communications"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bell Canada",
+  "aliases": [
+   "Bell",
+   "Bell Internet",
+   "Sympatico"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Deutsche Telekom",
+  "aliases": [
+   "T-Online",
+   "Telekom",
+   "DTAG"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Starlink",
+  "aliases": [
+   "SpaceX Starlink"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HughesNet",
+  "aliases": [
+   "Hughes Network Systems",
+   "DirecWay",
+   "Hughes",
+   "EchoStar"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "T-Mobile",
+  "aliases": [
+   "T Mobile",
+   "TMobile",
+   "Metro by T-Mobile"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vodafone",
+  "aliases": [
+   "Vodafone UK",
+   "Vodafone Group"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Jio",
+  "aliases": [
+   "Reliance Jio",
+   "JioFiber"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sprint",
+  "aliases": [
+   "Sprint Nextel",
+   "Sprint PCS"
+  ],
+  "tier": "npe"
+ }
+]

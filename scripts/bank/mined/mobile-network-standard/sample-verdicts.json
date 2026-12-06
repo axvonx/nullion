@@ -1,0 +1,102 @@
+{
+ "0G": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia's mobile phone generations list; pre-cellular generation label, in the 1G-6G family. Obscure, so Heisenbug is plausible."
+ },
+ "GSM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example and a Wikipedia article; the best-known 2G standard."
+ },
+ "LTE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example; the 4G standard everyone names."
+ },
+ "C-Netz": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Analog 1G system listed in scope; Heisenbug matches the scope example."
+ },
+ "MulteFire": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A deployment variant of LTE in unlicensed spectrum, not a cellular standard in the scope's list; borderline, so excluded."
+ },
+ "CDMA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, accepted by the category; the npe tier matches the scope examples."
+ },
+ "GSM-R": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A railway-specific GSM variant; not a public mobile network standard in the scope list, so excluded."
+ },
+ "Autoradiopuhelin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Finnish ARP, a historical analog mobile system listed in Wikipedia's mobile radio telephone systems category; In covers historical regional systems."
+ },
+ "HSPA+": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a 3G sub-kind; the Wikipedia article is Evolved HSPA. Race is plausible, though HSPA itself is leak."
+ },
+ "W-CDMA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the scope's 3G sub-kind; known from memory, with a Wikipedia redirect to UMTS. Leak is reasonable."
+ },
+ "LTE-Advanced": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example at the leak tier, with a Wikipedia article."
+ },
+ "2.5G": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The scope's generations sub-kind includes 2.5G labels, and it appears in the generations list."
+ },
+ "PHS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Japanese Personal Handy-phone System, a cellular-like digital mobile system; Wikipedia article exists. Heisenbug is plausible."
+ },
+ "MTD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hungarian historical analog mobile network (MTD) in Wikipedia's mobile radio telephone systems category; In covers historical systems."
+ },
+ "iDEN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as a 2G digital system, and the scope example puts it at Heisenbug."
+ },
+ "Radiocom 2000": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Analog 1G system in scope; Heisenbug matches the example."
+ },
+ "CDPD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cellular Digital Packet Data, a historical mobile data standard over AMPS networks; a Wikipedia article exists. Heisenbug is plausible."
+ },
+ "TD-LTE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The TDD variant of LTE, a named standard that engineers call by that name; Wikipedia covers it under LTE. Race fits."
+ },
+ "4G": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A generation label, scope example and off-by-one."
+ },
+ "CDMA2000 1x": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as a 2.5G/2.75G packet extension. Race is plausible, one step below CDMA2000 at leak."
+ }
+}

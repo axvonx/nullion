@@ -1,0 +1,172 @@
+{
+ "well-known-port": [
+  {
+   "name": "853",
+   "aliases": [
+    "DNS over TLS",
+    "DoT"
+   ],
+   "judge": "leak",
+   "evidence": "unknown - 853 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "540",
+   "aliases": [
+    "UUCP",
+    "uucpd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "uucp - 540 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "541",
+   "aliases": [
+    "uucp-rlogin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "uucp-rlogin - 541 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "117",
+   "aliases": [
+    "uucp-path",
+    "UUCP path service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "uucp-path - 117 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "519",
+   "aliases": [
+    "utime",
+    "unixtime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "utime - 519 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "401",
+   "aliases": [
+    "UPS",
+    "ups"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ups - 401 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "430",
+   "aliases": [
+    "utmpsd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "utmpsd - 430 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "431",
+   "aliases": [
+    "utmpcd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "utmpcd - 431 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "516",
+   "aliases": [
+    "videotex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "videotex - 516 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "575",
+   "aliases": [
+    "VEMMI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vemmi - 575 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "606",
+   "aliases": [
+    "urm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "urm - 606 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "63",
+   "aliases": [
+    "via-ftp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "via-ftp - 63 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "78",
+   "aliases": [
+    "vettcp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vettcp - 78 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "690",
+   "aliases": [
+    "vatp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vatp - 690 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "697",
+   "aliases": [
+    "uuidgen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "uuidgen - 697 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "769",
+   "aliases": [
+    "vid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vid - 769 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "670",
+   "aliases": [
+    "vacdsm-sws"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vacdsm-sws - 670 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "671",
+   "aliases": [
+    "vacdsm-app"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vacdsm-app - 671 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1900",
+   "aliases": [
+    "UPnP",
+    "SSDP"
+   ],
+   "judge": "race",
+   "evidence": "upnp - 1900 (src/nmap/nmap-services (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "540",
+  "1900",
+  "853"
+ ],
+ "bitflip_candidates": [
+  "117",
+  "78",
+  "519"
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "ruby-gem": [
+  {
+   "name": "amq-protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bunny dependency, borderline downloads"
+  },
+  {
+   "name": "elasticsearch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "official client, high downloads"
+  },
+  {
+   "name": "elasticsearch-api",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "elasticsearch-transport",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "elastic-transport",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "docker-api",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "near download cap"
+  },
+  {
+   "name": "fog-core",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "fog-json",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "fog dependency, high downloads"
+  },
+  {
+   "name": "formatador",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "fog dependency, high downloads"
+  },
+  {
+   "name": "will_paginate",
+   "aliases": [],
+   "judge": "leak",
+   "why": "popular pagination gem"
+  },
+  {
+   "name": "acts_as_list",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular Rails plugin gem"
+  },
+  {
+   "name": "sanitize",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "near download cap"
+  },
+  {
+   "name": "erubis",
+   "aliases": [],
+   "judge": "race",
+   "why": "widely depended on"
+  },
+  {
+   "name": "climate_control",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "memoist",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "hashdiff",
+   "aliases": [],
+   "judge": "race",
+   "why": "webmock dependency, very high downloads"
+  },
+  {
+   "name": "crack",
+   "aliases": [],
+   "judge": "race",
+   "why": "webmock dependency, very high downloads"
+  },
+  {
+   "name": "multi_xml",
+   "aliases": [],
+   "judge": "race",
+   "why": "very high downloads"
+  },
+  {
+   "name": "libxml-ruby",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "near download cap"
+  },
+  {
+   "name": "ox",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "yajl-ruby",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "tomlrb",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "near download cap"
+  },
+  {
+   "name": "xml-simple",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "fiddle",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "default gem, uncertain downloads"
+  },
+  {
+   "name": "cgi",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "digest",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "fileutils",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "getoptlong",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bundled gem, uncertain downloads"
+  },
+  {
+   "name": "resolv",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "pstore",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "default gem, uncertain downloads"
+  },
+  {
+   "name": "ipaddr",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "zlib",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "abbrev",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bundled gem, uncertain downloads"
+  },
+  {
+   "name": "nkf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bundled gem, uncertain downloads"
+  },
+  {
+   "name": "syslog",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bundled gem, uncertain downloads"
+  },
+  {
+   "name": "openssl",
+   "aliases": [],
+   "judge": "leak",
+   "why": "default gem, huge downloads"
+  },
+  {
+   "name": "did_you_mean",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "power_assert",
+   "aliases": [],
+   "judge": "race",
+   "why": "test-unit dependency, high downloads"
+  },
+  {
+   "name": "rake-compiler",
+   "aliases": [],
+   "judge": "race",
+   "why": "native extension tooling, high downloads"
+  },
+  {
+   "name": "hoe",
+   "aliases": [],
+   "judge": "race",
+   "why": "gem tooling, high downloads"
+  }
+ ]
+}

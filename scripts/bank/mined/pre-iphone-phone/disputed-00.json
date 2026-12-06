@@ -1,0 +1,473 @@
+[
+ {
+  "name": "Nokia 6120 classic",
+  "a": {
+   "name": "Nokia 6120 classic",
+   "aliases": [
+    "Nokia 6120"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6120 classic (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTC Artemis",
+  "a": {
+   "name": "HTC Artemis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Artemis (Wikipedia Category:HTC mobile phones (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTC S710",
+  "a": {
+   "name": "HTC S710",
+   "aliases": [
+    "HTC Vox"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HTC S710 (Wikipedia Category:Mobile phones with an integrated hardware keyboard (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 6500 classic",
+  "a": null,
+  "b": {
+   "name": "Nokia 6500 classic",
+   "aliases": [
+    "Nokia 6500"
+   ],
+   "judge": "race",
+   "evidence": "Nokia 6500 classic (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 6555",
+  "a": null,
+  "b": {
+   "name": "Nokia 6555",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6555 (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 7390",
+  "a": null,
+  "b": {
+   "name": "Nokia 7390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 7390 (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 6800 series",
+  "a": null,
+  "b": {
+   "name": "Nokia 6800 series",
+   "aliases": [
+    "Nokia 6800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6800 series (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Ericsson W610i",
+  "a": null,
+  "b": {
+   "name": "Sony Ericsson W610i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony Ericsson W610i (Wikipedia Category:Mobile phones with infrared transmitter (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia Mobira Talkman",
+  "a": {
+   "name": "Nokia Mobira Talkman",
+   "aliases": [
+    "Mobira Talkman",
+    "Mobira Talkman 900"
+   ],
+   "judge": "race",
+   "evidence": "Nokia Mobira Talkman (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia Cityman",
+  "a": {
+   "name": "Nokia Cityman",
+   "aliases": [
+    "Mobira Cityman",
+    "Nokia Cityman 100",
+    "Mobira Cityman 150"
+   ],
+   "judge": "race",
+   "evidence": "Nokia Cityman 100 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 1101",
+  "a": {
+   "name": "Nokia 1101",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nokia 1101 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": {
+   "name": "Nokia 1101",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 1101 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 1110i",
+  "a": {
+   "name": "Nokia 1110i",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nokia 1110i (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": {
+   "name": "Nokia 1110i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 1110i (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 9000 Communicator",
+  "a": {
+   "name": "Nokia 9000 Communicator",
+   "aliases": [
+    "Nokia 9000iL Communicator"
+   ],
+   "judge": "race",
+   "evidence": "Nokia 9000iL Communicator (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia N70",
+  "a": {
+   "name": "Nokia N70",
+   "aliases": [
+    "Nokia N70 Music Edition"
+   ],
+   "judge": "race",
+   "evidence": "Nokia N70 Music Edition (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia N73",
+  "a": {
+   "name": "Nokia N73",
+   "aliases": [
+    "Nokia N73 Music Edition"
+   ],
+   "judge": "race",
+   "evidence": "Nokia N73 Music Edition (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2125",
+  "a": null,
+  "b": {
+   "name": "Nokia 2125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2125 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2160",
+  "a": null,
+  "b": {
+   "name": "Nokia 2160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2160 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2170",
+  "a": null,
+  "b": {
+   "name": "Nokia 2170",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2170 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2280",
+  "a": null,
+  "b": {
+   "name": "Nokia 2280",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2280 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2652",
+  "a": null,
+  "b": {
+   "name": "Nokia 2652",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2652 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3125",
+  "a": null,
+  "b": {
+   "name": "Nokia 3125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3125 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3152",
+  "a": null,
+  "b": {
+   "name": "Nokia 3152",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3152 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3155",
+  "a": null,
+  "b": {
+   "name": "Nokia 3155",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3155 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3205",
+  "a": null,
+  "b": {
+   "name": "Nokia 3205",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3205 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3280",
+  "a": null,
+  "b": {
+   "name": "Nokia 3280",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3280 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3285",
+  "a": null,
+  "b": {
+   "name": "Nokia 3285",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3285 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3315",
+  "a": null,
+  "b": {
+   "name": "Nokia 3315",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3315 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3350",
+  "a": null,
+  "b": {
+   "name": "Nokia 3350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3350 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3360",
+  "a": null,
+  "b": {
+   "name": "Nokia 3360",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3360 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3390",
+  "a": null,
+  "b": {
+   "name": "Nokia 3390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3390 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3395",
+  "a": null,
+  "b": {
+   "name": "Nokia 3395",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3395 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3520",
+  "a": null,
+  "b": {
+   "name": "Nokia 3520",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3520 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3560",
+  "a": null,
+  "b": {
+   "name": "Nokia 3560",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3560 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3570",
+  "a": null,
+  "b": {
+   "name": "Nokia 3570",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3570 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3585",
+  "a": null,
+  "b": {
+   "name": "Nokia 3585",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3585 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3590",
+  "a": null,
+  "b": {
+   "name": "Nokia 3590",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3590 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3595",
+  "a": null,
+  "b": {
+   "name": "Nokia 3595",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3595 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5110i",
+  "a": null,
+  "b": {
+   "name": "Nokia 5110i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5110i (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5120",
+  "a": null,
+  "b": {
+   "name": "Nokia 5120",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5120 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5125",
+  "a": null,
+  "b": {
+   "name": "Nokia 5125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5125 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

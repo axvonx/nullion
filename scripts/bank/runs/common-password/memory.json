@@ -1,0 +1,574 @@
+{
+ "subkinds": [
+  {
+   "name": "numeric sequences and runs",
+   "answers": [
+    {
+     "name": "123456",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "12345678",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "123456789",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "12345",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "1234567",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "1234",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "111111",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "1234567890",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "000000",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "123123",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "654321",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "666666",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "121212",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "112233",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "987654321",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "159753",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "7777777",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "131313",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "11223344",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "123654",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "987654",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/seclists/Passwords/Common-Credentials",
+     "path": "10k-most-common.txt",
+     "why": "the breach-derived top-10k list itself"
+    },
+    {
+     "kind": "github",
+     "ref": "danielmiessler/SecLists",
+     "path": "Passwords/Common-Credentials",
+     "why": "upstream directory holding the 10k list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_the_most_common_passwords",
+     "path": "",
+     "why": "annual rankings of common passwords"
+    }
+   ]
+  },
+  {
+   "name": "keyboard walks",
+   "answers": [
+    {
+     "name": "qwerty",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "qwertyuiop",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "1q2w3e4r",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "asdfgh",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "zxcvbnm",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "qwerty123",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "qazwsx",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "azerty",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "1qaz2wsx",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "zaq12wsx",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "q1w2e3r4",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "1qazxsw2",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "qwaszx",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/seclists/Passwords/Common-Credentials",
+     "path": "10k-most-common.txt",
+     "why": "the breach-derived top-10k list itself"
+    },
+    {
+     "kind": "github",
+     "ref": "danielmiessler/SecLists",
+     "path": "Passwords/Common-Credentials",
+     "why": "upstream directory holding the 10k list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_the_most_common_passwords",
+     "path": "",
+     "why": "annual rankings of common passwords"
+    }
+   ]
+  },
+  {
+   "name": "dictionary words and the word password",
+   "answers": [
+    {
+     "name": "password",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "letmein",
+     "aliases": [
+      "let me in"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "welcome",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "monkey",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "dragon",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "football",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "sunshine",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "master",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "shadow",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "baseball",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "starwars",
+     "aliases": [
+      "star wars"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "freedom",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "batman",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "flower",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "cheese",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ninja",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "pokemon",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "matrix",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/seclists/Passwords/Common-Credentials",
+     "path": "10k-most-common.txt",
+     "why": "the breach-derived top-10k list itself"
+    },
+    {
+     "kind": "github",
+     "ref": "danielmiessler/SecLists",
+     "path": "Passwords/Common-Credentials",
+     "why": "upstream directory holding the 10k list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_the_most_common_passwords",
+     "path": "",
+     "why": "annual rankings of common passwords"
+    }
+   ]
+  },
+  {
+   "name": "word plus digits",
+   "answers": [
+    {
+     "name": "password123",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "abc123",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "password1",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "welcome1",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "admin123",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "test123",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "passw0rd",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "password12",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "a1b2c3",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "abcd1234",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "pass1234",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/seclists/Passwords/Common-Credentials",
+     "path": "10k-most-common.txt",
+     "why": "the breach-derived top-10k list itself"
+    },
+    {
+     "kind": "github",
+     "ref": "danielmiessler/SecLists",
+     "path": "Passwords/Common-Credentials",
+     "why": "upstream directory holding the 10k list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_the_most_common_passwords",
+     "path": "",
+     "why": "annual rankings of common passwords"
+    }
+   ]
+  },
+  {
+   "name": "names, phrases and sentiments",
+   "answers": [
+    {
+     "name": "iloveyou",
+     "aliases": [
+      "i love you"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "trustno1",
+     "aliases": [
+      "trust no 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "princess",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "superman",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "michael",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "jennifer",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "jessica",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "loveme",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "hunter2",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "samantha",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "tinkerbell",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "babygirl",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/seclists/Passwords/Common-Credentials",
+     "path": "10k-most-common.txt",
+     "why": "the breach-derived top-10k list itself"
+    },
+    {
+     "kind": "github",
+     "ref": "danielmiessler/SecLists",
+     "path": "Passwords/Common-Credentials",
+     "why": "upstream directory holding the 10k list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_the_most_common_passwords",
+     "path": "",
+     "why": "annual rankings of common passwords"
+    }
+   ]
+  },
+  {
+   "name": "default-style credentials on the list",
+   "answers": [
+    {
+     "name": "admin",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "root",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "test",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "guest",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "default",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "changeme",
+     "aliases": [
+      "change me"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "manager",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "testing",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/seclists/Passwords/Common-Credentials",
+     "path": "10k-most-common.txt",
+     "why": "the breach-derived top-10k list itself"
+    },
+    {
+     "kind": "github",
+     "ref": "danielmiessler/SecLists",
+     "path": "Passwords/Common-Credentials",
+     "why": "upstream directory holding the 10k list"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

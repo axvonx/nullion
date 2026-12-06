@@ -1,0 +1,52 @@
+{
+ "bitflip": {
+  "name": "Disinfectant",
+  "why": "other: Disinfectant was a free classic Mac antivirus written and maintained by John Norstad of Northwestern University until he discontinued it in 1998, and it was the standard Mac virus tool of its era."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: ClamAV, Dr Solomon's, Spybot and Quick Heal are sincere or merely deep-cut answers with no nameable in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "MSAV",
+    "why": "first: MS-DOS 6.0 (1993) bundled Microsoft Anti-Virus (MSAV), a licensed version of Central Point Anti-Virus, so Microsoft shipped antivirus in its OS more than a decade before Windows Defender."
+   },
+   {
+    "name": "Windows Live OneCare",
+    "why": "cautionary: Microsoft's paid Windows Live OneCare suite failed Virus Bulletin's VB100 certification and finished last in AV-Comparatives detection tests in 2007, and Microsoft discontinued it in 2009 in favour of the free Microsoft Security Essentials."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Disinfectant was a classic Mac antivirus written by John Norstad at Northwestern University and given away free for its whole life until he retired it in 1998, and it became the standard Mac virus tool of its era.",
+   "why": "Strongest case against it: to anyone outside classic-Mac circles it is just an old freeware scanner, and veteran Mac users may type it from memory. It still passes. Almost nobody reaches for a pre-OS X Mac tool when Norton, McAfee and Avast are on offer, and the story is real: one university programmer gave away the dominant Mac antivirus for a decade. Old Mac hands will recognise it with affection."
+  },
+  "contenders": [
+   {
+    "name": "Disinfectant",
+    "kind": "other",
+    "famous_for": "Disinfectant was a free classic Mac antivirus written and maintained by John Norstad of Northwestern University until he discontinued it in 1998, and it was the standard Mac virus tool of its era.",
+    "why": "It is a classic Mac OS tool from before most players' time. Windows-centric players never think of it, but Mac veterans will recognise it fondly."
+   },
+   {
+    "name": "MSAV",
+    "kind": "first",
+    "famous_for": "MS-DOS 6.0 (1993) bundled Microsoft Anti-Virus (MSAV), a licensed version of Central Point Anti-Virus, so Microsoft shipped antivirus in its OS more than a decade before Windows Defender.",
+    "why": "Few players remember that DOS shipped with a virus scanner, and the cryptic MSAV name is almost never typed, yet the 'Microsoft did it in 1993' reveal lands well."
+   },
+   {
+    "name": "Windows Live OneCare",
+    "kind": "cautionary",
+    "famous_for": "Microsoft's paid Windows Live OneCare suite failed Virus Bulletin's VB100 certification and finished last in AV-Comparatives detection tests in 2007, and Microsoft discontinued it in 2009 in favour of the free Microsoft Security Essentials.",
+    "why": "It was a short-lived paid product overshadowed by its successor, so players type Defender or Security Essentials instead."
+   }
+  ],
+  "recommended": "Disinfectant",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

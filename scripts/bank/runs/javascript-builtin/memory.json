@@ -1,0 +1,1008 @@
+{
+ "subkinds": [
+  {
+   "name": "global constructors",
+   "answers": [
+    {
+     "name": "Array",
+     "aliases": [
+      "Arrays"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Object",
+     "aliases": [
+      "Objects"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "String",
+     "aliases": [
+      "Strings"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Date",
+     "aliases": [
+      "Dates"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Promise",
+     "aliases": [
+      "Promises"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Map",
+     "aliases": [
+      "Maps"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Set",
+     "aliases": [
+      "Sets"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Number",
+     "aliases": [
+      "Numbers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Boolean",
+     "aliases": [
+      "Booleans"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RegExp",
+     "aliases": [
+      "Regex",
+      "RegularExpression"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Function",
+     "aliases": [
+      "Functions"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Symbol",
+     "aliases": [
+      "Symbols"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Proxy",
+     "aliases": [
+      "Proxies"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WeakMap",
+     "aliases": [
+      "Weak Map"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BigInt",
+     "aliases": [
+      "Big Int"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Uint8Array",
+     "aliases": [
+      "Uint 8 Array"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WeakSet",
+     "aliases": [
+      "Weak Set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WeakRef",
+     "aliases": [
+      "Weak Ref",
+      "Weak Reference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FinalizationRegistry",
+     "aliases": [
+      "Finalization Registry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DataView",
+     "aliases": [
+      "Data View"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SharedArrayBuffer",
+     "aliases": [
+      "Shared Array Buffer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Float64Array",
+     "aliases": [
+      "Float 64 Array"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ArrayBuffer",
+     "aliases": [
+      "Array Buffer"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins",
+     "why": "one directory per built-in, constructors included"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/javascript/reference/global_objects",
+     "why": "one folder per global object"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects",
+     "why": "MDN index of standard built-in objects"
+    }
+   ]
+  },
+  {
+   "name": "namespace objects",
+   "answers": [
+    {
+     "name": "Math",
+     "aliases": [
+      "Math object"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "JSON",
+     "aliases": [
+      "JSON object"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Intl",
+     "aliases": [
+      "Internationalization"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Reflect",
+     "aliases": [
+      "Reflection"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atomics",
+     "aliases": [
+      "Atomic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intl.DateTimeFormat",
+     "aliases": [
+      "DateTimeFormat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intl.NumberFormat",
+     "aliases": [
+      "NumberFormat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intl.Collator",
+     "aliases": [
+      "Collator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intl.Segmenter",
+     "aliases": [
+      "Segmenter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intl.PluralRules",
+     "aliases": [
+      "PluralRules"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intl.RelativeTimeFormat",
+     "aliases": [
+      "RelativeTimeFormat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intl.ListFormat",
+     "aliases": [
+      "ListFormat"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/intl402",
+     "why": "one directory per Intl member"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Reflect",
+     "why": "Reflect members"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Atomics",
+     "why": "Atomics members"
+    }
+   ]
+  },
+  {
+   "name": "error types",
+   "answers": [
+    {
+     "name": "Error",
+     "aliases": [
+      "Error object"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TypeError",
+     "aliases": [
+      "Type Error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RangeError",
+     "aliases": [
+      "Range Error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SyntaxError",
+     "aliases": [
+      "Syntax Error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ReferenceError",
+     "aliases": [
+      "Reference Error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EvalError",
+     "aliases": [
+      "Eval Error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "URIError",
+     "aliases": [
+      "URI Error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AggregateError",
+     "aliases": [
+      "Aggregate Error"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/NativeErrors",
+     "why": "native error types"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/AggregateError",
+     "why": "AggregateError tests"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/javascript/reference/global_objects",
+     "why": "folders for each error type"
+    }
+   ]
+  },
+  {
+   "name": "global functions",
+   "answers": [
+    {
+     "name": "parseInt",
+     "aliases": [
+      "parse int"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "parseFloat",
+     "aliases": [
+      "parse float"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "isNaN",
+     "aliases": [
+      "is nan"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "isFinite",
+     "aliases": [
+      "is finite"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "eval",
+     "aliases": [
+      "evaluate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "encodeURIComponent",
+     "aliases": [
+      "encode uri component"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "decodeURIComponent",
+     "aliases": [
+      "decode uri component"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "encodeURI",
+     "aliases": [
+      "encode uri"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "decodeURI",
+     "aliases": [
+      "decode uri"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/global",
+     "why": "global object properties tests"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins",
+     "why": "directories parseInt, isNaN, eval, encodeURI etc."
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects",
+     "why": "lists global functions"
+    }
+   ]
+  },
+  {
+   "name": "global value properties",
+   "answers": [
+    {
+     "name": "undefined",
+     "aliases": [
+      "undef"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NaN",
+     "aliases": [
+      "not a number"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Infinity",
+     "aliases": [
+      "infinite"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "globalThis",
+     "aliases": [
+      "global this"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins",
+     "why": "directories NaN, Infinity, undefined, globalThis"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects",
+     "why": "value properties section"
+    }
+   ]
+  },
+  {
+   "name": "static methods",
+   "answers": [
+    {
+     "name": "JSON.stringify",
+     "aliases": [
+      "stringify"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "JSON.parse",
+     "aliases": [
+      "json parse"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Object.keys",
+     "aliases": [
+      "keys"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Array.from",
+     "aliases": [
+      "array from"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Promise.all",
+     "aliases": [
+      "promise all"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Math.max",
+     "aliases": [
+      "max"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Math.floor",
+     "aliases": [
+      "floor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Object.assign",
+     "aliases": [
+      "assign"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Array.isArray",
+     "aliases": [
+      "is array"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Object.entries",
+     "aliases": [
+      "entries"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Math.random",
+     "aliases": [
+      "random"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Object.freeze",
+     "aliases": [
+      "freeze"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Promise.allSettled",
+     "aliases": [
+      "allSettled"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Promise.race",
+     "aliases": [
+      "promise race"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Object.fromEntries",
+     "aliases": [
+      "fromEntries"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Number.isInteger",
+     "aliases": [
+      "isInteger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Object.groupBy",
+     "aliases": [
+      "groupBy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Array.fromAsync",
+     "aliases": [
+      "fromAsync"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atomics.waitAsync",
+     "aliases": [
+      "waitAsync"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reflect.ownKeys",
+     "aliases": [
+      "ownKeys"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Math.clz32",
+     "aliases": [
+      "clz32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Math.fround",
+     "aliases": [
+      "fround"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "String.raw",
+     "aliases": [
+      "string raw"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Symbol.asyncIterator",
+     "aliases": [
+      "asyncIterator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Math",
+     "why": "one directory per Math method"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Object",
+     "why": "one directory per Object static"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Promise",
+     "why": "Promise statics"
+    }
+   ]
+  },
+  {
+   "name": "prototype methods",
+   "answers": [
+    {
+     "name": "push",
+     "aliases": [
+      "Array.prototype.push"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "map",
+     "aliases": [
+      "Array.prototype.map"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "filter",
+     "aliases": [
+      "Array.prototype.filter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "forEach",
+     "aliases": [
+      "for each",
+      "Array.prototype.forEach"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "toString",
+     "aliases": [
+      "to string",
+      "Object.prototype.toString"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "slice",
+     "aliases": [
+      "Array.prototype.slice"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "splice",
+     "aliases": [
+      "Array.prototype.splice"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "reduce",
+     "aliases": [
+      "Array.prototype.reduce"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "join",
+     "aliases": [
+      "Array.prototype.join"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "indexOf",
+     "aliases": [
+      "index of"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "includes",
+     "aliases": [
+      "Array.prototype.includes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "flat",
+     "aliases": [
+      "Array.prototype.flat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flatMap",
+     "aliases": [
+      "flat map",
+      "Array.prototype.flatMap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "padStart",
+     "aliases": [
+      "pad start",
+      "String.prototype.padStart"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "findLast",
+     "aliases": [
+      "find last"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "localeCompare",
+     "aliases": [
+      "locale compare"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "copyWithin",
+     "aliases": [
+      "copy within"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "toSpliced",
+     "aliases": [
+      "to spliced"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "toSorted",
+     "aliases": [
+      "to sorted"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "codePointAt",
+     "aliases": [
+      "code point at"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "matchAll",
+     "aliases": [
+      "match all"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "toWellFormed",
+     "aliases": [
+      "to well formed"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "getTimezoneOffset",
+     "aliases": [
+      "get timezone offset"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Array/prototype",
+     "why": "one directory per Array method"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/String/prototype",
+     "why": "String methods"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/built-ins/Date/prototype",
+     "why": "Date methods"
+    }
+   ]
+  },
+  {
+   "name": "Annex B legacy items",
+   "answers": [
+    {
+     "name": "escape",
+     "aliases": [
+      "escape function"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "unescape",
+     "aliases": [
+      "unescape function"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "substr",
+     "aliases": [
+      "sub str"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "__proto__",
+     "aliases": [
+      "dunder proto",
+      "proto"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "getYear",
+     "aliases": [
+      "get year"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "anchor",
+     "aliases": [
+      "String.prototype.anchor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "trimLeft",
+     "aliases": [
+      "trim left"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "toGMTString",
+     "aliases": [
+      "to gmt string"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "__defineGetter__",
+     "aliases": [
+      "define getter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "__lookupGetter__",
+     "aliases": [
+      "lookup getter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "setYear",
+     "aliases": [
+      "set year"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fontcolor",
+     "aliases": [
+      "font color"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/annexB/built-ins/String/prototype",
+     "why": "legacy String HTML methods and substr"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/annexB/built-ins",
+     "why": "all Annex B built-ins"
+    },
+    {
+     "kind": "github",
+     "ref": "tc39/test262",
+     "path": "test/annexB/built-ins/Date/prototype",
+     "why": "getYear, setYear, toGMTString"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

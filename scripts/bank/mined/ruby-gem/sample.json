@@ -1,0 +1,105 @@
+[
+ {
+  "name": "actionview",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "io-console",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "cocoapods-core",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "gherkin",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "logger",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "simpleidn",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "set",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "cgi",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "timers",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "connection_pool",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "factory_bot_rails",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "mixlib-config",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "view_component",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fog-core",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "sequel",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "oj",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "builder",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "sqlite3",
+  "aliases": [
+   "sqlite3-ruby",
+   "sqlite"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "matrix",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "http-form_data",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "name": "DebugView",
+  "aliases": [
+   "dbgview"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Streams",
+  "aliases": [
+   "streams.exe"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RegJump",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AD Insight",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RegDelNull",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VMMap",
+  "aliases": [
+   "vmmap.exe"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Process Explorer",
+  "aliases": [
+   "procexp"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "AccessEnum",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Testlimit",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Whois",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BgInfo",
+  "aliases": [
+   "background info",
+   "bginfo.exe"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "NewSID",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RegHide",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CPUSTRES",
+  "aliases": [
+   "cpu stress"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CoreInfo",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PsSuspend",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ClockRes",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PsInfo",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TCPView",
+  "aliases": [
+   "tcpview.exe",
+   "tcpvcon"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "RU",
+  "aliases": [
+   "Registry Usage"
+  ],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "name": "printf",
+  "aliases": [
+   "print formatted",
+   "printf()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "scanf",
+  "aliases": [
+   "scanf()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "fgets",
+  "aliases": [
+   "fgets()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "puts",
+  "aliases": [
+   "puts()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "getchar",
+  "aliases": [
+   "getchar()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fopen",
+  "aliases": [
+   "fopen()",
+   "file open"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fclose",
+  "aliases": [
+   "fclose()",
+   "file close"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fread",
+  "aliases": [
+   "fread()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "malloc",
+  "aliases": [
+   "malloc()",
+   "memory allocate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "free",
+  "aliases": [
+   "free()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "calloc",
+  "aliases": [
+   "calloc()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "realloc",
+  "aliases": [
+   "realloc()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "strlen",
+  "aliases": [
+   "strlen()",
+   "string length"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "strcpy",
+  "aliases": [
+   "strcpy()",
+   "string copy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "strcmp",
+  "aliases": [
+   "strcmp()",
+   "string compare"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "memcpy",
+  "aliases": [
+   "memcpy()",
+   "memory copy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "memset",
+  "aliases": [
+   "memset()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "atoi",
+  "aliases": [
+   "atoi()",
+   "ascii to integer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "qsort",
+  "aliases": [
+   "qsort()",
+   "quick sort"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rand",
+  "aliases": [
+   "rand()",
+   "random"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "abs",
+  "aliases": [
+   "abs()",
+   "absolute value"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sqrt",
+  "aliases": [
+   "sqrt()",
+   "square root"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pow",
+  "aliases": [
+   "pow()",
+   "power"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sin",
+  "aliases": [
+   "sin()",
+   "sine"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "floor",
+  "aliases": [
+   "floor()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "toupper",
+  "aliases": [
+   "toupper()",
+   "to upper"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "isdigit",
+  "aliases": [
+   "isdigit()",
+   "is digit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "time",
+  "aliases": [
+   "time()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "exit",
+  "aliases": [
+   "exit()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "abort",
+  "aliases": [
+   "abort()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "assert",
+  "aliases": [
+   "assert()",
+   "assert.h"
+  ],
+  "tier": "npe"
+ }
+]

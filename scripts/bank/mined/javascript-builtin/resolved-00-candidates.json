@@ -1,0 +1,104 @@
+{
+ "javascript-builtin": [
+  {
+   "name": "length",
+   "aliases": [],
+   "judge": "npe",
+   "why": "ECMAScript property on Array, String, Function"
+  },
+  {
+   "name": "Object.entries",
+   "aliases": [],
+   "judge": "npe",
+   "why": "ES2017 static method"
+  },
+  {
+   "name": "Object.keys",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core static method, widely known"
+  },
+  {
+   "name": "Object.values",
+   "aliases": [],
+   "judge": "npe",
+   "why": "ES2017 static method"
+  },
+  {
+   "name": "Reflect.defineProperty",
+   "aliases": [],
+   "judge": "race",
+   "why": "Reflect static method"
+  },
+  {
+   "name": "Reflect.getOwnPropertyDescriptor",
+   "aliases": [],
+   "judge": "race",
+   "why": "Reflect static method"
+  },
+  {
+   "name": "Reflect.getPrototypeOf",
+   "aliases": [],
+   "judge": "race",
+   "why": "Reflect static method"
+  },
+  {
+   "name": "Reflect.has",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Reflect static method"
+  },
+  {
+   "name": "Reflect.isExtensible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Reflect static method"
+  },
+  {
+   "name": "Reflect.preventExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Reflect static method"
+  },
+  {
+   "name": "Reflect.setPrototypeOf",
+   "aliases": [],
+   "judge": "race",
+   "why": "Reflect static method"
+  },
+  {
+   "name": "Atomics.add",
+   "aliases": [],
+   "judge": "race",
+   "why": "Atomics static method"
+  },
+  {
+   "name": "Atomics.sub",
+   "aliases": [],
+   "judge": "race",
+   "why": "Atomics static method"
+  },
+  {
+   "name": "Array.from",
+   "aliases": [],
+   "judge": "npe",
+   "why": "ES2015 static method"
+  },
+  {
+   "name": "Array.isArray",
+   "aliases": [
+    "isArray"
+   ],
+   "judge": "npe",
+   "why": "ES5 static method"
+  },
+  {
+   "name": "getYear",
+   "aliases": [
+    "Date.prototype.getYear"
+   ],
+   "judge": "heisenbug",
+   "why": "Annex B legacy Date method"
+  }
+ ]
+}

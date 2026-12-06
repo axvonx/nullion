@@ -1,0 +1,938 @@
+[
+ {
+  "name": "Content-Type",
+  "aliases": [
+   "content type"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "common"
+ },
+ {
+  "name": "Date",
+  "aliases": [],
+  "sub_kind": "General and representation headers",
+  "depth": "common"
+ },
+ {
+  "name": "Content-Length",
+  "aliases": [
+   "content length"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "common"
+ },
+ {
+  "name": "Content-Encoding",
+  "aliases": [
+   "content encoding"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "common"
+ },
+ {
+  "name": "Content-Disposition",
+  "aliases": [
+   "content disposition"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "common"
+ },
+ {
+  "name": "Content-Language",
+  "aliases": [
+   "content language"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "mid"
+ },
+ {
+  "name": "Via",
+  "aliases": [],
+  "sub_kind": "General and representation headers",
+  "depth": "mid"
+ },
+ {
+  "name": "Transfer-Encoding",
+  "aliases": [
+   "transfer encoding"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "mid"
+ },
+ {
+  "name": "Content-Location",
+  "aliases": [
+   "content location"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Trailer",
+  "aliases": [],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Content-Digest",
+  "aliases": [
+   "content digest"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Repr-Digest",
+  "aliases": [
+   "repr digest"
+  ],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Digest",
+  "aliases": [],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "DAV",
+  "aliases": [],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Depth",
+  "aliases": [],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Destination",
+  "aliases": [],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Overwrite",
+  "aliases": [],
+  "sub_kind": "General and representation headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Host",
+  "aliases": [],
+  "sub_kind": "Request context headers",
+  "depth": "common"
+ },
+ {
+  "name": "Accept",
+  "aliases": [],
+  "sub_kind": "Request context headers",
+  "depth": "common"
+ },
+ {
+  "name": "User-Agent",
+  "aliases": [
+   "user agent",
+   "UA"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "common"
+ },
+ {
+  "name": "Referer",
+  "aliases": [
+   "referrer"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "common"
+ },
+ {
+  "name": "Origin",
+  "aliases": [],
+  "sub_kind": "Request context headers",
+  "depth": "common"
+ },
+ {
+  "name": "Accept-Language",
+  "aliases": [
+   "accept language"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "common"
+ },
+ {
+  "name": "Accept-Encoding",
+  "aliases": [
+   "accept encoding"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "common"
+ },
+ {
+  "name": "Accept-Charset",
+  "aliases": [
+   "accept charset"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "mid"
+ },
+ {
+  "name": "DNT",
+  "aliases": [
+   "do not track"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "mid"
+ },
+ {
+  "name": "From",
+  "aliases": [],
+  "sub_kind": "Request context headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Save-Data",
+  "aliases": [
+   "save data"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sec-CH-UA",
+  "aliases": [
+   "sec ch ua"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Priority",
+  "aliases": [],
+  "sub_kind": "Request context headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sec-GPC",
+  "aliases": [
+   "global privacy control"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Device-Memory",
+  "aliases": [
+   "device memory"
+  ],
+  "sub_kind": "Request context headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Authorization",
+  "aliases": [],
+  "sub_kind": "Authentication and cookies",
+  "depth": "common"
+ },
+ {
+  "name": "Cookie",
+  "aliases": [],
+  "sub_kind": "Authentication and cookies",
+  "depth": "common"
+ },
+ {
+  "name": "Set-Cookie",
+  "aliases": [
+   "set cookie"
+  ],
+  "sub_kind": "Authentication and cookies",
+  "depth": "common"
+ },
+ {
+  "name": "WWW-Authenticate",
+  "aliases": [
+   "www authenticate"
+  ],
+  "sub_kind": "Authentication and cookies",
+  "depth": "common"
+ },
+ {
+  "name": "Proxy-Authorization",
+  "aliases": [
+   "proxy authorization"
+  ],
+  "sub_kind": "Authentication and cookies",
+  "depth": "mid"
+ },
+ {
+  "name": "Proxy-Authenticate",
+  "aliases": [
+   "proxy authenticate"
+  ],
+  "sub_kind": "Authentication and cookies",
+  "depth": "mid"
+ },
+ {
+  "name": "Authentication-Info",
+  "aliases": [
+   "authentication info"
+  ],
+  "sub_kind": "Authentication and cookies",
+  "depth": "deep"
+ },
+ {
+  "name": "Proxy-Authentication-Info",
+  "aliases": [
+   "proxy authentication info"
+  ],
+  "sub_kind": "Authentication and cookies",
+  "depth": "deep"
+ },
+ {
+  "name": "Set-Cookie2",
+  "aliases": [
+   "set cookie2"
+  ],
+  "sub_kind": "Authentication and cookies",
+  "depth": "deep"
+ },
+ {
+  "name": "Cookie2",
+  "aliases": [],
+  "sub_kind": "Authentication and cookies",
+  "depth": "deep"
+ },
+ {
+  "name": "Clear-Site-Data",
+  "aliases": [
+   "clear site data"
+  ],
+  "sub_kind": "Authentication and cookies",
+  "depth": "deep"
+ },
+ {
+  "name": "DPoP",
+  "aliases": [],
+  "sub_kind": "Authentication and cookies",
+  "depth": "deep"
+ },
+ {
+  "name": "Cache-Control",
+  "aliases": [
+   "cache control"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "ETag",
+  "aliases": [
+   "entity tag",
+   "e-tag"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "Expires",
+  "aliases": [],
+  "sub_kind": "Caching and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "Last-Modified",
+  "aliases": [
+   "last modified"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "If-None-Match",
+  "aliases": [
+   "if none match"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "If-Modified-Since",
+  "aliases": [
+   "if modified since"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "Vary",
+  "aliases": [],
+  "sub_kind": "Caching and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "Age",
+  "aliases": [],
+  "sub_kind": "Caching and conditionals",
+  "depth": "mid"
+ },
+ {
+  "name": "Pragma",
+  "aliases": [],
+  "sub_kind": "Caching and conditionals",
+  "depth": "mid"
+ },
+ {
+  "name": "If-Match",
+  "aliases": [
+   "if match"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "mid"
+ },
+ {
+  "name": "If-Unmodified-Since",
+  "aliases": [
+   "if unmodified since"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "mid"
+ },
+ {
+  "name": "Warning",
+  "aliases": [],
+  "sub_kind": "Caching and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "Cache-Status",
+  "aliases": [
+   "cache status"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "CDN-Cache-Control",
+  "aliases": [
+   "cdn cache control"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "Surrogate-Control",
+  "aliases": [
+   "surrogate control"
+  ],
+  "sub_kind": "Caching and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "Vary-Cookie",
+  "aliases": [],
+  "sub_kind": "Caching and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "Location",
+  "aliases": [],
+  "sub_kind": "Redirects and responses",
+  "depth": "common"
+ },
+ {
+  "name": "Server",
+  "aliases": [],
+  "sub_kind": "Redirects and responses",
+  "depth": "common"
+ },
+ {
+  "name": "Allow",
+  "aliases": [],
+  "sub_kind": "Redirects and responses",
+  "depth": "common"
+ },
+ {
+  "name": "Retry-After",
+  "aliases": [
+   "retry after"
+  ],
+  "sub_kind": "Redirects and responses",
+  "depth": "mid"
+ },
+ {
+  "name": "Link",
+  "aliases": [],
+  "sub_kind": "Redirects and responses",
+  "depth": "mid"
+ },
+ {
+  "name": "Server-Timing",
+  "aliases": [
+   "server timing"
+  ],
+  "sub_kind": "Redirects and responses",
+  "depth": "mid"
+ },
+ {
+  "name": "Refresh",
+  "aliases": [],
+  "sub_kind": "Redirects and responses",
+  "depth": "deep"
+ },
+ {
+  "name": "SourceMap",
+  "aliases": [
+   "source map"
+  ],
+  "sub_kind": "Redirects and responses",
+  "depth": "deep"
+ },
+ {
+  "name": "Accept-Patch",
+  "aliases": [
+   "accept patch"
+  ],
+  "sub_kind": "Redirects and responses",
+  "depth": "deep"
+ },
+ {
+  "name": "Accept-Post",
+  "aliases": [
+   "accept post"
+  ],
+  "sub_kind": "Redirects and responses",
+  "depth": "deep"
+ },
+ {
+  "name": "Timing-Allow-Origin",
+  "aliases": [
+   "timing allow origin"
+  ],
+  "sub_kind": "Redirects and responses",
+  "depth": "deep"
+ },
+ {
+  "name": "Content-Security-Policy-Report-Only",
+  "aliases": [
+   "csp report only"
+  ],
+  "sub_kind": "Redirects and responses",
+  "depth": "deep"
+ },
+ {
+  "name": "Last-Event-ID",
+  "aliases": [
+   "last event id"
+  ],
+  "sub_kind": "Redirects and responses",
+  "depth": "deep"
+ },
+ {
+  "name": "Access-Control-Allow-Origin",
+  "aliases": [
+   "cors header",
+   "access control allow origin"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "common"
+ },
+ {
+  "name": "Access-Control-Allow-Methods",
+  "aliases": [
+   "access control allow methods"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "mid"
+ },
+ {
+  "name": "Access-Control-Allow-Headers",
+  "aliases": [
+   "access control allow headers"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "mid"
+ },
+ {
+  "name": "Access-Control-Allow-Credentials",
+  "aliases": [
+   "access control allow credentials"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "mid"
+ },
+ {
+  "name": "Sec-Fetch-Site",
+  "aliases": [
+   "sec fetch site"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "mid"
+ },
+ {
+  "name": "Access-Control-Max-Age",
+  "aliases": [
+   "access control max age"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "Access-Control-Expose-Headers",
+  "aliases": [
+   "access control expose headers"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "Access-Control-Request-Method",
+  "aliases": [
+   "access control request method"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "Access-Control-Request-Headers",
+  "aliases": [
+   "access control request headers"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "Sec-Fetch-Mode",
+  "aliases": [
+   "sec fetch mode"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "Sec-Fetch-Dest",
+  "aliases": [
+   "sec fetch dest"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "Sec-Fetch-User",
+  "aliases": [
+   "sec fetch user"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "Access-Control-Allow-Private-Network",
+  "aliases": [
+   "access control allow private network"
+  ],
+  "sub_kind": "CORS and fetch metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "Content-Security-Policy",
+  "aliases": [
+   "CSP",
+   "content security policy"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "common"
+ },
+ {
+  "name": "Strict-Transport-Security",
+  "aliases": [
+   "HSTS",
+   "strict transport security"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "common"
+ },
+ {
+  "name": "X-Frame-Options",
+  "aliases": [
+   "x frame options"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "common"
+ },
+ {
+  "name": "X-Content-Type-Options",
+  "aliases": [
+   "x content type options"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "common"
+ },
+ {
+  "name": "Permissions-Policy",
+  "aliases": [
+   "permissions policy",
+   "feature-policy"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "mid"
+ },
+ {
+  "name": "Referrer-Policy",
+  "aliases": [
+   "referrer policy"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "mid"
+ },
+ {
+  "name": "X-XSS-Protection",
+  "aliases": [
+   "x xss protection"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "mid"
+ },
+ {
+  "name": "Cross-Origin-Opener-Policy",
+  "aliases": [
+   "COOP"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Cross-Origin-Embedder-Policy",
+  "aliases": [
+   "COEP"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Cross-Origin-Resource-Policy",
+  "aliases": [
+   "CORP"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Public-Key-Pins",
+  "aliases": [
+   "HPKP",
+   "public key pins"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Expect-CT",
+  "aliases": [
+   "expect ct"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "NEL",
+  "aliases": [
+   "network error logging"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Report-To",
+  "aliases": [
+   "report to"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "X-DNS-Prefetch-Control",
+  "aliases": [
+   "x dns prefetch control"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "X-Permitted-Cross-Domain-Policies",
+  "aliases": [
+   "x permitted cross domain policies"
+  ],
+  "sub_kind": "Security policy headers",
+  "depth": "deep"
+ },
+ {
+  "name": "X-Forwarded-For",
+  "aliases": [
+   "XFF",
+   "x forwarded for"
+  ],
+  "sub_kind": "Proxy and forwarding headers",
+  "depth": "common"
+ },
+ {
+  "name": "Forwarded",
+  "aliases": [],
+  "sub_kind": "Proxy and forwarding headers",
+  "depth": "mid"
+ },
+ {
+  "name": "X-Forwarded-Proto",
+  "aliases": [
+   "x forwarded proto"
+  ],
+  "sub_kind": "Proxy and forwarding headers",
+  "depth": "mid"
+ },
+ {
+  "name": "X-Forwarded-Host",
+  "aliases": [
+   "x forwarded host"
+  ],
+  "sub_kind": "Proxy and forwarding headers",
+  "depth": "mid"
+ },
+ {
+  "name": "Max-Forwards",
+  "aliases": [
+   "max forwards"
+  ],
+  "sub_kind": "Proxy and forwarding headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Proxy-Status",
+  "aliases": [
+   "proxy status"
+  ],
+  "sub_kind": "Proxy and forwarding headers",
+  "depth": "deep"
+ },
+ {
+  "name": "Connection",
+  "aliases": [],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "common"
+ },
+ {
+  "name": "Keep-Alive",
+  "aliases": [
+   "keep alive"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "mid"
+ },
+ {
+  "name": "Range",
+  "aliases": [],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "mid"
+ },
+ {
+  "name": "Content-Range",
+  "aliases": [
+   "content range"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "mid"
+ },
+ {
+  "name": "Accept-Ranges",
+  "aliases": [
+   "accept ranges"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "mid"
+ },
+ {
+  "name": "Upgrade",
+  "aliases": [],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "mid"
+ },
+ {
+  "name": "Expect",
+  "aliases": [],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "mid"
+ },
+ {
+  "name": "Upgrade-Insecure-Requests",
+  "aliases": [
+   "upgrade insecure requests"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "mid"
+ },
+ {
+  "name": "If-Range",
+  "aliases": [
+   "if range"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "deep"
+ },
+ {
+  "name": "Alt-Svc",
+  "aliases": [
+   "alt svc",
+   "alternative services"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "deep"
+ },
+ {
+  "name": "TE",
+  "aliases": [
+   "transfer-encoding request"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "deep"
+ },
+ {
+  "name": "Early-Data",
+  "aliases": [
+   "early data"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "deep"
+ },
+ {
+  "name": "HTTP2-Settings",
+  "aliases": [
+   "http2 settings"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "deep"
+ },
+ {
+  "name": "Sec-WebSocket-Key",
+  "aliases": [
+   "sec websocket key"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "deep"
+ },
+ {
+  "name": "Sec-WebSocket-Accept",
+  "aliases": [
+   "sec websocket accept"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "deep"
+ },
+ {
+  "name": "Accept-CH",
+  "aliases": [
+   "accept ch",
+   "client hints"
+  ],
+  "sub_kind": "Connection, range and protocol negotiation",
+  "depth": "deep"
+ }
+]

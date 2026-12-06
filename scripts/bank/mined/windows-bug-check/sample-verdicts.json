@@ -1,0 +1,102 @@
+{
+ "APC_INDEX_MISMATCH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x1 (docs file bug-check-0x1--apc-index-mismatch); obscure, deep tier fine."
+ },
+ "DISORDERLY_SHUTDOWN": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Documented bug check 0xF3 (docs); rarely known, heisenbug-level obscurity fits better than race, though it is memory-exhaustion related and somewhat known to specialists."
+ },
+ "PCI_VERIFIER_DETECTED_VIOLATION": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0xF6 (docs); obscure verifier code."
+ },
+ "MUP_FILE_SYSTEM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x103 (docs); obscure."
+ },
+ "WIN32K_POWER_WATCHDOG_TIMEOUT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x19C (docs); obscure."
+ },
+ "PHASE0_EXCEPTION": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x78 (docs); obscure."
+ },
+ "SYSTEM_EXIT_OWNED_MUTEX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x39 (docs); obscure."
+ },
+ "KERNEL_STACK_LOCKED_AT_EXIT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x94 (docs); obscure."
+ },
+ "DIRTY_NOWRITE_PAGES_CONGESTION": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0xFD (docs); obscure."
+ },
+ "SET_OF_INVALID_CONTEXT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x30 (docs); obscure."
+ },
+ "RESOURCE_MANAGER_EXCEPTION_NOT_HANDLED": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x10F (docs); obscure."
+ },
+ "KERNEL_STACK_INPAGE_ERROR": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Documented bug check 0x77 (docs); less commonly seen than KERNEL_DATA_INPAGE_ERROR (leak) but a real-world known crash; leak is plausible, yet it is rarer, so heisenbug fits better."
+ },
+ "BAD_OBJECT_HEADER": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x189 (docs); obscure."
+ },
+ "TOO_MANY_RECURSIVE_FAULTS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x11E (docs); obscure."
+ },
+ "FILE_INITIALIZATION_FAILED": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x68 (docs); obscure."
+ },
+ "UNEXPECTED_KERNEL_MODE_TRAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x7F (docs); scope examples list it as race. The _M variant 0x1000007F is an alias of it."
+ },
+ "RECURSIVE_NMI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x111 (docs); obscure."
+ },
+ "WHEA_UNCORRECTABLE_ERROR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x124 (docs); scope examples list it as leak."
+ },
+ "DRIVER_VERIFIER_DMA_VIOLATION": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0xE6 (docs); obscure."
+ },
+ "PHASE0_INITIALIZATION_FAILED": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented bug check 0x31 (docs); obscure."
+ }
+}

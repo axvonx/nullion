@@ -1,0 +1,325 @@
+{
+ "screensaver": [
+  {
+   "name": "3D Pipes",
+   "aliases": [
+    "pipes"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Flying Toasters",
+   "aliases": [
+    "flyingtoasters_bl",
+    "After Dark's Flying Toasters"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Flurry",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Electric Sheep",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Johnny Castaway",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "3D Maze",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "After Dark",
+   "aliases": [
+    "After Dark (software)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DVD Screensaver",
+   "aliases": [
+    "Bouncing Logo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Eric's Cascade",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Razzle Dazzle",
+   "aliases": [
+    "Razzle Dazzle (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Roku City",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Whereabouts Deluxe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Screeners",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phosphor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GLMatrix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Substrate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hypercube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Maze",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pyro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Drift",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bubbles",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Galaxy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atlantis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boing",
+   "aliases": [
+    "glboing_bl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blocktube",
+   "aliases": [
+    "glblocktube_bl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boxed",
+   "aliases": [
+    "glboxed_bl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crackberg",
+   "aliases": [
+    "glcrackberg_bl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Metaballs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Worms",
+   "aliases": [
+    "worm",
+    "Worm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pong",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pacman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Starwars",
+   "aliases": [
+    "Star Wars Screen Entertainment"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BSOD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Flame",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fireworkx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GLSnake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GLPlanet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gibson",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fluidballs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fontglide",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Julia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lament",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Menger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Molecule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Noseguy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Penrose",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Petri",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rorschach",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rubik",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sproingies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unknown Pleasures",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Webcollage",
+   "aliases": [
+    "collageblanker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XAnalogTV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XJack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Companion Cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hextrail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anemone",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

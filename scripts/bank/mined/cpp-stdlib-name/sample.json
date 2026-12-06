@@ -1,0 +1,114 @@
+[
+ {
+  "name": "in_place",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "find_if",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "source_location",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "optional",
+  "aliases": [
+   "std::optional"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "set_intersection",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "format",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "mutex",
+  "aliases": [
+   "std::mutex"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "pop_heap",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "assume_aligned",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "out_of_range",
+  "aliases": [
+   "std::out_of_range"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "upper_bound",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "partition_point",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "rotate",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "set",
+  "aliases": [
+   "Set (abstract data type)",
+   "std::set"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "sort",
+  "aliases": [
+   "ranges::sort",
+   "std::sort"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "partial_sort_copy",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "replace",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "iter_move",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mem_fn",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "copy_n",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,1035 @@
+[
+ {
+  "name": "eMate 300",
+  "a": {
+   "name": "eMate 300",
+   "aliases": [
+    "eMate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EMate 300 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apple FileWare",
+  "a": {
+   "name": "Apple FileWare",
+   "aliases": [
+    "FileWare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple FileWare (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apple Performa Plus Display",
+  "a": null,
+  "b": {
+   "name": "Apple Performa Plus Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Performa Plus Display (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SuperDrive",
+  "a": null,
+  "b": {
+   "name": "SuperDrive",
+   "aliases": [
+    "Apple SuperDrive",
+    "USB SuperDrive"
+   ],
+   "judge": "race",
+   "evidence": "SuperDrive (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xserve RAID",
+  "a": null,
+  "b": {
+   "name": "Xserve RAID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xserve RAID (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apple 80-Column Text Card",
+  "a": null,
+  "b": {
+   "name": "Apple 80-Column Text Card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple 80-Column Text Card (Wikipedia Category:Apple Inc. peripherals (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DOS Compatibility Card",
+  "a": null,
+  "b": {
+   "name": "DOS Compatibility Card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DOS Compatibility Card (Wikipedia Category:Apple Inc. peripherals (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nike+iPod",
+  "a": null,
+  "b": {
+   "name": "Nike+iPod",
+   "aliases": [
+    "Nike+iPod Sport Kit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nike+iPod (Wikipedia Category:IPod (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPod Socks",
+  "a": null,
+  "b": {
+   "name": "iPod Socks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IPod Socks (Wikipedia Category:Discontinued Apple Inc. products (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Power Cube",
+  "a": null,
+  "b": {
+   "name": "Power Cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPad 2",
+  "a": null,
+  "b": {
+   "name": "iPad 2",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPad 2 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 3GS",
+  "a": null,
+  "b": {
+   "name": "iPhone 3GS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 3GS (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 4",
+  "a": null,
+  "b": {
+   "name": "iPhone 4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 4 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 4s",
+  "a": null,
+  "b": {
+   "name": "iPhone 4s",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 4s (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 5",
+  "a": null,
+  "b": {
+   "name": "iPhone 5",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 5 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 5c",
+  "a": null,
+  "b": {
+   "name": "iPhone 5c",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IPhone 5c (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 5s",
+  "a": null,
+  "b": {
+   "name": "iPhone 5s",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 5s (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 6",
+  "a": null,
+  "b": {
+   "name": "iPhone 6",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 6 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 6s",
+  "a": null,
+  "b": {
+   "name": "iPhone 6s",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 6s (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 7",
+  "a": null,
+  "b": {
+   "name": "iPhone 7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 7 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 8",
+  "a": null,
+  "b": {
+   "name": "iPhone 8",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 8 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone XR",
+  "a": null,
+  "b": {
+   "name": "iPhone XR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IPhone XR (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone XS",
+  "a": null,
+  "b": {
+   "name": "iPhone XS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IPhone XS (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 11",
+  "a": null,
+  "b": {
+   "name": "iPhone 11",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 11 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 12",
+  "a": null,
+  "b": {
+   "name": "iPhone 12",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 12 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 13",
+  "a": null,
+  "b": {
+   "name": "iPhone 13",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 13 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 14",
+  "a": null,
+  "b": {
+   "name": "iPhone 14",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 14 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 15",
+  "a": null,
+  "b": {
+   "name": "iPhone 15",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 15 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 16",
+  "a": null,
+  "b": {
+   "name": "iPhone 16",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 16 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 16e",
+  "a": null,
+  "b": {
+   "name": "iPhone 16e",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IPhone 16e (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iPhone 17",
+  "a": null,
+  "b": {
+   "name": "iPhone 17",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone 17 (Wikipedia Category:Apple Inc. hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AirPods",
+  "a": null,
+  "b": {
+   "name": "AirPods",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "iPad Air 2",
+  "a": null,
+  "b": {
+   "name": "iPad Air 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IPad Air 2 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "iPad mini 2",
+  "a": null,
+  "b": {
+   "name": "iPad mini 2",
+   "aliases": [
+    "iPad Mini 2"
+   ],
+   "judge": "leak",
+   "evidence": "IPad Mini 2 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "iPad mini 3",
+  "a": null,
+  "b": {
+   "name": "iPad mini 3",
+   "aliases": [
+    "iPad Mini 3"
+   ],
+   "judge": "leak",
+   "evidence": "IPad Mini 3 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "iPad mini 4",
+  "a": null,
+  "b": {
+   "name": "iPad mini 4",
+   "aliases": [
+    "iPad Mini 4"
+   ],
+   "judge": "leak",
+   "evidence": "IPad Mini 4 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Apple TV",
+  "a": null,
+  "b": {
+   "name": "Apple TV",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HomePod",
+  "a": null,
+  "b": {
+   "name": "HomePod",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Apple Pencil",
+  "a": null,
+  "b": {
+   "name": "Apple Pencil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Magic Mouse",
+  "a": null,
+  "b": {
+   "name": "Magic Mouse",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AirTag",
+  "a": null,
+  "b": {
+   "name": "AirTag",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AirPort Extreme",
+  "a": null,
+  "b": {
+   "name": "AirPort Extreme",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Apple II",
+  "a": null,
+  "b": {
+   "name": "Apple II",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Newton MessagePad",
+  "a": null,
+  "b": {
+   "name": "Newton MessagePad",
+   "aliases": [
+    "Newton",
+    "MessagePad"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Lisa",
+  "a": null,
+  "b": {
+   "name": "Lisa",
+   "aliases": [
+    "Apple Lisa"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LaserWriter",
+  "a": null,
+  "b": {
+   "name": "LaserWriter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "iPod Hi-Fi",
+  "a": null,
+  "b": {
+   "name": "iPod Hi-Fi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pippin",
+  "a": null,
+  "b": {
+   "name": "Pippin",
+   "aliases": [
+    "Apple Pippin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "QuickTake",
+  "a": null,
+  "b": {
+   "name": "QuickTake",
+   "aliases": [
+    "Apple QuickTake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ImageWriter",
+  "a": null,
+  "b": {
+   "name": "ImageWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AirPods",
+  "a": {
+   "name": "AirPods",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "MagSafe Charging Case for AirPods Pro (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "HomePod",
+  "a": {
+   "name": "HomePod",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HomePod Mini (space gray) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Pencil Pro",
+  "a": {
+   "name": "Apple Pencil Pro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Pencil Pro (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "iPod Classic",
+  "a": {
+   "name": "iPod Classic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPod Classic (6th gen) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "iPhone 3G",
+  "a": {
+   "name": "iPhone 3G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 3G (16 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "iPhone 4S",
+  "a": {
+   "name": "iPhone 4S",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 4S (16 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "iPhone 5C",
+  "a": {
+   "name": "iPhone 5C",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 5C (16 & 32 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "iPhone XR",
+  "a": {
+   "name": "iPhone XR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone XR (256 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Watch Hermès",
+  "a": {
+   "name": "Apple Watch Hermès",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Watch Hermès Series 2 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Watch Edition",
+  "a": {
+   "name": "Apple Watch Edition",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Watch Edition (1st generation) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Color Plus 14 Display",
+  "a": {
+   "name": "Apple Color Plus 14 Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Color Plus 14″ Display (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple High-Resolution Monochrome Display",
+  "a": {
+   "name": "Apple High-Resolution Monochrome Display",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple High-Resolution Monochrome Display (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "AppleColor Composite Monitor",
+  "a": {
+   "name": "AppleColor Composite Monitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AppleColor Composite Monitor (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "AppleColor High-Resolution RGB Monitor",
+  "a": {
+   "name": "AppleColor High-Resolution RGB Monitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AppleColor High-Resolution RGB Monitor (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Monochrome Monitor",
+  "a": {
+   "name": "Apple Monochrome Monitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Monochrome Monitor (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple ColorMonitor IIe",
+  "a": {
+   "name": "Apple ColorMonitor IIe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple ColorMonitor IIe (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple ColorMonitor IIc",
+  "a": {
+   "name": "Apple ColorMonitor IIc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple ColorMonitor IIc (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple II",
+  "a": {
+   "name": "Apple II",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple IIe Platinum",
+  "a": {
+   "name": "Apple IIe Platinum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple IIe Platinum (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple IIc Memory Expansion",
+  "a": {
+   "name": "Apple IIc Memory Expansion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple IIc Memory Expansion (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple III",
+  "a": {
+   "name": "Apple III",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Lisa",
+  "a": {
+   "name": "Lisa",
+   "aliases": [
+    "Apple Lisa"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Pippin",
+  "a": {
+   "name": "Apple Pippin",
+   "aliases": [
+    "Pippin",
+    "Apple Pippin Atmark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Power Cube",
+  "a": {
+   "name": "Power Cube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LaserWriter IIg",
+  "a": {
+   "name": "LaserWriter IIg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LaserWriter IIg (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LaserWriter Select",
+  "a": {
+   "name": "LaserWriter Select",
+   "aliases": [
+    "LaserWriter Select 300",
+    "LaserWriter Select 310"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LaserWriter Select 300 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LaserWriter 16/600 PS",
+  "a": {
+   "name": "LaserWriter 16/600 PS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LaserWriter 16/600 PS (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Color LaserWriter",
+  "a": {
+   "name": "Color LaserWriter",
+   "aliases": [
+    "Color LaserWriter 12/600",
+    "Color LaserWriter 12/660 PS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Color LaserWriter 12/600 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Disk II",
+  "a": {
+   "name": "Apple Disk II",
+   "aliases": [
+    "Disk II"
+   ],
+   "judge": "race",
+   "evidence": "Bell & Howell Disk II (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple 3.5 Drive",
+  "a": {
+   "name": "Apple 3.5 Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple 3.5 Drive (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple 5.25 Drive",
+  "a": {
+   "name": "Apple 5.25 Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple 5.25 Drive (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple PC 5.25 Drive",
+  "a": {
+   "name": "Apple PC 5.25 Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple PC 5.25\" Drive (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Macintosh External Disk Drive",
+  "a": {
+   "name": "Macintosh External Disk Drive",
+   "aliases": [
+    "Macintosh 800K External Drive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Macintosh External Disk Drive (400K) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Macintosh Numeric Keypad",
+  "a": {
+   "name": "Macintosh Numeric Keypad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh Numeric Keypad (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Keyboard",
+  "a": {
+   "name": "Apple Keyboard",
+   "aliases": [
+    "Apple Keyboard with Numeric Keypad"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Keyboard with Numeric Keypad (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xserve",
+  "a": null,
+  "b": {
+   "name": "Xserve",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Xserve Cluster Node (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xserve RAID",
+  "a": null,
+  "b": {
+   "name": "Xserve RAID",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xserve RAID (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Modem 1200",
+  "a": null,
+  "b": {
+   "name": "Apple Modem 1200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Modem 1200, 1984 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Polishing Cloth",
+  "a": null,
+  "b": {
+   "name": "Polishing Cloth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polishing Cloth (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple HomeView",
+  "a": null,
+  "b": {
+   "name": "Apple HomeView",
+   "aliases": [
+    "HomeView"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple HomeView (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

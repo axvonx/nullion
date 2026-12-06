@@ -1,0 +1,44 @@
+{
+ "3d-modeling-software": [
+  {
+   "name": "Shade 3D",
+   "aliases": [
+    "Shade"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "form-Z",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SketchUp",
+   "aliases": [
+    "Google SketchUp",
+    "SketchUp Make",
+    "SketchUp Desktop"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "E-on Vue",
+   "aliases": [
+    "Vue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CityEngine",
+   "aliases": [
+    "Esri CityEngine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenFX",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

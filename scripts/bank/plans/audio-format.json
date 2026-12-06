@@ -1,0 +1,137 @@
+{
+ "listings": [
+  {
+   "repo": "libsndfile/libsndfile",
+   "path": "src",
+   "type": "file"
+  },
+  {
+   "repo": "FFmpeg/FFmpeg",
+   "path": "libavcodec",
+   "type": "file"
+  },
+  {
+   "repo": "FFmpeg/FFmpeg",
+   "path": "libavformat",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "codec",
+  "ADPCM",
+  "PCM"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/cpython",
+  "src/openjdk",
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "wiki": [
+  "Category:Audio codecs",
+  "Category:Audio file formats",
+  "Category:Free audio codecs",
+  "Category:Lossless audio codecs",
+  "Category:Containers"
+ ],
+ "wikilist": [
+  "Comparison of audio coding formats",
+  "Comparison of container formats"
+ ],
+ "repology": [
+  {
+   "repo": "freebsd",
+   "category": "audio"
+  },
+  {
+   "repo": "os4depot",
+   "category": "audio/tracker"
+  },
+  {
+   "repo": "solus",
+   "category": "multimedia.codecs"
+  },
+  {
+   "repo": "hackage",
+   "category": "Codec"
+  }
+ ],
+ "context": [
+  "audio",
+  "codec",
+  "sound",
+  "music"
+ ],
+ "covers": {
+  "lossy perceptual codecs": [
+   "FFmpeg/FFmpeg/libavcodec",
+   "Category:Audio codecs",
+   "Category:Free audio codecs",
+   "Comparison of audio coding formats",
+   "solus/multimedia.codecs",
+   "src/linux",
+   "kernel"
+  ],
+  "lossless codecs": [
+   "FFmpeg/FFmpeg/libavcodec",
+   "libsndfile/libsndfile/src",
+   "Category:Lossless audio codecs",
+   "Category:Free audio codecs",
+   "Comparison of audio coding formats",
+   "freebsd/audio"
+  ],
+  "uncompressed and PCM formats": [
+   "libsndfile/libsndfile/src",
+   "FFmpeg/FFmpeg/libavformat",
+   "Category:Audio file formats",
+   "src/cpython",
+   "src/openjdk",
+   "src/win32",
+   "src/windows-driver-docs",
+   "kernel"
+  ],
+  "containers": [
+   "FFmpeg/FFmpeg/libavformat",
+   "Category:Containers",
+   "Comparison of container formats",
+   "libsndfile/libsndfile/src",
+   "src/win32"
+  ],
+  "speech and telephony codecs": [
+   "FFmpeg/FFmpeg/libavcodec",
+   "Category:Audio codecs",
+   "Comparison of audio coding formats",
+   "src/linux",
+   "kernel",
+   "src/freebsd"
+  ],
+  "sequenced and tracker formats": [
+   "FFmpeg/FFmpeg/libavformat",
+   "libsndfile/libsndfile/src",
+   "os4depot/audio/tracker",
+   "freebsd/audio",
+   "Category:Audio file formats"
+  ],
+  "Bluetooth and wireless codecs": [
+   "Comparison of audio coding formats",
+   "Category:Audio codecs",
+   "src/linux",
+   "kernel",
+   "FFmpeg/FFmpeg/libavcodec"
+  ],
+  "playlist-free legacy and platform formats": [
+   "FFmpeg/FFmpeg/libavformat",
+   "FFmpeg/FFmpeg/libavcodec",
+   "libsndfile/libsndfile/src",
+   "Category:Audio codecs",
+   "Category:Audio file formats",
+   "src/openjdk",
+   "src/win32",
+   "src/windows-driver-docs",
+   "hackage/Codec"
+  ]
+ }
+}

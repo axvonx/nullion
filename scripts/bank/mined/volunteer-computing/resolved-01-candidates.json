@@ -1,0 +1,119 @@
+{
+ "volunteer-computing": [
+  {
+   "name": "Optima@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC-style donated CPU project"
+  },
+  {
+   "name": "Pi Segment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "pi digits project, unsure details"
+  },
+  {
+   "name": "Pirates@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC project"
+  },
+  {
+   "name": "QuChemPedIA@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC quantum chemistry project"
+  },
+  {
+   "name": "Ramanujan machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "volunteer compute, borderline project"
+  },
+  {
+   "name": "SAT@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC SAT solving project"
+  },
+  {
+   "name": "Second Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unclear project, listed only"
+  },
+  {
+   "name": "Sudoku@vtaiwan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC Sudoku project"
+  },
+  {
+   "name": "Surveill@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unclear if idle CPU donated"
+  },
+  {
+   "name": "Virtual Prairie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC project"
+  },
+  {
+   "name": "VTU@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC project"
+  },
+  {
+   "name": "WEP-M+2 Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC project"
+  },
+  {
+   "name": "EDGeS@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BOINC desktop grid project"
+  },
+  {
+   "name": "TANPAKU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "protein volunteer computing project"
+  },
+  {
+   "name": "Clean Energy Project",
+   "aliases": [],
+   "judge": "race",
+   "why": "World Community Grid project"
+  },
+  {
+   "name": "Discovering Dengue Drugs – Together",
+   "aliases": [],
+   "judge": "race",
+   "why": "World Community Grid project"
+  },
+  {
+   "name": "Storage@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "donates disk, not CPU"
+  },
+  {
+   "name": "vLHCathome",
+   "aliases": [
+    "vLHC@home"
+   ],
+   "judge": "heisenbug",
+   "why": "BOINC LHC VM project"
+  }
+ ]
+}

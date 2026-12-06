@@ -1,0 +1,258 @@
+{
+ "init": {
+  "score": 4.41,
+  "confidence": 0.46
+ },
+ "run": {
+  "score": 4.06,
+  "confidence": 0.29
+ },
+ "start": {
+  "score": 4.94,
+  "confidence": 0.41
+ },
+ "test": {
+  "score": 4.99,
+  "confidence": 0.57
+ },
+ "audit": {
+  "score": 3.55,
+  "confidence": 0.21
+ },
+ "bugs": {
+  "score": 1.6,
+  "confidence": 0.2
+ },
+ "ci": {
+  "score": 2.82,
+  "confidence": 0.41
+ },
+ "install": {
+  "score": 6.22,
+  "confidence": 0.76
+ },
+ "link": {
+  "score": 2.94,
+  "confidence": 0.41
+ },
+ "list": {
+  "score": 2.98,
+  "confidence": 0.37
+ },
+ "uninstall": {
+  "score": 4.52,
+  "confidence": 0.43
+ },
+ "update": {
+  "score": 4.55,
+  "confidence": 0.44
+ },
+ "version": {
+  "score": 2.64,
+  "confidence": 0.48
+ },
+ "cache": {
+  "score": 2.62,
+  "confidence": 0.44
+ },
+ "completion": {
+  "score": 1.51,
+  "confidence": 0.26
+ },
+ "config": {
+  "score": 2.68,
+  "confidence": 0.49
+ },
+ "docs": {
+  "score": 2.48,
+  "confidence": 0.2
+ },
+ "doctor": {
+  "score": 1.9,
+  "confidence": 0.44
+ },
+ "exec": {
+  "score": 2.3,
+  "confidence": 0.47
+ },
+ "fund": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "help": {
+  "score": 3.84,
+  "confidence": 0.18
+ },
+ "login": {
+  "score": 3.0,
+  "confidence": 0.34
+ },
+ "logout": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "outdated": {
+  "score": 2.86,
+  "confidence": 0.42
+ },
+ "ping": {
+  "score": 1.41,
+  "confidence": 0.32
+ },
+ "publish": {
+  "score": 4.15,
+  "confidence": 0.42
+ },
+ "repo": {
+  "score": 1.82,
+  "confidence": 0.4
+ },
+ "restart": {
+  "score": 2.36,
+  "confidence": 0.28
+ },
+ "search": {
+  "score": 3.42,
+  "confidence": 0.19
+ },
+ "set": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "stop": {
+  "score": 2.53,
+  "confidence": 0.38
+ },
+ "token": {
+  "score": 1.64,
+  "confidence": 0.36
+ },
+ "view": {
+  "score": 2.7,
+  "confidence": 0.48
+ },
+ "whoami": {
+  "score": 2.38,
+  "confidence": 0.52
+ },
+ "access": {
+  "score": 1.83,
+  "confidence": 0.48
+ },
+ "dedupe": {
+  "score": 1.48,
+  "confidence": 0.65
+ },
+ "deprecate": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "diff": {
+  "score": 1.61,
+  "confidence": 0.4
+ },
+ "dist-tag": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "edit": {
+  "score": 1.26,
+  "confidence": 0.52
+ },
+ "explain": {
+  "score": 1.73,
+  "confidence": 0.55
+ },
+ "explore": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "get": {
+  "score": 2.06,
+  "confidence": 0.24
+ },
+ "install-test": {
+  "score": 1.33,
+  "confidence": 0.55
+ },
+ "org": {
+  "score": 1.77,
+  "confidence": 0.5
+ },
+ "owner": {
+  "score": 1.59,
+  "confidence": 0.52
+ },
+ "pack": {
+  "score": 2.38,
+  "confidence": 0.26
+ },
+ "patch": {
+  "score": 2.45,
+  "confidence": 0.41
+ },
+ "pkg": {
+  "score": 1.91,
+  "confidence": 0.38
+ },
+ "prefix": {
+  "score": 1.38,
+  "confidence": 0.67
+ },
+ "profile": {
+  "score": 1.32,
+  "confidence": 0.58
+ },
+ "prune": {
+  "score": 2.04,
+  "confidence": 0.58
+ },
+ "query": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "rebuild": {
+  "score": 2.99,
+  "confidence": 0.37
+ },
+ "root": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "team": {
+  "score": 1.13,
+  "confidence": 0.65
+ },
+ "approve-scripts": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "deny-scripts": {
+  "score": 0.84,
+  "confidence": 0.61
+ },
+ "find-dupes": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "help-search": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "install-ci-test": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "install-scripts": {
+  "score": 0.96,
+  "confidence": 0.5
+ },
+ "sbom": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "undeprecate": {
+  "score": 0.41,
+  "confidence": 0.82
+ }
+}

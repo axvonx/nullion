@@ -1,0 +1,255 @@
+{
+ "electronic-component": [
+  {
+   "name": "bleeder resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "resistor role, not distinct part"
+  },
+  {
+   "name": "pull-up resistor",
+   "aliases": [
+    "pull-down resistor"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "resistor role, widely named"
+  },
+  {
+   "name": "photoflash capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real capacitor subtype"
+  },
+  {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "capacitor role, common name"
+  },
+  {
+   "name": "Tesla coil",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "resonant transformer, more device"
+  },
+  {
+   "name": "flyback diode",
+   "aliases": [
+    "freewheeling diode"
+   ],
+   "judge": "race",
+   "why": "named diode type"
+  },
+  {
+   "name": "SCR",
+   "aliases": [
+    "silicon controlled rectifier"
+   ],
+   "judge": "race",
+   "why": "listed thyristor abbreviation"
+  },
+  {
+   "name": "Williams tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CRT memory tube"
+  },
+  {
+   "name": "Audion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early triode vacuum tube"
+  },
+  {
+   "name": "quartz crystal",
+   "aliases": [
+    "crystal"
+   ],
+   "judge": "race",
+   "why": "listed electromechanical part"
+  },
+  {
+   "name": "synchro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "electromechanical rotary transducer"
+  },
+  {
+   "name": "resolver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "rotary position transformer"
+  },
+  {
+   "name": "thermophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure sound source"
+  },
+  {
+   "name": "rheostat",
+   "aliases": [],
+   "judge": "leak",
+   "why": "listed resistor variant"
+  },
+  {
+   "name": "photoreflector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "reflective optical sensor part"
+  },
+  {
+   "name": "neutristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, rarely sold"
+  },
+  {
+   "name": "oscillistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure semiconductor device"
+  },
+  {
+   "name": "string potentiometer",
+   "aliases": [
+    "string pot"
+   ],
+   "judge": "heisenbug",
+   "why": "potentiometer subtype sensor"
+  },
+  {
+   "name": "motorized potentiometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "potentiometer subtype"
+  },
+  {
+   "name": "trimmer capacitor",
+   "aliases": [],
+   "judge": "race",
+   "why": "variable capacitor subtype"
+  },
+  {
+   "name": "voltage transformer",
+   "aliases": [
+    "potential transformer"
+   ],
+   "judge": "race",
+   "why": "transformer subtype"
+  },
+  {
+   "name": "magnetic amplifier",
+   "aliases": [
+    "transductor"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "device; amplifier borderline"
+  },
+  {
+   "name": "Helmholtz coil",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "coil pair, more apparatus"
+  },
+  {
+   "name": "trigger transformer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "transformer subtype"
+  },
+  {
+   "name": "monoscope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "camera tube"
+  },
+  {
+   "name": "backward-wave oscillator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "microwave vacuum tube"
+  },
+  {
+   "name": "Barkhausen–Kurz tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "vacuum tube type"
+  },
+  {
+   "name": "Buchholz relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named relay type"
+  },
+  {
+   "name": "centrifugal switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "cam switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "touch switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "switch subtype"
+  },
+  {
+   "name": "key switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "switch subtype"
+  },
+  {
+   "name": "piezo switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "electric bell",
+   "aliases": [],
+   "judge": "race",
+   "why": "electromechanical sounder"
+  },
+  {
+   "name": "ambient light sensor",
+   "aliases": [],
+   "judge": "race",
+   "why": "sensor part"
+  },
+  {
+   "name": "stretch sensor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "sensor, part status unclear"
+  },
+  {
+   "name": "force-sensing capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "capacitive sensor part"
+  }
+ ]
+}

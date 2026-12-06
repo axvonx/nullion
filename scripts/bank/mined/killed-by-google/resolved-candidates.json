@@ -1,0 +1,113 @@
+{
+ "killed-by-google": [
+  {
+   "name": "Google Domains",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Shut down, migrated to Squarespace"
+  },
+  {
+   "name": "Google Mini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued search appliance line"
+  },
+  {
+   "name": "Project Ara",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Cancelled modular phone project"
+  },
+  {
+   "name": "Google Toolbar for Firefox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named in scope examples"
+  },
+  {
+   "name": "Google Earth Plugin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued per Wikipedia"
+  },
+  {
+   "name": "Google Pixel Pass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued per Wikipedia"
+  },
+  {
+   "name": "Blogger Web Comments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence lacks shutdown statement"
+  },
+  {
+   "name": "Dashboard Widgets for Mac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence lacks shutdown statement"
+  },
+  {
+   "name": "Google Deskbar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued, replaced by Desktop"
+  },
+  {
+   "name": "Google Duo",
+   "aliases": [
+    "Duo"
+   ],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Possibly rebrand into Meet"
+  },
+  {
+   "name": "Tango",
+   "aliases": [
+    "Project Tango",
+    "Tango (platform)"
+   ],
+   "judge": "race",
+   "why": "Discontinued AR platform"
+  },
+  {
+   "name": "Firebase Dynamic Links",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Developer service, not product"
+  },
+  {
+   "name": "Universal Analytics",
+   "aliases": [
+    "Google Universal Analytics"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Replaced by GA4, maybe version"
+  },
+  {
+   "name": "YouTube for Wii U",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Client app, not whole product"
+  },
+  {
+   "name": "Works with Nest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shut down smart home platform"
+  },
+  {
+   "name": "YouTube Leanback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discontinued web application"
+  }
+ ]
+}

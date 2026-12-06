@@ -1,0 +1,734 @@
+{
+ "smart-home": [
+  {
+   "name": "abode",
+   "aliases": [
+    "abode security"
+   ],
+   "judge": "race",
+   "evidence": "abode (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Amazon Alexa",
+   "aliases": [
+    "alexa",
+    "alexa_devices",
+    "Echo",
+    "Echo Dot"
+   ],
+   "judge": "off-by-one",
+   "evidence": "alexa (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "August",
+   "aliases": [
+    "august_ble",
+    "August Smart Lock"
+   ],
+   "judge": "leak",
+   "evidence": "august (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Blink",
+   "aliases": [
+    "Blink cameras"
+   ],
+   "judge": "npe",
+   "evidence": "blink (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Bond",
+   "aliases": [
+    "Bond Bridge"
+   ],
+   "judge": "race",
+   "evidence": "bond (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "BroadLink",
+   "aliases": [
+    "broadlink"
+   ],
+   "judge": "race",
+   "evidence": "broadlink (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Control4",
+   "aliases": [
+    "control4"
+   ],
+   "judge": "race",
+   "evidence": "control4 (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Crownstone",
+   "aliases": [
+    "crownstone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "crownstone (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "deCONZ",
+   "aliases": [
+    "deconz",
+    "Phoscon"
+   ],
+   "judge": "race",
+   "evidence": "deconz (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Leviton Decora Smart",
+   "aliases": [
+    "decora_wifi",
+    "Decora Wi-Fi"
+   ],
+   "judge": "race",
+   "evidence": "decora_wifi (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "devolo Home Control",
+   "aliases": [
+    "devolo_home_control",
+    "devolo"
+   ],
+   "judge": "race",
+   "evidence": "devolo_home_control (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "DoorBird",
+   "aliases": [
+    "doorbird"
+   ],
+   "judge": "race",
+   "evidence": "doorbird (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "ecobee",
+   "aliases": [
+    "ecobee"
+   ],
+   "judge": "npe",
+   "evidence": "ecobee (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Elk M1",
+   "aliases": [
+    "elkm1",
+    "ElkM1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "elkm1 (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [
+    "enocean"
+   ],
+   "judge": "race",
+   "evidence": "enocean (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "ESPHome",
+   "aliases": [
+    "esphome"
+   ],
+   "judge": "race",
+   "evidence": "esphome (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Eufy",
+   "aliases": [
+    "eufy",
+    "eufylife_ble",
+    "Eufy Security"
+   ],
+   "judge": "leak",
+   "evidence": "eufy (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Evohome",
+   "aliases": [
+    "evohome",
+    "Honeywell Evohome"
+   ],
+   "judge": "race",
+   "evidence": "evohome (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "EZVIZ",
+   "aliases": [
+    "ezviz"
+   ],
+   "judge": "race",
+   "evidence": "ezviz (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Fibaro",
+   "aliases": [
+    "fibaro"
+   ],
+   "judge": "race",
+   "evidence": "fibaro (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Flic",
+   "aliases": [
+    "flic",
+    "flic_button"
+   ],
+   "judge": "race",
+   "evidence": "flic (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Moen Flo",
+   "aliases": [
+    "flo"
+   ],
+   "judge": "race",
+   "evidence": "flo (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Freedompro",
+   "aliases": [
+    "freedompro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freedompro (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Garadget",
+   "aliases": [
+    "garadget"
+   ],
+   "judge": "heisenbug",
+   "evidence": "garadget (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Genius Hub",
+   "aliases": [
+    "geniushub",
+    "Geniushub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "geniushub (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Google Assistant",
+   "aliases": [
+    "google_assistant",
+    "google_assistant_sdk"
+   ],
+   "judge": "npe",
+   "evidence": "google_assistant (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Logitech Harmony",
+   "aliases": [
+    "harmony",
+    "Harmony Hub"
+   ],
+   "judge": "leak",
+   "evidence": "harmony (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Heatmiser",
+   "aliases": [
+    "heatmiser"
+   ],
+   "judge": "race",
+   "evidence": "heatmiser (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Hive",
+   "aliases": [
+    "Hive Active Heating",
+    "Hive Home"
+   ],
+   "judge": "leak",
+   "evidence": "hive (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "homeassistant",
+    "hassio",
+    "homeassistant_green",
+    "homeassistant_yellow",
+    "Home Assistant Green",
+    "Home Assistant Yellow"
+   ],
+   "judge": "npe",
+   "evidence": "hassio (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Apple HomeKit",
+   "aliases": [
+    "homekit",
+    "homekit_controller",
+    "HomeKit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "homekit (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Homematic",
+   "aliases": [
+    "homematic",
+    "homematicip_cloud",
+    "Homematic IP"
+   ],
+   "judge": "race",
+   "evidence": "homematic (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "homee",
+   "aliases": [
+    "Homee"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homee (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "HomeWizard",
+   "aliases": [
+    "homewizard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homewizard (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Honeywell Home",
+   "aliases": [
+    "honeywell",
+    "lyric",
+    "Lyric",
+    "Honeywell Lyric"
+   ],
+   "judge": "leak",
+   "evidence": "honeywell (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Philips Hue",
+   "aliases": [
+    "hue",
+    "hue_ble",
+    "emulated_hue",
+    "Hue Bridge"
+   ],
+   "judge": "off-by-one",
+   "evidence": "emulated_hue (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Hunter Douglas PowerView",
+   "aliases": [
+    "hunterdouglas_powerview",
+    "PowerView"
+   ],
+   "judge": "race",
+   "evidence": "hunterdouglas_powerview (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Hydrawise",
+   "aliases": [
+    "hydrawise"
+   ],
+   "judge": "race",
+   "evidence": "hydrawise (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "IFTTT",
+   "aliases": [
+    "ifttt"
+   ],
+   "judge": "npe",
+   "evidence": "ifttt (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "igloohome",
+   "aliases": [
+    "igloohome"
+   ],
+   "judge": "heisenbug",
+   "evidence": "igloohome (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "IHC",
+   "aliases": [
+    "ihc",
+    "IHC Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ihc (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "iNELS",
+   "aliases": [
+    "inels"
+   ],
+   "judge": "heisenbug",
+   "evidence": "inels (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [
+    "insteon"
+   ],
+   "judge": "race",
+   "evidence": "insteon (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Intesis",
+   "aliases": [
+    "intesishome",
+    "IntesisHome"
+   ],
+   "judge": "heisenbug",
+   "evidence": "intesis_modbus (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "ISY",
+   "aliases": [
+    "isy994",
+    "ISY994",
+    "Universal Devices ISY"
+   ],
+   "judge": "race",
+   "evidence": "isy994 (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "KNX",
+   "aliases": [
+    "knx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "knx (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Konnected",
+   "aliases": [
+    "konnected",
+    "konnected_esphome"
+   ],
+   "judge": "heisenbug",
+   "evidence": "konnected (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "LCN",
+   "aliases": [
+    "lcn",
+    "Local Control Network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lcn (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Legrand",
+   "aliases": [
+    "legrand"
+   ],
+   "judge": "race",
+   "evidence": "legrand (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "LIFX",
+   "aliases": [
+    "lifx",
+    "lifx_cloud"
+   ],
+   "judge": "leak",
+   "evidence": "lifx (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Lightwave RF",
+   "aliases": [
+    "lightwave",
+    "LightwaveRF"
+   ],
+   "judge": "race",
+   "evidence": "lightwave (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "LimitlessLED",
+   "aliases": [
+    "limitlessled"
+   ],
+   "judge": "heisenbug",
+   "evidence": "limitlessled (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "LiteJet",
+   "aliases": [
+    "litejet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "litejet (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Livisi",
+   "aliases": [
+    "livisi",
+    "Livisi Smart Home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "livisi (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Loqed",
+   "aliases": [
+    "loqed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "loqed (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Lutron",
+   "aliases": [
+    "lutron",
+    "lutron_caseta",
+    "Lutron Caseta",
+    "homeworks",
+    "HomeWorks"
+   ],
+   "judge": "leak",
+   "evidence": "homeworks (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Matter",
+   "aliases": [
+    "matter"
+   ],
+   "judge": "npe",
+   "evidence": "matter (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "MELCloud",
+   "aliases": [
+    "melcloud",
+    "melcloud_home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "melcloud (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "MySensors",
+   "aliases": [
+    "mysensors"
+   ],
+   "judge": "race",
+   "evidence": "mysensors (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "myStrom",
+   "aliases": [
+    "mystrom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mystrom (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "MyQ",
+   "aliases": [
+    "myq",
+    "Chamberlain MyQ"
+   ],
+   "judge": "leak",
+   "evidence": "myq (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Nanoleaf",
+   "aliases": [
+    "nanoleaf"
+   ],
+   "judge": "leak",
+   "evidence": "nanoleaf (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Nature Remo",
+   "aliases": [
+    "nature_remo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nature_remo (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Google Nest",
+   "aliases": [
+    "nest",
+    "Nest Thermostat",
+    "Nest Protect"
+   ],
+   "judge": "off-by-one",
+   "evidence": "nest (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Netatmo",
+   "aliases": [
+    "netatmo"
+   ],
+   "judge": "leak",
+   "evidence": "netatmo (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Nexia",
+   "aliases": [
+    "nexia",
+    "Trane Nexia"
+   ],
+   "judge": "race",
+   "evidence": "nexia (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Niko Home Control",
+   "aliases": [
+    "niko_home_control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "niko_home_control (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Nobo Hub",
+   "aliases": [
+    "nobo_hub",
+    "Nobo Hub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nobo_hub (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "NuHeat",
+   "aliases": [
+    "nuheat"
+   ],
+   "judge": "race",
+   "evidence": "nuheat (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Nuki",
+   "aliases": [
+    "nuki",
+    "Nuki Smart Lock"
+   ],
+   "judge": "race",
+   "evidence": "nuki (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "OpenGarage",
+   "aliases": [
+    "opengarage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "opengarage (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "BleBox",
+   "aliases": [
+    "blebox"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blebox (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Bosch Smart Home",
+   "aliases": [
+    "bosch_shc",
+    "Bosch SHC"
+   ],
+   "judge": "race",
+   "evidence": "bosch_shc (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "BTicino",
+   "aliases": [
+    "bticino",
+    "Legrand BTicino"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bticino (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Brunt",
+   "aliases": [
+    "brunt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "brunt (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Canary",
+   "aliases": [
+    "canary",
+    "Canary camera"
+   ],
+   "judge": "leak",
+   "evidence": "canary (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Chacon DIO",
+   "aliases": [
+    "chacon_dio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "chacon_dio (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Cync",
+   "aliases": [
+    "cync",
+    "GE Cync"
+   ],
+   "judge": "leak",
+   "evidence": "cync (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Comelit",
+   "aliases": [
+    "comelit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "comelit (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Dynalite",
+   "aliases": [
+    "dynalite",
+    "Philips Dynalite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dynalite (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "Egardia",
+   "aliases": [
+    "egardia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "egardia (home-assistant/core/homeassistant/components (dir names))"
+  },
+  {
+   "name": "IFTTT Webhooks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "TP-Link Kasa",
+   "aliases": [
+    "emulated_kasa",
+    "Kasa"
+   ],
+   "judge": "leak",
+   "evidence": "emulated_kasa (home-assistant/core/homeassistant/components (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "Insteon",
+  "KNX",
+  "ESPHome"
+ ],
+ "bitflip_candidates": [
+  "Crownstone",
+  "LiteJet",
+  "LimitlessLED"
+ ]
+}

@@ -1,0 +1,258 @@
+[
+ {
+  "name": "Process Explorer",
+  "aliases": [
+   "procexp",
+   "proc exp",
+   "process explorer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Process Monitor",
+  "aliases": [
+   "procmon",
+   "proc mon",
+   "process monitor"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ProcDump",
+  "aliases": [
+   "proc dump",
+   "procdump"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Handle",
+  "aliases": [
+   "handle.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ListDLLs",
+  "aliases": [
+   "list dlls",
+   "listdll",
+   "listdlls.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VMMap",
+  "aliases": [
+   "vm map",
+   "vmmap.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PsKill",
+  "aliases": [
+   "ps kill",
+   "pskill.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sigcheck",
+  "aliases": [
+   "sig check",
+   "sigcheck.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SDelete",
+  "aliases": [
+   "secure delete",
+   "s delete",
+   "sdelete.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Streams",
+  "aliases": [
+   "streams.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sysmon",
+  "aliases": [
+   "system monitor",
+   "sysmon.exe"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Autoruns",
+  "aliases": [
+   "auto runs",
+   "autorunsc",
+   "autoruns.exe"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AccessChk",
+  "aliases": [
+   "access chk",
+   "access check",
+   "accesschk.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SDelete",
+  "aliases": [
+   "secure delete"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sigcheck",
+  "aliases": [
+   "sig check"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TCPView",
+  "aliases": [
+   "tcp view",
+   "tcpview.exe",
+   "tcpvcon"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PsPing",
+  "aliases": [
+   "ps ping",
+   "psping.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Process Monitor",
+  "aliases": [
+   "procmon"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WinObj",
+  "aliases": [
+   "win obj",
+   "winobj.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BgInfo",
+  "aliases": [
+   "bg info",
+   "background info",
+   "bginfo.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RAMMap",
+  "aliases": [
+   "ram map",
+   "rammap.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Winobj",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Process Explorer",
+  "aliases": [
+   "procexp"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Handle",
+  "aliases": [
+   "handle.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PsExec",
+  "aliases": [
+   "ps exec",
+   "psexec.exe",
+   "psexec64"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PsTools",
+  "aliases": [
+   "ps tools",
+   "pstools"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PsKill",
+  "aliases": [
+   "ps kill"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PsPing",
+  "aliases": [
+   "ps ping"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ZoomIt",
+  "aliases": [
+   "zoom it",
+   "zoomit.exe"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BgInfo",
+  "aliases": [
+   "bg info",
+   "background info"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RAMMap",
+  "aliases": [
+   "ram map"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Winobj",
+  "aliases": [
+   "win obj"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zoomit",
+  "aliases": [],
+  "tier": "off-by-one"
+ }
+]

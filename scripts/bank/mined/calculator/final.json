@@ -1,0 +1,1922 @@
+{
+ "calculator": [
+  {
+   "name": "TI-74",
+   "aliases": [
+    "TI-74 BASICALC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI-80",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TI-81",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-82",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-83",
+   "aliases": [
+    "TI-83 Plus",
+    "TI-83 series",
+    "TI-83 Plus Silver Edition"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TI-84 Plus",
+   "aliases": [
+    "TI-84",
+    "TI-84 Plus series",
+    "TI-84 Plus Silver Edition",
+    "TI-84 Plus C Silver Edition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TI-84 Plus CE",
+   "aliases": [
+    "TI-84 Plus CE series",
+    "TI-84 Plus CE Python"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TI-83 Premium CE",
+   "aliases": [
+    "TI-83 Premium CE Edition Python"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI-85",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-86",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-89",
+   "aliases": [
+    "TI-89 series",
+    "TI-89 Titanium"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-92",
+   "aliases": [
+    "TI-92 II",
+    "TI-92 Plus",
+    "TI-92 series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Voyage 200",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TI-Nspire",
+   "aliases": [
+    "TI-Nspire series",
+    "TI-Nspire CAS",
+    "TI-Nspire CX",
+    "TI-Nspire CX CAS",
+    "TI-Nspire CX II",
+    "TI-Nspire CX II CAS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-73",
+   "aliases": [
+    "TI-73 series",
+    "TI-73 Explorer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI-55",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TI-57",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TI-59",
+   "aliases": [
+    "TI-58",
+    "TI-59 / TI-58"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI-68",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI-95",
+   "aliases": [
+    "TI-95 Procalc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP 10s",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 20b",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 30b",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 33s",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 35s",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP 38G",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 39G",
+   "aliases": [
+    "HP 39/40 series",
+    "HP 40G"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-48",
+   "aliases": [
+    "HP 48 series",
+    "HP 48G",
+    "HP-48GX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-50g",
+   "aliases": [
+    "HP 49/50 series",
+    "HP-49g"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HP 9g",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Prime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP Voyager",
+   "aliases": [
+    "HP Voyager series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hewlett-Packard 9100A",
+   "aliases": [
+    "HP 9100A",
+    "HP-9100"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP 9800 series",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-01",
+   "aliases": [
+    "HP-01 calculator watch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-10B",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-17B",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-18C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-19B",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-19C",
+   "aliases": [
+    "HP-29C",
+    "HP-19C/-29C"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-20S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-21",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-22",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-22S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-25",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-27",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-27S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-28",
+   "aliases": [
+    "HP-28 series",
+    "HP-28C",
+    "HP-28S"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-32S",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-34C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-35",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HP-41C",
+   "aliases": [
+    "HP-41"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-42S",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-45",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-55",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-65",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-67",
+   "aliases": [
+    "HP-67/97",
+    "HP-97"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-12C",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HP-15C",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-16C",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Casio 14 series",
+   "aliases": [
+    "Casio 14-A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio 301",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio fx-9850G",
+   "aliases": [
+    "Casio 9850 series",
+    "cfx9850",
+    "Casio fx-9850"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Casio fx-9860G",
+   "aliases": [
+    "Casio 9860 series",
+    "Casio fx-9860"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Casio AL-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio AL-10",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio Algebra FX",
+   "aliases": [
+    "Casio Algebra FX Series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Casio ClassPad",
+   "aliases": [
+    "Casio ClassPad 300",
+    "ClassPad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Casio FX-502P",
+   "aliases": [
+    "Casio FX-502P series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio FX-602P",
+   "aliases": [
+    "Casio FX-602P series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio FX-603P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio FX-702P",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Casio FX-850P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio Film Card calculators",
+   "aliases": [
+    "Casio Film Card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio HS-4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio fx-3650P",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Casio fx-39",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio fx-3900Pv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio fx-7000G",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Casio fx-82",
+   "aliases": [
+    "Casio fx-82 Solar",
+    "Casio fx-82 series"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Casio Prizm",
+   "aliases": [
+    "Casio fx-CG10",
+    "Casio fx-CG20"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp PC-1211",
+   "aliases": [
+    "PC-1211"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp PC-1251",
+   "aliases": [
+    "pc1251"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1350",
+   "aliases": [
+    "pc1350"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1401",
+   "aliases": [
+    "pc1401"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1403",
+   "aliases": [
+    "pc1403"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1500",
+   "aliases": [
+    "pc1500"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp PC-1600",
+   "aliases": [
+    "PC-1600"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-E220",
+   "aliases": [
+    "pce220"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-E500S",
+   "aliases": [
+    "PC-E500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp EL-5120",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NumWorks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elektronika B3-21",
+   "aliases": [
+    "B3-21"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektronika B3-34",
+   "aliases": [
+    "B3-34"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Elektronika MK-52",
+   "aliases": [
+    "MK-52"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektronika MK-61",
+   "aliases": [
+    "MK-61"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monroe Epic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Programma 101",
+   "aliases": [
+    "Olivetti Programma 101",
+    "P101"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "A. W. Faber Model 366",
+   "aliases": [
+    "Faber Model 366"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arithmaurel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arithmometer",
+   "aliases": [
+    "Thomas Arithmometer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brunsviga",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Comptometer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Curta",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bygrave slide rule",
+   "aliases": [
+    "Bygrave"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coggeshall slide rule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E6-B flight computer",
+   "aliases": [
+    "E6-B"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fuller calculator",
+   "aliases": [
+    "Fuller cylindrical slide rule"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genaille–Lucas rulers",
+   "aliases": [
+    "Genaille-Lucas rulers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mercedes-Euklid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Napier's bones",
+   "aliases": [
+    "Napier's rods"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Odhner Arithmometer",
+   "aliases": [
+    "Odhner"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Otis King",
+   "aliases": [
+    "Otis King calculator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rectangulus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stepped reckoner",
+   "aliases": [
+    "Leibniz stepped reckoner"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI-84 Evo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP 30 series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Casio V.P.A.M. calculators",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Organum Mathematicum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pascaline",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Millionaire",
+   "aliases": [
+    "The Millionaire (calculator)",
+    "Millionaire",
+    "Millionaire calculator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Specula Melitensis Encyclica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP CalcPad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Olivetti Divisumma",
+   "aliases": [
+    "Divisumma"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Marchant",
+   "aliases": [
+    "Marchant Calculating Machine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Friden",
+   "aliases": [
+    "Friden calculator"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "TI-74",
+    "b": "TI-84 Plus",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-80",
+    "b": "TI-84 Plus",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-81",
+    "b": "TI-84 Plus",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-82",
+    "b": "TI-84 Plus",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-83",
+    "b": "TI-84 Plus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TI-83",
+    "b": "TI-84 Plus CE",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-83",
+    "b": "TI-83 Premium CE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TI-83",
+    "b": "TI-Nspire",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-84 Plus",
+    "b": "TI-84 Plus CE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TI-84 Plus",
+    "b": "TI-85",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-84 Plus",
+    "b": "TI-86",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-84 Plus",
+    "b": "TI-89",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-84 Plus",
+    "b": "TI-92",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-84 Plus",
+    "b": "TI-59",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-84 Plus",
+    "b": "TI-68",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-84 Plus",
+    "b": "TI-84 Evo",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TI-89",
+    "b": "TI-Nspire",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-92",
+    "b": "TI-Nspire",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TI-Nspire",
+    "b": "TI-73",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 10s",
+    "b": "HP-10B",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 10s",
+    "b": "HP-20S",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HP 20b",
+    "b": "HP-10B",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 20b",
+    "b": "HP-20S",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 30b",
+    "b": "HP-10B",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 33s",
+    "b": "HP-32S",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 35s",
+    "b": "HP-32S",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 35s",
+    "b": "HP-35",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HP 38G",
+    "b": "HP-48",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 39G",
+    "b": "HP-48",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 39G",
+    "b": "HP-50g",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 39G",
+    "b": "HP 9800 series",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 39G",
+    "b": "HP 30 series",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-48",
+    "b": "HP-50g",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-48",
+    "b": "HP Voyager",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-48",
+    "b": "HP 9800 series",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-48",
+    "b": "HP-41C",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-48",
+    "b": "HP 30 series",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-50g",
+    "b": "HP 9g",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-50g",
+    "b": "HP 9800 series",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-50g",
+    "b": "HP 30 series",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 9g",
+    "b": "HP-67",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP Voyager",
+    "b": "HP 9800 series",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HP Voyager",
+    "b": "HP-28",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP Voyager",
+    "b": "HP 30 series",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP 9800 series",
+    "b": "HP-28",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-01",
+    "b": "HP-41C",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-18C",
+    "b": "HP-28",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-19B",
+    "b": "HP-19C",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HP-19C",
+    "b": "HP-28",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-20S",
+    "b": "HP-28",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-21",
+    "b": "HP-41C",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-22",
+    "b": "HP-22S",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HP-22S",
+    "b": "HP-28",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-27",
+    "b": "HP-27S",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HP-27S",
+    "b": "HP-28",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-28",
+    "b": "HP-32S",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-28",
+    "b": "HP-42S",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-28",
+    "b": "HP-12C",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-28",
+    "b": "HP 30 series",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP-41C",
+    "b": "HP-45",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio 14 series",
+    "b": "Casio 301",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio 14 series",
+    "b": "Casio fx-9850G",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio 14 series",
+    "b": "Casio fx-9860G",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio 14 series",
+    "b": "Casio AL-1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio 14 series",
+    "b": "Casio HS-4",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio 14 series",
+    "b": "Casio fx-82",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio 301",
+    "b": "Casio AL-1",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio Algebra FX",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio FX-502P",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio FX-602P",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio FX-603P",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio FX-702P",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio FX-850P",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio fx-3650P",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio fx-39",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio fx-3900Pv",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio fx-82",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9850G",
+    "b": "Casio Prizm",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio Algebra FX",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio FX-502P",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio FX-602P",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio FX-603P",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio FX-702P",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio FX-850P",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio fx-3650P",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio fx-39",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio fx-3900Pv",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio fx-82",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-9860G",
+    "b": "Casio Prizm",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio FX-502P",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio FX-602P",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio FX-603P",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio FX-702P",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio FX-850P",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio fx-3650P",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio fx-39",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio fx-3900Pv",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio fx-7000G",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio fx-82",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Algebra FX",
+    "b": "Casio Prizm",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-502P",
+    "b": "Casio fx-39",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-502P",
+    "b": "Casio fx-3900Pv",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-502P",
+    "b": "Casio fx-7000G",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-502P",
+    "b": "Casio fx-82",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-502P",
+    "b": "Casio Prizm",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-602P",
+    "b": "Casio fx-39",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-602P",
+    "b": "Casio fx-3900Pv",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-602P",
+    "b": "Casio fx-7000G",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-602P",
+    "b": "Casio fx-82",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-602P",
+    "b": "Casio Prizm",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-603P",
+    "b": "Casio fx-39",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-603P",
+    "b": "Casio fx-3900Pv",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-603P",
+    "b": "Casio fx-7000G",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-603P",
+    "b": "Casio fx-82",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-603P",
+    "b": "Casio Prizm",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-702P",
+    "b": "Casio fx-39",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-702P",
+    "b": "Casio fx-3900Pv",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-702P",
+    "b": "Casio fx-7000G",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-702P",
+    "b": "Casio fx-82",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-702P",
+    "b": "Casio Prizm",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-850P",
+    "b": "Casio fx-39",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-850P",
+    "b": "Casio fx-3900Pv",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-850P",
+    "b": "Casio fx-7000G",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-850P",
+    "b": "Casio fx-82",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio FX-850P",
+    "b": "Casio Prizm",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Film Card calculators",
+    "b": "Casio V.P.A.M. calculators",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-3650P",
+    "b": "Casio fx-39",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Casio fx-3650P",
+    "b": "Casio fx-3900Pv",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-3650P",
+    "b": "Casio fx-7000G",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-3650P",
+    "b": "Casio fx-82",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-3650P",
+    "b": "Casio Prizm",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-39",
+    "b": "Casio fx-3900Pv",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Casio fx-39",
+    "b": "Casio fx-7000G",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-39",
+    "b": "Casio Prizm",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-3900Pv",
+    "b": "Casio fx-7000G",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-3900Pv",
+    "b": "Casio fx-82",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-3900Pv",
+    "b": "Casio Prizm",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-7000G",
+    "b": "Casio fx-82",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-7000G",
+    "b": "Casio Prizm",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio fx-82",
+    "b": "Casio Prizm",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1211",
+    "b": "Sharp PC-E220",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1211",
+    "b": "Sharp PC-E500S",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1251",
+    "b": "Sharp PC-E220",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1251",
+    "b": "Sharp PC-E500S",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1350",
+    "b": "Sharp PC-E220",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1350",
+    "b": "Sharp PC-E500S",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1401",
+    "b": "Sharp PC-E220",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1401",
+    "b": "Sharp PC-E500S",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1403",
+    "b": "Sharp PC-E220",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1403",
+    "b": "Sharp PC-E500S",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1500",
+    "b": "Sharp PC-E220",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1500",
+    "b": "Sharp PC-E500S",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1600",
+    "b": "Sharp PC-E220",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-1600",
+    "b": "Sharp PC-E500S",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sharp PC-E220",
+    "b": "Sharp PC-E500S",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elektronika B3-21",
+    "b": "Elektronika MK-52",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elektronika B3-21",
+    "b": "Elektronika MK-61",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arithmometer",
+    "b": "Odhner Arithmometer",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bygrave slide rule",
+    "b": "Coggeshall slide rule",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fuller calculator",
+    "b": "Friden",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "calculator": [
+   "calculator",
+   "slide rule"
+  ]
+ }
+}

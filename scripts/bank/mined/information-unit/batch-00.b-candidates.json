@@ -1,0 +1,329 @@
+{
+ "information-unit": [
+  {
+   "name": "bit",
+   "aliases": [
+    "binary digit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "1-bit computing (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "byte",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Byte (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "kilobyte",
+   "aliases": [
+    "kilo"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Kilobyte (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "megabyte",
+   "aliases": [
+    "mega"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Megabyte (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "gigabyte",
+   "aliases": [
+    "giga"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Gigabyte (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "terabyte",
+   "aliases": [
+    "tera"
+   ],
+   "judge": "npe",
+   "evidence": "tera (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "petabyte",
+   "aliases": [
+    "peta"
+   ],
+   "judge": "leak",
+   "evidence": "peta (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "exabyte",
+   "aliases": [
+    "exa"
+   ],
+   "judge": "race",
+   "evidence": "exa (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "zettabyte",
+   "aliases": [
+    "zetta"
+   ],
+   "judge": "race",
+   "evidence": "zetta (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "yottabyte",
+   "aliases": [
+    "yotta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "yotta (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "ronnabyte",
+   "aliases": [
+    "ronna"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ronna (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "quettabyte",
+   "aliases": [
+    "quetta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "quetta (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "kibibyte",
+   "aliases": [
+    "kibi",
+    "KiB"
+   ],
+   "judge": "npe",
+   "evidence": "kibi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "mebibyte",
+   "aliases": [
+    "mebi",
+    "MiB"
+   ],
+   "judge": "npe",
+   "evidence": "mebi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "gibibyte",
+   "aliases": [
+    "gibi",
+    "GiB"
+   ],
+   "judge": "leak",
+   "evidence": "gibi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "tebibyte",
+   "aliases": [
+    "tebi",
+    "TiB"
+   ],
+   "judge": "race",
+   "evidence": "tebi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "pebibyte",
+   "aliases": [
+    "pebi",
+    "PiB"
+   ],
+   "judge": "race",
+   "evidence": "pebi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "exbibyte",
+   "aliases": [
+    "exbi",
+    "EiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exbi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "zebibyte",
+   "aliases": [
+    "zebi",
+    "ZiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "zebi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "yobibyte",
+   "aliases": [
+    "yobi",
+    "YiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "yobi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "robibyte",
+   "aliases": [
+    "robi",
+    "RiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "robi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "quebibyte",
+   "aliases": [
+    "quebi",
+    "QiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "quebi (Wikipedia page: Binary prefix (list entries))"
+  },
+  {
+   "name": "kilobit",
+   "aliases": [
+    "kbit"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "megabit",
+   "aliases": [
+    "mbit"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "exabit",
+   "aliases": [
+    "ebit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "50,000,000,000,000,000,000 bits (50 exabit) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "nibble",
+   "aliases": [
+    "nybble",
+    "nyble"
+   ],
+   "judge": "npe",
+   "evidence": "Nibble (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "octet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Octet (computing) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "word",
+   "aliases": [
+    "machine word"
+   ],
+   "judge": "npe",
+   "evidence": "Word (computer architecture) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "dword",
+   "aliases": [
+    "double word"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "qword",
+   "aliases": [
+    "quad word",
+    "quadword"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "hextet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hextet (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "tribit",
+   "aliases": [
+    "triad"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3 bits – a triad(e), (a.k.a. tribit) the size of an octal digit (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "trit",
+   "aliases": [
+    "trinary digit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1.5849625 bits (log2 3) – approximate size of a trit (a base-3 digit) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "shannon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shannon (unit) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "nat",
+   "aliases": [
+    "nit",
+    "nepit"
+   ],
+   "judge": "race",
+   "evidence": "Nat (unit) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "hartley",
+   "aliases": [
+    "dit",
+    "ban"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hartley (unit) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "qubit",
+   "aliases": [
+    "qbit",
+    "quantum bit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Qubit (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "qutrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qutrit (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "qudit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qudit (Wikipedia Category:Units of information (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "nibble",
+  "petabyte",
+  "shannon"
+ ],
+ "bitflip_candidates": [
+  "hartley",
+  "qutrit",
+  "quettabyte"
+ ]
+}

@@ -1,0 +1,620 @@
+[
+ {
+  "name": "Wi-Fi",
+  "aliases": [
+   "WiFi",
+   "Wi Fi",
+   "802.11",
+   "IEEE 802.11",
+   "wireless LAN",
+   "WLAN",
+   "wireless internet"
+  ],
+  "sub_kind": "wireless LAN",
+  "depth": "common"
+ },
+ {
+  "name": "Wi-Fi Direct",
+  "aliases": [
+   "WiFi Direct",
+   "Wi Fi Direct",
+   "Wi-Fi P2P"
+  ],
+  "sub_kind": "wireless LAN",
+  "depth": "common"
+ },
+ {
+  "name": "WiGig",
+  "aliases": [
+   "802.11ad",
+   "802.11ay",
+   "Wireless Gigabit"
+  ],
+  "sub_kind": "wireless LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "HiperLAN",
+  "aliases": [
+   "HiperLAN2",
+   "HiperLAN/2",
+   "HIPERLAN"
+  ],
+  "sub_kind": "wireless LAN",
+  "depth": "mid"
+ },
+ {
+  "name": "HomeRF",
+  "aliases": [
+   "Home RF",
+   "SWAP"
+  ],
+  "sub_kind": "wireless LAN",
+  "depth": "deep"
+ },
+ {
+  "name": "Bluetooth",
+  "aliases": [
+   "Blue tooth",
+   "IEEE 802.15.1",
+   "Bluetooth Classic"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "common"
+ },
+ {
+  "name": "Zigbee",
+  "aliases": [
+   "ZigBee",
+   "802.15.4",
+   "IEEE 802.15.4"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "common"
+ },
+ {
+  "name": "Z-Wave",
+  "aliases": [
+   "ZWave",
+   "Z Wave"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "common"
+ },
+ {
+  "name": "Bluetooth Low Energy",
+  "aliases": [
+   "BLE",
+   "Bluetooth LE",
+   "Bluetooth Smart",
+   "Bluetooth 4.0 LE"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "common"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "Thread protocol",
+   "Thread network",
+   "Thread Group"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "common"
+ },
+ {
+  "name": "UWB",
+  "aliases": [
+   "Ultra-wideband",
+   "Ultra wideband",
+   "ultrawideband"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "common"
+ },
+ {
+  "name": "ANT+",
+  "aliases": [
+   "ANT",
+   "ANT Plus",
+   "ANT protocol"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "common"
+ },
+ {
+  "name": "Wireless USB",
+  "aliases": [
+   "WUSB",
+   "Certified Wireless USB"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "mid"
+ },
+ {
+  "name": "6LoWPAN",
+  "aliases": [
+   "IPv6 over Low-Power Wireless Personal Area Networks",
+   "6lowpan"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "mid"
+ },
+ {
+  "name": "Insteon",
+  "aliases": [
+   "INSTEON"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "mid"
+ },
+ {
+  "name": "Wibree",
+  "aliases": [
+   "Nokia Wibree"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "deep"
+ },
+ {
+  "name": "MiWi",
+  "aliases": [
+   "Microchip MiWi"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "deep"
+ },
+ {
+  "name": "IEEE 802.15.6",
+  "aliases": [
+   "802.15.6",
+   "Wireless body area network",
+   "WBAN"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "deep"
+ },
+ {
+  "name": "RF4CE",
+  "aliases": [
+   "Zigbee RF4CE",
+   "Radio Frequency for Consumer Electronics"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "deep"
+ },
+ {
+  "name": "ISA100.11a",
+  "aliases": [
+   "ISA100",
+   "ISA 100.11a",
+   "ISA100 Wireless"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "deep"
+ },
+ {
+  "name": "ONE-NET",
+  "aliases": [
+   "OneNet",
+   "ONE NET"
+  ],
+  "sub_kind": "personal-area and short-range radio",
+  "depth": "deep"
+ },
+ {
+  "name": "NFC",
+  "aliases": [
+   "Near-field communication",
+   "Near field communication",
+   "near field"
+  ],
+  "sub_kind": "proximity and tagging",
+  "depth": "common"
+ },
+ {
+  "name": "RFID",
+  "aliases": [
+   "Radio-frequency identification",
+   "Radio frequency identification",
+   "RF ID"
+  ],
+  "sub_kind": "proximity and tagging",
+  "depth": "common"
+ },
+ {
+  "name": "FeliCa",
+  "aliases": [
+   "Felica",
+   "Sony FeliCa"
+  ],
+  "sub_kind": "proximity and tagging",
+  "depth": "mid"
+ },
+ {
+  "name": "EPC Gen2",
+  "aliases": [
+   "EPC Class 1 Gen 2",
+   "EPCglobal Gen2",
+   "UHF Gen2",
+   "ISO 18000-63"
+  ],
+  "sub_kind": "proximity and tagging",
+  "depth": "mid"
+ },
+ {
+  "name": "ISO 14443",
+  "aliases": [
+   "ISO/IEC 14443",
+   "Proximity card standard"
+  ],
+  "sub_kind": "proximity and tagging",
+  "depth": "mid"
+ },
+ {
+  "name": "TransferJet",
+  "aliases": [
+   "Transfer Jet"
+  ],
+  "sub_kind": "proximity and tagging",
+  "depth": "mid"
+ },
+ {
+  "name": "ISO 15693",
+  "aliases": [
+   "ISO/IEC 15693",
+   "Vicinity card standard"
+  ],
+  "sub_kind": "proximity and tagging",
+  "depth": "deep"
+ },
+ {
+  "name": "ISO 18000",
+  "aliases": [
+   "ISO/IEC 18000",
+   "ISO 18000 RFID"
+  ],
+  "sub_kind": "proximity and tagging",
+  "depth": "deep"
+ },
+ {
+  "name": "LoRa",
+  "aliases": [
+   "Long Range",
+   "LoRa modulation",
+   "Semtech LoRa"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "common"
+ },
+ {
+  "name": "LoRaWAN",
+  "aliases": [
+   "Lora WAN",
+   "LoRa WAN"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "common"
+ },
+ {
+  "name": "Sigfox",
+  "aliases": [
+   "SigFox",
+   "Sig Fox"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "common"
+ },
+ {
+  "name": "Wi-SUN",
+  "aliases": [
+   "Wi SUN",
+   "WiSUN",
+   "Wireless Smart Utility Network"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "mid"
+ },
+ {
+  "name": "Weightless",
+  "aliases": [
+   "Weightless-N",
+   "Weightless-P",
+   "Weightless SIG"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "mid"
+ },
+ {
+  "name": "DASH7",
+  "aliases": [
+   "Dash7",
+   "DASH7 Alliance Protocol",
+   "D7A"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "mid"
+ },
+ {
+  "name": "Ingenu RPMA",
+  "aliases": [
+   "RPMA",
+   "Random Phase Multiple Access",
+   "Ingenu"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "deep"
+ },
+ {
+  "name": "Telensa",
+  "aliases": [
+   "Telensa PLANet"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "deep"
+ },
+ {
+  "name": "NB-Fi",
+  "aliases": [
+   "NB Fi",
+   "Narrowband Fidelity",
+   "WAVIoT NB-Fi"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "deep"
+ },
+ {
+  "name": "mioty",
+  "aliases": [
+   "Mioty",
+   "TS-UNB",
+   "Telegram Splitting Multiple Access"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "deep"
+ },
+ {
+  "name": "Symphony Link",
+  "aliases": [
+   "Link Labs Symphony Link"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "deep"
+ },
+ {
+  "name": "IQRF",
+  "aliases": [
+   "IQRF wireless"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "deep"
+ },
+ {
+  "name": "Wireless M-Bus",
+  "aliases": [
+   "wM-Bus",
+   "Wireless Meter-Bus",
+   "EN 13757-4"
+  ],
+  "sub_kind": "low-power wide-area",
+  "depth": "deep"
+ },
+ {
+  "name": "IrDA",
+  "aliases": [
+   "Infrared Data Association",
+   "Infrared",
+   "IR",
+   "infra red",
+   "infrared port"
+  ],
+  "sub_kind": "optical and infrared",
+  "depth": "common"
+ },
+ {
+  "name": "Li-Fi",
+  "aliases": [
+   "LiFi",
+   "Li Fi",
+   "Light Fidelity"
+  ],
+  "sub_kind": "optical and infrared",
+  "depth": "common"
+ },
+ {
+  "name": "Free-space optical communication",
+  "aliases": [
+   "FSO",
+   "free space optics",
+   "optical wireless communication",
+   "Free-space optics"
+  ],
+  "sub_kind": "optical and infrared",
+  "depth": "mid"
+ },
+ {
+  "name": "Visible light communication",
+  "aliases": [
+   "VLC",
+   "IEEE 802.15.7",
+   "802.15.7"
+  ],
+  "sub_kind": "optical and infrared",
+  "depth": "mid"
+ },
+ {
+  "name": "Optical camera communication",
+  "aliases": [
+   "OCC",
+   "Camera communication"
+  ],
+  "sub_kind": "optical and infrared",
+  "depth": "deep"
+ },
+ {
+  "name": "Qi",
+  "aliases": [
+   "Qi wireless charging",
+   "Qi charging",
+   "wireless charging",
+   "inductive charging",
+   "Qi2"
+  ],
+  "sub_kind": "wireless power",
+  "depth": "common"
+ },
+ {
+  "name": "AirFuel",
+  "aliases": [
+   "AirFuel Alliance",
+   "AirFuel Resonant",
+   "AirFuel Inductive"
+  ],
+  "sub_kind": "wireless power",
+  "depth": "mid"
+ },
+ {
+  "name": "Rezence",
+  "aliases": [
+   "A4WP",
+   "Alliance for Wireless Power"
+  ],
+  "sub_kind": "wireless power",
+  "depth": "mid"
+ },
+ {
+  "name": "PMA",
+  "aliases": [
+   "Power Matters Alliance",
+   "Powermat",
+   "PMA wireless charging"
+  ],
+  "sub_kind": "wireless power",
+  "depth": "deep"
+ },
+ {
+  "name": "Ki Cordless Kitchen",
+  "aliases": [
+   "Ki standard",
+   "Ki wireless power",
+   "Cordless Kitchen"
+  ],
+  "sub_kind": "wireless power",
+  "depth": "deep"
+ },
+ {
+  "name": "WiMAX",
+  "aliases": [
+   "Wi-MAX",
+   "802.16",
+   "IEEE 802.16",
+   "Worldwide Interoperability for Microwave Access"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "common"
+ },
+ {
+  "name": "DECT",
+  "aliases": [
+   "Digital Enhanced Cordless Telecommunications",
+   "DECT phone",
+   "cordless phone"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "common"
+ },
+ {
+  "name": "Wireless HART",
+  "aliases": [
+   "WirelessHART",
+   "Wireless HART protocol",
+   "IEC 62591"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "mid"
+ },
+ {
+  "name": "EnOcean",
+  "aliases": [
+   "Enocean",
+   "EnOcean Alliance",
+   "ISO/IEC 14543-3-10"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "mid"
+ },
+ {
+  "name": "Microwave point-to-point link",
+  "aliases": [
+   "microwave link",
+   "point-to-point microwave",
+   "microwave relay",
+   "microwave backhaul"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "mid"
+ },
+ {
+  "name": "WirelessHD",
+  "aliases": [
+   "Wireless HD",
+   "UltraGig"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "mid"
+ },
+ {
+  "name": "WHDI",
+  "aliases": [
+   "Wireless Home Digital Interface"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "deep"
+ },
+ {
+  "name": "HIPERMAN",
+  "aliases": [
+   "HiperMAN"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "deep"
+ },
+ {
+  "name": "IEEE 802.20",
+  "aliases": [
+   "802.20",
+   "MBWA",
+   "Mobile Broadband Wireless Access"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "deep"
+ },
+ {
+  "name": "DECT ULE",
+  "aliases": [
+   "DECT Ultra Low Energy",
+   "Ultra Low Energy DECT"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "deep"
+ },
+ {
+  "name": "CT2",
+  "aliases": [
+   "Cordless Telephone 2",
+   "CT-2",
+   "Telepoint"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "deep"
+ },
+ {
+  "name": "KNX RF",
+  "aliases": [
+   "KNX Radio Frequency",
+   "KNX wireless"
+  ],
+  "sub_kind": "other wireless data links",
+  "depth": "deep"
+ }
+]

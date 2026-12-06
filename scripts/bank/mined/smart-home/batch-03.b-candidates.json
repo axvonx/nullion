@@ -1,0 +1,385 @@
+{
+ "smart-home": [
+  {
+   "name": "Amazon Echo",
+   "aliases": [
+    "Amazon Echo Show",
+    "Echo Show",
+    "Echo",
+    "Echo Dot",
+    "Amazon Alexa",
+    "Alexa"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Amazon Echo (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "Google Home",
+   "aliases": [
+    "Google Nest",
+    "Google Nest (smart speakers)",
+    "Google Home (platform)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google Nest (smart speakers) (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "Apple Home",
+   "aliases": [
+    "Apple HomeKit",
+    "HomeKit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple Home (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Philips Hue",
+   "aliases": [
+    "Hue"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Philips Hue (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Nest Thermostat",
+   "aliases": [
+    "Nest"
+   ],
+   "judge": "npe",
+   "evidence": "Google Nest (smart speakers) (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "HASS"
+   ],
+   "judge": "npe",
+   "evidence": "Home Assistant (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [
+    "HomePod Mini"
+   ],
+   "judge": "npe",
+   "evidence": "HomePod (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zigbee (Wikipedia Category:Mesh networking (article titles))"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [
+    "ZWave"
+   ],
+   "judge": "npe",
+   "evidence": "Z-Wave (Wikipedia Category:Mesh networking (article titles))"
+  },
+  {
+   "name": "Matter",
+   "aliases": [
+    "Matter (standard)"
+   ],
+   "judge": "npe",
+   "evidence": "Matter (standard) (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Sonos",
+   "aliases": [
+    "Sonos One",
+    "Sonos Five",
+    "Play:1",
+    "Play:3"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Thread",
+   "aliases": [
+    "Thread (network protocol)"
+   ],
+   "judge": "leak",
+   "evidence": "Thread (network protocol) (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "X10",
+   "aliases": [
+    "X10 (industry standard)"
+   ],
+   "judge": "leak",
+   "evidence": "X10 (industry standard) (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "openHAB",
+   "aliases": [
+    "OpenHAB"
+   ],
+   "judge": "leak",
+   "evidence": "OpenHAB (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Wemo",
+   "aliases": [
+    "WEMO",
+    "Belkin Wemo"
+   ],
+   "judge": "leak",
+   "evidence": "WEMO (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Tuya",
+   "aliases": [
+    "Tuya Inc."
+   ],
+   "judge": "leak",
+   "evidence": "Tuya Inc. (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Mycroft (software) (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "Amazon Sidewalk",
+   "aliases": [
+    "Sidewalk"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon Sidewalk (Wikipedia Category:Mesh networking (article titles))"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Insteon (Wikipedia Category:Mesh networking (article titles))"
+  },
+  {
+   "name": "Somfy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Somfy (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EnOcean (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "ESP Easy",
+   "aliases": [
+    "ESPEasy"
+   ],
+   "judge": "race",
+   "evidence": "ESP Easy (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "MySensors",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MySensors (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "LinuxMCE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LinuxMCE (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Myfox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Myfox (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Tado°",
+   "aliases": [
+    "Tado",
+    "tado"
+   ],
+   "judge": "race",
+   "evidence": "Tado° (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Tmall Genie",
+   "aliases": [
+    "AliGenie"
+   ],
+   "judge": "race",
+   "evidence": "Tmall Genie (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "Samsung Galaxy Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samsung Galaxy Home (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [
+    "C-Bus (protocol)",
+    "Clipsal C-Bus"
+   ],
+   "judge": "race",
+   "evidence": "C-Bus (protocol) (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Universal powerline bus",
+   "aliases": [
+    "UPB"
+   ],
+   "judge": "race",
+   "evidence": "Universal powerline bus (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "AllJoyn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AllJoyn (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "OpenTherm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenTherm (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "HomeLink Wireless Control System",
+   "aliases": [
+    "HomeLink"
+   ],
+   "judge": "race",
+   "evidence": "HomeLink Wireless Control System (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "KNX",
+   "aliases": [
+    "Instabus",
+    "BatiBUS",
+    "EIB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BatiBUS (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Bluetooth mesh networking",
+   "aliases": [
+    "Bluetooth Mesh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bluetooth mesh networking (Wikipedia Category:Mesh networking (article titles))"
+  },
+  {
+   "name": "HomeOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeOS (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Qivicon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qivicon (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Butler in a Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Butler in a Box (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "DingDong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DingDong (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "Invoke (smart speaker)",
+   "aliases": [
+    "Harman Kardon Invoke"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Invoke (smart speaker) (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "Twine (device)",
+   "aliases": [
+    "Twine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Twine (device) (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Bus SCS",
+   "aliases": [
+    "OpenWebNet",
+    "MyHome"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bus SCS (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "XAP Home Automation protocol",
+   "aliases": [
+    "xAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XAP Home Automation protocol (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "XPL Protocol",
+   "aliases": [
+    "xPL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XPL Protocol (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "One-Net",
+   "aliases": [
+    "ONE-NET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "One-Net (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "Very Simple Control Protocol",
+   "aliases": [
+    "VSCP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Very Simple Control Protocol (Wikipedia Category:Building automation (article titles))"
+  },
+  {
+   "name": "EEBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EEBUS (Wikipedia Category:Smart devices (article titles))"
+  },
+  {
+   "name": "European Home Systems Protocol",
+   "aliases": [
+    "EHS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "European Home Systems Protocol (Wikipedia Category:Building automation (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Insteon",
+  "X10",
+  "KNX"
+ ],
+ "bitflip_candidates": [
+  "Butler in a Box",
+  "Twine (device)",
+  "HomeOS"
+ ]
+}

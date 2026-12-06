@@ -1,0 +1,563 @@
+{
+ "subkinds": [
+  {
+   "name": "consumer web and app translators",
+   "answers": [
+    {
+     "name": "Google Translate",
+     "aliases": [
+      "Google Translator",
+      "translate.google.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DeepL",
+     "aliases": [
+      "DeepL Translator",
+      "DeepL Translate"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bing Translator",
+     "aliases": [
+      "Bing Translate",
+      "Microsoft Bing Translator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Microsoft Translator",
+     "aliases": [
+      "MS Translator",
+      "Microsoft Translate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Yandex.Translate",
+     "aliases": [
+      "Yandex Translate",
+      "Yandex Translator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Papago",
+     "aliases": [
+      "Naver Papago"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Reverso",
+     "aliases": [
+      "Reverso Translate",
+      "Reverso Context"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Baidu Translate",
+     "aliases": [
+      "Baidu Fanyi",
+      "Baidu Translator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Youdao Translate",
+     "aliases": [
+      "NetEase Youdao",
+      "Youdao Fanyi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LibreTranslate",
+     "aliases": [
+      "Libre Translate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Argos Translate",
+     "aliases": [
+      "ArgosTranslate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sogou Translate",
+     "aliases": [
+      "Sogou Fanyi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WorldLingo",
+     "aliases": [
+      "World Lingo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tencent TranSmart",
+     "aliases": [
+      "TranSmart",
+      "Tencent Translate"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Translation websites",
+     "why": "web translation services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_machine_translation_applications",
+     "why": "comparison table of MT apps"
+    }
+   ]
+  },
+  {
+   "name": "cloud translation APIs and services",
+   "answers": [
+    {
+     "name": "Amazon Translate",
+     "aliases": [
+      "AWS Translate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Cloud Translation",
+     "aliases": [
+      "Cloud Translation API",
+      "Google Translation API"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Azure Translator",
+     "aliases": [
+      "Azure Translator Text",
+      "Microsoft Azure Translator",
+      "Azure Cognitive Services Translator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Watson Language Translator",
+     "aliases": [
+      "Watson Language Translator",
+      "Watson Translator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ModernMT",
+     "aliases": [
+      "Modern MT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lilt",
+     "aliases": [
+      "Lilt MT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Language Weaver",
+     "aliases": [
+      "RWS Language Weaver",
+      "SDL Language Weaver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KantanMT",
+     "aliases": [
+      "Kantan MT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine translation software",
+     "why": "MT software members"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_machine_translation_applications",
+     "why": "lists commercial MT services"
+    }
+   ]
+  },
+  {
+   "name": "historical and rule-based systems",
+   "answers": [
+    {
+     "name": "Babel Fish",
+     "aliases": [
+      "Babelfish",
+      "AltaVista Babel Fish",
+      "Yahoo Babel Fish"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SYSTRAN",
+     "aliases": [
+      "Systran",
+      "Systran Translate"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Apertium",
+     "aliases": [
+      "Apertium MT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "METEO",
+     "aliases": [
+      "METEO System",
+      "TAUM-METEO",
+      "TAUM-METEO system"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Logos",
+     "aliases": [
+      "Logos Model",
+      "Logos MT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PROMT",
+     "aliases": [
+      "Promt Translator",
+      "PROMT Translator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Georgetown-IBM experiment",
+     "aliases": [
+      "Georgetown experiment",
+      "Georgetown-IBM",
+      "IBM-Georgetown experiment"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EUROTRA",
+     "aliases": [
+      "Eurotra"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lucy KWS",
+     "aliases": [
+      "Lucy Software",
+      "Lucy Translator",
+      "Lucy Language Technology"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "METAL",
+     "aliases": [
+      "Siemens METAL",
+      "METAL MT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Weidner",
+     "aliases": [
+      "Weidner Communications",
+      "Weidner MT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ariane-78",
+     "aliases": [
+      "Ariane 78",
+      "GETA Ariane",
+      "ARIANE"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine translation",
+     "why": "MT systems and history"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Machine_translation",
+     "why": "history section names early systems"
+    }
+   ]
+  },
+  {
+   "name": "statistical MT toolkits",
+   "answers": [
+    {
+     "name": "Moses",
+     "aliases": [
+      "Moses SMT",
+      "Moses decoder",
+      "mosesdecoder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Joshua",
+     "aliases": [
+      "Joshua decoder",
+      "Apache Joshua"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cdec",
+     "aliases": [
+      "cdec decoder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phrasal",
+     "aliases": [
+      "Stanford Phrasal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pharaoh",
+     "aliases": [
+      "Pharaoh decoder"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine translation",
+     "why": "includes SMT toolkits like Moses"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Statistical_machine_translation",
+     "why": "names SMT systems"
+    }
+   ]
+  },
+  {
+   "name": "neural MT systems and toolkits",
+   "answers": [
+    {
+     "name": "GNMT",
+     "aliases": [
+      "Google Neural Machine Translation",
+      "Google NMT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenNMT",
+     "aliases": [
+      "Open NMT",
+      "OpenNMT-py"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Marian",
+     "aliases": [
+      "Marian NMT",
+      "MarianMT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NLLB",
+     "aliases": [
+      "No Language Left Behind",
+      "NLLB-200"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "M2M-100",
+     "aliases": [
+      "M2M100",
+      "Many-to-Many 100"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sockeye",
+     "aliases": [
+      "AWS Sockeye"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fairseq",
+     "aliases": [
+      "fairseq",
+      "Fairseq translation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tensor2Tensor",
+     "aliases": [
+      "T2T"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nematus",
+     "aliases": [
+      "Nematus NMT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Neural Monkey",
+     "aliases": [
+      "NeuralMonkey"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "THUMT",
+     "aliases": [
+      "Tsinghua THUMT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SeamlessM4T",
+     "aliases": [
+      "Seamless M4T",
+      "Meta SeamlessM4T"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bergamot",
+     "aliases": [
+      "Firefox Translations",
+      "Bergamot Translator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine translation",
+     "why": "includes neural MT systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Neural_machine_translation",
+     "why": "names NMT systems"
+    }
+   ]
+  },
+  {
+   "name": "on-device and speech translators",
+   "answers": [
+    {
+     "name": "Skype Translator",
+     "aliases": [
+      "Skype Translate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iTranslate",
+     "aliases": [
+      "iTranslate Translator",
+      "iTranslate Voice"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apple Translate",
+     "aliases": [
+      "Apple Translator",
+      "iOS Translate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SayHi",
+     "aliases": [
+      "SayHi Translate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jibbigo",
+     "aliases": [
+      "Jibbigo Translator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pocketalk",
+     "aliases": [
+      "Pocketalk Translator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Timekettle",
+     "aliases": [
+      "Timekettle Translator",
+      "Timekettle earbuds"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Machine translation software",
+     "why": "includes speech and app translators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Speech_translation",
+     "why": "names speech translation products"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

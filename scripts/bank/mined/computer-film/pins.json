@@ -1,0 +1,78 @@
+{
+ "bitflip": {
+  "name": "World on a Wire",
+  "why": "first: Fassbinder's 1973 TV adaptation of Simulacron-3 put a computer-simulated reality on screen decades before The Matrix and The Thirteenth Floor."
+ },
+ "womm": [],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Computer Chess",
+    "why": "oddity: Andrew Bujalski's 2013 film was shot in black and white on vintage analog Sony tube video cameras to mimic early-1980s footage."
+   },
+   {
+    "name": "Desk Set",
+    "why": "other: The 1957 Hepburn–Tracy comedy about a computer threatening office jobs credits IBM for its cooperation in the film."
+   }
+  ],
+  "womm": [
+   {
+    "name": "The Lawnmower Man",
+    "kind": "joke",
+    "why": "Its dated VR visuals are a running joke, and Stephen King sued to have his name removed from the title, so some players cite it to show off, though it is less iconic than Johnny Mnemonic."
+   },
+   {
+    "name": "Colossus: The Forbin Project",
+    "kind": "insider",
+    "why": "It is a deep-cut 1970 AI-takeover film that some cite to show they know AI cinema beyond 2001, but its reputation as a signalling pick is thin."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A TV miniseries (Fassbinder's two-part Welt am Draht, 1973) whose plot turns on a computer-simulated world, so it fits the virtual-world and simulation sub-kind.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Rainer Werner Fassbinder's 1973 West German TV miniseries, adapted from Daniel F. Galouye's novel Simulacron-3, is one of the earliest screen depictions of people living inside a computer simulation, decades before The Matrix, and the same novel was later remade as The Thirteenth Floor.",
+   "why": "Against it: cinephiles know it from its 2010 restoration, and it is closely tied to the in-scope Thirteenth Floor. Still, almost no ordinary tech-literate player would type a 1970s German TV miniseries, while the reveal lands well with anyone who knows The Matrix."
+  },
+  "contenders": [
+   {
+    "name": "World on a Wire",
+    "member": true,
+    "member_why": "A TV miniseries about a simulated reality run on a computer.",
+    "kind": "first",
+    "famous_for": "Fassbinder's 1973 TV adaptation of Simulacron-3 put a computer-simulated reality on screen decades before The Matrix and The Thirteenth Floor.",
+    "why": "It is an obscure 1970s German TV miniseries that players reach for far less often than The Matrix, Tron or The Thirteenth Floor."
+   },
+   {
+    "name": "Computer Chess",
+    "member": true,
+    "member_why": "A fiction film centred on 1980s programmers competing in a computer-chess tournament.",
+    "kind": "oddity",
+    "famous_for": "Andrew Bujalski's 2013 film was shot in black and white on vintage analog Sony tube video cameras to mimic early-1980s footage.",
+    "why": "It is a small indie mumblecore film that few players have heard of."
+   },
+   {
+    "name": "Desk Set",
+    "member": true,
+    "member_why": "A 1957 fiction film whose plot is a computer (EMERAC) brought in to replace a research department's staff.",
+    "kind": "other",
+    "famous_for": "The 1957 Hepburn–Tracy comedy about a computer threatening office jobs credits IBM for its cooperation in the film.",
+    "why": "Players think of it as a classic romantic comedy, not as a computer film."
+   }
+  ],
+  "recommended": "World on a Wire",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "Johnny Mnemonic",
+   "kind": "joke",
+   "why": "Players bring it up as the in-joke pick: Keanu Reeves's notoriously campy cyberpunk film, famous for a courier carrying 320 GB of data in his head.",
+   "sceptic": "The strongest case against it is that it is a mid-depth cyberpunk film which only some players would type sincerely as a Gibson adaptation, while the cult in-joke pick for this category is Hackers (1995); it has a nameable reputation as Keanu's campy flop with the memory-capacity gag, but that is a niche tease rather than something the field widely brings up to signal, so in doubt it is dropped."
+  }
+ ],
+ "womm_none": "the sceptic dropped every proposed pick (below)"
+}

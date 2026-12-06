@@ -1,0 +1,3320 @@
+{
+ "game-company": [
+  {
+   "name": "Nintendo",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sega",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Atari",
+   "aliases": [
+    "Atari Corporation",
+    "Atari, Inc.",
+    "Atari SA",
+    "Atari Interactive"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sony Interactive Entertainment",
+   "aliases": [
+    "Sony",
+    "PlayStation Studios",
+    "SIE"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft",
+   "aliases": [
+    "Xbox Game Studios",
+    "Microsoft Game Studios"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Electronic Arts",
+   "aliases": [
+    "EA Sports"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ubisoft",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Capcom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Activision",
+   "aliases": [
+    "Activision Blizzard"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Konami",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Take-Two Interactive",
+   "aliases": [
+    "Take-Two"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Square Enix",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bandai Namco Entertainment",
+   "aliases": [
+    "Bandai Namco"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Valve Corporation",
+   "aliases": [
+    "Valve"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "id Software",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Blizzard Entertainment",
+   "aliases": [
+    "Blizzard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bethesda Softworks",
+   "aliases": [
+    "Bethesda"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rockstar Games",
+   "aliases": [
+    "Rockstar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "2K",
+   "aliases": [
+    "2K (company)",
+    "2K Games"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mojang Studios",
+   "aliases": [
+    "Mojang"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Riot Games",
+   "aliases": [
+    "Riot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bungie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Midway Games",
+   "aliases": [
+    "Midway"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Acclaim Entertainment",
+   "aliases": [
+    "Acclaim"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Interplay Entertainment",
+   "aliases": [
+    "Interplay"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "THQ",
+   "aliases": [
+    "THQ Nordic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Codemasters",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Namco",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Taito",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sierra Entertainment",
+   "aliases": [
+    "Sierra On-Line",
+    "Sierra"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gameloft",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nexon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Epic Games",
+   "aliases": [
+    "Epic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CD Projekt Red",
+   "aliases": [
+    "CDPR",
+    "CD Projekt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FromSoftware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Naughty Dog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bandai",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atari Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Square",
+   "aliases": [
+    "Square (video game company)",
+    "Squaresoft"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Enix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bethesda Game Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eidos Interactive",
+   "aliases": [
+    "Eidos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eidos-Montréal",
+   "aliases": [
+    "Eidos Montreal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Infinity Ward",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Treyarch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sledgehammer Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Raven Software",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockstar North",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockstar San Diego",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockstar Leeds",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockstar Toronto",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockstar Vancouver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockstar London",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockstar New England",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gearbox Software",
+   "aliases": [
+    "Gearbox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Firaxis Games",
+   "aliases": [
+    "Firaxis"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Irrational Games",
+   "aliases": [
+    "Ghost Story Games"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Visual Concepts",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hangar 13",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cloud Chamber",
+   "aliases": [
+    "Cloud Chamber (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "King",
+   "aliases": [
+    "King (company)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bohemia Interactive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Paradox Interactive",
+   "aliases": [
+    "Paradox Development Studio",
+    "Paradox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Techland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Larian Studios",
+   "aliases": [
+    "Larian"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Obsidian Entertainment",
+   "aliases": [
+    "Obsidian"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "InXile Entertainment",
+   "aliases": [
+    "inXile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Double Fine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Devolver Digital",
+   "aliases": [
+    "Devolver"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Deep Silver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Miniclip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jagex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ArenaNet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Funcom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NetEase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MiHoYo",
+   "aliases": [
+    "HoYoverse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Netmarble",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pearl Abyss",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Smilegate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pocketpair",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Embark Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sandfall Interactive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Game Science",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kuro Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Perfect World",
+   "aliases": [
+    "Perfect World (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Webzen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shift Up",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spike Chunsoft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arc System Works",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atlus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Level-5",
+   "aliases": [
+    "Level-5 (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Game Freak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HAL Laboratory",
+   "aliases": [
+    "HAL",
+    "HAL Labs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intelligent Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Irem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jaleco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SNK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hudson Soft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tecmo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Koei",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Koei Tecmo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kojima Productions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nippon Ichi Software",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Marvelous",
+   "aliases": [
+    "Marvelous (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Idea Factory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grasshopper Manufacture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PlatinumGames",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clover Studio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tango Gameworks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Treasure",
+   "aliases": [
+    "Treasure (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Inti Creates",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaneko",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Human Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gust",
+   "aliases": [
+    "Gust (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Arts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Natsume Atari",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Natsume Inc.",
+   "aliases": [
+    "Natsume"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arika",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cavia",
+   "aliases": [
+    "Cavia (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyberdreams",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genius Sonority",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dimps",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gaelco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Banpresto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Culture Brain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tengen",
+   "aliases": [
+    "Tengen (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Infocom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LucasArts",
+   "aliases": [
+    "Lucasfilm Games"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Broderbund",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MicroProse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Psygnosis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rare",
+   "aliases": [
+    "Rare (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Team17",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Telltale Games",
+   "aliases": [
+    "Telltale"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vivendi Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Accolade",
+   "aliases": [
+    "Accolade, Inc."
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Access Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Absolute Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Black Isle Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bizarre Creations",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Neversoft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Luxoflux",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Budcat Creations",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shaba Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gray Matter Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Legend Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Volition",
+   "aliases": [
+    "Volition (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cinematronics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gremlin Interactive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Core Design",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Free Radical Design",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ultimate Play the Game",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "U.S. Gold",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bug-Byte",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acornsoft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Incentive Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elite Systems",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Imagic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Age",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coleco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sir-Tech",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spectrum HoloByte",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strategic Simulations",
+   "aliases": [
+    "SSI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cryo Interactive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microids",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cavedog Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Capstone Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal Dynamics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monolith Productions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Avalanche Software",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beenox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "High Moon Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Extremes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Eclipse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nightdive Studios",
+   "aliases": [
+    "Nightdive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aspyr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Feral Interactive",
+   "aliases": [
+    "Feral"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nacon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Plaion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Focus Entertainment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kalypso Media",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Majesco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crave Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daedalic Entertainment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Deck13",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dotemu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raw Fury",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Annapurna Interactive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wadjet Eye Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yacht Club Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chucklefish",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Klei Entertainment",
+   "aliases": [
+    "Klei"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Facepunch Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Landfall",
+   "aliases": [
+    "Landfall (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coffee Stain Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Starbreeze Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Frontier Developments",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rocksteady Studios",
+   "aliases": [
+    "Rocksteady"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Playground Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turn 10 Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ninja Theory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MachineGames",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arkane Studios",
+   "aliases": [
+    "Arkane"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ZeniMax Online Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IO Interactive",
+   "aliases": [
+    "IOI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Traveller's Tales",
+   "aliases": [
+    "TT Games"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Splash Damage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tripwire Interactive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Harebrained Schemes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Big Huge Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Big Ant Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iron Galaxy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NetherRealm Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unknown Worlds Entertainment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cryptic Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Carbine Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Surreal Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radical Entertainment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CI Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "11 Bit Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "3D Realms",
+   "aliases": [
+    "Apogee Entertainment"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "505 Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amanita Design",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ambrosia Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pangea Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gaijin Entertainment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nival",
+   "aliases": [
+    "Nival (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1C Company",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buka Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Armor Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Artix Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NimbleBit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Glu Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Scopely",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disney Interactive Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Warner Bros. Games",
+   "aliases": [
+    "WB Games"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fox Interactive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stern Electronics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kee Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atarisoft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Camerica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Working Designs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Agetec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xseed Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aksys Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Limited Run Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rising Star Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nintendo",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sega",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Atari",
+   "aliases": [
+    "Atari Inc",
+    "Atari Corporation",
+    "Atari SA",
+    "Atari, Inc",
+    "Atari, SA"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sony Interactive Entertainment",
+   "aliases": [
+    "Sony"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft",
+   "aliases": [
+    "Xbox Game Studios"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Electronic Arts",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ubisoft",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Capcom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Activision",
+   "aliases": [
+    "Activision Blizzard"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Konami",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Square Enix",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bandai Namco Entertainment",
+   "aliases": [
+    "Bandai Namco"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Take-Two Interactive",
+   "aliases": [
+    "Take-Two"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rockstar Games",
+   "aliases": [
+    "Rockstar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Blizzard Entertainment",
+   "aliases": [
+    "Blizzard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Valve",
+   "aliases": [
+    "Valve Corporation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "id Software",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bethesda Softworks",
+   "aliases": [
+    "Bethesda"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Epic Games",
+   "aliases": [
+    "Epic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Riot Games",
+   "aliases": [
+    "Riot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bungie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tencent Games",
+   "aliases": [
+    "Tencent"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Namco",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Square",
+   "aliases": [
+    "Squaresoft"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Enix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Taito",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SNK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Koei Tecmo",
+   "aliases": [
+    "Koei",
+    "Tecmo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Midway Games",
+   "aliases": [
+    "Midway"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Acclaim Entertainment",
+   "aliases": [
+    "Acclaim"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Interplay Entertainment",
+   "aliases": [
+    "Interplay"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "THQ",
+   "aliases": [
+    "THQ Nordic"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Eidos Interactive",
+   "aliases": [
+    "Eidos"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Infogrames",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sierra Entertainment",
+   "aliases": [
+    "Sierra",
+    "Sierra On-Line"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Codemasters",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rare",
+   "aliases": [
+    "Rare Ltd"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gearbox Software",
+   "aliases": [
+    "Gearbox"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Crytek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mojang Studios",
+   "aliases": [
+    "Mojang"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rovio Entertainment",
+   "aliases": [
+    "Rovio"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "King Games",
+   "aliases": [
+    "King"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NetEase",
+   "aliases": [
+    "Netdragon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MiHoYo",
+   "aliases": [
+    "HoYoverse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CD Projekt Red",
+   "aliases": [
+    "CDPR",
+    "CD Projekt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FromSoftware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Maxis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Origin Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Paradox Interactive",
+   "aliases": [
+    "Paradox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Devolver Digital",
+   "aliases": [
+    "Devolver"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Double Fine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Telltale Games",
+   "aliases": [
+    "Telltale"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Deep Silver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gameloft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wargaming",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nexon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NCsoft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Level-5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atlus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Game Freak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HAL Laboratory",
+   "aliases": [
+    "HAL",
+    "HAL Labs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Arc System Works",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Irem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jaleco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hudson Soft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Data East",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tecmo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nihon Falcom",
+   "aliases": [
+    "Falcom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nippon Ichi Software",
+   "aliases": [
+    "Nippon Ichi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Spike Chunsoft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Team17",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Frontier Developments",
+   "aliases": [
+    "Frontier"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Techland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Funcom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bohemia Interactive",
+   "aliases": [
+    "Bohemia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Crystal Dynamics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Core Design",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Psygnosis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MicroProse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Broderbund",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Accolade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Epyx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apogee Software",
+   "aliases": [
+    "Apogee"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3D Realms",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cinemaware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virgin Interactive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GT Interactive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vivendi Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aspyr Media",
+   "aliases": [
+    "Aspyr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Feral Interactive",
+   "aliases": [
+    "Feral"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gaijin Entertainment",
+   "aliases": [
+    "Gaijin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Focus Entertainment",
+   "aliases": [
+    "Focus Home Interactive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nacon",
+   "aliases": [
+    "Bigben Interactive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kalypso Media",
+   "aliases": [
+    "Kalypso"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cloud Imperium Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chucklefish",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Miniclip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PopCap Games",
+   "aliases": [
+    "PopCap"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Big Fish Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kongregate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Scopely",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LucasArts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Infocom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Westwood Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ambrosia Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Big Huge Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blue Tongue Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyberdreams",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heavy Iron Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaos Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paradigm Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plain Vanilla Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polyarc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rainbow Arts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rainbow Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Riot Forge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ripcord Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tapulous",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vigil Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Volition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZootFly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1C Company",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2K Games",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cryptic Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Extremes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eastasiasoft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enlight Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fatshark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FunPlus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Science",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grinding Gear Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Klei Entertainment",
+   "aliases": [
+    "Klei"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kuro Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moonton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Perfect World",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "R2Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Runic Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shanda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Splash Damage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tequila Works",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Turtle Rock Studios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtuos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yodo1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yoozoo Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yostar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "07th Expansion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "10tons",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "11 bit studios",
+   "aliases": [
+    "11 bit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "505 Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acornsoft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aksys",
+   "aliases": [
+    "Aksys Games"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AliceSoft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amplitude Studios",
+   "aliases": [
+    "Amplitude"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atari Games",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Big Ant Studios",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cave",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cavedog Entertainment",
+   "aliases": [
+    "Cavedog"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cinematronics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cosmi Corporation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cryo Interactive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daedalic Entertainment",
+   "aliases": [
+    "Daedalic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delphine Software International",
+   "aliases": [
+    "Delphine Software"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Don't Nod",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dynamix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eushully",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exidy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Finji",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gargoyle Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gathering of Developers",
+   "aliases": [
+    "Gathering"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gottlieb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gremlin Interactive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hooded Horse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Humongous Entertainment",
+   "aliases": [
+    "Humongous"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Imagic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Imagine Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Impressions Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Introversion Software",
+   "aliases": [
+    "Introversion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "inXile Entertainment",
+   "aliases": [
+    "inXile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Legend Entertainment",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Limited Run Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Llamasoft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Loki Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marvelous",
+   "aliases": [
+    "Marvelous Entertainment"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mastertronic",
+   "aliases": [
+    "Mastertronic Group"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Melbourne House",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mindscape",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monolith Productions",
+   "aliases": [
+    "Monolith"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Natsume Atari",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New Blood Interactive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New World Computing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nitroplus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NovaLogic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ocean Software",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Overflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pathea Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Petroglyph Games",
+   "aliases": [
+    "Petroglyph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Piranha Bytes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Psikyo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rage Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rainbird Software",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raw Fury",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Red Storm Entertainment",
+   "aliases": [
+    "Red Storm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silmarils",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slitherine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spectrum HoloByte",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stardock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Strategic Simulations",
+   "aliases": [
+    "SSI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sunsoft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Team Shanghai Alice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Technōs Japan",
+   "aliases": [
+    "Technos Japan",
+    "Technos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tengen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Titus Interactive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Toaplan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trilobyte Software",
+   "aliases": [
+    "Trilobyte"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tripwire Interactive",
+   "aliases": [
+    "Tripwire"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TT Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Type-Moon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ultimate Play the Game",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vic Tokai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Webzen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Williams Electronics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nintendo",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sega",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sony Interactive Entertainment",
+   "aliases": [
+    "Sony",
+    "SIE",
+    "PlayStation Studios"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Electronic Arts",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Activision",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ubisoft",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Capcom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Konami",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Square Enix",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bandai Namco Entertainment",
+   "aliases": [
+    "Bandai Namco"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Xbox Game Studios",
+   "aliases": [
+    "Microsoft"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Blizzard Entertainment",
+   "aliases": [
+    "Blizzard"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Valve",
+   "aliases": [
+    "Valve Corporation"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rockstar Games",
+   "aliases": [
+    "Rockstar"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bethesda Game Studios",
+   "aliases": [
+    "Bethesda"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "id Software",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bungie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BioWare",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CD Projekt Red",
+   "aliases": [
+    "CDPR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Naughty Dog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Supercell",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "King",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rovio Entertainment",
+   "aliases": [
+    "Rovio"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Riot Games",
+   "aliases": [
+    "Riot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mojang AB",
+   "aliases": [
+    "Mojang"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rare",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Insomniac Games",
+   "aliases": [
+    "Insomniac"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gearbox Software",
+   "aliases": [
+    "Gearbox"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Infinity Ward",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Treyarch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sledgehammer Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Firaxis Games",
+   "aliases": [
+    "Firaxis"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Maxis",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Atlus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Midway Games",
+   "aliases": [
+    "Midway"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Acclaim Entertainment",
+   "aliases": [
+    "Acclaim"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Interplay Entertainment",
+   "aliases": [
+    "Interplay"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sierra Entertainment",
+   "aliases": [
+    "Sierra On-Line",
+    "Sierra"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "THQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Taito",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SNK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Game Freak",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HAL Laboratory",
+   "aliases": [
+    "HAL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intelligent Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Level-5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PlatinumGames",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FromSoftware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nihon Falcom",
+   "aliases": [
+    "Falcom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Irem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jaleco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hudson Soft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Treasure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toaplan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clover Studio",
+   "aliases": [
+    "Clover"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Love-de-Lic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mistwalker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quintet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vanillaware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Santa Monica Studio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Polyphony Digital",
+   "aliases": [
+    "Polyphony"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Media Molecule",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guerrilla Games",
+   "aliases": [
+    "Guerrilla"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sucker Punch Productions",
+   "aliases": [
+    "Sucker Punch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quantic Dream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Obsidian Entertainment",
+   "aliases": [
+    "Obsidian"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Double Fine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lionhead Studios",
+   "aliases": [
+    "Lionhead"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ensemble Studios",
+   "aliases": [
+    "Ensemble"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ion Storm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Looking Glass Studios",
+   "aliases": [
+    "Looking Glass"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Origin Systems",
+   "aliases": [
+    "Origin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Black Isle Studios",
+   "aliases": [
+    "Black Isle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bullfrog Productions",
+   "aliases": [
+    "Bullfrog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bitmap Brothers",
+   "aliases": [
+    "The Bitmap Brothers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Broderbund",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Accolade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Epyx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MicroProse Software",
+   "aliases": [
+    "MicroProse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Strategic Simulations",
+   "aliases": [
+    "SSI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ocean Software",
+   "aliases": [
+    "Ocean"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gremlin Interactive",
+   "aliases": [
+    "Gremlin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Core Design",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eidos-Montréal",
+   "aliases": [
+    "Eidos Montreal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ultimate Play the Game",
+   "aliases": [
+    "Ultimate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Llamasoft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Team17",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Codemasters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Introversion Software",
+   "aliases": [
+    "Introversion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "2K",
+   "aliases": [
+    "2K Games"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Respawn Entertainment",
+   "aliases": [
+    "Respawn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pandemic Studios",
+   "aliases": [
+    "Pandemic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Raven Software",
+   "aliases": [
+    "Raven"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Neversoft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gameloft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cryo Interactive",
+   "aliases": [
+    "Cryo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Coktel Vision",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Remedy Entertainment",
+   "aliases": [
+    "Remedy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Paradox Development Studio",
+   "aliases": [
+    "Paradox Interactive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bohemia Interactive",
+   "aliases": [
+    "Bohemia"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ice-Pick Lodge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Techland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nexon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "miHoYo",
+   "aliases": [
+    "HoYoverse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tencent Games",
+   "aliases": [
+    "Tencent"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NetEase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crystal Dynamics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cyan Worlds",
+   "aliases": [
+    "Cyan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hothead Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Humongous Entertainment",
+   "aliases": [
+    "Humongous"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Niantic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Oddworld Inhabitants",
+   "aliases": [
+    "Oddworld"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PopCap Games",
+   "aliases": [
+    "PopCap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Relic Entertainment",
+   "aliases": [
+    "Relic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silicon Knights",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Telltale Games",
+   "aliases": [
+    "Telltale"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

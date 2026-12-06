@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": "Mode X",
+  "why": "other: Michael Abrash named and popularised Mode X, an undocumented VGA mode with square pixels and page flipping, in his 1991 Dr. Dobb's Journal articles."
+ },
+ "womm": [
+  {
+   "name": "Mode 13h",
+   "kind": "insider",
+   "why": "The BIOS 320x200x256 VGA mode behind DOOM-era DOS games and every demoscene tutorial; retro gamedevs type it to show they have poked the VGA directly with INT 10h, not just used the standards.",
+   "sceptic": "Strongest case against: it is a niche BIOS video mode, not a display resolution most players would type sincerely, and a tech-literate HN reader would more likely say 1080p or 4K; but that is exactly why it is not a sincere answer, and it has a nameable reputation as retro-dev shibboleth (DOOM, Michael Abrash's writing, every VGA/demoscene tutorial, 'Mode X' lore), so it held as an insider pick."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Hercules",
+    "why": "first: Van Suwannukul created the Hercules Graphics Card in 1982 so that he could display Thai script on an IBM PC while writing his thesis, and it became the de facto monochrome graphics standard."
+   },
+   {
+    "name": "IBM 8514/A",
+    "why": "first: IBM released the 8514/A in 1987, one of the first fixed-function 2D graphics accelerators for the PC, and its 1024x768 interlaced mode came before XGA."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Hercules",
+    "kind": "insider",
+    "why": "The 1982 monochrome 720x348 card that beat CGA for text and Lotus 1-2-3, loved by retro-PC fans, but many tech-literate players would type it sincerely, so it likely fails the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named VGA graphics mode that fixes a resolution and mode (320x240, 256 colours, unchained planar memory), used instead of a pixel count, like Mode 13h. The strongest case against it is that it is a register-tweaking programming technique, not an IBM or VESA standard. But the scope admits common-use names, and DOS game developers used it as a de facto standard mode.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Michael Abrash named and popularised Mode X, an undocumented VGA mode with square pixels and page flipping, in his 1991 Dr. Dobb's Journal articles, and many DOS games then used it.",
+   "why": "Players name official standards (VGA, SVGA, 4K). Only people who programmed DOS graphics know this undocumented tweak mode, yet the Abrash story is familiar to retro and game-programming fans."
+  },
+  "contenders": [
+   {
+    "name": "Mode X",
+    "member": true,
+    "member_why": "A named VGA graphics mode (320x240x256) used as a de facto standard in DOS games.",
+    "kind": "other",
+    "famous_for": "Michael Abrash named and popularised Mode X, an undocumented VGA mode with square pixels and page flipping, in his 1991 Dr. Dobb's Journal articles.",
+    "why": "It is an undocumented programmer's tweak mode, not a standard most players would think of."
+   },
+   {
+    "name": "Hercules",
+    "member": true,
+    "member_why": "A legacy PC graphics adapter and mode standard (720x348 monochrome graphics), which the scope names explicitly.",
+    "kind": "first",
+    "famous_for": "Van Suwannukul created the Hercules Graphics Card in 1982 so that he could display Thai script on an IBM PC while writing his thesis, and it became the de facto monochrome graphics standard.",
+    "why": "Hercules is a fairly obscure legacy adapter next to CGA, EGA and VGA, but because it appears in the prompt's own examples, some players will type it."
+   },
+   {
+    "name": "IBM 8514/A",
+    "member": true,
+    "member_why": "An IBM display standard and adapter mode (1024x768 interlaced) in the VGA-era family.",
+    "kind": "first",
+    "famous_for": "IBM released the 8514/A in 1987, one of the first fixed-function 2D graphics accelerators for the PC, and its 1024x768 interlaced mode came before XGA.",
+    "why": "Almost nobody remembers this IBM model number. They remember XGA instead."
+   }
+  ],
+  "recommended": "Mode X",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

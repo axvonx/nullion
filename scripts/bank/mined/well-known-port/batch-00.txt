@@ -1,0 +1,1401 @@
+## source: Wikipedia page: List of TCP and UDP port numbers (list entries)
+Table legend
+Cell
+Described protocol is assigned this port by IANA, and it is: standardized, specified, or widely used on the port.
+Described protocol is not assigned this port by IANA, but it is: standardized, specified, or widely used on the port.
+Described protocol is assigned this port by IANA, but is not: standardized, specified, or widely used on the port.
+Described protocol is not assigned this port by IANA or standardized, specified, or widely used on the port.
+Well-known ports
+Port
+0
+1
+2
+3
+5
+7
+9
+Wake-on-LAN
+11
+13
+15
+17
+18
+19
+20
+21
+22
+23
+24
+25
+27
+28
+29
+31
+33
+37
+38
+39
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+58
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71–74
+76
+78
+79
+80
+81
+82
+TorPark control
+83
+84
+85
+86
+88
+89
+90
+colspan=2
+91
+92
+93
+94
+95
+96
+97
+98
+99
+101
+102
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+Authentication Service (auth), the predecessor to identification protocol. Used to determine a user's identity of a particular TCP connection.
+115
+117
+118
+119
+123
+126
+135
+137
+138
+139
+143
+151
+152
+153
+156
+158
+161
+162
+165
+169
+170
+175
+177
+179
+180
+194
+199
+201
+202
+203
+204
+205
+206
+207–208
+209
+210
+213
+218
+220
+225–241
+249–255
+259
+262
+264
+280
+300
+308
+311
+312
+318
+319
+320
+323
+350
+351
+356
+366
+369
+370
+securecast1, outgoing packets to NAI's SecureCast servers
+371
+376
+383
+384
+387
+388
+389
+399
+401
+427
+433
+434
+443
+444
+445
+Microsoft-DS (Directory Services) SMB file sharing
+464
+465
+URL Rendezvous Directory for Cisco SSM
+475
+476–490
+491
+497
+500
+502
+504
+510
+512
+comsat, together with biff
+513
+Who
+514
+Syslog, used for system logging
+515
+517
+518
+520
+Routing Information Protocol (RIP)
+521
+524
+525
+530
+532
+533
+540
+542
+543
+544
+546
+547
+548
+550
+554
+556
+560
+561
+563
+564
+585
+587
+591
+593
+601
+604
+623
+625
+631
+635
+636
+639
+641
+643
+646
+647
+648
+651
+653
+654
+655
+657
+660
+662
+666
+airserv-ng, aircrack-ng's server for remote-controlling wireless devices
+674
+684
+688
+690
+691
+694
+695
+698
+700
+701
+702
+706
+711
+712
+749
+750
+751
+752
+753
+userreg_server, Kerberos userreg server
+754
+krb5_prop, Kerberos v5 slave propagation
+760
+777
+782
+783
+800
+802
+808
+829
+830
+831
+832
+833
+843
+847
+848
+853
+DNS over QUIC or DNS over DTLS
+860
+861
+862
+873
+888
+HCL BigFix Remote Control
+892
+897
+898
+902
+903
+953
+981
+987
+Microsoft Remote Web Workplace, a feature of Windows Small Business Server
+988
+989
+990
+991
+992
+993
+994
+995
+1010
+1011–1020
+1023
+Registered ports
+1024
+1025
+1027
+Native IPv6 behind IPv4-to-IPv4 NAT Customer Premises Equipment (6a44)
+1029
+1058
+1059
+1080
+1085
+1098
+1099
+1100
+1112
+1113
+1119
+1144
+1167
+1194
+1198
+1212
+1214
+1220
+1234
+VLC media player default port for UDP/RTP stream
+1241
+1270
+1293
+1311
+Dell OpenManage HTTPS
+1314
+1319
+1337
+Strapi
+Razer Chroma SDK Server
+Sails.js default port
+1341
+1344
+1352
+1360
+1414
+1417
+1418
+1419
+1420
+1431
+1433
+1434
+1476
+1481
+1492
+1494
+1500
+1501
+1503
+1512
+1513
+1521
+Oracle database default listener, in future releases official port 2483 (TCP/IP) and 2484 (TCP/IP with SSL)
+1524
+1527
+Apache Derby Network Server
+1533
+1534
+1540
+1541
+1542
+1545
+1547
+1550
+Gadu-Gadu (direct client-to-client)
+1560–1590
+1581
+IBM Tivoli Storage Manager web client
+1582–1583
+1583
+1589
+1604
+1626
+1627
+1628
+1629
+1645
+1646
+1666
+1677
+1688
+1701
+Layer 2 Tunneling Protocol (L2TP)
+1707
+L2TP/IPsec, for establishing an initial connection
+1714–1764
+1716
+1719
+1720
+1723
+1755
+1761
+1776
+1801
+1812
+1813
+1863
+1880
+1883
+1900
+1935
+1965
+1967
+1972
+1984
+Arweave mining node
+1985
+1998
+2000
+2001–2009
+2010
+2019
+2033
+2049
+2056
+2080
+2082
+2083
+cPanel default TLS
+2086
+WebHost Manager default
+2087
+2095
+2096
+2100
+2101
+2102
+2103
+2104
+2123
+2142
+2152
+2159
+2181
+Apache ZooKeeper default client port
+2195
+2196
+2197
+2210
+2211
+2221
+2222
+2222–2226
+2240
+2261
+2262
+2302
+Halo: Combat Evolved multiplayer host
+2303
+Halo: Combat Evolved multiplayer listener
+2305
+2351
+2368
+2369
+2370
+2372
+2375
+2376
+2377
+2379
+KGS Go Server
+2380
+2389
+2399
+2401
+2404
+2424
+2426
+2427
+2447
+2456
+2459
+2480
+2483
+2484
+2500
+2501
+2535
+2541
+2546–2548
+2593
+2598
+2599
+2628
+2638
+2710
+2727
+2759
+2761
+2762
+2775
+2809
+2811
+2827
+2944
+2945
+2947
+2948–2949
+2967
+2989
+3000
+Bun
+Meteor development default
+Create React App, script to create single-page React applications
+Gogs and Gitea (self-hosted Git service)
+Grafana
+3001
+3004
+3010
+3020
+3050
+3052
+3074
+3090
+3101
+3128
+3225
+3233
+3260
+3268
+3269
+3283
+3290
+3305
+3306
+3323
+3332
+3333
+Network Caller ID server
+CruiseControl.rb
+OpenOCD (gdbserver)
+3344
+3351
+3386
+3389
+3396
+3412
+3423
+3424
+3435
+3455
+3478
+3478–3481
+3479
+3480
+3483
+Slim Devices SlimProto protocol
+3493
+3503
+3516
+3527
+3535
+3544
+3551
+3601
+3632
+3645
+3655
+3659
+Battlefield 4
+3667
+3671
+3689
+3690
+3702
+3721
+3724
+Club Penguin Disney online game for kids
+3725
+3749
+3768
+3784
+3785
+3799
+3804
+3825
+3826
+RedSeal Networks client/server connection
+3835
+3830
+3856
+3880
+3868
+3872
+3900
+3911
+3960
+3962
+3978
+Palo Alto Networks' Panorama management of firewalls and log collectors & pre-PAN-OS 8.0 Panorama-to-managed devices software updates.
+3979
+3999
+4000
+4001
+CoreOS etcd client communication
+4018
+4035
+4045
+4050
+4061
+4063
+4064
+4069
+4070
+4089
+4090
+4093
+4096
+4105
+4111
+4116
+4123
+4125
+4172
+4190
+4195
+4197
+4198
+4200
+4201
+4213
+4222
+4226
+4242
+Quassel distributed IRC client
+4243
+CrashPlan
+4244
+4303
+4307
+4321
+4420
+4433
+4444
+OpenOCD (Telnet)
+4444–4445
+4455
+4460
+4486
+4488
+4500
+4502–4534
+4505–4506
+4534
+4560
+4567
+4569
+4604
+4605
+4610–4640
+4662
+Default for older versions of eMule
+4664
+4672
+4711
+4713
+4723
+4724
+4728
+4730
+4739
+4747
+4753
+4789
+4791
+4840
+4843
+4847
+4848
+4894
+4900
+4944
+4949
+4950
+5000
+ASP.NET Core — Development Webserver
+FlightGear multiplayer
+Synology Inc. Management Console, File Station, Audio Station
+Flask Development Webserver
+Heroku console access
+AT&T U-verse public, educational, and government access (PEG) streaming over HTTP
+3CX Phone System Management Console/Web Client (HTTP)
+RidgeRun GStreamer Daemon (GSTD)
+Apple's AirPlay Receiver
+AWS Elastic Beanstalk Proxy server
+Frigate NVR unauthenticated UI & API
+5000–5500
+5001
+Synology Inc. Secured Management Console, File Station, Audio Station
+3CX Phone System Management Console/Web Client (HTTPS)
+InterPlanetary File System RPC API
+5002
+5003
+5004
+5005
+5007
+5010
+5011
+5022
+5025
+5029
+5031
+5037
+5044
+5048
+5050
+5051
+5060
+5061
+5062
+5064
+5065
+5070
+5075
+5076
+5080
+5084
+5085
+5090
+5093
+5099
+5104
+5121
+5150
+5151
+ESRI SDE Remote Start
+5154
+5172
+5173
+5190
+5198
+5199
+5200
+5201
+5222
+5223
+Extensible Messaging and Presence Protocol (XMPP) client connection over SSL
+5228
+Google Play, Android Cloud to Device Messaging Service, Google Cloud Messaging
+5231
+5232
+Silicon Graphics Distributed Graphics Library daemon (dgld)
+5235–5236
+5242
+5243
+5246
+5247
+5269
+5280
+5281
+5298
+5310
+5318
+5349
+STUN Behavior Discovery over TLS. See also port 3478.
+5351
+5353
+5355
+5357
+5358
+5394
+5402
+5405
+5412
+5413
+5417
+5421
+5432
+5433
+5445
+5450
+5457
+5458
+5480
+5481
+5495
+5498
+5499
+5500
+VNC Remote Framebuffer (RFB) protocol — for incoming listening viewer
+5501
+5517
+5520
+5540
+5550
+5554
+5555
+Wireless adb (Android Debug Bridge) control of an Android device over the network.
+5556
+5568
+5601
+5631
+5632
+5656
+5657
+5666
+5667
+5670
+ZRE-DISC ZeroMQ Realtime Exchange Protocol (Discovery)
+5671
+5672
+5678
+MikroTik Neighbor Discovery Protocol
+5683
+5684
+5693
+5701
+5718
+5719
+5722
+5723
+5724
+5741
+5742
+5800
+ProjectWise Server
+5900
+VNC Remote Framebuffer (RFB) protocol
+5905
+5931
+5938
+5984
+5985
+5986
+5988–5989
+6000–6063
+6005
+Default for Camfrog chat & cam client
+6009
+6024–6025
+6026
+6030–6031
+6032
+6050
+6051
+6081
+6086
+6100
+Ventrilo authentication for version 3
+6101
+6110
+6111
+6112
+6113
+6121–6122
+6136
+6159
+6160
+6161
+6162
+6163
+6164
+6165
+6167
+6170
+6200
+6201
+Oracle WebCenter Content Portable: Admin
+6225
+6227
+6240
+6244
+6255
+6257
+6260
+6262
+6343
+6346
+6347
+6350
+6379
+6389
+6432
+6436
+6437
+6443
+6444
+6445
+6454
+6463–6472
+6464
+6513
+6514
+6515
+6516
+6543
+6556
+6566
+6560–6561
+6567
+6571
+6600
+Music Player Daemon (MPD)
+6601
+6602
+6610
+6619
+6622
+6626
+6653
+6660–6664
+6665–6669
+6679
+Internet Relay Chat (IRC) SSL (Secure Internet Relay Chat)—often used
+6690
+6697
+6699
+6715
+6771
+6783–6785
+6789
+6801
+6881–6887
+6888
+6889–6900
+6891–6900
+6901
+6902–6968
+6924
+6935
+6936
+6969
+6970–6999
+QuickTime Streaming Server
+6980
+7000
+Avira Server Management Console
+Default for MAGICS remote license server
+IRC SSL (Secure Internet Relay Chat)—often used
+7001
+Default for BEA WebLogic Server's HTTP server, though often changed during installation
+Default for Network Optix as well as their whilelabel branded systems, providing service both on http and deployed client for video surveillance system.
+7002
+7005
+7006
+7010
+7022
+7023
+7025
+7047
+7070
+7077
+7133
+7144
+7145
+7171
+7262
+7272
+7306
+7307
+7312
+7396
+7400
+7401
+7402
+7471
+7473
+7474
+7478
+7542
+7547
+7575
+7624
+7631
+7634
+7652–7654
+7655
+7656–7660
+7659
+7670
+7680
+7687
+7707–7708
+7717
+7745
+7777
+Oracle Cluster File System 2
+Windows backdoor program tini.exe default
+Just Cause 2: Multiplayer Mod Server
+Terraria default server
+Super Foosball multiplayer gameplay port
+San Andreas Multiplayer (SA-MP) default port server
+SCP: Secret Laboratory Multiplayer Server
+7777–7788
+7831
+7880
+7890
+7915
+7935
+7946
+7979
+7990
+8000
+Commonly used for Internet radio streams such as SHOUTcast, Icecast and iTunes Radio
+8005
+PLATO ASCII protocol (RFC 600)
+Windows SCCM HTTP listener service
+8006
+Proxmox Virtual Environment admin web interface
+8007
+Proxmox Backup Server admin web interface
+8008
+IBM HTTP Server administration default
+iCal, a calendar application by Apple
+Matrix homeserver federation over HTTP
+8009
+8010
+8042
+8061
+8069
+8070
+8074
+8075
+8080
+Apache Tomcat
+Atlassian JIRA applications
+8081
+8088
+YARN ResourceManager Web UI
+8089
+Fritz!Box automatic TR-069 configuration
+8090
+Coral Content Distribution Network (legacy; 80 and 8080 now supported)
+8091
+8092
+8093
+8096
+8100
+BlueMap, a 3D Minecraft web viewer and mapping tool
+8102
+8111
+8112
+8116
+8118
+8123
+Home Assistant Home automation
+Minecraft Dynmap plugin/mod
+ClickHouse HTTP interface default port
+8125
+8139
+8140
+8172
+8181–8186
+8182
+8184
+8188
+8194–8195
+8200
+MiniDLNA media server Web Interface
+Elastic APM Server
+8222
+8236
+8243
+8245
+8280
+8281
+8291
+8303
+8322
+8332
+8333
+8334
+8335
+8337
+8384
+8388
+8400
+8401
+8403
+8443
+Apache Tomcat SSL
+Promise WebPAM SSL
+iCal over SSL
+MineOs WebUi
+ClickHouse HTTPS interface default port
+8444
+Chia
+8448
+8484
+8500
+8501
+8530
+8531
+8555
+Chia JSON-RPC server
+8580
+8601
+8611–8614
+8629
+8642
+8691
+8728
+8729
+8765
+8767
+8787
+8834
+8840
+8880
+8883
+8887
+8888
+Freenet web UI (localhost only)
+8889
+8920
+8971
+8983
+8997
+8998
+8999
+9000
+ClickHouse native interface default port
+DBGp
+SqueezeCenter web server & streaming
+UDPCast
+Play Framework web server
+Hadoop NameNode default port
+PHP-FPM default port
+qBittorrent's embedded torrent tracker default port
+Emidate
+9001
+DBGp Proxy
+HSQLDB default port
+9002
+9003
+9006
+9008
+9030
+9042
+9043
+9050–9051
+9060
+9080
+WebSphere Application Server HTTP Transport (port 1) default
+Remote Potato by FatAttitude, Windows Media Center addon
+ServerWMC, Windows Media Center addon
+9081
+9090
+Prometheus metrics server
+Openfire Administration console
+SqueezeCenter control (CLI)
+Cherokee Admin panel
+9091
+Transmission (BitTorrent client) Web interface
+9092
+Apache Kafka A Distributed Streaming Platform
+9095
+9100
+9101
+9102
+9103
+9116
+9119
+9150
+9191
+9199
+9200
+9217
+9229
+9293
+9295
+9296
+9297
+9300
+9303
+9306
+9309
+9312
+9332
+9333
+9339
+9389
+9392
+9418
+9419
+9420
+9421
+9422
+9425
+9443
+NCSA Brown Dog Data Tilling Service
+9535
+9536
+9600
+9669
+9675
+9676
+9695
+9735
+9761
+9785
+9800
+9875
+9876
+9877
+9898
+9899
+9901
+9911
+9981
+9982
+9987
+9993
+9997
+9999
+Dash (cryptocurrency)
+10000
+10000–20000
+10001
+10009
+10011
+10022
+10024
+10025
+10042
+10050
+10051
+10101
+10110
+10172
+10200
+FRISK Software International's f-protd virus scanning daemon for Unix platforms
+Wyoming protocol (Text-to-Speech)
+10201–10204
+10212
+10308
+10346
+10468
+10480
+10505
+10514
+10578
+10800
+10801
+10823
+10891
+10933
+11000
+11100
+11111
+11112
+11211
+11214
+11215
+11235
+11311
+11371
+11434
+11435
+11753
+12000
+12012
+12013
+12035
+12043
+12046
+12222
+12223
+12307
+12308
+12345
+Little Fighter 2
+12443
+12489
+12975
+13000–13050
+13008
+13075
+13400
+13720
+13721
+13724
+13782
+13783
+13785
+13786
+14550
+14567
+14652
+14800
+15000
+Wesnoth
+Kaspersky Network Agent
+Teltonika networks remote management system (RMS)
+15009
+15010
+15441
+15567
+15345
+15672
+16000
+shroudBNC
+16080
+16200
+16225
+16250
+16261
+16300
+16379
+16384
+16384–16403
+16384–16387
+16393–16402
+16403–16472
+16400
+16567
+17000
+17011
+17224
+17225
+17333
+17472
+17474
+17475
+17476
+17500
+17779
+18080
+18081
+18091
+18092
+18104
+18200
+18201
+18206
+18300
+18301
+18306
+18333
+18400
+18401
+18505
+18506
+18605
+18606
+18676
+18769
+18789
+19000
+JACK sound server
+19001
+19132
+19133
+19150
+19226
+19294
+19295
+19302
+19531
+19532
+19788
+19771
+19812
+19813
+19814
+19818
+19880
+19999
+20000
+20560
+20580
+20581
+20595
+20808
+21025
+21064
+22000
+22067
+22070
+22136
+22222
+22347
+22350
+22351
+23073
+23399
+23513
+24441
+24444
+24454
+24465
+24554
+24576
+24800

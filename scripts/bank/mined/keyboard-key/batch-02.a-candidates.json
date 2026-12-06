@@ -1,0 +1,778 @@
+{
+ "keyboard-key": [
+  {
+   "name": "Zenkaku/Hankaku",
+   "aliases": [
+    "Zenkaku_Hankaku",
+    "Zenkaku Hankaku"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zenkaku_Hankaku (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Zenkaku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zenkaku (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Zen Koho",
+   "aliases": [
+    "Zen_Koho"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zen_Koho (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Space bar",
+   "aliases": [
+    "space",
+    "spacebar"
+   ],
+   "judge": "off-by-one",
+   "evidence": "osfBackSpace (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Backslash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "backslash (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Semicolon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "semicolon (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Comma",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "comma (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Period",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "period (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Slash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "slash (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Apostrophe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "apostrophe (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Grave",
+   "aliases": [
+    "Backtick"
+   ],
+   "judge": "leak",
+   "evidence": "combining_grave (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Minus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "minus (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Equal",
+   "aliases": [
+    "Equals"
+   ],
+   "judge": "leak",
+   "evidence": "equal (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Left bracket",
+   "aliases": [
+    "bracketleft"
+   ],
+   "judge": "leak",
+   "evidence": "bracketleft (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Right bracket",
+   "aliases": [
+    "bracketright"
+   ],
+   "judge": "leak",
+   "evidence": "bracketright (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "A",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "XF86LaunchA (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "XF86LaunchB (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "C",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "XF86LaunchC (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "XF86LaunchD (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "XF86LaunchE (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "XF86LaunchF (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "g (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "H",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "c_h (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "I",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dead_I (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "j (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "k (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "l (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "M",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "m (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "N",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "kana_N (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "O",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dead_O (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "p (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "XF86Q (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "r (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "s (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "t (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "U",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dead_U (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "XF86Next_VMode (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "w (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "x (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Y",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Y (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Z",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Z (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Sleep",
+   "aliases": [
+    "XF86Sleep"
+   ],
+   "judge": "leak",
+   "evidence": "XF86Sleep (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Mail",
+   "aliases": [
+    "XF86Mail"
+   ],
+   "judge": "leak",
+   "evidence": "XF86Mail (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Search",
+   "aliases": [
+    "XF86Search"
+   ],
+   "judge": "leak",
+   "evidence": "XF86Search (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Refresh",
+   "aliases": [
+    "XF86Refresh",
+    "Reload",
+    "XF86Reload"
+   ],
+   "judge": "leak",
+   "evidence": "XF86Refresh (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Save",
+   "aliases": [
+    "XF86Save"
+   ],
+   "judge": "race",
+   "evidence": "XF86Save (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Paste",
+   "aliases": [
+    "XF86Paste"
+   ],
+   "judge": "race",
+   "evidence": "XF86Paste (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Stop",
+   "aliases": [
+    "XF86Stop"
+   ],
+   "judge": "leak",
+   "evidence": "XF86MacroRecordStop (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Standby",
+   "aliases": [
+    "XF86Standby"
+   ],
+   "judge": "race",
+   "evidence": "XF86Standby (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Wake Up",
+   "aliases": [
+    "XF86WakeUp"
+   ],
+   "judge": "race",
+   "evidence": "XF86WakeUp (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Power Off",
+   "aliases": [
+    "XF86PowerOff",
+    "XF86PowerDown"
+   ],
+   "judge": "leak",
+   "evidence": "XF86PowerDown (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Suspend",
+   "aliases": [
+    "XF86Suspend"
+   ],
+   "judge": "race",
+   "evidence": "XF86Suspend (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Log Off",
+   "aliases": [
+    "XF86LogOff"
+   ],
+   "judge": "race",
+   "evidence": "XF86LogOff (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Screensaver",
+   "aliases": [
+    "XF86ScreenSaver",
+    "XF86Screensaver"
+   ],
+   "judge": "race",
+   "evidence": "XF86ScreenSaver (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Brightness Up",
+   "aliases": [
+    "XF86MonBrightnessUp"
+   ],
+   "judge": "leak",
+   "evidence": "XF86MonBrightnessUp (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Brightness Down",
+   "aliases": [
+    "XF86MonBrightnessDown"
+   ],
+   "judge": "leak",
+   "evidence": "XF86MonBrightnessDown (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Zoom In",
+   "aliases": [
+    "XF86ZoomIn"
+   ],
+   "judge": "race",
+   "evidence": "XF86ZoomIn (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Zoom Out",
+   "aliases": [
+    "XF86ZoomOut"
+   ],
+   "judge": "race",
+   "evidence": "XF86ZoomOut (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Touchpad Toggle",
+   "aliases": [
+    "XF86TouchpadToggle"
+   ],
+   "judge": "race",
+   "evidence": "XF86TouchpadToggle (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Webcam",
+   "aliases": [
+    "XF86WebCam"
+   ],
+   "judge": "race",
+   "evidence": "XF86WebCam (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Messenger",
+   "aliases": [
+    "XF86Messenger"
+   ],
+   "judge": "race",
+   "evidence": "XF86Messenger (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Music",
+   "aliases": [
+    "XF86Music"
+   ],
+   "judge": "race",
+   "evidence": "XF86Music (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Pictures",
+   "aliases": [
+    "XF86Pictures"
+   ],
+   "judge": "race",
+   "evidence": "XF86Pictures (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Video",
+   "aliases": [
+    "XF86Video"
+   ],
+   "judge": "race",
+   "evidence": "XF86Video (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Phone",
+   "aliases": [
+    "XF86Phone"
+   ],
+   "judge": "race",
+   "evidence": "XF86LinkPhone (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Word",
+   "aliases": [
+    "XF86Word"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Word (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Send",
+   "aliases": [
+    "XF86Send"
+   ],
+   "judge": "race",
+   "evidence": "XF86Send (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Reply",
+   "aliases": [
+    "XF86Reply"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Reply (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Spell",
+   "aliases": [
+    "XF86Spell",
+    "XF86SpellCheck"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Spell (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Travel",
+   "aliases": [
+    "XF86Travel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Travel (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Shop",
+   "aliases": [
+    "XF86Shop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Shop (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Support",
+   "aliases": [
+    "XF86Support"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Support (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Tools",
+   "aliases": [
+    "XF86Tools"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Tools (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Terminal",
+   "aliases": [
+    "XF86Terminal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Terminal (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Task Manager",
+   "aliases": [
+    "XF86Taskmanager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Taskmanager (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "New",
+   "aliases": [
+    "XF86New"
+   ],
+   "judge": "race",
+   "evidence": "XF86New (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Open",
+   "aliases": [
+    "XF86Open"
+   ],
+   "judge": "race",
+   "evidence": "XF86Open (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Option",
+   "aliases": [
+    "XF86Option"
+   ],
+   "judge": "npe",
+   "evidence": "XF86Option (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "WWW",
+   "aliases": [
+    "XF86WWW"
+   ],
+   "judge": "race",
+   "evidence": "XF86WWW (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "My Computer",
+   "aliases": [
+    "XF86MyComputer"
+   ],
+   "judge": "race",
+   "evidence": "XF86MyComputer (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Meeting",
+   "aliases": [
+    "XF86Meeting"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Meeting (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Memo",
+   "aliases": [
+    "XF86Memo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Memo (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Market",
+   "aliases": [
+    "XF86Market"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Market (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "News",
+   "aliases": [
+    "XF86News"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86News (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "iTouch",
+   "aliases": [
+    "XF86iTouch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86iTouch (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Mail Forward",
+   "aliases": [
+    "XF86MailForward"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86MailForward (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Media Play/Pause",
+   "aliases": [
+    "XF86MediaPlayPause"
+   ],
+   "judge": "leak",
+   "evidence": "XF86MediaPlayPause (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Media Player",
+   "aliases": [
+    "XF86MediaPlayer"
+   ],
+   "judge": "race",
+   "evidence": "XF86MediaPlayer (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "WLAN",
+   "aliases": [
+    "XF86WLAN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86WLAN (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "RF Kill",
+   "aliases": [
+    "XF86RFKill"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86RFKill (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Privacy Screen Toggle",
+   "aliases": [
+    "XF86PrivacyScreenToggle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86PrivacyScreenToggle (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Notification Center",
+   "aliases": [
+    "XF86NotificationCenter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86NotificationCenter (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "On-Screen Keyboard",
+   "aliases": [
+    "XF86OnScreenKeyboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86OnScreenKeyboard (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Presentation",
+   "aliases": [
+    "XF86Presentation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Presentation (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "HP System",
+   "aliases": [
+    "hpSystem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpSystem (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "HP User",
+   "aliases": [
+    "hpUser"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpUser (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "HP Reset",
+   "aliases": [
+    "hpReset"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpReset (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Clear Line",
+   "aliases": [
+    "hpClearLine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpClearLine (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Insert Line",
+   "aliases": [
+    "hpInsertLine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpInsertLine (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Delete Line",
+   "aliases": [
+    "hpDeleteLine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpDeleteLine (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Insert Char",
+   "aliases": [
+    "hpInsertChar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpInsertChar (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Delete Char",
+   "aliases": [
+    "hpDeleteChar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpDeleteChar (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  {
+   "name": "Back Tab",
+   "aliases": [
+    "hpBackTab",
+    "Backtab"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpBackTab (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "Zenkaku/Hankaku",
+  "Task Manager",
+  "Wake Up"
+ ],
+ "bitflip_candidates": [
+  "Zen Koho",
+  "HP System",
+  "iTouch"
+ ]
+}

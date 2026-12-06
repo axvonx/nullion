@@ -1,0 +1,147 @@
+[
+ {
+  "name": "Battle.net",
+  "aliases": [
+   "Battle.net shop",
+   "Blizzard Battle.net"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Origin",
+  "aliases": [
+   "EA App",
+   "EA Desktop",
+   "EA Origin",
+   "Origin Store",
+   "EA Origin Store"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Palm App Catalog",
+  "aliases": [
+   "Palm Software Store",
+   "webOS App Catalog",
+   "HP App Catalog"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ubisoft Connect",
+  "aliases": [
+   "Uplay",
+   "Ubisoft Store"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "GameHouse",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wii Shop Channel",
+  "aliases": [
+   "Wii Shop"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Google Play",
+  "aliases": [
+   "Play Store",
+   "Google Play Store",
+   "Android Market",
+   "Google Play Market"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Setapp",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Robot Cache",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GameTap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mac App Store",
+  "aliases": [
+   "MAS",
+   "macOS App Store",
+   "Apple Mac App Store"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Allmyapps",
+  "aliases": [
+   "Allmyapps Store"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GOG",
+  "aliases": [
+   "GOG.com",
+   "Good Old Games",
+   "GOG Galaxy store"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "GetJar",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RuStore",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nintendo eShop",
+  "aliases": [
+   "eShop",
+   "Nintendo Switch eShop",
+   "Nintendo Store"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Aptoide",
+  "aliases": [
+   "Aptoide Store",
+   "Aptoide App Store"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "F-Droid",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Metaboli",
+  "aliases": [
+   "Metaboli Game Store"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Meta Horizon Store",
+  "aliases": [
+   "Oculus Store",
+   "Meta Quest Store"
+  ],
+  "tier": "Memory leak"
+ }
+]

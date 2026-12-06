@@ -1,0 +1,157 @@
+[
+ {
+  "name": "Tk",
+  "a": {
+   "name": "Tk",
+   "aliases": [
+    "Tk (software)",
+    "Tcl/Tk",
+    "p5-Tk",
+    "labltk"
+   ],
+   "judge": "leak",
+   "evidence": "x11-toolkits/ocaml-labltk (Repology freebsd category x11-toolkits (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CEGUI",
+  "a": {
+   "name": "CEGUI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CEGUI (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hildon",
+  "a": {
+   "name": "Hildon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hildon (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zune",
+  "a": {
+   "name": "Zune",
+   "aliases": [
+    "Zune (widget toolkit)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zune (widget toolkit) (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Intuition",
+  "a": {
+   "name": "Intuition",
+   "aliases": [
+    "BOOPSI"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MyGUI",
+  "a": {
+   "name": "MyGUI",
+   "aliases": [
+    "mygui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/mygui (Repology freebsd category x11-toolkits (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GtkAda",
+  "a": null,
+  "b": {
+   "name": "GtkAda",
+   "aliases": [
+    "gtkada3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/gtkada3 (Repology freebsd category x11-toolkits (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kirigami",
+  "a": null,
+  "b": {
+   "name": "Kirigami",
+   "aliases": [
+    "kf6-kirigami",
+    "kf5-kirigami2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/kf5-kirigami2 (Repology freebsd category x11-toolkits (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xmt",
+  "a": null,
+  "b": {
+   "name": "Xmt",
+   "aliases": [
+    "Motif Tools"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/Xmt (Repology freebsd category x11-toolkits (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xbae",
+  "a": null,
+  "b": {
+   "name": "Xbae",
+   "aliases": [
+    "xbae"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/xbae (Repology freebsd category x11-toolkits (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lazarus Component Library",
+  "a": null,
+  "b": {
+   "name": "Lazarus Component Library",
+   "aliases": [
+    "LCL",
+    "Lazarus (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Lazarus (software) (Wikipedia Category:Free computer libraries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hildon",
+  "a": null,
+  "b": {
+   "name": "Hildon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hildon (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

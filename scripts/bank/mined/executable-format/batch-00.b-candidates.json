@@ -1,0 +1,285 @@
+{
+ "executable-format": [
+  {
+   "name": "Executable and Linkable Format",
+   "aliases": [
+    "ELF"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Executable and Linkable Format (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Portable Executable",
+   "aliases": [
+    "PE",
+    "PE32",
+    "PE32+",
+    ".exe"
+   ],
+   "judge": "off-by-one",
+   "evidence": ".exe (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Mach-O",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Mach-O (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "a.out",
+   "aliases": [
+    "A.out"
+   ],
+   "judge": "npe",
+   "evidence": "A.out (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "COM",
+   "aliases": [
+    "COM file",
+    "COM (DOS)",
+    "COM (CP/M)",
+    ".com"
+   ],
+   "judge": "npe",
+   "evidence": "COM file (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Universal binary",
+   "aliases": [
+    "universal binaries"
+   ],
+   "judge": "npe",
+   "evidence": "Universal binary (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Fat binary",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fat binary (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "COFF",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "COFF (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "New Executable",
+   "aliases": [
+    "NE"
+   ],
+   "judge": "leak",
+   "evidence": "New Executable (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "DOS MZ executable",
+   "aliases": [
+    "MZ",
+    "MZ (DOS)"
+   ],
+   "judge": "race",
+   "evidence": "DOS MZ executable (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Amiga Hunk",
+   "aliases": [
+    "Hunk"
+   ],
+   "judge": "race",
+   "evidence": "Amiga Hunk (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Preferred Executable Format",
+   "aliases": [
+    "PEF"
+   ],
+   "judge": "race",
+   "evidence": "Preferred Executable Format (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Program information file",
+   "aliases": [
+    "PIF"
+   ],
+   "judge": "race",
+   "evidence": "Program information file (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Linear Executable",
+   "aliases": [
+    "LE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Linear Executable (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "LX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LX (Wikipedia page: Comparison of executable file formats (list entries))"
+  },
+  {
+   "name": "ECOFF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECOFF (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "XCOFF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XCOFF (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "GOFF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GOFF (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "OS/360 Object File Format",
+   "aliases": [
+    "OS/360"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OS/360 Object File Format (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "SOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOM (Wikipedia page: Comparison of executable file formats (list entries))"
+  },
+  {
+   "name": "NetWare Loadable Module",
+   "aliases": [
+    "NLM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NetWare Loadable Module (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Arm Image Format",
+   "aliases": [
+    "AIF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Arm Image Format (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "Architecture Neutral Distribution Format",
+   "aliases": [
+    "ANDF",
+    "TenDRA Distribution Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Architecture Neutral Distribution Format (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "CP/M-86 CMD",
+   "aliases": [
+    "CMD file (CP/M)",
+    "CMD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CMD file (CP/M) (Wikipedia Category:Executable file formats (article titles))"
+  },
+  {
+   "name": "CP/M-68K",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CP/M-68K (Wikipedia page: Comparison of executable file formats (list entries))"
+  },
+  {
+   "name": "FlexOS 186",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FlexOS 186 (Wikipedia page: Comparison of executable file formats (list entries))"
+  },
+  {
+   "name": "FlexOS 286",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FlexOS 286 (Wikipedia page: Comparison of executable file formats (list entries))"
+  },
+  {
+   "name": "WebAssembly",
+   "aliases": [
+    "wasm",
+    ".wasm"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Java class file",
+   "aliases": [
+    ".class",
+    "class file"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Dalvik Executable",
+   "aliases": [
+    "dex",
+    ".dex"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "APK",
+   "aliases": [
+    "Android Package"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Actually Portable Executable",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "bFLT",
+   "aliases": [
+    "FLAT",
+    "binary flat format"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "FDPIC",
+   "aliases": [
+    "FDPIC ELF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Atari TOS PRG",
+   "aliases": [
+    "GEMDOS PRG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "a.out",
+  "COFF",
+  "Amiga Hunk"
+ ],
+ "bitflip_candidates": [
+  "FlexOS 286",
+  "Architecture Neutral Distribution Format",
+  "GOFF"
+ ]
+}

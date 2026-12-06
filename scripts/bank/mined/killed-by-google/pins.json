@@ -1,0 +1,52 @@
+{
+ "bitflip": {
+  "name": "GOOG-411",
+  "why": "other: Marissa Mayer said Google ran the free GOOG-411 phone directory service (2007–2010) to gather voice data for training its speech recognition models."
+ },
+ "womm": [],
+ "womm_none": "Every sincere or showy answer here (Google Wave, Jaiku, Knol, Nexus Q) is a well-known failure that an ordinary tech-literate player would type sincerely, and none is an in-joke or shibboleth with a nameable reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Google Flu Trends",
+    "why": "cautionary: Google Flu Trends, which estimated flu activity from search queries, overestimated the 2012–13 US flu peak by roughly double, and a 2014 Science paper called this 'The Parable of Google Flu: Traps in Big Data Analysis'."
+   },
+   {
+    "name": "Dodgeball",
+    "why": "other: Google acquired the mobile social service Dodgeball in 2005 and shut it down in 2009, and its co-founder Dennis Crowley left Google and went on to co-found Foursquare."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "GOOG-411 (1-800-GOOG-411) was a free voice-driven directory assistance service that ran from 2007 to 2010, and Marissa Mayer said publicly that Google ran it to collect voice samples for training its speech recognition.",
+   "why": "Strongest case against: it is just a forgotten phone-directory line, and a story about collecting data could fit any free service. It survives because the stated hidden purpose is specific, on the record, and retold as an early example of a free product trading service for training data. Players almost never think of a phone number when asked for a Google product, so it is rarely typed."
+  },
+  "contenders": [
+   {
+    "name": "GOOG-411",
+    "kind": "other",
+    "famous_for": "Marissa Mayer said Google ran the free GOOG-411 phone directory service (2007–2010) to gather voice data for training its speech recognition models.",
+    "why": "A phone-number service is far outside the web apps and hardware players list for this prompt."
+   },
+   {
+    "name": "Google Flu Trends",
+    "kind": "cautionary",
+    "famous_for": "Google Flu Trends, which estimated flu activity from search queries, overestimated the 2012–13 US flu peak by roughly double, and a 2014 Science paper called this 'The Parable of Google Flu: Traps in Big Data Analysis'.",
+    "why": "It is known as a big-data lesson rather than as a Google product, so players rarely recall it for this prompt."
+   },
+   {
+    "name": "Dodgeball",
+    "kind": "other",
+    "famous_for": "Google acquired the mobile social service Dodgeball in 2005 and shut it down in 2009, and its co-founder Dennis Crowley left Google and went on to co-found Foursquare.",
+    "why": "It is a pre-smartphone acquisition that few players remember, although the Foursquare link makes it a satisfying reveal."
+   }
+  ],
+  "recommended": "GOOG-411",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

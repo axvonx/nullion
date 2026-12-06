@@ -1,0 +1,207 @@
+[
+ {
+  "name": "Google Domains",
+  "a": {
+   "name": "Google Domains",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Domains – Shut down on September 7 after migrating to Squarespace. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Mini",
+  "a": {
+   "name": "Google Mini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Mini – reduced capacity, lower-cost version of the Google Search Appliance. Discontinued on July 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Project Ara",
+  "a": {
+   "name": "Project Ara",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Project Ara (Wikipedia Category:Google hardware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Toolbar for Firefox",
+  "a": {
+   "name": "Google Toolbar for Firefox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Earth Plugin",
+  "a": {
+   "name": "Google Earth Plugin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Earth Plugin – an application service used to customize Google Earth. Discontinued on December 15. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Pixel Pass",
+  "a": {
+   "name": "Google Pixel Pass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Pixel Pass – Discontinued on August 29. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blogger Web Comments",
+  "a": {
+   "name": "Blogger Web Comments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blogger Web Comments (Firefox only) – displays related comments from other Blogger users. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dashboard Widgets for Mac",
+  "a": {
+   "name": "Dashboard Widgets for Mac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dashboard Widgets for Mac (Mac OS X Dashboard Widgets) – suite of mini-applications including Gmail, Blogger and Search History. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Deskbar",
+  "a": {
+   "name": "Google Deskbar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Deskbar – desktop bar with a built-in mini browser. Discontinued May 8; replaced by a similar feature in Google Desktop. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Duo",
+  "a": null,
+  "b": {
+   "name": "Google Duo",
+   "aliases": [
+    "Duo"
+   ],
+   "judge": "npe",
+   "evidence": "Google Duo – Free high quality video calling service for mobiles and desktops. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tango",
+  "a": null,
+  "b": {
+   "name": "Tango",
+   "aliases": [
+    "Project Tango",
+    "Tango (platform)"
+   ],
+   "judge": "race",
+   "evidence": "Tango (platform) (Wikipedia Category:Google hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Firebase Dynamic Links",
+  "a": null,
+  "b": {
+   "name": "Firebase Dynamic Links",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Firebase Dynamic Links – URL shortening service. Shut down on August 25. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Universal Analytics",
+  "a": null,
+  "b": {
+   "name": "Universal Analytics",
+   "aliases": [
+    "Google Universal Analytics"
+   ],
+   "judge": "race",
+   "evidence": "Google Universal Analytics – Shut down on July 1 and replaced by Google Analytics 4. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YouTube for Wii U",
+  "a": null,
+  "b": {
+   "name": "YouTube for Wii U",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YouTube for Wii U – Shut down in October. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Works with Nest",
+  "a": null,
+  "b": {
+   "name": "Works with Nest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Works with Nest the smart home platform of Google brand Nest. Users were asked to migrate to the Google Assistant platform. Support ended on August 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YouTube Leanback",
+  "a": null,
+  "b": {
+   "name": "YouTube Leanback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YouTube Leanback – a web application for control with a remote, intended for use with smart TVs and other similar devices. Discontinued on October 2. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Glass OS",
+  "a": null,
+  "b": {
+   "name": "Glass OS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Glass OS – an operating system for Google Glass. Discontinued on June 20. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Related Links",
+  "a": null,
+  "b": {
+   "name": "Google Related Links",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google+ (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

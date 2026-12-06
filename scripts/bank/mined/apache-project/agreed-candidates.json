@@ -1,0 +1,1675 @@
+{
+ "apache-project": [
+  {
+   "name": "Accumulo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ActiveMQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Airavata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airflow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aries",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Avro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beam",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beehive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brooklyn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CXF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Calcite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Camel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CarbonData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cassandra",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CloudStack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cocoon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commons",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Continuum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cordova",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CouchDB",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Derby",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Directory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Drill",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Druid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Empire-db",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Felix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flink",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Geronimo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Giraph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guacamole",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HBase",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HTTP Server",
+   "aliases": [
+    "httpd",
+    "Apache web server",
+    "Apache HTTP Server"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hadoop",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Iceberg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Impala",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ivy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JMeter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Jackrabbit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "James",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jelly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jena",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kafka",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kudu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kylin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lucene",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MINA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mahout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Marmotta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maven",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mesos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MyFaces",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NiFi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nutch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ODE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OFBiz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OJB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ORC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Oozie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenEJB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenMeetings",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenNLP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenOffice",
+   "aliases": [
+    "OpenOffice.org"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PDFBox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "POI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Parquet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pig",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pinot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pivot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Portable Runtime",
+   "aliases": [
+    "APR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qpid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RocketMQ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Roller",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SINGA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Samza",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sedona",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shiro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sling",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Solr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SpamAssassin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Spark",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Stanbol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Storm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Struts",
+   "aliases": [
+    "Struts 1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Subversion",
+   "aliases": [
+    "SVN"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SystemDS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Taverna",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thrift",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tika",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tomcat",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Traffic Server",
+   "aliases": [
+    "ATS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wicket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XMLBeans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xalan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xerces",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZooKeeper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cTAKES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sqoop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UIMA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NetBeans",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Allura",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Batik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Celix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Groovy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ignite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MXNet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mynewt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OODT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenWebBeans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shale",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TomEE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iBATIS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Log4j",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FreeMarker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Click",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoTDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bean Scripting Framework",
+   "aliases": [
+    "BSF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apache HTTP Server",
+   "aliases": [
+    "httpd",
+    "Apache web server",
+    "HTTP Server"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tomcat",
+   "aliases": [
+    "Apache Tomcat"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kafka",
+   "aliases": [
+    "Apache Kafka"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Spark",
+   "aliases": [
+    "Apache Spark"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hadoop",
+   "aliases": [
+    "Apache Hadoop"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Maven",
+   "aliases": [
+    "Apache Maven"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cassandra",
+   "aliases": [
+    "Apache Cassandra"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lucene",
+   "aliases": [
+    "Lucene Core",
+    "Apache Lucene"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Solr",
+   "aliases": [
+    "Apache Solr"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Subversion",
+   "aliases": [
+    "Apache Subversion",
+    "SVN"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ant",
+   "aliases": [
+    "Apache Ant"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenOffice",
+   "aliases": [
+    "Apache OpenOffice"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Groovy",
+   "aliases": [
+    "Apache Groovy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NetBeans",
+   "aliases": [
+    "Apache NetBeans"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Log4j",
+   "aliases": [
+    "Apache Log4j"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Struts",
+   "aliases": [
+    "Apache Struts"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Hive",
+   "aliases": [
+    "Apache Hive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HBase",
+   "aliases": [
+    "Apache HBase"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ZooKeeper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CouchDB",
+   "aliases": [
+    "Apache CouchDB"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "JMeter",
+   "aliases": [
+    "Apache JMeter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cordova",
+   "aliases": [
+    "Apache Cordova"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Flink",
+   "aliases": [
+    "Apache Flink"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Airflow",
+   "aliases": [
+    "Apache Airflow"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Camel",
+   "aliases": [
+    "Apache Camel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ActiveMQ",
+   "aliases": [
+    "Apache ActiveMQ"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pig",
+   "aliases": [
+    "Apache Pig"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mesos",
+   "aliases": [
+    "Apache Mesos"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CloudStack",
+   "aliases": [
+    "Apache CloudStack"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Storm",
+   "aliases": [
+    "Apache Storm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Beam",
+   "aliases": [
+    "Apache Beam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Arrow",
+   "aliases": [
+    "Apache Arrow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pulsar",
+   "aliases": [
+    "Apache Pulsar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Druid",
+   "aliases": [
+    "Apache Druid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Impala",
+   "aliases": [
+    "Apache Impala"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NuttX",
+   "aliases": [
+    "Apache NuttX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ignite",
+   "aliases": [
+    "Apache Ignite"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Doris",
+   "aliases": [
+    "Apache Doris"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Derby",
+   "aliases": [
+    "Apache Derby"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [
+    "Apache Velocity"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wicket",
+   "aliases": [
+    "Apache Wicket"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xerces",
+   "aliases": [
+    "Apache Xerces"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xalan",
+   "aliases": [
+    "Apache Xalan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "POI",
+   "aliases": [
+    "Apache POI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PDFBox",
+   "aliases": [
+    "Apache PDFBox"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Thrift",
+   "aliases": [
+    "Apache Thrift"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Avro",
+   "aliases": [
+    "Apache Avro"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Parquet",
+   "aliases": [
+    "Apache Parquet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ORC",
+   "aliases": [
+    "Apache ORC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Drill",
+   "aliases": [
+    "Apache Drill"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mahout",
+   "aliases": [
+    "Apache Mahout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nutch",
+   "aliases": [
+    "Apache Nutch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [
+    "Apache Tapestry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CXF",
+   "aliases": [
+    "Apache CXF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Axis",
+   "aliases": [
+    "Apache Axis"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Felix",
+   "aliases": [
+    "Apache Felix"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Karaf",
+   "aliases": [
+    "Apache Karaf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Geronimo",
+   "aliases": [
+    "Apache Geronimo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TomEE",
+   "aliases": [
+    "Apache TomEE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SpamAssassin",
+   "aliases": [
+    "Apache SpamAssassin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Superset",
+   "aliases": [
+    "Apache Superset"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NiFi",
+   "aliases": [
+    "Apache NiFi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zeppelin",
+   "aliases": [
+    "Apache Zeppelin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ambari",
+   "aliases": [
+    "Apache Ambari"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Oozie",
+   "aliases": [
+    "Apache Oozie"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sqoop",
+   "aliases": [
+    "Apache Sqoop"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Flume",
+   "aliases": [
+    "Apache Flume"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kylin",
+   "aliases": [
+    "Apache Kylin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kudu",
+   "aliases": [
+    "Apache Kudu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Iceberg",
+   "aliases": [
+    "Apache Iceberg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hudi",
+   "aliases": [
+    "Apache Hudi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Calcite",
+   "aliases": [
+    "Apache Calcite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TVM",
+   "aliases": [
+    "Apache TVM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MXNet",
+   "aliases": [
+    "Apache MXNet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [
+    "Apache Harmony"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cocoon",
+   "aliases": [
+    "Apache Cocoon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [
+    "Apache Aurora"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jena",
+   "aliases": [
+    "Apache Jena"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jackrabbit",
+   "aliases": [
+    "Apache Jackrabbit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "James",
+   "aliases": [
+    "Apache James"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MINA",
+   "aliases": [
+    "Apache MINA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shiro",
+   "aliases": [
+    "Apache Shiro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sling",
+   "aliases": [
+    "Apache Sling"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Traffic Server",
+   "aliases": [
+    "Apache Traffic Server"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dubbo",
+   "aliases": [
+    "Apache Dubbo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SkyWalking",
+   "aliases": [
+    "Apache SkyWalking"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Accumulo",
+   "aliases": [
+    "Apache Accumulo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Causeway",
+   "aliases": [
+    "Isis",
+    "Apache Isis",
+    "Apache Causeway"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [
+    "Apache Cayenne"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Commons",
+   "aliases": [
+    "Apache Commons"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Flex",
+   "aliases": [
+    "Apache Flex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Geode",
+   "aliases": [
+    "Apache Geode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Guacamole",
+   "aliases": [
+    "Apache Guacamole"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gump",
+   "aliases": [
+    "Apache Gump"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helix",
+   "aliases": [
+    "Apache Helix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Libcloud",
+   "aliases": [
+    "Apache Libcloud"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lucene.NET",
+   "aliases": [
+    "Apache Lucene.NET"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mynewt",
+   "aliases": [
+    "Apache Mynewt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OFBiz",
+   "aliases": [
+    "Apache OFBiz"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenMeetings",
+   "aliases": [
+    "Apache OpenMeetings"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenNLP",
+   "aliases": [
+    "Apache OpenNLP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenWhisk",
+   "aliases": [
+    "Apache OpenWhisk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ozone",
+   "aliases": [
+    "Apache Ozone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [
+    "Apache Phoenix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pinot",
+   "aliases": [
+    "Apache Pinot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XMLBeans",
+   "aliases": [
+    "Apache XMLBeans"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "APR",
+   "aliases": [
+    "Apache Portable Runtime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ranger",
+   "aliases": [
+    "Apache Ranger"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samza",
+   "aliases": [
+    "Apache Samza"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Synapse",
+   "aliases": [
+    "Apache Synapse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Syncope",
+   "aliases": [
+    "Apache Syncope"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Turbine",
+   "aliases": [
+    "Apache Turbine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UIMA",
+   "aliases": [
+    "Apache UIMA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Whimsy",
+   "aliases": [
+    "Apache Whimsy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Batik",
+   "aliases": [
+    "Apache Batik"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rat",
+   "aliases": [
+    "Apache Rat",
+    "Apache Creadur"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ivy",
+   "aliases": [
+    "Apache Ivy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Continuum",
+   "aliases": [
+    "Apache Continuum"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hama",
+   "aliases": [
+    "Apache Hama"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Beehive",
+   "aliases": [
+    "Apache Beehive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buildr",
+   "aliases": [
+    "Apache Buildr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chukwa",
+   "aliases": [
+    "Apache Chukwa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crimson",
+   "aliases": [
+    "Apache Crimson"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECS",
+   "aliases": [
+    "Apache ECS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etch",
+   "aliases": [
+    "Apache Etch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Excalibur",
+   "aliases": [
+    "Apache Excalibur"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Forrest",
+   "aliases": [
+    "Apache Forrest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Giraph",
+   "aliases": [
+    "Apache Giraph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iBATIS",
+   "aliases": [
+    "Apache iBATIS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jakarta",
+   "aliases": [
+    "Apache Jakarta"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cactus",
+   "aliases": [
+    "Jakarta Cactus",
+    "Apache Cactus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lenya",
+   "aliases": [
+    "Apache Lenya"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lucy",
+   "aliases": [
+    "Apache Lucy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shale",
+   "aliases": [
+    "Apache Shale"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanbol",
+   "aliases": [
+    "Apache Stanbol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tuscany",
+   "aliases": [
+    "Apache Tuscany"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whirr",
+   "aliases": [
+    "Apache Whirr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wink",
+   "aliases": [
+    "Apache Wink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wookie",
+   "aliases": [
+    "Apache Wookie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xang",
+   "aliases": [
+    "Apache Xang"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xindice",
+   "aliases": [
+    "Apache Xindice"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zipkin",
+   "aliases": [
+    "Apache Zipkin"
+   ],
+   "judge": "race"
+  }
+ ]
+}

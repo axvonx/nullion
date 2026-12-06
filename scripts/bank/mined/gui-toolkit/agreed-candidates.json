@@ -1,0 +1,555 @@
+{
+ "gui-toolkit": [
+  {
+   "name": "Qt",
+   "aliases": [
+    "Qt (software)",
+    "PyQt",
+    "PySide",
+    "QtJambi",
+    "Qt Quick",
+    "pythonqt",
+    "Qt Widgets",
+    "QML",
+    "Qt Jambi"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GTK",
+   "aliases": [
+    "GTK+",
+    "PyGTK",
+    "gtkmm",
+    "Gtk#",
+    "gtk-sharp",
+    "PHP-GTK",
+    "GtkAda",
+    "gtkd",
+    "RGtk2",
+    "lablgtk",
+    "gtk3",
+    "gtk4",
+    "Gtkmm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tkinter",
+   "aliases": [
+    "py-tkinter",
+    "Tk (software)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Swing",
+   "aliases": [
+    "Swing (Java)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "wxWidgets",
+   "aliases": [
+    "wxPython",
+    "WxPython",
+    "wxHaskell",
+    "WxHaskell",
+    "wxPHP",
+    "WxPHP",
+    "WxBasic",
+    "wxgtk"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "FLTK",
+   "aliases": [
+    "pyfltk",
+    "Fast Light Toolkit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Motif",
+   "aliases": [
+    "Motif (software)",
+    "Open Motif",
+    "open-motif",
+    "OpenMotif"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "JavaFX",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Presentation Foundation",
+   "aliases": [
+    "WPF"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Forms",
+   "aliases": [
+    "WinForms"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Foundation Class Library",
+   "aliases": [
+    "MFC"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Abstract Window Toolkit",
+   "aliases": [
+    "AWT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Standard Widget Toolkit",
+   "aliases": [
+    "SWT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Avalonia",
+   "aliases": [
+    "Avalonia (software framework)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dear ImGui",
+   "aliases": [
+    "imgui",
+    "ImGui"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nuklear",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IUP",
+   "aliases": [
+    "IUP (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FOX toolkit",
+   "aliases": [
+    "FOX",
+    "fox16",
+    "fox17"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fyne",
+   "aliases": [
+    "Fyne (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kivy",
+   "aliases": [
+    "py-kivy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JUCE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ultimate++",
+   "aliases": [
+    "U++"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GNUstep",
+   "aliases": [
+    "gnustep-gui"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows UI Library",
+   "aliases": [
+    "WinUI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "X Athena Widgets",
+   "aliases": [
+    "Athena Widgets",
+    "Xaw",
+    "libXaw",
+    "Xaw3d",
+    "libXaw3d"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X Toolkit Intrinsics",
+   "aliases": [
+    "libXt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Template Library",
+   "aliases": [
+    "WTL"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object Windows Library",
+   "aliases": [
+    "OWL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XView",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLIT",
+   "aliases": [
+    "OPEN LOOK Intrinsics Toolkit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MoOLIT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OPEN LOOK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SunView",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LessTif",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magic User Interface",
+   "aliases": [
+    "MUI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ReAction GUI",
+   "aliases": [
+    "ReAction"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zinc Application Framework",
+   "aliases": [
+    "Zinc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XVT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fudgets",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XForms",
+   "aliases": [
+    "XForms (toolkit)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Interface",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Foundation Classes",
+   "aliases": [
+    "IFC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerPlant",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lightweight User Interface Toolkit",
+   "aliases": [
+    "LWUIT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [
+    "Harmony (toolkit)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prima",
+   "aliases": [
+    "p5-Prima"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NanoGUI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CopperSpice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Redkite",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NTK",
+   "aliases": [
+    "Non-Toolkit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hyprtoolkit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GTK",
+   "aliases": [
+    "Gtkmm",
+    "GTK+"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Qt",
+   "aliases": [
+    "Qt (software)",
+    "PyQt",
+    "PySide",
+    "QtJambi",
+    "Qt Quick",
+    "QML"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "wxWidgets",
+   "aliases": [
+    "WxPython",
+    "WxHaskell",
+    "WxPHP",
+    "WxBasic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "FLTK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fyne",
+   "aliases": [
+    "Fyne (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IUP",
+   "aliases": [
+    "IUP (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CEGUI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microwindows",
+   "aliases": [
+    "Nano-X"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LessTif",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SWT",
+   "aliases": [
+    "Standard Widget Toolkit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tk",
+   "aliases": [
+    "Tk (software)",
+    "Tkinter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "WinForms",
+   "aliases": [
+    "Windows Forms"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WPF",
+   "aliases": [
+    "Windows Presentation Foundation"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MFC",
+   "aliases": [
+    "Microsoft Foundation Class Library"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WTL",
+   "aliases": [
+    "Windows Template Library"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WinUI",
+   "aliases": [
+    "Windows UI Library"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Win32",
+   "aliases": [
+    "Windows API"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AppKit",
+   "aliases": [
+    "Cocoa"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenStep",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JavaFX",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ultimate++",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GEM",
+   "aliases": [
+    "GEM (desktop environment)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [
+    "GEOS (16-bit operating system)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lazarus LCL",
+   "aliases": [
+    "Lazarus",
+    "Lazarus (software)",
+    "LCL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XForms",
+   "aliases": [
+    "XForms (toolkit)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Foundation Classes",
+   "aliases": [
+    "IFC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JUCE",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

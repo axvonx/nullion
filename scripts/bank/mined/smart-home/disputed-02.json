@@ -1,0 +1,357 @@
+[
+ {
+  "name": "Verisure",
+  "a": {
+   "name": "Verisure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-verisure (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Universal Devices ISY",
+  "a": {
+   "name": "Universal Devices ISY",
+   "aliases": [
+    "ISY994",
+    "ISY"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-isy994 (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LCN",
+  "a": {
+   "name": "LCN",
+   "aliases": [
+    "Local Control Network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-lcn (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LiteJet",
+  "a": {
+   "name": "LiteJet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-litejet (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EEBUS",
+  "a": {
+   "name": "EEBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EEBUS (Wikipedia Category:Home automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "European Home Systems Protocol",
+  "a": {
+   "name": "European Home Systems Protocol",
+   "aliases": [
+    "EHS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "European Home Systems Protocol (Wikipedia Category:Home automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "XAP Home Automation protocol",
+  "a": {
+   "name": "XAP Home Automation protocol",
+   "aliases": [
+    "xAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XAP Home Automation protocol (Wikipedia Category:Home automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Butler in a Box",
+  "a": {
+   "name": "Butler in a Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Butler in a Box (Wikipedia Category:Home automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Muzzley",
+  "a": {
+   "name": "Muzzley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Muzzley (Wikipedia Category:Home automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "AlertMe",
+  "a": {
+   "name": "AlertMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlertMe (Wikipedia Category:Home automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Twine",
+  "a": {
+   "name": "Twine",
+   "aliases": [
+    "Twine device"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Twine (device) (Wikipedia Category:Home automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Telldus",
+  "a": {
+   "name": "Telldus",
+   "aliases": [
+    "TellStick",
+    "Tellduslive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-tellduslive (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Aeotec",
+  "a": null,
+  "b": {
+   "name": "Aeotec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Aeotec (Wikipedia Category:Home automation (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Yale",
+  "a": null,
+  "b": {
+   "name": "Yale",
+   "aliases": [
+    "Yale Smart Alarm",
+    "Yale Access"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-yale (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Honeywell Home",
+  "a": null,
+  "b": {
+   "name": "Honeywell Home",
+   "aliases": [
+    "Honeywell",
+    "Lyric",
+    "Honeywell Lyric",
+    "Honeywell T87"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-honeywell (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Venstar",
+  "a": null,
+  "b": {
+   "name": "Venstar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-venstar (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Toon",
+  "a": null,
+  "b": {
+   "name": "Toon",
+   "aliases": [
+    "Eneco Toon"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-toon (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OpenTherm",
+  "a": null,
+  "b": {
+   "name": "OpenTherm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-opentherm_gw (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Revolv",
+  "a": null,
+  "b": {
+   "name": "Revolv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Staples Connect",
+  "a": null,
+  "b": {
+   "name": "Staples Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Bluetooth Mesh",
+  "a": null,
+  "b": {
+   "name": "Bluetooth Mesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Dynalite",
+  "a": {
+   "name": "Dynalite",
+   "aliases": [
+    "DyNet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DyNet (Wikipedia Category:Building automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "BatiBUS",
+  "a": {
+   "name": "BatiBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BatiBUS (Wikipedia Category:Building automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "iSocket",
+  "a": {
+   "name": "iSocket",
+   "aliases": [
+    "ISocket"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISocket (Wikipedia Category:Smart devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Nest Thermostat",
+  "a": null,
+  "b": {
+   "name": "Nest Thermostat",
+   "aliases": [
+    "Nest"
+   ],
+   "judge": "npe",
+   "evidence": "Google Nest (smart speakers) (Wikipedia Category:Smart devices (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Mycroft",
+  "a": null,
+  "b": {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Mycroft (software) (Wikipedia Category:Smart devices (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Amazon Sidewalk",
+  "a": null,
+  "b": {
+   "name": "Amazon Sidewalk",
+   "aliases": [
+    "Sidewalk"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon Sidewalk (Wikipedia Category:Mesh networking (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "AllJoyn",
+  "a": null,
+  "b": {
+   "name": "AllJoyn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AllJoyn (Wikipedia Category:Building automation (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "HomeLink Wireless Control System",
+  "a": null,
+  "b": {
+   "name": "HomeLink Wireless Control System",
+   "aliases": [
+    "HomeLink"
+   ],
+   "judge": "race",
+   "evidence": "HomeLink Wireless Control System (Wikipedia Category:Building automation (article titles))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

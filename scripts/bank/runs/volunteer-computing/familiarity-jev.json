@@ -1,0 +1,582 @@
+{
+ "SETI@home": {
+  "score": 4.91,
+  "confidence": 0.67
+ },
+ "Folding@home": {
+  "score": 4.8,
+  "confidence": 0.64
+ },
+ "GIMPS": {
+  "score": 2.98,
+  "confidence": 0.43
+ },
+ "distributed.net": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "BOINC": {
+  "score": 3.51,
+  "confidence": 0.5
+ },
+ "Einstein@Home": {
+  "score": 2.56,
+  "confidence": 0.56
+ },
+ "Rosetta@home": {
+  "score": 3.56,
+  "confidence": 0.24
+ },
+ "World Community Grid": {
+  "score": 2.47,
+  "confidence": 0.61
+ },
+ "Climateprediction.net": {
+  "score": 1.43,
+  "confidence": 0.73
+ },
+ "LHC@home": {
+  "score": 1.92,
+  "confidence": 0.51
+ },
+ "MilkyWay@home": {
+  "score": 3.14,
+  "confidence": 0.38
+ },
+ "Asteroids@home": {
+  "score": 1.25,
+  "confidence": 0.66
+ },
+ "Electric Sheep": {
+  "score": 1.97,
+  "confidence": 0.46
+ },
+ "Gridcoin": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "PrimeGrid": {
+  "score": 2.24,
+  "confidence": 0.66
+ },
+ "Leela Chess Zero": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "Charity Engine": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "GPUGRID.net": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "ABC@Home": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "AQUA@home": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Africa@home": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "Artificial Intelligence System": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "Big and Ugly Rendering Project": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "Cosmology@Home": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "Docking@Home": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "DreamLab": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "FightAIDS@Home": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "Find-a-Drug": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "Genome@home": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "HashClash": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Help Conquer Cancer": {
+  "score": 1.1,
+  "confidence": 0.66
+ },
+ "Help Cure Muscular Dystrophy": {
+  "score": 2.15,
+  "confidence": 0.34
+ },
+ "Help Defeat Cancer": {
+  "score": 1.63,
+  "confidence": 0.38
+ },
+ "Human Proteome Folding Project": {
+  "score": 1.51,
+  "confidence": 0.6
+ },
+ "Ibercivis": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "Orbit@home": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "POEM@Home": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "Predictor@home": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Proteins@home": {
+  "score": 2.1,
+  "confidence": 0.58
+ },
+ "QMC@Home": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Quake-Catcher Network": {
+  "score": 1.35,
+  "confidence": 0.76
+ },
+ "Spinhenge@Home": {
+  "score": 0.77,
+  "confidence": 0.66
+ },
+ "The Lattice Project": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "TheSkyNet": {
+  "score": 1.78,
+  "confidence": 0.36
+ },
+ "Twin Prime Search": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "Cosm": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Grid.org": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "Compute Against Cancer": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "PiHex": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "NumberFields@Home": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SheepIt Renderfarm": {
+  "score": 1.55,
+  "confidence": 0.67
+ },
+ "ATLAS@Home": {
+  "score": 0.95,
+  "confidence": 0.64
+ },
+ "Enigma@Home": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "Clean Energy Project": {
+  "score": 1.02,
+  "confidence": 0.51
+ },
+ "Discovering Dengue Drugs – Together": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "EOn": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "Evolution@Home": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "FreeHAL": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "GridRepublic": {
+  "score": 0.92,
+  "confidence": 0.56
+ },
+ "Leiden Classical": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Malaria Control Project": {
+  "score": 1.02,
+  "confidence": 0.52
+ },
+ "MindModeling@Home": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "OProject@Home": {
+  "score": 2.43,
+  "confidence": 0.0
+ },
+ "SLinCA@Home": {
+  "score": 0.93,
+  "confidence": 0.55
+ },
+ "Seasonal Attribution Project": {
+  "score": 0.28,
+  "confidence": 0.85
+ },
+ "Similarity Matrix of Proteins": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "UFluids@Home": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Beacon@Home": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "DENIS@Home": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "Fishnet": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Fishtest": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "Gaia@home": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "Gerasim@Home": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "iThena.Measurements": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "Kessler@home": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Minecraft@Home": {
+  "score": 1.1,
+  "confidence": 0.61
+ },
+ "Moo! Wrapper": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "NFS@Home": {
+  "score": 1.38,
+  "confidence": 0.56
+ },
+ "RakeSearch": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "SiDock@home": {
+  "score": 1.27,
+  "confidence": 0.34
+ },
+ "SPACIOUS@home": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "SRBase": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "TN-Grid": {
+  "score": 0.93,
+  "confidence": 0.53
+ },
+ "USPEX@Home": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "WUProp@Home": {
+  "score": 2.15,
+  "confidence": 0.29
+ },
+ "YAFU": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Albert@Home": {
+  "score": 1.1,
+  "confidence": 0.47
+ },
+ "Amicable Numbers": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "CAS@home": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "Collatz Conjecture": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "DistrRTgen": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "Five or Bust": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "Mersenne@home": {
+  "score": 2.57,
+  "confidence": 0.53
+ },
+ "MLC@Home": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "Muon1 Distributed Particle Accelerator Design": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "NFSNET": {
+  "score": 2.33,
+  "confidence": 0.15
+ },
+ "Primaboinca": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "Radioactive@home": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "RALPH@home": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Riesel Sieve": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Renderfarm.fi": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "RSA Lattice Siever": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Stop@home": {
+  "score": 1.58,
+  "confidence": 0.19
+ },
+ "Superlink@Technion": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Universe@Home": {
+  "score": 1.72,
+  "confidence": 0.56
+ },
+ "Wieferich@Home": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "SZTAKI Desktop Grid": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Fiocruz Genome Comparison Project": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Eternity II": {
+  "score": 0.73,
+  "confidence": 0.67
+ },
+ "ODLK": {
+  "score": 1.76,
+  "confidence": 0.13
+ },
+ "RNA World": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "AlmereGrid": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Background Pi": {
+  "score": 0.96,
+  "confidence": 0.5
+ },
+ "Biochemical Library": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "BOINC@TACC": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Cell Computing": {
+  "score": 0.96,
+  "confidence": 0.5
+ },
+ "Chess960@home": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Citizen Science Grid": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "Comcute": {
+  "score": 1.0,
+  "confidence": 0.53
+ },
+ "Compute for Humanity": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "Correlizer": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DistributedDataMining": {
+  "score": 0.64,
+  "confidence": 0.67
+ },
+ "DNA@home": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "DrugDiscovery@home": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "GoofyxGrid@Home": {
+  "score": 1.05,
+  "confidence": 0.46
+ },
+ "Graceful Tree Verification Project": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Hydrogen@Home": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "Ideologias@home": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "M4 Project": {
+  "score": 1.27,
+  "confidence": 0.36
+ },
+ "Magnetism@home": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "MoneyBee": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Najmanovich Research Group": {
+  "score": 0.4,
+  "confidence": 0.83
+ },
+ "nanoHUB@Home": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Neurona@home": {
+  "score": 0.82,
+  "confidence": 0.69
+ },
+ "NNGenerator": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Optima@home": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Pirates@Home": {
+  "score": 1.36,
+  "confidence": 0.64
+ },
+ "QuChemPedIA@home": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "SAT@home": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "Sudoku@vtaiwan": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "Virtual Prairie": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "VTU@home": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "WEP-M+2 Project": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "EDGeS@Home": {
+  "score": 0.98,
+  "confidence": 0.64
+ },
+ "TANPAKU": {
+  "score": 0.53,
+  "confidence": 0.73
+ }
+}

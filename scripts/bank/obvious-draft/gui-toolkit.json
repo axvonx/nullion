@@ -1,0 +1,161 @@
+[
+ {
+  "name": "Qt",
+  "aliases": [
+   "Qt Framework",
+   "Qt Widgets",
+   "QtWidgets",
+   "Qt5",
+   "Qt6",
+   "cute"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GTK",
+  "aliases": [
+   "GTK+",
+   "Gtk",
+   "GTK3",
+   "GTK4",
+   "GIMP Toolkit",
+   "GTK2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "wxWidgets",
+  "aliases": [
+   "wxwidgets",
+   "wx widgets",
+   "wxWindows"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PyQt",
+  "aliases": [
+   "PyQt5",
+   "PyQt6",
+   "PyQt4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Win32",
+  "aliases": [
+   "Win32 API",
+   "WinAPI",
+   "Windows API",
+   "win32 gui"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cocoa",
+  "aliases": [
+   "Cocoa API",
+   "Cocoa framework"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WPF",
+  "aliases": [
+   "Windows Presentation Foundation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WinForms",
+  "aliases": [
+   "Windows Forms",
+   "Win Forms",
+   "System.Windows.Forms"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SwiftUI",
+  "aliases": [
+   "Swift UI"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MFC",
+  "aliases": [
+   "Microsoft Foundation Classes",
+   "Microsoft Foundation Class"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Swing",
+  "aliases": [
+   "Java Swing",
+   "javax.swing",
+   "JFC"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Tkinter",
+  "aliases": [
+   "tk inter",
+   "Python Tkinter",
+   "TKinter"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AWT",
+  "aliases": [
+   "Abstract Window Toolkit",
+   "Java AWT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JavaFX",
+  "aliases": [
+   "Java FX",
+   "OpenJFX"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Flutter",
+  "aliases": [
+   "Flutter framework",
+   "Flutter Desktop"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Avalonia",
+  "aliases": [
+   "Avalonia UI",
+   "AvaloniaUI"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dear ImGui",
+  "aliases": [
+   "ImGui",
+   "imgui",
+   "Dear Imgui"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Motif",
+  "aliases": [
+   "OSF/Motif",
+   "Open Motif",
+   "Xm"
+  ],
+  "tier": "npe"
+ }
+]

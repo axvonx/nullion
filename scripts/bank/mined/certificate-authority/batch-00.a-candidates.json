@@ -1,0 +1,114 @@
+{
+ "certificate-authority": [
+  {
+   "name": "DigiCert",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DigiCert (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "DigiNotar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DigiNotar (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "eMudhra",
+   "aliases": [
+    "emSign"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EMudhra (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Entrust",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Entrust (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Equifax",
+   "aliases": [
+    "Equifax Secure CA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Equifax (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "GeoTrust",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoTrust (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "GlobalSign",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "GlobalSign (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "GoDaddy",
+   "aliases": [
+    "Starfield Technologies"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GoDaddy (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "IdenTrust",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IdenTrust (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Let's Encrypt",
+   "aliases": [
+    "ISRG"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Let's Encrypt (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Network Solutions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Network Solutions (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "PKIoverheid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PKIoverheid (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "StartCom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StartCom (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Thawte",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Thawte (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Verisign",
+   "aliases": [
+    "VeriSign"
+   ],
+   "judge": "npe",
+   "evidence": "Verisign (Wikipedia Category:Certificate authorities (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "DigiNotar",
+  "StartCom",
+  "Thawte"
+ ],
+ "bitflip_candidates": [
+  "PKIoverheid",
+  "eMudhra",
+  "Equifax"
+ ]
+}

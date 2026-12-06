@@ -1,0 +1,1124 @@
+{
+ "dos-game": [
+  {
+   "name": "Prince of Persia",
+   "aliases": [
+    "Prince of Persia (1989 video game)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Prince of Persia (1989 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Tetris (Spectrum HoloByte)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tetris (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "SimCity",
+   "aliases": [
+    "SimCity (1989 video game)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SimCity (1989 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Zork",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zork (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [
+    "Lemmings (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Lemmings (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Rogue",
+   "aliases": [
+    "Rogue (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rogue (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Where in the World Is Carmen Sandiego?",
+   "aliases": [
+    "Where in the World Is Carmen Sandiego? (1985 video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Where in the World Is Carmen Sandiego? (1985 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Lode Runner",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lode Runner (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Paperboy",
+   "aliases": [
+    "Paperboy (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Paperboy (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Karateka",
+   "aliases": [
+    "Karateka (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Karateka (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [
+    "Gauntlet (1985 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Gauntlet (1985 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Gauntlet II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gauntlet II (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Bubble Bobble",
+   "aliases": [
+    "Bubble Bobble (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Bubble Bobble (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Double Dragon",
+   "aliases": [
+    "Double Dragon (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Double Dragon (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Double Dragon II: The Revenge",
+   "aliases": [
+    "Double Dragon II"
+   ],
+   "judge": "race",
+   "evidence": "Double Dragon II: The Revenge (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Double Dragon 3: The Rosetta Stone",
+   "aliases": [
+    "Double Dragon 3",
+    "Double Dragon III"
+   ],
+   "judge": "race",
+   "evidence": "Double Dragon 3: The Rosetta Stone (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [
+    "Golden Axe (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Golden Axe (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Altered Beast",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Altered Beast (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "After Burner (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Harrier (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Out Run",
+   "aliases": [
+    "OutRun"
+   ],
+   "judge": "leak",
+   "evidence": "Out Run (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Turbo OutRun",
+   "aliases": [
+    "Turbo Out Run"
+   ],
+   "judge": "race",
+   "evidence": "Turbo OutRun (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thunder Blade (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Super Hang-On",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Hang-On (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Street Fighter II (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "R-Type",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "R-Type (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Operation Wolf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Operation Wolf (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "RoboCop",
+   "aliases": [
+    "RoboCop (1988 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "RoboCop (1988 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Rampage",
+   "aliases": [
+    "Rampage (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Rampage (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Spy Hunter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Spy Hunter (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Toobin'",
+   "aliases": [
+    "Toobin"
+   ],
+   "judge": "race",
+   "evidence": "Toobin' (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Klax",
+   "aliases": [
+    "Klax (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Klax (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Pipe Mania",
+   "aliases": [
+    "Pipe Dream"
+   ],
+   "judge": "race",
+   "evidence": "Pipe Mania (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Welltris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Welltris (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Puzznic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Puzznic (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Shanghai",
+   "aliases": [
+    "Shanghai (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Shanghai (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Boulder Dash",
+   "aliases": [
+    "Boulder Dash (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Boulder Dash (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Boulder Dash Construction Kit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boulder Dash Construction Kit (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "California Games",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "California Games (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Summer Games II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Summer Games II (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Winter Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Winter Games (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "World Games",
+   "aliases": [
+    "World Games (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Alternative World Games (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Skate or Die!",
+   "aliases": [
+    "Skate or Die"
+   ],
+   "judge": "race",
+   "evidence": "Skate or Die! (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Leader Board",
+   "aliases": [
+    "Leaderboard"
+   ],
+   "judge": "race",
+   "evidence": "Leader Board (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "World Class Leader Board",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World Class Leader Board (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "10th Frame",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "10th Frame (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Chessmaster 2000",
+   "aliases": [
+    "The Chessmaster 2000"
+   ],
+   "judge": "race",
+   "evidence": "Chessmaster 2000 (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Monopoly",
+   "aliases": [
+    "Monopoly (1984 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Monopoly (1984 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Elite",
+   "aliases": [
+    "Elite (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Elite (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [
+    "Pirates!"
+   ],
+   "judge": "leak",
+   "evidence": "Sid Meier's Pirates! (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Silent Service",
+   "aliases": [
+    "Silent Service (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Silent Service (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Gunship",
+   "aliases": [
+    "Gunship (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Gunship (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "F-15 Strike Eagle",
+   "aliases": [
+    "F-15 Strike Eagle (video game)"
+   ],
+   "judge": "race",
+   "evidence": "F-15 Strike Eagle (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "F-16 Combat Pilot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F-16 Combat Pilot (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "MiG-29: Soviet Fighter",
+   "aliases": [
+    "MiG-29 Soviet Fighter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MiG-29: Soviet Fighter (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Airborne Ranger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Airborne Ranger (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Wings of Fury",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wings of Fury (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Chuck Yeager's Advanced Flight Trainer",
+   "aliases": [
+    "Chuck Yeager's Air Combat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chuck Yeager's Advanced Flight Trainer (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Fighter Bomber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fighter Bomber (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Carrier Command",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carrier Command (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Stunt Car Racer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stunt Car Racer (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Duel: Test Drive II",
+   "aliases": [
+    "Test Drive II",
+    "Test Drive II: The Duel"
+   ],
+   "judge": "race",
+   "evidence": "The Duel: Test Drive II (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Chase H.Q.",
+   "aliases": [
+    "Chase HQ"
+   ],
+   "judge": "race",
+   "evidence": "Chase H.Q. (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Super Off Road",
+   "aliases": [
+    "Super Off-Road"
+   ],
+   "judge": "race",
+   "evidence": "Super Off Road (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Super Monaco GP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Monaco GP (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Grand Prix Circuit",
+   "aliases": [
+    "Grand Prix Circuit (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Grand Prix Circuit (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "RoadBlasters",
+   "aliases": [
+    "Road Blasters"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RoadBlasters (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Power Drift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Power Drift (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Buggy Boy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Buggy Boy (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Hard Drivin'",
+   "aliases": [
+    "Hard Drivin"
+   ],
+   "judge": "race",
+   "evidence": "Hard Drivin' (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "4x4 Off-Road Racing",
+   "aliases": [
+    "4x4 Offroad Racing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4x4 Off-Road Racing (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Rick Dangerous",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rick Dangerous (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Rick Dangerous 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rick Dangerous 2 (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Prehistorik",
+   "aliases": [
+    "Prehistorik (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Prehistorik (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Prehistorik 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prehistorik 2 (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Impossible Mission",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Impossible Mission (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Impossible Mission II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Impossible Mission II (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Bionic Commando",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bionic Commando (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Contra",
+   "aliases": [
+    "Contra (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Contra (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Ghouls 'n Ghosts",
+   "aliases": [
+    "Ghouls n Ghosts"
+   ],
+   "judge": "race",
+   "evidence": "Ghouls 'n Ghosts (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Chip's Challenge",
+   "aliases": [
+    "Chips Challenge"
+   ],
+   "judge": "race",
+   "evidence": "Chip's Challenge (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Bubble Ghost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bubble Ghost (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Iron Lord",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iron Lord (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "B.A.T.",
+   "aliases": [
+    "BAT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "B.A.T. (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Captain Blood",
+   "aliases": [
+    "Captain Blood (1988 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Captain Blood (1988 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Castle Master",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Castle Master (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Driller",
+   "aliases": [
+    "Driller (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Driller (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Total Eclipse",
+   "aliases": [
+    "Total Eclipse (1988 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Total Eclipse (1988 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Dark Side",
+   "aliases": [
+    "Dark Side (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dark Side (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Barbarian",
+   "aliases": [
+    "Barbarian (1987 video game)",
+    "Barbarian: The Ultimate Warrior"
+   ],
+   "judge": "race",
+   "evidence": "Barbarian (1987 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Barbarian II: The Dungeon of Drax",
+   "aliases": [
+    "Barbarian II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Barbarian II: The Dungeon of Drax (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Defender of the Crown",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Defender of the Crown (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Ancient Art of War",
+   "aliases": [
+    "Ancient Art of War"
+   ],
+   "judge": "race",
+   "evidence": "The Ancient Art of War (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "North & South",
+   "aliases": [
+    "North and South"
+   ],
+   "judge": "heisenbug",
+   "evidence": "North & South (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Space Crusade",
+   "aliases": [
+    "Space Crusade (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Space Crusade (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "HeroQuest",
+   "aliases": [
+    "HeroQuest (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HeroQuest (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Star Control",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Star Control (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Bloodwych",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bloodwych (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "The Bard's Tale (1985 video game)",
+    "Tales of the Unknown"
+   ],
+   "judge": "race",
+   "evidence": "The Bard's Tale (1985 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Wasteland",
+   "aliases": [
+    "Wasteland (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Wasteland (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Times of Lore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Times of Lore (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Advanced Dungeons & Dragons: Heroes of the Lance",
+   "aliases": [
+    "Heroes of the Lance"
+   ],
+   "judge": "race",
+   "evidence": "Advanced Dungeons & Dragons: Heroes of the Lance (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Dragons of Flame",
+   "aliases": [
+    "Dragons of Flame (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dragons of Flame (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Temple of Apshai",
+   "aliases": [
+    "Temple of Apshai Trilogy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Temple of Apshai (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Hitchhiker's Guide to the Galaxy",
+   "aliases": [
+    "The Hitchhiker's Guide to the Galaxy (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "The Hitchhiker's Guide to the Galaxy (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Leather Goddesses of Phobos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leather Goddesses of Phobos (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Planetfall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Planetfall (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Stationfall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stationfall (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Starcross",
+   "aliases": [
+    "Starcross (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Starcross (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Suspended",
+   "aliases": [
+    "Suspended (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Suspended (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Suspect",
+   "aliases": [
+    "Suspect (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Suspect (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Deadline",
+   "aliases": [
+    "Deadline (1982 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Deadline (1982 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Enchanter",
+   "aliases": [
+    "Enchanter (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Enchanter (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Sorcerer",
+   "aliases": [
+    "Sorcerer (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sorcerer (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Spellbreaker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spellbreaker (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Infidel",
+   "aliases": [
+    "Infidel (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Infidel (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Cutthroats",
+   "aliases": [
+    "Cutthroats (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cutthroats (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Moonmist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moonmist (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Wishbringer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wishbringer (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Seastalker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seastalker (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Ballyhoo",
+   "aliases": [
+    "Ballyhoo (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ballyhoo (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Hollywood Hijinx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hollywood Hijinx (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Lurking Horror",
+   "aliases": [
+    "Lurking Horror"
+   ],
+   "judge": "race",
+   "evidence": "The Lurking Horror (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Guild of Thieves",
+   "aliases": [
+    "Guild of Thieves"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Guild of Thieves (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Pawn",
+   "aliases": [
+    "The Pawn (video game)"
+   ],
+   "judge": "race",
+   "evidence": "The Pawn (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Jinxter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jinxter (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Corruption",
+   "aliases": [
+    "Corruption (1988 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Corruption (1988 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Mindshadow",
+   "aliases": [
+    "Mindshadow (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mindshadow (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Hacker",
+   "aliases": [
+    "Hacker (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hacker (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Hacker II: The Doomsday Papers",
+   "aliases": [
+    "Hacker II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hacker II: The Doomsday Papers (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Mortville Manor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mortville Manor (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Escape from Singe's Castle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Escape from Singe's Castle (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Dragon's Lair",
+   "aliases": [
+    "Dragon's Lair (1983 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Dragon's Lair (1983 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Hunt for Red October",
+   "aliases": [
+    "The Hunt for Red October (1990 video game)"
+   ],
+   "judge": "race",
+   "evidence": "The Hunt for Red October (1987 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Simpsons: Bart vs. the Space Mutants",
+   "aliases": [
+    "Bart vs. the Space Mutants"
+   ],
+   "judge": "race",
+   "evidence": "The Simpsons: Bart vs. the Space Mutants (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Blues Brothers",
+   "aliases": [
+    "The Blues Brothers (video game)"
+   ],
+   "judge": "race",
+   "evidence": "The Blues Brothers (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Batman: The Caped Crusader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Batman: The Caped Crusader (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Michael Jackson's Moonwalker",
+   "aliases": [
+    "Moonwalker"
+   ],
+   "judge": "race",
+   "evidence": "Michael Jackson's Moonwalker (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Platoon",
+   "aliases": [
+    "Platoon (1988 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Platoon (1988 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Top Gun",
+   "aliases": [
+    "Top Gun (1986 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Top Gun (1986 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Total Recall",
+   "aliases": [
+    "Total Recall (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Total Recall (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Pit-Fighter",
+   "aliases": [
+    "Pit Fighter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pit-Fighter (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Xybots",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xybots (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Indiana Jones and the Last Crusade: The Action Game",
+   "aliases": [
+    "Indiana Jones and the Last Crusade"
+   ],
+   "judge": "race",
+   "evidence": "Indiana Jones and the Last Crusade: The Action Game (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "The Light Corridor",
+   "aliases": [
+    "Light Corridor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Light Corridor (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Chicago 90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chicago 90 (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Kick Off",
+   "aliases": [
+    "Kick Off (series)"
+   ],
+   "judge": "race",
+   "evidence": "Kick Off (series) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Jack Nicklaus' Greatest 18 Holes of Major Championship Golf",
+   "aliases": [
+    "Jack Nicklaus Greatest 18 Holes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jack Nicklaus' Greatest 18 Holes of Major Championship Golf (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Best of the Best: Championship Karate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Best of the Best: Championship Karate (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "3D Construction Kit",
+   "aliases": [
+    "Virtual Reality Studio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3D Construction Kit (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Archon: The Light and the Dark",
+   "aliases": [
+    "Archon"
+   ],
+   "judge": "race",
+   "evidence": "Archon II: Adept (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  {
+   "name": "Bomb Jack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bomb Jack (Wikipedia Category:Amstrad CPC games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Rogue",
+  "Rick Dangerous",
+  "Lode Runner"
+ ],
+ "bitflip_candidates": [
+  "Mortville Manor",
+  "Chicago 90",
+  "The Light Corridor"
+ ]
+}

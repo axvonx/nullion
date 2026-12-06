@@ -1,0 +1,1230 @@
+## source: MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names)
+TOC
+active
+add
+add-alias
+add-volume
+add_2
+adprep
+append
+arp
+assign
+assoc
+at
+atmadm
+attach-vdisk
+attrib
+attributes
+attributes-disk
+attributes-volume
+auditpol
+auditpol-backup
+auditpol-clear
+auditpol-get
+auditpol-list
+auditpol-remove
+auditpol-resourcesacl
+auditpol-restore
+auditpol-set
+autochk
+autoconv
+autofmt
+automount
+bcdboot
+bcdedit
+bdehdcfg
+bdehdcfg-driveinfo
+bdehdcfg-newdriveletter
+bdehdcfg-quiet
+bdehdcfg-restart
+bdehdcfg-size
+bdehdcfg-target
+begin-backup
+begin-restore
+bitsadmin
+bitsadmin-addfile
+bitsadmin-addfileset
+bitsadmin-addfilewithranges
+bitsadmin-cache
+bitsadmin-cache-and-delete
+bitsadmin-cache-and-deleteurl
+bitsadmin-cache-and-getexpirationtime
+bitsadmin-cache-and-getlimit
+bitsadmin-cache-and-help
+bitsadmin-cache-and-info
+bitsadmin-cache-and-list
+bitsadmin-cache-and-setexpirationtime
+bitsadmin-cache-and-setlimit
+bitsadmin-cache-clear
+bitsadmin-cancel
+bitsadmin-complete
+bitsadmin-create
+bitsadmin-examples
+bitsadmin-getaclflags
+bitsadmin-getbytestotal
+bitsadmin-getbytestransferred
+bitsadmin-getclientcertificate
+bitsadmin-getcompletiontime
+bitsadmin-getcreationtime
+bitsadmin-getcustomheaders
+bitsadmin-getdescription
+bitsadmin-getdisplayname
+bitsadmin-geterror
+bitsadmin-geterrorcount
+bitsadmin-getfilestotal
+bitsadmin-getfilestransferred
+bitsadmin-gethelpertokenflags
+bitsadmin-gethelpertokensid
+bitsadmin-gethttpmethod
+bitsadmin-getmaxdownloadtime
+bitsadmin-getminretrydelay
+bitsadmin-getmodificationtime
+bitsadmin-getnoprogresstimeout
+bitsadmin-getnotifycmdline
+bitsadmin-getnotifyflags
+bitsadmin-getnotifyinterface
+bitsadmin-getowner
+bitsadmin-getpeercachingflags
+bitsadmin-getpriority
+bitsadmin-getproxybypasslist
+bitsadmin-getproxylist
+bitsadmin-getproxyusage
+bitsadmin-getreplydata
+bitsadmin-getreplyfilename
+bitsadmin-getreplyprogress
+bitsadmin-getsecurityflags
+bitsadmin-getstate
+bitsadmin-gettemporaryname
+bitsadmin-gettype
+bitsadmin-getvalidationstate
+bitsadmin-help
+bitsadmin-info
+bitsadmin-list
+bitsadmin-listfiles
+bitsadmin-makecustomheaderswriteonly
+bitsadmin-monitor
+bitsadmin-nowrap
+bitsadmin-peercaching
+bitsadmin-peercaching-and-getconfigurationflags
+bitsadmin-peercaching-and-help
+bitsadmin-peercaching-and-setconfigurationflags
+bitsadmin-peers
+bitsadmin-peers-and-clear
+bitsadmin-peers-and-discover
+bitsadmin-peers-and-help
+bitsadmin-peers-and-list
+bitsadmin-rawreturn
+bitsadmin-removeclientcertificate
+bitsadmin-removecredentials
+bitsadmin-replaceremoteprefix
+bitsadmin-reset
+bitsadmin-resume
+bitsadmin-setaclflag
+bitsadmin-setclientcertificatebyid
+bitsadmin-setclientcertificatebyname
+bitsadmin-setcredentials
+bitsadmin-setcustomheaders
+bitsadmin-setdescription
+bitsadmin-setdisplayname
+bitsadmin-sethelpertoken
+bitsadmin-sethelpertokenflags
+bitsadmin-sethttpmethod
+bitsadmin-setmaxdownloadtime
+bitsadmin-setminretrydelay
+bitsadmin-setnoprogresstimeout
+bitsadmin-setnotifycmdline
+bitsadmin-setnotifyflags
+bitsadmin-setpeercachingflags
+bitsadmin-setpriority
+bitsadmin-setproxysettings
+bitsadmin-setreplyfilename
+bitsadmin-setsecurityflags
+bitsadmin-setvalidationstate
+bitsadmin-suspend
+bitsadmin-takeownership
+bitsadmin-transfer
+bitsadmin-util
+bitsadmin-util-and-enableanalyticchannel
+bitsadmin-util-and-getieproxy
+bitsadmin-util-and-help
+bitsadmin-util-and-repairservice
+bitsadmin-util-and-setieproxy
+bitsadmin-util-and-version
+bitsadmin-wrap
+bootcfg
+bootcfg-addsw
+bootcfg-copy
+bootcfg-dbg1394
+bootcfg-debug
+bootcfg-default
+bootcfg-delete
+bootcfg-ems
+bootcfg-query
+bootcfg-raw
+bootcfg-rmsw
+bootcfg-timeout
+break
+break_2
+cacls
+call
+cd
+certreq_1
+certutil
+change
+change-logon
+change-port
+change-user
+chcp
+chdir
+chglogon
+chgport
+chgusr
+chkdsk
+chkntfs
+choice
+cipher
+clean
+cleanmgr
+clip
+cls
+cmd
+cmdkey
+cmstp
+color
+commands-by-server-role
+comp
+compact
+compact-vdisk
+convert
+convert-basic
+convert-dynamic
+convert-gpt
+convert-mbr
+copy
+create
+create-partition-efi
+create-partition-extended
+create-partition-logical
+create-partition-msr
+create-partition-primary
+create-volume-mirror
+create-volume-raid
+create-volume-simple
+create-volume-stripe
+create_2
+cscript
+date
+dcdiag
+dcgpofix
+dcpromo
+defrag
+del
+delete
+delete-disk
+delete-partition
+delete-shadows
+delete-volume
+detach-vdisk
+detail
+detail-disk
+detail-partition
+detail-vdisk
+detail-volume
+dfsdiag
+dfsdiag-testdcs
+dfsdiag-testdfsconfig
+dfsdiag-testdfsintegrity
+dfsdiag-testreferral
+dfsdiag-testsites
+dfsrmig
+dfsutil
+diantz
+dir
+diskcomp
+diskcopy
+diskpart
+diskpart-scripts-and-examples
+diskperf
+diskraid
+diskshadow
+dispdiag
+dnscmd
+doskey
+driverquery
+dtrace
+echo
+edit
+end-backup
+end-restore
+endlocal
+erase
+eventcreate
+evntcmd
+exec
+exit
+exit-diskshadow
+expand
+expand-vdisk
+expose
+extend
+extract
+fc
+filesystems
+find
+findstr
+finger
+flattemp
+fondue
+for
+forfiles
+format
+freedisk
+fsutil
+fsutil-8dot3name
+fsutil-behavior
+fsutil-clfs
+fsutil-devdrv
+fsutil-dirty
+fsutil-file
+fsutil-fsinfo
+fsutil-hardlink
+fsutil-objectid
+fsutil-quota
+fsutil-repair
+fsutil-reparsepoint
+fsutil-resource
+fsutil-sparse
+fsutil-tiering
+fsutil-transaction
+fsutil-usn
+fsutil-volume
+fsutil-wim
+ftp
+ftp-append
+ftp-ascii
+ftp-bell_1
+ftp-binary
+ftp-bye
+ftp-cd
+ftp-close_1
+ftp-debug
+ftp-delete
+ftp-dir
+ftp-disconnect_1
+ftp-get
+ftp-glob_1
+ftp-hash_1
+ftp-lcd
+ftp-literal_1
+ftp-ls_1
+ftp-mget
+ftp-mkdir
+ftp-mls_1
+ftp-mput_1
+ftp-open_1
+ftp-prompt_1
+ftp-put
+ftp-pwd_1
+ftp-quit
+ftp-quote
+ftp-recv
+ftp-remotehelp_1
+ftp-rename
+ftp-rmdir
+ftp-send_1
+ftp-status
+ftp-trace_1
+ftp-type
+ftp-user
+ftp-verbose_1
+ftp.mdelete_1
+ftp.mdir
+ftype
+fveupdate
+getmac
+gettype
+goto
+gpfixup
+gpresult
+gpt
+gpupdate
+graftabl
+help
+helpctr
+hostname
+icacls
+if
+import
+import_1
+inactive
+ipconfig
+ipxroute
+irftp
+jetpack
+klist
+ksetup
+ksetup-addenctypeattr
+ksetup-addhosttorealmmap
+ksetup-addkdc
+ksetup-addkpasswd
+ksetup-addrealmflags
+ksetup-changepassword
+ksetup-delenctypeattr
+ksetup-delhosttorealmmap
+ksetup-delkdc
+ksetup-delkpasswd
+ksetup-delrealmflags
+ksetup-domain
+ksetup-dumpstate
+ksetup-getenctypeattr
+ksetup-listrealmflags
+ksetup-mapuser
+ksetup-removerealm
+ksetup-server
+ksetup-setcomputerpassword
+ksetup-setenctypeattr
+ksetup-setrealm
+ksetup-setrealmflags
+ktmutil
+ktpass
+label
+list
+list-providers
+list-shadows
+list-volume
+list-writers
+list_2
+load-metadata
+lodctr
+logman
+logman-create
+logman-create-alert
+logman-create-api
+logman-create-cfg
+logman-create-counter
+logman-create-trace
+logman-delete
+logman-import-export
+logman-query
+logman-start-stop
+logman-update
+logman-update-alert
+logman-update-api
+logman-update-cfg
+logman-update-counter
+logman-update-trace
+logoff
+lpq
+lpr
+macfile
+makecab
+manage-bde
+manage-bde-autounlock
+manage-bde-changekey
+manage-bde-changepassword
+manage-bde-changepin
+manage-bde-forcerecovery
+manage-bde-keypackage
+manage-bde-lock
+manage-bde-off
+manage-bde-on
+manage-bde-pause
+manage-bde-protectors
+manage-bde-resume
+manage-bde-setidentifier
+manage-bde-status
+manage-bde-tpm
+manage-bde-unlock
+manage-bde-upgrade
+manage-bde-wipefreespace
+mapadmin
+mask
+md
+merge-vdisk
+mkdir
+mklink
+mmc
+mode
+more
+mount
+mountvol
+move
+mqbkup
+mqsvc
+mqtgsvc
+msdt
+msg
+msiexec
+msinfo32
+mstsc
+nbtstat
+net-print
+net-user
+netcfg
+netdom
+netdom-add
+netdom-computername
+netdom-join
+netdom-move
+netdom-movent4bdc
+netdom-query
+netdom-remove
+netdom-renamecomputer
+netdom-reset
+netdom-resetpwd
+netdom-trust
+netdom-verify
+netsh
+netsh-add
+netsh-advfirewall
+netsh-branchcache
+netsh-bridge
+netsh-delete
+netsh-dhcpclient
+netsh-dnsclient
+netsh-dump
+netsh-exec
+netsh-http
+netsh-interface
+netsh-ipsec
+netsh-lan
+netsh-mbn
+netsh-namespace
+netsh-netio
+netsh-nlm
+netsh-ras
+netsh-rpc
+netsh-set
+netsh-show
+netsh-trace
+netsh-wcn
+netsh-wfp
+netsh-winhttp
+netsh-winsock
+netsh-wlan
+netstat
+nfsadmin
+nfsshare
+nfsstat
+nlbmgr
+nslookup
+nslookup-exit-command
+nslookup-finger-command
+nslookup-help
+nslookup-ls
+nslookup-lserver
+nslookup-root
+nslookup-server
+nslookup-set
+nslookup-set-all
+nslookup-set-class
+nslookup-set-d2
+nslookup-set-debug
+nslookup-set-domain
+nslookup-set-port
+nslookup-set-querytype
+nslookup-set-recurse
+nslookup-set-retry
+nslookup-set-root
+nslookup-set-search
+nslookup-set-srchlist
+nslookup-set-timeout
+nslookup-set-type
+nslookup-set-vc
+nslookup-view
+ntbackup
+ntcmdprompt
+ntfrsutl
+offline
+offline-disk
+offline-volume
+online
+online-disk
+online-volume
+openfiles
+pagefileconfig
+path
+pathping
+pause
+pbadmin
+pentnt
+perfmon
+ping
+pktmon
+pktmon-counters
+pktmon-etl2pcap
+pktmon-etl2txt
+pktmon-filter
+pktmon-filter-add
+pktmon-hex2pkt
+pktmon-list
+pktmon-reset
+pktmon-start
+pktmon-status
+pktmon-unload
+pnpunattend
+pnputil
+popd
+powershell
+powershell_ise
+print
+print-command-reference
+prncnfg
+prndrvr
+prnjobs
+prnmngr
+prnport
+prnqctl
+prompt
+pubprn
+pushd
+pushprinterconnections
+pwlauncher
+qappsrv
+qprocess
+query
+query-process
+query-session
+query-termserver
+query-user
+quser
+qwinsta
+rd
+rdpsign
+recover
+recover_1
+refsutil
+refsutil-compression
+refsutil-dedup
+refsutil-fixboot
+refsutil-iometrics
+refsutil-leak
+refsutil-salvage
+refsutil-streamsnapshot
+refsutil-triage
+reg
+reg-add
+reg-compare
+reg-copy
+reg-delete
+reg-export
+reg-import
+reg-load
+reg-query
+reg-restore
+reg-save
+reg-unload
+regini
+regsvr32
+relog
+rem
+remote-desktop-services-terminal-services-command-reference
+remove
+ren
+rename
+repair
+repair-bde
+replace
+rescan
+reset
+reset-session
+retain
+revert
+rexec
+risetup
+rmdir
+robocopy
+route_ws2008
+rpcinfo
+rpcping
+rsh
+rundll32
+rundll32-printui
+rwinsta
+san
+sc-config
+sc-create
+sc-delete
+sc-query
+schtasks
+schtasks-change
+schtasks-create
+schtasks-delete
+schtasks-end
+schtasks-query
+schtasks-run
+scwcmd
+scwcmd-analyze
+scwcmd-configure
+scwcmd-register
+scwcmd-rollback
+scwcmd-transform
+scwcmd-view
+secedit
+secedit-analyze
+secedit-configure
+secedit-export
+secedit-generaterollback
+secedit-import
+secedit-validate
+select
+select-disk
+select-partition
+select-vdisk
+select-volume
+serverceipoptin
+servermanagercmd
+serverweroptin
+services-for-network-file-system-command-reference
+set
+set-context
+set-id
+set-metadata
+set-option
+set-verbose
+set_1
+setlocal
+setspn
+setx
+sfc
+shadow
+shift
+showmount
+shrink
+shutdown
+simulate-restore
+sort
+start
+subst
+sxstrace
+sysmon
+sysocmgr
+systeminfo
+takeown
+tapicfg
+tapicfg-install
+tapicfg-makedefault
+tapicfg-publishscp
+tapicfg-remove
+tapicfg-removescp
+tapicfg-show
+taskkill
+tasklist
+tcmsetup
+telnet
+telnet-close
+telnet-display
+telnet-open
+telnet-quit
+telnet-send
+telnet-set
+telnet-status
+telnet-unset
+tftp
+time
+timeout
+title
+tlntadmn
+tpmtool
+tpmvscmgr
+tracerpt
+tracert
+tree
+tscon
+tsdiscon
+tsecimp
+tskill
+tsprof
+type
+typeperf
+tzutil
+unexpose
+uniqueid
+unlodctr
+ver
+verifier
+verify
+vol
+vssadmin
+vssadmin-delete-shadows
+vssadmin-list-providers
+vssadmin-list-shadows
+vssadmin-list-shadowstorage
+vssadmin-list-volumes
+vssadmin-list-writers
+vssadmin-resize-shadowstorage
+waitfor
+wbadmin
+wbadmin-delete-catalog
+wbadmin-delete-systemstatebackup
+wbadmin-disable-backup
+wbadmin-enable-backup
+wbadmin-get-disks
+wbadmin-get-items
+wbadmin-get-status
+wbadmin-get-versions
+wbadmin-restore-catalog
+wbadmin-start-backup
+wbadmin-start-recovery
+wbadmin-start-sysrecovery
+wbadmin-start-systemstatebackup
+wbadmin-start-systemstaterecovery
+wbadmin-stop-job
+wdsutil
+wdsutil-add
+wdsutil-add-alldriverpackages
+wdsutil-add-device
+wdsutil-add-drivergroup
+wdsutil-add-drivergroupfilter
+wdsutil-add-drivergrouppackage
+wdsutil-add-drivergrouppackages
+wdsutil-add-driverpackage
+wdsutil-add-image
+wdsutil-add-imagedriverpackage
+wdsutil-add-imagedriverpackages
+wdsutil-add-imagegroup
+wdsutil-approve-autoadddevices
+wdsutil-convert-riprepimage
+wdsutil-copy
+wdsutil-copy-drivergroup
+wdsutil-copy-image
+wdsutil-delete-autoadddevices
+wdsutil-disable
+wdsutil-disable-server
+wdsutil-disable-transportserver
+wdsutil-disconnect-client
+wdsutil-enable
+wdsutil-enable-server
+wdsutil-enable-transportserver
+wdsutil-export-image
+wdsutil-get
+wdsutil-get-alldevices
+wdsutil-get-alldrivergroups
+wdsutil-get-alldriverpackages
+wdsutil-get-allimagegroups
+wdsutil-get-allimages
+wdsutil-get-allmulticasttransmissions
+wdsutil-get-allnamespaces
+wdsutil-get-allservers
+wdsutil-get-autoadddevices
+wdsutil-get-device
+wdsutil-get-drivergroup
+wdsutil-get-driverpackage
+wdsutil-get-driverpackagefile
+wdsutil-get-image
+wdsutil-get-imagefile
+wdsutil-get-imagegroup
+wdsutil-get-multicasttransmission
+wdsutil-get-namespace
+wdsutil-get-server
+wdsutil-get-transportserver
+wdsutil-initialize-server
+wdsutil-new
+wdsutil-new-captureimage
+wdsutil-new-discoverimage
+wdsutil-new-multicasttransmission
+wdsutil-new-namespace
+wdsutil-progress
+wdsutil-reject-autoadddevices
+wdsutil-remove
+wdsutil-remove-drivergroup
+wdsutil-remove-drivergroupfilter
+wdsutil-remove-drivergrouppackage
+wdsutil-remove-drivergrouppackages
+wdsutil-remove-driverpackage
+wdsutil-remove-driverpackages
+wdsutil-remove-image
+wdsutil-remove-imagegroup
+wdsutil-remove-multicasttransmission
+wdsutil-remove-namespace
+wdsutil-replace-image
+wdsutil-set
+wdsutil-set-device
+wdsutil-set-drivergroup
+wdsutil-set-drivergroupfilter
+wdsutil-set-driverpackage
+wdsutil-set-image
+wdsutil-set-imagegroup
+wdsutil-set-server
+wdsutil-set-transportserver
+wdsutil-start-multicasttransmission
+wdsutil-start-namespace
+wdsutil-start-server
+wdsutil-start-transportserver
+wdsutil-stop-server
+wdsutil-stop-transportserver
+wdsutil-uninitialize-server
+wdsutil-update-serverfiles
+wdsutil-verbose
+wecutil
+wevtutil
+where
+whoami
+windows-server-backup-command-reference
+winnt
+winnt32
+winrs
+winsat-mem
+winsat-mfmedia
+wmic
+writer
+wscript
+xcopy
+## source: reactos/reactos/base/applications/cmdutils (dir names)
+at
+attrib
+certutil
+chcp
+clip
+comp
+cscript
+dbgprint
+doskey
+eventcreate
+fc
+find
+fsutil
+help
+hostname
+label
+lodctr
+mode
+mofcomp
+more
+reg
+replace
+schtasks
+sort
+taskkill
+tasklist
+timeout
+tree
+where
+whoami
+wmic
+wscript
+xcopy
+## source: reactos/reactos/base/applications/network (dir names)
+arp
+dwnl
+finger
+ftp
+ipconfig
+net
+netsh
+netstat
+nslookup
+ping
+route
+telnet
+tracert
+whois
+wlanconf
+## source: Wikipedia Category:Windows commands (article titles)
+ATTRIB
+Alias (command)
+At (command)
+Background Intelligent Transfer Service
+BitLocker
+Bootcfg
+CHKDSK
+CLS (command)
+COMMAND.COM
+CURL
+Cabinet (file format)
+Cacls
+Cd (command)
+Choice (command)
+Clipboard (computing)
+Command (computing)
+Command Prompt (Windows)
+Command-line interface
+Comp (command)
+Convert (command)
+Copy (command)
+DELTREE
+DOSKEY
+Debug (command)
+Del (command)
+Device Manager
+Dir (command)
+Diskcomp
+Diskcopy
+Diskpart
+Dpath
+DriveSpace
+Echo (command)
+Edlin
+Environment variable
+Event Viewer
+Exe2bin
+Exit (command)
+Fdisk
+File Compare
+File association
+Find (Windows)
+Findstr
+Finger (protocol)
+Forfiles
+Format (command)
+Ftype
+Group Policy
+Help (command)
+Ipconfig
+Kill (command)
+Label (command)
+MS-DOS Editor
+MSCDEX
+Microsoft ScanDisk
+Mkdir
+More (command)
+Move (command)
+NTBackup
+NTFS links
+Net (command)
+NetBIOS over TCP/IP
+Netsh
+Netstat
+Nslookup
+OpenSSH
+PRINT (command)
+PathPing
+Pax (command)
+Ping (networking utility)
+PowerShell
+Pushd and popd
+Recover (command)
+Recovery Console
+Regsvr32
+Ren (command)
+Replace (command)
+Rmdir
+Robocopy
+Route (command)
+Runas
+SUBST
+SULFNBK.EXE
+SYS (command)
+Secure copy protocol
+Secure file transfer program
+SetACL
+Shadow Copy
+Shell builtin
+Shutdown (computing)
+Sleep (command)
+Ssh-agent
+Ssh-keygen
+Start (command)
+System File Checker
+TIME (command)
+TYPE (DOS command)
+Tar (computing)
+Tasklist
+Tee (command)
+Timeout (computing)
+Title (command)
+Traceroute
+Tree (command)
+Uptime
+Ver (command)
+Vol (command)
+WBAdmin
+Whoami
+Windows Assessment and Deployment Kit
+Windows File Recovery
+Windows Installer
+Windows Package Manager
+Windows Remote Management
+Windows Subsystem for Linux
+Windows Support Tools
+Windows System Assessment Tool
+Windows Task Scheduler
+Windows Terminal
+Windows service
+XCOPY
+## source: Wikipedia Category:External DOS commands (article titles)
+ATTRIB
+CHKDSK
+COMMAND.COM
+Choice (command)
+Comp (command)
+DELTREE
+DOSKEY
+Debug (command)
+Diskcomp
+Diskcopy
+Dpath
+EMM386
+Exe2bin
+FASTOPEN
+Fdisk
+File Compare
+Find (Windows)
+Format (command)
+Help (command)
+Label (command)
+MSCDEX
+Microsoft Diagnostics
+Microsoft ScanDisk
+More (command)
+Move (command)
+PRINT (command)
+Recover (command)
+Replace (command)
+SUBST
+SYS (command)
+Share (command)
+Tree (command)
+XCOPY
+## source: Wikipedia Category:ReactOS commands (article titles)
+ATTRIB
+Alias (command)
+At (command)
+CLS (command)
+Cacls
+Cd (command)
+Choice (command)
+Comp (command)
+Copy (command)
+DOSKEY
+Del (command)
+Dir (command)
+Echo (command)
+Exit (command)
+Find (Windows)
+Help (command)
+History (command)
+Label (command)
+Mkdir
+More (command)
+Move (command)
+Pushd and popd
+Ren (command)
+Replace (command)
+Rmdir
+Start (command)
+TIME (command)
+TYPE (DOS command)
+Tee (command)
+Title (command)
+Touch (command)
+Tree (command)
+Ver (command)
+Vol (command)
+Whoami
+XCOPY
+## source: Wikipedia page: List of DOS commands (list entries)
+Commands
+APPEND
+ASSIGN
+ATMDM
+ATTRIB
+BACKUP and RESTORE
+BASIC and BASICA
+BREAK
+CALL
+CD and CHDIR
+CHCP
+CHKDSK
+CHOICE
+CLS
+COMMAND
+COMP
+COPY
+CTTY
+DATE
+DBLBOOT
+DBLSPACE
+DEBUG
+DEFRAG
+DEL and ERASE
+DELTREE
+DIR
+DISKCOMP
+DISKCOPY
+DOSKEY
+DOSSIZE
+DRVSPACE
+ECHO
+EDIT
+EDLIN
+EMM386
+ERASE
+EXE2BIN
+EXIT
+EXPAND
+FAKEMOUS
+FASTHELP
+FASTOPEN
+FC
+FDISK
+FIND
+FINDSTR
+FOR
+FORMAT
+GOTO
+GRAFTABL
+GRAPHICS
+HELP
+IF
+INTERSVR and INTERLNK
+JOIN
+KEYB
+LABEL
+LASTDRIVE
+LINK4
+LOADFIX
+LOADHIGH and LH
+MD or MKDIR
+MEM
+MEMMAKER
+MIRROR
+MODE
+MORE
+MOVE
+MSAV
+MSBACKUP
+MSCDEX
+MSD
+MSHERC
+NLSFUNC
+PATH
+PAUSE
+PING
+POWER
+PRINT
+PRINTFIX
+PROMPT
+PS
+QBASIC
+RD or RMDIR
+RECOVER
+REM
+REN
+REPLACE
+RESTORE
+SCANDISK
+SELECT
+SET
+SETUP
+SETVER
+SHARE
+SHIFT
+SIZER
+SMARTDRV
+SORT
+SUBST
+SYS
+TELNET
+TIME
+TITLE
+TREE
+TRUENAME
+TYPE
+UNDELETE
+UNFORMAT
+VER
+VERIFY
+VOL
+VSAFE
+XCOPY

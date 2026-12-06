@@ -1,0 +1,17 @@
+{
+ "java-exception": [
+  {
+   "name": "NullPointerException",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Core java.lang unchecked exception"
+  },
+  {
+   "name": "IdentityException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "In java.lang source; release unsure"
+  }
+ ]
+}

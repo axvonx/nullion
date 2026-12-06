@@ -1,0 +1,970 @@
+## source: ares-emulator/ares/ares/sfc/coprocessor (dir names)
+armdsp
+competition
+dip
+epsonrtc
+hitachidsp
+icd
+mcc
+msu1
+necdsp
+obc1
+sa1
+sdd1
+sharprtc
+spc7110
+superfx
+## source: SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names)
+AXROM
+CNROM
+CnromProtect
+CpRom
+FamicomBox
+FnsMmc1
+GxRom
+MMC1
+MMC1_105
+MMC1_155
+MMC2
+MMC3
+MMC3_37
+MMC3_47
+MMC4
+MMC5
+Mmc5MemoryHandler
+NROM
+TxSRom
+UNROM
+UnRom_180
+UnRom_94
+## source: Wikipedia Category:Nintendo chips (article titles)
+Broadway (processor)
+CIC (Nintendo)
+Espresso (processor)
+Gekko (processor)
+Hollywood (graphics chip)
+PICA200
+Ricoh 2A03
+Ricoh 5A22
+Super FX
+## source: Wikipedia Category:Memory management (article titles)
+.bss
+3 GB barrier
+A20 line
+Adaptive replacement cache
+Address Windowing Extensions
+Alan Jay Smith
+Automatic Reference Counting
+Automatic variable
+Average memory access time
+B5000 instruction set
+Bank switching
+Base and bounds
+Boehm garbage collector
+BoundsChecker
+Buddy memory allocation
+Bus error
+Bélády's anomaly
+C dynamic memory allocation
+CPU cache
+Cache (computing)
+Cache coloring
+Cache hierarchy
+Cache inclusion policy
+Cache manifest in HTML5
+Cache on a stick
+Cache performance measurement and metric
+Cache placement policies
+Cache poisoning
+Cache pollution
+Cache prefetching
+Cache replacement policies
+Cache stampede
+Cache-oblivious algorithm
+Cache-oblivious distribution sort
+Call stack
+Capability Hardware Enhanced RISC Instructions
+Capability-based addressing
+Ccache
+Chunking (computing)
+Classic Mac OS memory management
+Code segment
+Coherency granule
+Commit charge
+Concurrent mark sweep collector
+Conventional memory
+Copy-on-write
+DOS memory management
+Data segment
+Debug new
+Demand paging
+Dinero (cache simulator)
+Dispose pattern
+Distributed cache
+Dmalloc
+Dynamic video memory technology
+Ehcache
+Expanded memory
+Extended memory
+External memory algorithm
+Finalizer
+Five-minute rule
+Foreshadow
+Fragmentation (computing)
+Free list
+Funky caching
+Funnelsort
+Garbage collection (computer science)
+Garbage-first collector
+Global Descriptor Table
+HTTP ETag
+Helix Netroom
+High memory
+High memory area
+Hoard memory allocator
+Hybrid array
+Infinispan
+Input–output memory management unit
+Insure++
+Intel 5-level paging
+Intel Advisor
+Intel Inspector
+Interleaved memory
+Interrupt descriptor table
+Kernel page-table isolation
+LIRS caching algorithm
+Least frequently used
+Load value injection
+Locality of reference
+Logical address
+MOESI protocol
+Machine code monitor
+Manual memory management
+Mark–compact algorithm
+Meltdown (security vulnerability)
+Memory ballooning
+Memory debugger
+Memory leak
+Memory management
+Memory management (operating systems)
+Memory management controller
+Memory management unit
+Memory paging
+Memory pool
+Memory protection
+Memory protection unit
+Memory segmentation
+Memory-mapped file
+Microarchitectural Data Sampling
+Mimalloc
+Motorola 68851
+Multi-core network packet steering
+Negative cache
+NetCache
+Object resurrection
+Oblivious RAM
+Out of memory
+Overlay (programming)
+P2P caching
+PCI hole
+PSE-36
+Page (computer memory)
+Page Size Extension
+Page address register
+Page attribute table
+Page cache
+Page fault
+Page replacement algorithm
+Page table
+Parallel external memory
+Phantom reference
+Physical Address Extension
+Physical address
+Pointer swizzling
+Pool (computer science)
+Power law of cache misses
+Prefetcher
+Prelink
+Proportional set size
+Pseudo-LRU
+PurifyPlus
+RAM limit
+Reference counting
+Region-based memory management
+Resident set size
+Resource allocation (computing)
+SLOB
+SLUB (software)
+SWAPGS (security vulnerability)
+Sbrk
+Segment descriptor
+Segmentation fault
+Shadow RAM (Acorn)
+Shadow memory
+Shared graphics memory
+Shared memory
+Sideways address space
+Slab allocation
+Socket G3 Memory Extender
+Soft reference
+Spectre (security vulnerability)
+Speculative Store Bypass
+Stack-based memory allocation
+Static variable
+Storage violation
+Supervisor Mode Access Prevention
+Thrashing (computer science)
+Trace cache
+Transcendent memory
+Translation lookaside buffer
+Unique set size
+Victim cache
+Virtual address space
+Virtual memory
+Virtual memory compression
+Weak reference
+Web cache
+Windows Azure Caching
+Working set
+Working set size
+Write barrier
+X86 memory models
+X86 memory segmentation
+Zero page
+Zram
+Zswap
+## source: Wikipedia Category:Integrated circuits (article titles)
+16550 UART
+2.5D integrated circuit
+2020–2023 global chip shortage
+2025–present global memory supply shortage
+2N7000
+3 nm process
+3Com 3c509
+3N170
+4000-series integrated circuits
+5 nm process
+555 timer IC
+7400-series integrated circuits
+78xx
+8250 UART
+AA+ Chipset
+ACC Micro
+AI engine
+AI-driven design automation
+AMD APU
+AMD FirePro
+AMD LANCE Am7990
+AMD Élan
+ANTIC
+ARC (processor)
+ARM System-on-Chip Architecture
+AY-3-8500
+Actions Technology
+Active-pixel sensor
+Adreno
+Advanced Amiga Architecture chipset
+Advanced Microcontroller Bus Architecture
+Advanced eXtensible Interface
+Agilex
+AlSiC
+Amiga Advanced Graphics Architecture
+Amiga Enhanced Chip Set
+Amiga Hombre chipset
+Amiga Original Chip Set
+Amiga Ranger Chipset
+Amiga custom chips
+Amlogic
+Angle-sensitive pixel
+Antenna effect
+Apple silicon
+Application-specific instruction set processor
+Application-specific integrated circuit
+Atari AMY
+Atom (system on a chip)
+BCDMOS
+BSIM
+Back-illuminated sensor
+Ball grid array
+Baseband processor
+Bayer filter
+Beetle (ASIC)
+Beyond CMOS
+BiCMOS
+Bio-FET
+Bitmain
+Blitter
+Bob Pease
+Body effect
+BrainChip
+Broadway (processor)
+Built-in self-test
+CHMOS
+CIC (Nintendo)
+CMD640
+CMOS
+CMOS amplifier
+CRUVI FPGA card
+CTIA and GTIA
+CYGM filter
+Cactus graph
+Camera module
+Carbon nanotubes in interconnects
+Cascode voltage switch logic
+Catadioptric sensor
+Cell (processor)
+Channel length modulation
+Charge controller
+Charge trap flash
+Charge-coupled device
+Chemical field-effect transistor
+Chip art
+Chip carrier
+Chip creep
+Chip shortage
+Chip-scale package
+Chiplet
+Chips and Technologies
+Chipset
+Circuit extraction
+Coarse-grained reconfigurable array
+Compliant bonding
+Computer memory
+Configurable mixed-signal IC
+Copper interconnects
+Copper–tungsten
+Critical area (computing)
+Cromemco Cyclops
+Crystal Semiconductor
+Current conveyor
+Current-mode logic
+Current–voltage characteristic
+Cypress PSoC
+DNA field-effect transistor
+Data processing unit
+Dawon Kahng
+Decapping
+Delay-locked loop
+Demosaicing
+Dennard scaling
+Depletion and enhancement modes
+Depletion region
+Depletion-load NMOS logic
+Design rule checking
+Die (integrated circuit)
+Die shot
+Die shrink
+Differential TTL
+Digital Compression System
+Digital clock manager
+Digital signal controller
+Digital signal processor
+Diode logic
+Diode–transistor logic
+Direct-coupled transistor logic
+Disk array controller
+Disk controller
+Domino logic
+Drain-induced barrier lowering
+Dual in-line package
+Dye-and-pry
+Dymalloy
+Dynamic logic (digital electronics)
+E-Material
+EDA database
+EOSFET
+EPROM
+Edholm's law
+Elan Graphics
+Electromagnetic field solver
+Electron mobility
+Electronic packaging
+Elmore delay
+Embedded wafer level ball grid array
+Emitter-coupled logic
+Emotion Engine
+Energetic neutral atom
+Engineering sample
+Ensoniq
+Ensoniq AudioPCI
+Ensoniq ES-5506 OTTO
+Espresso (processor)
+European Processor Initiative
+Event camera
+Extreme Graphics
+Exynos
+FET amplifier
+FJG RAM
+Fan-out wafer-level packaging
+Faraday Electronics
+Fault coverage
+Federico Faggin
+Field effect (semiconductor)
+Field-programmable analog array
+Field-programmable gate array
+Field-programmable object array
+Fill factor (image sensor)
+Fin field-effect transistor
+Flash memory controller
+Flat no-leads package
+Flatpack (electronics)
+Flip chip
+Floating-gate MOSFET
+Floppy disk controller
+Fluorosilicate glass
+Flying-spot scanner
+Focal-plane array (radio astronomy)
+Four-phase logic
+Foveon
+Foveon X3 sensor
+Frank Wanlass
+Freedom U540
+Full custom
+Full-frame camera
+Fully differential amplifier
+GA144
+GAL22V10
+GP5 chip
+Gamma camera
+Gamma probe
+Gate dielectric
+Gate oxide
+Gekko (processor)
+General Instrument AY-3-8910
+General Instrument SP0256
+General-purpose input/output
+Geode (processor)
+Geometry Engine
+GgNMOS
+Gold–aluminium intermetallic
+Google Axion
+Google Silicon Initiative
+Graphics processing unit
+GreenPAK
+Gunning transceiver logic
+HCMOS
+Hardware acceleration
+Hardware/software co-design
+Heat generation in integrated circuits
+High Precision Event Timer
+High-electron-mobility transistor
+High-kappa dielectric
+High-threshold logic
+Hole accumulation diode
+Hollywood (graphics chip)
+Hot-carrier injection
+Hudson Soft HuC6270
+HyMap
+IC power-supply pin
+ICE (FPGA)
+IMPACT (computer graphics)
+ISFET
+Iddq testing
+Image sensor
+Image sensor format
+Imaging spectrometer
+InfiniteReality
+InfoTM
+Infrared detector
+Instruction set architecture
+Insulated-gate bipolar transistor
+Integrated circuit
+Integrated circuit design
+Integrated circuit layout
+Integrated circuit layout design protection
+Integrated circuit packaging
+Integrated fluidic circuit
+Integrated injection logic
+Intel 8089
+Intel 8237
+Intel 8251
+Intel 8253
+Intel 8255
+Intel 8257
+Intel 8259
+Intel 8279
+Intel 8282
+Intel 8283
+Intel 8284
+Intel 8288
+Intel 8289
+Intel Arc
+Intel GMA
+Intel Graphics Technology
+Intel High Definition Audio
+Intel i860
+Interconnect (integrated circuits)
+Interconnect bottleneck
+Interface logic model
+Interposer
+Intersil ICL8038
+InvenSense
+Invention of the integrated circuit
+Inverter (logic gate)
+Irreversible circuit
+Jim Williams (analog designer)
+Josephson junction count
+Jungle chip
+LDMOS
+LM13700
+LM317
+LM358
+LM386
+LM3875
+LM3914
+LVCMOS
+Lab-on-a-chip
+Land grid array
+Laser speckle contrast imaging
+Latch-up
+Latency oriented processor architecture
+Lead frame
+Leadcore Technology
+Level shifter
+Linear integrated circuit
+Live MOS
+Logic built-in self-test
+Logic family
+Long-Range Reconnaissance and Observation System
+Low insertion force
+Low-dropout regulator
+MAX232
+MK484
+MOS Technology 6522
+MOS Technology 6532
+MOS Technology 6551
+MOS Technology 6581
+MOS Technology 8563
+MOS Technology 8568
+MOS Technology Agnus
+MOS Technology CIA
+MOS Technology RRIOT
+MOS Technology SPI
+MOS Technology TED
+MOS Technology VIC
+MOS Technology VIC-II
+MOS-controlled thyristor
+MOSFET
+MOSFET gate driver
+MOSIS
+MSM7000
+MStar
+Magic (software)
+Mali (processor)
+Matrox
+Matrox G200
+Matrox G400
+Matrox Mystique
+Mead–Conway VLSI chip design revolution
+Media-embedded processor
+MediaTek
+Megahertz myth
+Memory cell (computing)
+Memory controller
+Memory management controller
+Metal gate
+Metal–nitride–oxide–semiconductor transistor
+Microarchitecture
+Microbolometer
+Microchannel plate detector
+Microlithography
+Microprocessor
+Microprocessor chronology
+Microserver
+Mini-Cartridge
+Minimum resolvable contrast
+Mobile processor
+Mohamed M. Atalla
+Moisture sensitivity level
+Monolithic microwave integrated circuit
+Moore's law
+Morse Micro
+Motorola 6845
+Motorola 6847
+Motorola 68881
+Motorola X8 Mobile Computing System
+Mullard SAA5050
+Multi-channel length
+Multi-chip module
+Multi-core processor
+Multi-cycle processor
+Multi-layer CCD
+Multi-leaded power package
+Multi-threshold CMOS
+Multiclet
+Multigate device
+Multithreading (computer architecture)
+NCR 5380
+NCR 53C9x
+NE1000
+NE5532
+NE612
+NEAT chipset
+NEC μPD7220
+NMOS logic
+NORBIT
+Nanophotonic coherent imager
+Network on a chip
+Network processor
+Network search engine
+Neural Engine
+Neural processing unit
+Neurochip
+Noise margin
+Northbridge (computing)
+OMAP
+OPTi
+OpenROAD Project
+Operational amplifier
+Operational amplifier applications
+Operational transconductance amplifier
+Optical format
+Optical interconnect
+Optical network on chip
+Orion (system-on-a-chip)
+Overdrive voltage
+Oversampled binary image sensor
+PCMOS
+PICA200
+PLL multibit
+PMOS logic
+POKEY
+Package on a package
+Pass transistor logic
+Passivation (chemistry)
+Peripheral DMA controller
+Peripheral Interface Adapter
+Philips SAA1099
+Photo response non-uniformity
+Photonic integrated circuit
+Pin compatibility
+Pin grid array
+Pixel Visual Core
+Placement (electronic design automation)
+Planar Fourier capture array
+Polysilicon depletion effect
+Power MOSFET
+Power Management Unit
+Power management integrated circuit
+Power semiconductor device
+Power–delay product
+Process control monitoring
+Process corners
+Programmable input/output
+Programmable sound generator
+Programmer (hardware)
+Push broom scanner
+P–n junction isolation
+QFET
+Quad flat package
+Quad in-line package
+Qualcomm Snapdragon
+Quality intellectual property metric
+Quality of results
+Quantum well infrared photodetector
+RAID processing unit
+RAMDAC
+RCA CDP1861
+RF CMOS
+RF power amplifier
+RFIC
+RGBE filter
+RIPAC (microprocessor)
+RSX Reality Synthesizer
+Radeon
+Radiation hardening
+Radio-frequency engineering
+Ralph Ungermann
+Readout integrated circuit
+Real-time clock
+RealityEngine
+Rectangulations
+Redpine Signals
+Repeater insertion
+Resistor–transistor logic
+Retinomorphic sensor
+Reverse short-channel effect
+Ricoh 2A03
+Ricoh 5A22
+Rockchip
+SCMOS
+SGI VPro
+SONOS
+Secure cryptoprocessor
+Self-aligned gate
+Semiconductor Chip Protection Act of 1984
+Semiconductor device fabrication
+Semiconductor memory
+Sensor hub
+ServerWorks
+Seven Solutions
+Short-channel effect
+SiS 630/730
+Silicon on insulator
+Silicon on sapphire
+Silicon–germanium
+Single-core
+Single-cycle processor
+Small object detection
+Small outline integrated circuit
+Socionext
+Solid Logic Technology
+Sony Handheld Engine
+Sound chip
+Southbridge (computing)
+Special input/output
+Stack machine
+Standard Television Interface Circuit
+Staring array
+Stepping level
+Storage controller
+Stratix
+Structured ASIC platform
+Substrate coupling
+Subthreshold conduction
+Super CCD
+Super FX
+Super I/O
+Superconducting computing
+Surface-mount technology
+Switched capacitor
+System basis chip
+System in a package
+System on a chip
+TEA1002
+TL431
+TMS6100
+TMS9918
+TRIPS architecture
+Tegra
+Television Interface Adaptor
+Tensor Processing Unit
+Test compression
+Texas Instruments LPC Speech Chips
+Texas Instruments SN76477
+Texas Instruments SN76489
+Thermal oxidation
+Thermal simulations for integrated circuits
+Thin small outline package
+Thin-film transistor
+Thomson EF9345
+Thomson EF936x
+Three-CCD camera
+Three-dimensional integrated circuit
+Threshold voltage
+Through-hole technology
+Through-silicon via
+Time delay and integration
+Transistor array
+Transistor count
+Transistor–transistor logic
+Transmission-line pulse
+Tseng Labs ET4000
+Two-dimensional electron gas
+ULN2003A
+Uncore
+Universal Test Specification Language
+Universal integrated circuit card
+VEGA Microprocessors
+VIDC1
+VIDC20
+VLSI Project
+VMOS
+Vadem
+Variable retention time
+Very High Speed Integrated Circuit Program
+Very-large-scale integration
+Video display controller
+Virtex (FPGA)
+Vision processing unit
+Voltage regulator module
+Voodoo 5
+Voodoo2
+Voodoo3
+Vortex86
+Wafer-level packaging
+Wafer-scale integration
+Western Digital FD1771
+Whisk broom scanner
+Wormhole switching
+Xiaomi Semiconductor
+Yamaha V9938
+Yamaha V9958
+Yield (metric)
+ZN414
+Zig-zag in-line package
+Zilog SCC
+## source: Wikipedia page: List of Super NES enhancement chips (list entries)
+Super FX
+Cx4
+DSP
+DSP-1
+DSP-2
+DSP-3
+DSP-4
+Sharp LR35902
+MX15001TFC
+OBC-1
+Rockwell RC2324DPL
+RTC-4513
+S-DD1
+S-RTC
+SA1
+10.74 MHz clock speed, compared to the 5A22's maximum of 3.58 MHz
+Faster RAM, including 2 KB of internal RAM
+Memory mapping capabilities
+Limited data storage and compression
+New DMA modes such as bitmap to bit plane transfer
+Arithmetic functions (multiplication, division, and cumulative)
+Hardware timer (either as a linear 18-bit timer, or synchronised with the PPU to generate an IRQ at a specific H/V scanline location)
+Built-in CIC (Checking Integrated Circuit), for copy protection and regional marketing control, instead of the separate D41x or F41x in the cartridge
+SPC7110
+ST
+ST010
+ST011
+ST018
+Zilog Z8523310VSC
+List of Super NES games with enhancement chips
+Title
+Mega Man X2 NA, PAL Rockman X2 JP
+Mega Man X3 NA, PAL Rockman X3 JP
+Soukou Kihei Votoms: The Battling Road
+Bike Daisuki! Hashiriya Kon - Rider's Spirits
+Final Stretch
+Super Air Diver JP, PAL Lock On NA
+Michael Andretti's Indy Car Challenge
+Pilotwings
+Shutokō Battle '94: Keichii Tsuchiya Drift King
+Shutokō Battle 2: Drift King Keichii Tsuchiya & Masaaki Bandoh
+Suzuka 8 Hours
+Super Air Diver 2
+Super Bases Loaded 2 NA Super 3D Baseball JP Korean League KR
+Super F1 Circus Gaiden
+Battle Racers
+Super Mario Kart
+Ace o Nerae! 3D Tennis
+Ballz 3D
+Dungeon Master
+SD Gundam GX
+Top Gear 3000 NA PAL
+Metal Combat: Falcon's Revenge
+Asahi Shinbun Rensai: Katou Hifumi Shougi - Shingiryuu
+Daisenryaku Expert WWII: War in Europe
+Derby Jockey 2
+Dragon Ball Z: Hyper Dimension
+Habu Meijin no Omoshiro Shōgi
+Rin Kaihou Kudan no Igo Daidou
+Itoi Shigesato no Bass Tsuri No. 1
+J.League '96 Dream Stadium
+Jikkyou Oshaberi Parodius
+Jumpin' Derby
+Kakinoki Shogi
+Kirby Super Star NA Hoshi No Kirby Super Deluxe JP Kirby's Fun Pak PAL
+Kirby's Dream Land 3 NA Hoshi no Kirby 3 JP
+Marvelous: Mouhitotsu no Takarajima
+Masters New: Haruka Naru Augusta 3
+[[Bakusō Kyōdai Let's & Go
+Pebble Beach no Hotou: New Tournament Edition
+Pachi-Slot Monogatari - PAL Kougyou Special
+PGA European Tour
+PGA Tour 96
+Power Rangers Zeo: Battle Racers
+Pro Kishi Jinsei Simulation: Shōgi no Hanamichi
+Saikousoku Shikou Shougi Mahjong
+SD F-1 Grand Prix
+SD Gundam G NEXT
+Shin Shogi Club
+Shogi Saikyou
+Shogi Saikyou 2
+Super Bomberman Panic Bomber World
+Super Mario RPG: Legend of the Seven Stars NA Super Mario RPG JP
+Super Robot Taisen Gaiden: Masō Kishin - The Lord Of Elemental
+Super Shougi 3: Kitaihei
+Taikyoku Igo: Idaten
+Takemiya Masaki Kudan no Igo Taishou
+Star Ocean
+Street Fighter Alpha 2 NA, PAL Street Fighter Zero 2 JP
+Daikaijuu Monogatari II
+Far East of Eden Zero (Tengai Makyou Zero)
+Momotaro Dentetsu Happy
+Super Power League 4
+F1 ROC II: Race of Champions NA Exhaust Heat II: F-1 Driver no Kiseki JP
+Hayazashi Nidan Morita Shogi
+Hayazashi Nidan Morita Shogi 2
+Star Fox NA, JP Starwing PAL
+Stunt Race FX NA, PAL Wild Trax JP
+Vortex NA, PAL Vortex: The FX Robot Battle JP
+Dirt Racer
+Dirt Trax FX
+Super Mario World 2: Yoshi's Island NA, PAL Super Mario: Yossy Island JP
+Doom
+Winter Gold PAL FX SkiingNA (canceled)
+Canceled games
+Star Fox 2
+FX Fighter
+Comanche
+Powerslide
+Transformers
+## source: Wikipedia page: Memory management controller (list entries)
+List of MMC chips
+CNROM
+Manufacturer: Nintendo
+Games: Gradius, Ghostbusters, Gyruss, Arkanoid
+UNROM
+Games: Pro Wrestling, Ikari Warriors, Mega Man, Contra, Castlevania
+MMC1
+Games: The Legend of Zelda, Mega Man 2, Metroid, Godzilla: Monster of Monsters!, Teenage Mutant Ninja Turtles, and more.
+MMC2
+Games: Mike Tyson's Punch-Out!!
+MMC3
+Games: Mega Man 3, 4, 5, 6, Super Mario Bros. 2NA/EU, Super Mario Bros. 3, Kirby's Adventure, and more.
+MMC4
+Games: Fire Emblem, Fire Emblem Gaiden, and Famicom Wars
+MMC5
+MMC6
+Games: StarTropics, Zoda's Revenge: StarTropics II
+Famicom Disk System
+AOROM
+Games: Battletoads, Wizards & Warriors, Cobra Triangle, Jeopardy!
+Third-party chips
+VRC1
+Manufacturer: Konami, Jaleco (SS8805)
+VRC2
+Manufacturer: Konami
+Games: ContraJP, Tiny Toon AdventuresJP, Akumajō Special: Boku Dracula-kun
+VRC3
+Games: SalamanderJP
+VRC4
+Games: Gradius IIJP, Crisis Force, Bio Miracle:Boku tte Upa, Ganbare Goemon Gaiden 2, WaiWai World, WaiWai World 2, Twinbee 3
+VRC5
+Games: Space SchoolJP
+VRC6
+Games: Akumajō Densetsu, Mōryō Senki MADARA, Esper Dream 2: Aratanaru Tatakai
+VRC7
+Manufacturer: Konami, Yamaha
+Games: Lagrange Point, Tiny Toon Adventures 2: Trouble in WackylandJP
+Bandai FCG-2
+Manufacturer: Bandai
+Games: Dragon Ball: Dai Maou Fukkatsu, Dragon Ball 3: Gokuu Den, Famicom Jump: Eiyuu Retsuden
+Namco 109
+Manufacturer: Namco
+Games: Family Stadium, Mappy Land, Gauntlet, Ring King
+Namco 163
+FME-7
+Manufacturer: Sunsoft
+Games: Batman: Return of the Joker, Hebereke, and more.
+SUNSOFT-4
+SUNSOFT 5B
+Games: Gimmick!
+Unlicensed MMCs
+228
+Manufacturer: Active Enterprises
+Games: Action 52, Cheetahmen II
+GTROM
+Manufacturer: Membler Industries
+MXM-1
+Manufacturer: Something Nerdy Studios
+Games: Former Dawn
+## source: src/mame (head nouns: mapper, MMC, MBC, VRC)
+## source: src/linux (head nouns: mapper, MMC, MBC, VRC)
+     3  device mapper

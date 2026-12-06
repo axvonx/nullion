@@ -1,0 +1,34 @@
+## source: Wikipedia page: Environment variable (list entries)
+Design
+Syntax
+Unix
+DOS, OS/2 and Windows
+Assignment: Unix
+Assignment: DOS, OS/2 and Windows
+Assignment: PHP
+Examples
+HOME (Unix-like) and USERPROFILE (Microsoft Windows): indicate where a user's home directory is located in the file system.
+TERM (Unix-like): specifies the type of computer terminal or terminal emulator being used (e.g., vt100 or dumb).
+PS1 (Unix-like): specifies how the prompt is displayed in the Bourne shell and variants.
+MAIL (Unix-like): used to indicate where a user's mail is to be found.
+TEMP: location where processes can store temporary files.
+True environment variables
+DOS
+OS/2
+Windows
+Default values
+Variable
+(only in 64-bit version)
+(not supported, not replaced by any value)
+{computername}
+C
+{{mono|\\{domain_logon_server} }}
+{{mono|C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;{plus program paths} }}
+.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.WSF;.WSH
+Code for current command prompt format, usually
+The Windows directory, usually , formerly
+and
+{userdomain}
+{USERNAME}
+Pseudo-environment variables
+Other shells

@@ -1,0 +1,64 @@
+{
+ "heads": [
+  "jailbreak",
+  "hack",
+  "exploit",
+  "glitch",
+  "bomb"
+ ],
+ "trees": [
+  "src/xnu",
+  "src/linux",
+  "kernel"
+ ],
+ "wiki": [
+  "Category:IOS jailbreaking",
+  "Category:Homebrew software",
+  "Category:IPhone"
+ ],
+ "wikilist": [
+  "IOS jailbreaking",
+  "Rooting (Android)"
+ ],
+ "context": [
+  "jailbreak",
+  "jailbreaking",
+  "root",
+  "exploit",
+  "console",
+  "iPhone",
+  "homebrew"
+ ],
+ "covers": {
+  "iOS bootrom and low-level exploits": [
+   "Category:IOS jailbreaking",
+   "IOS jailbreaking",
+   "Category:IPhone",
+   "src/xnu"
+  ],
+  "iOS jailbreak tools": [
+   "Category:IOS jailbreaking",
+   "IOS jailbreaking",
+   "Category:IPhone",
+   "Category:Homebrew software",
+   "src/xnu"
+  ],
+  "Android named root exploits": [
+   "Rooting (Android)",
+   "src/linux",
+   "kernel"
+  ],
+  "Console boot and firmware exploits": [
+   "Category:Homebrew software",
+   "src/linux"
+  ],
+  "Console game, save, and media exploits": [
+   "Category:Homebrew software",
+   "src/linux"
+  ],
+  "Hardware glitch hacks": [
+   "Category:Homebrew software",
+   "src/linux"
+  ]
+ }
+}

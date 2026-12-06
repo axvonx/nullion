@@ -1,0 +1,376 @@
+{
+ "archive-file-format": [
+  {
+   "name": "ZIP",
+   "aliases": [
+    "PKZIP",
+    "zipx",
+    "Info-ZIP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "archive_read_support_format_zip (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "tar",
+   "aliases": [
+    "tarball",
+    "Tape Archive",
+    "tar archive"
+   ],
+   "judge": "off-by-one",
+   "evidence": "archive_read_support_format_tar (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "tar.gz",
+   "aliases": [
+    "tgz",
+    "tar.gzip"
+   ],
+   "judge": "off-by-one",
+   "evidence": ".tar.gz, .tgz, .tar.Z, .tar.bz2, .tbz2, .tar.lz, .tlz, .tar.xz, .txz, .tar.zst (Wikipedia page: Comparison of archive formats (list entries))"
+  },
+  {
+   "name": "tar.bz2",
+   "aliases": [
+    "tbz2",
+    "tar.bzip2"
+   ],
+   "judge": "npe",
+   "evidence": ".tar.gz, .tgz, .tar.Z, .tar.bz2, .tbz2, .tar.lz, .tlz, .tar.xz, .txz, .tar.zst (Wikipedia page: Comparison of archive formats (list entries))"
+  },
+  {
+   "name": "tar.xz",
+   "aliases": [
+    "txz"
+   ],
+   "judge": "npe",
+   "evidence": ".tar.gz, .tgz, .tar.Z, .tar.bz2, .tbz2, .tar.lz, .tlz, .tar.xz, .txz, .tar.zst (Wikipedia page: Comparison of archive formats (list entries))"
+  },
+  {
+   "name": "RAR",
+   "aliases": [
+    "rar5",
+    "WinRAR archive"
+   ],
+   "judge": "off-by-one",
+   "evidence": "archive_read_support_format_rar (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "7z",
+   "aliases": [
+    "7-Zip format",
+    "7zip"
+   ],
+   "judge": "off-by-one",
+   "evidence": "archive_read_support_format_7zip (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "cpio",
+   "aliases": [
+    "gcpio"
+   ],
+   "judge": "npe",
+   "evidence": "archive_read_support_format_cpio (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "ar",
+   "aliases": [
+    "ar archive"
+   ],
+   "judge": "npe",
+   "evidence": "archive_read_support_format_ar (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "CAB",
+   "aliases": [
+    "Cabinet",
+    "Microsoft Cabinet"
+   ],
+   "judge": "npe",
+   "evidence": "archive_read_support_format_cab (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "StuffIt",
+   "aliases": [
+    "SIT",
+    "StuffIt archive"
+   ],
+   "judge": "npe",
+   "evidence": "archivers/stuffit (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "StuffIt X",
+   "aliases": [
+    "SITX"
+   ],
+   "judge": "race",
+   "evidence": "StuffIt X (also SITx) (Wikipedia page: Comparison of archive formats (list entries))"
+  },
+  {
+   "name": "LHA",
+   "aliases": [
+    "LZH",
+    "LHarc"
+   ],
+   "judge": "npe",
+   "evidence": "archive_read_support_format_lha (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "ARJ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "archivers/arj (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "shar",
+   "aliases": [
+    "shell archive"
+   ],
+   "judge": "leak",
+   "evidence": "Shar (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "pax",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "app-arch/pax (Repology liguros_develop category app-arch (package names))"
+  },
+  {
+   "name": "ZOO",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "archivers/zoo (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "ARC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "archivers/arc (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "ACE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACE (compressed file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "WIM",
+   "aliases": [
+    "Windows Imaging Format",
+    "Windows Image"
+   ],
+   "judge": "race",
+   "evidence": "Windows Image (Wikipedia page: Comparison of archive formats (list entries))"
+  },
+  {
+   "name": "ZPAQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-arch/zpaq (Repology liguros_develop category app-arch (package names))"
+  },
+  {
+   "name": "ustar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Compact Pro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "PackIt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "DiskDoubler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "JAR",
+   "aliases": [
+    "Java Archive"
+   ],
+   "judge": "npe",
+   "evidence": "JAR (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "WAR",
+   "aliases": [
+    "Web Application Archive"
+   ],
+   "judge": "leak",
+   "evidence": "WAR (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "EAR",
+   "aliases": [
+    "Enterprise Archive"
+   ],
+   "judge": "race",
+   "evidence": "EAR (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "PHAR",
+   "aliases": [
+    "PHP Archive"
+   ],
+   "judge": "race",
+   "evidence": "archivers/pear-PHP_Archive (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "deb",
+   "aliases": [
+    "Debian package"
+   ],
+   "judge": "leak",
+   "evidence": "Deb (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "WARC",
+   "aliases": [
+    "Web ARChive"
+   ],
+   "judge": "race",
+   "evidence": "archive_read_support_format_warc (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "XAR",
+   "aliases": [
+    "eXtensible ARchive"
+   ],
+   "judge": "race",
+   "evidence": "archive_read_support_format_xar (libarchive/libarchive/libarchive (file names))"
+  },
+  {
+   "name": "ALZ",
+   "aliases": [
+    "ALZip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ALZip for Mac (Wikipedia page: Comparison of file archivers (list entries))"
+  },
+  {
+   "name": "HA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "archivers/ha (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "LBR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LBR (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "B1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "B1 (file format) (Wikipedia Category:Archive formats (article titles))"
+  },
+  {
+   "name": "DAR",
+   "aliases": [
+    "Disk ARchive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dar (disk archiver) (Wikipedia Category:Data compression software (article titles))"
+  },
+  {
+   "name": "AFA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "afa-viewer.lha (Repology os4depot category utility/archive (package names))"
+  },
+  {
+   "name": "Quadruple D",
+   "aliases": [
+    "QDA"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".qda (Wikipedia page: Comparison of archive formats (list entries))"
+  },
+  {
+   "name": "qpress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "archivers/qpress (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "KGB",
+   "aliases": [
+    "KGB Archiver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kgb_arch.lha (Repology os4depot category utility/archive (package names))"
+  },
+  {
+   "name": "RPA",
+   "aliases": [
+    "Ren'Py archive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "MAR",
+   "aliases": [
+    "Mozilla Archive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "archivers/mar (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "MPQ",
+   "aliases": [
+    "Mo'PaQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PAQ (Wikipedia Category:Data compression software (article titles))"
+  },
+  {
+   "name": "ZArchive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-arch/zarchive (Repology liguros_develop category app-arch (package names))"
+  },
+  {
+   "name": "asar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-arch/asar (Repology liguros_develop category app-arch (package names))"
+  },
+  {
+   "name": "Vimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-arch/vimball (Repology liguros_develop category app-arch (package names))"
+  },
+  {
+   "name": "LZX",
+   "aliases": [
+    "unlzx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "archivers/unlzx (Repology freebsd category archivers (package names))"
+  },
+  {
+   "name": "InstallShield CAB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "makeself",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "archivers/makeself (Repology freebsd category archivers (package names))"
+  }
+ ]
+}

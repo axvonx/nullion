@@ -1,0 +1,129 @@
+{
+ "listings": [
+  {
+   "repo": "ip7z/7zip",
+   "path": "CPP/7zip/Archive",
+   "type": "dir"
+  },
+  {
+   "repo": "libarchive/libarchive",
+   "path": "libarchive",
+   "type": "file",
+   "exclude": "^(?!archive_read_support_format_).*"
+  }
+ ],
+ "heads": [
+  "archive",
+  "archives",
+  "tarball"
+ ],
+ "trees": [
+  "kernel",
+  "src/cpython",
+  "src/freebsd",
+  "src/illumos-gate"
+ ],
+ "wiki": [
+  "Category:Archive formats",
+  "Category:File archivers",
+  "Category:Data compression software",
+  "Category:Windows compression software",
+  "Category:Unix archivers and compression-related utilities",
+  "Category:Classic Mac OS-only software"
+ ],
+ "wikilist": [
+  "Comparison of archive formats",
+  "Comparison of file archivers"
+ ],
+ "repology": [
+  {
+   "repo": "freebsd",
+   "category": "archivers"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "app-arch"
+  },
+  {
+   "repo": "openmamba",
+   "category": "Applications/Archiving"
+  },
+  {
+   "repo": "cygwin",
+   "category": "Archive"
+  },
+  {
+   "repo": "os4depot",
+   "category": "utility/archive"
+  },
+  {
+   "repo": "t2",
+   "category": "extra/archive"
+  }
+ ],
+ "context": [
+  "archive",
+  "archiver",
+  "file format",
+  "compression"
+ ],
+ "covers": {
+  "archive-and-compress containers": [
+   "ip7z/7zip/CPP/7zip/Archive",
+   "libarchive/libarchive/libarchive",
+   "Category:Archive formats",
+   "Category:File archivers",
+   "Category:Data compression software",
+   "Category:Windows compression software",
+   "Comparison of archive formats",
+   "Comparison of file archivers",
+   "repology:freebsd/archivers",
+   "repology:liguros_develop/app-arch"
+  ],
+  "bundling-only archives": [
+   "ip7z/7zip/CPP/7zip/Archive",
+   "libarchive/libarchive/libarchive",
+   "Category:Archive formats",
+   "Category:Unix archivers and compression-related utilities",
+   "Comparison of archive formats",
+   "src/freebsd",
+   "src/illumos-gate",
+   "kernel"
+  ],
+  "Unix and package-style archives": [
+   "libarchive/libarchive/libarchive",
+   "Category:Archive formats",
+   "Category:Unix archivers and compression-related utilities",
+   "Comparison of archive formats",
+   "src/cpython",
+   "src/freebsd",
+   "repology:liguros_develop/app-arch",
+   "repology:t2/extra/archive"
+  ],
+  "classic Mac and microcomputer archives": [
+   "Category:Classic Mac OS-only software",
+   "Category:Data compression software",
+   "Category:Archive formats",
+   "Comparison of archive formats",
+   "Comparison of file archivers",
+   "repology:os4depot/utility/archive"
+  ],
+  "self-extracting and installer archives": [
+   "ip7z/7zip/CPP/7zip/Archive",
+   "Category:Archive formats",
+   "Category:File archivers",
+   "Comparison of archive formats",
+   "Comparison of file archivers",
+   "repology:cygwin/Archive",
+   "repology:openmamba/Applications/Archiving"
+  ],
+  "modern and solid archives": [
+   "ip7z/7zip/CPP/7zip/Archive",
+   "libarchive/libarchive/libarchive",
+   "Category:Archive formats",
+   "Category:File archivers",
+   "Comparison of archive formats",
+   "kernel"
+  ]
+ }
+}

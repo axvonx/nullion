@@ -1,0 +1,128 @@
+[
+ {
+  "name": "test",
+  "aliases": [
+   "tst",
+   "npm test"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "update",
+  "aliases": [
+   "upgrade",
+   "npm update",
+   "npm up"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "rebuild",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "audit",
+  "aliases": [
+   "npm audit"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "logout",
+  "aliases": [
+   "npm logout"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "link",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "login",
+  "aliases": [
+   "adduser",
+   "signin",
+   "npm login"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "start",
+  "aliases": [
+   "npm start"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "help-search",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "version",
+  "aliases": [
+   "npm version"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "patch",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "dedupe",
+  "aliases": [
+   "ddp"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "stop",
+  "aliases": [
+   "npm stop"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "root",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "search",
+  "aliases": [
+   "find",
+   "npm search"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "get",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "profile",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "prune",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "team",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "dist-tag",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "name": "PATH",
+  "aliases": [
+   "$PATH",
+   "search path"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HOME",
+  "aliases": [
+   "$HOME",
+   "home directory"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "USER",
+  "aliases": [
+   "$USER"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SHELL",
+  "aliases": [
+   "$SHELL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TZ",
+  "aliases": [
+   "$TZ",
+   "timezone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LANG",
+  "aliases": [
+   "$LANG"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LD_LIBRARY_PATH",
+  "aliases": [
+   "$LD_LIBRARY_PATH"
+  ],
+  "tier": "npe"
+ }
+]

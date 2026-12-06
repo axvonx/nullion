@@ -1,0 +1,102 @@
+{
+ "Click": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Click was an ASF web framework (Attic), listed in Wikipedia's Java enterprise platform category. Heisenbug tier is plausible."
+ },
+ "Groovy": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Apache Groovy is a top-level ASF project, listed in the ASF projects list. Many developers know it, but 'npe' (many know it) is a bit high; the scope spec's Sub-kinds mention it, and leak (systems/domain people) fits better."
+ },
+ "HBase": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache HBase is a top-level ASF project, in the ASF category. Leak tier fits for data/systems people."
+ },
+ "Buildr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Buildr is on the ASF projects list (retired to the Attic). Heisenbug fits."
+ },
+ "Metron": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Metron is on the ASF projects list (retired to the Attic). Heisenbug fits."
+ },
+ "Pivot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Pivot is in the ASF projects category (Attic). Heisenbug fits."
+ },
+ "Eagle": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Eagle is on the ASF projects list (retired to the Attic). Heisenbug fits."
+ },
+ "Zeppelin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Zeppelin is a top-level ASF project, on the projects list. Leak tier fits for data people."
+ },
+ "Syncope": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Syncope is a top-level ASF identity management project, on the projects list. Race tier (specialists) fits."
+ },
+ "Etch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Etch is on the ASF projects list (Attic). Heisenbug fits."
+ },
+ "Xindice": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Xindice is on the ASF projects list (Attic). Heisenbug fits."
+ },
+ "Beam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Beam is a top-level ASF project, listed in the ASF category and named in the scope. Leak tier fits."
+ },
+ "ZooKeeper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache ZooKeeper is a top-level ASF project, in the ASF category. Leak tier fits."
+ },
+ "Kylin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Kylin is a top-level ASF project, in the ASF category. Race tier fits."
+ },
+ "Wookie": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Wookie is on the ASF projects list (Attic). Heisenbug fits."
+ },
+ "Calcite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Calcite is a top-level ASF project, in the ASF category. Race tier fits specialists."
+ },
+ "Harmony": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Harmony is a retired ASF project (Attic), in the ASF category. The scope lists it as heisenbug."
+ },
+ "HTTP Server": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Apache HTTP Server is a top-level ASF project, in the ASF category. The scope lists it as off-by-one (nearly everyone names it first), not npe."
+ },
+ "Johnzon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Johnzon is on the ASF projects list. Heisenbug fits."
+ },
+ "SystemDS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache SystemDS (formerly SystemML) is an ASF project, in the ASF category. The alias SystemML is the former name of the same project. Heisenbug fits."
+ }
+}

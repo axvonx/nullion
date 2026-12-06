@@ -1,0 +1,146 @@
+[
+ {
+  "name": "passwd",
+  "aliases": [
+   "/etc/passwd",
+   "etc passwd"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "shadow",
+  "aliases": [
+   "/etc/shadow",
+   "etc shadow"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "group",
+  "aliases": [
+   "/etc/group"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "sudoers",
+  "aliases": [
+   "/etc/sudoers"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "shells",
+  "aliases": [
+   "/etc/shells"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hosts",
+  "aliases": [
+   "/etc/hosts",
+   "hosts file"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "resolv.conf",
+  "aliases": [
+   "/etc/resolv.conf",
+   "resolv",
+   "resolvconf"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hostname",
+  "aliases": [
+   "/etc/hostname"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nsswitch.conf",
+  "aliases": [
+   "/etc/nsswitch.conf",
+   "nsswitch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fstab",
+  "aliases": [
+   "/etc/fstab",
+   "file system table"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "os-release",
+  "aliases": [
+   "/etc/os-release",
+   "osrelease"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "motd",
+  "aliases": [
+   "/etc/motd",
+   "message of the day"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "issue",
+  "aliases": [
+   "/etc/issue"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "localtime",
+  "aliases": [
+   "/etc/localtime"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "profile",
+  "aliases": [
+   "/etc/profile"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "bashrc",
+  "aliases": [
+   "/etc/bashrc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "crontab",
+  "aliases": [
+   "/etc/crontab"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ssh",
+  "aliases": [
+   "/etc/ssh",
+   "openssh"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "init.d",
+  "aliases": [
+   "/etc/init.d",
+   "initd"
+  ],
+  "tier": "npe"
+ }
+]

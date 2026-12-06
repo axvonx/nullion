@@ -1,0 +1,86 @@
+{
+ "personal-computer-1970s": [
+  {
+   "name": "Atari 400",
+   "aliases": [],
+   "judge": "npe",
+   "why": "1979 Atari home computer"
+  },
+  {
+   "name": "Nascom 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1979 UK Z80 kit/assembled"
+  },
+  {
+   "name": "Q1",
+   "aliases": [
+    "Q1 Corp Q1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "1975 microcomputer; name ambiguous"
+  },
+  {
+   "name": "The Digital Group",
+   "aliases": [
+    "Digital Group"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Maker name; 1975 systems"
+  },
+  {
+   "name": "System 68",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; date and maker unverified"
+  },
+  {
+   "name": "Intel SDK-85",
+   "aliases": [
+    "SDK-85"
+   ],
+   "judge": "heisenbug",
+   "why": "1977 single-board trainer"
+  },
+  {
+   "name": "Interact Home Computer",
+   "aliases": [
+    "Interact"
+   ],
+   "judge": "heisenbug",
+   "why": "Announced 1978 home computer"
+  },
+  {
+   "name": "ABC 80",
+   "aliases": [
+    "Luxor ABC 80"
+   ],
+   "judge": "heisenbug",
+   "why": "1978 Swedish Z80 home computer"
+  },
+  {
+   "name": "Zenith Z-89",
+   "aliases": [
+    "Heathkit H89",
+    "Z-89"
+   ],
+   "judge": "heisenbug",
+   "why": "1979 Heathkit H89 all-in-one"
+  },
+  {
+   "name": "TRS-80 Model II",
+   "aliases": [],
+   "judge": "race",
+   "why": "1979 small business computer"
+  },
+  {
+   "name": "Ohio Scientific Model 500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1976 OSI single-board computer"
+  }
+ ]
+}

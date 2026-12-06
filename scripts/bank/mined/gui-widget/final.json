@@ -1,0 +1,1280 @@
+{
+ "gui-widget": [
+  {
+   "name": "button",
+   "aliases": [
+    "push button",
+    "command button"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "checkbox",
+   "aliases": [
+    "tick box"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "radio button",
+   "aliases": [
+    "option button"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "slider",
+   "aliases": [
+    "trackbar"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "range slider",
+   "aliases": [
+    "dual slider"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "scroll bar",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "menu",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "menu bar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "context menu",
+   "aliases": [
+    "popup menu",
+    "right-click menu",
+    "shortcut menu"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "pie menu",
+   "aliases": [
+    "radial menu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "drop-down list",
+   "aliases": [
+    "dropdown",
+    "drop-down menu",
+    "select",
+    "native select",
+    "choice"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "combo box",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "list box",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tree view",
+   "aliases": [
+    "tree control",
+    "outline view",
+    "tree"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "progress bar",
+   "aliases": [
+    "progress indicator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "spinner",
+   "aliases": [
+    "spin box",
+    "spin button",
+    "number input",
+    "input number",
+    "numeric input",
+    "numeric field"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "throbber",
+   "aliases": [
+    "activity indicator",
+    "busy indicator",
+    "loading spinner",
+    "loader"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "toolbar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "status bar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tab",
+   "aliases": [
+    "tab control",
+    "tab bar",
+    "tabbed pane",
+    "tabs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dialog",
+   "aliases": [
+    "dialog box",
+    "modal window",
+    "modal dialog",
+    "alert dialog",
+    "alert dialog box",
+    "confirmation dialog",
+    "modal"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "tooltip",
+   "aliases": [
+    "screen tip",
+    "hover tooltip",
+    "mouseover"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "toast",
+   "aliases": [
+    "toast notification",
+    "pop-up notification"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "snackbar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "popover",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "accordion",
+   "aliases": [
+    "expansion panel",
+    "collapsible panel",
+    "expansion tile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "breadcrumb",
+   "aliases": [
+    "breadcrumbs",
+    "breadcrumb navigation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "date picker",
+   "aliases": [
+    "calendar picker"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "time picker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "color picker",
+   "aliases": [
+    "colour picker"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ribbon",
+   "aliases": [
+    "ribbon bar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hamburger menu",
+   "aliases": [
+    "hamburger button",
+    "burger"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "split button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "toggle switch",
+   "aliases": [
+    "toggle",
+    "switch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "toggle button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "floating action button",
+   "aliases": [
+    "fab",
+    "float button"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "text field",
+   "aliases": [
+    "text box",
+    "edit field",
+    "input field",
+    "text input"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "text area",
+   "aliases": [
+    "multiline text field"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "password field",
+   "aliases": [
+    "password input"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "search box",
+   "aliases": [
+    "search field",
+    "search bar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "masked input",
+   "aliases": [
+    "mask input",
+    "input mask"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pin input",
+   "aliases": [
+    "pin field",
+    "otp input"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "file chooser",
+   "aliases": [
+    "file picker",
+    "file dialog",
+    "open dialog",
+    "file input"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "rating",
+   "aliases": [
+    "star rating"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "segmented control",
+   "aliases": [
+    "segmented button"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "stepper",
+   "aliases": [
+    "steps",
+    "wizard steps"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "chip",
+   "aliases": [
+    "pill",
+    "tag"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "badge",
+   "aliases": [
+    "indicator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "avatar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "card",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "carousel",
+   "aliases": [
+    "image carousel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bottom sheet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "navigation rail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bottom navigation",
+   "aliases": [
+    "bottom navigation bar",
+    "bottom tab bar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "app bar",
+   "aliases": [
+    "top app bar",
+    "action bar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "speed dial",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "split pane",
+   "aliases": [
+    "splitter",
+    "paned window",
+    "split view"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "knob",
+   "aliases": [
+    "rotary knob",
+    "dial"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "data grid",
+   "aliases": [
+    "grid view",
+    "data table",
+    "table"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "list",
+   "aliases": [
+    "list view"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "label",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hyperlink",
+   "aliases": [
+    "link",
+    "anchor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "icon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "infobar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "banner",
+   "aliases": [
+    "notification banner",
+    "alert banner",
+    "alert"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "skeleton screen",
+   "aliases": [
+    "skeleton",
+    "skeleton loader"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "command palette",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "menu extra",
+   "aliases": [
+    "menu bar extra"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "disclosure triangle",
+   "aliases": [
+    "disclosure widget"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cycle button",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "transfer list",
+   "aliases": [
+    "dual list box",
+    "list builder",
+    "shuttle box"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cascader",
+   "aliases": [
+    "cascading select"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "popconfirm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "marquee",
+   "aliases": [
+    "ticker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "color swatch",
+   "aliases": [
+    "colour swatch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "compare slider",
+   "aliases": [
+    "before after slider",
+    "image comparison slider"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "magnifier",
+   "aliases": [
+    "loupe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "refresh indicator",
+   "aliases": [
+    "pull to refresh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "group box",
+   "aliases": [
+    "fieldset",
+    "frame"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "cover flow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "taskbar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heads-up display",
+   "aliases": [
+    "hud"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "navigation bar",
+   "aliases": [
+    "navbar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "pagination",
+   "aliases": [
+    "pager"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "timeline",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wheel picker",
+   "aliases": [
+    "picker wheel",
+    "picker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tag input",
+   "aliases": [
+    "tags input",
+    "token field"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "divider",
+   "aliases": [
+    "separator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "color wheel",
+   "aliases": [
+    "colour wheel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "navigation drawer",
+   "aliases": [
+    "drawer",
+    "slide-out menu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "adjustment handle",
+   "aliases": [
+    "grab handle",
+    "resize handle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "title bar",
+   "aliases": [
+    "caption bar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "health bar",
+   "aliases": [
+    "life bar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "minimap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "overflow menu",
+   "aliases": [
+    "kebab menu",
+    "three dots menu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "action sheet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "gauge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "calendar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rich text editor",
+   "aliases": [
+    "wysiwyg editor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sidebar",
+   "aliases": [
+    "side panel",
+    "side sheet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "autocomplete",
+   "aliases": [
+    "autosuggest"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "balloon tip",
+   "aliases": [
+    "balloon help",
+    "balloon notification"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inspector window",
+   "aliases": [
+    "inspector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "palette window",
+   "aliases": [
+    "tool palette"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "address bar",
+   "aliases": [
+    "url bar",
+    "location bar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "angle slider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "back to top",
+   "aliases": [
+    "back-top",
+    "scroll to top button"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "tour",
+   "aliases": [
+    "product tour",
+    "coachmark"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "hover card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "panel",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "button",
+    "b": "radio button",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "button",
+    "b": "spinner",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "button",
+    "b": "hamburger menu",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "button",
+    "b": "split button",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "button",
+    "b": "toggle button",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "button",
+    "b": "floating action button",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "button",
+    "b": "segmented control",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "button",
+    "b": "cycle button",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "button",
+    "b": "back to top",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "radio button",
+    "b": "spinner",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "slider",
+    "b": "range slider",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "slider",
+    "b": "compare slider",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "slider",
+    "b": "angle slider",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "range slider",
+    "b": "angle slider",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "menu",
+    "b": "menu bar",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "menu",
+    "b": "context menu",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "menu",
+    "b": "pie menu",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "menu",
+    "b": "drop-down list",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "menu",
+    "b": "hamburger menu",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "menu",
+    "b": "menu extra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "menu",
+    "b": "navigation drawer",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "menu",
+    "b": "overflow menu",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "menu bar",
+    "b": "menu extra",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "drop-down list",
+    "b": "list",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "drop-down list",
+    "b": "cascader",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list box",
+    "b": "list",
+    "score": 1.62,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "list box",
+    "b": "transfer list",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tree view",
+    "b": "tab",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "progress bar",
+    "b": "badge",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "progress bar",
+    "b": "refresh indicator",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "spinner",
+    "b": "throbber",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "spinner",
+    "b": "split button",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "throbber",
+    "b": "badge",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tab",
+    "b": "bottom navigation",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tab",
+    "b": "app bar",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dialog",
+    "b": "file chooser",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "dialog",
+    "b": "knob",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "accordion",
+    "b": "panel",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "date picker",
+    "b": "time picker",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "date picker",
+    "b": "file chooser",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "date picker",
+    "b": "wheel picker",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "date picker",
+    "b": "calendar",
+    "score": 1.92,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "time picker",
+    "b": "file chooser",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "time picker",
+    "b": "wheel picker",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "color picker",
+    "b": "file chooser",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "color picker",
+    "b": "wheel picker",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "toggle switch",
+    "b": "toggle button",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "text field",
+    "b": "text area",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "text field",
+    "b": "pin input",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "masked input",
+    "b": "tag input",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pin input",
+    "b": "tag input",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "file chooser",
+    "b": "wheel picker",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chip",
+    "b": "tag input",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "badge",
+    "b": "refresh indicator",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "card",
+    "b": "hover card",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "navigation rail",
+    "b": "navigation bar",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "navigation rail",
+    "b": "navigation drawer",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bottom navigation",
+    "b": "navigation bar",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "app bar",
+    "b": "title bar",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "app bar",
+    "b": "address bar",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "speed dial",
+    "b": "knob",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "split pane",
+    "b": "list",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "split pane",
+    "b": "palette window",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "transfer list",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "command palette",
+    "b": "palette window",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "navigation bar",
+    "b": "navigation drawer",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "title bar",
+    "b": "address bar",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sidebar",
+    "b": "panel",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "gui-widget": [
+   "widget",
+   "GUI",
+   "UI",
+   "control",
+   "user interface"
+  ]
+ }
+}

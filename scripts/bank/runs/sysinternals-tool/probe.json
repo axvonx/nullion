@@ -1,0 +1,759 @@
+[
+ {
+  "name": "Process Explorer",
+  "aliases": [
+   "procexp",
+   "proc exp",
+   "process explorer"
+  ],
+  "sub_kind": "process tools",
+  "depth": "common"
+ },
+ {
+  "name": "Process Monitor",
+  "aliases": [
+   "procmon",
+   "proc mon",
+   "process monitor"
+  ],
+  "sub_kind": "process tools",
+  "depth": "common"
+ },
+ {
+  "name": "ProcDump",
+  "aliases": [
+   "proc dump",
+   "procdump"
+  ],
+  "sub_kind": "process tools",
+  "depth": "common"
+ },
+ {
+  "name": "Handle",
+  "aliases": [
+   "handle.exe"
+  ],
+  "sub_kind": "process tools",
+  "depth": "common"
+ },
+ {
+  "name": "ListDLLs",
+  "aliases": [
+   "list dlls",
+   "listdll",
+   "listdlls.exe"
+  ],
+  "sub_kind": "process tools",
+  "depth": "common"
+ },
+ {
+  "name": "VMMap",
+  "aliases": [
+   "vm map",
+   "vmmap.exe"
+  ],
+  "sub_kind": "process tools",
+  "depth": "common"
+ },
+ {
+  "name": "PsKill",
+  "aliases": [
+   "ps kill",
+   "pskill.exe"
+  ],
+  "sub_kind": "process tools",
+  "depth": "common"
+ },
+ {
+  "name": "PsList",
+  "aliases": [
+   "ps list",
+   "pslist.exe"
+  ],
+  "sub_kind": "process tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Process Explorer for Linux",
+  "aliases": [
+   "procexp linux"
+  ],
+  "sub_kind": "process tools",
+  "depth": "deep"
+ },
+ {
+  "name": "PsSuspend",
+  "aliases": [
+   "ps suspend",
+   "pssuspend.exe"
+  ],
+  "sub_kind": "process tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Procdump for Linux",
+  "aliases": [
+   "procdump linux"
+  ],
+  "sub_kind": "process tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Strings",
+  "aliases": [
+   "strings.exe",
+   "strings64"
+  ],
+  "sub_kind": "process tools",
+  "depth": "mid"
+ },
+ {
+  "name": "PendMoves",
+  "aliases": [
+   "pend moves",
+   "pendmoves.exe"
+  ],
+  "sub_kind": "process tools",
+  "depth": "deep"
+ },
+ {
+  "name": "LiveKd",
+  "aliases": [
+   "live kd",
+   "livekd.exe"
+  ],
+  "sub_kind": "process tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ProcessTree",
+  "aliases": [
+   "process tree"
+  ],
+  "sub_kind": "process tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Sigcheck",
+  "aliases": [
+   "sig check",
+   "sigcheck.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "common"
+ },
+ {
+  "name": "SDelete",
+  "aliases": [
+   "secure delete",
+   "s delete",
+   "sdelete.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "common"
+ },
+ {
+  "name": "Streams",
+  "aliases": [
+   "streams.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "common"
+ },
+ {
+  "name": "Contig",
+  "aliases": [
+   "contig.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "mid"
+ },
+ {
+  "name": "DiskView",
+  "aliases": [
+   "disk view",
+   "diskview.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Disk2vhd",
+  "aliases": [
+   "disk to vhd",
+   "disk2vhd.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "mid"
+ },
+ {
+  "name": "DiskMon",
+  "aliases": [
+   "disk mon",
+   "diskmon.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Disk Usage",
+  "aliases": [
+   "du",
+   "du.exe",
+   "diskusage"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Junction",
+  "aliases": [
+   "junction.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Filemon",
+  "aliases": [
+   "file mon",
+   "filemon.exe",
+   "file monitor"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Sync",
+  "aliases": [
+   "sync.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "NTFSInfo",
+  "aliases": [
+   "ntfs info",
+   "ntfsinfo.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "PageDefrag",
+  "aliases": [
+   "page defrag"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "MoveFile",
+  "aliases": [
+   "move file",
+   "movefile.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "VolumeID",
+  "aliases": [
+   "volume id",
+   "volumeid.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "CacheSet",
+  "aliases": [
+   "cache set"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "FindLinks",
+  "aliases": [
+   "find links",
+   "findlinks.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "DiskExt",
+  "aliases": [
+   "disk ext",
+   "diskext.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Regjump",
+  "aliases": [
+   "reg jump",
+   "regjump.exe"
+  ],
+  "sub_kind": "file and disk tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Sysmon",
+  "aliases": [
+   "system monitor",
+   "sysmon.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "common"
+ },
+ {
+  "name": "Autoruns",
+  "aliases": [
+   "auto runs",
+   "autorunsc",
+   "autoruns.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "common"
+ },
+ {
+  "name": "AccessChk",
+  "aliases": [
+   "access chk",
+   "access check",
+   "accesschk.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "common"
+ },
+ {
+  "name": "AccessEnum",
+  "aliases": [
+   "access enum",
+   "accessenum.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "mid"
+ },
+ {
+  "name": "ShareEnum",
+  "aliases": [
+   "share enum",
+   "shareenum.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "mid"
+ },
+ {
+  "name": "RootkitRevealer",
+  "aliases": [
+   "rootkit revealer"
+  ],
+  "sub_kind": "security tools",
+  "depth": "mid"
+ },
+ {
+  "name": "LogonSessions",
+  "aliases": [
+   "logon sessions",
+   "logonsessions.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "mid"
+ },
+ {
+  "name": "NewSID",
+  "aliases": [
+   "new sid",
+   "newsid.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Sysmon for Linux",
+  "aliases": [
+   "sysmonforlinux"
+  ],
+  "sub_kind": "security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ADInsight",
+  "aliases": [
+   "ad insight"
+  ],
+  "sub_kind": "security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ADExplorer",
+  "aliases": [
+   "ad explorer",
+   "active directory explorer",
+   "adexplorer.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "mid"
+ },
+ {
+  "name": "AdRestore",
+  "aliases": [
+   "ad restore",
+   "adrestore.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ShellRunas",
+  "aliases": [
+   "shell runas",
+   "shellrunas.exe"
+  ],
+  "sub_kind": "security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Sysmon Event Viewer",
+  "aliases": [],
+  "sub_kind": "security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "TCPView",
+  "aliases": [
+   "tcp view",
+   "tcpview.exe",
+   "tcpvcon"
+  ],
+  "sub_kind": "network tools",
+  "depth": "common"
+ },
+ {
+  "name": "PsPing",
+  "aliases": [
+   "ps ping",
+   "psping.exe"
+  ],
+  "sub_kind": "network tools",
+  "depth": "common"
+ },
+ {
+  "name": "Whois",
+  "aliases": [
+   "whois.exe"
+  ],
+  "sub_kind": "network tools",
+  "depth": "mid"
+ },
+ {
+  "name": "TCPvcon",
+  "aliases": [
+   "tcp vcon",
+   "tcpvcon.exe"
+  ],
+  "sub_kind": "network tools",
+  "depth": "mid"
+ },
+ {
+  "name": "PsFile",
+  "aliases": [
+   "ps file",
+   "psfile.exe"
+  ],
+  "sub_kind": "network tools",
+  "depth": "mid"
+ },
+ {
+  "name": "PipeList",
+  "aliases": [
+   "pipe list",
+   "pipelist.exe"
+  ],
+  "sub_kind": "network tools",
+  "depth": "deep"
+ },
+ {
+  "name": "AD Explorer",
+  "aliases": [
+   "adexplorer"
+  ],
+  "sub_kind": "network tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Hex2dec",
+  "aliases": [
+   "hex to dec",
+   "hex2dec.exe"
+  ],
+  "sub_kind": "network tools",
+  "depth": "deep"
+ },
+ {
+  "name": "PsLoggedOn",
+  "aliases": [
+   "ps logged on",
+   "psloggedon.exe"
+  ],
+  "sub_kind": "network tools",
+  "depth": "mid"
+ },
+ {
+  "name": "WinObj",
+  "aliases": [
+   "win obj",
+   "winobj.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "common"
+ },
+ {
+  "name": "BgInfo",
+  "aliases": [
+   "bg info",
+   "background info",
+   "bginfo.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "common"
+ },
+ {
+  "name": "PsInfo",
+  "aliases": [
+   "ps info",
+   "psinfo.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "mid"
+ },
+ {
+  "name": "CoreInfo",
+  "aliases": [
+   "core info",
+   "coreinfo.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "mid"
+ },
+ {
+  "name": "PsService",
+  "aliases": [
+   "ps service",
+   "psservice.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "mid"
+ },
+ {
+  "name": "PsGetSid",
+  "aliases": [
+   "ps get sid"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "mid"
+ },
+ {
+  "name": "RAMMap",
+  "aliases": [
+   "ram map",
+   "rammap.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "common"
+ },
+ {
+  "name": "LoadOrder",
+  "aliases": [
+   "load order",
+   "loadord"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ClockRes",
+  "aliases": [
+   "clock res",
+   "clockres.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Autologon",
+  "aliases": [
+   "auto logon",
+   "autologon.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "mid"
+ },
+ {
+  "name": "RegDelNull",
+  "aliases": [
+   "reg del null",
+   "regdelnull.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Regmon",
+  "aliases": [
+   "reg mon",
+   "registry monitor",
+   "regmon.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Notmyfault",
+  "aliases": [
+   "not my fault",
+   "notmyfault.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "deep"
+ },
+ {
+  "name": "BlueScreen",
+  "aliases": [
+   "blue screen screen saver",
+   "bluescreen.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Sysinternals Suite",
+  "aliases": [],
+  "sub_kind": "system information tools",
+  "depth": "deep"
+ },
+ {
+  "name": "PsLogList",
+  "aliases": [
+   "ps log list"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "mid"
+ },
+ {
+  "name": "RegistryUsage",
+  "aliases": [
+   "registry usage",
+   "ru.exe"
+  ],
+  "sub_kind": "system information tools",
+  "depth": "deep"
+ },
+ {
+  "name": "PsExec",
+  "aliases": [
+   "ps exec",
+   "psexec.exe",
+   "psexec64"
+  ],
+  "sub_kind": "PsTools remote and admin utilities",
+  "depth": "common"
+ },
+ {
+  "name": "PsTools",
+  "aliases": [
+   "ps tools",
+   "pstools"
+  ],
+  "sub_kind": "PsTools remote and admin utilities",
+  "depth": "common"
+ },
+ {
+  "name": "PsShutdown",
+  "aliases": [
+   "ps shutdown",
+   "psshutdown.exe"
+  ],
+  "sub_kind": "PsTools remote and admin utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "PsPasswd",
+  "aliases": [
+   "ps passwd",
+   "ps password",
+   "pspasswd.exe"
+  ],
+  "sub_kind": "PsTools remote and admin utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "ZoomIt",
+  "aliases": [
+   "zoom it",
+   "zoomit.exe"
+  ],
+  "sub_kind": "desktop utilities",
+  "depth": "common"
+ },
+ {
+  "name": "Desktops",
+  "aliases": [
+   "desktops.exe"
+  ],
+  "sub_kind": "desktop utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "Portmon",
+  "aliases": [
+   "port mon",
+   "portmon.exe",
+   "port monitor"
+  ],
+  "sub_kind": "retired tools",
+  "depth": "deep"
+ },
+ {
+  "name": "TDIMon",
+  "aliases": [
+   "tdi mon",
+   "tdimon.exe"
+  ],
+  "sub_kind": "retired tools",
+  "depth": "deep"
+ },
+ {
+  "name": "FileMon for Windows",
+  "aliases": [],
+  "sub_kind": "retired tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Sysinternals Process Explorer Linux",
+  "aliases": [],
+  "sub_kind": "retired tools",
+  "depth": "deep"
+ },
+ {
+  "name": "BootVis",
+  "aliases": [
+   "boot vis"
+  ],
+  "sub_kind": "retired tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Insight for Active Directory",
+  "aliases": [
+   "adinsight"
+  ],
+  "sub_kind": "retired tools",
+  "depth": "deep"
+ }
+]

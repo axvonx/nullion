@@ -1,0 +1,102 @@
+{
+ "Help Conquer Cancer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "World Community Grid project (HCC) on donated CPU time; listed in Wikipedia volunteer computing category. Race is plausible for a niche project."
+ },
+ "Asteroids@home": {
+  "member": true,
+  "tier_ok": false,
+  "why": "BOINC project, listed in the scope spec as a leak example, so Memory leak is plausible. The Wikipedia article evidence is a BOINC namesake, but existence is confirmed by the list source line. The tier is Memory leak, which fits the spec, so tier_ok should be true."
+ },
+ "Africa@home": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BOINC-based volunteer project in Wikipedia category; obscure, so Race is fine."
+ },
+ "MoneyBee": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia's distributed computing projects list; very obscure, Heisenbug fits."
+ },
+ "Neurona@home": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia's distributed computing list; obscure, Heisenbug fits."
+ },
+ "Similarity Matrix of Proteins": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SIMAP, BOINC-based project with Wikipedia article; deep obscurity fits Heisenbug."
+ },
+ "Collatz Conjecture": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Name of a BOINC volunteer project (Collatz Conjecture) listed in Wikipedia's list; not the math concept itself here. Obscure, Heisenbug fits."
+ },
+ "Human Proteome Folding Project": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ended World Community Grid project with Wikipedia article; Race is plausible."
+ },
+ "Cosmology@Home": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists it as a race example; BOINC project."
+ },
+ "Cell Computing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia's distributed computing projects list; very obscure, Heisenbug fits."
+ },
+ "EOn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BOINC project for long-timescale chemistry simulations, in Wikipedia category; obscure, Heisenbug fits."
+ },
+ "QMC@Home": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists QMC@home as a race example; BOINC project."
+ },
+ "AQUA@home": {
+  "member": true,
+  "tier_ok": true,
+  "why": "D-Wave quantum computing BOINC project in Wikipedia category; Race is plausible."
+ },
+ "Najmanovich Research Group": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia's distributed computing list as a volunteer project; very obscure, Heisenbug fits."
+ },
+ "Riesel Sieve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Volunteer prime-search project listed in Wikipedia's list; obscure, Heisenbug fits."
+ },
+ "Universe@Home": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BOINC project listed in Wikipedia's list; obscure, Heisenbug fits."
+ },
+ "Muon1 Distributed Particle Accelerator Design": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Volunteer project for accelerator design, listed in Wikipedia's list; obscure, Heisenbug fits."
+ },
+ "Evolution@Home": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Volunteer evolutionary simulation project in Wikipedia category; obscure, Heisenbug fits."
+ },
+ "Help Cure Muscular Dystrophy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "World Community Grid project with Wikipedia article; Race is plausible."
+ },
+ "RSA Lattice Siever": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Distributed factoring project (RSA-155 lattice sieving) listed in Wikipedia's list; obscure, Heisenbug fits."
+ }
+}

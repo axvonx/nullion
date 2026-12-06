@@ -1,0 +1,2652 @@
+{
+ "probability-distribution": [
+  {
+   "name": "one-hot categorical",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "circular uniform",
+   "aliases": [
+    "Circular uniform distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "complex inverse Wishart",
+   "aliases": [
+    "Complex inverse Wishart distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "continuous binomial",
+   "aliases": [
+    "Continuous binomial distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal Ball",
+   "aliases": [
+    "Crystal Ball function",
+    "Crystal Ball distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "discrete phase-type",
+   "aliases": [
+    "Discrete phase-type distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "displaced Poisson",
+   "aliases": [
+    "Displaced Poisson distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized integer gamma",
+   "aliases": [
+    "Generalized integer gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized multivariate log-gamma",
+   "aliases": [
+    "Generalized multivariate log-gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "grouped Dirichlet",
+   "aliases": [
+    "Grouped Dirichlet distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inverse matrix gamma",
+   "aliases": [
+    "Inverse matrix gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "log-t",
+   "aliases": [
+    "Log-t distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized log-series",
+   "aliases": [
+    "The generalized log-series distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix gamma",
+   "aliases": [
+    "Matrix gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix variate Dirichlet",
+   "aliases": [
+    "Matrix variate Dirichlet distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix F",
+   "aliases": [
+    "Matrix F-distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "modified Kumaraswamy",
+   "aliases": [
+    "Modified Kumaraswamy distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "noncentral chi",
+   "aliases": [
+    "Noncentral chi distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "parabolic fractal",
+   "aliases": [
+    "Parabolic fractal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "poly-Weibull",
+   "aliases": [
+    "Poly-Weibull distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shifted log-logistic",
+   "aliases": [
+    "Shifted log-logistic distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "skew elliptical",
+   "aliases": [
+    "The skew elliptical distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "four-parameter beta",
+   "aliases": [
+    "The four-parameter Beta distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "continuous-categorical",
+   "aliases": [
+    "The continuous-categorical distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Epanechnikov distribution",
+   "aliases": [
+    "epanechnikov"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "biweight distribution",
+   "aliases": [
+    "biweight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "triweight distribution",
+   "aliases": [
+    "triweight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaniadakis distribution",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Taleb distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "normal",
+    "b": "log-t",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "normal",
+    "b": "Taleb distribution",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "uniform",
+    "b": "circular uniform",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "uniform",
+    "b": "Taleb distribution",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponential",
+    "b": "noncentral chi",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponential",
+    "b": "Epanechnikov distribution",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponential",
+    "b": "Taleb distribution",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binomial",
+    "b": "continuous binomial",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binomial",
+    "b": "biweight distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binomial",
+    "b": "Taleb distribution",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Poisson",
+    "b": "displaced Poisson",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "discrete uniform",
+    "b": "circular uniform",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "geometric",
+    "b": "log-t",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "geometric",
+    "b": "matrix F",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gamma",
+    "b": "generalized integer gamma",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "gamma",
+    "b": "generalized multivariate log-gamma",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gamma",
+    "b": "inverse matrix gamma",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gamma",
+    "b": "log-t",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gamma",
+    "b": "matrix gamma",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "gamma",
+    "b": "matrix F",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "gamma",
+    "b": "Taleb distribution",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beta",
+    "b": "log-t",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beta",
+    "b": "four-parameter beta",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "beta",
+    "b": "biweight distribution",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beta",
+    "b": "triweight distribution",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beta",
+    "b": "Taleb distribution",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Student's t",
+    "b": "complex inverse Wishart",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Student's t",
+    "b": "grouped Dirichlet",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Student's t",
+    "b": "log-t",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Student's t",
+    "b": "matrix variate Dirichlet",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Student's t",
+    "b": "matrix F",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Student's t",
+    "b": "biweight distribution",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Student's t",
+    "b": "triweight distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Student's t",
+    "b": "Taleb distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Weibull",
+    "b": "poly-Weibull",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Weibull",
+    "b": "biweight distribution",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Weibull",
+    "b": "triweight distribution",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Weibull",
+    "b": "Taleb distribution",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "categorical",
+    "b": "one-hot categorical",
+    "score": 1.86,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "categorical",
+    "b": "matrix F",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "categorical",
+    "b": "continuous-categorical",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "categorical",
+    "b": "Taleb distribution",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rayleigh",
+    "b": "log-t",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rayleigh",
+    "b": "biweight distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rayleigh",
+    "b": "triweight distribution",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rayleigh",
+    "b": "Taleb distribution",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-distribution",
+    "b": "log-t",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-distribution",
+    "b": "matrix F",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-distribution",
+    "b": "Taleb distribution",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "lognormal",
+    "b": "log-t",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "lognormal",
+    "b": "matrix F",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "lognormal",
+    "b": "Taleb distribution",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cauchy",
+    "b": "log-t",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cauchy",
+    "b": "triweight distribution",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cauchy",
+    "b": "Taleb distribution",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "multinomial",
+    "b": "continuous binomial",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "multinomial",
+    "b": "Taleb distribution",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "negative binomial",
+    "b": "continuous binomial",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "negative binomial",
+    "b": "log-t",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "negative binomial",
+    "b": "Taleb distribution",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "triangular",
+    "b": "matrix gamma",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "triangular",
+    "b": "Taleb distribution",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erlang",
+    "b": "log-t",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverse gamma",
+    "b": "inverse matrix gamma",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverse gamma",
+    "b": "matrix gamma",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverse Gaussian",
+    "b": "inverse matrix gamma",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverse Gaussian",
+    "b": "log-t",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverse Gaussian",
+    "b": "Taleb distribution",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wishart",
+    "b": "complex inverse Wishart",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wishart",
+    "b": "biweight distribution",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wishart",
+    "b": "triweight distribution",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "von Mises",
+    "b": "circular uniform",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fréchet",
+    "b": "grouped Dirichlet",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fréchet",
+    "b": "log-t",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fréchet",
+    "b": "biweight distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fréchet",
+    "b": "triweight distribution",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized extreme value",
+    "b": "generalized integer gamma",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized extreme value",
+    "b": "log-t",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized extreme value",
+    "b": "Taleb distribution",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "multivariate t",
+    "b": "log-t",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "multivariate t",
+    "b": "matrix variate Dirichlet",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maxwell-Boltzmann",
+    "b": "matrix F",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maxwell-Boltzmann",
+    "b": "poly-Weibull",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maxwell-Boltzmann",
+    "b": "Taleb distribution",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zipf",
+    "b": "log-t",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zipf",
+    "b": "biweight distribution",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zipf",
+    "b": "triweight distribution",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zipf",
+    "b": "Taleb distribution",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lomax",
+    "b": "log-t",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lomax",
+    "b": "matrix gamma",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lomax",
+    "b": "matrix F",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lomax",
+    "b": "Taleb distribution",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "truncated normal",
+    "b": "continuous-categorical",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chi",
+    "b": "log-t",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chi",
+    "b": "matrix F",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chi",
+    "b": "noncentral chi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "chi",
+    "b": "Epanechnikov distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "chi",
+    "b": "Taleb distribution",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized Pareto",
+    "b": "generalized integer gamma",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized Pareto",
+    "b": "generalized multivariate log-gamma",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized Pareto",
+    "b": "generalized log-series",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "skew normal",
+    "b": "skew elliptical",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lévy",
+    "b": "log-t",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lévy",
+    "b": "Taleb distribution",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rice",
+    "b": "log-t",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rice",
+    "b": "matrix F",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rice",
+    "b": "biweight distribution",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rice",
+    "b": "triweight distribution",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rice",
+    "b": "Taleb distribution",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized normal",
+    "b": "generalized integer gamma",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Burr",
+    "b": "log-t",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Burr",
+    "b": "Taleb distribution",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dirichlet",
+    "b": "grouped Dirichlet",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dirichlet",
+    "b": "log-t",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dirichlet",
+    "b": "matrix variate Dirichlet",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dirichlet",
+    "b": "biweight distribution",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dirichlet",
+    "b": "triweight distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pareto",
+    "b": "log-t",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pareto",
+    "b": "matrix F",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pareto",
+    "b": "Epanechnikov distribution",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pareto",
+    "b": "triweight distribution",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pareto",
+    "b": "Taleb distribution",
+    "score": 1.33,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Laplace",
+    "b": "Taleb distribution",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gumbel",
+    "b": "poly-Weibull",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "logistic",
+    "b": "log-t",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "logistic",
+    "b": "shifted log-logistic",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverse Wishart",
+    "b": "complex inverse Wishart",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "inverse Wishart",
+    "b": "inverse matrix gamma",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "arcsine",
+    "b": "matrix F",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "arcsine",
+    "b": "triweight distribution",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "arcsine",
+    "b": "Taleb distribution",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gompertz",
+    "b": "grouped Dirichlet",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gompertz",
+    "b": "log-t",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tweedie",
+    "b": "biweight distribution",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tweedie",
+    "b": "triweight distribution",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tweedie",
+    "b": "Taleb distribution",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "stable",
+    "b": "Crystal Ball",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "stable",
+    "b": "log-t",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "stable",
+    "b": "Taleb distribution",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Skellam",
+    "b": "skew elliptical",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dirichlet-multinomial",
+    "b": "grouped Dirichlet",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beta prime",
+    "b": "matrix F",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beta prime",
+    "b": "triweight distribution",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "beta prime",
+    "b": "Taleb distribution",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log-logistic",
+    "b": "log-t",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log-logistic",
+    "b": "shifted log-logistic",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "logit-normal",
+    "b": "log-t",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "logit-normal",
+    "b": "Taleb distribution",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "noncentral chi-squared",
+    "b": "noncentral chi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "noncentral beta",
+    "b": "noncentral chi",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "noncentral F",
+    "b": "matrix F",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "noncentral F",
+    "b": "noncentral chi",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "noncentral F",
+    "b": "Taleb distribution",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "noncentral t",
+    "b": "log-t",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "noncentral t",
+    "b": "noncentral chi",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "noncentral t",
+    "b": "Taleb distribution",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Poisson binomial",
+    "b": "continuous binomial",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Poisson binomial",
+    "b": "displaced Poisson",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Landau",
+    "b": "log-t",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Landau",
+    "b": "Kaniadakis distribution",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bates",
+    "b": "log-t",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bates",
+    "b": "matrix F",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bates",
+    "b": "biweight distribution",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bates",
+    "b": "Taleb distribution",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cantor",
+    "b": "circular uniform",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cantor",
+    "b": "log-t",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cantor",
+    "b": "matrix F",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponentiated Weibull",
+    "b": "poly-Weibull",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "generalized hyperbolic",
+    "b": "generalized log-series",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized Dirichlet",
+    "b": "grouped Dirichlet",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "generalized Dirichlet",
+    "b": "generalized log-series",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized beta",
+    "b": "generalized integer gamma",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized beta",
+    "b": "generalized log-series",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized inverse Gaussian",
+    "b": "generalized integer gamma",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized logistic",
+    "b": "generalized log-series",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized logistic",
+    "b": "shifted log-logistic",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hardy",
+    "b": "matrix F",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hardy",
+    "b": "Taleb distribution",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kent",
+    "b": "log-t",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kent",
+    "b": "matrix F",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kent",
+    "b": "biweight distribution",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kent",
+    "b": "triweight distribution",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kent",
+    "b": "Taleb distribution",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix normal",
+    "b": "matrix gamma",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix normal",
+    "b": "matrix F",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mittag-Leffler",
+    "b": "Taleb distribution",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nakagami",
+    "b": "Kaniadakis distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "normal-inverse-gamma",
+    "b": "generalized integer gamma",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "normal-inverse-gamma",
+    "b": "inverse matrix gamma",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "normal-inverse-gamma",
+    "b": "matrix gamma",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PERT",
+    "b": "log-t",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PERT",
+    "b": "biweight distribution",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PERT",
+    "b": "triweight distribution",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PERT",
+    "b": "Taleb distribution",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "q-exponential",
+    "b": "noncentral chi",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "q-exponential",
+    "b": "Epanechnikov distribution",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "compound Poisson",
+    "b": "displaced Poisson",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Birnbaum-Saunders",
+    "b": "matrix F",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Irwin-Hall",
+    "b": "circular uniform",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Irwin-Hall",
+    "b": "biweight distribution",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Irwin-Hall",
+    "b": "triweight distribution",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "complex Wishart",
+    "b": "complex inverse Wishart",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "variance-gamma",
+    "b": "inverse matrix gamma",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "variance-gamma",
+    "b": "matrix gamma",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kumaraswamy",
+    "b": "modified Kumaraswamy",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Lindley",
+    "b": "Taleb distribution",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kolmogorov",
+    "b": "log-t",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "degenerate",
+    "b": "Taleb distribution",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Holtsmark",
+    "b": "log-t",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Holtsmark",
+    "b": "matrix F",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "scaled inverse chi-squared",
+    "b": "complex inverse Wishart",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "map-Airy",
+    "b": "matrix F",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "continuous Bernoulli",
+    "b": "continuous binomial",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "continuous Bernoulli",
+    "b": "continuous-categorical",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "relaxed Bernoulli",
+    "b": "log-t",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ARGUS",
+    "b": "log-t",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ARGUS",
+    "b": "matrix gamma",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ARGUS",
+    "b": "matrix F",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ARGUS",
+    "b": "Taleb distribution",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Benini",
+    "b": "biweight distribution",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Benini",
+    "b": "Kaniadakis distribution",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bingham",
+    "b": "matrix gamma",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bingham",
+    "b": "biweight distribution",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bingham",
+    "b": "triweight distribution",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Borel",
+    "b": "log-t",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Borel",
+    "b": "biweight distribution",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Borel",
+    "b": "Taleb distribution",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dagum",
+    "b": "log-t",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dagum",
+    "b": "matrix gamma",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dagum",
+    "b": "Taleb distribution",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Davis",
+    "b": "matrix F",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Davis",
+    "b": "Kaniadakis distribution",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Davis",
+    "b": "Taleb distribution",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Delaporte",
+    "b": "log-t",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "discrete Weibull",
+    "b": "discrete phase-type",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "discrete Weibull",
+    "b": "poly-Weibull",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponentially modified Gaussian",
+    "b": "log-t",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponentially modified Gaussian",
+    "b": "matrix F",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponentially modified Gaussian",
+    "b": "biweight distribution",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponentially modified Gaussian",
+    "b": "triweight distribution",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "exponentially modified Gaussian",
+    "b": "Taleb distribution",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized gamma",
+    "b": "generalized integer gamma",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "generalized gamma",
+    "b": "generalized multivariate log-gamma",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized gamma",
+    "b": "inverse matrix gamma",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized gamma",
+    "b": "generalized log-series",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized gamma",
+    "b": "matrix gamma",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hyperbolic",
+    "b": "parabolic fractal",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hyperbolic secant",
+    "b": "parabolic fractal",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K-distribution",
+    "b": "log-t",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K-distribution",
+    "b": "matrix F",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "K-distribution",
+    "b": "Taleb distribution",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log-Cauchy",
+    "b": "log-t",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log-Laplace",
+    "b": "log-t",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "logarithmic",
+    "b": "generalized log-series",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "matrix t",
+    "b": "log-t",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix t",
+    "b": "matrix gamma",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix t",
+    "b": "matrix F",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix t",
+    "b": "triweight distribution",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Moffat",
+    "b": "log-t",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Moffat",
+    "b": "matrix F",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "negative multinomial",
+    "b": "continuous binomial",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "normal-gamma",
+    "b": "inverse matrix gamma",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "normal-gamma",
+    "b": "matrix gamma",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "normal-inverse-Wishart",
+    "b": "complex inverse Wishart",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "phase-type",
+    "b": "discrete phase-type",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "phase-type",
+    "b": "log-t",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "slash",
+    "b": "Crystal Ball",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "slash",
+    "b": "log-t",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "slash",
+    "b": "Taleb distribution",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "split normal",
+    "b": "Taleb distribution",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trapezoidal",
+    "b": "Taleb distribution",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tukey lambda",
+    "b": "Taleb distribution",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "type-2 Gumbel",
+    "b": "Taleb distribution",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Voigt",
+    "b": "log-t",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Voigt",
+    "b": "biweight distribution",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Voigt",
+    "b": "triweight distribution",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Voigt",
+    "b": "Taleb distribution",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wakeby",
+    "b": "Taleb distribution",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gamma/Gompertz",
+    "b": "matrix gamma",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "q-Gaussian",
+    "b": "Crystal Ball",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "q-Gaussian",
+    "b": "Taleb distribution",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "q-Weibull",
+    "b": "poly-Weibull",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "q-Weibull",
+    "b": "biweight distribution",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "q-Weibull",
+    "b": "Taleb distribution",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "complex normal",
+    "b": "complex inverse Wishart",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Matrix Langevin",
+    "b": "matrix gamma",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Matrix Langevin",
+    "b": "matrix F",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mixed Poisson",
+    "b": "displaced Poisson",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rayleigh mixture",
+    "b": "triweight distribution",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "metalog",
+    "b": "log-t",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "metalog",
+    "b": "Taleb distribution",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "skew t",
+    "b": "log-t",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "skew t",
+    "b": "skew elliptical",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "skew t",
+    "b": "biweight distribution",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "skew t",
+    "b": "Taleb distribution",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Linnik",
+    "b": "log-t",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Linnik",
+    "b": "Epanechnikov distribution",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Linnik",
+    "b": "Kaniadakis distribution",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half-logistic",
+    "b": "log-t",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half-logistic",
+    "b": "shifted log-logistic",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chen",
+    "b": "log-t",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chen",
+    "b": "Epanechnikov distribution",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chen",
+    "b": "Taleb distribution",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Poisson-Dirichlet",
+    "b": "displaced Poisson",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Poisson-Dirichlet",
+    "b": "grouped Dirichlet",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yule-Simon",
+    "b": "log-t",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverted Dirichlet",
+    "b": "grouped Dirichlet",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverted Dirichlet",
+    "b": "matrix variate Dirichlet",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix variate beta",
+    "b": "matrix gamma",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix variate beta",
+    "b": "matrix variate Dirichlet",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix variate beta",
+    "b": "matrix F",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix variate beta",
+    "b": "four-parameter beta",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "discrete stable",
+    "b": "Crystal Ball",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "discrete stable",
+    "b": "discrete phase-type",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "shifted Gompertz",
+    "b": "shifted log-logistic",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unit Weibull",
+    "b": "poly-Weibull",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unit Weibull",
+    "b": "Taleb distribution",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kaniadakis Gaussian",
+    "b": "Kaniadakis distribution",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kaniadakis exponential",
+    "b": "Kaniadakis distribution",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kaniadakis gamma",
+    "b": "matrix gamma",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kaniadakis gamma",
+    "b": "Kaniadakis distribution",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kaniadakis Weibull",
+    "b": "poly-Weibull",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kaniadakis Weibull",
+    "b": "Kaniadakis distribution",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kaniadakis logistic",
+    "b": "Kaniadakis distribution",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kaniadakis Erlang",
+    "b": "Kaniadakis distribution",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half-t",
+    "b": "log-t",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half-t",
+    "b": "matrix F",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half-t",
+    "b": "biweight distribution",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "half-t",
+    "b": "Taleb distribution",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix-exponential",
+    "b": "matrix gamma",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix-exponential",
+    "b": "matrix F",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ewens's sampling formula",
+    "b": "biweight distribution",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ewens's sampling formula",
+    "b": "Taleb distribution",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Van Houtum",
+    "b": "log-t",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "multivariate Pareto",
+    "b": "matrix variate Dirichlet",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "multivariate stable",
+    "b": "matrix variate Dirichlet",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "continuous binomial",
+    "b": "continuous-categorical",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Crystal Ball",
+    "b": "Taleb distribution",
+    "score": 1.54,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "generalized integer gamma",
+    "b": "generalized multivariate log-gamma",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generalized multivariate log-gamma",
+    "b": "generalized log-series",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inverse matrix gamma",
+    "b": "matrix gamma",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log-t",
+    "b": "biweight distribution",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log-t",
+    "b": "triweight distribution",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log-t",
+    "b": "Taleb distribution",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix gamma",
+    "b": "matrix F",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "matrix F",
+    "b": "triweight distribution",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "poly-Weibull",
+    "b": "Taleb distribution",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "biweight distribution",
+    "b": "triweight distribution",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "probability-distribution": [
+   "distribution",
+   "probability",
+   "random variable"
+  ]
+ }
+}

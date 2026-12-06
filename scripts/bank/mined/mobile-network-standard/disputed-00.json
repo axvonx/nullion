@@ -1,0 +1,138 @@
+[
+ {
+  "name": "AMR",
+  "a": {
+   "name": "AMR",
+   "aliases": [
+    "AMR radiotelephone network (Czechoslovakia)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AMR radiotelephone network (Czechoslovakia) (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IMT-2000",
+  "a": null,
+  "b": {
+   "name": "IMT-2000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IMT-2000 (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IMT-2020",
+  "a": null,
+  "b": {
+   "name": "IMT-2020",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IMT-2020 (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IMT-Advanced",
+  "a": null,
+  "b": {
+   "name": "IMT-Advanced",
+   "aliases": [
+    "IMT Advanced"
+   ],
+   "judge": "race",
+   "evidence": "IMT Advanced (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hicap",
+  "a": null,
+  "b": {
+   "name": "Hicap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hicap (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AMR radiotelephone network",
+  "a": null,
+  "b": {
+   "name": "AMR radiotelephone network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMR radiotelephone network (Czechoslovakia) (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iDEN",
+  "a": null,
+  "b": {
+   "name": "iDEN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TD-SCDMA",
+  "a": null,
+  "b": {
+   "name": "TD-SCDMA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IMT-2000",
+  "a": {
+   "name": "IMT-2000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IMT-2000 (Wikipedia Category:Mobile technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MulteFire",
+  "a": null,
+  "b": {
+   "name": "MulteFire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MulteFire (Wikipedia Category:Internet of things (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "0G",
+  "a": null,
+  "b": {
+   "name": "0G",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "0G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "1.5G",
+  "a": null,
+  "b": {
+   "name": "1.5G",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "1.5G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

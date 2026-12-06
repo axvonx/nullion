@@ -1,0 +1,29 @@
+{
+ "pre-web-online-service": [
+  {
+   "name": "CIX",
+   "aliases": [
+    "Compulink Information eXchange"
+   ],
+   "judge": "race",
+   "evidence": "CIX (website) (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  },
+  {
+   "name": "Dialog",
+   "aliases": [
+    "ProQuest Dialog",
+    "DIALOG"
+   ],
+   "judge": "race",
+   "evidence": "ProQuest Dialog (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  },
+  {
+   "name": "NASCOM",
+   "aliases": [
+    "NASA Communications Network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NASCOM (Wikipedia Category:Wide area networks (article titles))"
+  }
+ ]
+}

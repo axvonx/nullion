@@ -1,0 +1,59 @@
+{
+ "fractal": [
+  {
+   "name": "Mandelbrot set",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Julia set",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Koch snowflake",
+   "aliases": [
+    "Koch curve"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tricorn",
+   "aliases": [
+    "Mandelbar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nova fractal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quaternion Julia set",
+   "aliases": [
+    "Quaternionic fractal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mitchell-Green gravity set",
+   "aliases": [
+    "Gravity set"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sakarya chaotic attractor",
+   "aliases": [
+    "Sakarya attractor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sprott-Linz attractor",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

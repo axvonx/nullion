@@ -1,0 +1,562 @@
+{
+ "subkinds": [
+  {
+   "name": "Usenet, IRC and BBS classics",
+   "answers": [
+    {
+     "name": "BRB",
+     "aliases": [
+      "be right back"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RTFM",
+     "aliases": [
+      "read the fine manual",
+      "read the manual"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TL;DR",
+     "aliases": [
+      "tldr",
+      "too long didn't read",
+      "too long didnt read"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ROFL",
+     "aliases": [
+      "rolling on the floor laughing",
+      "rotfl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IMHO",
+     "aliases": [
+      "in my humble opinion"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "YMMV",
+     "aliases": [
+      "your mileage may vary"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FWIW",
+     "aliases": [
+      "for what it's worth",
+      "for what its worth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AFAIK",
+     "aliases": [
+      "as far as i know"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OTOH",
+     "aliases": [
+      "on the other hand"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IANAL",
+     "aliases": [
+      "i am not a lawyer",
+      "i am not a lawyer but"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BTDT",
+     "aliases": [
+      "been there done that"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTH",
+     "aliases": [
+      "hope this helps"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet slang",
+     "why": "core slang category incl. Usenet-era terms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_internet_slang_phrases",
+     "why": "list of slang phrases with acronyms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "why": "Jargon File has many Usenet/IRC acronyms"
+    }
+   ]
+  },
+  {
+   "name": "Texting and chat initialisms",
+   "answers": [
+    {
+     "name": "LOL",
+     "aliases": [
+      "laughing out loud"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "OMG",
+     "aliases": [
+      "oh my god",
+      "oh my gosh"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BTW",
+     "aliases": [
+      "by the way"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IDK",
+     "aliases": [
+      "i don't know",
+      "i dont know"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TBH",
+     "aliases": [
+      "to be honest"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IMO",
+     "aliases": [
+      "in my opinion"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LMAO",
+     "aliases": [
+      "laughing my ass off"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SMH",
+     "aliases": [
+      "shaking my head"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IRL",
+     "aliases": [
+      "in real life"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TTYL",
+     "aliases": [
+      "talk to you later"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FYI",
+     "aliases": [
+      "for your information"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IKR",
+     "aliases": [
+      "i know right"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "STFU",
+     "aliases": [
+      "shut the f up"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NVM",
+     "aliases": [
+      "never mind",
+      "nevermind"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GTG",
+     "aliases": [
+      "got to go",
+      "gotta go"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HMU",
+     "aliases": [
+      "hit me up"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LMK",
+     "aliases": [
+      "let me know"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet slang",
+     "why": "chat and texting slang"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_internet_slang_phrases",
+     "why": "enumerates texting initialisms"
+    }
+   ]
+  },
+  {
+   "name": "Forum and imageboard shorthand",
+   "answers": [
+    {
+     "name": "OP",
+     "aliases": [
+      "original poster"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TIL",
+     "aliases": [
+      "today i learned"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AMA",
+     "aliases": [
+      "ask me anything"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ELI5",
+     "aliases": [
+      "explain like i'm five",
+      "explain like im 5",
+      "explain like i'm 5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NSFW",
+     "aliases": [
+      "not safe for work"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IIRC",
+     "aliases": [
+      "if i recall correctly",
+      "if i remember correctly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FTFY",
+     "aliases": [
+      "fixed that for you"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TFW",
+     "aliases": [
+      "that feel when",
+      "that feeling when"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MFW",
+     "aliases": [
+      "my face when"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DAE",
+     "aliases": [
+      "does anyone else"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TIFU",
+     "aliases": [
+      "today i f'd up",
+      "today i fucked up"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet slang",
+     "why": "forum slang entries"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_internet_slang_phrases",
+     "why": "includes Reddit and imageboard shorthand"
+    }
+   ]
+  },
+  {
+   "name": "Gaming-origin acronyms in general chat",
+   "answers": [
+    {
+     "name": "AFK",
+     "aliases": [
+      "away from keyboard"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GG",
+     "aliases": [
+      "good game"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GLHF",
+     "aliases": [
+      "good luck have fun"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FTW",
+     "aliases": [
+      "for the win"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GGWP",
+     "aliases": [
+      "good game well played"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LFG",
+     "aliases": [
+      "looking for group"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet slang",
+     "why": "includes gaming-derived slang"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_internet_slang_phrases",
+     "why": "lists gaming acronyms like GG and AFK"
+    }
+   ]
+  },
+  {
+   "name": "Modern social-media acronyms",
+   "answers": [
+    {
+     "name": "FOMO",
+     "aliases": [
+      "fear of missing out"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NGL",
+     "aliases": [
+      "not gonna lie"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "YOLO",
+     "aliases": [
+      "you only live once"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ICYMI",
+     "aliases": [
+      "in case you missed it"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IYKYK",
+     "aliases": [
+      "if you know you know"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISTG",
+     "aliases": [
+      "i swear to god"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TBT",
+     "aliases": [
+      "throwback thursday"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GOAT",
+     "aliases": [
+      "greatest of all time"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FR",
+     "aliases": [
+      "for real"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet slang",
+     "why": "social-media era slang"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_internet_slang_phrases",
+     "why": "includes modern acronyms"
+    }
+   ]
+  },
+  {
+   "name": "Hacker and tech-culture slang acronyms",
+   "answers": [
+    {
+     "name": "PEBKAC",
+     "aliases": [
+      "problem exists between keyboard and chair",
+      "pebcak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LMGTFY",
+     "aliases": [
+      "let me google that for you"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ID10T",
+     "aliases": [
+      "id-10-t",
+      "idiot error"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LART",
+     "aliases": [
+      "luser attitude readjustment tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "STFW",
+     "aliases": [
+      "search the f web",
+      "search the fine web"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BOFH",
+     "aliases": [
+      "bastard operator from hell"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/jargon",
+     "why": "Jargon File hacker slang entries"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "why": "FOLDOC covers many hacker acronyms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:User errors",
+     "why": "PEBKAC/ID10T-style terms"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

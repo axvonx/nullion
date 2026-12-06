@@ -1,0 +1,137 @@
+{
+ "probability-distribution": [
+  {
+   "name": "Tracy-Widom",
+   "aliases": [
+    "Tracy–Widom distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Named random-matrix law"
+  },
+  {
+   "name": "type-2 Gumbel",
+   "aliases": [
+    "Type-2 Gumbel distribution"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Fréchet under another name"
+  },
+  {
+   "name": "Yule-Simon",
+   "aliases": [
+    "Yule–Simon distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Named discrete law"
+  },
+  {
+   "name": "Taleb distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, Wikipedia-listed only"
+  },
+  {
+   "name": "Zipf-Mandelbrot",
+   "aliases": [
+    "Zipf–Mandelbrot law",
+    "Zipf–Mandelbrot distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Discrete power-law generalization of Zipf"
+  },
+  {
+   "name": "Zipf",
+   "aliases": [
+    "Zipf distribution",
+    "Zipf's law"
+   ],
+   "judge": "race",
+   "why": "Named discrete law"
+  },
+  {
+   "name": "Maxwell-Boltzmann",
+   "aliases": [
+    "Maxwell–Boltzmann distribution",
+    "Maxwell distribution"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Real, but no batch line"
+  },
+  {
+   "name": "discrete compound Poisson",
+   "aliases": [
+    "The discrete compound Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Named compound family"
+  },
+  {
+   "name": "Hardy distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure golf-score law"
+  },
+  {
+   "name": "von Mises-Fisher",
+   "aliases": [
+    "von Mises–Fisher distribution",
+    "vMF"
+   ],
+   "judge": "heisenbug",
+   "why": "Named directional distribution"
+  },
+  {
+   "name": "reciprocal distribution",
+   "aliases": [
+    "log-uniform",
+    "loguniform"
+   ],
+   "judge": "heisenbug",
+   "why": "scipy reciprocal, log-uniform"
+  },
+  {
+   "name": "Hartman-Watson",
+   "aliases": [
+    "Hartman–Watson distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Named distribution"
+  },
+  {
+   "name": "Behrens-Fisher",
+   "aliases": [
+    "Behrens–Fisher distribution"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence names a problem"
+  },
+  {
+   "name": "hyperbolic distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence is generalised hyperbolic"
+  },
+  {
+   "name": "Chen distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure lifetime distribution"
+  },
+  {
+   "name": "Balding-Nichols",
+   "aliases": [
+    "Balding–Nichols model"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Beta reparametrization, named model"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Snipes",
+  "why": "first: SuperSet Software, the team behind Novell NetWare, wrote Snipes in 1982 to test their network, and its networked version is cited as one of the first PC network multiplayer games."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: the famous DOS names (Doom, Zork, Rogue, Gorillas, Nibbles, Commander Keen) are what ordinary tech-literate players type sincerely, and the real deep cuts have no reputation as a clever answer.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "DONKEY.BAS",
+    "why": "other: DONKEY.BAS shipped with PC DOS 1.0 in 1981 and was co-written by Bill Gates and Neil Konzen to show off BASIC on the IBM PC."
+   },
+   {
+    "name": "Chex Quest",
+    "why": "first: Chex Quest was given away on CD-ROM in Chex cereal boxes in 1996 and is often called the first video game included in cereal boxes."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A 1982 text-mode action game released for IBM PC DOS and MS-DOS, with a NetWare multiplayer version.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Snipes was written in 1982 by SuperSet Software, the team behind Novell NetWare, to test and demonstrate their PC networking; its networked version shipped with NetWare and is often cited as one of the first multiplayer games on PC networks.",
+   "why": "The strongest case against it is that some NetWare-era admins remember it, but ordinary players reach for Doom, Keen or Prince of Persia and almost never type a 1982 ASCII maze shooter; its Novell origin story is real and checkable."
+  },
+  "contenders": [
+   {
+    "name": "Snipes",
+    "member": true,
+    "member_why": "A video game officially released for PC DOS and MS-DOS.",
+    "kind": "first",
+    "famous_for": "SuperSet Software, the team behind Novell NetWare, wrote Snipes in 1982 to test their network, and its networked version is cited as one of the first PC network multiplayer games.",
+    "why": "It is a pre-Doom text-mode game known mainly to network-history buffs, so almost nobody types it."
+   },
+   {
+    "name": "DONKEY.BAS",
+    "member": true,
+    "member_why": "A BASIC game bundled with PC DOS 1.0, IBM's edition of MS-DOS; the scope counts games bundled with DOS.",
+    "kind": "other",
+    "famous_for": "DONKEY.BAS shipped with PC DOS 1.0 in 1981 and was co-written by Bill Gates and Neil Konzen to show off BASIC on the IBM PC.",
+    "why": "It is a bundled sample program, not something players think of as a game title, so it is almost never typed."
+   },
+   {
+    "name": "Chex Quest",
+    "member": true,
+    "member_why": "A DOS game, a Doom-engine total conversion released commercially as its own product.",
+    "kind": "first",
+    "famous_for": "Chex Quest was given away on CD-ROM in Chex cereal boxes in 1996 and is often called the first video game included in cereal boxes.",
+    "why": "It has a cult following, but it is rarely typed for MS-DOS game because people see it as a Doom curiosity rather than a DOS title."
+   }
+  ],
+  "recommended": "Snipes",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,132 @@
+[
+ {
+  "name": "Spotlight",
+  "aliases": [
+   "Windows Spotlight",
+   "Windows Spotlight lock screen"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "3D Pipes",
+  "aliases": [
+   "pipes",
+   "Windows Pipes",
+   "3D Pipes screensaver"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Pyro",
+  "aliases": [
+   "Pyro screensaver",
+   "Pyro fireworks"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Acuario",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Webcollage",
+  "aliases": [
+   "collageblanker"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hextrail",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apple TV Aerial",
+  "aliases": [
+   "Aerial",
+   "Aerial screensaver",
+   "Apple Aerial"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Fluidballs",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mystify",
+  "aliases": [
+   "Mystify Your Mind",
+   "Mystify screensaver"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Pacman",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Flying Windows",
+  "aliases": [
+   "Flying Windows screensaver",
+   "Windows flag"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Euphoria",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GLSlideshow",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Munch",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Qix",
+  "aliases": [
+   "Qix screensaver"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Apple2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Menger",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hypercube",
+  "aliases": [
+   "XScreenSaver Hypercube",
+   "tesseract screensaver"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "XFlame",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Substrate",
+  "aliases": [
+   "XScreenSaver Substrate",
+   "substrate hack"
+  ],
+  "tier": "Race condition"
+ }
+]

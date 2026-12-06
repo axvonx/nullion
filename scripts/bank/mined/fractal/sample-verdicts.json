@@ -1,0 +1,102 @@
+{
+ "Diffusion-limited aggregation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists diffusion-limited aggregation as a random fractal model; Wikipedia article exists. Race plausible for specialists."
+ },
+ "Mandelbulb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 3D fractal, in scope examples as leak tier; Wikipedia Category:Fractals."
+ },
+ "Sierpiński carpet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example of npe tier; in Fractals category."
+ },
+ "Minkowski sausage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope (Minkowski sausage/island); Fractal curves category. Race is plausible for a lesser-known curve."
+ },
+ "Sierpiński triangle": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid fractal, but the scope example puts it at off-by-one (nearly everyone names it), not npe."
+ },
+ "Julia set": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid fractal; the scope lists it at off-by-one, the most commonly named tier, not npe."
+ },
+ "Smith–Volterra–Cantor set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a heisenbug example; in Fractals category."
+ },
+ "Blancmange curve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named fractal curve (Takagi curve) in the Fractal curves category; race for specialists is fine."
+ },
+ "Clifford attractor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Clifford attractor is a named strange attractor, a kind of fractal attractor; the source line is only from a list of chaotic maps, but the attractor is real. Race is plausible."
+ },
+ "Burke-Shaw attractor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named strange attractor from the list of chaotic maps; obscure, so heisenbug is plausible."
+ },
+ "Fractal flame": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Fractal flame as an IFS attractor; a Wikipedia article exists. It names the fractal kind, not the software. Race is plausible."
+ },
+ "Rauzy fractal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named fractal with a Wikipedia article in the Fractals category; deep math, so heisenbug is OK."
+ },
+ "Lorenz attractor": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid strange attractor, but the scope example puts it at leak, not npe."
+ },
+ "Peano curve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example at leak tier, which is what Memory leak is here."
+ },
+ "Mosely snowflake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a heisenbug example."
+ },
+ "Halvorsen attractor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named strange attractor from the list of chaotic maps; obscure, so heisenbug is plausible."
+ },
+ "Mandelbrot set": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid; the most common answer, so it should be off-by-one, not npe."
+ },
+ "Koch snowflake": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid; the scope example puts it at off-by-one, not npe."
+ },
+ "Moore curve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Space-filling curve in scope; Fractals category. Race is plausible."
+ },
+ "Tinkerbell map": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named chaotic map with a strange attractor, in the Fractals category; obscure, so heisenbug is plausible."
+ }
+}

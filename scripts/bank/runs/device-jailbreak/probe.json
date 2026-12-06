@@ -1,0 +1,543 @@
+[
+ {
+  "name": "checkm8",
+  "aliases": [
+   "checkmate",
+   "check m8"
+  ],
+  "sub_kind": "iOS bootrom and low-level exploits",
+  "depth": "common"
+ },
+ {
+  "name": "limera1n",
+  "aliases": [
+   "limerain",
+   "limera1n bootrom"
+  ],
+  "sub_kind": "iOS bootrom and low-level exploits",
+  "depth": "common"
+ },
+ {
+  "name": "SHAtter",
+  "aliases": [
+   "shatter"
+  ],
+  "sub_kind": "iOS bootrom and low-level exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "24Kpwn",
+  "aliases": [
+   "24k pwn",
+   "24kpwn"
+  ],
+  "sub_kind": "iOS bootrom and low-level exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "steaks4uce",
+  "aliases": [
+   "steaks for you",
+   "steaks4uce"
+  ],
+  "sub_kind": "iOS bootrom and low-level exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "alloc8",
+  "aliases": [
+   "alloc 8"
+  ],
+  "sub_kind": "iOS bootrom and low-level exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Pwnage",
+  "aliases": [
+   "pwnage bootrom"
+  ],
+  "sub_kind": "iOS bootrom and low-level exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "unc0ver",
+  "aliases": [
+   "uncover",
+   "unc0ver jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "common"
+ },
+ {
+  "name": "checkra1n",
+  "aliases": [
+   "checkrain",
+   "checkra1n jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "common"
+ },
+ {
+  "name": "evasi0n",
+  "aliases": [
+   "evasion",
+   "evasi0n jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "common"
+ },
+ {
+  "name": "Pangu",
+  "aliases": [
+   "pangu jailbreak",
+   "pangu8",
+   "pangu9"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "common"
+ },
+ {
+  "name": "palera1n",
+  "aliases": [
+   "palerain",
+   "palera1n jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "common"
+ },
+ {
+  "name": "JailbreakMe",
+  "aliases": [
+   "jailbreak me",
+   "jailbreakme.com"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "common"
+ },
+ {
+  "name": "Taurine",
+  "aliases": [
+   "taurine jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "mid"
+ },
+ {
+  "name": "redsn0w",
+  "aliases": [
+   "redsnow",
+   "red snow"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Absinthe",
+  "aliases": [
+   "absinthe jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Electra",
+  "aliases": [
+   "electra jailbreak",
+   "electra1131"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Chimera",
+  "aliases": [
+   "chimera jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Odyssey",
+  "aliases": [
+   "odyssey jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "mid"
+ },
+ {
+  "name": "TaiG",
+  "aliases": [
+   "taig jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "deep"
+ },
+ {
+  "name": "greenpois0n",
+  "aliases": [
+   "greenpoison",
+   "green poison"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "deep"
+ },
+ {
+  "name": "blackra1n",
+  "aliases": [
+   "blackrain",
+   "black rain"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Yalu",
+  "aliases": [
+   "yalu102",
+   "yalu jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Meridian",
+  "aliases": [
+   "meridian jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Dopamine",
+  "aliases": [
+   "dopamine jailbreak"
+  ],
+  "sub_kind": "iOS jailbreak tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Towelroot",
+  "aliases": [
+   "towel root",
+   "towelroot"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "common"
+ },
+ {
+  "name": "Dirty COW",
+  "aliases": [
+   "dirtycow",
+   "dirty cow",
+   "CVE-2016-5195"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "KingRoot",
+  "aliases": [
+   "king root",
+   "kingroot"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "Framaroot",
+  "aliases": [
+   "frama root"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "zergRush",
+  "aliases": [
+   "zerg rush"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "GingerBreak",
+  "aliases": [
+   "ginger break"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "RageAgainstTheCage",
+  "aliases": [
+   "rage against the cage",
+   "adb setuid exploit"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Exploid",
+  "aliases": [
+   "exploid root"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "mtk-su",
+  "aliases": [
+   "mtk su",
+   "mtksu"
+  ],
+  "sub_kind": "Android named root exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Fusée Gelée",
+  "aliases": [
+   "fusee gelee",
+   "Fusee Gelee",
+   "fusée gelée",
+   "fusee"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "common"
+ },
+ {
+  "name": "PSJailbreak",
+  "aliases": [
+   "ps jailbreak",
+   "PS3 jailbreak",
+   "psjailbreak"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "common"
+ },
+ {
+  "name": "Henkaku",
+  "aliases": [
+   "henkaku vita",
+   "HENkaku"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "ninjhax",
+  "aliases": [
+   "ninjhax 3ds",
+   "ninja hax"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "sighax",
+  "aliases": [
+   "sig hax",
+   "sighax 3ds"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "ShofEL2",
+  "aliases": [
+   "shofel2",
+   "shofel"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "ntrboot",
+  "aliases": [
+   "ntr boot"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "PPPwn",
+  "aliases": [
+   "pppwn ps4",
+   "ppp wn"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Byepervisor",
+  "aliases": [
+   "bye pervisor"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "PSGroove",
+  "aliases": [
+   "ps groove",
+   "psfreedom"
+  ],
+  "sub_kind": "Console boot and firmware exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Twilight Hack",
+  "aliases": [
+   "twilight princess hack",
+   "twilighthack"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "common"
+ },
+ {
+  "name": "Letterbomb",
+  "aliases": [
+   "letter bomb",
+   "LetterBomb"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "common"
+ },
+ {
+  "name": "Smash Stack",
+  "aliases": [
+   "smashstack",
+   "smash stack wii"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "Bannerbomb",
+  "aliases": [
+   "banner bomb",
+   "BannerBomb"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "Indiana Pwns",
+  "aliases": [
+   "indiana pwn",
+   "indianapwns"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "Wilbrand",
+  "aliases": [
+   "wilbrand wii"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "HEN",
+  "aliases": [
+   "PS3HEN",
+   "ps3 hen",
+   "homebrew enabler",
+   "PS4 HEN"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "mid"
+ },
+ {
+  "name": "Tonyhax International",
+  "aliases": [
+   "tonyhax",
+   "tonyhax int"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Soundhax",
+  "aliases": [
+   "sound hax"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "King Kong exploit",
+  "aliases": [
+   "king kong hack",
+   "kingkong exploit"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Return of the Jodi",
+  "aliases": [
+   "the return of the jodi",
+   "jodi exploit"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Haxchi",
+  "aliases": [
+   "coldboot haxchi",
+   "haxchi wii u"
+  ],
+  "sub_kind": "Console game, save, and media exploits",
+  "depth": "deep"
+ },
+ {
+  "name": "Reset Glitch Hack",
+  "aliases": [
+   "RGH",
+   "rgh xbox 360",
+   "reset glitch",
+   "RGH1"
+  ],
+  "sub_kind": "Hardware glitch hacks",
+  "depth": "common"
+ },
+ {
+  "name": "JTAG hack",
+  "aliases": [
+   "JTAG",
+   "xbox 360 jtag",
+   "jtag exploit"
+  ],
+  "sub_kind": "Hardware glitch hacks",
+  "depth": "mid"
+ },
+ {
+  "name": "RGH3",
+  "aliases": [
+   "rgh 3",
+   "reset glitch hack 3"
+  ],
+  "sub_kind": "Hardware glitch hacks",
+  "depth": "deep"
+ },
+ {
+  "name": "Xbox 360 Timing Attack",
+  "aliases": [
+   "timing attack xbox 360",
+   "360 timing attack"
+  ],
+  "sub_kind": "Hardware glitch hacks",
+  "depth": "deep"
+ },
+ {
+  "name": "Bliss",
+  "aliases": [
+   "bliss xbox one",
+   "bliss glitch"
+  ],
+  "sub_kind": "Hardware glitch hacks",
+  "depth": "deep"
+ }
+]

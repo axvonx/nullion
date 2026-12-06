@@ -1,0 +1,144 @@
+[
+ {
+  "name": "tracert",
+  "aliases": [
+   "Traceroute"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows Speech Recognition",
+  "aliases": [
+   "WSR"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "chkdsk",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows Defender",
+  "aliases": [
+   "Microsoft Defender Antivirus"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "File Explorer",
+  "aliases": [
+   "Windows Explorer",
+   "Explorer",
+   "explorer.exe"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Outlook Express",
+  "aliases": [
+   "OE",
+   "msimn"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Minesweeper",
+  "aliases": [
+   "Microsoft Minesweeper",
+   "winmine"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Windows Mobility Center",
+  "aliases": [
+   "Mobility Center"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Microsoft Solitaire Collection",
+  "aliases": [
+   "Microsoft Solitaire",
+   "Solitaire",
+   "Klondike",
+   "sol.exe",
+   "Windows Solitaire"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Microsoft Clipchamp",
+  "aliases": [
+   "Clipchamp"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pathping",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "chcp",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Microsoft Drive Optimizer",
+  "aliases": [
+   "Disk Defragmenter",
+   "defrag",
+   "defrag.exe",
+   "Defragment"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "certutil",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "COMMAND.COM",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows Messenger",
+  "aliases": [
+   "MSN Messenger",
+   "msmsgs"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Chess Titans",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows Update Standalone Installer",
+  "aliases": [
+   "wusa"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Spider Solitaire",
+  "aliases": [
+   "Microsoft Spider Solitaire",
+   "Spider",
+   "Windows Spider Solitaire"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Outlook for Windows",
+  "aliases": [
+   "New Outlook"
+  ],
+  "tier": "Race condition"
+ }
+]

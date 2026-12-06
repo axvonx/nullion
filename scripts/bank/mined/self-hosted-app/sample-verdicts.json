@@ -1,0 +1,102 @@
+{
+ "Kodi": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In awesome-selfhosted (kodi file name) and a real media center, but it is a client/HTIPC player more than a server; listed though. Tier 'npe' is too high: many know it, but it is not a first-tier self-hosted name; leak fits better."
+ },
+ "Uptime Kuma": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real self-hosted monitoring app; the scope spec lists it as an example of the race tier."
+ },
+ "Mopidy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in awesome-selfhosted (mopidy); extensible music server, niche so race is plausible."
+ },
+ "Magento Open Source": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (magento-open-source); e-commerce platform known to many web people, leak is plausible."
+ },
+ "Akaunting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (akaunting); self-hosted accounting app, niche, race is plausible."
+ },
+ "Metabase": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (metabase); BI tool known to data people, race is plausible."
+ },
+ "AdGuard Home": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In awesome-selfhosted and named in the scope spec as a sub-kind example alongside Pi-hole; well known to homelabbers but less than Pi-hole, so leak fits better than npe."
+ },
+ "HortusFox": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (hortusfox); obscure plant manager, heisenbug fits."
+ },
+ "Piwigo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (piwigo) with a Wikipedia article; photo gallery, race is plausible."
+ },
+ "Wallabag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real self-hosted read-it-later app; the scope spec lists it as an example of the heisenbug tier."
+ },
+ "Dawarich": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (dawarich); very niche location history app, heisenbug fits."
+ },
+ "Gollum": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gollum (software) is a Git-backed wiki you run on your own server, with a Wikipedia article; obscure, heisenbug fits."
+ },
+ "Linkwarden": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (linkwarden); bookmark manager, more popular than Linkding, race is plausible."
+ },
+ "OnlyOffice": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In awesome-selfhosted (onlyoffice) with a Wikipedia article; widely known and often integrated with Nextcloud, so leak or race fits better than heisenbug."
+ },
+ "Grist": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (grist); self-hostable spreadsheet-database, niche, heisenbug is plausible though race is also defensible."
+ },
+ "Gerrit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (gerrit); code review and git hosting, known to developers, leak is plausible."
+ },
+ "Node-RED": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (node-red) with a Wikipedia article; flow automation tool, race is plausible."
+ },
+ "Jami": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (jami) with a Wikipedia article; distributed communication app, race is plausible."
+ },
+ "Zimbra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Zimbra has a Wikipedia article in Groupware and an open-source edition that can be self-hosted; known to sysadmins, leak is plausible."
+ },
+ "Koha": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In awesome-selfhosted (koha); open-source library management system, niche, heisenbug fits."
+ }
+}

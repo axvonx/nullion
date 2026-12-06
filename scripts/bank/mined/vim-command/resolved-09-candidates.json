@@ -1,0 +1,186 @@
+{
+ "vim-command": [
+  {
+   "name": ":Texplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Rexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Pexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Nexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Nread",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Nwrite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Nsource",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Tutor",
+   "aliases": [],
+   "judge": "race",
+   "why": "bundled runtime, documented"
+  },
+  {
+   "name": ":Termdebug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled debugger plugin, documented"
+  },
+  {
+   "name": ":DoMatchParen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled matchparen, documented"
+  },
+  {
+   "name": ":NoMatchParen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled matchparen, documented"
+  },
+  {
+   "name": ":MkVimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled vimball, documented"
+  },
+  {
+   "name": ":UseVimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled vimball, documented"
+  },
+  {
+   "name": ":RmVimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled vimball, documented"
+  },
+  {
+   "name": ":VimballList",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled vimball, documented"
+  },
+  {
+   "name": ":Vimuntar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled tar helper, documented"
+  },
+  {
+   "name": ":HelpToc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bundled package, newer, unsure"
+  },
+  {
+   "name": ":Launch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "newer bundled command, unsure"
+  },
+  {
+   "name": ":balt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":bmodified",
+   "aliases": [
+    ":bm"
+   ],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":first",
+   "aliases": [
+    ":fir"
+   ],
+   "judge": "race",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":last",
+   "aliases": [],
+   "judge": "race",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":wnext",
+   "aliases": [
+    ":wn"
+   ],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":trewind",
+   "aliases": [
+    ":tr"
+   ],
+   "judge": "heisenbug",
+   "why": "core tag command"
+  },
+  {
+   "name": ":ptrewind",
+   "aliases": [
+    ":ptr"
+   ],
+   "judge": "heisenbug",
+   "why": "core tag command"
+  },
+  {
+   "name": ":clipreset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":disassemble",
+   "aliases": [
+    ":disa"
+   ],
+   "judge": "heisenbug",
+   "why": "core Vim9 Ex command"
+  },
+  {
+   "name": ":Next",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  }
+ ]
+}

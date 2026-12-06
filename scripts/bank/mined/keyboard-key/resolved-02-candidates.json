@@ -1,0 +1,243 @@
+{
+ "keyboard-key": [
+  {
+   "name": "8",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "9",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "Break",
+   "aliases": [
+    "XF86Break"
+   ],
+   "judge": "leak",
+   "why": "system key named in keysyms"
+  },
+  {
+   "name": "Jump",
+   "aliases": [
+    "3270_Jump"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "3270 key, unsure"
+  },
+  {
+   "name": "Media Stop",
+   "aliases": [
+    "XF86AudioStop"
+   ],
+   "judge": "leak",
+   "why": "media key"
+  },
+  {
+   "name": "Fast Forward",
+   "aliases": [
+    "XF86AudioForward"
+   ],
+   "judge": "race",
+   "why": "media key"
+  },
+  {
+   "name": "New",
+   "aliases": [
+    "XF86New"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "obscure hotkey, unsure"
+  },
+  {
+   "name": "Option",
+   "aliases": [
+    "XF86Option"
+   ],
+   "judge": "npe",
+   "why": "Apple modifier key"
+  },
+  {
+   "name": "On-Screen Keyboard",
+   "aliases": [
+    "XF86OnScreenKeyboard"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "toggle key, scope unclear"
+  },
+  {
+   "name": "Presentation",
+   "aliases": [
+    "XF86Presentation"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure hotkey"
+  },
+  {
+   "name": "Kana Switch",
+   "aliases": [
+    "kana_switch"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure keysym"
+  },
+  {
+   "name": "Mode Switch",
+   "aliases": [
+    "script_switch"
+   ],
+   "judge": "race",
+   "why": "known X11 keysym key"
+  },
+  {
+   "name": "Reload",
+   "aliases": [
+    "XF86Reload"
+   ],
+   "judge": "race",
+   "why": "browser hotkey"
+  },
+  {
+   "name": "Subtitle",
+   "aliases": [
+    "XF86Subtitle"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "remote hotkey"
+  },
+  {
+   "name": "To Do List",
+   "aliases": [
+    "XF86ToDoList"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure hotkey"
+  },
+  {
+   "name": "Xfer",
+   "aliases": [
+    "XF86Xfer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure hotkey"
+  },
+  {
+   "name": "Launch key",
+   "aliases": [
+    "XF86Launch5",
+    "XF86LaunchA"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "key family, not one key"
+  },
+  {
+   "name": "Macro key",
+   "aliases": [
+    "XF86Macro1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "key family, not one key"
+  },
+  {
+   "name": "Voice Command",
+   "aliases": [
+    "XF86VoiceCommand"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure hotkey"
+  },
+  {
+   "name": "Rotate Windows",
+   "aliases": [
+    "XF86RotateWindows"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure hotkey"
+  },
+  {
+   "name": "AltGr",
+   "aliases": [
+    "Right Alt",
+    "Alt Graph"
+   ],
+   "judge": "leak",
+   "why": "standard modifier key"
+  },
+  {
+   "name": "Hyper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named modifier key"
+  },
+  {
+   "name": "Keypad Equals",
+   "aliases": [
+    "KPEQUAL"
+   ],
+   "judge": "race",
+   "why": "keypad key"
+  },
+  {
+   "name": "Keypad JP Comma",
+   "aliases": [
+    "KPJPCOMMA"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese keypad key"
+  },
+  {
+   "name": "Keypad Left Paren",
+   "aliases": [
+    "KPLEFTPAREN"
+   ],
+   "judge": "heisenbug",
+   "why": "keypad key"
+  },
+  {
+   "name": "Keypad Right Paren",
+   "aliases": [
+    "KPRIGHTPAREN"
+   ],
+   "judge": "heisenbug",
+   "why": "keypad key"
+  },
+  {
+   "name": "Redo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sun-style edit key"
+  },
+  {
+   "name": "102nd key",
+   "aliases": [
+    "102ND"
+   ],
+   "judge": "heisenbug",
+   "why": "ISO extra key name"
+  },
+  {
+   "name": "Windows key",
+   "aliases": [
+    "Super",
+    "Win key"
+   ],
+   "judge": "npe",
+   "why": "named in scope In"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Norton",
+  "aliases": [
+   "Norton AntiVirus",
+   "Norton 360",
+   "Symantec",
+   "Norton Internet Security"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "McAfee",
+  "aliases": [
+   "McAfee VirusScan",
+   "McAfee Total Protection",
+   "VirusScan"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Kaspersky",
+  "aliases": [
+   "Kaspersky Anti-Virus",
+   "Kaspersky Lab",
+   "Kaspersky Internet Security"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bitdefender",
+  "aliases": [
+   "Bitdefender Antivirus",
+   "Bitdefender Total Security"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ESET NOD32",
+  "aliases": [
+   "NOD32",
+   "ESET",
+   "ESET Smart Security"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Trend Micro",
+  "aliases": [
+   "PC-cillin",
+   "Trend Micro Maximum Security",
+   "Trend Micro Antivirus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sophos",
+  "aliases": [
+   "Sophos Home",
+   "Sophos Anti-Virus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "F-Secure",
+  "aliases": [
+   "F-Secure Anti-Virus",
+   "F-Secure SAFE",
+   "Data Fellows"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Panda",
+  "aliases": [
+   "Panda Security",
+   "Panda Antivirus",
+   "Panda Dome"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Avast",
+  "aliases": [
+   "Avast Free Antivirus",
+   "Avast Antivirus",
+   "avast!"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AVG",
+  "aliases": [
+   "AVG AntiVirus",
+   "AVG Free",
+   "AVG Technologies"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Avira",
+  "aliases": [
+   "Avira Antivirus",
+   "Avira Free Security",
+   "AntiVir"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Malwarebytes",
+  "aliases": [
+   "Malwarebytes Anti-Malware",
+   "MBAM",
+   "Malwarebytes Premium"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Comodo",
+  "aliases": [
+   "Comodo Antivirus",
+   "Comodo Internet Security",
+   "Comodo Free Antivirus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Defender",
+  "aliases": [
+   "Microsoft Defender",
+   "Microsoft Defender Antivirus",
+   "Windows Security"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Microsoft Security Essentials",
+  "aliases": [
+   "MSE",
+   "Security Essentials",
+   "Morro"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ClamAV",
+  "aliases": [
+   "Clam AntiVirus",
+   "Clam Antivirus",
+   "clamscan"
+  ],
+  "tier": "npe"
+ }
+]

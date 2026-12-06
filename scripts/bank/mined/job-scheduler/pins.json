@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "JES",
+  "why": "first: JES2 grew out of HASP, a spooling and job-priority system that IBM built at NASA's Houston Manned Spacecraft Center in the 1960s."
+ },
+ "womm": [],
+ "womm_none": "The proposed picks (anacron, Quartz, launchd, TORQUE) are sincere answers for sysadmins, Java developers, Mac users or HPC people. None is a famous in-joke or shibboleth with a nameable reputation, so typing any of them signals little.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Xgrid",
+    "why": "oddity: Apple shipped Xgrid in Mac OS X (Server) 10.4 and 10.5 so that ordinary Macs could be pooled into a compute cluster, then removed it in OS X 10.8 Mountain Lion."
+   },
+   {
+    "name": "HTCondor",
+    "why": "first: HTCondor began at the University of Wisconsin-Madison in the 1980s as Condor, introduced in the 1988 paper 'Condor - A Hunter of Idle Workstations', and pioneered scavenging idle desktop CPU cycles for batch jobs."
+   }
+  ],
+  "womm": [
+   {
+    "name": "anacron",
+    "kind": "insider",
+    "why": "Insiders type it as the cron for machines that are often off, but many sysadmins know it sincerely, so it barely passes."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "z/OS batch workload subsystem: JES2/JES3 receive submitted batch jobs, queue them by class and priority, and release them to initiators for execution, which fits the scope's mainframe and enterprise batch sub-kind alongside JCL.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "JES2 descends from HASP (Houston Automatic Spooling Priority), which IBM engineers wrote in the 1960s at NASA's Manned Spacecraft Center in Houston to run batch work on System/360s during the Gemini and Apollo era.",
+   "why": "Strongest case against membership: JES is a spooling and job-entry component, and timed scheduling on mainframes is usually done by products like TWS or Control-M. It still queues and dispatches batch jobs, so it counts as a batch workload manager. Rarity: players who name a mainframe answer type JCL, not JES. Story: the HASP and NASA origin is real and can be checked."
+  },
+  "contenders": [
+   {
+    "name": "JES",
+    "member": true,
+    "member_why": "Mainframe batch job entry and scheduling subsystem of z/OS.",
+    "kind": "first",
+    "famous_for": "JES2 grew out of HASP, a spooling and job-priority system that IBM built at NASA's Houston Manned Spacecraft Center in the 1960s.",
+    "why": "Mainframe answers almost always stop at JCL, and few players know the subsystem that actually queues the jobs."
+   },
+   {
+    "name": "Xgrid",
+    "member": true,
+    "member_why": "Apple's cluster job-distribution system: it submitted jobs to a controller that dispatched them across Mac agents.",
+    "kind": "oddity",
+    "famous_for": "Apple shipped Xgrid in Mac OS X (Server) 10.4 and 10.5 so that ordinary Macs could be pooled into a compute cluster, then removed it in OS X 10.8 Mountain Lion.",
+    "why": "It was a short-lived Apple product that almost nobody thinks of as a batch scheduler."
+   },
+   {
+    "name": "HTCondor",
+    "member": true,
+    "member_why": "HTC batch scheduler that queues jobs and matches them to machines in a pool.",
+    "kind": "first",
+    "famous_for": "HTCondor began at the University of Wisconsin-Madison in the 1980s as Condor, introduced in the 1988 paper 'Condor - A Hunter of Idle Workstations', and pioneered scavenging idle desktop CPU cycles for batch jobs.",
+    "why": "HPC users know it, but general players reach for Slurm or cron first."
+   }
+  ],
+  "recommended": "JES",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

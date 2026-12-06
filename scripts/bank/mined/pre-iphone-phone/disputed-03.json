@@ -1,0 +1,175 @@
+[
+ {
+  "name": "Motorola i830",
+  "a": {
+   "name": "Motorola i830",
+   "aliases": [
+    "i830"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i830 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i860",
+  "a": {
+   "name": "Motorola i860",
+   "aliases": [
+    "i860"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i860 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i870",
+  "a": {
+   "name": "Motorola i870",
+   "aliases": [
+    "i870"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i870 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i880",
+  "a": {
+   "name": "Motorola i880",
+   "aliases": [
+    "i880"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i880 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i920",
+  "a": {
+   "name": "Motorola i920",
+   "aliases": [
+    "i920"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i920 (Windows Mobile 2003) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i930",
+  "a": {
+   "name": "Motorola i930",
+   "aliases": [
+    "i930"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i930 (Windows Mobile 2003) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i85s",
+  "a": {
+   "name": "Motorola i85s",
+   "aliases": [
+    "i85s"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i85s (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola MicroTAC Elite",
+  "a": null,
+  "b": {
+   "name": "Motorola MicroTAC Elite",
+   "aliases": [
+    "MicroTAC Elite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroTAC Elite (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola MicroTAC Lite",
+  "a": null,
+  "b": {
+   "name": "Motorola MicroTAC Lite",
+   "aliases": [
+    "MicroTAC Lite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroTAC Lite (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola A768",
+  "a": null,
+  "b": {
+   "name": "Motorola A768",
+   "aliases": [
+    "A768",
+    "A768i"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A768 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola RAZR V3i",
+  "a": null,
+  "b": {
+   "name": "Motorola RAZR V3i",
+   "aliases": [
+    "RAZR V3i",
+    "V3i"
+   ],
+   "judge": "race",
+   "evidence": "RAZR V3i (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola RAZR V3x",
+  "a": null,
+  "b": {
+   "name": "Motorola RAZR V3x",
+   "aliases": [
+    "RAZR V3x",
+    "V3x"
+   ],
+   "judge": "race",
+   "evidence": "RAZR V3x (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola RAZR V3xx",
+  "a": null,
+  "b": {
+   "name": "Motorola RAZR V3xx",
+   "aliases": [
+    "RAZR V3xx",
+    "V3xx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RAZR V3xx (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

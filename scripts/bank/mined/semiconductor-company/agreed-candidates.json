@@ -1,0 +1,682 @@
+{
+ "semiconductor-company": [
+  {
+   "name": "Intel",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AMD",
+   "aliases": [
+    "Advanced Micro Devices"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NVIDIA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Qualcomm",
+   "aliases": [
+    "qcom"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TSMC",
+   "aliases": [
+    "Taiwan Semiconductor Manufacturing Company"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Texas Instruments",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Micron",
+   "aliases": [
+    "Micron Technology"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Broadcom",
+   "aliases": [
+    "Broadcom Corporation",
+    "Broadcom Inc.",
+    "Avago"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Samsung",
+   "aliases": [
+    "Samsung Electronics"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Infineon",
+   "aliases": [
+    "Infineon Technologies"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Arm",
+   "aliases": [
+    "Arm Holdings"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NXP",
+   "aliases": [
+    "NXP Semiconductors",
+    "Freescale",
+    "Freescale Semiconductor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Renesas",
+   "aliases": [
+    "Renesas Electronics"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "STMicroelectronics",
+   "aliases": [
+    "STMicro"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MediaTek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Analog Devices",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Marvell",
+   "aliases": [
+    "Marvell Technology"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SK hynix",
+   "aliases": [
+    "Hynix"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Microchip",
+   "aliases": [
+    "Microchip Technology"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GlobalFoundries",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xilinx",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Altera",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Toshiba",
+   "aliases": [
+    "Toshiba Electronic Devices & Storage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sony",
+   "aliases": [
+    "Sony Semiconductor Solutions"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Skyworks",
+   "aliases": [
+    "Skyworks Solutions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silicon Labs",
+   "aliases": [
+    "Silicon Laboratories"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wolfspeed",
+   "aliases": [
+    "Cree"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ON Semiconductor",
+   "aliases": [
+    "onsemi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qorvo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Realtek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lattice Semiconductor",
+   "aliases": [
+    "Lattice"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cirrus Logic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Semtech",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rambus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UMC",
+   "aliases": [
+    "United Microelectronics Corporation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SMIC",
+   "aliases": [
+    "Semiconductor Manufacturing International Corporation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kioxia",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Winbond",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vishay",
+   "aliases": [
+    "Vishay Intertechnology"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Diodes Incorporated",
+   "aliases": [
+    "Diodes Inc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rohm",
+   "aliases": [
+    "ROHM Semiconductor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Synaptics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tower Semiconductor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MaxLinear",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SiFive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cerebras",
+   "aliases": [
+    "Cerebras Systems"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Graphcore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nordic Semiconductor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nexperia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AMS-Osram",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HiSilicon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unisoc",
+   "aliases": [
+    "sprd",
+    "Spreadtrum"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nanya",
+   "aliases": [
+    "Nanya Technology"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Espressif Systems",
+   "aliases": [
+    "Espressif"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nuvoton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macronix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allwinner",
+   "aliases": [
+    "Allwinner Technology"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socionext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aspeed",
+   "aliases": [
+    "ASPEED Technology"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Airoha",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Actions Technology",
+   "aliases": [
+    "Actions Semiconductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sophgo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SigmaStar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sunplus",
+   "aliases": [
+    "Sunplus Technology"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ingenic Semiconductor",
+   "aliases": [
+    "Ingenic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telechips",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Holtek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Himax",
+   "aliases": [
+    "Himax Technologies"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phison",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VIA Technologies",
+   "aliases": [
+    "VIA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silicon Integrated Systems",
+   "aliases": [
+    "SiS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASIX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASMedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vimicro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Achronix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Astera Labs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ampere Computing",
+   "aliases": [
+    "Ampere"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hygon",
+   "aliases": [
+    "Hygon Information Technology"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zhaoxin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alchip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Global Unichip",
+   "aliases": [
+    "Global Unichip Corporation",
+    "GUC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Powerchip",
+   "aliases": [
+    "Powerchip Semiconductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vanguard International Semiconductor",
+   "aliases": [
+    "VIS",
+    "Vanguard International Semiconductor Corporation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexchip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rapidus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ChangXin Memory Technologies",
+   "aliases": [
+    "CXMT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yangtze Memory Technologies",
+   "aliases": [
+    "YMTC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-Fab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DB HiTek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hua Hong Semiconductor",
+   "aliases": [
+    "Hua Hong"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elmos Semiconductor",
+   "aliases": [
+    "Elmos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiTime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XMOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Epistar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Biren Technology",
+   "aliases": [
+    "Biren"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rebellions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Groq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blaize",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Axiado",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Morse Micro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pragmatic Semiconductor",
+   "aliases": [
+    "Pragmatic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silicon Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silanna",
+   "aliases": [
+    "Silanna Semiconductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Semikron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silex Microsystems",
+   "aliases": [
+    "Silex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "United Monolithic Semiconductors",
+   "aliases": [
+    "UMS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polar Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mikron",
+   "aliases": [
+    "Mikron Group"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angstrem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micran",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panjit",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

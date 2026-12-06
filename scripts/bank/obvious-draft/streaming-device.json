@@ -1,0 +1,105 @@
+[
+ {
+  "name": "Chromecast",
+  "aliases": [
+   "Google Chromecast",
+   "Chrome cast"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Amazon Fire TV Stick",
+  "aliases": [
+   "Fire Stick",
+   "Firestick",
+   "Amazon Fire Stick",
+   "Fire TV Stick"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Roku Streaming Stick",
+  "aliases": [
+   "Roku Stick",
+   "Roku Streaming Stick+"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Roku",
+  "aliases": [
+   "Roku player",
+   "Roku box"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apple TV",
+  "aliases": [
+   "Apple TV 4K",
+   "Apple TV HD",
+   "AppleTV"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Amazon Fire TV",
+  "aliases": [
+   "Fire TV",
+   "Fire TV box",
+   "Amazon Fire TV box"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Roku Ultra",
+  "aliases": [
+   "Roku Ultra LT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amazon Fire TV Cube",
+  "aliases": [
+   "Fire TV Cube",
+   "Fire Cube"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nvidia Shield TV",
+  "aliases": [
+   "Nvidia Shield",
+   "Shield TV",
+   "Shield Android TV",
+   "Nvidia Shield Pro"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google TV Streamer",
+  "aliases": [
+   "Google TV Streamer 4K"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TiVo",
+  "aliases": [
+   "Tivo DVR",
+   "TiVo Roamio",
+   "TiVo Bolt",
+   "TiVo Premiere"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Slingbox",
+  "aliases": [
+   "Sling Box",
+   "Sling Media Slingbox",
+   "Slingbox Solo"
+  ],
+  "tier": "npe"
+ }
+]

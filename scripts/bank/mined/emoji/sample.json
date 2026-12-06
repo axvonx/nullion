@@ -1,0 +1,119 @@
+[
+ {
+  "name": "mosque",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fountain",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "first quarter moon face",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "brick",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "bell",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "badger",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pineapple",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "orangutan",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "id button",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "pizza",
+  "aliases": [
+   "slice of pizza"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "leopard",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "admission tickets",
+  "aliases": [
+   "tickets"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "mosquito",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "loudly crying face",
+  "aliases": [
+   "sob",
+   "sobbing"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "cowboy hat face",
+  "aliases": [
+   "cowboy"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "kissing face",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "office worker",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "B button",
+  "aliases": [
+   "B button (blood type)",
+   "b button blood type"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "face with monocle",
+  "aliases": [
+   "monocle face"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "flag: Japan",
+  "aliases": [
+   ":jp:",
+   "japanese flag"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

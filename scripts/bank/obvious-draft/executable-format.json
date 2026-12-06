@@ -1,0 +1,109 @@
+[
+ {
+  "name": "ELF",
+  "aliases": [
+   "Executable and Linkable Format",
+   ".elf",
+   "elf binary"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "a.out",
+  "aliases": [
+   "aout",
+   "assembler output",
+   ".out"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".so",
+  "aliases": [
+   "shared object",
+   "shared library",
+   "so file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PE",
+  "aliases": [
+   "Portable Executable",
+   "PE32",
+   "PE32+"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".exe",
+  "aliases": [
+   "exe",
+   "exe file",
+   "executable file"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".dll",
+  "aliases": [
+   "dll",
+   "dynamic link library"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "COM",
+  "aliases": [
+   ".com",
+   "com file",
+   "DOS COM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mach-O",
+  "aliases": [
+   "Mach object",
+   "Mach-O binary",
+   "macho"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": ".class",
+  "aliases": [
+   "Java class",
+   "class file",
+   "Java class file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".wasm",
+  "aliases": [
+   "WebAssembly",
+   "wasm",
+   "WebAssembly binary"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Universal binary",
+  "aliases": [
+   "Universal Mach-O",
+   "universal executable",
+   "Apple universal binary"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "APK",
+  "aliases": [
+   ".apk",
+   "Android Package",
+   "Android application"
+  ],
+  "tier": "npe"
+ }
+]

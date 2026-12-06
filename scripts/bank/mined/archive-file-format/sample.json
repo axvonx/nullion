@@ -1,0 +1,169 @@
+[
+ {
+  "name": "tar.gz",
+  "aliases": [
+   "tgz",
+   "gzipped tar",
+   "tar.Z",
+   "tar.gzip"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "ar",
+  "aliases": [
+   "ar archive",
+   "Unix ar",
+   "static library archive",
+   "Unix ar archive",
+   ".a archive"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "deb",
+  "aliases": [
+   "Debian package",
+   "udeb"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CAB",
+  "aliases": [
+   "Cabinet",
+   "cabinet file",
+   "MS-CAB",
+   "Microsoft Cabinet",
+   "InstallShield CAB"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "xar",
+  "aliases": [
+   "eXtensible ARchive"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DiskDoubler",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LHA",
+  "aliases": [
+   "LZH",
+   "lharc",
+   "lhasa",
+   "LHZ"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "WAR",
+  "aliases": [
+   "web archive java",
+   "Web Application Archive"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "comic book archive",
+  "aliases": [
+   "cbz",
+   "cbr",
+   "cb7"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MPQ",
+  "aliases": [
+   "smpq",
+   "StormLib",
+   "Mo'PaQ"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DAR",
+  "aliases": [
+   "Disk ARchive"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WARC",
+  "aliases": [
+   "Web ARChive"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LZX",
+  "aliases": [
+   "unlzx",
+   "Amiga LZX"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RPA",
+  "aliases": [
+   "Ren'Py archive",
+   "unrpa"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "UHA",
+  "aliases": [
+   "UltraHuffman Archive"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "7z",
+  "aliases": [
+   "7zip",
+   "7-Zip archive",
+   "p7zip",
+   "7-Zip format"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "UltraCompressor",
+  "aliases": [
+   "UC2",
+   "UltraCompressor II"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ALZ",
+  "aliases": [
+   "ALZip",
+   "unalz"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KGB",
+  "aliases": [
+   "KGB Archiver"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WIM",
+  "aliases": [
+   "Windows Imaging Format",
+   "wimlib",
+   "Windows Image"
+  ],
+  "tier": "Race condition"
+ }
+]

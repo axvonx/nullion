@@ -1,0 +1,930 @@
+{
+ "pre-iphone-phone": [
+  {
+   "name": "Nokia 6120 classic",
+   "aliases": [
+    "Nokia 6120"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped spring 2007"
+  },
+  {
+   "name": "HTC Artemis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2006 Windows Mobile phone"
+  },
+  {
+   "name": "HTC S710",
+   "aliases": [
+    "HTC Vox"
+   ],
+   "judge": "heisenbug",
+   "why": "Released before mid-2007"
+  },
+  {
+   "name": "Nokia 6500 classic",
+   "aliases": [
+    "Nokia 6500"
+   ],
+   "judge": "race",
+   "why": "Shipped spring 2007"
+  },
+  {
+   "name": "Nokia 6555",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2007 clamshell"
+  },
+  {
+   "name": "Nokia 7390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped spring 2007"
+  },
+  {
+   "name": "Nokia 6800 series",
+   "aliases": [
+    "Nokia 6800"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 QWERTY line"
+  },
+  {
+   "name": "Sony Ericsson W610i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Released spring 2007"
+  },
+  {
+   "name": "Nokia Mobira Talkman",
+   "aliases": [
+    "Mobira Talkman",
+    "Mobira Talkman 900"
+   ],
+   "judge": "race",
+   "why": "1980s portable phone"
+  },
+  {
+   "name": "Nokia Cityman",
+   "aliases": [
+    "Mobira Cityman",
+    "Nokia Cityman 100",
+    "Mobira Cityman 150"
+   ],
+   "judge": "race",
+   "why": "1980s handheld phone"
+  },
+  {
+   "name": "Nokia 1101",
+   "aliases": [],
+   "judge": "race",
+   "why": "2005 basic phone"
+  },
+  {
+   "name": "Nokia 1110i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2006 basic phone"
+  },
+  {
+   "name": "Nokia 9000 Communicator",
+   "aliases": [
+    "Nokia 9000iL Communicator"
+   ],
+   "judge": "race",
+   "why": "1996 communicator"
+  },
+  {
+   "name": "Nokia N70",
+   "aliases": [
+    "Nokia N70 Music Edition"
+   ],
+   "judge": "race",
+   "why": "2005 N-series"
+  },
+  {
+   "name": "Nokia N73",
+   "aliases": [
+    "Nokia N73 Music Edition"
+   ],
+   "judge": "race",
+   "why": "2006 N-series"
+  },
+  {
+   "name": "Nokia 2125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s CDMA phone"
+  },
+  {
+   "name": "Nokia 2160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2007 phone"
+  },
+  {
+   "name": "Nokia 2170",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2007 phone"
+  },
+  {
+   "name": "Nokia 2280",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 2652",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 clamshell"
+  },
+  {
+   "name": "Nokia 3125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s phone"
+  },
+  {
+   "name": "Nokia 3152",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s phone"
+  },
+  {
+   "name": "Nokia 3155",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s phone"
+  },
+  {
+   "name": "Nokia 3205",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s phone"
+  },
+  {
+   "name": "Nokia 3280",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Model details uncertain"
+  },
+  {
+   "name": "Nokia 3285",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3315",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Release date uncertain"
+  },
+  {
+   "name": "Nokia 3360",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3395",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3520",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3560",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3570",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3585",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3590",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3595",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 5110i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "5110 variant, pre-2007"
+  },
+  {
+   "name": "Nokia 5120",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 5125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 5160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s TDMA phone"
+  },
+  {
+   "name": "Nokia 5170",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early 2000s TDMA phone"
+  },
+  {
+   "name": "Nokia 5180",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early 2000s TDMA phone"
+  },
+  {
+   "name": "Nokia 5185",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early 2000s TDMA phone"
+  },
+  {
+   "name": "Nokia 5190",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s TDMA phone"
+  },
+  {
+   "name": "Nokia 6012",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2004 clamshell"
+  },
+  {
+   "name": "Nokia 6015",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 CDMA phone"
+  },
+  {
+   "name": "Nokia 6060",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 CDMA phone"
+  },
+  {
+   "name": "Nokia 6061",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 phone"
+  },
+  {
+   "name": "Nokia 6085",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 clamshell"
+  },
+  {
+   "name": "Nokia 6086",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2006 clamshell"
+  },
+  {
+   "name": "Nokia 6108",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 phone"
+  },
+  {
+   "name": "Nokia 6151",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005-06 phone"
+  },
+  {
+   "name": "Nokia 6152",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005-06 phone"
+  },
+  {
+   "name": "Nokia 6155",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005-06 CDMA clamshell"
+  },
+  {
+   "name": "Nokia 6160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 6161",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 6162",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 6185",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 6188",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 6190",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 6200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s-2000s phone"
+  },
+  {
+   "name": "Nokia 6235",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early 2000s CDMA phone"
+  },
+  {
+   "name": "Nokia 6260",
+   "aliases": [],
+   "judge": "race",
+   "why": "2004 Symbian swivel smartphone"
+  },
+  {
+   "name": "Nokia 6263",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 phone"
+  },
+  {
+   "name": "Nokia 6265",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 CDMA slider"
+  },
+  {
+   "name": "Nokia 6275",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 CDMA phone"
+  },
+  {
+   "name": "Nokia 6282",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 CDMA phone"
+  },
+  {
+   "name": "Nokia 6350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "release date unsure"
+  },
+  {
+   "name": "Nokia 6360",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early 2000s CDMA phone"
+  },
+  {
+   "name": "Nokia 6370",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early 2000s CDMA phone"
+  },
+  {
+   "name": "Nokia 6385",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "release date unsure"
+  },
+  {
+   "name": "Nokia 6555",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "2007 launch near cutoff"
+  },
+  {
+   "name": "Nokia 6560",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early 2000s phone"
+  },
+  {
+   "name": "Nokia 6585",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early 2000s phone"
+  },
+  {
+   "name": "Nokia 6638",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "release date unsure"
+  },
+  {
+   "name": "Nokia 6651",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "release date unsure"
+  },
+  {
+   "name": "Nokia 6822",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "release date unsure"
+  },
+  {
+   "name": "Nokia 7070 Prism",
+   "aliases": [
+    "Nokia 7070"
+   ],
+   "judge": "heisenbug",
+   "why": "early 2007 fashion phone"
+  },
+  {
+   "name": "Nokia 7088",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "release date unsure"
+  },
+  {
+   "name": "Nokia 7160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "late-1990s Nokia model"
+  },
+  {
+   "name": "Nokia 7190",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "circa 2000 Nokia model"
+  },
+  {
+   "name": "Nokia 7376",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "release date unverified"
+  },
+  {
+   "name": "Nokia 8146",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure 8xxx variant, unverified"
+  },
+  {
+   "name": "Nokia 8148",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure 8xxx variant, unverified"
+  },
+  {
+   "name": "Nokia 8277",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure 8xxx variant, unverified"
+  },
+  {
+   "name": "Nokia 8390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure 8xxx variant, unverified"
+  },
+  {
+   "name": "Nokia 8587",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, unverified"
+  },
+  {
+   "name": "Nokia 8855",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1999 luxury 8850 variant"
+  },
+  {
+   "name": "Nokia 8860",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "8850 variant, unverified"
+  },
+  {
+   "name": "Nokia 8877",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure 88xx, unverified"
+  },
+  {
+   "name": "Nokia 8887",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure 88xx, unverified"
+  },
+  {
+   "name": "Nokia N92",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2006 N-series DVB-H phone"
+  },
+  {
+   "name": "Motorola International 1000",
+   "aliases": [
+    "International 1000",
+    "International 2000",
+    "International 2200",
+    "International 2700"
+   ],
+   "judge": "heisenbug",
+   "why": "1990s Motorola GSM line"
+  },
+  {
+   "name": "Motorola Accompli 009",
+   "aliases": [
+    "Accompli 009",
+    "A009"
+   ],
+   "judge": "heisenbug",
+   "why": "2002 smartphone"
+  },
+  {
+   "name": "Motorola A925",
+   "aliases": [
+    "A925"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 UMTS smartphone"
+  },
+  {
+   "name": "Motorola A830",
+   "aliases": [
+    "A830"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 smartphone"
+  },
+  {
+   "name": "Motorola A835",
+   "aliases": [
+    "A835"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 smartphone"
+  },
+  {
+   "name": "Motorola Timeport P7389",
+   "aliases": [
+    "P7389"
+   ],
+   "judge": "heisenbug",
+   "why": "Timeport, ~1999"
+  },
+  {
+   "name": "Motorola Timeport P8767",
+   "aliases": [
+    "P8767"
+   ],
+   "judge": "heisenbug",
+   "why": "Timeport, ~1999"
+  },
+  {
+   "name": "Motorola ROKR E6",
+   "aliases": [
+    "ROKR E6"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "2007 release, date borderline"
+  },
+  {
+   "name": "Motorola ROKR W5",
+   "aliases": [
+    "ROKR W5"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "2007 release, date borderline"
+  },
+  {
+   "name": "Motorola MPx",
+   "aliases": [
+    "MPx300",
+    "MPx200"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 Windows phone line"
+  },
+  {
+   "name": "Motorola E365",
+   "aliases": [
+    "E365"
+   ],
+   "judge": "heisenbug",
+   "why": "2005 phone"
+  },
+  {
+   "name": "Motorola V8088",
+   "aliases": [
+    "V8088"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, unverified"
+  },
+  {
+   "name": "Motorola V80",
+   "aliases": [
+    "V80"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 phone"
+  },
+  {
+   "name": "Motorola V551",
+   "aliases": [
+    "V551"
+   ],
+   "judge": "heisenbug",
+   "why": "2004 flip phone"
+  },
+  {
+   "name": "Motorola V710",
+   "aliases": [
+    "V710"
+   ],
+   "judge": "heisenbug",
+   "why": "2004 CDMA flip"
+  },
+  {
+   "name": "Motorola V980",
+   "aliases": [
+    "V980"
+   ],
+   "judge": "heisenbug",
+   "why": "2005 3G flip"
+  },
+  {
+   "name": "Motorola V360",
+   "aliases": [
+    "V360",
+    "V360v"
+   ],
+   "judge": "heisenbug",
+   "why": "2005 flip phone"
+  },
+  {
+   "name": "Motorola V3620",
+   "aliases": [
+    "V3620"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, unverified"
+  },
+  {
+   "name": "Motorola T280i",
+   "aliases": [
+    "T280i"
+   ],
+   "judge": "heisenbug",
+   "why": "early 2000s phone"
+  },
+  {
+   "name": "Motorola T191",
+   "aliases": [
+    "T191"
+   ],
+   "judge": "heisenbug",
+   "why": "early 2000s phone"
+  },
+  {
+   "name": "Motorola T2288",
+   "aliases": [
+    "T2288"
+   ],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Motorola C115",
+   "aliases": [
+    "C115"
+   ],
+   "judge": "heisenbug",
+   "why": "2005 basic phone"
+  },
+  {
+   "name": "Motorola C168",
+   "aliases": [
+    "C168"
+   ],
+   "judge": "heisenbug",
+   "why": "2005 basic phone"
+  },
+  {
+   "name": "Motorola C350",
+   "aliases": [
+    "C350g"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 basic phone"
+  },
+  {
+   "name": "Motorola C975",
+   "aliases": [
+    "C975"
+   ],
+   "judge": "heisenbug",
+   "why": "2004 3G phone"
+  },
+  {
+   "name": "Motorola C380",
+   "aliases": [
+    "C380"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 basic phone"
+  },
+  {
+   "name": "Motorola i830",
+   "aliases": [
+    "i830"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola i860",
+   "aliases": [
+    "i860"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola i870",
+   "aliases": [
+    "i870"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola i880",
+   "aliases": [
+    "i880"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola i920",
+   "aliases": [
+    "i920"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Mobile 2003 phone"
+  },
+  {
+   "name": "Motorola i930",
+   "aliases": [
+    "i930"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Mobile 2003 phone"
+  },
+  {
+   "name": "Motorola i85s",
+   "aliases": [
+    "i85s"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola MicroTAC Elite",
+   "aliases": [
+    "MicroTAC Elite"
+   ],
+   "judge": "heisenbug",
+   "why": "1990s MicroTAC variant"
+  },
+  {
+   "name": "Motorola MicroTAC Lite",
+   "aliases": [
+    "MicroTAC Lite"
+   ],
+   "judge": "heisenbug",
+   "why": "1990s MicroTAC variant"
+  },
+  {
+   "name": "Motorola A768",
+   "aliases": [
+    "A768",
+    "A768i"
+   ],
+   "judge": "heisenbug",
+   "why": "2005 Linux smartphone"
+  },
+  {
+   "name": "Motorola RAZR V3i",
+   "aliases": [
+    "RAZR V3i",
+    "V3i"
+   ],
+   "judge": "race",
+   "why": "2005 RAZR successor"
+  },
+  {
+   "name": "Motorola RAZR V3x",
+   "aliases": [
+    "RAZR V3x",
+    "V3x"
+   ],
+   "judge": "race",
+   "why": "3G RAZR, 2005-06"
+  },
+  {
+   "name": "Motorola RAZR V3xx",
+   "aliases": [
+    "RAZR V3xx",
+    "V3xx"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Release date near cutoff"
+  }
+ ]
+}

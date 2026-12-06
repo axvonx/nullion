@@ -1,0 +1,141 @@
+[
+ {
+  "name": "anacron",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ProActive",
+  "aliases": [
+   "ProActive Scheduler"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Slurm",
+  "aliases": [
+   "Slurm Workload Manager",
+   "Simple Linux Utility for Resource Management"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Windows HPC Server",
+  "aliases": [
+   "Windows HPC Server 2008"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Airflow",
+  "aliases": [
+   "Apache Airflow"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Automate Schedule",
+  "aliases": [
+   "HelpSystems Automate Schedule",
+   "Fortra Automate Schedule"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TORQUE",
+  "aliases": [
+   "Terascale Open-source Resource and QUEue Manager"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Grid Engine",
+  "aliases": [
+   "Oracle Grid Engine",
+   "Univa Grid Engine",
+   "Sun Grid Engine",
+   "Univa"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "OpenLava",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fcron",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Xgrid",
+  "aliases": [
+   "Apple Xgrid"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VisualCron",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Task Scheduler",
+  "aliases": [
+   "Task Scheduler",
+   "Windows Scheduled Tasks",
+   "Scheduled Tasks"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "JCL",
+  "aliases": [
+   "Job Control Language"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GridWay",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LSF",
+  "aliases": [
+   "IBM Spectrum LSF",
+   "Platform LSF",
+   "Load Sharing Facility"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "launchd",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "at",
+  "aliases": [
+   "At (command)",
+   "atd"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "systemd timers",
+  "aliases": [
+   "systemd",
+   "systemd timer"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Kubernetes CronJob",
+  "aliases": [
+   "Kubernetes"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

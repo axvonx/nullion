@@ -1,0 +1,48 @@
+{
+ "bitflip": {
+  "name": "unpublish",
+  "why": "cautionary: In March 2016 Azer Koçulu unpublished his packages from npm, including the 11-line left-pad, which broke builds across the JavaScript ecosystem and led npm to restrict unpublishing."
+ },
+ "womm": [],
+ "womm_none": "Nothing here is a famous in-joke or shibboleth. doctor, ping and dedupe are ordinary sincere answers, and fund is better known for the install-time nag than as a deliberate show-off pick.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "query",
+    "why": "oddity: npm query searches your dependency tree using CSS selector syntax, such as :attr(scripts, [postinstall]) to find packages with install scripts."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A real npm CLI subcommand (alias cit) that runs npm ci and then npm test.",
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "It is a convenience shorthand that runs npm ci followed by npm test.",
+   "why": "It is a member and rare, but merely obscure: a minor combined-command variant with no story, which the rule fails however rare it is."
+  },
+  "contenders": [
+   {
+    "name": "unpublish",
+    "member": true,
+    "member_why": "A built-in npm subcommand that removes a published package from the registry.",
+    "kind": "cautionary",
+    "famous_for": "In March 2016 Azer Koçulu unpublished his packages from npm, including the 11-line left-pad, which broke builds across the JavaScript ecosystem and led npm to restrict unpublishing.",
+    "why": "Players reach for install, run and publish; unpublish is rarely typed, but the left-pad incident makes it instantly recognisable when revealed."
+   },
+   {
+    "name": "query",
+    "member": true,
+    "member_why": "A built-in npm subcommand (added in npm 8.16) that queries the installed dependency tree.",
+    "kind": "oddity",
+    "famous_for": "npm query searches your dependency tree using CSS selector syntax, such as :attr(scripts, [postinstall]) to find packages with install scripts.",
+    "why": "It is a recent, little-used command that almost no player knows to name."
+   }
+  ],
+  "recommended": "unpublish",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

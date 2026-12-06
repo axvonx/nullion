@@ -1,0 +1,488 @@
+[
+ {
+  "name": "Working Designs",
+  "a": {
+   "name": "Working Designs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Working Designs (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Xonox",
+  "a": {
+   "name": "Xonox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xonox (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Xseed Games",
+  "a": {
+   "name": "Xseed Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xseed Games (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "XS Games",
+  "a": {
+   "name": "XS Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XS Games (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yogscast Games",
+  "a": {
+   "name": "Yogscast Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yogscast Games (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yuke's",
+  "a": {
+   "name": "Yuke's",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yuke's (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zaccaria",
+  "a": {
+   "name": "Zaccaria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zaccaria (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ZAPiT Games",
+  "a": {
+   "name": "ZAPiT Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZAPiT Games (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ZeniMax Media",
+  "a": {
+   "name": "ZeniMax Media",
+   "aliases": [
+    "ZeniMax"
+   ],
+   "judge": "race",
+   "evidence": "ZeniMax Media (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zenobi",
+  "a": {
+   "name": "Zenobi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zenobi (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zeppelin Games",
+  "a": {
+   "name": "Zeppelin Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zeppelin Games (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zigurat",
+  "a": {
+   "name": "Zigurat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zigurat (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ZiMAD",
+  "a": {
+   "name": "ZiMAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZiMAD (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zuxxez Entertainment",
+  "a": {
+   "name": "Zuxxez Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zuxxez Entertainment (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zushi Games",
+  "a": {
+   "name": "Zushi Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zushi Games (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Supercell",
+  "a": null,
+  "b": {
+   "name": "Supercell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Naughty Dog",
+  "a": null,
+  "b": {
+   "name": "Naughty Dog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Team Cherry",
+  "a": null,
+  "b": {
+   "name": "Team Cherry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "THQ Nordic",
+  "a": null,
+  "b": {
+   "name": "THQ Nordic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "THQ Nordic (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Activision Blizzard",
+  "a": null,
+  "b": {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Activision Blizzard (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Koei",
+  "a": null,
+  "b": {
+   "name": "Koei",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Koei (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gainax",
+  "a": null,
+  "b": {
+   "name": "Gainax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gainax (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bullfrog Productions",
+  "a": null,
+  "b": {
+   "name": "Bullfrog Productions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sensible Software",
+  "a": null,
+  "b": {
+   "name": "Sensible Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Coleco",
+  "a": null,
+  "b": {
+   "name": "Coleco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coleco (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gizmondo",
+  "a": null,
+  "b": {
+   "name": "Gizmondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gizmondo (Wikipedia page: List of video game publishers (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Epic Games",
+  "a": {
+   "name": "Epic Games",
+   "aliases": [
+    "Epic"
+   ],
+   "judge": "npe",
+   "evidence": "Epic Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": {
+   "name": "Epic Games",
+   "aliases": [
+    "Epic"
+   ],
+   "judge": "race",
+   "evidence": "Epic Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Zynga",
+  "a": {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zynga (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zynga (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Atari Interactive",
+  "a": {
+   "name": "Atari Interactive",
+   "aliases": [
+    "Hasbro Interactive"
+   ],
+   "judge": "leak",
+   "evidence": "Atari Interactive (formerly Hasbro Interactive) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": {
+   "name": "Atari Interactive",
+   "aliases": [
+    "Atari"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Atari Interactive (formerly Hasbro Interactive) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Westwood Studios",
+  "a": {
+   "name": "Westwood Studios",
+   "aliases": [
+    "Westwood"
+   ],
+   "judge": "leak",
+   "evidence": "Westwood Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": {
+   "name": "Westwood Studios",
+   "aliases": [
+    "Westwood"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Westwood Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LucasArts",
+  "a": {
+   "name": "LucasArts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LucasArts (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": {
+   "name": "LucasArts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LucasArts (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Infocom",
+  "a": {
+   "name": "Infocom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infocom (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": {
+   "name": "Infocom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infocom (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "THQ Nordic",
+  "a": {
+   "name": "THQ Nordic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "THQ Nordic (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Namco Tales Studio",
+  "a": {
+   "name": "Namco Tales Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Namco Tales Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Bandai Namco Studios",
+  "a": {
+   "name": "Bandai Namco Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bandai Namco Entertainment Bandai Namco Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Koei Tecmo Games",
+  "a": {
+   "name": "Koei Tecmo Games",
+   "aliases": [
+    "Koei"
+   ],
+   "judge": "race",
+   "evidence": "Koei Tecmo Games (formerly Koei) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Tecmo",
+  "a": {
+   "name": "Tecmo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Koei Tecmo Games (formerly Koei) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Team Ninja",
+  "a": {
+   "name": "Team Ninja",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Team Ninja (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Retro Studios",
+  "a": {
+   "name": "Retro Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Retro Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Monolith Soft",
+  "a": {
+   "name": "Monolith Soft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Monolith Soft (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

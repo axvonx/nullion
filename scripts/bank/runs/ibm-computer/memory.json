@@ -1,0 +1,977 @@
+{
+ "subkinds": [
+  {
+   "name": "early scientific and defense machines",
+   "answers": [
+    {
+     "name": "IBM 701",
+     "aliases": [
+      "701",
+      "Defense Calculator",
+      "IBM Defense Calculator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IBM 650",
+     "aliases": [
+      "650",
+      "IBM 650 Magnetic Drum Data Processing Machine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM 704",
+     "aliases": [
+      "704"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM 7090",
+     "aliases": [
+      "7090"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 7094",
+     "aliases": [
+      "7094"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 7030 Stretch",
+     "aliases": [
+      "7030",
+      "Stretch",
+      "IBM Stretch",
+      "IBM 7030"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AN/FSQ-7",
+     "aliases": [
+      "FSQ-7",
+      "SAGE computer",
+      "IBM SAGE",
+      "AN/FSQ7"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 1620",
+     "aliases": [
+      "1620",
+      "CADET"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 709",
+     "aliases": [
+      "709"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 705",
+     "aliases": [
+      "705"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 7080",
+     "aliases": [
+      "7080"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 702",
+     "aliases": [
+      "702"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM vacuum tube computers",
+     "path": "",
+     "why": "701, 650, 704, 709 and similar tube machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM transistorized computers",
+     "path": "",
+     "why": "7090, 7094, 7030 and other transistor machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM mainframe computers",
+     "path": "",
+     "why": "early IBM mainframes and scientific machines"
+    }
+   ]
+  },
+  {
+   "name": "business and data-processing machines",
+   "answers": [
+    {
+     "name": "IBM 1401",
+     "aliases": [
+      "1401"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM System/3",
+     "aliases": [
+      "System/3",
+      "S/3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM System/36",
+     "aliases": [
+      "System/36",
+      "S/36"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM System/34",
+     "aliases": [
+      "System/34",
+      "S/34"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM System/38",
+     "aliases": [
+      "System/38",
+      "S/38"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM System/32",
+     "aliases": [
+      "System/32",
+      "S/32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 1130",
+     "aliases": [
+      "1130"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 1410",
+     "aliases": [
+      "1410"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 7010",
+     "aliases": [
+      "7010"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 305 RAMAC",
+     "aliases": [
+      "RAMAC",
+      "305 RAMAC",
+      "IBM RAMAC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 1440",
+     "aliases": [
+      "1440"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM System/360 Model 20",
+     "aliases": [
+      "Model 20",
+      "360/20"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM minicomputers",
+     "path": "",
+     "why": "System/3, 32, 34, 36, 38, 1130"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM mainframe computers",
+     "path": "",
+     "why": "1401, 1410, 7010 and other business machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM transistorized computers",
+     "path": "",
+     "why": "transistorized business computers such as the 1401"
+    }
+   ]
+  },
+  {
+   "name": "mainframe families",
+   "answers": [
+    {
+     "name": "System/360",
+     "aliases": [
+      "IBM 360",
+      "IBM System/360",
+      "360",
+      "S/360",
+      "System 360",
+      "the 360"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "System/370",
+     "aliases": [
+      "IBM 370",
+      "IBM System/370",
+      "370",
+      "S/370",
+      "System 370"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System/390",
+     "aliases": [
+      "IBM System/390",
+      "S/390",
+      "390",
+      "System 390"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zSeries",
+     "aliases": [
+      "IBM zSeries",
+      "z Series",
+      "eServer zSeries"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Z",
+     "aliases": [
+      "IBM z Systems",
+      "System z",
+      "z Systems",
+      "IBM System z",
+      "IBM zEnterprise",
+      "zEnterprise"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM 3090",
+     "aliases": [
+      "3090"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM z16",
+     "aliases": [
+      "z16",
+      "IBM Z16"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM z15",
+     "aliases": [
+      "z15",
+      "IBM Z15"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 4300",
+     "aliases": [
+      "4300",
+      "IBM 4300 series",
+      "4331",
+      "4341"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System/360 Model 91",
+     "aliases": [
+      "360/91",
+      "Model 91",
+      "IBM 360/91"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System/360 Model 67",
+     "aliases": [
+      "360/67",
+      "Model 67",
+      "IBM 360/67"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System/360 Model 30",
+     "aliases": [
+      "360/30",
+      "Model 30",
+      "IBM 360/30"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 9370",
+     "aliases": [
+      "9370",
+      "ES/9370"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM LinuxONE",
+     "aliases": [
+      "LinuxONE",
+      "LinuxONE Emperor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 9672",
+     "aliases": [
+      "9672",
+      "S/390 Parallel Enterprise Server"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM System/360 mainframe line",
+     "path": "",
+     "why": "System/360 models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM mainframe computers",
+     "path": "",
+     "why": "360, 370, 390, z line"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM server computers",
+     "path": "",
+     "why": "zSeries, LinuxONE and other servers"
+    }
+   ]
+  },
+  {
+   "name": "midrange lines",
+   "answers": [
+    {
+     "name": "AS/400",
+     "aliases": [
+      "IBM AS/400",
+      "AS400",
+      "Application System/400",
+      "AS 400"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RS/6000",
+     "aliases": [
+      "IBM RS/6000",
+      "RS6000",
+      "RS 6000",
+      "RISC System/6000"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iSeries",
+     "aliases": [
+      "IBM iSeries",
+      "i Series",
+      "System i",
+      "IBM System i",
+      "eServer iSeries",
+      "IBM i systems"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pSeries",
+     "aliases": [
+      "IBM pSeries",
+      "p Series",
+      "System p",
+      "IBM System p",
+      "eServer pSeries"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Power Systems",
+     "aliases": [
+      "Power Systems",
+      "IBM Power",
+      "Power10 servers",
+      "IBM Power10",
+      "Power9 servers",
+      "IBM Power E1080"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xSeries",
+     "aliases": [
+      "IBM xSeries",
+      "x Series",
+      "eServer xSeries"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System x",
+     "aliases": [
+      "IBM System x",
+      "IBM x Series servers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Netfinity",
+     "aliases": [
+      "Netfinity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM BladeCenter",
+     "aliases": [
+      "BladeCenter",
+      "Blade Center"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM PureSystems",
+     "aliases": [
+      "PureSystems",
+      "PureFlex",
+      "IBM PureFlex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM RT PC",
+     "aliases": [
+      "RT PC",
+      "IBM RT",
+      "IBM ROMP RT",
+      "RT/PC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AS/400",
+     "path": "",
+     "why": "AS/400 and successor lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM server computers",
+     "path": "",
+     "why": "pSeries, xSeries, System x servers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM minicomputers",
+     "path": "",
+     "why": "midrange machines"
+    }
+   ]
+  },
+  {
+   "name": "personal computers",
+   "answers": [
+    {
+     "name": "IBM PC",
+     "aliases": [
+      "IBM 5150",
+      "5150",
+      "IBM Personal Computer",
+      "IBM PC 5150"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ThinkPad",
+     "aliases": [
+      "IBM ThinkPad",
+      "Think Pad",
+      "ThinkPad 700C"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PS/2",
+     "aliases": [
+      "IBM PS/2",
+      "PS2",
+      "Personal System/2",
+      "IBM Personal System/2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PCjr",
+     "aliases": [
+      "IBM PCjr",
+      "PC Junior",
+      "IBM PC Junior",
+      "PC jr"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM PC XT",
+     "aliases": [
+      "PC XT",
+      "IBM XT",
+      "IBM 5160",
+      "5160",
+      "XT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM PC AT",
+     "aliases": [
+      "PC AT",
+      "IBM AT",
+      "IBM 5170",
+      "5170",
+      "Personal Computer AT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Aptiva",
+     "aliases": [
+      "Aptiva"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM Portable Personal Computer",
+     "aliases": [
+      "IBM Portable PC",
+      "IBM 5155",
+      "5155",
+      "Portable PC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM PC Convertible",
+     "aliases": [
+      "PC Convertible",
+      "IBM 5140",
+      "5140"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM ThinkCentre",
+     "aliases": [
+      "ThinkCentre"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 5100",
+     "aliases": [
+      "5100",
+      "IBM 5100 Portable Computer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM PS/1",
+     "aliases": [
+      "PS/1",
+      "PS1",
+      "Personal System/1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM Displaywriter",
+     "aliases": [
+      "Displaywriter",
+      "IBM 6580",
+      "Display Writer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM NetVista",
+     "aliases": [
+      "NetVista"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM PC Server",
+     "aliases": [
+      "PC Server",
+      "IBM PC 300",
+      "IBM PC 700"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM Personal Computer/370",
+     "aliases": [
+      "PC/370",
+      "XT/370",
+      "IBM PC XT/370"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 5110",
+     "aliases": [
+      "5110"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 5120",
+     "aliases": [
+      "5120"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM System/23 Datamaster",
+     "aliases": [
+      "Datamaster",
+      "IBM Datamaster",
+      "System/23"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM PCradio",
+     "aliases": [
+      "PC Radio",
+      "IBM 5140 PCradio"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM personal computers",
+     "path": "",
+     "why": "PC, PS/2, PCjr, Aptiva"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:X86 IBM personal computers",
+     "path": "",
+     "why": "x86 IBM PCs"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/ibm",
+     "why": "emulated IBM machines such as the 5100 and PCjr"
+    }
+   ]
+  },
+  {
+   "name": "supercomputers and one-off research machines",
+   "answers": [
+    {
+     "name": "Deep Blue",
+     "aliases": [
+      "IBM Deep Blue",
+      "Deeper Blue"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Watson",
+     "aliases": [
+      "IBM Watson",
+      "Watson Jeopardy",
+      "Watson supercomputer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Summit",
+     "aliases": [
+      "IBM Summit",
+      "OLCF-4",
+      "Summit supercomputer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Blue Gene",
+     "aliases": [
+      "IBM Blue Gene",
+      "Blue Gene/L",
+      "Blue Gene/P",
+      "Blue Gene/Q",
+      "BlueGene"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sierra",
+     "aliases": [
+      "IBM Sierra",
+      "Sierra supercomputer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ASCI White",
+     "aliases": [
+      "ASCI White supercomputer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Roadrunner",
+     "aliases": [
+      "IBM Roadrunner",
+      "Roadrunner supercomputer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Naval Ordnance Research Calculator",
+     "aliases": [
+      "NORC",
+      "IBM NORC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ASCI Blue Pacific",
+     "aliases": [
+      "Blue Pacific"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blue Waters",
+     "aliases": [
+      "IBM Blue Waters"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM Vulcan",
+     "aliases": [
+      "Vulcan",
+      "Vulcan Blue Gene/Q"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM Sequoia",
+     "aliases": [
+      "Sequoia",
+      "Sequoia supercomputer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM Cyclops64",
+     "aliases": [
+      "Cyclops64",
+      "Cyclops-64"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM RP3",
+     "aliases": [
+      "RP3",
+      "Research Parallel Processor Prototype"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM SP",
+     "aliases": [
+      "IBM SP2",
+      "RS/6000 SP",
+      "Scalable POWERparallel",
+      "SP2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM Minerva",
+     "aliases": [
+      "Minerva supercomputer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM supercomputers",
+     "path": "",
+     "why": "Blue Gene, Summit, Roadrunner and others"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:One-of-a-kind computers",
+     "path": "",
+     "why": "one-off machines such as Deep Blue"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_IBM_products",
+     "path": "",
+     "why": "IBM product list that includes supercomputer lines"
+    }
+   ]
+  },
+  {
+   "name": "early electromechanical and electronic calculators",
+   "answers": [
+    {
+     "name": "Harvard Mark I",
+     "aliases": [
+      "ASCC",
+      "IBM ASCC",
+      "Automatic Sequence Controlled Calculator",
+      "Mark I",
+      "IBM Harvard Mark I"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM SSEC",
+     "aliases": [
+      "SSEC",
+      "Selective Sequence Electronic Calculator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 604",
+     "aliases": [
+      "604",
+      "IBM 604 Electronic Calculating Punch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM CPC",
+     "aliases": [
+      "Card Programmed Calculator",
+      "Card-Programmed Electronic Calculator",
+      "IBM 650 CPC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 608",
+     "aliases": [
+      "608",
+      "IBM 608 Calculator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 601",
+     "aliases": [
+      "601",
+      "IBM 601 Multiplying Punch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM 603",
+     "aliases": [
+      "603",
+      "IBM 603 Electronic Multiplier"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM vacuum tube computers",
+     "path": "",
+     "why": "SSEC and early tube calculators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:One-of-a-kind computers",
+     "path": "",
+     "why": "ASCC and SSEC one-offs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM computers",
+     "path": "",
+     "why": "general IBM computers category"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

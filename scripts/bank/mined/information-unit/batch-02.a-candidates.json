@@ -1,0 +1,36 @@
+{
+ "information-unit": [
+  {
+   "name": "dword",
+   "aliases": [
+    "double word",
+    "doubleword"
+   ],
+   "judge": "leak",
+   "evidence": "2  second double word (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "halfword",
+   "aliases": [
+    "half word"
+   ],
+   "judge": "race",
+   "evidence": "2  half word (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "longword",
+   "aliases": [
+    "long word"
+   ],
+   "judge": "race",
+   "evidence": "2  long word (src/freebsd (head nouns: byte, bit, word, nibble, octet, qubit))"
+  }
+ ],
+ "womm_candidates": [
+  "dword"
+ ],
+ "bitflip_candidates": [
+  "longword",
+  "halfword"
+ ]
+}

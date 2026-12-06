@@ -1,0 +1,248 @@
+[
+ {
+  "name": "WebHID API",
+  "aliases": [
+   "HIDDevice",
+   "WebHID",
+   "HID",
+   "HID API",
+   "HIDConnectionEvent",
+   "HIDInputReportEvent"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Network Information API",
+  "aliases": [
+   "NetworkInformation",
+   "netinfo"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "URL Pattern API",
+  "aliases": [
+   "URLPattern"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Device Orientation Events",
+  "aliases": [
+   "DeviceOrientationEvent",
+   "DeviceMotionEvent",
+   "orientation-event",
+   "Device Orientation API",
+   "device orientation",
+   "DeviceMotionEventAcceleration",
+   "DeviceMotionEventRotationRate",
+   "Device Orientation and Motion Events"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "View Transition API",
+  "aliases": [
+   "ViewTransition",
+   "css-view-transitions",
+   "View Transitions",
+   "PageSwapEvent",
+   "PageRevealEvent",
+   "CSSViewTransitionRule",
+   "CSS View Transitions API",
+   "ViewTransitionTypeSet"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WebVTT API",
+  "aliases": [
+   "VTTCue",
+   "TextTrack",
+   "VTTRegion",
+   "TextTrackCue",
+   "WebVTT"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WebCodecs API",
+  "aliases": [
+   "WebCodecs",
+   "VideoDecoder",
+   "VideoEncoder",
+   "VideoFrame",
+   "ImageDecoder",
+   "AudioDecoder",
+   "AudioEncoder",
+   "EncodedVideoChunk",
+   "AudioData",
+   "EncodedAudioChunk",
+   "ImageTrack",
+   "ImageTrackList",
+   "VideoColorSpace"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Prompt API",
+  "aliases": [
+   "LanguageModel"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Custom Elements API",
+  "aliases": [
+   "Custom Elements",
+   "CustomElementRegistry"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "User-Agent Client Hints API",
+  "aliases": [
+   "NavigatorUAData",
+   "ua-client-hints",
+   "Navigator User Agent Data API"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "File System API",
+  "aliases": [
+   "File System Access API",
+   "FileSystemFileHandle",
+   "FileSystemDirectoryHandle",
+   "Origin Private File System",
+   "FileSystemHandle",
+   "FileSystemWritableFileStream",
+   "file-system-access",
+   "FileSystemSyncAccessHandle"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Media Capture and Streams API",
+  "aliases": [
+   "MediaStream",
+   "MediaDevices",
+   "getUserMedia",
+   "MediaStreamTrack",
+   "Media Streams API",
+   "mediacapture-streams",
+   "MediaDeviceInfo",
+   "Media Capture API",
+   "MediaStreamTrackEvent",
+   "MediaStreamEvent",
+   "OverconstrainedError",
+   "InputDeviceInfo",
+   "MediaTrackConstraints"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Barcode Detection API",
+  "aliases": [
+   "BarcodeDetector",
+   "shape-detection-api",
+   "barcode detection"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SVG API",
+  "aliases": [
+   "SVGElement",
+   "SVGPathElement",
+   "SVGSVGElement",
+   "SVGTransform",
+   "SVGLength",
+   "SVGAngle",
+   "SVGPoint",
+   "SVGRect",
+   "SVGRectElement",
+   "SVGCircleElement",
+   "SVGTransformList",
+   "SVGAnimatedLength",
+   "SVGGraphicsElement",
+   "SVGGeometryElement",
+   "SVGTextElement",
+   "SVGFilterElement",
+   "SVGUseElement",
+   "SVGGElement",
+   "SVGLengthList",
+   "SVGNumber",
+   "SVGPreserveAspectRatio",
+   "SVGGradientElement",
+   "SVGSymbolElement",
+   "SVGForeignObjectElement",
+   "SVGMarkerElement",
+   "SVGPatternElement",
+   "SVGMaskElement",
+   "SVGClipPathElement",
+   "SVG DOM",
+   "SVG"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Insertable Streams for MediaStreamTrack API",
+  "aliases": [
+   "MediaStreamTrackProcessor",
+   "MediaStreamTrackGenerator",
+   "MediaStreamTrack Insertable Media Processing",
+   "mediacapture-transform",
+   "Insertable Streams for MediaStreamTrack"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Protected Audience API",
+  "aliases": [
+   "ProtectedAudience",
+   "FLEDGE"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Compute Pressure API",
+  "aliases": [
+   "PressureObserver",
+   "PressureRecord",
+   "compute-pressure",
+   "Pressure Observer API"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CSS Custom Highlight API",
+  "aliases": [
+   "HighlightRegistry",
+   "Highlight",
+   "css-highlight-api",
+   "Highlight API"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Intersection Observer API",
+  "aliases": [
+   "IntersectionObserver",
+   "IntersectionObserverEntry"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Web Neural Network API",
+  "aliases": [
+   "WebNN",
+   "MLGraphBuilder",
+   "MLContext",
+   "MLGraph",
+   "MLOperand",
+   "MLTensor"
+  ],
+  "tier": "Heisenbug"
+ }
+]

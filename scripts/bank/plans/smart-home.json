@@ -1,0 +1,93 @@
+{
+ "listings": [
+  {
+   "repo": "home-assistant/core",
+   "path": "homeassistant/components",
+   "type": "dir"
+  },
+  {
+   "repo": "openhab/openhab-addons",
+   "path": "bundles",
+   "type": "dir"
+  },
+  {
+   "repo": "Koenkk/zigbee-herdsman-converters",
+   "path": "src/devices",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Smart home hubs",
+  "Category:Home automation",
+  "Category:Smart devices",
+  "Category:Mesh networking",
+  "Category:Building automation",
+  "Category:Wireless sensor network",
+  "Category:Personal area networks",
+  "Category:Wireless communication systems"
+ ],
+ "repology": [
+  {
+   "repo": "nix_unstable",
+   "category": "home-assistant-custom-components"
+  },
+  {
+   "repo": "nix_unstable",
+   "category": "home-assistant-custom-lovelace-modules"
+  },
+  {
+   "repo": "nix_stable_25_11",
+   "category": "home-assistant-component-tests"
+  }
+ ],
+ "context": [
+  "smart home",
+  "home automation"
+ ],
+ "covers": {
+  "branded devices and device lines": [
+   "home-assistant/core/homeassistant/components",
+   "openhab/openhab-addons/bundles",
+   "Koenkk/zigbee-herdsman-converters/src/devices",
+   "Category:Smart devices",
+   "repology:nix_stable_25_11/home-assistant-component-tests"
+  ],
+  "voice assistants and smart speakers": [
+   "home-assistant/core/homeassistant/components",
+   "Category:Smart devices",
+   "Category:Home automation",
+   "openhab/openhab-addons/bundles"
+  ],
+  "platforms and ecosystems": [
+   "Category:Smart home hubs",
+   "Category:Home automation",
+   "home-assistant/core/homeassistant/components",
+   "openhab/openhab-addons/bundles"
+  ],
+  "open-source and DIY home automation software": [
+   "Category:Smart home hubs",
+   "Category:Home automation",
+   "repology:nix_unstable/home-assistant-custom-components",
+   "repology:nix_unstable/home-assistant-custom-lovelace-modules",
+   "repology:nix_stable_25_11/home-assistant-component-tests"
+  ],
+  "protocols and standards": [
+   "Category:Mesh networking",
+   "Category:Wireless sensor network",
+   "Category:Home automation",
+   "Category:Building automation",
+   "Category:Wireless communication systems",
+   "Category:Personal area networks"
+  ],
+  "hubs and bridges": [
+   "Category:Smart home hubs",
+   "home-assistant/core/homeassistant/components",
+   "openhab/openhab-addons/bundles"
+  ],
+  "defunct and historical": [
+   "Category:Smart home hubs",
+   "Category:Home automation",
+   "Category:Smart devices"
+  ]
+ }
+}

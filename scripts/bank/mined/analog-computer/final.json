@@ -1,0 +1,811 @@
+{
+ "analog-computer": [
+  {
+   "name": "Abacus",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Slide rule",
+   "aliases": [
+    "slipstick",
+    "Slide calculator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pascaline",
+   "aliases": [
+    "Pascal's calculator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Curta",
+   "aliases": [
+    "Curta calculator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Antikythera mechanism",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Difference engine",
+   "aliases": [
+    "Babbage's Difference Engine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Analytical engine",
+   "aliases": [
+    "Babbage's Analytical Engine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Napier's bones",
+   "aliases": [
+    "Napier's rods"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Differential analyser",
+   "aliases": [
+    "differential analyzer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Norden bombsight",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Leibniz wheel",
+   "aliases": [
+    "Stepped reckoner",
+    "Leibniz Stepped Reckoner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MONIAC",
+   "aliases": [
+    "Phillips Machine",
+    "Phillips hydraulic computer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Astrolabe",
+   "aliases": [
+    "Mariner's astrolabe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Orrery",
+   "aliases": [
+    "Tellurion"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Planimeter",
+   "aliases": [
+    "Dot planimeter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Arithmometer",
+   "aliases": [
+    "Thomas arithmometer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Comptometer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nomogram",
+   "aliases": [
+    "nomograph",
+    "alignment chart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "E6-B flight computer",
+   "aliases": [
+    "E6B",
+    "Flight computer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Soroban",
+   "aliases": [
+    "Japanese abacus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Suanpan",
+   "aliases": [
+    "Chinese abacus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Roman abacus",
+   "aliases": [
+    "Roman hand abacus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Counting board",
+   "aliases": [
+    "Reckoning board",
+    "Salamis Tablet",
+    "Salamis counting board",
+    "Salamis abacus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Counting rods",
+   "aliases": [
+    "Rod calculus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Odhner Arithmometer",
+   "aliases": [
+    "Odhner",
+    "Odhner calculator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brunsviga",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pinwheel calculator",
+   "aliases": [
+    "Baldwin calculator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Scheutz difference engine",
+   "aliases": [
+    "Scheutz engine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sector",
+   "aliases": [
+    "Sector (instrument)",
+    "proportional compass"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Otis King",
+   "aliases": [
+    "Otis King calculator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fuller calculator",
+   "aliases": [
+    "Fuller's cylindrical slide rule",
+    "Fuller's spiral slide rule"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bygrave slide rule",
+   "aliases": [
+    "Bygrave",
+    "Bygrave position-finder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thacher slide rule",
+   "aliases": [
+    "Thacher calculating instrument"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Planisphere",
+   "aliases": [
+    "star wheel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tide-predicting machine",
+   "aliases": [
+    "Kelvin's tide-predicting machine",
+    "Tide-Predicting Machine No. 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rangekeeper",
+   "aliases": [
+    "Ford Rangekeeper"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Torpedo Data Computer",
+   "aliases": [
+    "TDC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Integraph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ball-and-disk integrator",
+   "aliases": [
+    "disk-and-roller integrator",
+    "Disk-and-wheel integrator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mark XIV bomb sight",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stabilised Automatic Bomb Sight",
+   "aliases": [
+    "SABS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Course Setting Bomb Sight",
+   "aliases": [
+    "CSBS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FERMIAC",
+   "aliases": [
+    "Monte Carlo trolley"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Yupana",
+   "aliases": [
+    "Inca abacus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pace count beads",
+   "aliases": [
+    "Ranger beads"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Boeing B-29 Central Fire Control System",
+   "aliases": [
+    "B-29 CFC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Millionaire calculator",
+   "aliases": [
+    "The Millionaire"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Equatorium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Water integrator",
+   "aliases": [
+    "Lukyanov hydraulic integrator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arithmaurel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mercedes-Euklid",
+   "aliases": [
+    "Euklid calculator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genaille–Lucas rulers",
+   "aliases": [
+    "Genaille's rods"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Promptuary",
+   "aliases": [
+    "Napier's promptuary"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Organum Mathematicum",
+   "aliases": [
+    "Kircher's arithmetic box"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stanhope Demonstrator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rectangulus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Volvelle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Torquetum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dumaresq",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vickers range clock",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kerrison Predictor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Battenberg course indicator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Forbes Log",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mark I Fire Control Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bombenzielanlage",
+   "aliases": [
+    "BZA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotfernrohr 7",
+   "aliases": [
+    "Lotfe 7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Drift Sight",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Low Level Bombsight, Mark III",
+   "aliases": [
+    "Low Level Bomb Sight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bombsight, Pilot-Directing, Mark III",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sperry S-1",
+   "aliases": [
+    "Sperry S-1 bombsight",
+    "Sperry bombsight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Estoppey D-series",
+   "aliases": [
+    "Estoppey bombsight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digi-Comp I",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digi-Comp II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coggeshall slide rule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boykin RotaRule",
+   "aliases": [
+    "RotaRule"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calculus ratiocinator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Globus IMP",
+   "aliases": [
+    "Voskhod Globus IMP",
+    "Globus navigation instrument",
+    "Voskhod Spacecraft Globus IMP navigation instrument"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Torres y Quevedo's analogue calculating machines",
+   "aliases": [
+    "Torres Quevedo's analogue calculating machines",
+    "Torres Quevedo fusee sans fin machine"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Matchbox Educable Noughts and Crosses Engine",
+   "aliases": [
+    "MENACE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dr. Nim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turing Tumble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "A. W. Faber Model 366",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hurter and Driffield's actinograph",
+   "aliases": [
+    "actinograph"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Beevers–Lipson strips",
+   "aliases": [
+    "Beevers–Lipson strip",
+    "Beevers-Lipson strip",
+    "Beevers-Lipson strips"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heathkit EC-1",
+   "aliases": [
+    "EC-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EAI PACE",
+   "aliases": [
+    "PACE analog computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wiberg difference engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Armillary sphere",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Counting board ← Salamis Tablet"
+  ],
+  "decisions": [
+   {
+    "a": "Abacus",
+    "b": "Soroban",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Abacus",
+    "b": "Suanpan",
+    "score": 1.46,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Abacus",
+    "b": "Roman abacus",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Abacus",
+    "b": "Yupana",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Abacus",
+    "b": "Salamis Tablet",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Slide rule",
+    "b": "Pascaline",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Slide rule",
+    "b": "Odhner Arithmometer",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Slide rule",
+    "b": "Pinwheel calculator",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Slide rule",
+    "b": "Fuller calculator",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Slide rule",
+    "b": "Bygrave slide rule",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Slide rule",
+    "b": "Thacher slide rule",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Slide rule",
+    "b": "Mercedes-Euklid",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Slide rule",
+    "b": "Coggeshall slide rule",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Curta",
+    "b": "Fuller calculator",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Difference engine",
+    "b": "Analytical engine",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Difference engine",
+    "b": "Scheutz difference engine",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Difference engine",
+    "b": "Wiberg difference engine",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Napier's bones",
+    "b": "Genaille–Lucas rulers",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Napier's bones",
+    "b": "Promptuary",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Arithmometer",
+    "b": "Odhner Arithmometer",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Counting board",
+    "b": "Counting rods",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Counting board",
+    "b": "Salamis Tablet",
+    "score": 1.65,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Odhner Arithmometer",
+    "b": "Fuller calculator",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Scheutz difference engine",
+    "b": "Wiberg difference engine",
+    "score": 1.42,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fuller calculator",
+    "b": "Mercedes-Euklid",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bygrave slide rule",
+    "b": "Thacher slide rule",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bygrave slide rule",
+    "b": "Coggeshall slide rule",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Thacher slide rule",
+    "b": "Coggeshall slide rule",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stabilised Automatic Bomb Sight",
+    "b": "Course Setting Bomb Sight",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sperry S-1",
+    "b": "Estoppey D-series",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digi-Comp I",
+    "b": "Digi-Comp II",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

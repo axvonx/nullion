@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "ALOHAnet",
+  "why": "first: ALOHAnet, operational at the University of Hawaii in 1971, was the first wireless packet-data network, and its ALOHA protocol inspired Ethernet."
+ },
+ "womm": [],
+ "womm_none": "Li-Fi, Sigfox, IrDA, Z-Wave, Zigbee and LoRa are answers an ordinary tech-literate player would type sincerely. The obscure ones, such as AX.25 and FT8, have no widely known in-joke or shibboleth reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Meteor burst communications",
+    "why": "oddity: Meteor burst communication bounces radio signals off the ionised trails of meteors burning up in the atmosphere, and the USDA's SNOTEL snowpack network has long used it to relay sensor data."
+   },
+   {
+    "name": "Ambient backscatter",
+    "why": "feat: In 2013 University of Washington researchers showed battery-free devices communicating with each other by reflecting existing TV broadcast signals, powered only by those same signals."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A historical non-cellular wireless data network and its ALOHA random-access radio protocol, which the scope admits as a named wireless technology, current or historical; the strongest case against is that it was one university's installation rather than a standard.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "ALOHAnet, built by Norman Abramson at the University of Hawaii and operational in 1971, was the first wireless packet-data network, and its ALOHA random-access protocol directly inspired Ethernet's design.",
+   "why": "Players naming wireless tech reach for Wi-Fi, Bluetooth and NFC, so almost nobody types a 1971 research network; networking-literate players still recognise it as the ancestor of Ethernet and Wi-Fi's medium access."
+  },
+  "contenders": [
+   {
+    "name": "ALOHAnet",
+    "member": true,
+    "member_why": "A historical wireless packet-radio data network and protocol.",
+    "kind": "first",
+    "famous_for": "ALOHAnet, operational at the University of Hawaii in 1971, was the first wireless packet-data network, and its ALOHA protocol inspired Ethernet.",
+    "why": "It is a textbook origin story but not an answer players reach for when naming wireless technologies."
+   },
+   {
+    "name": "Meteor burst communications",
+    "member": true,
+    "member_why": "A non-cellular wireless data-link technique, in the same family as the scope's microwave and scatter links.",
+    "kind": "oddity",
+    "famous_for": "Meteor burst communication bounces radio signals off the ionised trails of meteors burning up in the atmosphere, and the USDA's SNOTEL snowpack network has long used it to relay sensor data.",
+    "why": "It is a niche long-haul technique that is almost never typed, but it delights once revealed."
+   },
+   {
+    "name": "Ambient backscatter",
+    "member": true,
+    "member_why": "A wireless communication technique for battery-free devices.",
+    "kind": "feat",
+    "famous_for": "In 2013 University of Washington researchers showed battery-free devices communicating with each other by reflecting existing TV broadcast signals, powered only by those same signals.",
+    "why": "It is a research technique that ordinary players do not know, but its battery-free trick makes it memorable."
+   }
+  ],
+  "recommended": "ALOHAnet",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

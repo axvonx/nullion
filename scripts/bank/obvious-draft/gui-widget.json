@@ -1,0 +1,307 @@
+[
+ {
+  "name": "button",
+  "aliases": [
+   "push button",
+   "command button",
+   "pushbutton"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "checkbox",
+  "aliases": [
+   "check box",
+   "tick box",
+   "tickbox"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "radio button",
+  "aliases": [
+   "option button",
+   "radio",
+   "radiobutton"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "toggle switch",
+  "aliases": [
+   "switch",
+   "toggle",
+   "on/off switch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "text field",
+  "aliases": [
+   "text box",
+   "textbox",
+   "input field",
+   "edit box",
+   "textfield"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "text area",
+  "aliases": [
+   "textarea",
+   "multiline text box",
+   "multi-line text field"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "password field",
+  "aliases": [
+   "password box",
+   "password input",
+   "secure text field"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "search box",
+  "aliases": [
+   "search bar",
+   "search field",
+   "search input"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "spinner",
+  "aliases": [
+   "spin box",
+   "spinbox",
+   "numeric up-down",
+   "up-down control"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "drop-down list",
+  "aliases": [
+   "dropdown",
+   "drop-down menu",
+   "dropdown list",
+   "pull-down list",
+   "drop down"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "combo box",
+  "aliases": [
+   "combobox",
+   "combo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "list box",
+  "aliases": [
+   "listbox",
+   "list control",
+   "select list"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "date picker",
+  "aliases": [
+   "datepicker",
+   "calendar picker",
+   "date chooser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "color picker",
+  "aliases": [
+   "colour picker",
+   "color chooser",
+   "colorpicker"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "slider",
+  "aliases": [
+   "trackbar",
+   "track bar",
+   "slide control"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "scroll bar",
+  "aliases": [
+   "scrollbar",
+   "scroll-bar"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "menu",
+  "aliases": [
+   "drop-down menu",
+   "dropdown menu"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "menu bar",
+  "aliases": [
+   "menubar",
+   "menu strip",
+   "main menu"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "context menu",
+  "aliases": [
+   "right-click menu",
+   "shortcut menu",
+   "popup menu",
+   "pop-up menu",
+   "contextual menu"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hamburger menu",
+  "aliases": [
+   "hamburger button",
+   "hamburger icon",
+   "three-line menu"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tab",
+  "aliases": [
+   "tabs",
+   "tab page",
+   "tab strip"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tree view",
+  "aliases": [
+   "tree",
+   "treeview",
+   "tree control",
+   "outline view"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "toolbar",
+  "aliases": [
+   "tool bar",
+   "button bar",
+   "tool strip"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "status bar",
+  "aliases": [
+   "statusbar",
+   "status line",
+   "status strip"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sidebar",
+  "aliases": [
+   "side bar",
+   "side panel",
+   "navigation pane"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "table",
+  "aliases": [
+   "table view",
+   "tableview",
+   "grid table"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "progress bar",
+  "aliases": [
+   "progressbar",
+   "progress indicator",
+   "loading bar"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "label",
+  "aliases": [
+   "static text",
+   "text label",
+   "caption"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tooltip",
+  "aliases": [
+   "tool tip",
+   "hover text",
+   "screentip",
+   "hint"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "dialog",
+  "aliases": [
+   "dialog box",
+   "dialogue",
+   "dialog window",
+   "dialogue box"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "alert",
+  "aliases": [
+   "message box",
+   "messagebox",
+   "alert box",
+   "alert dialog"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "modal",
+  "aliases": [
+   "modal dialog",
+   "modal window",
+   "modal popup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "toast",
+  "aliases": [
+   "toast notification",
+   "toast message",
+   "toast popup"
+  ],
+  "tier": "npe"
+ }
+]

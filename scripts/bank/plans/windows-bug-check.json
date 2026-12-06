@@ -1,0 +1,77 @@
+{
+ "listings": [
+  {
+   "repo": "MicrosoftDocs/windows-driver-docs",
+   "path": "windows-driver-docs-pr/debugger",
+   "type": "file",
+   "exclude": "^(?!bug-check-0x)"
+  }
+ ],
+ "heads": [
+  "ERROR",
+  "FAILURE",
+  "VIOLATION",
+  "EXCEPTION",
+  "CORRUPTION",
+  "CORRUPTED",
+  "TIMEOUT",
+  "DIED",
+  "CRASH",
+  "FAULT",
+  "MISMATCH",
+  "TRAP",
+  "DETECTED",
+  "INITIATED",
+  "STATE_FAILURE",
+  "FILE_SYSTEM",
+  "CHECK",
+  "DEADLOCK",
+  "INVALID"
+ ],
+ "trees": [
+  "src/windows-driver-docs",
+  "src/win32"
+ ],
+ "context": [
+  "bug check",
+  "BSOD",
+  "stop code"
+ ],
+ "covers": {
+  "memory and paging faults": [
+   "MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger",
+   "src/windows-driver-docs",
+   "src/win32"
+  ],
+  "IRQL and driver faults": [
+   "MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger",
+   "src/windows-driver-docs",
+   "src/win32"
+  ],
+  "watchdog and timing faults": [
+   "MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger",
+   "src/windows-driver-docs",
+   "src/win32"
+  ],
+  "critical process and system faults": [
+   "MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger",
+   "src/windows-driver-docs",
+   "src/win32"
+  ],
+  "storage and boot faults": [
+   "MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger",
+   "src/windows-driver-docs",
+   "src/win32"
+  ],
+  "hardware faults": [
+   "MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger",
+   "src/windows-driver-docs",
+   "src/win32"
+  ],
+  "user-initiated and diagnostic bug checks": [
+   "MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger",
+   "src/windows-driver-docs",
+   "src/win32"
+  ]
+ }
+}

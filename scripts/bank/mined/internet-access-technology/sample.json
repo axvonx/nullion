@@ -1,0 +1,172 @@
+[
+ {
+  "name": "Uni-DSL",
+  "aliases": [
+   "UDSL"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FTTLA",
+  "aliases": [
+   "fiber to the last amplifier"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wireless local loop",
+  "aliases": [
+   "WLL"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MSDSL",
+  "aliases": [
+   "multi-rate symmetric digital subscriber line"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FTTC",
+  "aliases": [
+   "fiber to the curb",
+   "fibre to the cabinet",
+   "fibre to the kerb",
+   "fiber to the cabinet"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "G.fast",
+  "aliases": [
+   "G.fast DSL",
+   "G.9701"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "dial-up",
+  "aliases": [
+   "dial-up internet access",
+   "56k modem",
+   "dial-up internet"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "RFoG",
+  "aliases": [
+   "radio frequency over glass"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Amazon Leo",
+  "aliases": [
+   "Project Kuiper",
+   "Kuiper"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "2G",
+  "aliases": [
+   "GPRS",
+   "EDGE",
+   "second generation",
+   "general packet radio service",
+   "2G data",
+   "2.5G"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Wi-Fi",
+  "aliases": [
+   "WLAN",
+   "wireless LAN",
+   "Wi-Fi 6",
+   "Wi-Fi 7"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "3G",
+  "aliases": [
+   "third generation",
+   "IMT-2000",
+   "3G data"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "FTTH",
+  "aliases": [
+   "fiber to the home",
+   "fibre to the home",
+   "FTTP",
+   "fiber to the premises",
+   "fibre to the premises"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "EPON",
+  "aliases": [
+   "Ethernet passive optical network"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "1-Meg Modem",
+  "aliases": [
+   "One Meg Modem"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "fixed wireless",
+  "aliases": [
+   "fixed wireless access",
+   "FWA",
+   "fixed wireless internet"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "broadband over power lines",
+  "aliases": [
+   "BPL",
+   "power-line communication",
+   "powerline internet"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "HSPA",
+  "aliases": [
+   "High Speed Packet Access",
+   "HSDPA",
+   "HSPA+"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Leased line",
+  "aliases": [
+   "dedicated line",
+   "dedicated internet access",
+   "DIA"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "NG-PON2",
+  "aliases": [
+   "TWDM-PON",
+   "G.989"
+  ],
+  "tier": "Heisenbug"
+ }
+]

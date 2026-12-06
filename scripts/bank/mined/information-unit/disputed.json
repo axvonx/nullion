@@ -1,0 +1,218 @@
+[
+ {
+  "name": "ban",
+  "a": {
+   "name": "ban",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "deciban",
+  "a": {
+   "name": "deciban",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gigabit",
+  "a": {
+   "name": "gigabit",
+   "aliases": [
+    "gbit"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "terabit",
+  "a": {
+   "name": "terabit",
+   "aliases": [
+    "tbit"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "petabit",
+  "a": {
+   "name": "petabit",
+   "aliases": [
+    "pbit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kibibit",
+  "a": {
+   "name": "kibibit",
+   "aliases": [
+    "Kibit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mebibit",
+  "a": {
+   "name": "mebibit",
+   "aliases": [
+    "Mibit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gibibit",
+  "a": {
+   "name": "gibibit",
+   "aliases": [
+    "Gibit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tebibit",
+  "a": {
+   "name": "tebibit",
+   "aliases": [
+    "Tibit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tribit",
+  "a": null,
+  "b": {
+   "name": "tribit",
+   "aliases": [
+    "triad"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3 bits – a triad(e), (a.k.a. tribit) the size of an octal digit (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "halfword",
+  "a": {
+   "name": "halfword",
+   "aliases": [
+    "half word"
+   ],
+   "judge": "race",
+   "evidence": "2  half word (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "longword",
+  "a": {
+   "name": "longword",
+   "aliases": [
+    "long word"
+   ],
+   "judge": "race",
+   "evidence": "2  long word (src/freebsd (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "bit",
+  "a": null,
+  "b": {
+   "name": "bit",
+   "aliases": [
+    "b"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  xor bit (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "byte",
+  "a": null,
+  "b": {
+   "name": "byte",
+   "aliases": [
+    "B"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  x0 byte (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "nibble",
+  "a": null,
+  "b": {
+   "name": "nibble",
+   "aliases": [
+    "nybble",
+    "half byte"
+   ],
+   "judge": "npe",
+   "evidence": "2  value nibble (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "word",
+  "a": null,
+  "b": {
+   "name": "word",
+   "aliases": [
+    "machine word"
+   ],
+   "judge": "npe",
+   "evidence": "2  STATUS_WORD (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "octet",
+  "a": null,
+  "b": {
+   "name": "octet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  total octet (src/linux (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

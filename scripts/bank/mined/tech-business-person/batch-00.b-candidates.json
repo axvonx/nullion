@@ -1,0 +1,903 @@
+{
+ "tech-business-person": [
+  {
+   "name": "An Wang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "An Wang (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Andi Gutmans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andi Gutmans (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Andy Bechtolsheim",
+   "aliases": [
+    "Bechtolsheim"
+   ],
+   "judge": "race",
+   "evidence": "Andy Bechtolsheim (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Andy Rubin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Andy Rubin (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Azim Premji",
+   "aliases": [
+    "Premji"
+   ],
+   "judge": "race",
+   "evidence": "Azim Premji (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Bill Gates",
+   "aliases": [
+    "Gates"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Bill Gates (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Brian McClendon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brian McClendon (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Chris Wanstrath",
+   "aliases": [
+    "Wanstrath"
+   ],
+   "judge": "race",
+   "evidence": "Chris Wanstrath (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Dan Schulman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dan Schulman (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Darl McBride",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Darl McBride (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "David Filo",
+   "aliases": [
+    "Filo"
+   ],
+   "judge": "race",
+   "evidence": "David Filo (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "David Steward",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David Steward (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Diane Greene",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diane Greene (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Drew Houston",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Drew Houston (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Ed Esber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ed Esber (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Elon Musk",
+   "aliases": [
+    "Musk"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Elon Musk (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Enrique Salem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Enrique Salem (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Eric Schmidt",
+   "aliases": [
+    "Schmidt"
+   ],
+   "judge": "npe",
+   "evidence": "Eric Schmidt (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Garrett Camp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Garrett Camp (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Gil Shwed",
+   "aliases": [
+    "Shwed"
+   ],
+   "judge": "race",
+   "evidence": "Gil Shwed (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Gordon Eubanks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gordon Eubanks (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Hasso Plattner",
+   "aliases": [
+    "Plattner"
+   ],
+   "judge": "race",
+   "evidence": "Hasso Plattner (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Jack Dangermond",
+   "aliases": [
+    "Dangermond"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jack Dangermond (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "James Goodnight",
+   "aliases": [
+    "Jim Goodnight"
+   ],
+   "judge": "race",
+   "evidence": "James Goodnight (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Joel Spolsky",
+   "aliases": [
+    "Spolsky"
+   ],
+   "judge": "race",
+   "evidence": "Joel Spolsky (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "John Sall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Sall (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "John W. Thompson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John W. Thompson (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Jon Hirschtick",
+   "aliases": [
+    "Hirschtick"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jon Hirschtick (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Joseph J. Allaire",
+   "aliases": [
+    "JJ Allaire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joseph J. Allaire (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Jonathan I. Schwartz",
+   "aliases": [
+    "Jonathan Schwartz"
+   ],
+   "judge": "race",
+   "evidence": "Jonathan I. Schwartz (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Ken Xie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ken Xie (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Larry Ellison",
+   "aliases": [
+    "Ellison"
+   ],
+   "judge": "leak",
+   "evidence": "Larry Ellison (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Larry Page",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Larry Page (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Michael Cowpland",
+   "aliases": [
+    "Cowpland"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Cowpland (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Mark Karpelès",
+   "aliases": [
+    "Mark Karpeles"
+   ],
+   "judge": "race",
+   "evidence": "Mark Karpelès (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "N. R. Narayana Murthy",
+   "aliases": [
+    "Narayana Murthy"
+   ],
+   "judge": "race",
+   "evidence": "N. R. Narayana Murthy (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Niklas Zennström",
+   "aliases": [
+    "Niklas Zennstrom",
+    "Zennström"
+   ],
+   "judge": "race",
+   "evidence": "Niklas Zennström (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Pat Gelsinger",
+   "aliases": [
+    "Gelsinger"
+   ],
+   "judge": "leak",
+   "evidence": "Pat Gelsinger (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Paul Allen",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paul Allen (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Paul Graham",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paul Graham (programmer) (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Paul Otellini",
+   "aliases": [
+    "Otellini"
+   ],
+   "judge": "race",
+   "evidence": "Paul Otellini (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Peter Norton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Peter Norton (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Reed Hastings",
+   "aliases": [
+    "Hastings"
+   ],
+   "judge": "leak",
+   "evidence": "Reed Hastings (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Robin Li",
+   "aliases": [
+    "Li Yanhong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robin Li (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Roshni Nadar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roshni Nadar (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Satya Nadella",
+   "aliases": [
+    "Nadella"
+   ],
+   "judge": "npe",
+   "evidence": "Satya Nadella (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Scott McNealy",
+   "aliases": [
+    "McNealy"
+   ],
+   "judge": "leak",
+   "evidence": "Scott McNealy (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Sergey Brin",
+   "aliases": [
+    "Brin"
+   ],
+   "judge": "npe",
+   "evidence": "Sergey Brin (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Shai Agassi",
+   "aliases": [
+    "Agassi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shai Agassi (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Shiv Nadar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shiv Nadar (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Stephen Elop",
+   "aliases": [
+    "Elop"
+   ],
+   "judge": "race",
+   "evidence": "Stephen Elop (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Stephen Wolfram",
+   "aliases": [
+    "Wolfram"
+   ],
+   "judge": "leak",
+   "evidence": "Stephen Wolfram (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Steve Ballmer",
+   "aliases": [
+    "Ballmer"
+   ],
+   "judge": "race",
+   "evidence": "Steve Ballmer (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Steve Jobs",
+   "aliases": [
+    "Jobs"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Steve Jobs (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Thomas Siebel",
+   "aliases": [
+    "Tom Siebel"
+   ],
+   "judge": "race",
+   "evidence": "Thomas Siebel (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Tom Preston-Werner",
+   "aliases": [
+    "Preston-Werner"
+   ],
+   "judge": "race",
+   "evidence": "Tom Preston-Werner (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Travis Kalanick",
+   "aliases": [
+    "Kalanick"
+   ],
+   "judge": "leak",
+   "evidence": "Travis Kalanick (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Tien Tzuo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tien Tzuo (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Zeev Suraski",
+   "aliases": [
+    "Suraski"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zeev Suraski (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Terry Matthews",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terry Matthews (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Terry Semel",
+   "aliases": [
+    "Semel"
+   ],
+   "judge": "race",
+   "evidence": "Terry Semel (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Ralph Ungermann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ralph Ungermann (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Vivek Ranadivé",
+   "aliases": [
+    "Vivek Ranadive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vivek Ranadivé (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Vineet Nayar",
+   "aliases": [
+    "Vineet Nayyar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vineet Nayar (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Rowan Trollope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rowan Trollope (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Tony Bates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tony Bates (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Reynold Xin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reynold Xin (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Qasar Younis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qasar Younis (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Zach Nelson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zach Nelson (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Shlomo Kramer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shlomo Kramer (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Pavel Baudiš",
+   "aliases": [
+    "Pavel Baudis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pavel Baudiš (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Eren Bali",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eren Bali (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Jesse Lipson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jesse Lipson (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Dean Drako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dean Drako (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Mark B. Templeton",
+   "aliases": [
+    "Mark Templeton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mark B. Templeton (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Mike McCue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mike McCue (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Chris Urmson",
+   "aliases": [
+    "Urmson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chris Urmson (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Jørn Lyseggen",
+   "aliases": [
+    "Jorn Lyseggen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jørn Lyseggen (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Greg Brown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greg Brown (businessman) (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Herman Chinery-Hesse",
+   "aliases": [
+    "Chinery-Hesse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Herman Chinery-Hesse (Wikipedia Category:Businesspeople in the software industry (article titles))"
+  },
+  {
+   "name": "Akio Morita",
+   "aliases": [
+    "Morita"
+   ],
+   "judge": "race",
+   "evidence": "Akio Morita (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Masaru Ibuka",
+   "aliases": [
+    "Ibuka"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Masaru Ibuka (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Amar Bose",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amar Bose (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Anthony Wood",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anthony Wood (businessman) (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Bob Swan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bob Swan (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Brian Krzanich",
+   "aliases": [
+    "Krzanich"
+   ],
+   "judge": "race",
+   "evidence": "Brian Krzanich (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Carl Pei",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carl Pei (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Cecil Howard Green",
+   "aliases": [
+    "Cecil Green"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cecil Howard Green (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Cher Wang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cher Wang (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Eli Harari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eli Harari (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Jensen Huang",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jensen Huang (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Kevin Rollins",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kevin Rollins (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Lip-Bu Tan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lip-Bu Tan (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Liu Chuanzhi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liu Chuanzhi (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Lou Gerstner",
+   "aliases": [
+    "Gerstner"
+   ],
+   "judge": "race",
+   "evidence": "Lou Gerstner (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Michael Dell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Michael Dell (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Morris Chang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Morris Chang (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Nick Woodman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nick Woodman (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Nobuyuki Idei",
+   "aliases": [
+    "Idei"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nobuyuki Idei (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Ren Zhengfei",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ren Zhengfei (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Rory Read",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rory Read (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Sanjay Jha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sanjay Jha (businessman) (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Sehat Sutardja",
+   "aliases": [
+    "Sutardja"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sehat Sutardja (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Terry Gou",
+   "aliases": [
+    "Guo Taiming"
+   ],
+   "judge": "race",
+   "evidence": "Terry Gou (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Tsai Ming-kai",
+   "aliases": [
+    "Ming-Kai Tsai"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tsai Ming-kai (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Yang Yuanqing",
+   "aliases": [
+    "Yuanqing Yang"
+   ],
+   "judge": "race",
+   "evidence": "Yang Yuanqing (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "William Amelio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "William Amelio (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Robert Tsao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robert Tsao (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Ben Verwaayen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ben Verwaayen (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Justin Hotard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Justin Hotard (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "James Park",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "James Park (entrepreneur) (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Alexander Asseily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alexander Asseily (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Cor Boonstra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cor Boonstra (Wikipedia Category:Businesspeople in the electronics industry (article titles))"
+  },
+  {
+   "name": "Steve Wozniak",
+   "aliases": [
+    "Wozniak",
+    "Woz"
+   ],
+   "judge": "leak",
+   "evidence": "Steve Wozniak (Wikipedia Category:Personal computing (article titles))"
+  },
+  {
+   "name": "Heinz Nixdorf",
+   "aliases": [
+    "Nixdorf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Heinz Nixdorf (Wikipedia Category:Personal computing (article titles))"
+  },
+  {
+   "name": "Adam Osborne",
+   "aliases": [
+    "Osborne"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Adam Osborne (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "Dirk Meyer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dirk Meyer (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "Edson de Castro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edson de Castro (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "Gene Amdahl",
+   "aliases": [
+    "Amdahl"
+   ],
+   "judge": "race",
+   "evidence": "Gene Amdahl (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "Ken Olsen",
+   "aliases": [
+    "Olsen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ken Olsen (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "Seymour Cray",
+   "aliases": [
+    "Cray"
+   ],
+   "judge": "race",
+   "evidence": "Seymour Cray (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "Konrad Zuse",
+   "aliases": [
+    "Zuse"
+   ],
+   "judge": "race",
+   "evidence": "Konrad Zuse (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "Danny Hillis",
+   "aliases": [
+    "Hillis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Danny Hillis (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "J. Presper Eckert",
+   "aliases": [
+    "Presper Eckert",
+    "Eckert"
+   ],
+   "judge": "heisenbug",
+   "evidence": "J. Presper Eckert (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "John Mauchly",
+   "aliases": [
+    "Mauchly"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Mauchly (Wikipedia Category:Computer designers (article titles))"
+  },
+  {
+   "name": "William Poduska",
+   "aliases": [
+    "Bill Poduska"
+   ],
+   "judge": "heisenbug",
+   "evidence": "William Poduska (Wikipedia Category:Computer designers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Paul Allen",
+  "Eric Schmidt",
+  "Steve Ballmer"
+ ],
+ "bitflip_candidates": [
+  "Heinz Nixdorf",
+  "Zeev Suraski",
+  "Konrad Zuse"
+ ]
+}

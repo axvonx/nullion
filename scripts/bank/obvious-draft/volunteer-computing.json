@@ -1,0 +1,148 @@
+[
+ {
+  "name": "BOINC",
+  "aliases": [
+   "Berkeley Open Infrastructure for Network Computing",
+   "BOINC client",
+   "boinc.berkeley.edu"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SETI@home",
+  "aliases": [
+   "SETI",
+   "SETI at home",
+   "Search for Extraterrestrial Intelligence at home",
+   "seti@home classic"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Einstein@Home",
+  "aliases": [
+   "Einstein@home",
+   "Einstein at home",
+   "E@H"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rosetta@home",
+  "aliases": [
+   "Rosetta@Home",
+   "Rosetta at home",
+   "Rosetta"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "World Community Grid",
+  "aliases": [
+   "WCG",
+   "IBM World Community Grid",
+   "worldcommunitygrid.org"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Climateprediction.net",
+  "aliases": [
+   "climateprediction",
+   "CPDN",
+   "climate prediction.net"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LHC@home",
+  "aliases": [
+   "LHC@Home",
+   "LHC at home",
+   "LHCathome"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MilkyWay@home",
+  "aliases": [
+   "MilkyWay@Home",
+   "Milky Way at home",
+   "Milkyway"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Asteroids@home",
+  "aliases": [
+   "Asteroids@Home",
+   "Asteroids at home"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PrimeGrid",
+  "aliases": [
+   "Prime Grid",
+   "primegrid.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GPUGRID",
+  "aliases": [
+   "GPUGRID.net",
+   "GPU Grid"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Folding@home",
+  "aliases": [
+   "Folding@Home",
+   "Folding at home",
+   "FAH",
+   "F@H",
+   "Folding"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GIMPS",
+  "aliases": [
+   "Great Internet Mersenne Prime Search",
+   "PrimeNet",
+   "Prime95",
+   "mprime",
+   "Mersenne Prime Search"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "distributed.net",
+  "aliases": [
+   "Distributed.net",
+   "distributed net",
+   "dnet",
+   "Distributed Net"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Electric Sheep",
+  "aliases": [
+   "electricsheep",
+   "Electric Sheep screensaver"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gridcoin",
+  "aliases": [
+   "GRC",
+   "Gridcoin Research",
+   "gridcoin.us"
+  ],
+  "tier": "npe"
+ }
+]

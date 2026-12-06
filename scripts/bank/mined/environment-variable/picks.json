@@ -1,0 +1,30 @@
+{
+ "womm_candidates": [
+  "PS1",
+  "TEMP",
+  "COMPUTERNAME",
+  "PATHEXT",
+  "LOGONSERVER",
+  "MAIL",
+  "INSTALL_PATH",
+  "INSTALL_MOD_PATH",
+  "INSTALL_HDR_PATH",
+  "LD_LIBRARY_PATH",
+  "XDG_RUNTIME_DIR",
+  "XDG_CONFIG_HOME"
+ ],
+ "bitflip_candidates": [
+  "MAIL",
+  "USERDOMAIN",
+  "PS1",
+  "LOGONSERVER",
+  "INSTALL_HDR_PATH",
+  "INSTALL_MOD_PATH",
+  "INSTALL_PATH",
+  "XDG_STATE_HOME",
+  "XDG_DATA_HOME",
+  "XDG_CACHE_HOME",
+  "SYSTEMD_UNIT_PATH",
+  "XDG_RUNTIME_DIR"
+ ]
+}

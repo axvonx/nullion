@@ -1,0 +1,251 @@
+{
+ "cartridge-chip": [
+  {
+   "name": "Super FX",
+   "aliases": [
+    "GSU",
+    "Super FX 2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SA-1",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "S-DD1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SPC7110",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OBC-1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DSP-1",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DSP-2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DSP-3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DSP-4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cx4",
+   "aliases": [
+    "hitachidsp",
+    "Hitachi HG51B"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ST010",
+   "aliases": [
+    "ST011"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ST018",
+   "aliases": [
+    "armdsp"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "AxROM",
+   "aliases": [
+    "AOROM",
+    "ANROM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CNROM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MMC1",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MMC2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MMC3",
+   "aliases": [
+    "TxSROM"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MMC4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MMC5",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "MMC6",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NROM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UxROM",
+   "aliases": [
+    "UNROM",
+    "UOROM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GxROM",
+   "aliases": [
+    "GNROM",
+    "MHROM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CPROM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VRC1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VRC2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VRC3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VRC4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VRC5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VRC6",
+   "aliases": [
+    "Konami VRC6"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "VRC7",
+   "aliases": [
+    "Konami VRC7"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bandai FCG",
+   "aliases": [
+    "Bandai FCG-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Namco 109",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Namco 163",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sunsoft FME-7",
+   "aliases": [
+    "FME-7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sunsoft 4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sunsoft 5B",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GTROM",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Sunsoft 4",
+    "b": "Sunsoft 5B",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "cartridge-chip": [
+   "cartridge",
+   "mapper",
+   "NES",
+   "Famicom",
+   "Game Boy",
+   "SNES",
+   "Super Nintendo",
+   "Mega Drive",
+   "Genesis"
+  ]
+ }
+}

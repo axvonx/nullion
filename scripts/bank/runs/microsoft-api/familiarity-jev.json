@@ -1,0 +1,574 @@
+{
+ ".NET": {
+  "score": 4.99,
+  "confidence": 0.7
+ },
+ "Component Object Model": {
+  "score": 3.1,
+  "confidence": 0.55
+ },
+ "DirectX": {
+  "score": 4.45,
+  "confidence": 0.54
+ },
+ "Windows Presentation Foundation": {
+  "score": 3.12,
+  "confidence": 0.4
+ },
+ ".NET Framework": {
+  "score": 4.76,
+  "confidence": 0.68
+ },
+ "Direct3D": {
+  "score": 3.24,
+  "confidence": 0.34
+ },
+ "Microsoft Foundation Class Library": {
+  "score": 2.19,
+  "confidence": 0.65
+ },
+ "Language Integrated Query": {
+  "score": 3.78,
+  "confidence": 0.34
+ },
+ "Open Database Connectivity": {
+  "score": 3.49,
+  "confidence": 0.44
+ },
+ "Win32": {
+  "score": 4.04,
+  "confidence": 0.44
+ },
+ "Xamarin": {
+  "score": 2.61,
+  "confidence": 0.6
+ },
+ ".NET MAUI": {
+  "score": 2.3,
+  "confidence": 0.62
+ },
+ "ADO.NET": {
+  "score": 2.8,
+  "confidence": 0.47
+ },
+ "ASP.NET": {
+  "score": 4.71,
+  "confidence": 0.7
+ },
+ "ASP.NET Core": {
+  "score": 4.16,
+  "confidence": 0.51
+ },
+ "ASP.NET MVC": {
+  "score": 3.78,
+  "confidence": 0.37
+ },
+ "ASP.NET Web Forms": {
+  "score": 2.92,
+  "confidence": 0.44
+ },
+ "ActiveX": {
+  "score": 2.68,
+  "confidence": 0.49
+ },
+ "Direct2D": {
+  "score": 1.94,
+  "confidence": 0.68
+ },
+ "Entity Framework": {
+  "score": 3.98,
+  "confidence": 0.47
+ },
+ "Extensible Application Markup Language": {
+  "score": 3.17,
+  "confidence": 0.56
+ },
+ "Graphics Device Interface": {
+  "score": 3.13,
+  "confidence": 0.54
+ },
+ "Object Linking and Embedding": {
+  "score": 2.27,
+  "confidence": 0.54
+ },
+ "Universal Windows Platform": {
+  "score": 2.53,
+  "confidence": 0.59
+ },
+ "Windows Runtime": {
+  "score": 2.47,
+  "confidence": 0.62
+ },
+ "Windows Communication Foundation": {
+  "score": 2.76,
+  "confidence": 0.64
+ },
+ "Windows Forms": {
+  "score": 3.61,
+  "confidence": 0.29
+ },
+ "Windows Management Instrumentation": {
+  "score": 2.42,
+  "confidence": 0.63
+ },
+ "Winsock": {
+  "score": 2.75,
+  "confidence": 0.56
+ },
+ "Common Language Runtime": {
+  "score": 3.38,
+  "confidence": 0.45
+ },
+ ".NET Remoting": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "ASP.NET Razor": {
+  "score": 3.18,
+  "confidence": 0.36
+ },
+ "Active Template Library": {
+  "score": 1.41,
+  "confidence": 0.71
+ },
+ "ActiveX Data Objects": {
+  "score": 2.23,
+  "confidence": 0.59
+ },
+ "Microsoft CryptoAPI": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "Data Protection API": {
+  "score": 2.04,
+  "confidence": 0.64
+ },
+ "DirectCompute": {
+  "score": 1.28,
+  "confidence": 0.73
+ },
+ "DirectDraw": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "DirectInput": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "DirectPlay": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "DirectSound": {
+  "score": 1.83,
+  "confidence": 0.54
+ },
+ "DirectWrite": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "DirectX Raytracing": {
+  "score": 1.4,
+  "confidence": 0.72
+ },
+ "Dynamic Data Exchange": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "Internet Server Application Programming Interface": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "Jet Data Access Objects": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "Windows Driver Frameworks": {
+  "score": 1.43,
+  "confidence": 0.67
+ },
+ "Windows Driver Model": {
+  "score": 1.42,
+  "confidence": 0.64
+ },
+ "MAPI": {
+  "score": 1.72,
+  "confidence": 0.56
+ },
+ "Microsoft Data Access Components": {
+  "score": 1.41,
+  "confidence": 0.66
+ },
+ "Microsoft Silverlight": {
+  "score": 2.0,
+  "confidence": 0.61
+ },
+ "Microsoft Speech API": {
+  "score": 1.49,
+  "confidence": 0.69
+ },
+ "Microsoft XNA": {
+  "score": 1.85,
+  "confidence": 0.57
+ },
+ "SignalR": {
+  "score": 2.45,
+  "confidence": 0.66
+ },
+ "Windows UI Library": {
+  "score": 1.87,
+  "confidence": 0.69
+ },
+ "Platform Invocation Services": {
+  "score": 2.26,
+  "confidence": 0.6
+ },
+ "ClickOnce": {
+  "score": 2.03,
+  "confidence": 0.66
+ },
+ "DCOM": {
+  "score": 2.25,
+  "confidence": 0.58
+ },
+ "I/O completion port": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "Infer.NET": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "Common Language Infrastructure": {
+  "score": 1.82,
+  "confidence": 0.51
+ },
+ "Microsoft Detours": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ ".NET Compact Framework": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "DirectML": {
+  "score": 1.08,
+  "confidence": 0.8
+ },
+ "COM+": {
+  "score": 1.68,
+  "confidence": 0.56
+ },
+ ".NET Micro Framework": {
+  "score": 0.68,
+  "confidence": 0.73
+ },
+ ".NET Gadgeteer": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ ".NET My Services": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "ASP.NET AJAX": {
+  "score": 2.13,
+  "confidence": 0.63
+ },
+ "ASP.NET Dynamic Data": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "ActiveMovie": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "Address Windowing Extensions": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "COM Structured Storage": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "Collaboration Data Objects": {
+  "score": 0.94,
+  "confidence": 0.73
+ },
+ "Common Log File System": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "D3DX": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "DirectMusic": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "DirectX Graphics Infrastructure": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "DirectX Video Acceleration": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "Managed DirectX": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "XAudio2": {
+  "score": 1.42,
+  "confidence": 0.74
+ },
+ "XInput": {
+  "score": 1.87,
+  "confidence": 0.66
+ },
+ "Cross-platform Audio Creation Tool": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "Dynamic Language Runtime": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "Extensible Storage Engine": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "Kernel-Mode Driver Framework": {
+  "score": 1.38,
+  "confidence": 0.64
+ },
+ "User-Mode Driver Framework": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Windows Display Driver Model": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "Network Driver Interface Specification": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "VxD": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Layered Service Provider": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ "MSXML": {
+  "score": 2.0,
+  "confidence": 0.62
+ },
+ "Media Control Interface": {
+  "score": 1.17,
+  "confidence": 0.7
+ },
+ "Media Foundation": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "Microsoft Active Accessibility": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Microsoft UI Automation": {
+  "score": 1.71,
+  "confidence": 0.58
+ },
+ "Microsoft Enterprise Library": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "Microsoft RPC": {
+  "score": 1.45,
+  "confidence": 0.62
+ },
+ "Microsoft Sync Framework": {
+  "score": 0.94,
+  "confidence": 0.78
+ },
+ "Microsoft Transaction Server": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "Managed Extensibility Framework": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "OLE Automation": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "OLE DB": {
+  "score": 2.02,
+  "confidence": 0.62
+ },
+ "Telephony Application Programming Interface": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "Security Support Provider Interface": {
+  "score": 1.72,
+  "confidence": 0.57
+ },
+ "C++/WinRT": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "Windows Workflow Foundation": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "Windows Identity Foundation": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Windows Template Library": {
+  "score": 0.91,
+  "confidence": 0.82
+ },
+ "Windows Image Acquisition": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "Windows Imaging Component": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "WinG": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "WinJS": {
+  "score": 1.03,
+  "confidence": 0.81
+ },
+ "Windows Native API": {
+  "score": 1.38,
+  "confidence": 0.59
+ },
+ "Text Object Model": {
+  "score": 1.02,
+  "confidence": 0.68
+ },
+ "Web Services Enhancements": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "COM Interop": {
+  "score": 2.07,
+  "confidence": 0.61
+ },
+ "Parallel Extensions": {
+  "score": 2.88,
+  "confidence": 0.56
+ },
+ "Windows Biometric Framework": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Text Services Framework": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "Windows Ribbon Framework": {
+  "score": 1.33,
+  "confidence": 0.73
+ },
+ "Core Audio": {
+  "score": 1.08,
+  "confidence": 0.44
+ },
+ "Image Mastering API": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "Power Management Framework": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Orleans": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "ML.NET": {
+  "score": 2.05,
+  "confidence": 0.7
+ },
+ "Blazor": {
+  "score": 2.88,
+  "confidence": 0.49
+ },
+ "Win32s": {
+  "score": 0.81,
+  "confidence": 0.71
+ },
+ "Sensor API": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "HTTP Server API": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "Process Status API": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "Roslyn": {
+  "score": 2.01,
+  "confidence": 0.64
+ },
+ "IFilter": {
+  "score": 1.32,
+  "confidence": 0.62
+ },
+ "Network Diagnostics Framework": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "DirectX Media": {
+  "score": 1.57,
+  "confidence": 0.57
+ },
+ "Overlapped I/O": {
+  "score": 2.22,
+  "confidence": 0.46
+ },
+ "Compression API": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "Information Bridge Framework": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Windows App SDK": {
+  "score": 1.76,
+  "confidence": 0.66
+ },
+ "SQL CLR": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "Reactive Extensions": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "LINQ to SQL": {
+  "score": 2.68,
+  "confidence": 0.55
+ },
+ "Remote Data Objects": {
+  "score": 0.62,
+  "confidence": 0.7
+ }
+}

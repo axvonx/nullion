@@ -1,0 +1,80 @@
+[
+ {
+  "name": "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP",
+  "a": {
+   "name": "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP",
+   "aliases": [
+    "0x16F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x16f--cluster-csv-state-transistion-interval-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED_M",
+  "a": {
+   "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED_M",
+   "aliases": [
+    "0x1000007E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1000007e--system-thread-exception-not-handled-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UNEXPECTED_KERNEL_MODE_TRAP_M",
+  "a": {
+   "name": "UNEXPECTED_KERNEL_MODE_TRAP_M",
+   "aliases": [
+    "0x1000007F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1000007f--unexpected-kernel-mode-trap-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED_M",
+  "a": {
+   "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED_M",
+   "aliases": [
+    "0x1000008E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1000008e--kernel-mode-exception-not-handled-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "THREAD_STUCK_IN_DEVICE_DRIVER_M",
+  "a": {
+   "name": "THREAD_STUCK_IN_DEVICE_DRIVER_M",
+   "aliases": [
+    "0x100000EA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x100000ea--thread-stuck-in-device-driver-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_TIMEOUT_LIVEDUMP",
+  "a": null,
+  "b": {
+   "name": "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x0000016F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ }
+]

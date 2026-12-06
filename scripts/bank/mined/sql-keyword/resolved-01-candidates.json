@@ -1,0 +1,204 @@
+{
+ "sql-keyword": [
+  {
+   "name": "IMPLICIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostgreSQL kwlist non-reserved keyword"
+  },
+  {
+   "name": "VALUE",
+   "aliases": [],
+   "judge": "race",
+   "why": "SQL standard and PostgreSQL keyword"
+  },
+  {
+   "name": "PREPARED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "PLANS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "INDENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "NAME",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "VERSION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "METHOD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "SYSTEM_USER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Standard reserved keyword, PostgreSQL 16"
+  },
+  {
+   "name": "SESSION_USER",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard reserved keyword"
+  },
+  {
+   "name": "STRING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be type name, not keyword"
+  },
+  {
+   "name": "YEAR",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard interval field keyword"
+  },
+  {
+   "name": "MONTH",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard interval field keyword"
+  },
+  {
+   "name": "DAY",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard interval field keyword"
+  },
+  {
+   "name": "HOUR",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard interval field keyword"
+  },
+  {
+   "name": "MINUTE",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard interval field keyword"
+  },
+  {
+   "name": "SECOND",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard interval field keyword"
+  },
+  {
+   "name": "AT",
+   "aliases": [],
+   "judge": "race",
+   "why": "AT TIME ZONE keyword"
+  },
+  {
+   "name": "YES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "GROUPING",
+   "aliases": [],
+   "judge": "race",
+   "why": "GROUPING SETS keyword"
+  },
+  {
+   "name": "LOCKED",
+   "aliases": [],
+   "judge": "race",
+   "why": "SKIP LOCKED keyword"
+  },
+  {
+   "name": "ENUM",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "TREAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Standard and PostgreSQL keyword"
+  },
+  {
+   "name": "REPLICA",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "STATEMENT",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "OPTIONS",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "PLAN",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "WAIT",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL kwlist keyword"
+  },
+  {
+   "name": "SQL",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Evidence weak; LANGUAGE SQL keyword"
+  },
+  {
+   "name": "ALSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PostgreSQL rule keyword"
+  },
+  {
+   "name": "PARAMETER",
+   "aliases": [],
+   "judge": "race",
+   "why": "Standard and PostgreSQL keyword"
+  },
+  {
+   "name": "PROGRAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "COPY PROGRAM keyword"
+  },
+  {
+   "name": "REF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Standard and PostgreSQL keyword"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "chess-engine": [
+  {
+   "name": "Video Chess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Atari 2600 program; CPW page unverified"
+  },
+  {
+   "name": "Fritz",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Famous engine; named in scope"
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+[
+ {
+  "name": "NullPointerException",
+  "aliases": [
+   "NPE",
+   "null pointer exception",
+   "null pointer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ArrayIndexOutOfBoundsException",
+  "aliases": [
+   "array index out of bounds",
+   "index out of bounds array"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IllegalArgumentException",
+  "aliases": [
+   "illegal argument",
+   "illegal argument exception"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ClassCastException",
+  "aliases": [
+   "class cast exception",
+   "class cast"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ArithmeticException",
+  "aliases": [
+   "arithmetic exception",
+   "divide by zero"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IllegalStateException",
+  "aliases": [
+   "illegal state",
+   "illegal state exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NumberFormatException",
+  "aliases": [
+   "number format exception",
+   "number format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IndexOutOfBoundsException",
+  "aliases": [
+   "index out of bounds",
+   "index out of bounds exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "StringIndexOutOfBoundsException",
+  "aliases": [
+   "string index out of bounds"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UnsupportedOperationException",
+  "aliases": [
+   "unsupported operation",
+   "unsupported operation exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RuntimeException",
+  "aliases": [
+   "runtime exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NegativeArraySizeException",
+  "aliases": [
+   "negative array size"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IOException",
+  "aliases": [
+   "io exception",
+   "ioexception"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Exception",
+  "aliases": [
+   "java exception",
+   "exception class"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FileNotFoundException",
+  "aliases": [
+   "file not found exception",
+   "file not found"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "InterruptedException",
+  "aliases": [
+   "interrupted exception",
+   "interrupted"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ClassNotFoundException",
+  "aliases": [
+   "class not found exception",
+   "class not found"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SQLException",
+  "aliases": [
+   "sql exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Throwable",
+  "aliases": [
+   "throwable"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TimeoutException",
+  "aliases": [
+   "timeout exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OutOfMemoryError",
+  "aliases": [
+   "out of memory error",
+   "out of memory",
+   "OOM",
+   "OOME"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "StackOverflowError",
+  "aliases": [
+   "stack overflow error",
+   "stack overflow"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "NoClassDefFoundError",
+  "aliases": [
+   "no class def found error",
+   "no class def found"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AssertionError",
+  "aliases": [
+   "assertion error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Error",
+  "aliases": [
+   "java error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ConcurrentModificationException",
+  "aliases": [
+   "concurrent modification exception",
+   "concurrent modification",
+   "CME"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "NoSuchElementException",
+  "aliases": [
+   "no such element exception",
+   "no such element"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ExecutionException",
+  "aliases": [
+   "execution exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UncheckedIOException",
+  "aliases": [
+   "unchecked io exception",
+   "unchecked ioexception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SocketTimeoutException",
+  "aliases": [
+   "socket timeout exception",
+   "socket timeout"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DateTimeParseException",
+  "aliases": [
+   "date time parse exception",
+   "datetime parse exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SSLException",
+  "aliases": [
+   "ssl exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UnknownHostException",
+  "aliases": [
+   "unknown host exception",
+   "unknown host"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MalformedURLException",
+  "aliases": [
+   "malformed url exception",
+   "malformed url"
+  ],
+  "tier": "npe"
+ }
+]

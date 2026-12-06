@@ -1,0 +1,451 @@
+[
+ {
+  "name": "Bugzilla",
+  "a": {
+   "name": "Bugzilla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bugzilla (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Resilio Sync",
+  "a": {
+   "name": "Resilio Sync",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "resilio-sync (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": {
+   "name": "Resilio Sync",
+   "aliases": [
+    "resilio-sync"
+   ],
+   "judge": "heisenbug",
+   "evidence": "resilio-sync (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Homer",
+  "a": {
+   "name": "Homer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homer (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lychee",
+  "a": {
+   "name": "Lychee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lychee (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ArchiveBox",
+  "a": {
+   "name": "ArchiveBox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "archivebox (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Huginn",
+  "a": {
+   "name": "Huginn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "huginn (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PocketBase",
+  "a": {
+   "name": "PocketBase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pocketbase (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MantisBT",
+  "a": {
+   "name": "MantisBT",
+   "aliases": [
+    "Mantis"
+   ],
+   "judge": "race",
+   "evidence": "mantisbt (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kutt",
+  "a": {
+   "name": "Kutt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kutt (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mumble",
+  "a": {
+   "name": "Mumble",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mumble (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Deluge",
+  "a": {
+   "name": "Deluge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "deluge (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pretix",
+  "a": {
+   "name": "pretix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pretix (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Koha",
+  "a": {
+   "name": "Koha",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "koha (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "draw.io",
+  "a": {
+   "name": "draw.io",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "draw.io (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Glance",
+  "a": {
+   "name": "Glance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "glance (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Docmost",
+  "a": {
+   "name": "Docmost",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "docmost-community-edition (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jami",
+  "a": {
+   "name": "Jami",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jami (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Element",
+  "a": {
+   "name": "Element",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "element (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LibreChat",
+  "a": {
+   "name": "LibreChat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "librechat (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AnythingLLM",
+  "a": {
+   "name": "AnythingLLM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "anythingllm (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LocalAI",
+  "a": {
+   "name": "LocalAI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "localai (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JupyterLab",
+  "a": {
+   "name": "JupyterLab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jupyterlab (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Medusa",
+  "a": {
+   "name": "Medusa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "medusa (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Plone",
+  "a": {
+   "name": "Plone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "plone (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nginx Proxy Manager",
+  "a": {
+   "name": "Nginx Proxy Manager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nginx-proxy-manager (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Firezone",
+  "a": {
+   "name": "Firezone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "firezone (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jirafeau",
+  "a": {
+   "name": "Jirafeau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jirafeau (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dawarich",
+  "a": {
+   "name": "Dawarich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dawarich (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gancio",
+  "a": {
+   "name": "Gancio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gancio (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Omeka",
+  "a": {
+   "name": "Omeka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "omeka (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DSpace",
+  "a": {
+   "name": "DSpace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dspace (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gramps Web",
+  "a": {
+   "name": "Gramps Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gramps-web (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HortusFox",
+  "a": {
+   "name": "HortusFox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hortusfox (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Donetick",
+  "a": {
+   "name": "Donetick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "donetick (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenCloud",
+  "a": {
+   "name": "OpenCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opencloud (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kiwix-serve",
+  "a": {
+   "name": "Kiwix-serve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kiwix-serve (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conduit",
+  "a": {
+   "name": "Conduit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conduit (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Continuwuity",
+  "a": {
+   "name": "Continuwuity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "continuwuity (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bagisto",
+  "a": {
+   "name": "Bagisto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bagisto (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Contao",
+  "a": {
+   "name": "Contao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "contao (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

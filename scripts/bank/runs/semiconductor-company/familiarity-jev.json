@@ -1,0 +1,518 @@
+{
+ "Intel": {
+  "score": 6.16,
+  "confidence": 0.81
+ },
+ "Qualcomm": {
+  "score": 4.04,
+  "confidence": 0.41
+ },
+ "TSMC": {
+  "score": 3.39,
+  "confidence": 0.51
+ },
+ "Arm": {
+  "score": 3.35,
+  "confidence": 0.48
+ },
+ "AMD": {
+  "score": 5.11,
+  "confidence": 0.67
+ },
+ "NVIDIA": {
+  "score": 5.37,
+  "confidence": 0.66
+ },
+ "Micron": {
+  "score": 2.65,
+  "confidence": 0.56
+ },
+ "Broadcom": {
+  "score": 3.02,
+  "confidence": 0.56
+ },
+ "Infineon": {
+  "score": 1.81,
+  "confidence": 0.66
+ },
+ "Xilinx": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "Texas Instruments": {
+  "score": 3.77,
+  "confidence": 0.3
+ },
+ "Samsung": {
+  "score": 4.36,
+  "confidence": 0.46
+ },
+ "NXP": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "Renesas": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "STMicroelectronics": {
+  "score": 1.78,
+  "confidence": 0.58
+ },
+ "MediaTek": {
+  "score": 2.83,
+  "confidence": 0.48
+ },
+ "Analog Devices": {
+  "score": 1.7,
+  "confidence": 0.59
+ },
+ "Marvell": {
+  "score": 1.91,
+  "confidence": 0.62
+ },
+ "SK hynix": {
+  "score": 2.17,
+  "confidence": 0.62
+ },
+ "Microchip": {
+  "score": 2.25,
+  "confidence": 0.58
+ },
+ "GlobalFoundries": {
+  "score": 1.58,
+  "confidence": 0.65
+ },
+ "Altera": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "Toshiba": {
+  "score": 2.48,
+  "confidence": 0.55
+ },
+ "Sony": {
+  "score": 1.71,
+  "confidence": 0.55
+ },
+ "Realtek": {
+  "score": 2.12,
+  "confidence": 0.62
+ },
+ "Kioxia": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "Skyworks": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "Silicon Labs": {
+  "score": 1.6,
+  "confidence": 0.63
+ },
+ "Wolfspeed": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "ON Semiconductor": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "Qorvo": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "Lattice Semiconductor": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "Cirrus Logic": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "Semtech": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "Rambus": {
+  "score": 1.53,
+  "confidence": 0.62
+ },
+ "UMC": {
+  "score": 1.37,
+  "confidence": 0.69
+ },
+ "SMIC": {
+  "score": 1.21,
+  "confidence": 0.75
+ },
+ "Winbond": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "Vishay": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "Diodes Incorporated": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "Rohm": {
+  "score": 1.06,
+  "confidence": 0.77
+ },
+ "Synaptics": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "Tower Semiconductor": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "Amlogic": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "Rockchip": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "MaxLinear": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "SiFive": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "Cerebras": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "Nordic Semiconductor": {
+  "score": 1.11,
+  "confidence": 0.77
+ },
+ "Nexperia": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "AMS-Osram": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "HiSilicon": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "Unisoc": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "Nanya": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "Espressif Systems": {
+  "score": 2.02,
+  "confidence": 0.44
+ },
+ "Socionext": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Aspeed": {
+  "score": 0.81,
+  "confidence": 0.67
+ },
+ "Himax": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "Phison": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "VIA Technologies": {
+  "score": 1.38,
+  "confidence": 0.71
+ },
+ "Astera Labs": {
+  "score": 0.67,
+  "confidence": 0.73
+ },
+ "Ampere Computing": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "Rapidus": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "ChangXin Memory Technologies": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Yangtze Memory Technologies": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "X-Fab": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "Hua Hong Semiconductor": {
+  "score": 1.1,
+  "confidence": 0.78
+ },
+ "SiTime": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Groq": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "Imagination Technologies": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "OmniVision": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "Graphcore": {
+  "score": 0.73,
+  "confidence": 0.75
+ },
+ "Nuvoton": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Macronix": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "Allwinner": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "Airoha": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "Actions Technology": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Sophgo": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "SigmaStar": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Sunplus": {
+  "score": 0.87,
+  "confidence": 0.76
+ },
+ "Ingenic Semiconductor": {
+  "score": 0.66,
+  "confidence": 0.71
+ },
+ "Telechips": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Holtek": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "Silicon Integrated Systems": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "ASIX": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "ASMedia": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "Vimicro": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Achronix": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Hygon": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "Zhaoxin": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "Alchip": {
+  "score": 1.78,
+  "confidence": 0.09
+ },
+ "Global Unichip": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Powerchip": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "Vanguard International Semiconductor": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Nexchip": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "DB HiTek": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Elmos Semiconductor": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Epistar": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Biren Technology": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Rebellions": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Blaize": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Axiado": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "Morse Micro": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Pragmatic Semiconductor": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Silicon Box": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Silanna": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "Semikron": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Silex Microsystems": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "United Monolithic Semiconductors": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Polar Semiconductor": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Mikron": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Angstrem": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Micran": {
+  "score": 0.31,
+  "confidence": 0.83
+ },
+ "Panjit": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "Dynex Semiconductor": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "EM Microelectronic": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "THine Electronics": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Chelsio Communications": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Greenliant Systems": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "C-Media": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "Silterra": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Episil": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "Lite-On Semiconductor": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "WIN Semiconductors": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "GTA Semiconductor": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Shanghai Belling": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "CR Micro": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Sanan Optoelectronics": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Taiwan Semiconductor Company Limited": {
+  "score": 3.07,
+  "confidence": 0.35
+ }
+}

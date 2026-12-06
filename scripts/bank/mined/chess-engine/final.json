@@ -1,0 +1,34 @@
+{
+ "chess-engine": [
+  {
+   "name": "Chesmac",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chess (Dietrich Prinz)",
+   "aliases": [
+    "Prinz's program",
+    "Dietrich Prinz's chess program"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Video Chess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ },
+ "_context": {
+  "chess-engine": [
+   "chess"
+  ]
+ }
+}

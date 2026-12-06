@@ -1,0 +1,1086 @@
+{
+ "famous-hacker": [
+  {
+   "name": "Kevin Mitnick",
+   "aliases": [
+    "Mitnick",
+    "Condor"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Kevin Mitnick (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Edward Snowden",
+   "aliases": [
+    "Snowden"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Edward Snowden (Wikipedia Category:People associated with WikiLeaks (article titles))"
+  },
+  {
+   "name": "Julian Assange",
+   "aliases": [
+    "Assange"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Julian Assange (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Kevin Poulsen",
+   "aliases": [
+    "Dark Dante"
+   ],
+   "judge": "npe",
+   "evidence": "Kevin Poulsen (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Robert Tappan Morris",
+   "aliases": [
+    "Robert Morris"
+   ],
+   "judge": "npe",
+   "evidence": "Robert Tappan Morris (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "George Hotz",
+   "aliases": [
+    "geohot"
+   ],
+   "judge": "npe",
+   "evidence": "George Hotz (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Chelsea Manning",
+   "aliases": [
+    "Bradley Manning"
+   ],
+   "judge": "leak",
+   "evidence": "Chelsea Manning (Wikipedia Category:People associated with WikiLeaks (article titles))"
+  },
+  {
+   "name": "Aaron Swartz",
+   "aliases": [
+    "Swartz"
+   ],
+   "judge": "leak",
+   "evidence": "Aaron Swartz (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Adrian Lamo",
+   "aliases": [
+    "Lamo"
+   ],
+   "judge": "leak",
+   "evidence": "Adrian Lamo (Wikipedia Category:People associated with WikiLeaks (article titles))"
+  },
+  {
+   "name": "Gary McKinnon",
+   "aliases": [
+    "McKinnon",
+    "Solo"
+   ],
+   "judge": "leak",
+   "evidence": "Gary McKinnon (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Dan Kaminsky",
+   "aliases": [
+    "Kaminsky"
+   ],
+   "judge": "race",
+   "evidence": "Dan Kaminsky (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Albert Gonzalez",
+   "aliases": [
+    "Gonzalez"
+   ],
+   "judge": "race",
+   "evidence": "Albert Gonzalez (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Jacob Appelbaum",
+   "aliases": [
+    "ioerror"
+   ],
+   "judge": "race",
+   "evidence": "Jacob Appelbaum (Wikipedia Category:People associated with WikiLeaks (article titles))"
+  },
+  {
+   "name": "Marcus Hutchins",
+   "aliases": [
+    "MalwareTech"
+   ],
+   "judge": "race",
+   "evidence": "Marcus Hutchins (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Michael Calce",
+   "aliases": [
+    "Mafiaboy"
+   ],
+   "judge": "leak",
+   "evidence": "Michael Calce (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Jonathan James",
+   "aliases": [
+    "c0mrade"
+   ],
+   "judge": "race",
+   "evidence": "Jonathan James (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Mark Abene",
+   "aliases": [
+    "Phiber Optik"
+   ],
+   "judge": "race",
+   "evidence": "Mark Abene (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Jeremy Hammond",
+   "aliases": [
+    "sup_g"
+   ],
+   "judge": "race",
+   "evidence": "Jeremy Hammond (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Lauri Love",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lauri Love (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Jude Milhon",
+   "aliases": [
+    "St. Jude"
+   ],
+   "judge": "race",
+   "evidence": "Jude Milhon (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Loyd Blankenship",
+   "aliases": [
+    "The Mentor"
+   ],
+   "judge": "race",
+   "evidence": "Loyd Blankenship (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Peiter Zatko",
+   "aliases": [
+    "Mudge"
+   ],
+   "judge": "race",
+   "evidence": "Peiter Zatko (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Samy Kamkar",
+   "aliases": [
+    "Samy"
+   ],
+   "judge": "race",
+   "evidence": "Samy Kamkar (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Jeff Moss",
+   "aliases": [
+    "Dark Tangent"
+   ],
+   "judge": "race",
+   "evidence": "Jeff Moss (hacker) (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Joybubbles",
+   "aliases": [
+    "Joe Engressia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joybubbles (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Max Butler",
+   "aliases": [
+    "Max Vision",
+    "Iceman"
+   ],
+   "judge": "race",
+   "evidence": "Max Butler (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Hector Monsegur",
+   "aliases": [
+    "Sabu"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Kim Dotcom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kim Dotcom (Wikipedia Category:German hackers (article titles))"
+  },
+  {
+   "name": "Reality Winner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reality Winner (Wikipedia Category:People convicted under the Espionage Act of 1917 (article titles))"
+  },
+  {
+   "name": "Jack Teixeira",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jack Teixeira (Wikipedia Category:People convicted under the Espionage Act of 1917 (article titles))"
+  },
+  {
+   "name": "Joshua Schulte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joshua Schulte (Wikipedia Category:People associated with WikiLeaks (article titles))"
+  },
+  {
+   "name": "Rudolf Elmer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rudolf Elmer (Wikipedia Category:People associated with WikiLeaks (article titles))"
+  },
+  {
+   "name": "Daniel Domscheit-Berg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Daniel Domscheit-Berg (Wikipedia Category:German hackers (article titles))"
+  },
+  {
+   "name": "Tavis Ormandy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tavis Ormandy (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Charlie Miller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Barnaby Jack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Virgil Griffith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virgil Griffith (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Weev",
+   "aliases": [
+    "Andrew Auernheimer"
+   ],
+   "judge": "race",
+   "evidence": "Weev (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Topiary",
+   "aliases": [
+    "Jake Davis"
+   ],
+   "judge": "race",
+   "evidence": "Topiary (hacktivist) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Mustafa Al-Bassam",
+   "aliases": [
+    "tflow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mustafa Al-Bassam (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Ryan Ackroyd",
+   "aliases": [
+    "Kayla"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ryan Ackroyd (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Gottfrid Svartholm",
+   "aliases": [
+    "anakata"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gottfrid Svartholm (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Rop Gonggrijp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rop Gonggrijp (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Wau Holland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wau Holland (Wikipedia Category:German hackers (article titles))"
+  },
+  {
+   "name": "Markus Hess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Markus Hess (Wikipedia Category:German hackers (article titles))"
+  },
+  {
+   "name": "Karl Koch",
+   "aliases": [
+    "Hagbard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Karl Koch (hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Tron",
+   "aliases": [
+    "Boris Floricic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tron (hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Hans Heinrich Hübner",
+   "aliases": [
+    "Pengo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hans Heinrich Hübner (Wikipedia Category:German hackers (article titles))"
+  },
+  {
+   "name": "Andy Müller-Maguhn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Andy Müller-Maguhn (Wikipedia Category:German hackers (article titles))"
+  },
+  {
+   "name": "Bernd Fix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bernd Fix (Wikipedia Category:German hackers (article titles))"
+  },
+  {
+   "name": "Jan Krissler",
+   "aliases": [
+    "Starbug"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jan Krissler (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Susan Headley",
+   "aliases": [
+    "Susan Thunder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Susan Headley (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Lewis De Payne",
+   "aliases": [
+    "Roscoe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lewis De Payne (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Lenny DiCicco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lenny DiCicco (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Justin Tanner Petersen",
+   "aliases": [
+    "Agent Steal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Justin Tanner Petersen (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Kyle Milliken",
+   "aliases": [
+    "Diabolic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kyle Milliken (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Robert Schifreen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robert Schifreen (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Mathew Bevan",
+   "aliases": [
+    "Kuji"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mathew Bevan (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Ehud Tenenbaum",
+   "aliases": [
+    "The Analyzer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ehud Tenenbaum (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Jonathan Brossard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jonathan Brossard (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Matt Suiche",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Matt Suiche (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "H. D. Moore",
+   "aliases": [
+    "HD Moore"
+   ],
+   "judge": "race",
+   "evidence": "H. D. Moore (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Solar Designer",
+   "aliases": [
+    "Alexander Peslyak"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Solar Designer (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Christopher Tarnovsky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Christopher Tarnovsky (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Christien Rioux",
+   "aliases": [
+    "Dildog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Christien Rioux (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Chris Wysopal",
+   "aliases": [
+    "Weld Pond"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chris Wysopal (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Cris Thomas",
+   "aliases": [
+    "Space Rogue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cris Thomas (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Chris Goggans",
+   "aliases": [
+    "Erik Bloodaxe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chris Goggans (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Elias Ladopoulos",
+   "aliases": [
+    "Acid Phreak"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Elias Ladopoulos (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Bernie S",
+   "aliases": [
+    "Edward Cummings"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bernie S (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Bruce Fancher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bruce Fancher (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Andrew Huang",
+   "aliases": [
+    "bunnie"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andrew Huang (hacker) (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Joe Grand",
+   "aliases": [
+    "Kingpin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joe Grand (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Jack Cable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jack Cable (software developer) (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Barrett Brown",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Barrett Brown (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Christopher Doyon",
+   "aliases": [
+    "Commander X"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Christopher Doyon (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Dennis Moran",
+   "aliases": [
+    "Coolio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dennis Moran (computer criminal) (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Graham Ivan Clark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graham Ivan Clark (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Jeanson James Ancheta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jeanson James Ancheta (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "John Threat",
+   "aliases": [
+    "Ryan Goldstein"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Threat (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Chris Lamprecht",
+   "aliases": [
+    "Minor Threat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chris Lamprecht (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Matt DeHart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Matt DeHart (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Vinny Troia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vinny Troia (Wikipedia Category:American hackers (article titles))"
+  },
+  {
+   "name": "Serge Humpich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Serge Humpich (Wikipedia Category:People convicted of cybercrime (article titles))"
+  },
+  {
+   "name": "Aleksanteri Kivimäki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aleksanteri Kivimäki (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Alexandra Elbakyan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Alexandra Elbakyan (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Alisa Esage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alisa Esage (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Anand Prakash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anand Prakash (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Ankit Fadia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ankit Fadia (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Anthony Zboralski",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anthony Zboralski (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Aubrey Cottle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aubrey Cottle (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Christopher Weatherhead",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Christopher Weatherhead (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Clinton Haines",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clinton Haines (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Dave Buchwald",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dave Buchwald (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "David Schrooten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David Schrooten (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Deniss Čalovskis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deniss Čalovskis (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Dmitri Badin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dmitri Badin (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Electron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electron (computer hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Elliott Gunton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elliott Gunton (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Empress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Empress (software cracker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Fernando Bonsembiante",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fernando Bonsembiante (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Gigabyte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gigabyte (virus writer) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Guccifer",
+   "aliases": [
+    "Marcel Lazăr Lehel"
+   ],
+   "judge": "race",
+   "evidence": "Guccifer (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Gui Cavalcanti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gui Cavalcanti (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Hamza Bendelladj",
+   "aliases": [
+    "Bx1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hamza Bendelladj (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Hector Martin",
+   "aliases": [
+    "marcan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hector Martin (hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Higinio Ochoa",
+   "aliases": [
+    "w0rmer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Higinio Ochoa (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Ian Carroll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ian Carroll (software developer) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Ilmārs Poikāns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ilmārs Poikāns (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Jacob Riggs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jacob Riggs (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Jane Manchun Wong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jane Manchun Wong (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Jim Browning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jim Browning (YouTuber) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Jim Geovedi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jim Geovedi (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "John Jackson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Jackson (hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Junaid Hussain",
+   "aliases": [
+    "TriCk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Junaid Hussain (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Kane Gamble",
+   "aliases": [
+    "Cracka"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kane Gamble (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Keren Elazari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keren Elazari (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Kim Anh Vo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kim Anh Vo (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Kris Kaspersky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kris Kaspersky (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Kristina Svechinskaya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kristina Svechinskaya (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Len Sassaman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Len Sassaman (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Leonard Rose",
+   "aliases": [
+    "Terminus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leonard Rose (hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Maia arson crimew",
+   "aliases": [
+    "Maia Arson Crimew",
+    "crimew"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maia arson crimew (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Maksim Yakubets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maksim Yakubets (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Marc Rogers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marc Rogers (security researcher) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Meredith L. Patterson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Meredith L. Patterson (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Mohamed Elnouby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mohamed Elnouby (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Morgan Marquis-Boire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Morgan Marquis-Boire (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Nahshon Even-Chaim",
+   "aliases": [
+    "Phobia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nahshon Even-Chaim (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Ola Bini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ola Bini (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Owen Walker",
+   "aliases": [
+    "AKILL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Owen Walker (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Oxblood Ruffin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oxblood Ruffin (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Park Jin Hyok",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Park Jin Hyok (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Patrick K. Kroupa",
+   "aliases": [
+    "Lord Digital"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Patrick K. Kroupa (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Pepijn van der Stap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pepijn van der Stap (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Przemysław Frasunek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Przemysław Frasunek (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Rafay Baloch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rafay Baloch (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Rim Jong Hyok",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rim Jong Hyok (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Robert Willis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robert Willis (hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Roman Seleznev",
+   "aliases": [
+    "Track2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Roman Seleznev (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Sam Curry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sam Curry (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Sigurdur Thordarson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sigurdur Thordarson (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Sir Dystic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sir Dystic (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Stakkato",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stakkato (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "StankDawg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StankDawg (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "TinKode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TinKode (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Tõnu Samuel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tõnu Samuel (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Victor Gevers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Victor Gevers (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Vladimir Anikeyev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vladimir Anikeyev (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Vladislav Horohorin",
+   "aliases": [
+    "BadB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vladislav Horohorin (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Walter Delgatti Neto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Walter Delgatti Neto (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Wang Dong",
+   "aliases": [
+    "UglyGorilla"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wang Dong (hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Xiang Li",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xiang Li (hacker) (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Yevgeniy Nikulin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yevgeniy Nikulin (Wikipedia Category:Hackers (article titles))"
+  },
+  {
+   "name": "Zammis Clark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zammis Clark (Wikipedia Category:Hackers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Kevin Poulsen",
+  "Joybubbles",
+  "Gary McKinnon"
+ ],
+ "bitflip_candidates": [
+  "Tron",
+  "Hans Heinrich Hübner",
+  "Serge Humpich"
+ ]
+}

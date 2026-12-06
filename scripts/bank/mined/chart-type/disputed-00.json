@@ -1,0 +1,47 @@
+[
+ {
+  "name": "scatter plot",
+  "a": {
+   "name": "scatter plot",
+   "aliases": [
+    "cross-plot",
+    "scatterplot"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Scatterplot smoothing (Wikipedia Category:Statistical charts and diagrams (article titles))"
+  },
+  "b": {
+   "name": "cross-plot",
+   "aliases": [
+    "crossplot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cross-plot (Wikipedia Category:Charts (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cone plot",
+  "a": {
+   "name": "cone plot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cone (plotly/plotly.js/src/traces (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "polar scatter plot",
+  "a": {
+   "name": "polar scatter plot",
+   "aliases": [
+    "scatterpolar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "scatterpolar (plotly/plotly.js/src/traces (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,1118 @@
+{
+ "Tomcat": {
+  "score": 4.8,
+  "confidence": 0.73
+ },
+ "Ant": {
+  "score": 3.35,
+  "confidence": 0.28
+ },
+ "Cordova": {
+  "score": 1.85,
+  "confidence": 0.68
+ },
+ "CouchDB": {
+  "score": 3.05,
+  "confidence": 0.65
+ },
+ "Flink": {
+  "score": 2.79,
+  "confidence": 0.72
+ },
+ "HTTP Server": {
+  "score": 5.24,
+  "confidence": 0.53
+ },
+ "Hadoop": {
+  "score": 4.79,
+  "confidence": 0.68
+ },
+ "JMeter": {
+  "score": 2.75,
+  "confidence": 0.66
+ },
+ "Kafka": {
+  "score": 4.55,
+  "confidence": 0.68
+ },
+ "Maven": {
+  "score": 4.68,
+  "confidence": 0.72
+ },
+ "OpenOffice": {
+  "score": 2.2,
+  "confidence": 0.56
+ },
+ "Solr": {
+  "score": 3.11,
+  "confidence": 0.65
+ },
+ "Spark": {
+  "score": 4.42,
+  "confidence": 0.66
+ },
+ "Storm": {
+  "score": 2.68,
+  "confidence": 0.69
+ },
+ "Struts": {
+  "score": 2.32,
+  "confidence": 0.64
+ },
+ "Subversion": {
+  "score": 3.44,
+  "confidence": 0.55
+ },
+ "Thrift": {
+  "score": 2.31,
+  "confidence": 0.58
+ },
+ "NetBeans": {
+  "score": 2.62,
+  "confidence": 0.53
+ },
+ "Groovy": {
+  "score": 2.15,
+  "confidence": 0.7
+ },
+ "Log4j": {
+  "score": 4.72,
+  "confidence": 0.62
+ },
+ "Accumulo": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "ActiveMQ": {
+  "score": 2.22,
+  "confidence": 0.66
+ },
+ "Airflow": {
+  "score": 3.03,
+  "confidence": 0.7
+ },
+ "Arrow": {
+  "score": 2.51,
+  "confidence": 0.66
+ },
+ "Avro": {
+  "score": 2.42,
+  "confidence": 0.6
+ },
+ "Beam": {
+  "score": 2.26,
+  "confidence": 0.65
+ },
+ "CXF": {
+  "score": 1.46,
+  "confidence": 0.7
+ },
+ "Camel": {
+  "score": 2.19,
+  "confidence": 0.66
+ },
+ "Cassandra": {
+  "score": 3.54,
+  "confidence": 0.62
+ },
+ "CloudStack": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "Commons": {
+  "score": 3.84,
+  "confidence": 0.36
+ },
+ "Derby": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "Felix": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "Geronimo": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "HBase": {
+  "score": 2.95,
+  "confidence": 0.73
+ },
+ "Hive": {
+  "score": 3.07,
+  "confidence": 0.74
+ },
+ "Iceberg": {
+  "score": 1.83,
+  "confidence": 0.54
+ },
+ "Ivy": {
+  "score": 1.25,
+  "confidence": 0.73
+ },
+ "Jena": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "Lucene": {
+  "score": 3.19,
+  "confidence": 0.55
+ },
+ "Mahout": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "Mesos": {
+  "score": 2.43,
+  "confidence": 0.66
+ },
+ "NiFi": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "Nutch": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "Oozie": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "PDFBox": {
+  "score": 1.51,
+  "confidence": 0.7
+ },
+ "POI": {
+  "score": 2.06,
+  "confidence": 0.66
+ },
+ "Parquet": {
+  "score": 2.72,
+  "confidence": 0.7
+ },
+ "Pig": {
+  "score": 2.3,
+  "confidence": 0.58
+ },
+ "SpamAssassin": {
+  "score": 2.52,
+  "confidence": 0.62
+ },
+ "Tika": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "Traffic Server": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "Wicket": {
+  "score": 1.7,
+  "confidence": 0.62
+ },
+ "Xalan": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "Xerces": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "ZooKeeper": {
+  "score": 3.49,
+  "confidence": 0.62
+ },
+ "Sqoop": {
+  "score": 2.06,
+  "confidence": 0.66
+ },
+ "Ignite": {
+  "score": 1.61,
+  "confidence": 0.66
+ },
+ "MXNet": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "Superset": {
+  "score": 2.15,
+  "confidence": 0.69
+ },
+ "TomEE": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "Axis": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "Karaf": {
+  "score": 1.08,
+  "confidence": 0.78
+ },
+ "Zeppelin": {
+  "score": 2.07,
+  "confidence": 0.64
+ },
+ "Ambari": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "Flume": {
+  "score": 2.03,
+  "confidence": 0.48
+ },
+ "TVM": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "OpenWhisk": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "Jakarta": {
+  "score": 2.1,
+  "confidence": 0.39
+ },
+ "Apex": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "Aries": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "Brooklyn": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Calcite": {
+  "score": 1.15,
+  "confidence": 0.74
+ },
+ "CarbonData": {
+  "score": 1.05,
+  "confidence": 0.75
+ },
+ "Cayenne": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "Continuum": {
+  "score": 1.0,
+  "confidence": 0.77
+ },
+ "Directory": {
+  "score": 1.11,
+  "confidence": 0.73
+ },
+ "Drill": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "Druid": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "Flex": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "Giraph": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "Guacamole": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "Hama": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "Helix": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "Impala": {
+  "score": 1.91,
+  "confidence": 0.52
+ },
+ "Jackrabbit": {
+  "score": 1.06,
+  "confidence": 0.77
+ },
+ "James": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "Kudu": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "Kylin": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "MINA": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "MyFaces": {
+  "score": 1.08,
+  "confidence": 0.8
+ },
+ "ODE": {
+  "score": 0.69,
+  "confidence": 0.75
+ },
+ "OFBiz": {
+  "score": 1.08,
+  "confidence": 0.8
+ },
+ "ORC": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "OpenEJB": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "OpenJPA": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "OpenMeetings": {
+  "score": 0.82,
+  "confidence": 0.81
+ },
+ "OpenNLP": {
+  "score": 1.41,
+  "confidence": 0.74
+ },
+ "Phoenix": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "Pinot": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "Portable Runtime": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "Qpid": {
+  "score": 1.02,
+  "confidence": 0.78
+ },
+ "RocketMQ": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "Roller": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Samza": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "Sedona": {
+  "score": 1.05,
+  "confidence": 0.77
+ },
+ "Shiro": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "Sling": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Tapestry": {
+  "score": 1.33,
+  "confidence": 0.75
+ },
+ "Velocity": {
+  "score": 2.02,
+  "confidence": 0.64
+ },
+ "XMLBeans": {
+  "score": 0.92,
+  "confidence": 0.8
+ },
+ "UIMA": {
+  "score": 0.66,
+  "confidence": 0.75
+ },
+ "Batik": {
+  "score": 1.23,
+  "confidence": 0.8
+ },
+ "Mynewt": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "iBATIS": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "FreeMarker": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "Pulsar": {
+  "score": 2.6,
+  "confidence": 0.7
+ },
+ "NuttX": {
+  "score": 1.16,
+  "confidence": 0.68
+ },
+ "Doris": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "Hudi": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "Dubbo": {
+  "score": 1.78,
+  "confidence": 0.56
+ },
+ "SkyWalking": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "Geode": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "Libcloud": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Lucene.NET": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "Ozone": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "Ranger": {
+  "score": 1.52,
+  "confidence": 0.65
+ },
+ "Synapse": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "Syncope": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Turbine": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Zipkin": {
+  "score": 1.9,
+  "confidence": 0.65
+ },
+ "mod_perl": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "ShardingSphere": {
+  "score": 0.87,
+  "confidence": 0.59
+ },
+ "APISIX": {
+  "score": 1.75,
+  "confidence": 0.58
+ },
+ "Atlas": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "BookKeeper": {
+  "score": 1.9,
+  "confidence": 0.51
+ },
+ "Curator": {
+  "score": 1.7,
+  "confidence": 0.58
+ },
+ "DataFusion": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "ECharts": {
+  "score": 1.05,
+  "confidence": 0.45
+ },
+ "HttpComponents": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "jclouds": {
+  "score": 1.25,
+  "confidence": 0.73
+ },
+ "Knox": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "Pekko": {
+  "score": 0.99,
+  "confidence": 0.79
+ },
+ "ServiceMix": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "TinkerPop": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "Torque": {
+  "score": 0.88,
+  "confidence": 0.8
+ },
+ "Tiles": {
+  "score": 1.03,
+  "confidence": 0.8
+ },
+ "Log4net": {
+  "score": 1.92,
+  "confidence": 0.49
+ },
+ "Log4cxx": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "Airavata": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Beehive": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "Cocoon": {
+  "score": 1.07,
+  "confidence": 0.79
+ },
+ "Empire-db": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Harmony": {
+  "score": 0.93,
+  "confidence": 0.75
+ },
+ "Jelly": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "Marmotta": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "OJB": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Pivot": {
+  "score": 0.66,
+  "confidence": 0.78
+ },
+ "SINGA": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Stanbol": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "SystemDS": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Taverna": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "cTAKES": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "Allura": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Celix": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Fortress": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "OpenWebBeans": {
+  "score": 0.63,
+  "confidence": 0.73
+ },
+ "Shale": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "Click": {
+  "score": 0.79,
+  "confidence": 0.78
+ },
+ "IoTDB": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "Bean Scripting Framework": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Aurora": {
+  "score": 1.23,
+  "confidence": 0.71
+ },
+ "Causeway": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Gump": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "Whimsy": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Rat": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "Buildr": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "Chukwa": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "Crimson": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "ECS": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Etch": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Excalibur": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Forrest": {
+  "score": 0.85,
+  "confidence": 0.81
+ },
+ "Cactus": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Lenya": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Lucy": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Tuscany": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Whirr": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Wink": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Wookie": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Xang": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Xindice": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Axis2": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "mod_python": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "Wave": {
+  "score": 1.15,
+  "confidence": 0.73
+ },
+ "SeaTunnel": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "Archiva": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "AsterixDB": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "Bahir": {
+  "score": 1.45,
+  "confidence": 0.55
+ },
+ "Bigtop": {
+  "score": 0.95,
+  "confidence": 0.73
+ },
+ "Bloodhound": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "BRPC": {
+  "score": 0.94,
+  "confidence": 0.69
+ },
+ "BVal": {
+  "score": 1.46,
+  "confidence": 0.29
+ },
+ "Daffodil": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "DataFu": {
+  "score": 0.69,
+  "confidence": 0.71
+ },
+ "DataSketches": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "DeltaSpike": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "DolphinScheduler": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "EventMesh": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Fineract": {
+  "score": 0.83,
+  "confidence": 0.8
+ },
+ "Flagon": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Fluo": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "Gobblin": {
+  "score": 1.08,
+  "confidence": 0.71
+ },
+ "Gora": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "Griffin": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "HAWQ": {
+  "score": 1.05,
+  "confidence": 0.73
+ },
+ "Hop": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "InLong": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "Johnzon": {
+  "score": 2.6,
+  "confidence": 0.45
+ },
+ "JSPWiki": {
+  "score": 0.84,
+  "confidence": 0.8
+ },
+ "Juneau": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Kibble": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Kvrocks": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "MADlib": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "ManifoldCF": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Mnemonic": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "Olingo": {
+  "score": 0.67,
+  "confidence": 0.75
+ },
+ "PLC4X": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "Portals": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "Ratis": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Royale": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "Rya": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Santuario": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "SDAP": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Serf": {
+  "score": 0.88,
+  "confidence": 0.77
+ },
+ "ServiceComb": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "ShenYu": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "SIS": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Steve": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "StreamPipes": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "Submarine": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Traffic Control": {
+  "score": 1.28,
+  "confidence": 0.69
+ },
+ "Unomi": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "VCL": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Yetus": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "YuniKorn": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "Axiom": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Woden": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "JDO": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "Abdera": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "ACE": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Chemistry": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Crunch": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "Deltacloud": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "DeviceMap": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "DirectMemory": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Eagle": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "Falcon": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "HiveMind": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Lens": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "MetaModel": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "Metron": {
+  "score": 0.8,
+  "confidence": 0.71
+ },
+ "MRUnit": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "Oltu": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Onami": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "ORO": {
+  "score": 0.7,
+  "confidence": 0.75
+ },
+ "Polygene": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "REEF": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Regexp": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "River": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Sentry": {
+  "score": 1.14,
+  "confidence": 0.71
+ },
+ "Stratos": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "Tajo": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "Trafodion": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "Twill": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "VXQuery": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "WS Muse": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Rivet": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Websh": {
+  "score": 0.29,
+  "confidence": 0.87
+ }
+}

@@ -1,0 +1,801 @@
+{
+ "isp": [
+  {
+   "name": "Virgin Media",
+   "aliases": [
+    "Virgin Media Business"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TalkTalk",
+   "aliases": [
+    "TalkTalk Group",
+    "TalkTalk Business"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sky UK",
+   "aliases": [
+    "Sky Broadband"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Qwest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bharti Airtel",
+   "aliases": [
+    "Airtel India",
+    "Airtel Africa",
+    "Airtel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EE",
+   "aliases": [
+    "EE (telecommunications)",
+    "EE WiFi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Swisscom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cable One",
+   "aliases": [
+    "Sparklight"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mediacom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Midco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wide Open West",
+   "aliases": [
+    "WOW"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RCN Corporation",
+   "aliases": [
+    "RCN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Embarq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Speakeasy",
+   "aliases": [
+    "Speakeasy (ISP)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Clearwire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StarBand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boost Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "US Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mint Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ultra Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ting Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FreedomPop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WorldCom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Verio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UUNET",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Netcom",
+   "aliases": [
+    "Netcom (United States)",
+    "Netcom On-Line"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "@Home Network",
+   "aliases": [
+    "Excite@Home"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaOne",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Adelphia Communications Corporation",
+   "aliases": [
+    "Adelphia",
+    "Adelphia Communications"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Covad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NorthPoint Communications",
+   "aliases": [
+    "NorthPoint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rhythms NetConnections",
+   "aliases": [
+    "Rhythms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delphi",
+   "aliases": [
+    "Delphi (online service)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PeoplePC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OmniSky",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panix",
+   "aliases": [
+    "Panix (ISP)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The World",
+   "aliases": [
+    "The World (Internet service provider)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XMission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telerama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Texas.net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CERFnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClarkNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erol's",
+   "aliases": [
+    "Erols Internet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freei",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpryNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SNET America",
+   "aliases": [
+    "SNET Information Services"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etheric Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Towerstream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starry Internet",
+   "aliases": [
+    "Starry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stealth Communications",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tachus Fiber Internet",
+   "aliases": [
+    "Tachus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EPB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TDS Telecom",
+   "aliases": [
+    "TDS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hargray",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grande Communications",
+   "aliases": [
+    "Grande"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wave Broadband",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comporium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BendBroadband",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Altafiber",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brightspeed",
+   "aliases": [
+    "Brightspeed of Missouri"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Consolidated Communications",
+   "aliases": [
+    "Fidium Fiber",
+    "Fidium"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FairPoint Communications",
+   "aliases": [
+    "FairPoint"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hawaiian Telcom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gogo Inflight Internet",
+   "aliases": [
+    "Gogo Business Aviation",
+    "Gogo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Claro",
+   "aliases": [
+    "Claro (telecommunications company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eastlink",
+   "aliases": [
+    "Eastlink (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Leo",
+   "aliases": [
+    "Project Kuiper"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Qiniq",
+   "aliases": [
+    "Qiniq (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bigblu Broadband",
+   "aliases": [
+    "Bigblu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kacific Broadband Satellites",
+   "aliases": [
+    "Kacific"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boingo Wireless",
+   "aliases": [
+    "Boingo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wayport",
+   "aliases": [
+    "Wayport, Inc."
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MetroFi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Cloud",
+   "aliases": [
+    "The Cloud (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yota",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Andrews & Arnold",
+   "aliases": [
+    "A&A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Be Un Limited",
+   "aliases": [
+    "Be Internet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easynet",
+   "aliases": [
+    "Easynet Connect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eclipse Internet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entanet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hyperoptic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KCOM Group",
+   "aliases": [
+    "KCOM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LineOne",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NTL",
+   "aliases": [
+    "NTL Incorporated"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pipex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Planet Online",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Poptel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telewest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UK Online",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virgin.net",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vorboss",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WightFibre",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zetnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netvigator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chello",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World Online",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ireland On-Line",
+   "aliases": [
+    "IOL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BowieNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ya.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Invitel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telecom Egypt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sahara Net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Solutions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vianet Communications",
+   "aliases": [
+    "Vianet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorldLink Communications",
+   "aliases": [
+    "WorldLink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VTR",
+   "aliases": [
+    "VTR (telecom company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ooredoo",
+   "aliases": [
+    "Ooredoo Maldives"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Smart Axiata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cellcard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BSNL",
+   "aliases": [
+    "BSNL Broadband",
+    "BSNL Mobile",
+    "Bharat Sanchar Nigam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MTNL",
+   "aliases": [
+    "Mahanagar Telephone Nigam Limited"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vodafone Idea",
+   "aliases": [
+    "Vodafone India",
+    "Idea Cellular"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aircel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hathway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atria Convergence Technologies",
+   "aliases": [
+    "ACT Fibernet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DishnetDSL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Excitel Broadband",
+   "aliases": [
+    "Excitel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Siti Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tikona Infinet Limited",
+   "aliases": [
+    "Tikona",
+    "Tikona Infinet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reliance Communications",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virgin Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Smile",
+   "aliases": [
+    "Smile Communications"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Warid",
+   "aliases": [
+    "Warid Telecom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Contact Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rocket Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kiwi Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mighty Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BBcom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YooMee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Friendi Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Renna Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rwandatel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comium",
+   "aliases": [
+    "Comium Group"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GreenN",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

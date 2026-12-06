@@ -1,0 +1,42 @@
+{
+ "error": "npm run bank:index failed:\n\n RUN  v5.1.2 /Users/axvon/nullion\n\n \u276f src/data/bank-index.test.ts (1 test | 1 failed) 43ms\n   \u276f bank index (1)\n     \u00d7 bank/index.md is up to date (run `npm run bank:index` after editing a category) 42ms\n\n Test Files  1 failed (1)\n      Tests  1 failed (1)\n   Start at  18:43:07\n   Duration  421ms (transform 69%, import 18%, tests 13%)\n\n(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - import \"./src/data/writing-format\" without a file extension (vite.config.ts:5:34). Add the file extension\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 1 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  src/data/bank-index.test.ts > bank index > bank/index.m",
+ "plan": {
+  "wiki": [
+   "Category:Pre\u2013World Wide Web online services",
+   "Category:Videotex",
+   "Category:Teletext",
+   "Category:Academic computer network organizations",
+   "Category:Wide area networks",
+   "Category:History of the Internet",
+   "Category:National research and education networks",
+   "Category:Bulletin board system software",
+   "Category:X.25"
+  ],
+  "covers": {
+   "consumer online services": [
+    "Category:Pre\u2013World Wide Web online services"
+   ],
+   "videotex and teletext systems": [
+    "Category:Videotex",
+    "Category:Teletext",
+    "Category:Pre\u2013World Wide Web online services"
+   ],
+   "research and academic wide-area networks": [
+    "Category:Academic computer network organizations",
+    "Category:Wide area networks",
+    "Category:History of the Internet",
+    "Category:National research and education networks"
+   ],
+   "amateur and hobbyist store-and-forward networks": [
+    "Category:Bulletin board system software",
+    "Category:Pre\u2013World Wide Web online services",
+    "Category:History of the Internet"
+   ],
+   "public packet-switched and commercial data networks": [
+    "Category:X.25",
+    "Category:Wide area networks",
+    "Category:Pre\u2013World Wide Web online services"
+   ]
+  }
+ }
+}

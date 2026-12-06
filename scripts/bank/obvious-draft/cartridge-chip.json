@@ -1,0 +1,97 @@
+[
+ {
+  "name": "MMC3",
+  "aliases": [
+   "Nintendo MMC3",
+   "TxROM",
+   "TLROM",
+   "TSROM"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MMC1",
+  "aliases": [
+   "Nintendo MMC1",
+   "SxROM",
+   "SNROM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UxROM",
+  "aliases": [
+   "UNROM",
+   "UOROM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CNROM",
+  "aliases": [
+   "CNROM board"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MBC1",
+  "aliases": [
+   "Memory Bank Controller 1",
+   "MBC-1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MBC3",
+  "aliases": [
+   "Memory Bank Controller 3",
+   "MBC-3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VRC6",
+  "aliases": [
+   "Konami VRC6",
+   "VRC-6"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Super FX",
+  "aliases": [
+   "SuperFX",
+   "Super FX 2",
+   "GSU",
+   "GSU-1",
+   "GSU-2"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SA-1",
+  "aliases": [
+   "SA1",
+   "Super Accelerator 1"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DSP-1",
+  "aliases": [
+   "DSP1",
+   "NEC DSP-1",
+   "uPD77C25"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cx4",
+  "aliases": [
+   "CX4",
+   "Capcom CX4",
+   "Cx4 chip"
+  ],
+  "tier": "npe"
+ }
+]

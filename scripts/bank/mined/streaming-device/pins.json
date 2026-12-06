@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Nexus Q",
+  "why": "cautionary: Google unveiled the $299 spherical Nexus Q at I/O 2012, then shelved it before retail launch and gave it free to I/O attendees and preorder customers."
+ },
+ "womm": [],
+ "womm_none": "No candidate is typed on purpose as a show-off move with a nameable in-joke reputation. Roku, Apple TV, Chromecast and Fire TV are sincere answers, and the rest are either obscure or merely remembered.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Nexus Player",
+    "why": "first: The Asus-built Nexus Player, released in November 2014, was the first device to ship with Android TV."
+   },
+   {
+    "name": "Boxee Box",
+    "why": "oddity: D-Link's Boxee Box was shaped like a cube that looks half-sunk into the surface it sits on, and Boxee was bought by Samsung in 2013."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A Google-branded streaming media player that connected by HDMI to a TV and to speakers, and streamed YouTube and Google Play content under control from an Android phone; strongest case against: it had no remote or own UI and doubled as a speaker amplifier, but it was still sold as a dedicated TV media appliance",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Google unveiled the spherical, US-made Nexus Q at I/O 2012 for $299, then indefinitely delayed it before retail launch after critics questioned its high price and limited features, giving units free to I/O attendees and preorder customers instead.",
+   "why": "It never reached retail, so almost no players think of it, but Android fans remember the glowing orb as a famous Google hardware flop."
+  },
+  "contenders": [
+   {
+    "name": "Nexus Q",
+    "member": true,
+    "member_why": "Google streaming media player with HDMI output to a TV",
+    "kind": "cautionary",
+    "famous_for": "Google unveiled the $299 spherical Nexus Q at I/O 2012, then shelved it before retail launch and gave it free to I/O attendees and preorder customers.",
+    "why": "It was never sold at retail, so players rarely type it, yet it is a well-known Google hardware misfire."
+   },
+   {
+    "name": "Nexus Player",
+    "member": true,
+    "member_why": "Google/Asus streaming set-top box running Android TV",
+    "kind": "first",
+    "famous_for": "The Asus-built Nexus Player, released in November 2014, was the first device to ship with Android TV.",
+    "why": "It was short-lived and overshadowed by Chromecast, so players rarely name it."
+   },
+   {
+    "name": "Boxee Box",
+    "member": true,
+    "member_why": "D-Link-built retail streaming set-top box running Boxee software",
+    "kind": "oddity",
+    "famous_for": "D-Link's Boxee Box was shaped like a cube that looks half-sunk into the surface it sits on, and Boxee was bought by Samsung in 2013.",
+    "why": "It was a niche, pre-smart-TV box that few players remember."
+   }
+  ],
+  "recommended": "Nexus Q",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

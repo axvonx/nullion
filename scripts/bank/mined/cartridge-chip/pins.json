@@ -1,0 +1,72 @@
+{
+ "bitflip": {
+  "name": "ST018",
+  "why": "oddity: A 32-bit ARM processor inside a SNES cartridge, used only in Hayazashi Nidan Morita Shogi 2 to compute shogi moves."
+ },
+ "womm": [
+  {
+   "name": "MMC5",
+   "kind": "insider",
+   "why": "NES fans bring it up as the legendary 'most powerful NES mapper' (extra sound channels, ExRAM, split screen, used in Castlevania III), a deep cut over the obvious MMC3.",
+   "sceptic": "Strongest case against: it is a mid-depth NES fact that an ordinary HN reader would more likely answer with MMC3 or Super FX, so MMC5 might signal nothing; but it holds, because MMC5 has a nameable reputation as the 'most powerful NES mapper' (ExRAM, extra sound channels, split-screen, scanline counter, Castlevania III Japan's Akumajou Densetsu) that NES homebrew and emulation folks cite to signal depth, making it the insider deep cut."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "MMC2",
+    "why": "oddity: MMC2 was used only in Punch-Out!! (including Mike Tyson's Punch-Out!!), where tile-triggered CHR latches switch graphics mid-frame to draw the oversized boxers."
+   },
+   {
+    "name": "VRC7",
+    "why": "oddity: VRC7 contains a cut-down Yamaha OPLL FM synthesizer, and Lagrange Point is the only game that uses its FM audio."
+   }
+  ],
+  "womm": [
+   {
+    "name": "SPC7110",
+    "kind": "insider",
+    "why": "Epson's decompression and data-ROM chip, known to emulation folk for its long wait for a full dump and emulation, but only specialists would type it to show off."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An in-cartridge SNES coprocessor from Seta, in the same family as the in-scope ST010; scope lists SNES coprocessors as members.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The ST018 is a 32-bit ARM-based CPU (ARMv3, about 21 MHz) placed inside a SNES cartridge, and its only game is the shogi title Hayazashi Nidan Morita Shogi 2 (1995).",
+   "why": "Strongest case against: it is a one-game chip, so the appeal could be pure obscurity, and it is arguably a minor sibling of ST010. But the ARM-in-a-SNES-cart fact is a real story, far beyond the console's own 65816. Almost no player types it; Super FX, SA-1 and DSP-1 are the obvious SNES answers."
+  },
+  "contenders": [
+   {
+    "name": "ST018",
+    "member": true,
+    "member_why": "SNES in-cartridge coprocessor (Seta ST series).",
+    "kind": "oddity",
+    "famous_for": "A 32-bit ARM processor inside a SNES cartridge, used only in Hayazashi Nidan Morita Shogi 2 to compute shogi moves.",
+    "why": "Single Japan-only shogi game; players reach for Super FX or SA-1 instead."
+   },
+   {
+    "name": "MMC2",
+    "member": true,
+    "member_why": "Nintendo NES bank-switching mapper ASIC.",
+    "kind": "oddity",
+    "famous_for": "MMC2 was used only in Punch-Out!! (including Mike Tyson's Punch-Out!!), where tile-triggered CHR latches switch graphics mid-frame to draw the oversized boxers.",
+    "why": "Players name MMC1, MMC3 or MMC5; MMC2's single-game use keeps it rarely typed despite the famous game."
+   },
+   {
+    "name": "VRC7",
+    "member": true,
+    "member_why": "Konami Famicom mapper that also carries sound; scope counts it as a mapper.",
+    "kind": "oddity",
+    "famous_for": "VRC7 contains a cut-down Yamaha OPLL FM synthesizer, and Lagrange Point is the only game that uses its FM audio.",
+    "why": "Known mainly to Famicom chiptune fans; ordinary players rarely type Konami VRC numbers."
+   }
+  ],
+  "recommended": "ST018",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

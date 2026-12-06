@@ -1,0 +1,251 @@
+{
+ "job-scheduler": [
+  {
+   "name": "cron",
+   "aliases": [
+    "Cron"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cron (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "Slurm",
+   "aliases": [
+    "Slurm Workload Manager"
+   ],
+   "judge": "off-by-one",
+   "evidence": "golang-github-vpenso-prometheus_slurm_exporter (Repology opensuse_leap_15_6 category System/Management (package names))"
+  },
+  {
+   "name": "Windows Task Scheduler",
+   "aliases": [
+    "Task Scheduler"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  task scheduler (src/win32 (head nouns: scheduler, Scheduler))"
+  },
+  {
+   "name": "at",
+   "aliases": [
+    "At (command)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "At (command) (Wikipedia Category:Unix process- and task-management-related software (article titles))"
+  },
+  {
+   "name": "anacron",
+   "aliases": [
+    "Anacron"
+   ],
+   "judge": "npe",
+   "evidence": "Anacron (Wikipedia Category:Unix process- and task-management-related software (article titles))"
+  },
+  {
+   "name": "systemd timers",
+   "aliases": [
+    "systemd",
+    "Systemd"
+   ],
+   "judge": "npe",
+   "evidence": "Systemd (Wikipedia Category:Unix process- and task-management-related software (article titles))"
+  },
+  {
+   "name": "HTCondor",
+   "aliases": [
+    "Condor"
+   ],
+   "judge": "npe",
+   "evidence": "HTCondor (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "LSF",
+   "aliases": [
+    "IBM Spectrum LSF",
+    "Platform LSF"
+   ],
+   "judge": "npe",
+   "evidence": "IBM Spectrum LSF (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "PBS",
+   "aliases": [
+    "Portable Batch System",
+    "Qsub"
+   ],
+   "judge": "npe",
+   "evidence": "Portable Batch System (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "Kubernetes CronJob",
+   "aliases": [
+    "Kubernetes"
+   ],
+   "judge": "leak",
+   "evidence": "kubernetes (Repology opensuse_leap_15_6 category System/Management (package names))"
+  },
+  {
+   "name": "Quartz",
+   "aliases": [
+    "Quartz (scheduler)",
+    "Quartz Scheduler"
+   ],
+   "judge": "leak",
+   "evidence": "Quartz (scheduler) (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "Grid Engine",
+   "aliases": [
+    "Oracle Grid Engine",
+    "Univa Grid Engine",
+    "Univa",
+    "Sun Grid Engine"
+   ],
+   "judge": "leak",
+   "evidence": "Oracle Grid Engine (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "launchd",
+   "aliases": [
+    "Launchd"
+   ],
+   "judge": "leak",
+   "evidence": "Launchd (Wikipedia Category:Unix process- and task-management-related software (article titles))"
+  },
+  {
+   "name": "fcron",
+   "aliases": [
+    "Fcron"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fcron (Wikipedia Category:Unix process- and task-management-related software (article titles))"
+  },
+  {
+   "name": "Maui",
+   "aliases": [
+    "Maui Cluster Scheduler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maui Cluster Scheduler (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "TORQUE",
+   "aliases": [
+    "Torque"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TORQUE (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "JCL",
+   "aliases": [
+    "Job Control Language"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Job Control Language (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "OpenLava",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenLava (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "Xgrid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xgrid (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "VisualCron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VisualCron (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "JES",
+   "aliases": [
+    "MVS Job Entry Subsystems",
+    "JES2",
+    "JES3"
+   ],
+   "judge": "race",
+   "evidence": "MVS Job Entry Subsystems (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "Windows HPC Server",
+   "aliases": [
+    "Windows HPC Server 2008"
+   ],
+   "judge": "race",
+   "evidence": "Windows HPC Server 2008 (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "Altair Accelerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Altair Accelerator (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "Grid MP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grid MP (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "ProActive",
+   "aliases": [
+    "ProActive Scheduler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ProActive (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "Automate Schedule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Automate Schedule (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "SynfiniWay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SynfiniWay (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "GridWay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GridWay (Wikipedia Category:Grid computing (article titles))"
+  },
+  {
+   "name": "Supervisor Monitoring Scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Supervisor Monitoring Scheduler (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "PTC Scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PTC Scheduler (Wikipedia Category:Job scheduling (article titles))"
+  },
+  {
+   "name": "IBM Spectrum Symphony",
+   "aliases": [
+    "Symphony (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Symphony (software) (Wikipedia Category:Grid computing (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Quartz",
+  "TORQUE",
+  "anacron"
+ ],
+ "bitflip_candidates": [
+  "Xgrid",
+  "Supervisor Monitoring Scheduler",
+  "JES"
+ ]
+}

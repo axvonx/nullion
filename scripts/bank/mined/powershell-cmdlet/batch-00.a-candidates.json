@@ -1,0 +1,2044 @@
+{
+ "powershell-cmdlet": [
+  {
+   "name": "Get-ChildItem",
+   "aliases": [
+    "gci"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Get-ChildItem (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-Process",
+   "aliases": [
+    "gps"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Get-Process (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Write-Host",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Write-Host (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Where-Object",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Where-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-Help",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Get-Help (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Select-Object",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Select-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Invoke-WebRequest",
+   "aliases": [
+    "iwr"
+   ],
+   "judge": "npe",
+   "evidence": "Invoke-WebRequest (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Content",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Get-Content (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Set-Location",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Set-Location (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "ForEach-Object",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ForEach-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-Command",
+   "aliases": [
+    "gcm"
+   ],
+   "judge": "npe",
+   "evidence": "Get-Command (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Remove-Item",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Remove-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Copy-Item",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Copy-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "New-Item",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "New-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-Service",
+   "aliases": [
+    "gsv"
+   ],
+   "judge": "npe",
+   "evidence": "Get-Service (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Start-Process",
+   "aliases": [
+    "saps"
+   ],
+   "judge": "npe",
+   "evidence": "Start-Process (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Stop-Process",
+   "aliases": [
+    "spps"
+   ],
+   "judge": "npe",
+   "evidence": "Stop-Process (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Test-Path",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Test-Path (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-Item",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Get-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Sort-Object",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sort-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Write-Output",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Write-Output (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Set-ExecutionPolicy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Set-ExecutionPolicy (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Import-Module",
+   "aliases": [
+    "ipmo"
+   ],
+   "judge": "npe",
+   "evidence": "Import-Module (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Invoke-Command",
+   "aliases": [
+    "icm"
+   ],
+   "judge": "npe",
+   "evidence": "Invoke-Command (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-Date",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Get-Date (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Read-Host",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Read-Host (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Start-Sleep",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Start-Sleep (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Out-File",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Out-File (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Format-Table",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Format-Table (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Test-Connection",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Test-Connection (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Move-Item",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Move-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Rename-Item",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rename-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-Member",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Get-Member (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Invoke-RestMethod",
+   "aliases": [
+    "irm"
+   ],
+   "judge": "npe",
+   "evidence": "Invoke-RestMethod (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Invoke-Expression",
+   "aliases": [
+    "iex"
+   ],
+   "judge": "npe",
+   "evidence": "Invoke-Expression (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Select-String",
+   "aliases": [
+    "sls"
+   ],
+   "judge": "npe",
+   "evidence": "Select-String (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Set-Content",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Set-Content (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Add-Content",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Add-Content (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "ConvertTo-Json",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ConvertTo-Json (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertFrom-Json",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ConvertFrom-Json (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Export-Csv",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Export-Csv (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Import-Csv",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Import-Csv (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Enter-PSSession",
+   "aliases": [
+    "etsn"
+   ],
+   "judge": "leak",
+   "evidence": "Enter-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Measure-Object",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Measure-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Group-Object",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Group-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-EventLog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-WmiObject",
+   "aliases": [
+    "gwmi"
+   ],
+   "judge": "leak",
+   "evidence": "Get-WmiObject (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Restart-Computer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Restart-Computer (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Stop-Computer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stop-Computer (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Start-Service",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Start-Service (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Stop-Service",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Stop-Service (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Restart-Service",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Restart-Service (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Set-Service",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Set-Service (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "New-Service",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New-Service (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-Location",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Location (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Push-Location",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Push-Location (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Pop-Location",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pop-Location (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-ItemProperty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-ItemProperty (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Set-ItemProperty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Set-ItemProperty (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "New-ItemProperty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New-ItemProperty (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Remove-ItemProperty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Remove-ItemProperty (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Clear-Content",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clear-Content (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Join-Path",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Join-Path (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Split-Path",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Split-Path (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Resolve-Path",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Resolve-Path (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "New-PSDrive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New-PSDrive (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-PSDrive",
+   "aliases": [
+    "gdr"
+   ],
+   "judge": "leak",
+   "evidence": "Get-PSDrive (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-Clipboard",
+   "aliases": [
+    "gcb"
+   ],
+   "judge": "leak",
+   "evidence": "Get-Clipboard (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Set-Clipboard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Set-Clipboard (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-HotFix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-HotFix (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-ComputerInfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-ComputerInfo (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-TimeZone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-TimeZone (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Rename-Computer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rename-Computer (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Add-Computer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Add-Computer (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Invoke-Item",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Invoke-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Wait-Process",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wait-Process (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Add-Member",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Add-Member (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Add-Type",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Add-Type (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Compare-Object",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Compare-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertTo-Csv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConvertTo-Csv (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertFrom-Csv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConvertFrom-Csv (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertTo-Html",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConvertTo-Html (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertTo-Xml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConvertTo-Xml (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Export-Clixml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Export-Clixml (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Import-Clixml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Import-Clixml (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Format-List",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Format-List (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Format-Wide",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Format-Wide (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Alias",
+   "aliases": [
+    "gal"
+   ],
+   "judge": "leak",
+   "evidence": "Get-Alias (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "New-Alias",
+   "aliases": [
+    "nal"
+   ],
+   "judge": "leak",
+   "evidence": "New-Alias (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Set-Alias",
+   "aliases": [
+    "sal"
+   ],
+   "judge": "leak",
+   "evidence": "Set-Alias (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-FileHash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-FileHash (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Host",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Host (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Random",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Random (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Unique",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Unique (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Variable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Variable (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Set-Variable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Set-Variable (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "New-Variable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New-Variable (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Remove-Variable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Remove-Variable (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Clear-Variable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clear-Variable (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Measure-Command",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Measure-Command (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "New-Guid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New-Guid (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "New-Object",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "New-TimeSpan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New-TimeSpan (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Out-GridView",
+   "aliases": [
+    "ogv"
+   ],
+   "judge": "leak",
+   "evidence": "Out-GridView (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Out-String",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Out-String (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Out-Null",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Out-Null (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Out-Host",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Out-Host (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Out-Default",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Out-Default (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Send-MailMessage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Send-MailMessage (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Tee-Object",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tee-Object (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Unblock-File",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Unblock-File (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Write-Debug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Write-Debug (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Write-Error",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Write-Error (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Write-Information",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Write-Information (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Write-Progress",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Write-Progress (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Write-Verbose",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Write-Verbose (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Write-Warning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Write-Warning (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Set-Date",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Set-Date (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Job",
+   "aliases": [
+    "gjb"
+   ],
+   "judge": "leak",
+   "evidence": "Get-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Start-Job",
+   "aliases": [
+    "sajb"
+   ],
+   "judge": "leak",
+   "evidence": "Start-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Receive-Job",
+   "aliases": [
+    "rcjb"
+   ],
+   "judge": "leak",
+   "evidence": "Receive-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Remove-Job",
+   "aliases": [
+    "rjb"
+   ],
+   "judge": "leak",
+   "evidence": "Remove-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Stop-Job",
+   "aliases": [
+    "spjb"
+   ],
+   "judge": "leak",
+   "evidence": "Stop-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Wait-Job",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wait-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-Module",
+   "aliases": [
+    "gmo"
+   ],
+   "judge": "leak",
+   "evidence": "Get-Module (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Remove-Module",
+   "aliases": [
+    "rmo"
+   ],
+   "judge": "leak",
+   "evidence": "Remove-Module (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "New-PSSession",
+   "aliases": [
+    "nsn"
+   ],
+   "judge": "leak",
+   "evidence": "New-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-PSSession",
+   "aliases": [
+    "gsn"
+   ],
+   "judge": "leak",
+   "evidence": "Get-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Remove-PSSession",
+   "aliases": [
+    "rsn"
+   ],
+   "judge": "leak",
+   "evidence": "Remove-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Exit-PSSession",
+   "aliases": [
+    "exsn"
+   ],
+   "judge": "leak",
+   "evidence": "Exit-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Enable-PSRemoting",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Enable-PSRemoting (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Disable-PSRemoting",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Disable-PSRemoting (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-History",
+   "aliases": [
+    "ghy"
+   ],
+   "judge": "leak",
+   "evidence": "Get-History (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Invoke-History",
+   "aliases": [
+    "ihy"
+   ],
+   "judge": "leak",
+   "evidence": "Invoke-History (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Clear-History",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clear-History (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Update-Help",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Update-Help (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Save-Help",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Save-Help (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-Verb",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Verb (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Set-StrictMode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Set-StrictMode (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-ExecutionPolicy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-ExecutionPolicy (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Get-Credential",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Credential (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "ConvertTo-SecureString",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConvertTo-SecureString (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "ConvertFrom-SecureString",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConvertFrom-SecureString (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Get-Acl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Acl (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Set-Acl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Set-Acl (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Get-LocalUser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-LocalUser (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "New-LocalUser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "New-LocalUser (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Get-LocalGroup",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-LocalGroup (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Add-LocalGroupMember",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Add-LocalGroupMember (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Test-Json",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Test-Json (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Uptime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Uptime (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Clear-RecycleBin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clear-RecycleBin (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-Error",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Get-Error (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Join-String",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Join-String (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Test-WSMan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Test-WSMan (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Clear-Item",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clear-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Clear-ItemProperty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clear-ItemProperty (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Copy-ItemProperty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Copy-ItemProperty (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Move-ItemProperty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Move-ItemProperty (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Rename-ItemProperty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rename-ItemProperty (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-ItemPropertyValue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-ItemPropertyValue (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Set-Item",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-Item (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Convert-Path",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Convert-Path (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-PSProvider",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-PSProvider (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Remove-PSDrive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-PSDrive (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Remove-Service",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-Service (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Suspend-Service",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Suspend-Service (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Resume-Service",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Resume-Service (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Set-TimeZone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-TimeZone (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Debug-Process",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Debug-Process (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Add-History",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Add-History (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Clear-EventLog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clear-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "New-EventLog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Remove-EventLog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Write-EventLog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Write-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Limit-EventLog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Limit-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Show-EventLog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Show-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Checkpoint-Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Checkpoint-Computer (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Restore-Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Restore-Computer (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Enable-ComputerRestore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enable-ComputerRestore (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Disable-ComputerRestore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disable-ComputerRestore (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-ComputerRestorePoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-ComputerRestorePoint (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Remove-Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-Computer (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Test-ComputerSecureChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Test-ComputerSecureChannel (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Invoke-WmiMethod",
+   "aliases": [
+    "iwmi"
+   ],
+   "judge": "race",
+   "evidence": "Invoke-WmiMethod (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Remove-WmiObject",
+   "aliases": [
+    "rwmi"
+   ],
+   "judge": "race",
+   "evidence": "Remove-WmiObject (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Set-WmiInstance",
+   "aliases": [
+    "swmi"
+   ],
+   "judge": "race",
+   "evidence": "Set-WmiInstance (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Register-WmiEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Register-WmiEvent (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Add-PSSnapin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Add-PSSnapin (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-PSSnapin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-PSSnapin (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Remove-PSSnapin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-PSSnapin (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Connect-PSSession",
+   "aliases": [
+    "cnsn"
+   ],
+   "judge": "race",
+   "evidence": "Connect-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Disconnect-PSSession",
+   "aliases": [
+    "dnsn"
+   ],
+   "judge": "race",
+   "evidence": "Disconnect-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Receive-PSSession",
+   "aliases": [
+    "rcsn"
+   ],
+   "judge": "race",
+   "evidence": "Receive-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Import-PSSession",
+   "aliases": [
+    "ipsn"
+   ],
+   "judge": "race",
+   "evidence": "Import-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Export-PSSession",
+   "aliases": [
+    "epsn"
+   ],
+   "judge": "race",
+   "evidence": "Export-PSSession (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Debug-Job",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Debug-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Suspend-Job",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Suspend-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Resume-Job",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Resume-Job (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Enter-PSHostProcess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enter-PSHostProcess (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Exit-PSHostProcess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Exit-PSHostProcess (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Export-ModuleMember",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Export-ModuleMember (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "New-Module",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-Module (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "New-ModuleManifest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-ModuleManifest (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Test-ModuleManifest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Test-ModuleManifest (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Register-ArgumentCompleter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Register-ArgumentCompleter (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Set-PSDebug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-PSDebug (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "New-PSSessionOption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-PSSessionOption (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Register-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Register-PSSessionConfiguration (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Unregister-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Unregister-PSSessionConfiguration (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-PSSessionConfiguration (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Set-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-PSSessionConfiguration (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Enable-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enable-PSSessionConfiguration (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Disable-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disable-PSSessionConfiguration (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Clear-Variable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clear-Variable (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertFrom-StringData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ConvertFrom-StringData (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertFrom-SddlString",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ConvertFrom-SddlString (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertFrom-String",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ConvertFrom-String (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "ConvertFrom-Markdown",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ConvertFrom-Markdown (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Convert-String",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Convert-String (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Export-Alias",
+   "aliases": [
+    "epal"
+   ],
+   "judge": "race",
+   "evidence": "Export-Alias (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Import-Alias",
+   "aliases": [
+    "ipal"
+   ],
+   "judge": "race",
+   "evidence": "Import-Alias (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Remove-Alias",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-Alias (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Export-FormatData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Export-FormatData (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-FormatData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-FormatData (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Update-FormatData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Update-FormatData (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Format-Custom",
+   "aliases": [
+    "fc"
+   ],
+   "judge": "race",
+   "evidence": "Format-Custom (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Format-Hex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Format-Hex (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Culture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-Culture (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-UICulture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-UICulture (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Event",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "New-Event",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Remove-Event",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-EventLog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Wait-Event",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wait-Event (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-EventSubscriber",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-EventSubscriber (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Register-EngineEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Register-EngineEvent (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Register-ObjectEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Register-ObjectEvent (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Unregister-Event",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Unregister-Event (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-PSBreakpoint",
+   "aliases": [
+    "gbp"
+   ],
+   "judge": "race",
+   "evidence": "Get-PSBreakpoint (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Set-PSBreakpoint",
+   "aliases": [
+    "sbp"
+   ],
+   "judge": "race",
+   "evidence": "Set-PSBreakpoint (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Remove-PSBreakpoint",
+   "aliases": [
+    "rbp"
+   ],
+   "judge": "race",
+   "evidence": "Remove-PSBreakpoint (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Enable-PSBreakpoint",
+   "aliases": [
+    "ebp"
+   ],
+   "judge": "race",
+   "evidence": "Enable-PSBreakpoint (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Disable-PSBreakpoint",
+   "aliases": [
+    "dbp"
+   ],
+   "judge": "race",
+   "evidence": "Disable-PSBreakpoint (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-PSCallStack",
+   "aliases": [
+    "gcs"
+   ],
+   "judge": "race",
+   "evidence": "Get-PSCallStack (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-Runspace",
+   "aliases": [
+    "gru"
+   ],
+   "judge": "race",
+   "evidence": "Get-Runspace (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Debug-Runspace",
+   "aliases": [
+    "dbrs"
+   ],
+   "judge": "race",
+   "evidence": "Debug-Runspace (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Wait-Debugger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wait-Debugger (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Import-LocalizedData",
+   "aliases": [
+    "ilmo"
+   ],
+   "judge": "race",
+   "evidence": "Import-LocalizedData (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Import-PowerShellDataFile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Import-PowerShellDataFile (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "New-TemporaryFile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-TemporaryFile (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Out-Printer",
+   "aliases": [
+    "lp"
+   ],
+   "judge": "race",
+   "evidence": "Out-Printer (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Select-Xml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Select-Xml (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Show-Command",
+   "aliases": [
+    "shcm"
+   ],
+   "judge": "race",
+   "evidence": "Show-Command (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Trace-Command",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trace-Command (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-TraceSource",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-TraceSource (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Set-TraceSource",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-TraceSource (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-TypeData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-TypeData (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Update-TypeData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Update-TypeData (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Remove-TypeData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-TypeData (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-AuthenticodeSignature",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-AuthenticodeSignature (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Set-AuthenticodeSignature",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-AuthenticodeSignature (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Get-PfxCertificate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-PfxCertificate (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Get-CmsMessage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-CmsMessage (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Protect-CmsMessage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Protect-CmsMessage (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Unprotect-CmsMessage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Unprotect-CmsMessage (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "New-FileCatalog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-FileCatalog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Test-FileCatalog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Test-FileCatalog (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security (file names))"
+  },
+  {
+   "name": "Enable-LocalUser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enable-LocalUser (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Disable-LocalUser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disable-LocalUser (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Remove-LocalUser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-LocalUser (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Rename-LocalUser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rename-LocalUser (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Set-LocalUser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-LocalUser (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "New-LocalGroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-LocalGroup (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Remove-LocalGroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-LocalGroup (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Rename-LocalGroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rename-LocalGroup (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Set-LocalGroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-LocalGroup (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Get-LocalGroupMember",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-LocalGroupMember (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Remove-LocalGroupMember",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-LocalGroupMember (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts (file names))"
+  },
+  {
+   "name": "Connect-WSMan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Connect-WSMan (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Disconnect-WSMan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disconnect-WSMan (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Get-WSManInstance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-WSManInstance (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Set-WSManInstance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-WSManInstance (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "New-WSManInstance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-WSManInstance (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Remove-WSManInstance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Remove-WSManInstance (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Invoke-WSManAction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Invoke-WSManAction (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Enable-WSManCredSSP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enable-WSManCredSSP (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Disable-WSManCredSSP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disable-WSManCredSSP (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Get-WSManCredSSP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Get-WSManCredSSP (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "New-WSManSessionOption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New-WSManSessionOption (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Set-WSManQuickConfig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Set-WSManQuickConfig (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management (file names))"
+  },
+  {
+   "name": "Get-Transaction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get-Transaction (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Start-Transaction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Start-Transaction (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Complete-Transaction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Complete-Transaction (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Undo-Transaction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Undo-Transaction (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Use-Transaction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Use-Transaction (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Get-ControlPanelItem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get-ControlPanelItem (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Show-ControlPanelItem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Show-ControlPanelItem (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "New-WebServiceProxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "New-WebServiceProxy (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Reset-ComputerMachinePassword",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reset-ComputerMachinePassword (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management (file names))"
+  },
+  {
+   "name": "Update-List",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Update-List (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Enable-RunspaceDebug",
+   "aliases": [
+    "erd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enable-RunspaceDebug (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Disable-RunspaceDebug",
+   "aliases": [
+    "drd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Disable-RunspaceDebug (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-RunspaceDebug",
+   "aliases": [
+    "grd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Get-RunspaceDebug (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Export-Console",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Export-Console (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-PSHostProcessInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get-PSHostProcessInfo (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-PSSessionCapability",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get-PSSessionCapability (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "New-PSRoleCapabilityFile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "New-PSRoleCapabilityFile (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "New-PSSessionConfigurationFile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "New-PSSessionConfigurationFile (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "New-PSTransportOption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "New-PSTransportOption (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Test-PSSessionConfigurationFile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Test-PSSessionConfigurationFile (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Disable-ExperimentalFeature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disable-ExperimentalFeature (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Enable-ExperimentalFeature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Enable-ExperimentalFeature (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-ExperimentalFeature",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get-ExperimentalFeature (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-PSSubsystem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get-PSSubsystem (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Switch-Process",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Switch-Process (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Core (file names))"
+  },
+  {
+   "name": "Get-MarkdownOption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get-MarkdownOption (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Set-MarkdownOption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Set-MarkdownOption (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Show-Markdown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Show-Markdown (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  },
+  {
+   "name": "Get-SecureRandom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get-SecureRandom (MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "Get-WmiObject",
+  "Out-Null",
+  "Invoke-Expression"
+ ],
+ "bitflip_candidates": [
+  "Switch-Process",
+  "Reset-ComputerMachinePassword",
+  "Get-ControlPanelItem"
+ ]
+}

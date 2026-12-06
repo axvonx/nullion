@@ -1,0 +1,151 @@
+[
+ {
+  "name": "iWork",
+  "a": {
+   "name": "iWork",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IWork (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "iLife",
+  "a": {
+   "name": "iLife",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ILife (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Messages",
+  "a": {
+   "name": "Messages",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Messages (Apple) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Music",
+  "a": {
+   "name": "Music",
+   "aliases": [
+    "Apple Music"
+   ],
+   "judge": "npe",
+   "evidence": "Open Music System (Wikipedia Category:Classic Mac OS-only software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Photos",
+  "a": {
+   "name": "Photos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Photos (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Journal",
+  "a": {
+   "name": "Journal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Journal (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Find My",
+  "a": {
+   "name": "Find My",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Find My (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Note Pad",
+  "a": {
+   "name": "Note Pad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Puzzle",
+  "a": {
+   "name": "Puzzle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System Settings",
+  "a": null,
+  "b": {
+   "name": "System Settings",
+   "aliases": [
+    "System Preferences"
+   ],
+   "judge": "npe",
+   "evidence": "System Settings (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PC Exchange",
+  "a": null,
+  "b": {
+   "name": "PC Exchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC Exchange (Wikipedia Category:Classic Mac OS-only software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cyberdog",
+  "a": null,
+  "b": {
+   "name": "Cyberdog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberdog (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AppleWorks",
+  "a": null,
+  "b": {
+   "name": "AppleWorks",
+   "aliases": [
+    "ClarisWorks"
+   ],
+   "judge": "race",
+   "evidence": "AppleWorks (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "name": "UMIN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TRN2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CSINV",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "UADDLP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LDRSHT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SXTAB",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LD3",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BIC",
+  "aliases": [
+   "BICS"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "REVSH",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "STRT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SHA256SU0",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SHSUB8",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SQRSHRN",
+  "aliases": [
+   "SQRSHRN2"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ORR",
+  "aliases": [
+   "ORRS"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SMINP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FMADD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LD3R",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "QSUB8",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "STXR",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SQSHRUN",
+  "aliases": [
+   "SQSHRUN2"
+  ],
+  "tier": "Heisenbug"
+ }
+]

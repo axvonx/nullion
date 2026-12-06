@@ -1,0 +1,540 @@
+## source: MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names)
+bug-check-0x1--apc-index-mismatch
+bug-check-0x10--spin-lock-not-owned
+bug-check-0x100---loader-block-mismatch
+bug-check-0x1000007e--system-thread-exception-not-handled-m
+bug-check-0x1000007f--unexpected-kernel-mode-trap-m
+bug-check-0x1000008e--kernel-mode-exception-not-handled-m
+bug-check-0x100000ea--thread-stuck-in-device-driver-m
+bug-check-0x101---clock-watchdog-timeout
+bug-check-0x102--dpc-watchdog-timeout
+bug-check-0x103---mup-file-system
+bug-check-0x104---agp-invalid-access
+bug-check-0x105---agp-gart-corruption
+bug-check-0x106---agp-illegally-reprogrammed
+bug-check-0x108--third-party-file-system-failure
+bug-check-0x109---critical-structure-corruption
+bug-check-0x10a---app-tagging-initialization-failed
+bug-check-0x10c---fsrtl-extra-create-parameter-violation
+bug-check-0x10d---wdf-violation
+bug-check-0x10e---video-memory-management-internal
+bug-check-0x10f---resource-manager-exception-not-handled
+bug-check-0x11--thread-not-mutex-owner
+bug-check-0x111---recursive-nmi
+bug-check-0x112---msrpc-state-violation
+bug-check-0x113---video-dxgkrnl-fatal-error
+bug-check-0x114---video-shadow-driver-fatal-error
+bug-check-0x115---agp-internal
+bug-check-0x116---video-tdr-failure
+bug-check-0x117---video-tdr-timeout-detected
+bug-check-0x119---video-scheduler-internal-error
+bug-check-0x11a---em-initialization-failure
+bug-check-0x11b---driver-returned-holding-cancel-lock
+bug-check-0x11c--attempted-write-to-cm-protected-storage
+bug-check-0x11d---event-tracing-fatal-error
+bug-check-0x11e--too-many-recursive-faults
+bug-check-0x11f--invalid-driver-handle
+bug-check-0x12--trap-cause-unknown
+bug-check-0x120--bitlocker-fatal-error-
+bug-check-0x121---driver-violation
+bug-check-0x122---whea-internal-error
+bug-check-0x123--crypto-self-test-failure-
+bug-check-0x124---whea-uncorrectable-error
+bug-check-0x125--nmr-invalid-state
+bug-check-0x126--netio-invalid-pool-caller
+bug-check-0x127---page-not-zero
+bug-check-0x128--worker-thread-returned-with-bad-io-priority
+bug-check-0x129--worker-thread-returned-with-bad-paging-io-priority
+bug-check-0x12a--mui-no-valid-system-language
+bug-check-0x12b---faulty-hardware-corrupted-page
+bug-check-0x12c---exfat-file-system
+bug-check-0x12d--volsnap-overlapped-table-access
+bug-check-0x12e--invalid-mdl-range
+bug-check-0x12f--vhd-boot-initialization-failed
+bug-check-0x13--empty-thread-reaper-list
+bug-check-0x130--dynamic-add-processor-mismatch
+bug-check-0x131--invalid-extended-processor-state
+bug-check-0x132--resource-owner-pointer-invalid
+bug-check-0x133-dpc-watchdog-violation
+bug-check-0x134--drive-extender
+bug-check-0x135--registry-filter-driver-exception
+bug-check-0x136--vhd-boot-host-volume-not-enough-space
+bug-check-0x137--win32k-handle-manager
+bug-check-0x138-gpio-controller-driver-error
+bug-check-0x139--kernel-security-check-failure
+bug-check-0x13a--kernel-mode-heap-corruption
+bug-check-0x13b--passive-interrupt-error
+bug-check-0x13c--invalid-io-boost-state
+bug-check-0x13d--critical-initialization-failure
+bug-check-0x14--create-delete-lock-not-locked
+bug-check-0x140--storage-device-abnormality-detected
+bug-check-0x141---video-engine-timeout-detected
+bug-check-0x142--video-tdr-application-blocked
+bug-check-0x143--processor-driver-internal
+bug-check-0x144--bugcode-usb3-driver
+bug-check-0x145--secure-boot-violation-
+bug-check-0x147--abnormal-reset-detected
+bug-check-0x149--refs-file-system
+bug-check-0x14a--kernel-wmi-internal
+bug-check-0x14b--soc-subsystem-failure
+bug-check-0x14c--fatal-abnormal-reset-error
+bug-check-0x14d--exception-scope-invalid
+bug-check-0x14e--soc-critical-device-removed
+bug-check-0x14f--pdc-watchdog-timeout
+bug-check-0x15--last-chance-called-from-kmode
+bug-check-0x150--tcpip-aoac-nic-active-reference-leak
+bug-check-0x151--unsupported-instruction-mode
+bug-check-0x152--invalid-push-lock-flags
+bug-check-0x153--kernel-lock-entry-leaked-on-thread-termination
+bug-check-0x154--unexpected-store-exception
+bug-check-0x155--os-data-tampering
+bug-check-0x156--winsock-detected-hung-closesocket-livedump
+bug-check-0x157--kernel-thread-priority-floor-violation
+bug-check-0x158--illegal-iommu-page-fault
+bug-check-0x159--hal-illegal-iommu-page-fault
+bug-check-0x15a--sdbus-internal-error
+bug-check-0x15b--worker-thread-returned-with-system-page-priority-active
+bug-check-0x15c--pdc-watchdog-timeout-livedump
+bug-check-0x15d-soc-subsystem-failure-livedump
+bug-check-0x15e-bugcode-ndis-driver-live-dump
+bug-check-0x15f--connected-standby-watchdog-timeout-livedump
+bug-check-0x16--cid-handle-creation
+bug-check-0x160--win32k-atomic-check-failure
+bug-check-0x161--live-system-dump
+bug-check-0x162--kernel-auto-boost-invalid-lock-release
+bug-check-0x163--worker-thread-test-condition
+bug-check-0x164--win32k-critical-failure
+bug-check-0x165--cluster-csv-staus-io-timeout-livedump
+bug-check-0x166--cluster-resource-call-timeout-livedump
+bug-check-0x167--cluster-csv-snapshot-device-info-timeout-livedump
+bug-check-0x168--cluster-csv-state-transition-timeout-livedump
+bug-check-0x169--cluster-csv-volume-arival-livedump
+bug-check-0x16a--cluster-csv-volume-removal-livedump
+bug-check-0x16b--cluster-csv-cluster-watchdog-livedump
+bug-check-0x16c--invalid-rundown-protection-flags
+bug-check-0x16d--invalid-slot-allocator-flags
+bug-check-0x16e--eresource-invalid-release
+bug-check-0x16f--cluster-csv-state-transistion-interval-livedump
+bug-check-0x17--cid-handle-deletion
+bug-check-0x170--cluster-csv-clussvc-disconnect-watchdog
+bug-check-0x171--crypto-library-internal-error
+bug-check-0x173--coremsgcall-internal-error
+bug-check-0x174--coremsg-internal-error
+bug-check-0x175--previous-fatal-abnormal-reset-error
+bug-check-0x178--elam-driver-detected-fatal-error
+bug-check-0x179--cluster-clusport-status-io-timeout-livedump
+bug-check-0x17b--profiler-configuration-illegal
+bug-check-0x17c--pdc-lock-watchdog-livedump
+bug-check-0x17d-unexpected-revocation-livedump
+bug-check-0x17e--microcode-revision-mismatch
+bug-check-0x18--reference-by-pointer
+bug-check-0x187--video-dwminit-timeout-fallback-bdd
+bug-check-0x188--cluster-csvfs-livedump
+bug-check-0x189--bad-object-header
+bug-check-0x18b--secure-kernel-error
+bug-check-0x18c--hyperguard-violation
+bug-check-0x18d--secure-fault-unhandled
+bug-check-0x18e--kernel-partition-reference-violation
+bug-check-0x19--bad-pool-header
+bug-check-0x190--win32k-critical-failure-livedump
+bug-check-0x191--pf-detected-corruption
+bug-check-0x192--kernel-auto-boost-lock-acquisition-with-raised-irql
+bug-check-0x193--video-dxgkrnl-livedump
+bug-check-0x195--smb-server-livedump
+bug-check-0x196--loader-rollback-detected
+bug-check-0x197--win32k-security-failure
+bug-check-0x198--ufx-livedump
+bug-check-0x199--kernel-storage-slot-in-use
+bug-check-0x19a--worker-thread-returned-while-attached-to-silo
+bug-check-0x19b--ttm-fatal-error
+bug-check-0x19c--win32k-power-watchdog-timeout
+bug-check-0x19d--cluster-svhdx-livedump
+bug-check-0x1A7--smb-redirector-livedump
+bug-check-0x1a--memory-management
+bug-check-0x1a0--ttm-watchdog-timeout
+bug-check-0x1a1--win32k-callout-watchdog-livedump
+bug-check-0x1a2--win32k-callout-watchdog-bugcheck
+bug-check-0x1a3--call-has-not-returned-watchdog-timeout-livedump
+bug-check-0x1a4--drips-sw-hw-divergence-livedump
+bug-check-0x1a5--usb-drips-blocker-surprise-removal-livedump
+bug-check-0x1a6--bluetooth-error-recovery-livedump
+bug-check-0x1a8--video-dxgkrnl-black-screen-livedump
+bug-check-0x1a9--directed-fx-transition-livedump
+bug-check-0x1aa-exception-on-invalid-stack
+bug-check-0x1ab-unwind-on-invalid-stack
+bug-check-0x1b--pfn-share-count
+bug-check-0x1b0--video-miniport-failed-livedump
+bug-check-0x1b8--video-miniport-black-screen-livedump
+bug-check-0x1c--pfn-reference-count
+bug-check-0x1c4--driver-verifier-detected-violation-livedump
+bug-check-0x1c5--io-threadpool-deadlock-livedump
+bug-check-0x1c6--fast-eresource-precondition-violation
+bug-check-0x1c7--store-data-structure-corruption
+bug-check-0x1c8--manually-initiated-power-button-hold
+bug-check-0x1c9--user-mode-health-monitor-livedump
+bug-check-0x1ca--synthetic-watchdog-timeout
+bug-check-0x1cb--invalid-silo-detach
+bug-check-0x1cc--exresource-timeout-livedump
+bug-check-0x1cd--invalid-callback-stack-address
+bug-check-0x1ce--invalid-kernel-stack-address
+bug-check-0x1cf--hardware-watchdog-timeout
+bug-check-0x1d--no-spin-lock-available
+bug-check-0x1d0--acpi-firmware-watchdog-timeout
+bug-check-0x1d1--telemetry-asserts-livedump
+bug-check-0x1d2--worker-thread-invalid-state
+bug-check-0x1d3--wfp-invalid-operation
+bug-check-0x1d4--ucmusci-livedump
+bug-check-0x1d5--driver-pnp-watchdog
+bug-check-0x1d6--worker-thread-returned-with-non-default-workload-class
+bug-check-0x1d7--efs-fatal-error
+bug-check-0x1d8--ucmucsi-failure
+bug-check-0x1d9--hal-iommu-internal-error
+bug-check-0x1da--hal-blocked-processor-internal-error
+bug-check-0x1db--ipi-watchdog-timeout
+bug-check-0x1dc--dma-common-buffer-vector-error
+bug-check-0x1dd--bugcode-mbbadapter-driver
+bug-check-0x1de--bugcode-wifiadapter-driver
+bug-check-0x1df--processor-start-timeout
+bug-check-0x1e--kmode-exception-not-handled
+bug-check-0x1e1--device-diagnostic-log-livedump
+bug-check-0x1e4--video-dxgkrnl-sysmm-fatal-error
+bug-check-0x1e9--illegal-ats-initialization
+bug-check-0x1ea--secure-pci-config-space-access-violation
+bug-check-0x1eb--dam-watchdog-timeout
+bug-check-0x1ed--handle-error-on-critical-thread
+bug-check-0x1f--shared-resource-conv-error
+bug-check-0x1f1--kasan-enlightement-violation
+bug-check-0x1f2--kasan-illegal-access
+bug-check-0x1f5--application-hang-kernel-livedump
+bug-check-0x2--device-queue-not-busy
+bug-check-0x20--kernel-apc-pending-during-exit
+bug-check-0x20001--hypervisor-error
+bug-check-0x21--quota-underflow
+bug-check-0x21c8--manually-initiated-blackscreen-hotkey-live-dump
+bug-check-0x22--file-system
+bug-check-0x23--fat-file-system
+bug-check-0x24--ntfs-file-system
+bug-check-0x25--npfs-file-system
+bug-check-0x26--cdfs-file-system
+bug-check-0x27--rdr-file-system
+bug-check-0x28--corrupt-access-token
+bug-check-0x29--security-system
+bug-check-0x2a--inconsistent-irp
+bug-check-0x2b--panic-stack-switch
+bug-check-0x2c--port-driver-internal
+bug-check-0x2d--scsi-disk-driver-internal
+bug-check-0x2e--data-bus-error
+bug-check-0x2f--instruction-bus-error
+bug-check-0x3--invalid-affinity-set
+bug-check-0x30--set-of-invalid-context
+bug-check-0x31--phase0-initialization-failed
+bug-check-0x32--phase1-initialization-failed
+bug-check-0x33--unexpected-initialization-call
+bug-check-0x34--cache-manager
+bug-check-0x35--no-more-irp-stack-locations
+bug-check-0x356--xbox-eractrl-cs-timeout
+bug-check-0x36--device-reference-count-not-zero
+bug-check-0x37--floppy-internal-error
+bug-check-0x38--serial-driver-internal
+bug-check-0x39--system-exit-owned-mutex
+bug-check-0x3a--system-unwind-previous-user
+bug-check-0x3b--system-service-exception
+bug-check-0x3c--interrupt-unwind-attempted
+bug-check-0x3d--interrupt-exception-not-handled
+bug-check-0x3e--multiprocessor-configuration-not-supported
+bug-check-0x3f--no-more-system-ptes
+bug-check-0x4--invalid-data-access-trap
+bug-check-0x40--target-mdl-too-small
+bug-check-0x4000008a--thread-terminate-held-mutex
+bug-check-0x41--must-succeed-pool-empty
+bug-check-0x42--atdisk-driver-internal
+bug-check-0x43--no-such-partition
+bug-check-0x44--multiple-irp-complete-requests
+bug-check-0x45--insufficient-system-map-regs
+bug-check-0x46--deref-unknown-logon-session
+bug-check-0x47--ref-unknown-logon-session
+bug-check-0x48--cancel-state-in-completed-irp
+bug-check-0x49--page-fault-with-interrupts-off
+bug-check-0x4a--irql-gt-zero-at-system-service
+bug-check-0x4b--streams-internal-error
+bug-check-0x4c--fatal-unhandled-hard-error
+bug-check-0x4d--no-pages-available
+bug-check-0x4e--pfn-list-corrupt
+bug-check-0x4f--ndis-internal-error
+bug-check-0x5--invalid-process-attach-attempt
+bug-check-0x50--page-fault-in-nonpaged-area
+bug-check-0x51--registry-error
+bug-check-0x52--mailslot-file-system
+bug-check-0x53--no-boot-device
+bug-check-0x54--lm-server-internal-error
+bug-check-0x55--data-coherency-exception
+bug-check-0x56--instruction-coherency-exception
+bug-check-0x57--xns-internal-error
+bug-check-0x58--ftdisk-internal-error
+bug-check-0x59--pinball-file-system
+bug-check-0x5a--critical-service-failed
+bug-check-0x5b--set-env-var-failed
+bug-check-0x5c--hal-initialization-failed
+bug-check-0x5d--unsupported-processor
+bug-check-0x5e--object-initialization-failed
+bug-check-0x5f--security-initialization-failed
+bug-check-0x6--invalid-process-detach-attempt
+bug-check-0x60--process-initialization-failed
+bug-check-0x61--hal1-initialization-failed
+bug-check-0x62--object1-initialization-failed
+bug-check-0x63--security1-initialization-failed
+bug-check-0x64--symbolic-initialization-failed
+bug-check-0x65--memory1-initialization-failed
+bug-check-0x66--cache-initialization-failed
+bug-check-0x67--config-initialization-failed
+bug-check-0x68--file-initialization-failed
+bug-check-0x69--io1-initialization-failed
+bug-check-0x6a--lpc-initialization-failed
+bug-check-0x6b--process1-initialization-failed
+bug-check-0x6c--refmon-initialization-failed
+bug-check-0x6d--session1-initialization-failed
+bug-check-0x6e--session2-initialization-failed
+bug-check-0x6f--session3-initialization-failed
+bug-check-0x7--invalid-software-interrupt
+bug-check-0x70--session4-initialization-failed
+bug-check-0x71--session5-initialization-failed
+bug-check-0x72--assign-drive-letters-failed
+bug-check-0x73--config-list-failed
+bug-check-0x74--bad-system-config-info
+bug-check-0x75--cannot-write-configuration
+bug-check-0x76--process-has-locked-pages
+bug-check-0x77--kernel-stack-inpage-error
+bug-check-0x78--phase0-exception
+bug-check-0x79--mismatched-hal
+bug-check-0x7a--kernel-data-inpage-error
+bug-check-0x7b--inaccessible-boot-device
+bug-check-0x7c--bugcode-ndis-driver
+bug-check-0x7d--install-more-memory
+bug-check-0x7e--system-thread-exception-not-handled
+bug-check-0x7f--unexpected-kernel-mode-trap
+bug-check-0x8--irql-not-dispatch-level
+bug-check-0x80--nmi-hardware-failure
+bug-check-0x81--spin-lock-init-failure
+bug-check-0x82--dfs-file-system
+bug-check-0x85--setup-failure
+bug-check-0x8b--mbr-checksum-mismatch
+bug-check-0x8e--kernel-mode-exception-not-handled
+bug-check-0x8f--pp0-initialization-failed
+bug-check-0x9--irql-not-greater-or-equal
+bug-check-0x90--pp1-initialization-failed
+bug-check-0x92--up-driver-on-mp-system
+bug-check-0x93--invalid-kernel-handle
+bug-check-0x94--kernel-stack-locked-at-exit
+bug-check-0x96--invalid-work-queue-item
+bug-check-0x97--bound-image-unsupported
+bug-check-0x98--end-of-nt-evaluation-period
+bug-check-0x99--invalid-region-or-segment
+bug-check-0x9a--system-license-violation
+bug-check-0x9b--udfs-file-system
+bug-check-0x9c--machine-check-exception
+bug-check-0x9e--user-mode-health-monitor
+bug-check-0x9f--driver-power-state-failure
+bug-check-0xa--irql-not-less-or-equal
+bug-check-0xa0--internal-power-error
+bug-check-0xa1--pci-bus-driver-internal
+bug-check-0xa2--memory-image-corrupt
+bug-check-0xa3--acpi-driver-internal
+bug-check-0xa4--cnss-file-system-filter
+bug-check-0xa5--acpi-bios-error
+bug-check-0xa7--bad-exhandle
+bug-check-0xab--session-has-valid-pool-on-exit
+bug-check-0xac--hal-memory-allocation
+bug-check-0xad--video-driver-debug-report-request
+bug-check-0xb--no-exception-handling-support
+bug-check-0xb1--bgi-detected-violation
+bug-check-0xb4--video-driver-init-failure
+bug-check-0xb8--attempted-switch-from-dpc
+bug-check-0xb9--chipset-detected-error
+bug-check-0xba--session-has-valid-views-on-exit
+bug-check-0xbb--network-boot-initialization-failed
+bug-check-0xbc--network-boot-duplicate-address
+bug-check-0xbd--invalid-hibernated-state
+bug-check-0xbe--attempted-write-to-readonly-memory
+bug-check-0xbf--mutex-already-owned
+bug-check-0xbfe--bc-bluetooth-verifier-fault
+bug-check-0xbff--bc-bthmini-verifier-fault
+bug-check-0xc--maximum-wait-objects-exceeded
+bug-check-0xc0000218--status-cannot-load-registry-file
+bug-check-0xc000021a--winlogin-fatal-error
+bug-check-0xc0000221--status-image-checksum-mismatch
+bug-check-0xc1--special-pool-detected-memory-corruption
+bug-check-0xc2--bad-pool-caller
+bug-check-0xc4--driver-verifier-detected-violation
+bug-check-0xc5--driver-corrupted-expool
+bug-check-0xc6--driver-caught-modifying-freed-pool
+bug-check-0xc7--timer-or-dpc-invalid
+bug-check-0xc8--irql-unexpected-value
+bug-check-0xc9--driver-verifier-iomanager-violation
+bug-check-0xca--pnp-detected-fatal-error
+bug-check-0xcb--driver-left-locked-pages-in-process
+bug-check-0xcc--page-fault-in-freed-special-pool
+bug-check-0xcd--page-fault-beyond-end-of-allocation
+bug-check-0xce--driver-unloaded-without-cancelling-pending-operations
+bug-check-0xcf--terminal-server-driver-made-incorrect-memory-reference
+bug-check-0xd--mutex-level-number-violation
+bug-check-0xd0--driver-corrupted-mmpool
+bug-check-0xd1--driver-irql-not-less-or-equal
+bug-check-0xd2--bugcode-id-driver
+bug-check-0xd3--driver-portion-must-be-nonpaged
+bug-check-0xd4--system-scan-at-raised-irql-caught-improper-driver-unlo
+bug-check-0xd5--driver-page-fault-in-freed-special-pool
+bug-check-0xd6--driver-page-fault-beyond-end-of-allocation
+bug-check-0xd7--driver-unmapping-invalid-view
+bug-check-0xd8--driver-used-excessive-ptes
+bug-check-0xd9--locked-pages-tracker-corruption
+bug-check-0xda--system-pte-misuse
+bug-check-0xdb--driver-corrupted-sysptes
+bug-check-0xdc--driver-invalid-stack-access
+bug-check-0xde--pool-corruption-in-file-area
+bug-check-0xdeaddead--manually-initiated-crash1
+bug-check-0xdf--impersonating-worker-thread
+bug-check-0xe--no-user-mode-context
+bug-check-0xe0--acpi-bios-fatal-error
+bug-check-0xe1--worker-thread-returned-at-bad-irql
+bug-check-0xe2--manually-initiated-crash
+bug-check-0xe3--resource-not-owned
+bug-check-0xe4--worker-invalid
+bug-check-0xe6--driver-verifier-dma-violation
+bug-check-0xe7--invalid-floating-point-state
+bug-check-0xe8--invalid-cancel-of-file-open
+bug-check-0xe9--active-ex-worker-thread-termination
+bug-check-0xea--thread-stuck-in-device-driver
+bug-check-0xeb--dirty-mapped-pages-congestion
+bug-check-0xec--session-has-valid-special-pool-on-exit
+bug-check-0xed--unmountable-boot-volume
+bug-check-0xef--critical-process-died
+bug-check-0xf--spin-lock-already-owned
+bug-check-0xf0--storage-miniport-error
+bug-check-0xf1--scsi-verifier-detected-violation
+bug-check-0xf2--hardware-interrupt-storm
+bug-check-0xf3--disorderly-shutdown
+bug-check-0xf4--critical-object-termination
+bug-check-0xf5--fltmgr-file-system
+bug-check-0xf6--pci-verifier-detected-violation
+bug-check-0xf7--driver-overran-stack-buffer
+bug-check-0xf8--ramdisk-boot-initialization-failed
+bug-check-0xf9--driver-returned-status-reparse-for-volume-open
+bug-check-0xfa---http-driver-corrupted
+bug-check-0xfc---attempted-execute-of-noexecute-memory
+bug-check-0xfd---dirty-nowrite-pages-congestion
+bug-check-0xfe--bugcode-usb-driver
+bug-check-0xff---reserve-queue-overflow
+## source: src/windows-driver-docs (head nouns: ERROR, FAILURE, VIOLATION, EXCEPTION, CORRUPTION, CORRUPTED, TIMEOUT, DIED, CRASH, FAULT, MISMATCH, TRAP, DETECTED, INITIATED, STATE_FAILURE, FILE_SYSTEM, CHECK, DEADLOCK, INVALID)
+25  should check
+21  bug check
+19  _INVALID
+16  driver check
+11  driver should check
+11  logging error
+10  return failure
+10  o error
+9  page fault
+9  system crash
+9  returns failure
+9  return error
+8  returns error
+7  system failure
+7  always check
+7  routine check
+6  programming error
+6  handle error
+6  additional error
+6  system deadlock
+6  log error
+6  encounters error
+6  should always check
+6  handling exception
+5  _ERROR
+5  cause deadlock
+5  failure check
+5  custom error
+5  source error
+5  defining custom error
+5  raise exception
+4  security check
+4  data corruption
+4  drivers should check
+4  possible exception
+4  drivers check
+4  fatal page fault
+4  fatal error
+4  wdk error
+4  access violation
+4  returned error
+3  win32 error
+3  avoid deadlock
+3  few exception
+3  CLFS_LSN_INVALID
+3  might crash
+3  arithmetic exception
+3  driver error
+3  _FAILURE
+3  are invalid
+3  manager check
+3  also check
+3  allocation failure
+3  SeAccessCheck
+3  alignment fault
+3  memory corruption
+3  sets error
+3  routines check
+3  responding check
+3  structured exception
+3  handle exception
+3  are exception
+3  parameter error
+2  expanded bug check
+2  windows hardware error
+2  hardware error
+2  following error
+2  NT_ERROR
+2  indicates error
+2  perform security check
+2  following exception
+2  InvokeOnError
+2  validation failure
+2  access check
+2  _CHECK
+2  avoid error
+2  client might check
+2  might check
+2  causes deadlock
+2  parameters are invalid
+2  system might crash
+2  macro check
+2  o manager check
+2  back error
+2  fails error
+2  success failure
+2  status error
+2  SePrivilegeCheck
+2  reading bug check
+2  causes exception
+2  sets failure
+2  preventing error
+2  hardware exception
+2  software exception
+2  was detected
+2  system check
+2  POOL_FLAG_RAISE_ON_FAILURE
+2  possible memory corruption
+2  raises exception
+2  alternative error
+2  _VIOLATION
+## source: src/win32 (head nouns: ERROR, FAILURE, VIOLATION, EXCEPTION, CORRUPTION, CORRUPTED, TIMEOUT, DIED, CRASH, FAULT, MISMATCH, TRAP, DETECTED, INITIATED, STATE_FAILURE, FILE_SYSTEM, CHECK, DEADLOCK, INVALID)
+12  GetLastError
+4  debugging error
+3  windows error
+3  createthread error
+2  structured exception
+2  extended error
+2  wait error
+2  _CHECK
+2  WAIT_TIMEOUT
+2  createmutex error
+2  system check

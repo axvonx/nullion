@@ -1,0 +1,1576 @@
+{
+ "java-exception": [
+  {
+   "name": "AbstractMethodError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArithmeticException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ArrayIndexOutOfBoundsException",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ArrayStoreException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AssertionError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BootstrapMethodError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClassCastException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ClassCircularityError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClassFormatError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClassNotFoundException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CloneNotSupportedException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EnumConstantNotPresentException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Error",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Exception",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ExceptionInInitializerError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IllegalAccessError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalAccessException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IllegalArgumentException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IllegalCallerException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalMonitorStateException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalStateException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IllegalThreadStateException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IncompatibleClassChangeError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IndexOutOfBoundsException",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "InstantiationError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InstantiationException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "InternalError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InterruptedException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LayerInstantiationException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinkageError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MatchException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NegativeArraySizeException",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NoClassDefFoundError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NoSuchFieldError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NoSuchFieldException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NoSuchMethodError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NoSuchMethodException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NumberFormatException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OutOfMemoryError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ReflectiveOperationException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RuntimeException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SecurityException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StackOverflowError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StringIndexOutOfBoundsException",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ThreadDeath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Throwable",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TypeNotPresentException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnknownError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnsatisfiedLinkError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnsupportedClassVersionError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UnsupportedOperationException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "VerifyError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VirtualMachineError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WrongThreadException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConcurrentModificationException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DuplicateFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EmptyStackException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FormatFlagsConversionMismatchException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FormatterClosedException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalFormatArgumentIndexException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalFormatCodePointException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalFormatConversionException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IllegalFormatException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IllegalFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalFormatPrecisionException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalFormatWidthException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllformedLocaleException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InputMismatchException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "InvalidPropertiesFormatException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MissingFormatArgumentException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MissingFormatWidthException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MissingResourceException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NoSuchElementException",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TooManyListenersException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnknownFormatConversionException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UnknownFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BrokenBarrierException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CancellationException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CompletionException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ExecutionException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RejectedExecutionException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StructureViolationException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TimeoutException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CharConversionException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EOFException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FileNotFoundException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IOError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IOException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "InterruptedIOException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InvalidClassException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InvalidObjectException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NotActiveException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NotSerializableException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ObjectStreamException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OptionalDataException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StreamCorruptedException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SyncFailedException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UTFDataFormatException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UncheckedIOException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnsupportedEncodingException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WriteAbortedException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AccessDeniedException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AtomicMoveNotSupportedException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClosedDirectoryStreamException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClosedFileSystemException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClosedWatchServiceException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirectoryIteratorException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirectoryNotEmptyException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileAlreadyExistsException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileSystemAlreadyExistsException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FileSystemException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileSystemLoopException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FileSystemNotFoundException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InvalidPathException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NoSuchFileException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NotDirectoryException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NotLinkException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProviderMismatchException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProviderNotFoundException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ReadOnlyFileSystemException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BindException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConnectException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HttpRetryException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MalformedURLException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NoRouteToHostException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PortUnreachableException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProtocolException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SocketException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SocketTimeoutException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "URISyntaxException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnknownHostException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnknownServiceException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AccessControlException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DigestException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeneralSecurityException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InvalidAlgorithmParameterException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InvalidKeyException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InvalidParameterException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeyException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeyManagementException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeyStoreException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NoSuchAlgorithmException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NoSuchProviderException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrivilegedActionException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProviderException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SignatureException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UnrecoverableEntryException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnrecoverableKeyException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GenericSignatureFormatError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InaccessibleObjectException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InvocationTargetException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MalformedParameterizedTypeException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MalformedParametersException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UndeclaredThrowableException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SSLException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SSLHandshakeException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SSLKeyException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSLPeerUnverifiedException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SSLProtocolException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BatchUpdateException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQLClientInfoException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLDataException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SQLFeatureNotSupportedException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQLIntegrityConstraintViolationException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQLInvalidAuthorizationSpecException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLNonTransientConnectionException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLNonTransientException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLRecoverableException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLSyntaxErrorException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQLTimeoutException",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQLTransactionRollbackException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLTransientConnectionException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQLTransientException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NullPointerException",
+   "aliases": [
+    "NPE"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ZipException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DataFormatException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ServiceConfigurationError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnsupportedCharsetException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IllegalCharsetNameException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PatternSyntaxException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DateTimeException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JarException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ReadOnlyBufferException",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IdentityException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "ClassCastException",
+    "b": "ClassNotFoundException",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exception",
+    "b": "ExceptionInInitializerError",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalAccessError",
+    "b": "IllegalAccessException",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalAccessException",
+    "b": "IllegalArgumentException",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalAccessException",
+    "b": "IllegalCallerException",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalAccessException",
+    "b": "IllegalStateException",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalAccessException",
+    "b": "IllegalFormatException",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalArgumentException",
+    "b": "IllegalCallerException",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalArgumentException",
+    "b": "IllegalStateException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalArgumentException",
+    "b": "IllegalFormatArgumentIndexException",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalArgumentException",
+    "b": "IllegalFormatException",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalArgumentException",
+    "b": "IllegalCharsetNameException",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalCallerException",
+    "b": "IllegalStateException",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalCallerException",
+    "b": "IllegalFormatException",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalCallerException",
+    "b": "IllegalCharsetNameException",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalMonitorStateException",
+    "b": "IllegalStateException",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalMonitorStateException",
+    "b": "IllegalThreadStateException",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IllegalMonitorStateException",
+    "b": "IllegalFormatException",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalMonitorStateException",
+    "b": "IllegalCharsetNameException",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalStateException",
+    "b": "IllegalThreadStateException",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalStateException",
+    "b": "IllegalFormatException",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalStateException",
+    "b": "IllegalFormatFlagsException",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalStateException",
+    "b": "IllegalFormatWidthException",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalStateException",
+    "b": "IllegalCharsetNameException",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalThreadStateException",
+    "b": "IllegalFormatException",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InstantiationError",
+    "b": "InstantiationException",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InterruptedException",
+    "b": "InterruptedIOException",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchFieldError",
+    "b": "NoSuchMethodError",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchFieldException",
+    "b": "NoSuchMethodException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchFieldException",
+    "b": "NoSuchElementException",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchFieldException",
+    "b": "NoSuchFileException",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchFieldException",
+    "b": "NoSuchProviderException",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchMethodException",
+    "b": "NoSuchElementException",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchMethodException",
+    "b": "NoSuchFileException",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchMethodException",
+    "b": "NoSuchAlgorithmException",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnsupportedOperationException",
+    "b": "UnsupportedEncodingException",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnsupportedOperationException",
+    "b": "UnsupportedCharsetException",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatArgumentIndexException",
+    "b": "IllegalFormatCodePointException",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatArgumentIndexException",
+    "b": "IllegalFormatException",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IllegalFormatArgumentIndexException",
+    "b": "IllegalFormatFlagsException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatArgumentIndexException",
+    "b": "IllegalFormatPrecisionException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatCodePointException",
+    "b": "IllegalFormatConversionException",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatCodePointException",
+    "b": "IllegalFormatException",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatCodePointException",
+    "b": "IllegalFormatFlagsException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatCodePointException",
+    "b": "IllegalFormatPrecisionException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatCodePointException",
+    "b": "IllegalFormatWidthException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatConversionException",
+    "b": "IllegalFormatException",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IllegalFormatConversionException",
+    "b": "IllegalFormatFlagsException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatConversionException",
+    "b": "IllegalFormatPrecisionException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatConversionException",
+    "b": "IllegalFormatWidthException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatException",
+    "b": "IllegalFormatFlagsException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatException",
+    "b": "IllegalFormatPrecisionException",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IllegalFormatException",
+    "b": "IllegalFormatWidthException",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IllegalFormatFlagsException",
+    "b": "IllegalFormatPrecisionException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatFlagsException",
+    "b": "IllegalFormatWidthException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IllegalFormatPrecisionException",
+    "b": "IllegalFormatWidthException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MissingFormatArgumentException",
+    "b": "MissingFormatWidthException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchElementException",
+    "b": "NoSuchFileException",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnknownFormatConversionException",
+    "b": "UnknownFormatFlagsException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnknownFormatFlagsException",
+    "b": "UnknownHostException",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileNotFoundException",
+    "b": "FileSystemNotFoundException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidClassException",
+    "b": "InvalidObjectException",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidClassException",
+    "b": "InvalidPathException",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidClassException",
+    "b": "InvalidKeyException",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidObjectException",
+    "b": "InvalidPathException",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidObjectException",
+    "b": "InvalidKeyException",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidObjectException",
+    "b": "InvalidParameterException",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnsupportedEncodingException",
+    "b": "UnsupportedCharsetException",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ClosedDirectoryStreamException",
+    "b": "ClosedFileSystemException",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DirectoryIteratorException",
+    "b": "DirectoryNotEmptyException",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileAlreadyExistsException",
+    "b": "FileSystemAlreadyExistsException",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FileSystemException",
+    "b": "FileSystemLoopException",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileSystemException",
+    "b": "FileSystemNotFoundException",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileSystemLoopException",
+    "b": "FileSystemNotFoundException",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidPathException",
+    "b": "InvalidKeyException",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidPathException",
+    "b": "InvalidParameterException",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NoSuchFileException",
+    "b": "NoSuchProviderException",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ProviderMismatchException",
+    "b": "ProviderException",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ProviderNotFoundException",
+    "b": "ProviderException",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ReadOnlyFileSystemException",
+    "b": "ReadOnlyBufferException",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MalformedURLException",
+    "b": "MalformedParametersException",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SocketException",
+    "b": "SocketTimeoutException",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnknownHostException",
+    "b": "UnknownServiceException",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidAlgorithmParameterException",
+    "b": "InvalidParameterException",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InvalidKeyException",
+    "b": "InvalidParameterException",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnrecoverableEntryException",
+    "b": "UnrecoverableKeyException",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MalformedParameterizedTypeException",
+    "b": "MalformedParametersException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQLNonTransientConnectionException",
+    "b": "SQLNonTransientException",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQLTimeoutException",
+    "b": "SQLTransientException",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQLTransientConnectionException",
+    "b": "SQLTransientException",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "java-exception": [
+   "Java",
+   "exception",
+   "JDK"
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "game-of-life-pattern": [
+  {
+   "name": "block",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "beehive",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "loaf",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "boat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tub",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "blinker",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "toad",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "beacon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pulsar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pentadecathlon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "glider",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "lightweight spaceship",
+   "aliases": [
+    "LWSS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "middleweight spaceship",
+   "aliases": [
+    "MWSS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "heavyweight spaceship",
+   "aliases": [
+    "HWSS"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

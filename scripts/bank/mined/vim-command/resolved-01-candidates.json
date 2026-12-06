@@ -1,0 +1,247 @@
+{
+ "vim-command": [
+  {
+   "name": "-",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real motion; no batch line"
+  },
+  {
+   "name": "H",
+   "aliases": [],
+   "judge": "npe",
+   "why": "screen-top motion"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "npe",
+   "why": "screen-bottom motion"
+  },
+  {
+   "name": "G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "go to line motion"
+  },
+  {
+   "name": "gg",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "go to first line"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "npe",
+   "why": "backward find-char motion"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "npe",
+   "why": "backward till-char motion"
+  },
+  {
+   "name": "[P",
+   "aliases": [
+    "]P"
+   ],
+   "judge": "heisenbug",
+   "why": "put with indent"
+  },
+  {
+   "name": "[I",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "list keyword matches"
+  },
+  {
+   "name": "[D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "list macro definitions"
+  },
+  {
+   "name": "aW",
+   "aliases": [],
+   "judge": "leak",
+   "why": "WORD text object"
+  },
+  {
+   "name": "iW",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner WORD text object"
+  },
+  {
+   "name": "i(",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner parens text object"
+  },
+  {
+   "name": "i{",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner braces text object"
+  },
+  {
+   "name": "i[",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner brackets text object"
+  },
+  {
+   "name": "i<",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner angle text object"
+  },
+  {
+   "name": "it",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner tag text object"
+  },
+  {
+   "name": "i\"",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner double-quote object"
+  },
+  {
+   "name": "i'",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner single-quote object"
+  },
+  {
+   "name": "i`",
+   "aliases": [],
+   "judge": "race",
+   "why": "inner backtick object"
+  },
+  {
+   "name": "m",
+   "aliases": [],
+   "judge": "npe",
+   "why": "set mark"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "npe",
+   "why": "linewise Visual mode"
+  },
+  {
+   "name": "O",
+   "aliases": [],
+   "judge": "npe",
+   "why": "open line above"
+  },
+  {
+   "name": "I",
+   "aliases": [],
+   "judge": "npe",
+   "why": "insert at line start"
+  },
+  {
+   "name": "A",
+   "aliases": [],
+   "judge": "npe",
+   "why": "append at line end"
+  },
+  {
+   "name": "N",
+   "aliases": [],
+   "judge": "npe",
+   "why": "previous search match"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "race",
+   "why": "keyword lookup"
+  },
+  {
+   "name": "U",
+   "aliases": [],
+   "judge": "race",
+   "why": "undo line changes"
+  },
+  {
+   "name": "=",
+   "aliases": [],
+   "judge": "leak",
+   "why": "indent operator"
+  },
+  {
+   "name": "Y",
+   "aliases": [],
+   "judge": "npe",
+   "why": "yank line"
+  },
+  {
+   "name": "c",
+   "aliases": [],
+   "judge": "npe",
+   "why": "change operator"
+  },
+  {
+   "name": "d",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "delete operator"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "race",
+   "why": "enter Ex mode"
+  },
+  {
+   "name": "zf",
+   "aliases": [],
+   "judge": "leak",
+   "why": "create fold operator"
+  },
+  {
+   "name": "zF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "fold N lines"
+  },
+  {
+   "name": "zO",
+   "aliases": [],
+   "judge": "race",
+   "why": "open folds recursively"
+  },
+  {
+   "name": "zC",
+   "aliases": [],
+   "judge": "race",
+   "why": "close folds recursively"
+  },
+  {
+   "name": "zA",
+   "aliases": [],
+   "judge": "race",
+   "why": "toggle folds recursively"
+  },
+  {
+   "name": "zr",
+   "aliases": [],
+   "judge": "race",
+   "why": "reduce folding"
+  },
+  {
+   "name": "zm",
+   "aliases": [],
+   "judge": "race",
+   "why": "more folding"
+  }
+ ]
+}

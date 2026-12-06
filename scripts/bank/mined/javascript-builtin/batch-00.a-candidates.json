@@ -1,0 +1,2162 @@
+{
+ "javascript-builtin": [
+  {
+   "name": "AggregateError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AggregateError (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Array",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Array (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "ArrayBuffer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArrayBuffer (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "AsyncFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsyncFunction (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "AsyncGeneratorFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsyncGeneratorFunction (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "GeneratorFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsyncGeneratorFunction (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "BigInt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BigInt (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Boolean",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Boolean (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "DataView",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DataView (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Date",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Date (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "DisposableStack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsyncDisposableStack (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "AsyncDisposableStack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsyncDisposableStack (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "SuppressedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SuppressedError (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Error",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AggregateError (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "FinalizationRegistry",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FinalizationRegistry (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Function",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AsyncFunction (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Infinity",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Infinity (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Iterator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArrayIteratorPrototype (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "JSON",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "JSON (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Map",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Map (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "NaN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NaN (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Number",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Number (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Proxy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Proxy (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "RegExp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "RegExp (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Set (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "SharedArrayBuffer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SharedArrayBuffer (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "String",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "RegExpStringIteratorPrototype (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Symbol",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Symbol (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Temporal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Temporal (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "TypedArray",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TypedArray (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Uint8Array",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Uint8Array (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "WeakMap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WeakMap (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "WeakRef",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WeakRef (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "WeakSet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WeakSet (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "decodeURI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "decodeURI (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "decodeURIComponent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "decodeURIComponent (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "encodeURI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "encodeURI (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "encodeURIComponent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "encodeURIComponent (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "eval",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "eval (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "isFinite",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "isFinite (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "isNaN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "isNaN (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "parseFloat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "parseFloat (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "parseInt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "parseInt (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "undefined",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "undefined (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "globalThis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "TypeError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "RangeError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SyntaxError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "ReferenceError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "EvalError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "URIError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "escape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "unescape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Symbol.iterator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Symbol.iterator (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "Symbol.unscopables",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symbol.unscopables (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "Symbol.toPrimitive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Symbol.toPrimitive (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "Symbol.toStringTag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Symbol.toStringTag (tc39/test262/test/built-ins/TypedArray/prototype (dir names))"
+  },
+  {
+   "name": "Symbol.species",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symbol.species (tc39/test262/test/built-ins/Promise (dir names))"
+  },
+  {
+   "name": "at",
+   "aliases": [
+    "Array.prototype.at"
+   ],
+   "judge": "leak",
+   "evidence": "at (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "concat",
+   "aliases": [
+    "Array.prototype.concat"
+   ],
+   "judge": "npe",
+   "evidence": "concat (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "copyWithin",
+   "aliases": [
+    "Array.prototype.copyWithin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "copyWithin (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "entries",
+   "aliases": [
+    "Array.prototype.entries"
+   ],
+   "judge": "leak",
+   "evidence": "entries (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "every",
+   "aliases": [
+    "Array.prototype.every"
+   ],
+   "judge": "npe",
+   "evidence": "every (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "fill",
+   "aliases": [
+    "Array.prototype.fill"
+   ],
+   "judge": "npe",
+   "evidence": "fill (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "filter",
+   "aliases": [
+    "Array.prototype.filter"
+   ],
+   "judge": "npe",
+   "evidence": "filter (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "find",
+   "aliases": [
+    "Array.prototype.find"
+   ],
+   "judge": "npe",
+   "evidence": "find (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "findIndex",
+   "aliases": [
+    "Array.prototype.findIndex"
+   ],
+   "judge": "leak",
+   "evidence": "findIndex (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "findLast",
+   "aliases": [
+    "Array.prototype.findLast"
+   ],
+   "judge": "race",
+   "evidence": "findLast (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "findLastIndex",
+   "aliases": [
+    "Array.prototype.findLastIndex"
+   ],
+   "judge": "race",
+   "evidence": "findLastIndex (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "flat",
+   "aliases": [
+    "Array.prototype.flat"
+   ],
+   "judge": "leak",
+   "evidence": "flat (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "flatMap",
+   "aliases": [
+    "Array.prototype.flatMap"
+   ],
+   "judge": "leak",
+   "evidence": "flatMap (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "forEach",
+   "aliases": [
+    "Array.prototype.forEach"
+   ],
+   "judge": "npe",
+   "evidence": "forEach (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "includes",
+   "aliases": [
+    "Array.prototype.includes"
+   ],
+   "judge": "npe",
+   "evidence": "includes (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "indexOf",
+   "aliases": [
+    "Array.prototype.indexOf"
+   ],
+   "judge": "npe",
+   "evidence": "indexOf (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "join",
+   "aliases": [
+    "Array.prototype.join"
+   ],
+   "judge": "npe",
+   "evidence": "join (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "keys",
+   "aliases": [
+    "Array.prototype.keys"
+   ],
+   "judge": "leak",
+   "evidence": "keys (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "lastIndexOf",
+   "aliases": [
+    "Array.prototype.lastIndexOf"
+   ],
+   "judge": "leak",
+   "evidence": "lastIndexOf (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "map",
+   "aliases": [
+    "Array.prototype.map"
+   ],
+   "judge": "npe",
+   "evidence": "Map (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "pop",
+   "aliases": [
+    "Array.prototype.pop"
+   ],
+   "judge": "npe",
+   "evidence": "pop (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "push",
+   "aliases": [
+    "Array.prototype.push"
+   ],
+   "judge": "npe",
+   "evidence": "push (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "reduce",
+   "aliases": [
+    "Array.prototype.reduce"
+   ],
+   "judge": "npe",
+   "evidence": "reduce (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "reduceRight",
+   "aliases": [
+    "Array.prototype.reduceRight"
+   ],
+   "judge": "leak",
+   "evidence": "reduceRight (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "reverse",
+   "aliases": [
+    "Array.prototype.reverse"
+   ],
+   "judge": "npe",
+   "evidence": "reverse (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "shift",
+   "aliases": [
+    "Array.prototype.shift"
+   ],
+   "judge": "npe",
+   "evidence": "shift (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "slice",
+   "aliases": [
+    "Array.prototype.slice"
+   ],
+   "judge": "npe",
+   "evidence": "slice (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "some",
+   "aliases": [
+    "Array.prototype.some"
+   ],
+   "judge": "npe",
+   "evidence": "some (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "sort",
+   "aliases": [
+    "Array.prototype.sort"
+   ],
+   "judge": "npe",
+   "evidence": "sort (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "splice",
+   "aliases": [
+    "Array.prototype.splice"
+   ],
+   "judge": "npe",
+   "evidence": "splice (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "toLocaleString",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "toLocaleString (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "toReversed",
+   "aliases": [
+    "Array.prototype.toReversed"
+   ],
+   "judge": "race",
+   "evidence": "toReversed (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "toSorted",
+   "aliases": [
+    "Array.prototype.toSorted"
+   ],
+   "judge": "race",
+   "evidence": "toSorted (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "toSpliced",
+   "aliases": [
+    "Array.prototype.toSpliced"
+   ],
+   "judge": "race",
+   "evidence": "toSpliced (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "toString",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "toString (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "unshift",
+   "aliases": [
+    "Array.prototype.unshift"
+   ],
+   "judge": "npe",
+   "evidence": "unshift (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "values",
+   "aliases": [
+    "Array.prototype.values"
+   ],
+   "judge": "leak",
+   "evidence": "values (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "with",
+   "aliases": [
+    "Array.prototype.with"
+   ],
+   "judge": "race",
+   "evidence": "with (tc39/test262/test/built-ins/Array/prototype (dir names))"
+  },
+  {
+   "name": "subarray",
+   "aliases": [
+    "TypedArray.prototype.subarray"
+   ],
+   "judge": "race",
+   "evidence": "subarray (tc39/test262/test/built-ins/TypedArray/prototype (dir names))"
+  },
+  {
+   "name": "byteLength",
+   "aliases": [
+    "ArrayBuffer.prototype.byteLength"
+   ],
+   "judge": "race",
+   "evidence": "byteLength (tc39/test262/test/built-ins/TypedArray/prototype (dir names))"
+  },
+  {
+   "name": "byteOffset",
+   "aliases": [
+    "TypedArray.prototype.byteOffset"
+   ],
+   "judge": "race",
+   "evidence": "byteOffset (tc39/test262/test/built-ins/TypedArray/prototype (dir names))"
+  },
+  {
+   "name": "buffer",
+   "aliases": [
+    "TypedArray.prototype.buffer"
+   ],
+   "judge": "race",
+   "evidence": "ArrayBuffer (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "length",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "byteLength (tc39/test262/test/built-ins/TypedArray/prototype (dir names))"
+  },
+  {
+   "name": "charAt",
+   "aliases": [
+    "String.prototype.charAt"
+   ],
+   "judge": "leak",
+   "evidence": "charAt (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "charCodeAt",
+   "aliases": [
+    "String.prototype.charCodeAt"
+   ],
+   "judge": "leak",
+   "evidence": "charCodeAt (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "codePointAt",
+   "aliases": [
+    "String.prototype.codePointAt"
+   ],
+   "judge": "race",
+   "evidence": "codePointAt (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "endsWith",
+   "aliases": [
+    "String.prototype.endsWith"
+   ],
+   "judge": "leak",
+   "evidence": "endsWith (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "isWellFormed",
+   "aliases": [
+    "String.prototype.isWellFormed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "isWellFormed (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "localeCompare",
+   "aliases": [
+    "String.prototype.localeCompare"
+   ],
+   "judge": "leak",
+   "evidence": "localeCompare (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "match",
+   "aliases": [
+    "String.prototype.match"
+   ],
+   "judge": "npe",
+   "evidence": "match (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "matchAll",
+   "aliases": [
+    "String.prototype.matchAll"
+   ],
+   "judge": "leak",
+   "evidence": "matchAll (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "normalize",
+   "aliases": [
+    "String.prototype.normalize"
+   ],
+   "judge": "race",
+   "evidence": "normalize (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "padEnd",
+   "aliases": [
+    "String.prototype.padEnd"
+   ],
+   "judge": "leak",
+   "evidence": "padEnd (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "padStart",
+   "aliases": [
+    "String.prototype.padStart"
+   ],
+   "judge": "leak",
+   "evidence": "padStart (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "repeat",
+   "aliases": [
+    "String.prototype.repeat"
+   ],
+   "judge": "leak",
+   "evidence": "repeat (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "replace",
+   "aliases": [
+    "String.prototype.replace"
+   ],
+   "judge": "npe",
+   "evidence": "replace (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "replaceAll",
+   "aliases": [
+    "String.prototype.replaceAll"
+   ],
+   "judge": "leak",
+   "evidence": "replaceAll (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "search",
+   "aliases": [
+    "String.prototype.search"
+   ],
+   "judge": "leak",
+   "evidence": "search (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "split",
+   "aliases": [
+    "String.prototype.split"
+   ],
+   "judge": "npe",
+   "evidence": "split (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "startsWith",
+   "aliases": [
+    "String.prototype.startsWith"
+   ],
+   "judge": "npe",
+   "evidence": "startsWith (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "substring",
+   "aliases": [
+    "String.prototype.substring"
+   ],
+   "judge": "npe",
+   "evidence": "substring (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "toLocaleLowerCase",
+   "aliases": [
+    "String.prototype.toLocaleLowerCase"
+   ],
+   "judge": "race",
+   "evidence": "toLocaleLowerCase (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "toLocaleUpperCase",
+   "aliases": [
+    "String.prototype.toLocaleUpperCase"
+   ],
+   "judge": "race",
+   "evidence": "toLocaleUpperCase (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "toLowerCase",
+   "aliases": [
+    "String.prototype.toLowerCase"
+   ],
+   "judge": "npe",
+   "evidence": "toLowerCase (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "toUpperCase",
+   "aliases": [
+    "String.prototype.toUpperCase"
+   ],
+   "judge": "npe",
+   "evidence": "toUpperCase (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "toWellFormed",
+   "aliases": [
+    "String.prototype.toWellFormed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "toWellFormed (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "trim",
+   "aliases": [
+    "String.prototype.trim"
+   ],
+   "judge": "npe",
+   "evidence": "trim (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "trimEnd",
+   "aliases": [
+    "String.prototype.trimEnd"
+   ],
+   "judge": "leak",
+   "evidence": "trimEnd (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "trimStart",
+   "aliases": [
+    "String.prototype.trimStart"
+   ],
+   "judge": "leak",
+   "evidence": "trimStart (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "valueOf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "valueOf (tc39/test262/test/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "anchor",
+   "aliases": [
+    "String.prototype.anchor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "anchor (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "big",
+   "aliases": [
+    "String.prototype.big"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BigInt (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "blink",
+   "aliases": [
+    "String.prototype.blink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blink (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "bold",
+   "aliases": [
+    "String.prototype.bold"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bold (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "fixed",
+   "aliases": [
+    "String.prototype.fixed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fixed (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "fontcolor",
+   "aliases": [
+    "String.prototype.fontcolor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fontcolor (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "fontsize",
+   "aliases": [
+    "String.prototype.fontsize"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fontsize (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "italics",
+   "aliases": [
+    "String.prototype.italics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "italics (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "link",
+   "aliases": [
+    "String.prototype.link"
+   ],
+   "judge": "heisenbug",
+   "evidence": "link (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "small",
+   "aliases": [
+    "String.prototype.small"
+   ],
+   "judge": "heisenbug",
+   "evidence": "small (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "strike",
+   "aliases": [
+    "String.prototype.strike"
+   ],
+   "judge": "heisenbug",
+   "evidence": "strike (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "sub",
+   "aliases": [
+    "String.prototype.sub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sub (tc39/test262/test/built-ins/Atomics (dir names))"
+  },
+  {
+   "name": "substr",
+   "aliases": [
+    "String.prototype.substr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "substr (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "sup",
+   "aliases": [
+    "String.prototype.sup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sup (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "trimLeft",
+   "aliases": [
+    "String.prototype.trimLeft"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trimLeft (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "trimRight",
+   "aliases": [
+    "String.prototype.trimRight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trimRight (tc39/test262/test/annexB/built-ins/String/prototype (dir names))"
+  },
+  {
+   "name": "getDate",
+   "aliases": [
+    "Date.prototype.getDate"
+   ],
+   "judge": "npe",
+   "evidence": "getDate (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getDay",
+   "aliases": [
+    "Date.prototype.getDay"
+   ],
+   "judge": "npe",
+   "evidence": "getDay (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getFullYear",
+   "aliases": [
+    "Date.prototype.getFullYear"
+   ],
+   "judge": "npe",
+   "evidence": "getFullYear (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getHours",
+   "aliases": [
+    "Date.prototype.getHours"
+   ],
+   "judge": "npe",
+   "evidence": "getHours (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getMilliseconds",
+   "aliases": [
+    "Date.prototype.getMilliseconds"
+   ],
+   "judge": "leak",
+   "evidence": "getMilliseconds (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getMinutes",
+   "aliases": [
+    "Date.prototype.getMinutes"
+   ],
+   "judge": "npe",
+   "evidence": "getMinutes (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getMonth",
+   "aliases": [
+    "Date.prototype.getMonth"
+   ],
+   "judge": "npe",
+   "evidence": "getMonth (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getSeconds",
+   "aliases": [
+    "Date.prototype.getSeconds"
+   ],
+   "judge": "npe",
+   "evidence": "getSeconds (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getTime",
+   "aliases": [
+    "Date.prototype.getTime"
+   ],
+   "judge": "npe",
+   "evidence": "getTime (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getTimezoneOffset",
+   "aliases": [
+    "Date.prototype.getTimezoneOffset"
+   ],
+   "judge": "leak",
+   "evidence": "getTimezoneOffset (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getUTCDate",
+   "aliases": [
+    "Date.prototype.getUTCDate"
+   ],
+   "judge": "leak",
+   "evidence": "getUTCDate (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getUTCDay",
+   "aliases": [
+    "Date.prototype.getUTCDay"
+   ],
+   "judge": "race",
+   "evidence": "getUTCDay (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getUTCFullYear",
+   "aliases": [
+    "Date.prototype.getUTCFullYear"
+   ],
+   "judge": "leak",
+   "evidence": "getUTCFullYear (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getUTCHours",
+   "aliases": [
+    "Date.prototype.getUTCHours"
+   ],
+   "judge": "leak",
+   "evidence": "getUTCHours (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getUTCMilliseconds",
+   "aliases": [
+    "Date.prototype.getUTCMilliseconds"
+   ],
+   "judge": "race",
+   "evidence": "getUTCMilliseconds (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getUTCMinutes",
+   "aliases": [
+    "Date.prototype.getUTCMinutes"
+   ],
+   "judge": "leak",
+   "evidence": "getUTCMinutes (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getUTCMonth",
+   "aliases": [
+    "Date.prototype.getUTCMonth"
+   ],
+   "judge": "leak",
+   "evidence": "getUTCMonth (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "getUTCSeconds",
+   "aliases": [
+    "Date.prototype.getUTCSeconds"
+   ],
+   "judge": "leak",
+   "evidence": "getUTCSeconds (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setDate",
+   "aliases": [
+    "Date.prototype.setDate"
+   ],
+   "judge": "leak",
+   "evidence": "setDate (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setFullYear",
+   "aliases": [
+    "Date.prototype.setFullYear"
+   ],
+   "judge": "leak",
+   "evidence": "setFullYear (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setHours",
+   "aliases": [
+    "Date.prototype.setHours"
+   ],
+   "judge": "leak",
+   "evidence": "setHours (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setMilliseconds",
+   "aliases": [
+    "Date.prototype.setMilliseconds"
+   ],
+   "judge": "race",
+   "evidence": "setMilliseconds (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setMinutes",
+   "aliases": [
+    "Date.prototype.setMinutes"
+   ],
+   "judge": "leak",
+   "evidence": "setMinutes (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setMonth",
+   "aliases": [
+    "Date.prototype.setMonth"
+   ],
+   "judge": "leak",
+   "evidence": "setMonth (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setSeconds",
+   "aliases": [
+    "Date.prototype.setSeconds"
+   ],
+   "judge": "leak",
+   "evidence": "setSeconds (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setTime",
+   "aliases": [
+    "Date.prototype.setTime"
+   ],
+   "judge": "leak",
+   "evidence": "setTime (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setUTCDate",
+   "aliases": [
+    "Date.prototype.setUTCDate"
+   ],
+   "judge": "race",
+   "evidence": "setUTCDate (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setUTCFullYear",
+   "aliases": [
+    "Date.prototype.setUTCFullYear"
+   ],
+   "judge": "race",
+   "evidence": "setUTCFullYear (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setUTCHours",
+   "aliases": [
+    "Date.prototype.setUTCHours"
+   ],
+   "judge": "race",
+   "evidence": "setUTCHours (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setUTCMilliseconds",
+   "aliases": [
+    "Date.prototype.setUTCMilliseconds"
+   ],
+   "judge": "race",
+   "evidence": "setUTCMilliseconds (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setUTCMinutes",
+   "aliases": [
+    "Date.prototype.setUTCMinutes"
+   ],
+   "judge": "race",
+   "evidence": "setUTCMinutes (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setUTCMonth",
+   "aliases": [
+    "Date.prototype.setUTCMonth"
+   ],
+   "judge": "race",
+   "evidence": "setUTCMonth (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "setUTCSeconds",
+   "aliases": [
+    "Date.prototype.setUTCSeconds"
+   ],
+   "judge": "race",
+   "evidence": "setUTCSeconds (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "toDateString",
+   "aliases": [
+    "Date.prototype.toDateString"
+   ],
+   "judge": "leak",
+   "evidence": "toDateString (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "toISOString",
+   "aliases": [
+    "Date.prototype.toISOString"
+   ],
+   "judge": "leak",
+   "evidence": "toISOString (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "toJSON",
+   "aliases": [
+    "Date.prototype.toJSON"
+   ],
+   "judge": "leak",
+   "evidence": "toJSON (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "toLocaleDateString",
+   "aliases": [
+    "Date.prototype.toLocaleDateString"
+   ],
+   "judge": "leak",
+   "evidence": "toLocaleDateString (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "toLocaleTimeString",
+   "aliases": [
+    "Date.prototype.toLocaleTimeString"
+   ],
+   "judge": "leak",
+   "evidence": "toLocaleTimeString (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "toTimeString",
+   "aliases": [
+    "Date.prototype.toTimeString"
+   ],
+   "judge": "race",
+   "evidence": "toTimeString (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "toUTCString",
+   "aliases": [
+    "Date.prototype.toUTCString"
+   ],
+   "judge": "leak",
+   "evidence": "toUTCString (tc39/test262/test/built-ins/Date/prototype (dir names))"
+  },
+  {
+   "name": "add",
+   "aliases": [
+    "Set.prototype.add"
+   ],
+   "judge": "npe",
+   "evidence": "add (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "clear",
+   "aliases": [
+    "Map.prototype.clear",
+    "Set.prototype.clear"
+   ],
+   "judge": "leak",
+   "evidence": "clear (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "delete",
+   "aliases": [
+    "Map.prototype.delete",
+    "Set.prototype.delete"
+   ],
+   "judge": "leak",
+   "evidence": "delete (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "difference",
+   "aliases": [
+    "Set.prototype.difference"
+   ],
+   "judge": "race",
+   "evidence": "difference (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "has",
+   "aliases": [
+    "Set.prototype.has"
+   ],
+   "judge": "leak",
+   "evidence": "has (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "intersection",
+   "aliases": [
+    "Set.prototype.intersection"
+   ],
+   "judge": "race",
+   "evidence": "intersection (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "isDisjointFrom",
+   "aliases": [
+    "Set.prototype.isDisjointFrom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "isDisjointFrom (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "isSubsetOf",
+   "aliases": [
+    "Set.prototype.isSubsetOf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "isSubsetOf (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "isSupersetOf",
+   "aliases": [
+    "Set.prototype.isSupersetOf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "isSupersetOf (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "size",
+   "aliases": [
+    "Set.prototype.size"
+   ],
+   "judge": "leak",
+   "evidence": "size (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "symmetricDifference",
+   "aliases": [
+    "Set.prototype.symmetricDifference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "symmetricDifference (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "union",
+   "aliases": [
+    "Set.prototype.union"
+   ],
+   "judge": "race",
+   "evidence": "union (tc39/test262/test/built-ins/Set/prototype (dir names))"
+  },
+  {
+   "name": "Object.assign",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.create",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.defineProperties",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.defineProperty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.entries",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.freeze",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.fromEntries",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.getOwnPropertyDescriptor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.getOwnPropertyDescriptors",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.getOwnPropertyNames",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.getOwnPropertySymbols",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.getPrototypeOf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.groupBy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.hasOwn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.is",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.isExtensible",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.isFrozen",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.isSealed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.keys",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.preventExtensions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.seal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.setPrototypeOf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Object.values",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.E",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.LN10",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.LN2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.LOG10E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.LOG2E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.PI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.SQRT1_2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.SQRT2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.abs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.acos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.acosh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.asin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.asinh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.atan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.atan2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.atanh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.cbrt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.ceil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.clz32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.cos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.cosh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.exp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.expm1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.f16round",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.floor",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.fround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.hypot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.imul",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.log",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.log10",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.log1p",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.log2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.max",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.min",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.pow",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.random",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.round",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.sign",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.sin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.sinh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.sqrt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.tan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.tanh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Math.trunc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Math (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise.all",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise.allSettled",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise.any",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise.race",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise.reject",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise.resolve",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise.try",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Promise.withResolvers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Promise (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.apply",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.construct",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.defineProperty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.deleteProperty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.get",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.getOwnPropertyDescriptor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.getPrototypeOf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.has",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.isExtensible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.ownKeys",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.preventExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.set",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Reflect.setPrototypeOf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.add",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.and",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.compareExchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.exchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.isLockFree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.load",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.notify",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.or",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.sub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.wait",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.waitAsync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Atomics.xor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Intl",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Intl (tc39/test262/test/intl402 (dir names))"
+  },
+  {
+   "name": "Intl.Collator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Collator (tc39/test262/test/intl402 (dir names))"
+  },
+  {
+   "name": "Intl.DateTimeFormat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Date (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Intl.DisplayNames",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DisplayNames (tc39/test262/test/intl402 (dir names))"
+  },
+  {
+   "name": "Intl.DurationFormat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DurationFormat (tc39/test262/test/intl402 (dir names))"
+  },
+  {
+   "name": "Intl.ListFormat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intl (tc39/test262/test/intl402 (dir names))"
+  },
+  {
+   "name": "Intl.Locale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Intl (tc39/test262/test/intl402 (dir names))"
+  },
+  {
+   "name": "Intl.NumberFormat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Number (tc39/test262/test/built-ins (dir names))"
+  },
+  {
+   "name": "Intl.PluralRules",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intl (tc39/test262/test/intl402 (dir names))"
+  },
+  {
+   "name": "Intl.RelativeTimeFormat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intl (tc39/test262/test/intl402 (dir names))"
+  },
+  {
+   "name": "Intl.Segmenter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intl (tc39/test262/test/intl402 (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "Proxy",
+  "Atomics",
+  "WeakRef"
+ ],
+ "bitflip_candidates": [
+  "escape",
+  "copyWithin",
+  "SuppressedError"
+ ]
+}

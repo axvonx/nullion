@@ -1,0 +1,992 @@
+[
+ {
+  "name": "Enter",
+  "aliases": [
+   "enter key",
+   "return key"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "common"
+ },
+ {
+  "name": "Space bar",
+  "aliases": [
+   "spacebar",
+   "space key",
+   "space"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "common"
+ },
+ {
+  "name": "Tab",
+  "aliases": [
+   "tab key",
+   "tabulator"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "common"
+ },
+ {
+  "name": "Backspace",
+  "aliases": [
+   "back space",
+   "bksp",
+   "backspace key"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "common"
+ },
+ {
+  "name": "Delete",
+  "aliases": [
+   "del",
+   "delete key"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "common"
+ },
+ {
+  "name": "Return",
+  "aliases": [
+   "carriage return",
+   "return key"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "common"
+ },
+ {
+  "name": "Insert",
+  "aliases": [
+   "ins",
+   "insert key"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "common"
+ },
+ {
+  "name": "Line Feed",
+  "aliases": [
+   "linefeed",
+   "LF key"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Rubout",
+  "aliases": [
+   "rub out"
+  ],
+  "sub_kind": "editing and whitespace keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Shift",
+  "aliases": [
+   "shift key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "common"
+ },
+ {
+  "name": "Ctrl",
+  "aliases": [
+   "control",
+   "control key",
+   "ctrl key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "common"
+ },
+ {
+  "name": "Alt",
+  "aliases": [
+   "alt key",
+   "alternate"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "common"
+ },
+ {
+  "name": "Windows key",
+  "aliases": [
+   "win key",
+   "windows logo key",
+   "winkey"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "common"
+ },
+ {
+  "name": "Command",
+  "aliases": [
+   "cmd",
+   "command key",
+   "apple key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "common"
+ },
+ {
+  "name": "Option",
+  "aliases": [
+   "opt",
+   "option key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "common"
+ },
+ {
+  "name": "Fn",
+  "aliases": [
+   "function key modifier",
+   "fn key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "common"
+ },
+ {
+  "name": "AltGr",
+  "aliases": [
+   "alt gr",
+   "alt graph",
+   "right alt",
+   "altgraph"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Super",
+  "aliases": [
+   "super key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Meta",
+  "aliases": [
+   "meta key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Hyper",
+  "aliases": [
+   "hyper key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Symbol Shift",
+  "aliases": [
+   "sym shift",
+   "symbol shift key"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Caps Shift",
+  "aliases": [
+   "capsshift"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Level3 Shift",
+  "aliases": [
+   "ISO Level3 Shift",
+   "level 3 shift"
+  ],
+  "sub_kind": "modifier keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Caps Lock",
+  "aliases": [
+   "capslock",
+   "caps",
+   "caps lock key"
+  ],
+  "sub_kind": "lock keys",
+  "depth": "common"
+ },
+ {
+  "name": "Num Lock",
+  "aliases": [
+   "numlock",
+   "number lock",
+   "num lock key"
+  ],
+  "sub_kind": "lock keys",
+  "depth": "common"
+ },
+ {
+  "name": "Scroll Lock",
+  "aliases": [
+   "scrolllock",
+   "scroll lock key"
+  ],
+  "sub_kind": "lock keys",
+  "depth": "common"
+ },
+ {
+  "name": "Shift Lock",
+  "aliases": [
+   "shiftlock"
+  ],
+  "sub_kind": "lock keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Kana Lock",
+  "aliases": [
+   "kanalock"
+  ],
+  "sub_kind": "lock keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Fn Lock",
+  "aliases": [
+   "fnlock",
+   "function lock"
+  ],
+  "sub_kind": "lock keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Home",
+  "aliases": [
+   "home key"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "common"
+ },
+ {
+  "name": "End",
+  "aliases": [
+   "end key"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "common"
+ },
+ {
+  "name": "Page Up",
+  "aliases": [
+   "pageup",
+   "pgup",
+   "page up key"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "common"
+ },
+ {
+  "name": "Page Down",
+  "aliases": [
+   "pagedown",
+   "pgdn",
+   "pgdown",
+   "page down key"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "common"
+ },
+ {
+  "name": "Up Arrow",
+  "aliases": [
+   "up arrow key",
+   "arrow up",
+   "cursor up"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "common"
+ },
+ {
+  "name": "Down Arrow",
+  "aliases": [
+   "down arrow key",
+   "arrow down",
+   "cursor down"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "common"
+ },
+ {
+  "name": "Left Arrow",
+  "aliases": [
+   "left arrow key",
+   "arrow left",
+   "cursor left"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "common"
+ },
+ {
+  "name": "Right Arrow",
+  "aliases": [
+   "right arrow key",
+   "arrow right",
+   "cursor right"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "common"
+ },
+ {
+  "name": "Prior",
+  "aliases": [
+   "prior key"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Next",
+  "aliases": [
+   "next key"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Begin",
+  "aliases": [
+   "begin key"
+  ],
+  "sub_kind": "navigation keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Escape",
+  "aliases": [
+   "esc",
+   "escape key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "common"
+ },
+ {
+  "name": "Print Screen",
+  "aliases": [
+   "printscreen",
+   "prtsc",
+   "prt sc",
+   "prtscn",
+   "print scrn"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "common"
+ },
+ {
+  "name": "Pause/Break",
+  "aliases": [
+   "pause",
+   "pause break",
+   "pausebreak"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "common"
+ },
+ {
+  "name": "Menu",
+  "aliases": [
+   "context menu key",
+   "application key",
+   "apps key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Compose",
+  "aliases": [
+   "compose key",
+   "multi key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Help",
+  "aliases": [
+   "help key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Clear",
+  "aliases": [
+   "clear key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Break",
+  "aliases": [
+   "break key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "mid"
+ },
+ {
+  "name": "SysRq",
+  "aliases": [
+   "sys rq",
+   "sysrq key",
+   "system request"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Attn",
+  "aliases": [
+   "attention",
+   "attn key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "deep"
+ },
+ {
+  "name": "PA1",
+  "aliases": [
+   "program attention",
+   "pa key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Cancel",
+  "aliases": [
+   "cancel key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Select",
+  "aliases": [
+   "select key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Execute",
+  "aliases": [
+   "execute key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Linefeed",
+  "aliases": [
+   "line feed key"
+  ],
+  "sub_kind": "system and control keys",
+  "depth": "deep"
+ },
+ {
+  "name": "F1",
+  "aliases": [
+   "f1 key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "common"
+ },
+ {
+  "name": "F5",
+  "aliases": [
+   "f5 key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "common"
+ },
+ {
+  "name": "F12",
+  "aliases": [
+   "f12 key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "common"
+ },
+ {
+  "name": "F13",
+  "aliases": [
+   "f13 key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Undo",
+  "aliases": [
+   "undo key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "mid"
+ },
+ {
+  "name": "F24",
+  "aliases": [
+   "f24 key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Again",
+  "aliases": [
+   "again key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Props",
+  "aliases": [
+   "properties key",
+   "props key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Front",
+  "aliases": [
+   "front key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Stop",
+  "aliases": [
+   "stop key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Open",
+  "aliases": [
+   "open key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Find",
+  "aliases": [
+   "find key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "deep"
+ },
+ {
+  "name": "PF1",
+  "aliases": [
+   "program function key",
+   "pf key"
+  ],
+  "sub_kind": "function keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Keypad Enter",
+  "aliases": [
+   "numpad enter",
+   "kp enter",
+   "keypad return"
+  ],
+  "sub_kind": "keypad keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Keypad Plus",
+  "aliases": [
+   "numpad plus",
+   "kp plus",
+   "keypad add"
+  ],
+  "sub_kind": "keypad keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Keypad Decimal",
+  "aliases": [
+   "numpad decimal",
+   "numpad period",
+   "keypad period"
+  ],
+  "sub_kind": "keypad keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Keypad Asterisk",
+  "aliases": [
+   "numpad multiply",
+   "keypad multiply",
+   "kp asterisk"
+  ],
+  "sub_kind": "keypad keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Keypad Clear",
+  "aliases": [
+   "numpad clear",
+   "kp clear"
+  ],
+  "sub_kind": "keypad keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Keypad Equals",
+  "aliases": [
+   "numpad equals",
+   "kp equal",
+   "keypad equal"
+  ],
+  "sub_kind": "keypad keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Keypad Comma",
+  "aliases": [
+   "numpad comma",
+   "kp comma"
+  ],
+  "sub_kind": "keypad keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Volume Up",
+  "aliases": [
+   "vol up",
+   "volume up key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Volume Down",
+  "aliases": [
+   "vol down",
+   "volume down key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Mute",
+  "aliases": [
+   "volume mute",
+   "mute key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Play/Pause",
+  "aliases": [
+   "play pause",
+   "media play pause"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Eject",
+  "aliases": [
+   "eject key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Calculator",
+  "aliases": [
+   "calculator key",
+   "launch calculator"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Browser Back",
+  "aliases": [
+   "back key",
+   "browser back key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Sleep",
+  "aliases": [
+   "sleep key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Power",
+  "aliases": [
+   "power key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Brightness Up",
+  "aliases": [
+   "brightness key",
+   "brightness increase"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Wake",
+  "aliases": [
+   "wake up",
+   "wake key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Launch Mail",
+  "aliases": [
+   "mail key",
+   "email key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Browser Home",
+  "aliases": [
+   "www home",
+   "homepage key"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Media Next Track",
+  "aliases": [
+   "next track",
+   "media next"
+  ],
+  "sub_kind": "media and hotkey keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Hangul",
+  "aliases": [
+   "han/yeong",
+   "hangul key"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Henkan",
+  "aliases": [
+   "convert",
+   "henkan key"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Muhenkan",
+  "aliases": [
+   "nonconvert",
+   "non-convert",
+   "muhenkan key"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Hanja",
+  "aliases": [
+   "hanja key"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Kana",
+  "aliases": [
+   "kana key"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Eisu",
+  "aliases": [
+   "eisuu",
+   "eisu key"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Zenkaku/Hankaku",
+  "aliases": [
+   "zenkaku hankaku",
+   "hankaku zenkaku",
+   "half-width full-width"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Katakana/Hiragana",
+  "aliases": [
+   "hiragana katakana",
+   "katakana",
+   "hiragana"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Romaji",
+  "aliases": [
+   "romaji key"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Yen",
+  "aliases": [
+   "yen key"
+  ],
+  "sub_kind": "IME and international keys",
+  "depth": "deep"
+ },
+ {
+  "name": "Backtick",
+  "aliases": [
+   "grave",
+   "grave accent",
+   "backquote"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Backslash",
+  "aliases": [
+   "back slash",
+   "backslash key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Semicolon",
+  "aliases": [
+   "semi-colon",
+   "semicolon key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Tilde",
+  "aliases": [
+   "tilde key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Slash",
+  "aliases": [
+   "forward slash",
+   "slash key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Apostrophe",
+  "aliases": [
+   "quote key",
+   "single quote"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Minus",
+  "aliases": [
+   "hyphen",
+   "minus key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Equals",
+  "aliases": [
+   "equal key",
+   "equals key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Left Bracket",
+  "aliases": [
+   "left square bracket",
+   "open bracket"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Comma",
+  "aliases": [
+   "comma key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Period",
+  "aliases": [
+   "full stop",
+   "dot key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "mid"
+ },
+ {
+  "name": "Section",
+  "aliases": [
+   "section sign key",
+   "paragraph key"
+  ],
+  "sub_kind": "punctuation and symbol keys",
+  "depth": "deep"
+ }
+]

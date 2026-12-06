@@ -1,0 +1,3862 @@
+{
+ "explode": {
+  "score": 3.83,
+  "confidence": 0.31
+ },
+ "implode": {
+  "score": 3.83,
+  "confidence": 0.36
+ },
+ "strlen": {
+  "score": 5.06,
+  "confidence": 0.53
+ },
+ "strpos": {
+  "score": 3.33,
+  "confidence": 0.31
+ },
+ "substr": {
+  "score": 3.46,
+  "confidence": 0.22
+ },
+ "count": {
+  "score": 5.03,
+  "confidence": 0.54
+ },
+ "sort": {
+  "score": 4.82,
+  "confidence": 0.46
+ },
+ "file": {
+  "score": 3.18,
+  "confidence": 0.18
+ },
+ "date": {
+  "score": 4.82,
+  "confidence": 0.5
+ },
+ "time": {
+  "score": 5.01,
+  "confidence": 0.45
+ },
+ "print_r": {
+  "score": 4.15,
+  "confidence": 0.44
+ },
+ "var_dump": {
+  "score": 4.31,
+  "confidence": 0.51
+ },
+ "join": {
+  "score": 3.76,
+  "confidence": 0.19
+ },
+ "ltrim": {
+  "score": 2.74,
+  "confidence": 0.52
+ },
+ "md5": {
+  "score": 4.84,
+  "confidence": 0.67
+ },
+ "number_format": {
+  "score": 3.12,
+  "confidence": 0.38
+ },
+ "printf": {
+  "score": 4.42,
+  "confidence": 0.4
+ },
+ "rtrim": {
+  "score": 2.55,
+  "confidence": 0.56
+ },
+ "sha1": {
+  "score": 3.63,
+  "confidence": 0.26
+ },
+ "sprintf": {
+  "score": 4.47,
+  "confidence": 0.54
+ },
+ "str_contains": {
+  "score": 2.8,
+  "confidence": 0.44
+ },
+ "str_pad": {
+  "score": 2.33,
+  "confidence": 0.6
+ },
+ "str_repeat": {
+  "score": 3.37,
+  "confidence": 0.29
+ },
+ "str_replace": {
+  "score": 3.93,
+  "confidence": 0.36
+ },
+ "strcmp": {
+  "score": 3.06,
+  "confidence": 0.39
+ },
+ "stripos": {
+  "score": 1.87,
+  "confidence": 0.67
+ },
+ "strrev": {
+  "score": 3.38,
+  "confidence": 0.24
+ },
+ "strstr": {
+  "score": 2.77,
+  "confidence": 0.48
+ },
+ "strtolower": {
+  "score": 3.69,
+  "confidence": 0.24
+ },
+ "strtoupper": {
+  "score": 4.12,
+  "confidence": 0.38
+ },
+ "trim": {
+  "score": 4.08,
+  "confidence": 0.36
+ },
+ "ucfirst": {
+  "score": 2.91,
+  "confidence": 0.46
+ },
+ "ucwords": {
+  "score": 2.66,
+  "confidence": 0.56
+ },
+ "array_filter": {
+  "score": 3.56,
+  "confidence": 0.24
+ },
+ "array_key_exists": {
+  "score": 3.09,
+  "confidence": 0.36
+ },
+ "array_keys": {
+  "score": 3.42,
+  "confidence": 0.23
+ },
+ "array_map": {
+  "score": 4.05,
+  "confidence": 0.43
+ },
+ "array_merge": {
+  "score": 4.01,
+  "confidence": 0.38
+ },
+ "array_pop": {
+  "score": 3.56,
+  "confidence": 0.23
+ },
+ "array_push": {
+  "score": 3.85,
+  "confidence": 0.34
+ },
+ "array_reverse": {
+  "score": 3.48,
+  "confidence": 0.2
+ },
+ "array_search": {
+  "score": 3.49,
+  "confidence": 0.22
+ },
+ "array_shift": {
+  "score": 3.27,
+  "confidence": 0.32
+ },
+ "array_slice": {
+  "score": 3.27,
+  "confidence": 0.3
+ },
+ "array_sum": {
+  "score": 3.73,
+  "confidence": 0.28
+ },
+ "array_unique": {
+  "score": 3.33,
+  "confidence": 0.28
+ },
+ "array_unshift": {
+  "score": 2.58,
+  "confidence": 0.57
+ },
+ "array_values": {
+  "score": 3.27,
+  "confidence": 0.32
+ },
+ "extract": {
+  "score": 2.17,
+  "confidence": 0.59
+ },
+ "in_array": {
+  "score": 4.44,
+  "confidence": 0.5
+ },
+ "ksort": {
+  "score": 2.44,
+  "confidence": 0.6
+ },
+ "range": {
+  "score": 3.76,
+  "confidence": 0.25
+ },
+ "shuffle": {
+  "score": 3.82,
+  "confidence": 0.31
+ },
+ "usort": {
+  "score": 3.3,
+  "confidence": 0.32
+ },
+ "abs": {
+  "score": 4.55,
+  "confidence": 0.41
+ },
+ "ceil": {
+  "score": 3.43,
+  "confidence": 0.21
+ },
+ "floor": {
+  "score": 4.28,
+  "confidence": 0.42
+ },
+ "max": {
+  "score": 4.28,
+  "confidence": 0.36
+ },
+ "min": {
+  "score": 3.83,
+  "confidence": 0.21
+ },
+ "pow": {
+  "score": 3.78,
+  "confidence": 0.28
+ },
+ "round": {
+  "score": 4.45,
+  "confidence": 0.37
+ },
+ "sqrt": {
+  "score": 4.86,
+  "confidence": 0.49
+ },
+ "basename": {
+  "score": 3.24,
+  "confidence": 0.33
+ },
+ "copy": {
+  "score": 3.53,
+  "confidence": 0.17
+ },
+ "dirname": {
+  "score": 3.28,
+  "confidence": 0.5
+ },
+ "fclose": {
+  "score": 2.99,
+  "confidence": 0.43
+ },
+ "fgets": {
+  "score": 3.13,
+  "confidence": 0.36
+ },
+ "file_exists": {
+  "score": 3.82,
+  "confidence": 0.34
+ },
+ "file_put_contents": {
+  "score": 3.55,
+  "confidence": 0.24
+ },
+ "filesize": {
+  "score": 3.14,
+  "confidence": 0.38
+ },
+ "fopen": {
+  "score": 4.06,
+  "confidence": 0.41
+ },
+ "fread": {
+  "score": 2.65,
+  "confidence": 0.52
+ },
+ "fwrite": {
+  "score": 3.71,
+  "confidence": 0.3
+ },
+ "is_dir": {
+  "score": 2.97,
+  "confidence": 0.46
+ },
+ "is_file": {
+  "score": 3.53,
+  "confidence": 0.21
+ },
+ "mkdir": {
+  "score": 3.84,
+  "confidence": 0.34
+ },
+ "rename": {
+  "score": 3.03,
+  "confidence": 0.38
+ },
+ "unlink": {
+  "score": 3.06,
+  "confidence": 0.41
+ },
+ "date_default_timezone_set": {
+  "score": 2.32,
+  "confidence": 0.58
+ },
+ "microtime": {
+  "score": 3.04,
+  "confidence": 0.38
+ },
+ "mktime": {
+  "score": 2.87,
+  "confidence": 0.48
+ },
+ "strtotime": {
+  "score": 4.01,
+  "confidence": 0.41
+ },
+ "gettype": {
+  "score": 3.31,
+  "confidence": 0.28
+ },
+ "intval": {
+  "score": 3.69,
+  "confidence": 0.26
+ },
+ "is_array": {
+  "score": 3.84,
+  "confidence": 0.28
+ },
+ "is_int": {
+  "score": 3.34,
+  "confidence": 0.26
+ },
+ "is_null": {
+  "score": 3.77,
+  "confidence": 0.29
+ },
+ "is_numeric": {
+  "score": 3.55,
+  "confidence": 0.19
+ },
+ "is_string": {
+  "score": 3.53,
+  "confidence": 0.18
+ },
+ "serialize": {
+  "score": 3.22,
+  "confidence": 0.34
+ },
+ "unserialize": {
+  "score": 2.84,
+  "confidence": 0.48
+ },
+ "mb_strlen": {
+  "score": 2.29,
+  "confidence": 0.62
+ },
+ "preg_replace": {
+  "score": 3.73,
+  "confidence": 0.31
+ },
+ "base64_decode": {
+  "score": 3.71,
+  "confidence": 0.31
+ },
+ "base64_encode": {
+  "score": 3.99,
+  "confidence": 0.44
+ },
+ "urlencode": {
+  "score": 3.42,
+  "confidence": 0.26
+ },
+ "header": {
+  "score": 3.85,
+  "confidence": 0.3
+ },
+ "setcookie": {
+  "score": 3.62,
+  "confidence": 0.25
+ },
+ "sleep": {
+  "score": 3.77,
+  "confidence": 0.26
+ },
+ "ini_set": {
+  "score": 3.0,
+  "confidence": 0.43
+ },
+ "phpinfo": {
+  "score": 4.4,
+  "confidence": 0.49
+ },
+ "session_start": {
+  "score": 3.54,
+  "confidence": 0.22
+ },
+ "rand": {
+  "score": 4.2,
+  "confidence": 0.4
+ },
+ "mt_rand": {
+  "score": 2.86,
+  "confidence": 0.46
+ },
+ "random_int": {
+  "score": 3.07,
+  "confidence": 0.38
+ },
+ "json_encode": {
+  "score": 4.67,
+  "confidence": 0.65
+ },
+ "json_decode": {
+  "score": 4.5,
+  "confidence": 0.6
+ },
+ "mysqli_query": {
+  "score": 3.18,
+  "confidence": 0.36
+ },
+ "mysql_query": {
+  "score": 3.55,
+  "confidence": 0.2
+ },
+ "mysql_connect": {
+  "score": 3.24,
+  "confidence": 0.29
+ },
+ "ereg": {
+  "score": 1.29,
+  "confidence": 0.73
+ },
+ "mysql_fetch_array": {
+  "score": 2.88,
+  "confidence": 0.44
+ },
+ "addslashes": {
+  "score": 2.75,
+  "confidence": 0.46
+ },
+ "bin2hex": {
+  "score": 1.93,
+  "confidence": 0.66
+ },
+ "chr": {
+  "score": 2.78,
+  "confidence": 0.47
+ },
+ "crc32": {
+  "score": 2.27,
+  "confidence": 0.6
+ },
+ "crypt": {
+  "score": 2.18,
+  "confidence": 0.58
+ },
+ "hex2bin": {
+  "score": 1.66,
+  "confidence": 0.65
+ },
+ "html_entity_decode": {
+  "score": 2.72,
+  "confidence": 0.5
+ },
+ "htmlentities": {
+  "score": 3.47,
+  "confidence": 0.21
+ },
+ "htmlspecialchars": {
+  "score": 3.6,
+  "confidence": 0.26
+ },
+ "htmlspecialchars_decode": {
+  "score": 1.9,
+  "confidence": 0.64
+ },
+ "lcfirst": {
+  "score": 1.74,
+  "confidence": 0.61
+ },
+ "md5_file": {
+  "score": 2.62,
+  "confidence": 0.54
+ },
+ "nl2br": {
+  "score": 1.78,
+  "confidence": 0.58
+ },
+ "ord": {
+  "score": 2.8,
+  "confidence": 0.45
+ },
+ "parse_str": {
+  "score": 2.24,
+  "confidence": 0.64
+ },
+ "setlocale": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "sha1_file": {
+  "score": 2.03,
+  "confidence": 0.64
+ },
+ "str_ends_with": {
+  "score": 1.98,
+  "confidence": 0.5
+ },
+ "str_getcsv": {
+  "score": 1.75,
+  "confidence": 0.61
+ },
+ "str_ireplace": {
+  "score": 2.63,
+  "confidence": 0.53
+ },
+ "str_split": {
+  "score": 2.3,
+  "confidence": 0.64
+ },
+ "str_starts_with": {
+  "score": 2.31,
+  "confidence": 0.6
+ },
+ "strcasecmp": {
+  "score": 1.94,
+  "confidence": 0.68
+ },
+ "strip_tags": {
+  "score": 2.68,
+  "confidence": 0.53
+ },
+ "stripslashes": {
+  "score": 2.34,
+  "confidence": 0.58
+ },
+ "stristr": {
+  "score": 1.63,
+  "confidence": 0.63
+ },
+ "strncmp": {
+  "score": 2.76,
+  "confidence": 0.35
+ },
+ "strrchr": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "strrpos": {
+  "score": 2.49,
+  "confidence": 0.57
+ },
+ "strtok": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "strtr": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "substr_count": {
+  "score": 2.28,
+  "confidence": 0.62
+ },
+ "substr_replace": {
+  "score": 2.01,
+  "confidence": 0.64
+ },
+ "utf8_decode": {
+  "score": 2.15,
+  "confidence": 0.62
+ },
+ "utf8_encode": {
+  "score": 2.64,
+  "confidence": 0.56
+ },
+ "wordwrap": {
+  "score": 2.19,
+  "confidence": 0.58
+ },
+ "array_chunk": {
+  "score": 2.3,
+  "confidence": 0.62
+ },
+ "array_column": {
+  "score": 2.94,
+  "confidence": 0.46
+ },
+ "array_combine": {
+  "score": 2.15,
+  "confidence": 0.66
+ },
+ "array_count_values": {
+  "score": 2.17,
+  "confidence": 0.62
+ },
+ "array_diff": {
+  "score": 2.65,
+  "confidence": 0.54
+ },
+ "array_fill": {
+  "score": 3.08,
+  "confidence": 0.4
+ },
+ "array_flip": {
+  "score": 3.23,
+  "confidence": 0.34
+ },
+ "array_intersect": {
+  "score": 2.6,
+  "confidence": 0.57
+ },
+ "array_key_first": {
+  "score": 1.87,
+  "confidence": 0.66
+ },
+ "array_key_last": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "array_merge_recursive": {
+  "score": 1.88,
+  "confidence": 0.66
+ },
+ "array_rand": {
+  "score": 2.31,
+  "confidence": 0.62
+ },
+ "array_reduce": {
+  "score": 2.75,
+  "confidence": 0.55
+ },
+ "array_splice": {
+  "score": 2.51,
+  "confidence": 0.59
+ },
+ "array_walk": {
+  "score": 2.5,
+  "confidence": 0.6
+ },
+ "arsort": {
+  "score": 2.28,
+  "confidence": 0.62
+ },
+ "asort": {
+  "score": 2.6,
+  "confidence": 0.56
+ },
+ "compact": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "current": {
+  "score": 2.29,
+  "confidence": 0.55
+ },
+ "end": {
+  "score": 2.79,
+  "confidence": 0.4
+ },
+ "krsort": {
+  "score": 2.02,
+  "confidence": 0.66
+ },
+ "next": {
+  "score": 2.83,
+  "confidence": 0.38
+ },
+ "prev": {
+  "score": 2.27,
+  "confidence": 0.54
+ },
+ "reset": {
+  "score": 2.86,
+  "confidence": 0.43
+ },
+ "rsort": {
+  "score": 3.22,
+  "confidence": 0.36
+ },
+ "sizeof": {
+  "score": 3.35,
+  "confidence": 0.17
+ },
+ "uasort": {
+  "score": 1.89,
+  "confidence": 0.66
+ },
+ "uksort": {
+  "score": 1.78,
+  "confidence": 0.67
+ },
+ "acos": {
+  "score": 1.9,
+  "confidence": 0.53
+ },
+ "asin": {
+  "score": 2.33,
+  "confidence": 0.48
+ },
+ "atan": {
+  "score": 3.01,
+  "confidence": 0.32
+ },
+ "atan2": {
+  "score": 2.7,
+  "confidence": 0.44
+ },
+ "base_convert": {
+  "score": 2.1,
+  "confidence": 0.64
+ },
+ "bindec": {
+  "score": 1.25,
+  "confidence": 0.6
+ },
+ "cos": {
+  "score": 3.42,
+  "confidence": 0.12
+ },
+ "decbin": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "dechex": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "deg2rad": {
+  "score": 1.94,
+  "confidence": 0.64
+ },
+ "exp": {
+  "score": 3.42,
+  "confidence": 0.14
+ },
+ "fmod": {
+  "score": 1.99,
+  "confidence": 0.64
+ },
+ "hexdec": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "intdiv": {
+  "score": 1.47,
+  "confidence": 0.72
+ },
+ "is_nan": {
+  "score": 2.63,
+  "confidence": 0.48
+ },
+ "log": {
+  "score": 4.01,
+  "confidence": 0.25
+ },
+ "log10": {
+  "score": 3.61,
+  "confidence": 0.12
+ },
+ "pi": {
+  "score": 3.64,
+  "confidence": 0.07
+ },
+ "rad2deg": {
+  "score": 1.27,
+  "confidence": 0.75
+ },
+ "sin": {
+  "score": 3.66,
+  "confidence": 0.17
+ },
+ "tan": {
+  "score": 3.49,
+  "confidence": 0.08
+ },
+ "chmod": {
+  "score": 3.08,
+  "confidence": 0.24
+ },
+ "chown": {
+  "score": 2.6,
+  "confidence": 0.57
+ },
+ "disk_free_space": {
+  "score": 2.13,
+  "confidence": 0.62
+ },
+ "disk_total_space": {
+  "score": 1.94,
+  "confidence": 0.5
+ },
+ "feof": {
+  "score": 2.12,
+  "confidence": 0.67
+ },
+ "fflush": {
+  "score": 2.62,
+  "confidence": 0.49
+ },
+ "fgetc": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "fgetcsv": {
+  "score": 1.91,
+  "confidence": 0.68
+ },
+ "file_get_contents": {
+  "score": 3.97,
+  "confidence": 0.4
+ },
+ "filemtime": {
+  "score": 2.61,
+  "confidence": 0.57
+ },
+ "fputcsv": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "fputs": {
+  "score": 2.66,
+  "confidence": 0.52
+ },
+ "fseek": {
+  "score": 2.52,
+  "confidence": 0.56
+ },
+ "ftell": {
+  "score": 1.83,
+  "confidence": 0.66
+ },
+ "glob": {
+  "score": 2.29,
+  "confidence": 0.64
+ },
+ "is_executable": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "is_readable": {
+  "score": 2.37,
+  "confidence": 0.61
+ },
+ "is_uploaded_file": {
+  "score": 1.73,
+  "confidence": 0.62
+ },
+ "is_writable": {
+  "score": 2.55,
+  "confidence": 0.55
+ },
+ "move_uploaded_file": {
+  "score": 2.48,
+  "confidence": 0.57
+ },
+ "parse_ini_file": {
+  "score": 2.18,
+  "confidence": 0.64
+ },
+ "pathinfo": {
+  "score": 2.48,
+  "confidence": 0.6
+ },
+ "readfile": {
+  "score": 3.36,
+  "confidence": 0.3
+ },
+ "realpath": {
+  "score": 2.7,
+  "confidence": 0.55
+ },
+ "rewind": {
+  "score": 2.43,
+  "confidence": 0.5
+ },
+ "rmdir": {
+  "score": 2.91,
+  "confidence": 0.46
+ },
+ "stat": {
+  "score": 2.56,
+  "confidence": 0.46
+ },
+ "symlink": {
+  "score": 2.42,
+  "confidence": 0.6
+ },
+ "tempnam": {
+  "score": 1.7,
+  "confidence": 0.62
+ },
+ "tmpfile": {
+  "score": 2.19,
+  "confidence": 0.66
+ },
+ "touch": {
+  "score": 3.07,
+  "confidence": 0.56
+ },
+ "checkdate": {
+  "score": 2.53,
+  "confidence": 0.58
+ },
+ "date_create": {
+  "score": 3.06,
+  "confidence": 0.42
+ },
+ "date_default_timezone_get": {
+  "score": 2.16,
+  "confidence": 0.6
+ },
+ "date_diff": {
+  "score": 2.47,
+  "confidence": 0.53
+ },
+ "date_format": {
+  "score": 3.33,
+  "confidence": 0.26
+ },
+ "getdate": {
+  "score": 3.02,
+  "confidence": 0.39
+ },
+ "gmdate": {
+  "score": 2.25,
+  "confidence": 0.63
+ },
+ "strftime": {
+  "score": 3.12,
+  "confidence": 0.34
+ },
+ "boolval": {
+  "score": 1.91,
+  "confidence": 0.51
+ },
+ "floatval": {
+  "score": 2.73,
+  "confidence": 0.49
+ },
+ "is_bool": {
+  "score": 2.06,
+  "confidence": 0.57
+ },
+ "is_callable": {
+  "score": 2.33,
+  "confidence": 0.61
+ },
+ "is_float": {
+  "score": 2.36,
+  "confidence": 0.53
+ },
+ "is_object": {
+  "score": 2.55,
+  "confidence": 0.55
+ },
+ "is_resource": {
+  "score": 1.8,
+  "confidence": 0.55
+ },
+ "settype": {
+  "score": 1.97,
+  "confidence": 0.66
+ },
+ "strval": {
+  "score": 2.53,
+  "confidence": 0.56
+ },
+ "var_export": {
+  "score": 2.2,
+  "confidence": 0.62
+ },
+ "call_user_func": {
+  "score": 2.26,
+  "confidence": 0.6
+ },
+ "call_user_func_array": {
+  "score": 1.95,
+  "confidence": 0.63
+ },
+ "func_get_args": {
+  "score": 1.76,
+  "confidence": 0.66
+ },
+ "function_exists": {
+  "score": 3.0,
+  "confidence": 0.38
+ },
+ "register_shutdown_function": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "mb_convert_case": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "mb_convert_encoding": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "mb_detect_encoding": {
+  "score": 1.46,
+  "confidence": 0.7
+ },
+ "mb_internal_encoding": {
+  "score": 1.04,
+  "confidence": 0.78
+ },
+ "mb_str_split": {
+  "score": 1.2,
+  "confidence": 0.79
+ },
+ "mb_strpos": {
+  "score": 1.82,
+  "confidence": 0.68
+ },
+ "mb_strtolower": {
+  "score": 1.91,
+  "confidence": 0.64
+ },
+ "mb_strtoupper": {
+  "score": 1.54,
+  "confidence": 0.7
+ },
+ "mb_substr": {
+  "score": 1.95,
+  "confidence": 0.67
+ },
+ "preg_match": {
+  "score": 3.61,
+  "confidence": 0.24
+ },
+ "preg_match_all": {
+  "score": 2.9,
+  "confidence": 0.46
+ },
+ "preg_replace_callback": {
+  "score": 2.17,
+  "confidence": 0.64
+ },
+ "preg_split": {
+  "score": 1.85,
+  "confidence": 0.66
+ },
+ "curl_close": {
+  "score": 2.35,
+  "confidence": 0.64
+ },
+ "curl_error": {
+  "score": 2.2,
+  "confidence": 0.64
+ },
+ "curl_exec": {
+  "score": 3.63,
+  "confidence": 0.28
+ },
+ "curl_getinfo": {
+  "score": 2.37,
+  "confidence": 0.67
+ },
+ "curl_init": {
+  "score": 3.37,
+  "confidence": 0.5
+ },
+ "curl_setopt": {
+  "score": 3.01,
+  "confidence": 0.44
+ },
+ "curl_setopt_array": {
+  "score": 2.34,
+  "confidence": 0.62
+ },
+ "getimagesize": {
+  "score": 2.73,
+  "confidence": 0.5
+ },
+ "imagecolorallocate": {
+  "score": 1.36,
+  "confidence": 0.76
+ },
+ "imagecopyresampled": {
+  "score": 1.31,
+  "confidence": 0.75
+ },
+ "imagecreate": {
+  "score": 1.63,
+  "confidence": 0.67
+ },
+ "imagecreatefromgif": {
+  "score": 1.84,
+  "confidence": 0.64
+ },
+ "imagecreatefromjpeg": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "imagecreatefrompng": {
+  "score": 1.97,
+  "confidence": 0.63
+ },
+ "imagecreatetruecolor": {
+  "score": 1.48,
+  "confidence": 0.74
+ },
+ "imagedestroy": {
+  "score": 1.18,
+  "confidence": 0.78
+ },
+ "imagegif": {
+  "score": 1.55,
+  "confidence": 0.7
+ },
+ "imagejpeg": {
+  "score": 2.21,
+  "confidence": 0.63
+ },
+ "imagepng": {
+  "score": 2.12,
+  "confidence": 0.63
+ },
+ "ctype_alnum": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "ctype_alpha": {
+  "score": 1.53,
+  "confidence": 0.7
+ },
+ "ctype_digit": {
+  "score": 1.88,
+  "confidence": 0.66
+ },
+ "http_build_query": {
+  "score": 2.45,
+  "confidence": 0.57
+ },
+ "parse_url": {
+  "score": 3.15,
+  "confidence": 0.39
+ },
+ "rawurlencode": {
+  "score": 2.27,
+  "confidence": 0.6
+ },
+ "urldecode": {
+  "score": 3.25,
+  "confidence": 0.33
+ },
+ "bcadd": {
+  "score": 0.94,
+  "confidence": 0.78
+ },
+ "bcdiv": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "bcmul": {
+  "score": 1.02,
+  "confidence": 0.78
+ },
+ "bcsub": {
+  "score": 0.75,
+  "confidence": 0.77
+ },
+ "fsockopen": {
+  "score": 2.16,
+  "confidence": 0.66
+ },
+ "gethostbyname": {
+  "score": 2.63,
+  "confidence": 0.56
+ },
+ "headers_sent": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "http_response_code": {
+  "score": 2.29,
+  "confidence": 0.59
+ },
+ "ip2long": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "long2ip": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "constant": {
+  "score": 2.94,
+  "confidence": 0.34
+ },
+ "define": {
+  "score": 3.62,
+  "confidence": 0.16
+ },
+ "defined": {
+  "score": 3.36,
+  "confidence": 0.24
+ },
+ "uniqid": {
+  "score": 2.61,
+  "confidence": 0.54
+ },
+ "usleep": {
+  "score": 2.26,
+  "confidence": 0.62
+ },
+ "assert": {
+  "score": 3.12,
+  "confidence": 0.35
+ },
+ "getenv": {
+  "score": 2.85,
+  "confidence": 0.48
+ },
+ "ini_get": {
+  "score": 2.34,
+  "confidence": 0.64
+ },
+ "memory_get_peak_usage": {
+  "score": 1.52,
+  "confidence": 0.67
+ },
+ "memory_get_usage": {
+  "score": 2.07,
+  "confidence": 0.66
+ },
+ "phpversion": {
+  "score": 3.56,
+  "confidence": 0.22
+ },
+ "putenv": {
+  "score": 2.02,
+  "confidence": 0.64
+ },
+ "set_time_limit": {
+  "score": 2.66,
+  "confidence": 0.55
+ },
+ "sys_get_temp_dir": {
+  "score": 2.08,
+  "confidence": 0.66
+ },
+ "version_compare": {
+  "score": 2.29,
+  "confidence": 0.63
+ },
+ "flush": {
+  "score": 2.6,
+  "confidence": 0.5
+ },
+ "ob_end_clean": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "ob_end_flush": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "ob_get_clean": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "ob_get_contents": {
+  "score": 1.2,
+  "confidence": 0.77
+ },
+ "ob_start": {
+  "score": 1.68,
+  "confidence": 0.64
+ },
+ "session_destroy": {
+  "score": 3.04,
+  "confidence": 0.42
+ },
+ "session_id": {
+  "score": 3.16,
+  "confidence": 0.34
+ },
+ "session_regenerate_id": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "stream_context_create": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "stream_get_contents": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "class_exists": {
+  "score": 3.08,
+  "confidence": 0.39
+ },
+ "get_class": {
+  "score": 2.32,
+  "confidence": 0.63
+ },
+ "get_object_vars": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "method_exists": {
+  "score": 2.53,
+  "confidence": 0.55
+ },
+ "property_exists": {
+  "score": 1.34,
+  "confidence": 0.75
+ },
+ "iconv": {
+  "score": 2.56,
+  "confidence": 0.57
+ },
+ "addcslashes": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "chop": {
+  "score": 1.96,
+  "confidence": 0.45
+ },
+ "chunk_split": {
+  "score": 1.15,
+  "confidence": 0.81
+ },
+ "count_chars": {
+  "score": 1.45,
+  "confidence": 0.72
+ },
+ "fprintf": {
+  "score": 2.74,
+  "confidence": 0.48
+ },
+ "levenshtein": {
+  "score": 1.6,
+  "confidence": 0.67
+ },
+ "localeconv": {
+  "score": 1.06,
+  "confidence": 0.78
+ },
+ "metaphone": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "quotemeta": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "similar_text": {
+  "score": 1.14,
+  "confidence": 0.78
+ },
+ "soundex": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "sscanf": {
+  "score": 2.17,
+  "confidence": 0.61
+ },
+ "str_rot13": {
+  "score": 1.62,
+  "confidence": 0.65
+ },
+ "str_shuffle": {
+  "score": 2.37,
+  "confidence": 0.61
+ },
+ "str_word_count": {
+  "score": 1.92,
+  "confidence": 0.62
+ },
+ "strchr": {
+  "score": 2.02,
+  "confidence": 0.61
+ },
+ "strcoll": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "strcspn": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "stripcslashes": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "strnatcasecmp": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "strnatcmp": {
+  "score": 1.07,
+  "confidence": 0.8
+ },
+ "strncasecmp": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "strpbrk": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "strripos": {
+  "score": 2.04,
+  "confidence": 0.63
+ },
+ "strspn": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ "substr_compare": {
+  "score": 1.03,
+  "confidence": 0.81
+ },
+ "vfprintf": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "vprintf": {
+  "score": 1.78,
+  "confidence": 0.58
+ },
+ "vsprintf": {
+  "score": 2.15,
+  "confidence": 0.62
+ },
+ "array_all": {
+  "score": 1.62,
+  "confidence": 0.4
+ },
+ "array_any": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "array_change_key_case": {
+  "score": 1.35,
+  "confidence": 0.73
+ },
+ "array_diff_assoc": {
+  "score": 1.67,
+  "confidence": 0.64
+ },
+ "array_diff_key": {
+  "score": 1.57,
+  "confidence": 0.67
+ },
+ "array_fill_keys": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "array_find": {
+  "score": 1.34,
+  "confidence": 0.35
+ },
+ "array_find_key": {
+  "score": 1.18,
+  "confidence": 0.43
+ },
+ "array_first": {
+  "score": 1.42,
+  "confidence": 0.5
+ },
+ "array_intersect_assoc": {
+  "score": 1.3,
+  "confidence": 0.76
+ },
+ "array_intersect_key": {
+  "score": 1.32,
+  "confidence": 0.75
+ },
+ "array_is_list": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "array_last": {
+  "score": 1.54,
+  "confidence": 0.5
+ },
+ "array_multisort": {
+  "score": 2.59,
+  "confidence": 0.55
+ },
+ "array_pad": {
+  "score": 1.69,
+  "confidence": 0.66
+ },
+ "array_product": {
+  "score": 1.68,
+  "confidence": 0.63
+ },
+ "array_replace": {
+  "score": 2.0,
+  "confidence": 0.68
+ },
+ "array_replace_recursive": {
+  "score": 1.13,
+  "confidence": 0.79
+ },
+ "array_udiff": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "array_uintersect": {
+  "score": 1.06,
+  "confidence": 0.81
+ },
+ "array_walk_recursive": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "key": {
+  "score": 3.17,
+  "confidence": 0.28
+ },
+ "natcasesort": {
+  "score": 1.03,
+  "confidence": 0.79
+ },
+ "natsort": {
+  "score": 1.56,
+  "confidence": 0.68
+ },
+ "pos": {
+  "score": 1.66,
+  "confidence": 0.57
+ },
+ "acosh": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "asinh": {
+  "score": 0.87,
+  "confidence": 0.77
+ },
+ "atanh": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "clamp": {
+  "score": 1.27,
+  "confidence": 0.53
+ },
+ "cosh": {
+  "score": 1.83,
+  "confidence": 0.54
+ },
+ "decoct": {
+  "score": 1.37,
+  "confidence": 0.6
+ },
+ "expm1": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "fdiv": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "hypot": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "is_finite": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "is_infinite": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "log1p": {
+  "score": 1.07,
+  "confidence": 0.75
+ },
+ "octdec": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "sinh": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "tanh": {
+  "score": 1.73,
+  "confidence": 0.42
+ },
+ "chgrp": {
+  "score": 2.08,
+  "confidence": 0.37
+ },
+ "clearstatcache": {
+  "score": 1.25,
+  "confidence": 0.71
+ },
+ "fileatime": {
+  "score": 1.93,
+  "confidence": 0.64
+ },
+ "filectime": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "filegroup": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "fileinode": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "fileowner": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "fileperms": {
+  "score": 2.05,
+  "confidence": 0.64
+ },
+ "filetype": {
+  "score": 2.74,
+  "confidence": 0.48
+ },
+ "flock": {
+  "score": 1.73,
+  "confidence": 0.59
+ },
+ "fnmatch": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "fpassthru": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "fscanf": {
+  "score": 2.33,
+  "confidence": 0.62
+ },
+ "fstat": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "fsync": {
+  "score": 1.89,
+  "confidence": 0.45
+ },
+ "ftruncate": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "is_link": {
+  "score": 1.7,
+  "confidence": 0.6
+ },
+ "link": {
+  "score": 2.21,
+  "confidence": 0.34
+ },
+ "lstat": {
+  "score": 1.64,
+  "confidence": 0.65
+ },
+ "parse_ini_string": {
+  "score": 1.91,
+  "confidence": 0.66
+ },
+ "pclose": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "popen": {
+  "score": 2.29,
+  "confidence": 0.55
+ },
+ "readlink": {
+  "score": 2.38,
+  "confidence": 0.58
+ },
+ "umask": {
+  "score": 2.09,
+  "confidence": 0.48
+ },
+ "date_add": {
+  "score": 2.29,
+  "confidence": 0.62
+ },
+ "date_create_from_format": {
+  "score": 1.72,
+  "confidence": 0.62
+ },
+ "date_create_immutable": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "date_date_set": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "date_get_last_errors": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "date_interval_format": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "date_modify": {
+  "score": 1.4,
+  "confidence": 0.74
+ },
+ "date_parse": {
+  "score": 1.8,
+  "confidence": 0.66
+ },
+ "date_sub": {
+  "score": 1.87,
+  "confidence": 0.66
+ },
+ "date_time_set": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "date_timestamp_get": {
+  "score": 1.24,
+  "confidence": 0.76
+ },
+ "date_timezone_get": {
+  "score": 1.59,
+  "confidence": 0.68
+ },
+ "date_timezone_set": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "gettimeofday": {
+  "score": 2.75,
+  "confidence": 0.5
+ },
+ "gmmktime": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "idate": {
+  "score": 2.56,
+  "confidence": 0.45
+ },
+ "localtime": {
+  "score": 2.66,
+  "confidence": 0.53
+ },
+ "timezone_identifiers_list": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ "timezone_offset_get": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "timezone_open": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "doubleval": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "get_debug_type": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "get_defined_vars": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "get_resource_id": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "get_resource_type": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "is_countable": {
+  "score": 1.13,
+  "confidence": 0.75
+ },
+ "is_double": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "is_iterable": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "is_long": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "is_scalar": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "func_get_arg": {
+  "score": 1.37,
+  "confidence": 0.72
+ },
+ "func_num_args": {
+  "score": 1.84,
+  "confidence": 0.62
+ },
+ "get_defined_functions": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "mb_check_encoding": {
+  "score": 1.04,
+  "confidence": 0.78
+ },
+ "mb_chr": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "mb_lcfirst": {
+  "score": 0.65,
+  "confidence": 0.78
+ },
+ "mb_list_encodings": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "mb_ltrim": {
+  "score": 0.98,
+  "confidence": 0.78
+ },
+ "mb_ord": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "mb_rtrim": {
+  "score": 1.15,
+  "confidence": 0.78
+ },
+ "mb_split": {
+  "score": 1.16,
+  "confidence": 0.78
+ },
+ "mb_str_pad": {
+  "score": 0.84,
+  "confidence": 0.75
+ },
+ "mb_strimwidth": {
+  "score": 0.84,
+  "confidence": 0.8
+ },
+ "mb_stripos": {
+  "score": 1.12,
+  "confidence": 0.79
+ },
+ "mb_stristr": {
+  "score": 0.82,
+  "confidence": 0.79
+ },
+ "mb_strripos": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "mb_strrpos": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "mb_strstr": {
+  "score": 0.98,
+  "confidence": 0.78
+ },
+ "mb_strwidth": {
+  "score": 0.78,
+  "confidence": 0.79
+ },
+ "mb_substr_count": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "mb_trim": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "mb_ucfirst": {
+  "score": 1.02,
+  "confidence": 0.79
+ },
+ "preg_grep": {
+  "score": 2.17,
+  "confidence": 0.67
+ },
+ "preg_last_error": {
+  "score": 1.76,
+  "confidence": 0.67
+ },
+ "preg_last_error_msg": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "preg_quote": {
+  "score": 1.98,
+  "confidence": 0.64
+ },
+ "preg_replace_callback_array": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "curl_errno": {
+  "score": 1.89,
+  "confidence": 0.53
+ },
+ "curl_multi_add_handle": {
+  "score": 1.11,
+  "confidence": 0.77
+ },
+ "curl_multi_close": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "curl_multi_exec": {
+  "score": 1.83,
+  "confidence": 0.66
+ },
+ "curl_multi_getcontent": {
+  "score": 1.25,
+  "confidence": 0.77
+ },
+ "curl_multi_info_read": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "curl_multi_init": {
+  "score": 1.73,
+  "confidence": 0.61
+ },
+ "curl_multi_remove_handle": {
+  "score": 0.8,
+  "confidence": 0.79
+ },
+ "curl_multi_select": {
+  "score": 0.97,
+  "confidence": 0.77
+ },
+ "curl_version": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "getimagesizefromstring": {
+  "score": 1.38,
+  "confidence": 0.74
+ },
+ "image_type_to_mime_type": {
+  "score": 1.52,
+  "confidence": 0.67
+ },
+ "imagealphablending": {
+  "score": 0.71,
+  "confidence": 0.79
+ },
+ "imageantialias": {
+  "score": 0.82,
+  "confidence": 0.8
+ },
+ "imagearc": {
+  "score": 0.86,
+  "confidence": 0.8
+ },
+ "imagebmp": {
+  "score": 0.69,
+  "confidence": 0.79
+ },
+ "imagechar": {
+  "score": 0.73,
+  "confidence": 0.77
+ },
+ "imagecolorallocatealpha": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "imagecolorat": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "imagecolorclosest": {
+  "score": 0.85,
+  "confidence": 0.8
+ },
+ "imagecolordeallocate": {
+  "score": 0.69,
+  "confidence": 0.77
+ },
+ "imagecolorsforindex": {
+  "score": 0.87,
+  "confidence": 0.8
+ },
+ "imagecolortransparent": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "imagecopy": {
+  "score": 1.51,
+  "confidence": 0.72
+ },
+ "imagecopymerge": {
+  "score": 1.28,
+  "confidence": 0.78
+ },
+ "imagecopyresized": {
+  "score": 1.63,
+  "confidence": 0.66
+ },
+ "imagecreatefrombmp": {
+  "score": 1.21,
+  "confidence": 0.77
+ },
+ "imagecreatefromstring": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "imagecreatefromwebp": {
+  "score": 1.39,
+  "confidence": 0.74
+ },
+ "imagecrop": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "imageellipse": {
+  "score": 0.96,
+  "confidence": 0.81
+ },
+ "imagefill": {
+  "score": 1.07,
+  "confidence": 0.82
+ },
+ "imagefilledellipse": {
+  "score": 1.0,
+  "confidence": 0.81
+ },
+ "imagefilledpolygon": {
+  "score": 0.62,
+  "confidence": 0.75
+ },
+ "imagefilledrectangle": {
+  "score": 1.02,
+  "confidence": 0.82
+ },
+ "imagefilter": {
+  "score": 1.09,
+  "confidence": 0.8
+ },
+ "imageflip": {
+  "score": 0.81,
+  "confidence": 0.77
+ },
+ "imageline": {
+  "score": 1.08,
+  "confidence": 0.8
+ },
+ "imagepolygon": {
+  "score": 0.9,
+  "confidence": 0.81
+ },
+ "imagerectangle": {
+  "score": 1.02,
+  "confidence": 0.79
+ },
+ "imagerotate": {
+  "score": 1.21,
+  "confidence": 0.82
+ },
+ "imagesavealpha": {
+  "score": 0.89,
+  "confidence": 0.8
+ },
+ "imagescale": {
+  "score": 1.38,
+  "confidence": 0.76
+ },
+ "imagesetpixel": {
+  "score": 0.92,
+  "confidence": 0.82
+ },
+ "imagestring": {
+  "score": 1.15,
+  "confidence": 0.78
+ },
+ "imagesx": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "imagesy": {
+  "score": 0.93,
+  "confidence": 0.76
+ },
+ "imagettfbbox": {
+  "score": 0.98,
+  "confidence": 0.82
+ },
+ "imagettftext": {
+  "score": 1.46,
+  "confidence": 0.71
+ },
+ "imagewebp": {
+  "score": 1.26,
+  "confidence": 0.77
+ },
+ "ctype_cntrl": {
+  "score": 0.9,
+  "confidence": 0.8
+ },
+ "ctype_graph": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "ctype_lower": {
+  "score": 1.18,
+  "confidence": 0.8
+ },
+ "ctype_print": {
+  "score": 0.74,
+  "confidence": 0.77
+ },
+ "ctype_punct": {
+  "score": 1.09,
+  "confidence": 0.8
+ },
+ "ctype_space": {
+  "score": 0.86,
+  "confidence": 0.8
+ },
+ "ctype_upper": {
+  "score": 1.35,
+  "confidence": 0.76
+ },
+ "ctype_xdigit": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "get_headers": {
+  "score": 1.73,
+  "confidence": 0.68
+ },
+ "rawurldecode": {
+  "score": 2.18,
+  "confidence": 0.66
+ },
+ "bccomp": {
+  "score": 0.93,
+  "confidence": 0.8
+ },
+ "bcmod": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "bcpow": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "bcpowmod": {
+  "score": 0.73,
+  "confidence": 0.77
+ },
+ "bcscale": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "bcsqrt": {
+  "score": 0.8,
+  "confidence": 0.79
+ },
+ "gmp_abs": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "gmp_add": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "gmp_and": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "gmp_cmp": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "gmp_div": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "gmp_fact": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "gmp_gcd": {
+  "score": 0.64,
+  "confidence": 0.76
+ },
+ "gmp_init": {
+  "score": 0.61,
+  "confidence": 0.75
+ },
+ "gmp_intval": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "gmp_mod": {
+  "score": 0.67,
+  "confidence": 0.76
+ },
+ "gmp_mul": {
+  "score": 0.64,
+  "confidence": 0.78
+ },
+ "gmp_pow": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "gmp_sqrt": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "gmp_strval": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "gmp_sub": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "dns_get_record": {
+  "score": 1.86,
+  "confidence": 0.65
+ },
+ "gethostbyaddr": {
+  "score": 1.93,
+  "confidence": 0.52
+ },
+ "gethostname": {
+  "score": 2.38,
+  "confidence": 0.62
+ },
+ "header_remove": {
+  "score": 1.62,
+  "confidence": 0.66
+ },
+ "headers_list": {
+  "score": 1.17,
+  "confidence": 0.79
+ },
+ "inet_ntop": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "inet_pton": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "stream_set_blocking": {
+  "score": 1.16,
+  "confidence": 0.73
+ },
+ "stream_set_timeout": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "syslog": {
+  "score": 2.3,
+  "confidence": 0.55
+ },
+ "highlight_file": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "highlight_string": {
+  "score": 1.64,
+  "confidence": 0.66
+ },
+ "hrtime": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "ignore_user_abort": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "pack": {
+  "score": 1.75,
+  "confidence": 0.57
+ },
+ "sys_getloadavg": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "unpack": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "extension_loaded": {
+  "score": 1.92,
+  "confidence": 0.52
+ },
+ "gc_collect_cycles": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "gc_disable": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "gc_enable": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "gc_enabled": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "get_current_user": {
+  "score": 2.35,
+  "confidence": 0.54
+ },
+ "get_defined_constants": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "get_include_path": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "get_included_files": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "get_loaded_extensions": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "getmypid": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "getopt": {
+  "score": 1.77,
+  "confidence": 0.6
+ },
+ "getrusage": {
+  "score": 1.12,
+  "confidence": 0.69
+ },
+ "ini_get_all": {
+  "score": 1.65,
+  "confidence": 0.63
+ },
+ "ini_restore": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "php_sapi_name": {
+  "score": 1.68,
+  "confidence": 0.56
+ },
+ "php_uname": {
+  "score": 1.87,
+  "confidence": 0.55
+ },
+ "set_include_path": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "ob_clean": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "ob_flush": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "ob_get_length": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "ob_get_level": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "ob_implicit_flush": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "session_create_id": {
+  "score": 1.46,
+  "confidence": 0.67
+ },
+ "session_get_cookie_params": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "session_name": {
+  "score": 2.3,
+  "confidence": 0.56
+ },
+ "session_save_path": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "session_set_cookie_params": {
+  "score": 1.14,
+  "confidence": 0.77
+ },
+ "session_set_save_handler": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "session_status": {
+  "score": 1.83,
+  "confidence": 0.57
+ },
+ "session_unset": {
+  "score": 1.79,
+  "confidence": 0.68
+ },
+ "session_write_close": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "stream_copy_to_stream": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "stream_filter_append": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "stream_get_line": {
+  "score": 1.11,
+  "confidence": 0.78
+ },
+ "stream_get_meta_data": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "stream_wrapper_register": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "stream_select": {
+  "score": 1.45,
+  "confidence": 0.67
+ },
+ "stream_socket_accept": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "stream_socket_client": {
+  "score": 1.3,
+  "confidence": 0.69
+ },
+ "stream_socket_server": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "class_alias": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "enum_exists": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "get_called_class": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "get_class_methods": {
+  "score": 1.65,
+  "confidence": 0.65
+ },
+ "get_class_vars": {
+  "score": 0.98,
+  "confidence": 0.78
+ },
+ "get_declared_classes": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "get_parent_class": {
+  "score": 1.65,
+  "confidence": 0.66
+ },
+ "interface_exists": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "is_a": {
+  "score": 2.48,
+  "confidence": 0.6
+ },
+ "is_subclass_of": {
+  "score": 1.89,
+  "confidence": 0.66
+ },
+ "trait_exists": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "iconv_strlen": {
+  "score": 1.04,
+  "confidence": 0.78
+ },
+ "iconv_strpos": {
+  "score": 0.84,
+  "confidence": 0.8
+ },
+ "iconv_substr": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "convert_cyr_string": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "convert_uudecode": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "convert_uuencode": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "get_html_translation_table": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "hebrev": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "hebrevc": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "money_format": {
+  "score": 1.61,
+  "confidence": 0.65
+ },
+ "nl_langinfo": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "quoted_printable_decode": {
+  "score": 1.52,
+  "confidence": 0.65
+ },
+ "quoted_printable_encode": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "str_decrement": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "str_increment": {
+  "score": 0.77,
+  "confidence": 0.68
+ },
+ "array_diff_uassoc": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "array_diff_ukey": {
+  "score": 1.04,
+  "confidence": 0.8
+ },
+ "array_intersect_uassoc": {
+  "score": 0.78,
+  "confidence": 0.77
+ },
+ "array_intersect_ukey": {
+  "score": 0.81,
+  "confidence": 0.78
+ },
+ "array_udiff_assoc": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "array_udiff_uassoc": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "array_uintersect_assoc": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "array_uintersect_uassoc": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "each": {
+  "score": 3.42,
+  "confidence": 0.07
+ },
+ "fpow": {
+  "score": 1.33,
+  "confidence": 0.48
+ },
+ "fdatasync": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "fgetss": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "lchgrp": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "lchown": {
+  "score": 1.87,
+  "confidence": 0.53
+ },
+ "linkinfo": {
+  "score": 0.86,
+  "confidence": 0.69
+ },
+ "realpath_cache_get": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "realpath_cache_size": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "set_file_buffer": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "date_create_immutable_from_format": {
+  "score": 0.94,
+  "confidence": 0.78
+ },
+ "date_interval_create_from_date_string": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "date_isodate_set": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "date_offset_get": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "date_parse_from_format": {
+  "score": 1.46,
+  "confidence": 0.7
+ },
+ "date_sun_info": {
+  "score": 0.71,
+  "confidence": 0.76
+ },
+ "date_sunrise": {
+  "score": 1.32,
+  "confidence": 0.76
+ },
+ "date_sunset": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "date_timestamp_set": {
+  "score": 0.78,
+  "confidence": 0.77
+ },
+ "gmstrftime": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "strptime": {
+  "score": 2.06,
+  "confidence": 0.64
+ },
+ "timezone_abbreviations_list": {
+  "score": 1.08,
+  "confidence": 0.78
+ },
+ "timezone_location_get": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "timezone_name_from_abbr": {
+  "score": 1.03,
+  "confidence": 0.78
+ },
+ "timezone_name_get": {
+  "score": 1.01,
+  "confidence": 0.77
+ },
+ "timezone_transitions_get": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "timezone_version_get": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "debug_zval_dump": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "is_real": {
+  "score": 1.13,
+  "confidence": 0.61
+ },
+ "create_function": {
+  "score": 1.66,
+  "confidence": 0.63
+ },
+ "forward_static_call": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "forward_static_call_array": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "register_tick_function": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "unregister_tick_function": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "mb_convert_kana": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "mb_convert_variables": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "mb_decode_mimeheader": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "mb_decode_numericentity": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "mb_detect_order": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "mb_encode_mimeheader": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "mb_encode_numericentity": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "mb_encoding_aliases": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "mb_ereg": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "mb_ereg_match": {
+  "score": 0.9,
+  "confidence": 0.79
+ },
+ "mb_ereg_replace": {
+  "score": 1.03,
+  "confidence": 0.79
+ },
+ "mb_ereg_replace_callback": {
+  "score": 0.69,
+  "confidence": 0.75
+ },
+ "mb_ereg_search": {
+  "score": 0.76,
+  "confidence": 0.77
+ },
+ "mb_ereg_search_getpos": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "mb_ereg_search_getregs": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "mb_ereg_search_init": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "mb_ereg_search_pos": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "mb_ereg_search_regs": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "mb_ereg_search_setpos": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "mb_eregi": {
+  "score": 0.99,
+  "confidence": 0.78
+ },
+ "mb_eregi_replace": {
+  "score": 0.78,
+  "confidence": 0.77
+ },
+ "mb_get_info": {
+  "score": 0.84,
+  "confidence": 0.77
+ },
+ "mb_http_input": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "mb_http_output": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "mb_language": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "mb_output_handler": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "mb_parse_str": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "mb_preferred_mime_name": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "mb_regex_encoding": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "mb_regex_set_options": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "mb_scrub": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "mb_send_mail": {
+  "score": 1.34,
+  "confidence": 0.71
+ },
+ "mb_strcut": {
+  "score": 1.18,
+  "confidence": 0.78
+ },
+ "mb_strrchr": {
+  "score": 0.82,
+  "confidence": 0.79
+ },
+ "mb_strrichr": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "mb_substitute_character": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "preg_filter": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "curl_copy_handle": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "curl_escape": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "curl_multi_errno": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "curl_multi_get_handles": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "curl_multi_setopt": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "curl_multi_strerror": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "curl_pause": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "curl_reset": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "curl_share_close": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "curl_share_errno": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "curl_share_init": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "curl_share_init_persistent": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "curl_share_setopt": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "curl_share_strerror": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "curl_strerror": {
+  "score": 1.25,
+  "confidence": 0.75
+ },
+ "curl_unescape": {
+  "score": 0.93,
+  "confidence": 0.78
+ },
+ "curl_upkeep": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "gd_info": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "image_type_to_extension": {
+  "score": 0.96,
+  "confidence": 0.8
+ },
+ "image2wbmp": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "imageaffine": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "imageaffinematrixconcat": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "imageaffinematrixget": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "imageavif": {
+  "score": 0.85,
+  "confidence": 0.79
+ },
+ "imagecharup": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "imagecolorclosestalpha": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "imagecolorclosesthwb": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "imagecolorexact": {
+  "score": 0.83,
+  "confidence": 0.77
+ },
+ "imagecolorexactalpha": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "imagecolormatch": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "imagecolorresolve": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "imagecolorresolvealpha": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "imagecolorset": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "imagecolorstotal": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "imageconvolution": {
+  "score": 0.6,
+  "confidence": 0.76
+ },
+ "imagecopymergegray": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "imagecreatefromavif": {
+  "score": 0.78,
+  "confidence": 0.78
+ },
+ "imagecreatefromgd": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "imagecreatefromgd2": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "imagecreatefromgd2part": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "imagecreatefromtga": {
+  "score": 0.58,
+  "confidence": 0.74
+ },
+ "imagecreatefromwbmp": {
+  "score": 0.63,
+  "confidence": 0.76
+ },
+ "imagecreatefromxbm": {
+  "score": 0.67,
+  "confidence": 0.77
+ },
+ "imagecreatefromxpm": {
+  "score": 0.67,
+  "confidence": 0.77
+ },
+ "imagecropauto": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "imagedashedline": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "imagefilledarc": {
+  "score": 0.98,
+  "confidence": 0.81
+ },
+ "imagefilltoborder": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "imagefontheight": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "imagefontwidth": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "imageftbbox": {
+  "score": 0.63,
+  "confidence": 0.76
+ },
+ "imagefttext": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "imagegammacorrect": {
+  "score": 0.62,
+  "confidence": 0.76
+ },
+ "imagegd": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "imagegd2": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "imagegetclip": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "imagegetinterpolation": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "imagegrabscreen": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "imagegrabwindow": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "imageinterlace": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "imageistruecolor": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "imagelayereffect": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "imageloadfont": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "imageopenpolygon": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "imagepalettecopy": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "imagepalettetotruecolor": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "imageresolution": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "imagesetbrush": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "imagesetclip": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "imagesetinterpolation": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "imagesetstyle": {
+  "score": 0.67,
+  "confidence": 0.76
+ },
+ "imagesetthickness": {
+  "score": 0.59,
+  "confidence": 0.75
+ },
+ "imagesettile": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "imagestringup": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "imagetruecolortopalette": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "imagetypes": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "imagewbmp": {
+  "score": 1.04,
+  "confidence": 0.78
+ },
+ "imagexbm": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "iptcembed": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "iptcparse": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "jpeg2wbmp": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "png2wbmp": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "get_meta_tags": {
+  "score": 1.14,
+  "confidence": 0.78
+ },
+ "bcceil": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "bcdivmod": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "bcfloor": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "bcround": {
+  "score": 1.19,
+  "confidence": 0.76
+ },
+ "gmp_binomial": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "gmp_clrbit": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "gmp_com": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "gmp_div_q": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "gmp_div_qr": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "gmp_div_r": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "gmp_divexact": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "gmp_export": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "gmp_gcdext": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "gmp_hamdist": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "gmp_import": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "gmp_invert": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "gmp_jacobi": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "gmp_kronecker": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "gmp_lcm": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "gmp_legendre": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "gmp_neg": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "gmp_nextprime": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "gmp_or": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "gmp_perfect_power": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "gmp_perfect_square": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "gmp_popcount": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "gmp_powm": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "gmp_prob_prime": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "gmp_random": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "gmp_random_bits": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "gmp_random_range": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "gmp_random_seed": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "gmp_root": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "gmp_rootrem": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "gmp_scan0": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "gmp_scan1": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "gmp_setbit": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "gmp_sign": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "gmp_sqrtrem": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "gmp_testbit": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "gmp_xor": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "checkdnsrr": {
+  "score": 1.15,
+  "confidence": 0.73
+ },
+ "closelog": {
+  "score": 1.45,
+  "confidence": 0.46
+ },
+ "dns_check_record": {
+  "score": 1.41,
+  "confidence": 0.71
+ },
+ "dns_get_mx": {
+  "score": 1.53,
+  "confidence": 0.67
+ },
+ "gethostbynamel": {
+  "score": 2.05,
+  "confidence": 0.64
+ },
+ "getmxrr": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "getprotobyname": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "getprotobynumber": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "getservbyname": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "getservbyport": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "header_register_callback": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "http_clear_last_response_headers": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "http_get_last_response_headers": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "net_get_interfaces": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "openlog": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "pfsockopen": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "request_parse_body": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "setrawcookie": {
+  "score": 1.37,
+  "confidence": 0.71
+ },
+ "socket_get_status": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "connection_aborted": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "connection_status": {
+  "score": 1.57,
+  "confidence": 0.53
+ },
+ "get_browser": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "php_strip_whitespace": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "sapi_windows_cp_conv": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "sapi_windows_cp_get": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "sapi_windows_cp_is_utf8": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "sapi_windows_cp_set": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "sapi_windows_generate_ctrl_event": {
+  "score": 0.08,
+  "confidence": 0.96
+ },
+ "sapi_windows_set_ctrl_handler": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "sapi_windows_vt100_support": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "show_source": {
+  "score": 2.06,
+  "confidence": 0.57
+ },
+ "time_nanosleep": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "time_sleep_until": {
+  "score": 0.83,
+  "confidence": 0.71
+ },
+ "assert_options": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "cli_get_process_title": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "cli_set_process_title": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "dl": {
+  "score": 1.19,
+  "confidence": 0.68
+ },
+ "gc_mem_caches": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "gc_status": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "get_cfg_var": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "get_extension_funcs": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "get_magic_quotes_runtime": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "get_required_files": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "get_resources": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "getlastmod": {
+  "score": 1.82,
+  "confidence": 0.5
+ },
+ "getmygid": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "getmyinode": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "getmyuid": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "ini_alter": {
+  "score": 1.73,
+  "confidence": 0.58
+ },
+ "ini_parse_quantity": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "memory_reset_peak_usage": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "php_ini_loaded_file": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "php_ini_scanned_files": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "phpcredits": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "restore_include_path": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "zend_thread_id": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "zend_version": {
+  "score": 1.47,
+  "confidence": 0.58
+ },
+ "ob_get_flush": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "ob_get_status": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "ob_list_handlers": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "output_add_rewrite_var": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "output_reset_rewrite_vars": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "session_abort": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "session_cache_expire": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "session_cache_limiter": {
+  "score": 1.2,
+  "confidence": 0.75
+ },
+ "session_commit": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "session_decode": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "session_encode": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "session_gc": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "session_module_name": {
+  "score": 0.79,
+  "confidence": 0.68
+ },
+ "session_register_shutdown": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "session_reset": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "stream_bucket_append": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "stream_bucket_make_writeable": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "stream_bucket_new": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "stream_bucket_prepend": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "stream_clear_errors": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "stream_context_get_default": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "stream_context_get_options": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "stream_context_get_params": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "stream_context_set_default": {
+  "score": 0.76,
+  "confidence": 0.75
+ },
+ "stream_context_set_option": {
+  "score": 1.18,
+  "confidence": 0.75
+ },
+ "stream_context_set_options": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "stream_context_set_params": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "stream_filter_prepend": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "stream_filter_register": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ "stream_filter_remove": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "stream_get_filters": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "stream_get_transports": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "stream_get_wrappers": {
+  "score": 0.68,
+  "confidence": 0.73
+ },
+ "stream_is_local": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "stream_isatty": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "stream_last_errors": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "stream_resolve_include_path": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "stream_set_chunk_size": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "stream_set_read_buffer": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "stream_socket_enable_crypto": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "stream_socket_get_name": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "stream_socket_pair": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "stream_socket_recvfrom": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "stream_socket_sendto": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "stream_socket_shutdown": {
+  "score": 0.81,
+  "confidence": 0.73
+ },
+ "stream_supports_lock": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "stream_wrapper_restore": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "stream_wrapper_unregister": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "get_declared_interfaces": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "get_declared_traits": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "get_mangled_object_vars": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "iconv_get_encoding": {
+  "score": 1.05,
+  "confidence": 0.79
+ },
+ "iconv_mime_decode": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "iconv_mime_decode_headers": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "iconv_mime_encode": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "iconv_set_encoding": {
+  "score": 1.16,
+  "confidence": 0.8
+ },
+ "iconv_strrpos": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "ob_iconv_handler": {
+  "score": 0.24,
+  "confidence": 0.88
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "tech-flop": [
+  {
+   "name": "Google OnHub",
+   "aliases": [
+    "OnHub"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Discontinued router; weak failure record"
+  },
+  {
+   "name": "Google Video",
+   "aliases": [],
+   "judge": "race",
+   "why": "Shut down; lost to YouTube"
+  },
+  {
+   "name": "Nest Secure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Pulled early; failure documentation thin"
+  },
+  {
+   "name": "Google Bulletin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Shut-down beta; flop unclear"
+  }
+ ]
+}

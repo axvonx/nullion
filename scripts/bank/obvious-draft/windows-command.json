@@ -1,0 +1,239 @@
+[
+ {
+  "name": "dir",
+  "aliases": [
+   "directory",
+   "list directory"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cd",
+  "aliases": [
+   "chdir",
+   "change directory"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "copy",
+  "aliases": [
+   "file copy"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "del",
+  "aliases": [
+   "delete",
+   "erase"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "mkdir",
+  "aliases": [
+   "make directory",
+   "make dir"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ren",
+  "aliases": [
+   "rename"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "move",
+  "aliases": [
+   "move file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "xcopy",
+  "aliases": [
+   "extended copy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "robocopy",
+  "aliases": [
+   "robust file copy",
+   "robust copy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "attrib",
+  "aliases": [
+   "attributes",
+   "file attributes"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tree",
+  "aliases": [
+   "directory tree"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "chkdsk",
+  "aliases": [
+   "check disk",
+   "checkdisk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "format",
+  "aliases": [
+   "format disk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "diskpart",
+  "aliases": [
+   "disk partition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "defrag",
+  "aliases": [
+   "defragment",
+   "disk defragmenter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ipconfig",
+  "aliases": [
+   "ip config",
+   "ip configuration"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ping",
+  "aliases": [
+   "packet internet groper"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "tracert",
+  "aliases": [
+   "trace route",
+   "traceroute"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "netstat",
+  "aliases": [
+   "network statistics"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nslookup",
+  "aliases": [
+   "name server lookup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tasklist",
+  "aliases": [
+   "task list"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "taskkill",
+  "aliases": [
+   "task kill"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "shutdown",
+  "aliases": [
+   "shut down"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "systeminfo",
+  "aliases": [
+   "system info"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sfc",
+  "aliases": [
+   "system file checker",
+   "scannow"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "echo",
+  "aliases": [
+   "print"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "set",
+  "aliases": [
+   "set variable"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pause",
+  "aliases": [
+   "press any key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "net",
+  "aliases": [
+   "net user",
+   "net use"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "whoami",
+  "aliases": [
+   "who am i"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cls",
+  "aliases": [
+   "clear screen",
+   "clear"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "type",
+  "aliases": [
+   "display file"
+  ],
+  "tier": "npe"
+ }
+]

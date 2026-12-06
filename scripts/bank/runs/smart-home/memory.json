@@ -1,0 +1,785 @@
+{
+ "subkinds": [
+  {
+   "name": "branded devices and device lines",
+   "answers": [
+    {
+     "name": "Philips Hue",
+     "aliases": [
+      "Hue",
+      "Hue Bridge",
+      "Hue Bulbs",
+      "Philips Hue Bridge"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Ring",
+     "aliases": [
+      "Ring Doorbell",
+      "Ring Video Doorbell",
+      "Ring Alarm"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Ecobee",
+     "aliases": [
+      "Ecobee Thermostat",
+      "Ecobee SmartThermostat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sonos",
+     "aliases": [
+      "Sonos Speaker",
+      "Sonos One"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Roomba",
+     "aliases": [
+      "iRobot",
+      "iRobot Roomba"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arlo",
+     "aliases": [
+      "Arlo Pro",
+      "Arlo Cameras"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TP-Link Kasa",
+     "aliases": [
+      "Kasa",
+      "Kasa Smart",
+      "TP-Link Tapo",
+      "Tapo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LIFX",
+     "aliases": [
+      "LIFX Bulb",
+      "LIFX Lights"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SimpliSafe",
+     "aliases": [
+      "Simplisafe Alarm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wyze",
+     "aliases": [
+      "Wyze Cam",
+      "Wyze Labs",
+      "Wyze Plug"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Blink",
+     "aliases": [
+      "Blink Camera",
+      "Blink XT",
+      "Blink Outdoor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Belkin WeMo",
+     "aliases": [
+      "WeMo",
+      "Wemo Smart Plug",
+      "Belkin Wemo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nanoleaf",
+     "aliases": [
+      "Nanoleaf Aurora",
+      "Nanoleaf Shapes",
+      "Light Panels"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Eufy",
+     "aliases": [
+      "Eufy Security",
+      "Eufycam",
+      "Anker Eufy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Aqara",
+     "aliases": [
+      "Aqara Sensors",
+      "Lumi United"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shelly",
+     "aliases": [
+      "Shelly Relay",
+      "Allterco Shelly",
+      "Shelly Plug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IKEA Tradfri",
+     "aliases": [
+      "Tradfri",
+      "IKEA Smart Home",
+      "IKEA Dirigera",
+      "Dirigera"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lutron Caseta",
+     "aliases": [
+      "Caseta",
+      "Lutron",
+      "Lutron Serena"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yale",
+     "aliases": [
+      "Yale Smart Lock",
+      "Yale Assure",
+      "Yale Home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "August",
+     "aliases": [
+      "August Smart Lock",
+      "August Lock",
+      "August Home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Schlage",
+     "aliases": [
+      "Schlage Encode",
+      "Schlage Sense"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart devices",
+     "why": "smart device brands and products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Home automation companies",
+     "why": "home automation makers"
+    },
+    {
+     "kind": "github",
+     "ref": "home-assistant/core",
+     "path": "homeassistant/components",
+     "why": "one directory per supported brand or integration"
+    }
+   ]
+  },
+  {
+   "name": "voice assistants and smart speakers",
+   "answers": [
+    {
+     "name": "Amazon Alexa",
+     "aliases": [
+      "Alexa",
+      "Amazon Echo",
+      "Echo",
+      "Echo Dot",
+      "Alexa+"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Assistant",
+     "aliases": [
+      "Hey Google",
+      "OK Google",
+      "Assistant"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Siri",
+     "aliases": [
+      "Apple Siri",
+      "HomePod",
+      "HomePod mini",
+      "Apple HomePod"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Samsung Bixby",
+     "aliases": [
+      "Bixby"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cortana",
+     "aliases": [
+      "Microsoft Cortana",
+      "Harman Kardon Invoke"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mycroft",
+     "aliases": [
+      "Mycroft AI",
+      "Mycroft Mark II"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rhasspy",
+     "aliases": [
+      "Rhasspy Voice Assistant"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tmall Genie",
+     "aliases": [
+      "AliGenie",
+      "Alibaba Tmall Genie"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "why": "voice and virtual assistants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart speakers",
+     "why": "smart speaker products"
+    }
+   ]
+  },
+  {
+   "name": "platforms and ecosystems",
+   "answers": [
+    {
+     "name": "Google Home",
+     "aliases": [
+      "Google Nest",
+      "Nest",
+      "Nest Thermostat",
+      "Nest Protect",
+      "Nest Hub",
+      "Nest Cam",
+      "Nest Mini",
+      "Google Nest Hub"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Apple HomeKit",
+     "aliases": [
+      "HomeKit",
+      "Apple Home",
+      "HomeKit Accessory Protocol"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SmartThings",
+     "aliases": [
+      "Samsung SmartThings",
+      "Smart Things"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IFTTT",
+     "aliases": [
+      "If This Then That"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tuya",
+     "aliases": [
+      "Tuya Smart",
+      "Smart Life",
+      "Tuya Cloud"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Control4",
+     "aliases": [
+      "Control 4",
+      "Control4 Smart Home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Crestron",
+     "aliases": [
+      "Crestron Home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xiaomi Mi Home",
+     "aliases": [
+      "Mi Home",
+      "Mijia",
+      "Xiaomi Home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fibaro",
+     "aliases": [
+      "Fibaro Home Center",
+      "Home Center Lite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Savant",
+     "aliases": [
+      "Savant Systems",
+      "Savant Smart Home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Loxone",
+     "aliases": [
+      "Loxone Miniserver",
+      "Loxone Smart Home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lutron HomeWorks",
+     "aliases": [
+      "HomeWorks",
+      "HomeWorks QS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Home automation",
+     "why": "home automation systems and platforms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.home-assistant.io/integrations/",
+     "why": "large index of supported platforms and brands"
+    }
+   ]
+  },
+  {
+   "name": "open-source and DIY home automation software",
+   "answers": [
+    {
+     "name": "Home Assistant",
+     "aliases": [
+      "HASS",
+      "Hass.io",
+      "HA",
+      "Home Assistant OS",
+      "Home Assistant Green"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "openHAB",
+     "aliases": [
+      "Open HAB",
+      "open Home Automation Bus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tasmota",
+     "aliases": [
+      "Sonoff-Tasmota",
+      "Tasmota Firmware"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Homebridge",
+     "aliases": [
+      "Home Bridge"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ESPHome",
+     "aliases": [
+      "ESP Home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Domoticz",
+     "aliases": [
+      "Domoticz Home Automation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zigbee2MQTT",
+     "aliases": [
+      "Zigbee 2 MQTT",
+      "Z2M"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jeedom",
+     "aliases": [
+      "Jeedom Smart Home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ioBroker",
+     "aliases": [
+      "IO Broker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FHEM",
+     "aliases": [
+      "Freundliche Hausautomation und Energie-Messung"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mozilla WebThings",
+     "aliases": [
+      "WebThings Gateway",
+      "Project Things",
+      "WebThings"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free home automation software",
+     "why": "open source home automation projects"
+    },
+    {
+     "kind": "github",
+     "ref": "esphome/esphome",
+     "path": "esphome/components",
+     "why": "component list for ESPHome supported hardware"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.openhab.org/addons/",
+     "why": "openHAB add-on and binding index"
+    }
+   ]
+  },
+  {
+   "name": "protocols and standards",
+   "answers": [
+    {
+     "name": "Zigbee",
+     "aliases": [
+      "ZigBee",
+      "Zigbee Alliance",
+      "Zigbee 3.0"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Z-Wave",
+     "aliases": [
+      "ZWave",
+      "Z Wave",
+      "Z-Wave Long Range"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Matter",
+     "aliases": [
+      "Matter Protocol",
+      "Project CHIP",
+      "Connected Home over IP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thread",
+     "aliases": [
+      "Thread Protocol",
+      "Thread Group",
+      "OpenThread"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "X10",
+     "aliases": [
+      "X-10",
+      "X10 Powerline"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KNX",
+     "aliases": [
+      "Konnex",
+      "KNX Association",
+      "EIB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bluetooth Mesh",
+     "aliases": [
+      "BLE Mesh",
+      "Bluetooth Low Energy Mesh"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UPB",
+     "aliases": [
+      "Universal Powerline Bus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LonWorks",
+     "aliases": [
+      "LON",
+      "Echelon LonWorks",
+      "LonTalk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EnOcean",
+     "aliases": [
+      "EnOcean Alliance",
+      "EnOcean Wireless"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AllJoyn",
+     "aliases": [
+      "AllSeen Alliance",
+      "AllJoyn Framework"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Weave",
+     "aliases": [
+      "Google Weave",
+      "Nest Weave"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amazon Sidewalk",
+     "aliases": [
+      "Sidewalk"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mesh networking",
+     "why": "mesh standards used in the home"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Personal area networks",
+     "why": "short-range home protocols"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Building automation",
+     "why": "building and home automation standards"
+    }
+   ]
+  },
+  {
+   "name": "hubs and bridges",
+   "answers": [
+    {
+     "name": "Hubitat",
+     "aliases": [
+      "Hubitat Elevation",
+      "Hubitat Hub"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Homey",
+     "aliases": [
+      "Athom Homey",
+      "Homey Pro",
+      "Homey Bridge"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Aeotec",
+     "aliases": [
+      "Aeotec Smart Home Hub",
+      "Aeotec Hub"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vera",
+     "aliases": [
+      "VeraPlus",
+      "VeraEdge",
+      "Vera Control",
+      "MiOS",
+      "Mi Casa Verde"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Logitech Harmony",
+     "aliases": [
+      "Harmony Hub",
+      "Harmony Remote"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zipato",
+     "aliases": [
+      "ZipaBox",
+      "Zipabox"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart home hubs",
+     "why": "smart home hubs and bridges"
+    }
+   ]
+  },
+  {
+   "name": "defunct and historical",
+   "answers": [
+    {
+     "name": "Insteon",
+     "aliases": [
+      "Insteon Hub",
+      "Smartlabs Insteon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wink",
+     "aliases": [
+      "Wink Hub",
+      "Wink Relay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Revolv",
+     "aliases": [
+      "Revolv Hub"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lagotek",
+     "aliases": [
+      "Lagotek Home Automation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Staples Connect",
+     "aliases": [
+      "Staples Connect Hub"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lowe's Iris",
+     "aliases": [
+      "Iris by Lowe's",
+      "Lowes Iris",
+      "Iris Smart Home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Quirky",
+     "aliases": [
+      "Quirky Wink",
+      "Quirky Aros"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Home automation",
+     "why": "includes discontinued systems"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

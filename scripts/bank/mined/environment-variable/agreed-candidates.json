@@ -1,0 +1,109 @@
+{
+ "environment-variable": [
+  {
+   "name": "HOME",
+   "aliases": [
+    "$HOME"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "USERPROFILE",
+   "aliases": [
+    "%USERPROFILE%"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TERM",
+   "aliases": [
+    "$TERM"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PS1",
+   "aliases": [
+    "$PS1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MAIL",
+   "aliases": [
+    "$MAIL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TEMP",
+   "aliases": [
+    "%TEMP%"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "USERNAME",
+   "aliases": [
+    "%USERNAME%"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "COMPUTERNAME",
+   "aliases": [
+    "%COMPUTERNAME%"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "USERDOMAIN",
+   "aliases": [
+    "%USERDOMAIN%"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LD_LIBRARY_PATH",
+   "aliases": [
+    "$LD_LIBRARY_PATH"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "XDG_RUNTIME_DIR",
+   "aliases": [
+    "$XDG_RUNTIME_DIR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XDG_CONFIG_HOME",
+   "aliases": [
+    "$XDG_CONFIG_HOME"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XDG_CACHE_HOME",
+   "aliases": [
+    "$XDG_CACHE_HOME"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XDG_DATA_HOME",
+   "aliases": [
+    "$XDG_DATA_HOME"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XDG_STATE_HOME",
+   "aliases": [
+    "$XDG_STATE_HOME"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

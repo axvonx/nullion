@@ -1,0 +1,534 @@
+{
+ "subkinds": [
+  {
+   "name": "UI frameworks",
+   "answers": [
+    {
+     "name": "SwiftUI",
+     "aliases": [
+      "swift ui"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "UIKit",
+     "aliases": [
+      "ui kit"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AppKit",
+     "aliases": [
+      "app kit"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "WidgetKit",
+     "aliases": [
+      "widget kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WatchKit",
+     "aliases": [
+      "watch kit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TVUIKit",
+     "aliases": [
+      "tv ui kit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ActivityKit",
+     "aliases": [
+      "activity kit",
+      "live activities"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Carbon",
+     "aliases": [
+      "carbon api"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "why": "Apple's technology index lists current frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS APIs",
+     "why": "macOS API articles including AppKit and Carbon"
+    }
+   ]
+  },
+  {
+   "name": "Umbrella and foundation frameworks",
+   "answers": [
+    {
+     "name": "Foundation",
+     "aliases": [
+      "foundation framework",
+      "nsfoundation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Core Data",
+     "aliases": [
+      "coredata"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cocoa",
+     "aliases": [
+      "cocoa touch",
+      "cocoa framework"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CloudKit",
+     "aliases": [
+      "cloud kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Core Foundation",
+     "aliases": [
+      "corefoundation",
+      "cf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SwiftData",
+     "aliases": [
+      "swift data"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "why": "Apple's technology index"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS APIs",
+     "why": "includes Cocoa and Core Foundation"
+    }
+   ]
+  },
+  {
+   "name": "Graphics, games and media",
+   "answers": [
+    {
+     "name": "Metal",
+     "aliases": [
+      "metal api"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AVFoundation",
+     "aliases": [
+      "av foundation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Core Animation",
+     "aliases": [
+      "coreanimation",
+      "quartz core"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ARKit",
+     "aliases": [
+      "ar kit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Core Graphics",
+     "aliases": [
+      "coregraphics",
+      "quartz 2d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SpriteKit",
+     "aliases": [
+      "sprite kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SceneKit",
+     "aliases": [
+      "scene kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RealityKit",
+     "aliases": [
+      "reality kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Core Audio",
+     "aliases": [
+      "coreaudio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Core Image",
+     "aliases": [
+      "coreimage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Core Text",
+     "aliases": [
+      "coretext"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Core MIDI",
+     "aliases": [
+      "coremidi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Metal Performance Shaders",
+     "aliases": [
+      "mps",
+      "metalperformanceshaders"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Model I/O",
+     "aliases": [
+      "model io",
+      "modelio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenGL ES",
+     "aliases": [
+      "opengles",
+      "gles"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QuickTime",
+     "aliases": [
+      "quick time"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QuickDraw",
+     "aliases": [
+      "quick draw"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "why": "Apple's technology index"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Multimedia frameworks",
+     "why": "media frameworks including Apple ones"
+    }
+   ]
+  },
+  {
+   "name": "Machine learning and vision",
+   "answers": [
+    {
+     "name": "Core ML",
+     "aliases": [
+      "coreml"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vision",
+     "aliases": [
+      "vision framework"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Accelerate",
+     "aliases": [
+      "accelerate framework",
+      "vdsp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Create ML",
+     "aliases": [
+      "createml"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Natural Language",
+     "aliases": [
+      "naturallanguage",
+      "nl framework"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Foundation Models",
+     "aliases": [
+      "foundationmodels",
+      "apple intelligence framework"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "why": "Apple's technology index"
+    }
+   ]
+  },
+  {
+   "name": "System, concurrency and hardware",
+   "answers": [
+    {
+     "name": "Grand Central Dispatch",
+     "aliases": [
+      "gcd",
+      "libdispatch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Core Location",
+     "aliases": [
+      "corelocation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Combine",
+     "aliases": [
+      "combine framework"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IOKit",
+     "aliases": [
+      "io kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Core Bluetooth",
+     "aliases": [
+      "corebluetooth",
+      "cb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Core Motion",
+     "aliases": [
+      "coremotion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Network",
+     "aliases": [
+      "network framework",
+      "nwconnection"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Multipeer Connectivity",
+     "aliases": [
+      "multipeerconnectivity",
+      "mpc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/xnu",
+     "path": "iokit",
+     "why": "IOKit sources in XNU"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "why": "Apple's technology index"
+    }
+   ]
+  },
+  {
+   "name": "Networking and services",
+   "answers": [
+    {
+     "name": "StoreKit",
+     "aliases": [
+      "store kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bonjour",
+     "aliases": [
+      "zeroconf",
+      "mdns"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MapKit",
+     "aliases": [
+      "map kit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HealthKit",
+     "aliases": [
+      "health kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HomeKit",
+     "aliases": [
+      "home kit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CallKit",
+     "aliases": [
+      "call kit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WeatherKit",
+     "aliases": [
+      "weather kit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iAd",
+     "aliases": [
+      "iad framework"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "why": "Apple's technology index"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IOS",
+     "why": "iOS-related technology articles"
+    }
+   ]
+  },
+  {
+   "name": "Security and privacy",
+   "answers": [
+    {
+     "name": "CryptoKit",
+     "aliases": [
+      "crypto kit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Security",
+     "aliases": [
+      "security framework",
+      "keychain services"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LocalAuthentication",
+     "aliases": [
+      "local authentication",
+      "laContext"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AuthenticationServices",
+     "aliases": [
+      "authentication services",
+      "sign in with apple"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.apple.com/documentation/technologies",
+     "why": "Apple's technology index"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

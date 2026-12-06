@@ -1,0 +1,280 @@
+{
+ "vim-command": [
+  {
+   "name": "zD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented fold command"
+  },
+  {
+   "name": "zN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented fold command"
+  },
+  {
+   "name": "zX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented fold command"
+  },
+  {
+   "name": "z+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real command; evidence line mismatched"
+  },
+  {
+   "name": "z^",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real command; evidence line mismatched"
+  },
+  {
+   "name": "zH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented scroll command"
+  },
+  {
+   "name": "zL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented scroll command"
+  },
+  {
+   "name": "zG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented spell command"
+  },
+  {
+   "name": "zW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented spell command"
+  },
+  {
+   "name": "zP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented paste command"
+  },
+  {
+   "name": "zy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented yank command"
+  },
+  {
+   "name": ":wq",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Classic write-quit Ex command"
+  },
+  {
+   "name": ":s",
+   "aliases": [
+    ":substitute"
+   ],
+   "judge": "npe",
+   "why": "Substitute Ex command"
+  },
+  {
+   "name": ":g",
+   "aliases": [
+    ":global"
+   ],
+   "judge": "npe",
+   "why": "Global Ex command"
+  },
+  {
+   "name": ":sball",
+   "aliases": [
+    ":sba"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":sNext",
+   "aliases": [
+    ":sprevious"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":cgetfile",
+   "aliases": [
+    ":cg"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":caddfile",
+   "aliases": [
+    ":caddf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":caddexpr",
+   "aliases": [
+    ":cadde"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":caddbuffer",
+   "aliases": [
+    ":cad"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cgetbuffer",
+   "aliases": [
+    ":cgetb"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cgetexpr",
+   "aliases": [
+    ":cgete"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cabove",
+   "aliases": [
+    ":cabo"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cbelow",
+   "aliases": [
+    ":cbel"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cafter",
+   "aliases": [
+    ":caf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cbefore",
+   "aliases": [
+    ":cbe"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cbottom",
+   "aliases": [
+    ":cbo"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":llist",
+   "aliases": [
+    ":lli"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lfirst",
+   "aliases": [
+    ":lfir",
+    ":lrewind",
+    ":lr"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":llast",
+   "aliases": [
+    ":lla"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lmake",
+   "aliases": [
+    ":lmak"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lgrepadd",
+   "aliases": [
+    ":lgrepa"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lvimgrepadd",
+   "aliases": [
+    ":lvimgrepa"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lolder",
+   "aliases": [
+    ":lol"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lnewer",
+   "aliases": [
+    ":lnew"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":laddexpr",
+   "aliases": [
+    ":lad"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":laddbuffer",
+   "aliases": [
+    ":laddb"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  }
+ ]
+}

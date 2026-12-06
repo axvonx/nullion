@@ -1,0 +1,52 @@
+{
+ "bitflip": {
+  "name": "KarTrak ACI",
+  "why": "first: The Association of American Railroads mandated KarTrak colour-bar labels on all railcars in 1967, the first large-scale industrial barcode deployment, then abandoned them about a decade later because grime made them unreliable to read."
+ },
+ "womm": [],
+ "womm_none": "No candidate is a known in-joke or shibboleth; MaxiCode, Codabar, Code 93, Aztec Code and Pharmacode are textbook or specialist answers that signal nothing.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Cauzin Softstrip",
+    "why": "oddity: In the mid-1980s BYTE and other magazines printed whole computer programs as Cauzin Softstrip barcodes that readers scanned into their computers with a dedicated reader instead of typing them in."
+   },
+   {
+    "name": "Nintendo e-Reader dot code",
+    "why": "oddity: Nintendo's e-Reader for the Game Boy Advance scanned dot-code strips printed on trading cards, and some card sets held complete NES games such as Excitebike."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "KarTrak ACI, a colour-striped label bolted to North American railcars, became the first large-scale industrial barcode system when the Association of American Railroads mandated it in 1967; it was abandoned in the late 1970s because dirt and weathering made the labels unreadable.",
+   "why": "Strongest case against: it is only a forgotten rail-industry label, and almost no player would type it. But its rarity is real, and it has both a first and a cautionary story, so it is more than obscure."
+  },
+  "contenders": [
+   {
+    "name": "KarTrak ACI",
+    "kind": "first",
+    "famous_for": "The Association of American Railroads mandated KarTrak colour-bar labels on all railcars in 1967, the first large-scale industrial barcode deployment, then abandoned them about a decade later because grime made them unreliable to read.",
+    "why": "Railroad-specific and decades dead; players reach for retail and 2D codes, not rail labels."
+   },
+   {
+    "name": "Cauzin Softstrip",
+    "kind": "oddity",
+    "famous_for": "In the mid-1980s BYTE and other magazines printed whole computer programs as Cauzin Softstrip barcodes that readers scanned into their computers with a dedicated reader instead of typing them in.",
+    "why": "A short-lived 1980s data-distribution format that only retro-computing enthusiasts remember."
+   },
+   {
+    "name": "Nintendo e-Reader dot code",
+    "kind": "oddity",
+    "famous_for": "Nintendo's e-Reader for the Game Boy Advance scanned dot-code strips printed on trading cards, and some card sets held complete NES games such as Excitebike.",
+    "why": "Players think of it as a gaming accessory, not a barcode symbology, so it is rarely typed here."
+   }
+  ],
+  "recommended": "KarTrak ACI",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

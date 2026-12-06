@@ -1,0 +1,273 @@
+{
+ "online-scam": [
+  {
+   "name": "phishing",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "In-session phishing (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "vishing",
+   "aliases": [
+    "voice phishing"
+   ],
+   "judge": "npe",
+   "evidence": "Voice phishing (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "in-session phishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "In-session phishing (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "romance scam",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Romance scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "lottery scam",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Lottery scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "tech support scam",
+   "aliases": [
+    "technical support scam"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Technical support scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "419 scam",
+   "aliases": [
+    "advance-fee scam",
+    "advance-fee fraud",
+    "Spanish Prisoner"
+   ],
+   "judge": "npe",
+   "evidence": "Advance-fee scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "pig butchering",
+   "aliases": [
+    "pig butchering scam"
+   ],
+   "judge": "leak",
+   "evidence": "Pig butchering scam (Wikipedia Category:Cryptocurrency scams (article titles))"
+  },
+  {
+   "name": "SIM swapping",
+   "aliases": [
+    "SIM swap attack",
+    "SIM swap"
+   ],
+   "judge": "leak",
+   "evidence": "SIM swap attack (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "exit scam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Exit scam (Wikipedia Category:Cryptocurrency scams (article titles))"
+  },
+  {
+   "name": "overpayment scam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Overpayment scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "account takeover",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Account takeover (Wikipedia Category:Identity theft (article titles))"
+  },
+  {
+   "name": "identity theft",
+   "aliases": [
+    "identity fraud"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ghosting (identity theft) (Wikipedia Category:Identity theft (article titles))"
+  },
+  {
+   "name": "pretexting",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pretexting (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "Ponzi scheme",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Caritas (Ponzi scheme) (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "pyramid scheme",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pyramid scheme (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "pump and dump",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pump and dump (Wikipedia Category:Spamming (article titles))"
+  },
+  {
+   "name": "escrow scam",
+   "aliases": [
+    "bogus escrow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bogus escrow (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "brushing scam",
+   "aliases": [
+    "brushing"
+   ],
+   "judge": "race",
+   "evidence": "Brushing (e-commerce) (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "government impersonation scam",
+   "aliases": [
+    "IRS impersonation scam",
+    "SSA impersonation scam",
+    "police impersonation"
+   ],
+   "judge": "leak",
+   "evidence": "IRS impersonation scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "locksmith scam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Locksmith scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "moving scam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moving scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "domain name scam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Domain name scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "work-at-home scheme",
+   "aliases": [
+    "work-at-home scam"
+   ],
+   "judge": "leak",
+   "evidence": "Work-at-home scheme (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "blessing scam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blessing scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "bride scam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bride scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "can you hear me scam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "pension liberation fraud",
+   "aliases": [
+    "pension liberation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pension liberation (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "high-yield investment program",
+   "aliases": [
+    "HYIP"
+   ],
+   "judge": "race",
+   "evidence": "High-yield investment program (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "foreign exchange fraud",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Foreign exchange fraud (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "cheque fraud",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cheque fraud (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "fortune telling fraud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fortune telling fraud (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "credit card fraud",
+   "aliases": [
+    "carding"
+   ],
+   "judge": "npe",
+   "evidence": "Carding (fraud) (Wikipedia Category:Identity theft (article titles))"
+  },
+  {
+   "name": "parcel mule scam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parcel mule scam (Wikipedia Category:Identity theft (article titles))"
+  },
+  {
+   "name": "black money scam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Black money scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "tarmac scam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tarmac scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "Secret Sister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Secret Sister (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  {
+   "name": "SIM closure fraud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sim closure fraud (Wikipedia Category:Confidence tricks (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "pig butchering",
+  "SIM swapping",
+  "exit scam"
+ ],
+ "bitflip_candidates": [
+  "black money scam",
+  "tarmac scam",
+  "in-session phishing"
+ ]
+}

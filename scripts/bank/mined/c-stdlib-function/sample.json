@@ -1,0 +1,125 @@
+[
+ {
+  "name": "mtx_init",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fputs",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "strrchr",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "lgamma",
+  "aliases": [
+   "lgammaf"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fabs",
+  "aliases": [
+   "fabsf",
+   "fabsl"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "fminimum_mag",
+  "aliases": [
+   "fminimum_magf",
+   "fminimum_magl"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "trunc",
+  "aliases": [
+   "truncf",
+   "truncl"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "vsnprintf",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "copysign",
+  "aliases": [
+   "copysignf",
+   "copysignl"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "clock",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ufromfp",
+  "aliases": [
+   "ufromfpf",
+   "ufromfpl"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "wctomb",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fminimum_mag_num",
+  "aliases": [
+   "fminimum_mag_numf",
+   "fminimum_mag_numl"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "strcspn",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "time",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "memcmp",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "lrint",
+  "aliases": [
+   "lrintf",
+   "lrintl"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "mblen",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ungetc",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "wcstombs",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

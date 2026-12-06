@@ -1,0 +1,860 @@
+{
+ "graphics-pioneer": [
+  {
+   "name": "Edwin Catmull",
+   "aliases": [
+    "Ed Catmull",
+    "Catmull"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Edwin Catmull (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Ivan Sutherland",
+   "aliases": [
+    "Sutherland"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ivan Sutherland (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Jim Blinn",
+   "aliases": [
+    "James Blinn",
+    "Blinn"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Jim Blinn (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Pierre Bézier",
+   "aliases": [
+    "Pierre Bezier",
+    "Bezier",
+    "Bézier"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pierre Bézier (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Ken Perlin",
+   "aliases": [
+    "Perlin"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ken Perlin (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Bui Tuong Phong",
+   "aliases": [
+    "Phong"
+   ],
+   "judge": "npe",
+   "evidence": "Bui Tuong Phong (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Henri Gouraud",
+   "aliases": [
+    "Gouraud"
+   ],
+   "judge": "npe",
+   "evidence": "Henri Gouraud (computer scientist) (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "J. Turner Whitted",
+   "aliases": [
+    "Turner Whitted",
+    "Whitted"
+   ],
+   "judge": "npe",
+   "evidence": "J. Turner Whitted (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "James H. Clark",
+   "aliases": [
+    "Jim Clark",
+    "James Clark"
+   ],
+   "judge": "npe",
+   "evidence": "James H. Clark (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Jim Kajiya",
+   "aliases": [
+    "James Kajiya",
+    "Kajiya"
+   ],
+   "judge": "npe",
+   "evidence": "Jim Kajiya (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Benoit Mandelbrot",
+   "aliases": [
+    "Mandelbrot"
+   ],
+   "judge": "npe",
+   "evidence": "Benoit Mandelbrot (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [
+    "Warnock"
+   ],
+   "judge": "leak",
+   "evidence": "John Warnock (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Alvy Ray Smith",
+   "aliases": [
+    "Alvy Smith"
+   ],
+   "judge": "leak",
+   "evidence": "Alvy Ray Smith (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Loren Carpenter",
+   "aliases": [
+    "Carpenter"
+   ],
+   "judge": "leak",
+   "evidence": "Loren Carpenter (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [
+    "Hanrahan"
+   ],
+   "judge": "leak",
+   "evidence": "Pat Hanrahan (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Martin Newell",
+   "aliases": [
+    "Newell"
+   ],
+   "judge": "leak",
+   "evidence": "Martin Newell (computer scientist) (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Andries van Dam",
+   "aliases": [
+    "Andy van Dam",
+    "van Dam"
+   ],
+   "judge": "leak",
+   "evidence": "Andries van Dam (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "John Whitney",
+   "aliases": [
+    "John Whitney Sr."
+   ],
+   "judge": "leak",
+   "evidence": "John Whitney (animator) (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Charles Csuri",
+   "aliases": [
+    "Csuri"
+   ],
+   "judge": "race",
+   "evidence": "Charles Csuri (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Kurt Akeley",
+   "aliases": [
+    "Akeley"
+   ],
+   "judge": "race",
+   "evidence": "Kurt Akeley (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Henry Fuchs",
+   "aliases": [
+    "Fuchs"
+   ],
+   "judge": "race",
+   "evidence": "Henry Fuchs (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Robert L. Cook",
+   "aliases": [
+    "Rob Cook",
+    "Robert Cook"
+   ],
+   "judge": "race",
+   "evidence": "Robert L. Cook (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Marc Hannah",
+   "aliases": [
+    "Hannah"
+   ],
+   "judge": "race",
+   "evidence": "Marc Hannah (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Mark Kilgard",
+   "aliases": [
+    "Kilgard"
+   ],
+   "judge": "race",
+   "evidence": "Mark Kilgard (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Frederic Parke",
+   "aliases": [
+    "Fred Parke",
+    "Parke"
+   ],
+   "judge": "race",
+   "evidence": "Frederic Parke (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "David C. Evans",
+   "aliases": [
+    "Dave Evans"
+   ],
+   "judge": "race",
+   "evidence": "David C. Evans (computer scientist) (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Ken Knowlton",
+   "aliases": [
+    "Knowlton"
+   ],
+   "judge": "race",
+   "evidence": "Ken Knowlton (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Richard Shoup",
+   "aliases": [
+    "Dick Shoup",
+    "Shoup"
+   ],
+   "judge": "race",
+   "evidence": "Richard Shoup (programmer) (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Russell Kirsch",
+   "aliases": [
+    "Kirsch"
+   ],
+   "judge": "race",
+   "evidence": "Russell Kirsch (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "A. Michael Noll",
+   "aliases": [
+    "Michael Noll",
+    "Noll"
+   ],
+   "judge": "race",
+   "evidence": "A. Michael Noll (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Alain Fournier",
+   "aliases": [
+    "Fournier"
+   ],
+   "judge": "race",
+   "evidence": "Alain Fournier (academic) (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Amy Ashurst Gooch",
+   "aliases": [
+    "Amy Gooch",
+    "Gooch"
+   ],
+   "judge": "race",
+   "evidence": "Amy Ashurst Gooch (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Andrew Glassner",
+   "aliases": [
+    "Glassner"
+   ],
+   "judge": "race",
+   "evidence": "Andrew Glassner (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Bob Sproull",
+   "aliases": [
+    "Robert Sproull",
+    "Sproull"
+   ],
+   "judge": "race",
+   "evidence": "Bob Sproull (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Brian A. Barsky",
+   "aliases": [
+    "Brian Barsky",
+    "Barsky"
+   ],
+   "judge": "race",
+   "evidence": "Brian A. Barsky (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "David Kirk",
+   "aliases": [
+    "David B. Kirk"
+   ],
+   "judge": "race",
+   "evidence": "David Kirk (scientist) (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Demetri Terzopoulos",
+   "aliases": [
+    "Terzopoulos"
+   ],
+   "judge": "race",
+   "evidence": "Demetri Terzopoulos (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Donald P. Greenberg",
+   "aliases": [
+    "Donald Greenberg",
+    "Don Greenberg"
+   ],
+   "judge": "race",
+   "evidence": "Donald P. Greenberg (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Eric Haines",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eric Haines (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Franklin C. Crow",
+   "aliases": [
+    "Frank Crow",
+    "Franklin Crow"
+   ],
+   "judge": "race",
+   "evidence": "Franklin C. Crow (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Greg Turk",
+   "aliases": [
+    "Turk"
+   ],
+   "judge": "race",
+   "evidence": "Greg Turk (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Henrik Wann Jensen",
+   "aliases": [
+    "Henrik Jensen"
+   ],
+   "judge": "race",
+   "evidence": "Henrik Wann Jensen (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "James D. Foley",
+   "aliases": [
+    "James Foley",
+    "Jim Foley"
+   ],
+   "judge": "race",
+   "evidence": "James D. Foley (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "John Knoll",
+   "aliases": [
+    "Knoll"
+   ],
+   "judge": "race",
+   "evidence": "John Knoll (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Thomas Knoll",
+   "aliases": [
+    "Tom Knoll"
+   ],
+   "judge": "race",
+   "evidence": "Thomas Knoll (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Jos Stam",
+   "aliases": [
+    "Stam"
+   ],
+   "judge": "race",
+   "evidence": "Jos Stam (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Karl Sims",
+   "aliases": [
+    "Sims"
+   ],
+   "judge": "race",
+   "evidence": "Karl Sims (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Lance Williams",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lance Williams (graphics researcher) (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Marc Levoy",
+   "aliases": [
+    "Levoy"
+   ],
+   "judge": "race",
+   "evidence": "Marc Levoy (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Matt Pharr",
+   "aliases": [
+    "Pharr"
+   ],
+   "judge": "race",
+   "evidence": "Matt Pharr (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Michael Kass",
+   "aliases": [
+    "Kass"
+   ],
+   "judge": "race",
+   "evidence": "Michael Kass (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Paul Debevec",
+   "aliases": [
+    "Debevec"
+   ],
+   "judge": "race",
+   "evidence": "Paul Debevec (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Paul Haeberli",
+   "aliases": [
+    "Haeberli"
+   ],
+   "judge": "race",
+   "evidence": "Paul Haeberli (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Thomas A. DeFanti",
+   "aliases": [
+    "Tom DeFanti",
+    "DeFanti"
+   ],
+   "judge": "race",
+   "evidence": "Thomas A. DeFanti (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Tom Duff",
+   "aliases": [
+    "Duff"
+   ],
+   "judge": "race",
+   "evidence": "Tom Duff (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Tom Porter",
+   "aliases": [
+    "Thomas Porter"
+   ],
+   "judge": "race",
+   "evidence": "Tom Porter (computer scientist) (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Steve Wilhite",
+   "aliases": [
+    "Wilhite"
+   ],
+   "judge": "race",
+   "evidence": "Steve Wilhite (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Chris Malachowsky",
+   "aliases": [
+    "Malachowsky"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chris Malachowsky (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Curtis Priem",
+   "aliases": [
+    "Priem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Curtis Priem (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "William Fetter",
+   "aliases": [
+    "Fetter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "William Fetter (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Steven Anson Coons",
+   "aliases": [
+    "Steven Coons",
+    "Coons"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Steven Anson Coons (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Patrick Baudelaire",
+   "aliases": [
+    "Baudelaire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Patrick Baudelaire (Wikipedia Category:Computer graphics pioneers (article titles))"
+  },
+  {
+   "name": "Anthony Apodaca",
+   "aliases": [
+    "Tony Apodaca",
+    "Apodaca"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Anthony Apodaca (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Bill Kovacs",
+   "aliases": [
+    "Kovacs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bill Kovacs (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Carlo H. Séquin",
+   "aliases": [
+    "Carlo Sequin",
+    "Séquin",
+    "Sequin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Carlo H. Séquin (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Daniel J. Sandin",
+   "aliases": [
+    "Dan Sandin",
+    "Sandin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Daniel J. Sandin (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Daniel Thalmann",
+   "aliases": [
+    "Thalmann"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Daniel Thalmann (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Nadia Magnenat Thalmann",
+   "aliases": [
+    "Magnenat Thalmann"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nadia Magnenat Thalmann (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Duncan Brinsmead",
+   "aliases": [
+    "Brinsmead"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Duncan Brinsmead (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Eric Lengyel",
+   "aliases": [
+    "Lengyel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eric Lengyel (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Herbert W. Franke",
+   "aliases": [
+    "Herbert Franke"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Herbert W. Franke (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Holly Rushmeier",
+   "aliases": [
+    "Rushmeier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Holly Rushmeier (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "James F. O'Brien",
+   "aliases": [
+    "James O'Brien"
+   ],
+   "judge": "heisenbug",
+   "evidence": "James F. O'Brien (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Jane Wilhelms",
+   "aliases": [
+    "Wilhelms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jane Wilhelms (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Jessica Hodgins",
+   "aliases": [
+    "Hodgins"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jessica Hodgins (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Jim Kent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jim Kent (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "John F. Hughes",
+   "aliases": [
+    "John Hughes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John F. Hughes (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "John Lansdown",
+   "aliases": [
+    "Lansdown"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Lansdown (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "John Poulton",
+   "aliases": [
+    "Poulton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Poulton (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Kavita Bala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kavita Bala (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Mary Whitton",
+   "aliases": [
+    "Whitton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mary Whitton (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Michael Deering",
+   "aliases": [
+    "Deering"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Deering (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Michael F. Cohen",
+   "aliases": [
+    "Michael Cohen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael F. Cohen (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Nelson Max",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nelson Max (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Nicole Stenger",
+   "aliases": [
+    "Stenger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nicole Stenger (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Peter Shirley",
+   "aliases": [
+    "Shirley"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter Shirley (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Przemysław Prusinkiewicz",
+   "aliases": [
+    "Przemyslaw Prusinkiewicz",
+    "Prusinkiewicz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Przemysław Prusinkiewicz (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Ruth A. Weiss",
+   "aliases": [
+    "Ruth Weiss"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ruth A. Weiss (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Scott Draves",
+   "aliases": [
+    "Draves"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scott Draves (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Steven K. Feiner",
+   "aliases": [
+    "Steven Feiner",
+    "Feiner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Steven K. Feiner (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Thomas Sederberg",
+   "aliases": [
+    "Tom Sederberg",
+    "Sederberg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thomas Sederberg (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Tom Hudson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tom Hudson (programmer) (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Tomoyuki Nishita",
+   "aliases": [
+    "Nishita"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tomoyuki Nishita (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "William Newman",
+   "aliases": [
+    "Bill Newman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "William Newman (computer scientist) (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Peter Foldes",
+   "aliases": [
+    "Foldes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peter Foldes (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Andrew Witkin",
+   "aliases": [
+    "Witkin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andrew Witkin (Wikipedia Category:Academy Award for Technical Achievement winners (article titles))"
+  },
+  {
+   "name": "Ronald Fedkiw",
+   "aliases": [
+    "Ron Fedkiw",
+    "Fedkiw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ronald Fedkiw (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Julie Dorsey",
+   "aliases": [
+    "Dorsey"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Julie Dorsey (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Hans-Peter Seidel",
+   "aliases": [
+    "Seidel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hans-Peter Seidel (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Markus Gross",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Markus Gross (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Hanspeter Pfister",
+   "aliases": [
+    "Pfister"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hanspeter Pfister (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Bill Hibbard",
+   "aliases": [
+    "Hibbard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bill Hibbard (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Charles D. Hansen",
+   "aliases": [
+    "Charles Hansen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charles D. Hansen (Wikipedia Category:Computer graphics professionals (article titles))"
+  },
+  {
+   "name": "Randi J. Rost",
+   "aliases": [
+    "Randi Rost"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Randi J. Rost (Wikipedia Category:Computer graphics professionals (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Bui Tuong Phong",
+  "Martin Newell",
+  "Henri Gouraud"
+ ],
+ "bitflip_candidates": [
+  "Russell Kirsch",
+  "Ruth A. Weiss",
+  "Patrick Baudelaire"
+ ]
+}

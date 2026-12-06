@@ -1,0 +1,74 @@
+[
+ {
+  "name": "PATHEXT",
+  "a": null,
+  "b": {
+   "name": "PATHEXT",
+   "aliases": [
+    "%PATHEXT%"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LOGONSERVER",
+  "a": null,
+  "b": {
+   "name": "LOGONSERVER",
+   "aliases": [
+    "%LOGONSERVER%"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "INSTALL_MOD_PATH",
+  "a": null,
+  "b": {
+   "name": "INSTALL_MOD_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "5  INSTALL_MOD_PATH (kernel (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "INSTALL_HDR_PATH",
+  "a": null,
+  "b": {
+   "name": "INSTALL_HDR_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4  INSTALL_HDR_PATH (kernel (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "INSTALL_PATH",
+  "a": null,
+  "b": {
+   "name": "INSTALL_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "7  INSTALL_PATH (kernel (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SYSTEMD_UNIT_PATH",
+  "a": null,
+  "b": {
+   "name": "SYSTEMD_UNIT_PATH",
+   "aliases": [
+    "$SYSTEMD_UNIT_PATH"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  SYSTEMD_UNIT_PATH (src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

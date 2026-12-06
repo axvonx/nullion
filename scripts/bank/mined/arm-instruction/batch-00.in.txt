@@ -1,0 +1,913 @@
+## source: Wikipedia page: ARM architecture family (list entries)
+History
+BBC Micro
+Acorn Business Computer
+Design concepts
+ARM1
+ARM2
+Advanced RISC Machines Ltd. – ARM6
+Early licensees
+Market share
+Licensing
+Core licence
+Built on ARM Cortex Technology licence
+Architectural licence
+ARM Flexible Access
+GPUs: Mali-G52, Mali-G31. Includes Mali Driver Development Kits (DDK).
+Interconnect: CoreLink NIC-400, CoreLink NIC-450, CoreLink CCI-400, CoreLink CCI-500, CoreLink CCI-550, ADB-400 AMBA, XHB-400 AXI-AHB
+Security IP: CryptoCell-312, CryptoCell-712, TrustZone True Random Number Generator
+Peripheral Controllers: PL011 UART, PL022 SPI, PL031 RTC
+Debug & Trace: CoreSight SoC-400, CoreSight SDC-600, CoreSight STM-500, CoreSight System Trace Macrocell, CoreSight Trace Memory Controller
+Design Kits: Corstone-101, Corstone-201
+Physical IP: Artisan PIK for Cortex-M33 TSMC 22ULL including memory compilers, logic libraries, GPIOs and documentation
+Tools & Materials: Socrates IP ToolingARM Design Studio, Virtual System Models
+Support: Standard ARM Technical support, ARM online training, maintenance updates, credits toward onsite training and design reviews
+Cores
+Architecture
+Arm Ltd.
+ARM2, ARM250, ARM3
+ARM6, ARM7
+ARM8
+ARM7TDMI, ARM9TDMI, SecurCore SC100
+ARM7EJ, ARM9E, ARM10E
+ARM11
+ARM Cortex-M0, , , SecurCore SC000
+ARM Cortex-M3, SecurCore SC300
+ARM Cortex-M4
+ARM Cortex-M23, ARM Cortex-M33
+ARM Cortex-M55, ARM Cortex-M85
+ARM Cortex-R4
+ARM Cortex-R52
+ARM Cortex-R82
+ARM Cortex-A5
+Cavium ThunderX2
+Nvidia Carmel, Samsung M4 ("Cheetah"), Fujitsu A64FX (ARMv8 SVE 512-bit)
+with simultaneous multithreading (SMT), (also having e.g. ARMv8.4 Dot Product; made for safety critical tasks such as advanced driver-assistance systems (ADAS))
+Apple Vortex+Tempest (A12, A12X, A12Z), Marvell ThunderX3 (v8.3+)
+ARM Neoverse V1
+Apple Avalanche+Blizzard (A15, M2), Apple Everest+Sawtooth (A16), Apple Coll (A17), Apple Ibiza/Lobos/Palma (M3)
+ARM Cortex-A510 (A510 r1 / 2024 Refresh)
+ARM Cortex-A510, ARM Cortex-A710, ARM Cortex-A715, ARM Cortex-X2, ARM Cortex-X3, ARM Neoverse E2, ARM Neoverse N2, ARM Neoverse V2
+ARM Cortex-A520, ARM Cortex-A720, ARM Cortex-X4, ARM Neoverse V3, ARM Cortex-X925, ARM Cortex-A320
+Example applications of ARM cores
+32-bit architecture
+A-profile, the "Application" profile, implemented by 32-bit cores in the Cortex-A series and by some non-ARM cores
+R-profile, the "Real-time" profile, implemented by cores in the Cortex-R series
+M-profile, the "Microcontroller" profile, implemented by most cores in the Cortex-M series
+Architecture versions
+CPU modes
+User mode: The only non-privileged mode.
+FIQ mode: A privileged mode that is entered whenever the processor accepts a fast interrupt request.
+IRQ mode: A privileged mode that is entered whenever the processor accepts an interrupt.
+Supervisor (svc) mode: A privileged mode entered whenever the CPU is reset or when an SVC instruction is executed.
+Abort mode: A privileged mode that is entered whenever a prefetch abort or data abort exception occurs.
+Undefined mode: A privileged mode that is entered whenever an undefined instruction exception occurs.
+Monitor mode (ARMv6 and ARMv7 Security Extensions, ARMv8 EL3): A monitor mode is introduced to support TrustZone extension in ARM cores.
+Instruction set
+Load–store architecture.
+Uniform 16 × 32-bit register file (including the program counter, stack pointer and the link register).
+Mostly single clock-cycle execution.
+Conditional execution of most instructions reduces branch overhead and compensates for the lack of a branch predictor in early chips.
+Arithmetic instructions alter condition codes only when desired.
+32-bit barrel shifter can be used without performance penalty with most arithmetic instructions and address calculations.
+Has powerful indexed addressing modes.
+A link register supports fast leaf function calls.
+A simple, but fast, 2-priority-level interrupt subsystem has switched register banks.
+Arithmetic instructions
+Armv7-M and Armv7E-M architectures always include divide instructions.
+Armv7-R architecture always includes divide instructions in the Thumb instruction set, but optionally in its 32-bit instruction set.
+Registers
+usr
+R0
+R1
+R2
+R3
+R4
+R5
+R6
+R7
+colspan=6 style="padding-left: 5em;"| R8
+colspan=6 style="padding-left: 5em;"| R9
+colspan=6 style="padding-left: 5em;"| R10
+colspan=6 style="padding-left: 5em;"| R11
+colspan=6 style="padding-left: 5em;"| R12
+R13
+R14
+R15
+CPSR
+SPSR_svc
+R13 is also referred to as SP, the stack pointer.
+R14 is also referred to as LR, the link register.
+R15 is also referred to as PC, the program counter.
+M (bits 0–4) is the processor mode bits.
+T (bit 5) is the Thumb state bit.
+F (bit 6) is the FIQ disable bit.
+I (bit 7) is the IRQ disable bit.
+A (bit 8) is the imprecise data abort disable bit.
+E (bit 9) is the data endianness bit.
+IT (bits 10–15 and 25–26) is the if-then state bits.
+GE (bits 16–19) is the greater-than-or-equal-to bits.
+DNM (bits 20–23) is the do not modify bits.
+J (bit 24) is the Java state bit.
+Q (bit 27) is the sticky overflow bit.
+V (bit 28) is the overflow bit.
+C (bit 29) is the carry/borrow/extend bit.
+Z (bit 30) is the zero bit.
+N (bit 31) is the negative/less than bit.
+Conditional execution
+Other features
+Pipelines and other implementation issues
+Coprocessors
+Debugging
+Debug Access Port
+DSP enhancement instructions
+SIMD extensions for multimedia
+Jazelle
+Thumb
+Thumb-2
+Thumb Execution Environment (ThumbEE)
+Floating-point (VFP)
+Advanced SIMD (Neon)
+ARM Helium technology
+Security extensions
+TrustZone (for Cortex-A profile)
+TrustZone for Armv8-M (for Cortex-M profile)
+No-execute page protection
+Large Physical Address Extension (LPAE)
+Armv8-R and Armv8-M
+Armv8.1-M
+A new vector instruction set extension. The M-Profile Vector Extension (MVE), or Helium, is for signal processing and machine learning applications.
+Additional instruction set enhancements for loops and branches (Low Overhead Branch Extension).
+Instructions for half-precision floating-point support.
+Instruction set enhancement for TrustZone management for Floating Point Unit (FPU).
+New memory attribute in the Memory Protection Unit (MPU).
+Reliability, Availability and Serviceability (RAS) extension.
+64/32-bit architecture
+Armv8
+Armv8-A
+Armv8-R
+Armv9
+Armv9-A
+Arm SystemReady
+Base System Architecture (BSA) and the market segment specific supplements (e.g., PC BSA, Server BSA)
+Base Boot Requirements (BBR) and Base Boot Security Requirements (BBSR)
+PSA Certified
+Operating system support
+32-bit operating systems
+Historical operating systems
+Embedded operating systems
+A2
+Android
+ChibiOS/RT
+Deos
+DRYOS
+eCos
+embOS
+FreeBSD
+FreeRTOS
+INTEGRITY
+Linux
+Micro-Controller Operating Systems
+Mbed
+MINIX 3
+MQX
+Nucleus PLUS
+NuttX
+OKL4
+Operating System Embedded (OSE)
+OS-9
+Pharos
+Plan 9
+PikeOS
+QNX
+RIOT
+RTEMS
+RTXC Quadros
+SCIOPTA
+ThreadX
+TizenRT
+T-Kernel
+VxWorks
+Windows Embedded Compact
+Windows 10 IoT Core
+Zephyr
+Mobile device operating systems
+ChromeOS
+Mobian
+Sailfish
+postmarketOS
+Tizen
+Ubuntu Touch
+webOS
+Bada
+BlackBerry OS/BlackBerry 10
+Firefox OS
+iOS 10 and earlier
+MeeGo
+Newton OS
+Symbian
+Windows Mobile
+Windows 10 Mobile
+Windows Phone
+Windows RT
+Desktop and server operating systems
+NetBSD
+OpenBSD
+OpenSolaris
+several Linux distributions, such as
+Debian
+Armbian
+Gentoo
+Ubuntu
+Raspberry Pi OS (formerly Raspbian)
+Slackware
+64-bit operating systems
+OSE
+seL4
+Android supports Armv8-A in Android Lollipop (5.0) and later.
+iOS supports Armv8-A in iOS 7 and later on 64-bit Apple SoCs. iOS 11 and later, and iPadOS, only support 64-bit ARM processors and applications.
+HarmonyOS was developed specifically for ARM processors, starting from its launch on 2024 in 5.0 and later.
+Arch Linux ARM
+Manjaro
+Support for Armv8-A was merged into the Linux kernel version 3.7 in late 2012. Armv8-A is supported by a number of Linux distributions, such as
+Alpine Linux
+Fedora
+NixOS
+openSUSE
+SUSE Linux Enterprise
+RHEL
+Support for Armv8-A was merged into FreeBSD in late 2014.
+OpenBSD has Armv8 support .
+NetBSD has Armv8 support since early 2018.
+Porting to 32- or 64-bit ARM operating systems
+ARM 1
+Architecture manuals
+covers ARMv4, ARMv4T, ARMv5T, (ARMv5TExP), ARMv5TE, ARMv5TEJ, and ARMv6
+Quick-reference cards
+Instructions
+ARM and Thumb-2
+Vector Floating Point
+Opcodes
+ARM
+GNU Assembler Directives
+## source: src/golang-arch/arm64/arm64asm/tables.go (registry lines)
+ABS
+ADC
+ADCS
+ADD
+ADDHN
+ADDHN2
+ADDP
+ADDS
+ADDV
+ADR
+ADRP
+AESD
+AESE
+AESIMC
+AESMC
+AND
+ANDS
+ASR
+ASRV
+AT
+B
+BFI
+BFM
+BFXIL
+BIC
+BICS
+BIF
+BIT
+BL
+BLR
+BR
+BRK
+BSL
+CBNZ
+CBZ
+CCMN
+CCMP
+CINC
+CINV
+CLREX
+CLS
+CLZ
+CMEQ
+CMGE
+CMGT
+CMHI
+CMHS
+CMLE
+CMLT
+CMN
+CMP
+CMTST
+CNEG
+CNT
+CRC32B
+CRC32CB
+CRC32CH
+CRC32CW
+CRC32CX
+CRC32H
+CRC32W
+CRC32X
+CSEL
+CSET
+CSETM
+CSINC
+CSINV
+CSNEG
+DC
+DCPS1
+DCPS2
+DCPS3
+DMB
+DRPS
+DSB
+DUP
+EON
+EOR
+ERET
+EXT
+EXTR
+FABD
+FABS
+FACGE
+FACGT
+FADD
+FADDP
+FCCMP
+FCCMPE
+FCMEQ
+FCMGE
+FCMGT
+FCMLE
+FCMLT
+FCMP
+FCMPE
+FCSEL
+FCVT
+FCVTAS
+FCVTAU
+FCVTL
+FCVTL2
+FCVTMS
+FCVTMU
+FCVTN
+FCVTN2
+FCVTNS
+FCVTNU
+FCVTPS
+FCVTPU
+FCVTXN
+FCVTXN2
+FCVTZS
+FCVTZU
+FDIV
+FMADD
+FMAX
+FMAXNM
+FMAXNMP
+FMAXNMV
+FMAXP
+FMAXV
+FMIN
+FMINNM
+FMINNMP
+FMINNMV
+FMINP
+FMINV
+FMLA
+FMLS
+FMOV
+FMSUB
+FMUL
+FMULX
+FNEG
+FNMADD
+FNMSUB
+FNMUL
+FRECPE
+FRECPS
+FRECPX
+FRINTA
+FRINTI
+FRINTM
+FRINTN
+FRINTP
+FRINTX
+FRINTZ
+FRSQRTE
+FRSQRTS
+FSQRT
+FSUB
+HINT
+HLT
+HVC
+IC
+INS
+ISB
+LD1
+LD1R
+LD2
+LD2R
+LD3
+LD3R
+LD4
+LD4R
+LDAR
+LDARB
+LDARH
+LDAXP
+LDAXR
+LDAXRB
+LDAXRH
+LDNP
+LDP
+LDPSW
+LDR
+LDRB
+LDRH
+LDRSB
+LDRSH
+LDRSW
+LDTR
+LDTRB
+LDTRH
+LDTRSB
+LDTRSH
+LDTRSW
+LDUR
+LDURB
+LDURH
+LDURSB
+LDURSH
+LDURSW
+LDXP
+LDXR
+LDXRB
+LDXRH
+LSL
+LSLV
+LSR
+LSRV
+MADD
+MLA
+MLS
+MNEG
+MOV
+MOVI
+MOVK
+MOVN
+MOVZ
+MRS
+MSR
+MSUB
+MUL
+MVN
+MVNI
+NEG
+NEGS
+NGC
+NGCS
+NOP
+NOT
+ORN
+ORR
+PMUL
+PMULL
+PMULL2
+PRFM
+PRFUM
+RADDHN
+RADDHN2
+RBIT
+RET
+REV
+REV16
+REV32
+REV64
+ROR
+RORV
+RSHRN
+RSHRN2
+RSUBHN
+RSUBHN2
+SABA
+SABAL
+SABAL2
+SABD
+SABDL
+SABDL2
+SADALP
+SADDL
+SADDL2
+SADDLP
+SADDLV
+SADDW
+SADDW2
+SBC
+SBCS
+SBFIZ
+SBFM
+SBFX
+SCVTF
+SDIV
+SEV
+SEVL
+SHA1C
+SHA1H
+SHA1M
+SHA1P
+SHA1SU0
+SHA1SU1
+SHA256H
+SHA256H2
+SHA256SU0
+SHA256SU1
+SHADD
+SHL
+SHLL
+SHLL2
+SHRN
+SHRN2
+SHSUB
+SLI
+SMADDL
+SMAX
+SMAXP
+SMAXV
+SMC
+SMIN
+SMINP
+SMINV
+SMLAL
+SMLAL2
+SMLSL
+SMLSL2
+SMNEGL
+SMOV
+SMSUBL
+SMULH
+SMULL
+SMULL2
+SQABS
+SQADD
+SQDMLAL
+SQDMLAL2
+SQDMLSL
+SQDMLSL2
+SQDMULH
+SQDMULL
+SQDMULL2
+SQNEG
+SQRDMULH
+SQRSHL
+SQRSHRN
+SQRSHRN2
+SQRSHRUN
+SQRSHRUN2
+SQSHL
+SQSHLU
+SQSHRN
+SQSHRN2
+SQSHRUN
+SQSHRUN2
+SQSUB
+SQXTN
+SQXTN2
+SQXTUN
+SQXTUN2
+SRHADD
+SRI
+SRSHL
+SRSHR
+SRSRA
+SSHL
+SSHLL
+SSHLL2
+SSHR
+SSRA
+SSUBL
+SSUBL2
+SSUBW
+SSUBW2
+ST1
+ST2
+ST3
+ST4
+STLR
+STLRB
+STLRH
+STLXP
+STLXR
+STLXRB
+STLXRH
+STNP
+STP
+STR
+STRB
+STRH
+STTR
+STTRB
+STTRH
+STUR
+STURB
+STURH
+STXP
+STXR
+STXRB
+STXRH
+SUB
+SUBHN
+SUBHN2
+SUBS
+SUQADD
+SVC
+SXTB
+SXTH
+SXTL
+SXTL2
+SXTW
+SYS
+SYSL
+TBL
+TBNZ
+TBX
+TBZ
+TLBI
+TRN1
+TRN2
+TST
+UABA
+UABAL
+UABAL2
+UABD
+UABDL
+UABDL2
+UADALP
+UADDL
+UADDL2
+UADDLP
+UADDLV
+UADDW
+UADDW2
+UBFIZ
+UBFM
+UBFX
+UCVTF
+UDIV
+UHADD
+UHSUB
+UMADDL
+UMAX
+UMAXP
+UMAXV
+UMIN
+UMINP
+UMINV
+UMLAL
+UMLAL2
+UMLSL
+UMLSL2
+UMNEGL
+UMOV
+UMSUBL
+UMULH
+UMULL
+UMULL2
+UQADD
+UQRSHL
+UQRSHRN
+UQRSHRN2
+UQSHL
+UQSHRN
+UQSHRN2
+UQSUB
+UQXTN
+UQXTN2
+URECPE
+URHADD
+URSHL
+URSHR
+URSQRTE
+URSRA
+USHL
+USHLL
+USHLL2
+USHR
+USQADD
+USRA
+USUBL
+USUBL2
+USUBW
+USUBW2
+UXTB
+UXTH
+UXTL
+UXTL2
+UZP1
+UZP2
+WFE
+WFI
+XTN
+XTN2
+YIELD
+ZIP1
+ZIP2
+## source: src/golang-arch/arm/armasm/tables.go (registry lines)
+ADC
+ADD
+AND
+ASR
+B
+BFC
+BFI
+BIC
+BKPT
+BL
+BLX
+BX
+BXJ
+CLREX
+CLZ
+CMN
+CMP
+DBG
+DMB
+DSB
+EOR
+ISB
+LDM
+LDMDA
+LDMDB
+LDMIB
+LDR
+LDRB
+LDRBT
+LDRD
+LDREX
+LDREXB
+LDREXD
+LDREXH
+LDRH
+LDRHT
+LDRSB
+LDRSBT
+LDRSH
+LDRSHT
+LDRT
+LSL
+LSR
+MLA
+MLS
+MOV
+MOVT
+MOVW
+MRS
+MSR
+MUL
+MVN
+NOP
+ORR
+PKHBT
+PKHTB
+PLD
+PLI
+POP
+PUSH
+QADD
+QADD16
+QADD8
+QASX
+QDADD
+QDSUB
+QSAX
+QSUB
+QSUB16
+QSUB8
+RBIT
+REV
+REV16
+REVSH
+ROR
+RRX
+RSB
+RSC
+SADD16
+SADD8
+SASX
+SBC
+SBFX
+SDIV
+SEL
+SETEND
+SEV
+SHADD16
+SHADD8
+SHASX
+SHSAX
+SHSUB16
+SHSUB8
+SMLABB
+SMLABT
+SMLAD
+SMLAL
+SMLALBB
+SMLALBT
+SMLALD
+SMLALTB
+SMLALTT
+SMLATB
+SMLATT
+SMLAWB
+SMLAWT
+SMLSD
+SMLSLD
+SMMLA
+SMMLS
+SMMUL
+SMUAD
+SMULBB
+SMULBT
+SMULL
+SMULTB
+SMULTT
+SMULWB
+SMULWT
+SMUSD
+SSAT
+SSAT16
+SSAX
+SSUB16
+SSUB8
+STM
+STMDA
+STMDB
+STMIB
+STR
+STRB
+STRBT
+STRD
+STREX
+STREXB
+STREXD
+STREXH
+STRH
+STRHT
+STRT
+SUB
+SVC
+SWP
+SXTAB
+SXTAB16
+SXTAH
+SXTB
+SXTB16
+SXTH
+TEQ
+TST
+UADD16
+UADD8
+UASX
+UBFX
+UDIV
+UHADD16
+UHADD8
+UHASX
+UHSAX
+UHSUB16
+UHSUB8
+UMAAL
+UMLAL
+UMULL
+UNDEF
+UQADD16
+UQADD8
+UQASX
+UQSAX
+UQSUB16
+UQSUB8
+USAD8
+USADA8
+USAT
+USAT16
+USAX
+USUB16
+USUB8
+UXTAB
+UXTAB16
+UXTAH
+UXTB
+UXTB16
+UXTH
+VLDR
+VMOV
+VMRS
+VMSR
+VSTR
+WFE
+WFI
+YIELD

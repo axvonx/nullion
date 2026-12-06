@@ -1,0 +1,436 @@
+{
+ "dos-game": [
+  {
+   "name": "Doom",
+   "aliases": [
+    "Doom (1993 video game)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Brutal Doom (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Doom II",
+   "aliases": [
+    "Doom II: Hell on Earth"
+   ],
+   "judge": "npe",
+   "evidence": "Doom II (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Final Doom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Final Doom (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [
+    "Wolfenstein 3-D"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wolfenstein 3D (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Duke Nukem 3D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Duke Nukem 3D (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake (video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Action Quake 2 (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Heretic",
+   "aliases": [
+    "Heretic (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Heretic (video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Hexen: Beyond Heretic",
+   "aliases": [
+    "Hexen"
+   ],
+   "judge": "leak",
+   "evidence": "Hexen II (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Descent",
+   "aliases": [
+    "Descent (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Descent (video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Descent II",
+   "aliases": [
+    "Descent 2"
+   ],
+   "judge": "race",
+   "evidence": "Descent II (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Blood",
+   "aliases": [
+    "Blood (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Back 4 Blood (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Shadow Warrior",
+   "aliases": [
+    "Shadow Warrior (1997 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Shadow Warrior (1997 video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Rise of the Triad",
+   "aliases": [
+    "Rise of the Triad: Dark War",
+    "ROTT"
+   ],
+   "judge": "leak",
+   "evidence": "Rise of the Triad (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Redneck Rampage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Redneck Rampage (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Redneck Rampage Rides Again",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Redneck Rampage Rides Again (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Star Wars: Dark Forces",
+   "aliases": [
+    "Dark Forces"
+   ],
+   "judge": "leak",
+   "evidence": "Star Wars Jedi Knight: Dark Forces II (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Blake Stone: Aliens of Gold",
+   "aliases": [
+    "Blake Stone"
+   ],
+   "judge": "race",
+   "evidence": "Blake Stone: Aliens of Gold (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Blake Stone: Planet Strike",
+   "aliases": [
+    "Planet Strike"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blake Stone: Planet Strike (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Catacomb 3-D",
+   "aliases": [
+    "Catacomb 3D"
+   ],
+   "judge": "race",
+   "evidence": "Catacomb 3-D (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Catacomb Abyss",
+   "aliases": [
+    "The Catacomb Abyss"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Catacomb Abyss (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Hovertank One",
+   "aliases": [
+    "Hovertank 3D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hovertank One (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Strife",
+   "aliases": [
+    "Strife (1996 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Strife (1996 video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Witchaven",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Witchaven (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Witchaven II: Blood Vengeance",
+   "aliases": [
+    "Witchaven II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Witchaven II: Blood Vengeance (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "PowerSlave",
+   "aliases": [
+    "Exhumed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PowerSlave (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Ken's Labyrinth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ken's Labyrinth (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Corridor 7: Alien Invasion",
+   "aliases": [
+    "Corridor 7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Corridor 7: Alien Invasion (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "CyberMage: Darklight Awakening",
+   "aliases": [
+    "CyberMage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CyberMage: Darklight Awakening (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Chasm: The Rift",
+   "aliases": [
+    "Chasm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chasm: The Rift (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Chex Quest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chex Quest (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Nitemare 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nitemare 3D (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "PO'ed",
+   "aliases": [
+    "Poed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PO'ed (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Realms of the Haunting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Realms of the Haunting (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Magic Carpet",
+   "aliases": [
+    "Magic Carpet (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Magic Carpet (video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Magic Carpet 2",
+   "aliases": [
+    "Magic Carpet 2: The Netherworlds"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magic Carpet 2 (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "System Shock",
+   "aliases": [
+    "System Shock (series)"
+   ],
+   "judge": "leak",
+   "evidence": "System Shock (series) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Space Hulk",
+   "aliases": [
+    "Space Hulk (1993 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Space Hulk (1993 video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Terminator 2029",
+   "aliases": [
+    "The Terminator 2029"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Terminator 2029 (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "The Terminator: Future Shock",
+   "aliases": [
+    "Terminator: Future Shock",
+    "Future Shock"
+   ],
+   "judge": "race",
+   "evidence": "The Terminator: Future Shock (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "The Terminator: Rampage",
+   "aliases": [
+    "Terminator: Rampage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Terminator: Rampage (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "William Shatner's TekWar",
+   "aliases": [
+    "TekWar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "William Shatner's TekWar (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Alien Trilogy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alien Trilogy (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Carrier Command",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carrier Command (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Midwinter",
+   "aliases": [
+    "Midwinter (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Midwinter (video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Stellar 7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stellar 7 (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Total Eclipse",
+   "aliases": [
+    "Total Eclipse (1988 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Total Eclipse (1988 video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Platoon",
+   "aliases": [
+    "Platoon (1988 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Platoon (1988 video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Dark Side",
+   "aliases": [
+    "Dark Side (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dark Side (video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Eradicator",
+   "aliases": [
+    "Eradicator (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eradicator (video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "I.M. Meen",
+   "aliases": [
+    "IM Meen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "I.M. Meen (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Tunnel B1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tunnel B1 (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Operation Body Count",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Operation Body Count (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Quarantine",
+   "aliases": [
+    "Quarantine (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quarantine (video game) (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Quarantine II: Road Warrior",
+   "aliases": [
+    "Quarantine II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quarantine II: Road Warrior (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Terra Nova: Strike Force Centauri",
+   "aliases": [
+    "Terra Nova"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terra Nova: Strike Force Centauri (Wikipedia Category:First-person shooters (article titles))"
+  },
+  {
+   "name": "Super 3D Noah's Ark",
+   "aliases": [
+    "Noah's Ark 3D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Super 3D Noah's Ark (Wikipedia Category:First-person shooters (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Rise of the Triad",
+  "Blake Stone: Aliens of Gold",
+  "Catacomb 3-D"
+ ],
+ "bitflip_candidates": [
+  "Super 3D Noah's Ark",
+  "Ken's Labyrinth",
+  "I.M. Meen"
+ ]
+}

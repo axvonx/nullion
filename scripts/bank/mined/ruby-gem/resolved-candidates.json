@@ -1,0 +1,1737 @@
+{
+ "ruby-gem": [
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope lists rdoc"
+  },
+  {
+   "name": "bindata",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download parsing gem"
+  },
+  {
+   "name": "useragent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Download cap uncertain"
+  },
+  {
+   "name": "launchy",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download gem"
+  },
+  {
+   "name": "colored2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Download cap uncertain"
+  },
+  {
+   "name": "bcrypt",
+   "aliases": [
+    "bcrypt-ruby"
+   ],
+   "judge": "npe",
+   "why": "Scope lists bcrypt"
+  },
+  {
+   "name": "test-unit",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Bundled gem, high downloads"
+  },
+  {
+   "name": "binding_of_caller",
+   "aliases": [],
+   "judge": "race",
+   "why": "better_errors dependency, high downloads"
+  },
+  {
+   "name": "sass-rails",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails default gem, high downloads"
+  },
+  {
+   "name": "coffee-script",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download gem"
+  },
+  {
+   "name": "coffee-rails",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails default gem, high downloads"
+  },
+  {
+   "name": "jquery-rails",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download Rails gem"
+  },
+  {
+   "name": "importmap-rails",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails default gem"
+  },
+  {
+   "name": "web-console",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails default gem"
+  },
+  {
+   "name": "spring",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails preloader, high downloads"
+  },
+  {
+   "name": "slim",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Popular template gem"
+  },
+  {
+   "name": "kramdown-parser-gfm",
+   "aliases": [],
+   "judge": "race",
+   "why": "Jekyll dependency, high downloads"
+  },
+  {
+   "name": "commonmarker",
+   "aliases": [],
+   "judge": "race",
+   "why": "Popular markdown gem"
+  },
+  {
+   "name": "jekyll-sitemap",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Download cap uncertain"
+  },
+  {
+   "name": "em-websocket",
+   "aliases": [],
+   "judge": "race",
+   "why": "Jekyll dependency, high downloads"
+  },
+  {
+   "name": "rack-attack",
+   "aliases": [],
+   "judge": "race",
+   "why": "Popular middleware gem"
+  },
+  {
+   "name": "rack-cache",
+   "aliases": [],
+   "judge": "race",
+   "why": "Popular middleware gem"
+  },
+  {
+   "name": "httpclient",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download HTTP gem"
+  },
+  {
+   "name": "http",
+   "aliases": [],
+   "judge": "race",
+   "why": "http.rb, high downloads"
+  },
+  {
+   "name": "http-accept",
+   "aliases": [],
+   "judge": "race",
+   "why": "rest-client dependency, high downloads"
+  },
+  {
+   "name": "http-form_data",
+   "aliases": [],
+   "judge": "race",
+   "why": "http gem dependency"
+  },
+  {
+   "name": "http_parser.rb",
+   "aliases": [
+    "http_parser_rb"
+   ],
+   "judge": "race",
+   "why": "High-download parser gem"
+  },
+  {
+   "name": "net-http-persistent",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download gem"
+  },
+  {
+   "name": "faraday-multipart",
+   "aliases": [],
+   "judge": "race",
+   "why": "Faraday dependency, high downloads"
+  },
+  {
+   "name": "faraday-retry",
+   "aliases": [],
+   "judge": "race",
+   "why": "Faraday dependency, high downloads"
+  },
+  {
+   "name": "faraday_middleware",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download Faraday gem"
+  },
+  {
+   "name": "unf",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download unicode gem"
+  },
+  {
+   "name": "unf_ext",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download unicode gem"
+  },
+  {
+   "name": "simpleidn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "High-download dependency gem"
+  },
+  {
+   "name": "mini_magick",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Popular image gem"
+  },
+  {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Popular image gem"
+  },
+  {
+   "name": "image_processing",
+   "aliases": [],
+   "judge": "race",
+   "why": "ActiveStorage dependency, high downloads"
+  },
+  {
+   "name": "ruby-vips",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Download cap uncertain"
+  },
+  {
+   "name": "chunky_png",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download PNG gem"
+  },
+  {
+   "name": "rqrcode",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular QR code gem"
+  },
+  {
+   "name": "rqrcode_core",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "rqrcode dependency, cap unsure"
+  },
+  {
+   "name": "rotp",
+   "aliases": [],
+   "judge": "race",
+   "why": "widely used OTP gem"
+  },
+  {
+   "name": "prawn",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known PDF library"
+  },
+  {
+   "name": "pdf-core",
+   "aliases": [],
+   "judge": "race",
+   "why": "prawn dependency, high downloads"
+  },
+  {
+   "name": "ttfunk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "prawn dependency, high downloads"
+  },
+  {
+   "name": "pdf-reader",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular PDF parser"
+  },
+  {
+   "name": "afm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "pdf-reader dependency, cap unsure"
+  },
+  {
+   "name": "ascii85",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "pdf-reader dependency, cap unsure"
+  },
+  {
+   "name": "hashery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "pdf-reader dependency, cap unsure"
+  },
+  {
+   "name": "asciidoctor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "major documentation toolchain gem"
+  },
+  {
+   "name": "jaro_winkler",
+   "aliases": [],
+   "judge": "race",
+   "why": "rubocop dependency, very high downloads"
+  },
+  {
+   "name": "unicode-emoji",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "rubocop dependency, cap unsure"
+  },
+  {
+   "name": "colorize",
+   "aliases": [],
+   "judge": "leak",
+   "why": "popular terminal color gem"
+  },
+  {
+   "name": "tty-screen",
+   "aliases": [],
+   "judge": "race",
+   "why": "tty toolkit, high downloads"
+  },
+  {
+   "name": "tty-cursor",
+   "aliases": [],
+   "judge": "race",
+   "why": "tty toolkit, high downloads"
+  },
+  {
+   "name": "tty-command",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "tty toolkit, cap unsure"
+  },
+  {
+   "name": "tty-reader",
+   "aliases": [],
+   "judge": "race",
+   "why": "tty toolkit, high downloads"
+  },
+  {
+   "name": "commander",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "CLI gem, cap unsure"
+  },
+  {
+   "name": "cocoapods-downloader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cocoapods dependency, cap unsure"
+  },
+  {
+   "name": "CFPropertyList",
+   "aliases": [
+    "cfpropertylist"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "cocoapods dependency, cap unsure"
+  },
+  {
+   "name": "fastlane",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known mobile automation gem"
+  },
+  {
+   "name": "sshkit",
+   "aliases": [],
+   "judge": "race",
+   "why": "capistrano dependency, high downloads"
+  },
+  {
+   "name": "airbrussh",
+   "aliases": [],
+   "judge": "race",
+   "why": "capistrano dependency, high downloads"
+  },
+  {
+   "name": "bcrypt_pbkdf",
+   "aliases": [],
+   "judge": "race",
+   "why": "net-ssh dependency, high downloads"
+  },
+  {
+   "name": "ed25519",
+   "aliases": [],
+   "judge": "race",
+   "why": "net-ssh dependency, high downloads"
+  },
+  {
+   "name": "rbnacl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "libsodium binding, cap unsure"
+  },
+  {
+   "name": "oauth",
+   "aliases": [],
+   "judge": "leak",
+   "why": "classic OAuth gem"
+  },
+  {
+   "name": "oauth2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "very high downloads"
+  },
+  {
+   "name": "warden",
+   "aliases": [],
+   "judge": "race",
+   "why": "devise dependency, very high downloads"
+  },
+  {
+   "name": "googleapis-common-protos-types",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "very high downloads"
+  },
+  {
+   "name": "bson",
+   "aliases": [],
+   "judge": "race",
+   "why": "mongo dependency, high downloads"
+  },
+  {
+   "name": "amq-protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bunny dependency, borderline downloads"
+  },
+  {
+   "name": "elasticsearch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "official client, high downloads"
+  },
+  {
+   "name": "elasticsearch-api",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "elasticsearch-transport",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "elastic-transport",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "docker-api",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "near download cap"
+  },
+  {
+   "name": "fog-core",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "fog-json",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "fog dependency, high downloads"
+  },
+  {
+   "name": "formatador",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "fog dependency, high downloads"
+  },
+  {
+   "name": "will_paginate",
+   "aliases": [],
+   "judge": "leak",
+   "why": "popular pagination gem"
+  },
+  {
+   "name": "acts_as_list",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular Rails plugin gem"
+  },
+  {
+   "name": "sanitize",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "near download cap"
+  },
+  {
+   "name": "erubis",
+   "aliases": [],
+   "judge": "race",
+   "why": "widely depended on"
+  },
+  {
+   "name": "climate_control",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "memoist",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "hashdiff",
+   "aliases": [],
+   "judge": "race",
+   "why": "webmock dependency, very high downloads"
+  },
+  {
+   "name": "crack",
+   "aliases": [],
+   "judge": "race",
+   "why": "webmock dependency, very high downloads"
+  },
+  {
+   "name": "multi_xml",
+   "aliases": [],
+   "judge": "race",
+   "why": "very high downloads"
+  },
+  {
+   "name": "libxml-ruby",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "near download cap"
+  },
+  {
+   "name": "ox",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "yajl-ruby",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "tomlrb",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "near download cap"
+  },
+  {
+   "name": "xml-simple",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads"
+  },
+  {
+   "name": "fiddle",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "default gem, uncertain downloads"
+  },
+  {
+   "name": "cgi",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "digest",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "fileutils",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "getoptlong",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bundled gem, uncertain downloads"
+  },
+  {
+   "name": "resolv",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "pstore",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "default gem, uncertain downloads"
+  },
+  {
+   "name": "ipaddr",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "zlib",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "abbrev",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bundled gem, uncertain downloads"
+  },
+  {
+   "name": "nkf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bundled gem, uncertain downloads"
+  },
+  {
+   "name": "syslog",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "bundled gem, uncertain downloads"
+  },
+  {
+   "name": "openssl",
+   "aliases": [],
+   "judge": "leak",
+   "why": "default gem, huge downloads"
+  },
+  {
+   "name": "did_you_mean",
+   "aliases": [],
+   "judge": "race",
+   "why": "default gem, high downloads"
+  },
+  {
+   "name": "power_assert",
+   "aliases": [],
+   "judge": "race",
+   "why": "test-unit dependency, high downloads"
+  },
+  {
+   "name": "rake-compiler",
+   "aliases": [],
+   "judge": "race",
+   "why": "native extension tooling, high downloads"
+  },
+  {
+   "name": "hoe",
+   "aliases": [],
+   "judge": "race",
+   "why": "gem tooling, high downloads"
+  },
+  {
+   "name": "typeprof",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bundled gem, borderline downloads"
+  },
+  {
+   "name": "ruby_parser",
+   "aliases": [],
+   "judge": "race",
+   "why": "seattlerb parser, high downloads"
+  },
+  {
+   "name": "ruby2ruby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "borderline downloads"
+  },
+  {
+   "name": "sexp_processor",
+   "aliases": [],
+   "judge": "race",
+   "why": "ruby_parser dependency, high downloads"
+  },
+  {
+   "name": "language_server-protocol",
+   "aliases": [],
+   "judge": "race",
+   "why": "rubocop dependency, high downloads"
+  },
+  {
+   "name": "syntax_tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "borderline downloads"
+  },
+  {
+   "name": "prettier_print",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "borderline downloads"
+  },
+  {
+   "name": "thread_safe",
+   "aliases": [],
+   "judge": "race",
+   "why": "very high downloads"
+  },
+  {
+   "name": "ruby-prof",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "borderline downloads"
+  },
+  {
+   "name": "benchmark-ips",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular benchmarking gem"
+  },
+  {
+   "name": "daemons",
+   "aliases": [],
+   "judge": "race",
+   "why": "thin dependency, high downloads"
+  },
+  {
+   "name": "mustache",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular template gem"
+  },
+  {
+   "name": "rr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "older mocking gem, borderline"
+  },
+  {
+   "name": "gettext",
+   "aliases": [],
+   "judge": "race",
+   "why": "i18n gem, high downloads"
+  },
+  {
+   "name": "fast_gettext",
+   "aliases": [],
+   "judge": "race",
+   "why": "i18n gem, high downloads"
+  },
+  {
+   "name": "locale",
+   "aliases": [],
+   "judge": "race",
+   "why": "gettext dependency, high downloads"
+  },
+  {
+   "name": "mixlib-shellout",
+   "aliases": [],
+   "judge": "race",
+   "why": "chef dependency, high downloads"
+  },
+  {
+   "name": "mixlib-config",
+   "aliases": [],
+   "judge": "race",
+   "why": "chef dependency, high downloads"
+  },
+  {
+   "name": "chef-utils",
+   "aliases": [],
+   "judge": "race",
+   "why": "chef component, high downloads"
+  },
+  {
+   "name": "facter",
+   "aliases": [],
+   "judge": "race",
+   "why": "puppet tool, high downloads"
+  },
+  {
+   "name": "rubyntlm",
+   "aliases": [],
+   "judge": "race",
+   "why": "widely depended on"
+  },
+  {
+   "name": "dry-monads",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular dry-rb gem"
+  },
+  {
+   "name": "virtus",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular attributes gem"
+  },
+  {
+   "name": "equalizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtus dependency, borderline"
+  },
+  {
+   "name": "coercible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtus dependency, borderline"
+  },
+  {
+   "name": "axiom-types",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtus dependency, borderline"
+  },
+  {
+   "name": "descendants_tracker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "high-download dependency, cap unsure"
+  },
+  {
+   "name": "ice_nine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "dependency gem, cap unsure"
+  },
+  {
+   "name": "async",
+   "aliases": [],
+   "judge": "race",
+   "why": "socketry core gem, high downloads"
+  },
+  {
+   "name": "console",
+   "aliases": [],
+   "judge": "race",
+   "why": "socketry logging gem, high downloads"
+  },
+  {
+   "name": "io-event",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "async dependency, high downloads"
+  },
+  {
+   "name": "fiber-local",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "console dependency, high downloads"
+  },
+  {
+   "name": "traces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "async dependency, high downloads"
+  },
+  {
+   "name": "timers",
+   "aliases": [],
+   "judge": "race",
+   "why": "async-era dependency, high downloads"
+  },
+  {
+   "name": "cri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "nanoc CLI lib, cap unsure"
+  },
+  {
+   "name": "haml",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known template gem"
+  },
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scope example, tier per spec"
+  },
+  {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "race",
+   "why": "PEG parser gem, high downloads"
+  },
+  {
+   "name": "protobuf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "downloads below google-protobuf, unsure"
+  },
+  {
+   "name": "rb-inotify",
+   "aliases": [
+    "inotify"
+   ],
+   "judge": "race",
+   "why": "listen dependency, high downloads"
+  },
+  {
+   "name": "curb",
+   "aliases": [],
+   "judge": "race",
+   "why": "libcurl binding, notable downloads"
+  },
+  {
+   "name": "i18n-tasks",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real gem, no source line"
+  },
+  {
+   "name": "http-accept",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "rest-client dependency, high downloads"
+  },
+  {
+   "name": "tty-color",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tty toolkit dependency, high downloads"
+  },
+  {
+   "name": "tty-cursor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tty toolkit dependency, high downloads"
+  },
+  {
+   "name": "tty-reader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tty toolkit dependency, high downloads"
+  },
+  {
+   "name": "tty-screen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tty toolkit dependency, high downloads"
+  },
+  {
+   "name": "ruby2ruby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cap unsure"
+  },
+  {
+   "name": "locale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "gettext dependency, high downloads"
+  },
+  {
+   "name": "terminal-notifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cap unsure"
+  },
+  {
+   "name": "xml-simple",
+   "aliases": [],
+   "judge": "race",
+   "why": "widely depended XML gem"
+  },
+  {
+   "name": "drb",
+   "aliases": [],
+   "judge": "race",
+   "why": "bundled gem on RubyGems"
+  },
+  {
+   "name": "observable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled gem on RubyGems"
+  },
+  {
+   "name": "factory_girl",
+   "aliases": [],
+   "judge": "race",
+   "why": "factory_bot predecessor, high downloads"
+  },
+  {
+   "name": "gherkin",
+   "aliases": [],
+   "judge": "race",
+   "why": "cucumber parser, high downloads"
+  },
+  {
+   "name": "reek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "code smell tool, cap unsure"
+  },
+  {
+   "name": "authlogic",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "auth gem, cap unsure"
+  },
+  {
+   "name": "crack",
+   "aliases": [],
+   "judge": "race",
+   "why": "httparty dependency, very high downloads"
+  },
+  {
+   "name": "linecache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "old debugger dependency, cap unclear"
+  },
+  {
+   "name": "columnize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "debugger dependency, cap unclear"
+  },
+  {
+   "name": "equalizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtus/rom dependency, cap unclear"
+  },
+  {
+   "name": "memoizable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "twitter dependency, cap unclear"
+  },
+  {
+   "name": "version_gem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "oauth2 dependency, cap unclear"
+  },
+  {
+   "name": "snaky_hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "oauth2 dependency, cap unclear"
+  },
+  {
+   "name": "rack-test",
+   "aliases": [
+    "rack_test"
+   ],
+   "judge": "leak",
+   "why": "named in scope, high downloads"
+  },
+  {
+   "name": "bigdecimal",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bundled gem named in scope"
+  },
+  {
+   "name": "csv",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bundled gem named in scope"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "in scope; evidence line mismatched"
+  },
+  {
+   "name": "hiredis",
+   "aliases": [],
+   "judge": "race",
+   "why": "redis C driver, high downloads"
+  },
+  {
+   "name": "bootsnap",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Rails default boot cache"
+  },
+  {
+   "name": "ruby-prof",
+   "aliases": [
+    "ruby_prof"
+   ],
+   "judge": "race",
+   "why": "well-known Ruby profiler"
+  },
+  {
+   "name": "erubi",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails ERB engine, huge downloads"
+  },
+  {
+   "name": "erubis",
+   "aliases": [],
+   "judge": "race",
+   "why": "old Rails ERB engine"
+  },
+  {
+   "name": "rouge",
+   "aliases": [],
+   "judge": "race",
+   "why": "Jekyll syntax highlighter"
+  },
+  {
+   "name": "slim",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular template engine"
+  },
+  {
+   "name": "execjs",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Rails JS runtime bridge"
+  },
+  {
+   "name": "flexmock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "mocking library, cap unclear"
+  },
+  {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "race",
+   "why": "bundled web server gem"
+  },
+  {
+   "name": "rb-fsevent",
+   "aliases": [
+    "rb_fsevent"
+   ],
+   "judge": "race",
+   "why": "listen dependency, high downloads"
+  },
+  {
+   "name": "spring",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails app preloader"
+  },
+  {
+   "name": "warden",
+   "aliases": [],
+   "judge": "race",
+   "why": "devise's rack auth base"
+  },
+  {
+   "name": "octokit",
+   "aliases": [],
+   "judge": "race",
+   "why": "GitHub API client"
+  },
+  {
+   "name": "diff-lcs",
+   "aliases": [
+    "diff_lcs"
+   ],
+   "judge": "race",
+   "why": "rspec dependency, huge downloads"
+  },
+  {
+   "name": "docile",
+   "aliases": [],
+   "judge": "race",
+   "why": "simplecov dependency"
+  },
+  {
+   "name": "terminal-table",
+   "aliases": [
+    "terminal_table"
+   ],
+   "judge": "race",
+   "why": "cocoapods/rubocop dependency, high downloads"
+  },
+  {
+   "name": "pastel",
+   "aliases": [],
+   "judge": "race",
+   "why": "tty gem family, high downloads"
+  },
+  {
+   "name": "domain_name",
+   "aliases": [
+    "domain-name"
+   ],
+   "judge": "race",
+   "why": "http-cookie dependency, high downloads"
+  },
+  {
+   "name": "mini_portile2",
+   "aliases": [
+    "mini-portile2"
+   ],
+   "judge": "race",
+   "why": "nokogiri build dependency"
+  },
+  {
+   "name": "ox",
+   "aliases": [],
+   "judge": "race",
+   "why": "fast XML gem, high downloads"
+  },
+  {
+   "name": "loofah",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails sanitizer dependency"
+  },
+  {
+   "name": "sass-rails",
+   "aliases": [
+    "sass_rails"
+   ],
+   "judge": "race",
+   "why": "huge downloads, Rails asset gem"
+  },
+  {
+   "name": "sassc",
+   "aliases": [],
+   "judge": "race",
+   "why": "huge downloads, libsass binding"
+  },
+  {
+   "name": "jquery-rails",
+   "aliases": [
+    "jquery_rails"
+   ],
+   "judge": "race",
+   "why": "huge downloads, Rails gem"
+  },
+  {
+   "name": "mini_magick",
+   "aliases": [
+    "mini-magick"
+   ],
+   "judge": "leak",
+   "why": "very high downloads"
+  },
+  {
+   "name": "parallel",
+   "aliases": [],
+   "judge": "leak",
+   "why": "huge downloads; evidence line mismatched"
+  },
+  {
+   "name": "tty-prompt",
+   "aliases": [
+    "tty_prompt"
+   ],
+   "judge": "race",
+   "why": "very high downloads"
+  },
+  {
+   "name": "friendly_id",
+   "aliases": [
+    "friendly-id"
+   ],
+   "judge": "race",
+   "why": "high downloads, popular Rails gem"
+  },
+  {
+   "name": "kgio",
+   "aliases": [],
+   "judge": "race",
+   "why": "unicorn dependency, high downloads"
+  },
+  {
+   "name": "ethon",
+   "aliases": [],
+   "judge": "race",
+   "why": "typhoeus dependency, huge downloads"
+  },
+  {
+   "name": "rbs",
+   "aliases": [],
+   "judge": "race",
+   "why": "bundled gem, huge downloads"
+  },
+  {
+   "name": "rubocop",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named in scope spec"
+  },
+  {
+   "name": "mysql2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named in scope spec"
+  },
+  {
+   "name": "redis",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named in scope spec"
+  },
+  {
+   "name": "json_pure",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads, json fallback"
+  },
+  {
+   "name": "sanitize",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real gem, cap borderline"
+  },
+  {
+   "name": "test-kitchen",
+   "aliases": [
+    "test_kitchen"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Chef tool, cap borderline"
+  },
+  {
+   "name": "berkshelf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Chef tool, cap borderline"
+  },
+  {
+   "name": "minitar",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real gem, cap unsure"
+  },
+  {
+   "name": "hiera",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Puppet gem, cap unsure"
+  },
+  {
+   "name": "draper",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "decorator gem, cap borderline"
+  },
+  {
+   "name": "solargraph",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "language server, cap borderline"
+  },
+  {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "ImageMagick binding, cap borderline"
+  },
+  {
+   "name": "rack-cache",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "middleware gem, cap unsure"
+  },
+  {
+   "name": "pagy",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "popular pagination gem, cap unsure"
+  },
+  {
+   "name": "docile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "simplecov dependency, huge downloads"
+  },
+  {
+   "name": "hashdiff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "webmock dependency, huge downloads"
+  },
+  {
+   "name": "crass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "loofah dependency, huge downloads"
+  },
+  {
+   "name": "rails-html-sanitizer",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails dependency, huge downloads"
+  },
+  {
+   "name": "rails-dom-testing",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails dependency, huge downloads"
+  },
+  {
+   "name": "marcel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rails MIME detection, huge downloads"
+  },
+  {
+   "name": "websocket-driver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Action Cable dependency, huge downloads"
+  },
+  {
+   "name": "multipart-post",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "faraday dependency, huge downloads"
+  },
+  {
+   "name": "netrc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "high-download dependency gem"
+  },
+  {
+   "name": "ruby-progressbar",
+   "aliases": [
+    "progressbar"
+   ],
+   "judge": "race",
+   "why": "rubocop dependency, huge downloads"
+  },
+  {
+   "name": "rqrcode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "moderate downloads, cap unsure"
+  },
+  {
+   "name": "chunky_png",
+   "aliases": [
+    "chunky png"
+   ],
+   "judge": "heisenbug",
+   "why": "high-download PNG library"
+  },
+  {
+   "name": "dotenv-rails",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known env gem, high downloads"
+  },
+  {
+   "name": "ruby-lsp",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "growing, cap unsure"
+  },
+  {
+   "name": "chronic",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "older date parser, cap unsure"
+  },
+  {
+   "name": "htmlentities",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "high-download HTML entity gem"
+  },
+  {
+   "name": "git",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real gem, name ambiguous with Git"
+  },
+  {
+   "name": "polyglot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "treetop dependency, high downloads"
+  },
+  {
+   "name": "slop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "pry dependency, high downloads"
+  },
+  {
+   "name": "airbrussh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "capistrano dependency, cap unsure"
+  },
+  {
+   "name": "childprocess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "selenium dependency, high downloads"
+  },
+  {
+   "name": "winrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "moderate downloads, cap unsure"
+  },
+  {
+   "name": "unf_ext",
+   "aliases": [
+    "unf"
+   ],
+   "judge": "heisenbug",
+   "why": "high-download dependency gem"
+  },
+  {
+   "name": "domain_name",
+   "aliases": [
+    "domain name"
+   ],
+   "judge": "heisenbug",
+   "why": "http-cookie dependency, huge downloads"
+  },
+  {
+   "name": "rack-proxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "moderate downloads, cap unsure"
+  },
+  {
+   "name": "mustermann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "sinatra dependency, huge downloads"
+  },
+  {
+   "name": "bindata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "high-download binary parsing gem"
+  },
+  {
+   "name": "responders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rails extracted gem, high downloads"
+  },
+  {
+   "name": "rspec-core",
+   "aliases": [],
+   "judge": "npe",
+   "why": "core RSpec sub-gem"
+  },
+  {
+   "name": "rspec-its",
+   "aliases": [],
+   "judge": "race",
+   "why": "RSpec add-on, high downloads"
+  },
+  {
+   "name": "chef",
+   "aliases": [],
+   "judge": "leak",
+   "why": "app-style gem, well known"
+  },
+  {
+   "name": "geocoder",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "popular gem, cap unsure"
+  },
+  {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bundled gem, huge downloads"
+  },
+  {
+   "name": "mechanize",
+   "aliases": [],
+   "judge": "race",
+   "why": "well-known scraping gem"
+  },
+  {
+   "name": "term-ansicolor",
+   "aliases": [],
+   "judge": "race",
+   "why": "high-download color gem"
+  },
+  {
+   "name": "arel",
+   "aliases": [],
+   "judge": "race",
+   "why": "old Rails dependency, high downloads"
+  },
+  {
+   "name": "simplecov-html",
+   "aliases": [],
+   "judge": "race",
+   "why": "simplecov dependency, huge downloads"
+  },
+  {
+   "name": "factory_girl",
+   "aliases": [
+    "factory girl"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "renamed factory_bot, cap uncertain"
+  },
+  {
+   "name": "rb-fsevent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listen/guard dependency, high downloads"
+  },
+  {
+   "name": "sigdump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "fluentd dependency, cap uncertain"
+  },
+  {
+   "name": "little-plugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "logging dependency, cap uncertain"
+  },
+  {
+   "name": "thread_safe",
+   "aliases": [
+    "thread-safe"
+   ],
+   "judge": "race",
+   "why": "very high downloads, old activesupport dependency"
+  },
+  {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "race",
+   "why": "mail dependency, high downloads"
+  },
+  {
+   "name": "io-event",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "async dependency, cap uncertain"
+  }
+ ]
+}

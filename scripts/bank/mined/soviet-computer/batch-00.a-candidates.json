@@ -1,0 +1,527 @@
+{
+ "soviet-computer": [
+  {
+   "name": "Agat",
+   "aliases": [
+    "Agat (computer)"
+   ],
+   "judge": "npe",
+   "evidence": "Agat (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "ATM",
+   "aliases": [
+    "ATM Turbo",
+    "ATM (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ATM (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Aragats",
+   "aliases": [
+    "Aragats (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aragats (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "M-1",
+   "aliases": [
+    "Automatic Digital Computer M-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Automatic Digital Computer M-1 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "M-2",
+   "aliases": [
+    "Fast Universal Digital Computer M-2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fast Universal Digital Computer M-2 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "BESM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "BESM (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "BESM-6",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BESM-6 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Besta",
+   "aliases": [
+    "Besta (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Besta (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Corvette",
+   "aliases": [
+    "Korvet",
+    "Corvette (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Corvette (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "DVK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DVK (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Dubna 48K",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dubna 48K (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "ES EVM",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ES EVM (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "ES PEVM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ES PEVM (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Elbrus",
+   "aliases": [
+    "Elbrus (computer)"
+   ],
+   "judge": "npe",
+   "evidence": "Elbrus (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Electronika BK",
+   "aliases": [
+    "BK-0010",
+    "BK"
+   ],
+   "judge": "leak",
+   "evidence": "Electronika BK (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Elektronika 60",
+   "aliases": [
+    "Electronika 60"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Elektronika 60 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Elektronika MS 1504",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elektronika MS 1504 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "HRS-100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HRS-100 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Hobbit",
+   "aliases": [
+    "Hobbit (computer)"
+   ],
+   "judge": "race",
+   "evidence": "Hobbit (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Iskra-1030",
+   "aliases": [
+    "Iskra 1030"
+   ],
+   "judge": "race",
+   "evidence": "Iskra-1030 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Juku E5101",
+   "aliases": [
+    "Juku"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Juku E5101 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Kronos",
+   "aliases": [
+    "Kronos (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kronos (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "M-20",
+   "aliases": [
+    "M series",
+    "M series (computer)"
+   ],
+   "judge": "race",
+   "evidence": "M series (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "MESM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MESM (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "MIR",
+   "aliases": [
+    "MIR (computer)"
+   ],
+   "judge": "race",
+   "evidence": "MIR (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "MIR-2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIR-2 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "MIR-3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIR-3 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Micro-80",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Micro-80 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Minsk",
+   "aliases": [
+    "Minsk family of computers"
+   ],
+   "judge": "leak",
+   "evidence": "Minsk family of computers (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Nairi",
+   "aliases": [
+    "Nairi (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nairi (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Orion-128",
+   "aliases": [
+    "Orion 128"
+   ],
+   "judge": "race",
+   "evidence": "Orion-128 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "PS-2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PS-2000 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Pentagon",
+   "aliases": [
+    "Pentagon (computer)"
+   ],
+   "judge": "race",
+   "evidence": "Pentagon (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Poisk",
+   "aliases": [
+    "Poisk (computer)"
+   ],
+   "judge": "race",
+   "evidence": "Poisk (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Radio-86RK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Radio-86RK (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Razdan",
+   "aliases": [
+    "Razdan (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Razdan (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Robik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robik (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "SM EVM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SM EVM (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "SM-1420",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SM-1420 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "SM-4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SM-4 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Setun",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Setun (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Setun-70",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Setun-70 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Specialist",
+   "aliases": [
+    "Specialist (computer)"
+   ],
+   "judge": "race",
+   "evidence": "Specialist (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Strela",
+   "aliases": [
+    "Strela computer"
+   ],
+   "judge": "race",
+   "evidence": "Strela computer (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "UKNC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UKNC (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "UT-88",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UT-88 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Ural",
+   "aliases": [
+    "Ural (computer)"
+   ],
+   "judge": "leak",
+   "evidence": "Ural (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Uzel",
+   "aliases": [
+    "Uzel (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uzel (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Vector-06C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vector-06C (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  {
+   "name": "Didaktik",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Didaktik (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "IQ 151",
+   "aliases": [
+    "IQ-151"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IQ 151 (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "PMD 85",
+   "aliases": [
+    "Tesla PMD 85"
+   ],
+   "judge": "npe",
+   "evidence": "PMD 85 (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "MAŤO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MAŤO (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "Interak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interak (Wikipedia Category:Personal computers (article titles))"
+  },
+  {
+   "name": "Pravetz",
+   "aliases": [
+    "Pravetz (computer)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pravetz (computer) (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "Pravetz 82",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Pravetz 82 (Wikipedia Category:Personal computers (article titles))"
+  },
+  {
+   "name": "IMKO-1",
+   "aliases": [
+    "IMKO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IMKO-1 (Wikipedia Category:Personal computers (article titles))"
+  },
+  {
+   "name": "HC-85",
+   "aliases": [
+    "HC (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HC (computer) (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "Robotron",
+   "aliases": [
+    "VEB Robotron"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Robotron KC 87 (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "Robotron KC 87",
+   "aliases": [
+    "KC 87"
+   ],
+   "judge": "race",
+   "evidence": "Robotron KC 87 (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "KC 85",
+   "aliases": [
+    "Robotron KC 85"
+   ],
+   "judge": "race",
+   "evidence": "KC 85 (Wikipedia Category:Computers designed in Germany (article titles))"
+  },
+  {
+   "name": "Robotron Z1013",
+   "aliases": [
+    "Robotron Z 1013",
+    "Z1013"
+   ],
+   "judge": "race",
+   "evidence": "Robotron Z1013 (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "Robotron K 1820",
+   "aliases": [
+    "K 1820"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robotron K 1820 (Wikipedia Category:Computers designed in Germany (article titles))"
+  },
+  {
+   "name": "Robotron K 1840",
+   "aliases": [
+    "K 1840"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robotron K 1840 (Wikipedia Category:Computers designed in Germany (article titles))"
+  },
+  {
+   "name": "A 5120",
+   "aliases": [
+    "Robotron A 5120"
+   ],
+   "judge": "race",
+   "evidence": "A 5120 (Wikipedia Category:Goods manufactured in East Germany (article titles))"
+  },
+  {
+   "name": "EC 1834",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EC 1834 (Wikipedia Category:Goods manufactured in East Germany (article titles))"
+  },
+  {
+   "name": "PC 1715",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC 1715 (Wikipedia Category:Goods manufactured in East Germany (article titles))"
+  },
+  {
+   "name": "P8000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "P8000 (Wikipedia Category:Goods manufactured in East Germany (article titles))"
+  },
+  {
+   "name": "LC80",
+   "aliases": [
+    "LC 80"
+   ],
+   "judge": "race",
+   "evidence": "LC80 (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "Mera-Elzab Meritum",
+   "aliases": [
+    "Meritum"
+   ],
+   "judge": "race",
+   "evidence": "Mera-Elzab Meritum (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "Videoton TV-Computer",
+   "aliases": [
+    "TV-Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Videoton TV-Computer (Wikipedia Category:Home computers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Setun",
+  "Pentagon",
+  "Elbrus"
+ ],
+ "bitflip_candidates": [
+  "Dubna 48K",
+  "PS-2000",
+  "Setun-70"
+ ]
+}

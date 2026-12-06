@@ -1,0 +1,239 @@
+[
+ {
+  "name": "Plex",
+  "aliases": [
+   "Plex Media Server",
+   "plexmediaserver"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Jellyfin",
+  "aliases": [
+   "jellyfin media server"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Emby",
+  "aliases": [
+   "Emby Server"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Home Assistant",
+  "aliases": [
+   "HA",
+   "hass",
+   "homeassistant"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pi-hole",
+  "aliases": [
+   "pihole",
+   "pi hole"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AdGuard Home",
+  "aliases": [
+   "adguardhome",
+   "adguard",
+   "AGH"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vaultwarden",
+  "aliases": [
+   "bitwarden_rs",
+   "bitwarden rs"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bitwarden",
+  "aliases": [
+   "bitwarden server",
+   "bitwarden self-hosted"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nextcloud",
+  "aliases": [
+   "next cloud"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ownCloud",
+  "aliases": [
+   "own cloud",
+   "owncloud"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Syncthing",
+  "aliases": [
+   "sync thing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Immich",
+  "aliases": [
+   "immich photos"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Paperless-ngx",
+  "aliases": [
+   "paperless",
+   "paperless ngx",
+   "paperlessngx"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Seafile",
+  "aliases": [
+   "seafile server"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GitLab",
+  "aliases": [
+   "gitlab ce",
+   "git lab",
+   "gitlab community edition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gitea",
+  "aliases": [
+   "gitea server"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Forgejo",
+  "aliases": [
+   "forgejo codeberg"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WordPress",
+  "aliases": [
+   "wordpress.org",
+   "wp",
+   "word press"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ghost",
+  "aliases": [
+   "ghost blog",
+   "ghost cms"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MediaWiki",
+  "aliases": [
+   "media wiki"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Drupal",
+  "aliases": [
+   "drupal cms"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Joomla",
+  "aliases": [
+   "joomla cms"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mastodon",
+  "aliases": [
+   "mastodon social"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mattermost",
+  "aliases": [
+   "matter most"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Discourse",
+  "aliases": [
+   "discourse forum"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Matrix Synapse",
+  "aliases": [
+   "synapse",
+   "matrix",
+   "synapse matrix"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rocket.Chat",
+  "aliases": [
+   "rocketchat",
+   "rocket chat"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Plausible",
+  "aliases": [
+   "plausible analytics"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Uptime Kuma",
+  "aliases": [
+   "uptimekuma",
+   "uptime-kuma"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Grafana",
+  "aliases": [
+   "grafana dashboards"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Matomo",
+  "aliases": [
+   "piwik"
+  ],
+  "tier": "npe"
+ }
+]

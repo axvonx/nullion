@@ -1,0 +1,98 @@
+{
+ "console-accessory": [
+  {
+   "name": "Motion controller",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Named kind of device"
+  },
+  {
+   "name": "PlayStation controller",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Console pad line"
+  },
+  {
+   "name": "Doctor V64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "N64 backup/dev device, system-like"
+  },
+  {
+   "name": "Direct-drive sim racing wheel",
+   "aliases": [
+    "Direct-drive wheel"
+   ],
+   "judge": "race",
+   "why": "Racing wheel kind"
+  },
+  {
+   "name": "Toys-to-life",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Genre, not device"
+  },
+  {
+   "name": "Panther XL",
+   "aliases": [
+    "Madcatz Panther XL"
+   ],
+   "judge": "heisenbug",
+   "why": "Mad Catz trackball"
+  },
+  {
+   "name": "Gravis Stinger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux-supported gamepad"
+  },
+  {
+   "name": "Spaceball",
+   "aliases": [
+    "Spaceball 4000 FLX"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "3D controller, mainly CAD"
+  },
+  {
+   "name": "Creative Blaster GamePad Cobra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux-supported gamepad"
+  },
+  {
+   "name": "InterAct HammerHead",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux-supported gamepad"
+  },
+  {
+   "name": "Oculus Rift",
+   "aliases": [
+    "Oculus Rift CV1"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "VR headset peripheral"
+  },
+  {
+   "name": "Oculus Rift S",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "VR headset variant"
+  },
+  {
+   "name": "VFX1 Headgear",
+   "aliases": [
+    "VFX1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "PC VR headset"
+  }
+ ]
+}

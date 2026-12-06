@@ -1,0 +1,143 @@
+[
+ {
+  "name": "dns",
+  "aliases": [
+   "node:dns",
+   "dns/promises"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "_http_client",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "inspector",
+  "aliases": [
+   "node:inspector",
+   "inspector/promises"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "child_process",
+  "aliases": [
+   "node:child_process"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "buffer",
+  "aliases": [
+   "node:buffer",
+   "buffers"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "events",
+  "aliases": [
+   "node:events"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "querystring",
+  "aliases": [
+   "node:querystring"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "worker_threads",
+  "aliases": [
+   "node:worker_threads"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "sqlite",
+  "aliases": [
+   "node:sqlite"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "zlib",
+  "aliases": [
+   "node:zlib"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "assert",
+  "aliases": [
+   "node:assert",
+   "assert/strict"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "sea",
+  "aliases": [
+   "node:sea"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "module",
+  "aliases": [
+   "node:module"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "_http_agent",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "timers",
+  "aliases": [
+   "node:timers",
+   "timers/promises"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "wasi",
+  "aliases": [
+   "node:wasi"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "http2",
+  "aliases": [
+   "node:http2"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "domain",
+  "aliases": [
+   "node:domain"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "net",
+  "aliases": [
+   "node:net"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "dgram",
+  "aliases": [
+   "node:dgram"
+  ],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "name": "runtime_error",
+  "a": null,
+  "b": {
+   "name": "runtime_error",
+   "aliases": [
+    "runtime error"
+   ],
+   "judge": "leak",
+   "evidence": "2  runtime error (src/llvm (head nouns: allocator, iterator, exception, error, stream, ptr))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "is_sufficiently_aligned",
+  "a": null,
+  "b": {
+   "name": "is_sufficiently_aligned",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "is_sufficiently_aligned (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "projected",
+  "a": null,
+  "b": {
+   "name": "projected",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "make_projected (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "incrementable_traits",
+  "a": null,
+  "b": {
+   "name": "incrementable_traits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "incrementable_traits (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "readable_traits",
+  "a": null,
+  "b": {
+   "name": "readable_traits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "readable_traits (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rel_ops",
+  "a": null,
+  "b": {
+   "name": "rel_ops",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rel_ops (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "constant_wrapper",
+  "a": null,
+  "b": {
+   "name": "constant_wrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "constant_wrapper (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,1190 @@
+{
+ "subkinds": [
+  {
+   "name": "containers: sequence",
+   "answers": [
+    {
+     "name": "vector",
+     "aliases": [
+      "std::vector",
+      "std vector"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "list",
+     "aliases": [
+      "std::list",
+      "linked list"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "array",
+     "aliases": [
+      "std::array"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "deque",
+     "aliases": [
+      "std::deque",
+      "double ended queue"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "forward_list",
+     "aliases": [
+      "std::forward_list",
+      "forward list"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bitset",
+     "aliases": [
+      "std::bitset"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "inplace_vector",
+     "aliases": [
+      "std::inplace_vector"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/container",
+     "path": "",
+     "why": "lists all container templates"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:C++ Standard Library",
+     "path": "",
+     "why": "library articles"
+    }
+   ]
+  },
+  {
+   "name": "containers: associative and adaptors",
+   "answers": [
+    {
+     "name": "map",
+     "aliases": [
+      "std::map",
+      "ordered map"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "set",
+     "aliases": [
+      "std::set"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "unordered_map",
+     "aliases": [
+      "std::unordered_map",
+      "unordered map"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "stack",
+     "aliases": [
+      "std::stack"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "queue",
+     "aliases": [
+      "std::queue"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "unordered_set",
+     "aliases": [
+      "std::unordered_set",
+      "unordered set"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "priority_queue",
+     "aliases": [
+      "std::priority_queue",
+      "priority queue"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "multimap",
+     "aliases": [
+      "std::multimap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "multiset",
+     "aliases": [
+      "std::multiset"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flat_map",
+     "aliases": [
+      "std::flat_map",
+      "flat map"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/container",
+     "path": "",
+     "why": "associative and adaptor containers"
+    }
+   ]
+  },
+  {
+   "name": "strings and views",
+   "answers": [
+    {
+     "name": "string",
+     "aliases": [
+      "std::string"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "string_view",
+     "aliases": [
+      "std::string_view",
+      "string view"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "span",
+     "aliases": [
+      "std::span"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "wstring",
+     "aliases": [
+      "std::wstring",
+      "wide string"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "basic_string",
+     "aliases": [
+      "std::basic_string"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "char_traits",
+     "aliases": [
+      "std::char_traits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mdspan",
+     "aliases": [
+      "std::mdspan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "u8string",
+     "aliases": [
+      "std::u8string"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/string",
+     "path": "",
+     "why": "string library overview"
+    }
+   ]
+  },
+  {
+   "name": "smart pointers",
+   "answers": [
+    {
+     "name": "unique_ptr",
+     "aliases": [
+      "std::unique_ptr",
+      "unique pointer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "shared_ptr",
+     "aliases": [
+      "std::shared_ptr",
+      "shared pointer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "weak_ptr",
+     "aliases": [
+      "std::weak_ptr",
+      "weak pointer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "make_unique",
+     "aliases": [
+      "std::make_unique"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "make_shared",
+     "aliases": [
+      "std::make_shared"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "auto_ptr",
+     "aliases": [
+      "std::auto_ptr",
+      "auto pointer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "enable_shared_from_this",
+     "aliases": [
+      "std::enable_shared_from_this",
+      "shared_from_this"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "owner_less",
+     "aliases": [
+      "std::owner_less"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__memory",
+     "why": "libc++ memory headers"
+    }
+   ]
+  },
+  {
+   "name": "memory and allocators",
+   "answers": [
+    {
+     "name": "allocator",
+     "aliases": [
+      "std::allocator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "allocator_traits",
+     "aliases": [
+      "std::allocator_traits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "polymorphic_allocator",
+     "aliases": [
+      "std::pmr::polymorphic_allocator",
+      "pmr allocator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "scoped_allocator_adaptor",
+     "aliases": [
+      "std::scoped_allocator_adaptor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "monotonic_buffer_resource",
+     "aliases": [
+      "std::pmr::monotonic_buffer_resource"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__memory",
+     "why": "allocator headers"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__memory_resource",
+     "why": "pmr resources"
+    }
+   ]
+  },
+  {
+   "name": "streams and I/O objects: standard streams",
+   "answers": [
+    {
+     "name": "cout",
+     "aliases": [
+      "std::cout",
+      "console out"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "cin",
+     "aliases": [
+      "std::cin",
+      "console in"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "cerr",
+     "aliases": [
+      "std::cerr"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ostream",
+     "aliases": [
+      "std::ostream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "istream",
+     "aliases": [
+      "std::istream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iostream",
+     "aliases": [
+      "std::iostream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "clog",
+     "aliases": [
+      "std::clog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "streambuf",
+     "aliases": [
+      "std::streambuf",
+      "basic_streambuf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ios_base",
+     "aliases": [
+      "std::ios_base"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/io",
+     "path": "",
+     "why": "I/O library overview"
+    }
+   ]
+  },
+  {
+   "name": "streams and I/O objects: file and string streams",
+   "answers": [
+    {
+     "name": "ifstream",
+     "aliases": [
+      "std::ifstream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ofstream",
+     "aliases": [
+      "std::ofstream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fstream",
+     "aliases": [
+      "std::fstream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "stringstream",
+     "aliases": [
+      "std::stringstream",
+      "string stream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ostringstream",
+     "aliases": [
+      "std::ostringstream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "istringstream",
+     "aliases": [
+      "std::istringstream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "osyncstream",
+     "aliases": [
+      "std::osyncstream"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/io",
+     "path": "",
+     "why": "stream classes"
+    }
+   ]
+  },
+  {
+   "name": "algorithms: general",
+   "answers": [
+    {
+     "name": "sort",
+     "aliases": [
+      "std::sort"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "find",
+     "aliases": [
+      "std::find"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "transform",
+     "aliases": [
+      "std::transform"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "copy",
+     "aliases": [
+      "std::copy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "for_each",
+     "aliases": [
+      "std::for_each",
+      "foreach"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "count_if",
+     "aliases": [
+      "std::count_if"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "stable_sort",
+     "aliases": [
+      "std::stable_sort"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nth_element",
+     "aliases": [
+      "std::nth_element"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "inplace_merge",
+     "aliases": [
+      "std::inplace_merge"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__algorithm",
+     "why": "libc++ algorithm headers"
+    }
+   ]
+  },
+  {
+   "name": "algorithms: numeric",
+   "answers": [
+    {
+     "name": "accumulate",
+     "aliases": [
+      "std::accumulate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iota",
+     "aliases": [
+      "std::iota"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "reduce",
+     "aliases": [
+      "std::reduce"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "partial_sum",
+     "aliases": [
+      "std::partial_sum"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "adjacent_difference",
+     "aliases": [
+      "std::adjacent_difference"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__numeric",
+     "why": "libc++ numeric headers"
+    }
+   ]
+  },
+  {
+   "name": "concurrency: threads and locks",
+   "answers": [
+    {
+     "name": "thread",
+     "aliases": [
+      "std::thread"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "mutex",
+     "aliases": [
+      "std::mutex"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "lock_guard",
+     "aliases": [
+      "std::lock_guard",
+      "lock guard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "condition_variable",
+     "aliases": [
+      "std::condition_variable",
+      "condvar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "unique_lock",
+     "aliases": [
+      "std::unique_lock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "scoped_lock",
+     "aliases": [
+      "std::scoped_lock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "jthread",
+     "aliases": [
+      "std::jthread"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "barrier",
+     "aliases": [
+      "std::barrier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "latch",
+     "aliases": [
+      "std::latch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__thread",
+     "why": "libc++ thread headers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/thread",
+     "path": "",
+     "why": "concurrency overview"
+    }
+   ]
+  },
+  {
+   "name": "concurrency: async and atomics",
+   "answers": [
+    {
+     "name": "atomic",
+     "aliases": [
+      "std::atomic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "future",
+     "aliases": [
+      "std::future"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "async",
+     "aliases": [
+      "std::async"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "promise",
+     "aliases": [
+      "std::promise"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "packaged_task",
+     "aliases": [
+      "std::packaged_task"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "atomic_flag",
+     "aliases": [
+      "std::atomic_flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "counting_semaphore",
+     "aliases": [
+      "std::counting_semaphore"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "once_flag",
+     "aliases": [
+      "std::once_flag"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__atomic",
+     "why": "libc++ atomic headers"
+    }
+   ]
+  },
+  {
+   "name": "utilities and vocabulary types",
+   "answers": [
+    {
+     "name": "pair",
+     "aliases": [
+      "std::pair"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "tuple",
+     "aliases": [
+      "std::tuple"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "optional",
+     "aliases": [
+      "std::optional"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "variant",
+     "aliases": [
+      "std::variant"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "function",
+     "aliases": [
+      "std::function"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "any",
+     "aliases": [
+      "std::any"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "expected",
+     "aliases": [
+      "std::expected"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "monostate",
+     "aliases": [
+      "std::monostate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "source_location",
+     "aliases": [
+      "std::source_location"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__utility",
+     "why": "libc++ utility headers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/utility",
+     "path": "",
+     "why": "utility library"
+    }
+   ]
+  },
+  {
+   "name": "utilities: move and functional",
+   "answers": [
+    {
+     "name": "move",
+     "aliases": [
+      "std::move"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "swap",
+     "aliases": [
+      "std::swap"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "forward",
+     "aliases": [
+      "std::forward"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bind",
+     "aliases": [
+      "std::bind"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "reference_wrapper",
+     "aliases": [
+      "std::reference_wrapper",
+      "std::ref"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "move_only_function",
+     "aliases": [
+      "std::move_only_function"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "declval",
+     "aliases": [
+      "std::declval"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__functional",
+     "why": "libc++ functional headers"
+    }
+   ]
+  },
+  {
+   "name": "iterators and functors",
+   "answers": [
+    {
+     "name": "less",
+     "aliases": [
+      "std::less"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iterator",
+     "aliases": [
+      "std::iterator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "back_inserter",
+     "aliases": [
+      "std::back_inserter",
+      "back insert iterator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "reverse_iterator",
+     "aliases": [
+      "std::reverse_iterator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "plus",
+     "aliases": [
+      "std::plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "greater",
+     "aliases": [
+      "std::greater"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "hash",
+     "aliases": [
+      "std::hash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "front_inserter",
+     "aliases": [
+      "std::front_inserter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "move_iterator",
+     "aliases": [
+      "std::move_iterator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "equal_to",
+     "aliases": [
+      "std::equal_to"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__iterator",
+     "why": "libc++ iterator headers"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__functional",
+     "why": "functor headers"
+    }
+   ]
+  },
+  {
+   "name": "exceptions",
+   "answers": [
+    {
+     "name": "exception",
+     "aliases": [
+      "std::exception"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "runtime_error",
+     "aliases": [
+      "std::runtime_error",
+      "runtime error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "out_of_range",
+     "aliases": [
+      "std::out_of_range",
+      "out of range"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bad_alloc",
+     "aliases": [
+      "std::bad_alloc",
+      "bad alloc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "logic_error",
+     "aliases": [
+      "std::logic_error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "invalid_argument",
+     "aliases": [
+      "std::invalid_argument"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bad_weak_ptr",
+     "aliases": [
+      "std::bad_weak_ptr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bad_optional_access",
+     "aliases": [
+      "std::bad_optional_access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bad_variant_access",
+     "aliases": [
+      "std::bad_variant_access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bad_function_call",
+     "aliases": [
+      "std::bad_function_call"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "nested_exception",
+     "aliases": [
+      "std::nested_exception"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/cpp/error",
+     "path": "",
+     "why": "error and exception classes"
+    }
+   ]
+  },
+  {
+   "name": "utilities: time, filesystem, random and numerics",
+   "answers": [
+    {
+     "name": "chrono::duration",
+     "aliases": [
+      "std::chrono::duration",
+      "duration"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "filesystem::path",
+     "aliases": [
+      "std::filesystem::path",
+      "fs::path"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "regex",
+     "aliases": [
+      "std::regex"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mt19937",
+     "aliases": [
+      "std::mt19937",
+      "mersenne twister"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "numeric_limits",
+     "aliases": [
+      "std::numeric_limits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ratio",
+     "aliases": [
+      "std::ratio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "type_index",
+     "aliases": [
+      "std::type_index"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__chrono",
+     "why": "chrono headers"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__filesystem",
+     "why": "filesystem headers"
+    },
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libcxx/include/__random",
+     "why": "random headers"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

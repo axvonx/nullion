@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Get-WmiObject",
+  "aliases": [
+   "gwmi"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ConvertTo-SecureString",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Select-String",
+  "aliases": [
+   "sls"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Get-PSSessionCapability",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ConvertFrom-StringData",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Set-ItemProperty",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "New-PSSessionConfigurationFile",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Test-Path",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Write-Warning",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Import-Module",
+  "aliases": [
+   "ipmo"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Get-Service",
+  "aliases": [
+   "gsv"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Get-LocalGroupMember",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Get-Credential",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Disable-PSBreakpoint",
+  "aliases": [
+   "dbp"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Enter-PSHostProcess",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Set-Service",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Write-Host",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Receive-Job",
+  "aliases": [
+   "rcjb"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Remove-Alias",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Invoke-History",
+  "aliases": [
+   "ihy"
+  ],
+  "tier": "Memory leak"
+ }
+]

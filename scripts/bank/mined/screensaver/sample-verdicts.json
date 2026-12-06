@@ -1,0 +1,102 @@
+{
+ "Spotlight": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver has a 'spotlight' hack (source line), a named module; Windows Spotlight is also in scope examples as heisenbug."
+ },
+ "3D Pipes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, classic Windows saver; xscreensaver 'pipes' is the same kind. Off-by-one fits."
+ },
+ "Pyro": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Pyro (After Dark) as heisenbug; xscreensaver pyro hack also exists."
+ },
+ "Acuario": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AmigaOS 4 screenblanker package on os4depot (source line); obscure, heisenbug fits."
+ },
+ "Webcollage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver webcollage hack (source line); also an Amiga collageblanker; obscure."
+ },
+ "Hextrail": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver hextrail hack (source line); obscure module."
+ },
+ "Apple TV Aerial": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope names Apple TV Aerial as a platform saver (race example); NPE tier is too common, but plausible-ish. Scope lists it as race, so NPE is a stretch."
+ },
+ "Fluidballs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver fluidballs hack (source line); obscure."
+ },
+ "Mystify": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, classic Windows saver; off-by-one per scope."
+ },
+ "Pacman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver pacman hack (source line); a named module, race plausible."
+ },
+ "Flying Windows": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Flying Windows as a classic-effect saver (Windows 3.1/9x); NPE plausible."
+ },
+ "Euphoria": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Euphoria as an XScreenSaver module, heisenbug example."
+ },
+ "GLSlideshow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver glslideshow hack (source line); named module, race fits."
+ },
+ "Munch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver munch hack (source line); obscure."
+ },
+ "Qix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver qix hack (source line), based on the Qix arcade game; race fits."
+ },
+ "Apple2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver apple2 hack (source line); obscure module."
+ },
+ "Menger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver menger hack (Menger sponge) (source line); obscure."
+ },
+ "Hypercube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, XScreenSaver hypercube hack; race per scope."
+ },
+ "XFlame": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XScreenSaver xflame hack (source line); obscure."
+ },
+ "Substrate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, XScreenSaver substrate hack; race per scope."
+ }
+}

@@ -1,0 +1,1066 @@
+[
+ {
+  "name": "vector",
+  "aliases": [
+   "std::vector",
+   "std vector"
+  ],
+  "sub_kind": "containers: sequence",
+  "depth": "common"
+ },
+ {
+  "name": "list",
+  "aliases": [
+   "std::list",
+   "linked list"
+  ],
+  "sub_kind": "containers: sequence",
+  "depth": "common"
+ },
+ {
+  "name": "array",
+  "aliases": [
+   "std::array"
+  ],
+  "sub_kind": "containers: sequence",
+  "depth": "common"
+ },
+ {
+  "name": "deque",
+  "aliases": [
+   "std::deque",
+   "double ended queue"
+  ],
+  "sub_kind": "containers: sequence",
+  "depth": "common"
+ },
+ {
+  "name": "forward_list",
+  "aliases": [
+   "std::forward_list",
+   "forward list"
+  ],
+  "sub_kind": "containers: sequence",
+  "depth": "mid"
+ },
+ {
+  "name": "bitset",
+  "aliases": [
+   "std::bitset"
+  ],
+  "sub_kind": "containers: sequence",
+  "depth": "mid"
+ },
+ {
+  "name": "inplace_vector",
+  "aliases": [
+   "std::inplace_vector"
+  ],
+  "sub_kind": "containers: sequence",
+  "depth": "deep"
+ },
+ {
+  "name": "map",
+  "aliases": [
+   "std::map",
+   "ordered map"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "common"
+ },
+ {
+  "name": "set",
+  "aliases": [
+   "std::set"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "common"
+ },
+ {
+  "name": "unordered_map",
+  "aliases": [
+   "std::unordered_map",
+   "unordered map"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "common"
+ },
+ {
+  "name": "stack",
+  "aliases": [
+   "std::stack"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "common"
+ },
+ {
+  "name": "queue",
+  "aliases": [
+   "std::queue"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "common"
+ },
+ {
+  "name": "unordered_set",
+  "aliases": [
+   "std::unordered_set",
+   "unordered set"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "common"
+ },
+ {
+  "name": "priority_queue",
+  "aliases": [
+   "std::priority_queue",
+   "priority queue"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "common"
+ },
+ {
+  "name": "multimap",
+  "aliases": [
+   "std::multimap"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "mid"
+ },
+ {
+  "name": "multiset",
+  "aliases": [
+   "std::multiset"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "mid"
+ },
+ {
+  "name": "flat_map",
+  "aliases": [
+   "std::flat_map",
+   "flat map"
+  ],
+  "sub_kind": "containers: associative and adaptors",
+  "depth": "deep"
+ },
+ {
+  "name": "string",
+  "aliases": [
+   "std::string"
+  ],
+  "sub_kind": "strings and views",
+  "depth": "common"
+ },
+ {
+  "name": "string_view",
+  "aliases": [
+   "std::string_view",
+   "string view"
+  ],
+  "sub_kind": "strings and views",
+  "depth": "common"
+ },
+ {
+  "name": "span",
+  "aliases": [
+   "std::span"
+  ],
+  "sub_kind": "strings and views",
+  "depth": "common"
+ },
+ {
+  "name": "wstring",
+  "aliases": [
+   "std::wstring",
+   "wide string"
+  ],
+  "sub_kind": "strings and views",
+  "depth": "mid"
+ },
+ {
+  "name": "basic_string",
+  "aliases": [
+   "std::basic_string"
+  ],
+  "sub_kind": "strings and views",
+  "depth": "mid"
+ },
+ {
+  "name": "char_traits",
+  "aliases": [
+   "std::char_traits"
+  ],
+  "sub_kind": "strings and views",
+  "depth": "deep"
+ },
+ {
+  "name": "mdspan",
+  "aliases": [
+   "std::mdspan"
+  ],
+  "sub_kind": "strings and views",
+  "depth": "deep"
+ },
+ {
+  "name": "u8string",
+  "aliases": [
+   "std::u8string"
+  ],
+  "sub_kind": "strings and views",
+  "depth": "deep"
+ },
+ {
+  "name": "unique_ptr",
+  "aliases": [
+   "std::unique_ptr",
+   "unique pointer"
+  ],
+  "sub_kind": "smart pointers",
+  "depth": "common"
+ },
+ {
+  "name": "shared_ptr",
+  "aliases": [
+   "std::shared_ptr",
+   "shared pointer"
+  ],
+  "sub_kind": "smart pointers",
+  "depth": "common"
+ },
+ {
+  "name": "weak_ptr",
+  "aliases": [
+   "std::weak_ptr",
+   "weak pointer"
+  ],
+  "sub_kind": "smart pointers",
+  "depth": "common"
+ },
+ {
+  "name": "make_unique",
+  "aliases": [
+   "std::make_unique"
+  ],
+  "sub_kind": "smart pointers",
+  "depth": "common"
+ },
+ {
+  "name": "make_shared",
+  "aliases": [
+   "std::make_shared"
+  ],
+  "sub_kind": "smart pointers",
+  "depth": "common"
+ },
+ {
+  "name": "auto_ptr",
+  "aliases": [
+   "std::auto_ptr",
+   "auto pointer"
+  ],
+  "sub_kind": "smart pointers",
+  "depth": "mid"
+ },
+ {
+  "name": "enable_shared_from_this",
+  "aliases": [
+   "std::enable_shared_from_this",
+   "shared_from_this"
+  ],
+  "sub_kind": "smart pointers",
+  "depth": "deep"
+ },
+ {
+  "name": "owner_less",
+  "aliases": [
+   "std::owner_less"
+  ],
+  "sub_kind": "smart pointers",
+  "depth": "deep"
+ },
+ {
+  "name": "allocator",
+  "aliases": [
+   "std::allocator"
+  ],
+  "sub_kind": "memory and allocators",
+  "depth": "common"
+ },
+ {
+  "name": "allocator_traits",
+  "aliases": [
+   "std::allocator_traits"
+  ],
+  "sub_kind": "memory and allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "polymorphic_allocator",
+  "aliases": [
+   "std::pmr::polymorphic_allocator",
+   "pmr allocator"
+  ],
+  "sub_kind": "memory and allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "scoped_allocator_adaptor",
+  "aliases": [
+   "std::scoped_allocator_adaptor"
+  ],
+  "sub_kind": "memory and allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "monotonic_buffer_resource",
+  "aliases": [
+   "std::pmr::monotonic_buffer_resource"
+  ],
+  "sub_kind": "memory and allocators",
+  "depth": "deep"
+ },
+ {
+  "name": "cout",
+  "aliases": [
+   "std::cout",
+   "console out"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "common"
+ },
+ {
+  "name": "cin",
+  "aliases": [
+   "std::cin",
+   "console in"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "common"
+ },
+ {
+  "name": "cerr",
+  "aliases": [
+   "std::cerr"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "common"
+ },
+ {
+  "name": "ostream",
+  "aliases": [
+   "std::ostream"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "common"
+ },
+ {
+  "name": "istream",
+  "aliases": [
+   "std::istream"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "common"
+ },
+ {
+  "name": "iostream",
+  "aliases": [
+   "std::iostream"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "common"
+ },
+ {
+  "name": "clog",
+  "aliases": [
+   "std::clog"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "mid"
+ },
+ {
+  "name": "streambuf",
+  "aliases": [
+   "std::streambuf",
+   "basic_streambuf"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "deep"
+ },
+ {
+  "name": "ios_base",
+  "aliases": [
+   "std::ios_base"
+  ],
+  "sub_kind": "streams and I/O objects: standard streams",
+  "depth": "deep"
+ },
+ {
+  "name": "ifstream",
+  "aliases": [
+   "std::ifstream"
+  ],
+  "sub_kind": "streams and I/O objects: file and string streams",
+  "depth": "common"
+ },
+ {
+  "name": "ofstream",
+  "aliases": [
+   "std::ofstream"
+  ],
+  "sub_kind": "streams and I/O objects: file and string streams",
+  "depth": "common"
+ },
+ {
+  "name": "fstream",
+  "aliases": [
+   "std::fstream"
+  ],
+  "sub_kind": "streams and I/O objects: file and string streams",
+  "depth": "common"
+ },
+ {
+  "name": "stringstream",
+  "aliases": [
+   "std::stringstream",
+   "string stream"
+  ],
+  "sub_kind": "streams and I/O objects: file and string streams",
+  "depth": "common"
+ },
+ {
+  "name": "ostringstream",
+  "aliases": [
+   "std::ostringstream"
+  ],
+  "sub_kind": "streams and I/O objects: file and string streams",
+  "depth": "mid"
+ },
+ {
+  "name": "istringstream",
+  "aliases": [
+   "std::istringstream"
+  ],
+  "sub_kind": "streams and I/O objects: file and string streams",
+  "depth": "mid"
+ },
+ {
+  "name": "osyncstream",
+  "aliases": [
+   "std::osyncstream"
+  ],
+  "sub_kind": "streams and I/O objects: file and string streams",
+  "depth": "deep"
+ },
+ {
+  "name": "sort",
+  "aliases": [
+   "std::sort"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "common"
+ },
+ {
+  "name": "find",
+  "aliases": [
+   "std::find"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "common"
+ },
+ {
+  "name": "transform",
+  "aliases": [
+   "std::transform"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "common"
+ },
+ {
+  "name": "copy",
+  "aliases": [
+   "std::copy"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "common"
+ },
+ {
+  "name": "for_each",
+  "aliases": [
+   "std::for_each",
+   "foreach"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "common"
+ },
+ {
+  "name": "count_if",
+  "aliases": [
+   "std::count_if"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "mid"
+ },
+ {
+  "name": "stable_sort",
+  "aliases": [
+   "std::stable_sort"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "mid"
+ },
+ {
+  "name": "nth_element",
+  "aliases": [
+   "std::nth_element"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "deep"
+ },
+ {
+  "name": "inplace_merge",
+  "aliases": [
+   "std::inplace_merge"
+  ],
+  "sub_kind": "algorithms: general",
+  "depth": "deep"
+ },
+ {
+  "name": "accumulate",
+  "aliases": [
+   "std::accumulate"
+  ],
+  "sub_kind": "algorithms: numeric",
+  "depth": "common"
+ },
+ {
+  "name": "iota",
+  "aliases": [
+   "std::iota"
+  ],
+  "sub_kind": "algorithms: numeric",
+  "depth": "mid"
+ },
+ {
+  "name": "reduce",
+  "aliases": [
+   "std::reduce"
+  ],
+  "sub_kind": "algorithms: numeric",
+  "depth": "mid"
+ },
+ {
+  "name": "partial_sum",
+  "aliases": [
+   "std::partial_sum"
+  ],
+  "sub_kind": "algorithms: numeric",
+  "depth": "deep"
+ },
+ {
+  "name": "adjacent_difference",
+  "aliases": [
+   "std::adjacent_difference"
+  ],
+  "sub_kind": "algorithms: numeric",
+  "depth": "deep"
+ },
+ {
+  "name": "thread",
+  "aliases": [
+   "std::thread"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "common"
+ },
+ {
+  "name": "mutex",
+  "aliases": [
+   "std::mutex"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "common"
+ },
+ {
+  "name": "lock_guard",
+  "aliases": [
+   "std::lock_guard",
+   "lock guard"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "common"
+ },
+ {
+  "name": "condition_variable",
+  "aliases": [
+   "std::condition_variable",
+   "condvar"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "common"
+ },
+ {
+  "name": "unique_lock",
+  "aliases": [
+   "std::unique_lock"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "mid"
+ },
+ {
+  "name": "scoped_lock",
+  "aliases": [
+   "std::scoped_lock"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "mid"
+ },
+ {
+  "name": "jthread",
+  "aliases": [
+   "std::jthread"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "mid"
+ },
+ {
+  "name": "barrier",
+  "aliases": [
+   "std::barrier"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "deep"
+ },
+ {
+  "name": "latch",
+  "aliases": [
+   "std::latch"
+  ],
+  "sub_kind": "concurrency: threads and locks",
+  "depth": "deep"
+ },
+ {
+  "name": "atomic",
+  "aliases": [
+   "std::atomic"
+  ],
+  "sub_kind": "concurrency: async and atomics",
+  "depth": "common"
+ },
+ {
+  "name": "future",
+  "aliases": [
+   "std::future"
+  ],
+  "sub_kind": "concurrency: async and atomics",
+  "depth": "common"
+ },
+ {
+  "name": "async",
+  "aliases": [
+   "std::async"
+  ],
+  "sub_kind": "concurrency: async and atomics",
+  "depth": "common"
+ },
+ {
+  "name": "promise",
+  "aliases": [
+   "std::promise"
+  ],
+  "sub_kind": "concurrency: async and atomics",
+  "depth": "mid"
+ },
+ {
+  "name": "packaged_task",
+  "aliases": [
+   "std::packaged_task"
+  ],
+  "sub_kind": "concurrency: async and atomics",
+  "depth": "mid"
+ },
+ {
+  "name": "atomic_flag",
+  "aliases": [
+   "std::atomic_flag"
+  ],
+  "sub_kind": "concurrency: async and atomics",
+  "depth": "deep"
+ },
+ {
+  "name": "counting_semaphore",
+  "aliases": [
+   "std::counting_semaphore"
+  ],
+  "sub_kind": "concurrency: async and atomics",
+  "depth": "deep"
+ },
+ {
+  "name": "once_flag",
+  "aliases": [
+   "std::once_flag"
+  ],
+  "sub_kind": "concurrency: async and atomics",
+  "depth": "deep"
+ },
+ {
+  "name": "pair",
+  "aliases": [
+   "std::pair"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "common"
+ },
+ {
+  "name": "tuple",
+  "aliases": [
+   "std::tuple"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "common"
+ },
+ {
+  "name": "optional",
+  "aliases": [
+   "std::optional"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "common"
+ },
+ {
+  "name": "variant",
+  "aliases": [
+   "std::variant"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "common"
+ },
+ {
+  "name": "function",
+  "aliases": [
+   "std::function"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "common"
+ },
+ {
+  "name": "any",
+  "aliases": [
+   "std::any"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "mid"
+ },
+ {
+  "name": "expected",
+  "aliases": [
+   "std::expected"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "mid"
+ },
+ {
+  "name": "monostate",
+  "aliases": [
+   "std::monostate"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "deep"
+ },
+ {
+  "name": "source_location",
+  "aliases": [
+   "std::source_location"
+  ],
+  "sub_kind": "utilities and vocabulary types",
+  "depth": "deep"
+ },
+ {
+  "name": "move",
+  "aliases": [
+   "std::move"
+  ],
+  "sub_kind": "utilities: move and functional",
+  "depth": "common"
+ },
+ {
+  "name": "swap",
+  "aliases": [
+   "std::swap"
+  ],
+  "sub_kind": "utilities: move and functional",
+  "depth": "common"
+ },
+ {
+  "name": "forward",
+  "aliases": [
+   "std::forward"
+  ],
+  "sub_kind": "utilities: move and functional",
+  "depth": "mid"
+ },
+ {
+  "name": "bind",
+  "aliases": [
+   "std::bind"
+  ],
+  "sub_kind": "utilities: move and functional",
+  "depth": "mid"
+ },
+ {
+  "name": "reference_wrapper",
+  "aliases": [
+   "std::reference_wrapper",
+   "std::ref"
+  ],
+  "sub_kind": "utilities: move and functional",
+  "depth": "mid"
+ },
+ {
+  "name": "move_only_function",
+  "aliases": [
+   "std::move_only_function"
+  ],
+  "sub_kind": "utilities: move and functional",
+  "depth": "deep"
+ },
+ {
+  "name": "declval",
+  "aliases": [
+   "std::declval"
+  ],
+  "sub_kind": "utilities: move and functional",
+  "depth": "deep"
+ },
+ {
+  "name": "less",
+  "aliases": [
+   "std::less"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "common"
+ },
+ {
+  "name": "iterator",
+  "aliases": [
+   "std::iterator"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "mid"
+ },
+ {
+  "name": "back_inserter",
+  "aliases": [
+   "std::back_inserter",
+   "back insert iterator"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "mid"
+ },
+ {
+  "name": "reverse_iterator",
+  "aliases": [
+   "std::reverse_iterator"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "mid"
+ },
+ {
+  "name": "plus",
+  "aliases": [
+   "std::plus"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "mid"
+ },
+ {
+  "name": "greater",
+  "aliases": [
+   "std::greater"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "mid"
+ },
+ {
+  "name": "hash",
+  "aliases": [
+   "std::hash"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "mid"
+ },
+ {
+  "name": "front_inserter",
+  "aliases": [
+   "std::front_inserter"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "deep"
+ },
+ {
+  "name": "move_iterator",
+  "aliases": [
+   "std::move_iterator"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "deep"
+ },
+ {
+  "name": "equal_to",
+  "aliases": [
+   "std::equal_to"
+  ],
+  "sub_kind": "iterators and functors",
+  "depth": "deep"
+ },
+ {
+  "name": "exception",
+  "aliases": [
+   "std::exception"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "runtime_error",
+  "aliases": [
+   "std::runtime_error",
+   "runtime error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "out_of_range",
+  "aliases": [
+   "std::out_of_range",
+   "out of range"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "bad_alloc",
+  "aliases": [
+   "std::bad_alloc",
+   "bad alloc"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "logic_error",
+  "aliases": [
+   "std::logic_error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "invalid_argument",
+  "aliases": [
+   "std::invalid_argument"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "bad_weak_ptr",
+  "aliases": [
+   "std::bad_weak_ptr"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "bad_optional_access",
+  "aliases": [
+   "std::bad_optional_access"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "bad_variant_access",
+  "aliases": [
+   "std::bad_variant_access"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "bad_function_call",
+  "aliases": [
+   "std::bad_function_call"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "nested_exception",
+  "aliases": [
+   "std::nested_exception"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "chrono::duration",
+  "aliases": [
+   "std::chrono::duration",
+   "duration"
+  ],
+  "sub_kind": "utilities: time, filesystem, random and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "filesystem::path",
+  "aliases": [
+   "std::filesystem::path",
+   "fs::path"
+  ],
+  "sub_kind": "utilities: time, filesystem, random and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "regex",
+  "aliases": [
+   "std::regex"
+  ],
+  "sub_kind": "utilities: time, filesystem, random and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "mt19937",
+  "aliases": [
+   "std::mt19937",
+   "mersenne twister"
+  ],
+  "sub_kind": "utilities: time, filesystem, random and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "numeric_limits",
+  "aliases": [
+   "std::numeric_limits"
+  ],
+  "sub_kind": "utilities: time, filesystem, random and numerics",
+  "depth": "mid"
+ },
+ {
+  "name": "ratio",
+  "aliases": [
+   "std::ratio"
+  ],
+  "sub_kind": "utilities: time, filesystem, random and numerics",
+  "depth": "deep"
+ },
+ {
+  "name": "type_index",
+  "aliases": [
+   "std::type_index"
+  ],
+  "sub_kind": "utilities: time, filesystem, random and numerics",
+  "depth": "deep"
+ }
+]

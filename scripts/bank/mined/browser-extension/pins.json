@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Web of Trust",
+  "why": "cautionary: A 2016 NDR investigation revealed that Web of Trust sold users' browsing histories, which could be de-anonymised, and Mozilla and Google removed it from their stores."
+ },
+ "womm": [],
+ "womm_none": "Every candidate that is a famous in-joke or insider pick (NoScript, Greasemonkey, Privacy Badger, HTTPS Everywhere) is something a tech-literate Hacker News reader would type sincerely, and the rest carry no reputation as a clever answer.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Stylish",
+    "why": "cautionary: In 2018, after SimilarWeb acquired it, Stylish was found sending users' complete browsing history to its servers, and Google and Mozilla removed it, which pushed users to the Stylus fork."
+   },
+   {
+    "name": "AdNauseam",
+    "why": "other: AdNauseam silently clicks every ad it blocks to pollute ad-tracking profiles, and Google banned it from the Chrome Web Store in January 2017."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A site-reputation browser extension for Chrome, Firefox and other browsers, distributed through their add-on galleries, with millions of users at its peak.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "In November 2016 the German broadcaster NDR showed that Web of Trust sold users' browsing histories, which it claimed were anonymised but which could be traced to named individuals, and Mozilla and Google then pulled it from their extension stores.",
+   "why": "Strongest case against: it is a member, and its scandal is well documented, so obscurity is not the problem. It could fail on rarity only if players remember it, but it is long faded and is not an ad blocker, password manager or dev tool. Almost nobody types it, and the data-selling scandal makes a good reveal."
+  },
+  "contenders": [
+   {
+    "name": "Web of Trust",
+    "member": true,
+    "member_why": "A site-reputation browser extension from the Chrome and Firefox galleries with millions of users.",
+    "kind": "cautionary",
+    "famous_for": "A 2016 NDR investigation revealed that Web of Trust sold users' browsing histories, which could be de-anonymised, and Mozilla and Google removed it from their stores.",
+    "why": "A faded reputation-rating add-on that players do not reach for, though many once had it installed."
+   },
+   {
+    "name": "Stylish",
+    "member": true,
+    "member_why": "A user-style manager extension for Chrome and Firefox with millions of users.",
+    "kind": "cautionary",
+    "famous_for": "In 2018, after SimilarWeb acquired it, Stylish was found sending users' complete browsing history to its servers, and Google and Mozilla removed it, which pushed users to the Stylus fork.",
+    "why": "Players who know user styles tend to type Stylus. The original Stylish is rarely named now."
+   },
+   {
+    "name": "AdNauseam",
+    "member": true,
+    "member_why": "An ad-blocking browser extension built on uBlock Origin, distributed for Firefox and Chrome.",
+    "kind": "other",
+    "famous_for": "AdNauseam silently clicks every ad it blocks to pollute ad-tracking profiles, and Google banned it from the Chrome Web Store in January 2017.",
+    "why": "A protest tool that few players know. Ad-blocker guesses go to uBlock Origin or AdBlock."
+   }
+  ],
+  "recommended": "Web of Trust",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

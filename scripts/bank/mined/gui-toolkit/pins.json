@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Internet Foundation Classes",
+  "why": "first: Netscape's IFC was merged with Sun's work in 1997 to create the Java Foundation Classes, becoming the basis of Swing."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: Motif, Dear ImGui, Tk and SWT are sincere answers for a tech-literate player, and FLTK, OpenStep and the rest have no joke or in-joke reputation that players use to signal.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Harmony",
+    "why": "other: Harmony was started during the late-1990s KDE licensing dispute to provide a free Qt clone and was abandoned after Trolltech moved Qt to the open-source QPL in 1998 and later the GPL."
+   },
+   {
+    "name": "Fudgets",
+    "why": "first: Fudgets, created by Thomas Hallgren and Magnus Carlsson at Chalmers in the early 1990s, was one of the first GUI toolkits for a purely functional language."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A Java GUI widget toolkit from Netscape that supplied windows, widgets and event handling for applets and desktop Java applications.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Netscape's Internet Foundation Classes were merged with Sun's work in 1997 to form the Java Foundation Classes, and IFC became a direct ancestor of Swing.",
+   "why": "Strongest case against: it could be dismissed as a dead Netscape library, and it is only notable as a precursor to Swing. Still, it was a real standalone toolkit. Players type Swing or AWT, almost never IFC, and its role as the origin of Swing is a checkable story that players recognise once revealed."
+  },
+  "contenders": [
+   {
+    "name": "Internet Foundation Classes",
+    "member": true,
+    "member_why": "A Java GUI widget toolkit from Netscape.",
+    "kind": "first",
+    "famous_for": "Netscape's IFC was merged with Sun's work in 1997 to create the Java Foundation Classes, becoming the basis of Swing.",
+    "why": "Swing overshadows it completely, and almost nobody remembers its Netscape origin."
+   },
+   {
+    "name": "Harmony",
+    "member": true,
+    "member_why": "A widget toolkit project meant to be a free, API-compatible reimplementation of Qt.",
+    "kind": "other",
+    "famous_for": "Harmony was started during the late-1990s KDE licensing dispute to provide a free Qt clone and was abandoned after Trolltech moved Qt to the open-source QPL in 1998 and later the GPL.",
+    "why": "It was never finished, so players know the KDE/Qt licensing fight but not the clone that it prompted."
+   },
+   {
+    "name": "Fudgets",
+    "member": true,
+    "member_why": "A GUI toolkit library for writing graphical applications in a lazy functional language (Haskell).",
+    "kind": "first",
+    "famous_for": "Fudgets, created by Thomas Hallgren and Magnus Carlsson at Chalmers in the early 1990s, was one of the first GUI toolkits for a purely functional language.",
+    "why": "It is an academic toolkit that only functional-programming historians would name."
+   }
+  ],
+  "recommended": "Internet Foundation Classes",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

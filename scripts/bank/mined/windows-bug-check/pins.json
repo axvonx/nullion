@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "END_OF_NT_EVALUATION_PERIOD",
+  "why": "oddity: Expired Windows NT evaluation and beta builds deliberately bring the system down with the END_OF_NT_EVALUATION_PERIOD bug check."
+ },
+ "womm": [
+  {
+   "name": "MANUALLY_INITIATED_CRASH",
+   "kind": "insider",
+   "why": "Insiders type it as the on-demand crash triggered by the Ctrl+Scroll Lock keyboard hotkey or NotMyFault, the bug check that exists to be caused on purpose.",
+   "sceptic": "Strongest case against: it is a niche, mid-depth bug check (0xE2) that an ordinary tech-literate player wouldn't type sincerely, so it risks being merely obscure; but it holds as an insider pick because it is the famous 'crash on purpose' stop code (Ctrl+Scroll Lock twice, NotMyFault, Sysinternals/Windows Internals lore) that Windows hackers cite to show they know BSODs from the inside, unlike the textbook answers like CRITICAL_PROCESS_DIED or PAGE_FAULT_IN_NONPAGED_AREA."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "SYSTEM_LICENSE_VIOLATION",
+    "why": "other: In 1996 Mark Russinovich and Bryce Cogswell showed that NT 4.0 Workstation and Server shared one kernel and differed mainly by a registry product-type value, which Windows guards by bug-checking with SYSTEM_LICENSE_VIOLATION when it is tampered with."
+   },
+   {
+    "name": "PINBALL_FILE_SYSTEM",
+    "why": "first: \"Pinball\" was the internal codename of HPFS, the OS/2 High Performance File System that early Windows NT supported, and the codename survives in this bug check's name."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A documented Windows bug check (0x00000098) raised when the trial period of an evaluation or pre-release copy of Windows has expired.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Evaluation and beta builds of Windows NT enforce their trial expiry by deliberately crashing the whole system with the documented bug check END_OF_NT_EVALUATION_PERIOD (0x98).",
+   "why": "The case against: it is a licensing kill-switch rather than a real fault, and its story is only a curiosity. Neither point holds. It is a genuine bug check that halts the kernel, and an OS that blue-screens itself on purpose because your trial is over is a memorable oddity. It is not merely obscure, and almost no player would think to type it."
+  },
+  "contenders": [
+   {
+    "name": "END_OF_NT_EVALUATION_PERIOD",
+    "member": true,
+    "member_why": "A documented Windows bug check (0x00000098).",
+    "kind": "oddity",
+    "famous_for": "Expired Windows NT evaluation and beta builds deliberately bring the system down with the END_OF_NT_EVALUATION_PERIOD bug check.",
+    "why": "Only people who ran time-limited NT betas or eval copies ever saw it, and no player would reach for it over the common crash codes."
+   },
+   {
+    "name": "SYSTEM_LICENSE_VIOLATION",
+    "member": true,
+    "member_why": "A documented Windows bug check (0x0000009A) for violation of the software licence, such as changing the product type.",
+    "kind": "other",
+    "famous_for": "In 1996 Mark Russinovich and Bryce Cogswell showed that NT 4.0 Workstation and Server shared one kernel and differed mainly by a registry product-type value, which Windows guards by bug-checking with SYSTEM_LICENSE_VIOLATION when it is tampered with.",
+    "why": "It is a licensing-enforcement code that ordinary crashes never produce, so players do not know it."
+   },
+   {
+    "name": "PINBALL_FILE_SYSTEM",
+    "member": true,
+    "member_why": "A documented Windows bug check for a fault in the HPFS file system driver.",
+    "kind": "first",
+    "famous_for": "\"Pinball\" was the internal codename of HPFS, the OS/2 High Performance File System that early Windows NT supported, and the codename survives in this bug check's name.",
+    "why": "HPFS support vanished from NT decades ago, so the name is unknown to almost every player."
+   }
+  ],
+  "recommended": "END_OF_NT_EVALUATION_PERIOD",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

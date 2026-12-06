@@ -1,0 +1,74 @@
+{
+ "heads": [
+  "scheduler",
+  "Scheduler"
+ ],
+ "trees": [
+  "src/systemd",
+  "src/freebsd",
+  "src/illumos-gate",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/xnu",
+  "kernel"
+ ],
+ "wiki": [
+  "Category:Job scheduling",
+  "Category:Unix process- and task-management-related software",
+  "Category:Grid computing",
+  "Category:Parallel computing"
+ ],
+ "repology": [
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "System/Management"
+  }
+ ],
+ "context": [
+  "job scheduler",
+  "workload manager",
+  "batch",
+  "cron",
+  "cluster",
+  "workflow"
+ ],
+ "covers": {
+  "OS-level timers and schedulers": [
+   "Category:Unix process- and task-management-related software",
+   "Category:Job scheduling",
+   "src/systemd",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/win32",
+   "src/windows-driver-docs",
+   "src/xnu",
+   "opensuse_leap_15_6/System/Management"
+  ],
+  "HPC and cluster batch schedulers": [
+   "Category:Job scheduling",
+   "Category:Parallel computing",
+   "Category:Grid computing"
+  ],
+  "Cluster resource managers": [
+   "Category:Job scheduling",
+   "Category:Grid computing",
+   "Category:Parallel computing"
+  ],
+  "Mainframe and enterprise batch": [
+   "Category:Job scheduling"
+  ],
+  "Workflow orchestrators with a scheduling core": [
+   "Category:Job scheduling",
+   "Category:Parallel computing"
+  ],
+  "Library and application schedulers": [
+   "Category:Job scheduling",
+   "src/openjdk",
+   "src/golang"
+  ],
+  "Managed cloud batch and schedule services": [
+   "Category:Job scheduling",
+   "Category:Grid computing"
+  ]
+ }
+}

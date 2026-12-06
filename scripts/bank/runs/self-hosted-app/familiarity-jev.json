@@ -1,0 +1,1038 @@
+{
+ "Nextcloud": {
+  "score": 4.4,
+  "confidence": 0.66
+ },
+ "Plex": {
+  "score": 4.24,
+  "confidence": 0.59
+ },
+ "Jellyfin": {
+  "score": 3.35,
+  "confidence": 0.59
+ },
+ "Pi-hole": {
+  "score": 4.06,
+  "confidence": 0.5
+ },
+ "Home Assistant": {
+  "score": 3.43,
+  "confidence": 0.56
+ },
+ "Gitea": {
+  "score": 3.28,
+  "confidence": 0.63
+ },
+ "Plausible Analytics": {
+  "score": 2.72,
+  "confidence": 0.56
+ },
+ "Discourse": {
+  "score": 2.96,
+  "confidence": 0.62
+ },
+ "Joomla": {
+  "score": 2.54,
+  "confidence": 0.54
+ },
+ "Drupal": {
+  "score": 2.62,
+  "confidence": 0.58
+ },
+ "Ollama": {
+  "score": 3.14,
+  "confidence": 0.57
+ },
+ "Kodi": {
+  "score": 2.94,
+  "confidence": 0.48
+ },
+ "Ghost": {
+  "score": 3.24,
+  "confidence": 0.34
+ },
+ "phpBB": {
+  "score": 2.66,
+  "confidence": 0.58
+ },
+ "ownCloud": {
+  "score": 3.51,
+  "confidence": 0.56
+ },
+ "Vaultwarden": {
+  "score": 2.85,
+  "confidence": 0.64
+ },
+ "AdGuard Home": {
+  "score": 3.58,
+  "confidence": 0.58
+ },
+ "WordPress": {
+  "score": 5.33,
+  "confidence": 0.64
+ },
+ "Matrix Synapse": {
+  "score": 2.6,
+  "confidence": 0.6
+ },
+ "Grafana": {
+  "score": 3.63,
+  "confidence": 0.61
+ },
+ "Mastodon": {
+  "score": 3.99,
+  "confidence": 0.47
+ },
+ "GitLab": {
+  "score": 4.66,
+  "confidence": 0.7
+ },
+ "Bitwarden": {
+  "score": 3.99,
+  "confidence": 0.46
+ },
+ "Emby": {
+  "score": 2.45,
+  "confidence": 0.65
+ },
+ "Mattermost": {
+  "score": 3.26,
+  "confidence": 0.64
+ },
+ "Immich": {
+  "score": 2.92,
+  "confidence": 0.61
+ },
+ "Moodle": {
+  "score": 2.74,
+  "confidence": 0.58
+ },
+ "Open WebUI": {
+  "score": 2.29,
+  "confidence": 0.65
+ },
+ "n8n": {
+  "score": 2.13,
+  "confidence": 0.69
+ },
+ "Odoo": {
+  "score": 2.4,
+  "confidence": 0.66
+ },
+ "Joplin": {
+  "score": 2.82,
+  "confidence": 0.53
+ },
+ "Jitsi Meet": {
+  "score": 3.75,
+  "confidence": 0.5
+ },
+ "Matomo": {
+  "score": 2.81,
+  "confidence": 0.67
+ },
+ "Calibre": {
+  "score": 2.4,
+  "confidence": 0.64
+ },
+ "Radarr": {
+  "score": 2.64,
+  "confidence": 0.6
+ },
+ "qBittorrent": {
+  "score": 4.24,
+  "confidence": 0.57
+ },
+ "PeerTube": {
+  "score": 2.56,
+  "confidence": 0.63
+ },
+ "MediaWiki": {
+  "score": 3.76,
+  "confidence": 0.32
+ },
+ "Redmine": {
+  "score": 2.59,
+  "confidence": 0.64
+ },
+ "PostHog": {
+  "score": 2.23,
+  "confidence": 0.67
+ },
+ "Magento Open Source": {
+  "score": 1.98,
+  "confidence": 0.66
+ },
+ "PrestaShop": {
+  "score": 1.89,
+  "confidence": 0.68
+ },
+ "OpenCart": {
+  "score": 1.99,
+  "confidence": 0.69
+ },
+ "Diaspora": {
+  "score": 2.06,
+  "confidence": 0.63
+ },
+ "Lidarr": {
+  "score": 1.99,
+  "confidence": 0.7
+ },
+ "Forgejo": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "Memos": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "Pixelfed": {
+  "score": 1.87,
+  "confidence": 0.68
+ },
+ "Lemmy": {
+  "score": 2.17,
+  "confidence": 0.68
+ },
+ "Rocket.Chat": {
+  "score": 3.21,
+  "confidence": 0.62
+ },
+ "Zimbra": {
+  "score": 2.13,
+  "confidence": 0.53
+ },
+ "Bugzilla": {
+  "score": 2.49,
+  "confidence": 0.57
+ },
+ "Resilio Sync": {
+  "score": 2.48,
+  "confidence": 0.59
+ },
+ "Homer": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "MantisBT": {
+  "score": 2.22,
+  "confidence": 0.66
+ },
+ "Deluge": {
+  "score": 2.93,
+  "confidence": 0.67
+ },
+ "Gerrit": {
+  "score": 2.28,
+  "confidence": 0.66
+ },
+ "Paperless-ngx": {
+  "score": 2.6,
+  "confidence": 0.64
+ },
+ "Heimdall": {
+  "score": 1.52,
+  "confidence": 0.6
+ },
+ "Dashy": {
+  "score": 1.87,
+  "confidence": 0.7
+ },
+ "Audiobookshelf": {
+  "score": 1.88,
+  "confidence": 0.68
+ },
+ "Navidrome": {
+  "score": 1.9,
+  "confidence": 0.69
+ },
+ "Miniflux": {
+  "score": 2.04,
+  "confidence": 0.69
+ },
+ "FreshRSS": {
+  "score": 2.01,
+  "confidence": 0.68
+ },
+ "Gogs": {
+  "score": 1.96,
+  "confidence": 0.66
+ },
+ "Firefly III": {
+  "score": 1.78,
+  "confidence": 0.66
+ },
+ "Grocy": {
+  "score": 1.92,
+  "confidence": 0.68
+ },
+ "BookStack": {
+  "score": 2.25,
+  "confidence": 0.68
+ },
+ "HedgeDoc": {
+  "score": 2.16,
+  "confidence": 0.7
+ },
+ "Etherpad": {
+  "score": 2.34,
+  "confidence": 0.66
+ },
+ "Outline": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "Penpot": {
+  "score": 1.63,
+  "confidence": 0.67
+ },
+ "Planka": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "Kanboard": {
+  "score": 2.04,
+  "confidence": 0.7
+ },
+ "Healthchecks": {
+  "score": 2.13,
+  "confidence": 0.65
+ },
+ "ntfy": {
+  "score": 2.32,
+  "confidence": 0.66
+ },
+ "Gotify": {
+  "score": 2.07,
+  "confidence": 0.7
+ },
+ "Listmonk": {
+  "score": 1.75,
+  "confidence": 0.68
+ },
+ "Karakeep": {
+  "score": 1.21,
+  "confidence": 0.41
+ },
+ "Linkwarden": {
+  "score": 1.12,
+  "confidence": 0.78
+ },
+ "Komga": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "Koel": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "Funkwhale": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Misskey": {
+  "score": 1.77,
+  "confidence": 0.64
+ },
+ "Pleroma": {
+  "score": 1.47,
+  "confidence": 0.69
+ },
+ "Friendica": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "Flarum": {
+  "score": 1.81,
+  "confidence": 0.72
+ },
+ "NodeBB": {
+  "score": 1.92,
+  "confidence": 0.7
+ },
+ "MyBB": {
+  "score": 1.92,
+  "confidence": 0.68
+ },
+ "Owncast": {
+  "score": 1.64,
+  "confidence": 0.65
+ },
+ "OctoPrint": {
+  "score": 1.3,
+  "confidence": 0.78
+ },
+ "MeshCentral": {
+  "score": 1.99,
+  "confidence": 0.48
+ },
+ "Ampache": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "PhotoPrism": {
+  "score": 2.91,
+  "confidence": 0.67
+ },
+ "Piwigo": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "changedetection.io": {
+  "score": 2.04,
+  "confidence": 0.66
+ },
+ "NocoDB": {
+  "score": 2.25,
+  "confidence": 0.68
+ },
+ "Baserow": {
+  "score": 2.27,
+  "confidence": 0.7
+ },
+ "Budibase": {
+  "score": 1.79,
+  "confidence": 0.7
+ },
+ "Appsmith": {
+  "score": 2.13,
+  "confidence": 0.69
+ },
+ "Metabase": {
+  "score": 2.88,
+  "confidence": 0.68
+ },
+ "Redash": {
+  "score": 2.01,
+  "confidence": 0.7
+ },
+ "Apache Superset": {
+  "score": 2.33,
+  "confidence": 0.66
+ },
+ "Directus": {
+  "score": 2.0,
+  "confidence": 0.72
+ },
+ "CryptPad": {
+  "score": 1.99,
+  "confidence": 0.7
+ },
+ "Passbolt": {
+  "score": 1.96,
+  "confidence": 0.7
+ },
+ "Invoice Ninja": {
+  "score": 1.95,
+  "confidence": 0.7
+ },
+ "Akaunting": {
+  "score": 1.53,
+  "confidence": 0.7
+ },
+ "Dolibarr": {
+  "score": 1.46,
+  "confidence": 0.69
+ },
+ "ERPNext": {
+  "score": 2.08,
+  "confidence": 0.68
+ },
+ "OpenProject": {
+  "score": 2.38,
+  "confidence": 0.66
+ },
+ "Chatwoot": {
+  "score": 2.04,
+  "confidence": 0.7
+ },
+ "Domoticz": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "Mopidy": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "mailcow": {
+  "score": 2.52,
+  "confidence": 0.66
+ },
+ "Mail-in-a-Box": {
+  "score": 2.31,
+  "confidence": 0.59
+ },
+ "Radicale": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "Ombi": {
+  "score": 1.89,
+  "confidence": 0.67
+ },
+ "Calibre-Web": {
+  "score": 1.81,
+  "confidence": 0.68
+ },
+ "code-server": {
+  "score": 2.65,
+  "confidence": 0.64
+ },
+ "GlitchTip": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "Countly": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "GoAccess": {
+  "score": 2.41,
+  "confidence": 0.64
+ },
+ "Actual Budget": {
+  "score": 1.64,
+  "confidence": 0.53
+ },
+ "Habitica": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "Mobilizon": {
+  "score": 0.98,
+  "confidence": 0.78
+ },
+ "Homarr": {
+  "score": 1.69,
+  "confidence": 0.61
+ },
+ "Filestash": {
+  "score": 1.88,
+  "confidence": 0.68
+ },
+ "Pydio": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "Cloudreve": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "Mautic": {
+  "score": 1.58,
+  "confidence": 0.67
+ },
+ "Craft CMS": {
+  "score": 1.65,
+  "confidence": 0.63
+ },
+ "Pterodactyl": {
+  "score": 2.21,
+  "confidence": 0.49
+ },
+ "Baïkal": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "Seafile": {
+  "score": 2.68,
+  "confidence": 0.6
+ },
+ "BigBlueButton": {
+  "score": 2.0,
+  "confidence": 0.66
+ },
+ "Galene": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "SOGo": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "Horde": {
+  "score": 1.63,
+  "confidence": 0.59
+ },
+ "Kolab": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "Kopano": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "EGroupware": {
+  "score": 0.92,
+  "confidence": 0.7
+ },
+ "Open-Xchange": {
+  "score": 1.47,
+  "confidence": 0.65
+ },
+ "Vanilla Forums": {
+  "score": 2.02,
+  "confidence": 0.69
+ },
+ "TWiki": {
+  "score": 1.77,
+  "confidence": 0.56
+ },
+ "Citadel/UX": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "ArchiveBox": {
+  "score": 1.76,
+  "confidence": 0.69
+ },
+ "Kutt": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "pretix": {
+  "score": 1.26,
+  "confidence": 0.75
+ },
+ "draw.io": {
+  "score": 2.69,
+  "confidence": 0.53
+ },
+ "Glance": {
+  "score": 1.37,
+  "confidence": 0.51
+ },
+ "Docmost": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Jami": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "LibreChat": {
+  "score": 1.82,
+  "confidence": 0.68
+ },
+ "AnythingLLM": {
+  "score": 2.02,
+  "confidence": 0.69
+ },
+ "LocalAI": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "JupyterLab": {
+  "score": 2.95,
+  "confidence": 0.45
+ },
+ "Plone": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "Kirby": {
+  "score": 1.1,
+  "confidence": 0.46
+ },
+ "Hoppscotch": {
+  "score": 2.19,
+  "confidence": 0.62
+ },
+ "Homepage": {
+  "score": 1.91,
+  "confidence": 0.52
+ },
+ "Vikunja": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "Uptime Kuma": {
+  "score": 3.09,
+  "confidence": 0.7
+ },
+ "Stirling PDF": {
+  "score": 2.1,
+  "confidence": 0.68
+ },
+ "Node-RED": {
+  "score": 2.71,
+  "confidence": 0.7
+ },
+ "Syncthing": {
+  "score": 3.84,
+  "confidence": 0.4
+ },
+ "Zulip": {
+  "score": 2.42,
+  "confidence": 0.66
+ },
+ "BTCPay Server": {
+  "score": 1.48,
+  "confidence": 0.71
+ },
+ "Taiga": {
+  "score": 1.98,
+  "confidence": 0.65
+ },
+ "Frigate": {
+  "score": 2.13,
+  "confidence": 0.68
+ },
+ "Apache Guacamole": {
+  "score": 1.97,
+  "confidence": 0.64
+ },
+ "Overleaf": {
+  "score": 1.86,
+  "confidence": 0.49
+ },
+ "openHAB": {
+  "score": 1.89,
+  "confidence": 0.68
+ },
+ "Kavita": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "Mealie": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "Linkding": {
+  "score": 1.91,
+  "confidence": 0.69
+ },
+ "DokuWiki": {
+  "score": 2.25,
+  "confidence": 0.66
+ },
+ "Gerbera": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "Psono": {
+  "score": 1.19,
+  "confidence": 0.77
+ },
+ "ioBroker": {
+  "score": 1.52,
+  "confidence": 0.67
+ },
+ "FHEM": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "Mailu": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "LazyLibrarian": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Mylar3": {
+  "score": 1.42,
+  "confidence": 0.57
+ },
+ "Kapowarr": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Ghostfolio": {
+  "score": 1.49,
+  "confidence": 0.69
+ },
+ "Papermerge": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Mayan EDMS": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "Concrete CMS": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "Bludit": {
+  "score": 0.93,
+  "confidence": 0.78
+ },
+ "PufferPanel": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "Kimai": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "Leantime": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "FreeScout": {
+  "score": 1.23,
+  "confidence": 0.74
+ },
+ "Collabora Online": {
+  "score": 2.33,
+  "confidence": 0.6
+ },
+ "Scalix": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Group-Office": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "Tine 2.0": {
+  "score": 1.24,
+  "confidence": 0.69
+ },
+ "Tiki Wiki CMS Groupware": {
+  "score": 1.06,
+  "confidence": 0.78
+ },
+ "HumHub": {
+  "score": 1.33,
+  "confidence": 0.75
+ },
+ "FUDforum": {
+  "score": 1.21,
+  "confidence": 0.71
+ },
+ "Phorum": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "Beehive Forum": {
+  "score": 1.14,
+  "confidence": 0.65
+ },
+ "Foswiki": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "Gollum": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "OpenKM": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "LogicalDOC": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "Kallithea": {
+  "score": 1.38,
+  "confidence": 0.68
+ },
+ "Tahoe-LAFS": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "Feng Office": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Cyn.in": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Simple Groupware": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "Kune": {
+  "score": 1.21,
+  "confidence": 0.37
+ },
+ "Mindquarry": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "Lychee": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "Huginn": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "Mumble": {
+  "score": 2.59,
+  "confidence": 0.66
+ },
+ "Koha": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "Jirafeau": {
+  "score": 1.22,
+  "confidence": 0.58
+ },
+ "Dawarich": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "Gancio": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Omeka": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "DSpace": {
+  "score": 1.15,
+  "confidence": 0.74
+ },
+ "Gramps Web": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "HortusFox": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Donetick": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "OpenCloud": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "Kiwix-serve": {
+  "score": 1.93,
+  "confidence": 0.65
+ },
+ "Conduit": {
+  "score": 0.98,
+  "confidence": 0.54
+ },
+ "Continuwuity": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "Bagisto": {
+  "score": 0.97,
+  "confidence": 0.82
+ },
+ "Contao": {
+  "score": 1.06,
+  "confidence": 0.77
+ },
+ "Rallly": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "Wallabag": {
+  "score": 2.09,
+  "confidence": 0.68
+ },
+ "Tandoor Recipes": {
+  "score": 1.03,
+  "confidence": 0.63
+ },
+ "Bazarr": {
+  "score": 1.56,
+  "confidence": 0.68
+ },
+ "Jellyseerr": {
+  "score": 2.38,
+  "confidence": 0.62
+ },
+ "Prowlarr": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "Calibre-Web Automated": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "Gonic": {
+  "score": 2.04,
+  "confidence": 0.46
+ },
+ "OnlyOffice": {
+  "score": 2.4,
+  "confidence": 0.64
+ },
+ "Docspell": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "Documenso": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "DocuSeal": {
+  "score": 1.19,
+  "confidence": 0.76
+ },
+ "InvoicePlane": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "Grist": {
+  "score": 1.74,
+  "confidence": 0.68
+ },
+ "Datasette": {
+  "score": 1.48,
+  "confidence": 0.68
+ },
+ "GoatCounter": {
+  "score": 1.83,
+  "confidence": 0.64
+ },
+ "Akkoma": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "GoToSocial": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "Hubzilla": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "BookWyrm": {
+  "score": 1.37,
+  "confidence": 0.76
+ },
+ "Gitbucket": {
+  "score": 1.99,
+  "confidence": 0.66
+ },
+ "OneDev": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "Phorge": {
+  "score": 1.86,
+  "confidence": 0.51
+ },
+ "Poste.io": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "Hyphanet": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "GNUnet": {
+  "score": 0.9,
+  "confidence": 0.75
+ },
+ "OnionShare": {
+  "score": 1.94,
+  "confidence": 0.66
+ }
+}

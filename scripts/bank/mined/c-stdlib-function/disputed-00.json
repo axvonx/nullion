@@ -1,0 +1,57 @@
+[
+ {
+  "name": "exit",
+  "a": {
+   "name": "exit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "_Exit (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "exit",
+  "a": null,
+  "b": {
+   "name": "exit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "_Exit (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "memalignment",
+  "a": null,
+  "b": {
+   "name": "memalignment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memalignment (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "strdup",
+  "a": null,
+  "b": {
+   "name": "strdup",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strdup (llvm/llvm-project/libc/src/string (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "strndup",
+  "a": null,
+  "b": {
+   "name": "strndup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strndup (llvm/llvm-project/libc/src/string (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

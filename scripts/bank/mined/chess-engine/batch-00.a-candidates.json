@@ -1,0 +1,51 @@
+{
+ "chess-engine": [
+  {
+   "name": "Chesmac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chesmac (Wikipedia Category:Chess software (article titles))"
+  },
+  {
+   "name": "Chess (Dietrich Prinz)",
+   "aliases": [
+    "Prinz's program",
+    "Dietrich Prinz's chess program"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chess (Dietrich Prinz) (Wikipedia Category:Chess software (article titles))"
+  },
+  {
+   "name": "Sargon",
+   "aliases": [
+    "Sargon II",
+    "Sargon V"
+   ],
+   "judge": "race",
+   "evidence": "Sargon II (video game) (Wikipedia Category:Chess software (article titles))"
+  },
+  {
+   "name": "Chessmaster",
+   "aliases": [
+    "Chessmaster 2000",
+    "Chessmaster 3000",
+    "Chessmaster 4000",
+    "Chessmaster 5000",
+    "Chessmaster 6000",
+    "Chessmaster 7000",
+    "Chessmaster 8000",
+    "Chessmaster 9000",
+    "Chessmaster 10th Edition",
+    "Fidelity Chessmaster 2100"
+   ],
+   "judge": "leak",
+   "evidence": "Chessmaster 10th Edition (Wikipedia Category:Chess software (article titles))"
+  },
+  {
+   "name": "Video Chess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Video Chess (Wikipedia Category:Chess software (article titles))"
+  }
+ ]
+}

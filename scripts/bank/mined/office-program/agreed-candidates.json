@@ -1,0 +1,467 @@
+{
+ "office-program": [
+  {
+   "name": "Word",
+   "aliases": [
+    "Microsoft Word"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Excel",
+   "aliases": [
+    "Microsoft Excel"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PowerPoint",
+   "aliases": [
+    "Microsoft PowerPoint"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Outlook",
+   "aliases": [
+    "Microsoft Outlook"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Access",
+   "aliases": [
+    "Microsoft Access"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OneNote",
+   "aliases": [
+    "Microsoft OneNote"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Publisher",
+   "aliases": [
+    "Microsoft Publisher"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Visio",
+   "aliases": [
+    "Microsoft Visio"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Project",
+   "aliases": [
+    "Microsoft Project"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Teams",
+   "aliases": [
+    "Microsoft Teams"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FrontPage",
+   "aliases": [
+    "Microsoft FrontPage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "InfoPath",
+   "aliases": [
+    "Microsoft InfoPath"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Binder",
+   "aliases": [
+    "Microsoft Office Binder",
+    "Office Binder",
+    "Microsoft Binder"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Skype for Business",
+   "aliases": [
+    "Lync",
+    "Microsoft Lync"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Planner",
+   "aliases": [
+    "Microsoft Planner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Forms",
+   "aliases": [
+    "Microsoft Forms"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Entourage",
+   "aliases": [
+    "Microsoft Entourage"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SharePoint Workspace",
+   "aliases": [
+    "Microsoft SharePoint Workspace",
+    "Groove",
+    "Office Groove",
+    "Microsoft Groove"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sway",
+   "aliases": [
+    "Microsoft Sway"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Picture Manager",
+   "aliases": [
+    "Microsoft Office Picture Manager",
+    "Office Picture Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Loop",
+   "aliases": [
+    "Microsoft Loop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Photo Editor",
+   "aliases": [
+    "Microsoft Photo Editor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Clip Organizer",
+   "aliases": [
+    "Microsoft Clip Organizer",
+    "Clip Gallery"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SharePoint Designer",
+   "aliases": [
+    "Microsoft SharePoint Designer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delve",
+   "aliases": [
+    "Office Delve",
+    "Microsoft Delve"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Lens",
+   "aliases": [
+    "Office Lens"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clipchamp",
+   "aliases": [
+    "Microsoft Clipchamp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PhotoDraw",
+   "aliases": [
+    "Microsoft PhotoDraw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Office Document Imaging",
+   "aliases": [
+    "Microsoft Office Document Imaging",
+    "MODI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Word",
+   "aliases": [
+    "Microsoft Word"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Excel",
+   "aliases": [
+    "Microsoft Excel"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PowerPoint",
+   "aliases": [
+    "Microsoft PowerPoint"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Outlook",
+   "aliases": [
+    "Microsoft Outlook"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Access",
+   "aliases": [
+    "Microsoft Access"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OneNote",
+   "aliases": [
+    "Microsoft OneNote"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Publisher",
+   "aliases": [
+    "Microsoft Publisher"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Teams",
+   "aliases": [
+    "Microsoft Teams"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Visio",
+   "aliases": [
+    "Microsoft Visio"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Project",
+   "aliases": [
+    "Microsoft Project"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FrontPage",
+   "aliases": [
+    "Microsoft FrontPage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "InfoPath",
+   "aliases": [
+    "Microsoft InfoPath"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Binder",
+   "aliases": [
+    "Microsoft Binder",
+    "Office Binder"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Skype for Business",
+   "aliases": [
+    "Lync",
+    "Microsoft Lync",
+    "Communicator",
+    "Office Communicator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Planner",
+   "aliases": [
+    "Microsoft Planner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Forms",
+   "aliases": [
+    "Microsoft Forms"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "To Do",
+   "aliases": [
+    "Microsoft To Do"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Entourage",
+   "aliases": [
+    "Microsoft Entourage"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Groove",
+   "aliases": [
+    "Office Groove",
+    "Microsoft Office Groove",
+    "SharePoint Workspace",
+    "Microsoft SharePoint Workspace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sway",
+   "aliases": [
+    "Microsoft Sway"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Picture Manager",
+   "aliases": [
+    "Office Picture Manager",
+    "Microsoft Office Picture Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Photo Editor",
+   "aliases": [
+    "Microsoft Photo Editor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Document Imaging",
+   "aliases": [
+    "Office Document Imaging",
+    "Microsoft Office Document Imaging"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Schedule+",
+   "aliases": [
+    "Microsoft Schedule+",
+    "Schedule Plus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bookings",
+   "aliases": [
+    "Microsoft Bookings"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Clip Organizer",
+   "aliases": [
+    "Microsoft Clip Organizer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SharePoint Designer",
+   "aliases": [
+    "Microsoft SharePoint Designer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delve",
+   "aliases": [
+    "Microsoft Delve"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clipchamp",
+   "aliases": [
+    "Microsoft Clipchamp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Document Scanning",
+   "aliases": [
+    "Office Document Scanning",
+    "Microsoft Office Document Scanning"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PhotoDraw",
+   "aliases": [
+    "Microsoft PhotoDraw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Analyzer",
+   "aliases": [
+    "Microsoft Data Analyzer",
+    "Office Data Analyzer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InterConnect",
+   "aliases": [
+    "Microsoft InterConnect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Lens",
+   "aliases": [
+    "Office Lens"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

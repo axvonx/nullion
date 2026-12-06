@@ -1,0 +1,53 @@
+{
+ "bitflip": {
+  "name": "phones",
+  "why": "oddity: BSD systems still ship /etc/phones, a directory of phone numbers that tip(1) and cu(1) use to dial remote systems by modem, alongside /etc/remote."
+ },
+ "womm": [],
+ "womm_none": "Every plausible pick (mtab, motd, services, protocols, skel, rc.d) is a textbook /etc file that tech-literate players type sincerely, and none has a joke or insider reputation of its own.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "ftpusers",
+    "why": "oddity: Despite its name, /etc/ftpusers lists the users who are denied FTP access; root is conventionally listed so it cannot log in over FTP."
+   },
+   {
+    "name": "moduli",
+    "why": "other: On OpenBSD, /etc/moduli holds the Diffie-Hellman primes used by sshd's group-exchange key exchange."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "On OpenBSD, /etc/moduli holds the pre-generated Diffie-Hellman primes that sshd uses for group-exchange key exchange; you can regenerate them with ssh-keygen.",
+   "why": "It is rare: few players would type it, and on Linux it lives at /etc/ssh/moduli, which is nested and so out of scope. But the strongest case against it holds: it has no story. That fact is just a description of what the file does, and the Logjam-era advice to prune weak DH groups is about DH in general, not this file. That makes it merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "phones",
+    "kind": "oddity",
+    "famous_for": "BSD systems still ship /etc/phones, a directory of phone numbers that tip(1) and cu(1) use to dial remote systems by modem, alongside /etc/remote.",
+    "why": "Almost nobody types it because modem dialing is long gone. Revealing a phone book in /etc gives the 'oh, that's great' relic reaction."
+   },
+   {
+    "name": "ftpusers",
+    "kind": "oddity",
+    "famous_for": "Despite its name, /etc/ftpusers lists the users who are denied FTP access; root is conventionally listed so it cannot log in over FTP.",
+    "why": "Few players reach for FTP config today, and the backwards name is a fun reveal. Veteran sysadmins may still type it."
+   },
+   {
+    "name": "moduli",
+    "kind": "other",
+    "famous_for": "On OpenBSD, /etc/moduli holds the Diffie-Hellman primes used by sshd's group-exchange key exchange.",
+    "why": "Very rare and in scope only via OpenBSD's top-level path, but the story is thin."
+   }
+  ],
+  "recommended": "phones",
+  "tricky": true,
+  "tricky_why": "The current pick 'moduli' fails the notable half. 'phones' and 'ftpusers' both rest on a modest oddity rather than a famous tale. The owner must decide whether a relic or an inverted-name quirk is story enough, or keep looking."
+ },
+ "womm_dropped": []
+}

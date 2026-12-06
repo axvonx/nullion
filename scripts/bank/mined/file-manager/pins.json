@@ -1,0 +1,62 @@
+{
+ "bitflip": {
+  "name": "File System Visualizer",
+  "why": "other: File System Visualizer recreates SGI's fsn, the 3D file browser from the \"It's a UNIX system!\" scene in Jurassic Park (1993)."
+ },
+ "womm": [
+  {
+   "name": "Dired",
+   "kind": "insider",
+   "why": "Emacs users type it to show they live inside their editor, and its place as Emacs's built-in directory editor (with wdired) is a known deep cut.",
+   "sceptic": "Strongest case against: it's a niche tool that an ordinary tech-literate HN reader wouldn't type sincerely, so test 2 holds, and it isn't merely admired since Emacs users bring it up to flaunt that they never leave the editor (the 'Emacs is an OS' / 'live in Emacs' lore, wdired as the showpiece), a nameable insider reputation, so it holds as a deep-cut signal like Lynx or yes."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "ES File Explorer",
+    "why": "cautionary: In 2019 ES File Explorer was found to run a hidden HTTP server on port 59777 that let anyone on the local network read the phone's files (CVE-2019-6447)."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "fsv is a 3D file manager, a clone of SGI's File System Navigator, and appears in Wikipedia's lists of file managers. The strongest objection is that it is mainly a viewer with little copy/move support, but the scope admits any Wikipedia comparison entry.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "File System Visualizer (fsv) is a 3D file browser modelled on SGI's fsn, the program shown in Jurassic Park's \"It's a UNIX system! I know this!\" scene.",
+   "why": "Almost no player types fsv. Many know the Jurassic Park scene but not that a clone of that program exists under this name."
+  },
+  "contenders": [
+   {
+    "name": "File System Visualizer",
+    "member": true,
+    "member_why": "A 3D file manager (an fsn clone) for Unix-like systems.",
+    "kind": "other",
+    "famous_for": "File System Visualizer recreates SGI's fsn, the 3D file browser from the \"It's a UNIX system!\" scene in Jurassic Park (1993).",
+    "why": "It is an obscure hobby project that players never reach for, but its film link is widely recognised."
+   },
+   {
+    "name": "Dired",
+    "member": true,
+    "member_why": "Emacs's directory editor, a file manager for listing, renaming, copying and deleting files.",
+    "kind": "first",
+    "famous_for": "Dired, written by Stan Kugell at the Stanford AI Lab in 1974, is often cited as one of the first file managers.",
+    "why": "Only Emacs users think of an editor mode as a file manager, so it is rarely typed."
+   },
+   {
+    "name": "ES File Explorer",
+    "member": true,
+    "member_why": "An Android app marketed as a file manager.",
+    "kind": "cautionary",
+    "famous_for": "In 2019 ES File Explorer was found to run a hidden HTTP server on port 59777 that let anyone on the local network read the phone's files (CVE-2019-6447).",
+    "why": "Players know it less well than OS-bundled managers, though it is not deeply obscure."
+   }
+  ],
+  "recommended": "File System Visualizer",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,60 @@
+{
+ "ruby-gem": [
+  {
+   "name": "simplecov-html",
+   "aliases": [],
+   "judge": "race",
+   "why": "simplecov dependency, huge downloads"
+  },
+  {
+   "name": "factory_girl",
+   "aliases": [
+    "factory girl"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "renamed factory_bot, cap uncertain"
+  },
+  {
+   "name": "rb-fsevent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listen/guard dependency, high downloads"
+  },
+  {
+   "name": "sigdump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "fluentd dependency, cap uncertain"
+  },
+  {
+   "name": "little-plugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "logging dependency, cap uncertain"
+  },
+  {
+   "name": "thread_safe",
+   "aliases": [
+    "thread-safe"
+   ],
+   "judge": "race",
+   "why": "very high downloads, old activesupport dependency"
+  },
+  {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "race",
+   "why": "mail dependency, high downloads"
+  },
+  {
+   "name": "io-event",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "async dependency, cap uncertain"
+  }
+ ]
+}

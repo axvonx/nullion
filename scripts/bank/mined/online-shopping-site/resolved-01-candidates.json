@@ -1,0 +1,157 @@
+{
+ "online-shopping-site": [
+  {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "race",
+   "why": "online shoe retailer"
+  },
+  {
+   "name": "Magazines.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "online magazine shop"
+  },
+  {
+   "name": "DVDEmpire.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "online DVD retailer"
+  },
+  {
+   "name": "Meijer",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "mostly in-person chain"
+  },
+  {
+   "name": "Amazon Fresh",
+   "aliases": [
+    "AmazonFresh"
+   ],
+   "judge": "leak",
+   "why": "Amazon online grocery shop"
+  },
+  {
+   "name": "Ekhanei",
+   "aliases": [
+    "Ekhanei.com"
+   ],
+   "judge": "heisenbug",
+   "why": "classifieds site"
+  },
+  {
+   "name": "AyosDito",
+   "aliases": [
+    "AyosDito.ph"
+   ],
+   "judge": "heisenbug",
+   "why": "classifieds site"
+  },
+  {
+   "name": "88DB",
+   "aliases": [
+    "88DB.com"
+   ],
+   "judge": "heisenbug",
+   "why": "classifieds site"
+  },
+  {
+   "name": "PakWheels",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "vehicle classifieds site"
+  },
+  {
+   "name": "Xometry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "B2B manufacturing marketplace, unsure"
+  },
+  {
+   "name": "Windows Phone Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "first-party app storefront"
+  },
+  {
+   "name": "Ovi Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Nokia first-party app storefront"
+  },
+  {
+   "name": "TJ Maxx",
+   "aliases": [
+    "TJMaxx",
+    "T.J. Maxx"
+   ],
+   "judge": "leak",
+   "why": "chain with online store"
+  },
+  {
+   "name": "Big Lots",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "chain, online store minor"
+  },
+  {
+   "name": "BJ's Wholesale Club",
+   "aliases": [
+    "BJs"
+   ],
+   "judge": "race",
+   "why": "warehouse club with online store"
+  },
+  {
+   "name": "iBazar",
+   "aliases": [
+    "IBazar"
+   ],
+   "judge": "race",
+   "why": "online auction marketplace"
+  },
+  {
+   "name": "Chrome Web Store",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "mostly free extensions storefront"
+  },
+  {
+   "name": "Cydia",
+   "aliases": [],
+   "judge": "race",
+   "why": "app storefront"
+  },
+  {
+   "name": "Impulse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "digital game storefront"
+  },
+  {
+   "name": "Intel AppUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "first-party app storefront"
+  },
+  {
+   "name": "CyberRebate",
+   "aliases": [
+    "CyberRebate.com"
+   ],
+   "judge": "heisenbug",
+   "why": "defunct online shop"
+  },
+  {
+   "name": "123 Importados",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "defunct online shop"
+  }
+ ]
+}

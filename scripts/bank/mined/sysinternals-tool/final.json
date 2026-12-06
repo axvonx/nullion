@@ -1,0 +1,455 @@
+{
+ "sysinternals-tool": [
+  {
+   "name": "AccessChk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AccessEnum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AD Explorer",
+   "aliases": [
+    "Active Directory Explorer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AD Insight",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AdRestore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Autologon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Autoruns",
+   "aliases": [
+    "autorunsc"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BgInfo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BlueScreen",
+   "aliases": [
+    "blue screen screen saver"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CacheSet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ClockRes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Contig",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CoreInfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CPUSTRES",
+   "aliases": [
+    "cpu stress"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ctrl2cap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DebugView",
+   "aliases": [
+    "dbgview"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Desktops",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disk2vhd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DiskExt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DiskMon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DiskView",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Du",
+   "aliases": [
+    "Disk Usage"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EFSDump",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Filemon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FindLinks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Handle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hex2dec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JCD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Junction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDMDump",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ListDLLs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LiveKd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LoadOrder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LogonSessions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NewSID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NTFSInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PendMoves",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PipeList",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PortMon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProcDump",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Process Explorer",
+   "aliases": [
+    "procexp"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ProcFeatures",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Process Monitor",
+   "aliases": [
+    "procmon"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PsExec",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PsFile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsGetSid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsInfo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsKill",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsList",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsLoggedOn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsLogList",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsPasswd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsPing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PsService",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsShutdown",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PsSuspend",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RAMMap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RDCMan",
+   "aliases": [
+    "Remote Desktop Connection Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RegDelNull",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RegHide",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RegJump",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Regmon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RootkitRevealer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RU",
+   "aliases": [
+    "Registry Usage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SDelete",
+   "aliases": [
+    "secure delete"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ShareEnum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ShellRunAs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sigcheck",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Streams",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Strings",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sync",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sysmon",
+   "aliases": [
+    "System Monitor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TCPView",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Testlimit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VMMap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VolumeID",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Whois",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WinObj",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZoomIt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ListEnt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "NotMyFault",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Process Monitor",
+    "b": "Sysmon",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "sysinternals-tool": [
+   "Sysinternals",
+   "Windows",
+   "Russinovich"
+  ]
+ }
+}

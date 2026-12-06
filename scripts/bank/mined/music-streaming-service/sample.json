@@ -1,0 +1,133 @@
+[
+ {
+  "name": "Spotify",
+  "aliases": [
+   "Spotify Kids",
+   "Spotify Premium",
+   "Spotify Free"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Beats Music",
+  "aliases": [
+   "Beats by Dre Music",
+   "Beats Music app"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Blinkbox Music",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KKBOX",
+  "aliases": [
+   "KKBox Music"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Nintendo Music",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TikTok Music",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Genie Music",
+  "aliases": [
+   "KT Genie Music"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Deezer",
+  "aliases": [
+   "Deezer Premium",
+   "Deezer HiFi"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ROXi",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Grooveshark",
+  "aliases": [
+   "Grooveshark Music"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Turntable.fm",
+  "aliases": [
+   "Turntable"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mixcloud",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tidal",
+  "aliases": [
+   "WiMP",
+   "TIDAL HiFi",
+   "Tidal Masters"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MixRadio",
+  "aliases": [
+   "Nokia Music",
+   "Nokia Mix Radio"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "KakaoMusic",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Napster",
+  "aliases": [
+   "Napster Music",
+   "Napster Unlimited"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Aftown",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ubuntu One Music",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Line Music",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Naver Vibe",
+  "aliases": [
+   "Vibe",
+   "Naver Music"
+  ],
+  "tier": "Race condition"
+ }
+]

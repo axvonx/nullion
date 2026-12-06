@@ -1,0 +1,997 @@
+{
+ "dos-game": [
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Wolfenstein 3D (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Prince of Persia (1989 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Tetris (Spectrum HoloByte)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tetris (Spectrum HoloByte) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Zork",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Beyond Zork (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "npe",
+   "evidence": "The Oregon Trail (1971 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lemmings (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Gorillas",
+   "aliases": [
+    "Gorilla.bas"
+   ],
+   "judge": "leak",
+   "evidence": "Gorillas (video game) (Wikipedia Category:Software programmed in BASIC (article titles))"
+  },
+  {
+   "name": "Nibbles",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nibbles (video game) (Wikipedia Category:Software programmed in BASIC (article titles))"
+  },
+  {
+   "name": "King's Quest",
+   "aliases": [
+    "King's Quest I",
+    "King's Quest II",
+    "King's Quest III",
+    "King's Quest IV"
+   ],
+   "judge": "leak",
+   "evidence": "King's Quest I (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Leisure Suit Larry",
+   "aliases": [
+    "Leisure Suit Larry in the Land of the Lounge Lizards"
+   ],
+   "judge": "race",
+   "evidence": "Leisure Suit Larry in the Land of the Lounge Lizards (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Where in the World Is Carmen Sandiego?",
+   "aliases": [
+    "Carmen Sandiego",
+    "Where in the U.S.A. Is Carmen Sandiego?",
+    "Where in Europe Is Carmen Sandiego?",
+    "Where in Time Is Carmen Sandiego?"
+   ],
+   "judge": "npe",
+   "evidence": "Where in America's Past Is Carmen Sandiego? (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Ultima",
+   "aliases": [
+    "Ultima I",
+    "Ultima II",
+    "Ultima III: Exodus",
+    "Ultima IV: Quest of the Avatar",
+    "Ultima V: Warriors of Destiny"
+   ],
+   "judge": "race",
+   "evidence": "Ultima I: The First Age of Darkness (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Wizardry",
+   "aliases": [
+    "Wizardry: Proving Grounds of the Mad Overlord",
+    "Wizardry II: The Knight of Diamonds",
+    "Wizardry III: Legacy of Llylgamyn",
+    "Wizardry IV: The Return of Werdna",
+    "Wizardry V: Heart of the Maelstrom"
+   ],
+   "judge": "race",
+   "evidence": "Wizardry II: The Knight of Diamonds (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Might and Magic",
+   "aliases": [
+    "Might and Magic Book One: The Secret of the Inner Sanctum",
+    "Might and Magic II: Gates to Another World"
+   ],
+   "judge": "race",
+   "evidence": "Might and Magic Book One: The Secret of the Inner Sanctum (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Space Quest",
+   "aliases": [
+    "Space Quest I",
+    "Space Quest II"
+   ],
+   "judge": "leak",
+   "evidence": "Space Quest I (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Police Quest: In Pursuit of the Death Angel",
+   "aliases": [
+    "Police Quest"
+   ],
+   "judge": "leak",
+   "evidence": "Police Quest: In Pursuit of the Death Angel (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Number Munchers",
+   "aliases": [
+    "Munchers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Money Munchers (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Word Munchers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Word Munchers (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Maniac Mansion",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Maniac Mansion (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Pool of Radiance",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pool of Radiance (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Champions of Krynn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Champions of Krynn (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Curse of the Azure Bonds",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Curse of the Azure Bonds (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Dragon Wars",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dragon Wars (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Wasteland",
+   "aliases": [
+    "Wasteland (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Wasteland (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "The Bard's Tale (1985 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "The Bard's Tale (1985 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Bard's Tale II: The Destiny Knight",
+   "aliases": [
+    "The Bard's Tale II"
+   ],
+   "judge": "race",
+   "evidence": "The Bard's Tale II: The Destiny Knight (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Bard's Tale III: Thief of Fate",
+   "aliases": [
+    "The Bard's Tale III"
+   ],
+   "judge": "race",
+   "evidence": "The Bard's Tale III: Thief of Fate (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Beyond Zork",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beyond Zork (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Zork Zero",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zork Zero (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Hitchhiker's Guide to the Galaxy",
+   "aliases": [
+    "Hitchhiker's Guide to the Galaxy"
+   ],
+   "judge": "leak",
+   "evidence": "The Hitchhiker's Guide to the Galaxy (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Planetfall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Planetfall (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Stationfall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stationfall (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Leather Goddesses of Phobos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leather Goddesses of Phobos (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Wishbringer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wishbringer (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "A Mind Forever Voyaging",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A Mind Forever Voyaging (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Trinity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trinity (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Enchanter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enchanter (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Sorcerer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sorcerer (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Spellbreaker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spellbreaker (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Suspended",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Suspended (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Cutthroats",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cartels & Cutthroats (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Infidel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infidel (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Starcross",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starcross (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Moonmist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moonmist (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Seastalker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seastalker (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Ballyhoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ballyhoo (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Border Zone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Border Zone (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Hollywood Hijinx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hollywood Hijinx (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Plundered Hearts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plundered Hearts (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Lurking Horror",
+   "aliases": [
+    "Lurking Horror"
+   ],
+   "judge": "race",
+   "evidence": "The Lurking Horror (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Bureaucracy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bureaucracy (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Fahrenheit 451",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fahrenheit 451 (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Nord and Bert Couldn't Make Head or Tail of It",
+   "aliases": [
+    "Nord and Bert"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nord and Bert Couldn't Make Head or Tail of It (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Jinxter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jinxter (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Guild of Thieves",
+   "aliases": [
+    "Guild of Thieves"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Guild of Thieves (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Pawn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Pawn (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [
+    "Pirates!"
+   ],
+   "judge": "leak",
+   "evidence": "Sid Meier's Pirates! (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "F-15 Strike Eagle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "F-15 Strike Eagle (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Battle Chess",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Battle Chess (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Chessmaster 2000",
+   "aliases": [
+    "The Fidelity Chessmaster 2100"
+   ],
+   "judge": "race",
+   "evidence": "Chessmaster 2000 (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Test Drive",
+   "aliases": [
+    "Test Drive (1987 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Test Drive (1987 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Duel: Test Drive II",
+   "aliases": [
+    "Test Drive II"
+   ],
+   "judge": "race",
+   "evidence": "The Duel: Test Drive II (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "California Games",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "California Games (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Summer Games",
+   "aliases": [
+    "Summer Games II"
+   ],
+   "judge": "race",
+   "evidence": "Summer Games (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Winter Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Winter Games (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "World Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "World Games (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Karateka",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Karateka (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Lode Runner",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Championship Lode Runner (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Championship Lode Runner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Championship Lode Runner (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Boulder Dash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Boulder Dash (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Dangerous Dave",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dangerous Dave (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Castle Wolfenstein",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Beyond Castle Wolfenstein (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Catacomb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Catacomb (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Dungeon Master",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dungeon Master (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Defender of the Crown",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Defender of the Crown (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Shanghai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shanghai (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Pipe Mania",
+   "aliases": [
+    "Pipe Dream"
+   ],
+   "judge": "race",
+   "evidence": "Pipe Mania (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Rocket Ranger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rocket Ranger (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Blockout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blockout (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Chuck Yeager's Advanced Flight Trainer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chuck Yeager's Advanced Flight Trainer (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Silent Service",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Silent Service (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Sokoban",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sokoban (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Reader Rabbit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reader Rabbit (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Math Blaster",
+   "aliases": [
+    "Math Blaster!"
+   ],
+   "judge": "race",
+   "evidence": "Math Blaster Mystery (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Math Rabbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math Rabbit (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Writer Rabbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Writer Rabbit (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Mavis Beacon Teaches Typing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mavis Beacon Teaches Typing (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Gold Rush!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gold Rush! (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Leader Board",
+   "aliases": [
+    "World Class Leader Board"
+   ],
+   "judge": "race",
+   "evidence": "Leader Board (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Mean 18",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mean 18 (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Impossible Mission",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Impossible Mission (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Paperboy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paperboy (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "RoboCop",
+   "aliases": [
+    "RoboCop (1988 video game)"
+   ],
+   "judge": "race",
+   "evidence": "RoboCop (1988 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Commando",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Commando (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Skate or Die!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Skate or Die! (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "BattleTech: The Crescent Hawk's Inception",
+   "aliases": [
+    "Crescent Hawk's Inception"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BattleTech: The Crescent Hawk's Inception (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Neuromancer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neuromancer (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Déjà Vu",
+   "aliases": [
+    "Deja Vu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Deja Vu II: Lost in Las Vegas (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Shadowgate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shadowgate (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Manhunter: New York",
+   "aliases": [
+    "Manhunter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Manhunter: New York (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Silpheed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silpheed (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Thexder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thexder (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Space Ace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Ace (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Starglider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starglider (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Ballblazer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ballblazer (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Spy vs. Spy",
+   "aliases": [
+    "Spy vs. Spy (1984 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Spy vs. Spy (1984 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Alter Ego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alter Ego (1986 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gauntlet (1985 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Nobunaga's Ambition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nobunaga's Ambition (Wikipedia Category:Software programmed in BASIC (article titles))"
+  },
+  {
+   "name": "Balance of Power",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Balance of Power (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Lords of Conquest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lords of Conquest (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Empire: Wargame of the Century",
+   "aliases": [
+    "Empire"
+   ],
+   "judge": "race",
+   "evidence": "Empire (1973 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Earl Weaver Baseball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Earl Weaver Baseball (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "John Madden Football",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "John Madden Football (1988 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "HardBall!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HardBall! (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Ancient Art of War",
+   "aliases": [
+    "Ancient Art of War"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Ancient Art of War (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Ancient Art of War at Sea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Ancient Art of War at Sea (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Puzznic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Puzznic (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Bubble Bobble",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bubble Bobble (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Bad Dudes Vs. DragonNinja",
+   "aliases": [
+    "Bad Dudes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bad Dudes Vs. DragonNinja (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Rastan Saga",
+   "aliases": [
+    "Rastan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rastan Saga (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Bubble Ghost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bubble Ghost (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Techno Cop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Techno Cop (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Captain Blood",
+   "aliases": [
+    "Captain Blood (1988 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Captain Blood (1988 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Immortal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Immortal (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Times of Lore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Times of Lore (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "The Magic Candle",
+   "aliases": [
+    "Magic Candle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Magic Candle (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Who Framed Roger Rabbit",
+   "aliases": [
+    "Who Framed Roger Rabbit (1988 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Who Framed Roger Rabbit (1988 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Wings of Fury",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wings of Fury (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Stellar 7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stellar 7 (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Mixed-Up Mother Goose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mixed-Up Mother Goose (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Rocky's Boots",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocky's Boots (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Robot Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robot Odyssey (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Gertrude's Puzzles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gertrude's Puzzles (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Odell Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odell Lake (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Windwalker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windwalker (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Moebius: The Orb of Celestial Harmony",
+   "aliases": [
+    "Moebius"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Moebius: The Orb of Celestial Harmony (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Phantasie",
+   "aliases": [
+    "Phantasie II",
+    "Phantasie III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phantasie (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "King's Bounty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "King's Bounty (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Temple of Apshai",
+   "aliases": [
+    "Temple of Apshai Trilogy"
+   ],
+   "judge": "race",
+   "evidence": "Temple of Apshai (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Space Rogue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Space Rogue (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Elite",
+   "aliases": [
+    "Elite (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Elite (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Uninvited",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uninvited (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "Robotfindskitten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robotfindskitten (Wikipedia Category:Apple II games (article titles))"
+  },
+  {
+   "name": "DONKEY.BAS",
+   "aliases": [
+    "Donkey"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Donkey Kong (1981 video game) (Wikipedia Category:Apple II games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Dangerous Dave",
+  "Nibbles",
+  "Catacomb"
+ ],
+ "bitflip_candidates": [
+  "DONKEY.BAS",
+  "Robotfindskitten",
+  "Robot Odyssey"
+ ]
+}

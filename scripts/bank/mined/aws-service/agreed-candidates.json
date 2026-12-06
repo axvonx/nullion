@@ -1,0 +1,2822 @@
+{
+ "aws-service": [
+  {
+   "name": "S3",
+   "aliases": [
+    "Simple Storage Service",
+    "Amazon S3",
+    "AWS S3"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EC2",
+   "aliases": [
+    "Elastic Compute Cloud",
+    "Amazon EC2",
+    "AWS EC2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lambda",
+   "aliases": [
+    "AWS Lambda",
+    "Amazon Lambda"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DynamoDB",
+   "aliases": [
+    "Amazon DynamoDB",
+    "AWS DynamoDB"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RDS",
+   "aliases": [
+    "Relational Database Service",
+    "Amazon RDS",
+    "AWS RDS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SQS",
+   "aliases": [
+    "Simple Queue Service",
+    "Amazon SQS",
+    "AWS SQS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SNS",
+   "aliases": [
+    "Simple Notification Service",
+    "Amazon SNS",
+    "AWS SNS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CloudFront",
+   "aliases": [
+    "Amazon CloudFront",
+    "AWS CloudFront"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Route 53",
+   "aliases": [
+    "Amazon Route 53",
+    "AWS Route 53"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IAM",
+   "aliases": [
+    "Identity and Access Management",
+    "AWS IAM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CloudWatch",
+   "aliases": [
+    "Amazon CloudWatch",
+    "AWS CloudWatch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CloudFormation",
+   "aliases": [
+    "AWS CloudFormation"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "API Gateway",
+   "aliases": [
+    "Amazon API Gateway",
+    "AWS API Gateway"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "EBS",
+   "aliases": [
+    "Elastic Block Store",
+    "Amazon EBS",
+    "AWS EBS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ECS",
+   "aliases": [
+    "Elastic Container Service",
+    "Amazon ECS",
+    "AWS ECS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "EKS",
+   "aliases": [
+    "Elastic Kubernetes Service",
+    "Amazon EKS",
+    "AWS EKS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Elastic Load Balancing",
+   "aliases": [
+    "ELB",
+    "AWS Elastic Load Balancing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Bedrock",
+   "aliases": [
+    "Amazon Bedrock",
+    "AWS Bedrock"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Redshift",
+   "aliases": [
+    "Amazon Redshift",
+    "AWS Redshift"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kinesis",
+   "aliases": [
+    "Amazon Kinesis",
+    "AWS Kinesis"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Athena",
+   "aliases": [
+    "Amazon Athena",
+    "AWS Athena"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cognito",
+   "aliases": [
+    "Amazon Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Elastic Beanstalk",
+   "aliases": [
+    "Beanstalk",
+    "AWS Elastic Beanstalk"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SageMaker",
+   "aliases": [
+    "Amazon SageMaker",
+    "AWS SageMaker"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Secrets Manager",
+   "aliases": [
+    "AWS Secrets Manager"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "KMS",
+   "aliases": [
+    "Key Management Service",
+    "AWS KMS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ECR",
+   "aliases": [
+    "Elastic Container Registry",
+    "Amazon ECR",
+    "AWS ECR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EFS",
+   "aliases": [
+    "Elastic File System",
+    "Amazon EFS",
+    "AWS EFS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FSx",
+   "aliases": [
+    "Amazon FSx",
+    "AWS FSx"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Glacier",
+   "aliases": [
+    "Amazon Glacier",
+    "S3 Glacier",
+    "AWS Glacier"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ElastiCache",
+   "aliases": [
+    "Amazon ElastiCache",
+    "AWS ElastiCache"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DocumentDB",
+   "aliases": [
+    "docdb",
+    "Amazon DocumentDB",
+    "AWS DocumentDB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Neptune",
+   "aliases": [
+    "Amazon Neptune",
+    "AWS Neptune"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lightsail",
+   "aliases": [
+    "Amazon Lightsail",
+    "AWS Lightsail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CloudTrail",
+   "aliases": [
+    "AWS CloudTrail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CodeBuild",
+   "aliases": [
+    "AWS CodeBuild"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CodeCommit",
+   "aliases": [
+    "AWS CodeCommit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CodeDeploy",
+   "aliases": [
+    "AWS CodeDeploy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CodePipeline",
+   "aliases": [
+    "AWS CodePipeline"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Batch",
+   "aliases": [
+    "AWS Batch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Backup",
+   "aliases": [
+    "AWS Backup"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EMR",
+   "aliases": [
+    "Elastic MapReduce",
+    "Amazon EMR",
+    "AWS EMR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Firehose",
+   "aliases": [
+    "Kinesis Data Firehose",
+    "Amazon Data Firehose",
+    "Kinesis Firehose"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenSearch Service",
+   "aliases": [
+    "opensearch",
+    "Elasticsearch Service",
+    "elasticsearchservice",
+    "Amazon OpenSearch Service",
+    "Amazon Elasticsearch Service",
+    "OpenSearch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QuickSight",
+   "aliases": [
+    "Amazon QuickSight",
+    "AWS QuickSight"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Polly",
+   "aliases": [
+    "Amazon Polly",
+    "AWS Polly"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rekognition",
+   "aliases": [
+    "Amazon Rekognition",
+    "AWS Rekognition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Textract",
+   "aliases": [
+    "Amazon Textract",
+    "AWS Textract"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Transcribe",
+   "aliases": [
+    "Amazon Transcribe",
+    "AWS Transcribe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Translate",
+   "aliases": [
+    "Amazon Translate",
+    "AWS Translate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Comprehend",
+   "aliases": [
+    "Amazon Comprehend",
+    "AWS Comprehend"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SES",
+   "aliases": [
+    "Simple Email Service",
+    "sesv2",
+    "Amazon SES",
+    "AWS SES"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WorkSpaces",
+   "aliases": [
+    "Amazon WorkSpaces",
+    "AWS WorkSpaces"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ACM",
+   "aliases": [
+    "Certificate Manager",
+    "AWS Certificate Manager"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amplify",
+   "aliases": [
+    "AWS Amplify"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Step Functions",
+   "aliases": [
+    "sfn",
+    "AWS Step Functions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EventBridge",
+   "aliases": [
+    "CloudWatch Events",
+    "Amazon EventBridge",
+    "AWS EventBridge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Glue",
+   "aliases": [
+    "AWS Glue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GuardDuty",
+   "aliases": [
+    "Amazon GuardDuty",
+    "AWS GuardDuty"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Systems Manager",
+   "aliases": [
+    "ssm",
+    "AWS Systems Manager",
+    "SSM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Direct Connect",
+   "aliases": [
+    "AWS Direct Connect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Private CA",
+   "aliases": [
+    "acmpca",
+    "Private Certificate Authority",
+    "AWS Private CA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "App Mesh",
+   "aliases": [
+    "AWS App Mesh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "App Runner",
+   "aliases": [
+    "AWS App Runner"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AppStream",
+   "aliases": [
+    "AppStream 2.0",
+    "Amazon AppStream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AppSync",
+   "aliases": [
+    "AWS AppSync"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Audit Manager",
+   "aliases": [
+    "AWS Audit Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Budgets",
+   "aliases": [
+    "AWS Budgets"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chime",
+   "aliases": [
+    "Amazon Chime",
+    "AWS Chime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CloudHSM",
+   "aliases": [
+    "AWS CloudHSM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CodeArtifact",
+   "aliases": [
+    "AWS CodeArtifact"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Config",
+   "aliases": [
+    "AWS Config",
+    "Config Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Connect",
+   "aliases": [
+    "Amazon Connect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Control Tower",
+   "aliases": [
+    "AWS Control Tower"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cost Explorer",
+   "aliases": [
+    "AWS Cost Explorer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Database Migration Service",
+   "aliases": [
+    "DMS",
+    "AWS DMS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DataSync",
+   "aliases": [
+    "AWS DataSync"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DAX",
+   "aliases": [
+    "DynamoDB Accelerator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Detective",
+   "aliases": [
+    "Amazon Detective"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Device Farm",
+   "aliases": [
+    "AWS Device Farm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Directory Service",
+   "aliases": [
+    "AWS Directory Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Firewall Manager",
+   "aliases": [
+    "fms",
+    "AWS Firewall Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GameLift",
+   "aliases": [
+    "Amazon GameLift",
+    "AWS GameLift"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Global Accelerator",
+   "aliases": [
+    "AWS Global Accelerator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Greengrass",
+   "aliases": [
+    "AWS Greengrass",
+    "IoT Greengrass"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IAM Identity Center",
+   "aliases": [
+    "AWS SSO",
+    "identitystore",
+    "AWS Single Sign-On"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Inspector",
+   "aliases": [
+    "inspector2",
+    "Amazon Inspector",
+    "AWS Inspector"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IoT Core",
+   "aliases": [
+    "iot",
+    "AWS IoT Core",
+    "AWS IoT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Managed Streaming for Apache Kafka",
+   "aliases": [
+    "MSK",
+    "kafka",
+    "Amazon MSK"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lake Formation",
+   "aliases": [
+    "AWS Lake Formation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lex",
+   "aliases": [
+    "Amazon Lex",
+    "lexmodelsv2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Macie",
+   "aliases": [
+    "macie2",
+    "Amazon Macie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MemoryDB",
+   "aliases": [
+    "Amazon MemoryDB"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Migration Hub",
+   "aliases": [
+    "AWS Migration Hub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon MQ",
+   "aliases": [
+    "AWS MQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mechanical Turk",
+   "aliases": [
+    "mturk",
+    "MTurk",
+    "Amazon Mechanical Turk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Network Firewall",
+   "aliases": [
+    "AWS Network Firewall"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Organizations",
+   "aliases": [
+    "AWS Organizations"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Outposts",
+   "aliases": [
+    "AWS Outposts"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pinpoint",
+   "aliases": [
+    "Amazon Pinpoint"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Resource Access Manager",
+   "aliases": [
+    "RAM",
+    "AWS RAM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Security Hub",
+   "aliases": [
+    "AWS Security Hub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Service Catalog",
+   "aliases": [
+    "AWS Service Catalog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shield",
+   "aliases": [
+    "AWS Shield"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Snowball",
+   "aliases": [
+    "AWS Snowball"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Storage Gateway",
+   "aliases": [
+    "AWS Storage Gateway"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Simple Workflow Service",
+   "aliases": [
+    "SWF",
+    "swf",
+    "Amazon SWF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Transfer Family",
+   "aliases": [
+    "AWS Transfer",
+    "transfer",
+    "AWS Transfer Family",
+    "AWS Transfer for SFTP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trusted Advisor",
+   "aliases": [
+    "AWS Trusted Advisor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WAF",
+   "aliases": [
+    "Web Application Firewall",
+    "wafv2",
+    "AWS WAF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WorkMail",
+   "aliases": [
+    "Amazon WorkMail"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-Ray",
+   "aliases": [
+    "AWS X-Ray"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Braket",
+   "aliases": [
+    "Amazon Braket"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ground Station",
+   "aliases": [
+    "AWS Ground Station"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimpleDB",
+   "aliases": [
+    "sdb",
+    "simpledbv2",
+    "Amazon SimpleDB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud9",
+   "aliases": [
+    "AWS Cloud9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Pipeline",
+   "aliases": [
+    "AWS Data Pipeline"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clean Rooms",
+   "aliases": [
+    "AWS Clean Rooms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud Directory",
+   "aliases": [
+    "Amazon Cloud Directory"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CloudSearch",
+   "aliases": [
+    "Amazon CloudSearch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CodeCatalyst",
+   "aliases": [
+    "Amazon CodeCatalyst"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CodeGuru",
+   "aliases": [
+    "codeguruprofiler",
+    "codegurureviewer",
+    "CodeGuru Profiler",
+    "CodeGuru Reviewer",
+    "Amazon CodeGuru"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Compute Optimizer",
+   "aliases": [
+    "AWS Compute Optimizer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Data Exchange",
+   "aliases": [
+    "AWS Data Exchange"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataZone",
+   "aliases": [
+    "Amazon DataZone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deadline Cloud",
+   "aliases": [
+    "deadline",
+    "AWS Deadline Cloud"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DevOps Guru",
+   "aliases": [
+    "Amazon DevOps Guru"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aurora DSQL",
+   "aliases": [
+    "dsql",
+    "Amazon Aurora DSQL",
+    "DSQL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elastic Disaster Recovery",
+   "aliases": [
+    "drs",
+    "AWS DRS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Entity Resolution",
+   "aliases": [
+    "AWS Entity Resolution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fault Injection Service",
+   "aliases": [
+    "fis",
+    "AWS FIS",
+    "Fault Injection Simulator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Forecast",
+   "aliases": [
+    "Amazon Forecast"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Managed Grafana",
+   "aliases": [
+    "grafana",
+    "Amazon Managed Grafana"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HealthLake",
+   "aliases": [
+    "Amazon HealthLake"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Image Builder",
+   "aliases": [
+    "EC2 Image Builder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IoT FleetWise",
+   "aliases": [
+    "AWS IoT FleetWise"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IoT SiteWise",
+   "aliases": [
+    "AWS IoT SiteWise"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IoT TwinMaker",
+   "aliases": [
+    "AWS IoT TwinMaker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IoT Things Graph",
+   "aliases": [
+    "AWS IoT Things Graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interactive Video Service",
+   "aliases": [
+    "IVS",
+    "ivs",
+    "Amazon IVS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kendra",
+   "aliases": [
+    "Amazon Kendra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Keyspaces",
+   "aliases": [
+    "Amazon Keyspaces"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kinesis Video Streams",
+   "aliases": [
+    "kinesisvideo",
+    "Amazon Kinesis Video Streams"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "License Manager",
+   "aliases": [
+    "AWS License Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Location Service",
+   "aliases": [
+    "Amazon Location",
+    "Amazon Location Service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lookout for Equipment",
+   "aliases": [
+    "lookoutequipment",
+    "Amazon Lookout for Equipment"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mainframe Modernization",
+   "aliases": [
+    "AWS Mainframe Modernization"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Machine Learning",
+   "aliases": [
+    "machinelearning",
+    "AWS Machine Learning"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Managed Blockchain",
+   "aliases": [
+    "Amazon Managed Blockchain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaConnect",
+   "aliases": [
+    "AWS Elemental MediaConnect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaConvert",
+   "aliases": [
+    "AWS Elemental MediaConvert"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaLive",
+   "aliases": [
+    "AWS Elemental MediaLive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaPackage",
+   "aliases": [
+    "AWS Elemental MediaPackage"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaStore",
+   "aliases": [
+    "AWS Elemental MediaStore"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaTailor",
+   "aliases": [
+    "AWS Elemental MediaTailor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Application Migration Service",
+   "aliases": [
+    "mgn",
+    "AWS MGN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Managed Workflows for Apache Airflow",
+   "aliases": [
+    "MWAA",
+    "mwaa",
+    "Amazon MWAA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Omics",
+   "aliases": [
+    "HealthOmics",
+    "Amazon Omics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Payment Cryptography",
+   "aliases": [
+    "AWS Payment Cryptography"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Parallel Computing Service",
+   "aliases": [
+    "pcs",
+    "AWS PCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Personalize",
+   "aliases": [
+    "Amazon Personalize"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Proton",
+   "aliases": [
+    "AWS Proton"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Managed Service for Prometheus",
+   "aliases": [
+    "amp",
+    "Amazon Managed Prometheus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Resilience Hub",
+   "aliases": [
+    "AWS Resilience Hub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Security Lake",
+   "aliases": [
+    "Amazon Security Lake"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Serverless Application Repository",
+   "aliases": [
+    "AWS SAR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloud Map",
+   "aliases": [
+    "servicediscovery",
+    "AWS Cloud Map"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Supply Chain",
+   "aliases": [
+    "AWS Supply Chain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timestream",
+   "aliases": [
+    "timestreamwrite",
+    "timestreamquery",
+    "Amazon Timestream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VPC Lattice",
+   "aliases": [
+    "Amazon VPC Lattice"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wickr",
+   "aliases": [
+    "AWS Wickr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorkDocs",
+   "aliases": [
+    "Amazon WorkDocs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IAM Access Analyzer",
+   "aliases": [
+    "Access Analyzer",
+    "accessanalyzer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Certificate Manager",
+   "aliases": [
+    "ACM",
+    "Amazon Certificate Manager",
+    "Certificate Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Private CA",
+   "aliases": [
+    "acmpca",
+    "Private Certificate Authority",
+    "Private CA",
+    "ACM PCA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon MQ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Amplify",
+   "aliases": [
+    "Amplify",
+    "Amazon Amplify"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon API Gateway",
+   "aliases": [
+    "API Gateway",
+    "AWS API Gateway",
+    "apigateway"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS AppConfig",
+   "aliases": [
+    "AppConfig",
+    "appconfig"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon AppFlow",
+   "aliases": [
+    "AppFlow",
+    "appflow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS App Mesh",
+   "aliases": [
+    "App Mesh",
+    "appmesh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS App Runner",
+   "aliases": [
+    "App Runner",
+    "apprunner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon AppStream 2.0",
+   "aliases": [
+    "AppStream",
+    "AppStream 2.0",
+    "appstream",
+    "Amazon AppStream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS AppSync",
+   "aliases": [
+    "AppSync",
+    "appsync"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Managed Service for Prometheus",
+   "aliases": [
+    "Managed Prometheus",
+    "Managed Service for Prometheus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Athena",
+   "aliases": [
+    "Athena",
+    "AWS Athena"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Audit Manager",
+   "aliases": [
+    "Audit Manager",
+    "auditmanager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS B2B Data Interchange",
+   "aliases": [
+    "b2bi",
+    "B2B Data Interchange"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Backup",
+   "aliases": [
+    "Amazon Backup",
+    "Backup"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Batch",
+   "aliases": [
+    "Amazon Batch",
+    "Batch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Budgets",
+   "aliases": [
+    "Budgets"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Cost Explorer",
+   "aliases": [
+    "Cost Explorer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Bedrock",
+   "aliases": [
+    "Bedrock",
+    "AWS Bedrock"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Bedrock AgentCore",
+   "aliases": [
+    "AgentCore",
+    "bedrockagentcore",
+    "Bedrock AgentCore"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Braket",
+   "aliases": [
+    "Braket",
+    "AWS Braket"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Keyspaces",
+   "aliases": [
+    "Keyspaces",
+    "Amazon Keyspaces for Apache Cassandra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Chatbot",
+   "aliases": [
+    "Chatbot",
+    "Organizations Chatbot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Chime",
+   "aliases": [
+    "Chime",
+    "AWS Chime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Clean Rooms",
+   "aliases": [
+    "Clean Rooms",
+    "cleanrooms"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Cloud9",
+   "aliases": [
+    "Cloud9",
+    "Amazon Cloud9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS CloudFormation",
+   "aliases": [
+    "CloudFormation",
+    "Amazon CloudFormation"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon CloudFront",
+   "aliases": [
+    "CloudFront",
+    "AWS CloudFront"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS CloudHSM",
+   "aliases": [
+    "CloudHSM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS CloudTrail",
+   "aliases": [
+    "CloudTrail",
+    "Amazon CloudTrail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon CloudWatch",
+   "aliases": [
+    "CloudWatch",
+    "AWS CloudWatch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS CodeArtifact",
+   "aliases": [
+    "CodeArtifact"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS CodeBuild",
+   "aliases": [
+    "CodeBuild",
+    "Amazon CodeBuild"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS CodeCommit",
+   "aliases": [
+    "CodeCommit",
+    "Amazon CodeCommit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS CodeDeploy",
+   "aliases": [
+    "CodeDeploy",
+    "Amazon CodeDeploy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS CodePipeline",
+   "aliases": [
+    "CodePipeline",
+    "Amazon CodePipeline"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS CodeStar",
+   "aliases": [
+    "CodeStar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon CodeGuru",
+   "aliases": [
+    "CodeGuru",
+    "CodeGuru Profiler",
+    "CodeGuru Reviewer",
+    "Amazon CodeGuru Profiler"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Comprehend",
+   "aliases": [
+    "Comprehend",
+    "AWS Comprehend"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Compute Optimizer",
+   "aliases": [
+    "Compute Optimizer",
+    "computeoptimizer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Config",
+   "aliases": [
+    "Amazon Config",
+    "Config"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Connect",
+   "aliases": [
+    "AWS Connect",
+    "Connect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Control Tower",
+   "aliases": [
+    "Control Tower",
+    "controltower"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Data Exchange",
+   "aliases": [
+    "Data Exchange",
+    "dataexchange"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Data Pipeline",
+   "aliases": [
+    "Data Pipeline",
+    "datapipeline"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS DataSync",
+   "aliases": [
+    "DataSync",
+    "datasync"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon DataZone",
+   "aliases": [
+    "DataZone",
+    "datazone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Deadline Cloud",
+   "aliases": [
+    "Deadline Cloud",
+    "deadline"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Detective",
+   "aliases": [
+    "Detective",
+    "AWS Detective"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Device Farm",
+   "aliases": [
+    "Device Farm",
+    "devicefarm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon DevOps Guru",
+   "aliases": [
+    "DevOps Guru",
+    "devopsguru"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Direct Connect",
+   "aliases": [
+    "Direct Connect",
+    "directconnect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Directory Service",
+   "aliases": [
+    "Directory Service",
+    "directoryservice"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Database Migration Service",
+   "aliases": [
+    "DMS",
+    "Database Migration Service",
+    "AWS DMS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon DocumentDB",
+   "aliases": [
+    "DocumentDB",
+    "docdb",
+    "DocumentDB with MongoDB compatibility"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Elastic Disaster Recovery",
+   "aliases": [
+    "Elastic Disaster Recovery",
+    "drs",
+    "DRS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Aurora DSQL",
+   "aliases": [
+    "Aurora DSQL",
+    "dsql"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon DynamoDB",
+   "aliases": [
+    "DynamoDB",
+    "AWS DynamoDB"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Amazon EC2",
+   "aliases": [
+    "EC2",
+    "Amazon Elastic Compute Cloud",
+    "Elastic Compute Cloud",
+    "AWS EC2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Amazon Elastic Container Registry",
+   "aliases": [
+    "ECR",
+    "Elastic Container Registry",
+    "Amazon ECR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Elastic Container Service",
+   "aliases": [
+    "ECS",
+    "Elastic Container Service",
+    "Amazon ECS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Elastic File System",
+   "aliases": [
+    "EFS",
+    "Elastic File System",
+    "Amazon EFS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Elastic Kubernetes Service",
+   "aliases": [
+    "EKS",
+    "Elastic Kubernetes Service",
+    "Amazon EKS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon ElastiCache",
+   "aliases": [
+    "ElastiCache",
+    "AWS ElastiCache"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Elastic Beanstalk",
+   "aliases": [
+    "Elastic Beanstalk",
+    "Beanstalk"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Elastic Load Balancing",
+   "aliases": [
+    "ELB",
+    "AWS Elastic Load Balancing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon Elasticsearch Service",
+   "aliases": [
+    "Elasticsearch Service",
+    "AWS Elasticsearch",
+    "OpenSearch Service",
+    "Amazon OpenSearch Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon EMR",
+   "aliases": [
+    "EMR",
+    "Elastic MapReduce",
+    "AWS EMR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Entity Resolution",
+   "aliases": [
+    "Entity Resolution",
+    "entityresolution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon EventBridge",
+   "aliases": [
+    "EventBridge",
+    "AWS EventBridge",
+    "CloudWatch Events"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon FinSpace",
+   "aliases": [
+    "FinSpace"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Firewall Manager",
+   "aliases": [
+    "Firewall Manager",
+    "fms"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Forecast",
+   "aliases": [
+    "Forecast"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Fraud Detector",
+   "aliases": [
+    "Fraud Detector",
+    "frauddetector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon FSx",
+   "aliases": [
+    "FSx",
+    "AWS FSx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon GameLift",
+   "aliases": [
+    "GameLift",
+    "AWS GameLift"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Global Accelerator",
+   "aliases": [
+    "Global Accelerator",
+    "globalaccelerator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Glue",
+   "aliases": [
+    "Glue",
+    "Amazon Glue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Managed Grafana",
+   "aliases": [
+    "Managed Grafana",
+    "aws-grafana"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS IoT Greengrass",
+   "aliases": [
+    "Greengrass",
+    "greengrass",
+    "IoT Greengrass"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Ground Station",
+   "aliases": [
+    "Ground Station",
+    "groundstation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon GuardDuty",
+   "aliases": [
+    "GuardDuty",
+    "AWS GuardDuty"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS HealthImaging",
+   "aliases": [
+    "HealthImaging"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS HealthLake",
+   "aliases": [
+    "HealthLake",
+    "Amazon HealthLake"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Identity and Access Management",
+   "aliases": [
+    "IAM",
+    "AWS IAM",
+    "Identity and Access Management"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "EC2 Image Builder",
+   "aliases": [
+    "imagebuilder",
+    "AWS Image Builder",
+    "Image Builder"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Inspector",
+   "aliases": [
+    "Inspector",
+    "AWS Inspector"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS IoT Core",
+   "aliases": [
+    "IoT Core",
+    "AWS IoT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS IoT Analytics",
+   "aliases": [
+    "IoT Analytics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS IoT Events",
+   "aliases": [
+    "IoT Events"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS IoT FleetWise",
+   "aliases": [
+    "FleetWise",
+    "IoT FleetWise"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS IoT SiteWise",
+   "aliases": [
+    "SiteWise",
+    "IoT SiteWise"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS IoT TwinMaker",
+   "aliases": [
+    "TwinMaker",
+    "IoT TwinMaker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS IoT Things Graph",
+   "aliases": [
+    "Things Graph",
+    "IoT Things Graph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Interactive Video Service",
+   "aliases": [
+    "IVS",
+    "Amazon IVS",
+    "Interactive Video Service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Kendra",
+   "aliases": [
+    "Kendra",
+    "AWS Kendra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Kinesis",
+   "aliases": [
+    "Kinesis",
+    "AWS Kinesis",
+    "Kinesis Data Streams"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Kinesis Data Firehose",
+   "aliases": [
+    "Kinesis Firehose",
+    "Firehose",
+    "Amazon Data Firehose",
+    "Kinesis Data Firehose"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Kinesis Video Streams",
+   "aliases": [
+    "Kinesis Video",
+    "kinesisvideo",
+    "Kinesis Video Streams"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Key Management Service",
+   "aliases": [
+    "KMS",
+    "AWS KMS",
+    "Key Management Service"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Lake Formation",
+   "aliases": [
+    "Lake Formation",
+    "lakeformation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Lambda",
+   "aliases": [
+    "Lambda",
+    "Amazon Lambda"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Amazon Lex",
+   "aliases": [
+    "Lex",
+    "AWS Lex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS License Manager",
+   "aliases": [
+    "License Manager",
+    "licensemanager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Lightsail",
+   "aliases": [
+    "Lightsail",
+    "AWS Lightsail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Location Service",
+   "aliases": [
+    "Location Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Lookout for Equipment",
+   "aliases": [
+    "Lookout for Equipment",
+    "lookoutequipment"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Lookout for Metrics",
+   "aliases": [
+    "Lookout for Metrics",
+    "lookoutmetrics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Lookout for Vision",
+   "aliases": [
+    "Lookout for Vision",
+    "lookoutvision"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Mainframe Modernization",
+   "aliases": [
+    "Mainframe Modernization"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Macie",
+   "aliases": [
+    "Macie",
+    "AWS Macie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Managed Blockchain",
+   "aliases": [
+    "Managed Blockchain",
+    "managedblockchain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Elemental MediaConnect",
+   "aliases": [
+    "MediaConnect",
+    "Elemental MediaConnect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Elemental MediaConvert",
+   "aliases": [
+    "MediaConvert",
+    "Elemental MediaConvert"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Elemental MediaLive",
+   "aliases": [
+    "MediaLive",
+    "Elemental MediaLive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Elemental MediaPackage",
+   "aliases": [
+    "MediaPackage",
+    "Elemental MediaPackage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Elemental MediaStore",
+   "aliases": [
+    "MediaStore",
+    "Elemental MediaStore"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Elemental MediaTailor",
+   "aliases": [
+    "MediaTailor",
+    "Elemental MediaTailor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon MemoryDB",
+   "aliases": [
+    "MemoryDB",
+    "Amazon MemoryDB for Redis"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Application Migration Service",
+   "aliases": [
+    "Application Migration Service",
+    "mgn",
+    "MGN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Managed Streaming for Apache Kafka",
+   "aliases": [
+    "MSK",
+    "Amazon MSK",
+    "Managed Streaming for Kafka",
+    "Managed Streaming for Apache Kafka"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Managed Workflows for Apache Airflow",
+   "aliases": [
+    "MWAA",
+    "Managed Airflow",
+    "Managed Workflows for Apache Airflow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Neptune",
+   "aliases": [
+    "Neptune",
+    "AWS Neptune"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Network Firewall",
+   "aliases": [
+    "Network Firewall",
+    "networkfirewall"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Nimble Studio",
+   "aliases": [
+    "Nimble Studio",
+    "nimblestudio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS OpsWorks",
+   "aliases": [
+    "OpsWorks",
+    "opsworks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Organizations",
+   "aliases": [
+    "Organizations"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Outposts",
+   "aliases": [
+    "Outposts",
+    "Amazon Outposts"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Panorama",
+   "aliases": [
+    "Panorama"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Payment Cryptography",
+   "aliases": [
+    "Payment Cryptography",
+    "paymentcryptography"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Personalize",
+   "aliases": [
+    "Personalize"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Pinpoint",
+   "aliases": [
+    "Pinpoint",
+    "AWS Pinpoint"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Polly",
+   "aliases": [
+    "Polly",
+    "AWS Polly"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Proton",
+   "aliases": [
+    "Proton"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Q Business",
+   "aliases": [
+    "Q Business",
+    "qbusiness"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon QLDB",
+   "aliases": [
+    "QLDB",
+    "Quantum Ledger Database",
+    "Amazon Quantum Ledger Database"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon QuickSight",
+   "aliases": [
+    "QuickSight",
+    "AWS QuickSight"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Resource Access Manager",
+   "aliases": [
+    "RAM",
+    "Resource Access Manager",
+    "AWS RAM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon RDS",
+   "aliases": [
+    "RDS",
+    "Amazon Relational Database Service",
+    "Relational Database Service"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Amazon Aurora",
+   "aliases": [
+    "Aurora",
+    "AWS Aurora"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Redshift",
+   "aliases": [
+    "Redshift",
+    "AWS Redshift"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Migration Hub Refactor Spaces",
+   "aliases": [
+    "Refactor Spaces",
+    "refactorspaces",
+    "Migration Hub Refactor Spaces"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Rekognition",
+   "aliases": [
+    "Rekognition",
+    "AWS Rekognition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Resilience Hub",
+   "aliases": [
+    "Resilience Hub",
+    "resiliencehub"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS RoboMaker",
+   "aliases": [
+    "RoboMaker",
+    "robomaker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Route 53",
+   "aliases": [
+    "Route 53",
+    "Route53",
+    "AWS Route 53"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon S3",
+   "aliases": [
+    "Amazon Simple Storage Service",
+    "Simple Storage Service",
+    "AWS S3"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Amazon S3 Glacier",
+   "aliases": [
+    "Glacier",
+    "Amazon Glacier",
+    "S3 Glacier"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon SageMaker",
+   "aliases": [
+    "SageMaker",
+    "AWS SageMaker"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon SimpleDB",
+   "aliases": [
+    "SimpleDB",
+    "sdb",
+    "AWS SimpleDB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS Secrets Manager",
+   "aliases": [
+    "Secrets Manager",
+    "secretsmanager"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Security Hub",
+   "aliases": [
+    "Security Hub",
+    "securityhub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Security Lake",
+   "aliases": [
+    "Security Lake",
+    "securitylake"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Serverless Application Repository",
+   "aliases": [
+    "Serverless Application Repository",
+    "serverlessrepo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Service Catalog",
+   "aliases": [
+    "Service Catalog",
+    "servicecatalog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Cloud Map",
+   "aliases": [
+    "Cloud Map",
+    "servicediscovery"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Simple Email Service",
+   "aliases": [
+    "SES",
+    "Amazon SES",
+    "Simple Email Service"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Shield",
+   "aliases": [
+    "Shield",
+    "Amazon Shield"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Signer",
+   "aliases": [
+    "Signer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWS SimSpace Weaver",
+   "aliases": [
+    "SimSpace Weaver",
+    "simspaceweaver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon SNS",
+   "aliases": [
+    "SNS",
+    "Amazon Simple Notification Service",
+    "Simple Notification Service"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon SQS",
+   "aliases": [
+    "SQS",
+    "Amazon Simple Queue Service",
+    "Simple Queue Service"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS Systems Manager",
+   "aliases": [
+    "Systems Manager",
+    "SSM",
+    "Amazon Systems Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS IAM Identity Center",
+   "aliases": [
+    "IAM Identity Center",
+    "AWS Single Sign-On",
+    "AWS SSO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Step Functions",
+   "aliases": [
+    "Step Functions",
+    "stepfunctions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AWS Storage Gateway",
+   "aliases": [
+    "Storage Gateway",
+    "storagegateway"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Textract",
+   "aliases": [
+    "Textract",
+    "AWS Textract"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Timestream",
+   "aliases": [
+    "Timestream",
+    "AWS Timestream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Transcribe",
+   "aliases": [
+    "Transcribe",
+    "AWS Transcribe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Transfer Family",
+   "aliases": [
+    "Transfer Family",
+    "AWS Transfer for SFTP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Translate",
+   "aliases": [
+    "Translate",
+    "AWS Translate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Verified Permissions",
+   "aliases": [
+    "Verified Permissions",
+    "verifiedpermissions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Connect Voice ID",
+   "aliases": [
+    "Voice ID",
+    "voiceid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon VPC Lattice",
+   "aliases": [
+    "VPC Lattice",
+    "vpclattice"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon VPC",
+   "aliases": [
+    "VPC",
+    "Amazon Virtual Private Cloud",
+    "Virtual Private Cloud"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AWS WAF",
+   "aliases": [
+    "WAF",
+    "Web Application Firewall",
+    "AWS Web Application Firewall"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS Wickr",
+   "aliases": [
+    "Wickr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon WorkSpaces",
+   "aliases": [
+    "WorkSpaces",
+    "AWS WorkSpaces"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AWS X-Ray",
+   "aliases": [
+    "X-Ray",
+    "XRay",
+    "xray"
+   ],
+   "judge": "race"
+  }
+ ]
+}

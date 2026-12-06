@@ -1,0 +1,763 @@
+{
+ "subkinds": [
+  {
+   "name": "platform holders with a games business",
+   "answers": [
+    {
+     "name": "Nintendo",
+     "aliases": [
+      "Nintendo Co., Ltd.",
+      "Big N"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sony",
+     "aliases": [
+      "Sony Interactive Entertainment",
+      "SIE",
+      "PlayStation Studios"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Microsoft",
+     "aliases": [
+      "Xbox",
+      "Microsoft Gaming"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sega",
+     "aliases": [
+      "Sega Sammy",
+      "Sega Corporation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Atari",
+     "aliases": [
+      "Atari Inc.",
+      "Atari Corporation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Coleco",
+     "aliases": [
+      "Coleco Industries",
+      "ColecoVision"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SNK",
+     "aliases": [
+      "SNK Corporation",
+      "Shin Nihon Kikaku"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Magnavox",
+     "aliases": [
+      "Magnavox Odyssey"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epoch Co.",
+     "aliases": [
+      "Epoch Company",
+      "Epoch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sony Interactive Entertainment",
+     "path": "",
+     "why": "Sony games business members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Xbox Game Studios",
+     "path": "",
+     "why": "Microsoft games studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nintendo",
+     "path": "",
+     "why": "Nintendo and related companies"
+    }
+   ]
+  },
+  {
+   "name": "major publishers",
+   "answers": [
+    {
+     "name": "Electronic Arts",
+     "aliases": [
+      "EA",
+      "EA Games",
+      "EA Sports"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ubisoft",
+     "aliases": [
+      "Ubisoft Entertainment",
+      "Ubi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Capcom",
+     "aliases": [
+      "Capcom Co., Ltd."
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Activision",
+     "aliases": [
+      "Activision Blizzard",
+      "Activision Publishing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Konami",
+     "aliases": [
+      "Konami Digital Entertainment",
+      "Konami Holdings"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Square Enix",
+     "aliases": [
+      "Squaresoft",
+      "Enix"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bandai Namco",
+     "aliases": [
+      "Bandai Namco Entertainment",
+      "Namco",
+      "Bandai"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Take-Two Interactive",
+     "aliases": [
+      "Take-Two",
+      "Take 2",
+      "Take Two Interactive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Koei Tecmo",
+     "aliases": [
+      "Koei",
+      "Tecmo",
+      "Omega Force"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Paradox Interactive",
+     "aliases": [
+      "Paradox"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Devolver Digital",
+     "aliases": [
+      "Devolver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Spike Chunsoft",
+     "aliases": [
+      "Chunsoft",
+      "Spike"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kalypso Media",
+     "aliases": [
+      "Kalypso"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aksys Games",
+     "aliases": [
+      "Aksys"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game publishers",
+     "path": "",
+     "why": "Core publisher category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_game_publishers",
+     "path": "",
+     "why": "Enumerates publishers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of Japan",
+     "path": "",
+     "why": "Japanese publishers and developers"
+    }
+   ]
+  },
+  {
+   "name": "developer studios",
+   "answers": [
+    {
+     "name": "Valve",
+     "aliases": [
+      "Valve Corporation",
+      "Valve Software"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Blizzard Entertainment",
+     "aliases": [
+      "Blizzard",
+      "Blizz",
+      "Blizzard Entertainment, Inc."
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "id Software",
+     "aliases": [
+      "id",
+      "iD Software"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Epic Games",
+     "aliases": [
+      "Epic",
+      "Epic Games, Inc."
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CD Projekt Red",
+     "aliases": [
+      "CD Projekt",
+      "CDPR",
+      "CD Projekt RED"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FromSoftware",
+     "aliases": [
+      "From Software",
+      "From"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Naughty Dog",
+     "aliases": [
+      "Naughty Dog LLC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bungie",
+     "aliases": [
+      "Bungie Inc.",
+      "Bungie Studios"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BioWare",
+     "aliases": [
+      "Bioware"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Larian Studios",
+     "aliases": [
+      "Larian"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Housemarque",
+     "aliases": [
+      "Housemarque Oy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frictional Games",
+     "aliases": [
+      "Frictional"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rebellion Developments",
+     "aliases": [
+      "Rebellion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Techland",
+     "aliases": [
+      "Techland Publishing"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game development companies",
+     "path": "",
+     "why": "Developer category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_video_game_developers",
+     "path": "",
+     "why": "Enumerates developers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of the United States",
+     "path": "",
+     "why": "US studios"
+    }
+   ]
+  },
+  {
+   "name": "subsidiaries and publishing labels",
+   "answers": [
+    {
+     "name": "Rockstar Games",
+     "aliases": [
+      "Rockstar",
+      "Rockstar North",
+      "Rockstar San Diego"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bethesda Softworks",
+     "aliases": [
+      "Bethesda",
+      "Bethesda Game Studios"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "2K",
+     "aliases": [
+      "2K Games",
+      "2K Sports"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xbox Game Studios",
+     "aliases": [
+      "Microsoft Studios",
+      "Xbox Studios",
+      "Microsoft Game Studios"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rare",
+     "aliases": [
+      "Rareware",
+      "Rare Ltd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Treyarch",
+     "aliases": [
+      "Treyarch Corporation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Atlus",
+     "aliases": [
+      "Atlus Co., Ltd."
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Retro Studios",
+     "aliases": [
+      "Retro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Media Molecule",
+     "aliases": [
+      "MM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Monolith Productions",
+     "aliases": [
+      "Monolith"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Take-Two Interactive divisions and subsidiaries",
+     "path": "",
+     "why": "Take-Two labels and studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game publishing brands",
+     "path": "",
+     "why": "Publishing labels"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:PlayStation Studios",
+     "path": "",
+     "why": "Sony first-party studios"
+    }
+   ]
+  },
+  {
+   "name": "mobile and casual firms",
+   "answers": [
+    {
+     "name": "Supercell",
+     "aliases": [
+      "Supercell Oy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "King",
+     "aliases": [
+      "King.com",
+      "King Digital Entertainment"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zynga",
+     "aliases": [
+      "Zynga Inc."
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rovio",
+     "aliases": [
+      "Rovio Entertainment"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Niantic",
+     "aliases": [
+      "Niantic Labs",
+      "Niantic, Inc."
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gameloft",
+     "aliases": [
+      "Gameloft SE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Glu Mobile",
+     "aliases": [
+      "Glu",
+      "Glu Games"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kabam",
+     "aliases": [
+      "Kabam Inc."
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Outfit7",
+     "aliases": [
+      "Outfit7 Limited"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile game companies",
+     "path": "",
+     "why": "Mobile game firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of China",
+     "path": "",
+     "why": "Chinese mobile and PC firms"
+    }
+   ]
+  },
+  {
+   "name": "defunct and historical companies",
+   "answers": [
+    {
+     "name": "LucasArts",
+     "aliases": [
+      "Lucasfilm Games",
+      "LucasFilm Games"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sierra On-Line",
+     "aliases": [
+      "Sierra",
+      "Sierra Entertainment"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Midway Games",
+     "aliases": [
+      "Midway",
+      "Bally Midway"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "THQ",
+     "aliases": [
+      "Toy Headquarters",
+      "THQ Inc."
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Infocom",
+     "aliases": [
+      "Infocom Inc."
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Westwood Studios",
+     "aliases": [
+      "Westwood"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Acclaim Entertainment",
+     "aliases": [
+      "Acclaim"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Interplay Entertainment",
+     "aliases": [
+      "Interplay",
+      "Interplay Productions"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Looking Glass Studios",
+     "aliases": [
+      "Looking Glass",
+      "Looking Glass Technologies"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Psygnosis",
+     "aliases": [
+      "Psygnosis Ltd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ocean Software",
+     "aliases": [
+      "Ocean"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epyx",
+     "aliases": [
+      "Epyx Inc."
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cinemaware",
+     "aliases": [
+      "Cinemaware Inc."
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Troika Games",
+     "aliases": [
+      "Troika"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct video game companies",
+     "path": "",
+     "why": "Defunct firms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct Activision subsidiaries",
+     "path": "",
+     "why": "Defunct Activision studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct video game companies of the United States",
+     "path": "",
+     "why": "Defunct US firms"
+    }
+   ]
+  },
+  {
+   "name": "indie studios",
+   "answers": [
+    {
+     "name": "Mojang",
+     "aliases": [
+      "Mojang Studios",
+      "Mojang AB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Team Cherry",
+     "aliases": [
+      "Team Cherry Games"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Supergiant Games",
+     "aliases": [
+      "Supergiant"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chucklefish",
+     "aliases": [
+      "Chucklefish Ltd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zachtronics",
+     "aliases": [
+      "Zachtronics Industries"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Introversion Software",
+     "aliases": [
+      "Introversion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thatgamecompany",
+     "aliases": [
+      "That Game Company",
+      "thatgamecompany"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hopoo Games",
+     "aliases": [
+      "Hopoo"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game development companies",
+     "path": "",
+     "why": "Includes many indie studios"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game companies of the United Kingdom",
+     "path": "",
+     "why": "UK indie and other studios"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

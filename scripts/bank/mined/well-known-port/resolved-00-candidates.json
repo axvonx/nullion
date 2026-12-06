@@ -1,0 +1,301 @@
+{
+ "well-known-port": [
+  {
+   "name": "11",
+   "aliases": [
+    "systat"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "42",
+   "aliases": [
+    "nameserver",
+    "WINS"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "49",
+   "aliases": [
+    "TACACS"
+   ],
+   "judge": "race",
+   "why": "IANA-assigned, TACACS"
+  },
+  {
+   "name": "70",
+   "aliases": [
+    "Gopher"
+   ],
+   "judge": "race",
+   "why": "IANA-assigned, Gopher"
+  },
+  {
+   "name": "512",
+   "aliases": [
+    "rexec",
+    "comsat",
+    "biff"
+   ],
+   "judge": "race",
+   "why": "IANA-assigned, r-services"
+  },
+  {
+   "name": "540",
+   "aliases": [
+    "UUCP"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned, UUCP"
+  },
+  {
+   "name": "544",
+   "aliases": [
+    "kshell"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "546",
+   "aliases": [
+    "DHCPv6 client"
+   ],
+   "judge": "race",
+   "why": "IANA-assigned, DHCPv6"
+  },
+  {
+   "name": "547",
+   "aliases": [
+    "DHCPv6 server"
+   ],
+   "judge": "race",
+   "why": "IANA-assigned, DHCPv6"
+  },
+  {
+   "name": "1080",
+   "aliases": [
+    "SOCKS"
+   ],
+   "judge": "race",
+   "why": "widely known registered port"
+  },
+  {
+   "name": "5222",
+   "aliases": [
+    "XMPP"
+   ],
+   "judge": "race",
+   "why": "widely known registered port"
+  },
+  {
+   "name": "9092",
+   "aliases": [
+    "Kafka"
+   ],
+   "judge": "race",
+   "why": "widely known Kafka port"
+  },
+  {
+   "name": "47808",
+   "aliases": [
+    "BACnet"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "niche registered port, BACnet"
+  },
+  {
+   "name": "393",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "530",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "531",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "542",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "588",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "998",
+   "aliases": [
+    "busboy"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "2000",
+   "aliases": [
+    "cisco-sccp",
+    "SCCP",
+    "Skinny"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cisco-specific registered port"
+  },
+  {
+   "name": "2401",
+   "aliases": [
+    "cvspserver",
+    "CVS pserver"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CVS pserver, modestly known"
+  },
+  {
+   "name": "2628",
+   "aliases": [
+    "DICT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DICT protocol, obscure registered"
+  },
+  {
+   "name": "3632",
+   "aliases": [
+    "distcc",
+    "distccd"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "distcc, niche registered port"
+  },
+  {
+   "name": "437",
+   "aliases": [
+    "comscm"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "466",
+   "aliases": [
+    "digital-vrc"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "619",
+   "aliases": [
+    "compaq-evm"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "699",
+   "aliases": [
+    "accessnetwork"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "711",
+   "aliases": [
+    "cisco-tdp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "774",
+   "aliases": [
+    "acmaint_dbd"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "775",
+   "aliases": [
+    "acmaint_transd"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "799",
+   "aliases": [
+    "controlit"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "847",
+   "aliases": [
+    "dhcp-failover2"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "854",
+   "aliases": [
+    "dlep"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "1701",
+   "aliases": [
+    "L2TP"
+   ],
+   "judge": "race",
+   "why": "widely known registered port"
+  },
+  {
+   "name": "3300",
+   "aliases": [
+    "ceph"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Ceph monitor, specialist port"
+  },
+  {
+   "name": "375",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "143",
+   "aliases": [
+    "IMAP"
+   ],
+   "judge": "npe",
+   "why": "IANA IMAP, well known"
+  }
+ ]
+}

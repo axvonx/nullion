@@ -1,0 +1,13 @@
+{
+ "web-api": [
+  {
+   "name": "SVG API",
+   "aliases": [
+    "SVG",
+    "SVGElement"
+   ],
+   "judge": "leak",
+   "evidence": "SVG (Wikipedia Category:Graphics standards (article titles))"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "InfoPath": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy suite app per scope; Wikipedia article Microsoft InfoPath; leak matches scope example."
+ },
+ "Picture Manager": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Office Picture Manager bundled edition tool; renamed form accepted; race matches scope example."
+ },
+ "Microsoft Lens": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Renamed Office Lens, listed in scope as M365 app; heisenbug matches scope example. Kept from memory."
+ },
+ "Data Analyzer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Microsoft Office list entries as an Office program (business intelligence tool); obscure, heisenbug fits."
+ },
+ "Word": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core Office app; Microsoft Word article; off-by-one correct."
+ },
+ "Entourage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mac-only Office email app named in scope; race matches scope example."
+ },
+ "Forms": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft Forms is a named M365 app in scope; tier of npe/leak plausible, leak fine."
+ },
+ "Photo Editor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy suite app listed in scope; Microsoft Photo Editor article; race plausible."
+ },
+ "FrontPage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy suite app named in category accepts; leak matches scope example."
+ },
+ "Publisher": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core suite app; npe matches scope example."
+ },
+ "Planner": {
+  "member": true,
+  "tier_ok": true,
+  "why": "M365 app listed in scope; leak matches scope example."
+ },
+ "Office Document Imaging": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy suite app listed in scope and in Wikipedia list entries (discontinued Office 2010); race plausible."
+ },
+ "OneNote": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core suite app; npe matches scope example."
+ },
+ "Sway": {
+  "member": true,
+  "tier_ok": true,
+  "why": "M365 app in scope; race matches scope example."
+ },
+ "Loop": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft Loop is an M365 app listed in scope; race is plausible though less-known than Planner."
+ },
+ "Teams": {
+  "member": true,
+  "tier_ok": true,
+  "why": "M365 app in scope; npe matches scope example."
+ },
+ "Project": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Office-family program accepted by scope; npe matches scope example."
+ },
+ "Excel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core Office app; off-by-one correct."
+ },
+ "Clip Organizer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled edition tool in scope and Wikipedia list entries; heisenbug matches scope example."
+ },
+ "SharePoint Designer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled edition tool in scope; Wikipedia article exists; heisenbug matches scope example."
+ }
+}

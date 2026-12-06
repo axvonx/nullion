@@ -1,0 +1,125 @@
+{
+ "tech-flop": [
+  {
+   "name": "Amazon Fire Phone",
+   "aliases": [
+    "Fire Phone"
+   ],
+   "judge": "leak",
+   "evidence": "Fire Phone (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [
+    "Windows Phone 7",
+    "Windows Phone 8",
+    "Windows Phone 8.1",
+    "Windows 10 Mobile"
+   ],
+   "judge": "npe",
+   "evidence": "HTC Windows Phone 8S (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Firefox OS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Firefox OS (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Nokia N-Gage",
+   "aliases": [
+    "N-Gage"
+   ],
+   "judge": "race",
+   "evidence": "N-Gage (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Palm Pre",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palm Pre (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "BlackBerry 10",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlackBerry 10 (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "BlackBerry Priv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlackBerry Priv (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Surface Duo",
+   "aliases": [
+    "Microsoft Surface Duo"
+   ],
+   "judge": "race",
+   "evidence": "Surface Duo (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Nextbit Robin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nextbit Robin (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Openmoko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Openmoko (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "HTC First",
+   "aliases": [
+    "Facebook Home phone"
+   ],
+   "judge": "race",
+   "evidence": "HTC First (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "IBM Simon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM Simon (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Ogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ogo (handheld device) (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "IGTV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IGTV (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IPhone Air (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Microsoft Kin",
+   "aliases": [
+    "Kin"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Nokia N-Gage",
+  "Microsoft Kin",
+  "Firefox OS"
+ ],
+ "bitflip_candidates": [
+  "Ogo",
+  "Nextbit Robin",
+  "IBM Simon"
+ ]
+}

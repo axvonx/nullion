@@ -1,0 +1,753 @@
+{
+ "computer-film": [
+  {
+   "name": "WarGames",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "WarGames (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Matrix",
+   "aliases": [
+    "Matrix"
+   ],
+   "judge": "off-by-one",
+   "evidence": "The Matrix (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Mr. Robot",
+   "aliases": [
+    "Mr Robot"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mr. Robot (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "The Social Network",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "The Social Network (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Tron",
+   "aliases": [
+    "Tron: Legacy",
+    "Tron: Ares"
+   ],
+   "judge": "npe",
+   "evidence": "Tron (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Silicon Valley",
+   "aliases": [
+    "Silicon Valley (TV series)"
+   ],
+   "judge": "npe",
+   "evidence": "Pirates of Silicon Valley (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Ex Machina",
+   "aliases": [
+    "Ex Machina (film)"
+   ],
+   "judge": "npe",
+   "evidence": "Ex Machina (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Sneakers",
+   "aliases": [
+    "Sneakers (1992 film)"
+   ],
+   "judge": "npe",
+   "evidence": "Sneakers (1992 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "I, Robot",
+   "aliases": [
+    "I, Robot (film)"
+   ],
+   "judge": "npe",
+   "evidence": "I, Robot (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Blade Runner",
+   "aliases": [
+    "Blade Runner 2049"
+   ],
+   "judge": "npe",
+   "evidence": "Blade Runner (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "A.I. Artificial Intelligence",
+   "aliases": [
+    "A.I."
+   ],
+   "judge": "npe",
+   "evidence": "A.I. Artificial Intelligence (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Free Guy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Free Guy (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Ready Player One",
+   "aliases": [
+    "Ready Player One (film)"
+   ],
+   "judge": "npe",
+   "evidence": "Ready Player One (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Steve Jobs",
+   "aliases": [
+    "Steve Jobs (film)"
+   ],
+   "judge": "npe",
+   "evidence": "Steve Jobs (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Jobs",
+   "aliases": [
+    "Jobs (film)"
+   ],
+   "judge": "leak",
+   "evidence": "Jobs (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Net",
+   "aliases": [
+    "The Net (1995 film)"
+   ],
+   "judge": "leak",
+   "evidence": "The Net (1995 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Weird Science",
+   "aliases": [
+    "Weird Science (film)",
+    "Weird Science (TV series)"
+   ],
+   "judge": "npe",
+   "evidence": "Weird Science (TV series) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Short Circuit",
+   "aliases": [
+    "Short Circuit (1986 film)"
+   ],
+   "judge": "npe",
+   "evidence": "Short Circuit (1986 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "M3GAN",
+   "aliases": [
+    "M3GAN 2.0"
+   ],
+   "judge": "npe",
+   "evidence": "M3GAN (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Westworld",
+   "aliases": [
+    "Westworld (TV series)"
+   ],
+   "judge": "leak",
+   "evidence": "Westworld (TV series) (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "2001: A Space Odyssey",
+   "aliases": [
+    "2001"
+   ],
+   "judge": "npe",
+   "evidence": "2001: A Space Odyssey (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Her",
+   "aliases": [
+    "Her (2013 film)"
+   ],
+   "judge": "npe",
+   "evidence": "Her (2013 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Pirates of Silicon Valley",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pirates of Silicon Valley (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Colossus: The Forbin Project",
+   "aliases": [
+    "Colossus"
+   ],
+   "judge": "leak",
+   "evidence": "Colossus: The Forbin Project (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The IT Crowd",
+   "aliases": [
+    "IT Crowd"
+   ],
+   "judge": "leak",
+   "evidence": "The IT Crowd (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Halt and Catch Fire",
+   "aliases": [
+    "Halt and Catch Fire (TV series)"
+   ],
+   "judge": "leak",
+   "evidence": "Halt and Catch Fire (TV series) (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Person of Interest",
+   "aliases": [
+    "Person of Interest (TV series)"
+   ],
+   "judge": "leak",
+   "evidence": "Person of Interest (TV series) (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Ghost in the Shell",
+   "aliases": [
+    "Ghost in the Shell (2017 film)"
+   ],
+   "judge": "leak",
+   "evidence": "Ghost in the Shell (2017 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Transcendence",
+   "aliases": [
+    "Transcendence (2014 film)"
+   ],
+   "judge": "leak",
+   "evidence": "Transcendence (2014 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Chappie",
+   "aliases": [
+    "Chappie (film)"
+   ],
+   "judge": "leak",
+   "evidence": "Chappie (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Antitrust",
+   "aliases": [
+    "Antitrust (film)"
+   ],
+   "judge": "leak",
+   "evidence": "Antitrust (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Johnny Mnemonic",
+   "aliases": [
+    "Johnny Mnemonic (film)"
+   ],
+   "judge": "leak",
+   "evidence": "Johnny Mnemonic (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Lawnmower Man",
+   "aliases": [
+    "The Lawnmower Man (film)"
+   ],
+   "judge": "leak",
+   "evidence": "The Lawnmower Man (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Virtuosity",
+   "aliases": [
+    "Virtuosity (film)"
+   ],
+   "judge": "leak",
+   "evidence": "Virtuosity (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Enthiran",
+   "aliases": [
+    "Robot"
+   ],
+   "judge": "leak",
+   "evidence": "Enthiran (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Ra.One",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ra.One (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Eagle Eye",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Eagle Eye (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Internship",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "The Internship (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Hidden Figures",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hidden Figures (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Tetris (film)"
+   ],
+   "judge": "leak",
+   "evidence": "Tetris (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Circle",
+   "aliases": [
+    "The Circle (2017 film)"
+   ],
+   "judge": "leak",
+   "evidence": "The Circle (2017 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Bicentennial Man",
+   "aliases": [
+    "Bicentennial Man (film)"
+   ],
+   "judge": "leak",
+   "evidence": "Bicentennial Man (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Mitchells vs. the Machines",
+   "aliases": [
+    "The Mitchells vs the Machines"
+   ],
+   "judge": "leak",
+   "evidence": "The Mitchells vs. the Machines (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Upgrade",
+   "aliases": [
+    "Upgrade (film)"
+   ],
+   "judge": "leak",
+   "evidence": "Upgrade (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Devs",
+   "aliases": [
+    "Devs (TV series)"
+   ],
+   "judge": "leak",
+   "evidence": "Devs (TV series) (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Upload",
+   "aliases": [
+    "Upload (TV series)"
+   ],
+   "judge": "leak",
+   "evidence": "Upload (TV series) (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Humans",
+   "aliases": [
+    "Humans (TV series)"
+   ],
+   "judge": "leak",
+   "evidence": "Humans in the Loop (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Code Lyoko",
+   "aliases": [
+    "Code Lyoko: Evolution"
+   ],
+   "judge": "leak",
+   "evidence": "Code Lyoko (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Psycho-Pass",
+   "aliases": [
+    "Psycho-Pass: The Movie",
+    "Psycho-Pass Providence"
+   ],
+   "judge": "leak",
+   "evidence": "Psycho-Pass 3: First Inspector (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Max Headroom: 20 Minutes into the Future",
+   "aliases": [
+    "Max Headroom"
+   ],
+   "judge": "leak",
+   "evidence": "Max Headroom: 20 Minutes into the Future (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Automan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Automan (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Whiz Kids",
+   "aliases": [
+    "Whiz Kids (TV series)"
+   ],
+   "judge": "race",
+   "evidence": "Whiz Kids (TV series) (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "CSI: Cyber",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CSI: Cyber (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "The Computer Wore Tennis Shoes",
+   "aliases": [
+    "The Computer Wore Tennis Shoes (1995 film)"
+   ],
+   "judge": "race",
+   "evidence": "The Computer Wore Tennis Shoes (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Electric Dreams",
+   "aliases": [
+    "Electric Dreams (film)"
+   ],
+   "judge": "race",
+   "evidence": "Electric Dreams (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "D.A.R.Y.L.",
+   "aliases": [
+    "DARYL"
+   ],
+   "judge": "race",
+   "evidence": "D.A.R.Y.L. (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Smart House",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Smart House (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Simone",
+   "aliases": [
+    "Simone (2002 film)",
+    "S1M0NE"
+   ],
+   "judge": "race",
+   "evidence": "Simone (2002 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Demon Seed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Demon Seed (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Desk Set",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Desk Set (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Disclosure",
+   "aliases": [
+    "Disclosure (1994 film)"
+   ],
+   "judge": "race",
+   "evidence": "Disclosure (1994 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Track Down",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Track Down (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Firewall",
+   "aliases": [
+    "Firewall (film)"
+   ],
+   "judge": "race",
+   "evidence": "Firewall (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Echelon Conspiracy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Echelon Conspiracy (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Open Windows",
+   "aliases": [
+    "Open Windows (film)"
+   ],
+   "judge": "race",
+   "evidence": "Open Windows (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Summer Wars",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Summer Wars (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Betas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Betas (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Jexi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jexi (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Tau",
+   "aliases": [
+    "Tau (film)"
+   ],
+   "judge": "race",
+   "evidence": "Tau (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Machine",
+   "aliases": [
+    "The Machine (2013 film)"
+   ],
+   "judge": "race",
+   "evidence": "Ghost in the Machine (1993 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "I Am Mother",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "I Am Mother (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Superintelligence",
+   "aliases": [
+    "Superintelligence (film)"
+   ],
+   "judge": "race",
+   "evidence": "Superintelligence (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Subservience",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Subservience (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Companion",
+   "aliases": [
+    "Companion (film)"
+   ],
+   "judge": "race",
+   "evidence": "Companion (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Creator",
+   "aliases": [
+    "The Creator (2023 film)"
+   ],
+   "judge": "race",
+   "evidence": "The Creator (2023 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [
+    "Atlas (2024 film)"
+   ],
+   "judge": "race",
+   "evidence": "Atlas (2024 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Mercy",
+   "aliases": [
+    "Mercy (2026 film)"
+   ],
+   "judge": "race",
+   "evidence": "Mercy (2026 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Next",
+   "aliases": [
+    "Next (2020 TV series)"
+   ],
+   "judge": "race",
+   "evidence": "Jumanji: The Next Level (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Mrs. Davis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mrs. Davis (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "A.I. Rising",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A.I. Rising (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Alphaville",
+   "aliases": [
+    "Alphaville (film)"
+   ],
+   "judge": "race",
+   "evidence": "Alphaville (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "After Yang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "After Yang (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Autómata",
+   "aliases": [
+    "Automata"
+   ],
+   "judge": "race",
+   "evidence": "Autómata (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Jung E",
+   "aliases": [
+    "JUNG_E"
+   ],
+   "judge": "race",
+   "evidence": "Jung E (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "The Artifice Girl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Artifice Girl (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Kimi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kimi (Wikipedia page: List of artificial intelligence films (list entries))"
+  },
+  {
+   "name": "Bigbug",
+   "aliases": [
+    "Big Bug"
+   ],
+   "judge": "race",
+   "evidence": "Bigbug (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Love Me",
+   "aliases": [
+    "Love Me (2024 American film)"
+   ],
+   "judge": "race",
+   "evidence": "Love Me (2024 American film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Humans in the Loop",
+   "aliases": [
+    "Humans in the Loop (film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Humans in the Loop (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "My Holo Love",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "My Holo Love (Wikipedia Category:Television series about computing (article titles))"
+  },
+  {
+   "name": "Existenz",
+   "aliases": [
+    "eXistenZ"
+   ],
+   "judge": "leak",
+   "evidence": "Existenz (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Avalon",
+   "aliases": [
+    "Avalon (2001 film)"
+   ],
+   "judge": "race",
+   "evidence": "Avalon (2001 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Nirvana",
+   "aliases": [
+    "Nirvana (1997 film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nirvana (1997 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "World on a Wire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World on a Wire (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Who Am I",
+   "aliases": [
+    "Who Am I (2014 film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Who Am I (2014 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Bedwin Hacker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bedwin Hacker (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Computer Chess",
+   "aliases": [
+    "Computer Chess (film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Computer Chess (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "Dark Web: Cicada 3301",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dark Web: Cicada 3301 (Wikipedia Category:Films about computing (article titles))"
+  },
+  {
+   "name": "ReBoot",
+   "aliases": [
+    "ReBoot: Daemon Rising",
+    "ReBoot: My Two Bobs"
+   ],
+   "judge": "race",
+   "evidence": "ReBoot: Daemon Rising (Wikipedia Category:Films about computing (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Colossus: The Forbin Project",
+  "Desk Set",
+  "Pirates of Silicon Valley"
+ ],
+ "bitflip_candidates": [
+  "Bedwin Hacker",
+  "World on a Wire",
+  "Computer Chess"
+ ]
+}

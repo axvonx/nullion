@@ -1,0 +1,123 @@
+{
+ "calculator": [
+  {
+   "name": "TI-84 Evo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real TI graphing model"
+  },
+  {
+   "name": "HP 30 series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "family title, unsure phrasing"
+  },
+  {
+   "name": "HP-29C",
+   "aliases": [],
+   "judge": "race",
+   "why": "real HP programmable; not in batch"
+  },
+  {
+   "name": "HP-97",
+   "aliases": [],
+   "judge": "race",
+   "why": "real HP printing programmable; not in batch"
+  },
+  {
+   "name": "Casio V.P.A.M. calculators",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "feature-based family, unsure"
+  },
+  {
+   "name": "Organum Mathematicum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Kircher mechanical calculator"
+  },
+  {
+   "name": "Pascaline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named mechanical calculator"
+  },
+  {
+   "name": "The Millionaire (calculator)",
+   "aliases": [
+    "Millionaire",
+    "The Millionaire",
+    "Millionaire calculator"
+   ],
+   "judge": "heisenbug",
+   "why": "named mechanical calculator"
+  },
+  {
+   "name": "Specula Melitensis Encyclica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historic calculating device"
+  },
+  {
+   "name": "TI-84 Plus C Silver Edition",
+   "aliases": [],
+   "judge": "race",
+   "why": "real TI graphing model"
+  },
+  {
+   "name": "TI-89 Titanium",
+   "aliases": [],
+   "judge": "race",
+   "why": "real TI graphing model"
+  },
+  {
+   "name": "TI-92 Plus",
+   "aliases": [],
+   "judge": "race",
+   "why": "real TI graphing model"
+  },
+  {
+   "name": "TI-Nspire CX",
+   "aliases": [
+    "TI-Nspire CX CAS",
+    "TI-Nspire CX II",
+    "TI-Nspire CX II CAS"
+   ],
+   "judge": "leak",
+   "why": "real TI-Nspire model"
+  },
+  {
+   "name": "HP CalcPad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unsure it is a calculator"
+  },
+  {
+   "name": "Olivetti Divisumma",
+   "aliases": [
+    "Divisumma"
+   ],
+   "judge": "leak",
+   "why": "named printing calculator line"
+  },
+  {
+   "name": "Marchant",
+   "aliases": [
+    "Marchant Calculating Machine"
+   ],
+   "judge": "heisenbug",
+   "why": "named mechanical calculator line"
+  },
+  {
+   "name": "Friden",
+   "aliases": [
+    "Friden calculator"
+   ],
+   "judge": "heisenbug",
+   "why": "named mechanical calculator line"
+  }
+ ]
+}

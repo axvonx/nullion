@@ -1,0 +1,152 @@
+[
+ {
+  "name": "W64",
+  "aliases": [
+   "Sony Wave64",
+   "Wave64"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WVE",
+  "aliases": [
+   "Psion WVE",
+   "Psion Series 3 sound"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "G.727",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SMV",
+  "aliases": [
+   "Selectable Mode Vocoder"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "µ-law",
+  "aliases": [
+   "ulaw",
+   "G.711 µ-law",
+   "Mu-law algorithm"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SAP",
+  "aliases": [
+   "SAP (file format)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sound Designer II",
+  "aliases": [
+   "sd2"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MOD",
+  "aliases": [
+   "ProTracker module",
+   "Amiga module",
+   "MOD (file format)",
+   "Module file",
+   "Amiga MOD"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MLP",
+  "aliases": [
+   "Meridian Lossless Packing",
+   "TrueHD",
+   "Dolby TrueHD"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HTK",
+  "aliases": [
+   "HTK audio"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OMA",
+  "aliases": [
+   "OpenMG Audio",
+   "Sony OpenMG",
+   "OpenMG"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FS-1016",
+  "aliases": [
+   "CELP 4.8 kbps",
+   "Federal Standard 1016"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MPEG-1 Audio Layer I",
+  "aliases": [
+   "MP1",
+   "MPEG Audio Layer I"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AMBE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "G.719",
+  "aliases": [
+   "G719"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RealAudio Lossless",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Perceptual Audio Coder",
+  "aliases": [
+   "PAC"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BRSTM",
+  "aliases": [
+   "Binary Revolution Stream"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "XMF",
+  "aliases": [
+   "Extensible Music Format"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "aptX",
+  "aliases": [
+   "libfreeaptx",
+   "Qualcomm aptX",
+   "aptX HD"
+  ],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,717 @@
+[
+ {
+  "name": "Anonymous",
+  "aliases": [
+   "Anon",
+   "Anonymous hackers"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "common"
+ },
+ {
+  "name": "LulzSec",
+  "aliases": [
+   "Lulz Security"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "common"
+ },
+ {
+  "name": "Lapsus$",
+  "aliases": [
+   "Lapsus",
+   "LAPSUS$ group",
+   "DEV-0537"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "common"
+ },
+ {
+  "name": "Cult of the Dead Cow",
+  "aliases": [
+   "cDc",
+   "The Cult of the Dead Cow"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "common"
+ },
+ {
+  "name": "Killnet",
+  "aliases": [
+   "KillNet"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "common"
+ },
+ {
+  "name": "Syrian Electronic Army",
+  "aliases": [
+   "SEA"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "common"
+ },
+ {
+  "name": "Anonymous Sudan",
+  "aliases": [
+   "Storm-1359"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "common"
+ },
+ {
+  "name": "Predatory Sparrow",
+  "aliases": [
+   "Gonjeshke Darande"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "mid"
+ },
+ {
+  "name": "Cyber Partisans",
+  "aliases": [
+   "Belarusian Cyber Partisans",
+   "Kiberpartizany"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "deep"
+ },
+ {
+  "name": "Electronic Disturbance Theater",
+  "aliases": [
+   "EDT"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "deep"
+ },
+ {
+  "name": "Goatse Security",
+  "aliases": [
+   "GoatSec"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "deep"
+ },
+ {
+  "name": "CyberBerkut",
+  "aliases": [
+   "Cyber Berkut"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "deep"
+ },
+ {
+  "name": "NoName057(16)",
+  "aliases": [
+   "NoName057",
+   "NoName 057"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "deep"
+ },
+ {
+  "name": "GhostSec",
+  "aliases": [
+   "Ghost Security Group"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "deep"
+ },
+ {
+  "name": "CyberAv3ngers",
+  "aliases": [
+   "Cyber Avengers",
+   "CyberAvengers"
+  ],
+  "sub_kind": "hacktivist collectives",
+  "depth": "deep"
+ },
+ {
+  "name": "Lazarus Group",
+  "aliases": [
+   "Lazarus",
+   "Hidden Cobra",
+   "Zinc",
+   "Diamond Sleet"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "common"
+ },
+ {
+  "name": "Fancy Bear",
+  "aliases": [
+   "APT28",
+   "Sofacy",
+   "Strontium",
+   "Forest Blizzard",
+   "Pawn Storm",
+   "Sednit"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "common"
+ },
+ {
+  "name": "Cozy Bear",
+  "aliases": [
+   "APT29",
+   "The Dukes",
+   "Nobelium",
+   "Midnight Blizzard"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "common"
+ },
+ {
+  "name": "Sandworm",
+  "aliases": [
+   "Sandworm Team",
+   "APT44",
+   "Voodoo Bear",
+   "Seashell Blizzard"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "common"
+ },
+ {
+  "name": "Equation Group",
+  "aliases": [
+   "Equation"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "common"
+ },
+ {
+  "name": "Turla",
+  "aliases": [
+   "Snake",
+   "Venomous Bear",
+   "Secret Blizzard",
+   "Waterbug"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "common"
+ },
+ {
+  "name": "Charming Kitten",
+  "aliases": [
+   "APT35",
+   "Phosphorus",
+   "Mint Sandstorm",
+   "Newscaster"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "common"
+ },
+ {
+  "name": "Hafnium",
+  "aliases": [
+   "Silk Typhoon"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "mid"
+ },
+ {
+  "name": "Energetic Bear",
+  "aliases": [
+   "Dragonfly",
+   "Crouching Yeti",
+   "Berserk Bear"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "mid"
+ },
+ {
+  "name": "Gamaredon",
+  "aliases": [
+   "Gamaredon Group",
+   "Primitive Bear",
+   "Armageddon"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "mid"
+ },
+ {
+  "name": "MuddyWater",
+  "aliases": [
+   "Seedworm",
+   "Mercury",
+   "Mango Sandstorm"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "mid"
+ },
+ {
+  "name": "Andariel",
+  "aliases": [
+   "Silent Chollima",
+   "Onyx Sleet"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "mid"
+ },
+ {
+  "name": "Bluenoroff",
+  "aliases": [
+   "APT38",
+   "Stardust Chollima"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "deep"
+ },
+ {
+  "name": "Darkhotel",
+  "aliases": [
+   "DarkHotel",
+   "Dubnium"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "deep"
+ },
+ {
+  "name": "Cadet Blizzard",
+  "aliases": [
+   "Ember Bear",
+   "UAC-0056"
+  ],
+  "sub_kind": "state-sponsored threat actors",
+  "depth": "deep"
+ },
+ {
+  "name": "APT1",
+  "aliases": [
+   "Comment Crew",
+   "Comment Panda",
+   "Unit 61398",
+   "PLA Unit 61398"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "common"
+ },
+ {
+  "name": "Volt Typhoon",
+  "aliases": [
+   "Vanguard Panda",
+   "Bronze Silhouette"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "common"
+ },
+ {
+  "name": "Salt Typhoon",
+  "aliases": [
+   "GhostEmperor",
+   "Earth Estries"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "common"
+ },
+ {
+  "name": "Kimsuky",
+  "aliases": [
+   "APT43",
+   "Velvet Chollima",
+   "Emerald Sleet",
+   "Thallium"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "common"
+ },
+ {
+  "name": "APT41",
+  "aliases": [
+   "Winnti",
+   "Barium",
+   "Wicked Panda",
+   "Double Dragon"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "mid"
+ },
+ {
+  "name": "APT10",
+  "aliases": [
+   "Stone Panda",
+   "Cloud Hopper",
+   "Menupass",
+   "Potassium"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "mid"
+ },
+ {
+  "name": "APT33",
+  "aliases": [
+   "Elfin",
+   "Refined Kitten",
+   "Peach Sandstorm"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "mid"
+ },
+ {
+  "name": "APT34",
+  "aliases": [
+   "OilRig",
+   "Helix Kitten",
+   "Hazel Sandstorm"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "mid"
+ },
+ {
+  "name": "Mustang Panda",
+  "aliases": [
+   "TA416",
+   "RedDelta",
+   "Bronze President"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "mid"
+ },
+ {
+  "name": "OceanLotus",
+  "aliases": [
+   "APT32",
+   "SeaLotus",
+   "Canvas Cyclone"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "mid"
+ },
+ {
+  "name": "Winnti Group",
+  "aliases": [
+   "Winnti Umbrella",
+   "Blackfly"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "deep"
+ },
+ {
+  "name": "Naikon",
+  "aliases": [
+   "APT30",
+   "Override Panda"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "deep"
+ },
+ {
+  "name": "Ke3chang",
+  "aliases": [
+   "APT15",
+   "Vixen Panda",
+   "Nickel",
+   "Playful Dragon"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "deep"
+ },
+ {
+  "name": "Patchwork",
+  "aliases": [
+   "Dropping Elephant",
+   "Chinastrats",
+   "Monsoon"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "deep"
+ },
+ {
+  "name": "SideWinder",
+  "aliases": [
+   "Rattlesnake",
+   "T-APT-04",
+   "Razor Tiger"
+  ],
+  "sub_kind": "numbered and vendor-named APT clusters",
+  "depth": "deep"
+ },
+ {
+  "name": "Chaos Computer Club",
+  "aliases": [
+   "CCC"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "common"
+ },
+ {
+  "name": "The 414s",
+  "aliases": [
+   "414s",
+   "414 gang",
+   "414 hackers"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "common"
+ },
+ {
+  "name": "Legion of Doom",
+  "aliases": [
+   "LoD",
+   "The Legion of Doom"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "common"
+ },
+ {
+  "name": "Masters of Deception",
+  "aliases": [
+   "MoD"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "common"
+ },
+ {
+  "name": "L0pht",
+  "aliases": [
+   "L0pht Heavy Industries",
+   "The L0pht",
+   "Lopht"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "mid"
+ },
+ {
+  "name": "Milw0rm",
+  "aliases": [
+   "Milworm"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "mid"
+ },
+ {
+  "name": "w00w00",
+  "aliases": [
+   "w00w00 Security Development"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "deep"
+ },
+ {
+  "name": "TESO",
+  "aliases": [
+   "Team TESO",
+   "teso"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "deep"
+ },
+ {
+  "name": "ADM",
+  "aliases": [
+   "ADM crew",
+   "Association De Malfaiteurs"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "deep"
+ },
+ {
+  "name": "Level Seven Crew",
+  "aliases": [
+   "Level Seven",
+   "Level 7 Crew"
+  ],
+  "sub_kind": "hacker clubs and underground crews",
+  "depth": "deep"
+ },
+ {
+  "name": "Scattered Spider",
+  "aliases": [
+   "UNC3944",
+   "Octo Tempest",
+   "0ktapus",
+   "Muddled Libra"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "common"
+ },
+ {
+  "name": "ShinyHunters",
+  "aliases": [
+   "Shiny Hunters"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "common"
+ },
+ {
+  "name": "Evil Corp",
+  "aliases": [
+   "Indrik Spider",
+   "Dridex gang"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "common"
+ },
+ {
+  "name": "Lizard Squad",
+  "aliases": [
+   "LizardSquad"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "common"
+ },
+ {
+  "name": "FIN7",
+  "aliases": [
+   "Carbon Spider",
+   "Navigator Group"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "mid"
+ },
+ {
+  "name": "Carbanak",
+  "aliases": [
+   "Carbanak Group",
+   "Anunak"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "mid"
+ },
+ {
+  "name": "Wizard Spider",
+  "aliases": [
+   "UNC1878",
+   "Grim Spider"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "mid"
+ },
+ {
+  "name": "Magecart",
+  "aliases": [
+   "Magecart groups"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "mid"
+ },
+ {
+  "name": "Cobalt Group",
+  "aliases": [
+   "Cobalt Gang",
+   "Gold Kingswood"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "deep"
+ },
+ {
+  "name": "FIN6",
+  "aliases": [
+   "Skeleton Spider",
+   "ITG08"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "deep"
+ },
+ {
+  "name": "TA505",
+  "aliases": [
+   "Graceful Spider",
+   "Hive0065"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "deep"
+ },
+ {
+  "name": "The Dark Overlord",
+  "aliases": [
+   "TDO"
+  ],
+  "sub_kind": "financially motivated criminal crews",
+  "depth": "deep"
+ },
+ {
+  "name": "LockBit",
+  "aliases": [
+   "LockBit gang",
+   "LockBitSupp",
+   "LockBit group"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "common"
+ },
+ {
+  "name": "Conti",
+  "aliases": [
+   "Conti gang",
+   "Conti group"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "common"
+ },
+ {
+  "name": "REvil",
+  "aliases": [
+   "Sodinokibi",
+   "Sodin",
+   "Revil gang"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "common"
+ },
+ {
+  "name": "DarkSide",
+  "aliases": [
+   "Darkside",
+   "DarkSide gang"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "common"
+ },
+ {
+  "name": "BlackCat",
+  "aliases": [
+   "ALPHV",
+   "AlphV",
+   "Noberus"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "mid"
+ },
+ {
+  "name": "Clop",
+  "aliases": [
+   "Cl0p",
+   "CL0P",
+   "Clop gang"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "mid"
+ },
+ {
+  "name": "Maze",
+  "aliases": [
+   "Maze gang",
+   "Maze ransomware group"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "mid"
+ },
+ {
+  "name": "Hive",
+  "aliases": [
+   "Hive gang",
+   "Hive ransomware group"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "deep"
+ },
+ {
+  "name": "Black Basta",
+  "aliases": [
+   "BlackBasta"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "deep"
+ },
+ {
+  "name": "Akira",
+  "aliases": [
+   "Akira gang",
+   "Akira ransomware group"
+  ],
+  "sub_kind": "ransomware gangs run as named groups",
+  "depth": "deep"
+ }
+]

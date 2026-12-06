@@ -1,0 +1,371 @@
+{
+ "barcode-symbology": [
+  {
+   "name": "UPC",
+   "aliases": [
+    "Universal Product Code",
+    "UPC-A",
+    "UPC-E"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Universal Product Code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "EAN-13",
+   "aliases": [
+    "EAN-8",
+    "EAN-2",
+    "EAN-5",
+    "EAN",
+    "International Article Number",
+    "JAN"
+   ],
+   "judge": "off-by-one",
+   "evidence": "EAN-2 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "QR Code",
+   "aliases": [
+    "QR code",
+    "Micro QR code",
+    "Rectangular Micro QR Code",
+    "rMQR Code",
+    "SPARQCode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "QR code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code 128",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Code 128 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code 39",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Code 39 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Data Matrix",
+   "aliases": [
+    "Semacode"
+   ],
+   "judge": "npe",
+   "evidence": "Data Matrix (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "PDF417",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MicroPDF417 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "POSTNET",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "POSTNET (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Aztec Code",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Aztec Code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Interleaved 2 of 5",
+   "aliases": [
+    "ITF",
+    "ITF-14",
+    "ITF-6",
+    "Code 25 Interleaved"
+   ],
+   "judge": "npe",
+   "evidence": "ITF-6 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "MaxiCode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MaxiCode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Codabar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Codabar (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Intelligent Mail barcode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Intelligent Mail barcode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "GS1 DataBar",
+   "aliases": [
+    "RSS",
+    "Reduced Space Symbology",
+    "GS1 DataBar Coupon"
+   ],
+   "judge": "leak",
+   "evidence": "GS1 DataBar Coupon (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code 93",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Code 93 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "RM4SCC",
+   "aliases": [
+    "Royal Mail 4-State Customer Code"
+   ],
+   "judge": "race",
+   "evidence": "RM4SCC (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "MSI Plessey",
+   "aliases": [
+    "MSI Barcode",
+    "MSI"
+   ],
+   "judge": "race",
+   "evidence": "MSI Barcode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Plessey",
+   "aliases": [
+    "Plessey Code"
+   ],
+   "judge": "race",
+   "evidence": "Plessey (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Han Xin Code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Han Xin code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Pharmacode",
+   "aliases": [
+    "Laetus code"
+   ],
+   "judge": "race",
+   "evidence": "Pharmacode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code 11",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Code 11 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "MicroPDF417",
+   "aliases": [
+    "Micro PDF417"
+   ],
+   "judge": "race",
+   "evidence": "MicroPDF417 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "PLANET",
+   "aliases": [
+    "Postal Alpha Numeric Encoding Technique"
+   ],
+   "judge": "race",
+   "evidence": "Postal Alpha Numeric Encoding Technique (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Telepen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Telepen (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Industrial 2 of 5",
+   "aliases": [
+    "Code 25",
+    "Code 25 Non-interleaved 2 of 5"
+   ],
+   "judge": "race",
+   "evidence": "Industrial 2 of 5 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Australia Post barcode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Australia Post barcode (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "Japan Post barcode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Japan Post barcode (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "Patch Code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Patch Code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "High Capacity Color Barcode",
+   "aliases": [
+    "HCCB"
+   ],
+   "judge": "race",
+   "evidence": "High Capacity Color Barcode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Matrix 2 of 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Matrix 2 of 5 (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "IATA 2 of 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IATA 2 of 5 (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "Data Logic 2 of 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Logic 2 of 5 (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "Code 32",
+   "aliases": [
+    "Farmacode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Farmacode or Code 32 (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "Codablock F",
+   "aliases": [
+    "Codablock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Codablock (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code 16K",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code 16K (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Code 49",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code 49 (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "Code One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Code One (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DotCode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DotCode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "JAB Code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JAB Code (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KIX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RM4SCC / KIX (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "PostBar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PostBar (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Royal Mail Mailmark",
+   "aliases": [
+    "RM Mailmark C",
+    "RM Mailmark L"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RM Mailmark C (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "Facing Identification Mark",
+   "aliases": [
+    "FIM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Facing Identification Mark (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "KarTrak ACI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KarTrak ACI (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "DX film edge barcode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DX film edge barcode (Wikipedia page: Barcode (list entries))"
+  },
+  {
+   "name": "Cauzin Softstrip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cauzin Softstrip (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "CyberCode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CyberCode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "DataGlyphs",
+   "aliases": [
+    "DataGlyph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DataGlyph (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "ShotCode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShotCode (Wikipedia Category:Encodings (article titles))"
+  },
+  {
+   "name": "Nintendo e-Reader dot code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nintendo e-Reader dot code (Wikipedia page: Barcode (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "MaxiCode",
+  "Codabar",
+  "Pharmacode"
+ ],
+ "bitflip_candidates": [
+  "KarTrak ACI",
+  "DX film edge barcode",
+  "Cauzin Softstrip"
+ ]
+}

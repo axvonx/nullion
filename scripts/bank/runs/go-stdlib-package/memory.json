@@ -1,0 +1,655 @@
+{
+ "subkinds": [
+  {
+   "name": "top-level packages",
+   "answers": [
+    {
+     "name": "fmt",
+     "aliases": [
+      "format package"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "os",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "io",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "strings",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "errors",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "time",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "sync",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "context",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "sort",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "bytes",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "math",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "net",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "bufio",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "regexp",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "flag",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "log",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "runtime",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "reflect",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "testing",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "strconv",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "unicode",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "slices",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "maps",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "unsafe",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "syscall",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "embed",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "iter",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "cmp",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "hash",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "image",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "mime",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "path",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "html",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "expvar",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "unique",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "plugin",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "weak",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "structs",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src",
+     "why": "directory listing of top-level std packages (exclude cmd, internal, vendor)"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang/api",
+     "why": "api/go1*.txt list pkg import paths"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pkg.go.dev/std",
+     "why": "official std package index"
+    }
+   ]
+  },
+  {
+   "name": "nested subpackages",
+   "answers": [
+    {
+     "name": "net/http",
+     "aliases": [
+      "http"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "encoding/json",
+     "aliases": [
+      "json"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "path/filepath",
+     "aliases": [
+      "filepath"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "os/exec",
+     "aliases": [
+      "exec"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "log/slog",
+     "aliases": [
+      "slog"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sync/atomic",
+     "aliases": [
+      "atomic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "text/template",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "math/big",
+     "aliases": [
+      "big"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "database/sql",
+     "aliases": [
+      "sql"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "unicode/utf8",
+     "aliases": [
+      "utf8"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "io/ioutil",
+     "aliases": [
+      "ioutil"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "html/template",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "crypto/tls",
+     "aliases": [
+      "tls"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "net/url",
+     "aliases": [
+      "url"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "os/signal",
+     "aliases": [
+      "signal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "net/http/httptest",
+     "aliases": [
+      "httptest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "compress/gzip",
+     "aliases": [
+      "gzip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "archive/zip",
+     "aliases": [
+      "zip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "encoding/csv",
+     "aliases": [
+      "csv"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "encoding/xml",
+     "aliases": [
+      "xml"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "encoding/base64",
+     "aliases": [
+      "base64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "container/list",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "container/heap",
+     "aliases": [
+      "heap"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "crypto/sha256",
+     "aliases": [
+      "sha256"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "runtime/pprof",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "io/fs",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "encoding/binary",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "encoding/gob",
+     "aliases": [
+      "gob"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "go/ast",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "go/parser",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "go/token",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "go/types",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "go/constant",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "container/ring",
+     "aliases": [
+      "ring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hash/maphash",
+     "aliases": [
+      "maphash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "index/suffixarray",
+     "aliases": [
+      "suffixarray"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "runtime/metrics",
+     "aliases": [
+      "metrics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "encoding/asn1",
+     "aliases": [
+      "asn1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "image/color/palette",
+     "aliases": [
+      "palette"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "testing/synctest",
+     "aliases": [
+      "synctest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "testing/iotest",
+     "aliases": [
+      "iotest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "testing/quick",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "testing/fstest",
+     "aliases": [
+      "fstest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "debug/elf",
+     "aliases": [
+      "elf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "debug/dwarf",
+     "aliases": [
+      "dwarf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "debug/gosym",
+     "aliases": [
+      "gosym"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "crypto/x509/pkix",
+     "aliases": [
+      "pkix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "net/textproto",
+     "aliases": [
+      "textproto"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "net/rpc/jsonrpc",
+     "aliases": [
+      "jsonrpc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "text/tabwriter",
+     "aliases": [
+      "tabwriter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "log/syslog",
+     "aliases": [
+      "syslog"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "encoding/pem",
+     "aliases": [
+      "pem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hash/crc32",
+     "aliases": [
+      "crc32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "crypto/subtle",
+     "aliases": [
+      "subtle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "time/tzdata",
+     "aliases": [
+      "tzdata"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "unicode/utf16",
+     "aliases": [
+      "utf16"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "net/netip",
+     "aliases": [
+      "netip"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/encoding",
+     "why": "nested encoding/* packages"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/go",
+     "why": "nested go/* packages"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/crypto",
+     "why": "nested crypto/* packages"
+    }
+   ]
+  },
+  {
+   "name": "versioned paths",
+   "answers": [
+    {
+     "name": "math/rand/v2",
+     "aliases": [
+      "math/rand v2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "math/rand",
+     "aliases": [],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang/api",
+     "why": "go1.22.txt introduces pkg math/rand/v2"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/go",
+     "path": "src/math/rand",
+     "why": "contains the v2 subdirectory"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pkg.go.dev/math/rand/v2",
+     "why": "v2 package page"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

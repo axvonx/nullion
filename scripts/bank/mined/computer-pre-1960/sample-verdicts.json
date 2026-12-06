@@ -1,0 +1,102 @@
+{
+ "Ferranti Mercury": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ferranti Mercury (1957) was built and operated before 1960; Wikipedia category evidence. Race is plausible for a specialist machine."
+ },
+ "Z2": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Zuse's Z2 (1940) was a relay/valve machine that was built and worked. It is a fairly known Zuse machine but not a deep-internals one; Memory leak (leak) tier seems a bit low-difficulty vs. Z3, but specialist tier race fits better."
+ },
+ "Heath Robinson": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Heath Robinson (1940) was a British codebreaking machine, built and operated. It is electromechanical/electronic and a precursor of Colossus. Counts as a named machine. NPE is a bit easy, but plausible for people who know Bletchley Park."
+ },
+ "Remington Rand 409": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Remington Rand 409 (UNIVAC 60/120 line) was built in the 1950s, listed in the vacuum-tube computers list. Obscure, so heisenbug fits."
+ },
+ "DERA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Darmstadt Electronic Computing Machine, 1951-1950s, was built and operated per the vacuum-tube computer list. Very obscure."
+ },
+ "AVIDAC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AVIDAC, Argonne 1953, was built and operated. Obscure, so heisenbug is plausible."
+ },
+ "SPEEDAC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SPEEDAC (Sperry Rand 1950s) is a vacuum-tube computer in the Wikipedia 1950s list. Obscure."
+ },
+ "Harvard Mark II": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Harvard Mark II (1947) was a relay machine that was built and operated; the scope names it as the Mark II relay machine. Race is plausible."
+ },
+ "Bull Gamma 60": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bull Gamma 60 was first delivered in 1958-1960 and operated; it is listed among 1950s computers. Obscure."
+ },
+ "Z5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Zuse Z5 (1953) relay computer was built and operated. Obscure, heisenbug fits."
+ },
+ "SILLIAC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SILLIAC (Sydney, 1956) was built and operated, an ILLIAC copy. Specialist knowledge, so race is plausible."
+ },
+ "Pilot ACE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pilot ACE (1950) is named in the scope in/race list. Tier matches the scope's race example."
+ },
+ "IBM 702": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IBM 702 (1953) was built and delivered. Specialist knowledge, so race is plausible."
+ },
+ "RAYDAC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RAYDAC (Raytheon, 1952) was built and operated. Very obscure."
+ },
+ "IAS machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IAS machine is named in the scope's stored-program sub-kinds; it ran in 1951. The aliases are variants of the same entry. Race is plausible."
+ },
+ "ERMETH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ERMETH (ETH Zurich, 1956) was built and operated. Obscure."
+ },
+ "Metrovick 950": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Metrovick 950 (1956) was a transistor computer built and operated. Obscure."
+ },
+ "ILLIAC I": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ILLIAC I (1952) is named in scope as a race-level example, so the tier matches."
+ },
+ "Elliott 803": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Elliott 803 first ran in 1959 and was built in numbers. Deep knowledge, so heisenbug is plausible."
+ },
+ "WEIZAC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "WEIZAC (Weizmann Institute, 1955) was built and operated. Obscure."
+ }
+}

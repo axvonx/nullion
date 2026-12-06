@@ -1,0 +1,463 @@
+[
+ {
+  "name": "dd",
+  "a": {
+   "name": "dd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ":arga[dd] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "yy",
+  "a": {
+   "name": "yy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "[\"x]yy (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "P",
+  "a": {
+   "name": "P",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":P[rint] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "X",
+  "a": {
+   "name": "X",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":X (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "s",
+  "a": {
+   "name": "s",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":sN[ext] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "R",
+  "a": {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":defe[r] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gU",
+  "a": {
+   "name": "gU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":gu[i] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gq",
+  "a": {
+   "name": "gq",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gQ (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": {
+   "name": "gQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gQ (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gI",
+  "a": {
+   "name": "gI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gI (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gP",
+  "a": {
+   "name": "gP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "[\"x]gP (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gF",
+  "a": {
+   "name": "gF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CTRL-W g F (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gD",
+  "a": {
+   "name": "gD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gD (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gN",
+  "a": {
+   "name": "gN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gN (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gM",
+  "a": {
+   "name": "gM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gM (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gj",
+  "a": {
+   "name": "gj",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gJ (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gE",
+  "a": {
+   "name": "gE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gE (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gQ",
+  "a": {
+   "name": "gQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gQ (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gR",
+  "a": {
+   "name": "gR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":gr[ep] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gH",
+  "a": {
+   "name": "gH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gH (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gV",
+  "a": {
+   "name": "gV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":gv[im] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gT",
+  "a": {
+   "name": "gT",
+   "aliases": [
+    ":tabprevious"
+   ],
+   "judge": "npe",
+   "evidence": "CTRL-W g T (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": {
+   "name": ":tabp",
+   "aliases": [
+    ":tabprevious",
+    ":tabN",
+    ":tabNext"
+   ],
+   "judge": "race",
+   "evidence": ":tabN[ext] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "g-",
+  "a": {
+   "name": "g-",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":g[lobal] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "g+",
+  "a": {
+   "name": "g+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":g[lobal] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "g<",
+  "a": {
+   "name": "g<",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":g[lobal] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W R",
+  "a": {
+   "name": "CTRL-W R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CTRL-W R (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W H",
+  "a": {
+   "name": "CTRL-W H",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CTRL-W H (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W J",
+  "a": {
+   "name": "CTRL-W J",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CTRL-W J (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W K",
+  "a": {
+   "name": "CTRL-W K",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CTRL-W K (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W L",
+  "a": {
+   "name": "CTRL-W L",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CTRL-W L (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W T",
+  "a": {
+   "name": "CTRL-W T",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CTRL-W T (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W -",
+  "a": {
+   "name": "CTRL-W -",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CTRL-W (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W F",
+  "a": {
+   "name": "CTRL-W F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CTRL-W F (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W P",
+  "a": {
+   "name": "CTRL-W P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CTRL-W P (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W }",
+  "a": {
+   "name": "CTRL-W }",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CTRL-W (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL-W g f",
+  "a": {
+   "name": "CTRL-W g f",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CTRL-W g F (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "j",
+  "a": {
+   "name": "j",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ":j[oin] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "k",
+  "a": {
+   "name": "k",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ":brea[k] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": {
+   "name": "K",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":brea[k] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "W",
+  "a": {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":ene[w] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "B",
+  "a": {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":bN[ext] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "E",
+  "a": {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":e[dit] (src/vim/runtime/doc/index.txt (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

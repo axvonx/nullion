@@ -1,0 +1,801 @@
+{
+ "subkinds": [
+  {
+   "name": "virtual pets",
+   "answers": [
+    {
+     "name": "Tamagotchi",
+     "aliases": [
+      "Tamagochi",
+      "Tamogotchi",
+      "Tamagotchi Original"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Giga Pet",
+     "aliases": [
+      "Gigapet",
+      "Giga Pets",
+      "Tiger Giga Pet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Digimon V-Pet",
+     "aliases": [
+      "Digimon",
+      "Digital Monster",
+      "Digimon Virtual Pet",
+      "V-Pet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pocket Pikachu",
+     "aliases": [
+      "Pokemon Pikachu",
+      "Pokémon Pikachu",
+      "Pikachu pedometer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nano Baby",
+     "aliases": [
+      "Nano Babies",
+      "Nanobaby"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Digivice",
+     "aliases": [
+      "Digivice D-3",
+      "Digimon Digivice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tamagotchi Connection",
+     "aliases": [
+      "Tamagotchi Connexion",
+      "Tamagotchi Connection V1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tamagotchi Uni",
+     "aliases": [
+      "Tamagotchi Uni 2023"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digimon Pendulum",
+     "aliases": [
+      "Digital Monster Pendulum",
+      "Pendulum Color"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pokéwalker",
+     "aliases": [
+      "Pokewalker",
+      "Poke Walker"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual pets",
+     "why": "direct member list of virtual pet toys"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bandai brands",
+     "why": "Bandai pet and handheld lines"
+    }
+   ]
+  },
+  {
+   "name": "interactive and talking toys",
+   "answers": [
+    {
+     "name": "Furby",
+     "aliases": [
+      "Furbies",
+      "Tiger Furby",
+      "Furby 1998"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Teddy Ruxpin",
+     "aliases": [
+      "Ruxpin",
+      "Teddy Rupkin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tickle Me Elmo",
+     "aliases": [
+      "TMX Elmo",
+      "Tickle Me Elmo doll"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Talking Elmo",
+     "aliases": [
+      "Elmo Live",
+      "Chatter with Elmo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hatchimals",
+     "aliases": [
+      "Hatchimal",
+      "Hatchimals Colleggtibles"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cozmo",
+     "aliases": [
+      "Anki Cozmo",
+      "Cozmo robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Poo-Chi",
+     "aliases": [
+      "Poochi",
+      "Poo Chi",
+      "Poo-Chi robot dog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FurReal Friends",
+     "aliases": [
+      "Furreal",
+      "Fur Real Friends",
+      "FurReal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Little Live Pets",
+     "aliases": [
+      "Little Live Pet",
+      "Lil Live Pets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zoomer",
+     "aliases": [
+      "Zoomer dog",
+      "Spin Master Zoomer",
+      "Zoomer robot dog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pleo",
+     "aliases": [
+      "Pleo dinosaur",
+      "Pleo robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Anki Vector",
+     "aliases": [
+      "Vector robot",
+      "Vector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Teksta",
+     "aliases": [
+      "Teksta robotic puppy",
+      "Teksta the Robotic Puppy",
+      "Teksta puppy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Julie doll",
+     "aliases": [
+      "Worlds of Wonder Julie",
+      "Julie"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "2-XL",
+     "aliases": [
+      "2XL",
+      "2-XL robot",
+      "Mego 2-XL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hello Barbie",
+     "aliases": [
+      "Barbie Hello"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "My Friend Cayla",
+     "aliases": [
+      "Cayla",
+      "Friend Cayla"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Robotic pets",
+     "why": "interactive toy pets and robots"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic toys",
+     "why": "general electronic toy members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hasbro products",
+     "why": "Furby, Elmo and FurReal lines"
+    }
+   ]
+  },
+  {
+   "name": "educational talkers and handhelds",
+   "answers": [
+    {
+     "name": "Speak & Spell",
+     "aliases": [
+      "Speak and Spell",
+      "Speak N Spell",
+      "Speak & Spell TI"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Leapster",
+     "aliases": [
+      "LeapFrog Leapster",
+      "Leapster handheld"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LeapPad",
+     "aliases": [
+      "Leap Pad",
+      "LeapFrog LeapPad",
+      "Leappad"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Little Professor",
+     "aliases": [
+      "TI Little Professor",
+      "Texas Instruments Little Professor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Speak & Math",
+     "aliases": [
+      "Speak and Math",
+      "Speak N Math"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tag Reading System",
+     "aliases": [
+      "LeapFrog Tag",
+      "Tag Reader",
+      "LeapFrog Tag Reading System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Speak & Read",
+     "aliases": [
+      "Speak and Read",
+      "Speak N Read"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Data Man",
+     "aliases": [
+      "Dataman",
+      "TI Data Man"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Touch & Tell",
+     "aliases": [
+      "Touch and Tell",
+      "TI Touch & Tell"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Texas Instruments Language Tutor",
+     "aliases": [
+      "Language Tutor",
+      "TI Language Tutor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spelling B",
+     "aliases": [
+      "TI Spelling B",
+      "Spelling Bee TI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Didj",
+     "aliases": [
+      "LeapFrog Didj",
+      "Didj handheld"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fridge Phonics",
+     "aliases": [
+      "LeapFrog Fridge Phonics",
+      "Magnetic Alphabet Fridge Phonics"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LeapFrog Enterprises",
+     "why": "LeapFrog product line"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational toys",
+     "why": "educational toy products"
+    }
+   ]
+  },
+  {
+   "name": "memory, reflex and puzzle games",
+   "answers": [
+    {
+     "name": "Simon",
+     "aliases": [
+      "Simon game",
+      "Milton Bradley Simon",
+      "Electronic Simon"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bop It",
+     "aliases": [
+      "Bop-It",
+      "Bopit",
+      "Bop It Extreme"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Merlin",
+     "aliases": [
+      "Merlin electronic game",
+      "Parker Brothers Merlin",
+      "Merlin The Electronic Wizard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Electronic Battleship",
+     "aliases": [
+      "Battleship electronic",
+      "Electronic Talking Battleship",
+      "Battleship handheld"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "20Q",
+     "aliases": [
+      "20 Questions",
+      "Twenty Q",
+      "20Q game"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lights Out",
+     "aliases": [
+      "Tiger Lights Out",
+      "Lights Out game"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Electronic Detective",
+     "aliases": [
+      "Ideal Electronic Detective"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Code Name Sector",
+     "aliases": [
+      "Codename Sector",
+      "Parker Brothers Code Name Sector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Simon Swipe",
+     "aliases": [
+      "Simon Swipe game"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic toys",
+     "why": "includes electronic game toys"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hasbro products",
+     "why": "Simon, Bop It, Battleship"
+    }
+   ]
+  },
+  {
+   "name": "LCD and LED handheld games",
+   "answers": [
+    {
+     "name": "Game & Watch",
+     "aliases": [
+      "Game and Watch",
+      "Game & Watch Nintendo",
+      "Nintendo Game & Watch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mattel Football",
+     "aliases": [
+      "Mattel Electronics Football",
+      "Mattel Classic Football",
+      "Mattel Handheld Football"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tiger Electronics",
+     "aliases": [
+      "Tiger handheld games",
+      "Tiger LCD games",
+      "Tiger Electronics games"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Coleco Head to Head",
+     "aliases": [
+      "Head to Head Football",
+      "Coleco Head-to-Head"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Game & Watch Donkey Kong",
+     "aliases": [
+      "Donkey Kong Game & Watch",
+      "Donkey Kong Game and Watch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Game & Watch Ball",
+     "aliases": [
+      "Ball Game & Watch",
+      "Game and Watch Ball"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mattel Auto Race",
+     "aliases": [
+      "Auto Race",
+      "Mattel Electronics Auto Race"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Electronic Quarterback",
+     "aliases": [
+      "Coleco Electronic Quarterback",
+      "Coleco Quarterback"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Game & Watch Octopus",
+     "aliases": [
+      "Octopus Game & Watch",
+      "Octopus Game and Watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Coleco Mini-Arcade",
+     "aliases": [
+      "Coleco Mini Arcade",
+      "Mini-Arcade"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Handheld electronic games",
+     "why": "handheld electronic game products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Game_%26_Watch_games",
+     "why": "enumerates Game & Watch titles"
+    }
+   ]
+  },
+  {
+   "name": "programmable and robotic toys",
+   "answers": [
+    {
+     "name": "Lego Mindstorms",
+     "aliases": [
+      "Mindstorms",
+      "LEGO Mind Storms",
+      "Lego Robotics Invention System"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Big Trak",
+     "aliases": [
+      "Bigtrak",
+      "Big Track",
+      "Big Trak Milton Bradley"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sphero",
+     "aliases": [
+      "Sphero SPRK",
+      "Sphero robotic ball",
+      "Sphero BB-8"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Robosapien",
+     "aliases": [
+      "RoboSapien",
+      "WowWee Robosapien",
+      "Robo Sapien"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lego Boost",
+     "aliases": [
+      "LEGO BOOST",
+      "Lego Boost Creative Toolbox"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Furby Connect",
+     "aliases": [
+      "Furby Connect World",
+      "Furby Connect Bluetooth"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Meccanoid",
+     "aliases": [
+      "Meccano Meccanoid",
+      "Meccanoid G15"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Omnibot",
+     "aliases": [
+      "Tomy Omnibot",
+      "Omnibot 2000"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dash and Dot",
+     "aliases": [
+      "Dash & Dot",
+      "Wonder Workshop Dash",
+      "Dash robot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WowWee MiP",
+     "aliases": [
+      "MiP",
+      "MiP robot",
+      "Mobile Inverted Pendulum toy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ozobot",
+     "aliases": [
+      "Ozobot Bit",
+      "Ozobot Evo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bee-Bot",
+     "aliases": [
+      "Beebot",
+      "Bee Bot",
+      "Bee-Bot floor robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cubetto",
+     "aliases": [
+      "Primo Cubetto",
+      "Cubetto robot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Code-a-pillar",
+     "aliases": [
+      "Fisher-Price Code-a-pillar",
+      "Code a pillar",
+      "Codeapillar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Furby Boom",
+     "aliases": [
+      "Furby Boom 2013",
+      "Hasbro Furby Boom"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Toy robots",
+     "why": "toy robot products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Robot kits",
+     "why": "programmable robot kits and lines"
+    }
+   ]
+  },
+  {
+   "name": "electronic musical and drawing toys",
+   "answers": [
+    {
+     "name": "Casio VL-Tone",
+     "aliases": [
+      "VL-Tone",
+      "VL-1",
+      "Casio VL-1",
+      "Casio VL Tone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Synsonics Drums",
+     "aliases": [
+      "Mattel Synsonics",
+      "Synsonics",
+      "Synsonic Drums"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Digital Blue",
+     "aliases": [
+      "Digital Blue camera",
+      "Digital Blue QX3",
+      "Digital Blue kids camera"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PXL-2000",
+     "aliases": [
+      "Pixelvision",
+      "Fisher-Price PXL 2000",
+      "PXL 2000"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Etch A Sketch Animator",
+     "aliases": [
+      "Etch-A-Sketch Animator",
+      "Etch A Sketch Animator 2000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fisher-Price Pixter",
+     "aliases": [
+      "Pixter",
+      "Pixter Color",
+      "Fisher Price Pixter"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electronic toys",
+     "why": "electronic toys including musical and drawing"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational toys",
+     "why": "creative and educational electronic toys"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

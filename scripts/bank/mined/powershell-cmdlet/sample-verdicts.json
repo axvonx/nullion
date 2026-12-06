@@ -1,0 +1,102 @@
+{
+ "Get-WmiObject": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real 5.1 cmdlet (source line). Scope example lists it as race; leak is one tier too easy."
+ },
+ "ConvertTo-SecureString": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Security cmdlet (5.1 source); leak plausible for systems people."
+ },
+ "Select-String": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Utility cmdlet, alias sls; widely known, npe fits."
+ },
+ "Get-PSSessionCapability": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Core cmdlet in 5.1 and 7.4; obscure JEA cmdlet, heisenbug fits."
+ },
+ "ConvertFrom-StringData": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Utility cmdlet; moderately obscure, race fits."
+ },
+ "Set-ItemProperty": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Management cmdlet; commonly used for registry, leak is acceptable."
+ },
+ "New-PSSessionConfigurationFile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Core cmdlet; very obscure, heisenbug fits."
+ },
+ "Test-Path": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Management cmdlet; very commonly used, npe fits."
+ },
+ "Write-Warning": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Utility cmdlet; known to scripters, leak fits."
+ },
+ "Import-Module": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Core cmdlet, alias ipmo; well known, npe fits."
+ },
+ "Get-Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Management cmdlet, alias gsv; scope example lists it as leak, npe is a plausible tier."
+ },
+ "Get-LocalGroupMember": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real LocalAccounts cmdlet in 5.1; in-box module, race plausible."
+ },
+ "Get-Credential": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Security cmdlet; fairly well known, leak fits."
+ },
+ "Disable-PSBreakpoint": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Utility cmdlet, alias dbp; debugging specialists, race fits."
+ },
+ "Enter-PSHostProcess": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Core cmdlet; specialist debugging, race fits."
+ },
+ "Set-Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Management cmdlet; leak plausible."
+ },
+ "Write-Host": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Utility cmdlet; scope example lists it as off-by-one."
+ },
+ "Receive-Job": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Core cmdlet, alias rcjb; jobs users, leak plausible."
+ },
+ "Remove-Alias": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real cmdlet new in PowerShell 7 (7.4 source line); edition-only counts, obscure so race fits."
+ },
+ "Invoke-History": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Core cmdlet, alias ihy; moderately known, leak plausible."
+ }
+}

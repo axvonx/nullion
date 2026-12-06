@@ -1,0 +1,84 @@
+{
+ "app-store": [
+  {
+   "name": "Mac App Store",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Apple's desktop app store"
+  },
+  {
+   "name": "Humble Store",
+   "aliases": [
+    "Humble Bundle Store"
+   ],
+   "judge": "leak",
+   "why": "Humble's PC game storefront"
+  },
+  {
+   "name": "EA App",
+   "aliases": [
+    "EA Desktop"
+   ],
+   "judge": "leak",
+   "why": "EA's game store and client"
+  },
+  {
+   "name": "Snap Store",
+   "aliases": [],
+   "judge": "race",
+   "why": "Canonical's Linux desktop app store"
+  },
+  {
+   "name": "Flathub",
+   "aliases": [],
+   "judge": "race",
+   "why": "Flatpak app store"
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [
+    "N-Gage (service)"
+   ],
+   "judge": "heisenbug",
+   "why": "Nokia mobile game distribution service"
+  },
+  {
+   "name": "Pokki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Windows app catalog; mostly a launcher"
+  },
+  {
+   "name": "GameLine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 game download service"
+  },
+  {
+   "name": "GameTap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Closed PC game subscription store"
+  },
+  {
+   "name": "Palm App Catalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "webOS app store"
+  },
+  {
+   "name": "Mobile9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile content and app download site"
+  },
+  {
+   "name": "Robot App Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Robot app marketplace; unsure"
+  }
+ ]
+}

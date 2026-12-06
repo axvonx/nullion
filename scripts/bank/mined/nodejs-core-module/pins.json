@@ -1,0 +1,68 @@
+{
+ "bitflip": {
+  "name": "test",
+  "why": "first: node:test, added in Node.js 18.0.0, was the first core module that loads only through the node: scheme, because 'test' was already an npm package name and require('test') would resolve to that package."
+ },
+ "womm": [
+  {
+   "name": "punycode",
+   "kind": "insider",
+   "why": "Node veterans bring it up because its DEP0040 deprecation warning shows up in everyone's console via transitive dependencies, though it is still a built-in module.",
+   "sceptic": "Strongest case against: it is an obscure mid-depth module and most players would sincerely type fs, http or path instead, but punycode has a nameable reputation as the Node deep cut, since its DEP0040 deprecation warning appears in countless consoles via transitive dependencies and developers joke about and recognise it as the built-in module everyone has seen yet nobody uses on purpose, so typing it signals insider knowledge and the case held."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "domain",
+    "why": "cautionary: The domain module was deprecated in the io.js/Node 1.x era as a flawed error-handling design, yet it still ships with no replacement a decade later."
+   }
+  ],
+  "womm": [
+   {
+    "name": "domain",
+    "kind": "insider",
+    "why": "Veterans cite it as the module deprecated since 2015 that was never removed, but it is probably typed sincerely too often to count as a show-off pick."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "node:test is a built-in Node.js module listed in the nodejs.org/api index; it is a node:-only module, which the scope explicitly includes.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "node:test, added in Node.js 18.0.0, was the first core module that loads only through the node: scheme, because 'test' was already an npm package name and require('test') would resolve to that package.",
+   "why": "Strongest case against: test-minded players could reach for it, and its story is a design rule rather than an event. It still passes because players type fs, http, path and events long before it, and the prefix-only reason is a checkable origin that a Node user recognises once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "test",
+    "member": true,
+    "member_why": "A node:-only built-in module (the test runner) in the nodejs.org/api index.",
+    "kind": "first",
+    "famous_for": "node:test, added in Node.js 18.0.0, was the first core module that loads only through the node: scheme, because 'test' was already an npm package name and require('test') would resolve to that package.",
+    "why": "It is a recent addition that only works with the prefix, so players who list classic modules almost never think of it."
+   },
+   {
+    "name": "punycode",
+    "member": true,
+    "member_why": "A deprecated built-in module, still loadable with require and listed in the API index.",
+    "kind": "oddity",
+    "famous_for": "The core punycode module is a bundled copy of Mathias Bynens' userland punycode.js; it was deprecated in Node 7, and its runtime deprecation warning in Node 21 appeared for many users through transitive dependencies.",
+    "why": "It is a deprecated encoding helper that few players remember is a core module at all."
+   },
+   {
+    "name": "domain",
+    "member": true,
+    "member_why": "A deprecated built-in module for grouping async error handling, still documented and loadable.",
+    "kind": "cautionary",
+    "famous_for": "The domain module was deprecated in the io.js/Node 1.x era as a flawed error-handling design, yet it still ships with no replacement a decade later.",
+    "why": "It is a legacy module that modern Node developers rarely use or name."
+   }
+  ],
+  "recommended": "test",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

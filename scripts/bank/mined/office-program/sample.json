@@ -1,0 +1,154 @@
+[
+ {
+  "name": "InfoPath",
+  "aliases": [
+   "Microsoft InfoPath"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Picture Manager",
+  "aliases": [
+   "Microsoft Office Picture Manager",
+   "Office Picture Manager"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Microsoft Lens",
+  "aliases": [
+   "Office Lens"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Data Analyzer",
+  "aliases": [
+   "Microsoft Data Analyzer",
+   "Office Data Analyzer"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Word",
+  "aliases": [
+   "Microsoft Word",
+   "MS Word"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Entourage",
+  "aliases": [
+   "Microsoft Entourage"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Forms",
+  "aliases": [
+   "Microsoft Forms"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Photo Editor",
+  "aliases": [
+   "Microsoft Photo Editor"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FrontPage",
+  "aliases": [
+   "Microsoft FrontPage",
+   "MS FrontPage"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Publisher",
+  "aliases": [
+   "Microsoft Publisher",
+   "MS Publisher"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Planner",
+  "aliases": [
+   "Microsoft Planner"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Office Document Imaging",
+  "aliases": [
+   "Microsoft Office Document Imaging",
+   "MODI",
+   "Document Imaging"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OneNote",
+  "aliases": [
+   "Microsoft OneNote",
+   "MS OneNote"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Sway",
+  "aliases": [
+   "Microsoft Sway"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Loop",
+  "aliases": [
+   "Microsoft Loop"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Teams",
+  "aliases": [
+   "Microsoft Teams",
+   "MS Teams"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Project",
+  "aliases": [
+   "Microsoft Project",
+   "MS Project"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Excel",
+  "aliases": [
+   "Microsoft Excel",
+   "MS Excel"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Clip Organizer",
+  "aliases": [
+   "Microsoft Clip Organizer",
+   "Clip Gallery"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SharePoint Designer",
+  "aliases": [
+   "Microsoft SharePoint Designer"
+  ],
+  "tier": "Heisenbug"
+ }
+]

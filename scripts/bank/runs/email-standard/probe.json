@@ -1,0 +1,648 @@
+[
+ {
+  "name": "SMTP",
+  "aliases": [
+   "Simple Mail Transfer Protocol",
+   "RFC 821",
+   "RFC 5321"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "common"
+ },
+ {
+  "name": "IMAP",
+  "aliases": [
+   "Internet Message Access Protocol",
+   "IMAP4"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "common"
+ },
+ {
+  "name": "POP3",
+  "aliases": [
+   "Post Office Protocol",
+   "POP"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "common"
+ },
+ {
+  "name": "ESMTP",
+  "aliases": [
+   "Extended SMTP",
+   "Extended Simple Mail Transfer Protocol"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "common"
+ },
+ {
+  "name": "SMTP AUTH",
+  "aliases": [
+   "SMTP Authentication",
+   "RFC 4954"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "common"
+ },
+ {
+  "name": "LMTP",
+  "aliases": [
+   "Local Mail Transfer Protocol"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "JMAP",
+  "aliases": [
+   "JSON Meta Application Protocol"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Message Submission",
+  "aliases": [
+   "Mail Submission Agent protocol",
+   "RFC 6409",
+   "SMTP submission"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "SMTPS",
+  "aliases": [
+   "SMTP over TLS",
+   "Implicit TLS SMTP"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Sieve",
+  "aliases": [
+   "Sieve mail filtering language",
+   "RFC 5228"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Delivery Status Notification",
+  "aliases": [
+   "DSN",
+   "SMTP DSN"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "Message Disposition Notification",
+  "aliases": [
+   "MDN",
+   "read receipt"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "mid"
+ },
+ {
+  "name": "ManageSieve",
+  "aliases": [
+   "MANAGESIEVE protocol",
+   "RFC 5804"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "SMTPUTF8",
+  "aliases": [
+   "SMTP UTF8 extension",
+   "RFC 6531"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "CHUNKING",
+  "aliases": [
+   "BDAT",
+   "SMTP Chunking"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "SMTP Pipelining",
+  "aliases": [
+   "PIPELINING",
+   "RFC 2920"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "ETRN",
+  "aliases": [
+   "SMTP ETRN",
+   "Extended Turn"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "ODMR",
+  "aliases": [
+   "On-Demand Mail Relay",
+   "ATRN"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "BURL",
+  "aliases": [
+   "URLAUTH",
+   "SMTP URL submission"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "POP2",
+  "aliases": [
+   "Post Office Protocol version 2",
+   "Post Office Protocol 2"
+  ],
+  "sub_kind": "transport and retrieval protocols",
+  "depth": "deep"
+ },
+ {
+  "name": "MIME",
+  "aliases": [
+   "Multipurpose Internet Mail Extensions",
+   "RFC 2045"
+  ],
+  "sub_kind": "message formats",
+  "depth": "common"
+ },
+ {
+  "name": "RFC 5322",
+  "aliases": [
+   "RFC 2822",
+   "Internet Message Format"
+  ],
+  "sub_kind": "message formats",
+  "depth": "common"
+ },
+ {
+  "name": "RFC 822",
+  "aliases": [
+   "RFC822",
+   "Standard for ARPA Internet Text Messages"
+  ],
+  "sub_kind": "message formats",
+  "depth": "common"
+ },
+ {
+  "name": "mbox",
+  "aliases": [
+   "mbox format",
+   "mboxrd",
+   "mboxo"
+  ],
+  "sub_kind": "message formats",
+  "depth": "common"
+ },
+ {
+  "name": "Maildir",
+  "aliases": [
+   "Maildir format",
+   "Maildir++"
+  ],
+  "sub_kind": "message formats",
+  "depth": "common"
+ },
+ {
+  "name": "Quoted-printable",
+  "aliases": [
+   "quoted printable",
+   "QP encoding"
+  ],
+  "sub_kind": "message formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Email Address Internationalization",
+  "aliases": [
+   "EAI",
+   "Internationalized Email",
+   "internationalized email addresses"
+  ],
+  "sub_kind": "message formats",
+  "depth": "mid"
+ },
+ {
+  "name": "TNEF",
+  "aliases": [
+   "Transport Neutral Encapsulation Format",
+   "winmail.dat"
+  ],
+  "sub_kind": "message formats",
+  "depth": "deep"
+ },
+ {
+  "name": "MHTML",
+  "aliases": [
+   "MIME HTML",
+   "RFC 2557"
+  ],
+  "sub_kind": "message formats",
+  "depth": "deep"
+ },
+ {
+  "name": "ARF",
+  "aliases": [
+   "Abuse Reporting Format",
+   "Feedback Loop Format"
+  ],
+  "sub_kind": "message formats",
+  "depth": "deep"
+ },
+ {
+  "name": "SPF",
+  "aliases": [
+   "Sender Policy Framework"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "common"
+ },
+ {
+  "name": "DKIM",
+  "aliases": [
+   "DomainKeys Identified Mail"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "common"
+ },
+ {
+  "name": "DMARC",
+  "aliases": [
+   "Domain-based Message Authentication, Reporting and Conformance",
+   "Domain-based Message Authentication"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "common"
+ },
+ {
+  "name": "ARC",
+  "aliases": [
+   "Authenticated Received Chain"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "common"
+ },
+ {
+  "name": "BIMI",
+  "aliases": [
+   "Brand Indicators for Message Identification"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "common"
+ },
+ {
+  "name": "Sender ID",
+  "aliases": [
+   "SenderID"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "common"
+ },
+ {
+  "name": "DomainKeys",
+  "aliases": [
+   "Yahoo DomainKeys",
+   "Domain Keys"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "mid"
+ },
+ {
+  "name": "Sender Rewriting Scheme",
+  "aliases": [
+   "SRS"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "mid"
+ },
+ {
+  "name": "VBR",
+  "aliases": [
+   "Vouch By Reference"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "deep"
+ },
+ {
+  "name": "ATPS",
+  "aliases": [
+   "Authorized Third-Party Signatures"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "deep"
+ },
+ {
+  "name": "BATV",
+  "aliases": [
+   "Bounce Address Tag Validation"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "deep"
+ },
+ {
+  "name": "Caller ID for Email",
+  "aliases": [
+   "Caller-ID",
+   "Microsoft Caller ID"
+  ],
+  "sub_kind": "sender authentication",
+  "depth": "deep"
+ },
+ {
+  "name": "S/MIME",
+  "aliases": [
+   "Secure/Multipurpose Internet Mail Extensions",
+   "SMIME"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "common"
+ },
+ {
+  "name": "PGP",
+  "aliases": [
+   "Pretty Good Privacy",
+   "OpenPGP"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "common"
+ },
+ {
+  "name": "STARTTLS",
+  "aliases": [
+   "RFC 3207",
+   "SMTP STARTTLS"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "common"
+ },
+ {
+  "name": "MTA-STS",
+  "aliases": [
+   "SMTP MTA Strict Transport Security",
+   "MTA Strict Transport Security"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "mid"
+ },
+ {
+  "name": "DANE",
+  "aliases": [
+   "DNS-based Authentication of Named Entities",
+   "SMTP DANE"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "mid"
+ },
+ {
+  "name": "TLS-RPT",
+  "aliases": [
+   "SMTP TLS Reporting",
+   "TLS Reporting"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "mid"
+ },
+ {
+  "name": "PGP/MIME",
+  "aliases": [
+   "OpenPGP MIME",
+   "RFC 3156"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "mid"
+ },
+ {
+  "name": "MOSS",
+  "aliases": [
+   "MIME Object Security Services"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "Privacy-Enhanced Mail",
+  "aliases": [
+   "PEM",
+   "Privacy Enhanced Mail"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "Web Key Directory",
+  "aliases": [
+   "WKD",
+   "OpenPGP Web Key Directory"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "Autocrypt",
+  "aliases": [
+   "Autocrypt standard"
+  ],
+  "sub_kind": "email security and encryption",
+  "depth": "deep"
+ },
+ {
+  "name": "X.400",
+  "aliases": [
+   "X400",
+   "Message Handling System",
+   "MHS"
+  ],
+  "sub_kind": "legacy mail standards",
+  "depth": "common"
+ },
+ {
+  "name": "UUCP mail",
+  "aliases": [
+   "UUCP",
+   "bang path",
+   "uucp email"
+  ],
+  "sub_kind": "legacy mail standards",
+  "depth": "mid"
+ },
+ {
+  "name": "UUencode",
+  "aliases": [
+   "uuencode",
+   "UUencoding",
+   "uuencoded"
+  ],
+  "sub_kind": "legacy mail standards",
+  "depth": "mid"
+ },
+ {
+  "name": "BinHex",
+  "aliases": [
+   "BinHex 4.0",
+   "binhex encoding"
+  ],
+  "sub_kind": "legacy mail standards",
+  "depth": "deep"
+ },
+ {
+  "name": "RFC 733",
+  "aliases": [
+   "Standard for the Format of ARPA Network Text Messages"
+  ],
+  "sub_kind": "legacy mail standards",
+  "depth": "deep"
+ },
+ {
+  "name": "Mail Transfer Protocol",
+  "aliases": [
+   "RFC 772",
+   "MTP"
+  ],
+  "sub_kind": "legacy mail standards",
+  "depth": "deep"
+ },
+ {
+  "name": "greylisting",
+  "aliases": [
+   "graylisting",
+   "greylist",
+   "graylist"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "common"
+ },
+ {
+  "name": "Bayesian filtering",
+  "aliases": [
+   "Bayesian spam filtering",
+   "naive Bayes spam filter",
+   "Bayesian filter"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "common"
+ },
+ {
+  "name": "DNSBL",
+  "aliases": [
+   "DNS blacklist",
+   "DNS blocklist",
+   "RBL",
+   "Realtime Blackhole List"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "common"
+ },
+ {
+  "name": "Hashcash",
+  "aliases": [
+   "hash cash"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "common"
+ },
+ {
+  "name": "Tarpitting",
+  "aliases": [
+   "tarpit",
+   "SMTP tarpit",
+   "tarpitting"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Challenge-response spam filtering",
+  "aliases": [
+   "challenge response",
+   "challenge-response"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Nolisting",
+  "aliases": [
+   "no listing",
+   "MX nolisting"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "FCrDNS",
+  "aliases": [
+   "Forward-confirmed reverse DNS",
+   "reverse DNS check"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "mid"
+ },
+ {
+  "name": "Sender address verification",
+  "aliases": [
+   "callback verification",
+   "SMTP callout",
+   "address callout"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "DCC",
+  "aliases": [
+   "Distributed Checksum Clearinghouse"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "URIBL",
+  "aliases": [
+   "URI blacklist",
+   "SURBL",
+   "URI DNSBL"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Spam trap",
+  "aliases": [
+   "spamtrap",
+   "honeypot email address"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "deep"
+ },
+ {
+  "name": "Early talker detection",
+  "aliases": [
+   "greet pause",
+   "SMTP greet pause"
+  ],
+  "sub_kind": "anti-spam schemes and techniques",
+  "depth": "deep"
+ }
+]

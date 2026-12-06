@@ -1,0 +1,1099 @@
+{
+ "subkinds": [
+  {
+   "name": "editing and whitespace keys",
+   "answers": [
+    {
+     "name": "Enter",
+     "aliases": [
+      "enter key",
+      "return key"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Space bar",
+     "aliases": [
+      "spacebar",
+      "space key",
+      "space"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Tab",
+     "aliases": [
+      "tab key",
+      "tabulator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Backspace",
+     "aliases": [
+      "back space",
+      "bksp",
+      "backspace key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Delete",
+     "aliases": [
+      "del",
+      "delete key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Return",
+     "aliases": [
+      "carriage return",
+      "return key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Insert",
+     "aliases": [
+      "ins",
+      "insert key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Line Feed",
+     "aliases": [
+      "linefeed",
+      "LF key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rubout",
+     "aliases": [
+      "rub out"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer keys",
+     "why": "Wikipedia articles on individual keys"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/input-event-codes.h",
+     "why": "KEY_ defines incl. ENTER, TAB, BACKSPACE, DELETE, INSERT"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values",
+     "why": "DOM key values, whitespace and editing group"
+    }
+   ]
+  },
+  {
+   "name": "modifier keys",
+   "answers": [
+    {
+     "name": "Shift",
+     "aliases": [
+      "shift key"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Ctrl",
+     "aliases": [
+      "control",
+      "control key",
+      "ctrl key"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Alt",
+     "aliases": [
+      "alt key",
+      "alternate"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows key",
+     "aliases": [
+      "win key",
+      "windows logo key",
+      "winkey"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Command",
+     "aliases": [
+      "cmd",
+      "command key",
+      "apple key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Option",
+     "aliases": [
+      "opt",
+      "option key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fn",
+     "aliases": [
+      "function key modifier",
+      "fn key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AltGr",
+     "aliases": [
+      "alt gr",
+      "alt graph",
+      "right alt",
+      "altgraph"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Super",
+     "aliases": [
+      "super key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meta",
+     "aliases": [
+      "meta key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hyper",
+     "aliases": [
+      "hyper key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Symbol Shift",
+     "aliases": [
+      "sym shift",
+      "symbol shift key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Caps Shift",
+     "aliases": [
+      "capsshift"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Level3 Shift",
+     "aliases": [
+      "ISO Level3 Shift",
+      "level 3 shift"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer keys",
+     "why": "covers modifier key articles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h",
+     "why": "keysyms such as Shift_L, Super_L, Hyper_L, Meta_L"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values",
+     "why": "modifier key values"
+    }
+   ]
+  },
+  {
+   "name": "lock keys",
+   "answers": [
+    {
+     "name": "Caps Lock",
+     "aliases": [
+      "capslock",
+      "caps",
+      "caps lock key"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Num Lock",
+     "aliases": [
+      "numlock",
+      "number lock",
+      "num lock key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scroll Lock",
+     "aliases": [
+      "scrolllock",
+      "scroll lock key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shift Lock",
+     "aliases": [
+      "shiftlock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kana Lock",
+     "aliases": [
+      "kanalock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fn Lock",
+     "aliases": [
+      "fnlock",
+      "function lock"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer keys",
+     "why": "includes Caps Lock, Num Lock, Scroll Lock"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/input-event-codes.h",
+     "why": "KEY_CAPSLOCK, KEY_NUMLOCK, KEY_SCROLLLOCK"
+    }
+   ]
+  },
+  {
+   "name": "navigation keys",
+   "answers": [
+    {
+     "name": "Home",
+     "aliases": [
+      "home key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "End",
+     "aliases": [
+      "end key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Page Up",
+     "aliases": [
+      "pageup",
+      "pgup",
+      "page up key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Page Down",
+     "aliases": [
+      "pagedown",
+      "pgdn",
+      "pgdown",
+      "page down key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Up Arrow",
+     "aliases": [
+      "up arrow key",
+      "arrow up",
+      "cursor up"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Down Arrow",
+     "aliases": [
+      "down arrow key",
+      "arrow down",
+      "cursor down"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Left Arrow",
+     "aliases": [
+      "left arrow key",
+      "arrow left",
+      "cursor left"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Right Arrow",
+     "aliases": [
+      "right arrow key",
+      "arrow right",
+      "cursor right"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Prior",
+     "aliases": [
+      "prior key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Next",
+     "aliases": [
+      "next key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Begin",
+     "aliases": [
+      "begin key"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer keys",
+     "why": "navigation key articles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h",
+     "why": "keysyms Home, End, Prior, Next, Left, Up"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values",
+     "why": "navigation key values"
+    }
+   ]
+  },
+  {
+   "name": "system and control keys",
+   "answers": [
+    {
+     "name": "Escape",
+     "aliases": [
+      "esc",
+      "escape key"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Print Screen",
+     "aliases": [
+      "printscreen",
+      "prtsc",
+      "prt sc",
+      "prtscn",
+      "print scrn"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pause/Break",
+     "aliases": [
+      "pause",
+      "pause break",
+      "pausebreak"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Menu",
+     "aliases": [
+      "context menu key",
+      "application key",
+      "apps key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Compose",
+     "aliases": [
+      "compose key",
+      "multi key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Help",
+     "aliases": [
+      "help key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clear",
+     "aliases": [
+      "clear key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Break",
+     "aliases": [
+      "break key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SysRq",
+     "aliases": [
+      "sys rq",
+      "sysrq key",
+      "system request"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Attn",
+     "aliases": [
+      "attention",
+      "attn key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PA1",
+     "aliases": [
+      "program attention",
+      "pa key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cancel",
+     "aliases": [
+      "cancel key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Select",
+     "aliases": [
+      "select key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Execute",
+     "aliases": [
+      "execute key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Linefeed",
+     "aliases": [
+      "line feed key"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer keys",
+     "why": "system key articles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h",
+     "why": "Escape, Sys_Req, Pause, Break, Multi_key"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/input-event-codes.h",
+     "why": "KEY_ESC, KEY_SYSRQ, KEY_PAUSE, KEY_COMPOSE"
+    }
+   ]
+  },
+  {
+   "name": "function keys",
+   "answers": [
+    {
+     "name": "F1",
+     "aliases": [
+      "f1 key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "F5",
+     "aliases": [
+      "f5 key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "F12",
+     "aliases": [
+      "f12 key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "F13",
+     "aliases": [
+      "f13 key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Undo",
+     "aliases": [
+      "undo key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "F24",
+     "aliases": [
+      "f24 key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Again",
+     "aliases": [
+      "again key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Props",
+     "aliases": [
+      "properties key",
+      "props key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Front",
+     "aliases": [
+      "front key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stop",
+     "aliases": [
+      "stop key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open",
+     "aliases": [
+      "open key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Find",
+     "aliases": [
+      "find key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PF1",
+     "aliases": [
+      "program function key",
+      "pf key"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer keys",
+     "why": "function key articles"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/input-event-codes.h",
+     "why": "KEY_F1..KEY_F24, KEY_AGAIN, KEY_PROPS, KEY_FRONT"
+    },
+    {
+     "kind": "local",
+     "ref": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h",
+     "why": "F1..F35 and Sun keysyms"
+    }
+   ]
+  },
+  {
+   "name": "keypad keys",
+   "answers": [
+    {
+     "name": "Keypad Enter",
+     "aliases": [
+      "numpad enter",
+      "kp enter",
+      "keypad return"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Keypad Plus",
+     "aliases": [
+      "numpad plus",
+      "kp plus",
+      "keypad add"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Keypad Decimal",
+     "aliases": [
+      "numpad decimal",
+      "numpad period",
+      "keypad period"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Keypad Asterisk",
+     "aliases": [
+      "numpad multiply",
+      "keypad multiply",
+      "kp asterisk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Keypad Clear",
+     "aliases": [
+      "numpad clear",
+      "kp clear"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Keypad Equals",
+     "aliases": [
+      "numpad equals",
+      "kp equal",
+      "keypad equal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Keypad Comma",
+     "aliases": [
+      "numpad comma",
+      "kp comma"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/input-event-codes.h",
+     "why": "KEY_KP* defines"
+    },
+    {
+     "kind": "local",
+     "ref": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h",
+     "why": "KP_ keysyms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values",
+     "why": "numpad key values"
+    }
+   ]
+  },
+  {
+   "name": "media and hotkey keys",
+   "answers": [
+    {
+     "name": "Volume Up",
+     "aliases": [
+      "vol up",
+      "volume up key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Volume Down",
+     "aliases": [
+      "vol down",
+      "volume down key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mute",
+     "aliases": [
+      "volume mute",
+      "mute key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Play/Pause",
+     "aliases": [
+      "play pause",
+      "media play pause"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eject",
+     "aliases": [
+      "eject key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Calculator",
+     "aliases": [
+      "calculator key",
+      "launch calculator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Browser Back",
+     "aliases": [
+      "back key",
+      "browser back key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sleep",
+     "aliases": [
+      "sleep key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Power",
+     "aliases": [
+      "power key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brightness Up",
+     "aliases": [
+      "brightness key",
+      "brightness increase"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wake",
+     "aliases": [
+      "wake up",
+      "wake key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Launch Mail",
+     "aliases": [
+      "mail key",
+      "email key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Browser Home",
+     "aliases": [
+      "www home",
+      "homepage key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Media Next Track",
+     "aliases": [
+      "next track",
+      "media next"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/input-event-codes.h",
+     "why": "KEY_VOLUMEUP, KEY_MUTE, KEY_EJECTCD, KEY_SLEEP"
+    },
+    {
+     "kind": "local",
+     "ref": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h",
+     "why": "XF86 media keysyms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values",
+     "why": "media and browser key values"
+    }
+   ]
+  },
+  {
+   "name": "IME and international keys",
+   "answers": [
+    {
+     "name": "Hangul",
+     "aliases": [
+      "han/yeong",
+      "hangul key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Henkan",
+     "aliases": [
+      "convert",
+      "henkan key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Muhenkan",
+     "aliases": [
+      "nonconvert",
+      "non-convert",
+      "muhenkan key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hanja",
+     "aliases": [
+      "hanja key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kana",
+     "aliases": [
+      "kana key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Eisu",
+     "aliases": [
+      "eisuu",
+      "eisu key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zenkaku/Hankaku",
+     "aliases": [
+      "zenkaku hankaku",
+      "hankaku zenkaku",
+      "half-width full-width"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Katakana/Hiragana",
+     "aliases": [
+      "hiragana katakana",
+      "katakana",
+      "hiragana"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Romaji",
+     "aliases": [
+      "romaji key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yen",
+     "aliases": [
+      "yen key"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Language input keys",
+     "why": "Wikipedia article on IME and language keys"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/input-event-codes.h",
+     "why": "KEY_HENKAN, KEY_MUHENKAN, KEY_HANGEUL, KEY_ZENKAKUHANKAKU"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values",
+     "why": "IME and composition key values"
+    }
+   ]
+  },
+  {
+   "name": "punctuation and symbol keys",
+   "answers": [
+    {
+     "name": "Backtick",
+     "aliases": [
+      "grave",
+      "grave accent",
+      "backquote"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Backslash",
+     "aliases": [
+      "back slash",
+      "backslash key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Semicolon",
+     "aliases": [
+      "semi-colon",
+      "semicolon key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tilde",
+     "aliases": [
+      "tilde key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Slash",
+     "aliases": [
+      "forward slash",
+      "slash key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apostrophe",
+     "aliases": [
+      "quote key",
+      "single quote"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Minus",
+     "aliases": [
+      "hyphen",
+      "minus key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Equals",
+     "aliases": [
+      "equal key",
+      "equals key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Left Bracket",
+     "aliases": [
+      "left square bracket",
+      "open bracket"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Comma",
+     "aliases": [
+      "comma key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Period",
+     "aliases": [
+      "full stop",
+      "dot key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Section",
+     "aliases": [
+      "section sign key",
+      "paragraph key"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Typographical symbols",
+     "why": "symbol names often used as keys"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux/include/uapi/linux/input-event-codes.h",
+     "why": "KEY_GRAVE, KEY_BACKSLASH, KEY_SEMICOLON, KEY_APOSTROPHE"
+    },
+    {
+     "kind": "local",
+     "ref": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h",
+     "why": "keysyms grave, backslash, semicolon"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

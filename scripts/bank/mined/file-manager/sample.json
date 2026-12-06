@@ -1,0 +1,135 @@
+[
+ {
+  "name": "ZTreeWin",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "XYplorer",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Xplorer2",
+  "aliases": [
+   "Xplorer²"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ForkLift",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nomad.NET",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Norton Commander",
+  "aliases": [
+   "NC",
+   "Norton Cmdr"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "gentoo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Finder",
+  "aliases": [
+   "Mac Finder",
+   "macOS Finder"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Winfile",
+  "aliases": [
+   "Windows File Manager",
+   "File Manager"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "lf",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "muCommander",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Krusader",
+  "aliases": [
+   "KDE Krusader"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Files",
+  "aliases": [
+   "Files (Apple)",
+   "Files (iOS)",
+   "Files app",
+   "iOS Files",
+   "iPhone Files"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Konqueror",
+  "aliases": [
+   "KDE Konqueror"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Nemo",
+  "aliases": [
+   "Cinnamon Nemo"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Astro File Manager",
+  "aliases": [
+   "ASTRO",
+   "Astro Explorer"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Double Commander",
+  "aliases": [
+   "DoubleCmd"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ES File Explorer",
+  "aliases": [
+   "ES File Manager",
+   "ES Explorer"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DiskMaster",
+  "aliases": [
+   "diskmaster2"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Simple File Manager",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

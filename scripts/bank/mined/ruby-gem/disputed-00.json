@@ -1,0 +1,451 @@
+[
+ {
+  "name": "rdoc",
+  "a": {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/rdoc (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "b": {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/rdoc (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bindata",
+  "a": {
+   "name": "bindata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/bindata (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "useragent",
+  "a": {
+   "name": "useragent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/useragent (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "launchy",
+  "a": {
+   "name": "launchy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/launchy (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "colored2",
+  "a": {
+   "name": "colored2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/colored2 (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "bcrypt",
+  "a": null,
+  "b": {
+   "name": "bcrypt",
+   "aliases": [
+    "bcrypt-ruby"
+   ],
+   "judge": "npe",
+   "evidence": "dev-ruby/bcrypt-ruby (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "test-unit",
+  "a": null,
+  "b": {
+   "name": "test-unit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/test-unit (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "binding_of_caller",
+  "a": null,
+  "b": {
+   "name": "binding_of_caller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/binding_of_caller (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sass-rails",
+  "a": null,
+  "b": {
+   "name": "sass-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/sass-rails (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "coffee-script",
+  "a": null,
+  "b": {
+   "name": "coffee-script",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/coffee-script (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "coffee-rails",
+  "a": null,
+  "b": {
+   "name": "coffee-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/coffee-rails (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "jquery-rails",
+  "a": null,
+  "b": {
+   "name": "jquery-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/jquery-rails (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "importmap-rails",
+  "a": null,
+  "b": {
+   "name": "importmap-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/importmap-rails (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "web-console",
+  "a": null,
+  "b": {
+   "name": "web-console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/web-console (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "spring",
+  "a": null,
+  "b": {
+   "name": "spring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/spring (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "slim",
+  "a": null,
+  "b": {
+   "name": "slim",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/slim (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kramdown-parser-gfm",
+  "a": null,
+  "b": {
+   "name": "kramdown-parser-gfm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/kramdown-parser-gfm (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "commonmarker",
+  "a": null,
+  "b": {
+   "name": "commonmarker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/commonmarker (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "jekyll-sitemap",
+  "a": null,
+  "b": {
+   "name": "jekyll-sitemap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jekyll-sitemap (Repology nix_unstable category rubyPackages (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "em-websocket",
+  "a": null,
+  "b": {
+   "name": "em-websocket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/em-websocket (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rack-attack",
+  "a": null,
+  "b": {
+   "name": "rack-attack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rack-attack (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rack-cache",
+  "a": null,
+  "b": {
+   "name": "rack-cache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rack-cache (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "httpclient",
+  "a": null,
+  "b": {
+   "name": "httpclient",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/faraday-httpclient (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "http",
+  "a": null,
+  "b": {
+   "name": "http",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/faraday-net_http (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "http-accept",
+  "a": null,
+  "b": {
+   "name": "http-accept",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/http-accept (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "http-form_data",
+  "a": null,
+  "b": {
+   "name": "http-form_data",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/http-form_data (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "http_parser.rb",
+  "a": null,
+  "b": {
+   "name": "http_parser.rb",
+   "aliases": [
+    "http_parser_rb"
+   ],
+   "judge": "race",
+   "evidence": "dev-ruby/http_parser_rb (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "llhttp-ffi",
+  "a": null,
+  "b": {
+   "name": "llhttp-ffi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/llhttp-ffi (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "net-http-persistent",
+  "a": null,
+  "b": {
+   "name": "net-http-persistent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/faraday-net_http_persistent (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "faraday-multipart",
+  "a": null,
+  "b": {
+   "name": "faraday-multipart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/faraday-multipart (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "faraday-retry",
+  "a": null,
+  "b": {
+   "name": "faraday-retry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/faraday-retry (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "faraday_middleware",
+  "a": null,
+  "b": {
+   "name": "faraday_middleware",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/faraday_middleware (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "unf",
+  "a": null,
+  "b": {
+   "name": "unf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/unf (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "unf_ext",
+  "a": null,
+  "b": {
+   "name": "unf_ext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/unf_ext (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "simpleidn",
+  "a": null,
+  "b": {
+   "name": "simpleidn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/simpleidn (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mini_magick",
+  "a": null,
+  "b": {
+   "name": "mini_magick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/mini_magick (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rmagick",
+  "a": null,
+  "b": {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/rmagick (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "image_processing",
+  "a": null,
+  "b": {
+   "name": "image_processing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/image_processing (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ruby-vips",
+  "a": null,
+  "b": {
+   "name": "ruby-vips",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/ruby-vips (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chunky_png",
+  "a": null,
+  "b": {
+   "name": "chunky_png",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/chunky_png (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

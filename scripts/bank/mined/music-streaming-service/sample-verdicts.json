@@ -1,0 +1,102 @@
+{
+ "Spotify": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category source line and scope example; off-by-one is the top answer, NPE is slightly low but plausible. Aliases are variants."
+ },
+ "Beats Music": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Source-listed defunct service; scope lists it as heisenbug, so Race condition is off by one."
+ },
+ "Blinkbox Music": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Defunct UK service listed in the comparison page; obscure, so Heisenbug is plausible."
+ },
+ "KKBOX": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real regional service; scope lists KKBOX as leak (Memory leak), which fits, but the answer is regional and less known, so Race condition is likelier. Tier is a borderline off-by-one."
+ },
+ "Nintendo Music": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nintendo's 2024 music streaming app, in the category source; niche, so Race condition is plausible."
+ },
+ "TikTok Music": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Defunct ByteDance service in the category list; Race condition is plausible."
+ },
+ "Genie Music": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Korean service (KT Genie Music) in the category list; obscure, so Heisenbug is fine."
+ },
+ "Deezer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Well-known service on the source list and a scope npe example."
+ },
+ "ROXi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Obscure on-demand TV and music service in the comparison list; Heisenbug is plausible."
+ },
+ "Grooveshark": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Defunct service in the source and a scope leak example, which matches Memory leak."
+ },
+ "Turntable.fm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists it as an example and as race; it has a Wikipedia article."
+ },
+ "Mixcloud": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real upload platform in the scope's sub-kinds and the category list, but it is less known than SoundCloud; Race condition fits better than Memory leak."
+ },
+ "Tidal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source-listed as Tidal (service); scope npe example."
+ },
+ "MixRadio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nokia's defunct service in the comparison list; Race condition is plausible."
+ },
+ "KakaoMusic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Korean service in the category list; obscure, so Heisenbug is plausible."
+ },
+ "Napster": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source-listed and a scope npe example."
+ },
+ "Aftown": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Obscure service in the category list; Heisenbug is plausible."
+ },
+ "Ubuntu One Music": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Defunct Canonical music streaming service in the comparison list; very obscure, so Heisenbug fits."
+ },
+ "Line Music": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Japanese service in both source lists; Race condition fits regional services."
+ },
+ "Naver Vibe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Korean service in both source lists; Race condition fits."
+ }
+}

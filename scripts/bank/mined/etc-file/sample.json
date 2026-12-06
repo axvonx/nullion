@@ -1,0 +1,120 @@
+[
+ {
+  "name": "shadow",
+  "aliases": [
+   "/etc/shadow"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "netstart",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "udev",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "passwd",
+  "aliases": [
+   "etc passwd",
+   "password file"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "security",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "bashrc",
+  "aliases": [
+   "/etc/bashrc"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "crontab",
+  "aliases": [
+   "cron table",
+   "/etc/crontab"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "pam.d",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "fstab",
+  "aliases": [
+   "file systems table",
+   "filesystem table",
+   "/etc/fstab"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "remote",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "vfstab",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ttys",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "sudoers",
+  "aliases": [
+   "/etc/sudoers"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ftpusers",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "skel",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "issue",
+  "aliases": [
+   "/etc/issue"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "pf.conf",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "services",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "weekly",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "aliases",
+  "aliases": [],
+  "tier": "Memory leak"
+ }
+]

@@ -1,0 +1,122 @@
+{
+ "mobile-network-standard": [
+  {
+   "name": "4G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "4G (Wikipedia Category:Internet of things (article titles))"
+  },
+  {
+   "name": "5G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "5G (Wikipedia Category:Internet of things (article titles))"
+  },
+  {
+   "name": "5G NR",
+   "aliases": [
+    "New Radio"
+   ],
+   "judge": "leak",
+   "evidence": "5G NR (Wikipedia Category:Internet of things (article titles))"
+  },
+  {
+   "name": "LTE-M",
+   "aliases": [
+    "LTE-MTC"
+   ],
+   "judge": "race",
+   "evidence": "LTE-M (Wikipedia Category:Internet of things (article titles))"
+  },
+  {
+   "name": "Narrowband IoT",
+   "aliases": [
+    "NB-IoT"
+   ],
+   "judge": "race",
+   "evidence": "Narrowband IoT (Wikipedia Category:Internet of things (article titles))"
+  },
+  {
+   "name": "MulteFire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MulteFire (Wikipedia Category:Internet of things (article titles))"
+  },
+  {
+   "name": "0G",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "0G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "1G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "1G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "1.5G",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "1.5G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "2G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "2.5G",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2.5G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "2.75G",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2.75G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "3G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "3G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "3.5G",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3.5G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "3.75G",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3.75G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "4.5G",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4.5G (Wikipedia page: List of mobile phone generations (list entries))"
+  },
+  {
+   "name": "6G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "6G (Wikipedia page: List of mobile phone generations (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "6G",
+  "5G NR",
+  "2.5G"
+ ],
+ "bitflip_candidates": [
+  "0G",
+  "MulteFire",
+  "2.75G"
+ ]
+}

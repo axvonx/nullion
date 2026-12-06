@@ -1,0 +1,113 @@
+{
+ "pre-iphone-phone": [
+  {
+   "name": "Motorola i830",
+   "aliases": [
+    "i830"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola i860",
+   "aliases": [
+    "i860"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola i870",
+   "aliases": [
+    "i870"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola i880",
+   "aliases": [
+    "i880"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola i920",
+   "aliases": [
+    "i920"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Mobile 2003 phone"
+  },
+  {
+   "name": "Motorola i930",
+   "aliases": [
+    "i930"
+   ],
+   "judge": "heisenbug",
+   "why": "Windows Mobile 2003 phone"
+  },
+  {
+   "name": "Motorola i85s",
+   "aliases": [
+    "i85s"
+   ],
+   "judge": "heisenbug",
+   "why": "iDEN phone, pre-2007"
+  },
+  {
+   "name": "Motorola MicroTAC Elite",
+   "aliases": [
+    "MicroTAC Elite"
+   ],
+   "judge": "heisenbug",
+   "why": "1990s MicroTAC variant"
+  },
+  {
+   "name": "Motorola MicroTAC Lite",
+   "aliases": [
+    "MicroTAC Lite"
+   ],
+   "judge": "heisenbug",
+   "why": "1990s MicroTAC variant"
+  },
+  {
+   "name": "Motorola A768",
+   "aliases": [
+    "A768",
+    "A768i"
+   ],
+   "judge": "heisenbug",
+   "why": "2005 Linux smartphone"
+  },
+  {
+   "name": "Motorola RAZR V3i",
+   "aliases": [
+    "RAZR V3i",
+    "V3i"
+   ],
+   "judge": "race",
+   "why": "2005 RAZR successor"
+  },
+  {
+   "name": "Motorola RAZR V3x",
+   "aliases": [
+    "RAZR V3x",
+    "V3x"
+   ],
+   "judge": "race",
+   "why": "3G RAZR, 2005-06"
+  },
+  {
+   "name": "Motorola RAZR V3xx",
+   "aliases": [
+    "RAZR V3xx",
+    "V3xx"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Release date near cutoff"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+[
+ {
+  "name": "Nascom 2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ITT 2020",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Heathkit H8",
+  "aliases": [
+   "Heath H8",
+   "H8"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mark-8",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "COSMAC VIP",
+  "aliases": [
+   "RCA COSMAC VIP"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ELF II",
+  "aliases": [
+   "Netronics ELF II"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Intel SDK-85",
+  "aliases": [
+   "SDK-85"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Micro 440",
+  "aliases": [
+   "Comp-Sultants Micro 440"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Heathkit H11",
+  "aliases": [
+   "Heath H11"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Altair 8800",
+  "aliases": [
+   "MITS Altair 8800",
+   "Altair",
+   "MITS Altair",
+   "Altair 8800b"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "TRS-80 Model II",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SWTPC 6800",
+  "aliases": [
+   "SWTPC",
+   "Southwest Technical Products 6800"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sharp MZ-80K",
+  "aliases": [
+   "Sharp MZ",
+   "MZ-80K"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Compucolor II",
+  "aliases": [
+   "Compucolor"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AIM-65",
+  "aliases": [
+   "Rockwell AIM-65"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MCM/70",
+  "aliases": [
+   "MCM70"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Interact Home Computer",
+  "aliases": [
+   "Interact"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SCELBI",
+  "aliases": [
+   "Scelbi-8H"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TRS-80",
+  "aliases": [
+   "TRS-80 Model I",
+   "Radio Shack TRS-80",
+   "Trash-80",
+   "TRS-80 Model 1"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "KIM-1",
+  "aliases": [
+   "MOS Technology KIM-1",
+   "MOS KIM-1",
+   "Commodore KIM-1"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

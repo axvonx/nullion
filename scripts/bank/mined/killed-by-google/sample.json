@@ -1,0 +1,124 @@
+[
+ {
+  "name": "SMS Search",
+  "aliases": [
+   "Google SMS"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Google Tables",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Fiber TV",
+  "aliases": [
+   "Google Fiber TV"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Androidify",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Stadia",
+  "aliases": [
+   "Google Stadia",
+   "Stadia Controller"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Neighbourly",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Google Station",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nest Secure",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BumpTop",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wildfire by Google",
+  "aliases": [
+   "Wildfire"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Google Goggles",
+  "aliases": [
+   "Goggles"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Google Catalogs",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Google OnHub",
+  "aliases": [
+   "OnHub"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "One Today",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Google SearchWiki",
+  "aliases": [
+   "SearchWiki"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Build with Chrome",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Google Showtimes",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tango",
+  "aliases": [
+   "Project Tango",
+   "Tango (platform)"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MyTracks",
+  "aliases": [
+   "Google My Tracks"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Google Search Appliance",
+  "aliases": [
+   "Google Mini"
+  ],
+  "tier": "Race condition"
+ }
+]

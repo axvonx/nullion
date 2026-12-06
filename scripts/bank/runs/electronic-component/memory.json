@@ -1,0 +1,894 @@
+{
+ "subkinds": [
+  {
+   "name": "resistors and their variants",
+   "answers": [
+    {
+     "name": "resistor",
+     "aliases": [
+      "resistors"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "fuse",
+     "aliases": [
+      "fuses"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "potentiometer",
+     "aliases": [
+      "pot",
+      "potmeter",
+      "trimpot",
+      "trimmer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "thermistor",
+     "aliases": [
+      "NTC",
+      "PTC thermistor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "photoresistor",
+     "aliases": [
+      "LDR",
+      "light dependent resistor",
+      "light-dependent resistor",
+      "photocell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rheostat",
+     "aliases": [
+      "rheostats"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "varistor",
+     "aliases": [
+      "MOV",
+      "metal oxide varistor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NTC thermistor",
+     "aliases": [
+      "negative temperature coefficient thermistor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PTC thermistor",
+     "aliases": [
+      "positive temperature coefficient thermistor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "polyfuse",
+     "aliases": [
+      "resettable fuse",
+      "PPTC",
+      "polymeric PTC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "thermal fuse",
+     "aliases": [
+      "thermal cutoff"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Resistive components",
+     "why": "resistor families and variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Resistors",
+     "why": "resistor types"
+    }
+   ]
+  },
+  {
+   "name": "capacitors",
+   "answers": [
+    {
+     "name": "capacitor",
+     "aliases": [
+      "capacitors",
+      "condenser"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "electrolytic capacitor",
+     "aliases": [
+      "electrolytic",
+      "electrolytic cap",
+      "e-cap"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ceramic capacitor",
+     "aliases": [
+      "ceramic cap",
+      "MLCC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "supercapacitor",
+     "aliases": [
+      "supercap",
+      "ultracapacitor",
+      "super capacitor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tantalum capacitor",
+     "aliases": [
+      "tantalum cap",
+      "tantalum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "variable capacitor",
+     "aliases": [
+      "varicap",
+      "tuning capacitor",
+      "trimmer capacitor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "film capacitor",
+     "aliases": [
+      "polyester capacitor",
+      "polypropylene capacitor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mica capacitor",
+     "aliases": [
+      "silver mica capacitor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Capacitors",
+     "why": "capacitor articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Capacitor types",
+     "why": "capacitor kinds"
+    }
+   ]
+  },
+  {
+   "name": "inductors and transformers",
+   "answers": [
+    {
+     "name": "inductor",
+     "aliases": [
+      "inductors"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "transformer",
+     "aliases": [
+      "transformers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "coil",
+     "aliases": [
+      "coils"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "choke",
+     "aliases": [
+      "chokes",
+      "inductive choke"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ferrite bead",
+     "aliases": [
+      "ferrite",
+      "ferrite choke"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "toroid",
+     "aliases": [
+      "toroidal inductor",
+      "toroidal transformer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "autotransformer",
+     "aliases": [
+      "auto transformer",
+      "variac"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "current transformer",
+     "aliases": [
+      "CT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Inductors",
+     "why": "inductor articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transformers",
+     "why": "transformer types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Electromagnetic components",
+     "why": "coils and magnetics"
+    }
+   ]
+  },
+  {
+   "name": "diodes",
+   "answers": [
+    {
+     "name": "diode",
+     "aliases": [
+      "diodes",
+      "rectifier"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LED",
+     "aliases": [
+      "light emitting diode",
+      "light-emitting diode"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Zener diode",
+     "aliases": [
+      "zener"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Schottky diode",
+     "aliases": [
+      "schottky",
+      "Schottky barrier diode"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "photodiode",
+     "aliases": [
+      "photo diode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "laser diode",
+     "aliases": [
+      "diode laser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "varactor",
+     "aliases": [
+      "varicap diode",
+      "varactor diode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TVS diode",
+     "aliases": [
+      "transient voltage suppressor",
+      "TVS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tunnel diode",
+     "aliases": [
+      "Esaki diode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PIN diode",
+     "aliases": [
+      "pin diode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gunn diode",
+     "aliases": [
+      "transferred electron device"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "avalanche diode",
+     "aliases": [
+      "avalanche breakdown diode"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Diodes",
+     "why": "diode types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Optical diodes",
+     "why": "photodiodes and laser diodes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Light-emitting diodes",
+     "why": "LED kinds"
+    }
+   ]
+  },
+  {
+   "name": "transistors and thyristors",
+   "answers": [
+    {
+     "name": "transistor",
+     "aliases": [
+      "transistors"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MOSFET",
+     "aliases": [
+      "metal oxide semiconductor field effect transistor",
+      "mosfet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BJT",
+     "aliases": [
+      "bipolar junction transistor",
+      "bipolar transistor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "triac",
+     "aliases": [
+      "TRIAC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "thyristor",
+     "aliases": [
+      "thyristors"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SCR",
+     "aliases": [
+      "silicon controlled rectifier"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JFET",
+     "aliases": [
+      "junction field effect transistor",
+      "junction FET"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IGBT",
+     "aliases": [
+      "insulated gate bipolar transistor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "phototransistor",
+     "aliases": [
+      "photo transistor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "diac",
+     "aliases": [
+      "DIAC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Darlington transistor",
+     "aliases": [
+      "Darlington pair",
+      "Darlington"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "unijunction transistor",
+     "aliases": [
+      "UJT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GTO thyristor",
+     "aliases": [
+      "gate turn-off thyristor",
+      "GTO"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Transistor types",
+     "why": "transistor kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bipolar transistors",
+     "why": "BJT family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MOSFETs",
+     "why": "MOSFET family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Thyristors",
+     "why": "thyristor family"
+    }
+   ]
+  },
+  {
+   "name": "vacuum and gas-discharge tubes",
+   "answers": [
+    {
+     "name": "vacuum tube",
+     "aliases": [
+      "valve",
+      "thermionic valve",
+      "electron tube",
+      "thermionic tube"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "triode",
+     "aliases": [
+      "triode tube"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cathode-ray tube",
+     "aliases": [
+      "CRT",
+      "cathode ray tube"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pentode",
+     "aliases": [
+      "pentode tube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tetrode",
+     "aliases": [
+      "tetrode tube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nixie tube",
+     "aliases": [
+      "nixie",
+      "nixie tubes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "thyratron",
+     "aliases": [
+      "thyratron tube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "magnetron",
+     "aliases": [
+      "cavity magnetron"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "klystron",
+     "aliases": [
+      "klystron tube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dekatron",
+     "aliases": [
+      "decatron",
+      "counting tube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "magic eye tube",
+     "aliases": [
+      "magic eye",
+      "tuning indicator tube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "photomultiplier tube",
+     "aliases": [
+      "PMT",
+      "photomultiplier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Geiger-Muller tube",
+     "aliases": [
+      "Geiger tube",
+      "Geiger counter tube",
+      "Geiger-Müller tube"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vacuum tubes",
+     "why": "tube types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Vacuum tube displays",
+     "why": "Nixie and display tubes"
+    }
+   ]
+  },
+  {
+   "name": "electromechanical parts",
+   "answers": [
+    {
+     "name": "switch",
+     "aliases": [
+      "switches",
+      "toggle switch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "relay",
+     "aliases": [
+      "relays"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "speaker",
+     "aliases": [
+      "loudspeaker",
+      "speakers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "microphone",
+     "aliases": [
+      "mic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "buzzer",
+     "aliases": [
+      "piezo buzzer",
+      "beeper"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "crystal oscillator",
+     "aliases": [
+      "xtal",
+      "crystal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "quartz crystal",
+     "aliases": [
+      "quartz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "reed switch",
+     "aliases": [
+      "reed relay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "solid-state relay",
+     "aliases": [
+      "SSR",
+      "solid state relay"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "push button",
+     "aliases": [
+      "pushbutton",
+      "push-button"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ceramic resonator",
+     "aliases": [
+      "resonator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Switches",
+     "why": "switch types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microphones",
+     "why": "microphone types"
+    }
+   ]
+  },
+  {
+   "name": "sensors and sources",
+   "answers": [
+    {
+     "name": "battery",
+     "aliases": [
+      "batteries",
+      "cell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "solar cell",
+     "aliases": [
+      "photovoltaic cell",
+      "solar panel cell",
+      "PV cell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "thermocouple",
+     "aliases": [
+      "thermocouples"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hall effect sensor",
+     "aliases": [
+      "Hall sensor",
+      "hall effect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "strain gauge",
+     "aliases": [
+      "strain gage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "photocell",
+     "aliases": [
+      "photo cell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LVDT",
+     "aliases": [
+      "linear variable differential transformer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "piezoelectric sensor",
+     "aliases": [
+      "piezo sensor",
+      "piezo element"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RTD",
+     "aliases": [
+      "resistance temperature detector",
+      "platinum RTD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "photomultiplier",
+     "aliases": [
+      "photon multiplier"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Sensors",
+     "why": "sensor kinds"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Transducers",
+     "why": "transducer parts"
+    }
+   ]
+  },
+  {
+   "name": "single-function ICs sold as parts",
+   "answers": [
+    {
+     "name": "op amp",
+     "aliases": [
+      "operational amplifier",
+      "opamp",
+      "op-amp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "555 timer",
+     "aliases": [
+      "555",
+      "NE555",
+      "555 timer IC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "voltage regulator",
+     "aliases": [
+      "regulator",
+      "linear regulator",
+      "LDO"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "comparator",
+     "aliases": [
+      "voltage comparator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "optocoupler",
+     "aliases": [
+      "opto-isolator",
+      "optoisolator",
+      "opto coupler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zener regulator",
+     "aliases": [
+      "shunt regulator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "buck converter",
+     "aliases": [
+      "step-down converter",
+      "switching regulator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Linear integrated circuits",
+     "why": "op amps, timers, regulators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Voltage stability",
+     "why": "regulator types"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

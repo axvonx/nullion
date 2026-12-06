@@ -1,0 +1,676 @@
+[
+ {
+  "name": "Console",
+  "aliases": [
+   "System.Console"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "common"
+ },
+ {
+  "name": "Math",
+  "aliases": [
+   "System.Math"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "common"
+ },
+ {
+  "name": "Convert",
+  "aliases": [
+   "System.Convert"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "common"
+ },
+ {
+  "name": "Environment",
+  "aliases": [
+   "System.Environment"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "common"
+ },
+ {
+  "name": "GC",
+  "aliases": [
+   "System.GC",
+   "garbage collector"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "common"
+ },
+ {
+  "name": "Marshal",
+  "aliases": [
+   "System.Runtime.InteropServices.Marshal"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "mid"
+ },
+ {
+  "name": "BitConverter",
+  "aliases": [
+   "System.BitConverter"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "mid"
+ },
+ {
+  "name": "Buffer",
+  "aliases": [
+   "System.Buffer"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "mid"
+ },
+ {
+  "name": "Unsafe",
+  "aliases": [
+   "System.Runtime.CompilerServices.Unsafe"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "deep"
+ },
+ {
+  "name": "RuntimeHelpers",
+  "aliases": [
+   "System.Runtime.CompilerServices.RuntimeHelpers"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "deep"
+ },
+ {
+  "name": "NativeLibrary",
+  "aliases": [
+   "System.Runtime.InteropServices.NativeLibrary"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "deep"
+ },
+ {
+  "name": "BitOperations",
+  "aliases": [
+   "System.Numerics.BitOperations"
+  ],
+  "sub_kind": "static utility classes",
+  "depth": "deep"
+ },
+ {
+  "name": "Object",
+  "aliases": [
+   "System.Object"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "common"
+ },
+ {
+  "name": "String",
+  "aliases": [
+   "System.String"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "common"
+ },
+ {
+  "name": "Array",
+  "aliases": [
+   "System.Array"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "common"
+ },
+ {
+  "name": "Type",
+  "aliases": [
+   "System.Type"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "common"
+ },
+ {
+  "name": "Random",
+  "aliases": [
+   "System.Random"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "common"
+ },
+ {
+  "name": "Enum",
+  "aliases": [
+   "System.Enum"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "common"
+ },
+ {
+  "name": "Stopwatch",
+  "aliases": [
+   "System.Diagnostics.Stopwatch"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "common"
+ },
+ {
+  "name": "Attribute",
+  "aliases": [
+   "System.Attribute"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "mid"
+ },
+ {
+  "name": "Activator",
+  "aliases": [
+   "System.Activator"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "mid"
+ },
+ {
+  "name": "Lazy",
+  "aliases": [
+   "Lazy<T>",
+   "System.Lazy"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "mid"
+ },
+ {
+  "name": "WeakReference",
+  "aliases": [
+   "System.WeakReference"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "deep"
+ },
+ {
+  "name": "ConditionalWeakTable",
+  "aliases": [
+   "System.Runtime.CompilerServices.ConditionalWeakTable"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "deep"
+ },
+ {
+  "name": "TypedReference",
+  "aliases": [
+   "System.TypedReference"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "deep"
+ },
+ {
+  "name": "AssemblyLoadContext",
+  "aliases": [
+   "System.Runtime.Loader.AssemblyLoadContext"
+  ],
+  "sub_kind": "core and base types",
+  "depth": "deep"
+ },
+ {
+  "name": "List",
+  "aliases": [
+   "List<T>",
+   "System.Collections.Generic.List"
+  ],
+  "sub_kind": "collections",
+  "depth": "common"
+ },
+ {
+  "name": "Dictionary",
+  "aliases": [
+   "Dictionary<TKey,TValue>",
+   "System.Collections.Generic.Dictionary"
+  ],
+  "sub_kind": "collections",
+  "depth": "common"
+ },
+ {
+  "name": "HashSet",
+  "aliases": [
+   "HashSet<T>"
+  ],
+  "sub_kind": "collections",
+  "depth": "common"
+ },
+ {
+  "name": "Queue",
+  "aliases": [
+   "Queue<T>"
+  ],
+  "sub_kind": "collections",
+  "depth": "common"
+ },
+ {
+  "name": "Stack",
+  "aliases": [
+   "Stack<T>"
+  ],
+  "sub_kind": "collections",
+  "depth": "common"
+ },
+ {
+  "name": "ConcurrentDictionary",
+  "aliases": [
+   "System.Collections.Concurrent.ConcurrentDictionary"
+  ],
+  "sub_kind": "collections",
+  "depth": "mid"
+ },
+ {
+  "name": "SortedDictionary",
+  "aliases": [
+   "SortedDictionary<TKey,TValue>"
+  ],
+  "sub_kind": "collections",
+  "depth": "mid"
+ },
+ {
+  "name": "LinkedList",
+  "aliases": [
+   "LinkedList<T>"
+  ],
+  "sub_kind": "collections",
+  "depth": "mid"
+ },
+ {
+  "name": "ImmutableArray",
+  "aliases": [
+   "System.Collections.Immutable.ImmutableArray"
+  ],
+  "sub_kind": "collections",
+  "depth": "mid"
+ },
+ {
+  "name": "PriorityQueue",
+  "aliases": [
+   "PriorityQueue<TElement,TPriority>"
+  ],
+  "sub_kind": "collections",
+  "depth": "mid"
+ },
+ {
+  "name": "FrozenDictionary",
+  "aliases": [
+   "System.Collections.Frozen.FrozenDictionary"
+  ],
+  "sub_kind": "collections",
+  "depth": "deep"
+ },
+ {
+  "name": "CollectionsMarshal",
+  "aliases": [
+   "System.Runtime.InteropServices.CollectionsMarshal"
+  ],
+  "sub_kind": "collections",
+  "depth": "deep"
+ },
+ {
+  "name": "ImmutableInterlocked",
+  "aliases": [
+   "System.Collections.Immutable.ImmutableInterlocked"
+  ],
+  "sub_kind": "collections",
+  "depth": "deep"
+ },
+ {
+  "name": "StringBuilder",
+  "aliases": [
+   "System.Text.StringBuilder"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "common"
+ },
+ {
+  "name": "Regex",
+  "aliases": [
+   "System.Text.RegularExpressions.Regex",
+   "regular expression"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "common"
+ },
+ {
+  "name": "Encoding",
+  "aliases": [
+   "System.Text.Encoding"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "common"
+ },
+ {
+  "name": "CultureInfo",
+  "aliases": [
+   "System.Globalization.CultureInfo"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "mid"
+ },
+ {
+  "name": "StringComparer",
+  "aliases": [
+   "System.StringComparer"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "mid"
+ },
+ {
+  "name": "UTF8Encoding",
+  "aliases": [
+   "System.Text.UTF8Encoding"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "mid"
+ },
+ {
+  "name": "CompositeFormat",
+  "aliases": [
+   "System.Text.CompositeFormat"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "deep"
+ },
+ {
+  "name": "StringInfo",
+  "aliases": [
+   "System.Globalization.StringInfo"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "deep"
+ },
+ {
+  "name": "Utf8JsonReader",
+  "aliases": [
+   "System.Text.Json.Utf8JsonReader"
+  ],
+  "sub_kind": "text and formatting",
+  "depth": "deep"
+ },
+ {
+  "name": "File",
+  "aliases": [
+   "System.IO.File"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "common"
+ },
+ {
+  "name": "Path",
+  "aliases": [
+   "System.IO.Path"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "common"
+ },
+ {
+  "name": "Stream",
+  "aliases": [
+   "System.IO.Stream"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "common"
+ },
+ {
+  "name": "HttpClient",
+  "aliases": [
+   "System.Net.Http.HttpClient"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "common"
+ },
+ {
+  "name": "Directory",
+  "aliases": [
+   "System.IO.Directory"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "common"
+ },
+ {
+  "name": "StreamReader",
+  "aliases": [
+   "System.IO.StreamReader"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "common"
+ },
+ {
+  "name": "Socket",
+  "aliases": [
+   "System.Net.Sockets.Socket"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "MemoryStream",
+  "aliases": [
+   "System.IO.MemoryStream"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "FileStream",
+  "aliases": [
+   "System.IO.FileStream"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "mid"
+ },
+ {
+  "name": "SocketsHttpHandler",
+  "aliases": [
+   "System.Net.Http.SocketsHttpHandler"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "PipeReader",
+  "aliases": [
+   "System.IO.Pipelines.PipeReader"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "MemoryMappedFile",
+  "aliases": [
+   "System.IO.MemoryMappedFiles.MemoryMappedFile"
+  ],
+  "sub_kind": "I/O and networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "System.Threading.Thread"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "common"
+ },
+ {
+  "name": "Task",
+  "aliases": [
+   "System.Threading.Tasks.Task"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "common"
+ },
+ {
+  "name": "Parallel",
+  "aliases": [
+   "System.Threading.Tasks.Parallel"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "common"
+ },
+ {
+  "name": "ThreadPool",
+  "aliases": [
+   "System.Threading.ThreadPool"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "common"
+ },
+ {
+  "name": "Timer",
+  "aliases": [
+   "System.Threading.Timer"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "common"
+ },
+ {
+  "name": "Interlocked",
+  "aliases": [
+   "System.Threading.Interlocked"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "mid"
+ },
+ {
+  "name": "SemaphoreSlim",
+  "aliases": [
+   "System.Threading.SemaphoreSlim"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "mid"
+ },
+ {
+  "name": "CancellationTokenSource",
+  "aliases": [
+   "System.Threading.CancellationTokenSource"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "mid"
+ },
+ {
+  "name": "Monitor",
+  "aliases": [
+   "System.Threading.Monitor"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "mid"
+ },
+ {
+  "name": "SpinLock",
+  "aliases": [
+   "System.Threading.SpinLock"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "deep"
+ },
+ {
+  "name": "Barrier",
+  "aliases": [
+   "System.Threading.Barrier"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "deep"
+ },
+ {
+  "name": "ReaderWriterLockSlim",
+  "aliases": [
+   "System.Threading.ReaderWriterLockSlim"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "deep"
+ },
+ {
+  "name": "AsyncLocal",
+  "aliases": [
+   "AsyncLocal<T>",
+   "System.Threading.AsyncLocal"
+  ],
+  "sub_kind": "threading and tasks",
+  "depth": "deep"
+ },
+ {
+  "name": "DateTime",
+  "aliases": [
+   "System.DateTime"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "common"
+ },
+ {
+  "name": "TimeSpan",
+  "aliases": [
+   "System.TimeSpan"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "common"
+ },
+ {
+  "name": "Guid",
+  "aliases": [
+   "System.Guid",
+   "uuid"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "common"
+ },
+ {
+  "name": "Span",
+  "aliases": [
+   "Span<T>",
+   "System.Span"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "mid"
+ },
+ {
+  "name": "Memory",
+  "aliases": [
+   "Memory<T>",
+   "System.Memory"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "mid"
+ },
+ {
+  "name": "ArrayPool",
+  "aliases": [
+   "ArrayPool<T>",
+   "System.Buffers.ArrayPool"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "mid"
+ },
+ {
+  "name": "MemoryMarshal",
+  "aliases": [
+   "System.Runtime.InteropServices.MemoryMarshal"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "deep"
+ },
+ {
+  "name": "ReadOnlySequence",
+  "aliases": [
+   "System.Buffers.ReadOnlySequence"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "deep"
+ },
+ {
+  "name": "MemoryPool",
+  "aliases": [
+   "System.Buffers.MemoryPool"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "deep"
+ },
+ {
+  "name": "SearchValues",
+  "aliases": [
+   "System.Buffers.SearchValues"
+  ],
+  "sub_kind": "memory and value types",
+  "depth": "deep"
+ }
+]

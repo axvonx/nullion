@@ -1,0 +1,1164 @@
+[
+ {
+  "name": "SELECT",
+  "aliases": [
+   "select statement"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "common"
+ },
+ {
+  "name": "FROM",
+  "aliases": [
+   "from clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "common"
+ },
+ {
+  "name": "WHERE",
+  "aliases": [
+   "where clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "common"
+ },
+ {
+  "name": "GROUP BY",
+  "aliases": [
+   "groupby",
+   "group by clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "common"
+ },
+ {
+  "name": "ORDER BY",
+  "aliases": [
+   "orderby",
+   "order by clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "common"
+ },
+ {
+  "name": "HAVING",
+  "aliases": [
+   "having clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "common"
+ },
+ {
+  "name": "DISTINCT",
+  "aliases": [
+   "select distinct"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "common"
+ },
+ {
+  "name": "LIMIT",
+  "aliases": [
+   "limit clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "common"
+ },
+ {
+  "name": "OFFSET",
+  "aliases": [
+   "offset clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "mid"
+ },
+ {
+  "name": "TOP",
+  "aliases": [
+   "select top"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "mid"
+ },
+ {
+  "name": "FETCH FIRST",
+  "aliases": [
+   "fetch first rows only",
+   "fetch next"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "WINDOW",
+  "aliases": [
+   "window clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "QUALIFY",
+  "aliases": [
+   "qualify clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "TABLESAMPLE",
+  "aliases": [
+   "table sample"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "CONNECT BY",
+  "aliases": [
+   "connect by prior"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "START WITH",
+  "aliases": [
+   "start with clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "PIVOT",
+  "aliases": [
+   "pivot clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "UNPIVOT",
+  "aliases": [
+   "unpivot clause"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "ROWNUM",
+  "aliases": [
+   "row num"
+  ],
+  "sub_kind": "query clauses",
+  "depth": "deep"
+ },
+ {
+  "name": "JOIN",
+  "aliases": [
+   "join clause"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "common"
+ },
+ {
+  "name": "INNER JOIN",
+  "aliases": [
+   "inner"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "common"
+ },
+ {
+  "name": "LEFT JOIN",
+  "aliases": [
+   "left outer join",
+   "left"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "common"
+ },
+ {
+  "name": "RIGHT JOIN",
+  "aliases": [
+   "right outer join",
+   "right"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "common"
+ },
+ {
+  "name": "UNION",
+  "aliases": [
+   "union operator"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "common"
+ },
+ {
+  "name": "ON",
+  "aliases": [
+   "on clause"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "common"
+ },
+ {
+  "name": "UNION ALL",
+  "aliases": [
+   "union all operator"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "mid"
+ },
+ {
+  "name": "FULL OUTER JOIN",
+  "aliases": [
+   "full join",
+   "full outer"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "mid"
+ },
+ {
+  "name": "CROSS JOIN",
+  "aliases": [
+   "cross"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "mid"
+ },
+ {
+  "name": "INTERSECT",
+  "aliases": [
+   "intersect operator"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "mid"
+ },
+ {
+  "name": "EXCEPT",
+  "aliases": [
+   "except operator"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "mid"
+ },
+ {
+  "name": "USING",
+  "aliases": [
+   "using clause"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "mid"
+ },
+ {
+  "name": "NATURAL JOIN",
+  "aliases": [
+   "natural"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "mid"
+ },
+ {
+  "name": "LATERAL",
+  "aliases": [
+   "lateral join"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "deep"
+ },
+ {
+  "name": "MINUS",
+  "aliases": [
+   "minus operator"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "deep"
+ },
+ {
+  "name": "STRAIGHT_JOIN",
+  "aliases": [
+   "straight join"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "deep"
+ },
+ {
+  "name": "CROSS APPLY",
+  "aliases": [
+   "apply"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "deep"
+ },
+ {
+  "name": "OUTER APPLY",
+  "aliases": [
+   "outer apply operator"
+  ],
+  "sub_kind": "joins and set operations",
+  "depth": "deep"
+ },
+ {
+  "name": "INSERT",
+  "aliases": [
+   "insert into"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "common"
+ },
+ {
+  "name": "UPDATE",
+  "aliases": [
+   "update statement"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "common"
+ },
+ {
+  "name": "DELETE",
+  "aliases": [
+   "delete from"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "common"
+ },
+ {
+  "name": "INTO",
+  "aliases": [
+   "into clause"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "common"
+ },
+ {
+  "name": "VALUES",
+  "aliases": [
+   "values clause"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "common"
+ },
+ {
+  "name": "SET",
+  "aliases": [
+   "set clause"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "common"
+ },
+ {
+  "name": "MERGE",
+  "aliases": [
+   "merge into"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "mid"
+ },
+ {
+  "name": "TRUNCATE",
+  "aliases": [
+   "truncate table"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "mid"
+ },
+ {
+  "name": "RETURNING",
+  "aliases": [
+   "returning clause"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "mid"
+ },
+ {
+  "name": "REPLACE",
+  "aliases": [
+   "replace into"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "mid"
+ },
+ {
+  "name": "ON CONFLICT",
+  "aliases": [
+   "on conflict do update",
+   "upsert"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "deep"
+ },
+ {
+  "name": "ON DUPLICATE KEY UPDATE",
+  "aliases": [
+   "on duplicate key"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "deep"
+ },
+ {
+  "name": "OUTPUT",
+  "aliases": [
+   "output clause"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "deep"
+ },
+ {
+  "name": "DO NOTHING",
+  "aliases": [
+   "on conflict do nothing"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "deep"
+ },
+ {
+  "name": "INSERT OR REPLACE",
+  "aliases": [
+   "or replace"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "deep"
+ },
+ {
+  "name": "OVERRIDING SYSTEM VALUE",
+  "aliases": [
+   "overriding"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "deep"
+ },
+ {
+  "name": "LOW_PRIORITY",
+  "aliases": [
+   "low priority"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "deep"
+ },
+ {
+  "name": "IGNORE",
+  "aliases": [
+   "insert ignore"
+  ],
+  "sub_kind": "data manipulation",
+  "depth": "deep"
+ },
+ {
+  "name": "CREATE",
+  "aliases": [
+   "create statement"
+  ],
+  "sub_kind": "data definition",
+  "depth": "common"
+ },
+ {
+  "name": "ALTER",
+  "aliases": [
+   "alter table"
+  ],
+  "sub_kind": "data definition",
+  "depth": "common"
+ },
+ {
+  "name": "DROP",
+  "aliases": [
+   "drop table"
+  ],
+  "sub_kind": "data definition",
+  "depth": "common"
+ },
+ {
+  "name": "TABLE",
+  "aliases": [
+   "create table"
+  ],
+  "sub_kind": "data definition",
+  "depth": "common"
+ },
+ {
+  "name": "INDEX",
+  "aliases": [
+   "create index"
+  ],
+  "sub_kind": "data definition",
+  "depth": "common"
+ },
+ {
+  "name": "VIEW",
+  "aliases": [
+   "create view"
+  ],
+  "sub_kind": "data definition",
+  "depth": "common"
+ },
+ {
+  "name": "SCHEMA",
+  "aliases": [
+   "create schema"
+  ],
+  "sub_kind": "data definition",
+  "depth": "mid"
+ },
+ {
+  "name": "TRIGGER",
+  "aliases": [
+   "create trigger"
+  ],
+  "sub_kind": "data definition",
+  "depth": "mid"
+ },
+ {
+  "name": "SEQUENCE",
+  "aliases": [
+   "create sequence"
+  ],
+  "sub_kind": "data definition",
+  "depth": "mid"
+ },
+ {
+  "name": "DATABASE",
+  "aliases": [
+   "create database"
+  ],
+  "sub_kind": "data definition",
+  "depth": "mid"
+ },
+ {
+  "name": "MATERIALIZED VIEW",
+  "aliases": [
+   "matview"
+  ],
+  "sub_kind": "data definition",
+  "depth": "deep"
+ },
+ {
+  "name": "TABLESPACE",
+  "aliases": [
+   "create tablespace"
+  ],
+  "sub_kind": "data definition",
+  "depth": "deep"
+ },
+ {
+  "name": "CLUSTER",
+  "aliases": [
+   "cluster table"
+  ],
+  "sub_kind": "data definition",
+  "depth": "deep"
+ },
+ {
+  "name": "VACUUM",
+  "aliases": [
+   "vacuum command"
+  ],
+  "sub_kind": "data definition",
+  "depth": "deep"
+ },
+ {
+  "name": "PRAGMA",
+  "aliases": [
+   "sqlite pragma"
+  ],
+  "sub_kind": "data definition",
+  "depth": "deep"
+ },
+ {
+  "name": "AUTO_INCREMENT",
+  "aliases": [
+   "auto increment",
+   "autoincrement"
+  ],
+  "sub_kind": "data definition",
+  "depth": "deep"
+ },
+ {
+  "name": "IDENTITY",
+  "aliases": [
+   "identity column"
+  ],
+  "sub_kind": "data definition",
+  "depth": "deep"
+ },
+ {
+  "name": "PRIMARY KEY",
+  "aliases": [
+   "primary"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "common"
+ },
+ {
+  "name": "FOREIGN KEY",
+  "aliases": [
+   "foreign"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "common"
+ },
+ {
+  "name": "NOT NULL",
+  "aliases": [
+   "notnull"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "common"
+ },
+ {
+  "name": "UNIQUE",
+  "aliases": [
+   "unique constraint"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "common"
+ },
+ {
+  "name": "DEFAULT",
+  "aliases": [
+   "default value"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "common"
+ },
+ {
+  "name": "CHECK",
+  "aliases": [
+   "check constraint"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "REFERENCES",
+  "aliases": [
+   "references clause"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "CASCADE",
+  "aliases": [
+   "on delete cascade"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "CONSTRAINT",
+  "aliases": [
+   "add constraint"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "mid"
+ },
+ {
+  "name": "DEFERRABLE",
+  "aliases": [
+   "not deferrable"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "INITIALLY DEFERRED",
+  "aliases": [
+   "initially immediate"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "EXCLUDE",
+  "aliases": [
+   "exclusion constraint"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "GENERATED ALWAYS",
+  "aliases": [
+   "generated always as"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "RESTRICT",
+  "aliases": [
+   "on delete restrict"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "NO ACTION",
+  "aliases": [
+   "noaction"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "WITHOUT ROWID",
+  "aliases": [
+   "without rowid table"
+  ],
+  "sub_kind": "constraints and keys",
+  "depth": "deep"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "and operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "OR",
+  "aliases": [
+   "or operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "NOT",
+  "aliases": [
+   "not operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "IN",
+  "aliases": [
+   "in operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "LIKE",
+  "aliases": [
+   "like operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "BETWEEN",
+  "aliases": [
+   "between and"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "EXISTS",
+  "aliases": [
+   "not exists"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "IS NULL",
+  "aliases": [
+   "is not null"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "NULL",
+  "aliases": [
+   "null keyword"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "common"
+ },
+ {
+  "name": "ANY",
+  "aliases": [
+   "any operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "mid"
+ },
+ {
+  "name": "ALL",
+  "aliases": [
+   "all operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "mid"
+ },
+ {
+  "name": "SOME",
+  "aliases": [
+   "some operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "mid"
+ },
+ {
+  "name": "ILIKE",
+  "aliases": [
+   "case insensitive like"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "mid"
+ },
+ {
+  "name": "ESCAPE",
+  "aliases": [
+   "like escape"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "deep"
+ },
+ {
+  "name": "SIMILAR TO",
+  "aliases": [
+   "similar"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "deep"
+ },
+ {
+  "name": "IS DISTINCT FROM",
+  "aliases": [
+   "is not distinct from"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "deep"
+ },
+ {
+  "name": "GLOB",
+  "aliases": [
+   "glob operator"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "deep"
+ },
+ {
+  "name": "REGEXP",
+  "aliases": [
+   "rlike"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "deep"
+ },
+ {
+  "name": "OVERLAPS",
+  "aliases": [
+   "overlaps predicate"
+  ],
+  "sub_kind": "predicates and operators",
+  "depth": "deep"
+ },
+ {
+  "name": "CASE",
+  "aliases": [
+   "case when"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "WHEN",
+  "aliases": [
+   "when clause"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "THEN",
+  "aliases": [
+   "then clause"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "ELSE",
+  "aliases": [
+   "else clause"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "END",
+  "aliases": [
+   "end case"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "AS",
+  "aliases": [
+   "alias"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "WITH",
+  "aliases": [
+   "with clause",
+   "cte",
+   "common table expression"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "common"
+ },
+ {
+  "name": "OVER",
+  "aliases": [
+   "over clause"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "mid"
+ },
+ {
+  "name": "PARTITION BY",
+  "aliases": [
+   "partition"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "mid"
+ },
+ {
+  "name": "RECURSIVE",
+  "aliases": [
+   "with recursive"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "mid"
+ },
+ {
+  "name": "FILTER",
+  "aliases": [
+   "filter clause"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "mid"
+ },
+ {
+  "name": "ROWS BETWEEN",
+  "aliases": [
+   "rows"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "UNBOUNDED PRECEDING",
+  "aliases": [
+   "unbounded following"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "WITHIN GROUP",
+  "aliases": [
+   "within group clause"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "GROUPING SETS",
+  "aliases": [
+   "grouping sets clause"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "ROLLUP",
+  "aliases": [
+   "with rollup"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "CUBE",
+  "aliases": [
+   "with cube"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "NULLS FIRST",
+  "aliases": [
+   "nulls last"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "CURRENT ROW",
+  "aliases": [
+   "current row frame"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "WITH ORDINALITY",
+  "aliases": [
+   "ordinality"
+  ],
+  "sub_kind": "expressions and conditionals",
+  "depth": "deep"
+ },
+ {
+  "name": "BEGIN",
+  "aliases": [
+   "begin transaction"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "common"
+ },
+ {
+  "name": "COMMIT",
+  "aliases": [
+   "commit transaction"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "common"
+ },
+ {
+  "name": "ROLLBACK",
+  "aliases": [
+   "roll back"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "common"
+ },
+ {
+  "name": "GRANT",
+  "aliases": [
+   "grant privileges"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "common"
+ },
+ {
+  "name": "REVOKE",
+  "aliases": [
+   "revoke privileges"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "common"
+ },
+ {
+  "name": "SAVEPOINT",
+  "aliases": [
+   "save point"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "mid"
+ },
+ {
+  "name": "LOCK",
+  "aliases": [
+   "lock table"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "mid"
+ },
+ {
+  "name": "START TRANSACTION",
+  "aliases": [
+   "start transaction statement"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "mid"
+ },
+ {
+  "name": "RELEASE SAVEPOINT",
+  "aliases": [
+   "release"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ },
+ {
+  "name": "DENY",
+  "aliases": [
+   "deny permission"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ },
+ {
+  "name": "ISOLATION LEVEL",
+  "aliases": [
+   "set transaction isolation level"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ },
+ {
+  "name": "FOR UPDATE",
+  "aliases": [
+   "select for update"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ },
+ {
+  "name": "SKIP LOCKED",
+  "aliases": [
+   "skip locked rows"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ },
+ {
+  "name": "NOWAIT",
+  "aliases": [
+   "no wait"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ },
+ {
+  "name": "DECLARE",
+  "aliases": [
+   "declare cursor"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ },
+ {
+  "name": "CURSOR",
+  "aliases": [
+   "declare cursor for"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ },
+ {
+  "name": "LOOP",
+  "aliases": [
+   "loop statement"
+  ],
+  "sub_kind": "transactions and access control",
+  "depth": "deep"
+ }
+]

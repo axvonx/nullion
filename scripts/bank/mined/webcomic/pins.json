@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "Doctor Fun",
+  "why": "first: Doctor Fun, launched by David Farley in September 1993, is widely cited as the first comic published on the World Wide Web."
+ },
+ "womm": [],
+ "womm_none": "The famous in-joke webcomics (Garfield Minus Garfield, Axe Cop, Polandball) are either widely known sincere answers or have a doubtful web-first status. The deep cuts like Achewood are already on the typical-answer list, so typing them signals little.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Axe Cop",
+    "why": "oddity: Axe Cop was written by 5-year-old Malachai Nicolle and drawn by his adult brother Ethan Nicolle, then adapted into an animated series on Fox's Animation Domination High-Def."
+   },
+   {
+    "name": "Argon Zark!",
+    "why": "first: Argon Zark!, started in 1995, was one of the first comics built for the web, using hyperlinks and animated GIFs in its pages."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Achewood",
+    "kind": "insider",
+    "why": "Comic nerds name it as the cult favourite, thanks to Ray and Roast Beef and the Great Outdoor Fight, but it is on the typical-answer list, so it may be too widely known to signal anything."
+   },
+   {
+    "name": "Polandball",
+    "kind": "joke",
+    "why": "Players bring up this country-stereotype meme comic as a joke pick, though it is a meme more than a classic webcomic."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A single-panel comic series by David Farley that was published on the web from 1993, before any print appearance.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Doctor Fun, launched by David Farley in September 1993, is widely cited as the first comic published on the World Wide Web.",
+   "why": "The case against it: the Internet-history crowd knows it, and its gags are forgettable, so it may look merely obscure. Still, almost no player types a 1993 cartoon most never saw, and its first-webcomic claim is a well-documented origin story, not obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Doctor Fun",
+    "member": true,
+    "member_why": "A web-first single-panel comic series (1993 to 2006).",
+    "kind": "first",
+    "famous_for": "Doctor Fun, launched by David Farley in September 1993, is widely cited as the first comic published on the World Wide Web.",
+    "why": "Players reach for xkcd, Penny Arcade or The Oatmeal; almost nobody remembers a 1993 single-panel cartoon by name."
+   },
+   {
+    "name": "Axe Cop",
+    "member": true,
+    "member_why": "A web-first comic series launched in 2010, later collected in print and adapted for TV.",
+    "kind": "oddity",
+    "famous_for": "Axe Cop was written by 5-year-old Malachai Nicolle and drawn by his adult brother Ethan Nicolle, then adapted into an animated series on Fox's Animation Domination High-Def.",
+    "why": "It was a brief viral hit, not a staple of the webcomic canon, so players rarely type it."
+   },
+   {
+    "name": "Argon Zark!",
+    "member": true,
+    "member_why": "A web-first science-fiction comic by Charley Parker, launched in 1995.",
+    "kind": "first",
+    "famous_for": "Argon Zark!, started in 1995, was one of the first comics built for the web, using hyperlinks and animated GIFs in its pages.",
+    "why": "Only webcomic historians know it; casual and even keen players never type it."
+   }
+  ],
+  "recommended": "Doctor Fun",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

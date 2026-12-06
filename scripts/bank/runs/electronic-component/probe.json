@@ -1,0 +1,811 @@
+[
+ {
+  "name": "resistor",
+  "aliases": [
+   "resistors"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "common"
+ },
+ {
+  "name": "fuse",
+  "aliases": [
+   "fuses"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "common"
+ },
+ {
+  "name": "potentiometer",
+  "aliases": [
+   "pot",
+   "potmeter",
+   "trimpot",
+   "trimmer"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "common"
+ },
+ {
+  "name": "thermistor",
+  "aliases": [
+   "NTC",
+   "PTC thermistor"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "common"
+ },
+ {
+  "name": "photoresistor",
+  "aliases": [
+   "LDR",
+   "light dependent resistor",
+   "light-dependent resistor",
+   "photocell"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "common"
+ },
+ {
+  "name": "rheostat",
+  "aliases": [
+   "rheostats"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "mid"
+ },
+ {
+  "name": "varistor",
+  "aliases": [
+   "MOV",
+   "metal oxide varistor"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "mid"
+ },
+ {
+  "name": "NTC thermistor",
+  "aliases": [
+   "negative temperature coefficient thermistor"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "deep"
+ },
+ {
+  "name": "PTC thermistor",
+  "aliases": [
+   "positive temperature coefficient thermistor"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "deep"
+ },
+ {
+  "name": "polyfuse",
+  "aliases": [
+   "resettable fuse",
+   "PPTC",
+   "polymeric PTC"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "deep"
+ },
+ {
+  "name": "thermal fuse",
+  "aliases": [
+   "thermal cutoff"
+  ],
+  "sub_kind": "resistors and their variants",
+  "depth": "deep"
+ },
+ {
+  "name": "capacitor",
+  "aliases": [
+   "capacitors",
+   "condenser"
+  ],
+  "sub_kind": "capacitors",
+  "depth": "common"
+ },
+ {
+  "name": "electrolytic capacitor",
+  "aliases": [
+   "electrolytic",
+   "electrolytic cap",
+   "e-cap"
+  ],
+  "sub_kind": "capacitors",
+  "depth": "common"
+ },
+ {
+  "name": "ceramic capacitor",
+  "aliases": [
+   "ceramic cap",
+   "MLCC"
+  ],
+  "sub_kind": "capacitors",
+  "depth": "common"
+ },
+ {
+  "name": "supercapacitor",
+  "aliases": [
+   "supercap",
+   "ultracapacitor",
+   "super capacitor"
+  ],
+  "sub_kind": "capacitors",
+  "depth": "mid"
+ },
+ {
+  "name": "tantalum capacitor",
+  "aliases": [
+   "tantalum cap",
+   "tantalum"
+  ],
+  "sub_kind": "capacitors",
+  "depth": "mid"
+ },
+ {
+  "name": "variable capacitor",
+  "aliases": [
+   "varicap",
+   "tuning capacitor",
+   "trimmer capacitor"
+  ],
+  "sub_kind": "capacitors",
+  "depth": "deep"
+ },
+ {
+  "name": "film capacitor",
+  "aliases": [
+   "polyester capacitor",
+   "polypropylene capacitor"
+  ],
+  "sub_kind": "capacitors",
+  "depth": "deep"
+ },
+ {
+  "name": "mica capacitor",
+  "aliases": [
+   "silver mica capacitor"
+  ],
+  "sub_kind": "capacitors",
+  "depth": "deep"
+ },
+ {
+  "name": "inductor",
+  "aliases": [
+   "inductors"
+  ],
+  "sub_kind": "inductors and transformers",
+  "depth": "common"
+ },
+ {
+  "name": "transformer",
+  "aliases": [
+   "transformers"
+  ],
+  "sub_kind": "inductors and transformers",
+  "depth": "common"
+ },
+ {
+  "name": "coil",
+  "aliases": [
+   "coils"
+  ],
+  "sub_kind": "inductors and transformers",
+  "depth": "common"
+ },
+ {
+  "name": "choke",
+  "aliases": [
+   "chokes",
+   "inductive choke"
+  ],
+  "sub_kind": "inductors and transformers",
+  "depth": "mid"
+ },
+ {
+  "name": "ferrite bead",
+  "aliases": [
+   "ferrite",
+   "ferrite choke"
+  ],
+  "sub_kind": "inductors and transformers",
+  "depth": "mid"
+ },
+ {
+  "name": "toroid",
+  "aliases": [
+   "toroidal inductor",
+   "toroidal transformer"
+  ],
+  "sub_kind": "inductors and transformers",
+  "depth": "deep"
+ },
+ {
+  "name": "autotransformer",
+  "aliases": [
+   "auto transformer",
+   "variac"
+  ],
+  "sub_kind": "inductors and transformers",
+  "depth": "deep"
+ },
+ {
+  "name": "current transformer",
+  "aliases": [
+   "CT"
+  ],
+  "sub_kind": "inductors and transformers",
+  "depth": "deep"
+ },
+ {
+  "name": "diode",
+  "aliases": [
+   "diodes",
+   "rectifier"
+  ],
+  "sub_kind": "diodes",
+  "depth": "common"
+ },
+ {
+  "name": "LED",
+  "aliases": [
+   "light emitting diode",
+   "light-emitting diode"
+  ],
+  "sub_kind": "diodes",
+  "depth": "common"
+ },
+ {
+  "name": "Zener diode",
+  "aliases": [
+   "zener"
+  ],
+  "sub_kind": "diodes",
+  "depth": "common"
+ },
+ {
+  "name": "Schottky diode",
+  "aliases": [
+   "schottky",
+   "Schottky barrier diode"
+  ],
+  "sub_kind": "diodes",
+  "depth": "common"
+ },
+ {
+  "name": "photodiode",
+  "aliases": [
+   "photo diode"
+  ],
+  "sub_kind": "diodes",
+  "depth": "mid"
+ },
+ {
+  "name": "laser diode",
+  "aliases": [
+   "diode laser"
+  ],
+  "sub_kind": "diodes",
+  "depth": "mid"
+ },
+ {
+  "name": "varactor",
+  "aliases": [
+   "varicap diode",
+   "varactor diode"
+  ],
+  "sub_kind": "diodes",
+  "depth": "deep"
+ },
+ {
+  "name": "TVS diode",
+  "aliases": [
+   "transient voltage suppressor",
+   "TVS"
+  ],
+  "sub_kind": "diodes",
+  "depth": "deep"
+ },
+ {
+  "name": "tunnel diode",
+  "aliases": [
+   "Esaki diode"
+  ],
+  "sub_kind": "diodes",
+  "depth": "deep"
+ },
+ {
+  "name": "PIN diode",
+  "aliases": [
+   "pin diode"
+  ],
+  "sub_kind": "diodes",
+  "depth": "deep"
+ },
+ {
+  "name": "Gunn diode",
+  "aliases": [
+   "transferred electron device"
+  ],
+  "sub_kind": "diodes",
+  "depth": "deep"
+ },
+ {
+  "name": "avalanche diode",
+  "aliases": [
+   "avalanche breakdown diode"
+  ],
+  "sub_kind": "diodes",
+  "depth": "deep"
+ },
+ {
+  "name": "transistor",
+  "aliases": [
+   "transistors"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "common"
+ },
+ {
+  "name": "MOSFET",
+  "aliases": [
+   "metal oxide semiconductor field effect transistor",
+   "mosfet"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "common"
+ },
+ {
+  "name": "BJT",
+  "aliases": [
+   "bipolar junction transistor",
+   "bipolar transistor"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "common"
+ },
+ {
+  "name": "triac",
+  "aliases": [
+   "TRIAC"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "mid"
+ },
+ {
+  "name": "thyristor",
+  "aliases": [
+   "thyristors"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "mid"
+ },
+ {
+  "name": "SCR",
+  "aliases": [
+   "silicon controlled rectifier"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "mid"
+ },
+ {
+  "name": "JFET",
+  "aliases": [
+   "junction field effect transistor",
+   "junction FET"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "mid"
+ },
+ {
+  "name": "IGBT",
+  "aliases": [
+   "insulated gate bipolar transistor"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "mid"
+ },
+ {
+  "name": "phototransistor",
+  "aliases": [
+   "photo transistor"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "mid"
+ },
+ {
+  "name": "diac",
+  "aliases": [
+   "DIAC"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "deep"
+ },
+ {
+  "name": "Darlington transistor",
+  "aliases": [
+   "Darlington pair",
+   "Darlington"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "deep"
+ },
+ {
+  "name": "unijunction transistor",
+  "aliases": [
+   "UJT"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "deep"
+ },
+ {
+  "name": "GTO thyristor",
+  "aliases": [
+   "gate turn-off thyristor",
+   "GTO"
+  ],
+  "sub_kind": "transistors and thyristors",
+  "depth": "deep"
+ },
+ {
+  "name": "vacuum tube",
+  "aliases": [
+   "valve",
+   "thermionic valve",
+   "electron tube",
+   "thermionic tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "mid"
+ },
+ {
+  "name": "triode",
+  "aliases": [
+   "triode tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "mid"
+ },
+ {
+  "name": "cathode-ray tube",
+  "aliases": [
+   "CRT",
+   "cathode ray tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "mid"
+ },
+ {
+  "name": "pentode",
+  "aliases": [
+   "pentode tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "tetrode",
+  "aliases": [
+   "tetrode tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "Nixie tube",
+  "aliases": [
+   "nixie",
+   "nixie tubes"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "thyratron",
+  "aliases": [
+   "thyratron tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "magnetron",
+  "aliases": [
+   "cavity magnetron"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "klystron",
+  "aliases": [
+   "klystron tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "dekatron",
+  "aliases": [
+   "decatron",
+   "counting tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "magic eye tube",
+  "aliases": [
+   "magic eye",
+   "tuning indicator tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "photomultiplier tube",
+  "aliases": [
+   "PMT",
+   "photomultiplier"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "Geiger-Muller tube",
+  "aliases": [
+   "Geiger tube",
+   "Geiger counter tube",
+   "Geiger-Müller tube"
+  ],
+  "sub_kind": "vacuum and gas-discharge tubes",
+  "depth": "deep"
+ },
+ {
+  "name": "switch",
+  "aliases": [
+   "switches",
+   "toggle switch"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "common"
+ },
+ {
+  "name": "relay",
+  "aliases": [
+   "relays"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "common"
+ },
+ {
+  "name": "speaker",
+  "aliases": [
+   "loudspeaker",
+   "speakers"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "common"
+ },
+ {
+  "name": "microphone",
+  "aliases": [
+   "mic"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "common"
+ },
+ {
+  "name": "buzzer",
+  "aliases": [
+   "piezo buzzer",
+   "beeper"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "common"
+ },
+ {
+  "name": "crystal oscillator",
+  "aliases": [
+   "xtal",
+   "crystal"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "mid"
+ },
+ {
+  "name": "quartz crystal",
+  "aliases": [
+   "quartz"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "mid"
+ },
+ {
+  "name": "reed switch",
+  "aliases": [
+   "reed relay"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "mid"
+ },
+ {
+  "name": "solid-state relay",
+  "aliases": [
+   "SSR",
+   "solid state relay"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "deep"
+ },
+ {
+  "name": "push button",
+  "aliases": [
+   "pushbutton",
+   "push-button"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "common"
+ },
+ {
+  "name": "ceramic resonator",
+  "aliases": [
+   "resonator"
+  ],
+  "sub_kind": "electromechanical parts",
+  "depth": "deep"
+ },
+ {
+  "name": "battery",
+  "aliases": [
+   "batteries",
+   "cell"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "common"
+ },
+ {
+  "name": "solar cell",
+  "aliases": [
+   "photovoltaic cell",
+   "solar panel cell",
+   "PV cell"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "common"
+ },
+ {
+  "name": "thermocouple",
+  "aliases": [
+   "thermocouples"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "mid"
+ },
+ {
+  "name": "Hall effect sensor",
+  "aliases": [
+   "Hall sensor",
+   "hall effect"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "mid"
+ },
+ {
+  "name": "strain gauge",
+  "aliases": [
+   "strain gage"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "mid"
+ },
+ {
+  "name": "photocell",
+  "aliases": [
+   "photo cell"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "mid"
+ },
+ {
+  "name": "LVDT",
+  "aliases": [
+   "linear variable differential transformer"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "deep"
+ },
+ {
+  "name": "piezoelectric sensor",
+  "aliases": [
+   "piezo sensor",
+   "piezo element"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "deep"
+ },
+ {
+  "name": "RTD",
+  "aliases": [
+   "resistance temperature detector",
+   "platinum RTD"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "deep"
+ },
+ {
+  "name": "photomultiplier",
+  "aliases": [
+   "photon multiplier"
+  ],
+  "sub_kind": "sensors and sources",
+  "depth": "deep"
+ },
+ {
+  "name": "op amp",
+  "aliases": [
+   "operational amplifier",
+   "opamp",
+   "op-amp"
+  ],
+  "sub_kind": "single-function ICs sold as parts",
+  "depth": "common"
+ },
+ {
+  "name": "555 timer",
+  "aliases": [
+   "555",
+   "NE555",
+   "555 timer IC"
+  ],
+  "sub_kind": "single-function ICs sold as parts",
+  "depth": "mid"
+ },
+ {
+  "name": "voltage regulator",
+  "aliases": [
+   "regulator",
+   "linear regulator",
+   "LDO"
+  ],
+  "sub_kind": "single-function ICs sold as parts",
+  "depth": "mid"
+ },
+ {
+  "name": "comparator",
+  "aliases": [
+   "voltage comparator"
+  ],
+  "sub_kind": "single-function ICs sold as parts",
+  "depth": "mid"
+ },
+ {
+  "name": "optocoupler",
+  "aliases": [
+   "opto-isolator",
+   "optoisolator",
+   "opto coupler"
+  ],
+  "sub_kind": "single-function ICs sold as parts",
+  "depth": "mid"
+ },
+ {
+  "name": "Zener regulator",
+  "aliases": [
+   "shunt regulator"
+  ],
+  "sub_kind": "single-function ICs sold as parts",
+  "depth": "deep"
+ },
+ {
+  "name": "buck converter",
+  "aliases": [
+   "step-down converter",
+   "switching regulator"
+  ],
+  "sub_kind": "single-function ICs sold as parts",
+  "depth": "deep"
+ }
+]

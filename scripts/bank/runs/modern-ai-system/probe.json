@@ -1,0 +1,728 @@
+[
+ {
+  "name": "ChatGPT",
+  "aliases": [
+   "chat gpt",
+   "chatgpt"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "Claude",
+  "aliases": [
+   "claude ai",
+   "anthropic claude"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "Gemini",
+  "aliases": [
+   "google gemini",
+   "gemini ai"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "Copilot",
+  "aliases": [
+   "microsoft copilot",
+   "github copilot",
+   "bing chat"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "GPT-4",
+  "aliases": [
+   "gpt4",
+   "gpt 4"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "Grok",
+  "aliases": [
+   "xai grok"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "Llama",
+  "aliases": [
+   "llama 2",
+   "llama 3",
+   "meta llama",
+   "llama2"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "DeepSeek",
+  "aliases": [
+   "deepseek r1",
+   "deepseek-r1"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "GPT-3",
+  "aliases": [
+   "gpt3",
+   "gpt 3"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "Bard",
+  "aliases": [
+   "google bard"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "common"
+ },
+ {
+  "name": "Mistral",
+  "aliases": [
+   "mistral 7b",
+   "mixtral"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "mid"
+ },
+ {
+  "name": "Perplexity",
+  "aliases": [
+   "perplexity ai"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "mid"
+ },
+ {
+  "name": "Qwen",
+  "aliases": [
+   "tongyi qianwen",
+   "alibaba qwen"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "mid"
+ },
+ {
+  "name": "PaLM",
+  "aliases": [
+   "palm 2",
+   "pathways language model"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "mid"
+ },
+ {
+  "name": "LaMDA",
+  "aliases": [
+   "lamda"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "mid"
+ },
+ {
+  "name": "Ernie Bot",
+  "aliases": [
+   "ernie",
+   "baidu ernie"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "mid"
+ },
+ {
+  "name": "GPT-4o",
+  "aliases": [
+   "gpt4o",
+   "gpt-4 omni"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenAI o1",
+  "aliases": [
+   "o1",
+   "o1-preview"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "mid"
+ },
+ {
+  "name": "Gemma",
+  "aliases": [
+   "google gemma"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "deep"
+ },
+ {
+  "name": "BLOOM",
+  "aliases": [
+   "bigscience bloom"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "deep"
+ },
+ {
+  "name": "Gopher",
+  "aliases": [
+   "deepmind gopher"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "deep"
+ },
+ {
+  "name": "Chinchilla",
+  "aliases": [
+   "deepmind chinchilla"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "deep"
+ },
+ {
+  "name": "Galactica",
+  "aliases": [
+   "meta galactica"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "deep"
+ },
+ {
+  "name": "Megatron-Turing NLG",
+  "aliases": [
+   "megatron turing",
+   "mt-nlg"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "deep"
+ },
+ {
+  "name": "GPT-J",
+  "aliases": [
+   "gptj",
+   "gpt j"
+  ],
+  "sub_kind": "LLM chatbots and model families",
+  "depth": "deep"
+ },
+ {
+  "name": "Alexa",
+  "aliases": [
+   "amazon alexa"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Google Assistant",
+  "aliases": [
+   "hey google",
+   "ok google"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Cortana",
+  "aliases": [
+   "microsoft cortana"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Bixby",
+  "aliases": [
+   "samsung bixby"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "common"
+ },
+ {
+  "name": "Xiaoice",
+  "aliases": [
+   "xiaoice",
+   "microsoft xiaoice"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Alice",
+  "aliases": [
+   "yandex alice",
+   "alisa"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Now",
+  "aliases": [
+   "googlenow"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "mid"
+ },
+ {
+  "name": "Mycroft",
+  "aliases": [
+   "mycroft ai"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Duplex",
+  "aliases": [
+   "duplex"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "S Voice",
+  "aliases": [
+   "samsung s voice",
+   "svoice"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "DuerOS",
+  "aliases": [
+   "baidu dueros"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "Watson Assistant",
+  "aliases": [
+   "ibm watson assistant"
+  ],
+  "sub_kind": "Voice and virtual assistants",
+  "depth": "deep"
+ },
+ {
+  "name": "DALL-E",
+  "aliases": [
+   "dall-e 2",
+   "dall-e 3",
+   "dalle",
+   "dall e"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "common"
+ },
+ {
+  "name": "Midjourney",
+  "aliases": [
+   "mid journey"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "common"
+ },
+ {
+  "name": "Stable Diffusion",
+  "aliases": [
+   "stablediffusion",
+   "stability ai diffusion"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "common"
+ },
+ {
+  "name": "Sora",
+  "aliases": [
+   "openai sora"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "common"
+ },
+ {
+  "name": "Adobe Firefly",
+  "aliases": [
+   "firefly"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "common"
+ },
+ {
+  "name": "Whisper",
+  "aliases": [
+   "openai whisper"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "common"
+ },
+ {
+  "name": "WaveNet",
+  "aliases": [
+   "wavenet",
+   "wave net"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "mid"
+ },
+ {
+  "name": "Imagen",
+  "aliases": [
+   "google imagen"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "mid"
+ },
+ {
+  "name": "Veo",
+  "aliases": [
+   "google veo"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "mid"
+ },
+ {
+  "name": "Suno",
+  "aliases": [
+   "suno ai"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "mid"
+ },
+ {
+  "name": "DeepDream",
+  "aliases": [
+   "deep dream",
+   "google deepdream"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "deep"
+ },
+ {
+  "name": "Udio",
+  "aliases": [
+   "udio ai"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "deep"
+ },
+ {
+  "name": "MuseNet",
+  "aliases": [
+   "muse net",
+   "openai musenet"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "deep"
+ },
+ {
+  "name": "Craiyon",
+  "aliases": [
+   "dall-e mini",
+   "dalle mini"
+  ],
+  "sub_kind": "Generative image, video and audio models",
+  "depth": "deep"
+ },
+ {
+  "name": "AlphaGo",
+  "aliases": [
+   "alpha go"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "common"
+ },
+ {
+  "name": "AlphaFold",
+  "aliases": [
+   "alpha fold",
+   "alphafold 2",
+   "alphafold2"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "common"
+ },
+ {
+  "name": "AlphaZero",
+  "aliases": [
+   "alpha zero"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "common"
+ },
+ {
+  "name": "OpenAI Five",
+  "aliases": [
+   "openai 5",
+   "dota openai"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Libratus",
+  "aliases": [
+   "libratus poker"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "mid"
+ },
+ {
+  "name": "AlphaStar",
+  "aliases": [
+   "alpha star"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "mid"
+ },
+ {
+  "name": "MuZero",
+  "aliases": [
+   "mu zero"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Watson Health",
+  "aliases": [
+   "ibm watson health"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Pluribus",
+  "aliases": [
+   "pluribus poker"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "deep"
+ },
+ {
+  "name": "AlphaGeometry",
+  "aliases": [
+   "alpha geometry"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "deep"
+ },
+ {
+  "name": "AlphaDev",
+  "aliases": [
+   "alpha dev"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Leela Chess Zero",
+  "aliases": [
+   "lc0",
+   "leela zero"
+  ],
+  "sub_kind": "Game-playing and science systems",
+  "depth": "deep"
+ },
+ {
+  "name": "AlexNet",
+  "aliases": [
+   "alex net"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "common"
+ },
+ {
+  "name": "ResNet",
+  "aliases": [
+   "residual network",
+   "res net"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "common"
+ },
+ {
+  "name": "BERT",
+  "aliases": [
+   "google bert"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "common"
+ },
+ {
+  "name": "GPT-2",
+  "aliases": [
+   "gpt2",
+   "gpt 2"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "common"
+ },
+ {
+  "name": "VGG",
+  "aliases": [
+   "vggnet",
+   "vgg16",
+   "vgg-16"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "mid"
+ },
+ {
+  "name": "YOLO",
+  "aliases": [
+   "you only look once"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "mid"
+ },
+ {
+  "name": "CLIP",
+  "aliases": [
+   "openai clip"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "mid"
+ },
+ {
+  "name": "GoogLeNet",
+  "aliases": [
+   "inception",
+   "inception v1"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "deep"
+ },
+ {
+  "name": "U-Net",
+  "aliases": [
+   "unet",
+   "u net"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "deep"
+ },
+ {
+  "name": "Word2vec",
+  "aliases": [
+   "word2vec",
+   "word to vec"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "deep"
+ },
+ {
+  "name": "ELMo",
+  "aliases": [
+   "elmo embeddings"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "deep"
+ },
+ {
+  "name": "T5",
+  "aliases": [
+   "text-to-text transfer transformer"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "deep"
+ },
+ {
+  "name": "RoBERTa",
+  "aliases": [
+   "roberta"
+  ],
+  "sub_kind": "Landmark deep learning models",
+  "depth": "deep"
+ },
+ {
+  "name": "Tay",
+  "aliases": [
+   "microsoft tay",
+   "tay bot"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "common"
+ },
+ {
+  "name": "Replika",
+  "aliases": [
+   "replika ai"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "common"
+ },
+ {
+  "name": "Character.ai",
+  "aliases": [
+   "character ai",
+   "characterai"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "common"
+ },
+ {
+  "name": "Eugene Goostman",
+  "aliases": [
+   "goostman"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "mid"
+ },
+ {
+  "name": "Mitsuku",
+  "aliases": [
+   "kuki",
+   "kuki ai"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "mid"
+ },
+ {
+  "name": "Zo",
+  "aliases": [
+   "microsoft zo"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "deep"
+ },
+ {
+  "name": "Meena",
+  "aliases": [
+   "google meena"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "deep"
+ },
+ {
+  "name": "BlenderBot",
+  "aliases": [
+   "blender bot",
+   "meta blenderbot"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "deep"
+ },
+ {
+  "name": "Woebot",
+  "aliases": [
+   "woe bot"
+  ],
+  "sub_kind": "Named chatbots and conversational agents",
+  "depth": "deep"
+ }
+]

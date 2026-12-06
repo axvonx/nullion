@@ -1,0 +1,4270 @@
+{
+ "apple-product": [
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone",
+    "iphone2g",
+    "iPhone 3G",
+    "iPhone 4S",
+    "iPhone 5C",
+    "iPhone 17e"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPad",
+   "aliases": [
+    "Apple iPad"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPod",
+   "aliases": [
+    "Apple iPod",
+    "iPod Classic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Watch",
+   "aliases": [
+    "Apple Watch Series",
+    "watch",
+    "Apple Watch Series 3",
+    "Apple Watch Edition",
+    "Apple Watch Hermès",
+    "Apple Watch Nike"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AirPods",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPad mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad Air",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod nano",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod shuffle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod touch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone SE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone X",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Watch SE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Watch Ultra",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AirPods Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AirPods Max",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EarPods",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV box",
+    "Apple TV (device)",
+    "Apple TV HD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HomePod mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Vision Pro",
+   "aliases": [
+    "Vision Pro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Pencil",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AirTag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPower",
+   "aliases": [
+    "AirPower (Apple)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MagSafe charger",
+   "aliases": [
+    "MagSafe",
+    "MagSafe (wireless charger)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Magic Mouse",
+   "aliases": [
+    "Magic Mouse 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Keyboard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Trackpad",
+   "aliases": [
+    "Magic Trackpad 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Smart Keyboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Remote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Siri Remote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPod Hi-Fi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AirPort",
+   "aliases": [
+    "AirPort Base Station"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort Express",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort Extreme",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort Time Capsule",
+   "aliases": [
+    "Time Capsule"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "Apple 1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [
+    "Apple 2",
+    "Apple ][",
+    "Apple II (original)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple II Plus",
+   "aliases": [
+    "Apple II+"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple IIe",
+   "aliases": [
+    "Apple 2e"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple IIc",
+   "aliases": [
+    "Apple 2c"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple IIc Plus",
+   "aliases": [
+    "Apple IIc+"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple IIGS",
+   "aliases": [
+    "Apple 2GS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple IIe Card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple III",
+   "aliases": [
+    "Apple 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lisa",
+   "aliases": [
+    "Apple Lisa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Newton MessagePad",
+   "aliases": [
+    "Newton",
+    "Apple Newton",
+    "MessagePad",
+    "Newton MessagePad 110"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pippin",
+   "aliases": [
+    "Apple Pippin",
+    "Pippin Atmark",
+    "Apple Pippin Atmark"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuickTake",
+   "aliases": [
+    "Apple QuickTake",
+    "Apple QuickTake 100"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iSight",
+   "aliases": [
+    "Apple iSight"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Interactive Television Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Network Server",
+   "aliases": [
+    "Apple Network Server 700/150"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserWriter",
+   "aliases": [
+    "Apple LaserWriter",
+    "lwriter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Color LaserWriter",
+   "aliases": [
+    "Color LaserWriter 12/600",
+    "Color LaserWriter 12/660 PS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImageWriter",
+   "aliases": [
+    "Apple ImageWriter",
+    "ImageWriter Wide Carriage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StyleWriter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Silentype",
+   "aliases": [
+    "Silentype"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Daisy Wheel Printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Dot Matrix Printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple 410 Color Plotter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disk II",
+   "aliases": [
+    "Apple Disk II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple ProFile",
+   "aliases": [
+    "ProFile"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hard Disk 20",
+   "aliases": [
+    "Hard Disk 20SC",
+    "Apple Hard Disk 20",
+    "Apple Hard Disk 20SC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Tape Backup 40SC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleCD",
+   "aliases": [
+    "AppleCD SC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerCD",
+   "aliases": [
+    "Apple PowerCD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh External Disk Drive",
+   "aliases": [
+    "Macintosh 800K External Drive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Scanner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple OneScanner",
+   "aliases": [
+    "OneScanner"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple USB Modem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Battery Charger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Monitor II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Monitor III",
+   "aliases": [
+    "Monitor III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple AudioVision 14 Display",
+   "aliases": [
+    "AudioVision 14"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Cinema Display",
+   "aliases": [
+    "Cinema Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Studio Display",
+   "aliases": [
+    "Studio Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Thunderbolt Display",
+   "aliases": [
+    "Thunderbolt Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pro Display XDR",
+   "aliases": [
+    "Apple Pro Display XDR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iPad 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 3GS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 4",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 5s",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 6",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 6s",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 8",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone XS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone XR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 11",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 11 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 12",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 12 mini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 12 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 13",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 13 mini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 13 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 14",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 14 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 15",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 15 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 16",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 16 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 16e",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 17",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 17 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Keyboard for iPad",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Mighty Mouse",
+   "aliases": [
+    "Mighty Mouse"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Wireless Keyboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MagSafe Duo Charger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iPod Radio Remote",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iPod In-Ear Headphones",
+   "aliases": [
+    "In-Ear Headphones"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iPhone Bluetooth Headset",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Pro Speakers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AppleDesign Powered Speakers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Studio Display XDR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LED Cinema Display",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AppleVision",
+   "aliases": [
+    "AppleVision 1710",
+    "AppleVision 750"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Multiple Scan Display",
+   "aliases": [
+    "Apple Multiple Scan 14 Display",
+    "Apple Multiple Scan 15 Display"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Macintosh Portrait Display",
+   "aliases": [
+    "Macintosh Portrait Display"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Two Page Monochrome Monitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleColor RGB Monitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple II EuroPlus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple II J-Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserWriter Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserWriter Pro",
+   "aliases": [
+    "LaserWriter Pro 600",
+    "LaserWriter Pro 630",
+    "LaserWriter Pro 810"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Personal LaserWriter",
+   "aliases": [
+    "Personal LaserWriter LS",
+    "Personal LaserWriter 320"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImageWriter II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Color StyleWriter",
+   "aliases": [
+    "Color StyleWriter Pro",
+    "Color StyleWriter 2200",
+    "Color StyleWriter 2500",
+    "Color StyleWriter 4500",
+    "Color StyleWriter 6500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Scribe Printer",
+   "aliases": [
+    "Apple Scribe",
+    "Scribe Printer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Color Printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disk III",
+   "aliases": [
+    "Apple Disk III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disk IIc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple UniDisk 3.5",
+   "aliases": [
+    "UniDisk 3.5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple FDHD SuperDrive",
+   "aliases": [
+    "FDHD SuperDrive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USB SuperDrive",
+   "aliases": [
+    "Apple USB SuperDrive",
+    "MacBook Air SuperDrive",
+    "SuperDrive",
+    "Apple SuperDrive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Mouse IIc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Modem",
+   "aliases": [
+    "Apple Modem 300",
+    "Apple Modem 1200"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleFax Modem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple LocalTalk Connector",
+   "aliases": [
+    "LocalTalk Connector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eMate 300",
+   "aliases": [
+    "eMate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple FileWare",
+   "aliases": [
+    "FileWare"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Performa Plus Display",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xserve RAID",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple 80-Column Text Card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DOS Compatibility Card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nike+iPod",
+   "aliases": [
+    "Nike+iPod Sport Kit"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "iPod Socks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Power Cube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iPad Air 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPad mini 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPad mini 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPad mini 4",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Pencil Pro",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Color Plus 14 Display",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple High-Resolution Monochrome Display",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleColor Composite Monitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleColor High-Resolution RGB Monitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Monochrome Monitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple ColorMonitor IIe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple ColorMonitor IIc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple IIe Platinum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple IIc Memory Expansion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "LaserWriter IIg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserWriter Select",
+   "aliases": [
+    "LaserWriter Select 300",
+    "LaserWriter Select 310"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserWriter 16/600 PS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple 3.5 Drive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple 5.25 Drive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple PC 5.25 Drive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh Numeric Keypad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Keyboard",
+   "aliases": [
+    "Apple Keyboard with Numeric Keypad"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xserve",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Polishing Cloth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Apple HomeView",
+   "aliases": [
+    "HomeView"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Hard Disk 20 ← Apple Hard Disk 20SC"
+  ],
+  "decisions": [
+   {
+    "a": "iPhone",
+    "b": "iPod",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone SE",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone X",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone Air",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "Apple I",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "Apple II",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 3GS",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 4",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 5",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 5s",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 6",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 6s",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 7",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 8",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone XS",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone XR",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 11",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 11 Pro",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 12",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 12 mini",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 12 Pro",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 13",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 13 mini",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 13 Pro",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 14",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 14 Pro",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 15",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 15 Pro",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 16",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 16 Pro",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 16e",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 17",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone 17 Pro",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone",
+    "b": "iPhone Bluetooth Headset",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPod",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPad mini",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPad Air",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPad Pro",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "Apple I",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "Apple II",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "Apple II Plus",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "Apple IIe Card",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "Lisa",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "AppleCD",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPad 2",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "Magic Keyboard for iPad",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPad Air 2",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPad mini 2",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPad mini 3",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad",
+    "b": "iPad mini 4",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod nano",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod shuffle",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod touch",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod mini",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod Hi-Fi",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "Apple I",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "Apple II",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "Apple II Plus",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "AppleCD",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "PowerCD",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod Radio Remote",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod In-Ear Headphones",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "Nike+iPod",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod",
+    "b": "iPod Socks",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Watch",
+    "b": "Apple Watch SE",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Watch",
+    "b": "Apple Watch Ultra",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Watch",
+    "b": "Apple II",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Watch",
+    "b": "Apple III",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AirPods",
+    "b": "AirPods Pro",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AirPods",
+    "b": "AirPods Max",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad mini",
+    "b": "iPod mini",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad mini",
+    "b": "iPad mini 2",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad mini",
+    "b": "iPad mini 3",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad mini",
+    "b": "iPad mini 4",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad Air",
+    "b": "iPad Air 2",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPod mini",
+    "b": "iPod Hi-Fi",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod mini",
+    "b": "iPad mini 2",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod mini",
+    "b": "iPad mini 3",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPod mini",
+    "b": "iPad mini 4",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 3GS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 4",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 5s",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 6",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 6s",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 7",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 8",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone XR",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 11",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 12",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 13",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 14",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 15",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 16e",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone SE",
+    "b": "iPhone 17",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone Air",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 3GS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 4",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 5",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 5s",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 6",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 6s",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 7",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 8",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 11",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 12",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 13",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 14",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 15",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 16e",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone X",
+    "b": "iPhone 17",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone Air",
+    "b": "iPhone 4",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone Air",
+    "b": "iPhone 5",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone Air",
+    "b": "iPhone 6",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone Air",
+    "b": "iPhone 7",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone Air",
+    "b": "iPhone 8",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone Air",
+    "b": "iPhone XR",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Watch SE",
+    "b": "Apple Watch Ultra",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Watch SE",
+    "b": "Apple II",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Watch Ultra",
+    "b": "Apple II",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple TV",
+    "b": "Apple I",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple TV",
+    "b": "Apple II",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple TV",
+    "b": "Apple III",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple TV",
+    "b": "AppleCD",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HomePod",
+    "b": "HomePod mini",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Vision Pro",
+    "b": "Apple II",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Vision Pro",
+    "b": "Apple Pro Speakers",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Vision Pro",
+    "b": "AppleVision",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Vision Pro",
+    "b": "Apple Pencil Pro",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Pencil",
+    "b": "Apple II",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Pencil",
+    "b": "Apple Pencil Pro",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AirPower",
+    "b": "AirPort",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AirPower",
+    "b": "Apple II",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MagSafe charger",
+    "b": "MagSafe Duo Charger",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Magic Mouse",
+    "b": "Magic Trackpad",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Magic Keyboard",
+    "b": "Smart Keyboard",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Magic Keyboard",
+    "b": "Magic Keyboard for iPad",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Remote",
+    "b": "Apple II",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AirPort",
+    "b": "AirPort Express",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AirPort",
+    "b": "AirPort Extreme",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AirPort",
+    "b": "AirPort Time Capsule",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AirPort Express",
+    "b": "AirPort Extreme",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple II",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple II Plus",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple IIe",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple IIc",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple IIc Plus",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple IIGS",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple IIe Card",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple III",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Lisa",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "iSight",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple Interactive Television Box",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "ImageWriter",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "AppleCD",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple II EuroPlus",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple II J-Plus",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple IIe Platinum",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple I",
+    "b": "Apple IIc Memory Expansion",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple II Plus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple IIe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple IIc",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple IIc Plus",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple IIGS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple IIe Card",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple III",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Lisa",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Newton MessagePad",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Pippin",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "QuickTake",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "iSight",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Interactive Television Box",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Network Server",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "LaserWriter",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "ImageWriter",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Silentype",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Daisy Wheel Printer",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Dot Matrix Printer",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple 410 Color Plotter",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Disk II",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple ProFile",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Hard Disk 20",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Tape Backup 40SC",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "AppleCD",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "PowerCD",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Scanner",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple OneScanner",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple USB Modem",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Battery Charger",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Monitor II",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Monitor III",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple AudioVision 14 Display",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Cinema Display",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Studio Display",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Thunderbolt Display",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Pro Display XDR",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Mighty Mouse",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Wireless Keyboard",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Pro Speakers",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "AppleDesign Powered Speakers",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "AppleVision",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Multiple Scan Display",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Macintosh Portrait Display",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Two Page Monochrome Monitor",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "AppleColor RGB Monitor",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple II EuroPlus",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple II J-Plus",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Scribe Printer",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Color Printer",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Disk III",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple UniDisk 3.5",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Hard Disk 20SC",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple FDHD SuperDrive",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "USB SuperDrive",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Mouse IIc",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Modem",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "AppleFax Modem",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple LocalTalk Connector",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple FileWare",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Performa Plus Display",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple 80-Column Text Card",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Pencil Pro",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Color Plus 14 Display",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple High-Resolution Monochrome Display",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "AppleColor Composite Monitor",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "AppleColor High-Resolution RGB Monitor",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Monochrome Monitor",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple ColorMonitor IIe",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple ColorMonitor IIc",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple IIe Platinum",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple IIc Memory Expansion",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple 3.5 Drive",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple 5.25 Drive",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple PC 5.25 Drive",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple Keyboard",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II",
+    "b": "Apple HomeView",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple IIe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple IIc",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple IIc Plus",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple IIGS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple IIe Card",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple III",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Lisa",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Pippin",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "iSight",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Disk II",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple Monitor II",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "AppleVision",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple II EuroPlus",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple II J-Plus",
+    "score": 1.51,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple IIe Platinum",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple II Plus",
+    "b": "Apple IIc Memory Expansion",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIe",
+    "b": "Apple IIc",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIe",
+    "b": "Apple IIc Plus",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIe",
+    "b": "Apple IIGS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIe",
+    "b": "Apple IIe Card",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIe",
+    "b": "Apple III",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIe",
+    "b": "Apple II EuroPlus",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple IIe",
+    "b": "Apple ColorMonitor IIe",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIe",
+    "b": "Apple IIe Platinum",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple IIc",
+    "b": "Apple IIc Plus",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple IIc",
+    "b": "Apple IIGS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc",
+    "b": "Apple IIe Card",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc",
+    "b": "Apple III",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc",
+    "b": "AppleCD",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc",
+    "b": "Apple Mouse IIc",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc",
+    "b": "Apple ColorMonitor IIc",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc",
+    "b": "Apple IIc Memory Expansion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "Apple IIGS",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "Apple IIe Card",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "Apple III",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "AppleCD",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "Apple II EuroPlus",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "Apple II J-Plus",
+    "score": 1.49,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "Apple Mouse IIc",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "Apple ColorMonitor IIc",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIc Plus",
+    "b": "Apple IIc Memory Expansion",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIGS",
+    "b": "Apple III",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIGS",
+    "b": "Lisa",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIGS",
+    "b": "iSight",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIGS",
+    "b": "Apple II J-Plus",
+    "score": 1.65,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple IIe Card",
+    "b": "Apple ColorMonitor IIe",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple IIe Card",
+    "b": "Apple IIe Platinum",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple III",
+    "b": "AppleCD",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple III",
+    "b": "Apple Monitor III",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple III",
+    "b": "Disk III",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple III",
+    "b": "Apple UniDisk 3.5",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple III",
+    "b": "Apple 3.5 Drive",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LaserWriter",
+    "b": "Color LaserWriter",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LaserWriter",
+    "b": "ImageWriter",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LaserWriter",
+    "b": "LaserWriter Plus",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LaserWriter",
+    "b": "LaserWriter Pro",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LaserWriter",
+    "b": "Personal LaserWriter",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LaserWriter",
+    "b": "LaserWriter IIg",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LaserWriter",
+    "b": "LaserWriter Select",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LaserWriter",
+    "b": "LaserWriter 16/600 PS",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Color LaserWriter",
+    "b": "Color StyleWriter",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Color LaserWriter",
+    "b": "LaserWriter 16/600 PS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ImageWriter",
+    "b": "ImageWriter II",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "StyleWriter",
+    "b": "Color StyleWriter",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple 410 Color Plotter",
+    "b": "Apple Color Printer",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Disk II",
+    "b": "Apple Monitor II",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disk II",
+    "b": "Apple II EuroPlus",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disk II",
+    "b": "Disk III",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disk II",
+    "b": "Disk IIc",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hard Disk 20",
+    "b": "Apple Hard Disk 20SC",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "PowerCD",
+    "b": "Power Cube",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Scanner",
+    "b": "Apple OneScanner",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple USB Modem",
+    "b": "USB SuperDrive",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple USB Modem",
+    "b": "Apple Modem",
+    "score": 1.65,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple USB Modem",
+    "b": "AppleFax Modem",
+    "score": 1.29,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Monitor II",
+    "b": "Apple Monitor III",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Monitor II",
+    "b": "Apple II EuroPlus",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Monitor II",
+    "b": "Apple Monochrome Monitor",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Monitor II",
+    "b": "Apple ColorMonitor IIe",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Monitor II",
+    "b": "Apple ColorMonitor IIc",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Monitor III",
+    "b": "Disk III",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Monitor III",
+    "b": "Apple Monochrome Monitor",
+    "score": 1.58,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Monitor III",
+    "b": "Apple ColorMonitor IIe",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Monitor III",
+    "b": "Apple ColorMonitor IIc",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple AudioVision 14 Display",
+    "b": "Apple Multiple Scan Display",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple AudioVision 14 Display",
+    "b": "Apple Color Plus 14 Display",
+    "score": 1.46,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Cinema Display",
+    "b": "Apple Studio Display",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Cinema Display",
+    "b": "Apple Thunderbolt Display",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Cinema Display",
+    "b": "LED Cinema Display",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Studio Display",
+    "b": "Apple Thunderbolt Display",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Studio Display",
+    "b": "Studio Display XDR",
+    "score": 1.72,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pro Display XDR",
+    "b": "Studio Display XDR",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad 2",
+    "b": "iPad Air 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPad 2",
+    "b": "iPad mini 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone 4",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone 5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone 5s",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone 6",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone 6s",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone 7",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone 8",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 3GS",
+    "b": "iPhone 13",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 4",
+    "b": "iPhone 5s",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 4",
+    "b": "iPhone 6s",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 4",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 4",
+    "b": "iPhone XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 4",
+    "b": "iPhone 14 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 4",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5",
+    "b": "iPhone 5s",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5",
+    "b": "iPhone 6s",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5",
+    "b": "iPhone XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5",
+    "b": "iPhone 15 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 6",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 7",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 8",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 11",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 12",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 13",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 14",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 15",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 5s",
+    "b": "iPhone 17",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6",
+    "b": "iPhone 6s",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6",
+    "b": "iPhone XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6",
+    "b": "iPhone 16 Pro",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 7",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 8",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone XR",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 11",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 12",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 13",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 14",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 15",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 16e",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone 6s",
+    "b": "iPhone 17",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 7",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 7",
+    "b": "iPhone XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 7",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 7",
+    "b": "iPhone 17 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 8",
+    "b": "iPhone XS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 8",
+    "b": "iPhone XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 8",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XS",
+    "b": "iPhone XR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XS",
+    "b": "iPhone 11",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XS",
+    "b": "iPhone 12",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XS",
+    "b": "iPhone 13",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XS",
+    "b": "iPhone 14",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XS",
+    "b": "iPhone 15",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XS",
+    "b": "iPhone 16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XS",
+    "b": "iPhone 17",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone XR",
+    "b": "iPhone 11",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone XR",
+    "b": "iPhone 12",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone XR",
+    "b": "iPhone 13",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone XR",
+    "b": "iPhone 14",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone XR",
+    "b": "iPhone 15",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone XR",
+    "b": "iPhone 16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone XR",
+    "b": "iPhone 17",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone 11",
+    "b": "iPhone 11 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 11",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 12",
+    "b": "iPhone 12 mini",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 12",
+    "b": "iPhone 12 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 12",
+    "b": "iPhone 16e",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 12 mini",
+    "b": "iPhone 12 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 13",
+    "b": "iPhone 13 mini",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 13",
+    "b": "iPhone 13 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 13",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 13 mini",
+    "b": "iPhone 13 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 14",
+    "b": "iPhone 14 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 14",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 15",
+    "b": "iPhone 15 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 15",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 16",
+    "b": "iPhone 16 Pro",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 16",
+    "b": "iPhone 16e",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 16 Pro",
+    "b": "iPhone 16e",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iPhone 16e",
+    "b": "iPhone 17",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPhone 17",
+    "b": "iPhone 17 Pro",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Mighty Mouse",
+    "b": "Apple Mouse IIc",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Wireless Keyboard",
+    "b": "Apple Keyboard",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Pro Speakers",
+    "b": "Apple Pencil Pro",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Two Page Monochrome Monitor",
+    "b": "Apple Monochrome Monitor",
+    "score": 1.68,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AppleColor RGB Monitor",
+    "b": "Apple Color Printer",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AppleColor RGB Monitor",
+    "b": "AppleColor Composite Monitor",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AppleColor RGB Monitor",
+    "b": "AppleColor High-Resolution RGB Monitor",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AppleColor RGB Monitor",
+    "b": "Apple ColorMonitor IIe",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AppleColor RGB Monitor",
+    "b": "Apple ColorMonitor IIc",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple II EuroPlus",
+    "b": "Apple II J-Plus",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LaserWriter Plus",
+    "b": "LaserWriter Pro",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LaserWriter Plus",
+    "b": "LaserWriter IIg",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LaserWriter Plus",
+    "b": "LaserWriter Select",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LaserWriter Plus",
+    "b": "LaserWriter 16/600 PS",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LaserWriter Pro",
+    "b": "LaserWriter IIg",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LaserWriter Pro",
+    "b": "LaserWriter 16/600 PS",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Scribe Printer",
+    "b": "Apple Color Printer",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Disk III",
+    "b": "Disk IIc",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple UniDisk 3.5",
+    "b": "Apple 3.5 Drive",
+    "score": 1.83,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple FDHD SuperDrive",
+    "b": "USB SuperDrive",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Mouse IIc",
+    "b": "Apple ColorMonitor IIc",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple Modem",
+    "b": "AppleFax Modem",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple Performa Plus Display",
+    "b": "Apple Color Plus 14 Display",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Xserve RAID",
+    "b": "Xserve",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iPad Air 2",
+    "b": "iPad mini 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple ColorMonitor IIe",
+    "b": "Apple ColorMonitor IIc",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Apple ColorMonitor IIe",
+    "b": "Apple IIe Platinum",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple 3.5 Drive",
+    "b": "Apple PC 5.25 Drive",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apple 5.25 Drive",
+    "b": "Apple PC 5.25 Drive",
+    "score": 1.91,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "apple-product": [
+   "Apple"
+  ]
+ }
+}

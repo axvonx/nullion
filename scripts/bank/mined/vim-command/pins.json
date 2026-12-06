@@ -1,0 +1,69 @@
+{
+ "bitflip": {
+  "name": ":smile",
+  "why": "oddity: :smile is a documented Easter-egg Ex command whose only effect is to print an ASCII-art smiley face with a short message."
+ },
+ "womm": [],
+ "womm_none": "the sceptic dropped every proposed pick (below)",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": ":intro",
+    "why": "other: The intro screen that :intro shows includes Vim's charityware appeal, 'Help poor children in Uganda!', which points to Bram Moolenaar's ICCF Holland charity."
+   }
+  ],
+  "womm": [
+   {
+    "name": "ZQ",
+    "kind": "insider",
+    "why": "The quit-without-saving partner of ZZ is a pointer that you know the ZZ pair, but many Vim users know it, so it may pass as sincere."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A built-in Ex command documented in Vim's own :help (:smi[le]), not a plugin, option or mapping.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": ":smile is a documented Easter-egg Ex command that does no editing at all; it only prints an ASCII-art smiley face with a short message.",
+   "why": "Strongest case against: Easter-egg roundups mention it, so it could be called merely obscure. But it does nothing useful, so no player reaches for it as an answer, and its Easter-egg purpose is a real oddity, not just obscurity."
+  },
+  "contenders": [
+   {
+    "name": ":smile",
+    "member": true,
+    "member_why": "A built-in Ex command documented in :help.",
+    "kind": "oddity",
+    "famous_for": ":smile is a documented Easter-egg Ex command whose only effect is to print an ASCII-art smiley face with a short message.",
+    "why": "It has no editing use, so players never think to type it."
+   },
+   {
+    "name": ":intro",
+    "member": true,
+    "member_why": "A built-in Ex command that redisplays Vim's intro screen.",
+    "kind": "other",
+    "famous_for": "The intro screen that :intro shows includes Vim's charityware appeal, 'Help poor children in Uganda!', which points to Bram Moolenaar's ICCF Holland charity.",
+    "why": "Players know the startup screen but almost never name the command that shows it."
+   },
+   {
+    "name": "g?",
+    "member": true,
+    "member_why": "A built-in normal-mode operator.",
+    "kind": "oddity",
+    "famous_for": "g? is a built-in operator that ROT13-encodes the text it is applied to, giving Vim a native cipher command.",
+    "why": "It is a niche operator that ordinary users rarely know or type."
+   }
+  ],
+  "recommended": ":smile",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "g?",
+   "kind": "insider",
+   "why": "The built-in ROT13 operator is the classic Vim deep cut that shows off knowing Vim can encode text, which most players would not type sincerely.",
+   "sceptic": "Strongest case: it is an obscure mid-depth fact that few players would type sincerely, but it also lacks a nameable reputation as the in-joke (unlike :q! or :wq, the famous Vim lore is quitting/exiting Vim, not ROT13), so only specialists cite it and it signals nothing recognisable; the case held, drop."
+  }
+ ]
+}

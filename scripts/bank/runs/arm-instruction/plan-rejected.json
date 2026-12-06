@@ -1,0 +1,75 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py arm-instruction` exited 1: tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 337, in extract\n    raise RuntimeError(f\"extract {where}: not a whole-file registry ({f.suffix or 'no suffix'}), so the plan must say \"\n                       f\"\\\"partial\\\": <why the regex takes only some of its lines>\")\nRuntimeError: extract src/golang-arch/arm64/arm64asm/tables.go: not a whole-file registry (.go), so the plan must say \"partial\": <why the regex takes only some of its lines>",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "golang/arch",
+    "dir": "golang-arch",
+    "paths": [
+     "arm64/arm64asm",
+     "arm/armasm"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/golang-arch",
+    "file": "arm64/arm64asm/tables.go",
+    "regex": "^\\s*[A-Z0-9_]+:\\s+\"([A-Z][A-Z0-9]*)\","
+   },
+   {
+    "tree": "src/golang-arch",
+    "file": "arm/armasm/tables.go",
+    "regex": "^\\s*[A-Z0-9_]+:\\s+\"([A-Z][A-Z0-9]*)\","
+   }
+  ],
+  "wikilist": [
+   "ARM architecture family"
+  ],
+  "context": [
+   "ARM",
+   "AArch64",
+   "Thumb",
+   "assembly",
+   "instruction"
+  ],
+  "covers": {
+   "data processing": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ],
+   "load and store": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ],
+   "branch and control flow": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ],
+   "multiply and divide": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ],
+   "conditional select and compare": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ],
+   "address generation and bitfield": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ],
+   "system, barrier and hint": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ],
+   "SIMD and floating point": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ],
+   "stack and architectural aliases": [
+    "src/golang-arch",
+    "ARM architecture family"
+   ]
+  }
+ }
+}

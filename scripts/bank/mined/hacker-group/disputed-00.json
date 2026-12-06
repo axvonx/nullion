@@ -1,0 +1,416 @@
+[
+ {
+  "name": "Scattered Spider",
+  "a": {
+   "name": "Scattered Spider",
+   "aliases": [
+    "UNC3944",
+    "Octo Tempest"
+   ],
+   "judge": "leak",
+   "evidence": "Scattered Spider (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "b": {
+   "name": "Scattered Spider",
+   "aliases": [
+    "UNC3944",
+    "Octo Tempest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scattered Spider (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ShinyHunters",
+  "a": {
+   "name": "ShinyHunters",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ShinyHunters (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "b": {
+   "name": "ShinyHunters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ShinyHunters (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conti",
+  "a": {
+   "name": "Conti",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Equation Group",
+  "a": {
+   "name": "Equation Group",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fancy Bear",
+  "a": {
+   "name": "Fancy Bear",
+   "aliases": [
+    "APT28",
+    "Sofacy",
+    "Forest Blizzard",
+    "Strontium"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sandworm",
+  "a": {
+   "name": "Sandworm",
+   "aliases": [
+    "Voodoo Bear"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gay Nigger Association of America",
+  "a": {
+   "name": "Gay Nigger Association of America",
+   "aliases": [
+    "GNAA"
+   ],
+   "judge": "race",
+   "evidence": "Gay Nigger Association of America (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phantom Access",
+  "a": {
+   "name": "Phantom Access",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phantom Access (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PampaLeaks",
+  "a": {
+   "name": "PampaLeaks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PampaLeaks (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pangu Team",
+  "a": {
+   "name": "Pangu Team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pangu Team (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Helith",
+  "a": null,
+  "b": {
+   "name": "Helith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Helith (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jabaroot",
+  "a": null,
+  "b": {
+   "name": "Jabaroot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jabaroot (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Plover-NET",
+  "a": null,
+  "b": {
+   "name": "Plover-NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plover-NET (Wikipedia Category:Hacker groups (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jewish Internet Defense Force",
+  "a": {
+   "name": "Jewish Internet Defense Force",
+   "aliases": [
+    "JIDF"
+   ],
+   "judge": "race",
+   "evidence": "Jewish Internet Defense Force (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cyber Jihad Movement",
+  "a": {
+   "name": "Cyber Jihad Movement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyber Jihad Movement (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Project Sauron",
+  "a": {
+   "name": "Project Sauron",
+   "aliases": [
+    "ProjectSauron",
+    "Strider"
+   ],
+   "judge": "race",
+   "evidence": "Project Sauron (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Team Jorge",
+  "a": {
+   "name": "Team Jorge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Team Jorge (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Crime Boys",
+  "a": {
+   "name": "Crime Boys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crime Boys (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Insanity Zine Corp.",
+  "a": {
+   "name": "Insanity Zine Corp.",
+   "aliases": [
+    "Insanity Zine Corp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Insanity Zine Corp. (Wikipedia Category:2000s in hacking (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GnosticPlayers",
+  "a": {
+   "name": "GnosticPlayers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GnosticPlayers (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Celeb Jihad",
+  "a": {
+   "name": "Celeb Jihad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Celeb Jihad (Wikipedia Category:2010s in hacking (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zeroday Emergency Response Team",
+  "a": {
+   "name": "Zeroday Emergency Response Team",
+   "aliases": [
+    "ZERT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zeroday Emergency Response Team (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pakbugs",
+  "a": {
+   "name": "Pakbugs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pakbugs (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Voiceless Victims",
+  "a": {
+   "name": "Voiceless Victims",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voiceless Victims (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bureau 121",
+  "a": {
+   "name": "Bureau 121",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bureau 121 (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Spies for Peace",
+  "a": {
+   "name": "Spies for Peace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spies for Peace (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Jabber Zeus",
+  "a": {
+   "name": "Jabber Zeus",
+   "aliases": [
+    "Jabber Zeus crew"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jabber Zeus (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Handala Hack Team",
+  "a": null,
+  "b": {
+   "name": "Handala Hack Team",
+   "aliases": [
+    "Handala"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Handala Hack Team (Wikipedia Category:Cyberwarfare (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Scattered Spider",
+  "a": null,
+  "b": {
+   "name": "Scattered Spider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scattered Lapsus$ Hunters, a group active since around August 2025, apparently composed of members from Scattered Spider, Lapsus$ and ShinyHunters. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Lapsus$",
+  "a": null,
+  "b": {
+   "name": "Lapsus$",
+   "aliases": [
+    "Lapsus"
+   ],
+   "judge": "leak",
+   "evidence": "Scattered Lapsus$ Hunters, a group active since around August 2025, apparently composed of members from Scattered Spider, Lapsus$ and ShinyHunters. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "ShinyHunters",
+  "a": null,
+  "b": {
+   "name": "ShinyHunters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scattered Lapsus$ Hunters, a group active since around August 2025, apparently composed of members from Scattered Spider, Lapsus$ and ShinyHunters. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Evaluation Group",
+  "a": null,
+  "b": {
+   "name": "Evaluation Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evaluation Group (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Scybers",
+  "a": null,
+  "b": {
+   "name": "Scybers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scybers (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Urpage",
+  "a": null,
+  "b": {
+   "name": "Urpage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Urpage (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

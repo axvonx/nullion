@@ -1,0 +1,359 @@
+{
+ "web-api": [
+  {
+   "name": "Secure Payment Confirmation API",
+   "aliases": [
+    "SecurePaymentConfirmationRequest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Back/forward cache NotRestoredReasons API",
+   "aliases": [
+    "NotRestoredReasons",
+    "NotRestoredReasonDetails"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Screen API",
+   "aliases": [
+    "Screen"
+   ],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "Navigator",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "Login Status API",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fetch Later API",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebVR API",
+   "aliases": [
+    "VRDisplayEvent",
+    "HMDVRDevice",
+    "VRFrameData"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Media Capture from DOM Elements API",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MathML DOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Web SQL Database",
+   "aliases": [
+    "WebSQL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cache manifest in HTML5",
+   "aliases": [
+    "Application Cache",
+    "AppCache"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Messaging",
+   "aliases": [
+    "Cross-document messaging"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Canvas API",
+    "b": "Screen API",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DOM",
+    "b": "Media Capture from DOM Elements API",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DOM",
+    "b": "MathML DOM",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fetch API",
+    "b": "Fetch Later API",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WebGL API",
+    "b": "WebVR API",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File API",
+    "b": "Secure Payment Confirmation API",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File API",
+    "b": "Back/forward cache NotRestoredReasons API",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File API",
+    "b": "Screen API",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File API",
+    "b": "Login Status API",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File API",
+    "b": "Fetch Later API",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File API",
+    "b": "WebVR API",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File API",
+    "b": "Media Capture from DOM Elements API",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File System API",
+    "b": "Secure Payment Confirmation API",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File System API",
+    "b": "Back/forward cache NotRestoredReasons API",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File System API",
+    "b": "Screen API",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File System API",
+    "b": "Login Status API",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File System API",
+    "b": "Fetch Later API",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File System API",
+    "b": "WebVR API",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File System API",
+    "b": "Media Capture from DOM Elements API",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fullscreen API",
+    "b": "Screen API",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Screen Capture API",
+    "b": "Screen API",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Screen Orientation API",
+    "b": "Screen API",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cache API",
+    "b": "Back/forward cache NotRestoredReasons API",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cache API",
+    "b": "Cache manifest in HTML5",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vibration API",
+    "b": "Navigator",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Background Fetch API",
+    "b": "Fetch Later API",
+    "score": 1.64,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Badging API",
+    "b": "Navigator",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Encrypted Media Extensions API",
+    "b": "Media Capture from DOM Elements API",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WebHID API",
+    "b": "WebVR API",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Navigation API",
+    "b": "Navigator",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WebXR Device API",
+    "b": "WebVR API",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Web Share API",
+    "b": "Navigator",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Screen Wake Lock API",
+    "b": "Screen API",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Window Management API",
+    "b": "Screen API",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "User-Agent Client Hints API",
+    "b": "Navigator",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WebVTT API",
+    "b": "WebVR API",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battery Status API",
+    "b": "Login Status API",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "web-api": [
+   "Web API",
+   "browser",
+   "JavaScript",
+   "MDN"
+  ]
+ }
+}

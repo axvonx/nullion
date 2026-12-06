@@ -1,0 +1,682 @@
+{
+ "subkinds": [
+  {
+   "name": "archive-and-compress containers",
+   "answers": [
+    {
+     "name": "ZIP",
+     "aliases": [
+      "PKZIP",
+      "zip file",
+      ".zip",
+      "WinZip"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RAR",
+     "aliases": [
+      "WinRAR",
+      ".rar",
+      "Roshal Archive"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "7z",
+     "aliases": [
+      "7-Zip",
+      "7zip",
+      ".7z"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CAB",
+     "aliases": [
+      "Cabinet",
+      "cabinet file",
+      ".cab"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ARJ",
+     "aliases": [
+      ".arj",
+      "Archived by Robert Jung"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LHA",
+     "aliases": [
+      "LZH",
+      ".lzh",
+      "LHarc",
+      "LHZ"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ZOO",
+     "aliases": [
+      ".zoo",
+      "Zoo archive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ARC",
+     "aliases": [
+      ".arc",
+      "SEA ARC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ACE",
+     "aliases": [
+      ".ace",
+      "WinACE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UC2",
+     "aliases": [
+      "UltraCompressor II",
+      "UltraCompressor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZIPX",
+     "aliases": [
+      "WinZip extended zip",
+      ".zipx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PAK",
+     "aliases": [
+      ".pak",
+      "PAK archive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ALZ",
+     "aliases": [
+      ".alz",
+      "ALZip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EGG",
+     "aliases": [
+      ".egg",
+      "ALZip EGG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PEA",
+     "aliases": [
+      "Pea archive",
+      "PeaZip format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UHARC",
+     "aliases": [
+      ".uha",
+      "UltraHigh Archiver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SQX",
+     "aliases": [
+      ".sqx",
+      "SQX archive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HA",
+     "aliases": [
+      "HA archive",
+      "Harri Hirvola archiver"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Archive formats",
+     "why": "lists archive file formats"
+    },
+    {
+     "kind": "github",
+     "ref": "ip7z/7zip",
+     "path": "CPP/7zip/Archive",
+     "why": "one handler per archive format"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_archive_formats",
+     "why": "format comparison table"
+    }
+   ]
+  },
+  {
+   "name": "bundling-only archives",
+   "answers": [
+    {
+     "name": "tar",
+     "aliases": [
+      "tarball",
+      "Tape Archive",
+      ".tar"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "tar.gz",
+     "aliases": [
+      "tgz",
+      ".tar.gz",
+      "gzipped tar",
+      "targz"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "tar.xz",
+     "aliases": [
+      "txz",
+      ".tar.xz",
+      "xz tarball"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tar.bz2",
+     "aliases": [
+      "tbz2",
+      ".tar.bz2",
+      "tbz",
+      "bzip2 tarball"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "cpio",
+     "aliases": [
+      ".cpio",
+      "copy in copy out"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ar",
+     "aliases": [
+      ".a archive",
+      "Unix ar archive",
+      "static library archive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pax",
+     "aliases": [
+      "POSIX pax",
+      "pax archive",
+      "pax interchange format"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tar.zst",
+     "aliases": [
+      "tzst",
+      ".tar.zst",
+      "zstd tarball"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GNU tar",
+     "aliases": [
+      "GNU tar format",
+      "gnutar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ustar",
+     "aliases": [
+      "POSIX ustar",
+      "POSIX tar",
+      "ustar format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "V7 tar",
+     "aliases": [
+      "old tar",
+      "v7 tar format",
+      "Unix V7 tar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "afio",
+     "aliases": [
+      "afio archive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cpio odc",
+     "aliases": [
+      "odc",
+      "portable ASCII cpio",
+      "POSIX cpio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cpio newc",
+     "aliases": [
+      "newc",
+      "SVR4 cpio",
+      "new ASCII cpio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tar.Z",
+     "aliases": [
+      "taz",
+      ".tar.Z",
+      "compressed tar"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libarchive/libarchive",
+     "path": "libarchive",
+     "why": "archive_read_support_format_* files name formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix archivers and compression-related utilities",
+     "why": "Unix archiver formats"
+    }
+   ]
+  },
+  {
+   "name": "Unix and package-style archives",
+   "answers": [
+    {
+     "name": "JAR",
+     "aliases": [
+      "Java archive",
+      ".jar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "deb",
+     "aliases": [
+      "Debian package",
+      ".deb"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RPM",
+     "aliases": [
+      "RPM package",
+      ".rpm",
+      "Red Hat package"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WAR",
+     "aliases": [
+      "Web archive",
+      ".war",
+      "web application archive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EAR",
+     "aliases": [
+      "Enterprise archive",
+      ".ear"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xar",
+     "aliases": [
+      "eXtensible ARchive",
+      ".xar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IPK",
+     "aliases": [
+      ".ipk",
+      "opkg package",
+      "ipkg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Solaris package datastream",
+     "aliases": [
+      "pkg datastream",
+      "SVR4 datastream",
+      "pkgadd datastream"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/List_of_file_formats.json",
+     "why": "file format list incl. package archives"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Archive formats",
+     "why": "includes JAR, deb-style containers"
+    }
+   ]
+  },
+  {
+   "name": "classic Mac and microcomputer archives",
+   "answers": [
+    {
+     "name": "StuffIt",
+     "aliases": [
+      "Stuffit",
+      ".sit",
+      "SIT",
+      "StuffIt archive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Compact Pro",
+     "aliases": [
+      "CompactPro",
+      ".cpt",
+      "Compactor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PackIt",
+     "aliases": [
+      ".pit",
+      "PackIt archive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "StuffIt X",
+     "aliases": [
+      ".sitx",
+      "SITX",
+      "StuffIt 5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LZX",
+     "aliases": [
+      "Amiga LZX",
+      ".lzx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ShrinkIt",
+     "aliases": [
+      "NuFX",
+      ".shk",
+      "Apple II ShrinkIt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DiskDoubler",
+     "aliases": [
+      "Disk Doubler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Squeeze",
+     "aliases": [
+      "SQ archive",
+      "Squeeze archive",
+      "Disk Squeeze"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LBR",
+     "aliases": [
+      "CP/M library",
+      ".lbr",
+      "LU library"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Binary II",
+     "aliases": [
+      ".bny",
+      "BNY",
+      "Binary 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PMA",
+     "aliases": [
+      ".pma",
+      "PMarc",
+      "PMarc archive"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:File archivers",
+     "why": "archivers incl. classic Mac and Amiga ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_archive_formats",
+     "why": "covers historical formats"
+    }
+   ]
+  },
+  {
+   "name": "self-extracting and installer archives",
+   "answers": [
+    {
+     "name": "SFX",
+     "aliases": [
+      "self-extracting archive",
+      "self extracting archive",
+      "sfx archive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shar",
+     "aliases": [
+      "shell archive",
+      "shell archive format",
+      ".shar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "InstallShield CAB",
+     "aliases": [
+      "InstallShield cabinet",
+      "InstallShield archive",
+      "ISCab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SEA",
+     "aliases": [
+      "Self-Extracting Archive Mac",
+      "sea archive",
+      ".sea"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "makeself",
+     "aliases": [
+      "makeself archive",
+      "makeself .run"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zipapp",
+     "aliases": [
+      "Python zipapp",
+      ".pyz",
+      "pyz archive"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Archive formats",
+     "why": "includes SFX and shar-style formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File archivers",
+     "why": "archivers producing SFX archives"
+    }
+   ]
+  },
+  {
+   "name": "modern and solid archives",
+   "answers": [
+    {
+     "name": "WIM",
+     "aliases": [
+      "Windows Imaging Format",
+      ".wim",
+      "Windows Imaging"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SquashFS archive",
+     "aliases": [
+      "squashfs",
+      ".squashfs",
+      "SquashFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZPAQ",
+     "aliases": [
+      ".zpaq",
+      "zpaq archive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ESD",
+     "aliases": [
+      "Electronic Software Download",
+      ".esd",
+      "Windows ESD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DAR",
+     "aliases": [
+      "Disk ARchive",
+      ".dar",
+      "dar archive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FreeArc",
+     "aliases": [
+      "FreeArc archive",
+      "Arc format"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "B1",
+     "aliases": [
+      "B1 archive",
+      ".b1",
+      "B1 Free Archiver"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ip7z/7zip",
+     "path": "CPP/7zip/Archive",
+     "why": "handlers include 7z, WIM, SquashFS"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Archive formats",
+     "why": "includes modern archive formats"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_archivers",
+     "why": "archiver comparison table lists formats"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

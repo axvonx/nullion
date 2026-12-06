@@ -1,0 +1,77 @@
+{
+ "bitflip": {
+  "name": "Ultimate Play the Game",
+  "why": "other: Ultimate Play the Game was founded by Tim and Chris Stamper, who went on to found Rare, the developer of Donkey Kong Country and GoldenEye 007."
+ },
+ "womm": [
+  {
+   "name": "Ion Storm",
+   "kind": "joke",
+   "why": "Known as the in-joke company: John Romero's Daikatana and its 'make you its bitch' ad are the field's standing cautionary meme, and players cite it with a wink.",
+   "sceptic": "Strongest case against: it is a real, well-known studio (Deus Ex, Thief: Deadly Shadows), but few ordinary players would sincerely name it for 'a video game company' ahead of Nintendo or EA, so it is not a default answer; its reputation as the in-joke is nameable and widely recognised: the Daikatana hype, John Romero's 'suck it down' / 'make you its bitch' ad and the Dallas office fiasco, which people cite with a wink, so the case that it is just normal did not hold."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Tengen",
+    "why": "other: Tengen's NES version of Tetris was pulled from shelves in 1989 after a court ruled that Nintendo held the console rights, and Tengen also reverse-engineered Nintendo's 10NES lockout chip to sell unlicensed cartridges."
+   },
+   {
+    "name": "Thinking Rabbit",
+    "why": "first: Thinking Rabbit published Sokoban in 1982, the original box-pushing puzzle game that spawned a whole genre."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Infocom",
+    "kind": "insider",
+    "why": "Text-adventure veterans bring up the Zork makers and their Activision takeover to show they know the genre, but it is also a textbook answer and may be too well known."
+   },
+   {
+    "name": "Psygnosis",
+    "kind": "insider",
+    "why": "Fans of the Amiga and early PlayStation cite the owl-logo studio behind Lemmings and Wipeout, which Sony bought, though many players would type it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A British video game developer and publisher (1982-1988) that made ZX Spectrum games such as Jetpac, Sabre Wulf and Knight Lore.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Ultimate Play the Game was founded by Tim and Chris Stamper, who went on to found Rare, the developer of Donkey Kong Country and GoldenEye 007.",
+   "why": "Strongest case against: it is a cult name among UK Spectrum fans and not merely obscure. Most players still answer with Rare or modern publishers, and the Ultimate-to-Rare origin is a satisfying reveal, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "Ultimate Play the Game",
+    "member": true,
+    "member_why": "A defunct British video game developer and publisher.",
+    "kind": "other",
+    "famous_for": "Ultimate Play the Game was founded by Tim and Chris Stamper, who went on to found Rare, the developer of Donkey Kong Country and GoldenEye 007.",
+    "why": "It is an 8-bit UK name that few players outside Spectrum nostalgia circles would type, since most reach for Rare instead."
+   },
+   {
+    "name": "Tengen",
+    "member": true,
+    "member_why": "Atari Games' video game publishing label for home consoles.",
+    "kind": "other",
+    "famous_for": "Tengen's NES version of Tetris was pulled from shelves in 1989 after a court ruled that Nintendo held the console rights, and Tengen also reverse-engineered Nintendo's 10NES lockout chip to sell unlicensed cartridges.",
+    "why": "Players type Atari, not Atari's subsidiary label, although retro fans know the Tetris legal saga."
+   },
+   {
+    "name": "Thinking Rabbit",
+    "member": true,
+    "member_why": "A Japanese video game developer and publisher.",
+    "kind": "first",
+    "famous_for": "Thinking Rabbit published Sokoban in 1982, the original box-pushing puzzle game that spawned a whole genre.",
+    "why": "The game is famous but almost nobody knows the company that made it."
+   }
+  ],
+  "recommended": "Ultimate Play the Game",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

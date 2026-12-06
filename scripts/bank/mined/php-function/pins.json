@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "get_magic_quotes_gpc",
+  "why": "cautionary: It checked for magic quotes, PHP's automatic escaping of request input, which was deprecated in 5.3 and removed in 5.4 as a security misfeature; the function then returned false until it was itself removed in PHP 8.0."
+ },
+ "womm": [],
+ "womm_none": "No candidate is known as the clever pick with a nameable reputation. levenshtein is a sincere textbook answer and the manual examples already use it. str_rot13 and similar_text are plausible but mostly typed sincerely.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "hebrev",
+    "why": "oddity: PHP's core string library includes a function dedicated to converting logical-order Hebrew text into visual-order Hebrew, and its sibling hebrevc was removed in PHP 8.0."
+   },
+   {
+    "name": "convert_cyr_string",
+    "why": "oddity: PHP once shipped a core function that converted text between Cyrillic character sets such as KOI8-R, Windows-1251 and ISO-8859-5; it was removed in PHP 8.0."
+   }
+  ],
+  "womm": [
+   {
+    "name": "str_rot13",
+    "kind": "joke",
+    "why": "Players type it for the ROT13 in-joke, but many would also give it sincerely, so it likely fails the sincere-answer test."
+   },
+   {
+    "name": "similar_text",
+    "kind": "insider",
+    "why": "Insiders know its odd, order-dependent similarity algorithm and its percent-by-reference output, but it is a fairly common sincere answer."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A standard PHP function with its own php.net manual page; it was deprecated in 7.4 and removed in 8.0, and the scope accepts removed functions.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "It reported whether magic quotes was on, the notorious PHP feature that automatically backslash-escaped all GET, POST and cookie input as a misguided anti-SQL-injection measure; magic quotes was removed in PHP 5.4, after which the function always returned false.",
+   "why": "Strongest case against: veteran PHP developers wrote `if (get_magic_quotes_gpc())` boilerplate for years, so a nostalgic expert might type it. Even so, ordinary players reach for strlen, explode or echo. It fails neither half, and the magic-quotes saga is a well-known cautionary tale that players recognise on reveal."
+  },
+  "contenders": [
+   {
+    "name": "get_magic_quotes_gpc",
+    "member": true,
+    "member_why": "Documented PHP core function, removed in PHP 8.0.",
+    "kind": "cautionary",
+    "famous_for": "It checked for magic quotes, PHP's automatic escaping of request input, which was deprecated in 5.3 and removed in 5.4 as a security misfeature; the function then returned false until it was itself removed in PHP 8.0.",
+    "why": "It is legacy boilerplate that modern players never use or remember to type."
+   },
+   {
+    "name": "hebrev",
+    "member": true,
+    "member_why": "PHP core string function with its own php.net manual page.",
+    "kind": "oddity",
+    "famous_for": "PHP's core string library includes a function dedicated to converting logical-order Hebrew text into visual-order Hebrew, and its sibling hebrevc was removed in PHP 8.0.",
+    "why": "It is a language-specific function hidden among the string functions, and almost no one knows it exists."
+   },
+   {
+    "name": "convert_cyr_string",
+    "member": true,
+    "member_why": "PHP core string function, documented on php.net and removed in PHP 8.0.",
+    "kind": "oddity",
+    "famous_for": "PHP once shipped a core function that converted text between Cyrillic character sets such as KOI8-R, Windows-1251 and ISO-8859-5; it was removed in PHP 8.0.",
+    "why": "It is an obscure, region-specific legacy function that players don't recall."
+   }
+  ],
+  "recommended": "get_magic_quotes_gpc",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

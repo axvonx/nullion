@@ -1,0 +1,684 @@
+{
+ "subkinds": [
+  {
+   "name": "hobbyist kits",
+   "answers": [
+    {
+     "name": "Altair 8800",
+     "aliases": [
+      "Altair",
+      "MITS Altair",
+      "MITS Altair 8800",
+      "Altair 8800b"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IMSAI 8080",
+     "aliases": [
+      "IMSAI",
+      "IMSAI 8080"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sinclair MK14",
+     "aliases": [
+      "MK14",
+      "MK-14"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Acorn System 1",
+     "aliases": [
+      "System 1",
+      "Acorn System1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Heathkit H8",
+     "aliases": [
+      "Heath H8",
+      "H8",
+      "Heathkit H-8"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mark-8",
+     "aliases": [
+      "Mark 8",
+      "Mark8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SWTPC 6800",
+     "aliases": [
+      "Southwest Technical Products 6800",
+      "SWTPC",
+      "SWTP 6800"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nascom 1",
+     "aliases": [
+      "Nascom1",
+      "Nascom-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tangerine Microtan 65",
+     "aliases": [
+      "Microtan 65",
+      "Microtan",
+      "Microtan-65"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Altair 680",
+     "aliases": [
+      "MITS Altair 680",
+      "Altair 680b"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Poly-88",
+     "aliases": [
+      "Poly 88",
+      "Polymorphic Poly-88",
+      "Polymorphic 88"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RCA COSMAC VIP",
+     "aliases": [
+      "COSMAC VIP",
+      "VIP CDP18S711",
+      "RCA VIP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Scelbi-8H",
+     "aliases": [
+      "Scelbi 8H",
+      "Scelbi",
+      "SCELBI-8H"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Netronics ELF",
+     "aliases": [
+      "COSMAC Elf",
+      "Elf II",
+      "Popular Electronics Elf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital Group",
+     "aliases": [
+      "Digital Group computer",
+      "The Digital Group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sphere 1",
+     "aliases": [
+      "Sphere",
+      "Sphere Corporation",
+      "Sphere 6800"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Newbear 77-68",
+     "aliases": [
+      "Newbear 7768",
+      "Newbear"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nascom 2",
+     "aliases": [
+      "Nascom2",
+      "Nascom-2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Heathkit H11",
+     "aliases": [
+      "Heath H11",
+      "H11",
+      "Heathkit H-11"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Telmac 1800",
+     "aliases": [
+      "Telmac",
+      "Telmac-1800"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Early microcomputers",
+     "why": "enumerates early kit and hobbyist machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_early_microcomputers",
+     "why": "list of early microcomputers with dates"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1975",
+     "why": "1970s introductions by year, includes Altair 8800 era"
+    }
+   ]
+  },
+  {
+   "name": "single-board trainers",
+   "answers": [
+    {
+     "name": "KIM-1",
+     "aliases": [
+      "KIM 1",
+      "KIM1",
+      "MOS KIM-1",
+      "Commodore KIM-1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AIM 65",
+     "aliases": [
+      "Rockwell AIM 65",
+      "AIM-65"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SYM-1",
+     "aliases": [
+      "Synertek SYM-1",
+      "SYM 1",
+      "VIM-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Elektor Junior",
+     "aliases": [
+      "Junior Computer",
+      "Elektor Junior Computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NEC TK-80",
+     "aliases": [
+      "TK-80",
+      "TK80"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Motorola MEK6800D2",
+     "aliases": [
+      "MEK6800D2",
+      "MEK6800",
+      "D2 kit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel SDK-85",
+     "aliases": [
+      "SDK-85",
+      "SDK85"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel SDK-80",
+     "aliases": [
+      "SDK-80",
+      "SDK80"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dyna-micro",
+     "aliases": [
+      "Dyna micro",
+      "Dynamicro",
+      "E&L Dyna-micro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Signetics Instructor 50",
+     "aliases": [
+      "Instructor 50",
+      "Instructor50"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Heathkit ET-3400",
+     "aliases": [
+      "ET-3400",
+      "ET3400"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jolt",
+     "aliases": [
+      "MAC Jolt",
+      "Microcomputer Associates Jolt"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Single-board computers",
+     "why": "single-board computers including trainers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Early microcomputers",
+     "why": "includes KIM-1 and similar boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_early_microcomputers",
+     "why": "lists trainer boards"
+    }
+   ]
+  },
+  {
+   "name": "assembled home and personal computers",
+   "answers": [
+    {
+     "name": "Apple II",
+     "aliases": [
+      "Apple 2",
+      "Apple ][",
+      "Apple II Plus",
+      "Apple II+",
+      "Apple ][+",
+      "Apple IIe"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Commodore PET",
+     "aliases": [
+      "PET",
+      "PET 2001",
+      "CBM PET",
+      "Commodore PET 2001"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TRS-80",
+     "aliases": [
+      "TRS-80 Model I",
+      "TRS80",
+      "Radio Shack TRS-80",
+      "Trash-80",
+      "TRS-80 Model 1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Apple I",
+     "aliases": [
+      "Apple 1",
+      "Apple-1",
+      "Apple One"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Atari 800",
+     "aliases": [
+      "Atari 800",
+      "Atari 800 computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atari 400",
+     "aliases": [
+      "Atari 400 computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sharp MZ-80K",
+     "aliases": [
+      "MZ-80K",
+      "MZ80K",
+      "Sharp MZ80K"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TI-99/4",
+     "aliases": [
+      "TI 99/4",
+      "TI-99",
+      "Texas Instruments TI-99/4"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Exidy Sorcerer",
+     "aliases": [
+      "Sorcerer",
+      "Exidy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ohio Scientific Challenger",
+     "aliases": [
+      "OSI Challenger",
+      "Challenger 4P",
+      "Ohio Scientific",
+      "OSI Challenger 4P"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Compucolor II",
+     "aliases": [
+      "Compucolor 2",
+      "Compucolor",
+      "Intelligent Systems Compucolor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NEC PC-8001",
+     "aliases": [
+      "PC-8001",
+      "PC8001"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Compukit UK101",
+     "aliases": [
+      "UK101",
+      "UK-101"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Research Machines 380Z",
+     "aliases": [
+      "RM 380Z",
+      "380Z",
+      "RML 380Z"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OSI Superboard II",
+     "aliases": [
+      "Superboard II",
+      "Superboard 2",
+      "Ohio Scientific Superboard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hitachi Basic Master",
+     "aliases": [
+      "Basic Master",
+      "Basic Master Level 1",
+      "MB-6880"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sord M200",
+     "aliases": [
+      "M200 Smart Home Computer",
+      "Sord M200 Smart",
+      "M200"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Videobrain Family Computer",
+     "aliases": [
+      "VideoBrain",
+      "Videobrain computer",
+      "Fairchild VideoBrain"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Heathkit H89",
+     "aliases": [
+      "Heath H89",
+      "H89",
+      "Zenith Z-89",
+      "Heathkit H-89"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MCM/70",
+     "aliases": [
+      "MCM70",
+      "MCM 70",
+      "Micro Computer Machines MCM/70"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Interact Model One",
+     "aliases": [
+      "Interact Computer",
+      "Interact Model 1",
+      "Interact Electronics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sharp MZ-40K",
+     "aliases": [
+      "MZ-40K",
+      "MZ40K"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Home computers",
+     "why": "home computers, filterable by 1970s date"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari 8-bit computers",
+     "why": "Atari 400 and 800 entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1977",
+     "why": "1977 trinity (Apple II, PET, TRS-80) plus others"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/atari",
+     "why": "MAME drivers for Atari home computers"
+    }
+   ]
+  },
+  {
+   "name": "business-oriented small computers sold as personal machines",
+   "answers": [
+    {
+     "name": "Sol-20",
+     "aliases": [
+      "SOL-20",
+      "Sol 20",
+      "Processor Technology Sol-20",
+      "Sol Terminal Computer",
+      "SOL20"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cromemco Z-1",
+     "aliases": [
+      "Z-1",
+      "Cromemco Z1",
+      "Cromemco Z 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "North Star Horizon",
+     "aliases": [
+      "Horizon",
+      "NorthStar Horizon",
+      "North Star Horizon computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vector 1",
+     "aliases": [
+      "Vector Graphic Vector 1",
+      "Vector Graphic",
+      "Vector 1+"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intertec Superbrain",
+     "aliases": [
+      "Superbrain",
+      "SuperBrain",
+      "Intertec Compustar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cromemco Z-2",
+     "aliases": [
+      "Z-2",
+      "Cromemco Z2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Altos 8000",
+     "aliases": [
+      "Altos ACS 8000",
+      "Altos 8000 series",
+      "Altos Computer 8000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alpha Micro AM-100",
+     "aliases": [
+      "AM-100",
+      "Alpha Micro",
+      "AM100"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Early microcomputers",
+     "why": "includes S-100 era business machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_early_microcomputers",
+     "why": "lists Sol-20, Cromemco, North Star"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Z80-based home computers",
+     "why": "Z80 era machines, some 1970s business micros"
+    }
+   ]
+  },
+  {
+   "name": "early pre-microprocessor hobby machine",
+   "answers": [
+    {
+     "name": "Kenbak-1",
+     "aliases": [
+      "Kenbak 1",
+      "Kenbak1",
+      "KENBAK-1",
+      "Kenbak"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Micral N",
+     "aliases": [
+      "Micral",
+      "Micral-N",
+      "R2E Micral N"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Early microcomputers",
+     "why": "includes Kenbak-1 and Micral N"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_early_microcomputers",
+     "why": "early machines listed chronologically"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer-related introductions in 1971",
+     "why": "Kenbak-1 era introductions"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

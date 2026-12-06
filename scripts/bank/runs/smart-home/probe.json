@@ -1,0 +1,734 @@
+[
+ {
+  "name": "Philips Hue",
+  "aliases": [
+   "Hue",
+   "Hue Bridge",
+   "Hue Bulbs",
+   "Philips Hue Bridge"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Ring",
+  "aliases": [
+   "Ring Doorbell",
+   "Ring Video Doorbell",
+   "Ring Alarm"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Ecobee",
+  "aliases": [
+   "Ecobee Thermostat",
+   "Ecobee SmartThermostat"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Sonos",
+  "aliases": [
+   "Sonos Speaker",
+   "Sonos One"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Roomba",
+  "aliases": [
+   "iRobot",
+   "iRobot Roomba"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Arlo",
+  "aliases": [
+   "Arlo Pro",
+   "Arlo Cameras"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "TP-Link Kasa",
+  "aliases": [
+   "Kasa",
+   "Kasa Smart",
+   "TP-Link Tapo",
+   "Tapo"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "LIFX",
+  "aliases": [
+   "LIFX Bulb",
+   "LIFX Lights"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "SimpliSafe",
+  "aliases": [
+   "Simplisafe Alarm"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Wyze",
+  "aliases": [
+   "Wyze Cam",
+   "Wyze Labs",
+   "Wyze Plug"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Blink",
+  "aliases": [
+   "Blink Camera",
+   "Blink XT",
+   "Blink Outdoor"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Belkin WeMo",
+  "aliases": [
+   "WeMo",
+   "Wemo Smart Plug",
+   "Belkin Wemo"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Nanoleaf",
+  "aliases": [
+   "Nanoleaf Aurora",
+   "Nanoleaf Shapes",
+   "Light Panels"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Eufy",
+  "aliases": [
+   "Eufy Security",
+   "Eufycam",
+   "Anker Eufy"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "common"
+ },
+ {
+  "name": "Aqara",
+  "aliases": [
+   "Aqara Sensors",
+   "Lumi United"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "mid"
+ },
+ {
+  "name": "Shelly",
+  "aliases": [
+   "Shelly Relay",
+   "Allterco Shelly",
+   "Shelly Plug"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "mid"
+ },
+ {
+  "name": "IKEA Tradfri",
+  "aliases": [
+   "Tradfri",
+   "IKEA Smart Home",
+   "IKEA Dirigera",
+   "Dirigera"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "mid"
+ },
+ {
+  "name": "Lutron Caseta",
+  "aliases": [
+   "Caseta",
+   "Lutron",
+   "Lutron Serena"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "mid"
+ },
+ {
+  "name": "Yale",
+  "aliases": [
+   "Yale Smart Lock",
+   "Yale Assure",
+   "Yale Home"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "mid"
+ },
+ {
+  "name": "August",
+  "aliases": [
+   "August Smart Lock",
+   "August Lock",
+   "August Home"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "mid"
+ },
+ {
+  "name": "Schlage",
+  "aliases": [
+   "Schlage Encode",
+   "Schlage Sense"
+  ],
+  "sub_kind": "branded devices and device lines",
+  "depth": "mid"
+ },
+ {
+  "name": "Amazon Alexa",
+  "aliases": [
+   "Alexa",
+   "Amazon Echo",
+   "Echo",
+   "Echo Dot",
+   "Alexa+"
+  ],
+  "sub_kind": "voice assistants and smart speakers",
+  "depth": "common"
+ },
+ {
+  "name": "Google Assistant",
+  "aliases": [
+   "Hey Google",
+   "OK Google",
+   "Assistant"
+  ],
+  "sub_kind": "voice assistants and smart speakers",
+  "depth": "common"
+ },
+ {
+  "name": "Siri",
+  "aliases": [
+   "Apple Siri",
+   "HomePod",
+   "HomePod mini",
+   "Apple HomePod"
+  ],
+  "sub_kind": "voice assistants and smart speakers",
+  "depth": "common"
+ },
+ {
+  "name": "Samsung Bixby",
+  "aliases": [
+   "Bixby"
+  ],
+  "sub_kind": "voice assistants and smart speakers",
+  "depth": "common"
+ },
+ {
+  "name": "Cortana",
+  "aliases": [
+   "Microsoft Cortana",
+   "Harman Kardon Invoke"
+  ],
+  "sub_kind": "voice assistants and smart speakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Mycroft",
+  "aliases": [
+   "Mycroft AI",
+   "Mycroft Mark II"
+  ],
+  "sub_kind": "voice assistants and smart speakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Rhasspy",
+  "aliases": [
+   "Rhasspy Voice Assistant"
+  ],
+  "sub_kind": "voice assistants and smart speakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Tmall Genie",
+  "aliases": [
+   "AliGenie",
+   "Alibaba Tmall Genie"
+  ],
+  "sub_kind": "voice assistants and smart speakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Home",
+  "aliases": [
+   "Google Nest",
+   "Nest",
+   "Nest Thermostat",
+   "Nest Protect",
+   "Nest Hub",
+   "Nest Cam",
+   "Nest Mini",
+   "Google Nest Hub"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "common"
+ },
+ {
+  "name": "Apple HomeKit",
+  "aliases": [
+   "HomeKit",
+   "Apple Home",
+   "HomeKit Accessory Protocol"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "common"
+ },
+ {
+  "name": "SmartThings",
+  "aliases": [
+   "Samsung SmartThings",
+   "Smart Things"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "common"
+ },
+ {
+  "name": "IFTTT",
+  "aliases": [
+   "If This Then That"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "common"
+ },
+ {
+  "name": "Tuya",
+  "aliases": [
+   "Tuya Smart",
+   "Smart Life",
+   "Tuya Cloud"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "common"
+ },
+ {
+  "name": "Control4",
+  "aliases": [
+   "Control 4",
+   "Control4 Smart Home"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "mid"
+ },
+ {
+  "name": "Crestron",
+  "aliases": [
+   "Crestron Home"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "mid"
+ },
+ {
+  "name": "Xiaomi Mi Home",
+  "aliases": [
+   "Mi Home",
+   "Mijia",
+   "Xiaomi Home"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "mid"
+ },
+ {
+  "name": "Fibaro",
+  "aliases": [
+   "Fibaro Home Center",
+   "Home Center Lite"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "mid"
+ },
+ {
+  "name": "Savant",
+  "aliases": [
+   "Savant Systems",
+   "Savant Smart Home"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "deep"
+ },
+ {
+  "name": "Loxone",
+  "aliases": [
+   "Loxone Miniserver",
+   "Loxone Smart Home"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "deep"
+ },
+ {
+  "name": "Lutron HomeWorks",
+  "aliases": [
+   "HomeWorks",
+   "HomeWorks QS"
+  ],
+  "sub_kind": "platforms and ecosystems",
+  "depth": "deep"
+ },
+ {
+  "name": "Home Assistant",
+  "aliases": [
+   "HASS",
+   "Hass.io",
+   "HA",
+   "Home Assistant OS",
+   "Home Assistant Green"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "common"
+ },
+ {
+  "name": "openHAB",
+  "aliases": [
+   "Open HAB",
+   "open Home Automation Bus"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "mid"
+ },
+ {
+  "name": "Tasmota",
+  "aliases": [
+   "Sonoff-Tasmota",
+   "Tasmota Firmware"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "mid"
+ },
+ {
+  "name": "Homebridge",
+  "aliases": [
+   "Home Bridge"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "mid"
+ },
+ {
+  "name": "ESPHome",
+  "aliases": [
+   "ESP Home"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "mid"
+ },
+ {
+  "name": "Domoticz",
+  "aliases": [
+   "Domoticz Home Automation"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "mid"
+ },
+ {
+  "name": "Zigbee2MQTT",
+  "aliases": [
+   "Zigbee 2 MQTT",
+   "Z2M"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "mid"
+ },
+ {
+  "name": "Jeedom",
+  "aliases": [
+   "Jeedom Smart Home"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "deep"
+ },
+ {
+  "name": "ioBroker",
+  "aliases": [
+   "IO Broker"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "deep"
+ },
+ {
+  "name": "FHEM",
+  "aliases": [
+   "Freundliche Hausautomation und Energie-Messung"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "deep"
+ },
+ {
+  "name": "Mozilla WebThings",
+  "aliases": [
+   "WebThings Gateway",
+   "Project Things",
+   "WebThings"
+  ],
+  "sub_kind": "open-source and DIY home automation software",
+  "depth": "deep"
+ },
+ {
+  "name": "Zigbee",
+  "aliases": [
+   "ZigBee",
+   "Zigbee Alliance",
+   "Zigbee 3.0"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "common"
+ },
+ {
+  "name": "Z-Wave",
+  "aliases": [
+   "ZWave",
+   "Z Wave",
+   "Z-Wave Long Range"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "common"
+ },
+ {
+  "name": "Matter",
+  "aliases": [
+   "Matter Protocol",
+   "Project CHIP",
+   "Connected Home over IP"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "common"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "Thread Protocol",
+   "Thread Group",
+   "OpenThread"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "common"
+ },
+ {
+  "name": "X10",
+  "aliases": [
+   "X-10",
+   "X10 Powerline"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "common"
+ },
+ {
+  "name": "KNX",
+  "aliases": [
+   "Konnex",
+   "KNX Association",
+   "EIB"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "deep"
+ },
+ {
+  "name": "Bluetooth Mesh",
+  "aliases": [
+   "BLE Mesh",
+   "Bluetooth Low Energy Mesh"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "deep"
+ },
+ {
+  "name": "UPB",
+  "aliases": [
+   "Universal Powerline Bus"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "deep"
+ },
+ {
+  "name": "LonWorks",
+  "aliases": [
+   "LON",
+   "Echelon LonWorks",
+   "LonTalk"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "deep"
+ },
+ {
+  "name": "EnOcean",
+  "aliases": [
+   "EnOcean Alliance",
+   "EnOcean Wireless"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "deep"
+ },
+ {
+  "name": "AllJoyn",
+  "aliases": [
+   "AllSeen Alliance",
+   "AllJoyn Framework"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "deep"
+ },
+ {
+  "name": "Weave",
+  "aliases": [
+   "Google Weave",
+   "Nest Weave"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon Sidewalk",
+  "aliases": [
+   "Sidewalk"
+  ],
+  "sub_kind": "protocols and standards",
+  "depth": "deep"
+ },
+ {
+  "name": "Hubitat",
+  "aliases": [
+   "Hubitat Elevation",
+   "Hubitat Hub"
+  ],
+  "sub_kind": "hubs and bridges",
+  "depth": "mid"
+ },
+ {
+  "name": "Homey",
+  "aliases": [
+   "Athom Homey",
+   "Homey Pro",
+   "Homey Bridge"
+  ],
+  "sub_kind": "hubs and bridges",
+  "depth": "mid"
+ },
+ {
+  "name": "Aeotec",
+  "aliases": [
+   "Aeotec Smart Home Hub",
+   "Aeotec Hub"
+  ],
+  "sub_kind": "hubs and bridges",
+  "depth": "deep"
+ },
+ {
+  "name": "Vera",
+  "aliases": [
+   "VeraPlus",
+   "VeraEdge",
+   "Vera Control",
+   "MiOS",
+   "Mi Casa Verde"
+  ],
+  "sub_kind": "hubs and bridges",
+  "depth": "deep"
+ },
+ {
+  "name": "Logitech Harmony",
+  "aliases": [
+   "Harmony Hub",
+   "Harmony Remote"
+  ],
+  "sub_kind": "hubs and bridges",
+  "depth": "deep"
+ },
+ {
+  "name": "Zipato",
+  "aliases": [
+   "ZipaBox",
+   "Zipabox"
+  ],
+  "sub_kind": "hubs and bridges",
+  "depth": "deep"
+ },
+ {
+  "name": "Insteon",
+  "aliases": [
+   "Insteon Hub",
+   "Smartlabs Insteon"
+  ],
+  "sub_kind": "defunct and historical",
+  "depth": "mid"
+ },
+ {
+  "name": "Wink",
+  "aliases": [
+   "Wink Hub",
+   "Wink Relay"
+  ],
+  "sub_kind": "defunct and historical",
+  "depth": "mid"
+ },
+ {
+  "name": "Revolv",
+  "aliases": [
+   "Revolv Hub"
+  ],
+  "sub_kind": "defunct and historical",
+  "depth": "deep"
+ },
+ {
+  "name": "Lagotek",
+  "aliases": [
+   "Lagotek Home Automation"
+  ],
+  "sub_kind": "defunct and historical",
+  "depth": "deep"
+ },
+ {
+  "name": "Staples Connect",
+  "aliases": [
+   "Staples Connect Hub"
+  ],
+  "sub_kind": "defunct and historical",
+  "depth": "deep"
+ },
+ {
+  "name": "Lowe's Iris",
+  "aliases": [
+   "Iris by Lowe's",
+   "Lowes Iris",
+   "Iris Smart Home"
+  ],
+  "sub_kind": "defunct and historical",
+  "depth": "deep"
+ },
+ {
+  "name": "Quirky",
+  "aliases": [
+   "Quirky Wink",
+   "Quirky Aros"
+  ],
+  "sub_kind": "defunct and historical",
+  "depth": "deep"
+ }
+]

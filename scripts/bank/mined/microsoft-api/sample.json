@@ -1,0 +1,137 @@
+[
+ {
+  "name": "VxD",
+  "aliases": [
+   "Virtual device driver"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Telephony Application Programming Interface",
+  "aliases": [
+   "TAPI"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ClickOnce",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "C++/WinRT",
+  "aliases": [
+   "CppWinRT"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DirectPlay",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WinJS",
+  "aliases": [
+   "Windows Library for JavaScript"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Microsoft Enterprise Library",
+  "aliases": [
+   "Enterprise Library"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Managed Extensibility Framework",
+  "aliases": [
+   "MEF"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows Image Acquisition",
+  "aliases": [
+   "WIA"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kernel-Mode Driver Framework",
+  "aliases": [
+   "KMDF"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Microsoft Detours",
+  "aliases": [
+   "Detours"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "I/O completion port",
+  "aliases": [
+   "IOCP",
+   "Input/output completion port"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Platform Invocation Services",
+  "aliases": [
+   "P/Invoke",
+   "PInvoke"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Internet Server Application Programming Interface",
+  "aliases": [
+   "ISAPI"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "D3DX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Microsoft UI Automation",
+  "aliases": [
+   "UI Automation",
+   "UIA"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": ".NET Micro Framework",
+  "aliases": [
+   "NETMF"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Win32s",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DirectWrite",
+  "aliases": [
+   "DWrite"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Address Windowing Extensions",
+  "aliases": [
+   "AWE"
+  ],
+  "tier": "Heisenbug"
+ }
+]

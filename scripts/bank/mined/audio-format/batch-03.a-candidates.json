@@ -1,0 +1,797 @@
+{
+ "audio-format": [
+  {
+   "name": "MP3",
+   "aliases": [
+    "MPEG-1 Audio Layer III",
+    "MPEG Audio Layer 3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "MP3 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "WAV",
+   "aliases": [
+    "WAVE",
+    "Waveform Audio File Format"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Broadcast Wave Format (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "AAC",
+   "aliases": [
+    "Advanced Audio Coding",
+    "AAC-LC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AAC-LD (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [
+    "Free Lossless Audio Codec"
+   ],
+   "judge": "off-by-one",
+   "evidence": "FLAC (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "MIDI",
+   "aliases": [
+    "MIDI 2.0",
+    "Standard MIDI File"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Black MIDI (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "A-law",
+   "aliases": [
+    "A-law algorithm"
+   ],
+   "judge": "race",
+   "evidence": "A-law algorithm (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "µ-law",
+   "aliases": [
+    "Mu-law algorithm",
+    "mu-law",
+    "ulaw"
+   ],
+   "judge": "race",
+   "evidence": "A-law algorithm (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "AAC-LD",
+   "aliases": [
+    "Low Delay AAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AAC-LD (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "ACT",
+   "aliases": [
+    "ACT (audio format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ACT (audio format) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "ADX",
+   "aliases": [
+    "ADX (file format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ADX (file format) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "ATRAC",
+   "aliases": [
+    "Adaptive Transform Acoustic Coding"
+   ],
+   "judge": "leak",
+   "evidence": "ATRAC (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "AMR-WB",
+   "aliases": [
+    "Adaptive Multi-Rate Wideband"
+   ],
+   "judge": "race",
+   "evidence": "Adaptive Multi-Rate Wideband (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "ADPCM",
+   "aliases": [
+    "Adaptive differential pulse-code modulation"
+   ],
+   "judge": "race",
+   "evidence": "Adaptive differential pulse-code modulation (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "aptX",
+   "aliases": [
+    "AptX"
+   ],
+   "judge": "race",
+   "evidence": "AptX (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Asao",
+   "aliases": [
+    "Asao (codec)",
+    "Nellymoser"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Asao (codec) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "AU",
+   "aliases": [
+    "Au file format",
+    "Sun Audio"
+   ],
+   "judge": "race",
+   "evidence": "Au file format (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "AIFF",
+   "aliases": [
+    "Audio Interchange File Format"
+   ],
+   "judge": "npe",
+   "evidence": "Audio Interchange File Format (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Broadcast Wave Format",
+   "aliases": [
+    "BWF"
+   ],
+   "judge": "race",
+   "evidence": "Broadcast Wave Format (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "CVSD",
+   "aliases": [
+    "Continuously variable slope delta modulation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Continuously variable slope delta modulation (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Core Audio Format",
+   "aliases": [
+    "CAF"
+   ],
+   "judge": "race",
+   "evidence": "Core Audio Format (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Creative Voice file",
+   "aliases": [
+    "VOC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Creative Voice file (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Digital Speech Standard",
+   "aliases": [
+    "DSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Speech Standard (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "DXD",
+   "aliases": [
+    "Digital eXtreme Definition"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital eXtreme Definition (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "DSD",
+   "aliases": [
+    "Direct Stream Digital",
+    "DSF"
+   ],
+   "judge": "race",
+   "evidence": "Direct Stream Digital (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Dolby AC-4",
+   "aliases": [
+    "AC-4"
+   ],
+   "judge": "race",
+   "evidence": "Dolby AC-4 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Dolby Digital",
+   "aliases": [
+    "AC-3"
+   ],
+   "judge": "leak",
+   "evidence": "Dolby Digital (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Dolby Digital Plus",
+   "aliases": [
+    "E-AC-3",
+    "EAC3"
+   ],
+   "judge": "race",
+   "evidence": "Dolby Digital Plus (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "SoundFont",
+   "aliases": [
+    "SF2"
+   ],
+   "judge": "race",
+   "evidence": "SoundFont (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Downloadable Sounds",
+   "aliases": [
+    "DLS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Downloadable Sounds (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "EVS",
+   "aliases": [
+    "Enhanced Voice Services"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Voice Services (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "GSM-EFR",
+   "aliases": [
+    "Enhanced full rate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced full rate (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "AMR-WB+",
+   "aliases": [
+    "Extended Adaptive Multi-Rate – Wideband"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extended Adaptive Multi-Rate – Wideband (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "GSM-FR",
+   "aliases": [
+    "Full Rate",
+    "GSM Full Rate",
+    "GSM 06.10"
+   ],
+   "judge": "race",
+   "evidence": "Enhanced full rate (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "GSM-HR",
+   "aliases": [
+    "Half Rate",
+    "GSM Half Rate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Half Rate (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.711",
+   "aliases": [
+    "G711"
+   ],
+   "judge": "leak",
+   "evidence": "G.711 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.718",
+   "aliases": [
+    "G718"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.718 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.719",
+   "aliases": [
+    "G719"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.719 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.722",
+   "aliases": [
+    "G722"
+   ],
+   "judge": "race",
+   "evidence": "G.722 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.722.1",
+   "aliases": [
+    "Siren",
+    "G722.1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.722.1 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.723",
+   "aliases": [
+    "G723"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.723 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.723.1",
+   "aliases": [
+    "G723.1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.723.1 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.726",
+   "aliases": [
+    "G726"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.726 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.728",
+   "aliases": [
+    "G728"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.728 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.729",
+   "aliases": [
+    "G729"
+   ],
+   "judge": "race",
+   "evidence": "G.729 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "G.729.1",
+   "aliases": [
+    "G729.1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.729.1 (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "General MIDI",
+   "aliases": [
+    "GM"
+   ],
+   "judge": "race",
+   "evidence": "General MIDI (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "HILN",
+   "aliases": [
+    "Harmonic and Individual Lines and Noise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harmonic and Individual Lines and Noise (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "HDC",
+   "aliases": [
+    "High-Definition Coding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-Definition Coding (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "HE-AAC",
+   "aliases": [
+    "High-Efficiency Advanced Audio Coding"
+   ],
+   "judge": "race",
+   "evidence": "High-Efficiency Advanced Audio Coding (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "LC3",
+   "aliases": [
+    "LC3 (codec)"
+   ],
+   "judge": "race",
+   "evidence": "LC3 (codec) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "LDAC",
+   "aliases": [
+    "LDAC (codec)"
+   ],
+   "judge": "race",
+   "evidence": "LDAC (codec) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "LHDC",
+   "aliases": [
+    "LHDC (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LHDC (codec) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "MOD",
+   "aliases": [
+    "MOD (file format)",
+    "Module file"
+   ],
+   "judge": "race",
+   "evidence": "MOD (file format) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "MP3 Surround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MP3 Surround (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "MPEG Surround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPEG Surround (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "MPEG-1 Audio Layer II",
+   "aliases": [
+    "MP2"
+   ],
+   "judge": "leak",
+   "evidence": "MPEG-1 Audio Layer II (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "MPEG-1 Audio Layer I",
+   "aliases": [
+    "MP1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPEG-1 Audio Layer I (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "MQA",
+   "aliases": [
+    "Master Quality Authenticated"
+   ],
+   "judge": "race",
+   "evidence": "Master Quality Authenticated (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Mp3HD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mp3HD (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Mp3PRO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mp3PRO (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "NICAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NICAM (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Perceptual Audio Coder",
+   "aliases": [
+    "PAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perceptual Audio Coder (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Portable Sound Format",
+   "aliases": [
+    "PSF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Portable Sound Format (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "PCM",
+   "aliases": [
+    "Pulse-code modulation",
+    "Raw PCM"
+   ],
+   "judge": "leak",
+   "evidence": "Adaptive differential pulse-code modulation (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "RealAudio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RealAudio (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "SAP",
+   "aliases": [
+    "SAP (file format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAP (file format) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "SBC",
+   "aliases": [
+    "SBC (codec)",
+    "Sub-band codec"
+   ],
+   "judge": "race",
+   "evidence": "SBC (codec) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "SILK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SILK (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "SVOPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SVOPC (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "SDDS",
+   "aliases": [
+    "Sony Dynamic Digital Sound"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sony Dynamic Digital Sound (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Speex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Speex (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "SMAF",
+   "aliases": [
+    "Synthetic music mobile application format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Synthetic music mobile application format (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "Truespeech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Truespeech (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "TwinVQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TwinVQ (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "ULD",
+   "aliases": [
+    "Ultra Low Delay Audio Coder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ultra Low Delay Audio Coder (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "USAC",
+   "aliases": [
+    "Unified Speech and Audio Coding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unified Speech and Audio Coding (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "VGM",
+   "aliases": [
+    "VGM (file format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VGM (file format) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "WMA",
+   "aliases": [
+    "Windows Media Audio"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Media Audio (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "XMF",
+   "aliases": [
+    "Extensible Music Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XMF (Wikipedia Category:Audio file formats (article titles))"
+  },
+  {
+   "name": "ALAC",
+   "aliases": [
+    "Apple Lossless Audio Codec",
+    "Apple Lossless"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Lossless Audio Codec (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "CELT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CELT (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "Codec 2",
+   "aliases": [
+    "Codec2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Codec 2 (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "iLBC",
+   "aliases": [
+    "Internet Low Bitrate Codec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Low Bitrate Codec (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "iSAC",
+   "aliases": [
+    "Internet Speech Audio Codec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Speech Audio Codec (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "Musepack",
+   "aliases": [
+    "MPC"
+   ],
+   "judge": "leak",
+   "evidence": "Musepack (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "Ogg Squish",
+   "aliases": [
+    "Squish"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ogg Squish (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "Opus",
+   "aliases": [
+    "Opus (audio format)"
+   ],
+   "judge": "npe",
+   "evidence": "Opus (audio format) (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "Vorbis",
+   "aliases": [
+    "Ogg Vorbis"
+   ],
+   "judge": "npe",
+   "evidence": "Vorbis (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "WavPack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WavPack (Wikipedia Category:Free audio codecs (article titles))"
+  },
+  {
+   "name": "MPEG-4 ALS",
+   "aliases": [
+    "Audio Lossless Coding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audio Lossless Coding (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "DTS-HD Master Audio",
+   "aliases": [
+    "DTS-HD MA"
+   ],
+   "judge": "leak",
+   "evidence": "DTS-HD Master Audio (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "Dolby TrueHD",
+   "aliases": [
+    "Meridian Lossless Packing",
+    "MLP"
+   ],
+   "judge": "leak",
+   "evidence": "Dolby TrueHD (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "LTAC",
+   "aliases": [
+    "Lossless Transform Audio Compression"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lossless Transform Audio Compression (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "LPAC",
+   "aliases": [
+    "Lossless predictive audio compression"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lossless predictive audio compression (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "race",
+   "evidence": "Monkey's Audio (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "OptimFROG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OptimFROG (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "OSQ",
+   "aliases": [
+    "Original Sound Quality"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Original Sound Quality (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "Shorten",
+   "aliases": [
+    "Shorten (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shorten (codec) (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  {
+   "name": "DRA",
+   "aliases": [
+    "Dynamic Resolution Adaptation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamic Resolution Adaptation (Wikipedia Category:Audio file formats (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Monkey's Audio",
+  "Speex",
+  "Musepack"
+ ],
+ "bitflip_candidates": [
+  "Ogg Squish",
+  "Truespeech",
+  "Asao"
+ ]
+}

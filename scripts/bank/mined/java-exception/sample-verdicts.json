@@ -1,0 +1,102 @@
+{
+ "InterruptedIOException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.io public exception, source file listed; obscure-ish, race tier plausible"
+ },
+ "DirectoryNotEmptyException": {
+  "member": true,
+  "tier_ok": false,
+  "why": "java.nio.file exception in source; file-system related, more leak tier than race"
+ },
+ "UnrecoverableKeyException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.security exception in source; obscure, deep tier fine"
+ },
+ "SocketTimeoutException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.net exception in source; commonly known network/IO, leak tier plausible"
+ },
+ "NoSuchFieldError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.lang linkage error in source; deep internals"
+ },
+ "ClosedFileSystemException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.nio.file exception in source; obscure"
+ },
+ "SQLInvalidAuthorizationSpecException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.sql exception in source; very obscure"
+ },
+ "MissingFormatArgumentException": {
+  "member": true,
+  "tier_ok": false,
+  "why": "java.util exception in source; obscure formatter exception, not concurrency; heisenbug tier fits better"
+ },
+ "NoSuchProviderException": {
+  "member": true,
+  "tier_ok": false,
+  "why": "java.security exception in source; obscure, heisenbug tier fits better than race"
+ },
+ "ReadOnlyBufferException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.nio exception in source; obscure"
+ },
+ "MalformedURLException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.net exception in source; well known IO-type exception, leak tier plausible"
+ },
+ "InstantiationError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.lang linkage error in source; deep internals"
+ },
+ "ClassNotFoundException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.lang exception in source; widely known, npe tier fine"
+ },
+ "Throwable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Base class explicitly In scope; java.lang source; widely known"
+ },
+ "IllegalMonitorStateException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.lang exception in source; listed as heisenbug example in spec"
+ },
+ "IllegalFormatArgumentIndexException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.util exception in source (added in recent JDK); very obscure"
+ },
+ "NotLinkException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.nio.file exception in source; obscure"
+ },
+ "TimeoutException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.util.concurrent exception in source; listed as race example in spec"
+ },
+ "DataFormatException": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.util.zip.DataFormatException is a public JDK checked exception; evidence head-noun line confirms; obscure"
+ },
+ "AbstractMethodError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.lang linkage error in source; listed as heisenbug example in spec"
+ }
+}

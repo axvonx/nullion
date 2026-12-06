@@ -1,0 +1,102 @@
+{
+ "ESMTP": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named SMTP extension framework (RFC 1869/5321), real from memory; the Wikipedia article is SMTP, so it is arguably an alias of SMTP. Judged as a distinct named kind it fits better at leak than npe."
+ },
+ "URIBL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "URI/domain-based DNS blocklist technique, a DNSBL variant; real from memory (SURBL/URIBL). Specialist knowledge, so heisenbug is plausible."
+ },
+ "QWK": {
+  "member": false,
+  "tier_ok": true,
+  "why": "QWK is an offline BBS mail packet format, not an email standard in the usual sense. Source line is in the email category, but the Wikipedia title is a disambiguation page. Borderline, so excluded."
+ },
+ "Challenge–response spam filtering": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named anti-spam technique listed in the Email authentication and Anti-spam categories. Tier leak is plausible."
+ },
+ "Author Domain Signing Practices": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ADSP was a DKIM-related standard (RFC 5617, now historic), with a Wikipedia article. Deep tier is fine."
+ },
+ "Callback verification": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named anti-spam technique (sender address verification), with a Wikipedia article. Race tier is plausible."
+ },
+ "Forward-confirmed reverse DNS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "FCrDNS is a named technique with a Wikipedia article, used in mail authentication. Race tier is plausible."
+ },
+ "SMTP": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core email protocol, and it is the scope's off-by-one example. The tier should be off-by-one, not npe."
+ },
+ "T.37": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ITU-T T.37 is the store-and-forward fax-over-email standard. It is a niche email-related standard with a Wikipedia article and a source line. Heisenbug is plausible."
+ },
+ "RFC 5322": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named message format standard, and the scope lists it as a leak example. Tier npe is too common."
+ },
+ "Message Submission (RFC 6409)": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named email submission protocol standard (RFC 6409, previously 4409). Race tier is plausible."
+ },
+ "Application Configuration Access Protocol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ACAP (RFC 2244) is an email-related protocol listed in the Internet mail protocols category. Heisenbug is plausible."
+ },
+ "Uuencoding": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists UUencode-based mail as a legacy mail standard. It is a real encoding used in email, and the Wikipedia article exists. Race tier is plausible."
+ },
+ "BIMI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sender authentication and brand standard, and the scope lists it as a race example."
+ },
+ "Push-IMAP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real IMAP extension proposal with a Wikipedia article, in the Internet mail protocols category. Heisenbug is plausible."
+ },
+ "Address munging": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named anti-spam technique for obscuring addresses, with a Wikipedia article. Race tier is plausible."
+ },
+ "Sender Rewriting Scheme": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SRS is a named email forwarding scheme that works around SPF, with a Wikipedia article. Race tier is plausible."
+ },
+ "Mail Transfer Protocol (MTP)": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MTP (RFC 772) is a historic predecessor of SMTP, so a legacy email protocol. The source lines name only SMTP and LMTP and no MTP article was found, but it is real. Heisenbug is plausible."
+ },
+ "Cost-based anti-spam systems": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named category of anti-spam techniques (Hashcash, Penny Black) with its own Wikipedia article. Deep tier is fine."
+ },
+ "ARC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Authenticated Received Chain is a sender authentication standard, and the scope lists it as a leak example."
+ }
+}

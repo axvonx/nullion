@@ -1,0 +1,48 @@
+[
+ {
+  "name": "Google OnHub",
+  "a": {
+   "name": "Google OnHub",
+   "aliases": [
+    "OnHub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google OnHub – stopped receiving support on December 19. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Google Video",
+  "a": {
+   "name": "Google Video",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Video Player – view videos from Google Video. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Nest Secure",
+  "a": {
+   "name": "Nest Secure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nest Secure – Pulled from Google Store in October 2020. Shut down on April 8. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Google Bulletin",
+  "a": null,
+  "b": {
+   "name": "Google Bulletin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Bulletin – \"Hyperlocal\" news service which allowed users to post news from their neighborhood. It was shut down on November 22. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-05.txt"
+ }
+]

@@ -1,0 +1,543 @@
+{
+ "tech-business-person": [
+  {
+   "name": "Mark Cuban",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Broadcast.com co-founder"
+  },
+  {
+   "name": "Rob Malda",
+   "aliases": [
+    "CmdrTaco"
+   ],
+   "judge": "heisenbug",
+   "why": "Slashdot founder"
+  },
+  {
+   "name": "Doug Burgum",
+   "aliases": [
+    "Burgum"
+   ],
+   "judge": "heisenbug",
+   "why": "Great Plains Software founder, CEO"
+  },
+  {
+   "name": "Ed Iacobucci",
+   "aliases": [
+    "Iacobucci"
+   ],
+   "judge": "heisenbug",
+   "why": "Citrix co-founder"
+  },
+  {
+   "name": "Dale Fuller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Borland CEO"
+  },
+  {
+   "name": "Udi Mokady",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CyberArk founder, CEO"
+  },
+  {
+   "name": "Vineet Nayyar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tech Mahindra founder, CEO"
+  },
+  {
+   "name": "Paul Cormier",
+   "aliases": [],
+   "judge": "race",
+   "why": "Red Hat CEO"
+  },
+  {
+   "name": "Naveen Jain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "InfoSpace founder"
+  },
+  {
+   "name": "Joost de Valk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Yoast founder, CEO"
+  },
+  {
+   "name": "Igor Ashmanov",
+   "aliases": [
+    "Ashmanov"
+   ],
+   "judge": "heisenbug",
+   "why": "Russian software firm founder"
+  },
+  {
+   "name": "Lee Kun-hee",
+   "aliases": [
+    "Kun-hee Lee"
+   ],
+   "judge": "race",
+   "why": "Samsung chairman, led company"
+  },
+  {
+   "name": "Lee Jae-yong",
+   "aliases": [
+    "Jay Y. Lee",
+    "Jae-yong Lee"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Samsung chairman, not clearly CEO"
+  },
+  {
+   "name": "Bernard Marshall Gordon",
+   "aliases": [
+    "Bernard Gordon"
+   ],
+   "judge": "heisenbug",
+   "why": "Analogic founder"
+  },
+  {
+   "name": "Dan Schulman",
+   "aliases": [],
+   "judge": "race",
+   "why": "PayPal CEO"
+  },
+  {
+   "name": "David Steward",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "World Wide Technology founder"
+  },
+  {
+   "name": "Qasar Younis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Applied Intuition co-founder, CEO"
+  },
+  {
+   "name": "Jesse Lipson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ShareFile founder"
+  },
+  {
+   "name": "Dean Drako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Eagle Eye Networks founder"
+  },
+  {
+   "name": "Chris Urmson",
+   "aliases": [
+    "Urmson"
+   ],
+   "judge": "heisenbug",
+   "why": "Aurora co-founder, CEO"
+  },
+  {
+   "name": "Jørn Lyseggen",
+   "aliases": [
+    "Jorn Lyseggen"
+   ],
+   "judge": "heisenbug",
+   "why": "Meltwater founder"
+  },
+  {
+   "name": "Herman Chinery-Hesse",
+   "aliases": [
+    "Chinery-Hesse"
+   ],
+   "judge": "heisenbug",
+   "why": "SOFTtribe founder"
+  },
+  {
+   "name": "Alexander Asseily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Jawbone co-founder"
+  },
+  {
+   "name": "Cor Boonstra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Philips CEO"
+  },
+  {
+   "name": "Larry Roberts",
+   "aliases": [
+    "Lawrence Roberts"
+   ],
+   "judge": "heisenbug",
+   "why": "Telenet CEO, ARPANET"
+  },
+  {
+   "name": "John Gilmore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cygnus Solutions co-founder"
+  },
+  {
+   "name": "Phillip Ragon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unsure of tech company role"
+  },
+  {
+   "name": "Jeri Ellsworth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tilt Five CEO, co-founder"
+  },
+  {
+   "name": "Alex Algard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Whitepages founder, CEO"
+  },
+  {
+   "name": "Craig Barratt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atheros CEO"
+  },
+  {
+   "name": "Brian McClendon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Keyhole co-founder"
+  },
+  {
+   "name": "Paul Buchheit",
+   "aliases": [],
+   "judge": "race",
+   "why": "FriendFeed co-founder"
+  },
+  {
+   "name": "Sukhinder Singh Cassidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "StubHub, Joyus CEO"
+  },
+  {
+   "name": "Jay Martin Tenenbaum",
+   "aliases": [
+    "Marty Tenenbaum"
+   ],
+   "judge": "heisenbug",
+   "why": "CommerceNet founder"
+  },
+  {
+   "name": "Susan Estrada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ISP founder, uncertain"
+  },
+  {
+   "name": "Thomas Secunda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bloomberg LP co-founder"
+  },
+  {
+   "name": "Jonathan Sposato",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PicMonkey founder, CEO"
+  },
+  {
+   "name": "Tarah Wheeler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Red Queen Technologies CEO, minor"
+  },
+  {
+   "name": "Aleksandar Mandic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mandic ISP founder"
+  },
+  {
+   "name": "Greg Gianforte",
+   "aliases": [
+    "Gianforte"
+   ],
+   "judge": "heisenbug",
+   "why": "RightNow Technologies founder"
+  },
+  {
+   "name": "Aron Ain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CEO of Kronos/UKG"
+  },
+  {
+   "name": "Barry Diller",
+   "aliases": [
+    "Diller"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "IAC chairman, media-internet"
+  },
+  {
+   "name": "Samir Arora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Founded Glam Media"
+  },
+  {
+   "name": "Rich Miner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Android co-founder"
+  },
+  {
+   "name": "Nick Frosst",
+   "aliases": [
+    "Frosst"
+   ],
+   "judge": "heisenbug",
+   "why": "Cohere co-founder"
+  },
+  {
+   "name": "Ray Kurzweil",
+   "aliases": [
+    "Kurzweil"
+   ],
+   "judge": "leak",
+   "why": "Founded Kurzweil Technologies"
+  },
+  {
+   "name": "Astro Teller",
+   "aliases": [
+    "Teller"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "CEO of X, co-founder"
+  },
+  {
+   "name": "Mike Cassidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zoox co-founder, CEO"
+  },
+  {
+   "name": "Victor Grinich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fairchild Semiconductor co-founder"
+  },
+  {
+   "name": "Sheldon Roberts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fairchild co-founder, Siltec"
+  },
+  {
+   "name": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi"
+   ],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Wireless firm founder; borderline tech"
+  },
+  {
+   "name": "Ravi Kumar Singisetti",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian tech CEO"
+  },
+  {
+   "name": "Sumit Jain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Indian tech CEO; ambiguous"
+  },
+  {
+   "name": "Deng Zhonghan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese tech founder"
+  },
+  {
+   "name": "Duan Yongping",
+   "aliases": [],
+   "judge": "race",
+   "why": "BBK founder (Oppo, Vivo)"
+  },
+  {
+   "name": "Gary Wang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tudou founder"
+  },
+  {
+   "name": "Jack Ma",
+   "aliases": [
+    "Ma Yun"
+   ],
+   "judge": "npe",
+   "why": "Alibaba founder"
+  },
+  {
+   "name": "Jason Jiang",
+   "aliases": [
+    "Jiang Nanchun"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Focus Media; advertising, not tech"
+  },
+  {
+   "name": "Liu Ruopeng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Kuang-Chi metamaterials founder"
+  },
+  {
+   "name": "Yi He",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Binance co-founder"
+  },
+  {
+   "name": "Zhou Yahui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Kunlun Tech founder"
+  },
+  {
+   "name": "Peggy Yu",
+   "aliases": [
+    "Peggy Yu Yu"
+   ],
+   "judge": "heisenbug",
+   "why": "Dangdang co-founder"
+  },
+  {
+   "name": "Jane Sun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Trip.com CEO"
+  },
+  {
+   "name": "Wang Xingxing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unitree founder"
+  },
+  {
+   "name": "Dai Wei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ofo founder; bike-sharing"
+  },
+  {
+   "name": "Chen Yidan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tencent co-founder"
+  },
+  {
+   "name": "Luo Yonghao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smartisan founder"
+  },
+  {
+   "name": "Clara Shih",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hearsay Social founder"
+  },
+  {
+   "name": "Robin Khuda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Airtasker founder"
+  },
+  {
+   "name": "Steve Baxter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pipe Networks co-founder"
+  },
+  {
+   "name": "Arnold Beckman",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Instruments maker; borderline tech"
+  },
+  {
+   "name": "Edwin H. Land",
+   "aliases": [
+    "Edwin Land"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Polaroid founder; imaging hardware"
+  },
+  {
+   "name": "Lee de Forest",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Radio company founder; inventor"
+  },
+  {
+   "name": "Edward Ginzton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Varian co-founder; mostly scientist"
+  },
+  {
+   "name": "Diane Wang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DHgate founder, CEO"
+  },
+  {
+   "name": "Justin Sun",
+   "aliases": [],
+   "judge": "race",
+   "why": "Tron founder"
+  },
+  {
+   "name": "Lin Bin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xiaomi co-founder"
+  },
+  {
+   "name": "Micree Zhan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bitmain co-founder"
+  },
+  {
+   "name": "Cliff Obrecht",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canva co-founder"
+  },
+  {
+   "name": "Anthony Eisen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Afterpay co-founder"
+  }
+ ]
+}

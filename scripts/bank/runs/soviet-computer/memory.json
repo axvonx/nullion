@@ -1,0 +1,679 @@
+{
+ "subkinds": [
+  {
+   "name": "Soviet mainframes and supercomputers",
+   "answers": [
+    {
+     "name": "BESM",
+     "aliases": [
+      "BESM-6",
+      "БЭСМ",
+      "BESM-4",
+      "BESM-2"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Elbrus",
+     "aliases": [
+      "Эльбрус",
+      "Elbrus-2",
+      "Elbrus-1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Minsk",
+     "aliases": [
+      "Minsk-22",
+      "Минск"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Strela",
+     "aliases": [
+      "Стрела"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ural",
+     "aliases": [
+      "Ural-1",
+      "Урал"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "M-20",
+     "aliases": [
+      "М-20"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dnepr",
+     "aliases": [
+      "Днепр"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Minsk-32",
+     "aliases": [
+      "Минск-32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Elbrus-2",
+     "aliases": [
+      "Elbrus 2"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Soviet computer systems",
+     "why": "core category for Soviet machines"
+    }
+   ]
+  },
+  {
+   "name": "Soviet minicomputers and system families",
+   "answers": [
+    {
+     "name": "Elektronika 60",
+     "aliases": [
+      "Electronika 60",
+      "Elektronika-60",
+      "Электроника 60"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ES EVM",
+     "aliases": [
+      "ES computers",
+      "Unified System",
+      "ЕС ЭВМ",
+      "ES-1050"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SM-4",
+     "aliases": [
+      "SM EVM",
+      "SM-3",
+      "СМ-4",
+      "SM-1420"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DVK",
+     "aliases": [
+      "Elektronika DVK",
+      "ДВК"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SM-1420",
+     "aliases": [
+      "СМ-1420"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ES-1060",
+     "aliases": [
+      "ES 1060",
+      "ЕС-1060"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Elektronika MS 0511",
+     "aliases": [
+      "UKNC",
+      "Electronika MS 0511",
+      "УКНЦ"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:PDP-11",
+     "why": "includes Soviet PDP-11 clones"
+    }
+   ]
+  },
+  {
+   "name": "Soviet experimental and unusual designs",
+   "answers": [
+    {
+     "name": "Setun",
+     "aliases": [
+      "Сетунь",
+      "Setun ternary computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MESM",
+     "aliases": [
+      "МЭСМ"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kiev",
+     "aliases": [
+      "Kiev computer",
+      "Киев"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MIR",
+     "aliases": [
+      "МИР",
+      "Mir-1",
+      "Mir-2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Setun-70",
+     "aliases": [
+      "Setun 70"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Promin",
+     "aliases": [
+      "Проминь"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nairi",
+     "aliases": [
+      "Наири"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Soviet computer systems",
+     "why": "includes early and experimental machines"
+    }
+   ]
+  },
+  {
+   "name": "Soviet home and school micros",
+   "answers": [
+    {
+     "name": "Agat",
+     "aliases": [
+      "Агат"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BK-0010",
+     "aliases": [
+      "Elektronika BK-0010",
+      "BK0010",
+      "БК-0010",
+      "BK-0011"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Radio-86RK",
+     "aliases": [
+      "Radio 86RK",
+      "Радио-86РК"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Micro-80",
+     "aliases": [
+      "Mikro-80",
+      "Микро-80"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Vector-06C",
+     "aliases": [
+      "Vector 06C",
+      "Вектор-06Ц"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Korvet",
+     "aliases": [
+      "Корвет",
+      "PK8020"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Specialist",
+     "aliases": [
+      "Spetsialist",
+      "Специалист"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Orion-128",
+     "aliases": [
+      "Orion 128",
+      "Орион-128"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UT-88",
+     "aliases": [
+      "UT88",
+      "ЮТ-88"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mikrosha",
+     "aliases": [
+      "Микроша"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apogey BK-01",
+     "aliases": [
+      "Apogee BK-01",
+      "Апогей БК-01"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Partner 01.01",
+     "aliases": [
+      "Partner 01",
+      "Партнёр 01.01"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Poisk",
+     "aliases": [
+      "Poisk PC",
+      "Поиск"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lviv PS-01",
+     "aliases": [
+      "Lvov PS-01",
+      "Lviv computer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Soviet computer systems",
+     "why": "includes Soviet home micros"
+    }
+   ]
+  },
+  {
+   "name": "East German machines",
+   "answers": [
+    {
+     "name": "Robotron",
+     "aliases": [
+      "Роботрон",
+      "VEB Robotron"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Robotron KC 85",
+     "aliases": [
+      "KC 85",
+      "KC85",
+      "KC 85/3",
+      "KC 85/2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Robotron Z 1013",
+     "aliases": [
+      "Z 1013",
+      "Z1013"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robotron A 5120",
+     "aliases": [
+      "A 5120",
+      "A5120"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KC 87",
+     "aliases": [
+      "Robotron KC 87",
+      "KC87",
+      "Z 9001"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KC 85/4",
+     "aliases": [
+      "KC 85-4",
+      "KC85/4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Robotron PC 1715",
+     "aliases": [
+      "PC 1715",
+      "Robotron 1715",
+      "PC1715"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Poly-Computer 880",
+     "aliases": [
+      "Polycomputer 880",
+      "PolyComputer 880"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LC 80",
+     "aliases": [
+      "LC-80",
+      "Lerncomputer LC 80"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Robotron",
+     "why": "Robotron machines and products"
+    }
+   ]
+  },
+  {
+   "name": "Czechoslovak and Polish machines",
+   "answers": [
+    {
+     "name": "Tesla PMD 85",
+     "aliases": [
+      "PMD 85",
+      "PMD85"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Didaktik",
+     "aliases": [
+      "Didaktik Gama",
+      "Didaktik M",
+      "Didaktik Kompakt"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tesla Ondra",
+     "aliases": [
+      "Ondra",
+      "Ondra SPO 186"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meritum",
+     "aliases": [
+      "Meritum I",
+      "Meritum II"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Odra",
+     "aliases": [
+      "Odra 1204",
+      "Odra 1305",
+      "Odra 1300"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Elwro 800 Junior",
+     "aliases": [
+      "Elwro Junior",
+      "Junior 800"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mazovia",
+     "aliases": [
+      "Mazovia 1016"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tesla PMD 80",
+     "aliases": [
+      "PMD 80",
+      "PMD80"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SAPI-1",
+     "aliases": [
+      "SAPI 1",
+      "Tesla SAPI-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "K-202",
+     "aliases": [
+      "K202",
+      "Jacek Karpiński K-202"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "Bulgarian, Romanian and Hungarian machines",
+   "answers": [
+    {
+     "name": "Pravetz 82",
+     "aliases": [
+      "Pravetz-82",
+      "Правец 82",
+      "Pravetz 8"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pravetz",
+     "aliases": [
+      "Правец",
+      "Pravetz computers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pravetz 8D",
+     "aliases": [
+      "Pravetz-8D",
+      "Правец 8Д"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pravetz 16",
+     "aliases": [
+      "Pravetz-16",
+      "Правец 16"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CoBra",
+     "aliases": [
+      "Cobra",
+      "ICE Felix CoBra"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HC-85",
+     "aliases": [
+      "HC 85",
+      "HC85",
+      "Hobby Computer 85"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Videoton TV-Computer",
+     "aliases": [
+      "TV-Computer",
+      "Videoton TVC",
+      "TVC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Primo",
+     "aliases": [
+      "Primo computer",
+      "Primo A-32"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pravetz 8M",
+     "aliases": [
+      "Pravetz-8M",
+      "Правец 8М"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TIM-S",
+     "aliases": [
+      "TIMS",
+      "TIM S"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HT-1080Z",
+     "aliases": [
+      "HT 1080Z",
+      "HT1080Z"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple II clones",
+     "why": "includes Pravetz Apple II clones"
+    }
+   ]
+  },
+  {
+   "name": "Bloc-made clones of Western machines",
+   "answers": [
+    {
+     "name": "Pentagon",
+     "aliases": [
+      "Pentagon 48",
+      "Pentagon 128",
+      "Pentagon 1024"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scorpion ZS-256",
+     "aliases": [
+      "Scorpion",
+      "Scorpion 256",
+      "ZS-256"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hobbit",
+     "aliases": [
+      "Hobbit computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dubna 48K",
+     "aliases": [
+      "Dubna",
+      "Дубна 48К"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sprinter",
+     "aliases": [
+      "Peters Plus Sprinter"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:ZX Spectrum clones",
+     "why": "Spectrum clones including Bloc-made ones"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

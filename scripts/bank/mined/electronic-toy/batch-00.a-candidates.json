@@ -1,0 +1,783 @@
+{
+ "electronic-toy": [
+  {
+   "name": "Tamagotchi",
+   "aliases": [
+    "Tamagotchi!",
+    "Tamagotchi Connection"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tamagotchi (Wikipedia Category:Virtual pets (article titles))"
+  },
+  {
+   "name": "Furby",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Furby (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Simon",
+   "aliases": [
+    "Simon (game)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Simon (game) (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Speak & Spell",
+   "aliases": [
+    "Speak & Spell (toy)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Speak & Spell (toy) (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Lego Mindstorms",
+   "aliases": [
+    "Lego Mindstorms EV3",
+    "Lego Mindstorms NXT"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Lego Mindstorms (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Big Trak",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Big Trak (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Teddy Ruxpin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Teddy Ruxpin (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Tickle Me Elmo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tickle Me Elmo (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Bop It",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bop It (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Game & Watch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Game & Watch (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Giga Pet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Giga Pet (Wikipedia Category:Virtual pets (article titles))"
+  },
+  {
+   "name": "Merlin",
+   "aliases": [
+    "Merlin (console)"
+   ],
+   "judge": "leak",
+   "evidence": "Merlin (console) (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Little Professor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Little Professor (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Leapster",
+   "aliases": [
+    "Leapster Explorer"
+   ],
+   "judge": "leak",
+   "evidence": "Leapster Explorer (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Sphero",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sphero (Wikipedia Category:Educational toys (article titles))"
+  },
+  {
+   "name": "LeapPad",
+   "aliases": [
+    "LeapPad Explorer"
+   ],
+   "judge": "leak",
+   "evidence": "LeapPad (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Digimon",
+   "aliases": [
+    "Digital Monster"
+   ],
+   "judge": "leak",
+   "evidence": "Digimon (Wikipedia Category:Virtual pets (article titles))"
+  },
+  {
+   "name": "Poo-Chi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Poo-Chi (Wikipedia Category:Virtual pets (article titles))"
+  },
+  {
+   "name": "Tiger Electronics",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tiger Electronics (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Hexbug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hexbug (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "FurReal Friends",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FurReal Friends (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Pleo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pleo (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "AIBO",
+   "aliases": [
+    "ERS-7"
+   ],
+   "judge": "leak",
+   "evidence": "AIBO (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "ZhuZhu Pets",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ZhuZhu Pets (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "Nabaztag",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nabaztag (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Lego Boost",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lego Boost (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Pokémon Pikachu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pokémon Pikachu (Wikipedia Category:Virtual pets (article titles))"
+  },
+  {
+   "name": "Tonies",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tonies (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Cozmo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cozmo (Wikipedia Category:Educational toys (article titles))"
+  },
+  {
+   "name": "20Q",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "20Q (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Robosapien",
+   "aliases": [
+    "RoboSapien",
+    "Robosapien v2"
+   ],
+   "judge": "race",
+   "evidence": "RoboSapien (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Roboraptor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roboraptor (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Roboquad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roboquad (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Roboboa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roboboa (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "Robopanda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robopanda (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "Roboreptile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roboreptile (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "FemiSapien",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FemiSapien (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "RS Media",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RS Media (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Spykee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spykee (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Omnibot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Omnibot (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "2-XL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2-XL (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Yak Bak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yak Bak (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Speak & Math",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Speak & Math (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Speak & Read",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Speak & Read (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Lights Out",
+   "aliases": [
+    "Lights Out (game)"
+   ],
+   "judge": "race",
+   "evidence": "Lights Out (game) (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Skannerz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Skannerz (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Sifteo Cubes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sifteo Cubes (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Cubelets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cubelets (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Mindflex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mindflex (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "My Friend Cayla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "My Friend Cayla (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "HitClips",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HitClips (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Pocket Rockers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pocket Rockers (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Sing-a-ma-jigs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sing-a-ma-jigs (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Teen Talk Barbie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Teen Talk Barbie (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Pixter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pixter (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Electronic Quarterback",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Electronic Quarterback (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Dataman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dataman (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Alphie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alphie (Wikipedia Category:Hasbro products (article titles))"
+  },
+  {
+   "name": "GeoSafari",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeoSafari (Wikipedia Category:Educational toys (article titles))"
+  },
+  {
+   "name": "LeapFrog Tag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LeapFrog Tag (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "LeapFrog Didj",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LeapFrog Didj (Wikipedia Category:Educational toys (article titles))"
+  },
+  {
+   "name": "Wappy Dog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wappy Dog (Wikipedia Category:Virtual pets (article titles))"
+  },
+  {
+   "name": "iDog",
+   "aliases": [
+    "IDog"
+   ],
+   "judge": "race",
+   "evidence": "IDog (Wikipedia Category:Hasbro products (article titles))"
+  },
+  {
+   "name": "I-Cybie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "I-Cybie (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "Genibo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Genibo (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "Tekno the Robotic Puppy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tekno the Robotic Puppy (Wikipedia Category:Robotic pets (article titles))"
+  },
+  {
+   "name": "Squawkers McCaw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Squawkers McCaw (Wikipedia Category:Hasbro products (article titles))"
+  },
+  {
+   "name": "Toby Terrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toby Terrier (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Kota the triceratops",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kota the triceratops (Wikipedia Category:Hasbro products (article titles))"
+  },
+  {
+   "name": "Toio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toio (Wikipedia Category:Educational toys (article titles))"
+  },
+  {
+   "name": "Milton",
+   "aliases": [
+    "Milton (game)"
+   ],
+   "judge": "race",
+   "evidence": "Milton (game) (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Dungeons & Dragons Computer Fantasy Game",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dungeons & Dragons Computer Fantasy Game (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Mattel Auto Race",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mattel Auto Race (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Munchman",
+   "aliases": [
+    "Munchman (tabletop electronic game)"
+   ],
+   "judge": "race",
+   "evidence": "Mini-Munchman (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Mini-Munchman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mini-Munchman (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Tandy-12",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tandy-12 (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Bemani Pocket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bemani Pocket (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Astro Wars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Astro Wars (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Brain Warp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brain Warp (Wikipedia Category:1990s toys (article titles))"
+  },
+  {
+   "name": "Pixel Chix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixel Chix (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Cindy Smart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cindy Smart (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Hackaball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hackaball (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Paper Jamz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paper Jamz (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Playmation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playmation (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Push the Talking Trash Can",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Push the Talking Trash Can (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Talk 'n Play",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Talk 'n Play (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Mugen Puchipuchi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mugen Puchipuchi (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Tuttuki Bako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tuttuki Bako (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Rubik's WOWCube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rubik's WOWCube (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Lego Smart Play",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lego Smart Play (Wikipedia Category:Electronic toys (article titles))"
+  },
+  {
+   "name": "Fly (pentop computer)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fly (pentop computer) (Wikipedia Category:LeapFrog Enterprises (article titles))"
+  },
+  {
+   "name": "Ball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poké Ball Plus (Wikipedia Category:Virtual pets (article titles))"
+  },
+  {
+   "name": "Flagman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flagman (NA: Flag Man) (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Vermin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vermin (NA: The Exterminator) (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Judge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Judge (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Manhole",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manhole (video game) (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Helmet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Helmet (UK: Headache) (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Lion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Lion King (video game) (Wikipedia Category:Handheld electronic games (article titles))"
+  },
+  {
+   "name": "Parachute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parachute (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Octopus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Octopus (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Chef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chef (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Egg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Egg (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Turtle Bridge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turtle Bridge (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Fire Attack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fire Attack (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Snoopy Tennis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snoopy Tennis (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Oil Panic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oil Panic (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Green House",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Green House (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Donkey Kong II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Donkey Kong II (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Black Jack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Black Jack (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Squish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Squish (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Bomb Sweeper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bomb Sweeper (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Safebuster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Safebuster (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Gold Cliff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gold Cliff (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Tetris Jr.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tetris Jr. (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Rain Shower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rain Shower (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Lifeboat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lifeboat (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Tropical Fish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tropical Fish (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Mario the Juggler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mario the Juggler (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Mario's Bombs Away",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mario's Bombs Away (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Donkey Kong Circus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Donkey Kong Circus (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Spitball Sparky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spitball Sparky (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Crab Grab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crab Grab (Wikipedia page: List of Game & Watch games (list entries))"
+  },
+  {
+   "name": "Donkey Kong Hockey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Donkey Kong Hockey (Wikipedia page: List of Game & Watch games (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Nabaztag",
+  "Mindflex",
+  "Sifteo Cubes"
+ ],
+ "bitflip_candidates": [
+  "Cindy Smart",
+  "Mugen Puchipuchi",
+  "Push the Talking Trash Can"
+ ]
+}

@@ -1,0 +1,276 @@
+[
+ {
+  "name": "Blazor",
+  "a": {
+   "name": "Blazor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blazor (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": {
+   "name": "Blazor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blazor (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DCOM",
+  "a": {
+   "name": "DCOM",
+   "aliases": [
+    "Distributed COM"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DirectShow",
+  "a": {
+   "name": "DirectShow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirectShow (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DirectX Media",
+  "a": {
+   "name": "DirectX Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirectX Media (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Framework Class Library",
+  "a": {
+   "name": "Framework Class Library",
+   "aliases": [
+    "FCL"
+   ],
+   "judge": "leak",
+   "evidence": "Framework Class Library (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "I/O completion port",
+  "a": {
+   "name": "I/O completion port",
+   "aliases": [
+    "IOCP",
+    "Input/output completion port"
+   ],
+   "judge": "race",
+   "evidence": "Input/output completion port (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Overlapped I/O",
+  "a": {
+   "name": "Overlapped I/O",
+   "aliases": [
+    "Overlapped IO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Overlapped I/O (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft Detours",
+  "a": {
+   "name": "Microsoft Detours",
+   "aliases": [
+    "Detours"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Detours (Wikipedia Category:Microsoft free software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Win32s",
+  "a": {
+   "name": "Win32s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Win32s (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sensor API",
+  "a": {
+   "name": "Sensor API",
+   "aliases": [
+    "Windows Sensor API"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  sensor api (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTTP Server API",
+  "a": {
+   "name": "HTTP Server API",
+   "aliases": [
+    "http.sys"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  http server api (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Process Status API",
+  "a": {
+   "name": "Process Status API",
+   "aliases": [
+    "PSAPI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  process status api (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Compression API",
+  "a": {
+   "name": "Compression API",
+   "aliases": [
+    "Windows Compression API"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  compression api (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Information Bridge Framework",
+  "a": {
+   "name": "Information Bridge Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Information Bridge Framework (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Live Connect",
+  "a": {
+   "name": "Live Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Live Connect (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Infer.NET",
+  "a": {
+   "name": "Infer.NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infer.NET (Wikipedia Category:Microsoft free software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Roslyn",
+  "a": {
+   "name": "Roslyn",
+   "aliases": [
+    ".NET Compiler Platform"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Roslyn (compiler) (Wikipedia Category:Microsoft free software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Common Language Infrastructure",
+  "a": null,
+  "b": {
+   "name": "Common Language Infrastructure",
+   "aliases": [
+    "CLI"
+   ],
+   "judge": "race",
+   "evidence": "Assembly (CLI) (Wikipedia Category:.NET terminology (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IFilter",
+  "a": null,
+  "b": {
+   "name": "IFilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IFilter (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows App SDK",
+  "a": null,
+  "b": {
+   "name": "Windows App SDK",
+   "aliases": [
+    "Project Reunion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows App SDK (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SQL CLR",
+  "a": null,
+  "b": {
+   "name": "SQL CLR",
+   "aliases": [
+    "SQLCLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQL CLR (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Network Diagnostics Framework",
+  "a": null,
+  "b": {
+   "name": "Network Diagnostics Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  network diagnostics framework (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,453 @@
+{
+ "well-known-ip-address": [
+  {
+   "name": "0.0.0.0",
+   "aliases": [
+    "0.0.0.0/8"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "1.1.1.1",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "10.0.0.0/8",
+   "aliases": [
+    "10.0.0.0"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "127.0.0.0/8",
+   "aliases": [
+    "127.0.0.0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "224.0.0.1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "224.0.0.2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "224.0.0.6",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.9",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "224.0.0.10",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.13",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.18",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.22",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.102",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.251",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "224.0.0.252",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.253",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.1.1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.1.40",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "239.255.255.250",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "64:ff9b::/96",
+   "aliases": [
+    "64:ff9b::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "64:ff9b:1::/48",
+   "aliases": [
+    "64:ff9b:1::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "100::/64",
+   "aliases": [
+    "100::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2001::/32",
+   "aliases": [
+    "2001::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2001:20::/28",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2001:db8::/32",
+   "aliases": [
+    "2001:db8::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2002::/16",
+   "aliases": [
+    "2002::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3fff::/20",
+   "aliases": [
+    "3fff::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "5f00::/16",
+   "aliases": [
+    "5f00::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fc00::/7",
+   "aliases": [
+    "fc00::"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fe80::/10",
+   "aliases": [
+    "fe80::"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ff00::/8",
+   "aliases": [
+    "ff00::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fec0::/10",
+   "aliases": [
+    "fec0::"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3ffe::/16",
+   "aliases": [
+    "3ffe::"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "100.64.0.0/10",
+   "aliases": [
+    "100.64.0.0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "::ffff:0:0/96",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224.0.0.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "224.0.0.107",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "224.0.1.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "224.0.1.35",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "224.0.1.39",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "239.255.255.253",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "0.0.0.0 ← 0.0.0.0/8"
+  ],
+  "decisions": [
+   {
+    "a": "0.0.0.0",
+    "b": "0.0.0.0/8",
+    "score": 1.25,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "0.0.0.0",
+    "b": "10.0.0.0/8",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "0.0.0.0",
+    "b": "127.0.0.0/8",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "0.0.0.0",
+    "b": "100.64.0.0/10",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "0.0.0.0",
+    "b": "::ffff:0:0/96",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "1.1.1.1",
+    "b": "64:ff9b:1::/48",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "10.0.0.0/8",
+    "b": "224.0.0.10",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.1",
+    "b": "2001::/32",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.2",
+    "b": "2002::/16",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.10",
+    "b": "2001::/32",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.13",
+    "b": "2001::/32",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.18",
+    "b": "2001::/32",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.22",
+    "b": "2002::/16",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.102",
+    "b": "2001::/32",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.251",
+    "b": "2002::/16",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.252",
+    "b": "2002::/16",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "224.0.0.253",
+    "b": "2002::/16",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "64:ff9b::/96",
+    "b": "64:ff9b:1::/48",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "100::/64",
+    "b": "100.64.0.0/10",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2001::/32",
+    "b": "2001:20::/28",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2001::/32",
+    "b": "2001:db8::/32",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2001::/32",
+    "b": "224.0.0.107",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2002::/16",
+    "b": "5f00::/16",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2002::/16",
+    "b": "3ffe::/16",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fe80::/10",
+    "b": "fec0::/10",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "well-known-ip-address": [
+   "IP address",
+   "IPv4",
+   "IPv6",
+   "DNS",
+   "router",
+   "loopback"
+  ]
+ }
+}

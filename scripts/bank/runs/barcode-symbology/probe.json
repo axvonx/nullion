@@ -1,0 +1,615 @@
+[
+ {
+  "name": "UPC",
+  "aliases": [
+   "UPC-A",
+   "Universal Product Code",
+   "UPC A"
+  ],
+  "sub_kind": "linear retail and product codes",
+  "depth": "common"
+ },
+ {
+  "name": "EAN-13",
+  "aliases": [
+   "EAN",
+   "EAN13",
+   "European Article Number",
+   "Bookland",
+   "ISBN barcode"
+  ],
+  "sub_kind": "linear retail and product codes",
+  "depth": "common"
+ },
+ {
+  "name": "EAN-8",
+  "aliases": [
+   "EAN8",
+   "EAN 8"
+  ],
+  "sub_kind": "linear retail and product codes",
+  "depth": "common"
+ },
+ {
+  "name": "UPC-E",
+  "aliases": [
+   "UPC E",
+   "UPCE"
+  ],
+  "sub_kind": "linear retail and product codes",
+  "depth": "common"
+ },
+ {
+  "name": "JAN",
+  "aliases": [
+   "Japanese Article Number",
+   "JAN code"
+  ],
+  "sub_kind": "linear retail and product codes",
+  "depth": "mid"
+ },
+ {
+  "name": "EAN-5",
+  "aliases": [
+   "EAN5",
+   "UPC 5-digit supplement",
+   "five-digit add-on"
+  ],
+  "sub_kind": "linear retail and product codes",
+  "depth": "mid"
+ },
+ {
+  "name": "EAN-2",
+  "aliases": [
+   "EAN2",
+   "two-digit add-on",
+   "UPC 2-digit supplement"
+  ],
+  "sub_kind": "linear retail and product codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Code 128",
+  "aliases": [
+   "Code128",
+   "Code 128A",
+   "Code 128B",
+   "Code 128C",
+   "GS1-128"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "common"
+ },
+ {
+  "name": "Code 39",
+  "aliases": [
+   "Code39",
+   "Code 3 of 9",
+   "Code 3/9",
+   "Extended Code 39",
+   "LOGMARS"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "common"
+ },
+ {
+  "name": "Interleaved 2 of 5",
+  "aliases": [
+   "ITF",
+   "ITF-14",
+   "I2of5",
+   "Interleaved 2/5",
+   "Interleaved Two of Five"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "common"
+ },
+ {
+  "name": "Codabar",
+  "aliases": [
+   "Code 2 of 7",
+   "NW-7",
+   "Ames Code",
+   "USD-4"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "common"
+ },
+ {
+  "name": "Code 93",
+  "aliases": [
+   "Code93"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "common"
+ },
+ {
+  "name": "MSI Plessey",
+  "aliases": [
+   "MSI",
+   "Modified Plessey",
+   "Plessey"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Code 11",
+  "aliases": [
+   "Code11",
+   "USD-8"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Pharmacode",
+  "aliases": [
+   "Pharma Code",
+   "Laetus Pharmacode"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Telepen",
+  "aliases": [
+   "Telepen Alpha",
+   "Telepen Numeric"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Standard 2 of 5",
+  "aliases": [
+   "Code 25",
+   "Code 2 of 5",
+   "Two of Five"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Industrial 2 of 5",
+  "aliases": [
+   "Industrial Two of Five"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Matrix 2 of 5",
+  "aliases": [
+   "Matrix Two of Five"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "deep"
+ },
+ {
+  "name": "IATA 2 of 5",
+  "aliases": [
+   "IATA Two of Five",
+   "Airline 2 of 5"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Code 32",
+  "aliases": [
+   "Italian Pharmacode",
+   "Code 32 Italian"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Channel Code",
+  "aliases": [
+   "ANSI/AIM BC12"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "deep"
+ },
+ {
+  "name": "BC412",
+  "aliases": [
+   "BC-412",
+   "IBM BC412"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Trioptic Code",
+  "aliases": [
+   "Trioptic Code 39",
+   "Trioptic"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Pharmazentralnummer",
+  "aliases": [
+   "PZN",
+   "PZN-8",
+   "PZN7"
+  ],
+  "sub_kind": "linear industrial and general-purpose codes",
+  "depth": "deep"
+ },
+ {
+  "name": "PDF417",
+  "aliases": [
+   "PDF 417",
+   "Portable Data File 417",
+   "Compact PDF417"
+  ],
+  "sub_kind": "stacked and composite codes",
+  "depth": "common"
+ },
+ {
+  "name": "MicroPDF417",
+  "aliases": [
+   "Micro PDF417",
+   "Micro PDF 417"
+  ],
+  "sub_kind": "stacked and composite codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Codablock F",
+  "aliases": [
+   "Codablock",
+   "Codablock-F",
+   "Codablock A"
+  ],
+  "sub_kind": "stacked and composite codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Code 16K",
+  "aliases": [
+   "Code16K",
+   "Code 16k"
+  ],
+  "sub_kind": "stacked and composite codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Code 49",
+  "aliases": [
+   "Code49"
+  ],
+  "sub_kind": "stacked and composite codes",
+  "depth": "mid"
+ },
+ {
+  "name": "GS1 Composite",
+  "aliases": [
+   "Composite Symbology",
+   "GS1 Composite Code",
+   "CC-A",
+   "CC-B",
+   "CC-C"
+  ],
+  "sub_kind": "stacked and composite codes",
+  "depth": "mid"
+ },
+ {
+  "name": "SuperCode",
+  "aliases": [
+   "Super Code"
+  ],
+  "sub_kind": "stacked and composite codes",
+  "depth": "deep"
+ },
+ {
+  "name": "QR Code",
+  "aliases": [
+   "QR",
+   "Quick Response code",
+   "Micro QR",
+   "rMQR",
+   "QR Model 2",
+   "QR Model 1",
+   "SPARQCode",
+   "QR-code"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "common"
+ },
+ {
+  "name": "Data Matrix",
+  "aliases": [
+   "DataMatrix",
+   "ECC200",
+   "Data Matrix code"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "common"
+ },
+ {
+  "name": "Aztec Code",
+  "aliases": [
+   "Aztec",
+   "Aztec barcode",
+   "Aztec Runes",
+   "Aztec Rune"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "common"
+ },
+ {
+  "name": "MaxiCode",
+  "aliases": [
+   "Maxi Code",
+   "UPS code",
+   "UPS MaxiCode"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "common"
+ },
+ {
+  "name": "Han Xin Code",
+  "aliases": [
+   "Han Xin",
+   "Chinese Sensible Code",
+   "Hanxin"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Code One",
+  "aliases": [
+   "CodeOne",
+   "Code 1"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "mid"
+ },
+ {
+  "name": "DotCode",
+  "aliases": [
+   "Dot Code"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "mid"
+ },
+ {
+  "name": "JAB Code",
+  "aliases": [
+   "Just Another Barcode",
+   "JABCode"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Ultracode",
+  "aliases": [
+   "Ultra Code",
+   "Ultracode barcode"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Grid Matrix",
+  "aliases": [
+   "GridMatrix",
+   "Grid Matrix Code"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "deep"
+ },
+ {
+  "name": "VeriCode",
+  "aliases": [
+   "Vericode",
+   "Veritec VeriCode"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Intacta Code",
+  "aliases": [
+   "Intacta.Code",
+   "Intacta"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "deep"
+ },
+ {
+  "name": "DX Film Edge Barcode",
+  "aliases": [
+   "DX edge code",
+   "DX film edge",
+   "Film edge barcode"
+  ],
+  "sub_kind": "matrix (2D) codes",
+  "depth": "deep"
+ },
+ {
+  "name": "POSTNET",
+  "aliases": [
+   "Postnet",
+   "Postal Numeric Encoding Technique",
+   "USPS POSTNET"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "common"
+ },
+ {
+  "name": "Intelligent Mail barcode",
+  "aliases": [
+   "IMb",
+   "USPS Intelligent Mail",
+   "OneCode",
+   "USPS4CB",
+   "4-State Customer Barcode"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "common"
+ },
+ {
+  "name": "PLANET",
+  "aliases": [
+   "Planet Code",
+   "Postal Alpha Numeric Encoding Technique",
+   "USPS PLANET"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "mid"
+ },
+ {
+  "name": "RM4SCC",
+  "aliases": [
+   "Royal Mail 4-State",
+   "Royal Mail 4 State Customer Code",
+   "Royal Mail barcode"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Australia Post barcode",
+  "aliases": [
+   "Australia Post 4-state",
+   "Australia Post 4 State",
+   "AusPost barcode"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "mid"
+ },
+ {
+  "name": "Japan Post barcode",
+  "aliases": [
+   "Japan Post 4-state",
+   "Japan Post customer barcode",
+   "Japan Post"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "mid"
+ },
+ {
+  "name": "KIX",
+  "aliases": [
+   "KIX code",
+   "Klant IndeX",
+   "Dutch KIX"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Mailmark",
+  "aliases": [
+   "Royal Mail Mailmark",
+   "Mailmark barcode"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Korea Post barcode",
+  "aliases": [
+   "Korean Post barcode",
+   "Korea Post"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Deutsche Post Leitcode",
+  "aliases": [
+   "Leitcode",
+   "German Post Leitcode"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Deutsche Post Identcode",
+  "aliases": [
+   "Identcode",
+   "German Post Identcode"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "Facing Identification Mark",
+  "aliases": [
+   "FIM",
+   "FIM barcode",
+   "USPS FIM"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "PostBar",
+  "aliases": [
+   "Canada Post PostBar",
+   "Canada Post barcode"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "CPC Binary",
+  "aliases": [
+   "CPC Binary Barcode"
+  ],
+  "sub_kind": "postal codes",
+  "depth": "deep"
+ },
+ {
+  "name": "GS1 DataBar",
+  "aliases": [
+   "DataBar",
+   "RSS-14",
+   "Reduced Space Symbology",
+   "GS1 DataBar Omnidirectional",
+   "DataBar Omnidirectional"
+  ],
+  "sub_kind": "GS1 DataBar family",
+  "depth": "common"
+ },
+ {
+  "name": "GS1 DataBar Expanded",
+  "aliases": [
+   "DataBar Expanded",
+   "RSS Expanded",
+   "RSS-Expanded",
+   "DataBar Expanded Stacked"
+  ],
+  "sub_kind": "GS1 DataBar family",
+  "depth": "mid"
+ },
+ {
+  "name": "GS1 DataBar Limited",
+  "aliases": [
+   "DataBar Limited",
+   "RSS Limited",
+   "RSS-Limited"
+  ],
+  "sub_kind": "GS1 DataBar family",
+  "depth": "deep"
+ },
+ {
+  "name": "GS1 DataBar Stacked",
+  "aliases": [
+   "DataBar Stacked",
+   "RSS-14 Stacked",
+   "DataBar Stacked Omnidirectional"
+  ],
+  "sub_kind": "GS1 DataBar family",
+  "depth": "deep"
+ }
+]

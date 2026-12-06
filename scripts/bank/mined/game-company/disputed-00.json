@@ -1,0 +1,463 @@
+[
+ {
+  "name": "Supercell",
+  "a": {
+   "name": "Supercell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zynga",
+  "a": {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zynga (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zynga (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rovio",
+  "a": {
+   "name": "Rovio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NC",
+  "a": {
+   "name": "NC",
+   "aliases": [
+    "NC (company)",
+    "NCSoft"
+   ],
+   "judge": "race",
+   "evidence": "NC (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yostar",
+  "a": {
+   "name": "Yostar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yostar (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shanda",
+  "a": {
+   "name": "Shanda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shanda (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gravity",
+  "a": {
+   "name": "Gravity",
+   "aliases": [
+    "Gravity (video game company)",
+    "Gravity Interactive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gravity (video game company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wemade Entertainment",
+  "a": {
+   "name": "Wemade Entertainment",
+   "aliases": [
+    "Wemade"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wemade Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kakao Games",
+  "a": {
+   "name": "Kakao Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kakao Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Genki",
+  "a": {
+   "name": "Genki",
+   "aliases": [
+    "Genki (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Genki (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sacnoth",
+  "a": {
+   "name": "Sacnoth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sacnoth (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nichibutsu",
+  "a": {
+   "name": "Nichibutsu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nichibutsu (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NMK",
+  "a": {
+   "name": "NMK",
+   "aliases": [
+    "NMK (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NMK (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tose",
+  "a": {
+   "name": "Tose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tose (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Westwood Studios",
+  "a": {
+   "name": "Westwood Studios",
+   "aliases": [
+    "Westwood"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Team Cherry",
+  "a": {
+   "name": "Team Cherry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Quicksilva",
+  "a": {
+   "name": "Quicksilva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quicksilva (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Palace Software",
+  "a": {
+   "name": "Palace Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palace Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Martech",
+  "a": {
+   "name": "Martech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Martech (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Starpath",
+  "a": {
+   "name": "Starpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starpath (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xonox",
+  "a": {
+   "name": "Xonox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xonox (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tradewest",
+  "a": {
+   "name": "Tradewest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tradewest (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SubLogic",
+  "a": {
+   "name": "SubLogic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sublogic (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "New World Computing",
+  "a": {
+   "name": "New World Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "New World Computing (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Titus Interactive",
+  "a": {
+   "name": "Titus Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Titus Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Loriciel",
+  "a": {
+   "name": "Loriciel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loriciel (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rainbow Arts",
+  "a": {
+   "name": "Rainbow Arts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rainbow Arts (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mindscape",
+  "a": {
+   "name": "Mindscape",
+   "aliases": [
+    "Mindscape (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mindscape (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gearbox Publishing",
+  "a": {
+   "name": "Gearbox Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TinyBuild",
+  "a": {
+   "name": "TinyBuild",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TinyBuild (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hooded Horse",
+  "a": {
+   "name": "Hooded Horse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hooded Horse (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Colossal Order",
+  "a": {
+   "name": "Colossal Order",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Colossal Order (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fatshark",
+  "a": {
+   "name": "Fatshark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fatshark (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ZeniMax Media",
+  "a": {
+   "name": "ZeniMax Media",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ZeniMax Media (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Grinding Gear Games",
+  "a": {
+   "name": "Grinding Gear Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grinding Gear Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vigil Games",
+  "a": {
+   "name": "Vigil Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vigil Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rainbow Studios",
+  "a": {
+   "name": "Rainbow Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rainbow Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snowblind Studios",
+  "a": {
+   "name": "Snowblind Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snowblind Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kaos Studios",
+  "a": {
+   "name": "Kaos Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaos Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Haemimont Games",
+  "a": {
+   "name": "Haemimont Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Haemimont Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "LYLAB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Internet slang category lists it; obscure texting initialism, race plausible."
+ },
+ "SMH": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists SMH as a leak example (spec examples), so npe is too common."
+ },
+ "CWOT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category (complete waste of time); obscure, heisenbug fits."
+ },
+ "DIAF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category; moderately known, race plausible."
+ },
+ "ACAB": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Political slogan acronym, only listed under Acronyms, not Internet slang; not chiefly coined or used as chat slang."
+ },
+ "ROFLOL": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Variant of ROFL/LOL (rolling on floor laughing out loud); alias of ROFL, not a new entry."
+ },
+ "ROFL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, leak tier per spec; npe is one step off but ROFL is a Usenet classic; spec lists it as leak, so npe is too common."
+ },
+ "NSFW": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and slang category; widely known, npe plausible."
+ },
+ "AFK": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, off-by-one per spec."
+ },
+ "IANAL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category; known to forum users, leak plausible."
+ },
+ "TL;DR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example, npe per spec; slang category lists it."
+ },
+ "BTDTGTTS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category (been there done that got the T-shirt); very obscure, heisenbug fits."
+ },
+ "LOL": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope example, off-by-one per spec; nearly everyone names it first."
+ },
+ "ALOL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category (actually laughing out loud); obscure, heisenbug fits."
+ },
+ "ZOMG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category; ZOMFG is a variant alias; leak plausible."
+ },
+ "LYSM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category; niche texting initialism, race plausible."
+ },
+ "AFAICR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category; Usenet-era, race plausible."
+ },
+ "ATFQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category (answer the fucking question); obscure, heisenbug fits."
+ },
+ "IBTL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Internet slang category (in before the lock); imageboard/forum slang, race plausible."
+ },
+ "IYKYK": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example and in-scope modern social-media acronym; heisenbug per spec, memory leak is one step easier but plausible."
+ }
+}

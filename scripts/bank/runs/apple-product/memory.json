@@ -1,0 +1,904 @@
+{
+ "subkinds": [
+  {
+   "name": "phones and tablets",
+   "answers": [
+    {
+     "name": "iPhone",
+     "aliases": [
+      "apple iphone",
+      "i phone"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "iPad",
+     "aliases": [
+      "apple ipad",
+      "i pad"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "iPad mini",
+     "aliases": [
+      "ipad mini"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPad Pro",
+     "aliases": [
+      "ipad pro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPad Air",
+     "aliases": [
+      "ipad air"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPhone SE",
+     "aliases": [
+      "iphone special edition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iPhone Air",
+     "aliases": [
+      "iphone air"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iPhone 3G",
+     "aliases": [
+      "iphone3g"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iPhone 5c",
+     "aliases": [
+      "iphone 5c"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IPhone",
+     "why": "iPhone models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IPad",
+     "why": "iPad models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_iPhone_models",
+     "why": "enumerates iPhone models"
+    }
+   ]
+  },
+  {
+   "name": "music players and audio hardware",
+   "answers": [
+    {
+     "name": "iPod",
+     "aliases": [
+      "apple ipod",
+      "i pod"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AirPods",
+     "aliases": [
+      "air pods",
+      "apple airpods"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HomePod",
+     "aliases": [
+      "home pod",
+      "apple homepod"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPod nano",
+     "aliases": [
+      "ipod nano",
+      "nano"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPod shuffle",
+     "aliases": [
+      "ipod shuffle",
+      "shuffle"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPod touch",
+     "aliases": [
+      "ipod touch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPod classic",
+     "aliases": [
+      "ipod classic",
+      "click wheel ipod"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AirPods Pro",
+     "aliases": [
+      "airpods pro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iPod mini",
+     "aliases": [
+      "ipod mini"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iPod Hi-Fi",
+     "aliases": [
+      "ipod hifi",
+      "ipod hi fi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iPod Photo",
+     "aliases": [
+      "ipod photo",
+      "ipod color"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iPod U2 Special Edition",
+     "aliases": [
+      "ipod u2",
+      "u2 ipod"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AppleDesign Powered Speakers",
+     "aliases": [
+      "apple design powered speakers",
+      "apple powered speakers"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IPod",
+     "why": "iPod models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital audio players",
+     "why": "audio players incl. iPods"
+    }
+   ]
+  },
+  {
+   "name": "wearables",
+   "answers": [
+    {
+     "name": "Apple Watch",
+     "aliases": [
+      "applewatch",
+      "apple smartwatch"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AirPods Max",
+     "aliases": [
+      "airpods max",
+      "apple headphones"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apple Watch Ultra",
+     "aliases": [
+      "watch ultra"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apple Watch SE",
+     "aliases": [
+      "watch se"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Watch Series",
+     "aliases": [
+      "apple watch series 9",
+      "apple watch series 10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Watch Hermès",
+     "aliases": [
+      "apple watch hermes",
+      "hermes watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Watch Edition",
+     "aliases": [
+      "watch edition",
+      "gold apple watch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Watch",
+     "why": "Apple Watch models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smartwatches",
+     "why": "smartwatches incl. Apple's"
+    }
+   ]
+  },
+  {
+   "name": "home and living-room devices",
+   "answers": [
+    {
+     "name": "Apple TV",
+     "aliases": [
+      "appletv",
+      "apple tv box",
+      "apple tv hd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HomePod mini",
+     "aliases": [
+      "homepod mini",
+      "home pod mini"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apple TV 4K",
+     "aliases": [
+      "appletv 4k"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Siri Remote",
+     "aliases": [
+      "apple tv remote",
+      "apple tv siri remote"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Interactive Television Box",
+     "aliases": [
+      "apple itv box",
+      "interactive television box"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_TV",
+     "why": "Apple TV hardware generations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/HomePod",
+     "why": "HomePod and mini models"
+    }
+   ]
+  },
+  {
+   "name": "spatial computing",
+   "answers": [
+    {
+     "name": "Vision Pro",
+     "aliases": [
+      "apple vision pro",
+      "visionpro",
+      "apple headset"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Spatial computing",
+     "why": "spatial computing devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_Vision_Pro",
+     "why": "Vision Pro article"
+    }
+   ]
+  },
+  {
+   "name": "historic non-Macintosh computers",
+   "answers": [
+    {
+     "name": "Apple II",
+     "aliases": [
+      "apple 2",
+      "apple ii",
+      "apple ][",
+      "apple two"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apple I",
+     "aliases": [
+      "apple 1",
+      "apple one"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lisa",
+     "aliases": [
+      "apple lisa"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apple III",
+     "aliases": [
+      "apple 3",
+      "apple iii"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple IIe",
+     "aliases": [
+      "apple 2e",
+      "apple iie"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple IIc",
+     "aliases": [
+      "apple 2c",
+      "apple iic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple IIGS",
+     "aliases": [
+      "apple 2gs",
+      "apple iigs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple II Plus",
+     "aliases": [
+      "apple ii+",
+      "apple 2 plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple III Plus",
+     "aliases": [
+      "apple iii+",
+      "apple 3 plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple IIc Plus",
+     "aliases": [
+      "apple iic+",
+      "apple 2c plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Network Server",
+     "aliases": [
+      "apple ans",
+      "network server"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple II family",
+     "why": "Apple II models"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/mame/apple",
+     "why": "emulated Apple machine drivers"
+    }
+   ]
+  },
+  {
+   "name": "discontinued and failed hardware",
+   "answers": [
+    {
+     "name": "Newton",
+     "aliases": [
+      "newton messagepad",
+      "messagepad",
+      "apple newton"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pippin",
+     "aliases": [
+      "apple pippin",
+      "bandai pippin",
+      "pippin atmark",
+      "apple pippin atmark"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QuickTake",
+     "aliases": [
+      "apple quicktake",
+      "quick take"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Power Cube",
+     "aliases": [
+      "apple power cube",
+      "powercube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eMate 300",
+     "aliases": [
+      "emate",
+      "apple emate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple OneScan",
+     "aliases": [
+      "onescan",
+      "apple scanner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Newton MessagePad 2000",
+     "aliases": [
+      "messagepad 2000",
+      "mp2000"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Apple Inc. products",
+     "why": "discontinued Apple products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+     "why": "all products by date"
+    }
+   ]
+  },
+  {
+   "name": "accessories and peripherals",
+   "answers": [
+    {
+     "name": "Apple Pencil",
+     "aliases": [
+      "applepencil",
+      "apple stylus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AirTag",
+     "aliases": [
+      "air tag",
+      "apple airtag"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Magic Mouse",
+     "aliases": [
+      "apple magic mouse"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Magic Keyboard",
+     "aliases": [
+      "apple magic keyboard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Magic Trackpad",
+     "aliases": [
+      "apple trackpad",
+      "magic track pad"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MagSafe charger",
+     "aliases": [
+      "magsafe",
+      "mag safe charger"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Smart Keyboard",
+     "aliases": [
+      "ipad smart keyboard",
+      "smart keyboard folio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Remote",
+     "aliases": [
+      "apple infrared remote",
+      "white apple remote"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple USB Mouse",
+     "aliases": [
+      "hockey puck mouse",
+      "puck mouse"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Pro Mouse",
+     "aliases": [
+      "pro mouse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Extended Keyboard",
+     "aliases": [
+      "extended keyboard",
+      "apple extended keyboard ii"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Adjustable Keyboard",
+     "aliases": [
+      "adjustable keyboard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Desktop Bus Mouse",
+     "aliases": [
+      "adb mouse",
+      "apple adb mouse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Battery Charger",
+     "aliases": [
+      "apple aa battery charger"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Inc. peripherals",
+     "why": "Apple peripherals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_Apple_Inc._products",
+     "why": "includes accessories"
+    }
+   ]
+  },
+  {
+   "name": "printers and storage",
+   "answers": [
+    {
+     "name": "LaserWriter",
+     "aliases": [
+      "laser writer",
+      "apple laserwriter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ImageWriter",
+     "aliases": [
+      "image writer",
+      "apple imagewriter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "StyleWriter",
+     "aliases": [
+      "style writer",
+      "apple stylewriter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Disk II",
+     "aliases": [
+      "disk ii",
+      "disk 2",
+      "apple disk 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ProFile",
+     "aliases": [
+      "apple profile",
+      "apple profile hard disk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Hard Disk 20",
+     "aliases": [
+      "hd20",
+      "hard disk 20"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Personal LaserWriter",
+     "aliases": [
+      "personal laserwriter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Color Printer",
+     "aliases": [
+      "color printer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Dot Matrix Printer",
+     "aliases": [
+      "dot matrix printer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AppleCD 300",
+     "aliases": [
+      "apple cd 300",
+      "applecd300"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Inc. printers",
+     "why": "Apple printers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple II peripherals",
+     "why": "Apple II drives and cards"
+    }
+   ]
+  },
+  {
+   "name": "displays",
+   "answers": [
+    {
+     "name": "Studio Display",
+     "aliases": [
+      "apple studio display"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pro Display XDR",
+     "aliases": [
+      "pro display",
+      "apple xdr display"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apple Cinema Display",
+     "aliases": [
+      "cinema display",
+      "apple cinema hd display"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thunderbolt Display",
+     "aliases": [
+      "apple thunderbolt display"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple LED Cinema Display",
+     "aliases": [
+      "led cinema display"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Monitor II",
+     "aliases": [
+      "monitor ii",
+      "apple monitor 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Monitor III",
+     "aliases": [
+      "monitor iii",
+      "apple monitor 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple AudioVision 14",
+     "aliases": [
+      "audiovision 14",
+      "audiovision display"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Apple_displays",
+     "why": "list of Apple displays"
+    }
+   ]
+  },
+  {
+   "name": "networking",
+   "answers": [
+    {
+     "name": "AirPort Extreme",
+     "aliases": [
+      "airport extreme",
+      "apple airport extreme"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AirPort Time Capsule",
+     "aliases": [
+      "time capsule",
+      "apple time capsule"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AirPort Express",
+     "aliases": [
+      "airport express",
+      "apple airport express"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AirPort Base Station",
+     "aliases": [
+      "airport base station",
+      "airport"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AirPort Card",
+     "aliases": [
+      "airport card",
+      "apple airport card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AppleTalk PC Card",
+     "aliases": [
+      "appletalk card",
+      "apple talk pc card"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AirPort",
+     "why": "AirPort product family"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/AirPort_Time_Capsule",
+     "why": "Time Capsule models"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

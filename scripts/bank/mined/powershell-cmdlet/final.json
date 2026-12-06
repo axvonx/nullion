@@ -1,0 +1,3598 @@
+{
+ "powershell-cmdlet": [
+  {
+   "name": "Get-ChildItem",
+   "aliases": [
+    "gci",
+    "dir"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Get-Process",
+   "aliases": [
+    "gps"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Write-Host",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Where-Object",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Get-Help",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Select-Object",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Invoke-WebRequest",
+   "aliases": [
+    "iwr"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Get-Content",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Set-Location",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ForEach-Object",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Get-Command",
+   "aliases": [
+    "gcm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Remove-Item",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Copy-Item",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "New-Item",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Get-Service",
+   "aliases": [
+    "gsv"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Start-Process",
+   "aliases": [
+    "saps"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Stop-Process",
+   "aliases": [
+    "spps"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Test-Path",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Get-Item",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sort-Object",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Write-Output",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Set-ExecutionPolicy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Import-Module",
+   "aliases": [
+    "ipmo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Invoke-Command",
+   "aliases": [
+    "icm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Get-Date",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Read-Host",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Start-Sleep",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Out-File",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Format-Table",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Test-Connection",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Move-Item",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Rename-Item",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Get-Member",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Invoke-Expression",
+   "aliases": [
+    "iex"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Select-String",
+   "aliases": [
+    "sls"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Set-Content",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Add-Content",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ConvertTo-Json",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ConvertFrom-Json",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Export-Csv",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Import-Csv",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Enter-PSSession",
+   "aliases": [
+    "etsn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Measure-Object",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Group-Object",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-EventLog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-WmiObject",
+   "aliases": [
+    "gwmi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Restart-Computer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Stop-Computer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Start-Service",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Stop-Service",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Restart-Service",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Set-Service",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New-Service",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Location",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Push-Location",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pop-Location",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-ItemProperty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Set-ItemProperty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New-ItemProperty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Remove-ItemProperty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clear-Content",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Join-Path",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Split-Path",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Resolve-Path",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New-PSDrive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-PSDrive",
+   "aliases": [
+    "gdr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Clipboard",
+   "aliases": [
+    "gcb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Set-Clipboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-HotFix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-ComputerInfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-TimeZone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rename-Computer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Add-Computer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Invoke-Item",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wait-Process",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Add-Member",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Add-Type",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Compare-Object",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConvertTo-Csv",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConvertFrom-Csv",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConvertTo-Html",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConvertTo-Xml",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Export-Clixml",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Import-Clixml",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Format-List",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Format-Wide",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Alias",
+   "aliases": [
+    "gal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "New-Alias",
+   "aliases": [
+    "nal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Set-Alias",
+   "aliases": [
+    "sal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-FileHash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Host",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Random",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Unique",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Variable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Set-Variable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New-Variable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Remove-Variable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clear-Variable",
+   "aliases": [
+    "clv"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Measure-Command",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New-Guid",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New-Object",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New-TimeSpan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Out-GridView",
+   "aliases": [
+    "ogv"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Out-String",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Out-Null",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Out-Host",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Out-Default",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Send-MailMessage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tee-Object",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Unblock-File",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Write-Debug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Write-Error",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Write-Information",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Write-Progress",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Write-Verbose",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Write-Warning",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Set-Date",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Job",
+   "aliases": [
+    "gjb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Start-Job",
+   "aliases": [
+    "sajb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Receive-Job",
+   "aliases": [
+    "rcjb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Remove-Job",
+   "aliases": [
+    "rjb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Stop-Job",
+   "aliases": [
+    "spjb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wait-Job",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Module",
+   "aliases": [
+    "gmo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Remove-Module",
+   "aliases": [
+    "rmo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "New-PSSession",
+   "aliases": [
+    "nsn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-PSSession",
+   "aliases": [
+    "gsn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Remove-PSSession",
+   "aliases": [
+    "rsn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Exit-PSSession",
+   "aliases": [
+    "exsn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Enable-PSRemoting",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Disable-PSRemoting",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-History",
+   "aliases": [
+    "ghy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Invoke-History",
+   "aliases": [
+    "ihy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Clear-History",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Update-Help",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Save-Help",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Verb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Set-StrictMode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-ExecutionPolicy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Credential",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConvertTo-SecureString",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConvertFrom-SecureString",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Acl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Set-Acl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-LocalUser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "New-LocalUser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-LocalGroup",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Add-LocalGroupMember",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Test-Json",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Uptime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clear-RecycleBin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Get-Error",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Join-String",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Test-WSMan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clear-Item",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clear-ItemProperty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Copy-ItemProperty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Move-ItemProperty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rename-ItemProperty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-ItemPropertyValue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-Item",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Convert-Path",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-PSProvider",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-PSDrive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-Service",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Suspend-Service",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Resume-Service",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-TimeZone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Debug-Process",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Add-History",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clear-EventLog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-EventLog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-EventLog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Write-EventLog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Limit-EventLog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Show-EventLog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Checkpoint-Computer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Restore-Computer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enable-ComputerRestore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disable-ComputerRestore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-ComputerRestorePoint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-Computer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Test-ComputerSecureChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Invoke-WmiMethod",
+   "aliases": [
+    "iwmi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-WmiObject",
+   "aliases": [
+    "rwmi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Set-WmiInstance",
+   "aliases": [
+    "swmi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Register-WmiEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Add-PSSnapin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-PSSnapin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-PSSnapin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Connect-PSSession",
+   "aliases": [
+    "cnsn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Disconnect-PSSession",
+   "aliases": [
+    "dnsn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Receive-PSSession",
+   "aliases": [
+    "rcsn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Import-PSSession",
+   "aliases": [
+    "ipsn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Export-PSSession",
+   "aliases": [
+    "epsn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Debug-Job",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Suspend-Job",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Resume-Job",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enter-PSHostProcess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exit-PSHostProcess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Export-ModuleMember",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-Module",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-ModuleManifest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Test-ModuleManifest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Register-ArgumentCompleter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-PSDebug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-PSSessionOption",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Register-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unregister-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enable-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disable-PSSessionConfiguration",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConvertFrom-StringData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConvertFrom-SddlString",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConvertFrom-String",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConvertFrom-Markdown",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Convert-String",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Export-Alias",
+   "aliases": [
+    "epal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Import-Alias",
+   "aliases": [
+    "ipal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-Alias",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Export-FormatData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-FormatData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Update-FormatData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Format-Custom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Format-Hex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-Culture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-UICulture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-Event",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-Event",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-Event",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wait-Event",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-EventSubscriber",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Register-EngineEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Register-ObjectEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unregister-Event",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-PSBreakpoint",
+   "aliases": [
+    "gbp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Set-PSBreakpoint",
+   "aliases": [
+    "sbp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-PSBreakpoint",
+   "aliases": [
+    "rbp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Enable-PSBreakpoint",
+   "aliases": [
+    "ebp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Disable-PSBreakpoint",
+   "aliases": [
+    "dbp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Get-PSCallStack",
+   "aliases": [
+    "gcs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Get-Runspace",
+   "aliases": [
+    "gru"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Debug-Runspace",
+   "aliases": [
+    "dbrs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wait-Debugger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Import-LocalizedData",
+   "aliases": [
+    "ilmo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Import-PowerShellDataFile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-TemporaryFile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Out-Printer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Select-Xml",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Show-Command",
+   "aliases": [
+    "shcm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trace-Command",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-TraceSource",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-TraceSource",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-TypeData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Update-TypeData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-TypeData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-AuthenticodeSignature",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-AuthenticodeSignature",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-PfxCertificate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-CmsMessage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Protect-CmsMessage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unprotect-CmsMessage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-FileCatalog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Test-FileCatalog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enable-LocalUser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disable-LocalUser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-LocalUser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rename-LocalUser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-LocalUser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-LocalGroup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-LocalGroup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rename-LocalGroup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-LocalGroup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-LocalGroupMember",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-LocalGroupMember",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Connect-WSMan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disconnect-WSMan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-WSManInstance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-WSManInstance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-WSManInstance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Remove-WSManInstance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Invoke-WSManAction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enable-WSManCredSSP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disable-WSManCredSSP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-WSManCredSSP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "New-WSManSessionOption",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set-WSManQuickConfig",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Get-Transaction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Start-Transaction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Complete-Transaction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Undo-Transaction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Use-Transaction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get-ControlPanelItem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Show-ControlPanelItem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New-WebServiceProxy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reset-ComputerMachinePassword",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Update-List",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enable-RunspaceDebug",
+   "aliases": [
+    "erd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disable-RunspaceDebug",
+   "aliases": [
+    "drd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get-RunspaceDebug",
+   "aliases": [
+    "grd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Export-Console",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get-PSHostProcessInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get-PSSessionCapability",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New-PSRoleCapabilityFile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New-PSSessionConfigurationFile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New-PSTransportOption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Test-PSSessionConfigurationFile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disable-ExperimentalFeature",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enable-ExperimentalFeature",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get-ExperimentalFeature",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get-PSSubsystem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Switch-Process",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get-MarkdownOption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Set-MarkdownOption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Show-Markdown",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get-SecureRandom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Invoke-RestMethod",
+   "aliases": [
+    "irm"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Get-Process",
+    "b": "Stop-Process",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Process",
+    "b": "Wait-Process",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Where-Object",
+    "b": "Measure-Object",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Where-Object",
+    "b": "Tee-Object",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Select-Object",
+    "b": "Tee-Object",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Content",
+    "b": "Set-Content",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-Location",
+    "b": "Get-Location",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-Location",
+    "b": "Push-Location",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Remove-Item",
+    "b": "Move-Item",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-Item",
+    "b": "Rename-Item",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-Item",
+    "b": "Remove-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Copy-Item",
+    "b": "Copy-ItemProperty",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-Item",
+    "b": "New-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Service",
+    "b": "Stop-Service",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Service",
+    "b": "Restart-Service",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Service",
+    "b": "Set-Service",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Service",
+    "b": "New-Service",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Start-Process",
+    "b": "Stop-Process",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Start-Process",
+    "b": "Wait-Process",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stop-Process",
+    "b": "Switch-Process",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Item",
+    "b": "Get-ItemProperty",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Get-Item",
+    "b": "Get-ItemPropertyValue",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Item",
+    "b": "Set-Item",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-ExecutionPolicy",
+    "b": "Get-ExecutionPolicy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Import-Module",
+    "b": "Import-LocalizedData",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Date",
+    "b": "Set-Date",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Out-File",
+    "b": "Out-GridView",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Out-File",
+    "b": "Out-String",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Out-File",
+    "b": "Out-Null",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Out-File",
+    "b": "Out-Host",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Out-File",
+    "b": "Out-Default",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Out-File",
+    "b": "Out-Printer",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Move-Item",
+    "b": "Move-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rename-Item",
+    "b": "Rename-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertTo-Json",
+    "b": "ConvertFrom-Json",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertTo-Json",
+    "b": "ConvertTo-Csv",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-Json",
+    "b": "ConvertFrom-Csv",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-Json",
+    "b": "ConvertFrom-String",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-Json",
+    "b": "ConvertFrom-Markdown",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Export-Csv",
+    "b": "Import-Csv",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enter-PSSession",
+    "b": "New-PSSession",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enter-PSSession",
+    "b": "Get-PSSession",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enter-PSSession",
+    "b": "Remove-PSSession",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enter-PSSession",
+    "b": "Exit-PSSession",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enter-PSSession",
+    "b": "Export-PSSession",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Measure-Object",
+    "b": "Compare-Object",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-EventLog",
+    "b": "Clear-EventLog",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-EventLog",
+    "b": "New-EventLog",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-EventLog",
+    "b": "Write-EventLog",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-EventLog",
+    "b": "Limit-EventLog",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-EventLog",
+    "b": "Get-Event",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-WmiObject",
+    "b": "Remove-WmiObject",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Restart-Computer",
+    "b": "Rename-Computer",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Restart-Computer",
+    "b": "Restore-Computer",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stop-Computer",
+    "b": "Restore-Computer",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Start-Service",
+    "b": "Stop-Service",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Start-Service",
+    "b": "Restart-Service",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Start-Service",
+    "b": "Set-Service",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stop-Service",
+    "b": "Set-Service",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Restart-Service",
+    "b": "Set-Service",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-Service",
+    "b": "New-Service",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-Service",
+    "b": "Suspend-Service",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-Service",
+    "b": "Resume-Service",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Push-Location",
+    "b": "Pop-Location",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ItemProperty",
+    "b": "Set-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ItemProperty",
+    "b": "New-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ItemProperty",
+    "b": "Remove-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ItemProperty",
+    "b": "Clear-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ItemProperty",
+    "b": "Copy-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ItemProperty",
+    "b": "Move-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ItemProperty",
+    "b": "Rename-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ItemProperty",
+    "b": "Get-ItemPropertyValue",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Set-ItemProperty",
+    "b": "New-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-ItemProperty",
+    "b": "Remove-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-ItemProperty",
+    "b": "Clear-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-ItemProperty",
+    "b": "Copy-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-ItemProperty",
+    "b": "Move-ItemProperty",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-ItemProperty",
+    "b": "Rename-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-ItemProperty",
+    "b": "Set-Item",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-ItemProperty",
+    "b": "Remove-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-ItemProperty",
+    "b": "Clear-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-ItemProperty",
+    "b": "Copy-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-ItemProperty",
+    "b": "Move-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-ItemProperty",
+    "b": "Rename-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-ItemProperty",
+    "b": "Copy-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-ItemProperty",
+    "b": "Move-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-ItemProperty",
+    "b": "Rename-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSDrive",
+    "b": "Get-PSDrive",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Clipboard",
+    "b": "Set-Clipboard",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-HotFix",
+    "b": "Get-Host",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-TimeZone",
+    "b": "Set-TimeZone",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rename-Computer",
+    "b": "Restore-Computer",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rename-Computer",
+    "b": "Remove-Computer",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wait-Process",
+    "b": "Write-Progress",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wait-Process",
+    "b": "Switch-Process",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertTo-Csv",
+    "b": "ConvertFrom-Csv",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertTo-Csv",
+    "b": "ConvertTo-Xml",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-Csv",
+    "b": "ConvertFrom-String",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertTo-Html",
+    "b": "ConvertTo-Xml",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertTo-Html",
+    "b": "Convert-Path",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Export-Clixml",
+    "b": "Import-Clixml",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Format-List",
+    "b": "Update-List",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Alias",
+    "b": "New-Alias",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Alias",
+    "b": "Set-Alias",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-Alias",
+    "b": "Set-Alias",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Get-Random",
+    "b": "Get-SecureRandom",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Variable",
+    "b": "Set-Variable",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Variable",
+    "b": "New-Variable",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Variable",
+    "b": "Clear-Variable",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-Variable",
+    "b": "New-Variable",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-Variable",
+    "b": "Clear-Variable",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-Variable",
+    "b": "Clear-Variable",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-Object",
+    "b": "Tee-Object",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Start-Job",
+    "b": "Stop-Job",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Receive-Job",
+    "b": "Remove-Job",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-Job",
+    "b": "Resume-Job",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Module",
+    "b": "New-Module",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSSession",
+    "b": "Get-PSSession",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSSession",
+    "b": "Exit-PSSession",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSSession",
+    "b": "Connect-PSSession",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSSession",
+    "b": "Disconnect-PSSession",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSSession",
+    "b": "New-PSSessionOption",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSSession",
+    "b": "New-PSSessionConfigurationFile",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSSession",
+    "b": "Exit-PSSession",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSSession",
+    "b": "Connect-PSSession",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSSession",
+    "b": "Export-PSSession",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSSession",
+    "b": "Get-PSSessionConfiguration",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSSession",
+    "b": "Get-PSSessionCapability",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-PSSession",
+    "b": "Remove-PSSnapin",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-PSSession",
+    "b": "Receive-PSSession",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exit-PSSession",
+    "b": "Connect-PSSession",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exit-PSSession",
+    "b": "Receive-PSSession",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exit-PSSession",
+    "b": "Import-PSSession",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exit-PSSession",
+    "b": "Export-PSSession",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-PSRemoting",
+    "b": "Disable-PSRemoting",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-PSRemoting",
+    "b": "Enable-PSBreakpoint",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disable-PSRemoting",
+    "b": "Disable-PSBreakpoint",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertTo-SecureString",
+    "b": "ConvertFrom-SecureString",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ConvertTo-SecureString",
+    "b": "Convert-String",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-SecureString",
+    "b": "ConvertFrom-StringData",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-SecureString",
+    "b": "ConvertFrom-SddlString",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-SecureString",
+    "b": "ConvertFrom-String",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Acl",
+    "b": "Set-Acl",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-LocalUser",
+    "b": "New-LocalUser",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-LocalUser",
+    "b": "Set-LocalUser",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-LocalUser",
+    "b": "Enable-LocalUser",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-LocalUser",
+    "b": "Rename-LocalUser",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-LocalUser",
+    "b": "Set-LocalUser",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-LocalGroup",
+    "b": "New-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-LocalGroup",
+    "b": "Remove-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-LocalGroup",
+    "b": "Rename-LocalGroup",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-LocalGroup",
+    "b": "Set-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-LocalGroup",
+    "b": "Get-LocalGroupMember",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Add-LocalGroupMember",
+    "b": "Get-LocalGroupMember",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Add-LocalGroupMember",
+    "b": "Remove-LocalGroupMember",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Clear-Item",
+    "b": "Clear-ItemProperty",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Clear-ItemProperty",
+    "b": "Copy-ItemProperty",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clear-ItemProperty",
+    "b": "Move-ItemProperty",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clear-ItemProperty",
+    "b": "Rename-ItemProperty",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Copy-ItemProperty",
+    "b": "Move-ItemProperty",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Move-ItemProperty",
+    "b": "Rename-ItemProperty",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-PSDrive",
+    "b": "Remove-Service",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-Service",
+    "b": "Resume-Service",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-Service",
+    "b": "Remove-Event",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clear-EventLog",
+    "b": "New-EventLog",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-EventLog",
+    "b": "Write-EventLog",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-EventLog",
+    "b": "Show-EventLog",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-EventLog",
+    "b": "New-Event",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-EventLog",
+    "b": "Remove-Event",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Write-EventLog",
+    "b": "Limit-EventLog",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Restore-Computer",
+    "b": "Remove-Computer",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-ComputerRestore",
+    "b": "Disable-ComputerRestore",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Invoke-WmiMethod",
+    "b": "Invoke-RestMethod",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-WmiObject",
+    "b": "Register-WmiEvent",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-WmiInstance",
+    "b": "Set-WSManInstance",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Register-WmiEvent",
+    "b": "Register-EngineEvent",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-PSSnapin",
+    "b": "Remove-PSBreakpoint",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Connect-PSSession",
+    "b": "Disconnect-PSSession",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Connect-PSSession",
+    "b": "Receive-PSSession",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Import-PSSession",
+    "b": "Export-PSSession",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enter-PSHostProcess",
+    "b": "Exit-PSHostProcess",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-Module",
+    "b": "New-ModuleManifest",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-ModuleManifest",
+    "b": "Test-ModuleManifest",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSSessionOption",
+    "b": "New-WSManSessionOption",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Register-PSSessionConfiguration",
+    "b": "Unregister-PSSessionConfiguration",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Register-PSSessionConfiguration",
+    "b": "Get-PSSessionConfiguration",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Register-PSSessionConfiguration",
+    "b": "Set-PSSessionConfiguration",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Register-PSSessionConfiguration",
+    "b": "Enable-PSSessionConfiguration",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Register-PSSessionConfiguration",
+    "b": "Disable-PSSessionConfiguration",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unregister-PSSessionConfiguration",
+    "b": "Get-PSSessionConfiguration",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unregister-PSSessionConfiguration",
+    "b": "Set-PSSessionConfiguration",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unregister-PSSessionConfiguration",
+    "b": "Enable-PSSessionConfiguration",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unregister-PSSessionConfiguration",
+    "b": "Disable-PSSessionConfiguration",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Get-PSSessionConfiguration",
+    "b": "Set-PSSessionConfiguration",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Get-PSSessionConfiguration",
+    "b": "Enable-PSSessionConfiguration",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSSessionConfiguration",
+    "b": "Disable-PSSessionConfiguration",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-PSSessionConfiguration",
+    "b": "Enable-PSSessionConfiguration",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-PSSessionConfiguration",
+    "b": "Disable-PSSessionConfiguration",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-PSSessionConfiguration",
+    "b": "Disable-PSSessionConfiguration",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-StringData",
+    "b": "ConvertFrom-SddlString",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-StringData",
+    "b": "ConvertFrom-String",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-StringData",
+    "b": "Convert-String",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-SddlString",
+    "b": "ConvertFrom-String",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-SddlString",
+    "b": "Convert-String",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConvertFrom-String",
+    "b": "Convert-String",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Export-Alias",
+    "b": "Import-Alias",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Export-FormatData",
+    "b": "Get-FormatData",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-FormatData",
+    "b": "Update-FormatData",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Culture",
+    "b": "Get-UICulture",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Get-Event",
+    "b": "New-Event",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Event",
+    "b": "Get-EventSubscriber",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSBreakpoint",
+    "b": "Set-PSBreakpoint",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSBreakpoint",
+    "b": "Remove-PSBreakpoint",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSBreakpoint",
+    "b": "Enable-PSBreakpoint",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-PSBreakpoint",
+    "b": "Disable-PSBreakpoint",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-PSBreakpoint",
+    "b": "Remove-PSBreakpoint",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-PSBreakpoint",
+    "b": "Enable-PSBreakpoint",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Set-PSBreakpoint",
+    "b": "Disable-PSBreakpoint",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-PSBreakpoint",
+    "b": "Enable-PSBreakpoint",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-PSBreakpoint",
+    "b": "Disable-PSBreakpoint",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Runspace",
+    "b": "Debug-Runspace",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Runspace",
+    "b": "Get-RunspaceDebug",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-TraceSource",
+    "b": "Set-TraceSource",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-AuthenticodeSignature",
+    "b": "Set-AuthenticodeSignature",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-CmsMessage",
+    "b": "Protect-CmsMessage",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-CmsMessage",
+    "b": "Unprotect-CmsMessage",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Protect-CmsMessage",
+    "b": "Unprotect-CmsMessage",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "New-FileCatalog",
+    "b": "Test-FileCatalog",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-LocalUser",
+    "b": "Disable-LocalUser",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-LocalUser",
+    "b": "Rename-LocalUser",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disable-LocalUser",
+    "b": "Set-LocalUser",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-LocalUser",
+    "b": "Rename-LocalUser",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-LocalUser",
+    "b": "Remove-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-LocalUser",
+    "b": "Remove-LocalGroupMember",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rename-LocalUser",
+    "b": "Rename-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-LocalGroup",
+    "b": "Remove-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-LocalGroup",
+    "b": "Rename-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-LocalGroup",
+    "b": "Set-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-LocalGroup",
+    "b": "Rename-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-LocalGroup",
+    "b": "Set-LocalGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remove-LocalGroup",
+    "b": "Remove-LocalGroupMember",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rename-LocalGroup",
+    "b": "Set-LocalGroup",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-LocalGroupMember",
+    "b": "Remove-LocalGroupMember",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Connect-WSMan",
+    "b": "Disconnect-WSMan",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-WSManInstance",
+    "b": "Set-WSManInstance",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-WSManInstance",
+    "b": "New-WSManInstance",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-WSManInstance",
+    "b": "Remove-WSManInstance",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-WSManInstance",
+    "b": "New-WSManInstance",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Set-WSManInstance",
+    "b": "Remove-WSManInstance",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-WSManInstance",
+    "b": "Remove-WSManInstance",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-WSManCredSSP",
+    "b": "Disable-WSManCredSSP",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-WSManCredSSP",
+    "b": "Get-WSManCredSSP",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disable-WSManCredSSP",
+    "b": "Get-WSManCredSSP",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Transaction",
+    "b": "Start-Transaction",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Transaction",
+    "b": "Complete-Transaction",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Transaction",
+    "b": "Undo-Transaction",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-Transaction",
+    "b": "Use-Transaction",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Start-Transaction",
+    "b": "Use-Transaction",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Undo-Transaction",
+    "b": "Use-Transaction",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-ControlPanelItem",
+    "b": "Show-ControlPanelItem",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Enable-RunspaceDebug",
+    "b": "Disable-RunspaceDebug",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-RunspaceDebug",
+    "b": "Get-RunspaceDebug",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disable-RunspaceDebug",
+    "b": "Get-RunspaceDebug",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "New-PSSessionConfigurationFile",
+    "b": "Test-PSSessionConfigurationFile",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disable-ExperimentalFeature",
+    "b": "Enable-ExperimentalFeature",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Disable-ExperimentalFeature",
+    "b": "Get-ExperimentalFeature",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enable-ExperimentalFeature",
+    "b": "Get-ExperimentalFeature",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Get-MarkdownOption",
+    "b": "Set-MarkdownOption",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "powershell-cmdlet": [
+   "PowerShell",
+   "cmdlet"
+  ]
+ }
+}

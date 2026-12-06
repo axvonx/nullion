@@ -1,0 +1,387 @@
+[
+ {
+  "name": "EXPLICIT",
+  "a": {
+   "name": "EXPLICIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IMPLICIT",
+  "a": {
+   "name": "IMPLICIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "implicit (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SERIALIZE",
+  "a": {
+   "name": "SERIALIZE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VALUE",
+  "a": {
+   "name": "VALUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "json_value (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PREPARED",
+  "a": {
+   "name": "PREPARED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prepared (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PLANS",
+  "a": {
+   "name": "PLANS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "plans (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "INDENT",
+  "a": {
+   "name": "INDENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "indent (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NAME",
+  "a": {
+   "name": "NAME",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "name (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VERSION",
+  "a": {
+   "name": "VERSION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "version (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "METHOD",
+  "a": {
+   "name": "METHOD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "method (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SYSTEM_USER",
+  "a": {
+   "name": "SYSTEM_USER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "system_user (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SESSION_USER",
+  "a": {
+   "name": "SESSION_USER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session_user (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "STRING",
+  "a": {
+   "name": "STRING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "string (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YEAR",
+  "a": {
+   "name": "YEAR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "year (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MONTH",
+  "a": {
+   "name": "MONTH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "month (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DAY",
+  "a": {
+   "name": "DAY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "day (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HOUR",
+  "a": {
+   "name": "HOUR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "hour (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MINUTE",
+  "a": {
+   "name": "MINUTE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "minute (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SECOND",
+  "a": {
+   "name": "SECOND",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "second (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AT",
+  "a": {
+   "name": "AT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "at (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "YES",
+  "a": {
+   "name": "YES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "yes (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GROUPING",
+  "a": null,
+  "b": {
+   "name": "GROUPING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "grouping (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LOCKED",
+  "a": null,
+  "b": {
+   "name": "LOCKED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "locked (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ENUM",
+  "a": null,
+  "b": {
+   "name": "ENUM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "enum (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TREAT",
+  "a": null,
+  "b": {
+   "name": "TREAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "treat (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "REPLICA",
+  "a": null,
+  "b": {
+   "name": "REPLICA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "replica (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "STATEMENT",
+  "a": null,
+  "b": {
+   "name": "STATEMENT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "statement (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OPTIONS",
+  "a": null,
+  "b": {
+   "name": "OPTIONS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "options (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PLAN",
+  "a": null,
+  "b": {
+   "name": "PLAN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "plan (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WAIT",
+  "a": null,
+  "b": {
+   "name": "WAIT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wait (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SQL",
+  "a": null,
+  "b": {
+   "name": "SQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Delete (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ALSO",
+  "a": null,
+  "b": {
+   "name": "ALSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "also (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PARAMETER",
+  "a": null,
+  "b": {
+   "name": "PARAMETER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "parameter (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PROGRAM",
+  "a": null,
+  "b": {
+   "name": "PROGRAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "program (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "REF",
+  "a": null,
+  "b": {
+   "name": "REF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ref (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

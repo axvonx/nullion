@@ -1,0 +1,380 @@
+## source: Wikipedia page: Comparison of audio coding formats (list entries)
+General information
+Audio compression format
+Encoder
+AAC
+AC-3
+AC-4
+ALAC
+ALS
+AMBE
+AMR
+AMR-WB (G.722.2)
+AMR-WB+
+aptX
+ATRAC
+balrogg
+BroadVoice (BV16, BV32)
+CELT
+Codec2
+Eclipsa Audio
+Encodec
+Enhanced AC-3 (E-AC-3)
+EVS
+FLAC
+G.711
+G.722
+G.722.1
+G.722.2 (AMR-WB)
+G.723.1
+G.726
+G.728
+G.729
+G.729.1
+GSM-FR
+HE-AAC
+iLBC
+iSAC
+LA
+LC3
+LDAC
+LHDC
+L2HC
+Lyra
+Monkey's Audio
+MP1 (MPEG-1/2 Audio Layer I)
+MP2 (MPEG-1/2 Audio Layer II)
+MP3 (MPEG-1/2/2.5 Audio Layer III)
+MPEG-H 3D Audio
+Musepack
+Nellymoser Asao
+OptimFROG
+Opus
+OSQ
+QOA
+Sac
+Satin
+SBC
+Shorten
+SILK
+Siren 7
+SNAC
+Speex
+SVOPC
+Tom's lossless Audio Kompressor
+TSAC
+True Audio (TTA)
+TwinVQ
+USAC
+Vorbis (Ogg)
+WAV
+WavPack
+Windows Media Audio
+cost
+Operating system support
+Codec
+E-AC3
+Eclipsa
+MP3
+RealAudio
+Vorbis
+WMA
+Multimedia frameworks support
+8SVX
+AC3
+AC4
+ATRAC3
+ATRAC3plus
+Cook Codec
+DCA aka DTS
+DTS-HD
+E-AC-3
+Sonic Audio
+La ???
+LPAC
+Windows Media Audio v1
+Windows Media Audio v2
+Windows Media Audio Pro
+Windows Media Audio Lossless
+Windows Media Audio Voice
+Meridian Lossless Packing
+Nellymoser Asao Codec in Flash
+Truespeech
+QCELP
+Technical details
+ATRAC1
+ATRAC9
+E-aptX
+GSM-HR
+GSM-EFR
+HVXC
+MP3 (MPEG-1, 2, 2.5 Audio Layer III)
+MPEG-1 Audio Layer II (MP2)
+MPEG-2 Audio Layer II (MP2)
+Siren 14
+Siren 22
+VMR-WB
+WavPack Lossy
+Windows Media Audio Standard
+ATRAC Advanced Lossless
+Dolby TrueHD
+DTS-HD Master Audio
+Eclipsa Audio (with Lossless codecs)
+HD-AAC
+RealAudio Lossless
+TAK
+WavPack Lossless
+G.711.0
+G.711.1
+G.718
+G.718B
+G.719
+G.721
+G.722.1C
+G.723
+G.727
+G.729D
+G.729E
+## source: Wikipedia page: Comparison of container formats (list entries)
+General information
+QTFF
+ISO BMFF
+MP4
+3GPP, 3GPP2
+F4V
+MPEG-PS
+MPEG-TS
+M2TS
+VOB
+EVOB
+MCF
+Matroska
+WebM
+RIFF
+AVI
+DMF
+RM
+RMVB
+Format
+MPEG-4 Part 14 (MP4)
+QuickTime File Format (QTFF)
+Advanced Systems Format (ASF)
+Audio Video Interleave (AVI)
+Material Exchange Format (MXF)
+MPEG program stream (PS)
+MPEG transport stream (TS)
+BDAV MPEG-2 transport stream (M2TS)
+Video Object (VOB)
+Enhanced VOB (EVO)
+3GPP (3GP)
+3GPP2 (3G2)
+Flash Video (F4V)
+Flash Video (FLV)
+Ogg
+RealMedia Variable Bitrate (RMVB)
+DivX Media Format (DMF)
+Video coding formats support
+MPEG-H HEVC (H.265)
+MPEG-4 AVC (H.264)
+AV1
+VP9
+VP8
+Dirac
+MVC
+MPEG-1 Video
+MPEG-2 Video
+MPEG-4 Visual
+Microsoft MPEG4 V2
+VC-1
+H.263
+Theora
+Cinepak
+Sorenson
+RealVideo
+VP6
+DV
+M-JPEG
+MJ2
+Apple ProRes
+HuffYUV
+YCbCr
+Other
+DMF only supports MPEG-4 Visual ASP with DivX profiles.
+EVO only supports MPEG-4 AVC, MPEG-1 Video, MPEG-2 Video and VC-1.
+F4V only supports MPEG-4 AVC, MPEG-4 Visual and H.263.
+FLV only supports MPEG-4 Visual, VP6, Sorenson Spark and Screen Video. MPEG-4 AVC in FLV is possible, but not standard.
+M2TS only supports MPEG-4 AVC, MPEG-1 Video, MPEG-2 Video, MPEG-4 Visual and VC-1.
+Ogg only supports Theora, MNG, JNG, PNG and Dirac. Firefox supports VP9 and VP8 in Ogg. VLC supports MPEG-2 Video, MPEG-4 Visual and VC-1 in Ogg.
+RMVB only supports RealVideo versions RV30, RV40 and RV60.
+VOB only supports MPEG-1 Video and MPEG-2 Video.
+WebM only supports VP9, VP8, and AV1.
+Audio coding formats support
+AAC
+MP3
+AC-3
+E-AC-3
+DTS
+WMA
+Opus
+Vorbis
+MP2
+MP1
+QDesign Music 1 and 2
+ATRAC3
+FLAC
+ALAC
+WMA Lossless
+DTS-HD
+Dolby TrueHD
+MLP
+ALS
+SLS
+LPCM
+A-law PCM
+μ-law PCM
+IEEE floating-point PCM
+Microsoft ADPCM
+DV Audio
+AMR
+G.728
+Speex
+QCELP
+Obsolete
+DMF only supports MP3, AC-3, DTS and LPCM.
+EVO only supports MP3, AC-3, E-AC-3, DTS, MP2, MP1, DTS-HD, Dolby TrueHD, MLP and LPCM.
+F4V only supports AAC and MP3.
+FLV only supports AAC, MP3, LPCM, A-law PCM, μ-law PCM, Speex, Asao and SWF ADPCM.
+M2TS only supports AC-3, E-AC-3, DTS, DTS-HD, Dolby TrueHD and LPCM.
+Ogg only supports Opus, Vorbis, FLAC, A-law PCM, μ-law PCM, IEEE floating-point PCM, Speex and CELT. OGMtools supports MP3 and AC-3 in Ogg.
+RMVB only supports AC-3, ATRAC3, G.728, AAC-LC, HE-AAC v1, IS-54, Cook Codec, Sipro Lab, ACELP-NET and RealAudio Lossless.
+VOB only supports MP2 directly. It also supports AC-3, DTS, MLP and LPCM as private streams.
+WebM only supports Opus and Vorbis.
+Subtitle formats support
+SubRip
+WebVTT
+ASS, SSA
+TTXT
+USF
+SAMI
+VobSub
+Picture
+DVB-SUB
+Ogg Kate
+TextST
+MicroDVD
+DMF only supports XSUB.
+EVO only supports HD DVD .
+F4V only supports TTXT. SubRip and WebVTT can be converted losslessly to TTXT.
+M2TS only supports Blu-ray . VobSub can be partially converted to PGS using tools that are not officially related to the container format.
+RMVB only supports RealText. SMIL can be partially converted to RealText.
+VOB only supports VobSub. can be partially converted to VobSub using tools that are not officially related to the container format.
+WebM only supports WebVTT. SubRip can be converted losslessly to WebVTT.
+Overhead
+## source: kernel (head nouns: codec, ADPCM, PCM)
+35  audio codec
+13  alsa pcm
+7  video codec
+7  ac97 codec
+6  snd_pcm
+6  capture pcm
+5  stateless codec
+4  hci_codec
+4  stateful codec
+4  ntfs_codec
+4  hd-audio codec
+3  V4L2_CTRL_CLASS_CODEC
+3  snd_hda_codec
+3  affected codec
+3  set codec
+3  see codec
+3  open pcm
+3  ac97_codec
+3  oss pcm
+3  hda codec
+3  third pcm
+3  surround pcm
+3  different codec
+3  between codec
+3  center pcm
+3  right pcm
+3  standard capture pcm
+3  front pcm
+3  reset codec
+2  supported codec
+2  bt_codec
+2  available pcm
+2  set pcm
+2  SOUND_MIXER_PCM
+2  raw codec
+2  dsp codec
+2  hevc codec
+2  jpeg codec
+2  virtual codec
+2  audio pcm
+2  stereo pcm
+2  mpeg codec
+2  raw pcm
+2  yuv pcm
+2  into codec
+2  existing codec
+2  int pcm
+2  import codec
+2  through codec
+2  are codec
+2  mem2mem codec
+2  case codec
+2  associated codec
+2  analog pcm
+2  meet codec
+2  within codec
+2  generic codec
+2  _codec
+2  initializing codec
+2  pci codec
+2  controller codec
+2  specified codec
+2  dsp_map pcm
+2  mixer pcm
+2  probe codec
+2  assigned pcm
+2  adsp_map pcm
+2  case pcm
+2  at pcm
+2  SNDRV_CTL_ELEM_IFACE_PCM
+2  list codec
+2  access pcm
+2  example codec
+2  realtek codec
+2  sets pcm
+2  most codec
+2  output codec
+2  dynamic pcm
+2  portable audio codec
+2  dai pcm
+2  asoc codec
+2  COMP_CODEC
+2  during pcm
+2  calls pcm
+2  route pcm
+2  sets codec
+2  internal codec
+2  like pcm
+2  lfe pcm
+2  right side pcm
+2  side pcm
+2  right surround pcm
+2  right front pcm
+2  emu10k1 pcm
+2  second pcm
+2  controls codec
+2  cs42l52 audio codec
+2  analog audio codec
+2  provides codec
+2  internal audio codec
+## source: src/linux (head nouns: codec, ADPCM, PCM)
+## source: src/freebsd (head nouns: codec, ADPCM, PCM)
+## source: src/cpython (head nouns: codec, ADPCM, PCM)
+2  python codec
+## source: src/openjdk (head nouns: codec, ADPCM, PCM)
+## source: src/win32 (head nouns: codec, ADPCM, PCM)
+## source: src/windows-driver-docs (head nouns: codec, ADPCM, PCM)

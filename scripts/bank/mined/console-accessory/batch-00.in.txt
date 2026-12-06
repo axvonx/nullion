@@ -1,0 +1,593 @@
+## source: mamedev/mame/src/devices/bus/nes_ctrl (file names)
+dorepiano
+hori
+konamibag
+mjpanel
+sharpcass
+snesadapter
+suborkey
+## source: mamedev/mame/src/devices/bus/snes_ctrl (file names)
+mouse
+## source: mamedev/mame/src/devices/bus/vcs_ctrl (file names)
+c1350
+cdgames
+joybooster
+keypad
+## source: torvalds/linux/drivers/input/joystick (file names)
+Kconfig
+a3d
+adafruit-seesaw
+adc-joystick
+adi
+amijoy
+analog
+as5011
+cobra
+db9
+fsia6b
+gamecon
+gf2k
+grip_mp
+guillemot
+interact
+joydump
+magellan
+maplecontrol
+n64joy
+psxpad-spi
+pxrc
+qwiic-joystick
+sensehat-joystick
+spaceball
+stinger
+tmdc
+turbografx
+twidjoy
+walkera0701
+warrior
+zhenhua
+## source: Wikipedia Category:Video game accessories (article titles)
+32X
+64DD
+AntVR
+Apple Vision Pro
+Atari Jaguar CD
+Atari joystick port
+Bigscreen Beyond
+Coleco Adam
+D-pad
+Direct-drive sim racing wheel
+Entertainment Computer System
+Famicom Disk System
+Family Computer Network System
+Feelie
+FreeTrack
+GT Racing Cockpit
+Game backup device
+Game port
+Gamebike
+Google Cardboard
+Google Daydream
+Gran Turismo official steering wheel
+HTC Vive XR Elite
+Haptic suit
+Haptic technology
+Huawei VR Glass
+IRCF360
+Interactive urinal
+Ivan Sutherland's head-mounted 3D display
+Jamstik
+Kempston Micro Electronics
+Konix Multisystem
+MOZA (brand)
+Megalethoscope
+Meta Quest 3
+Meta Quest 3S
+Meta Quest Pro
+Minnesota State Lottery
+Motion capture suit
+Nokia OZO
+Nostromo (game controller)
+Oculus Go
+Oculus Quest
+Oculus Rift CV1
+Oculus Rift S
+Omnidirectional treadmill
+Open Source Virtual Reality
+Optical see-through head-mounted display
+PCGamerBike
+Pancake lens
+Panther XL
+Pico 4
+PlayCable
+PlayStation 2 accessories
+PlayStation 3 accessories
+PowerA
+Quest 2
+RealSense
+RedOctane X-Plorer Controller
+Retrotink
+Rhythm game accessories
+Samsung Galaxy XR
+Samsung Gear VR
+Satellaview
+Sega CD
+Sega VR
+SenseGlove
+Simulator pedal
+Steam Frame
+Super NES CD-ROM
+SuperGun
+Swypeout
+Tactile transducer
+Thrustmaster
+Toys-to-life
+Turbotronic
+VFX1 Headgear
+VR-1
+Varjo
+Video game accessory
+Virtual Cushion
+Virtual Viking – The Ambush
+Virtual reality headset
+Virtual touch screen
+VirtualLink
+Virtuality (product)
+Wired glove
+Xbox 360 HD DVD Player
+## source: Wikipedia Category:Game controllers (article titles)
+APF TV Fun series
+Action Max
+Affective haptics
+Analog stick
+Atari joystick port
+Batter Up (game controller)
+BlackBerry Storm
+BlackBerry Storm 2
+BlackBerry Torch
+C64 Direct-to-TV
+Coleco Telstar Arcade
+Coleco Telstar Marksman
+Coleco Telstar series
+D-pad
+Direct-drive sim racing wheel
+Dreamcast light guns
+FreeTrack
+GT Racing Cockpit
+Game port
+GameKey
+Gamegun
+Gran Turismo official steering wheel
+Handheld TV game
+Haptic suit
+Haptic technology
+IRCF360
+Interactive urinal
+Jamstik
+Kempston Micro Electronics
+Kenshin Dragon Quest
+Konami Collector's Series: Arcade Advanced
+Konix Multisystem
+Kraft Systems
+Motion capture suit
+Motion controller
+Nostromo (game controller)
+Novint Technologies
+Panther XL
+PlayStation 2 accessories
+PlayStation 3 accessories
+PlayStation controller
+Plug-&-Play TV Games
+Power Player Super Joy III
+PowerA
+Ready Player One
+RealSense
+RedOctane
+RedOctane X-Plorer Controller
+Refreshable braille display
+Rhythm game accessories
+Rotating cone tactile device
+Sega Lock-On
+Simulator pedal
+Steam Controller (1st generation)
+Steam Controller (2026)
+Stereotaxy
+SuperGun
+Surgery simulator
+Swypeout
+TV Scoreboard
+Tactile technology
+Telehaptics
+The Arcade (joystick)
+Thrustmaster
+Tixel
+Turbotronic
+Virtual touch screen
+Visuo-haptic mixed reality
+Volumetric haptic display
+Wired glove
+## source: Wikipedia Category:Game Boy accessories (article titles)
+Afterburner (modification kit)
+Nintendo Power (cartridge)
+## source: Wikipedia Category:Nintendo 64 accessories (article titles)
+64DD
+Doctor V64
+Nintendo 64 accessories
+Tristar 64
+## source: kernel (head nouns: controller, gamepad, joystick, joypad, paddle, light gun, lightgun, headset, steering wheel, guitar, Pak, Zapper, Memory Card)
+76  interrupt controller
+61  host controller
+59  memory controller
+46  media controller
+39  ethernet controller
+39  gpio controller
+27  dma controller
+23  spi controller
+22  bus controller
+21  usb controller
+19  i2c controller
+18  device controller
+18  management controller
+18  remote controller
+18  reset controller
+18  fan controller
+16  embedded controller
+15  display controller
+15  lcd controller
+15  pwm controller
+15  pin controller
+14  network controller
+11  pci controller
+10  usb host controller
+10  scsi controller
+10  raid controller
+10  media_controller
+9  usb device controller
+9  based controller
+9  power controller
+9  multi-phase controller
+8  nfc controller
+8  pcie controller
+8  hot-swap controller
+7  mac controller
+7  endpoint controller
+7  analog joystick
+7  master controller
+7  system controller
+7  fmc controller
+6  disk controller
+6  cgroup controller
+6  irq controller
+6  keyboard controller
+6  io controller
+6  digital multi-phase controller
+6  within controller
+6  peripheral controller
+6  pinmux controller
+5  ndo_poll_controller
+5  many controller
+5  most controller
+5  set controller
+5  ohci controller
+5  floppy controller
+5  floppy disk controller
+5  access controller
+5  storage controller
+5  pci endpoint controller
+5  timing controller
+5  digital joystick
+5  xhci host controller
+5  contain controller
+5  video controller
+5  board management controller
+5  clock controller
+5  ehci controller
+5  led controller
+5  ac97 controller
+4  local controller
+4  tell controller
+4  since controller
+4  pse controller
+4  ethernet mac controller
+4  interface controller
+4  o interrupt controller
+4  core interrupt controller
+4  software controller
+4  msi controller
+4  cpuset controller
+4  domain controller
+4  cpu controller
+4  ep controller
+4  nvme controller
+4  serial controller
+4  second controller
+4  different controller
+4  resource controller
+4  ddr controller
+4  camera controller
+4  button joystick
+4  supported controller
+4  spi master controller
+4  swap controller
+4  hot swap controller
+4  internal controller
+4  output controller
+4  both controller
+4  channel controller
+4  between controller
+4  mdio controller
+4  smbus controller
+4  touchscreen controller
+4  slave controller
+4  usb peripheral controller
+4  i2c bus controller
+4  vm interrupt controller
+4  spi host controller
+4  soc controller
+4  hs controller
+4  input controller
+4  touch controller
+4  flash controller
+4  iomux controller
+4  common reset controller
+4  i2s controller
+3  CONFIG_NET_POLL_CONTROLLER
+3  integral controller
+3  proportional integral controller
+3  dual-mode controller
+3  le controller
+3  force controller
+3  bluetooth controller
+3  enable controller
+3  certain controller
+3  msi interrupt controller
+3  cgroup memory controller
+3  pid controller
+3  mba software controller
+3  misc controller
+3  debug controller
+3  enabling controller
+3  runlist controller
+3  unified memory controller
+3  system management controller
+3  target controller
+3  multisystem joystick
+3  programmable interrupt controller
+3  particular controller
+3  amiga joystick
+3  process controller
+3  baseboard management controller
+3  dram controller
+3  virtual media controller
+3  video timing controller
+3  multimedia video controller
+3  multimedia controller
+3  pad controller
+3  tacho controller
+3  fan tacho controller
+3  xhci controller
+3  digital controller
+3  sdram controller
+3  are controller
+3  common controller
+3  includes controller
+3  configuration controller
+3  very controller
+3  ide controller
+3  mdio bus controller
+3  communication controller
+3  intel ethernet controller
+3  gigabit ethernet controller
+3  spi_controller
+3  mmc controller
+3  parent interrupt controller
+3  serial bus controller
+3  smb host controller
+3  synthetic interrupt controller
+3  generic interrupt controller
+3  external memory controller
+3  cache controller
+3  vector interrupt controller
+3  power_save_controller
+3  audio controller
+3  mmc host controller
+3  sleep controller
+3  keypad controller
+3  nand controller
+3  static memory controller
+3  various controller
+2  register controller
+2  external controller
+2  sure controller
+2  unconfigured controller
+2  about controller
+2  means controller
+2  used controller
+2  later controller
+2  id controller
+2  real controller
+2  SEQ_CONTROLLER
+2  midi controller
+2  fd controller
+2  hard disk controller
+2  media access controller
+2  BTN_GAMEPAD
+2  lpc interrupt controller
+2  o controller
+2  vr controller
+2  rdma controller
+2  limiting controller
+2  v2 cpuset controller
+2  implicit controller
+2  pids controller
+2  miscellaneous controller
+2  disabled controller
+2  unavailable controller
+2  v1 controller
+2  show controller
+2  threaded controller
+2  model based controller
+2  block io controller
+2  dedicated controller
+2  pci bus controller
+2  disable controller
+2  external interrupt controller
+2  graphic memory controller
+2  mc memory controller
+2  graphics controller
+2  sets controller
+2  flash memory card
+2  pci raid controller
+2  pd controller
+2  xive interrupt controller
+2  v2 controller
+2  core controller
+2  thunderbolt host controller
+2  hugetlb controller
+2  enforces controller
+2  whether controller
+2  cpuacct controller
+2  putting controller
+2  across controller
+2  example controller
+2  what controller
+2  different memory controller
+2  blkio controller
+2  through controller
+2  memory resource controller
+2  length controller
+2  c controller
+2  main controller
+2  ddr memory controller
+2  cmos camera controller
+2  mipi-csi2 tx controller
+2  tx controller
+2  pixelview playtv pak
+2  playtv pak
+2  isl6421 sec controller
+2  sec controller
+2  most gamepad
+2  linux joystick
+2  standard joystick
+2  support joystick
+2  port joystick
+2  x joystick
+2  known controller
+2  compatible controller
+2  time_travel_controller
+2  arctic_fan_controller
+2  speed controller
+2  board controller
+2  pwm fan controller
+2  pmbus controller
+2  are hot-swap controller
+2  monitoring controller
+2  power-supply controller
+2  buck controller
+2  on-chip controller
+2  speed pwm controller
+2  acpi embedded controller
+2  except controller
+2  test controller
+2  attach controller
+2  assumes controller
+2  also attach controller
+2  luns controller
+2  y test controller
+2  another controller
+2  newer controller
+2  claimed controller
+2  returned controller
+2  once controller
+2  sja1000 controller
+2  hda controller
+2  abstracts controller
+2  certain pin controller
+2  smbus host controller
+2  drive controller
+2  sata controller
+2  power management controller
+2  ata controller
+2  engine controller
+2  but controller
+2  ssam_controller
+2  ssam controller
+2  virtual host controller
+2  universal host controller
+2  open host controller
+2  basic controller
+2  inside controller
+2  specify controller
+2  system interrupt controller
+2  AUDIO_CONTROLLER
+2  configure controller
+2  type-c controller
+2  smb controller
+2  synthetic scsi controller
+2  memory access controller
+2  separate controller
+2  interrupt remapping controller
+2  remapping controller
+2  micro controller
+2  added remote controller
+2  default remote controller
+2  lens controller
+2  hd-audio controller
+2  enable joystick
+2  legacy joystick
+2  combined headset
+2  spdif input controller
+2  am335x controller
+2  types memory card
+2  digital host controller
+2  control gamepad
+2  mux controller
+2  between pin controller
+2  describe controller
+2  independent memory controller
+2  describing controller
+2  low power controller
+2  framebuffer controller
+2  are very controller
+2  referencing controller
+2  rockchip i2s controller
+## source: src/linux (head nouns: controller, gamepad, joystick, joypad, paddle, light gun, lightgun, headset, steering wheel, guitar, Pak, Zapper, Memory Card)
+2  pse controller
+2  media controller
+2  disk controller
+2  floppy disk controller
+2  spi controller
+## source: src/windows-driver-docs (head nouns: controller, gamepad, joystick, joypad, paddle, light gun, lightgun, headset, steering wheel, guitar, Pak, Zapper, Memory Card)
+26  dma controller
+24  system dma controller
+12  device controller
+9  host controller
+6  IoCreateController
+6  usb host controller
+6  IoAllocateController
+6  floppy controller
+6  system floppy controller
+5  bus controller
+5  physical controller
+5  IoFreeController
+4  disk controller
+3  adapter controller
+3  usb controller
+3  usb joystick
+3  IoDeleteController
+3  allocating controller
+3  up controller
+3  auxiliary device controller
+2  sd host controller
+2  parent bus controller
+2  wdk controller
+2  objects controller
+2  creating controller
+2  introduction controller
+2  physical device controller
+2  dedicated dma controller
+2  cardbus controller
+## source: src/freebsd (head nouns: controller, gamepad, joystick, joypad, paddle, light gun, lightgun, headset, steering wheel, guitar, Pak, Zapper, Memory Card)
+3  o controller
+2  interrupt controller
+2  host controller

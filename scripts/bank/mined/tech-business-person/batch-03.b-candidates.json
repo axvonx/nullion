@@ -1,0 +1,675 @@
+{
+ "tech-business-person": [
+  {
+   "name": "Bill Gates",
+   "aliases": [
+    "Gates"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Bill Gates (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Steve Jobs",
+   "aliases": [
+    "Jobs"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Steve Jobs (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Steve Wozniak",
+   "aliases": [
+    "Wozniak"
+   ],
+   "judge": "leak",
+   "evidence": "Steve Wozniak (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Gordon Moore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gordon Moore (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Robert Noyce",
+   "aliases": [
+    "Noyce"
+   ],
+   "judge": "leak",
+   "evidence": "Robert Noyce (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Ken Olsen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ken Olsen (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "David Packard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "David Packard (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Federico Faggin",
+   "aliases": [
+    "Faggin"
+   ],
+   "judge": "race",
+   "evidence": "Federico Faggin (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Charles Geschke",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Charles Geschke (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "John Warnock (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Irwin M. Jacobs",
+   "aliases": [
+    "Irwin Jacobs"
+   ],
+   "judge": "race",
+   "evidence": "Irwin M. Jacobs (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Robert Metcalfe",
+   "aliases": [
+    "Bob Metcalfe",
+    "Metcalfe"
+   ],
+   "judge": "leak",
+   "evidence": "Robert Metcalfe (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Ray Dolby",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ray Dolby (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Ray Kurzweil",
+   "aliases": [
+    "Kurzweil"
+   ],
+   "judge": "leak",
+   "evidence": "Ray Kurzweil (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Dean Kamen",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dean Kamen (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Bob Galvin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bob Galvin (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Arnold Beckman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arnold Beckman (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Edwin H. Land",
+   "aliases": [
+    "Edwin Land"
+   ],
+   "judge": "leak",
+   "evidence": "Edwin H. Land (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "William Norris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "William Norris (CEO) (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  {
+   "name": "Andrew Grove",
+   "aliases": [
+    "Andy Grove"
+   ],
+   "judge": "leak",
+   "evidence": "Andrew Grove (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  {
+   "name": "Morris Chang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Morris Chang (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  {
+   "name": "Andrew Viterbi",
+   "aliases": [
+    "Viterbi"
+   ],
+   "judge": "race",
+   "evidence": "Andrew Viterbi (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  {
+   "name": "John L. Hennessy",
+   "aliases": [
+    "John Hennessy"
+   ],
+   "judge": "race",
+   "evidence": "John L. Hennessy (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  {
+   "name": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi"
+   ],
+   "judge": "npe",
+   "evidence": "Guglielmo Marconi (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  {
+   "name": "Lee de Forest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lee de Forest (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  {
+   "name": "Edward Ginzton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edward Ginzton (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  {
+   "name": "William Shockley",
+   "aliases": [
+    "Shockley"
+   ],
+   "judge": "leak",
+   "evidence": "William Shockley (Wikipedia Category:Scientists at Shockley Semiconductor Laboratory (article titles))"
+  },
+  {
+   "name": "Eugene Kleiner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eugene Kleiner (Wikipedia Category:Scientists at Shockley Semiconductor Laboratory (article titles))"
+  },
+  {
+   "name": "Jay Last",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jay Last (Wikipedia Category:Scientists at Shockley Semiconductor Laboratory (article titles))"
+  },
+  {
+   "name": "Jean Hoerni",
+   "aliases": [
+    "Hoerni"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jean Hoerni (Wikipedia Category:Scientists at Shockley Semiconductor Laboratory (article titles))"
+  },
+  {
+   "name": "Julius Blank",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Julius Blank (Wikipedia Category:Scientists at Shockley Semiconductor Laboratory (article titles))"
+  },
+  {
+   "name": "Satya Nadella",
+   "aliases": [
+    "Nadella"
+   ],
+   "judge": "npe",
+   "evidence": "Satya Nadella (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Sundar Pichai",
+   "aliases": [
+    "Pichai"
+   ],
+   "judge": "npe",
+   "evidence": "Sundar Pichai (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Binny Bansal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Binny Bansal (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Sachin Bansal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sachin Bansal (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Shantanu Narayen",
+   "aliases": [
+    "Narayen"
+   ],
+   "judge": "race",
+   "evidence": "Shantanu Narayen (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Thomas Kurian",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thomas Kurian (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "George Kurian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "George Kurian (businessman) (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Jay Chaudhry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jay Chaudhry (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Jayshree Ullal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jayshree Ullal (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Pradeep Sindhu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pradeep Sindhu (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Romesh Wadhwani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Romesh Wadhwani (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Vineet Nayar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vineet Nayar (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Vinod Khosla",
+   "aliases": [
+    "Khosla"
+   ],
+   "judge": "race",
+   "evidence": "Vinod Khosla (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  {
+   "name": "Ramalinga Raju",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ramalinga Raju (Wikipedia Category:Indian businesspeople in the computer industry (article titles))"
+  },
+  {
+   "name": "Subramanian Ramadorai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Subramanian Ramadorai (Wikipedia Category:Indian corporate directors (article titles))"
+  },
+  {
+   "name": "Naveen Tewari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "B. V. R. Mohan Reddy",
+   "aliases": [
+    "BVR Mohan Reddy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "B. V. R. Mohan Reddy (Wikipedia Category:Indian businesspeople in the computer industry (article titles))"
+  },
+  {
+   "name": "Changpeng Zhao",
+   "aliases": [
+    "CZ"
+   ],
+   "judge": "race",
+   "evidence": "Changpeng Zhao (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Colin Huang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Colin Huang (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Ding Lei",
+   "aliases": [
+    "William Ding"
+   ],
+   "judge": "race",
+   "evidence": "Ding Lei (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Eric Xu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eric Xu (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Jack Ma",
+   "aliases": [
+    "Ma Yun"
+   ],
+   "judge": "npe",
+   "evidence": "Jack Ma (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Jia Yueting",
+   "aliases": [
+    "YT Jia"
+   ],
+   "judge": "race",
+   "evidence": "Jia Yueting (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Jihan Wu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jihan Wu (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Lei Jun",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lei Jun (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Liu Chuanzhi",
+   "aliases": [
+    "Chuanzhi Liu"
+   ],
+   "judge": "race",
+   "evidence": "Liu Chuanzhi (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Liu Qiangdong",
+   "aliases": [
+    "Richard Liu"
+   ],
+   "judge": "race",
+   "evidence": "Liu Qiangdong (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Pony Ma",
+   "aliases": [
+    "Ma Huateng"
+   ],
+   "judge": "race",
+   "evidence": "Pony Ma (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Ren Zhengfei",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ren Zhengfei (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Robin Li",
+   "aliases": [
+    "Li Yanhong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robin Li (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Su Hua",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Su Hua (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Wang Xing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wang Xing (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Wang Xuan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wang Xuan (computer scientist) (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Zhang Yiming",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zhang Yiming (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Zhou Hongyi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zhou Hongyi (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Zhou Qunfei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zhou Qunfei (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Charles Zhang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Charles Zhang (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Xu Li",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xu Li (computer scientist) (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Yang Yuanqing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yang Yuanqing (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Cheng Wei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cheng Wei (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Daniel Zhang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Daniel Zhang (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Jonathan Lu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jonathan Lu (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Pete Lau",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pete Lau (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Wang Xiaochuan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wang Xiaochuan (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Liang Wenfeng",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Liang Wenfeng (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Yang Zhilin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yang Zhilin (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Yan Junjie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yan Junjie (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Xu Zhijun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xu Zhijun (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Tang Xiao'ou",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tang Xiao'ou (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Victor Koo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Victor Koo (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Charles Chao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Charles Chao (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "James Liang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "James Liang (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Diane Wang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diane Wang (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Frank Wang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frank Wang (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Justin Sun",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Justin Sun (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Brendan Blumer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brendan Blumer (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Ben Delo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ben Delo (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Lin Bin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lin Bin (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  {
+   "name": "Haoyuan Li",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Haoyuan Li (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Micree Zhan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micree Zhan (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  {
+   "name": "Mike Cannon-Brookes",
+   "aliases": [
+    "Cannon-Brookes"
+   ],
+   "judge": "race",
+   "evidence": "Mike Cannon-Brookes (Wikipedia Category:Australian company founders (article titles))"
+  },
+  {
+   "name": "Scott Farquhar",
+   "aliases": [
+    "Farquhar"
+   ],
+   "judge": "race",
+   "evidence": "Scott Farquhar (Wikipedia Category:Australian company founders (article titles))"
+  },
+  {
+   "name": "Melanie Perkins",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Melanie Perkins (Wikipedia Category:Australian company founders (article titles))"
+  },
+  {
+   "name": "Cliff Obrecht",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cliff Obrecht (Wikipedia Category:Australian company founders (article titles))"
+  },
+  {
+   "name": "Simon Hackett",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simon Hackett (Wikipedia Category:Australian company founders (article titles))"
+  },
+  {
+   "name": "Jeremy Howard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jeremy Howard (entrepreneur) (Wikipedia Category:Australian company founders (article titles))"
+  },
+  {
+   "name": "Evan Thornley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evan Thornley (Wikipedia Category:Australian company founders (article titles))"
+  },
+  {
+   "name": "Nick Molnar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nick Molnar (Wikipedia Category:Australian company founders (article titles))"
+  },
+  {
+   "name": "Anthony Eisen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anthony Eisen (Wikipedia Category:Australian company founders (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Steve Wozniak",
+  "Gordon Moore",
+  "Ken Olsen"
+ ],
+ "bitflip_candidates": [
+  "Jean Hoerni",
+  "Julius Blank",
+  "Wang Xuan"
+ ]
+}

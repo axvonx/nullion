@@ -1,0 +1,340 @@
+{
+ "tech-flop": [
+  {
+   "name": "Hasbro iON",
+   "aliases": [
+    "iON"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Short-lived console, weak sales"
+  },
+  {
+   "name": "XBAND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Console modem service shut 1997"
+  },
+  {
+   "name": "Action Max",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "VHS console, quickly failed"
+  },
+  {
+   "name": "TurboGrafx-16",
+   "aliases": [
+    "PC Engine"
+   ],
+   "judge": "race",
+   "confidence": null,
+   "why": "Flopped in North America"
+  },
+  {
+   "name": "PSX (digital video recorder)",
+   "aliases": [
+    "Sony PSX"
+   ],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Poor sales, discontinued"
+  },
+  {
+   "name": "FM Towns Marty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Weak sales console"
+  },
+  {
+   "name": "Atari Jaguar CD",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "Jaguar add-on flop"
+  },
+  {
+   "name": "Atari XEGS",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "Poor-selling Atari console"
+  },
+  {
+   "name": "Vectrex",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "Discontinued after crash"
+  },
+  {
+   "name": "TeraDrive",
+   "aliases": [
+    "Sega TeraDrive"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Niche, unclear sales record"
+  },
+  {
+   "name": "Amstrad Mega PC",
+   "aliases": [
+    "Mega PC"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Niche, unclear sales record"
+  },
+  {
+   "name": "GX4000",
+   "aliases": [
+    "Amstrad GX4000"
+   ],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Commercial failure console"
+  },
+  {
+   "name": "Openmoko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Open phone, small sales"
+  },
+  {
+   "name": "Ogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure handheld, flop unclear"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "Weak sales, production cut"
+  },
+  {
+   "name": "Microsoft Kin",
+   "aliases": [
+    "Kin"
+   ],
+   "judge": "race",
+   "confidence": null,
+   "why": "Pulled after weeks"
+  },
+  {
+   "name": "HP Veer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Weak webOS phone"
+  },
+  {
+   "name": "webOS",
+   "aliases": [
+    "WebOS"
+   ],
+   "judge": "race",
+   "confidence": null,
+   "why": "Phone OS discontinued"
+  },
+  {
+   "name": "BlackBerry Passport",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Modest sales, unclear flop"
+  },
+  {
+   "name": "Dell Streak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Weak sales, discontinued"
+  },
+  {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X platform"
+   ],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Android line dropped quickly"
+  },
+  {
+   "name": "LG G5",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "Modular phone flopped"
+  },
+  {
+   "name": "Microsoft Lumia 950",
+   "aliases": [
+    "Lumia 950"
+   ],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Windows phone flagship flop"
+  },
+  {
+   "name": "Yahoo Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Mobile service shut 2010"
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "App shut down 2017"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Shut down 2023"
+  },
+  {
+   "name": "Skype Qik",
+   "aliases": [
+    "Qik"
+   ],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Acquired then shut 2014"
+  },
+  {
+   "name": "Aardvark",
+   "aliases": [
+    "Aardvark (search engine)"
+   ],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Google bought, shut down"
+  },
+  {
+   "name": "Digg",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "Collapsed after redesign, sold"
+  },
+  {
+   "name": "Game Boy Advance Video",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Failed cartridge video format"
+  },
+  {
+   "name": "Total Hi Def",
+   "aliases": [
+    "THD"
+   ],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Dual-format disc, abandoned"
+  },
+  {
+   "name": "Game Wave Family Entertainment System",
+   "aliases": [
+    "Game Wave"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DVD console, little sales"
+  },
+  {
+   "name": "LaserDisc",
+   "aliases": [
+    "Laserdisc",
+    "LaserDisc player"
+   ],
+   "judge": "leak",
+   "confidence": null,
+   "why": "Lost to VHS and DVD"
+  },
+  {
+   "name": "Rocket eBook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Early e-reader, failed"
+  },
+  {
+   "name": "Chumby",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "Device and service shut down"
+  },
+  {
+   "name": "Xohm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Sprint WiMAX service abandoned"
+  },
+  {
+   "name": "Pocket Rockers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": null,
+   "why": "Short-lived music format"
+  },
+  {
+   "name": "DVD-Audio",
+   "aliases": [
+    "DVD Audio",
+    "DVD-A"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Lost to SACD, unclear"
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "race",
+   "confidence": null,
+   "why": "Google network discontinued 2014"
+  },
+  {
+   "name": "Google OnHub",
+   "aliases": [
+    "OnHub"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Discontinued router; weak failure record"
+  },
+  {
+   "name": "Google Video",
+   "aliases": [],
+   "judge": "race",
+   "why": "Shut down; lost to YouTube"
+  },
+  {
+   "name": "Nest Secure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Pulled early; failure documentation thin"
+  },
+  {
+   "name": "Google Bulletin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Shut-down beta; flop unclear"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/devices/bus/nes_ctrl",
+   "type": "file",
+   "exclude": "(?i)ctrl"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/devices/bus/snes_ctrl",
+   "type": "file",
+   "exclude": "(?i)ctrl"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/devices/bus/vcs_ctrl",
+   "type": "file",
+   "exclude": "(?i)ctrl"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "drivers/input/joystick",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "controller",
+  "gamepad",
+  "joystick",
+  "joypad",
+  "paddle",
+  "light gun",
+  "lightgun",
+  "headset",
+  "steering wheel",
+  "guitar",
+  "Pak",
+  "Zapper",
+  "Memory Card"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/windows-driver-docs",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Video game accessories",
+  "Category:Game controllers",
+  "Category:Game Boy accessories",
+  "Category:Nintendo 64 accessories"
+ ],
+ "context": [
+  "game controller",
+  "gamepad",
+  "joystick",
+  "console",
+  "video game"
+ ],
+ "covers": {
+  "gamepads and standard controllers": [
+   "Category:Game controllers",
+   "mamedev/mame/src/devices/bus/nes_ctrl",
+   "mamedev/mame/src/devices/bus/snes_ctrl",
+   "mamedev/mame/src/devices/bus/vcs_ctrl",
+   "torvalds/linux/drivers/input/joystick",
+   "src/linux",
+   "kernel"
+  ],
+  "motion and gun controllers": [
+   "Category:Game controllers",
+   "Category:Video game accessories",
+   "mamedev/mame/src/devices/bus/nes_ctrl",
+   "mamedev/mame/src/devices/bus/snes_ctrl",
+   "src/linux"
+  ],
+  "body and camera sensors": [
+   "Category:Video game accessories",
+   "Category:Game controllers",
+   "mamedev/mame/src/devices/bus/nes_ctrl",
+   "src/linux",
+   "src/windows-driver-docs"
+  ],
+  "specialty and genre controllers": [
+   "Category:Game controllers",
+   "Category:Video game accessories",
+   "mamedev/mame/src/devices/bus/vcs_ctrl",
+   "mamedev/mame/src/devices/bus/nes_ctrl",
+   "mamedev/mame/src/devices/bus/snes_ctrl",
+   "torvalds/linux/drivers/input/joystick",
+   "src/linux"
+  ],
+  "add-on and memory accessories": [
+   "Category:Nintendo 64 accessories",
+   "Category:Game Boy accessories",
+   "Category:Video game accessories",
+   "mamedev/mame/src/devices/bus/snes_ctrl",
+   "src/linux"
+  ],
+  "cheat and utility devices": [
+   "Category:Video game accessories",
+   "Category:Game Boy accessories",
+   "Category:Nintendo 64 accessories"
+  ],
+  "audio and communication accessories": [
+   "Category:Video game accessories",
+   "Category:Game controllers",
+   "src/linux",
+   "src/windows-driver-docs"
+  ],
+  "toy and robot peripherals": [
+   "Category:Video game accessories",
+   "Category:Game controllers",
+   "mamedev/mame/src/devices/bus/nes_ctrl"
+  ]
+ }
+}

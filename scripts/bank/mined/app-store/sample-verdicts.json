@@ -1,0 +1,102 @@
+{
+ "Battle.net": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Blizzard's storefront sells games; scope In lists Battle.net as a publisher store. Known by many gamers, npe plausible."
+ },
+ "Origin": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists Origin as a leak-tier example; npe is too common."
+ },
+ "Palm App Catalog": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists it as heisenbug example; webOS store."
+ },
+ "Ubisoft Connect": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source line plus scope lists Ubisoft Connect store; leak tier fits."
+ },
+ "GameHouse": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source category of online video game retailers; casual game download store, obscure so heisenbug fits."
+ },
+ "Wii Shop Channel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope race example; closed console store, source line."
+ },
+ "Google Play": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists Google Play as off-by-one; nearly everyone names it first."
+ },
+ "Setapp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Setapp is a Mac/iOS app subscription marketplace with an article; race tier plausible."
+ },
+ "Robot Cache": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Digital game store per source category; niche, race fits."
+ },
+ "GameTap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists GameTap as heisenbug closed store; has Wikipedia article."
+ },
+ "Mac App Store": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists it as npe example and a desktop OS store."
+ },
+ "Allmyapps": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Software distribution platform with Wikipedia article and source lines; obscure, heisenbug fits."
+ },
+ "GOG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists GOG as npe example; source line GOG.com."
+ },
+ "GetJar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope heisenbug example; mobile app store with source lines."
+ },
+ "RuStore": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Russian mobile app store per source lines; known to specialists, race fits."
+ },
+ "Nintendo eShop": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope npe example; source line."
+ },
+ "Aptoide": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Aptoide as leak example; alternative Android store."
+ },
+ "F-Droid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope leak example; source lines."
+ },
+ "Metaboli": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Online game retailer per source category; obscure, heisenbug fits."
+ },
+ "Meta Horizon Store": {
+  "member": true,
+  "tier_ok": true,
+  "why": "VR app and game store (formerly Oculus Store) per source lines; leak tier plausible."
+ }
+}

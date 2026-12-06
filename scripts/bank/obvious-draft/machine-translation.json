@@ -1,0 +1,111 @@
+[
+ {
+  "name": "Google Translate",
+  "aliases": [
+   "Google Translator",
+   "translate.google.com"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DeepL",
+  "aliases": [
+   "DeepL Translator",
+   "DeepL Translate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bing Translator",
+  "aliases": [
+   "Bing Translate",
+   "Microsoft Bing Translator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Microsoft Translator",
+  "aliases": [
+   "MS Translator",
+   "Microsoft Translate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Yandex.Translate",
+  "aliases": [
+   "Yandex Translate",
+   "Yandex Translator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Papago",
+  "aliases": [
+   "Naver Papago"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Reverso",
+  "aliases": [
+   "Reverso Translate",
+   "Reverso Context"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amazon Translate",
+  "aliases": [
+   "AWS Translate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Babel Fish",
+  "aliases": [
+   "Babelfish",
+   "AltaVista Babel Fish",
+   "Yahoo Babel Fish"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SYSTRAN",
+  "aliases": [
+   "Systran",
+   "Systran Translate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apertium",
+  "aliases": [
+   "Apertium MT"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Skype Translator",
+  "aliases": [
+   "Skype Translate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iTranslate",
+  "aliases": [
+   "iTranslate Translator",
+   "iTranslate Voice"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Apple Translate",
+  "aliases": [
+   "Apple Translator",
+   "iOS Translate"
+  ],
+  "tier": "npe"
+ }
+]

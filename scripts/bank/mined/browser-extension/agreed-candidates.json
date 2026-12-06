@@ -1,0 +1,294 @@
+{
+ "browser-extension": [
+  {
+   "name": "uBlock Origin",
+   "aliases": [
+    "uBO",
+    "ublock"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AdBlock",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Adblock Plus",
+   "aliases": [
+    "ABP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Grammarly",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Honey",
+   "aliases": [
+    "PayPal Honey"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "1Password",
+   "aliases": [
+    "onepassword"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AdGuard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bitwarden",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dashlane",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ghostery",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LastPass",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tampermonkey",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NoScript",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Greasemonkey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Privacy Badger",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HTTPS Everywhere",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pocket",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Web of Trust",
+   "aliases": [
+    "WOT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Flashblock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AdNauseam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bypass Paywalls Clean",
+   "aliases": [
+    "Bypass Paywalls"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Decentraleyes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DownThemAll!",
+   "aliases": [
+    "DownThemAll"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iMacros",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mailvelope",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrintFriendly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Proton Pass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stylus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stylish",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TunnelBear",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Video DownloadHelper",
+   "aliases": [
+    "DownloadHelper"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ColorZilla",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NewsGuard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Disconnect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VidIQ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Editor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Language Reactor",
+   "aliases": [
+    "Language Learning with Netflix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trust Wallet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wipr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Capital One Shopping",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FoxyTunes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IE Tab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tab Mix Plus",
+   "aliases": [
+    "TMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pentadactyl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xmarks Sync",
+   "aliases": [
+    "Xmarks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GNU LibreJS",
+   "aliases": [
+    "LibreJS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Terms of Service; Didn't Read",
+   "aliases": [
+    "ToS;DR",
+    "TOSDR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VisBug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lightbeam",
+   "aliases": [
+    "Collusion"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project Naptha",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Social Blade",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Streamus",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

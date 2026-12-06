@@ -1,0 +1,2375 @@
+{
+ "go-stdlib-package": [
+  {
+   "name": "bufio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cmp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "context",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crypto",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "embed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "errors",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "expvar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flag",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fmt",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "html",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "image",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "io",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "log",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "maps",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "math",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "net",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "os",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "path",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "plugin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "reflect",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "regexp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "runtime",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "slices",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sort",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "strconv",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "strings",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "structs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sync",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "syscall",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "unicode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "unique",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "weak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "encoding/ascii85",
+   "aliases": [
+    "ascii85"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "encoding/asn1",
+   "aliases": [
+    "asn1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "encoding/base32",
+   "aliases": [
+    "base32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "encoding/base64",
+   "aliases": [
+    "base64"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/binary",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/csv",
+   "aliases": [
+    "csv"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/gob",
+   "aliases": [
+    "gob"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "encoding/hex",
+   "aliases": [
+    "hex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/json",
+   "aliases": [
+    "json"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/pem",
+   "aliases": [
+    "pem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "encoding/xml",
+   "aliases": [
+    "xml"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "go/ast",
+   "aliases": [
+    "ast"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "go/build",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/build/constraint",
+   "aliases": [
+    "constraint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/constant",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/doc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/format",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/importer",
+   "aliases": [
+    "importer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/parser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/scanner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/token",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/types",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/aes",
+   "aliases": [
+    "aes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/cipher",
+   "aliases": [
+    "cipher"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/des",
+   "aliases": [
+    "des"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/dsa",
+   "aliases": [
+    "dsa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/ecdh",
+   "aliases": [
+    "ecdh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/ecdsa",
+   "aliases": [
+    "ecdsa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/ed25519",
+   "aliases": [
+    "ed25519"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/elliptic",
+   "aliases": [
+    "elliptic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/fips140",
+   "aliases": [
+    "fips140"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/hkdf",
+   "aliases": [
+    "hkdf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/hmac",
+   "aliases": [
+    "hmac"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/hpke",
+   "aliases": [
+    "hpke"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/md5",
+   "aliases": [
+    "md5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/mlkem",
+   "aliases": [
+    "mlkem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/pbkdf2",
+   "aliases": [
+    "pbkdf2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/rand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/rc4",
+   "aliases": [
+    "rc4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/rsa",
+   "aliases": [
+    "rsa"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/sha1",
+   "aliases": [
+    "sha1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/sha256",
+   "aliases": [
+    "sha256"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/sha3",
+   "aliases": [
+    "sha3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/sha512",
+   "aliases": [
+    "sha512"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/subtle",
+   "aliases": [
+    "subtle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/tls",
+   "aliases": [
+    "tls"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/x509",
+   "aliases": [
+    "x509"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/x509/pkix",
+   "aliases": [
+    "pkix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net/http",
+   "aliases": [
+    "http"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "net/mail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net/netip",
+   "aliases": [
+    "netip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/rpc",
+   "aliases": [
+    "rpc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/smtp",
+   "aliases": [
+    "smtp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/textproto",
+   "aliases": [
+    "textproto"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/url",
+   "aliases": [
+    "url"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "net/http/cgi",
+   "aliases": [
+    "cgi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net/http/fcgi",
+   "aliases": [
+    "fcgi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net/http/httptest",
+   "aliases": [
+    "httptest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/http/httputil",
+   "aliases": [
+    "httputil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/http/pprof",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net/rpc/jsonrpc",
+   "aliases": [
+    "jsonrpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/cgo",
+   "aliases": [
+    "cgo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/coverage",
+   "aliases": [
+    "coverage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/debug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "runtime/metrics",
+   "aliases": [
+    "metrics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/pprof",
+   "aliases": [
+    "pprof"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "runtime/race",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/trace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "archive/tar",
+   "aliases": [
+    "tar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "archive/zip",
+   "aliases": [
+    "zip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "compress/bzip2",
+   "aliases": [
+    "bzip2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "compress/flate",
+   "aliases": [
+    "flate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "compress/gzip",
+   "aliases": [
+    "gzip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "compress/lzw",
+   "aliases": [
+    "lzw"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "compress/zlib",
+   "aliases": [
+    "zlib"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "container/heap",
+   "aliases": [
+    "heap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "container/list",
+   "aliases": [
+    "list"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "container/ring",
+   "aliases": [
+    "ring"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "database/sql",
+   "aliases": [
+    "sql"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "database/sql/driver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "debug/dwarf",
+   "aliases": [
+    "dwarf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "debug/elf",
+   "aliases": [
+    "elf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "debug/gosym",
+   "aliases": [
+    "gosym"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "debug/macho",
+   "aliases": [
+    "macho"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "debug/pe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hash/adler32",
+   "aliases": [
+    "adler32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hash/crc32",
+   "aliases": [
+    "crc32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hash/crc64",
+   "aliases": [
+    "crc64"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hash/fnv",
+   "aliases": [
+    "fnv"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hash/maphash",
+   "aliases": [
+    "maphash"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "html/template",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "image/color",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "image/draw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "image/gif",
+   "aliases": [
+    "gif"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "image/jpeg",
+   "aliases": [
+    "jpeg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "image/png",
+   "aliases": [
+    "png"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "index/suffixarray",
+   "aliases": [
+    "suffixarray"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "io/fs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "io/ioutil",
+   "aliases": [
+    "ioutil"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "log/slog",
+   "aliases": [
+    "slog"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "log/syslog",
+   "aliases": [
+    "syslog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "math/big",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "math/cmplx",
+   "aliases": [
+    "cmplx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "math/rand",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "math/rand/v2",
+   "aliases": [
+    "math/rand v2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mime/multipart",
+   "aliases": [
+    "multipart"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "os/exec",
+   "aliases": [
+    "exec"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "os/signal",
+   "aliases": [
+    "signal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "os/user",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "path/filepath",
+   "aliases": [
+    "filepath"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "regexp/syntax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sync/atomic",
+   "aliases": [
+    "atomic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "testing/fstest",
+   "aliases": [
+    "fstest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "testing/iotest",
+   "aliases": [
+    "iotest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "testing/quick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "testing/slogtest",
+   "aliases": [
+    "slogtest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "testing/synctest",
+   "aliases": [
+    "synctest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "text/scanner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "text/tabwriter",
+   "aliases": [
+    "tabwriter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "text/template",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "text/template/parse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unicode/utf16",
+   "aliases": [
+    "utf16"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "unicode/utf8",
+   "aliases": [
+    "utf8"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "unsafe",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "crypto",
+    "b": "crypto/aes",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/cipher",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/des",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/dsa",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/ecdh",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/ecdsa",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/ed25519",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/elliptic",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/fips140",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/hkdf",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/hmac",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/hpke",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/md5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/mlkem",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/pbkdf2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/rand",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/rc4",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/rsa",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/sha1",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/sha256",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/sha3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/sha512",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/subtle",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/tls",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/x509",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crypto",
+    "b": "crypto/x509/pkix",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/ascii85",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/asn1",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/base32",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/base64",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/binary",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/csv",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/gob",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/hex",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/json",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/pem",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding",
+    "b": "encoding/xml",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hash",
+    "b": "hash/adler32",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hash",
+    "b": "hash/crc32",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hash",
+    "b": "hash/crc64",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hash",
+    "b": "hash/fnv",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "hash",
+    "b": "hash/maphash",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "html",
+    "b": "html/template",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "image",
+    "b": "image/color",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "image",
+    "b": "image/draw",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "image",
+    "b": "image/gif",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "image",
+    "b": "image/jpeg",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "image",
+    "b": "image/png",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "io",
+    "b": "io/fs",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "io",
+    "b": "io/ioutil",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log",
+    "b": "log/slog",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log",
+    "b": "log/syslog",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "math",
+    "b": "math/big",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "math",
+    "b": "math/cmplx",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "math",
+    "b": "math/rand",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "math",
+    "b": "math/rand/v2",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mime",
+    "b": "mime/multipart",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/http",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/mail",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/netip",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/rpc",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/smtp",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/textproto",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/url",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/http/cgi",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/http/fcgi",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/http/httptest",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/http/httputil",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/http/pprof",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net",
+    "b": "net/rpc/jsonrpc",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "os",
+    "b": "os/exec",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "os",
+    "b": "os/signal",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "os",
+    "b": "os/user",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "path",
+    "b": "path/filepath",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "regexp",
+    "b": "regexp/syntax",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "runtime",
+    "b": "runtime/cgo",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "runtime",
+    "b": "runtime/coverage",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "runtime",
+    "b": "runtime/debug",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "runtime",
+    "b": "runtime/metrics",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "runtime",
+    "b": "runtime/pprof",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "runtime",
+    "b": "runtime/race",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "runtime",
+    "b": "runtime/trace",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "sync",
+    "b": "sync/atomic",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "sync",
+    "b": "testing/synctest",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing",
+    "b": "testing/fstest",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing",
+    "b": "testing/iotest",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing",
+    "b": "testing/quick",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing",
+    "b": "testing/slogtest",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing",
+    "b": "testing/synctest",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unicode",
+    "b": "unicode/utf16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unicode",
+    "b": "unicode/utf8",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/asn1",
+    "b": "encoding/base32",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/asn1",
+    "b": "encoding/base64",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/asn1",
+    "b": "encoding/csv",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/asn1",
+    "b": "encoding/json",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/csv",
+    "b": "encoding/json",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/gob",
+    "b": "encoding/json",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/hex",
+    "b": "encoding/pem",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/hex",
+    "b": "encoding/xml",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/json",
+    "b": "net/rpc/jsonrpc",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "encoding/pem",
+    "b": "encoding/xml",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/ast",
+    "b": "go/format",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/build",
+    "b": "go/build/constraint",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/build",
+    "b": "go/format",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/build/constraint",
+    "b": "go/constant",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/build/constraint",
+    "b": "go/format",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/constant",
+    "b": "go/format",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/doc",
+    "b": "go/format",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/format",
+    "b": "go/importer",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/format",
+    "b": "go/parser",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/format",
+    "b": "go/printer",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/format",
+    "b": "go/scanner",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/format",
+    "b": "go/token",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/format",
+    "b": "go/types",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "go/format",
+    "b": "go/version",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/aes",
+    "b": "crypto/des",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/aes",
+    "b": "crypto/dsa",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/aes",
+    "b": "crypto/rsa",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/aes",
+    "b": "crypto/tls",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/des",
+    "b": "crypto/dsa",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/des",
+    "b": "crypto/ecdsa",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/des",
+    "b": "crypto/md5",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/des",
+    "b": "crypto/rsa",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/des",
+    "b": "crypto/tls",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/dsa",
+    "b": "crypto/ecdsa",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/dsa",
+    "b": "crypto/md5",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/dsa",
+    "b": "crypto/rsa",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/dsa",
+    "b": "crypto/sha1",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/dsa",
+    "b": "crypto/sha256",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/dsa",
+    "b": "crypto/sha3",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/dsa",
+    "b": "crypto/sha512",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/dsa",
+    "b": "crypto/tls",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/ecdh",
+    "b": "crypto/ecdsa",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/ecdsa",
+    "b": "crypto/rsa",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/ecdsa",
+    "b": "crypto/sha1",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/ecdsa",
+    "b": "crypto/sha3",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/hkdf",
+    "b": "crypto/hpke",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/hkdf",
+    "b": "crypto/pbkdf2",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/hmac",
+    "b": "crypto/sha1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/hmac",
+    "b": "crypto/sha3",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/hpke",
+    "b": "crypto/mlkem",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/rand",
+    "b": "crypto/rsa",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/rc4",
+    "b": "crypto/rsa",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/rsa",
+    "b": "crypto/sha1",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/rsa",
+    "b": "crypto/sha256",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/rsa",
+    "b": "crypto/sha3",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/rsa",
+    "b": "crypto/sha512",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/rsa",
+    "b": "crypto/tls",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/subtle",
+    "b": "crypto/tls",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "crypto/x509",
+    "b": "crypto/x509/pkix",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "net/http",
+    "b": "net/http/cgi",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http",
+    "b": "net/http/fcgi",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http",
+    "b": "net/http/httptest",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http",
+    "b": "net/http/httputil",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "net/http",
+    "b": "net/http/pprof",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/rpc",
+    "b": "net/rpc/jsonrpc",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/cgi",
+    "b": "net/http/fcgi",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/cgi",
+    "b": "net/http/httptest",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/cgi",
+    "b": "net/http/httputil",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/cgi",
+    "b": "net/http/pprof",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/fcgi",
+    "b": "net/http/httptest",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/fcgi",
+    "b": "net/http/httputil",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/fcgi",
+    "b": "net/http/pprof",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/httptest",
+    "b": "net/http/httputil",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/httptest",
+    "b": "net/http/pprof",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/httputil",
+    "b": "net/http/pprof",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net/http/pprof",
+    "b": "runtime/pprof",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "runtime/cgo",
+    "b": "runtime/race",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "runtime/coverage",
+    "b": "runtime/race",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "runtime/metrics",
+    "b": "runtime/trace",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "runtime/race",
+    "b": "runtime/trace",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "compress/bzip2",
+    "b": "compress/gzip",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "compress/bzip2",
+    "b": "compress/lzw",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "compress/flate",
+    "b": "compress/lzw",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "compress/gzip",
+    "b": "compress/lzw",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "compress/gzip",
+    "b": "compress/zlib",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "compress/lzw",
+    "b": "compress/zlib",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "container/list",
+    "b": "container/ring",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "database/sql",
+    "b": "database/sql/driver",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "debug/elf",
+    "b": "debug/pe",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "html/template",
+    "b": "text/template",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "image/gif",
+    "b": "image/png",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "image/jpeg",
+    "b": "image/png",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log/slog",
+    "b": "log/syslog",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "log/slog",
+    "b": "testing/slogtest",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "math/rand",
+    "b": "math/rand/v2",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "testing/fstest",
+    "b": "testing/iotest",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing/fstest",
+    "b": "testing/slogtest",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing/fstest",
+    "b": "testing/synctest",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing/iotest",
+    "b": "testing/slogtest",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing/iotest",
+    "b": "testing/synctest",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "testing/slogtest",
+    "b": "testing/synctest",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "text/template",
+    "b": "text/template/parse",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ }
+}

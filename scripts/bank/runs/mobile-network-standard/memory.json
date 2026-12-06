@@ -1,0 +1,631 @@
+{
+ "subkinds": [
+  {
+   "name": "generations",
+   "answers": [
+    {
+     "name": "3G",
+     "aliases": [
+      "third generation",
+      "3rd generation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "4G",
+     "aliases": [
+      "fourth generation",
+      "4th generation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "5G",
+     "aliases": [
+      "fifth generation",
+      "5th generation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "2G",
+     "aliases": [
+      "second generation",
+      "2nd generation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "1G",
+     "aliases": [
+      "first generation",
+      "1st generation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "6G",
+     "aliases": [
+      "sixth generation",
+      "6th generation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "2.5G",
+     "aliases": [
+      "2.5 generation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "3.5G",
+     "aliases": [
+      "3.5 generation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "2.75G",
+     "aliases": [
+      "2.75 generation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3.9G",
+     "aliases": [
+      "3.9 generation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "4.5G",
+     "aliases": [
+      "4.5 generation"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_phone_generations",
+     "why": "article listing generations and their standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "umbrella category for cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "analog 1G systems",
+   "answers": [
+    {
+     "name": "AMPS",
+     "aliases": [
+      "Advanced Mobile Phone System",
+      "Advanced Mobile Phone Service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NMT",
+     "aliases": [
+      "Nordic Mobile Telephone",
+      "Nordic Mobile Telephony"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TACS",
+     "aliases": [
+      "Total Access Communication System",
+      "Total Access Communications System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "C-Netz",
+     "aliases": [
+      "C-Netz",
+      "C-Netz analog",
+      "C-Net",
+      "C-Network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Radiocom 2000",
+     "aliases": [
+      "Radiocom2000",
+      "Radiocom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ETACS",
+     "aliases": [
+      "Extended Total Access Communication System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NAMPS",
+     "aliases": [
+      "Narrowband AMPS",
+      "Narrowband Advanced Mobile Phone Service"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JTACS",
+     "aliases": [
+      "Japanese Total Access Communication System"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile radio telephone systems",
+     "why": "early analog mobile telephone systems"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_phone_generations",
+     "why": "1G section lists analog systems"
+    }
+   ]
+  },
+  {
+   "name": "2G digital systems",
+   "answers": [
+    {
+     "name": "GSM",
+     "aliases": [
+      "Global System for Mobile Communications",
+      "Global System for Mobile",
+      "Groupe Spécial Mobile"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CDMA",
+     "aliases": [
+      "Code Division Multiple Access",
+      "Code-Division Multiple Access"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "D-AMPS",
+     "aliases": [
+      "Digital AMPS",
+      "IS-54",
+      "IS-136",
+      "TDMA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cdmaOne",
+     "aliases": [
+      "IS-95",
+      "IS95",
+      "CDMA One"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PDC",
+     "aliases": [
+      "Personal Digital Cellular"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iDEN",
+     "aliases": [
+      "Integrated Digital Enhanced Network"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:GSM standard",
+     "why": "GSM-family articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "umbrella category for cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "2.5G/2.75G packet extensions",
+   "answers": [
+    {
+     "name": "GPRS",
+     "aliases": [
+      "General Packet Radio Service",
+      "General Packet Radio System"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EDGE",
+     "aliases": [
+      "EGPRS",
+      "Enhanced Data rates for GSM Evolution",
+      "Enhanced GPRS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CDMA2000 1x",
+     "aliases": [
+      "1xRTT",
+      "CDMA2000 1xRTT",
+      "1x RTT",
+      "cdma2000 1x"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EDGE Evolution",
+     "aliases": [
+      "Evolved EDGE",
+      "EDGE Evolved"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CDPD",
+     "aliases": [
+      "Cellular Digital Packet Data"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:GSM standard",
+     "why": "includes GPRS and EDGE"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "umbrella category for cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "3G systems",
+   "answers": [
+    {
+     "name": "UMTS",
+     "aliases": [
+      "Universal Mobile Telecommunications System",
+      "Universal Mobile Telecommunication System"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "W-CDMA",
+     "aliases": [
+      "WCDMA",
+      "Wideband CDMA",
+      "Wideband Code Division Multiple Access"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CDMA2000",
+     "aliases": [
+      "cdma2000",
+      "CDMA 2000",
+      "IMT-2000 CDMA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EV-DO",
+     "aliases": [
+      "EVDO",
+      "Evolution-Data Optimized",
+      "Evolution-Data Only",
+      "1xEV-DO"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TD-SCDMA",
+     "aliases": [
+      "TDSCDMA",
+      "Time Division Synchronous Code Division Multiple Access",
+      "UTRA TDD 1.28 Mcps"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HSPA",
+     "aliases": [
+      "High Speed Packet Access",
+      "High-Speed Packet Access"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HSPA+",
+     "aliases": [
+      "HSPA Plus",
+      "Evolved HSPA",
+      "HSPA Evolution",
+      "HSPAP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HSDPA",
+     "aliases": [
+      "High Speed Downlink Packet Access",
+      "High-Speed Downlink Packet Access"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HSUPA",
+     "aliases": [
+      "High Speed Uplink Packet Access",
+      "High-Speed Uplink Packet Access",
+      "Enhanced Uplink"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "1xEV-DV",
+     "aliases": [
+      "EV-DV",
+      "Evolution-Data and Voice",
+      "CDMA2000 1xEV-DV"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UMTS-TDD",
+     "aliases": [
+      "UTRA-TDD",
+      "TD-CDMA",
+      "UMTS TDD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DC-HSPA+",
+     "aliases": [
+      "Dual-Carrier HSPA+",
+      "DC-HSPA",
+      "Dual Cell HSPA+",
+      "DC-HSDPA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:UMTS",
+     "why": "UMTS and HSPA family articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "umbrella category for cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "4G systems",
+   "answers": [
+    {
+     "name": "LTE",
+     "aliases": [
+      "Long Term Evolution",
+      "Long-Term Evolution",
+      "E-UTRA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LTE-Advanced",
+     "aliases": [
+      "LTE Advanced",
+      "LTE-A",
+      "LTE-A "
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WiMAX",
+     "aliases": [
+      "Mobile WiMAX",
+      "IEEE 802.16e",
+      "802.16e",
+      "Worldwide Interoperability for Microwave Access"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LTE-Advanced Pro",
+     "aliases": [
+      "LTE Advanced Pro",
+      "LTE-A Pro",
+      "4.5G Pro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TD-LTE",
+     "aliases": [
+      "LTE TDD",
+      "LTE-TDD",
+      "TDD-LTE",
+      "Time-Division LTE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UMB",
+     "aliases": [
+      "Ultra Mobile Broadband",
+      "Ultra-Mobile Broadband"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WiMAX 2",
+     "aliases": [
+      "WirelessMAN-Advanced",
+      "802.16m",
+      "IEEE 802.16m",
+      "WiMAX Release 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Flash-OFDM",
+     "aliases": [
+      "FLASH-OFDM",
+      "Fast Low-latency Access with Seamless Handoff OFDM",
+      "Flarion"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LTE (telecommunication)",
+     "why": "LTE family articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "umbrella category for cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "5G and later",
+   "answers": [
+    {
+     "name": "5G NR",
+     "aliases": [
+      "New Radio",
+      "5G New Radio",
+      "NR",
+      "5GNR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "5G SA",
+     "aliases": [
+      "5G Standalone",
+      "Standalone 5G",
+      "SA 5G",
+      "5G standalone mode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "5G NSA",
+     "aliases": [
+      "5G Non-Standalone",
+      "Non-Standalone 5G",
+      "NSA 5G",
+      "5G non-standalone mode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "5G-Advanced",
+     "aliases": [
+      "5G Advanced",
+      "5.5G",
+      "5G-A"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_phone_generations",
+     "why": "article covering 5G and 6G entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "umbrella category for cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "IoT cellular standards",
+   "answers": [
+    {
+     "name": "NB-IoT",
+     "aliases": [
+      "Narrowband IoT",
+      "Narrowband Internet of Things",
+      "LTE Cat NB1",
+      "NB IoT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LTE-M",
+     "aliases": [
+      "LTE-MTC",
+      "LTE Cat-M1",
+      "eMTC",
+      "LTE-M1",
+      "LTE Machine Type Communication"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EC-GSM-IoT",
+     "aliases": [
+      "EC-GSM",
+      "Extended Coverage GSM IoT",
+      "Extended Coverage GSM Internet of Things"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet of things",
+     "why": "IoT articles including cellular IoT standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "umbrella category for cellular standards"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

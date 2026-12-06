@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "iAd",
+  "why": "cautionary: Steve Jobs launched iAd in 2010 as Apple's own mobile ad network, and Apple shut the iAd App Network down in mid-2016 after advertisers stayed away."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: Carbon, QuickTime and OpenGL are answers a tech-literate player types sincerely, and Core Foundation is a plain textbook answer, so none of them signals a clever move.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "ColorSync",
+    "why": "first: Apple shipped ColorSync in 1993 and co-founded the International Color Consortium that year, and the ICC profile format grew out of ColorSync's profile format."
+   },
+   {
+    "name": "Carbon",
+    "why": "cautionary: At WWDC 2007 Apple dropped its planned 64-bit Carbon, which forced Adobe to rewrite Photoshop's interface in Cocoa before it could ship a 64-bit Mac version."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "iAd.framework was a public iOS SDK framework for embedding ads in apps; it was later deprecated, and the scope explicitly accepts it",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Steve Jobs launched iAd in 2010 as Apple's own mobile ad network, and Apple shut the iAd App Network down in mid-2016 after advertisers stayed away.",
+   "why": "The strongest case against it is that the ad network is well known, so the answer is not truly obscure. Still, almost nobody thinks of it as a developer framework when asked for one, so it is rarely typed and is recognised once revealed."
+  },
+  "contenders": [
+   {
+    "name": "iAd",
+    "member": true,
+    "member_why": "a deprecated public iOS SDK framework (iAd.framework)",
+    "kind": "cautionary",
+    "famous_for": "Steve Jobs launched iAd in 2010 as Apple's own mobile ad network, and Apple shut the iAd App Network down in mid-2016 after advertisers stayed away.",
+    "why": "Players remember the ad business, not the framework, so it is almost never typed in this category."
+   },
+   {
+    "name": "ColorSync",
+    "member": true,
+    "member_why": "a public Apple colour-management framework and API documented for macOS",
+    "kind": "first",
+    "famous_for": "Apple shipped ColorSync in 1993 and co-founded the International Color Consortium that year, and the ICC profile format grew out of ColorSync's profile format.",
+    "why": "It is a low-level imaging technology that ordinary players never reach for."
+   },
+   {
+    "name": "Carbon",
+    "member": true,
+    "member_why": "a historic public Apple C API for macOS, listed in the scope's sub-kinds",
+    "kind": "cautionary",
+    "famous_for": "At WWDC 2007 Apple dropped its planned 64-bit Carbon, which forced Adobe to rewrite Photoshop's interface in Cocoa before it could ship a 64-bit Mac version.",
+    "why": "It is a historic transition API that mostly veteran Mac developers would type."
+   }
+  ],
+  "recommended": "iAd",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

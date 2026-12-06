@@ -1,0 +1,102 @@
+{
+ "DebugView": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sysinternals downloads list has debugview; known tool, leak tier (systems people) fits."
+ },
+ "Streams": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sysinternals streams tool in downloads list; race tier matches example list."
+ },
+ "RegJump": {
+  "member": true,
+  "tier_ok": true,
+  "why": "regjump in downloads list; obscure tool, race fits."
+ },
+ "AD Insight": {
+  "member": true,
+  "tier_ok": true,
+  "why": "adinsight in downloads list; specialist AD tool, race fits."
+ },
+ "RegDelNull": {
+  "member": true,
+  "tier_ok": true,
+  "why": "regdelnull in downloads list; very obscure, heisenbug fits."
+ },
+ "VMMap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "vmmap in downloads list; spec example at leak tier."
+ },
+ "Process Explorer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core Sysinternals tool, spec lists as off-by-one; Wikipedia article exists."
+ },
+ "AccessEnum": {
+  "member": true,
+  "tier_ok": true,
+  "why": "accessenum in downloads list; security tool, race plausible (leak also fine)."
+ },
+ "Testlimit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "testlimit in downloads list; niche, race fits."
+ },
+ "Whois": {
+  "member": true,
+  "tier_ok": true,
+  "why": "whois in downloads list and named in spec network tools; the Wikipedia WHOIS article is a protocol namesake, but the Sysinternals tool is in scope. Race fits."
+ },
+ "BgInfo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "bginfo in downloads list; spec example at npe tier."
+ },
+ "NewSID": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Retired tool named in spec as rare answer; heisenbug per spec examples."
+ },
+ "RegHide": {
+  "member": true,
+  "tier_ok": true,
+  "why": "reghide in downloads list; extremely obscure, heisenbug fits."
+ },
+ "CPUSTRES": {
+  "member": true,
+  "tier_ok": true,
+  "why": "cpustres in downloads list; niche utility, race fits."
+ },
+ "CoreInfo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "coreinfo in downloads list and spec system info tools; leak tier plausible for systems people."
+ },
+ "PsSuspend": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PsTools member in spec; race fits."
+ },
+ "ClockRes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "clockres in downloads list; niche, race fits."
+ },
+ "PsInfo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PsTools member; spec examples put PsList at race, PsInfo similar."
+ },
+ "TCPView": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists as off-by-one; well-known tool. tcpvcon is its console companion, alias fine."
+ },
+ "RU": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Real tool (Registry Usage, ru in downloads) but the name 'RU' is under 3 characters and too generic; the full name 'Registry Usage' would be the answer, not this entry."
+ }
+}

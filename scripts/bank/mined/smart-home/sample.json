@@ -1,0 +1,144 @@
+[
+ {
+  "name": "Roomba",
+  "aliases": [
+   "iRobot",
+   "Scooba",
+   "Scooba (brand)",
+   "iRobot Roomba"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Wyze",
+  "aliases": [
+   "Wyze Labs",
+   "Wyze Cam",
+   "Wyze Plug"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Garadget",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "August",
+  "aliases": [
+   "August Smart Lock",
+   "august_ble",
+   "August Home",
+   "August lock"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tado",
+  "aliases": [
+   "tado°"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "C-Bus",
+  "aliases": [
+   "Clipsal C-Bus",
+   "C-Bus (protocol)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OpenWebNet",
+  "aliases": [
+   "MyHome",
+   "BTicino MyHome",
+   "Bticino",
+   "Bus SCS",
+   "Legrand BTicino"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Govee",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cync",
+  "aliases": [
+   "GE Cync"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LinuxMCE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Warmup",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tellstick",
+  "aliases": [
+   "Telldus",
+   "Tellduslive"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Livisi",
+  "aliases": [
+   "Livisi Smart Home"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Meross",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bosch Smart Home",
+  "aliases": [
+   "Bosch SHC"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Velbus",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lutron",
+  "aliases": [
+   "Lutron Caseta",
+   "Caseta",
+   "HomeWorks"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Zipato",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tmall Genie",
+  "aliases": [
+   "AliGenie"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Very Simple Control Protocol",
+  "aliases": [
+   "VSCP"
+  ],
+  "tier": "Heisenbug"
+ }
+]

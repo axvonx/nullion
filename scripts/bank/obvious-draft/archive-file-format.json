@@ -1,0 +1,172 @@
+[
+ {
+  "name": "ZIP",
+  "aliases": [
+   "PKZIP",
+   "zip file",
+   ".zip",
+   "WinZip"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RAR",
+  "aliases": [
+   "WinRAR",
+   ".rar",
+   "Roshal Archive"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "7z",
+  "aliases": [
+   "7-Zip",
+   "7zip",
+   ".7z"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CAB",
+  "aliases": [
+   "Cabinet",
+   "cabinet file",
+   ".cab"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ARJ",
+  "aliases": [
+   ".arj",
+   "Archived by Robert Jung"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LHA",
+  "aliases": [
+   "LZH",
+   ".lzh",
+   "LHarc",
+   "LHZ"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ZOO",
+  "aliases": [
+   ".zoo",
+   "Zoo archive"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ARC",
+  "aliases": [
+   ".arc",
+   "SEA ARC"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tar",
+  "aliases": [
+   "tarball",
+   "Tape Archive",
+   ".tar"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "tar.gz",
+  "aliases": [
+   "tgz",
+   ".tar.gz",
+   "gzipped tar",
+   "targz"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "tar.xz",
+  "aliases": [
+   "txz",
+   ".tar.xz",
+   "xz tarball"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tar.bz2",
+  "aliases": [
+   "tbz2",
+   ".tar.bz2",
+   "tbz",
+   "bzip2 tarball"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cpio",
+  "aliases": [
+   ".cpio",
+   "copy in copy out"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ar",
+  "aliases": [
+   ".a archive",
+   "Unix ar archive",
+   "static library archive"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JAR",
+  "aliases": [
+   "Java archive",
+   ".jar"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "deb",
+  "aliases": [
+   "Debian package",
+   ".deb"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RPM",
+  "aliases": [
+   "RPM package",
+   ".rpm",
+   "Red Hat package"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "StuffIt",
+  "aliases": [
+   "Stuffit",
+   ".sit",
+   "SIT",
+   "StuffIt archive"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "shar",
+  "aliases": [
+   "shell archive",
+   "shell archive format",
+   ".shar"
+  ],
+  "tier": "npe"
+ }
+]

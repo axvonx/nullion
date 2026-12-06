@@ -1,0 +1,1001 @@
+{
+ "subkinds": [
+  {
+   "name": "account and auth databases",
+   "answers": [
+    {
+     "name": "passwd",
+     "aliases": [
+      "/etc/passwd",
+      "etc passwd"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "shadow",
+     "aliases": [
+      "/etc/shadow",
+      "etc shadow"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "group",
+     "aliases": [
+      "/etc/group"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "sudoers",
+     "aliases": [
+      "/etc/sudoers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "shells",
+     "aliases": [
+      "/etc/shells"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gshadow",
+     "aliases": [
+      "/etc/gshadow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "login.defs",
+     "aliases": [
+      "/etc/login.defs",
+      "logindefs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "securetty",
+     "aliases": [
+      "/etc/securetty"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "master.passwd",
+     "aliases": [
+      "/etc/master.passwd",
+      "masterpasswd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "subuid",
+     "aliases": [
+      "/etc/subuid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "subgid",
+     "aliases": [
+      "/etc/subgid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "login.access",
+     "aliases": [
+      "/etc/login.access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "doas.conf",
+     "aliases": [
+      "/etc/doas.conf",
+      "doas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "login.conf",
+     "aliases": [
+      "/etc/login.conf"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "etc",
+     "why": "OpenBSD top-level etc files such as master.passwd, group, login.conf"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "etc",
+     "why": "NetBSD etc templates including master.passwd, group"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man5",
+     "why": "Section 5 pages document config files like passwd, shadow, group, sudoers-style formats"
+    }
+   ]
+  },
+  {
+   "name": "host and network lookup",
+   "answers": [
+    {
+     "name": "hosts",
+     "aliases": [
+      "/etc/hosts",
+      "hosts file"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "resolv.conf",
+     "aliases": [
+      "/etc/resolv.conf",
+      "resolv",
+      "resolvconf"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "hostname",
+     "aliases": [
+      "/etc/hostname"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "nsswitch.conf",
+     "aliases": [
+      "/etc/nsswitch.conf",
+      "nsswitch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "services",
+     "aliases": [
+      "/etc/services"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "protocols",
+     "aliases": [
+      "/etc/protocols"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "hosts.allow",
+     "aliases": [
+      "/etc/hosts.allow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "hosts.deny",
+     "aliases": [
+      "/etc/hosts.deny"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "networks",
+     "aliases": [
+      "/etc/networks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ethers",
+     "aliases": [
+      "/etc/ethers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "host.conf",
+     "aliases": [
+      "/etc/host.conf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "netgroup",
+     "aliases": [
+      "/etc/netgroup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rpc",
+     "aliases": [
+      "/etc/rpc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hosts.equiv",
+     "aliases": [
+      "/etc/hosts.equiv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mygate",
+     "aliases": [
+      "/etc/mygate"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "etc",
+     "why": "OpenBSD etc has hosts, services, protocols, networks, rpc, mygate"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "etc",
+     "why": "NetBSD etc has hosts, services, protocols, networks"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man5",
+     "why": "man5 documents hosts, resolv.conf, nsswitch.conf, services, protocols, networks, ethers"
+    }
+   ]
+  },
+  {
+   "name": "filesystem and boot",
+   "answers": [
+    {
+     "name": "fstab",
+     "aliases": [
+      "/etc/fstab",
+      "file system table"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "mtab",
+     "aliases": [
+      "/etc/mtab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "crypttab",
+     "aliases": [
+      "/etc/crypttab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "inittab",
+     "aliases": [
+      "/etc/inittab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rc.local",
+     "aliases": [
+      "/etc/rc.local",
+      "rclocal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ld.so.conf",
+     "aliases": [
+      "/etc/ld.so.conf",
+      "ldsoconf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "modules",
+     "aliases": [
+      "/etc/modules"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sysctl.conf",
+     "aliases": [
+      "/etc/sysctl.conf",
+      "sysctl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rc.conf",
+     "aliases": [
+      "/etc/rc.conf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "vfstab",
+     "aliases": [
+      "/etc/vfstab"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mke2fs.conf",
+     "aliases": [
+      "/etc/mke2fs.conf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ttys",
+     "aliases": [
+      "/etc/ttys"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "filesystems",
+     "aliases": [
+      "/etc/filesystems"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ld.so.cache",
+     "aliases": [
+      "/etc/ld.so.cache"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mnttab",
+     "aliases": [
+      "/etc/mnttab"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rc.subr",
+     "aliases": [
+      "/etc/rc.subr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "modprobe.d",
+     "aliases": [
+      "/etc/modprobe.d"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "etc",
+     "why": "FreeBSD etc has rc.conf, fstab-related, ttys, rc.subr, sysctl.conf"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "etc",
+     "why": "NetBSD etc has rc, rc.conf, rc.subr, ttys, fstab"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man5",
+     "why": "man5 documents fstab, crypttab, inittab, ld.so.conf, modules, sysctl.conf"
+    }
+   ]
+  },
+  {
+   "name": "system identity and locale",
+   "answers": [
+    {
+     "name": "os-release",
+     "aliases": [
+      "/etc/os-release",
+      "osrelease"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "motd",
+     "aliases": [
+      "/etc/motd",
+      "message of the day"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "issue",
+     "aliases": [
+      "/etc/issue"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "localtime",
+     "aliases": [
+      "/etc/localtime"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "machine-id",
+     "aliases": [
+      "/etc/machine-id",
+      "machineid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "timezone",
+     "aliases": [
+      "/etc/timezone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "locale.conf",
+     "aliases": [
+      "/etc/locale.conf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "environment",
+     "aliases": [
+      "/etc/environment"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "lsb-release",
+     "aliases": [
+      "/etc/lsb-release",
+      "lsbrelease"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "issue.net",
+     "aliases": [
+      "/etc/issue.net"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vconsole.conf",
+     "aliases": [
+      "/etc/vconsole.conf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "adjtime",
+     "aliases": [
+      "/etc/adjtime"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "locale.gen",
+     "aliases": [
+      "/etc/locale.gen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "papersize",
+     "aliases": [
+      "/etc/papersize"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "debian_version",
+     "aliases": [
+      "/etc/debian_version",
+      "debian version"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "redhat-release",
+     "aliases": [
+      "/etc/redhat-release",
+      "redhat release"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "systemd/systemd",
+     "path": "man",
+     "why": "man pages for os-release, machine-id, locale.conf, vconsole.conf, localtime"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man5",
+     "why": "man5 documents issue, motd-style files, locale, os-release"
+    },
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "etc",
+     "why": "OpenBSD etc includes motd and related identity files"
+    }
+   ]
+  },
+  {
+   "name": "shell and login settings",
+   "answers": [
+    {
+     "name": "profile",
+     "aliases": [
+      "/etc/profile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bashrc",
+     "aliases": [
+      "/etc/bashrc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bash.bashrc",
+     "aliases": [
+      "/etc/bash.bashrc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "inputrc",
+     "aliases": [
+      "/etc/inputrc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zshrc",
+     "aliases": [
+      "/etc/zshrc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zshenv",
+     "aliases": [
+      "/etc/zshenv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "zprofile",
+     "aliases": [
+      "/etc/zprofile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "csh.login",
+     "aliases": [
+      "/etc/csh.login"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "csh.cshrc",
+     "aliases": [
+      "/etc/csh.cshrc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bash_completion",
+     "aliases": [
+      "/etc/bash_completion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "gettytab",
+     "aliases": [
+      "/etc/gettytab"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dircolors",
+     "aliases": [
+      "/etc/dircolors"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "manpath.config",
+     "aliases": [
+      "/etc/manpath.config"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bash.bash_logout",
+     "aliases": [
+      "/etc/bash.bash_logout"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "openbsd/src",
+     "path": "etc",
+     "why": "OpenBSD etc has profile-like and gettytab files"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "etc",
+     "why": "FreeBSD etc has csh.login, csh.cshrc, profile, gettytab"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man5",
+     "why": "man5 covers shell and terminal config files"
+    }
+   ]
+  },
+  {
+   "name": "scheduling and logging config",
+   "answers": [
+    {
+     "name": "crontab",
+     "aliases": [
+      "/etc/crontab"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "anacrontab",
+     "aliases": [
+      "/etc/anacrontab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rsyslog.conf",
+     "aliases": [
+      "/etc/rsyslog.conf",
+      "rsyslog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "syslog.conf",
+     "aliases": [
+      "/etc/syslog.conf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "logrotate.conf",
+     "aliases": [
+      "/etc/logrotate.conf",
+      "logrotate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "periodic.conf",
+     "aliases": [
+      "/etc/periodic.conf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "newsyslog.conf",
+     "aliases": [
+      "/etc/newsyslog.conf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cron.allow",
+     "aliases": [
+      "/etc/cron.allow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cron.deny",
+     "aliases": [
+      "/etc/cron.deny"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "at.deny",
+     "aliases": [
+      "/etc/at.deny"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "at.allow",
+     "aliases": [
+      "/etc/at.allow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "logrotate.d",
+     "aliases": [
+      "/etc/logrotate.d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rsyslog.d",
+     "aliases": [
+      "/etc/rsyslog.d"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "etc",
+     "why": "FreeBSD etc has crontab, syslog.conf, newsyslog.conf, periodic"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "etc",
+     "why": "NetBSD etc has crontab, syslog.conf, daily/weekly/monthly"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages",
+     "path": "man5",
+     "why": "man5 documents crontab, syslog.conf, anacrontab"
+    }
+   ]
+  },
+  {
+   "name": "top-level config directories",
+   "answers": [
+    {
+     "name": "ssh",
+     "aliases": [
+      "/etc/ssh",
+      "openssh"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "init.d",
+     "aliases": [
+      "/etc/init.d",
+      "initd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "systemd",
+     "aliases": [
+      "/etc/systemd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cron.d",
+     "aliases": [
+      "/etc/cron.d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pam.d",
+     "aliases": [
+      "/etc/pam.d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sudoers.d",
+     "aliases": [
+      "/etc/sudoers.d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "skel",
+     "aliases": [
+      "/etc/skel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "profile.d",
+     "aliases": [
+      "/etc/profile.d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "default",
+     "aliases": [
+      "/etc/default"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "security",
+     "aliases": [
+      "/etc/security"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rc.d",
+     "aliases": [
+      "/etc/rc.d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cron.daily",
+     "aliases": [
+      "/etc/cron.daily"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "udev",
+     "aliases": [
+      "/etc/udev"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "selinux",
+     "aliases": [
+      "/etc/selinux"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "apparmor.d",
+     "aliases": [
+      "/etc/apparmor.d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tmpfiles.d",
+     "aliases": [
+      "/etc/tmpfiles.d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ld.so.conf.d",
+     "aliases": [
+      "/etc/ld.so.conf.d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "polkit-1",
+     "aliases": [
+      "/etc/polkit-1",
+      "polkit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "binfmt.d",
+     "aliases": [
+      "/etc/binfmt.d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "crypto-policies",
+     "aliases": [
+      "/etc/crypto-policies"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cron.hourly",
+     "aliases": [
+      "/etc/cron.hourly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cron.weekly",
+     "aliases": [
+      "/etc/cron.weekly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cron.monthly",
+     "aliases": [
+      "/etc/cron.monthly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sysctl.d",
+     "aliases": [
+      "/etc/sysctl.d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "modules-load.d",
+     "aliases": [
+      "/etc/modules-load.d"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://refspecs.linuxfoundation.org/FHS_3.0/fhs/ch03s07.html",
+     "why": "FHS /etc section lists standard top-level entries"
+    },
+    {
+     "kind": "github",
+     "ref": "NetBSD/src",
+     "path": "etc",
+     "why": "NetBSD etc subdirectories (rc.d, etc.)"
+    },
+    {
+     "kind": "github",
+     "ref": "freebsd/freebsd-src",
+     "path": "etc",
+     "why": "FreeBSD etc subdirectories (rc.d, periodic, pam.d, defaults)"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

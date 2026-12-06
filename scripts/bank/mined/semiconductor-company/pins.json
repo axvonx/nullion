@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "XMOS",
+  "why": "other: XMOS was co-founded by David May, designer of the Inmos transputer, and its xCORE architecture descends directly from transputer and occam ideas."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: Espressif, Nuvoton, Allwinner, Cerebras and Nordic are sincere answers for HN-reading players or have no nameable in-joke reputation, and Padauk is already in the accepted examples.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Pragmatic Semiconductor",
+    "why": "feat: PragmatIC fabricated PlasticARM with Arm, a 32-bit Arm microprocessor built on a flexible plastic substrate, published in Nature in 2021."
+   },
+   {
+    "name": "PEZY Computing",
+    "why": "cautionary: PEZY-SC chips powered top Green500 supercomputers such as Gyoukou, and in 2017 PEZY's founder Motoaki Saito was arrested for defrauding the government agency NEDO of subsidies."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "XMOS is a fabless designer of xCORE multicore microcontrollers and voice/audio processors. It is still operating in Bristol, UK.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "XMOS was co-founded in 2005 by David May, the architect of the Inmos transputer, and its xCORE chips carry the transputer's hardware-threads-and-channels design into a modern microcontroller.",
+   "why": "Strongest case against: it could be just a niche fabless microcontroller firm, and audiophiles may know it from USB DAC interfaces. Still, ordinary players almost never type it, and the transputer lineage is a real, checkable story that knowledgeable players enjoy."
+  },
+  "contenders": [
+   {
+    "name": "XMOS",
+    "member": true,
+    "member_why": "It is a fabless designer of multicore microcontrollers and is still operating.",
+    "kind": "other",
+    "famous_for": "XMOS was co-founded by David May, designer of the Inmos transputer, and its xCORE architecture descends directly from transputer and occam ideas.",
+    "why": "It is a small Bristol chip firm known mainly to embedded and USB-audio engineers, so it is rarely typed."
+   },
+   {
+    "name": "Pragmatic Semiconductor",
+    "member": true,
+    "member_why": "It is a UK chipmaker that designs and fabs flexible thin-film integrated circuits in its own lines, and it is still operating.",
+    "kind": "feat",
+    "famous_for": "PragmatIC fabricated PlasticARM with Arm, a 32-bit Arm microprocessor built on a flexible plastic substrate, published in Nature in 2021.",
+    "why": "It is a young niche maker of flexible ICs that almost no player would think of."
+   },
+   {
+    "name": "PEZY Computing",
+    "member": true,
+    "member_why": "It is a Japanese fabless designer of the PEZY-SC many-core processors and is still operating.",
+    "kind": "cautionary",
+    "famous_for": "PEZY-SC chips powered top Green500 supercomputers such as Gyoukou, and in 2017 PEZY's founder Motoaki Saito was arrested for defrauding the government agency NEDO of subsidies.",
+    "why": "It is an obscure Japanese supercomputer-chip startup that almost no player outside HPC circles knows."
+   }
+  ],
+  "recommended": "XMOS",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

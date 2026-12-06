@@ -1,0 +1,43 @@
+{
+ "software-easter-egg": [
+  {
+   "name": "Android version Easter egg",
+   "aliases": [
+    "Android Easter egg"
+   ],
+   "judge": "off-by-one",
+   "why": "Generic named kind, explicitly in scope"
+  },
+  {
+   "name": "Android Oreo Easter egg",
+   "aliases": [
+    "Android Oreo cookie",
+    "Oreo Easter egg",
+    "Android Oreo cookie Easter egg",
+    "Android 8.1 Oreo Easter egg"
+   ],
+   "judge": "leak",
+   "why": "Named Android release egg; duplicates merged"
+  },
+  {
+   "name": "Emacs dunnet",
+   "aliases": [
+    "dunnet",
+    "Emacs M-x dunnet"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Bundled game; may be openly shipped"
+  },
+  {
+   "name": "Emacs M-x zone",
+   "aliases": [
+    "Emacs zone",
+    "zone"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Hidden-ish Emacs toy, like tetris"
+  }
+ ]
+}

@@ -1,0 +1,1042 @@
+{
+ "web-api": [
+  {
+   "name": "Web Audio API",
+   "aliases": [
+    "AudioWorkletNode",
+    "AudioWorkletProcessor",
+    "AudioWorkletGlobalScope",
+    "AudioListener",
+    "AudioBufferSourceNode",
+    "AudioDestinationNode",
+    "BiquadFilterNode",
+    "ConvolverNode",
+    "PannerNode",
+    "StereoPannerNode",
+    "PeriodicWave",
+    "DelayNode",
+    "ChannelMergerNode",
+    "ChannelSplitterNode",
+    "ConstantSourceNode",
+    "DynamicsCompressorNode",
+    "IIRFilterNode",
+    "ScriptProcessorNode",
+    "MediaStreamAudioSourceNode",
+    "MediaElementAudioSourceNode",
+    "OfflineAudioCompletionEvent",
+    "AudioProcessingEvent",
+    "AudioScheduledSourceNode",
+    "AudioParamMap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WebGPU API",
+   "aliases": [
+    "GPU",
+    "GPUAdapterInfo",
+    "GPUDevice",
+    "GPUCommandEncoder",
+    "GPUShaderModule",
+    "GPUBindGroup",
+    "GPUQueue",
+    "GPUComputePipeline",
+    "GPURenderPipeline",
+    "GPUQuerySet",
+    "GPUSampler",
+    "GPUCanvasContext"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WebGL API",
+   "aliases": [
+    "WebGL",
+    "ANGLE_instanced_arrays",
+    "EXT_color_buffer_float",
+    "OES_vertex_array_object",
+    "EXT_texture_filter_anisotropic",
+    "OES_texture_float",
+    "EXT_disjoint_timer_query",
+    "KHR_parallel_shader_compile"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Web Speech API",
+   "aliases": [
+    "SpeechRecognitionResult",
+    "SpeechRecognitionEvent",
+    "SpeechSynthesisVoice",
+    "SpeechSynthesisEvent",
+    "SpeechGrammar",
+    "SpeechGrammarList",
+    "SpeechRecognitionAlternative",
+    "SpeechRecognitionErrorEvent"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WebRTC API",
+   "aliases": [
+    "WebRTC",
+    "RTCDtmfSender",
+    "RTCRtpReceiver",
+    "RTCRtpTransceiver",
+    "RTCStatsReport",
+    "RTCSctpTransport",
+    "RTCDtlsTransport",
+    "RTCIceTransport",
+    "RTCCertificate",
+    "RTCDataChannelEvent",
+    "RTCTrackEvent",
+    "RTCPeerConnectionIceEvent",
+    "RTCError",
+    "RTCDTMFSender"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Web Crypto API",
+   "aliases": [
+    "AesCbcParams",
+    "AesCtrParams",
+    "AesGcmParams",
+    "EcdsaParams",
+    "HkdfParams",
+    "Pbkdf2Params",
+    "RsaOaepParams",
+    "RsaPssParams",
+    "HmacKeyGenParams",
+    "EcKeyGenParams"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Web Authentication API",
+   "aliases": [
+    "WebAuthn",
+    "AuthenticatorResponse",
+    "PublicKeyCredentialCreationOptions",
+    "PublicKeyCredentialRequestOptions"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Credential Management API",
+   "aliases": [
+    "Credential",
+    "PasswordCredentialInit",
+    "FederatedCredentialInit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Web MIDI API",
+   "aliases": [
+    "MIDIConnectionEvent",
+    "MIDIInputMap",
+    "MIDIOutputMap",
+    "MIDIMessageEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Web Bluetooth API",
+   "aliases": [
+    "BluetoothUUID",
+    "BluetoothRemoteGATTService",
+    "BluetoothRemoteGATTDescriptor",
+    "BluetoothCharacteristicProperties"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WebHID API",
+   "aliases": [
+    "HIDConnectionEvent",
+    "HIDInputReportEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web NFC API",
+   "aliases": [
+    "NDEFReadingEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Encrypted Media Extensions",
+   "aliases": [
+    "MediaKeySystemAccess",
+    "MediaKeyMessageEvent",
+    "MediaEncryptedEvent",
+    "MediaKeyStatusMap"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Presentation API",
+   "aliases": [
+    "Presentation",
+    "PresentationAvailability",
+    "PresentationReceiver",
+    "PresentationConnectionList",
+    "PresentationConnectionAvailableEvent",
+    "PresentationConnectionCloseEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Payment Request API",
+   "aliases": [
+    "PaymentAddress",
+    "PaymentMethodChangeEvent",
+    "MerchantValidationEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Secure Payment Confirmation API",
+   "aliases": [
+    "SecurePaymentConfirmationRequest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Streams API",
+   "aliases": [
+    "ByteLengthQueuingStrategy",
+    "ReadableByteStreamController",
+    "ReadableStreamBYOBRequest",
+    "ReadableStreamDefaultController"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Background Fetch API",
+   "aliases": [
+    "BackgroundFetchEvent",
+    "BackgroundFetchUpdateUIEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Periodic Background Sync API",
+   "aliases": [
+    "PeriodicSyncEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Content Index API",
+   "aliases": [
+    "ContentIndexEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Navigation API",
+   "aliases": [
+    "NavigationActivation",
+    "NavigationTransition",
+    "NavigationCurrentEntryChangeEvent",
+    "NavigationPrecommitController"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Web Animations API",
+   "aliases": [
+    "AnimationEffect",
+    "AnimationPlaybackEvent",
+    "AnimationEvent",
+    "ScrollTimeline",
+    "CSSAnimation",
+    "CSSTransition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CSS Typed OM API",
+   "aliases": [
+    "CSSMathSum",
+    "CSSMathProduct",
+    "CSSMathMin",
+    "CSSMathMax",
+    "CSSMathClamp",
+    "CSSMathNegate",
+    "CSSMathInvert",
+    "CSSKeywordValue",
+    "CSSTranslate",
+    "CSSRotate",
+    "CSSScale",
+    "CSSSkew",
+    "CSSPerspective",
+    "CSSUnparsedValue",
+    "CSSNumericArray",
+    "CSSTransformValue",
+    "StylePropertyMapReadOnly",
+    "CSS Typed OM",
+    "CSSNumericValue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CSS Object Model",
+   "aliases": [
+    "CSSOM",
+    "CSSRuleList",
+    "CSSMediaRule",
+    "CSSImportRule",
+    "CSSKeyframesRule",
+    "CSSKeyframeRule",
+    "CSSFontFaceRule",
+    "CSSSupportsRule",
+    "CSSLayerBlockRule",
+    "CSSContainerRule",
+    "CSSPageRule",
+    "CSSStyleSheet",
+    "StyleSheet",
+    "StyleSheetList",
+    "MediaList",
+    "MediaQueryList",
+    "CSSTransition",
+    "CSSAnimation",
+    "CSSCounterStyleRule",
+    "CSSNamespaceRule",
+    "CSSScopeRule",
+    "CSSStartingStyleRule",
+    "CSS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DOM",
+   "aliases": [
+    "Document Object Model",
+    "Attr",
+    "CharacterData",
+    "Comment",
+    "CDATASection",
+    "DocumentType",
+    "DOMImplementation",
+    "DOMException",
+    "Event",
+    "EventTarget",
+    "CustomEvent",
+    "NodeIterator",
+    "NamedNodeMap",
+    "ProcessingInstruction",
+    "DOMStringList",
+    "DOMStringMap",
+    "HTMLCollection",
+    "RadioNodeList",
+    "DOMError",
+    "ProgressEvent",
+    "ErrorEvent",
+    "MutationEvent",
+    "Text"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HTML DOM API",
+   "aliases": [
+    "HTMLElement",
+    "HTMLInputElement",
+    "HTMLFormElement",
+    "HTMLAnchorElement",
+    "HTMLImageElement",
+    "HTMLIFrameElement",
+    "HTMLSelectElement",
+    "HTMLTableElement",
+    "HTMLScriptElement",
+    "HTMLVideoElement",
+    "HTMLAudioElement",
+    "HTMLMediaElement",
+    "HTMLDialogElement",
+    "HTMLTextAreaElement",
+    "HTMLButtonElement",
+    "HTMLDocument",
+    "HTMLAllCollection",
+    "HTMLCollection",
+    "HTMLFormControlsCollection",
+    "HTMLOptionsCollection",
+    "HTMLTemplateElement",
+    "HTMLSlotElement",
+    "HTMLDetailsElement",
+    "HTMLCanvasElement"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SVG API",
+   "aliases": [
+    "SVGLength",
+    "SVGAngle",
+    "SVGPoint",
+    "SVGRect",
+    "SVGRectElement",
+    "SVGCircleElement",
+    "SVGPathElement",
+    "SVGTransformList",
+    "SVGAnimatedLength",
+    "SVGGraphicsElement",
+    "SVGGeometryElement",
+    "SVGTextElement",
+    "SVGFilterElement",
+    "SVGUseElement",
+    "SVGGElement",
+    "SVGLengthList",
+    "SVGNumber",
+    "SVGPreserveAspectRatio",
+    "SVGElement",
+    "SVGGradientElement",
+    "SVGSymbolElement",
+    "SVGForeignObjectElement",
+    "SVGMarkerElement",
+    "SVGPatternElement",
+    "SVGMaskElement",
+    "SVGClipPathElement"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Geometry Interfaces",
+   "aliases": [
+    "DOMMatrixReadOnly",
+    "DOMPointReadOnly",
+    "DOMRectReadOnly",
+    "DOMRectList"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Canvas API",
+   "aliases": [
+    "ImageData",
+    "ImageBitmap",
+    "ImageBitmapRenderingContext",
+    "CanvasCaptureMediaStreamTrack"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UI Events",
+   "aliases": [
+    "KeyboardEvent",
+    "MouseEvent",
+    "FocusEvent",
+    "InputEvent",
+    "CompositionEvent",
+    "MouseScrollEvent",
+    "GestureEvent",
+    "HashChangeEvent",
+    "SubmitEvent",
+    "FormDataEvent",
+    "BeforeUnloadEvent",
+    "PageTransitionEvent",
+    "ErrorEvent"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Performance API",
+   "aliases": [
+    "PerformanceNavigation",
+    "PerformanceObserverEntryList",
+    "EventCounts",
+    "LayoutShiftAttribution",
+    "TaskAttributionTiming",
+    "PerformanceScriptTiming",
+    "PaintSize"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Reporting API",
+   "aliases": [
+    "CrashReport",
+    "DeprecationReport",
+    "InterventionReport",
+    "CSPViolationReport",
+    "COEPViolationReport",
+    "PermissionsPolicyViolationReport",
+    "IntegrityViolationReport"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "File and Directory Entries API",
+   "aliases": [
+    "FileSystem",
+    "FileSystemDirectoryReader",
+    "FileEntrySync",
+    "DirectoryEntrySync",
+    "DirectoryReaderSync",
+    "FileSystemSync",
+    "Metadata",
+    "File System API",
+    "FileSystemObserver",
+    "FileSystemChangeRecord"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IndexedDB",
+   "aliases": [
+    "IDBOpenDBRequest",
+    "IDBVersionChangeEvent",
+    "IDBCursorWithValue"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Shared Storage API",
+   "aliases": [
+    "SharedStorageOperation",
+    "SharedStorageRunOperation",
+    "SharedStorageSelectURLOperation",
+    "SharedStorageWorkletGlobalScope"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Storage Access API",
+   "aliases": [
+    "StorageAccessHandle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Service Worker API",
+   "aliases": [
+    "Client",
+    "Clients",
+    "ExtendableEvent",
+    "ExtendableMessageEvent",
+    "InstallEvent",
+    "NavigationPreloadManager"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Web Components",
+   "aliases": [
+    "ElementInternals",
+    "CustomStateSet",
+    "HTMLSlotElement",
+    "HTMLTemplateElement"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Device Orientation Events",
+   "aliases": [
+    "DeviceMotionEventAcceleration",
+    "DeviceMotionEventRotationRate",
+    "Device Orientation and Motion Events"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Generic Sensor API",
+   "aliases": [
+    "SensorErrorEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Picture-in-Picture API",
+   "aliases": [
+    "PictureInPictureEvent",
+    "DocumentPictureInPictureEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Media Source Extensions",
+   "aliases": [
+    "ManagedMediaSource",
+    "ManagedSourceBuffer",
+    "SourceBufferList",
+    "MediaSourceHandle",
+    "BufferedChangeEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Media Capture and Streams API",
+   "aliases": [
+    "MediaStreamTrackEvent",
+    "MediaStreamEvent",
+    "OverconstrainedError",
+    "InputDeviceInfo",
+    "MediaTrackConstraints"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gamepad API",
+   "aliases": [
+    "GamepadPose"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Geolocation API",
+   "aliases": [
+    "GeolocationPositionError",
+    "HTMLGeolocationElement"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "View Transition API",
+   "aliases": [
+    "PageSwapEvent",
+    "PageRevealEvent",
+    "CSSViewTransitionRule"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Prioritized Task Scheduling API",
+   "aliases": [
+    "Scheduling",
+    "TaskPriorityChangeEvent",
+    "TaskAttributionTiming"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sanitizer API",
+   "aliases": [
+    "SanitizerConfig"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fetch API",
+   "aliases": [
+    "RequestInit",
+    "DeferredRequestInit",
+    "FetchLaterResult"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Fenced Frame API",
+   "aliases": [
+    "Fence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Federated Credential Management API",
+   "aliases": [
+    "FedCM",
+    "IdentityCredentialError",
+    "IdentityCredentialRequestOptions",
+    "NavigatorLogin",
+    "FederatedCredentialInit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clipboard API",
+   "aliases": [
+    "ClipboardChangeEvent"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ink API",
+   "aliases": [
+    "Ink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Region Capture API",
+   "aliases": [
+    "BrowserCaptureMediaStreamTrack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WebCodecs API",
+   "aliases": [
+    "EncodedAudioChunk",
+    "ImageTrack",
+    "ImageTrackList"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Back/forward cache NotRestoredReasons API",
+   "aliases": [
+    "NotRestoredReasons",
+    "NotRestoredReasonDetails"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Speech API",
+   "aliases": [
+    "SpeechRecognition",
+    "SpeechSynthesis",
+    "SpeechGrammar",
+    "SpeechSynthesisVoice"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Web Audio API",
+   "aliases": [
+    "AudioWorkletNode",
+    "AudioWorklet",
+    "PannerNode",
+    "BiquadFilterNode",
+    "ConvolverNode",
+    "DelayNode",
+    "AudioListener",
+    "AudioBufferSourceNode"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WebGPU",
+   "aliases": [
+    "WebGPU API",
+    "GPUAdapterInfo",
+    "GPUCommandEncoder",
+    "GPUShaderModule"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WebRTC",
+   "aliases": [
+    "RTCDtlsTransport",
+    "RTCRtpReceiver",
+    "RTCRtpTransceiver",
+    "RTCIceTransport",
+    "RTCSctpTransport",
+    "RTCDTMFSender",
+    "RTCStatsReport",
+    "WebRTC API"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Web MIDI API",
+   "aliases": [
+    "MIDIInputMap",
+    "MIDIOutputMap",
+    "MIDIMessageEvent",
+    "MIDIConnectionEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WebUSB API",
+   "aliases": [
+    "Web USB",
+    "USBConfiguration",
+    "USBEndpoint",
+    "USBInterface"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WebHID API",
+   "aliases": [
+    "WebHID",
+    "HIDConnectionEvent",
+    "HIDInputReportEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Bluetooth API",
+   "aliases": [
+    "Web Bluetooth",
+    "BluetoothUUID",
+    "BluetoothRemoteGATTService",
+    "BluetoothRemoteGATTDescriptor",
+    "BluetoothLEScan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Web NFC API",
+   "aliases": [
+    "Web NFC",
+    "NDEFReadingEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Presentation API",
+   "aliases": [
+    "PresentationReceiver",
+    "PresentationAvailability",
+    "PresentationConnectionList"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSS Typed Object Model API",
+   "aliases": [
+    "CSS Typed OM",
+    "CSSNumericValue",
+    "CSSKeywordValue",
+    "CSSUnparsedValue",
+    "CSSTransformValue"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSS Object Model",
+   "aliases": [
+    "CSSOM",
+    "CSSRuleList",
+    "CSSMediaRule",
+    "CSSStyleSheet",
+    "StyleSheetList",
+    "MediaList",
+    "StyleSheet",
+    "CSSStyleRule"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Encrypted Media Extensions",
+   "aliases": [
+    "EME",
+    "MediaKeySystemAccess",
+    "MediaKeyStatusMap",
+    "MediaKeyMessageEvent",
+    "Encrypted Media Extensions API"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Media Source Extensions",
+   "aliases": [
+    "MSE",
+    "Media Source API",
+    "ManagedMediaSource",
+    "SourceBufferList",
+    "ManagedSourceBuffer",
+    "Media Source Extensions API"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WebCodecs API",
+   "aliases": [
+    "WebCodecs",
+    "EncodedAudioChunk",
+    "VideoColorSpace",
+    "ImageTrackList",
+    "ImageTrack"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Streams API",
+   "aliases": [
+    "ReadableStream",
+    "ByteLengthQueuingStrategy",
+    "ReadableByteStreamController",
+    "ReadableStreamDefaultController",
+    "TransformStreamDefaultController",
+    "ReadableStreamBYOBRequest"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SVG API",
+   "aliases": [
+    "SVG DOM",
+    "SVGAnimatedLength",
+    "SVGGraphicsElement",
+    "SVGPoint",
+    "SVGLength",
+    "SVGGeometryElement"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Trusted Types API",
+   "aliases": [
+    "Trusted Types",
+    "TrustedScript",
+    "TrustedScriptURL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reporting API",
+   "aliases": [
+    "ReportBody",
+    "DeprecationReportBody",
+    "InterventionReportBody",
+    "CSPViolationReportBody"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Navigation API",
+   "aliases": [
+    "NavigationActivation",
+    "NavigationTransition",
+    "NavigationCurrentEntryChangeEvent",
+    "NavigationPrecommitController"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CSS View Transitions API",
+   "aliases": [
+    "View Transition API",
+    "ViewTransitionTypeSet",
+    "PageSwapEvent",
+    "PageRevealEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Scroll-driven Animations",
+   "aliases": [
+    "ScrollTimeline",
+    "ViewTimeline"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Background Fetch API",
+   "aliases": [
+    "BackgroundFetchEvent",
+    "BackgroundFetchUpdateUIEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Periodic Background Sync API",
+   "aliases": [
+    "PeriodicSyncEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Content Index API",
+   "aliases": [
+    "ContentIndexEvent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shared Storage API",
+   "aliases": [
+    "SharedStorageWorkletGlobalScope"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "File and Directory Entries API",
+   "aliases": [
+    "FileSystemDirectoryReader",
+    "DirectoryEntrySync",
+    "FileEntrySync",
+    "FileSystemSync"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Document Picture-in-Picture API",
+   "aliases": [
+    "DocumentPictureInPictureEvent",
+    "Picture-in-Picture API",
+    "PictureInPictureEvent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Credential Management API",
+   "aliases": [
+    "Credential",
+    "AuthenticatorResponse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Generic Sensor API",
+   "aliases": [
+    "SensorErrorEvent",
+    "Sensor APIs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Touch Events",
+   "aliases": [
+    "Touch",
+    "TouchList"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Web Neural Network API",
+   "aliases": [
+    "WebNN",
+    "MLGraph",
+    "MLOperand",
+    "MLTensor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fenced Frame API",
+   "aliases": [
+    "Fence"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Contact Picker API",
+   "aliases": [
+    "ContactAddress"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Private State Token API",
+   "aliases": [
+    "Trust Token API"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Components",
+   "aliases": [
+    "Custom Elements",
+    "Shadow DOM",
+    "HTML Templates"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SVG API",
+   "aliases": [
+    "SVG",
+    "SVGElement"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

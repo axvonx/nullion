@@ -1,0 +1,102 @@
+{
+ "NLLB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope spec as a neural MT system (Meta's No Language Left Behind); race tier matches spec example."
+ },
+ "Verbmobil": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Speech-to-speech MT research system with a Wikipedia article in the MT category; obscure, heisenbug fits."
+ },
+ "Phraselator": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real speech translation device listed in the MT category; but it is obscure, so heisenbug is more fitting than race."
+ },
+ "iTranslate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope spec as an on-device translator app; npe is plausible, though leak is also arguable."
+ },
+ "Talkman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sony PSP phrase translation software with a Wikipedia article in the MT category; obscure tier fits."
+ },
+ "Marian": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Marian NMT toolkit is named in scope spec as a leak example; the alias 'Marian NMT' is fine."
+ },
+ "METAL MT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical MT system with a Wikipedia article in the MT category; deep tier fits."
+ },
+ "Weidner Multi-Lingual Word Processing System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical MT product with a Wikipedia article in the MT category; heisenbug fits."
+ },
+ "Apertium": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Open-source rule-based MT platform with a Wikipedia article; the spec lists it as an npe example, and memory leak is close."
+ },
+ "MedSLT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Medical speech translation research system with a Wikipedia article in the MT category; heisenbug fits."
+ },
+ "Baidu Fanyi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Baidu Translate, a named consumer MT service; the spec lists it as a race example."
+ },
+ "SYSTRAN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists SYSTRAN as an off-by-one example, and the Wikipedia article confirms it exists."
+ },
+ "Adi Vaani": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Indian tribal-language MT system with a Wikipedia article in the MT category; heisenbug fits."
+ },
+ "Naver Papago": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Papago is a consumer MT app by Naver, listed in the spec as an npe example."
+ },
+ "DeepL Translator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists DeepL as an off-by-one example, and the Wikipedia article confirms it."
+ },
+ "Georgetown–IBM experiment": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as a historical MT system and a heisenbug example."
+ },
+ "Distributed Language Translation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Dutch MT project (DLT) with a Wikipedia article in the MT category; deep tier fits."
+ },
+ "PROMT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Russian MT vendor and translator product with Wikipedia articles in the MT category; race is plausible."
+ },
+ "OpenNMT": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Open-source NMT toolkit named in the scope spec; the spec places it at leak, not npe. It has no source line, but it is a real, well-known toolkit."
+ },
+ "Yandex Translate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Consumer MT service with a Wikipedia article; the spec lists Yandex.Translate as an npe example."
+ }
+}

@@ -1,0 +1,241 @@
+[
+ {
+  "name": "Win32",
+  "aliases": [
+   "WinAPI",
+   "Win32 API",
+   "Windows API",
+   "Win32 API"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WinRT",
+  "aliases": [
+   "Windows Runtime"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UWP",
+  "aliases": [
+   "Universal Windows Platform"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GDI",
+  "aliases": [
+   "Graphics Device Interface"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WinUI",
+  "aliases": [
+   "WinUI 3",
+   "Windows UI Library"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".NET",
+  "aliases": [
+   "dotnet",
+   "DotNet",
+   ".NET Core",
+   "dot net"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WPF",
+  "aliases": [
+   "Windows Presentation Foundation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ASP.NET",
+  "aliases": [
+   "ASP.NET Core",
+   "ASPNET",
+   "ASP NET"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LINQ",
+  "aliases": [
+   "Language Integrated Query",
+   "Language-Integrated Query"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WinForms",
+  "aliases": [
+   "Windows Forms",
+   "Windows Forms App"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Entity Framework",
+  "aliases": [
+   "EF Core",
+   "Entity Framework Core",
+   "EF6"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".NET Framework",
+  "aliases": [
+   "dotnet framework",
+   "DotNet Framework"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Blazor",
+  "aliases": [
+   "Blazor WebAssembly",
+   "Blazor Server"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WCF",
+  "aliases": [
+   "Windows Communication Foundation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xamarin",
+  "aliases": [
+   "Xamarin Forms",
+   "Xamarin.Forms"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": ".NET MAUI",
+  "aliases": [
+   "MAUI",
+   "Multi-platform App UI"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DirectX",
+  "aliases": [
+   "Direct X",
+   "DX",
+   "MS DirectX"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Direct3D",
+  "aliases": [
+   "D3D",
+   "Direct 3D",
+   "Direct3D 11",
+   "Direct3D 12",
+   "D3D12"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DirectInput",
+  "aliases": [
+   "Direct Input"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XInput",
+  "aliases": [
+   "X Input"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DirectShow",
+  "aliases": [
+   "Direct Show",
+   "ActiveMovie"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DirectSound",
+  "aliases": [
+   "Direct Sound"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "COM",
+  "aliases": [
+   "Component Object Model"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MFC",
+  "aliases": [
+   "Microsoft Foundation Class",
+   "Microsoft Foundation Classes"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ActiveX",
+  "aliases": [
+   "Active X",
+   "ActiveX control",
+   "OCX"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Silverlight",
+  "aliases": [
+   "Microsoft Silverlight"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XNA",
+  "aliases": [
+   "XNA Game Studio",
+   "XNA Framework"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OLE",
+  "aliases": [
+   "Object Linking and Embedding"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ODBC",
+  "aliases": [
+   "Open Database Connectivity"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ADO.NET",
+  "aliases": [
+   "ADO NET",
+   "ADO dot net"
+  ],
+  "tier": "npe"
+ }
+]

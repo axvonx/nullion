@@ -1,0 +1,77 @@
+{
+ "heads": [
+  "mapper",
+  "MMC",
+  "MBC",
+  "VRC"
+ ],
+ "trees": [
+  "src/mame",
+  "src/linux"
+ ],
+ "listings": [
+  {
+   "repo": "ares-emulator/ares",
+   "path": "ares/sfc/coprocessor",
+   "type": "dir"
+  },
+  {
+   "repo": "SourMesen/Mesen2",
+   "path": "Core/NES/Mappers/Nintendo",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Nintendo chips",
+  "Category:Memory management",
+  "Category:Integrated circuits"
+ ],
+ "wikilist": [
+  "List of Super NES enhancement chips",
+  "Memory management controller"
+ ],
+ "context": [
+  "cartridge",
+  "mapper",
+  "NES",
+  "Famicom",
+  "Game Boy",
+  "SNES",
+  "Super Nintendo",
+  "Mega Drive",
+  "Genesis"
+ ],
+ "covers": {
+  "NES/Famicom mappers": [
+   "SourMesen/Mesen2/Core/NES/Mappers/Nintendo",
+   "Memory management controller",
+   "Category:Memory management",
+   "src/mame"
+  ],
+  "Game Boy memory bank controllers": [
+   "src/mame",
+   "Category:Memory management",
+   "Category:Integrated circuits"
+  ],
+  "Genesis/Mega Drive mappers": [
+   "src/mame",
+   "Category:Integrated circuits"
+  ],
+  "Mappers that also carry sound": [
+   "Category:Memory management",
+   "Category:Integrated circuits",
+   "SourMesen/Mesen2/Core/NES/Mappers/Nintendo",
+   "src/mame"
+  ],
+  "SNES coprocessors": [
+   "ares-emulator/ares/ares/sfc/coprocessor",
+   "List of Super NES enhancement chips",
+   "Category:Nintendo chips"
+  ],
+  "Other in-cartridge coprocessors and enhancers": [
+   "src/mame",
+   "Category:Integrated circuits",
+   "List of Super NES enhancement chips"
+  ]
+ }
+}

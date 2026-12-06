@@ -1,0 +1,20 @@
+{
+ "HOME": "HOME environment variable Unix home directory",
+ "TERM": "TERM environment variable terminal type Unix",
+ "USERPROFILE": "USERPROFILE environment variable Windows",
+ "TEMP": "TEMP environment variable Windows temporary directory",
+ "USERNAME": "USERNAME environment variable Windows",
+ "LD_LIBRARY_PATH": "LD_LIBRARY_PATH environment variable dynamic linker",
+ "PS1": "PS1 environment variable shell prompt",
+ "COMPUTERNAME": "COMPUTERNAME environment variable Windows",
+ "USERDOMAIN": "USERDOMAIN environment variable Windows",
+ "XDG_RUNTIME_DIR": "XDG_RUNTIME_DIR environment variable XDG base directory",
+ "XDG_CONFIG_HOME": "XDG_CONFIG_HOME environment variable XDG base directory",
+ "XDG_CACHE_HOME": "XDG_CACHE_HOME environment variable XDG base directory",
+ "XDG_DATA_HOME": "XDG_DATA_HOME environment variable XDG base directory",
+ "PATHEXT": "PATHEXT environment variable Windows",
+ "XDG_STATE_HOME": "XDG_STATE_HOME environment variable XDG base directory",
+ "LOGONSERVER": "LOGONSERVER environment variable Windows",
+ "SYSTEMD_UNIT_PATH": "SYSTEMD_UNIT_PATH environment variable systemd",
+ "MAIL": "MAIL environment variable Unix mailbox"
+}

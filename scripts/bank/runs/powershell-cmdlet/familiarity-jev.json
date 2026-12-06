@@ -1,0 +1,1278 @@
+{
+ "Get-ChildItem": {
+  "score": 3.97,
+  "confidence": 0.62
+ },
+ "Get-Process": {
+  "score": 4.32,
+  "confidence": 0.61
+ },
+ "Write-Host": {
+  "score": 4.07,
+  "confidence": 0.6
+ },
+ "Where-Object": {
+  "score": 3.87,
+  "confidence": 0.65
+ },
+ "Get-Help": {
+  "score": 4.04,
+  "confidence": 0.57
+ },
+ "Select-Object": {
+  "score": 3.68,
+  "confidence": 0.61
+ },
+ "Invoke-WebRequest": {
+  "score": 3.8,
+  "confidence": 0.63
+ },
+ "Get-Content": {
+  "score": 3.73,
+  "confidence": 0.64
+ },
+ "Set-Location": {
+  "score": 3.51,
+  "confidence": 0.59
+ },
+ "ForEach-Object": {
+  "score": 3.85,
+  "confidence": 0.57
+ },
+ "Get-Command": {
+  "score": 3.8,
+  "confidence": 0.59
+ },
+ "Remove-Item": {
+  "score": 3.75,
+  "confidence": 0.6
+ },
+ "Copy-Item": {
+  "score": 3.73,
+  "confidence": 0.6
+ },
+ "New-Item": {
+  "score": 3.51,
+  "confidence": 0.63
+ },
+ "Get-Service": {
+  "score": 3.31,
+  "confidence": 0.66
+ },
+ "Start-Process": {
+  "score": 3.6,
+  "confidence": 0.51
+ },
+ "Stop-Process": {
+  "score": 3.5,
+  "confidence": 0.57
+ },
+ "Test-Path": {
+  "score": 2.97,
+  "confidence": 0.73
+ },
+ "Get-Item": {
+  "score": 3.42,
+  "confidence": 0.57
+ },
+ "Sort-Object": {
+  "score": 3.67,
+  "confidence": 0.57
+ },
+ "Write-Output": {
+  "score": 3.41,
+  "confidence": 0.46
+ },
+ "Set-ExecutionPolicy": {
+  "score": 3.02,
+  "confidence": 0.73
+ },
+ "Import-Module": {
+  "score": 3.42,
+  "confidence": 0.6
+ },
+ "Invoke-Command": {
+  "score": 2.98,
+  "confidence": 0.72
+ },
+ "Get-Date": {
+  "score": 3.95,
+  "confidence": 0.57
+ },
+ "Read-Host": {
+  "score": 3.12,
+  "confidence": 0.6
+ },
+ "Start-Sleep": {
+  "score": 3.04,
+  "confidence": 0.62
+ },
+ "Out-File": {
+  "score": 2.88,
+  "confidence": 0.68
+ },
+ "Format-Table": {
+  "score": 3.21,
+  "confidence": 0.64
+ },
+ "Test-Connection": {
+  "score": 3.14,
+  "confidence": 0.71
+ },
+ "Move-Item": {
+  "score": 3.28,
+  "confidence": 0.64
+ },
+ "Rename-Item": {
+  "score": 3.29,
+  "confidence": 0.64
+ },
+ "Get-Member": {
+  "score": 3.08,
+  "confidence": 0.67
+ },
+ "Invoke-Expression": {
+  "score": 2.46,
+  "confidence": 0.6
+ },
+ "Select-String": {
+  "score": 3.64,
+  "confidence": 0.62
+ },
+ "Set-Content": {
+  "score": 2.92,
+  "confidence": 0.7
+ },
+ "Add-Content": {
+  "score": 2.68,
+  "confidence": 0.67
+ },
+ "ConvertTo-Json": {
+  "score": 3.5,
+  "confidence": 0.6
+ },
+ "ConvertFrom-Json": {
+  "score": 3.46,
+  "confidence": 0.59
+ },
+ "Export-Csv": {
+  "score": 3.26,
+  "confidence": 0.62
+ },
+ "Import-Csv": {
+  "score": 3.27,
+  "confidence": 0.66
+ },
+ "Test-NetConnection": {
+  "score": 3.05,
+  "confidence": 0.71
+ },
+ "Get-AppxPackage": {
+  "score": 2.22,
+  "confidence": 0.66
+ },
+ "Enter-PSSession": {
+  "score": 2.26,
+  "confidence": 0.64
+ },
+ "Measure-Object": {
+  "score": 3.03,
+  "confidence": 0.63
+ },
+ "Group-Object": {
+  "score": 2.81,
+  "confidence": 0.68
+ },
+ "Get-EventLog": {
+  "score": 3.15,
+  "confidence": 0.73
+ },
+ "Get-WmiObject": {
+  "score": 3.31,
+  "confidence": 0.67
+ },
+ "Restart-Computer": {
+  "score": 3.54,
+  "confidence": 0.6
+ },
+ "Stop-Computer": {
+  "score": 2.97,
+  "confidence": 0.68
+ },
+ "Start-Service": {
+  "score": 3.1,
+  "confidence": 0.68
+ },
+ "Stop-Service": {
+  "score": 3.12,
+  "confidence": 0.76
+ },
+ "Restart-Service": {
+  "score": 3.18,
+  "confidence": 0.72
+ },
+ "Set-Service": {
+  "score": 2.26,
+  "confidence": 0.55
+ },
+ "New-Service": {
+  "score": 2.25,
+  "confidence": 0.55
+ },
+ "Get-Location": {
+  "score": 3.55,
+  "confidence": 0.58
+ },
+ "Push-Location": {
+  "score": 2.63,
+  "confidence": 0.66
+ },
+ "Pop-Location": {
+  "score": 2.15,
+  "confidence": 0.62
+ },
+ "Get-ItemProperty": {
+  "score": 2.89,
+  "confidence": 0.69
+ },
+ "Set-ItemProperty": {
+  "score": 2.48,
+  "confidence": 0.63
+ },
+ "New-ItemProperty": {
+  "score": 2.12,
+  "confidence": 0.64
+ },
+ "Remove-ItemProperty": {
+  "score": 2.01,
+  "confidence": 0.62
+ },
+ "Clear-Content": {
+  "score": 3.02,
+  "confidence": 0.71
+ },
+ "Join-Path": {
+  "score": 2.22,
+  "confidence": 0.64
+ },
+ "Split-Path": {
+  "score": 2.38,
+  "confidence": 0.6
+ },
+ "Resolve-Path": {
+  "score": 2.17,
+  "confidence": 0.63
+ },
+ "New-PSDrive": {
+  "score": 2.06,
+  "confidence": 0.62
+ },
+ "Get-PSDrive": {
+  "score": 2.04,
+  "confidence": 0.63
+ },
+ "Get-Clipboard": {
+  "score": 2.59,
+  "confidence": 0.56
+ },
+ "Set-Clipboard": {
+  "score": 2.4,
+  "confidence": 0.59
+ },
+ "Get-HotFix": {
+  "score": 2.42,
+  "confidence": 0.62
+ },
+ "Get-ComputerInfo": {
+  "score": 2.41,
+  "confidence": 0.6
+ },
+ "Get-TimeZone": {
+  "score": 2.59,
+  "confidence": 0.65
+ },
+ "Rename-Computer": {
+  "score": 2.33,
+  "confidence": 0.55
+ },
+ "Add-Computer": {
+  "score": 2.38,
+  "confidence": 0.6
+ },
+ "Invoke-Item": {
+  "score": 2.71,
+  "confidence": 0.64
+ },
+ "Wait-Process": {
+  "score": 2.52,
+  "confidence": 0.6
+ },
+ "Add-Member": {
+  "score": 2.46,
+  "confidence": 0.58
+ },
+ "Add-Type": {
+  "score": 2.2,
+  "confidence": 0.64
+ },
+ "Compare-Object": {
+  "score": 2.76,
+  "confidence": 0.68
+ },
+ "ConvertTo-Csv": {
+  "score": 3.12,
+  "confidence": 0.7
+ },
+ "ConvertFrom-Csv": {
+  "score": 2.9,
+  "confidence": 0.7
+ },
+ "ConvertTo-Html": {
+  "score": 2.62,
+  "confidence": 0.68
+ },
+ "ConvertTo-Xml": {
+  "score": 2.47,
+  "confidence": 0.61
+ },
+ "Export-Clixml": {
+  "score": 2.06,
+  "confidence": 0.62
+ },
+ "Import-Clixml": {
+  "score": 1.93,
+  "confidence": 0.63
+ },
+ "Format-List": {
+  "score": 3.09,
+  "confidence": 0.68
+ },
+ "Format-Wide": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "Get-Alias": {
+  "score": 2.83,
+  "confidence": 0.66
+ },
+ "New-Alias": {
+  "score": 2.46,
+  "confidence": 0.6
+ },
+ "Set-Alias": {
+  "score": 2.73,
+  "confidence": 0.66
+ },
+ "Get-FileHash": {
+  "score": 2.77,
+  "confidence": 0.68
+ },
+ "Get-Host": {
+  "score": 2.05,
+  "confidence": 0.45
+ },
+ "Get-Random": {
+  "score": 2.93,
+  "confidence": 0.58
+ },
+ "Get-Unique": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "Get-Variable": {
+  "score": 2.46,
+  "confidence": 0.58
+ },
+ "Set-Variable": {
+  "score": 2.28,
+  "confidence": 0.55
+ },
+ "New-Variable": {
+  "score": 2.46,
+  "confidence": 0.6
+ },
+ "Remove-Variable": {
+  "score": 2.22,
+  "confidence": 0.64
+ },
+ "Clear-Variable": {
+  "score": 2.15,
+  "confidence": 0.61
+ },
+ "Measure-Command": {
+  "score": 1.85,
+  "confidence": 0.65
+ },
+ "New-Guid": {
+  "score": 2.87,
+  "confidence": 0.66
+ },
+ "New-Object": {
+  "score": 3.62,
+  "confidence": 0.56
+ },
+ "New-TimeSpan": {
+  "score": 2.07,
+  "confidence": 0.6
+ },
+ "Out-GridView": {
+  "score": 2.4,
+  "confidence": 0.63
+ },
+ "Out-String": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "Out-Null": {
+  "score": 2.73,
+  "confidence": 0.68
+ },
+ "Out-Host": {
+  "score": 1.4,
+  "confidence": 0.65
+ },
+ "Out-Default": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Send-MailMessage": {
+  "score": 2.96,
+  "confidence": 0.68
+ },
+ "Tee-Object": {
+  "score": 2.63,
+  "confidence": 0.62
+ },
+ "Unblock-File": {
+  "score": 2.31,
+  "confidence": 0.56
+ },
+ "Write-Debug": {
+  "score": 1.98,
+  "confidence": 0.64
+ },
+ "Write-Error": {
+  "score": 2.62,
+  "confidence": 0.62
+ },
+ "Write-Information": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "Write-Progress": {
+  "score": 2.71,
+  "confidence": 0.64
+ },
+ "Write-Verbose": {
+  "score": 2.29,
+  "confidence": 0.64
+ },
+ "Write-Warning": {
+  "score": 2.54,
+  "confidence": 0.63
+ },
+ "Set-Date": {
+  "score": 2.79,
+  "confidence": 0.63
+ },
+ "Get-Job": {
+  "score": 2.35,
+  "confidence": 0.55
+ },
+ "Start-Job": {
+  "score": 2.21,
+  "confidence": 0.64
+ },
+ "Receive-Job": {
+  "score": 2.2,
+  "confidence": 0.63
+ },
+ "Remove-Job": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "Stop-Job": {
+  "score": 2.05,
+  "confidence": 0.62
+ },
+ "Wait-Job": {
+  "score": 2.13,
+  "confidence": 0.65
+ },
+ "Get-Module": {
+  "score": 3.04,
+  "confidence": 0.67
+ },
+ "Remove-Module": {
+  "score": 2.02,
+  "confidence": 0.48
+ },
+ "New-PSSession": {
+  "score": 2.32,
+  "confidence": 0.6
+ },
+ "Get-PSSession": {
+  "score": 2.1,
+  "confidence": 0.63
+ },
+ "Remove-PSSession": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "Exit-PSSession": {
+  "score": 1.91,
+  "confidence": 0.52
+ },
+ "Enable-PSRemoting": {
+  "score": 2.31,
+  "confidence": 0.57
+ },
+ "Disable-PSRemoting": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "Get-History": {
+  "score": 2.58,
+  "confidence": 0.56
+ },
+ "Invoke-History": {
+  "score": 1.78,
+  "confidence": 0.56
+ },
+ "Clear-History": {
+  "score": 2.45,
+  "confidence": 0.52
+ },
+ "Update-Help": {
+  "score": 2.69,
+  "confidence": 0.64
+ },
+ "Save-Help": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "Get-Verb": {
+  "score": 2.17,
+  "confidence": 0.55
+ },
+ "Set-StrictMode": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "Get-ExecutionPolicy": {
+  "score": 2.51,
+  "confidence": 0.64
+ },
+ "Get-Credential": {
+  "score": 3.04,
+  "confidence": 0.7
+ },
+ "ConvertTo-SecureString": {
+  "score": 2.76,
+  "confidence": 0.7
+ },
+ "ConvertFrom-SecureString": {
+  "score": 2.46,
+  "confidence": 0.61
+ },
+ "Get-Acl": {
+  "score": 2.52,
+  "confidence": 0.67
+ },
+ "Set-Acl": {
+  "score": 2.42,
+  "confidence": 0.65
+ },
+ "Get-LocalUser": {
+  "score": 2.69,
+  "confidence": 0.72
+ },
+ "New-LocalUser": {
+  "score": 2.32,
+  "confidence": 0.58
+ },
+ "Get-LocalGroup": {
+  "score": 2.26,
+  "confidence": 0.57
+ },
+ "Add-LocalGroupMember": {
+  "score": 2.33,
+  "confidence": 0.61
+ },
+ "Test-Json": {
+  "score": 2.2,
+  "confidence": 0.59
+ },
+ "Get-Uptime": {
+  "score": 2.28,
+  "confidence": 0.35
+ },
+ "Clear-RecycleBin": {
+  "score": 2.28,
+  "confidence": 0.62
+ },
+ "Get-Error": {
+  "score": 2.75,
+  "confidence": 0.64
+ },
+ "Join-String": {
+  "score": 2.22,
+  "confidence": 0.61
+ },
+ "Test-WSMan": {
+  "score": 1.41,
+  "confidence": 0.65
+ },
+ "Clear-Item": {
+  "score": 2.82,
+  "confidence": 0.58
+ },
+ "Clear-ItemProperty": {
+  "score": 1.87,
+  "confidence": 0.52
+ },
+ "Copy-ItemProperty": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "Move-ItemProperty": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "Rename-ItemProperty": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "Get-ItemPropertyValue": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "Set-Item": {
+  "score": 2.66,
+  "confidence": 0.63
+ },
+ "Convert-Path": {
+  "score": 1.65,
+  "confidence": 0.63
+ },
+ "Get-PSProvider": {
+  "score": 1.12,
+  "confidence": 0.71
+ },
+ "Remove-PSDrive": {
+  "score": 1.94,
+  "confidence": 0.49
+ },
+ "Remove-Service": {
+  "score": 1.85,
+  "confidence": 0.48
+ },
+ "Suspend-Service": {
+  "score": 2.39,
+  "confidence": 0.56
+ },
+ "Resume-Service": {
+  "score": 2.2,
+  "confidence": 0.48
+ },
+ "Set-TimeZone": {
+  "score": 2.63,
+  "confidence": 0.68
+ },
+ "Debug-Process": {
+  "score": 2.09,
+  "confidence": 0.58
+ },
+ "Add-History": {
+  "score": 2.1,
+  "confidence": 0.59
+ },
+ "Clear-EventLog": {
+  "score": 2.28,
+  "confidence": 0.56
+ },
+ "New-EventLog": {
+  "score": 1.76,
+  "confidence": 0.54
+ },
+ "Remove-EventLog": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "Write-EventLog": {
+  "score": 2.13,
+  "confidence": 0.48
+ },
+ "Limit-EventLog": {
+  "score": 1.64,
+  "confidence": 0.56
+ },
+ "Show-EventLog": {
+  "score": 1.77,
+  "confidence": 0.45
+ },
+ "Checkpoint-Computer": {
+  "score": 1.57,
+  "confidence": 0.55
+ },
+ "Restore-Computer": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "Enable-ComputerRestore": {
+  "score": 1.29,
+  "confidence": 0.6
+ },
+ "Disable-ComputerRestore": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "Get-ComputerRestorePoint": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "Remove-Computer": {
+  "score": 1.99,
+  "confidence": 0.45
+ },
+ "Test-ComputerSecureChannel": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "Invoke-WmiMethod": {
+  "score": 2.0,
+  "confidence": 0.47
+ },
+ "Remove-WmiObject": {
+  "score": 2.18,
+  "confidence": 0.52
+ },
+ "Set-WmiInstance": {
+  "score": 1.71,
+  "confidence": 0.57
+ },
+ "Register-WmiEvent": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "Add-PSSnapin": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "Get-PSSnapin": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "Remove-PSSnapin": {
+  "score": 1.12,
+  "confidence": 0.71
+ },
+ "Connect-PSSession": {
+  "score": 2.3,
+  "confidence": 0.56
+ },
+ "Disconnect-PSSession": {
+  "score": 1.89,
+  "confidence": 0.51
+ },
+ "Receive-PSSession": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "Import-PSSession": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "Export-PSSession": {
+  "score": 1.73,
+  "confidence": 0.57
+ },
+ "Debug-Job": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "Suspend-Job": {
+  "score": 1.87,
+  "confidence": 0.53
+ },
+ "Resume-Job": {
+  "score": 2.03,
+  "confidence": 0.64
+ },
+ "Enter-PSHostProcess": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Exit-PSHostProcess": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "Export-ModuleMember": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "New-Module": {
+  "score": 1.83,
+  "confidence": 0.54
+ },
+ "New-ModuleManifest": {
+  "score": 1.37,
+  "confidence": 0.71
+ },
+ "Test-ModuleManifest": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "Register-ArgumentCompleter": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "Set-PSDebug": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "New-PSSessionOption": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "Register-PSSessionConfiguration": {
+  "score": 0.95,
+  "confidence": 0.67
+ },
+ "Unregister-PSSessionConfiguration": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Get-PSSessionConfiguration": {
+  "score": 1.26,
+  "confidence": 0.66
+ },
+ "Set-PSSessionConfiguration": {
+  "score": 1.09,
+  "confidence": 0.67
+ },
+ "Enable-PSSessionConfiguration": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "Disable-PSSessionConfiguration": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "ConvertFrom-StringData": {
+  "score": 1.67,
+  "confidence": 0.61
+ },
+ "ConvertFrom-SddlString": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "ConvertFrom-String": {
+  "score": 1.81,
+  "confidence": 0.56
+ },
+ "ConvertFrom-Markdown": {
+  "score": 1.58,
+  "confidence": 0.61
+ },
+ "Export-Alias": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "Import-Alias": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "Remove-Alias": {
+  "score": 2.02,
+  "confidence": 0.62
+ },
+ "Export-FormatData": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Get-FormatData": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Update-FormatData": {
+  "score": 0.82,
+  "confidence": 0.69
+ },
+ "Format-Custom": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "Format-Hex": {
+  "score": 1.93,
+  "confidence": 0.67
+ },
+ "Get-Culture": {
+  "score": 2.06,
+  "confidence": 0.62
+ },
+ "Get-UICulture": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "Get-Event": {
+  "score": 2.05,
+  "confidence": 0.38
+ },
+ "New-Event": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "Remove-Event": {
+  "score": 1.29,
+  "confidence": 0.68
+ },
+ "Wait-Event": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "Get-EventSubscriber": {
+  "score": 1.19,
+  "confidence": 0.69
+ },
+ "Register-EngineEvent": {
+  "score": 1.06,
+  "confidence": 0.73
+ },
+ "Register-ObjectEvent": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "Unregister-Event": {
+  "score": 1.3,
+  "confidence": 0.71
+ },
+ "Get-PSBreakpoint": {
+  "score": 1.1,
+  "confidence": 0.73
+ },
+ "Set-PSBreakpoint": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "Remove-PSBreakpoint": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "Enable-PSBreakpoint": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Disable-PSBreakpoint": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "Get-PSCallStack": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Get-Runspace": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Debug-Runspace": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Wait-Debugger": {
+  "score": 1.36,
+  "confidence": 0.69
+ },
+ "Import-LocalizedData": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Import-PowerShellDataFile": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "New-TemporaryFile": {
+  "score": 2.17,
+  "confidence": 0.61
+ },
+ "Out-Printer": {
+  "score": 1.68,
+  "confidence": 0.5
+ },
+ "Select-Xml": {
+  "score": 1.69,
+  "confidence": 0.63
+ },
+ "Show-Command": {
+  "score": 1.32,
+  "confidence": 0.67
+ },
+ "Trace-Command": {
+  "score": 2.08,
+  "confidence": 0.58
+ },
+ "Get-TraceSource": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "Set-TraceSource": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "Get-TypeData": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "Update-TypeData": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "Remove-TypeData": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Get-AuthenticodeSignature": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "Set-AuthenticodeSignature": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "Get-PfxCertificate": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "Get-CmsMessage": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Protect-CmsMessage": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Unprotect-CmsMessage": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "New-FileCatalog": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "Test-FileCatalog": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "Enable-LocalUser": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "Disable-LocalUser": {
+  "score": 1.87,
+  "confidence": 0.5
+ },
+ "Remove-LocalUser": {
+  "score": 1.78,
+  "confidence": 0.55
+ },
+ "Rename-LocalUser": {
+  "score": 1.72,
+  "confidence": 0.55
+ },
+ "Set-LocalUser": {
+  "score": 2.06,
+  "confidence": 0.48
+ },
+ "New-LocalGroup": {
+  "score": 1.77,
+  "confidence": 0.53
+ },
+ "Remove-LocalGroup": {
+  "score": 1.76,
+  "confidence": 0.53
+ },
+ "Rename-LocalGroup": {
+  "score": 1.54,
+  "confidence": 0.58
+ },
+ "Set-LocalGroup": {
+  "score": 1.78,
+  "confidence": 0.5
+ },
+ "Get-LocalGroupMember": {
+  "score": 2.4,
+  "confidence": 0.64
+ },
+ "Remove-LocalGroupMember": {
+  "score": 1.95,
+  "confidence": 0.49
+ },
+ "Connect-WSMan": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "Disconnect-WSMan": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "Get-WSManInstance": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "Set-WSManInstance": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "New-WSManInstance": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "Remove-WSManInstance": {
+  "score": 0.72,
+  "confidence": 0.71
+ },
+ "Invoke-WSManAction": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Enable-WSManCredSSP": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Disable-WSManCredSSP": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Get-WSManCredSSP": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "New-WSManSessionOption": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Set-WSManQuickConfig": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Invoke-RestMethod": {
+  "score": 3.31,
+  "confidence": 0.65
+ },
+ "Get-Transaction": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "Start-Transaction": {
+  "score": 1.82,
+  "confidence": 0.52
+ },
+ "Complete-Transaction": {
+  "score": 1.45,
+  "confidence": 0.64
+ },
+ "Undo-Transaction": {
+  "score": 1.18,
+  "confidence": 0.67
+ },
+ "Use-Transaction": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "Get-ControlPanelItem": {
+  "score": 1.14,
+  "confidence": 0.64
+ },
+ "Show-ControlPanelItem": {
+  "score": 1.36,
+  "confidence": 0.58
+ },
+ "New-WebServiceProxy": {
+  "score": 1.41,
+  "confidence": 0.67
+ },
+ "Reset-ComputerMachinePassword": {
+  "score": 1.07,
+  "confidence": 0.63
+ },
+ "Update-List": {
+  "score": 1.16,
+  "confidence": 0.43
+ },
+ "Enable-RunspaceDebug": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Disable-RunspaceDebug": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Get-RunspaceDebug": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Export-Console": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "Get-PSHostProcessInfo": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Get-PSSessionCapability": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "New-PSRoleCapabilityFile": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "New-PSSessionConfigurationFile": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "New-PSTransportOption": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Test-PSSessionConfigurationFile": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Disable-ExperimentalFeature": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "Enable-ExperimentalFeature": {
+  "score": 1.28,
+  "confidence": 0.68
+ },
+ "Get-ExperimentalFeature": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "Get-PSSubsystem": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Switch-Process": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "Get-MarkdownOption": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Set-MarkdownOption": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "Show-Markdown": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "Get-SecureRandom": {
+  "score": 0.53,
+  "confidence": 0.74
+ }
+}

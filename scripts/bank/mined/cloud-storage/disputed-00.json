@@ -1,0 +1,145 @@
+[
+ {
+  "name": "SpiderOak",
+  "a": {
+   "name": "SpiderOak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpiderOak (Wikipedia Category:Cloud storage (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MobileMe",
+  "a": {
+   "name": "MobileMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobileMe (Wikipedia Category:Cloud storage (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Norton Zone",
+  "a": {
+   "name": "Norton Zone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Norton Zone (Wikipedia Category:Cloud storage (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gladinet",
+  "a": {
+   "name": "Gladinet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gladinet (Wikipedia Category:Cloud storage (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MediaFire",
+  "a": null,
+  "b": {
+   "name": "MediaFire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MediaFire (Wikipedia Category:File sharing services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Synology Drive",
+  "a": null,
+  "b": {
+   "name": "Synology Drive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jottacloud",
+  "a": null,
+  "b": {
+   "name": "Jottacloud",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Icedrive",
+  "a": null,
+  "b": {
+   "name": "Icedrive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ente Photos",
+  "a": null,
+  "b": {
+   "name": "Ente Photos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ente Photos - Open source, end-to-end encrypted al (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Diino",
+  "a": null,
+  "b": {
+   "name": "Diino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diino (Wikipedia Category:Cloud storage (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stingle Photos",
+  "a": null,
+  "b": {
+   "name": "Stingle Photos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stingle Photos (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MiMedia",
+  "a": null,
+  "b": {
+   "name": "MiMedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MiMedia (Wikipedia Category:Cloud storage (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Internxt",
+  "a": null,
+  "b": {
+   "name": "Internxt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

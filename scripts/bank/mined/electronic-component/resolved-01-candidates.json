@@ -1,0 +1,224 @@
+{
+ "electronic-component": [
+  {
+   "name": "piezoelectric accelerometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "sensor, but maybe a module"
+  },
+  {
+   "name": "analogue switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "single-function IC part"
+  },
+  {
+   "name": "metal rectifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "old diode type"
+  },
+  {
+   "name": "rectifier",
+   "aliases": [],
+   "judge": "leak",
+   "why": "common diode-family part name"
+  },
+  {
+   "name": "electrical ballast",
+   "aliases": [
+    "ballast"
+   ],
+   "judge": "race",
+   "why": "lamp-circuit part"
+  },
+  {
+   "name": "power MOSFET",
+   "aliases": [],
+   "judge": "leak",
+   "why": "MOSFET subtype"
+  },
+  {
+   "name": "floating-gate MOSFET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "transistor subtype"
+  },
+  {
+   "name": "Schottky transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "transistor subtype"
+  },
+  {
+   "name": "pentode transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure transistor type"
+  },
+  {
+   "name": "chemical field-effect transistor",
+   "aliases": [
+    "ChemFET"
+   ],
+   "judge": "heisenbug",
+   "why": "FET subtype, sensor"
+  },
+  {
+   "name": "resistive opto-isolator",
+   "aliases": [
+    "vactrol"
+   ],
+   "judge": "heisenbug",
+   "why": "optocoupler variant"
+  },
+  {
+   "name": "tetrode",
+   "aliases": [],
+   "judge": "race",
+   "why": "vacuum tube family"
+  },
+  {
+   "name": "crossatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "exotic plasma switch tube"
+  },
+  {
+   "name": "twystron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "microwave tube"
+  },
+  {
+   "name": "crossed-field amplifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "microwave tube"
+  },
+  {
+   "name": "inductive output tube",
+   "aliases": [
+    "IOT"
+   ],
+   "judge": "heisenbug",
+   "why": "commercial vacuum tube"
+  },
+  {
+   "name": "pseudospark switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "gas-discharge switch, exotic"
+  },
+  {
+   "name": "integrated gate-commutated thyristor",
+   "aliases": [
+    "IGCT"
+   ],
+   "judge": "heisenbug",
+   "why": "thyristor subtype"
+  },
+  {
+   "name": "emitter turn-off thyristor",
+   "aliases": [
+    "ETO"
+   ],
+   "judge": "heisenbug",
+   "why": "thyristor subtype"
+  },
+  {
+   "name": "VMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MOSFET subtype"
+  },
+  {
+   "name": "sensistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "resistor type"
+  },
+  {
+   "name": "Golay cell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "detector, not common part"
+  },
+  {
+   "name": "latching switch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "switch subtype"
+  },
+  {
+   "name": "touch switch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "switch subtype"
+  },
+  {
+   "name": "key switch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "switch subtype"
+  },
+  {
+   "name": "piezo switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "centrifugal switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "inertial switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "miniature snap-action switch",
+   "aliases": [
+    "microswitch"
+   ],
+   "judge": "race",
+   "why": "switch subtype"
+  },
+  {
+   "name": "cam switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "switch subtype"
+  },
+  {
+   "name": "protective relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "relay subtype"
+  },
+  {
+   "name": "safety relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "relay subtype"
+  },
+  {
+   "name": "piezoelectric sensor",
+   "aliases": [],
+   "judge": "race",
+   "why": "sensor part"
+  }
+ ]
+}

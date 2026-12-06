@@ -1,0 +1,102 @@
+{
+ "Roomba": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Network-controlled iRobot vacuum, openHAB binding and HA tests; named in sub-kinds. Tier npe plausible."
+ },
+ "Wyze": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope sub-kinds; Wikipedia hub category lists Wyze Labs; leak tier matches example."
+ },
+ "Garadget": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wi-Fi garage door controller with HA component; obscure, heisenbug fits."
+ },
+ "August": {
+  "member": true,
+  "tier_ok": true,
+  "why": "August smart lock, HA integration; sub-kinds list August lock. Memory leak plausible."
+ },
+ "Tado": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Smart thermostat brand with openHAB and HA integrations; leak plausible."
+ },
+ "C-Bus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Clipsal C-Bus home automation protocol per Wikipedia home automation category; race fits."
+ },
+ "OpenWebNet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BTicino/Legrand home automation protocol with openHAB binding; heisenbug fits."
+ },
+ "Govee": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Smart lighting brand with HA integrations; leak plausible."
+ },
+ "Cync": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GE Cync smart home line with HA integration; leak plausible."
+ },
+ "LinuxMCE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Home automation software in Wikipedia home automation category; race fits."
+ },
+ "Warmup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Warmup smart thermostat brand with openHAB binding (the Wikipedia 'Warming up' hit is a namesake); obscure, heisenbug fits."
+ },
+ "Tellstick": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Telldus home automation gateway with openHAB binding and HA tellduslive; heisenbug fits."
+ },
+ "Livisi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Livisi smart home (formerly Innogy) platform with HA integration; heisenbug fits."
+ },
+ "Meross": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Meross smart plug/home brand with openHAB binding; race plausible."
+ },
+ "Bosch Smart Home": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bosch smart home system with HA integration; race plausible."
+ },
+ "Velbus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Belgian home automation bus system with openHAB and HA support; heisenbug fits."
+ },
+ "Lutron": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Lutron Caseta and HomeWorks home lighting control, HA integrations; leak plausible."
+ },
+ "Zipato": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Zipato smart home hub/devices, in zigbee converters; race plausible."
+ },
+ "Tmall Genie": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Alibaba smart speaker/voice assistant with Wikipedia article; race fits."
+ },
+ "Very Simple Control Protocol": {
+  "member": true,
+  "tier_ok": true,
+  "why": "VSCP open home/building automation protocol with Wikipedia article; heisenbug fits."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "tar.gz": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope In lists compressed tar combinations (tar.gz, tgz); Wikipedia comparison lists .tar.gz. Nearly everyone names it."
+ },
+ "ar": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real bundling archive (libarchive ar, Wikipedia Ar (Unix)); scope example puts ar at npe, not off-by-one."
+ },
+ "deb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Deb file format is in Wikipedia Category:Archive formats and the comparison list; it is an ar-based archive. npe is plausible."
+ },
+ "CAB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cabinet archive format, supported in libarchive and 7-Zip; scope example puts CAB at npe."
+ },
+ "xar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "eXtensible ARchive format, supported by libarchive; specialist knowledge fits race."
+ },
+ "DiskDoubler": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists DiskDoubler as a classic Mac archive and gives it heisenbug tier; Wikipedia article exists."
+ },
+ "LHA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "LHA/LZH is in the scope sub-kinds and libarchive; npe matches the scope example."
+ },
+ "WAR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "WAR (file format) is in Wikipedia Category:Archive formats; scope names WAR as an In example. npe is plausible for developers."
+ },
+ "comic book archive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Archive formats has Comic book archive (cbz/cbr are ZIP/RAR containers); a named kind. Race is plausible."
+ },
+ "MPQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Blizzard MPQ is a game archive format with tools (smpq, StormLib); specialist knowledge fits race."
+ },
+ "DAR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Disk ARchive is its own archive format and tool (Wikipedia Dar disk archiver); a specialist answer."
+ },
+ "WARC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Web ARChive container format, in Wikipedia Category:Archive formats and libarchive; a specialist answer."
+ },
+ "LZX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amiga LZX archive format (.lzx in the comparison list, unlzx package). It is also a compression algorithm, but the Amiga archive is a real archive format; race fits."
+ },
+ "RPA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ren'Py archive format (unrpa extracts it) is a game asset container; very obscure, heisenbug fits."
+ },
+ "UHA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "UHARC archive format, .uha in the comparison list; obscure, heisenbug fits."
+ },
+ "7z": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example for off-by-one; 7z is a modern archive format, supported in 7-Zip and libarchive."
+ },
+ "UltraCompressor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "UltraCompressor II is in the Wikipedia comparison list; a DOS-era archiver that only deep specialists know."
+ },
+ "ALZ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ALZip's ALZ archive format has unalz packages and a Wikipedia disambiguation entry; obscure, heisenbug fits."
+ },
+ "KGB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "KGB Archiver's .kgb format is a real archive format with packages; race fits."
+ },
+ "WIM": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real archive format (7-Zip Wim, wimlib), and the scope sub-kinds list WIM as a modern archive format. However, the scope example gives WIM race tier, which is plausible. It is also a disk imaging format, but the scope explicitly keeps it. Tier fits, so tier_ok should be true."
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "early-video-game": [
+  {
+   "name": "Asteroids",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Asteroids (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Spacewar!",
+   "aliases": [
+    "Space War",
+    "Spacewar",
+    "Space Combat"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Space War Space CombatSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Space Invaders",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Space Invaders (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Breakout",
+   "aliases": [
+    "Breakaway IV"
+   ],
+   "judge": "npe",
+   "evidence": "Breakout Breakaway IVSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Galaxian",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Galaxian (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Air-Sea Battle",
+   "aliases": [
+    "Air Sea Battle",
+    "Target Fun"
+   ],
+   "judge": "race",
+   "evidence": "Air-Sea Battle Target FunSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Basketball",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Basketball (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Blackjack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blackjack (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Bowling",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bowling (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Canyon Bomber",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Canyon Bomber (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Codebreaker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Codebreaker (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Night Driver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Night Driver (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Football",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Football (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Gunfight",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gunfight (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Lunar Lander",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lunar Lander (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Star Ship",
+   "aliases": [
+    "Starship",
+    "Outer Space"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Star Ship Outer SpaceSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Surround",
+   "aliases": [
+    "Chase"
+   ],
+   "judge": "race",
+   "evidence": "Lock 'n' Chase (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Slot Racers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slot Racers MazeSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Video Chess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Video Chess (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Video Pinball",
+   "aliases": [
+    "Arcade Pinball"
+   ],
+   "judge": "race",
+   "evidence": "Video Pinball Arcade PinballSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Sky Diver",
+   "aliases": [
+    "Dare Diver"
+   ],
+   "judge": "race",
+   "evidence": "Sky Diver Dare DiverSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Outlaw",
+   "aliases": [
+    "Gunslinger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Outlaw GunslingerSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Human Cannonball",
+   "aliases": [
+    "Cannon Man"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Human Cannonball Cannon ManSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Hunt & Score",
+   "aliases": [
+    "Hunt and Score",
+    "Memory Match"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hunt & Score A Game of Concentration Memory MatchSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Indy 500",
+   "aliases": [
+    "Race"
+   ],
+   "judge": "race",
+   "evidence": "Indy 500 RaceSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Maze Craze",
+   "aliases": [
+    "Maze Mania"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maze Craze: A Game of Cops 'n Robbers Maze ManiaSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Miniature Golf",
+   "aliases": [
+    "Arcade Golf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Miniature Golf Arcade GolfSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Home Run",
+   "aliases": [
+    "Home Run Baseball"
+   ],
+   "judge": "race",
+   "evidence": "Home Run BaseballSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Street Racer",
+   "aliases": [
+    "Speedway II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Street Racer Speedway IISears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Slot Machine",
+   "aliases": [
+    "Slots"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Slot Machine SlotsSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Math Gran Prix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math Gran Prix (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Basic Math",
+   "aliases": [
+    "Fun with Numbers",
+    "Math"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Basic Math Fun with Numbers MathSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Backgammon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Backgammon (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Brain Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brain Games (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Flag Capture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flag Capture CaptureSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Hangman",
+   "aliases": [
+    "Spelling"
+   ],
+   "judge": "leak",
+   "evidence": "Hangman SpellingSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Star Raiders",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Star Raiders (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Super Breakout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Super Breakout (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Superman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Superman (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Sea Wolf",
+   "aliases": [
+    "Seawolf"
+   ],
+   "judge": "race",
+   "evidence": "Seawolf (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  {
+   "name": "Star Fire",
+   "aliases": [
+    "Starfire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Star Fire (Wikipedia page: List of Atari 2600 games (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Night Driver",
+  "Lunar Lander",
+  "Gunfight"
+ ],
+ "bitflip_candidates": [
+  "Human Cannonball",
+  "Codebreaker",
+  "Star Fire"
+ ]
+}

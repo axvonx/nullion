@@ -1,0 +1,1401 @@
+## source: kernel (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+     3  above flags
+     3  enable path
+     3  mod_debugfs_root
+     3  irq_set_status_flags
+     3  into slow path
+     3  idle path
+     3  enq_flags
+     3  scx_root
+     3  unlike root
+     3  critical code path
+     3  syscall path
+     3  graph root
+     3  bpf_memcg_flags
+     3  BPF_RB_ROOT
+     3  initial root
+     3  exception path
+     3  allowed root
+     3  bd_holder_dir
+     3  separate root
+     3  data_dir
+     3  through root
+     3  either root
+     3  including path
+     3  landlock log flags
+     3  executed root
+     3  various taint flags
+     3  local path
+     3  last flags
+     3  resume path
+     3  selects path
+     3  across path
+     3  enable root
+     3  running root
+     3  writing path
+     3  having root
+     3  alarm flags
+     3  linux root
+     3  types flags
+     3  express data path
+     3  custom path
+     3  firmware path
+     3  physical path
+     3  uhci root
+     3  usb uhci root
+     3  parameter flags
+     3  INSTALL_DTBS_PATH
+     3  o dir
+     3  channel path
+     3  bias flags
+     3  modulator capability flags
+     3  signal path
+     3  space flags
+     3  in_accel_y_en root
+     3  in_accel_x_en root
+     3  current_trigger root
+     3  debug folder path
+     3  in_deltavelocity_y_en root
+     3  in_deltavelocity_z_en root
+     3  in_anglvel_y_calibbias root
+     3  in_deltavelocity_x_en root
+     3  gpio flags
+     3  de flags
+     3  i path
+     3  xzcat path
+     3  p1 bzcat path
+     3  bzcat path
+     2  waiting root
+     2  init_pivot_root
+     2  fs path
+     2  most basic flags
+     2  kconfig flags
+     2  kernel kconfig flags
+     2  file status flags
+     2  hop path
+     2  between path
+     2  redundant flags
+     2  mcast_flags
+     2  want-all flags
+     2  batadv_netdev_get_wifi_flags
+     2  batadv_hardif_get_wifi_flags
+     2  adjust flags
+     2  curr_flags
+     2  local_flags
+     2  remote_flags
+     2  dynamic flags
+     2  global_flags
+     2  bad flags
+     2  msg flags
+     2  extra msg flags
+     2  CGW_MOD_FLAGS
+     2  proc_dir
+     2  CAN_ISOTP_DEFAULT_FLAGS
+     2  broadcast flags
+     2  CAN_ISOTP_DEFAULT_LL_TX_FLAGS
+     2  selecting path
+     2  bind path
+     2  follow path
+     2  socket path
+     2  previous flags
+     2  clone path
+     2  policy flags
+     2  loopback path
+     2  setsockopt path
+     2  change path
+     2  cpu_flags
+     2  BPF_F_REDIRECT_FLAGS
+     2  BPF_SOCK_OPS_ALL_CB_FLAGS
+     2  gso flags
+     2  SK_BPF_CB_FLAGS
+     2  tunnel gso flags
+     2  tunnel_flags
+     2  BPF_F_TUNINFO_FLAGS
+     2  TCP_BPF_SOCK_OPS_CB_FLAGS
+     2  skb_tcp_flags
+     2  slower path
+     2  __dev_change_flags
+     2  IFLA_XDP_FLAGS
+     2  IFLA_BRIDGE_FLAGS
+     2  __dev_notify_flags
+     2  dev_fill_forward_path
+     2  disable fast path
+     2  vlan home
+     2  ifla_vlan_flags
+     2  IFLA_VLAN_FLAGS
+     2  ceph_pg_pool_flags
+     2  src_fadvise_flags
+     2  dst_fadvise_flags
+     2  creating root
+     2  addr_flags
+     2  atm_proc_root
+     2  strip flags
+     2  along flags
+     2  IFLA_BRIDGE_VLAN_TUNNEL_FLAGS
+     2  br_vlan_flags
+     2  due flags
+     2  dump_flags
+     2  BRIDGE_VLANDB_DUMP_FLAGS
+     2  brport_flags
+     2  was_root
+     2  EBT_STP_FLAGS
+     2  hr_flags
+     2  hn_flags
+     2  hp_flags
+     2  allocation control flags
+     2  unregister path
+     2  get_phy_flags
+     2  dsa_port_pre_bridge_flags
+     2  phy_flags
+     2  dsa_port_bridge_flags
+     2  just flags
+     2  port_bridge_flags
+     2  traffic path
+     2  NETLINK_DIAG_FLAGS
+     2  NDIAG_SHOW_FLAGS
+     2  CTRL_ATTR_OP_FLAGS
+     2  MPTCP_PM_CMD_SET_FLAGS
+     2  MPTCP_SUBFLOW_ATTR_FLAGS
+     2  MPTCP_ATTR_FLAGS
+     2  mptcp_userspace_pm_set_flags
+     2  MPTCP_ATTR_RESET_FLAGS
+     2  mptcp_pm_nl_set_flags
+     2  cancel path
+     2  mptcpi_flags
+     2  addr flags
+     2  invalid addr flags
+     2  TC_RED_HISTORIC_FLAGS
+     2  TCA_RED_FLAGS
+     2  erspan option dir
+     2  option dir
+     2  TCA_ACT_FLAGS
+     2  TCA_ROOT_FLAGS
+     2  exclusive flags
+     2  where flags
+     2  TCA_BPF_FLAGS
+     2  TCA_MATCHALL_FLAGS
+     2  t_root
+     2  TCA_DUMP_FLAGS
+     2  supported root
+     2  eth1 root
+     2  used root
+     2  dev eth1 root
+     2  TCA_FLOWER_KEY_FLAGS
+     2  TCA_FLOWER_FLAGS
+     2  changes root
+     2  TCA_FLOWER_KEY_ENC_FLAGS
+     2  TCA_FLOWER_KEY_TCP_FLAGS
+     2  TCA_GATE_FLAGS
+     2  static_flags
+     2  qdisc_root
+     2  TCA_GRED_VQ_FLAGS
+     2  destroy path
+     2  reserved flags
+     2  TCA_TAPRIO_ATTR_FLAGS
+     2  attach root
+     2  linking root
+     2  TC_U32_ROOT
+     2  TCA_U32_FLAGS
+     2  TCA_SKBEDIT_FLAGS
+     2  XT_TIME_ALL_FLAGS
+     2  unexpect dir
+     2  NFTA_QUOTA_FLAGS
+     2  shift_dir
+     2  helper_flags
+     2  u32 dir
+     2  original dir
+     2  NFTA_LOOKUP_FLAGS
+     2  NFTA_RULE_COMPAT_FLAGS
+     2  NFULA_CFG_FLAGS
+     2  XT_DCCP_VALID_FLAGS
+     2  NFTA_CONNLIMIT_FLAGS
+     2  NFTA_LOG_FLAGS
+     2  invert_path
+     2  has_path
+     2  NFQA_CFG_FLAGS
+     2  NFACCT_FLAGS
+     2  CTA_FILTER_REPLY_FLAGS
+     2  CTA_EXPECT_NAT_DIR
+     2  CTA_FILTER_ORIG_FLAGS
+     2  CTA_EXPECT_FLAGS
+     2  reply_flags
+     2  NFTA_MASQ_FLAGS
+     2  NFTA_FIB_FLAGS
+     2  NFTA_OSF_FLAGS
+     2  nft_set_ext_flags
+     2  NFT_SET_EXT_FLAGS
+     2  NFTA_EXTHDR_FLAGS
+     2  bpf_prog_get_type_path
+     2  XT_IPVS_DIR
+     2  NFTA_XFRM_DIR
+     2  NFTA_TUNNEL_KEY_FLAGS
+     2  NFTA_TUNNEL_KEY_ERSPAN_V2_DIR
+     2  NFT_TUNNEL_PATH
+     2  userspace flags
+     2  XT_RECENT_VALID_FLAGS
+     2  invert_flags
+     2  NFTA_NAT_FLAGS
+     2  NFTA_INNER_FLAGS
+     2  nf_ct_tcp_flags
+     2  NFTA_PAYLOAD_CSUM_FLAGS
+     2  NFTA_LIMIT_FLAGS
+     2  NFTA_DYNSET_FLAGS
+     2  NFTA_REDIR_FLAGS
+     2  orig dir
+     2  NFTA_QUEUE_FLAGS
+     2  NFTA_TABLE_FLAGS
+     2  NFTA_FLOWTABLE_FLAGS
+     2  NFTA_CHAIN_FLAGS
+     2  NFT_CHAIN_FLAGS
+     2  netlink path
+     2  NFTA_SET_FLAGS
+     2  NFTA_SET_ELEM_FLAGS
+     2  NFTA_SYNPROXY_FLAGS
+     2  XT_SCTP_VALID_FLAGS
+     2  IPSET_ATTR_FLAGS
+     2  ip_set_put_flags
+     2  set dir
+     2  skip dir
+     2  hdr_flags
+     2  ip_vs_flags
+     2  IPVS_SVC_ATTR_FLAGS
+     2  IPVS_DEST_ATTR_TUN_FLAGS
+     2  sadb_sa_flags
+     2  sadb_x_policy_dir
+     2  client_conn_flags
+     2  extend path
+     2  cm_flags
+     2  vifc_flags
+     2  pktsout flags
+     2  IPMRA_VIFA_FLAGS
+     2  bytesout pktsout flags
+     2  case data path
+     2  validate_gue_flags
+     2  non-offload path
+     2  often path
+     2  arp_flags
+     2  bpf_tcp_ops_set_flags
+     2  SKB_DROP_REASON_TCP_FLAGS
+     2  ipv6 ecmp path
+     2  larger path
+     2  ipcb_flags
+     2  ip forwarding path
+     2  LWTUNNEL_IP_FLAGS
+     2  LWTUNNEL_IP6_FLAGS
+     2  LWTUNNEL_IP_OPT_ERSPAN_DIR
+     2  cubic root
+     2  cubic_root
+     2  NHA_OP_FLAGS
+     2  than path
+     2  nexthop_bucket_set_hw_flags
+     2  virtual path
+     2  unexpected tcp flags
+     2  tcp fast path
+     2  root_server_path
+     2  cifs root
+     2  tFlags
+     2  gro path
+     2  regular gro path
+     2  gre_tnl_flags_to_gre_flags
+     2  keep root
+     2  wrong path
+     2  entire root
+     2  just path
+     2  splice_flags
+     2  checking flags
+     2  xcl_flags
+     2  rpc_create_cache_dir
+     2  rpc_remove_cache_dir
+     2  rpc_create_client_dir
+     2  rpc_remove_client_dir
+     2  au_flags
+     2  XPRTRDMA_GFP_FLAGS
+     2  rr_wc_flags
+     2  IEEE80211_RADIOTAP_RX_FLAGS
+     2  prohibited_flags
+     2  ieee80211_set_bitrate_flags
+     2  ieee80211_rate_flags
+     2  uint8_t flags
+     2  const u32 flags
+     2  retry_flags
+     2  nl80211_reg_rule_flags
+     2  channel_flags
+     2  NL80211_ATTR_RXMGMT_FLAGS
+     2  sta_flags
+     2  NL80211_ATTR_SCAN_FLAGS
+     2  NL80211_ATTR_REG_RULE_FLAGS
+     2  NL80211_ATTR_MNTR_FLAGS
+     2  MPATH_INFO_FLAGS
+     2  NL80211_ATTR_STA_FLAGS
+     2  NL80211_ATTR_FEATURE_FLAGS
+     2  NL80211_MPATH_INFO_FLAGS
+     2  NL80211_ATTR_AP_SETTINGS_FLAGS
+     2  nl80211_feature_flags
+     2  changed_flags
+     2  sec flags
+     2  mgmt_get_adv_discov_flags
+     2  correct flags
+     2  EIR_FLAGS
+     2  hci_bdaddr_list_add_with_flags
+     2  hci_dev_clear_volatile_flags
+     2  HCI_OP_LE_SETUP_ISO_PATH
+     2  hci_cp_le_setup_iso_path
+     2  hci_iso_setup_path
+     2  quirk_flags
+     2  valid_flags
+     2  fast_path
+     2  settings flags
+     2  SMC_LLC_DEL_LOST_PATH
+     2  tx_conn_state_flags
+     2  rx_conn_state_flags
+     2  rx_prod_flags
+     2  tx_prod_flags
+     2  smc_cdc_conn_state_flags
+     2  trace flags
+     2  sctp_assoc_update_retran_path
+     2  initialize path
+     2  retran path
+     2  sender_dry_flags
+     2  spc_flags
+     2  assocreset_flags
+     2  sac_flags
+     2  nxt_flags
+     2  pdapi_flags
+     2  strchange_flags
+     2  sai_flags
+     2  strreset_flags
+     2  sse_flags
+     2  ssf_flags
+     2  auth_flags
+     2  rcv_flags
+     2  sre_flags
+     2  perform path
+     2  chunk flags
+     2  fixed path
+     2  spp_flags
+     2  SCTP_SOCKOPT_PEELOFF_FLAGS
+     2  int path
+     2  maximum path
+     2  srs_flags
+     2  ETH_SS_TS_FLAGS
+     2  set_priv_flags
+     2  get_priv_flags
+     2  IFLA_INET6_FLAGS
+     2  prefix_flags
+     2  fib6_update_sernum_upto_root
+     2  RTN_TL_ROOT
+     2  fn_flags
+     2  ip6_rt_put_flags
+     2  ifal_flags
+     2  mif6c_flags
+     2  IPV6_PREFER_SRC_HOME
+     2  IFLA_GRE_FLAGS
+     2  ip6_route_output_flags
+     2  local ecmp path
+     2  mt_flags
+     2  match flags
+     2  ieee80211_adjust_monitor_flags
+     2  config path
+     2  address path
+     2  nan data path
+     2  locked path
+     2  IEEE80211_ROOTMODE_ROOT
+     2  tell tx path
+     2  delete path
+     2  proxy path
+     2  filter_flags
+     2  IEEE80211_TX_TEMPORARY_FLAGS
+     2  ieee80211_key_flags
+     2  target_flags
+     2  start path
+     2  ps flags
+     2  m_conn_path
+     2  rds_ib_recv_path
+     2  incoming path
+     2  accept path
+     2  either path
+     2  refill path
+     2  pdi_flags
+     2  hsr_debugfs_remove_root
+     2  hsr_debugfs_create_root
+     2  OVS_CS_F_REPLY_DIR
+     2  nat flags
+     2  extension header flags
+     2  ovs_nla_get_ufid_flags
+     2  OVS_KEY_ATTR_TCP_FLAGS
+     2  OVS_FLOW_ATTR_TCP_FLAGS
+     2  OVS_FLOW_ATTR_UFID_FLAGS
+     2  limit path
+     2  freed path
+     2  sever path
+     2  iucv_path
+     2  iucv path
+     2  local mode flags
+     2  output mode flags
+     2  control mode flags
+     2  input mode flags
+     2  __NR_pivot_root
+     2  si_perf_flags
+     2  batadv_tt_client_flags
+     2  client flags
+     2  deletion path
+     2  correct path
+     2  uprobe_path
+     2  extension flags
+     2  rule flags
+     2  AUDIT_PATH
+     2  IIF_FLAGS
+     2  iommufd_hwpt_alloc_flags
+     2  import path
+     2  hw path
+     2  qs_flags
+     2  prot flags
+     2  RootDir
+     2  support root
+     2  MEDIA_V2_ENTITY_HAS_FLAGS
+     2  CEC_MSG_SET_STREAM_PATH
+     2  cec root
+     2  merkle tree root
+     2  table flags
+     2  routing flags
+     2  CRAMFS_BLK_FLAGS
+     2  CRAMFS_SUPPORTED_FLAGS
+     2  hardware path
+     2  mq_flags
+     2  btrfs_ioctl_feature_flags
+     2  fs tree root
+     2  BTRFS_SCRUB_SUPPORTED_FLAGS
+     2  btf_flags
+     2  rejects flags
+     2  egress path
+     2  security path
+     2  link_attach_flags
+     2  error flags
+     2  multi root
+     2  region flags
+     2  version flags
+     2  FD_PIDFS_ROOT
+     2  FD_NSFS_ROOT
+     2  generic flags
+     2  STATX_ATTR_MOUNT_ROOT
+     2  coda_root
+     2  CDT_DIR
+     2  CODA_ROOT
+     2  refresh_frame_flags
+     2  constraint_set_flags
+     2  fwht flags
+     2  err flags
+     2  io_32bit flags
+     2  IDE_TASKFILE_STD_IN_FLAGS
+     2  in_flags
+     2  change io_32bit flags
+     2  IDE_HOB_STD_IN_FLAGS
+     2  out_flags
+     2  informational flags
+     2  V4L2_EVENT_CTRL_CH_FLAGS
+     2  handling flags
+     2  FUSE_HAS_IOCTL_DIR
+     2  sx_flags
+     2  submount root
+     2  release_flags
+     2  lk_flags
+     2  getattr_flags
+     2  ioctl flags
+     2  occurred against dir
+     2  against dir
+     2  fsu_flags
+     2  whether root
+     2  via root
+     2  behavior flags
+     2  values flags
+     2  user-visible flags
+     2  frequency flags
+     2  power management flags
+     2  file system path
+     2  system path
+     2  GFS2_LFC_SET_FLAGS
+     2  sb_root_dir
+     2  sb_master_dir
+     2  qc_flags
+     2  v_flags
+     2  checkpoint flags
+     2  sui_flags
+     2  s390_reset_flags
+     2  KVM_CAP_GUEST_MEMFD_FLAGS
+     2  uring_cmd_flags
+     2  accept flags
+     2  rename_flags
+     2  recvmsg flags
+     2  nop_flags
+     2  rw_flags
+     2  accel_flags
+     2  eos_flags
+     2  device_flags
+     2  process flags
+     2  NFSD_A_RPCBIND_FLAGS
+     2  NFSD_A_RPC_STATUS_FLAGS
+     2  based flags
+     2  loading path
+     2  firmware loading path
+     2  updated flags
+     2  handle flags
+     2  desired flags
+     2  hi_flags
+     2  many path
+     2  supported mask flags
+     2  PIDFD_COREDUMP_ROOT
+     2  RESOLVE_IN_ROOT
+     2  NFSPROC_ROOT
+     2  clone flags
+     2  cloning flags
+     2  aio_rw_flags
+     2  aio_flags
+     2  bn_flags
+     2  NILFS_BTREE_NODE_ROOT
+     2  su_flags
+     2  MOVE_MOUNT_T_EMPTY_PATH
+     2  FSCONFIG_SET_PATH
+     2  LSMT_ROOT
+     2  MOVE_MOUNT_F_EMPTY_PATH
+     2  FSPICK_EMPTY_PATH
+     2  STATMOUNT_MNT_ROOT
+     2  alter flags
+     2  ROMFH_DIR
+     2  NFSDBG_ROOT
+     2  __UAPI_DEF_IF_NET_DEVICE_FLAGS
+     2  transfer flags
+     2  mempolicy flags
+     2  optional mode flags
+     2  MPOL_MODE_FLAGS
+     2  MPOL_USER_NODEMASK_FLAGS
+     2  filesystem flags
+     2  LANDLOCK_ACCESS_FS_READ_DIR
+     2  LANDLOCK_ACCESS_FS_REMOVE_DIR
+     2  LANDLOCK_ACCESS_FS_MAKE_DIR
+     2  SECCOMP_IOCTL_NOTIF_SET_FLAGS
+     2  registration flags
+     2  lbmd_flags
+     2  fs_sysfs_path
+     2  permissions flags
+     2  IO_INTEGRITY_VALID_FLAGS
+     2  format dir
+     2  flags flags
+     2  time root
+     2  super block flags
+     2  log tree root
+     2  export flags
+     2  target flags
+     2  ssam_cdev_request_flags
+     2  structure flags
+     2  transform flags
+     2  maxlen_flags
+     2  pci express root
+     2  timer_flags
+     2  express root
+     2  interface root
+     2  attributes flags
+     2  wire flags
+     2  source flags
+     2  entry path
+     2  swapgs path
+     2  gfp_ flags
+     2  depot_flags
+     2  stack_depot_save_flags
+     2  ma_root
+     2  mas_root
+     2  clearing flags
+     2  returns root
+     2  device node flags
+     2  right path
+     2  px flags
+     2  define root
+     2  seq_buf_path
+     2  seq_mangle_path
+     2  function flags
+     2  source root
+     2  create_dir
+     2  kobject_get_path
+     2  finding root
+     2  enumerate root
+     2  verify root
+     2  slot root
+     2  radix tree root
+     2  entry root
+     2  cache root
+     2  init failure path
+     2  indicates root
+     2  unless root
+     2  expand root
+     2  are code path
+     2  page allocator flags
+     2  specified allocation flags
+     2  main path
+     2  last free path
+     2  slab flags
+     2  SLAB_DEBUG_FLAGS
+     2  oom path
+     2  kmalloc_fix_flags
+     2  kmem_cache_flags
+     2  otherwise flags
+     2  though root
+     2  most common path
+     2  rmap flags
+     2  unmap path
+     2  optimization path
+     2  uffd_flags_t flags
+     2  huge_ptep_set_access_flags
+     2  seq_file_path
+     2  page protection flags
+     2  depending flags
+     2  fault flags
+     2  fpb_t flags
+     2  check_vma_flags
+     2  original flags
+     2  limit root
+     2  mem_cgroup_private_id_is_root
+     2  ksm_vma_flags
+     2  many root
+     2  vmalloc flags
+     2  memblock_flags
+     2  is_data_mapping_vma_flags
+     2  vm_brk_flags
+     2  err_flags
+     2  generic path
+     2  __folio_clear_lru_flags
+     2  folio flags
+     2  lru_set_refs_flags
+     2  LRU_REFS_FLAGS
+     2  pageblock flags
+     2  flag flags
+     2  transparent_hugepage_flags
+     2  buffered write path
+     2  missing path
+     2  wake-up path
+     2  debug_dir
+     2  verify flags
+     2  allocator path
+     2  endif return flags
+     2  old_vma_flags
+     2  parsed flags
+     2  free_flags
+     2  freeing path
+     2  rare path
+     2  triggers path
+     2  cache path
+     2  stable_page_flags
+     2  mm_cp_flags
+     2  VMA_ACCESS_FLAGS
+     2  arch_validate_flags
+     2  encoding flags
+     2  mapping_flags
+     2  gup flags
+     2  ancestor path
+     2  MM_MT_FLAGS
+     2  kmsan_save_stack_with_flags
+     2  damos_sysfs_populate_region_dir
+     2  region dir
+     2  get_tree_bdev_flags
+     2  super_flags
+     2  cycle path
+     2  backing_file_set_user_path
+     2  user_path
+     2  at_flags
+     2  VM_STACK_FLAGS
+     2  FILEID_USER_FLAGS
+     2  user flags
+     2  sb root
+     2  pidfs_get_root
+     2  nsfs_get_root
+     2  runs root
+     2  fully qualified path
+     2  qualified path
+     2  path_pivot_root
+     2  __d_path
+     2  supplied root
+     2  settime flags
+     2  d_absolute_path
+     2  rcu path
+     2  off flags
+     2  bprm_at_flags
+     2  file write path
+     2  fiemap flags
+     2  overmounting root
+     2  kernel_read_file_from_path
+     2  case flags
+     2  outside root
+     2  starting path
+     2  nd_jump_root
+     2  start_removing_path
+     2  LAST_ROOT
+     2  directory dir
+     2  move path
+     2  mountpoint path
+     2  sure path
+     2  rwf_t flags
+     2  FT_DIR
+     2  VALID_OPEN_FLAGS
+     2  failfs_get_root
+     2  know path
+     2  vfsmount_to_propagation_flags
+     2  non-standard root
+     2  true root
+     2  src_root
+     2  moves root
+     2  add_flags
+     2  fsnotify_update_flags
+     2  am_flags
+     2  bmapi_flags
+     2  contiguity flags
+     2  ioend_flags
+     2  XFS_EXCHMAPS_LOGGED_FLAGS
+     2  xfs_itruncate_extents_flags
+     2  includes root
+     2  ic_flags
+     2  log incompat flags
+     2  ili_dirty_flags
+     2  leave root
+     2  keep flags
+     2  debugfs dir
+     2  log_flags
+     2  xefi_flags
+     2  locked dir
+     2  XCHK_IGET_FLAGS
+     2  rtlock_flags
+     2  agi btree root
+     2  rmapbt root
+     2  inobt root
+     2  finobt root
+     2  agf btree root
+     2  load path
+     2  xchk_dirtree_for_each_path
+     2  reaching root
+     2  xchk_dirtree_find_paths_to_root
+     2  xchk_path
+     2  refcount btree root
+     2  temporary dir
+     2  conflicting flags
+     2  files dir
+     2  xfs_rtrmap_root
+     2  out dir
+     2  xfs_rtrefcount_root
+     2  scrub state flags
+     2  single-block dir
+     2  matches dir
+     2  unlinked dir
+     2  xfs_rtginode_path
+     2  xfs_dqinode_path
+     2  directory tree path
+     2  ilog_flags
+     2  orphanage_ilock_flags
+     2  bmap_flags
+     2  xfs_da_state_path
+     2  find dir
+     2  temp_ilock_flags
+     2  good path
+     2  zero path
+     2  suspect path
+     2  space btree root
+     2  rmap btree root
+     2  inode logging flags
+     2  int root
+     2  fake root
+     2  case root
+     2  off root
+     2  updates root
+     2  shrink root
+     2  allocate dir
+     2  reject unknown flags
+     2  restricted root
+     2  ctl_dir
+     2  con_flags
+     2  backup root
+     2  btrfs_super_log_root
+     2  btrfs_check_ioctl_vol_args_path
+     2  btrfs_super_root
+     2  full flags
+     2  flush path
+     2  search commit root
+     2  error cleanup path
+     2  next root
+     2  tmp_path
+     2  clone root
+     2  btrfs_ref_to_path
+     2  const u64 flags
+     2  avoid path
+     2  u64 dir
+     2  reversed path
+     2  old path
+     2  init_path
+     2  read-only root
+     2  created dir
+     2  found root
+     2  find_reloc_root
+     2  allocating path
+     2  btrfs_should_ignore_reloc_root
+     2  non-shareable root
+     2  level root
+     2  refs root
+     2  missing root
+     2  btrfs_get_fs_root_commit_root
+     2  inode_flags
+     2  referencing root
+     2  btrfs_stack_inode_flags
+     2  lim_flags
+     2  btrfs_super_compat_flags
+     2  btrfs_set_dir_flags
+     2  rmw path
+     2  ordered_root
+     2  btrfs_iget_path
+     2  block group flags
+     2  btrfs_super_flags
+     2  btrfs_put_dev_args_from_path
+     2  sys_flags
+     2  btrfs_set_super_flags
+     2  initialized path
+     2  btrfs_get_dev_args_from_path
+     2  means path
+     2  existing root
+     2  btrfs_set_disk_extent_flags
+     2  fixup path
+     2  cowonly root
+     2  btrfs_tree_mod_log_insert_root
+     2  btrfs_get_old_root
+     2  src root
+     2  reloc_src_root
+     2  real_root
+     2  destination root
+     2  btrfs_global_root
+     2  btrfs_insert_fs_root
+     2  delalloc_root
+     2  btrfs_drop_and_free_fs_root
+     2  btrfs_init_delayed_root
+     2  delayed_root
+     2  match root
+     2  data_reloc_root
+     2  subvol_root
+     2  relocation root
+     2  btrfs_get_extent_owner_root
+     2  merge_reloc_root
+     2  data root
+     2  btrfs_init_reloc_root
+     2  btrfs_update_reloc_root
+     2  btrfs_free_space_root
+     2  relocation_src_root
+     2  particular path
+     2  btrfs_add_dropped_root
+     2  free root
+     2  insert dir
+     2  log root
+     2  group root
+     2  group path
+     2  btrfs_stack_block_group_flags
+     2  transaction commit path
+     2  previous path
+     2  free_path
+     2  struct btrfs_path path
+     2  btrfs_dir_flags
+     2  local_root
+     2  creation path
+     2  u dir
+     2  btrfs_record_unlink_dir
+     2  btrfs_path path
+     2  nocow path
+     2  btrfs_update_inode_mapping_flags
+     2  allowing path
+     2  identifies path
+     2  btrfs_defrag_root
+     2  quota root
+     2  invalid dir
+     2  consecutive dir
+     2  read dir
+     2  successful path
+     2  about path
+     2  us path
+     2  reconnect_path
+     2  buffered path
+     2  fsync path
+     2  locking root
+     2  left path
+     2  compressed write path
+     2  link dir
+     2  entry dir
+     2  llu dir
+     2  removing dir
+     2  fsync dir
+     2  btrfs_set_extent_flags
+     2  part root
+     2  TEST_ALLOC_PATH
+     2  tmp_root
+     2  mark root
+     2  vma_desc_clear_flags
+     2  initialize flags
+     2  v9fs_open_to_dotl_flags
+     2  posix open flags
+     2  reach root
+     2  OMFS_DIR
+     2  sb_root
+     2  sb_bmp_dir
+     2  fsnotify_data_path
+     2  d dir
+     2  FANOTIFY_INIT_FLAGS
+     2  fanotify flags
+     2  fanotify_event_path
+     2  mark flags
+     2  FANOTIFY_EVENT_FLAGS
+     2  FILEID_ROOT
+     2  located path
+     2  s_dir
+     2  informational status flags
+     2  crypto_sync_skcipher_set_flags
+     2  bool dir
+     2  dtInitRoot
+     2  in-line root
+     2  leftmost path
+     2  BT_ROOT
+     2  header root
+     2  file root
+     2  cn_flags
+     2  sl_flags
+     2  setxa_flags
+     2  oo_flags
+     2  nfsd_file_acquire_dir
+     2  found path
+     2  restore_flags
+     2  effective root
+     2  nfs_show_path
+     2  nfs_state_clear_open_state_flags
+     2  string path
+     2  out root
+     2  remote path
+     2  fmode_t flags
+     2  acl_flags
+     2  pseudo-fs root
+     2  sequence flags
+     2  probe root
+     2  cache_flags
+     2  compat_int_t flags
+     2  part path
+     2  right-hand path
+     2  creating path
+     2  dbg_check_dir
+     2  system fast path
+     2  ioctl_flags
+     2  checked flags
+     2  vfs inode flags
+     2  server_path
+     2  opening root
+     2  opening path
+     2  m_root
+     2  note dir
+     2  complete dir
+     2  snap dir
+     2  handler path
+     2  returned flags
+     2  represents path
+     2  encrypting root
+     2  reserve_root
+     2  old_sb_flags
+     2  make_empty_dir
+     2  f2fs_read_inline_dir
+     2  f2fs_make_empty_inline_dir
+     2  f2fs_parent_dir
+     2  f2fs_do_make_empty_dir
+     2  f2fs_find_in_inline_dir
+     2  f2fs_empty_inline_dir
+     2  inline_dir
+     2  stat_dec_inline_dir
+     2  stat_inc_inline_dir
+     2  f2fs_mask_flags
+     2  f2fs_try_convert_inline_dir
+     2  F2FS_MAP_FLAGS
+     2  ufs_empty_dir
+     2  sysfs_root
+     2  kernfs_create_empty_dir
+     2  kernfs_path
+     2  FUSE_BACKING_PATH
+     2  fuse_init_dir
+     2  mmap path
+     2  create error path
+     2  kernfs_root_flags
+     2  truncated path
+     2  KERNFS_EMPTY_DIR
+     2  arbitrary path
+     2  existence flags
+     2  struct exfat_chain dir
+     2  exfat_chain dir
+     2  optimized dir
+     2  p_dir
+     2  end_of_dir
+     2  exfat_alloc_new_dir
+     2  deal root
+     2  double linked dir
+     2  tracefs_create_instance_dir
+     2  eventfs_remove_dir
+     2  up dir
+     2  check feature flags
+     2  mask_s_flags
+     2  vals_s_flags
+     2  s_rsv_window_root
+     2  chance incompat flags
+     2  test_root
+     2  ext2_empty_dir
+     2  subtrees whose root
+     2  whose root
+     2  recheck path
+     2  NAME_ROOT
+     2  ni_new_attr_flags
+     2  ntfs_iget5_flags
+     2  name root
+     2  dir_search_flags
+     2  RECORD_FLAG_DIR
+     2  NI_FLAG_DIR
+     2  ni_lock_dir
+     2  link_path
+     2  points root
+     2  now root
+     2  volume flags
+     2  sd_master_dir
+     2  jd_flags
+     2  corrupt dir
+     2  rename flags
+     2  sd_root_dir
+     2  iomap flags
+     2  metadata path
+     2  journal_path
+     2  buffer_head path
+     2  i_dirty flags
+     2  EXT4_FT_DIR
+     2  make_indexed_dir
+     2  ext4_check_dx_root
+     2  ext4_ext_init_root
+     2  split_flags
+     2  max_root
+     2  ac_flags
+     2  commit replay path
+     2  bb_free_root
+     2  is_dx_dir
+     2  ext4_block_to_path
+     2  fill root
+     2  EXT4_HT_DIR
+     2  ext4_update_inline_dir
+     2  extents flags
+     2  dx_dir
+     2  ext4_mask_flags
+     2  set up root
+     2  normal dir
+     2  child dir
+     2  jbd2_clear_buffer_revoked_flags
+     2  ST_ROOT
+     2  page_mkwrite path
+     2  nilfs_find_or_create_root
+     2  nilfs_btree_path
+     2  nilfs_search_super_root
+     2  ri_super_root
+     2  latest super root
+     2  sb_super_root
+     2  nilfs_empty_dir
+     2  nilfs_get_root
+     2  nilfs_mask_flags
+     2  nilfs_set_inode_flags
+     2  small dir
+     2  insert old root
+     2  DLM_LU_RECOVER_DIR
+     2  dlm_midcomms_flags
+     2  res_flags
+     2  dlm_flags
+     2  lksb flags
+     2  but dir
+     2  unlikely path
+     2  ovl_dentry_init_flags
+     2  lower root
+     2  ancestors root
+     2  overlay dir
+     2  ovl_copy_up_flags
+     2  non-merge dir
+     2  OVL_OPEN_FLAGS
+     2  ovl_check_empty_dir
+     2  real upper dir
+     2  xattr flags
+     2  redirected dir
+     2  append-only flags
+     2  ovl_get_acl_path
+     2  overlay path
+     2  CONFIG_OVERLAY_FS_REDIRECT_DIR
+     2  request path
+     2  disconnect path
+     2  LeaseFlags
+     2  smb2_query_dir
+     2  whose flags
+     2  ace_flags
+     2  know whose flags
+     2  mode_to_access_flags
+     2  pace_flags
+     2  generate access flags
+     2  file open flags
+     2  linux path
+     2  SessionFlags
+     2  ksmbd_vfs_empty_dir
+     2  ShareFlags
+     2  ksmbd_vfs_kern_path
+     2  share root
+     2  windows path
+     2  port_flags
+     2  vfs_path
+     2  cifs_get_writable_path
+     2  smb2_rename_path
+     2  points path
+     2  second path
+     2  resolve path
+     2  symlink target path
+     2  abs_path
+     2  is_valid_cached_dir
+     2  whether path
+     2  cf_flags
+     2  canonical path
+     2  smb root
+     2  UNIX_DIR
+     2  target_dir
+     2  zero root
+     2  query path
+     2  back path
+     2  work root
+     2  CIFSSMBRmDir
+     2  CIFSSMBMkDir
+     2  err_free_path
+     2  referral path
+     2  ReferralEntryFlags
+     2  dfs_cache_canonical_path
+     2  request posix path
+     2  smb3_update_mnt_flags
+     2  posix_flags
+     2  session_flags
+     2  signing flags
+     2  cifs path
+     2  dfs_get_path
+     2  show path
+     2  matched path
+     2  most path
+     2  src path
+     2  d_alloc_root
+     2  s_partition_root
+     2  assign root
+     2  s_partition_flags
+     2  QC_FLAGS
+     2  needed path
+     2  CONFIGFS_ROOT
+     2  configfs root
+     2  CONFIGFS_DIR
+     2  invisibility dir
+     2  error_dir
+     2  FILE_root
+     2  gid root
+     2  could reopen root
+     2  volume root
+     2  ntfs_translate_symlink_path
+     2  reopen root
+     2  memalloc_flags
+     2  ntfs_stream_path
+     2  is_in_root
+     2  ntfs_check_empty_dir
+     2  write code path
+     2  ecryptfs_write_crypt_stat_flags
+     2  lower_dir
+     2  overflow root
+     2  minix_empty_dir
+     2  ensure root
+     2  dyn_root
+     2  afs_dynroot_iget_root
+     2  MakeDir
+     2  RemoveDir
+     2  afs_fs_make_dir
+     2  afs_fs_remove_dir
+     2  vlsf_flags
+     2  n_read_dir
+     2  yfs_fs_make_dir
+     2  yfs_fs_remove_dir
+     2  afs_read_dir
+     2  afs_mkdir_init_dir
+     2  afs dynamic root
+     2  coda_flags
+     2  z_flags
+     2  osb_debug_root
+     2  xattr value root
+     2  ocfs2_xattr_value_root
+     2  value root
+     2  ocfs2_xattr_tree_root
+     2  rf_flags
+     2  ocfs2_new_path_from_path
+     2  ocfs2_find_subtree_root
+     2  ij_flags
+     2  ocfs2_reinit_path
+     2  OCFS2_IS_VALID_DX_ROOT
+     2  ocfs2_empty_dir
+     2  ocfs2_fill_new_dir
+     2  OCFS2_INODE_SKIP_ORPHAN_DIR
+     2  OCFS2_RESV_FLAG_DIR
+     2  ocfs2_get_inode_flags
+     2  inside dir
+     2  DLM_BAD_DEVICE_PATH
+     2  lkm_flags
+     2  dlm_create_debugfs_root
+     2  dlm_destroy_debugfs_root
+     2  audit_watch_path
+     2  local_save_flags
+     2  audit_tree_path
+     2  fault handling path
+     2  ns_owner_root
+     2  psi_flags
+     2  reasons root
+     2  taint_flags
+     2  audit_log_d_path
+     2  usual path
+     2  pm_suspend_clear_flags
+     2  pm_qos_update_flags
+     2  qos flags
+     2  pm qos flags
+     2  swsusp_header_flags
+     2  suspend path
+     2  cpu_dir
+     2  rb_flags
+     2  GRAPH_TRACER_FLAGS
+     2  trace_subsystem_dir
+     2  func_flags
+     2  trace_seq_path
+     2  top_dir
+     2  tracing path
+     2  arguments flags
+     2  sample_flags
+     2  CONFIG_SECURITY_PATH
+     2  btf_type_seq_show_flags
+     2  read_thread_flags
+     2  mod_tree_root
+     2  monitor root
+     2  module_flags
+     2  modprobe_path
+     2  CONFIG_MODPROBE_PATH
+     2  domain_flags
+     2  thread_flags
+     2  interrupt type flags
+     2  irq_gc_flags
+     2  enum irq_gc_flags flags
+     2  irq_gc_flags flags
+     2  setup flags
+     2  contended path
+     2  strong dependency path
+     2  strong path
+     2  touch root
+     2  during root
+     2  __dl_server_attach_root
+     2  autogroup_path
+     2  rq_attach_root
+     2  sd flags
+     2  SD_flags
+     2  clock_update_flags
+     2  fork path
+     2  nohz_flags
+     2  complete_with_flags
+     2  deq_flags
+     2  cgrp_path
+     2  dispatch path
+     2  scx_divert_strip_flags
+     2  enter disable path
+     2  pick path
+     2  task flags
+     2  cpuset1_update_task_spread_flags
+     2  child partition root
+     2  local partition root
+     2  valid partition root
+     2  remote partition root
+     2  isolated partition root
+     2  invalid partition root
+     2  cgroup_setup_root
+     2  for_each_root
+     2  release_agent_path
+     2  init_cgroup_root
+     2  task_cgroup_from_root
+     2  cgroup_free_root
+     2  cgroup_show_path
+     2  thread root
+     2  cgroup dir
+     2  always root
+     2  rcu_get_root
+     2  gp_flags
+     2  enum printk_info_flags flags
+     2  printk_info_flags flags
+     2  console_srcu_write_flags
+     2  printk_info_flags
+     2  expected recovery path
+     2  reboot path
+     2  BPF_EXIST_FLAGS
+     2  BPF_CPU_FLAGS
+     2  verification path
+     2  bpf_map_check_op_flags
+     2  non-null path
+     2  bpf_rbtree_root
+     2  gfp_extra_flags
+     2  insn_flags
+     2  bpf_trampoline_set_flags
+     2  btf_kfunc_flags
+     2  ret_flags
+     2  assumes root
+     2  kfunc_flags
+     2  merged path
+     2  synchronous path
+     2  provides flags
+     2  whether flags
+     2  blk_mq_req_flags_t flags
+     2  slave_dir
+     2  sched_debugfs_dir
+     2  rqos_debugfs_dir
+     2  zone flags
+     2  BIP_CHECK_FLAGS
+     2  sysfs write path
+     2  reference root
+     2  rel_path
+     2  dev_pm_set_driver_flags
+     2  driver flags
+     2  generated root
+     2  aer root
+     2  pci_irq_msix flags
+     2  pci_root
+     2  creates root
+     2  initializes root
+     2  bus root
+     2  order root
+     2  establish root
+     2  implementation path
+     2  instruction path
+     2  downstream root
+     2  make_dir
+     2  namespace path
+     2  command root
+     2  SYSFS_PATH
+     2  unexpected page flags
+     2  ttys0 root
+     2  apply flags
+     2  base_dir
+     2  executable path
+     2  switch_root
+     2  added flags
+     2  ipu3_uapi_flags
+     2  andromeda root
+     2  changes path
+     2  default_dev_flags
+     2  accelerated path
+     2  set debug flags
+     2  available debug flags
+     2  clear debug flags
+     2  settings host flags
+     2  host flags
+     2  reset debug flags
+     2  tcp path
+     2  bitmap flags
+     2  reception path
+     2  introducing flags
+     2  software path
+     2  active flags
+     2  various code path
+     2  probe failure path
+     2  example path
+     2  software data path
+     2  offloaded data path

@@ -1,0 +1,250 @@
+{
+ "apache-project": [
+  {
+   "name": "Axis",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apache Axis SOAP engine"
+  },
+  {
+   "name": "Axis2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate listed Axis2 project"
+  },
+  {
+   "name": "mod_perl",
+   "aliases": [
+    "Mod perl"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Jakarta",
+   "aliases": [
+    "Jakarta Project"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Retired umbrella; Jakarta EE ambiguity"
+  },
+  {
+   "name": "mod_python",
+   "aliases": [
+    "Mod python"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic project"
+  },
+  {
+   "name": "Qpid",
+   "aliases": [],
+   "judge": "race",
+   "why": "Listed ASF messaging project"
+  },
+  {
+   "name": "Wave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Attic project, named in scope"
+  },
+  {
+   "name": "ShardingSphere",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "SeaTunnel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Allura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "APISIX",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Archiva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project, retired"
+  },
+  {
+   "name": "Aries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF OSGi project"
+  },
+  {
+   "name": "AsterixDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Bahir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "Bigtop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Bloodhound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Attic ASF project"
+  },
+  {
+   "name": "BookKeeper",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Brooklyn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "BRPC",
+   "aliases": [
+    "bRPC"
+   ],
+   "judge": "heisenbug",
+   "why": "Listed ASF RPC project"
+  },
+  {
+   "name": "BuildStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Podling status unclear"
+  },
+  {
+   "name": "BVal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "CarbonData",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Celix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "cTAKES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Curator",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Daffodil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DataFu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DataFusion",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DataSketches",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DeltaSpike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "Directory",
+   "aliases": [
+    "Apache Directory"
+   ],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DolphinScheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "ECharts",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Empire-db",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "EventMesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Fineract",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Flagon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  }
+ ]
+}

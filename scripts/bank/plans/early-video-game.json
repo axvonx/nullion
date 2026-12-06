@@ -1,0 +1,65 @@
+{
+ "listings": [
+  {
+   "repo": "NetBSD/src",
+   "path": "games",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:Early history of video games",
+  "Category:Tic-tac-toe",
+  "Category:Mainframe games",
+  "Category:Public-domain software with source code",
+  "Category:Discrete video arcade games",
+  "Category:Atari arcade games",
+  "Category:Namco arcade games",
+  "Category:Taito arcade games",
+  "Category:Sega arcade games"
+ ],
+ "wikilist": [
+  "List of Atari 2600 games"
+ ],
+ "repology": [
+  {
+   "repo": "freebsd",
+   "category": "games"
+  }
+ ],
+ "context": [
+  "video game",
+  "arcade",
+  "game"
+ ],
+ "covers": {
+  "academic and lab games": [
+   "Category:Early history of video games",
+   "Category:Tic-tac-toe",
+   "Category:Discrete video arcade games",
+   "Category:Mainframe games"
+  ],
+  "mainframe and PLATO games": [
+   "Category:Mainframe games",
+   "Category:Public-domain software with source code",
+   "NetBSD/src/games",
+   "freebsd/games"
+  ],
+  "arcade games": [
+   "Category:Atari arcade games",
+   "Category:Namco arcade games",
+   "Category:Taito arcade games",
+   "Category:Sega arcade games",
+   "Category:Discrete video arcade games"
+  ],
+  "home console and cartridge games": [
+   "List of Atari 2600 games",
+   "Category:Atari arcade games"
+  ],
+  "early text and adventure games": [
+   "Category:Mainframe games",
+   "Category:Public-domain software with source code",
+   "NetBSD/src/games",
+   "freebsd/games"
+  ]
+ }
+}

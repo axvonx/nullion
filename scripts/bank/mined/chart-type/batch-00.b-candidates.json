@@ -1,0 +1,91 @@
+{
+ "chart-type": [
+  {
+   "name": "chord diagram",
+   "aliases": [
+    "Chord diagram (information visualization)"
+   ],
+   "judge": "leak",
+   "evidence": "Chord diagram (information visualization) (Wikipedia Category:Statistical charts and diagrams (article titles))"
+  },
+  {
+   "name": "fan chart",
+   "aliases": [
+    "Fan chart (statistics)",
+    "Fan chart (time series)"
+   ],
+   "judge": "race",
+   "evidence": "Fan chart (statistics) (Wikipedia Category:Statistical charts and diagrams (article titles))"
+  },
+  {
+   "name": "dot plot",
+   "aliases": [
+    "Dot plot (bioinformatics)"
+   ],
+   "judge": "leak",
+   "evidence": "Dot plot (bioinformatics) (Wikipedia Category:Statistical charts and diagrams (article titles))"
+  },
+  {
+   "name": "probability plot correlation coefficient plot",
+   "aliases": [
+    "PPCC plot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Probability plot correlation coefficient plot (Wikipedia Category:Statistical charts and diagrams (article titles))"
+  },
+  {
+   "name": "cross-plot",
+   "aliases": [
+    "crossplot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cross-plot (Wikipedia Category:Charts (article titles))"
+  },
+  {
+   "name": "waterfall plot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Waterfall plot (Wikipedia Category:Charts (article titles))"
+  },
+  {
+   "name": "thematic map",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thematic map (Wikipedia Category:Thematic maps (article titles))"
+  },
+  {
+   "name": "multivariate map",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Multivariate map (Wikipedia Category:Thematic maps (article titles))"
+  },
+  {
+   "name": "funnel area chart",
+   "aliases": [
+    "funnelarea"
+   ],
+   "judge": "heisenbug",
+   "evidence": "funnelarea (plotly/plotly.js/src/traces (dir names))"
+  },
+  {
+   "name": "streamtube plot",
+   "aliases": [
+    "streamtube"
+   ],
+   "judge": "heisenbug",
+   "evidence": "streamtube (plotly/plotly.js/src/traces (dir names))"
+  },
+  {
+   "name": "distribution-free control chart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Distribution-free control chart (Wikipedia Category:Statistical charts and diagrams (article titles))"
+  },
+  {
+   "name": "regression control chart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Regression control chart (Wikipedia Category:Statistical charts and diagrams (article titles))"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+[
+ {
+  "name": "crypto/aes",
+  "aliases": [
+   "aes"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "go/printer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "encoding/csv",
+  "aliases": [
+   "csv"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "testing/slogtest",
+  "aliases": [
+   "slogtest"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "image/jpeg",
+  "aliases": [
+   "jpeg"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "encoding/asn1",
+  "aliases": [
+   "asn1"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "runtime/coverage",
+  "aliases": [
+   "coverage"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "unicode",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "time",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "hash/crc32",
+  "aliases": [
+   "crc32"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "debug/dwarf",
+  "aliases": [
+   "dwarf"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "crypto",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "crypto/cipher",
+  "aliases": [
+   "cipher"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "crypto/elliptic",
+  "aliases": [
+   "elliptic"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "unsafe",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "runtime/race",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "hash/crc64",
+  "aliases": [
+   "crc64"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "cmp",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "net/http",
+  "aliases": [
+   "http"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "sort",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ }
+]

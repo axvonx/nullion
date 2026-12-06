@@ -1,0 +1,999 @@
+{
+ "windows-accessory": [
+  {
+   "name": "Notepad",
+   "aliases": [
+    "notepad.exe",
+    "Windows Notepad"
+   ],
+   "judge": "off-by-one",
+   "evidence": "notepad (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Paint",
+   "aliases": [
+    "mspaint",
+    "Microsoft Paint"
+   ],
+   "judge": "off-by-one",
+   "evidence": "mspaint (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Calculator",
+   "aliases": [
+    "calc",
+    "Windows Calculator"
+   ],
+   "judge": "off-by-one",
+   "evidence": "calc (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Solitaire",
+   "aliases": [
+    "Microsoft Solitaire",
+    "Microsoft Solitaire Collection"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Solitaire (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Minesweeper",
+   "aliases": [
+    "Microsoft Minesweeper"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Minesweeper (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "FreeCell",
+   "aliases": [
+    "Microsoft FreeCell"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft FreeCell (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Hearts",
+   "aliases": [
+    "Microsoft Hearts"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Hearts (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Spider Solitaire",
+   "aliases": [
+    "Microsoft Spider Solitaire"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Spider Solitaire (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Space Cadet Pinball",
+   "aliases": [
+    "Full Tilt! Pinball",
+    "3D Pinball for Windows"
+   ],
+   "judge": "race",
+   "evidence": "Full Tilt! Pinball (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Reversi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reversi (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Chess Titans",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chess Titans (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Mahjong Titans",
+   "aliases": [
+    "Microsoft Mahjong"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Mahjong (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Purble Place",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Purble Place (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "InkBall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InkBall (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Hover!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hover! (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Hyperbowl Plus! Edition",
+   "aliases": [
+    "Hyperbowl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hyperbowl Plus! Edition (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "WordPad",
+   "aliases": [
+    "wordpad.exe"
+   ],
+   "judge": "npe",
+   "evidence": "wordpad (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Write",
+   "aliases": [
+    "Microsoft Write"
+   ],
+   "judge": "race",
+   "evidence": "write (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Cardfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cardfile (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Character Map",
+   "aliases": [
+    "charmap"
+   ],
+   "judge": "leak",
+   "evidence": "charmap (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "ClipBook Viewer",
+   "aliases": [
+    "clipbrd",
+    "Clipboard Viewer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "clipbrd (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Sticky Notes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sticky Notes (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Snipping Tool",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Snipping Tool (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Task Manager",
+   "aliases": [
+    "taskmgr"
+   ],
+   "judge": "npe",
+   "evidence": "taskmgr (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Registry Editor",
+   "aliases": [
+    "regedit",
+    "regedt32"
+   ],
+   "judge": "leak",
+   "evidence": "regedit (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Disk Cleanup",
+   "aliases": [
+    "cleanmgr"
+   ],
+   "judge": "leak",
+   "evidence": "cleanmgr (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Disk Defragmenter",
+   "aliases": [
+    "defrag",
+    "Microsoft Drive Optimizer"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Drive Optimizer (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "ScanDisk",
+   "aliases": [
+    "Microsoft ScanDisk"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft ScanDisk (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DriveSpace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DriveSpace (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "System Configuration",
+   "aliases": [
+    "msconfig",
+    "MSConfig"
+   ],
+   "judge": "leak",
+   "evidence": "msconfig (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "DirectX Diagnostic Tool",
+   "aliases": [
+    "dxdiag"
+   ],
+   "judge": "race",
+   "evidence": "dxdiag (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Dr. Watson",
+   "aliases": [
+    "drwtsn32"
+   ],
+   "judge": "race",
+   "evidence": "drwtsn32 (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Remote Desktop Connection",
+   "aliases": [
+    "mstsc"
+   ],
+   "judge": "leak",
+   "evidence": "mstsc (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Magnifier",
+   "aliases": [
+    "magnify"
+   ],
+   "judge": "race",
+   "evidence": "magnify (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "On-Screen Keyboard",
+   "aliases": [
+    "osk"
+   ],
+   "judge": "leak",
+   "evidence": "osk (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Narrator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Narrator (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Utility Manager",
+   "aliases": [
+    "utilman"
+   ],
+   "judge": "heisenbug",
+   "evidence": "utilman (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Sound Recorder",
+   "aliases": [
+    "sndrec32"
+   ],
+   "judge": "leak",
+   "evidence": "sndrec32 (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Volume Control",
+   "aliases": [
+    "sndvol32"
+   ],
+   "judge": "race",
+   "evidence": "sndvol32 (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "WinHelp",
+   "aliases": [
+    "winhlp32",
+    "Windows Help"
+   ],
+   "judge": "race",
+   "evidence": "winhlp32 (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "HTML Help",
+   "aliases": [
+    "hh.exe",
+    "Microsoft Compiled HTML Help"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Compiled HTML Help (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Winver",
+   "aliases": [
+    "About Windows"
+   ],
+   "judge": "race",
+   "evidence": "winver (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [
+    "iexplore"
+   ],
+   "judge": "npe",
+   "evidence": "iexplore (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Microsoft Edge",
+   "aliases": [
+    "Edge",
+    "Microsoft Edge Legacy"
+   ],
+   "judge": "npe",
+   "evidence": "EdgeHTML (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Command Prompt",
+   "aliases": [
+    "cmd.exe"
+   ],
+   "judge": "npe",
+   "evidence": "Command Prompt (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "PowerShell",
+   "aliases": [
+    "Windows PowerShell"
+   ],
+   "judge": "leak",
+   "evidence": "PowerShell (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Terminal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Terminal (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "File Explorer",
+   "aliases": [
+    "Windows Explorer"
+   ],
+   "judge": "npe",
+   "evidence": "File Explorer (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Control Panel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Control Panel (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "File Manager",
+   "aliases": [
+    "Windows File Manager",
+    "winfile"
+   ],
+   "judge": "race",
+   "evidence": "Windows File Manager (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Program Manager",
+   "aliases": [
+    "progman"
+   ],
+   "judge": "race",
+   "evidence": "Program Manager (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Briefcase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Briefcase (Microsoft Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct cable connection (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Sysedit",
+   "aliases": [
+    "System Configuration Editor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sysedit (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Quick View",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quick View (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Phone Dialer",
+   "aliases": [
+    "dialer.exe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "NetMeeting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetMeeting (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Outlook Express",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Outlook Express (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Messenger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Messenger (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Chat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Chat (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Meeting Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Meeting Space (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Movie Maker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Movie Maker (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Media Player",
+   "aliases": [
+    "Windows Media Player (2022)"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Media Player (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Media Center (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows DVD Maker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows DVD Maker (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "CD Player",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CD Player (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "DVD Player",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DVD Player (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Photo Gallery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Photo Gallery (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Photo Viewer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Photo Viewer (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Photos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Photos (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Groove Music (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Movies & TV",
+   "aliases": [
+    "Microsoft Movies & TV"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Movies & TV (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Mail",
+   "aliases": [
+    "Windows Mail"
+   ],
+   "judge": "leak",
+   "evidence": "Mail (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Calendar",
+   "aliases": [
+    "Windows Calendar"
+   ],
+   "judge": "leak",
+   "evidence": "Calendar (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Maps",
+   "aliases": [
+    "Windows Maps",
+    "Bing Maps"
+   ],
+   "judge": "leak",
+   "evidence": "Bing Maps (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Camera",
+   "aliases": [
+    "Windows Camera"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Camera (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "People",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "People (software) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Contacts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Contacts (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Address Book",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Address Book (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Fax and Scan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Fax and Scan (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Journal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Journal (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Paint 3D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paint 3D (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "3D Viewer",
+   "aliases": [
+    "Microsoft 3D Viewer"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft 3D Viewer (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Clipchamp",
+   "aliases": [
+    "Clipchamp"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Clipchamp (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Store",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Microsoft Store (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "OneDrive",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "OneDrive (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Feedback Hub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Feedback Hub (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Tips",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Tips (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Quick Assist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quick Assist (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Phone Companion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phone Companion (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Easy Transfer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Easy Transfer (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "NTBackup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NTBackup (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Backup and Restore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Backup and Restore (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "System Restore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "System Restore (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "System File Checker",
+   "aliases": [
+    "sfc"
+   ],
+   "judge": "leak",
+   "evidence": "System File Checker (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Resource Monitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Resource Monitor (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Mobility Center",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Mobility Center (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Speech Recognition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Speech Recognition (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Defender Antivirus",
+   "aliases": [
+    "Windows Defender"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Defender Antivirus (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Package Manager",
+   "aliases": [
+    "winget"
+   ],
+   "judge": "race",
+   "evidence": "Windows Package Manager (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Recovery Console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Recovery Console (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "MS-DOS Editor",
+   "aliases": [
+    "edit.com"
+   ],
+   "judge": "race",
+   "evidence": "MS-DOS Editor (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Edlin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edlin (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Debug",
+   "aliases": [
+    "debug.exe"
+   ],
+   "judge": "race",
+   "evidence": "Debug (command) (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Fdisk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fdisk (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Diskpart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diskpart (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Chkdsk",
+   "aliases": [
+    "CHKDSK"
+   ],
+   "judge": "leak",
+   "evidence": "CHKDSK (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Ping",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ping (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Ipconfig",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ipconfig (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Tracert",
+   "aliases": [
+    "Traceroute"
+   ],
+   "judge": "leak",
+   "evidence": "tracert (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Pathping",
+   "aliases": [
+    "PathPing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PathPing (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Netstat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "netstat (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Nslookup",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "nslookup (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Telnet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "telnet (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Ftp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ftp (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Arp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "arp (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Route",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "route (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "finger (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Netsh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "netsh (reactos/reactos/base/applications/network (dir names))"
+  },
+  {
+   "name": "Xcopy",
+   "aliases": [
+    "XCOPY"
+   ],
+   "judge": "leak",
+   "evidence": "xcopy (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Robocopy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Robocopy (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Attrib",
+   "aliases": [
+    "ATTRIB"
+   ],
+   "judge": "race",
+   "evidence": "attrib (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Cacls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cacls (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Findstr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "findstr (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Doskey",
+   "aliases": [
+    "DOSKEY"
+   ],
+   "judge": "race",
+   "evidence": "doskey (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Tasklist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tasklist (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Taskkill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "taskkill (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Whoami",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "whoami (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Schtasks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "schtasks (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Shutdown",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shutdown (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Runas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "runas (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Regsvr32",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Regsvr32 (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Subst",
+   "aliases": [
+    "SUBST"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SUBST (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Mshta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mshta (reactos/reactos/base/applications (dir names))"
+  },
+  {
+   "name": "Windows Script Host",
+   "aliases": [
+    "wscript",
+    "cscript"
+   ],
+   "judge": "race",
+   "evidence": "cscript (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Wmic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wmic (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Certutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "certutil (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Tree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tree (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Fsutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fsutil (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "Forfiles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forfiles (Wikipedia Category:Windows components (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Space Cadet Pinball",
+  "Cardfile",
+  "HyperTerminal"
+ ],
+ "bitflip_candidates": [
+  "Hyperbowl Plus! Edition",
+  "Utility Manager",
+  "Direct Cable Connection"
+ ]
+}

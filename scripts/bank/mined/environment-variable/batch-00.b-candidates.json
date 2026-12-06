@@ -1,0 +1,102 @@
+{
+ "environment-variable": [
+  {
+   "name": "HOME",
+   "aliases": [
+    "$HOME"
+   ],
+   "judge": "off-by-one",
+   "evidence": "HOME (Unix-like) and USERPROFILE (Microsoft Windows): indicate where a user's home directory is located in the file system. (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "USERPROFILE",
+   "aliases": [
+    "%USERPROFILE%"
+   ],
+   "judge": "leak",
+   "evidence": "HOME (Unix-like) and USERPROFILE (Microsoft Windows): indicate where a user's home directory is located in the file system. (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "TERM",
+   "aliases": [
+    "$TERM"
+   ],
+   "judge": "off-by-one",
+   "evidence": "TERM (Unix-like): specifies the type of computer terminal or terminal emulator being used (e.g., vt100 or dumb). (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "PS1",
+   "aliases": [
+    "$PS1"
+   ],
+   "judge": "leak",
+   "evidence": "PS1 (Unix-like): specifies how the prompt is displayed in the Bourne shell and variants. (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "MAIL",
+   "aliases": [
+    "$MAIL"
+   ],
+   "judge": "race",
+   "evidence": "MAIL (Unix-like): used to indicate where a user's mail is to be found. (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "TEMP",
+   "aliases": [
+    "%TEMP%"
+   ],
+   "judge": "npe",
+   "evidence": "TEMP: location where processes can store temporary files. (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "PATHEXT",
+   "aliases": [
+    "%PATHEXT%"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "USERNAME",
+   "aliases": [
+    "%USERNAME%"
+   ],
+   "judge": "npe",
+   "evidence": "{USERNAME} (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "USERDOMAIN",
+   "aliases": [
+    "%USERDOMAIN%"
+   ],
+   "judge": "race",
+   "evidence": "{userdomain} (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "COMPUTERNAME",
+   "aliases": [
+    "%COMPUTERNAME%"
+   ],
+   "judge": "leak",
+   "evidence": "{computername} (Wikipedia page: Environment variable (list entries))"
+  },
+  {
+   "name": "LOGONSERVER",
+   "aliases": [
+    "%LOGONSERVER%"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ],
+ "womm_candidates": [
+  "PATHEXT",
+  "LOGONSERVER",
+  "MAIL"
+ ],
+ "bitflip_candidates": [
+  "LOGONSERVER",
+  "MAIL",
+  "USERDOMAIN"
+ ]
+}

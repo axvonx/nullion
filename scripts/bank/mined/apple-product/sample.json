@@ -1,0 +1,131 @@
+[
+ {
+  "name": "iPad mini",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Color StyleWriter",
+  "aliases": [
+   "Color StyleWriter Pro",
+   "Color StyleWriter 2200",
+   "Color StyleWriter 2500",
+   "Color StyleWriter 4500",
+   "Color StyleWriter 6500"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apple Monochrome Monitor",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AirPods",
+  "aliases": [
+   "apple airpods"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "AirTag",
+  "aliases": [
+   "apple airtag"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AirPower",
+  "aliases": [
+   "AirPower (Apple)"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "iPod touch",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "PowerCD",
+  "aliases": [
+   "Apple PowerCD"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Xserve RAID",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Apple Mouse IIc",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apple ColorMonitor IIe",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apple Studio Display",
+  "aliases": [
+   "Studio Display"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "HomePod",
+  "aliases": [
+   "apple homepod"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Apple UniDisk 3.5",
+  "aliases": [
+   "UniDisk 3.5"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apple Watch Ultra",
+  "aliases": [
+   "watch ultra"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Newton MessagePad",
+  "aliases": [
+   "Newton",
+   "Apple Newton",
+   "MessagePad",
+   "Newton MessagePad 110"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AppleDesign Powered Speakers",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "iSight",
+  "aliases": [
+   "Apple iSight"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HomePod mini",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Apple High-Resolution Monochrome Display",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

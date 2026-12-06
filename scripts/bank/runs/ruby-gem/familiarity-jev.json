@@ -1,0 +1,1606 @@
+{
+ "rake": {
+  "score": 4.51,
+  "confidence": 0.5
+ },
+ "bundler": {
+  "score": 4.94,
+  "confidence": 0.53
+ },
+ "rspec": {
+  "score": 4.74,
+  "confidence": 0.64
+ },
+ "devise": {
+  "score": 3.88,
+  "confidence": 0.38
+ },
+ "rails": {
+  "score": 5.27,
+  "confidence": 0.65
+ },
+ "nokogiri": {
+  "score": 3.87,
+  "confidence": 0.38
+ },
+ "puma": {
+  "score": 3.68,
+  "confidence": 0.3
+ },
+ "rack": {
+  "score": 3.97,
+  "confidence": 0.42
+ },
+ "activerecord": {
+  "score": 4.49,
+  "confidence": 0.54
+ },
+ "sinatra": {
+  "score": 4.15,
+  "confidence": 0.48
+ },
+ "rubocop": {
+  "score": 3.91,
+  "confidence": 0.38
+ },
+ "minitest": {
+  "score": 3.85,
+  "confidence": 0.34
+ },
+ "json": {
+  "score": 4.15,
+  "confidence": 0.26
+ },
+ "pry": {
+  "score": 4.22,
+  "confidence": 0.51
+ },
+ "jekyll": {
+  "score": 3.77,
+  "confidence": 0.33
+ },
+ "capybara": {
+  "score": 2.76,
+  "confidence": 0.46
+ },
+ "pg": {
+  "score": 3.37,
+  "confidence": 0.28
+ },
+ "mysql2": {
+  "score": 3.97,
+  "confidence": 0.42
+ },
+ "sqlite3": {
+  "score": 4.11,
+  "confidence": 0.45
+ },
+ "redis": {
+  "score": 4.12,
+  "confidence": 0.43
+ },
+ "jwt": {
+  "score": 3.08,
+  "confidence": 0.39
+ },
+ "omniauth": {
+  "score": 3.22,
+  "confidence": 0.35
+ },
+ "capistrano": {
+  "score": 3.43,
+  "confidence": 0.58
+ },
+ "activesupport": {
+  "score": 3.51,
+  "confidence": 0.22
+ },
+ "addressable": {
+  "score": 2.0,
+  "confidence": 0.62
+ },
+ "parallel": {
+  "score": 2.71,
+  "confidence": 0.46
+ },
+ "cucumber": {
+  "score": 3.37,
+  "confidence": 0.24
+ },
+ "unicorn": {
+  "score": 3.44,
+  "confidence": 0.53
+ },
+ "mechanize": {
+  "score": 2.26,
+  "confidence": 0.67
+ },
+ "sidekiq": {
+  "score": 3.83,
+  "confidence": 0.39
+ },
+ "bcrypt": {
+  "score": 4.31,
+  "confidence": 0.55
+ },
+ "thor": {
+  "score": 2.75,
+  "confidence": 0.48
+ },
+ "sequel": {
+  "score": 3.16,
+  "confidence": 0.37
+ },
+ "pundit": {
+  "score": 2.45,
+  "confidence": 0.56
+ },
+ "faker": {
+  "score": 3.33,
+  "confidence": 0.28
+ },
+ "faraday": {
+  "score": 3.23,
+  "confidence": 0.34
+ },
+ "httparty": {
+  "score": 3.51,
+  "confidence": 0.24
+ },
+ "rest-client": {
+  "score": 2.26,
+  "confidence": 0.64
+ },
+ "simplecov": {
+  "score": 2.43,
+  "confidence": 0.64
+ },
+ "webmock": {
+  "score": 2.46,
+  "confidence": 0.6
+ },
+ "vcr": {
+  "score": 2.94,
+  "confidence": 0.45
+ },
+ "mocha": {
+  "score": 2.84,
+  "confidence": 0.4
+ },
+ "byebug": {
+  "score": 3.67,
+  "confidence": 0.3
+ },
+ "selenium-webdriver": {
+  "score": 2.81,
+  "confidence": 0.5
+ },
+ "cocoapods": {
+  "score": 1.96,
+  "confidence": 0.43
+ },
+ "actionpack": {
+  "score": 2.79,
+  "confidence": 0.48
+ },
+ "actionmailer": {
+  "score": 2.65,
+  "confidence": 0.46
+ },
+ "activejob": {
+  "score": 2.86,
+  "confidence": 0.43
+ },
+ "activemodel": {
+  "score": 2.56,
+  "confidence": 0.52
+ },
+ "activestorage": {
+  "score": 2.93,
+  "confidence": 0.41
+ },
+ "actioncable": {
+  "score": 2.48,
+  "confidence": 0.53
+ },
+ "actiontext": {
+  "score": 1.9,
+  "confidence": 0.47
+ },
+ "actionview": {
+  "score": 2.45,
+  "confidence": 0.53
+ },
+ "railties": {
+  "score": 1.83,
+  "confidence": 0.47
+ },
+ "rack-test": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "rspec-expectations": {
+  "score": 2.51,
+  "confidence": 0.5
+ },
+ "rspec-mocks": {
+  "score": 2.67,
+  "confidence": 0.51
+ },
+ "rspec-rails": {
+  "score": 2.73,
+  "confidence": 0.5
+ },
+ "shoulda-matchers": {
+  "score": 1.87,
+  "confidence": 0.62
+ },
+ "i18n": {
+  "score": 4.05,
+  "confidence": 0.36
+ },
+ "concurrent-ruby": {
+  "score": 1.99,
+  "confidence": 0.65
+ },
+ "tzinfo": {
+  "score": 2.81,
+  "confidence": 0.45
+ },
+ "zeitwerk": {
+  "score": 2.07,
+  "confidence": 0.61
+ },
+ "builder": {
+  "score": 3.15,
+  "confidence": 0.28
+ },
+ "mail": {
+  "score": 2.79,
+  "confidence": 0.3
+ },
+ "mime-types": {
+  "score": 2.37,
+  "confidence": 0.54
+ },
+ "mini_mime": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "multi_json": {
+  "score": 2.56,
+  "confidence": 0.54
+ },
+ "loofah": {
+  "score": 1.82,
+  "confidence": 0.46
+ },
+ "racc": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "rainbow": {
+  "score": 2.3,
+  "confidence": 0.27
+ },
+ "yard": {
+  "score": 3.22,
+  "confidence": 0.26
+ },
+ "parser": {
+  "score": 2.0,
+  "confidence": 0.38
+ },
+ "ruby-progressbar": {
+  "score": 1.7,
+  "confidence": 0.62
+ },
+ "rubyzip": {
+  "score": 2.06,
+  "confidence": 0.66
+ },
+ "ffi": {
+  "score": 2.41,
+  "confidence": 0.6
+ },
+ "eventmachine": {
+  "score": 2.9,
+  "confidence": 0.64
+ },
+ "excon": {
+  "score": 2.12,
+  "confidence": 0.65
+ },
+ "net-ssh": {
+  "score": 2.91,
+  "confidence": 0.71
+ },
+ "net-scp": {
+  "score": 2.03,
+  "confidence": 0.66
+ },
+ "net-sftp": {
+  "score": 1.78,
+  "confidence": 0.57
+ },
+ "public_suffix": {
+  "score": 1.88,
+  "confidence": 0.62
+ },
+ "tilt": {
+  "score": 2.19,
+  "confidence": 0.57
+ },
+ "haml": {
+  "score": 3.4,
+  "confidence": 0.26
+ },
+ "erubi": {
+  "score": 1.74,
+  "confidence": 0.59
+ },
+ "liquid": {
+  "score": 2.69,
+  "confidence": 0.48
+ },
+ "kramdown": {
+  "score": 1.84,
+  "confidence": 0.64
+ },
+ "redcarpet": {
+  "score": 2.28,
+  "confidence": 0.48
+ },
+ "rouge": {
+  "score": 1.89,
+  "confidence": 0.53
+ },
+ "coderay": {
+  "score": 1.49,
+  "confidence": 0.69
+ },
+ "sass": {
+  "score": 3.73,
+  "confidence": 0.3
+ },
+ "execjs": {
+  "score": 2.2,
+  "confidence": 0.68
+ },
+ "sprockets": {
+  "score": 3.33,
+  "confidence": 0.29
+ },
+ "jbuilder": {
+  "score": 2.63,
+  "confidence": 0.58
+ },
+ "listen": {
+  "score": 2.69,
+  "confidence": 0.46
+ },
+ "method_source": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "diff-lcs": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "hashie": {
+  "score": 1.96,
+  "confidence": 0.66
+ },
+ "highline": {
+  "score": 2.3,
+  "confidence": 0.63
+ },
+ "irb": {
+  "score": 3.09,
+  "confidence": 0.12
+ },
+ "psych": {
+  "score": 2.27,
+  "confidence": 0.27
+ },
+ "rexml": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "csv": {
+  "score": 3.32,
+  "confidence": 0.22
+ },
+ "bigdecimal": {
+  "score": 2.09,
+  "confidence": 0.44
+ },
+ "date": {
+  "score": 2.98,
+  "confidence": 0.26
+ },
+ "set": {
+  "score": 2.58,
+  "confidence": 0.34
+ },
+ "base64": {
+  "score": 2.48,
+  "confidence": 0.15
+ },
+ "erb": {
+  "score": 2.46,
+  "confidence": 0.21
+ },
+ "logger": {
+  "score": 2.79,
+  "confidence": 0.34
+ },
+ "ostruct": {
+  "score": 1.89,
+  "confidence": 0.36
+ },
+ "stringio": {
+  "score": 2.25,
+  "confidence": 0.55
+ },
+ "timeout": {
+  "score": 2.18,
+  "confidence": 0.32
+ },
+ "webrick": {
+  "score": 2.66,
+  "confidence": 0.49
+ },
+ "forwardable": {
+  "score": 1.23,
+  "confidence": 0.42
+ },
+ "msgpack": {
+  "score": 2.24,
+  "confidence": 0.64
+ },
+ "octokit": {
+  "score": 2.11,
+  "confidence": 0.68
+ },
+ "awesome_print": {
+  "score": 2.69,
+  "confidence": 0.52
+ },
+ "dotenv": {
+  "score": 4.36,
+  "confidence": 0.58
+ },
+ "timecop": {
+  "score": 1.88,
+  "confidence": 0.54
+ },
+ "database_cleaner": {
+  "score": 2.6,
+  "confidence": 0.57
+ },
+ "dalli": {
+  "score": 2.18,
+  "confidence": 0.62
+ },
+ "bootsnap": {
+  "score": 2.39,
+  "confidence": 0.61
+ },
+ "guard": {
+  "score": 2.73,
+  "confidence": 0.5
+ },
+ "foreman": {
+  "score": 2.61,
+  "confidence": 0.52
+ },
+ "arel": {
+  "score": 1.9,
+  "confidence": 0.64
+ },
+ "colorize": {
+  "score": 2.39,
+  "confidence": 0.52
+ },
+ "erubis": {
+  "score": 1.31,
+  "confidence": 0.7
+ },
+ "http": {
+  "score": 3.14,
+  "confidence": 0.22
+ },
+ "launchy": {
+  "score": 2.33,
+  "confidence": 0.58
+ },
+ "oauth": {
+  "score": 2.8,
+  "confidence": 0.43
+ },
+ "will_paginate": {
+  "score": 2.2,
+  "confidence": 0.64
+ },
+ "rmagick": {
+  "score": 2.04,
+  "confidence": 0.66
+ },
+ "factory_bot": {
+  "score": 3.14,
+  "confidence": 0.36
+ },
+ "factory_bot_rails": {
+  "score": 2.17,
+  "confidence": 0.65
+ },
+ "chef": {
+  "score": 3.04,
+  "confidence": 0.66
+ },
+ "thin": {
+  "score": 2.91,
+  "confidence": 0.34
+ },
+ "resque": {
+  "score": 3.37,
+  "confidence": 0.52
+ },
+ "rdoc": {
+  "score": 2.26,
+  "confidence": 0.52
+ },
+ "delayed_job": {
+  "score": 2.36,
+  "confidence": 0.64
+ },
+ "mongo": {
+  "score": 2.39,
+  "confidence": 0.59
+ },
+ "oj": {
+  "score": 1.93,
+  "confidence": 0.62
+ },
+ "graphql": {
+  "score": 3.02,
+  "confidence": 0.37
+ },
+ "puppet": {
+  "score": 2.96,
+  "confidence": 0.77
+ },
+ "passenger": {
+  "score": 2.64,
+  "confidence": 0.55
+ },
+ "grape": {
+  "score": 2.48,
+  "confidence": 0.53
+ },
+ "oauth2": {
+  "score": 2.98,
+  "confidence": 0.43
+ },
+ "slim": {
+  "score": 3.56,
+  "confidence": 0.2
+ },
+ "asciidoctor": {
+  "score": 2.19,
+  "confidence": 0.62
+ },
+ "test-unit": {
+  "score": 2.54,
+  "confidence": 0.48
+ },
+ "prawn": {
+  "score": 2.24,
+  "confidence": 0.58
+ },
+ "mini_magick": {
+  "score": 1.97,
+  "confidence": 0.7
+ },
+ "fastlane": {
+  "score": 2.01,
+  "confidence": 0.62
+ },
+ "elasticsearch": {
+  "score": 2.92,
+  "confidence": 0.43
+ },
+ "resolv": {
+  "score": 1.93,
+  "confidence": 0.42
+ },
+ "openssl": {
+  "score": 3.23,
+  "confidence": 0.46
+ },
+ "dotenv-rails": {
+  "score": 2.91,
+  "confidence": 0.41
+ },
+ "actionmailbox": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "rack-protection": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "rack-session": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "rackup": {
+  "score": 2.09,
+  "confidence": 0.56
+ },
+ "rspec-support": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "connection_pool": {
+  "score": 2.17,
+  "confidence": 0.61
+ },
+ "globalid": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "mime-types-data": {
+  "score": 1.07,
+  "confidence": 0.71
+ },
+ "marcel": {
+  "score": 1.41,
+  "confidence": 0.31
+ },
+ "mini_portile2": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "rails-html-sanitizer": {
+  "score": 1.45,
+  "confidence": 0.72
+ },
+ "rails-dom-testing": {
+  "score": 0.89,
+  "confidence": 0.78
+ },
+ "crass": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "ast": {
+  "score": 1.77,
+  "confidence": 0.38
+ },
+ "rubocop-ast": {
+  "score": 1.35,
+  "confidence": 0.7
+ },
+ "rubocop-performance": {
+  "score": 1.7,
+  "confidence": 0.6
+ },
+ "standard": {
+  "score": 1.57,
+  "confidence": 0.59
+ },
+ "nio4r": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "websocket-driver": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "websocket-extensions": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "typhoeus": {
+  "score": 1.94,
+  "confidence": 0.64
+ },
+ "ethon": {
+  "score": 1.47,
+  "confidence": 0.67
+ },
+ "net-http": {
+  "score": 2.55,
+  "confidence": 0.38
+ },
+ "net-imap": {
+  "score": 1.88,
+  "confidence": 0.62
+ },
+ "net-smtp": {
+  "score": 2.04,
+  "confidence": 0.44
+ },
+ "net-pop": {
+  "score": 1.02,
+  "confidence": 0.64
+ },
+ "net-protocol": {
+  "score": 1.14,
+  "confidence": 0.58
+ },
+ "netrc": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "domain_name": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "http-cookie": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "multipart-post": {
+  "score": 1.17,
+  "confidence": 0.73
+ },
+ "faraday-net_http": {
+  "score": 1.86,
+  "confidence": 0.48
+ },
+ "mustermann": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "temple": {
+  "score": 1.74,
+  "confidence": 0.45
+ },
+ "sassc": {
+  "score": 2.08,
+  "confidence": 0.6
+ },
+ "uglifier": {
+  "score": 2.83,
+  "confidence": 0.47
+ },
+ "sprockets-rails": {
+  "score": 2.04,
+  "confidence": 0.43
+ },
+ "rb-inotify": {
+  "score": 1.56,
+  "confidence": 0.66
+ },
+ "rb-fsevent": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "docile": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "simplecov-html": {
+  "score": 1.78,
+  "confidence": 0.58
+ },
+ "simplecov_json_formatter": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "optimist": {
+  "score": 1.58,
+  "confidence": 0.56
+ },
+ "slop": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "pastel": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "tty-color": {
+  "score": 1.48,
+  "confidence": 0.65
+ },
+ "tty-prompt": {
+  "score": 1.41,
+  "confidence": 0.72
+ },
+ "terminal-table": {
+  "score": 1.56,
+  "confidence": 0.7
+ },
+ "unicode-display_width": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "regexp_parser": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "reline": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "debug": {
+  "score": 2.79,
+  "confidence": 0.31
+ },
+ "rbs": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "prism": {
+  "score": 1.92,
+  "confidence": 0.45
+ },
+ "benchmark": {
+  "score": 2.38,
+  "confidence": 0.27
+ },
+ "drb": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "io-console": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "matrix": {
+  "score": 1.99,
+  "confidence": 0.49
+ },
+ "mutex_m": {
+  "score": 0.96,
+  "confidence": 0.51
+ },
+ "observer": {
+  "score": 1.81,
+  "confidence": 0.46
+ },
+ "pp": {
+  "score": 2.59,
+  "confidence": 0.14
+ },
+ "prettyprint": {
+  "score": 1.76,
+  "confidence": 0.4
+ },
+ "prime": {
+  "score": 2.07,
+  "confidence": 0.39
+ },
+ "securerandom": {
+  "score": 2.4,
+  "confidence": 0.5
+ },
+ "singleton": {
+  "score": 1.81,
+  "confidence": 0.41
+ },
+ "strscan": {
+  "score": 1.55,
+  "confidence": 0.61
+ },
+ "tsort": {
+  "score": 1.31,
+  "confidence": 0.61
+ },
+ "uri": {
+  "score": 2.72,
+  "confidence": 0.09
+ },
+ "ruby2_keywords": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "jmespath": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "json_pure": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "json-schema": {
+  "score": 1.85,
+  "confidence": 0.66
+ },
+ "childprocess": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "xpath": {
+  "score": 2.33,
+  "confidence": 0.56
+ },
+ "sawyer": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "xcodeproj": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "claide": {
+  "score": 2.02,
+  "confidence": 0.37
+ },
+ "cocoapods-core": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "molinillo": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "colorator": {
+  "score": 1.42,
+  "confidence": 0.56
+ },
+ "mercenary": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "pathutil": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "safe_yaml": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "jekyll-feed": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "jekyll-seo-tag": {
+  "score": 1.12,
+  "confidence": 0.8
+ },
+ "jekyll-sass-converter": {
+  "score": 1.18,
+  "confidence": 0.8
+ },
+ "jekyll-watch": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "bunny": {
+  "score": 2.29,
+  "confidence": 0.62
+ },
+ "pry-byebug": {
+  "score": 2.59,
+  "confidence": 0.47
+ },
+ "ruby-lsp": {
+  "score": 1.77,
+  "confidence": 0.57
+ },
+ "solargraph": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "redis-client": {
+  "score": 2.8,
+  "confidence": 0.57
+ },
+ "request_store": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "curb": {
+  "score": 1.55,
+  "confidence": 0.52
+ },
+ "thrift": {
+  "score": 1.0,
+  "confidence": 0.64
+ },
+ "grpc": {
+  "score": 1.73,
+  "confidence": 0.57
+ },
+ "google-protobuf": {
+  "score": 1.97,
+  "confidence": 0.51
+ },
+ "aws-sigv4": {
+  "score": 1.6,
+  "confidence": 0.63
+ },
+ "aws-eventstream": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "aws-partitions": {
+  "score": 1.41,
+  "confidence": 0.67
+ },
+ "dry-core": {
+  "score": 2.02,
+  "confidence": 0.55
+ },
+ "dry-inflector": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "dry-logic": {
+  "score": 1.62,
+  "confidence": 0.54
+ },
+ "dry-types": {
+  "score": 1.79,
+  "confidence": 0.68
+ },
+ "dry-struct": {
+  "score": 1.79,
+  "confidence": 0.68
+ },
+ "jekyll-sitemap": {
+  "score": 1.18,
+  "confidence": 0.79
+ },
+ "chronic": {
+  "score": 2.27,
+  "confidence": 0.52
+ },
+ "daemons": {
+  "score": 2.03,
+  "confidence": 0.28
+ },
+ "gettext": {
+  "score": 2.69,
+  "confidence": 0.48
+ },
+ "hoe": {
+  "score": 1.88,
+  "confidence": 0.34
+ },
+ "htmlentities": {
+  "score": 1.97,
+  "confidence": 0.62
+ },
+ "http_parser.rb": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "kramdown-parser-gfm": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "mustache": {
+  "score": 1.7,
+  "confidence": 0.46
+ },
+ "net-ftp": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "redcloth": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "ruby_parser": {
+  "score": 1.09,
+  "confidence": 0.75
+ },
+ "sass-embedded": {
+  "score": 1.62,
+  "confidence": 0.65
+ },
+ "sexp_processor": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "thread_safe": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "unf_ext": {
+  "score": 1.74,
+  "confidence": 0.54
+ },
+ "tins": {
+  "score": 1.22,
+  "confidence": 0.57
+ },
+ "term-ansicolor": {
+  "score": 1.63,
+  "confidence": 0.56
+ },
+ "yajl": {
+  "score": 1.94,
+  "confidence": 0.5
+ },
+ "trollop": {
+  "score": 2.44,
+  "confidence": 0.52
+ },
+ "uuidtools": {
+  "score": 1.59,
+  "confidence": 0.65
+ },
+ "plist": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "posix-spawn": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "pkg-config": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "fiddle": {
+  "score": 1.14,
+  "confidence": 0.64
+ },
+ "forwardable-extended": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "em-websocket": {
+  "score": 1.39,
+  "confidence": 0.69
+ },
+ "sass-listen": {
+  "score": 1.61,
+  "confidence": 0.65
+ },
+ "fluentd": {
+  "score": 2.3,
+  "confidence": 0.46
+ },
+ "stackprof": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "parslet": {
+  "score": 2.16,
+  "confidence": 0.56
+ },
+ "coffee-script": {
+  "score": 2.31,
+  "confidence": 0.5
+ },
+ "fakeweb": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "jeweler": {
+  "score": 1.41,
+  "confidence": 0.5
+ },
+ "bson": {
+  "score": 1.88,
+  "confidence": 0.64
+ },
+ "turbolinks": {
+  "score": 3.36,
+  "confidence": 0.28
+ },
+ "doorkeeper": {
+  "score": 1.89,
+  "confidence": 0.64
+ },
+ "facter": {
+  "score": 2.65,
+  "confidence": 0.71
+ },
+ "ohai": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "mongrel": {
+  "score": 2.32,
+  "confidence": 0.51
+ },
+ "treetop": {
+  "score": 1.19,
+  "confidence": 0.73
+ },
+ "metasploit-framework": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "watir": {
+  "score": 2.05,
+  "confidence": 0.69
+ },
+ "padrino": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "net-ldap": {
+  "score": 1.79,
+  "confidence": 0.58
+ },
+ "httpclient": {
+  "score": 2.41,
+  "confidence": 0.61
+ },
+ "httpx": {
+  "score": 1.39,
+  "confidence": 0.56
+ },
+ "warden": {
+  "score": 1.79,
+  "confidence": 0.57
+ },
+ "roda": {
+  "score": 1.77,
+  "confidence": 0.56
+ },
+ "rodauth": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "shrine": {
+  "score": 1.95,
+  "confidence": 0.6
+ },
+ "view_component": {
+  "score": 2.11,
+  "confidence": 0.66
+ },
+ "binding_of_caller": {
+  "score": 1.49,
+  "confidence": 0.65
+ },
+ "sass-rails": {
+  "score": 2.22,
+  "confidence": 0.58
+ },
+ "coffee-rails": {
+  "score": 1.44,
+  "confidence": 0.46
+ },
+ "jquery-rails": {
+  "score": 3.13,
+  "confidence": 0.26
+ },
+ "web-console": {
+  "score": 2.53,
+  "confidence": 0.54
+ },
+ "webpacker": {
+  "score": 2.69,
+  "confidence": 0.5
+ },
+ "spring": {
+  "score": 3.21,
+  "confidence": 0.14
+ },
+ "pdf-reader": {
+  "score": 1.7,
+  "confidence": 0.64
+ },
+ "rubocop-rails": {
+  "score": 1.91,
+  "confidence": 0.63
+ },
+ "rubocop-minitest": {
+  "score": 1.42,
+  "confidence": 0.71
+ },
+ "kamal": {
+  "score": 2.12,
+  "confidence": 0.51
+ },
+ "rake-compiler": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "sshkit": {
+  "score": 1.82,
+  "confidence": 0.55
+ },
+ "bindata": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "importmap-rails": {
+  "score": 1.56,
+  "confidence": 0.67
+ },
+ "commonmarker": {
+  "score": 1.37,
+  "confidence": 0.71
+ },
+ "rack-attack": {
+  "score": 2.09,
+  "confidence": 0.62
+ },
+ "rack-cache": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "http-accept": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "http-form_data": {
+  "score": 0.95,
+  "confidence": 0.75
+ },
+ "net-http-persistent": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "faraday-multipart": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "faraday-retry": {
+  "score": 1.34,
+  "confidence": 0.71
+ },
+ "faraday_middleware": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "image_processing": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "chunky_png": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "rqrcode": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "rotp": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "pdf-core": {
+  "score": 1.32,
+  "confidence": 0.73
+ },
+ "jaro_winkler": {
+  "score": 0.88,
+  "confidence": 0.79
+ },
+ "tty-screen": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "tty-cursor": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "tty-reader": {
+  "score": 1.23,
+  "confidence": 0.74
+ },
+ "airbrussh": {
+  "score": 1.26,
+  "confidence": 0.66
+ },
+ "bcrypt_pbkdf": {
+  "score": 1.78,
+  "confidence": 0.5
+ },
+ "ed25519": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "elasticsearch-api": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "elasticsearch-transport": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "elastic-transport": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "fog-core": {
+  "score": 1.49,
+  "confidence": 0.63
+ },
+ "acts_as_list": {
+  "score": 1.64,
+  "confidence": 0.54
+ },
+ "climate_control": {
+  "score": 1.27,
+  "confidence": 0.38
+ },
+ "memoist": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "hashdiff": {
+  "score": 1.09,
+  "confidence": 0.8
+ },
+ "crack": {
+  "score": 2.26,
+  "confidence": 0.24
+ },
+ "multi_xml": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "ox": {
+  "score": 1.84,
+  "confidence": 0.43
+ },
+ "xml-simple": {
+  "score": 2.32,
+  "confidence": 0.58
+ },
+ "cgi": {
+  "score": 2.32,
+  "confidence": 0.29
+ },
+ "digest": {
+  "score": 2.68,
+  "confidence": 0.38
+ },
+ "fileutils": {
+  "score": 2.72,
+  "confidence": 0.34
+ },
+ "ipaddr": {
+  "score": 1.66,
+  "confidence": 0.52
+ },
+ "zlib": {
+  "score": 2.25,
+  "confidence": 0.33
+ },
+ "did_you_mean": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "power_assert": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "language_server-protocol": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "ruby-prof": {
+  "score": 1.6,
+  "confidence": 0.65
+ },
+ "benchmark-ips": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "fast_gettext": {
+  "score": 1.2,
+  "confidence": 0.77
+ },
+ "locale": {
+  "score": 2.19,
+  "confidence": 0.36
+ },
+ "mixlib-shellout": {
+  "score": 1.05,
+  "confidence": 0.71
+ },
+ "mixlib-config": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "chef-utils": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "rubyntlm": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "dry-monads": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "virtus": {
+  "score": 0.83,
+  "confidence": 0.56
+ },
+ "async": {
+  "score": 2.57,
+  "confidence": 0.47
+ },
+ "console": {
+  "score": 2.31,
+  "confidence": 0.18
+ },
+ "timers": {
+  "score": 2.19,
+  "confidence": 0.36
+ },
+ "gherkin": {
+  "score": 2.26,
+  "confidence": 0.54
+ },
+ "hiredis": {
+  "score": 1.78,
+  "confidence": 0.48
+ },
+ "friendly_id": {
+  "score": 2.2,
+  "confidence": 0.67
+ },
+ "kgio": {
+  "score": 1.14,
+  "confidence": 0.42
+ },
+ "rspec-its": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "nanaimo": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "hitimes": {
+  "score": 1.58,
+  "confidence": 0.59
+ },
+ "zentest": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "polyglot": {
+  "score": 1.03,
+  "confidence": 0.62
+ },
+ "simpleidn": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "ttfunk": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "googleapis-common-protos-types": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "fog-json": {
+  "score": 1.12,
+  "confidence": 0.73
+ },
+ "formatador": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "io-event": {
+  "score": 1.34,
+  "confidence": 0.6
+ },
+ "fiber-local": {
+  "score": 0.63,
+  "confidence": 0.67
+ },
+ "traces": {
+  "score": 1.59,
+  "confidence": 0.48
+ },
+ "observable": {
+  "score": 1.66,
+  "confidence": 0.46
+ },
+ "responders": {
+  "score": 3.38,
+  "confidence": 0.2
+ }
+}

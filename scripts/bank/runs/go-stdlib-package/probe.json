@@ -1,0 +1,678 @@
+[
+ {
+  "name": "fmt",
+  "aliases": [
+   "format package"
+  ],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "os",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "io",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "strings",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "errors",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "time",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "sync",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "context",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "sort",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "bytes",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "math",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "net",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "bufio",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "regexp",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "flag",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "log",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "runtime",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "reflect",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "testing",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "strconv",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "unicode",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "slices",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "maps",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "unsafe",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "common"
+ },
+ {
+  "name": "syscall",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "embed",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "iter",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "cmp",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "hash",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "image",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "mime",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "path",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "html",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "expvar",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "unique",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "mid"
+ },
+ {
+  "name": "plugin",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "deep"
+ },
+ {
+  "name": "weak",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "deep"
+ },
+ {
+  "name": "structs",
+  "aliases": [],
+  "sub_kind": "top-level packages",
+  "depth": "deep"
+ },
+ {
+  "name": "net/http",
+  "aliases": [
+   "http"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "encoding/json",
+  "aliases": [
+   "json"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "path/filepath",
+  "aliases": [
+   "filepath"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "os/exec",
+  "aliases": [
+   "exec"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "log/slog",
+  "aliases": [
+   "slog"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "sync/atomic",
+  "aliases": [
+   "atomic"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "text/template",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "math/big",
+  "aliases": [
+   "big"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "database/sql",
+  "aliases": [
+   "sql"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "unicode/utf8",
+  "aliases": [
+   "utf8"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "io/ioutil",
+  "aliases": [
+   "ioutil"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "common"
+ },
+ {
+  "name": "html/template",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "crypto/tls",
+  "aliases": [
+   "tls"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "net/url",
+  "aliases": [
+   "url"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "os/signal",
+  "aliases": [
+   "signal"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "net/http/httptest",
+  "aliases": [
+   "httptest"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "compress/gzip",
+  "aliases": [
+   "gzip"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "archive/zip",
+  "aliases": [
+   "zip"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "encoding/csv",
+  "aliases": [
+   "csv"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "encoding/xml",
+  "aliases": [
+   "xml"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "encoding/base64",
+  "aliases": [
+   "base64"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "container/list",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "container/heap",
+  "aliases": [
+   "heap"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "crypto/sha256",
+  "aliases": [
+   "sha256"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "runtime/pprof",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "io/fs",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "encoding/binary",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "encoding/gob",
+  "aliases": [
+   "gob"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "mid"
+ },
+ {
+  "name": "go/ast",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "go/parser",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "go/token",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "go/types",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "go/constant",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "container/ring",
+  "aliases": [
+   "ring"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "hash/maphash",
+  "aliases": [
+   "maphash"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "index/suffixarray",
+  "aliases": [
+   "suffixarray"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "runtime/metrics",
+  "aliases": [
+   "metrics"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "encoding/asn1",
+  "aliases": [
+   "asn1"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "image/color/palette",
+  "aliases": [
+   "palette"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "testing/synctest",
+  "aliases": [
+   "synctest"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "testing/iotest",
+  "aliases": [
+   "iotest"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "testing/quick",
+  "aliases": [],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "testing/fstest",
+  "aliases": [
+   "fstest"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "debug/elf",
+  "aliases": [
+   "elf"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "debug/dwarf",
+  "aliases": [
+   "dwarf"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "debug/gosym",
+  "aliases": [
+   "gosym"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "crypto/x509/pkix",
+  "aliases": [
+   "pkix"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "net/textproto",
+  "aliases": [
+   "textproto"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "net/rpc/jsonrpc",
+  "aliases": [
+   "jsonrpc"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "text/tabwriter",
+  "aliases": [
+   "tabwriter"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "log/syslog",
+  "aliases": [
+   "syslog"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "encoding/pem",
+  "aliases": [
+   "pem"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "hash/crc32",
+  "aliases": [
+   "crc32"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "crypto/subtle",
+  "aliases": [
+   "subtle"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "time/tzdata",
+  "aliases": [
+   "tzdata"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "unicode/utf16",
+  "aliases": [
+   "utf16"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "net/netip",
+  "aliases": [
+   "netip"
+  ],
+  "sub_kind": "nested subpackages",
+  "depth": "deep"
+ },
+ {
+  "name": "math/rand/v2",
+  "aliases": [
+   "math/rand v2"
+  ],
+  "sub_kind": "versioned paths",
+  "depth": "mid"
+ },
+ {
+  "name": "math/rand",
+  "aliases": [],
+  "sub_kind": "versioned paths",
+  "depth": "common"
+ }
+]

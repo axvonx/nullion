@@ -1,0 +1,1368 @@
+{
+ "probability-distribution": [
+  {
+   "name": "F-distribution",
+   "aliases": [
+    "fdist",
+    "Fisher–Snedecor distribution",
+    "Fisher-Snedecor distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "one-hot categorical",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "raised cosine",
+   "aliases": [
+    "cosine",
+    "Raised cosine distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lévy",
+   "aliases": [
+    "Levy distribution",
+    "saspoint5",
+    "Lévy distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "asymmetric Laplace",
+   "aliases": [
+    "Asymmetric Laplace distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Benktander type I",
+   "aliases": [
+    "Benktander type I distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Benktander type II",
+   "aliases": [
+    "Benktander type II distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "beta prime",
+   "aliases": [
+    "Beta prime distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "beta rectangular",
+   "aliases": [
+    "Beta rectangular distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "beta-binomial",
+   "aliases": [
+    "Polya–Eggenberger distribution",
+    "Beta-binomial distribution",
+    "Polya-Eggenberger distribution",
+    "Pólya–Eggenberger distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bivariate von Mises",
+   "aliases": [
+    "Bivariate von Mises distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "circular uniform",
+   "aliases": [
+    "Circular uniform distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "complex Wishart",
+   "aliases": [
+    "Complex Wishart distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "complex inverse Wishart",
+   "aliases": [
+    "Complex inverse Wishart distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "complex normal",
+   "aliases": [
+    "Complex normal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "compound Poisson",
+   "aliases": [
+    "discrete compound Poisson",
+    "Compound Poisson distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "continuous Bernoulli",
+   "aliases": [
+    "Continuous Bernoulli distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "continuous binomial",
+   "aliases": [
+    "Continuous binomial distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uniform",
+   "aliases": [
+    "continuous uniform",
+    "rectangular distribution",
+    "Continuous uniform distribution"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "discrete uniform",
+   "aliases": [
+    "Discrete uniform distribution"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Conway–Maxwell–Poisson",
+   "aliases": [
+    "COM-Poisson",
+    "Conway-Maxwell-Poisson",
+    "Conway–Maxwell–Poisson distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crystal Ball",
+   "aliases": [
+    "Crystal Ball function",
+    "Crystal Ball distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dirichlet-multinomial",
+   "aliases": [
+    "Dirichlet-multinomial distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "discrete Weibull",
+   "aliases": [
+    "Discrete Weibull distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "discrete phase-type",
+   "aliases": [
+    "Discrete phase-type distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "discrete-stable",
+   "aliases": [
+    "Discrete-stable distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "displaced Poisson",
+   "aliases": [
+    "Displaced Poisson distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laplace",
+   "aliases": [
+    "double exponential",
+    "Double exponential distribution",
+    "Laplace distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "exponential-logarithmic",
+   "aliases": [
+    "Exponential-logarithmic distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "exponentially modified Gaussian",
+   "aliases": [
+    "exGaussian",
+    "Exponentially modified Gaussian distribution",
+    "ex-Gaussian",
+    "EMG distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "exponentiated Weibull",
+   "aliases": [
+    "Exponentiated Weibull distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "extended negative binomial",
+   "aliases": [
+    "Extended negative binomial distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fisher's noncentral hypergeometric",
+   "aliases": [
+    "Fisher's noncentral hypergeometric distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wallenius' noncentral hypergeometric",
+   "aliases": [
+    "Wallenius' noncentral hypergeometric distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "half-t",
+   "aliases": [
+    "folded-t",
+    "Folded-t and half-t distributions",
+    "folded t",
+    "half-t distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gamma/Gompertz",
+   "aliases": [
+    "Gamma/Gompertz distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized hyperbolic",
+   "aliases": [
+    "generalised hyperbolic",
+    "Generalised hyperbolic distribution",
+    "Generalized hyperbolic distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized Dirichlet",
+   "aliases": [
+    "Generalized Dirichlet distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized Pareto",
+   "aliases": [
+    "Generalized Pareto distribution",
+    "GPD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "generalized beta",
+   "aliases": [
+    "Generalized beta distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized chi-squared",
+   "aliases": [
+    "Generalized chi-squared distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized extreme value",
+   "aliases": [
+    "GEV",
+    "Generalized extreme value distribution",
+    "GEV distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "generalized gamma",
+   "aliases": [
+    "Generalized gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized integer gamma",
+   "aliases": [
+    "Generalized integer gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized inverse Gaussian",
+   "aliases": [
+    "Generalized inverse Gaussian distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized logistic",
+   "aliases": [
+    "Generalized logistic distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized multivariate log-gamma",
+   "aliases": [
+    "Generalized multivariate log-gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized normal",
+   "aliases": [
+    "Generalized normal distribution",
+    "exponential power distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "geometric stable",
+   "aliases": [
+    "Geometric stable distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "grouped Dirichlet",
+   "aliases": [
+    "Grouped Dirichlet distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "half-logistic",
+   "aliases": [
+    "Half-logistic distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "half-normal",
+   "aliases": [
+    "Half-normal distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "folded normal",
+   "aliases": [
+    "The folded normal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hotelling's T-squared",
+   "aliases": [
+    "Hotelling's T-squared distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hyper-Erlang",
+   "aliases": [
+    "Hyper-Erlang distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hyperbolic secant",
+   "aliases": [
+    "Hyperbolic secant distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inverted Dirichlet",
+   "aliases": [
+    "inverse Dirichlet",
+    "Inverse Dirichlet distribution",
+    "Inverted Dirichlet distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inverse Gaussian",
+   "aliases": [
+    "Wald distribution",
+    "Inverse Gaussian distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "inverse matrix gamma",
+   "aliases": [
+    "Inverse matrix gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inverse-Wishart",
+   "aliases": [
+    "Inverse-Wishart distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inverse-chi-squared",
+   "aliases": [
+    "Inverse-chi-squared distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scaled inverse chi-squared",
+   "aliases": [
+    "Scaled inverse chi-squared distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inverse-gamma",
+   "aliases": [
+    "Inverse-gamma distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bates",
+   "aliases": [
+    "Bates distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Johnson's SU",
+   "aliases": [
+    "Johnson SU",
+    "Johnson's SU-distribution",
+    "Johnson SU distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaniadakis Erlang",
+   "aliases": [
+    "Kaniadakis Erlang distribution",
+    "kappa-Erlang"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaniadakis gamma",
+   "aliases": [
+    "Kaniadakis Gamma distribution",
+    "kappa-gamma"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaniadakis Gaussian",
+   "aliases": [
+    "Kaniadakis Gaussian distribution",
+    "kappa-Gaussian"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaniadakis Weibull",
+   "aliases": [
+    "Kaniadakis Weibull distribution",
+    "kappa-Weibull"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaniadakis exponential",
+   "aliases": [
+    "Kaniadakis exponential distribution",
+    "kappa-exponential"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kaniadakis logistic",
+   "aliases": [
+    "Kaniadakis logistic distribution",
+    "kappa-logistic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "log-Cauchy",
+   "aliases": [
+    "Log-Cauchy distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "log-Laplace",
+   "aliases": [
+    "Log-Laplace distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "log-logistic",
+   "aliases": [
+    "Fisk distribution",
+    "Log-logistic distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "lognormal",
+   "aliases": [
+    "Log-normal distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "log-t",
+   "aliases": [
+    "Log-t distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "logarithmic",
+   "aliases": [
+    "log-series distribution",
+    "logarithmic distribution",
+    "logarithmic series distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generalized log-series",
+   "aliases": [
+    "The generalized log-series distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "logit-normal",
+   "aliases": [
+    "Logit-normal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix gamma",
+   "aliases": [
+    "Matrix gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix normal",
+   "aliases": [
+    "Matrix normal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix variate Dirichlet",
+   "aliases": [
+    "Matrix variate Dirichlet distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix-exponential",
+   "aliases": [
+    "Matrix-exponential distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix F",
+   "aliases": [
+    "Matrix F-distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix variate beta",
+   "aliases": [
+    "Matrix variate beta distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix t",
+   "aliases": [
+    "matrix t-distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "matrix Langevin",
+   "aliases": [
+    "Matrix Langevin distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mixed Poisson",
+   "aliases": [
+    "Mixed Poisson distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "modified Kumaraswamy",
+   "aliases": [
+    "Modified Kumaraswamy distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multivariate Laplace",
+   "aliases": [
+    "Multivariate Laplace distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multivariate normal",
+   "aliases": [
+    "multivariate Gaussian",
+    "Multivariate normal distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "multivariate stable",
+   "aliases": [
+    "Multivariate stable distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multivariate Pareto",
+   "aliases": [
+    "Multivariate Pareto distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multivariate t",
+   "aliases": [
+    "multivariate t-distribution",
+    "multivariate Student's t"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "negative binomial",
+   "aliases": [
+    "Pascal distribution",
+    "Negative binomial distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "noncentral F",
+   "aliases": [
+    "Noncentral F-distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "noncentral beta",
+   "aliases": [
+    "Noncentral beta distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "noncentral chi",
+   "aliases": [
+    "Noncentral chi distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "noncentral chi-squared",
+   "aliases": [
+    "Noncentral chi-squared distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "noncentral t",
+   "aliases": [
+    "Noncentral t-distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "normal-Wishart",
+   "aliases": [
+    "Normal-Wishart distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "normal-exponential-gamma",
+   "aliases": [
+    "Normal-exponential-gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "normal-gamma",
+   "aliases": [
+    "Normal-gamma distribution",
+    "Gaussian-gamma"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "normal-inverse Gaussian",
+   "aliases": [
+    "Normal-inverse Gaussian distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "normal-inverse-Wishart",
+   "aliases": [
+    "Normal-inverse-Wishart distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "normal-inverse-gamma",
+   "aliases": [
+    "Normal-inverse-gamma distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "parabolic fractal",
+   "aliases": [
+    "Parabolic fractal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Poisson binomial",
+   "aliases": [
+    "Poisson binomial distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "poly-Weibull",
+   "aliases": [
+    "Poly-Weibull distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "projected normal",
+   "aliases": [
+    "Projected normal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "q-Gaussian",
+   "aliases": [
+    "Q-Gaussian distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "q-Weibull",
+   "aliases": [
+    "Q-Weibull distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "q-exponential",
+   "aliases": [
+    "Q-exponential distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rayleigh mixture",
+   "aliases": [
+    "Rayleigh mixture distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rectified Gaussian",
+   "aliases": [
+    "Rectified Gaussian distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shifted Gompertz",
+   "aliases": [
+    "Shifted Gompertz distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shifted log-logistic",
+   "aliases": [
+    "Shifted log-logistic distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "skew normal",
+   "aliases": [
+    "Skew normal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "skewed generalized t",
+   "aliases": [
+    "Skewed generalized t distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "skew t",
+   "aliases": [
+    "skew t distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "split normal",
+   "aliases": [
+    "Split normal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Student's t",
+   "aliases": [
+    "Student t",
+    "t-distribution",
+    "Student's t-distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "studentized range",
+   "aliases": [
+    "Studentized range distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fréchet",
+   "aliases": [
+    "type-2 Gumbel",
+    "Frechet distribution",
+    "Fréchet distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gumbel",
+   "aliases": [
+    "type-1 Gumbel",
+    "Fisher–Tippett",
+    "log-Weibull",
+    "Fisher–Tippett distribution",
+    "log-Weibull distribution",
+    "extreme value distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "U-quadratic",
+   "aliases": [
+    "U-quadratic distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unit Gompertz",
+   "aliases": [
+    "Unit Gompertz distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unit Weibull",
+   "aliases": [
+    "Unit Weibull distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Van Houtum",
+   "aliases": [
+    "Van Houtum distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wigner semicircle",
+   "aliases": [
+    "Wigner semicircle distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wilks's lambda",
+   "aliases": [
+    "Wilks's lambda distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wrapped Lévy",
+   "aliases": [
+    "Wrapped Lévy distribution",
+    "wrapped Levy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wrapped asymmetric Laplace",
+   "aliases": [
+    "Wrapped asymmetric Laplace distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wrapped exponential",
+   "aliases": [
+    "Wrapped exponential distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wrapped normal",
+   "aliases": [
+    "Wrapped normal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wrapped Cauchy",
+   "aliases": [
+    "Wrapped Cauchy distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wrapped Laplace",
+   "aliases": [
+    "Wrapped Laplace distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rademacher",
+   "aliases": [
+    "Rademacher distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Benford's law",
+   "aliases": [
+    "Benford distribution",
+    "first-digit law"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "beta negative binomial",
+   "aliases": [
+    "The beta negative binomial distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Borel",
+   "aliases": [
+    "Borel distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hermite",
+   "aliases": [
+    "Hermite distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zero-truncated Poisson",
+   "aliases": [
+    "The zero-truncated Poisson distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skellam",
+   "aliases": [
+    "Skellam distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "skew elliptical",
+   "aliases": [
+    "The skew elliptical distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "four-parameter beta",
+   "aliases": [
+    "The four-parameter Beta distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "arcsine",
+   "aliases": [
+    "arcsine distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PERT",
+   "aliases": [
+    "PERT distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kent",
+   "aliases": [
+    "Kent distribution",
+    "FB5 distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kumaraswamy",
+   "aliases": [
+    "Kumaraswamy distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "metalog",
+   "aliases": [
+    "logit metalog",
+    "metalog distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trapezoidal",
+   "aliases": [
+    "trapezoidal distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "truncated normal",
+   "aliases": [
+    "The truncated normal distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bingham",
+   "aliases": [
+    "Bingham distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "von Mises",
+   "aliases": [
+    "von Mises distribution",
+    "circular normal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "chi",
+   "aliases": [
+    "chi distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dagum",
+   "aliases": [
+    "Dagum distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erlang",
+   "aliases": [
+    "Erlang distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gompertz",
+   "aliases": [
+    "Gompertz distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lomax",
+   "aliases": [
+    "Lomax distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mittag-Leffler",
+   "aliases": [
+    "Mittag-Leffler distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nakagami",
+   "aliases": [
+    "Nakagami distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pareto",
+   "aliases": [
+    "Pareto distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pearson type III",
+   "aliases": [
+    "Pearson Type III distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pearson type IV",
+   "aliases": [
+    "Pearson Type IV distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "phase-type",
+   "aliases": [
+    "phase-type distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rayleigh",
+   "aliases": [
+    "Rayleigh distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rice",
+   "aliases": [
+    "Rician distribution",
+    "Rice distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Holtsmark",
+   "aliases": [
+    "Holtsmark distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Landau",
+   "aliases": [
+    "Landau distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Linnik",
+   "aliases": [
+    "Linnik distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "logistic",
+   "aliases": [
+    "logistic distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "map-Airy",
+   "aliases": [
+    "map-Airy distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Champernowne",
+   "aliases": [
+    "Champernowne distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wakeby",
+   "aliases": [
+    "Wakeby distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tweedie",
+   "aliases": [
+    "compound Poisson-gamma",
+    "Tweedie distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dirichlet",
+   "aliases": [
+    "Dirichlet distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ewens's sampling formula",
+   "aliases": [
+    "Ewens distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multinomial",
+   "aliases": [
+    "multinomial distribution"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "negative multinomial",
+   "aliases": [
+    "The negative multinomial distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dirichlet negative multinomial",
+   "aliases": [
+    "The Dirichlet negative multinomial distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "continuous-categorical",
+   "aliases": [
+    "The continuous-categorical distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wishart",
+   "aliases": [
+    "Wishart distribution"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lewandowski-Kurowicka-Joe",
+   "aliases": [
+    "LKJ",
+    "Lewandowski-Kurowicka-Joe distribution",
+    "LKJ distribution"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "categorical",
+   "aliases": [
+    "categorical distribution"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cantor",
+   "aliases": [
+    "Cantor distribution"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

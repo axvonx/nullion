@@ -1,0 +1,102 @@
+{
+ "bbbbbb1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; an obscure entry, so a deep tier fits."
+ },
+ "natalie1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; name plus digit, a deep cut."
+ },
+ "fuckme": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "willie1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; the willy1 variant is also listed and would be a separate string, but willie1 itself is valid."
+ },
+ "tsunami": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "playboy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a fairly high-ranked dictionary word, so race fits."
+ },
+ "kajak": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; an obscure entry, so a deep tier fits."
+ },
+ "serpent": {
+  "member": true,
+  "tier_ok": false,
+  "why": "On the SecLists 10k source line; I would guess it ranks deep in the list, so heisenbug fits better than race."
+ },
+ "wrestlin": {
+  "member": true,
+  "tier_ok": false,
+  "why": "On the SecLists 10k source line; a truncated spelling, probably low-ranked, so heisenbug fits better than race."
+ },
+ "waterloo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "On the SecLists 10k source line; I would guess a mid-to-deep rank, so heisenbug fits better than race."
+ },
+ "chad": {
+  "member": true,
+  "tier_ok": false,
+  "why": "On the SecLists 10k source line; I would guess a lower rank than race-tier words like football, so heisenbug fits better."
+ },
+ "dingdong": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "vince": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "buick": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "lifetime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "tommy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a common name that ranks moderately high, so race fits."
+ },
+ "chevy1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "mike23": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "mylife": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ },
+ "gretchen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "On the SecLists 10k source line; a deep cut."
+ }
+}

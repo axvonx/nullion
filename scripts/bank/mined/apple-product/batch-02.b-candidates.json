@@ -1,0 +1,614 @@
+{
+ "apple-product": [
+  {
+   "name": "iPhone",
+   "aliases": [
+    "iPhone 3G",
+    "iPhone 4S",
+    "iPhone 5C",
+    "iPhone 17e"
+   ],
+   "judge": "off-by-one",
+   "evidence": "iPhone (1st generation) (8 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPad",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "iPad 2 (32 & 64 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPod",
+   "aliases": [
+    "iPod Classic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "iPod (2nd gen) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Watch",
+   "aliases": [
+    "Apple Watch Series 3",
+    "Apple Watch Edition",
+    "Apple Watch Hermès",
+    "Apple Watch Nike"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple Watch Sport (1st generation) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPad Air",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPad Air (64 & 128 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPad mini",
+   "aliases": [
+    "iPad Mini"
+   ],
+   "judge": "npe",
+   "evidence": "iPad Mini Wi-Fi (32 & 64 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPad Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPad Pro 12.9-inch (256 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPhone SE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone SE (1st generation) (16 & 64 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone Air (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPod touch",
+   "aliases": [
+    "iPod Touch"
+   ],
+   "judge": "npe",
+   "evidence": "iPod Touch (1st generation) (8 & 16 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPod nano",
+   "aliases": [
+    "iPod Nano"
+   ],
+   "judge": "npe",
+   "evidence": "iPod Nano (6th gen) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPod shuffle",
+   "aliases": [
+    "iPod Shuffle"
+   ],
+   "judge": "npe",
+   "evidence": "iPod Shuffle (1st gen) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AirPods Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MagSafe Charging Case for AirPods Pro (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AirPods Max",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AirPods Max (first generation, USB-C) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV HD"
+   ],
+   "judge": "npe",
+   "evidence": "Apple TV (2nd gen) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "HomePod mini",
+   "aliases": [
+    "HomePod Mini"
+   ],
+   "judge": "npe",
+   "evidence": "HomePod Mini (space gray) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Pencil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple Pencil (1st generation) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Magic Mouse",
+   "aliases": [
+    "Magic Mouse 2"
+   ],
+   "judge": "npe",
+   "evidence": "Magic Mouse (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Vision Pro",
+   "aliases": [
+    "Apple Vision Pro"
+   ],
+   "judge": "npe",
+   "evidence": "Apple Vision Pro (M5) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Watch Ultra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple Watch Ultra (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Watch SE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Watch SE (1st generation) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Magic Keyboard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Magic Keyboard (first generation) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Magic Keyboard for iPad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Magic Keyboard for iPad (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Magic Trackpad",
+   "aliases": [
+    "Magic Trackpad 2"
+   ],
+   "judge": "leak",
+   "evidence": "Magic Trackpad (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Smart Keyboard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Smart Keyboard (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "MagSafe Charger",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MagSafe Charger (15 W) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "MagSafe Duo Charger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MagSafe Duo Charger (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "EarPods",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EarPods with Lightning Connector (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Siri Remote",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Siri Remote (1st generation) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Studio Display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Studio Display (2026) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Studio Display XDR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Studio Display XDR (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Pro Display XDR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pro Display XDR (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Thunderbolt Display",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thunderbolt Display (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Cinema Display",
+   "aliases": [
+    "Apple Cinema Display"
+   ],
+   "judge": "leak",
+   "evidence": "Cinema Display (22\") (ADC) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "LED Cinema Display",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LED Cinema Display (24\") (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AirPort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AirPort (802.11b, \"Graphite\") (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AirPort Extreme",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AirPort Extreme (1st generation) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AirPort Express",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AirPort Express 802.11n (2nd gen) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Time Capsule",
+   "aliases": [
+    "AirPort Time Capsule"
+   ],
+   "judge": "leak",
+   "evidence": "Time Capsule (2nd gen) (500 GB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Newton MessagePad",
+   "aliases": [
+    "Newton",
+    "MessagePad"
+   ],
+   "judge": "leak",
+   "evidence": "Newton MessagePad 110 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPod Hi-Fi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iPod Hi-Fi (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPod Radio Remote",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iPod Radio Remote (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPod In-Ear Headphones",
+   "aliases": [
+    "In-Ear Headphones"
+   ],
+   "judge": "race",
+   "evidence": "iPod In-Ear Headphones (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "iPhone Bluetooth Headset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iPhone Bluetooth Headset (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Mighty Mouse",
+   "aliases": [
+    "Mighty Mouse"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Mighty Mouse (revised) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Wireless Keyboard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Wireless Keyboard (Aluminum) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Battery Charger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apple Battery Charger (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "USB SuperDrive",
+   "aliases": [
+    "MacBook Air SuperDrive"
+   ],
+   "judge": "race",
+   "evidence": "USB SuperDrive (previously MacBook Air SuperDrive) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple FDHD SuperDrive",
+   "aliases": [
+    "FDHD SuperDrive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple FDHD SuperDrive (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Pro Speakers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apple Pro Speakers (USB) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AppleDesign Powered Speakers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AppleDesign Powered Speakers (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Xserve",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Xserve Cluster Node (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Xserve RAID",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xserve RAID (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Network Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Network Server 700/150 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple QuickTake",
+   "aliases": [
+    "QuickTake",
+    "Apple QuickTake 100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple QuickTake 100 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "PowerCD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PowerCD (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "LaserWriter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LaserWriter (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "LaserWriter Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LaserWriter Plus (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Personal LaserWriter LS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Personal LaserWriter LS (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "LaserWriter Pro",
+   "aliases": [
+    "LaserWriter Pro 600"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LaserWriter Pro 600 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "ImageWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImageWriter (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "ImageWriter II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImageWriter II (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "StyleWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StyleWriter (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Color StyleWriter",
+   "aliases": [
+    "Color StyleWriter Pro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Color StyleWriter Pro (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Scribe Printer",
+   "aliases": [
+    "Scribe Printer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Scribe Printer (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Daisy Wheel Printer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Daisy Wheel Printer (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Silentype",
+   "aliases": [
+    "Silentype"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Silentype (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Color Printer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Color Printer (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple II Europlus",
+   "aliases": [
+    "Apple II EuroPlus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple II EuroPlus (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple II J-Plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple II J-Plus (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Monitor III",
+   "aliases": [
+    "Apple Monitor III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Monitor III (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Disk III",
+   "aliases": [
+    "Apple Disk III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Disk III (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Disk IIc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk IIc (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Mouse IIc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Mouse IIc (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Modem 1200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Modem 1200, 1984 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Modem 300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Modem 300, 1984 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AppleFax Modem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AppleFax Modem (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple LocalTalk Connector",
+   "aliases": [
+    "LocalTalk Connector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple LocalTalk Connector (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple UniDisk 3.5",
+   "aliases": [
+    "UniDisk 3.5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple UniDisk 3.5 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Hard Disk 20SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Hard Disk 20SC (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Tape Backup 40SC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Tape Backup 40SC (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AppleColor RGB Monitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AppleColor RGB Monitor (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Two Page Monochrome Monitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Two Page Monochrome Monitor (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "AppleVision 1710",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AppleVision 1710 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Multiple Scan Display",
+   "aliases": [
+    "Apple Multiple Scan 15 Display"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Multiple Scan 15 Display (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple Macintosh Portrait Display",
+   "aliases": [
+    "Macintosh Portrait Display"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Macintosh Portrait Display (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Polishing Cloth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polishing Cloth (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  {
+   "name": "Apple HomeView",
+   "aliases": [
+    "HomeView"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple HomeView (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Newton MessagePad",
+  "iPod Hi-Fi",
+  "Apple QuickTake"
+ ],
+ "bitflip_candidates": [
+  "Apple Silentype",
+  "Polishing Cloth",
+  "Apple Tape Backup 40SC"
+ ]
+}

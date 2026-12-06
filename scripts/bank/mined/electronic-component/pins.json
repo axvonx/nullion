@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "krytron",
+  "why": "other: Krytrons are export-controlled nuclear-detonator triggers, and Richard Kelly Smyth was indicted in 1985 for illegally shipping about 800 of them to Israel."
+ },
+ "womm": [],
+ "womm_none": "No component is known as the clever in-joke answer; the well-known ones (Nixie tube, memristor, thyratron, varactor) are sincere answers a tech-literate player would type, and the rest are obscure rather than a signal.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Williams tube",
+    "why": "first: The Williams-Kilburn tube provided the memory for the Manchester Baby, which ran the world's first stored program on 21 June 1948."
+   },
+   {
+    "name": "cryotron",
+    "why": "first: Dudley Allen Buck invented the cryotron at MIT in the mid-1950s as a superconducting switch meant for building computers."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A discrete cold-cathode gas-filled switching tube, so it falls under the vacuum and gas-discharge tubes sub-kind.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Krytrons are export-controlled as nuclear-weapon detonator triggers, and US businessman Richard Kelly Smyth was indicted in 1985 for illegally exporting about 800 of them to Israel.",
+   "why": "Case against: it is a niche tube few engineers ever handle. But it is clearly a member, almost no player would type it, and the nuclear-trigger smuggling story is well documented and widely retold."
+  },
+  "contenders": [
+   {
+    "name": "krytron",
+    "member": true,
+    "member_why": "A discrete gas-filled switching tube.",
+    "kind": "other",
+    "famous_for": "Krytrons are export-controlled nuclear-detonator triggers, and Richard Kelly Smyth was indicted in 1985 for illegally shipping about 800 of them to Israel.",
+    "why": "It is an obscure specialist tube that players never reach for, yet knowledgeable players recognise the nuclear-smuggling story."
+   },
+   {
+    "name": "Williams tube",
+    "member": true,
+    "member_why": "A discrete cathode-ray storage tube used as a memory component.",
+    "kind": "first",
+    "famous_for": "The Williams-Kilburn tube provided the memory for the Manchester Baby, which ran the world's first stored program on 21 June 1948.",
+    "why": "Players type CRT or vacuum tube, not this specific storage tube; it is known mainly to computing historians."
+   },
+   {
+    "name": "cryotron",
+    "member": true,
+    "member_why": "A discrete superconducting switching element.",
+    "kind": "first",
+    "famous_for": "Dudley Allen Buck invented the cryotron at MIT in the mid-1950s as a superconducting switch meant for building computers.",
+    "why": "It is a forgotten superconducting device that almost no player knows to type."
+   }
+  ],
+  "recommended": "krytron",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

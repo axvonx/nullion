@@ -1,0 +1,360 @@
+{
+ "etc-file": [
+  {
+   "name": "passwd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "passwd (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "hosts",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "hosts (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "fstab",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Fstab (Wikipedia Category:Unix file system technology (article titles))"
+  },
+  {
+   "name": "group",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "group (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "resolv.conf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Resolv.conf (Wikipedia Category:Domain Name System (article titles))"
+  },
+  {
+   "name": "mtab",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mtab (Wikipedia Category:Unix file system technology (article titles))"
+  },
+  {
+   "name": "motd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "motd (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "shells",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "shells (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "profile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "profile (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "protocols",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "protocols (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "services",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "services (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "crontab",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "crontab (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "nsswitch.conf",
+   "aliases": [
+    "nsswitch"
+   ],
+   "judge": "leak",
+   "evidence": "nsswitch (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "aliases",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "aliases (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "ttys",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ttys (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "rc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rc (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "rc.d",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rc.d (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "pam.d",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pam.d (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "skel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "skel (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "ssh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ssh (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "rpc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rpc (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "moduli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "moduli (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "gettytab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gettytab (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "ftpusers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ftpusers (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "disktab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "disktab (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "bootptab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bootptab (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "printcap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "printcap (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "remote",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "remote (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "phones",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phones (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "networks (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "netconfig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netconfig (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "changelist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "changelist (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "minfree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "minfree (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "netstart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netstart (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "daily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "daily (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "weekly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "weekly (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "monthly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "monthly (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "newsyslog.conf",
+   "aliases": [
+    "newsyslog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "newsyslog (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "syslog.conf",
+   "aliases": [
+    "syslog"
+   ],
+   "judge": "race",
+   "evidence": "syslog (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "inetd.conf",
+   "aliases": [
+    "inetd"
+   ],
+   "judge": "race",
+   "evidence": "inetd (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "sysctl.conf",
+   "aliases": [
+    "sysctl"
+   ],
+   "judge": "race",
+   "evidence": "sysctl (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "pf.conf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pf (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "ntpd.conf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ntpd (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "named.conf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "named (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "namedb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "namedb (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "mtree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mtree (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "defaults",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defaults (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "man.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "man (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "login.conf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "login (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "mailer.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mailer (openbsd/src/etc (file names))"
+  },
+  {
+   "name": "security",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "security (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "powerd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "powerd (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "iscsi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iscsi (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "bluetooth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bluetooth (NetBSD/src/etc (dir names))"
+  },
+  {
+   "name": "ftpchroot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ftpchroot (NetBSD/src/etc (file names))"
+  },
+  {
+   "name": "wscons.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wscons (NetBSD/src/etc (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "mtab",
+  "motd",
+  "services"
+ ],
+ "bitflip_candidates": [
+  "moduli",
+  "disktab",
+  "phones"
+ ]
+}

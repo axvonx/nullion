@@ -1,0 +1,372 @@
+[
+ {
+  "name": "SELECT",
+  "aliases": [
+   "select statement"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FROM",
+  "aliases": [
+   "from clause"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WHERE",
+  "aliases": [
+   "where clause"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GROUP BY",
+  "aliases": [
+   "groupby",
+   "group by clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ORDER BY",
+  "aliases": [
+   "orderby",
+   "order by clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HAVING",
+  "aliases": [
+   "having clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DISTINCT",
+  "aliases": [
+   "select distinct"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LIMIT",
+  "aliases": [
+   "limit clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JOIN",
+  "aliases": [
+   "join clause"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "INNER JOIN",
+  "aliases": [
+   "inner"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LEFT JOIN",
+  "aliases": [
+   "left outer join",
+   "left"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RIGHT JOIN",
+  "aliases": [
+   "right outer join",
+   "right"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UNION",
+  "aliases": [
+   "union operator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ON",
+  "aliases": [
+   "on clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "INSERT",
+  "aliases": [
+   "insert into"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "UPDATE",
+  "aliases": [
+   "update statement"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DELETE",
+  "aliases": [
+   "delete from"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "INTO",
+  "aliases": [
+   "into clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VALUES",
+  "aliases": [
+   "values clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SET",
+  "aliases": [
+   "set clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CREATE",
+  "aliases": [
+   "create statement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ALTER",
+  "aliases": [
+   "alter table"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DROP",
+  "aliases": [
+   "drop table"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TABLE",
+  "aliases": [
+   "create table"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "INDEX",
+  "aliases": [
+   "create index"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VIEW",
+  "aliases": [
+   "create view"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PRIMARY KEY",
+  "aliases": [
+   "primary"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FOREIGN KEY",
+  "aliases": [
+   "foreign"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NOT NULL",
+  "aliases": [
+   "notnull"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UNIQUE",
+  "aliases": [
+   "unique constraint"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DEFAULT",
+  "aliases": [
+   "default value"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "and operator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "OR",
+  "aliases": [
+   "or operator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "NOT",
+  "aliases": [
+   "not operator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IN",
+  "aliases": [
+   "in operator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LIKE",
+  "aliases": [
+   "like operator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BETWEEN",
+  "aliases": [
+   "between and"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EXISTS",
+  "aliases": [
+   "not exists"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IS NULL",
+  "aliases": [
+   "is not null"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NULL",
+  "aliases": [
+   "null keyword"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CASE",
+  "aliases": [
+   "case when"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WHEN",
+  "aliases": [
+   "when clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "THEN",
+  "aliases": [
+   "then clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ELSE",
+  "aliases": [
+   "else clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "END",
+  "aliases": [
+   "end case"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AS",
+  "aliases": [
+   "alias"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WITH",
+  "aliases": [
+   "with clause",
+   "cte",
+   "common table expression"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BEGIN",
+  "aliases": [
+   "begin transaction"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "COMMIT",
+  "aliases": [
+   "commit transaction"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ROLLBACK",
+  "aliases": [
+   "roll back"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GRANT",
+  "aliases": [
+   "grant privileges"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "REVOKE",
+  "aliases": [
+   "revoke privileges"
+  ],
+  "tier": "npe"
+ }
+]

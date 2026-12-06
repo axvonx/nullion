@@ -1,0 +1,182 @@
+[
+ {
+  "name": "length",
+  "a": {
+   "name": "length",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "byteLength (tc39/test262/test/built-ins/TypedArray/prototype (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Object.entries",
+  "a": {
+   "name": "Object.entries",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Object.keys",
+  "a": {
+   "name": "Object.keys",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Object.values",
+  "a": {
+   "name": "Object.values",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Object (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Reflect.defineProperty",
+  "a": {
+   "name": "Reflect.defineProperty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Reflect.getOwnPropertyDescriptor",
+  "a": {
+   "name": "Reflect.getOwnPropertyDescriptor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Reflect.getPrototypeOf",
+  "a": {
+   "name": "Reflect.getPrototypeOf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Reflect.has",
+  "a": {
+   "name": "Reflect.has",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Reflect.isExtensible",
+  "a": {
+   "name": "Reflect.isExtensible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Reflect.preventExtensions",
+  "a": {
+   "name": "Reflect.preventExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Reflect.setPrototypeOf",
+  "a": {
+   "name": "Reflect.setPrototypeOf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflect (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atomics.add",
+  "a": {
+   "name": "Atomics.add",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atomics.sub",
+  "a": {
+   "name": "Atomics.sub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomics (tc39/test262/test/built-ins (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Array.from",
+  "a": null,
+  "b": {
+   "name": "Array.from",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Array.isArray",
+  "a": null,
+  "b": {
+   "name": "Array.isArray",
+   "aliases": [
+    "isArray"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "getYear",
+  "a": null,
+  "b": {
+   "name": "getYear",
+   "aliases": [
+    "Date.prototype.getYear"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

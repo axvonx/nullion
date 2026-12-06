@@ -1,0 +1,141 @@
+[
+ {
+  "name": "fs",
+  "aliases": [
+   "node:fs",
+   "file system",
+   "fs/promises"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "path",
+  "aliases": [
+   "node:path",
+   "path/posix",
+   "path/win32"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "os",
+  "aliases": [
+   "node:os"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "stream",
+  "aliases": [
+   "node:stream",
+   "streams",
+   "stream/web",
+   "stream/promises"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "buffer",
+  "aliases": [
+   "node:buffer",
+   "buffers"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "zlib",
+  "aliases": [
+   "node:zlib"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "http",
+  "aliases": [
+   "node:http"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "https",
+  "aliases": [
+   "node:https"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "net",
+  "aliases": [
+   "node:net"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "child_process",
+  "aliases": [
+   "node:child_process",
+   "child process"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "worker_threads",
+  "aliases": [
+   "node:worker_threads",
+   "worker threads"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "process",
+  "aliases": [
+   "node:process"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "crypto",
+  "aliases": [
+   "node:crypto",
+   "cryptography"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "url",
+  "aliases": [
+   "node:url"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "events",
+  "aliases": [
+   "node:events"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "util",
+  "aliases": [
+   "node:util",
+   "util/types"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "assert",
+  "aliases": [
+   "node:assert",
+   "assert/strict"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "console",
+  "aliases": [
+   "node:console"
+  ],
+  "tier": "npe"
+ }
+]

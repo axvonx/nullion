@@ -1,0 +1,102 @@
+{
+ "208.67.220.220": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OpenDNS secondary resolver; scope names it explicitly as a secondary resolver. Race tier fits its sibling 208.67.222.222."
+ },
+ "224.0.0.9": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RIPv2 multicast, an IANA-reserved multicast address with a defined use (source line). Race is plausible for specialists."
+ },
+ "100.64.0.0/10": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Shared address space (CGNAT) block, named in the scope with heisenbug as its example tier."
+ },
+ "224.0.0.253": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Reserved multicast address listed on Wikipedia; the multicast scope applies. Deep tier is fine."
+ },
+ "2606:4700:4700::1111": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cloudflare IPv6 resolver; the scope names it. Race is plausible, as with the 2001:4860:4860::8888 example."
+ },
+ "224.0.0.102": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HSRPv2 multicast address (source line). Deep specialist knowledge, so heisenbug fits."
+ },
+ "172.16.0.0/12": {
+  "member": true,
+  "tier_ok": true,
+  "why": "RFC 1918 private block; the scope lists it as a race example."
+ },
+ "224.0.1.39": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cisco RP-Announce multicast address (source line). Obscure, so heisenbug fits."
+ },
+ "224.0.1.22": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SVRLOC multicast address (source line). Obscure, so heisenbug fits."
+ },
+ "2620:fe::fe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Quad9 IPv6 resolver address; a published public DNS resolver. Obscure, so heisenbug fits."
+ },
+ "3fff::/20": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IPv6 documentation block (RFC 9637), a reserved range per the source line. Very obscure, so heisenbug fits."
+ },
+ "224.0.0.2": {
+  "member": true,
+  "tier_ok": false,
+  "why": "All-routers multicast, a reserved address with a defined meaning. It is a sibling of 224.0.0.1, which the scope puts in race, so race is more plausible than heisenbug."
+ },
+ "ff00::/8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IPv6 multicast prefix, a reserved block from the source line. Deep tier is fine."
+ },
+ "224.0.1.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NTP multicast address (source line). Obscure, so heisenbug fits."
+ },
+ "224.0.0.251": {
+  "member": true,
+  "tier_ok": true,
+  "why": "mDNS multicast address, widely seen in network captures. Race is plausible."
+ },
+ "224.0.0.252": {
+  "member": true,
+  "tier_ok": true,
+  "why": "LLMNR multicast address (source line). Obscure, so heisenbug fits."
+ },
+ "224.0.1.35": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SVRLOC-DA multicast address (source line). Obscure, so heisenbug fits."
+ },
+ "224.0.1.40": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cisco PIM RP-Discovery multicast address (source line). Obscure, so heisenbug fits."
+ },
+ "192.168.1.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The most common router default; the scope lists it as off-by-one. The zero-padded alias is a harmless variant."
+ },
+ "1.1.1.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cloudflare resolver with its own Wikipedia article; the scope lists it as off-by-one."
+ }
+}

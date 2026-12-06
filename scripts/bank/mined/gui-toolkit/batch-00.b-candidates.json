@@ -1,0 +1,480 @@
+{
+ "gui-toolkit": [
+  {
+   "name": "Qt",
+   "aliases": [
+    "Qt Quick",
+    "QML",
+    "PyQt",
+    "PySide",
+    "QtJambi",
+    "Qt Jambi"
+   ],
+   "judge": "off-by-one",
+   "evidence": "x11-toolkits/hyprland-qt-support (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "GTK",
+   "aliases": [
+    "GTK+",
+    "Gtk",
+    "gtk3",
+    "gtk4",
+    "PyGTK",
+    "gtkmm",
+    "Gtkmm",
+    "gtk-sharp",
+    "Gtk#"
+   ],
+   "judge": "off-by-one",
+   "evidence": "x11-toolkits/gstreamer1-plugins-gtk (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "wxWidgets",
+   "aliases": [
+    "WxWidgets",
+    "wxPython",
+    "WxPython",
+    "wxHaskell",
+    "WxHaskell"
+   ],
+   "judge": "off-by-one",
+   "evidence": "x11-toolkits/p5-Alien-wxWidgets (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Tkinter",
+   "aliases": [
+    "Tk",
+    "Tk (software)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "x11-toolkits/p5-Test-Tk (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Swing",
+   "aliases": [
+    "Swing (Java)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Swing (Java) (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Abstract Window Toolkit",
+   "aliases": [
+    "AWT"
+   ],
+   "judge": "npe",
+   "evidence": "Abstract Window Toolkit (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Microsoft Foundation Class Library",
+   "aliases": [
+    "MFC"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Foundation Class Library (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Windows Presentation Foundation",
+   "aliases": [
+    "WPF"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Presentation Foundation (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Windows Forms",
+   "aliases": [
+    "WinForms"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Forms (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "JavaFX",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JavaFX (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Motif",
+   "aliases": [
+    "Motif (software)",
+    "Open Motif",
+    "open-motif",
+    "OpenMotif"
+   ],
+   "judge": "npe",
+   "evidence": "x11-toolkits/linux-c7-openmotif (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "FLTK",
+   "aliases": [
+    "Fast Light Toolkit",
+    "pyfltk"
+   ],
+   "judge": "leak",
+   "evidence": "x11-toolkits/fltk (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Dear ImGui",
+   "aliases": [
+    "imgui",
+    "ImGui"
+   ],
+   "judge": "leak",
+   "evidence": "x11-toolkits/imgui (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Avalonia",
+   "aliases": [
+    "Avalonia (software framework)"
+   ],
+   "judge": "leak",
+   "evidence": "Avalonia (software framework) (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Standard Widget Toolkit",
+   "aliases": [
+    "SWT"
+   ],
+   "judge": "race",
+   "evidence": "x11-toolkits/swt (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Kivy",
+   "aliases": [
+    "py-kivy"
+   ],
+   "judge": "race",
+   "evidence": "x11-toolkits/py-kivy (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Fyne",
+   "aliases": [
+    "Fyne (software)"
+   ],
+   "judge": "race",
+   "evidence": "Fyne (software) (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Fox toolkit",
+   "aliases": [
+    "FOX",
+    "FOX toolkit",
+    "Fox Toolkit",
+    "fox16",
+    "fox17"
+   ],
+   "judge": "race",
+   "evidence": "x11-toolkits/fox16 (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Nuklear",
+   "aliases": [
+    "nuklear"
+   ],
+   "judge": "race",
+   "evidence": "x11-toolkits/nuklear (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "IUP",
+   "aliases": [
+    "IUP (software)"
+   ],
+   "judge": "race",
+   "evidence": "IUP (software) (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "GNUstep",
+   "aliases": [
+    "gnustep-gui"
+   ],
+   "judge": "race",
+   "evidence": "x11-toolkits/gnustep-back (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Ultimate++",
+   "aliases": [
+    "U++"
+   ],
+   "judge": "race",
+   "evidence": "Ultimate++ (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "JUCE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JUCE (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "X Athena Widgets",
+   "aliases": [
+    "Athena Widgets",
+    "libXaw",
+    "Xaw",
+    "libXaw3d",
+    "Xaw3d"
+   ],
+   "judge": "race",
+   "evidence": "x11-toolkits/libXaw (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "X Toolkit Intrinsics",
+   "aliases": [
+    "Xt",
+    "libXt"
+   ],
+   "judge": "race",
+   "evidence": "x11-toolkits/libXt (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "LessTif",
+   "aliases": [
+    "lesstif"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/lesstif (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "XView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XView (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "OLIT",
+   "aliases": [
+    "OPEN LOOK Intrinsics Toolkit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MoOLIT (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "MoOLIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MoOLIT (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "OPEN LOOK",
+   "aliases": [
+    "OpenLook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OPEN LOOK (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "XForms",
+   "aliases": [
+    "XForms (toolkit)",
+    "xforms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/xforms (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Fudgets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fudgets (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Zinc Application Framework",
+   "aliases": [
+    "Zinc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zinc Application Framework (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "XVT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XVT (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Object Windows Library",
+   "aliases": [
+    "OWL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Object Windows Library (Wikipedia Category:C++ libraries (article titles))"
+  },
+  {
+   "name": "Windows Template Library",
+   "aliases": [
+    "WTL"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Template Library (Wikipedia Category:Free computer libraries (article titles))"
+  },
+  {
+   "name": "Windows UI Library",
+   "aliases": [
+    "WinUI"
+   ],
+   "judge": "leak",
+   "evidence": "Windows UI Library (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Internet Foundation Classes",
+   "aliases": [
+    "IFC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Foundation Classes (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Open Interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Open Interface (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Magic User Interface",
+   "aliases": [
+    "MUI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magic User Interface (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "ReAction GUI",
+   "aliases": [
+    "ReAction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ReAction GUI (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "SunView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SunView (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "PowerPlant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PowerPlant (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Lightweight User Interface Toolkit",
+   "aliases": [
+    "LWUIT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lightweight User Interface Toolkit (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Harmony (toolkit)",
+   "aliases": [
+    "Harmony"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harmony (toolkit) (Wikipedia Category:Widget toolkits (article titles))"
+  },
+  {
+   "name": "Prima",
+   "aliases": [
+    "p5-Prima"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/p5-Prima (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "GtkAda",
+   "aliases": [
+    "gtkada3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/gtkada3 (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "CopperSpice",
+   "aliases": [
+    "copperspice"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/copperspice (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "NanoGUI",
+   "aliases": [
+    "nanogui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/nanogui (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Kirigami",
+   "aliases": [
+    "kf6-kirigami",
+    "kf5-kirigami2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/kf5-kirigami2 (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Hyprtoolkit",
+   "aliases": [
+    "hyprtoolkit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/hyprtoolkit (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "NTK",
+   "aliases": [
+    "ntk",
+    "Non-Toolkit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/ntk (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Redkite",
+   "aliases": [
+    "redkite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/redkite (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Xmt",
+   "aliases": [
+    "Motif Tools"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/Xmt (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Xbae",
+   "aliases": [
+    "xbae"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x11-toolkits/xbae (Repology freebsd category x11-toolkits (package names))"
+  },
+  {
+   "name": "Lazarus Component Library",
+   "aliases": [
+    "LCL",
+    "Lazarus (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Lazarus (software) (Wikipedia Category:Free computer libraries (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Motif",
+  "FLTK",
+  "Tk"
+ ],
+ "bitflip_candidates": [
+  "XView",
+  "Fudgets",
+  "Zinc Application Framework"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Transport Neutral Encapsulation Format",
+  "why": "oddity: It produces the notorious unreadable 'winmail.dat' attachment seen by non-Outlook recipients of Outlook rich-text messages."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: Hashcash, greylisting, DNSBL and X.400 are textbook answers that tech-literate players type sincerely, and the oddities are obscure rather than known as in-jokes.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Chung Kwei",
+    "why": "oddity: IBM researchers built the Chung Kwei spam filter (CEAS 2004) by applying Teiresias, a pattern-discovery algorithm from gene-sequence analysis, to email."
+   },
+   {
+    "name": "Hashcash",
+    "why": "first: Adam Back's 1997 Hashcash proof-of-work scheme is cited in Satoshi Nakamoto's Bitcoin whitepaper as the basis of Bitcoin's mining."
+   }
+  ],
+  "womm": [
+   {
+    "name": "X.400",
+    "kind": "insider",
+    "why": "Old hands bring up the OSI mail standard that lost to SMTP, with its sprawling attribute-style addresses, but it is a textbook legacy answer that many players would type sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A proprietary Microsoft email message/attachment encapsulation format used by Outlook and Exchange. It is a named message format, not the software itself.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "TNEF is why recipients outside Outlook receive Outlook rich-text mail with an unopenable 'winmail.dat' attachment instead of the real attachments.",
+   "why": "The strongest case against it is that it is a vendor-specific format tied to one product, and some players know the 'winmail.dat' name. Almost nobody types the formal name, though, and the winmail.dat annoyance is a widely retold email nuisance. It is a member, rare and storied."
+  },
+  "contenders": [
+   {
+    "name": "Transport Neutral Encapsulation Format",
+    "member": true,
+    "member_why": "A named email message encapsulation format (Microsoft TNEF).",
+    "kind": "oddity",
+    "famous_for": "It produces the notorious unreadable 'winmail.dat' attachment seen by non-Outlook recipients of Outlook rich-text messages.",
+    "why": "Players say 'winmail.dat' if anything; the formal name is almost never typed."
+   },
+   {
+    "name": "Chung Kwei",
+    "member": true,
+    "member_why": "A named anti-spam filtering technique (algorithm).",
+    "kind": "oddity",
+    "famous_for": "IBM researchers built the Chung Kwei spam filter (CEAS 2004) by applying Teiresias, a pattern-discovery algorithm from gene-sequence analysis, to email.",
+    "why": "It is a research filter that is virtually unknown outside anti-spam literature."
+   },
+   {
+    "name": "Hashcash",
+    "member": true,
+    "member_why": "A named proof-of-work anti-spam scheme for email.",
+    "kind": "first",
+    "famous_for": "Adam Back's 1997 Hashcash proof-of-work scheme is cited in Satoshi Nakamoto's Bitcoin whitepaper as the basis of Bitcoin's mining.",
+    "why": "Few players reach for it under email, but crypto-savvy players may type it to show off, so it is less rare."
+   }
+  ],
+  "recommended": "Transport Neutral Encapsulation Format",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,617 @@
+[
+ {
+  "name": "File System API",
+  "a": {
+   "name": "File System API",
+   "aliases": [
+    "FileSystemObserver",
+    "FileSystemChangeRecord"
+   ],
+   "judge": "leak",
+   "evidence": "filesystemchangerecord (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cookie Store API",
+  "a": {
+   "name": "Cookie Store API",
+   "aliases": [
+    "ExtendableCookieChangeEvent"
+   ],
+   "judge": "race",
+   "evidence": "extendablecookiechangeevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MediaRecorder API",
+  "a": {
+   "name": "MediaRecorder API",
+   "aliases": [
+    "MediaRecorderErrorEvent"
+   ],
+   "judge": "race",
+   "evidence": "mediarecordererrorevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WebXR Device API",
+  "a": {
+   "name": "WebXR Device API",
+   "aliases": [
+    "WebXR",
+    "WebVR",
+    "HMDVRDevice",
+    "PositionSensorVRDevice"
+   ],
+   "judge": "race",
+   "evidence": "hmdvrdevice (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Drag and Drop API",
+  "a": {
+   "name": "Drag and Drop API",
+   "aliases": [
+    "DataTransferItemList"
+   ],
+   "judge": "npe",
+   "evidence": "datatransferitemlist (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EditContext API",
+  "a": {
+   "name": "EditContext API",
+   "aliases": [
+    "CharacterBoundsUpdateEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "characterboundsupdateevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Layout Instability API",
+  "a": null,
+  "b": {
+   "name": "Layout Instability API",
+   "aliases": [
+    "LayoutShiftAttribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "layoutshiftattribution (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WebVTT API",
+  "a": null,
+  "b": {
+   "name": "WebVTT API",
+   "aliases": [
+    "DataCue",
+    "AudioTrack",
+    "AudioTrackList"
+   ],
+   "judge": "race",
+   "evidence": "audiotrack (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MathML DOM",
+  "a": null,
+  "b": {
+   "name": "MathML DOM",
+   "aliases": [
+    "MathMLElement",
+    "MathMLAnchorElement"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mathmlanchorelement (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "History API",
+  "a": null,
+  "b": {
+   "name": "History API",
+   "aliases": [
+    "Location",
+    "PageTransitionEvent"
+   ],
+   "judge": "npe",
+   "evidence": "location (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Screen API",
+  "a": null,
+  "b": {
+   "name": "Screen API",
+   "aliases": [
+    "Screen"
+   ],
+   "judge": "npe",
+   "evidence": "screen (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Navigator",
+  "a": null,
+  "b": {
+   "name": "Navigator",
+   "aliases": [
+    "Navigator",
+    "MimeType",
+    "MimeTypeArray",
+    "Plugin",
+    "PluginArray"
+   ],
+   "judge": "npe",
+   "evidence": "mimetype (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Resize Observer API",
+  "a": null,
+  "b": {
+   "name": "Resize Observer API",
+   "aliases": [
+    "ResizeObserverSize"
+   ],
+   "judge": "leak",
+   "evidence": "resizeobserversize (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Compute Pressure API",
+  "a": null,
+  "b": {
+   "name": "Compute Pressure API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Security Policy Violation Events",
+  "a": null,
+  "b": {
+   "name": "Security Policy Violation Events",
+   "aliases": [
+    "SecurityPolicyViolationEvent"
+   ],
+   "judge": "race",
+   "evidence": "securitypolicyviolationevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Beforeinstallprompt",
+  "a": null,
+  "b": {
+   "name": "Beforeinstallprompt",
+   "aliases": [
+    "BeforeInstallPromptEvent"
+   ],
+   "judge": "race",
+   "evidence": "beforeinstallpromptevent (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Push API",
+  "a": null,
+  "b": {
+   "name": "Push API",
+   "aliases": [
+    "PushSubscriptionOptions"
+   ],
+   "judge": "npe",
+   "evidence": "pushsubscriptionoptions (mdn/content/files/en-us/web/api (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Remote Playback API",
+  "a": null,
+  "b": {
+   "name": "Remote Playback API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WebGL",
+  "a": {
+   "name": "WebGL",
+   "aliases": [
+    "WebGL API",
+    "WebGL extensions",
+    "ANGLE_instanced_arrays",
+    "OES_vertex_array_object"
+   ],
+   "judge": "npe",
+   "evidence": "ANGLE_instanced_arrays (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Web Animations API",
+  "a": {
+   "name": "Web Animations API",
+   "aliases": [
+    "AnimationEffect",
+    "AnimationPlaybackEvent",
+    "CSSAnimation",
+    "CSSTransition"
+   ],
+   "judge": "race",
+   "evidence": "AnimationEffect (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CSS Font Loading API",
+  "a": {
+   "name": "CSS Font Loading API",
+   "aliases": [
+    "FontFaceSetLoadEvent",
+    "FontFaceSet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FontFaceSetLoadEvent (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Picture-in-Picture API",
+  "a": {
+   "name": "Picture-in-Picture API",
+   "aliases": [
+    "PictureInPictureEvent"
+   ],
+   "judge": "race",
+   "evidence": "DocumentPictureInPictureEvent (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "UI Events",
+  "a": {
+   "name": "UI Events",
+   "aliases": [
+    "KeyboardEvent",
+    "MouseEvent",
+    "FocusEvent",
+    "CompositionEvent",
+    "InputEvent",
+    "UIEvent"
+   ],
+   "judge": "leak",
+   "evidence": "BackgroundFetchUpdateUIEvent (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Login Status API",
+  "a": {
+   "name": "Login Status API",
+   "aliases": [
+    "NavigatorLogin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NavigatorLogin (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HTML DOM API",
+  "a": {
+   "name": "HTML DOM API",
+   "aliases": [
+    "HTMLElement",
+    "HTMLCollection",
+    "HTMLInputElement",
+    "HTMLFormElement",
+    "HTMLMediaElement",
+    "HTMLDialogElement",
+    "HTMLCanvasElement"
+   ],
+   "judge": "npe",
+   "evidence": "HTMLCollection (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ink API",
+  "a": {
+   "name": "Ink API",
+   "aliases": [
+    "Ink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ink (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fetch Later API",
+  "a": {
+   "name": "Fetch Later API",
+   "aliases": [
+    "FetchLaterResult"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FetchLaterResult (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Custom Events",
+  "a": {
+   "name": "Custom Events",
+   "aliases": [
+    "CustomEvent",
+    "EventTarget"
+   ],
+   "judge": "leak",
+   "evidence": "CustomEvent (mdn/browser-compat-data/api (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Performance API",
+  "a": null,
+  "b": {
+   "name": "Performance API",
+   "aliases": [
+    "PerformanceNavigation",
+    "PerformanceObserverEntryList",
+    "EventCounts"
+   ],
+   "judge": "leak",
+   "evidence": "EventCounts (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WebXR Device API",
+  "a": null,
+  "b": {
+   "name": "WebXR Device API",
+   "aliases": [
+    "WebXR",
+    "webxr-hit-test",
+    "webxr-hand-input"
+   ],
+   "judge": "race",
+   "evidence": "webxr-depth-sensing (w3c/webref/ed/idl (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Federated Credential Management API",
+  "a": null,
+  "b": {
+   "name": "Federated Credential Management API",
+   "aliases": [
+    "FedCM",
+    "IdentityCredentialError"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IdentityCredentialError (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Storage Access API",
+  "a": null,
+  "b": {
+   "name": "Storage Access API",
+   "aliases": [
+    "StorageAccessHandle"
+   ],
+   "judge": "race",
+   "evidence": "StorageAccessHandle (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Web Authentication API",
+  "a": null,
+  "b": {
+   "name": "Web Authentication API",
+   "aliases": [
+    "WebAuthn",
+    "AuthenticatorResponse"
+   ],
+   "judge": "leak",
+   "evidence": "AuthenticatorResponse (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Payment Request API",
+  "a": null,
+  "b": {
+   "name": "Payment Request API",
+   "aliases": [
+    "PaymentAddress",
+    "MerchantValidationEvent",
+    "PaymentMethodChangeEvent"
+   ],
+   "judge": "race",
+   "evidence": "MerchantValidationEvent (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Shape Detection API",
+  "a": null,
+  "b": {
+   "name": "Shape Detection API",
+   "aliases": [
+    "text-detection-api"
+   ],
+   "judge": "heisenbug",
+   "evidence": "text-detection-api (w3c/webref/ed/idl (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WebVTT API",
+  "a": null,
+  "b": {
+   "name": "WebVTT API",
+   "aliases": [
+    "VTTRegion",
+    "DataCue",
+    "TextTrackCue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DataCue (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WebVR API",
+  "a": null,
+  "b": {
+   "name": "WebVR API",
+   "aliases": [
+    "VRDisplayEvent",
+    "HMDVRDevice",
+    "VRFrameData"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HMDVRDevice (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Media Capture from DOM Elements API",
+  "a": null,
+  "b": {
+   "name": "Media Capture from DOM Elements API",
+   "aliases": [
+    "CanvasCaptureMediaStreamTrack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CanvasCaptureMediaStreamTrack (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Media Capture and Streams API",
+  "a": null,
+  "b": {
+   "name": "Media Capture and Streams API",
+   "aliases": [
+    "InputDeviceInfo",
+    "OverconstrainedError",
+    "MediaStreamTrackEvent"
+   ],
+   "judge": "leak",
+   "evidence": "InputDeviceInfo (mdn/browser-compat-data/api (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Web MIDI",
+  "a": null,
+  "b": {
+   "name": "Web MIDI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Web SQL Database",
+  "a": {
+   "name": "Web SQL Database",
+   "aliases": [
+    "WebSQL",
+    "Web SQL"
+   ],
+   "judge": "race",
+   "evidence": "Web SQL Database (Wikipedia Category:Web standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WebVTT",
+  "a": {
+   "name": "WebVTT",
+   "aliases": [
+    "WebVTT API",
+    "VTTCue"
+   ],
+   "judge": "race",
+   "evidence": "WebVTT (Wikipedia Category:Web standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Cache manifest in HTML5",
+  "a": {
+   "name": "Cache manifest in HTML5",
+   "aliases": [
+    "Application Cache",
+    "AppCache",
+    "ApplicationCache"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cache manifest in HTML5 (Wikipedia Category:HTML5 (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Web Messaging",
+  "a": {
+   "name": "Web Messaging",
+   "aliases": [
+    "Cross-document messaging"
+   ],
+   "judge": "race",
+   "evidence": "Web Messaging (Wikipedia Category:Web development (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

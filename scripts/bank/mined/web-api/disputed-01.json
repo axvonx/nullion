@@ -1,0 +1,58 @@
+[
+ {
+  "name": "Web SQL Database",
+  "a": {
+   "name": "Web SQL Database",
+   "aliases": [
+    "WebSQL",
+    "Web SQL"
+   ],
+   "judge": "race",
+   "evidence": "Web SQL Database (Wikipedia Category:Web standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WebVTT",
+  "a": {
+   "name": "WebVTT",
+   "aliases": [
+    "WebVTT API",
+    "VTTCue"
+   ],
+   "judge": "race",
+   "evidence": "WebVTT (Wikipedia Category:Web standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Cache manifest in HTML5",
+  "a": {
+   "name": "Cache manifest in HTML5",
+   "aliases": [
+    "Application Cache",
+    "AppCache",
+    "ApplicationCache"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cache manifest in HTML5 (Wikipedia Category:HTML5 (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Web Messaging",
+  "a": {
+   "name": "Web Messaging",
+   "aliases": [
+    "Cross-document messaging"
+   ],
+   "judge": "race",
+   "evidence": "Web Messaging (Wikipedia Category:Web development (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

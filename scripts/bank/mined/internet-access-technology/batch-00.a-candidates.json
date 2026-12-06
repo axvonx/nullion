@@ -1,0 +1,578 @@
+{
+ "internet-access-technology": [
+  {
+   "name": "dial-up",
+   "aliases": [
+    "dialup",
+    "dial-up internet access",
+    "dial up"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Dial-up Internet access (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "DSL",
+   "aliases": [
+    "digital subscriber line"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Digital subscriber line (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "cable",
+   "aliases": [
+    "cable internet",
+    "cable internet access"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Cable Company of Trinidad and Tobago (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "fibre",
+   "aliases": [
+    "fiber",
+    "fiber internet",
+    "fibre internet",
+    "fibre-optic internet"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "satellite",
+   "aliases": [
+    "satellite internet",
+    "satellite internet access"
+   ],
+   "judge": "off-by-one",
+   "evidence": "CHIPS (satellite) (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "ADSL",
+   "aliases": [
+    "asymmetric digital subscriber line",
+    "G.992.1"
+   ],
+   "judge": "npe",
+   "evidence": "ADSL (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "ISDN",
+   "aliases": [
+    "integrated services digital network"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Wi-Fi",
+   "aliases": [
+    "WiFi",
+    "WLAN",
+    "wireless LAN",
+    "Wi-Fi 6",
+    "Wi-Fi 7"
+   ],
+   "judge": "npe",
+   "evidence": "CityConnect WIFI (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "4G",
+   "aliases": [
+    "LTE",
+    "long term evolution",
+    "LTE (telecommunication)"
+   ],
+   "judge": "npe",
+   "evidence": "4G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "5G",
+   "aliases": [
+    "5G NR"
+   ],
+   "judge": "npe",
+   "evidence": "5G NR (Wikipedia Category:Broadband (article titles))"
+  },
+  {
+   "name": "Ethernet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "3G",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "VDSL",
+   "aliases": [
+    "VDSL2",
+    "very-high-bit-rate DSL"
+   ],
+   "judge": "leak",
+   "evidence": "FS-VDSL (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "DOCSIS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DOCSIS (Wikipedia Category:Digital cable (article titles))"
+  },
+  {
+   "name": "WiMAX",
+   "aliases": [
+    "IEEE 802.16"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.16 (Wikipedia Category:Broadband (article titles))"
+  },
+  {
+   "name": "FTTH",
+   "aliases": [
+    "fiber to the home",
+    "fibre to the home"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "2G",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "GPRS",
+   "aliases": [
+    "general packet radio service"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "6G",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "6G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "Starlink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Starlink (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "fixed wireless",
+   "aliases": [
+    "fixed wireless access"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "G.fast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "G.fast (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "HSPA",
+   "aliases": [
+    "High Speed Packet Access",
+    "HSDPA"
+   ],
+   "judge": "race",
+   "evidence": "High Speed Packet Access (Wikipedia Category:Broadband (article titles))"
+  },
+  {
+   "name": "FTTC",
+   "aliases": [
+    "fiber to the curb",
+    "fibre to the cabinet"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Metro Ethernet",
+   "aliases": [
+    "metro ethernet"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "HFC",
+   "aliases": [
+    "hybrid fiber-coaxial",
+    "hybrid fibre-coaxial"
+   ],
+   "judge": "race",
+   "evidence": "Hybrid fiber-coaxial (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "PON",
+   "aliases": [
+    "passive optical network"
+   ],
+   "judge": "race",
+   "evidence": "10G-PON (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "GPON",
+   "aliases": [
+    "G-PON",
+    "gigabit passive optical network"
+   ],
+   "judge": "race",
+   "evidence": "10G-PON (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "FTTP",
+   "aliases": [
+    "fiber to the premises",
+    "fibre to the premises"
+   ],
+   "judge": "race",
+   "evidence": "Fiber to the premises in the United States (Wikipedia Category:Fiber to the premises (article titles))"
+  },
+  {
+   "name": "FTTx",
+   "aliases": [
+    "fiber to the x"
+   ],
+   "judge": "race",
+   "evidence": "Fiber to the x (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "FTTB",
+   "aliases": [
+    "fiber to the building"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "ADSL2+",
+   "aliases": [
+    "ADSL2 plus",
+    "G.992.5"
+   ],
+   "judge": "race",
+   "evidence": "G.992.5 (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "ADSL2",
+   "aliases": [
+    "G.992.3"
+   ],
+   "judge": "race",
+   "evidence": "G.992.3 (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "SDSL",
+   "aliases": [
+    "symmetric digital subscriber line"
+   ],
+   "judge": "race",
+   "evidence": "Multi-rate symmetric digital subscriber line (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "EV-DO",
+   "aliases": [
+    "EVDO",
+    "Evolution-Data Optimized"
+   ],
+   "judge": "race",
+   "evidence": "Evolution-Data Optimized (Wikipedia Category:Broadband (article titles))"
+  },
+  {
+   "name": "UMTS",
+   "aliases": [
+    "universal mobile telecommunications system"
+   ],
+   "judge": "race",
+   "evidence": "UMTS (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "WiBro",
+   "aliases": [
+    "wireless broadband (Korea)"
+   ],
+   "judge": "race",
+   "evidence": "WiBro (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "broadband over power lines",
+   "aliases": [
+    "BPL",
+    "power-line communication",
+    "powerline internet"
+   ],
+   "judge": "race",
+   "evidence": "Broadband over power lines (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "VSAT",
+   "aliases": [
+    "very-small-aperture terminal"
+   ],
+   "judge": "race",
+   "evidence": "Very-small-aperture terminal (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "HDSL",
+   "aliases": [
+    "high-bit-rate digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-bit-rate digital subscriber line (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "HDSL2",
+   "aliases": [
+    "high-bit-rate digital subscriber line 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-bit-rate digital subscriber line 2 (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "RADSL",
+   "aliases": [
+    "rate-adaptive digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rate-Adaptive Digital Subscriber Line (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "SHDSL",
+   "aliases": [
+    "single-pair high-speed digital subscriber line",
+    "G.shdsl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Single-pair high-speed digital subscriber line (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "IDSL",
+   "aliases": [
+    "ISDN digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISDN digital subscriber line (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "MSDSL",
+   "aliases": [
+    "multi-rate symmetric digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multi-rate symmetric digital subscriber line (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "Uni-DSL",
+   "aliases": [
+    "UDSL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uni-DSL (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "1-Meg Modem",
+   "aliases": [
+    "1 Meg Modem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1-Meg Modem (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "Long Reach Ethernet",
+   "aliases": [
+    "LRE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Long Reach Ethernet (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  {
+   "name": "CDPD",
+   "aliases": [
+    "cellular digital packet data"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cellular digital packet data (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "Ricochet",
+   "aliases": [
+    "Ricochet (Internet service)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ricochet (Internet service) (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "Project Loon",
+   "aliases": [
+    "Loon",
+    "Loon LLC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Loon LLC (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "FTTN",
+   "aliases": [
+    "fiber to the node"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "FTTLA",
+   "aliases": [
+    "fiber to the last amplifier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FTTLA (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "FTTO",
+   "aliases": [
+    "fibre to the office"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fibre to the office (Wikipedia Category:Fiber to the premises (article titles))"
+  },
+  {
+   "name": "FTTE",
+   "aliases": [
+    "fiber to the telecom enclosure"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fiber to the telecom enclosure (Wikipedia Category:Fiber to the premises (article titles))"
+  },
+  {
+   "name": "RFoG",
+   "aliases": [
+    "radio frequency over glass"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radio frequency over glass (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "EPON",
+   "aliases": [
+    "Ethernet passive optical network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "10G-EPON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "10G-EPON (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "10G-PON",
+   "aliases": [
+    "XG-PON"
+   ],
+   "judge": "heisenbug",
+   "evidence": "10G-PON (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "NG-PON2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NG-PON2 (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "CorDECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CorDECT (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "HiperMAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HiperMAN (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "IEEE 802.20",
+   "aliases": [
+    "MBWA",
+    "mobile broadband wireless access"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.20 (Wikipedia Category:Broadband (article titles))"
+  },
+  {
+   "name": "white space internet",
+   "aliases": [
+    "Super Wi-Fi",
+    "TV white space broadband"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Super Wi-Fi (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "long-range Wi-Fi",
+   "aliases": [
+    "long range wifi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Long-range Wi-Fi (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "Teledesic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teledesic (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "Amazon Leo",
+   "aliases": [
+    "Project Kuiper",
+    "Kuiper"
+   ],
+   "judge": "race",
+   "evidence": "Amazon Leo (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "Guowang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guowang (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "Qianfan",
+   "aliases": [
+    "Thousand Sails"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Qianfan (Wikipedia Category:Internet access (article titles))"
+  },
+  {
+   "name": "BGAN",
+   "aliases": [
+    "Broadband Global Area Network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Broadband Global Area Network (Wikipedia Category:Internet access (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "WiMAX",
+  "ISDN",
+  "broadband over power lines"
+ ],
+ "bitflip_candidates": [
+  "Ricochet",
+  "CDPD",
+  "1-Meg Modem"
+ ]
+}

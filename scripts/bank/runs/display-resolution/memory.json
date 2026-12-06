@@ -1,0 +1,619 @@
+{
+ "subkinds": [
+  {
+   "name": "legacy PC graphics standards",
+   "answers": [
+    {
+     "name": "CGA",
+     "aliases": [
+      "Color Graphics Adapter",
+      "Colour Graphics Adapter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EGA",
+     "aliases": [
+      "Enhanced Graphics Adapter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hercules",
+     "aliases": [
+      "HGC",
+      "Hercules Graphics Card"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MCGA",
+     "aliases": [
+      "Multi-Color Graphics Array"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "8514/A",
+     "aliases": [
+      "IBM 8514",
+      "8514A"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PGC",
+     "aliases": [
+      "Professional Graphics Controller",
+      "Professional Graphics Adapter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TGA",
+     "aliases": [
+      "Tandy Graphics Adapter",
+      "Tandy 1000 graphics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HGC+",
+     "aliases": [
+      "Hercules Graphics Card Plus",
+      "Hercules Plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hercules InColor",
+     "aliases": [
+      "InColor Card",
+      "Hercules InColor Card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Plantronics ColorPlus",
+     "aliases": [
+      "ColorPlus",
+      "Plantronics Colorplus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Super EGA",
+     "aliases": [
+      "SEGA graphics",
+      "Super Enhanced Graphics Adapter"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer display standards",
+     "why": "members include CGA, EGA, MCGA, Hercules and other adapters"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Graphics_display_resolution",
+     "why": "article tables the early standards"
+    }
+   ]
+  },
+  {
+   "name": "VGA-family computer display standards",
+   "answers": [
+    {
+     "name": "VGA",
+     "aliases": [
+      "Video Graphics Array"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SVGA",
+     "aliases": [
+      "Super VGA",
+      "Super Video Graphics Array"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "XGA",
+     "aliases": [
+      "Extended Graphics Array"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SXGA",
+     "aliases": [
+      "Super XGA",
+      "Super Extended Graphics Array"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UXGA",
+     "aliases": [
+      "Ultra XGA",
+      "Ultra Extended Graphics Array"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "QVGA",
+     "aliases": [
+      "Quarter VGA",
+      "Quarter Video Graphics Array"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WXGA",
+     "aliases": [
+      "Wide XGA",
+      "Widescreen XGA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WUXGA",
+     "aliases": [
+      "Widescreen Ultra XGA",
+      "Wide UXGA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WVGA",
+     "aliases": [
+      "Wide VGA",
+      "Widescreen VGA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WSXGA+",
+     "aliases": [
+      "Wide Super XGA Plus",
+      "WSXGA plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SXGA+",
+     "aliases": [
+      "SXGA plus",
+      "Super XGA Plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WXGA+",
+     "aliases": [
+      "WXGA plus",
+      "Wide XGA Plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WSXGA",
+     "aliases": [
+      "Wide Super XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XGA+",
+     "aliases": [
+      "XGA plus",
+      "Extended Graphics Array Plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HVGA",
+     "aliases": [
+      "Half-size VGA",
+      "Half VGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WQVGA",
+     "aliases": [
+      "Wide Quarter VGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QQVGA",
+     "aliases": [
+      "Quarter Quarter VGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FWVGA",
+     "aliases": [
+      "Full Wide VGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "nHD",
+     "aliases": [
+      "ninth HD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer display standards",
+     "why": "VGA-to-XGA ladder articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Graphics_display_resolution",
+     "why": "lists VGA-descended standards with sizes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Video_Graphics_Array",
+     "why": "covers VGA and derived modes"
+    }
+   ]
+  },
+  {
+   "name": "high-end computer display standards",
+   "answers": [
+    {
+     "name": "QXGA",
+     "aliases": [
+      "Quad XGA",
+      "Quad Extended Graphics Array"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WQXGA",
+     "aliases": [
+      "Wide Quad XGA",
+      "Wide QXGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QSXGA",
+     "aliases": [
+      "Quad Super XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WQSXGA",
+     "aliases": [
+      "Wide Quad Super XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QUXGA",
+     "aliases": [
+      "Quad Ultra XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WQUXGA",
+     "aliases": [
+      "Wide Quad Ultra XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HXGA",
+     "aliases": [
+      "Hex XGA",
+      "Hexadecatuple XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HSXGA",
+     "aliases": [
+      "Hex Super XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HUXGA",
+     "aliases": [
+      "Hex Ultra XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WHXGA",
+     "aliases": [
+      "Wide Hex XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WHSXGA",
+     "aliases": [
+      "Wide Hex Super XGA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WHUXGA",
+     "aliases": [
+      "Wide Hex Ultra XGA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Graphics_display_resolution",
+     "why": "tables QXGA through WHUXGA"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer display standards",
+     "why": "may include QXGA-line articles"
+    }
+   ]
+  },
+  {
+   "name": "HD video resolutions",
+   "answers": [
+    {
+     "name": "1080p",
+     "aliases": [
+      "Full HD",
+      "FHD",
+      "Full High Definition"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "720p",
+     "aliases": [
+      "HD Ready 720p",
+      "HD 720"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HD",
+     "aliases": [
+      "High Definition",
+      "HD resolution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "1440p",
+     "aliases": [
+      "QHD",
+      "WQHD",
+      "Quad HD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "1080i",
+     "aliases": [
+      "1080 interlaced"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "480p",
+     "aliases": [
+      "EDTV",
+      "Enhanced Definition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HD Ready",
+     "aliases": [
+      "HD-Ready"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "576p",
+     "aliases": [
+      "PAL progressive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "480i",
+     "aliases": [
+      "NTSC interlaced"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "576i",
+     "aliases": [
+      "PAL interlaced"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "qHD",
+     "aliases": [
+      "quarter HD",
+      "Quarter High Definition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "360p",
+     "aliases": [
+      "360 progressive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "240p",
+     "aliases": [
+      "240 progressive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SD",
+     "aliases": [
+      "Standard Definition",
+      "SDTV"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UWQHD",
+     "aliases": [
+      "Ultrawide QHD",
+      "Ultra-Wide Quad HD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UWFHD",
+     "aliases": [
+      "Ultrawide FHD",
+      "Ultra-Wide Full HD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "144p",
+     "aliases": [
+      "144 progressive"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video formats",
+     "why": "video resolution articles such as 720p, 1080p"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Television terminology",
+     "why": "HD, SD and interlaced terms"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Display_resolution",
+     "why": "overview of common named video resolutions"
+    }
+   ]
+  },
+  {
+   "name": "UHD and K resolutions",
+   "answers": [
+    {
+     "name": "4K",
+     "aliases": [
+      "4K resolution"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "UHD",
+     "aliases": [
+      "Ultra HD",
+      "Ultra High Definition",
+      "4K UHD",
+      "UHD-1",
+      "2160p"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "8K",
+     "aliases": [
+      "8K UHD",
+      "4320p",
+      "UHD-2",
+      "Ultra HD 8K"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "2K",
+     "aliases": [
+      "DCI 2K",
+      "2K resolution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "5K",
+     "aliases": [
+      "5K resolution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DCI 4K",
+     "aliases": [
+      "Cinema 4K",
+      "True 4K"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "6K",
+     "aliases": [
+      "6K resolution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "16K",
+     "aliases": [
+      "16K resolution",
+      "16K UHD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/4K_resolution",
+     "why": "4K, DCI 4K and UHD variants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/8K_resolution",
+     "why": "8K and related larger resolutions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Ultra-high-definition_television",
+     "why": "UHD-1 and UHD-2 standards"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,112 @@
+{
+ "mobile-network-standard": [
+  {
+   "name": "1G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "1G (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "2G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2G (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "3G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "3G (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "4G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "4G (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "5G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "5G (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "6G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "6G (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "5G NR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "5G NR (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "LTE",
+   "aliases": [
+    "E-UTRA"
+   ],
+   "judge": "off-by-one",
+   "evidence": "E-UTRA (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "LTE-Advanced",
+   "aliases": [
+    "LTE Advanced"
+   ],
+   "judge": "leak",
+   "evidence": "LTE Advanced (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "LTE-M",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LTE-M (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "Narrowband IoT",
+   "aliases": [
+    "NB-IoT"
+   ],
+   "judge": "race",
+   "evidence": "Narrowband IoT (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "UMTS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UMTS (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "HSPA",
+   "aliases": [
+    "High Speed Packet Access"
+   ],
+   "judge": "leak",
+   "evidence": "High Speed Packet Access (Wikipedia Category:Wireless communication systems (article titles))"
+  },
+  {
+   "name": "Radiocom 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radiocom 2000 (Wikipedia Category:Mobile technology (article titles))"
+  },
+  {
+   "name": "IMT-2000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IMT-2000 (Wikipedia Category:Mobile technology (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "IMT-2000",
+  "LTE-M",
+  "Narrowband IoT"
+ ],
+ "bitflip_candidates": [
+  "Radiocom 2000",
+  "IMT-2000",
+  "Narrowband IoT"
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "explode": {
+  "score": 6.0
+ },
+ "implode": {
+  "score": 5.0
+ },
+ "strpos": {
+  "score": 5.0
+ },
+ "substr": {
+  "score": 5.0
+ },
+ "file": {
+  "score": 3.0
+ },
+ "join": {
+  "score": 3.0
+ },
+ "number_format": {
+  "score": 4.0
+ },
+ "sha1": {
+  "score": 3.0
+ },
+ "str_repeat": {
+  "score": 3.0
+ },
+ "str_replace": {
+  "score": 6.0
+ },
+ "strcmp": {
+  "score": 3.0
+ },
+ "strrev": {
+  "score": 3.0
+ },
+ "strtolower": {
+  "score": 4.0
+ },
+ "strtoupper": {
+  "score": 4.0
+ },
+ "trim": {
+  "score": 4.0
+ },
+ "array_filter": {
+  "score": 4.0
+ },
+ "array_key_exists": {
+  "score": 5.0
+ },
+ "array_keys": {
+  "score": 4.0
+ },
+ "array_merge": {
+  "score": 6.0
+ },
+ "array_pop": {
+  "score": 4.0
+ },
+ "array_push": {
+  "score": 5.0
+ },
+ "array_reverse": {
+  "score": 4.0
+ },
+ "array_search": {
+  "score": 3.0
+ },
+ "array_shift": {
+  "score": 4.0
+ },
+ "array_slice": {
+  "score": 4.0
+ },
+ "array_sum": {
+  "score": 4.0
+ },
+ "array_unique": {
+  "score": 4.0
+ },
+ "array_values": {
+  "score": 4.0
+ },
+ "range": {
+  "score": 3.0
+ },
+ "shuffle": {
+  "score": 3.0
+ },
+ "usort": {
+  "score": 4.0
+ },
+ "ceil": {
+  "score": 4.0
+ },
+ "max": {
+  "score": 4.0
+ },
+ "min": {
+  "score": 4.0
+ },
+ "pow": {
+  "score": 3.0
+ },
+ "round": {
+  "score": 4.0
+ },
+ "basename": {
+  "score": 3.0
+ },
+ "copy": {
+  "score": 2.0
+ },
+ "fgets": {
+  "score": 3.0
+ },
+ "file_exists": {
+  "score": 4.0
+ },
+ "file_put_contents": {
+  "score": 5.0
+ },
+ "filesize": {
+  "score": 3.0
+ },
+ "fwrite": {
+  "score": 3.0
+ },
+ "is_file": {
+  "score": 2.0
+ },
+ "mkdir": {
+  "score": 3.0
+ },
+ "rename": {
+  "score": 2.0
+ },
+ "microtime": {
+  "score": 3.0
+ },
+ "gettype": {
+  "score": 3.0
+ },
+ "intval": {
+  "score": 4.0
+ },
+ "is_array": {
+  "score": 4.0
+ },
+ "is_int": {
+  "score": 2.0
+ },
+ "is_null": {
+  "score": 3.0
+ },
+ "is_numeric": {
+  "score": 3.0
+ },
+ "is_string": {
+  "score": 3.0
+ },
+ "serialize": {
+  "score": 3.0
+ },
+ "preg_replace": {
+  "score": 4.0
+ },
+ "base64_decode": {
+  "score": 3.0
+ },
+ "urlencode": {
+  "score": 3.0
+ },
+ "header": {
+  "score": 4.0
+ },
+ "setcookie": {
+  "score": 3.0
+ },
+ "sleep": {
+  "score": 3.0
+ },
+ "session_start": {
+  "score": 4.0
+ },
+ "random_int": {
+  "score": 2.0
+ },
+ "mysqli_query": {
+  "score": 3.0
+ },
+ "mysql_query": {
+  "score": 4.0
+ },
+ "mysql_connect": {
+  "score": 4.0
+ },
+ "htmlentities": {
+  "score": 3.0
+ },
+ "htmlspecialchars": {
+  "score": 4.0
+ },
+ "strncmp": {
+  "score": 2.0
+ },
+ "array_flip": {
+  "score": 2.0
+ },
+ "next": {
+  "score": 2.0
+ },
+ "rsort": {
+  "score": 2.0
+ },
+ "sizeof": {
+  "score": 2.0
+ },
+ "atan": {
+  "score": 2.0
+ },
+ "cos": {
+  "score": 2.0
+ },
+ "exp": {
+  "score": 2.0
+ },
+ "log": {
+  "score": 2.0
+ },
+ "log10": {
+  "score": 1.0
+ },
+ "pi": {
+  "score": 2.0
+ },
+ "sin": {
+  "score": 2.0
+ },
+ "tan": {
+  "score": 2.0
+ },
+ "chmod": {
+  "score": 2.0
+ },
+ "readfile": {
+  "score": 2.0
+ },
+ "date_format": {
+  "score": 1.0
+ },
+ "getdate": {
+  "score": 2.0
+ },
+ "strftime": {
+  "score": 2.0
+ },
+ "function_exists": {
+  "score": 3.0
+ },
+ "preg_match": {
+  "score": 5.0
+ },
+ "curl_exec": {
+  "score": 3.0
+ },
+ "parse_url": {
+  "score": 3.0
+ },
+ "urldecode": {
+  "score": 2.0
+ },
+ "constant": {
+  "score": 2.0
+ },
+ "define": {
+  "score": 4.0
+ },
+ "defined": {
+  "score": 2.0
+ },
+ "assert": {
+  "score": 2.0
+ },
+ "phpversion": {
+  "score": 3.0
+ },
+ "session_id": {
+  "score": 2.0
+ },
+ "class_exists": {
+  "score": 3.0
+ },
+ "array_find": {
+  "score": 1.0
+ },
+ "key": {
+  "score": 2.0
+ },
+ "chgrp": {
+  "score": 1.0
+ },
+ "link": {
+  "score": 1.0
+ },
+ "each": {
+  "score": 2.0
+ }
+}

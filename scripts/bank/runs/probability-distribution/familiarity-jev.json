@@ -1,0 +1,898 @@
+{
+ "normal": {
+  "score": 5.2,
+  "confidence": 0.55
+ },
+ "uniform": {
+  "score": 4.28,
+  "confidence": 0.47
+ },
+ "exponential": {
+  "score": 3.71,
+  "confidence": 0.62
+ },
+ "binomial": {
+  "score": 3.78,
+  "confidence": 0.32
+ },
+ "Poisson": {
+  "score": 3.75,
+  "confidence": 0.49
+ },
+ "discrete uniform": {
+  "score": 2.69,
+  "confidence": 0.48
+ },
+ "Bernoulli": {
+  "score": 2.82,
+  "confidence": 0.47
+ },
+ "geometric": {
+  "score": 2.85,
+  "confidence": 0.5
+ },
+ "gamma": {
+  "score": 2.44,
+  "confidence": 0.64
+ },
+ "beta": {
+  "score": 2.09,
+  "confidence": 0.65
+ },
+ "Student's t": {
+  "score": 2.84,
+  "confidence": 0.51
+ },
+ "Weibull": {
+  "score": 2.25,
+  "confidence": 0.54
+ },
+ "categorical": {
+  "score": 2.29,
+  "confidence": 0.62
+ },
+ "multivariate normal": {
+  "score": 2.36,
+  "confidence": 0.6
+ },
+ "Rayleigh": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "Gaussian mixture": {
+  "score": 2.59,
+  "confidence": 0.6
+ },
+ "chi-squared": {
+  "score": 2.89,
+  "confidence": 0.48
+ },
+ "F-distribution": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "lognormal": {
+  "score": 2.6,
+  "confidence": 0.62
+ },
+ "Cauchy": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "multinomial": {
+  "score": 2.11,
+  "confidence": 0.68
+ },
+ "hypergeometric": {
+  "score": 1.84,
+  "confidence": 0.57
+ },
+ "negative binomial": {
+  "score": 1.9,
+  "confidence": 0.66
+ },
+ "triangular": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "Erlang": {
+  "score": 2.35,
+  "confidence": 0.57
+ },
+ "inverse gamma": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "inverse Gaussian": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Wishart": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "von Mises": {
+  "score": 0.67,
+  "confidence": 0.74
+ },
+ "Fréchet": {
+  "score": 0.93,
+  "confidence": 0.66
+ },
+ "generalized extreme value": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "multivariate t": {
+  "score": 1.07,
+  "confidence": 0.77
+ },
+ "Maxwell-Boltzmann": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "Zipf": {
+  "score": 2.27,
+  "confidence": 0.64
+ },
+ "Lomax": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "truncated normal": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "chi": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "generalized Pareto": {
+  "score": 1.02,
+  "confidence": 0.72
+ },
+ "skew normal": {
+  "score": 1.27,
+  "confidence": 0.74
+ },
+ "Lévy": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "reciprocal": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "Rice": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "generalized normal": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "Burr": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Dirichlet": {
+  "score": 1.5,
+  "confidence": 0.7
+ },
+ "Pareto": {
+  "score": 2.94,
+  "confidence": 0.66
+ },
+ "Laplace": {
+  "score": 1.82,
+  "confidence": 0.56
+ },
+ "Gumbel": {
+  "score": 1.61,
+  "confidence": 0.59
+ },
+ "logistic": {
+  "score": 2.2,
+  "confidence": 0.6
+ },
+ "inverse Wishart": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "beta-binomial": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "arcsine": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "half-normal": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "half-Cauchy": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "Rademacher": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Gompertz": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Tweedie": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "stable": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "Skellam": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "Dirichlet-multinomial": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "beta prime": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "folded normal": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "log-logistic": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "logit-normal": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "noncentral chi-squared": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "noncentral beta": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "noncentral F": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "noncentral t": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "normal-inverse Gaussian": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Poisson binomial": {
+  "score": 1.13,
+  "confidence": 0.75
+ },
+ "soliton": {
+  "score": 1.03,
+  "confidence": 0.64
+ },
+ "hyperexponential": {
+  "score": 1.36,
+  "confidence": 0.59
+ },
+ "Landau": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "asymmetric Laplace": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Bates": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Benford's law": {
+  "score": 1.86,
+  "confidence": 0.66
+ },
+ "Cantor": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "exponentiated Weibull": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "generalized hyperbolic": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "generalized Dirichlet": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "generalized beta": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "generalized inverse Gaussian": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "generalized logistic": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Hardy": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Hotelling's T-squared": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Kent": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "matrix normal": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Mittag-Leffler": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Nakagami": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "normal-inverse-gamma": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "PERT": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "wrapped normal": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "q-exponential": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "compound Poisson": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "Birnbaum-Saunders": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Irwin-Hall": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "Marchenko-Pastur": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Zipf-Mandelbrot": {
+  "score": 1.08,
+  "confidence": 0.71
+ },
+ "complex Wishart": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "variance-gamma": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "multivariate Laplace": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "von Mises-Fisher": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Kumaraswamy": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "LKJ": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Lindley": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "noncentral hypergeometric": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "Johnson SU": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Kolmogorov": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "studentized range": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Wigner semicircle": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "skewed exponential power": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "degenerate": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "Chernoff": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Holtsmark": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "hypoexponential": {
+  "score": 1.08,
+  "confidence": 0.63
+ },
+ "inverse chi-squared": {
+  "score": 0.92,
+  "confidence": 0.75
+ },
+ "scaled inverse chi-squared": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "map-Airy": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "continuous Bernoulli": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "relaxed Bernoulli": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "ARGUS": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Benini": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Benktander type I": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "Benktander type II": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Bingham": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Borel": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Champernowne": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Conway-Maxwell-Poisson": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Dagum": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Davis": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Delaporte": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "discrete Weibull": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "exponential-logarithmic": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "exponentially modified Gaussian": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "extended negative binomial": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Fisher's z": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "generalized chi-squared": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "generalized gamma": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "geometric stable": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Hermite": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "hyper-Erlang": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "hyperbolic": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "hyperbolic secant": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "K-distribution": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "log-Cauchy": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "log-Laplace": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "logarithmic": {
+  "score": 1.01,
+  "confidence": 0.71
+ },
+ "matrix t": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Moffat": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Neyman Type A": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "negative hypergeometric": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "negative multinomial": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "normal-gamma": {
+  "score": 0.73,
+  "confidence": 0.75
+ },
+ "normal-Wishart": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "normal-inverse-Wishart": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "normal-exponential-gamma": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Pearson": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "phase-type": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "raised cosine": {
+  "score": 1.53,
+  "confidence": 0.58
+ },
+ "slash": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "split normal": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "trapezoidal": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "Tukey lambda": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "type-2 Gumbel": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "U-quadratic": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Voigt": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Wakeby": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "wrapped Cauchy": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "wrapped exponential": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "wrapped Lévy": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "wrapped Laplace": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "wrapped asymmetric Laplace": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "zero-truncated Poisson": {
+  "score": 0.97,
+  "confidence": 0.72
+ },
+ "Gamma/Gompertz": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "q-Gaussian": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "q-Weibull": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "complex normal": {
+  "score": 1.04,
+  "confidence": 0.71
+ },
+ "Matrix Langevin": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "mixed Poisson": {
+  "score": 0.97,
+  "confidence": 0.71
+ },
+ "Rayleigh mixture": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "metalog": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "rectified Gaussian": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "skew t": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Linnik": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "half-logistic": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Gaussian q-distribution": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "multivariate log-normal": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "Balding-Nichols": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "Behrens-Fisher": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Chen": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Conway-Maxwell-binomial": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Flory-Schulz": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "Gauss-Kuzmin": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Hartman-Watson": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "Poisson-Dirichlet": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Yule-Simon": {
+  "score": 0.97,
+  "confidence": 0.67
+ },
+ "Marshall-Olkin exponential": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "beta negative binomial": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Dirichlet negative multinomial": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "inverted Dirichlet": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "matrix variate beta": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "projected normal": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "bivariate von Mises": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Pearson type III": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Pearson type IV": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Wilks's lambda": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "discrete stable": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "shifted Gompertz": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "unit Gompertz": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "unit Weibull": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Kaniadakis Gaussian": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Kaniadakis exponential": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "Kaniadakis gamma": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "Kaniadakis Weibull": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "Kaniadakis logistic": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "Kaniadakis Erlang": {
+  "score": 0.05,
+  "confidence": 0.98
+ },
+ "half-t": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "normal variance-mean mixture": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "beta rectangular": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "matrix-exponential": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Ewens's sampling formula": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Van Houtum": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "multivariate Pareto": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "multivariate stable": {
+  "score": 0.35,
+  "confidence": 0.84
+ }
+}

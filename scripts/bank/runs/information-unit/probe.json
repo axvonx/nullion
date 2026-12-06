@@ -1,0 +1,489 @@
+[
+ {
+  "name": "bit",
+  "aliases": [
+   "binary digit",
+   "bits"
+  ],
+  "sub_kind": "base units",
+  "depth": "common"
+ },
+ {
+  "name": "byte",
+  "aliases": [
+   "bytes"
+  ],
+  "sub_kind": "base units",
+  "depth": "common"
+ },
+ {
+  "name": "octet",
+  "aliases": [
+   "octets"
+  ],
+  "sub_kind": "base units",
+  "depth": "common"
+ },
+ {
+  "name": "qubit",
+  "aliases": [
+   "quantum bit",
+   "qbit"
+  ],
+  "sub_kind": "base units",
+  "depth": "mid"
+ },
+ {
+  "name": "kilobyte",
+  "aliases": [
+   "kbyte",
+   "kilobytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "common"
+ },
+ {
+  "name": "megabyte",
+  "aliases": [
+   "mbyte",
+   "megabytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "common"
+ },
+ {
+  "name": "gigabyte",
+  "aliases": [
+   "gbyte",
+   "gigabytes",
+   "gig"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "common"
+ },
+ {
+  "name": "terabyte",
+  "aliases": [
+   "tbyte",
+   "terabytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "common"
+ },
+ {
+  "name": "petabyte",
+  "aliases": [
+   "pbyte",
+   "petabytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "common"
+ },
+ {
+  "name": "exabyte",
+  "aliases": [
+   "ebyte",
+   "exabytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "zettabyte",
+  "aliases": [
+   "zbyte",
+   "zettabytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "yottabyte",
+  "aliases": [
+   "ybyte",
+   "yottabytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "ronnabyte",
+  "aliases": [
+   "ronnabytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "quettabyte",
+  "aliases": [
+   "quettabytes"
+  ],
+  "sub_kind": "SI byte multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "kibibyte",
+  "aliases": [
+   "kib",
+   "kibibytes"
+  ],
+  "sub_kind": "IEC binary multiples",
+  "depth": "common"
+ },
+ {
+  "name": "mebibyte",
+  "aliases": [
+   "mib",
+   "mebibytes"
+  ],
+  "sub_kind": "IEC binary multiples",
+  "depth": "common"
+ },
+ {
+  "name": "gibibyte",
+  "aliases": [
+   "gib",
+   "gibibytes"
+  ],
+  "sub_kind": "IEC binary multiples",
+  "depth": "common"
+ },
+ {
+  "name": "tebibyte",
+  "aliases": [
+   "tib",
+   "tebibytes"
+  ],
+  "sub_kind": "IEC binary multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "pebibyte",
+  "aliases": [
+   "pib",
+   "pebibytes"
+  ],
+  "sub_kind": "IEC binary multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "exbibyte",
+  "aliases": [
+   "eib",
+   "exbibytes"
+  ],
+  "sub_kind": "IEC binary multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "zebibyte",
+  "aliases": [
+   "zib",
+   "zebibytes"
+  ],
+  "sub_kind": "IEC binary multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "yobibyte",
+  "aliases": [
+   "yib",
+   "yobibytes"
+  ],
+  "sub_kind": "IEC binary multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "kilobit",
+  "aliases": [
+   "kbit",
+   "kilobits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "common"
+ },
+ {
+  "name": "megabit",
+  "aliases": [
+   "mbit",
+   "megabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "common"
+ },
+ {
+  "name": "gigabit",
+  "aliases": [
+   "gbit",
+   "gigabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "terabit",
+  "aliases": [
+   "tbit",
+   "terabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "petabit",
+  "aliases": [
+   "pbit",
+   "petabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "kibibit",
+  "aliases": [
+   "kibit",
+   "kibibits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "mebibit",
+  "aliases": [
+   "mibit",
+   "mebibits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "gibibit",
+  "aliases": [
+   "gibit",
+   "gibibits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "mid"
+ },
+ {
+  "name": "exabit",
+  "aliases": [
+   "ebit",
+   "exabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "zettabit",
+  "aliases": [
+   "zbit",
+   "zettabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "yottabit",
+  "aliases": [
+   "ybit",
+   "yottabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "ronnabit",
+  "aliases": [
+   "ronnabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "quettabit",
+  "aliases": [
+   "quettabits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "tebibit",
+  "aliases": [
+   "tibit",
+   "tebibits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "pebibit",
+  "aliases": [
+   "pibit",
+   "pebibits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "exbibit",
+  "aliases": [
+   "eibit",
+   "exbibits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "zebibit",
+  "aliases": [
+   "zibit",
+   "zebibits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "yobibit",
+  "aliases": [
+   "yibit",
+   "yobibits"
+  ],
+  "sub_kind": "bit multiples",
+  "depth": "deep"
+ },
+ {
+  "name": "nibble",
+  "aliases": [
+   "nybble",
+   "nyble",
+   "half byte"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "common"
+ },
+ {
+  "name": "word",
+  "aliases": [
+   "machine word",
+   "words"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "common"
+ },
+ {
+  "name": "dword",
+  "aliases": [
+   "double word",
+   "doubleword"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "mid"
+ },
+ {
+  "name": "qword",
+  "aliases": [
+   "quad word",
+   "quadword"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "mid"
+ },
+ {
+  "name": "halfword",
+  "aliases": [
+   "half word",
+   "hword"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "mid"
+ },
+ {
+  "name": "oword",
+  "aliases": [
+   "octaword",
+   "octa word"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "deep"
+ },
+ {
+  "name": "longword",
+  "aliases": [
+   "long word"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "deep"
+ },
+ {
+  "name": "tword",
+  "aliases": [
+   "tbyte",
+   "ten byte"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "deep"
+ },
+ {
+  "name": "yword",
+  "aliases": [
+   "ymmword"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "deep"
+ },
+ {
+  "name": "zword",
+  "aliases": [
+   "zmmword"
+  ],
+  "sub_kind": "architecture units",
+  "depth": "deep"
+ },
+ {
+  "name": "shannon",
+  "aliases": [
+   "shannons"
+  ],
+  "sub_kind": "information-theory units",
+  "depth": "mid"
+ },
+ {
+  "name": "nat",
+  "aliases": [
+   "nit",
+   "nepit",
+   "natural unit of information"
+  ],
+  "sub_kind": "information-theory units",
+  "depth": "mid"
+ },
+ {
+  "name": "hartley",
+  "aliases": [
+   "hartleys",
+   "dit",
+   "decimal digit"
+  ],
+  "sub_kind": "information-theory units",
+  "depth": "mid"
+ },
+ {
+  "name": "ban",
+  "aliases": [
+   "bans"
+  ],
+  "sub_kind": "information-theory units",
+  "depth": "deep"
+ },
+ {
+  "name": "deciban",
+  "aliases": [
+   "decibans"
+  ],
+  "sub_kind": "information-theory units",
+  "depth": "deep"
+ }
+]

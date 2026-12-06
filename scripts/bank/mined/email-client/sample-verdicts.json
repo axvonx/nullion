@@ -1,0 +1,102 @@
+{
+ "Trojitá": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Qt IMAP desktop client, Wikipedia email client category; obscure so heisenbug fits."
+ },
+ "KMail": {
+  "member": true,
+  "tier_ok": true,
+  "why": "KDE mail client, named in scope spec as desktop client; leak in examples, npe is a bit high but plausible."
+ },
+ "MailTime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Email clients category; obscure mobile client."
+ },
+ "Kolab Now": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hosted Kolab groupware/mail service in email clients category; obscure."
+ },
+ "Forté Agent": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Agent is primarily a Usenet newsreader and email client; Wikipedia lists it among email clients, so it counts. (Corrected below)"
+ },
+ "Fastmail": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hosted webmail service, listed in scope as leak."
+ },
+ "Pine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic terminal client, scope lists as npe."
+ },
+ "Alpine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Terminal client successor to Pine, scope lists as leak."
+ },
+ "Titan Mail": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Webmail service in Wikipedia Webmail category; obscure."
+ },
+ "Mailpile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Webmail-style client in Wikipedia category; specialist-level."
+ },
+ "Ltt.rs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Android email client in F-Droid Email category; very obscure."
+ },
+ "Hotmail": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Consumer webmail service named in scope as npe."
+ },
+ "exmh": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tcl/Tk front end to MH, in openSUSE email clients category; obscure."
+ },
+ "Spike": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spike email/chat app in Wikipedia email clients category; race plausible."
+ },
+ "Mynigma": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Encrypted email client in Wikipedia category; obscure."
+ },
+ "Roundcube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Webmail software explicitly in scope; leak per examples."
+ },
+ "IMP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Horde's Internet Messaging Program webmail client in Wikipedia category."
+ },
+ "RocketMail": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical webmail service, named in scope as heisenbug."
+ },
+ "mutt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Terminal client, scope lists as npe."
+ },
+ "aerc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Terminal client listed in scope; race plausible."
+ }
+}

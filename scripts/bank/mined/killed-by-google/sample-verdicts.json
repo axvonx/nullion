@@ -1,0 +1,102 @@
+{
+ "SMS Search": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia list line says discontinued; obscure service, heisenbug fits."
+ },
+ "Google Tables": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed as discontinued (Area 120 tool); very obscure, closer to heisenbug than race."
+ },
+ "Fiber TV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed discontinued IPTV service bundled with Google Fiber; obscure."
+ },
+ "Androidify": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed as discontinued; niche app, but known to many Android users; race is too deep/odd, more leak/heisenbug ambiguity. Leak fits better."
+ },
+ "Stadia": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example; shut down Jan 2023; most obvious answer."
+ },
+ "Neighbourly": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed shut down experimental app; very obscure."
+ },
+ "Google Station": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as shut down Wi-Fi hotspot service; specialist-level."
+ },
+ "Nest Secure": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as shut down; a hardware line ended, known to Nest owners/specialists."
+ },
+ "BumpTop": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Acquired by Google and discontinued; listed; specialist-level."
+ },
+ "Wildfire by Google": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Acquired social marketing software, shut down; obscure."
+ },
+ "Google Goggles": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real discontinued product with Wikipedia article; fairly well known, leak fits better than npe."
+ },
+ "Google Catalogs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Google Catalogs was a shut down product with a Wikipedia article; obscure."
+ },
+ "Google OnHub": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hardware router line, support ended; specialist-level."
+ },
+ "One Today": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed discontinued app; very obscure."
+ },
+ "Google SearchWiki": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued, replaced by Stars; obscure."
+ },
+ "Build with Chrome": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed discontinued Lego-Google initiative; obscure."
+ },
+ "Google Showtimes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed discontinued; obscure."
+ },
+ "Tango": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Project Tango AR platform was discontinued (replaced by ARCore) and is a hardware/platform line; fairly known, leak plausible but 'Memory leak' tier is acceptable? Name is ambiguous and well known to Android people; race fits slightly better."
+ },
+ "MyTracks": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed shut down GPS logging app; obscure."
+ },
+ "Google Search Appliance": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued hardware line (Google Mini is an alias); enterprise specialists know it."
+ }
+}

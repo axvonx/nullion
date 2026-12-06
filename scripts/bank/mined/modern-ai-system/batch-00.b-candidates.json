@@ -1,0 +1,995 @@
+{
+ "modern-ai-system": [
+  {
+   "name": "ChatGPT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ChatGPT (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-1 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GPT-2 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GPT-3 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GPT-4 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-4o",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GPT-4o (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-4.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-4.1 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-4.5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-4.5 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GPT-5 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-5.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-5.1 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-5.2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-5.2 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-5.4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-5.4 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-5.5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-5.5 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-J",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-J (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT-4Chan",
+   "aliases": [
+    "GPT-4chan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GPT-4Chan (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GPT Image",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT Image (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "DALL-E",
+   "aliases": [
+    "DALL·E"
+   ],
+   "judge": "leak",
+   "evidence": "DALL-E (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "OpenAI Codex",
+   "aliases": [
+    "Codex"
+   ],
+   "judge": "race",
+   "evidence": "OpenAI Codex (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "OpenAI o1",
+   "aliases": [
+    "o1"
+   ],
+   "judge": "race",
+   "evidence": "OpenAI o1 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "OpenAI o3",
+   "aliases": [
+    "o3"
+   ],
+   "judge": "race",
+   "evidence": "OpenAI o3 (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "OpenAI o4-mini",
+   "aliases": [
+    "o4-mini"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OpenAI o4-mini (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "BERT",
+   "aliases": [
+    "BERT (language model)"
+   ],
+   "judge": "race",
+   "evidence": "BERT (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "BLOOM",
+   "aliases": [
+    "BLOOM (language model)"
+   ],
+   "judge": "race",
+   "evidence": "BLOOM (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Chinchilla",
+   "aliases": [
+    "Chinchilla (language model)"
+   ],
+   "judge": "race",
+   "evidence": "Chinchilla (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Claude",
+   "aliases": [
+    "Claude (AI)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Claude (AI) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "DBRX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DBRX (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "DeepSeek",
+   "aliases": [
+    "DeepSeek (AI)"
+   ],
+   "judge": "npe",
+   "evidence": "DeepSeek (AI) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Ernie Bot",
+   "aliases": [
+    "ERNIE"
+   ],
+   "judge": "leak",
+   "evidence": "Ernie Bot (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GLM",
+   "aliases": [
+    "GLM (AI)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GLM (AI) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Gemini",
+   "aliases": [
+    "Google Gemini",
+    "Bard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Gemini (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Gemma",
+   "aliases": [
+    "Gemma (language model)"
+   ],
+   "judge": "race",
+   "evidence": "Gemma (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "GigaChat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GigaChat (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Grok",
+   "aliases": [
+    "Grok (chatbot)"
+   ],
+   "judge": "leak",
+   "evidence": "Grok (chatbot) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Huawei PanGu",
+   "aliases": [
+    "PanGu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Huawei PanGu (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "IBM Granite",
+   "aliases": [
+    "Granite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Granite (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Jais",
+   "aliases": [
+    "Jais (language model)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jais (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Kimi",
+   "aliases": [
+    "Kimi (AI)"
+   ],
+   "judge": "race",
+   "evidence": "Kimi (AI) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "LaMDA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LaMDA (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Llama",
+   "aliases": [
+    "Llama (language model)",
+    "LLaMA"
+   ],
+   "judge": "npe",
+   "evidence": "Llama (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "Copilot"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Copilot (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Minerva",
+   "aliases": [
+    "Minerva (model)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Minerva (model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Nemotron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nemotron (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "OLMo",
+   "aliases": [
+    "OLMo (language model)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OLMo (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "PaLM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PaLM (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Qwen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Qwen (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (chatbot)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sparrow (chatbot) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Stanford Alpaca",
+   "aliases": [
+    "Alpaca"
+   ],
+   "judge": "race",
+   "evidence": "Stanford Alpaca (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "T5",
+   "aliases": [
+    "T5 (language model)"
+   ],
+   "judge": "race",
+   "evidence": "T5 (language model) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Vicuna",
+   "aliases": [
+    "Vicuna LLM"
+   ],
+   "judge": "race",
+   "evidence": "Vicuna LLM (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "VideoPoet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VideoPoet (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "XLNet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XLNet (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Xiaomi MiMo",
+   "aliases": [
+    "MiMo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xiaomi MiMo (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Meta AI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Meta AI (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Perplexity AI",
+   "aliases": [
+    "Perplexity"
+   ],
+   "judge": "leak",
+   "evidence": "Perplexity AI (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Phi",
+   "aliases": [
+    "Phi (language model)"
+   ],
+   "judge": "race",
+   "evidence": "Phi (language model) (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Manus",
+   "aliases": [
+    "Manus (AI agent)"
+   ],
+   "judge": "race",
+   "evidence": "Manus (AI agent) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Brave Leo",
+   "aliases": [
+    "Leo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Brave Leo (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Apertus",
+   "aliases": [
+    "Apertus (LLM)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apertus (LLM) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Amália",
+   "aliases": [
+    "Amália (LLM)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amália (LLM) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Alice AI",
+   "aliases": [
+    "Alice AI (AI model family)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alice AI (AI model family) (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Velvet AI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Velvet AI (Wikipedia Category:Large language models (article titles))"
+  },
+  {
+   "name": "Wu Dao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wu Dao (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "Gato",
+   "aliases": [
+    "Gato (DeepMind)"
+   ],
+   "judge": "race",
+   "evidence": "Gato (DeepMind) (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "AutoGPT",
+   "aliases": [
+    "Auto-GPT"
+   ],
+   "judge": "race",
+   "evidence": "AutoGPT (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  {
+   "name": "Devin AI",
+   "aliases": [
+    "Devin"
+   ],
+   "judge": "race",
+   "evidence": "Devin AI (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Amazon Alexa",
+   "aliases": [
+    "Alexa"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Amazon Alexa (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Google Assistant",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Assistant (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Cortana",
+   "aliases": [
+    "Cortana (virtual assistant)"
+   ],
+   "judge": "leak",
+   "evidence": "Cortana (virtual assistant) (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Bixby",
+   "aliases": [
+    "Bixby (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Bixby (software) (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "S Voice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "S Voice (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Google Now",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Now (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "AliGenie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AliGenie (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Celia",
+   "aliases": [
+    "Celia (virtual assistant)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Celia (virtual assistant) (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Clova",
+   "aliases": [
+    "Clova (virtual assistant)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Clova (virtual assistant) (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mycroft (software) (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Amazon Q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amazon Q (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Xiaowei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xiaowei (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Tay",
+   "aliases": [
+    "Tay (chatbot)"
+   ],
+   "judge": "race",
+   "evidence": "Tay (chatbot) (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Zo",
+   "aliases": [
+    "Zo (chatbot)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zo (chatbot) (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Xiaoice",
+   "aliases": [
+    "XiaoIce"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xiaoice (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eugene Goostman (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Replika",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Replika (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Kuki AI",
+   "aliases": [
+    "Mitsuku",
+    "Kuki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kuki AI (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Character.ai",
+   "aliases": [
+    "Character AI"
+   ],
+   "judge": "leak",
+   "evidence": "Character.ai (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  {
+   "name": "Neuro-sama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neuro-sama (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Sydney",
+   "aliases": [
+    "Sydney (Microsoft)"
+   ],
+   "judge": "race",
+   "evidence": "Sydney (Microsoft) (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  {
+   "name": "Chai AI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chai AI (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Doubao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doubao (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Midjourney",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Midjourney (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Stable Diffusion",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Stable Diffusion (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Imagen",
+   "aliases": [
+    "Imagen (text-to-image model)"
+   ],
+   "judge": "race",
+   "evidence": "Imagen (text-to-image model) (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "Flux (text-to-image model)"
+   ],
+   "judge": "race",
+   "evidence": "Flux (text-to-image model) (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Ideogram",
+   "aliases": [
+    "Ideogram (text-to-image model)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ideogram (text-to-image model) (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  {
+   "name": "Adobe Firefly",
+   "aliases": [
+    "Firefly"
+   ],
+   "judge": "leak",
+   "evidence": "Adobe Firefly (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  {
+   "name": "Riffusion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Riffusion (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Sora",
+   "aliases": [
+    "Sora (text-to-video model)"
+   ],
+   "judge": "leak",
+   "evidence": "Sora (text-to-video model) (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Veo",
+   "aliases": [
+    "Veo (text-to-video model)"
+   ],
+   "judge": "race",
+   "evidence": "Veo (text-to-video model) (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Dream Machine",
+   "aliases": [
+    "Dream Machine (text-to-video model)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dream Machine (text-to-video model) (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Kling AI",
+   "aliases": [
+    "Kling"
+   ],
+   "judge": "race",
+   "evidence": "Kling AI (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Suno",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Suno (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  {
+   "name": "Udio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Udio (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "15.ai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "15.ai (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "WaveNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WaveNet (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "Kandinsky",
+   "aliases": [
+    "Kandinsky (artificial intelligence)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kandinsky (artificial intelligence) (Wikipedia Category:Text-to-image generation (article titles))"
+  },
+  {
+   "name": "NovelAI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NovelAI (Wikipedia Category:Text-to-image generation (article titles))"
+  },
+  {
+   "name": "StyleGAN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StyleGAN (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "DeepDream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DeepDream (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "DeepArt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DeepArt (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "FaceNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FaceNet (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "LipNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LipNet (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "SqueezeNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SqueezeNet (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "U-Net",
+   "aliases": [
+    "UNet"
+   ],
+   "judge": "race",
+   "evidence": "U-Net (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "Artbreeder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artbreeder (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "Wombo",
+   "aliases": [
+    "Dream by Wombo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wombo (Wikipedia Category:Generative AI (article titles))"
+  },
+  {
+   "name": "Genie",
+   "aliases": [
+    "Genie (world model)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AliGenie (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Segment Anything",
+   "aliases": [
+    "SAM"
+   ],
+   "judge": "race",
+   "evidence": "Segment Anything (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  {
+   "name": "AlphaGo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AlphaGo (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlphaGo Zero",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AlphaGo Zero (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlphaZero",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AlphaZero (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlphaFold",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AlphaFold (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  {
+   "name": "AlphaStar",
+   "aliases": [
+    "AlphaStar (software)"
+   ],
+   "judge": "race",
+   "evidence": "AlphaStar (software) (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlphaTensor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlphaTensor (Wikipedia Category:2022 in artificial intelligence (article titles))"
+  },
+  {
+   "name": "AlphaDev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlphaDev (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlphaChip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlphaChip (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlphaEvolve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlphaEvolve (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlphaGeometry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlphaGeometry (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlphaGenome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlphaGenome (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "MuZero",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MuZero (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "OpenAI Five",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenAI Five (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "KataGo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KataGo (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "Leela Zero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leela Zero (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "Leela Chess Zero",
+   "aliases": [
+    "Lc0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leela Chess Zero (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "Darkforest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Darkforest (Wikipedia Category:Applied machine learning (article titles))"
+  },
+  {
+   "name": "AlexNet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AlexNet (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "ResNet",
+   "aliases": [
+    "Residual neural network"
+   ],
+   "judge": "race",
+   "evidence": "Residual neural network (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "VGG",
+   "aliases": [
+    "VGGNet"
+   ],
+   "judge": "race",
+   "evidence": "VGGNet (Wikipedia Category:Neural network architectures (article titles))"
+  },
+  {
+   "name": "ELMo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ELMo (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Word2Vec",
+   "aliases": [
+    "word2vec"
+   ],
+   "judge": "race",
+   "evidence": "Word2Vec (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "GloVe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GloVe (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Libratus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Tay",
+  "Eugene Goostman",
+  "AlexNet"
+ ],
+ "bitflip_candidates": [
+  "Neuro-sama",
+  "GPT-4Chan",
+  "LipNet"
+ ]
+}

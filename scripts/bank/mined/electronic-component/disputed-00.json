@@ -1,0 +1,454 @@
+[
+ {
+  "name": "bleeder resistor",
+  "a": {
+   "name": "bleeder resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bleeder resistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pull-up resistor",
+  "a": {
+   "name": "pull-up resistor",
+   "aliases": [
+    "pull-down resistor"
+   ],
+   "judge": "leak",
+   "evidence": "Pull-up resistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "photoflash capacitor",
+  "a": {
+   "name": "photoflash capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Photoflash capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "decoupling capacitor",
+  "a": {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor"
+   ],
+   "judge": "race",
+   "evidence": "Decoupling capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tesla coil",
+  "a": {
+   "name": "Tesla coil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Singing Tesla coil (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "flyback diode",
+  "a": {
+   "name": "flyback diode",
+   "aliases": [
+    "freewheeling diode"
+   ],
+   "judge": "race",
+   "evidence": "Flyback diode (Wikipedia Category:Diodes (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SCR",
+  "a": {
+   "name": "SCR",
+   "aliases": [
+    "silicon controlled rectifier"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Williams tube",
+  "a": {
+   "name": "Williams tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Williams tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Audion",
+  "a": {
+   "name": "Audion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Audion (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "thermostat",
+  "a": {
+   "name": "thermostat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thermostat (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "quartz crystal",
+  "a": {
+   "name": "quartz crystal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "synchro",
+  "a": {
+   "name": "synchro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Synchro (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "resolver",
+  "a": {
+   "name": "resolver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resolver (electrical) (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "thermophone",
+  "a": {
+   "name": "thermophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thermophone (Wikipedia Category:Electrical components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rheostat",
+  "a": null,
+  "b": {
+   "name": "rheostat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "photoreflector",
+  "a": null,
+  "b": {
+   "name": "photoreflector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Photoreflector (Wikipedia Category:Diodes (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "memtransistor",
+  "a": null,
+  "b": {
+   "name": "memtransistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Memtransistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "neutristor",
+  "a": null,
+  "b": {
+   "name": "neutristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neutristor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "oscillistor",
+  "a": null,
+  "b": {
+   "name": "oscillistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oscillistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "string potentiometer",
+  "a": null,
+  "b": {
+   "name": "string potentiometer",
+   "aliases": [
+    "string pot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "String potentiometer (Wikipedia Category:Resistive components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "motorized potentiometer",
+  "a": null,
+  "b": {
+   "name": "motorized potentiometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motorized potentiometer (Wikipedia Category:Resistive components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "trimmer capacitor",
+  "a": null,
+  "b": {
+   "name": "trimmer capacitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "voltage transformer",
+  "a": null,
+  "b": {
+   "name": "voltage transformer",
+   "aliases": [
+    "potential transformer"
+   ],
+   "judge": "race",
+   "evidence": "High-voltage transformer fire barriers (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "magnetic amplifier",
+  "a": null,
+  "b": {
+   "name": "magnetic amplifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magnetic amplifier (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "transductor",
+  "a": null,
+  "b": {
+   "name": "transductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transductor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Helmholtz coil",
+  "a": null,
+  "b": {
+   "name": "Helmholtz coil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Helmholtz coil (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "trigger transformer",
+  "a": null,
+  "b": {
+   "name": "trigger transformer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trigger transformer (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "monoscope",
+  "a": null,
+  "b": {
+   "name": "monoscope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monoscope (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "backward-wave oscillator",
+  "a": null,
+  "b": {
+   "name": "backward-wave oscillator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Backward-wave oscillator (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Barkhausen–Kurz tube",
+  "a": null,
+  "b": {
+   "name": "Barkhausen–Kurz tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Barkhausen–Kurz tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Buchholz relay",
+  "a": null,
+  "b": {
+   "name": "Buchholz relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buchholz relay (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "centrifugal switch",
+  "a": null,
+  "b": {
+   "name": "centrifugal switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Centrifugal switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cam switch",
+  "a": null,
+  "b": {
+   "name": "cam switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cam switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "touch switch",
+  "a": null,
+  "b": {
+   "name": "touch switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Touch switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "key switch",
+  "a": null,
+  "b": {
+   "name": "key switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Key switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "piezo switch",
+  "a": null,
+  "b": {
+   "name": "piezo switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Piezo switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "electric bell",
+  "a": null,
+  "b": {
+   "name": "electric bell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Electric bell (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ambient light sensor",
+  "a": null,
+  "b": {
+   "name": "ambient light sensor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ambient light sensor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stretch sensor",
+  "a": null,
+  "b": {
+   "name": "stretch sensor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stretch sensor (Wikipedia Category:Resistive components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "force-sensing capacitor",
+  "a": null,
+  "b": {
+   "name": "force-sensing capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Force-sensing capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

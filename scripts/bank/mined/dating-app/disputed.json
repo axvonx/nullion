@@ -1,0 +1,129 @@
+[
+ {
+  "name": "Skout",
+  "a": {
+   "name": "Skout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Skout (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Delta App",
+  "a": {
+   "name": "Delta App",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delta App (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GuySpy",
+  "a": {
+   "name": "GuySpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GuySpy (Wikipedia Category:Online dating applications (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FirstDate",
+  "a": null,
+  "b": {
+   "name": "FirstDate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FirstDate (Wikipedia Category:Online dating applications (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lifeknot",
+  "a": null,
+  "b": {
+   "name": "Lifeknot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lifeknot (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MPWH",
+  "a": null,
+  "b": {
+   "name": "MPWH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPWH (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "True",
+  "a": null,
+  "b": {
+   "name": "True",
+   "aliases": [
+    "True (dating service)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "True (dating service) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OUTeverywhere",
+  "a": null,
+  "b": {
+   "name": "OUTeverywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OUTeverywhere (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Huggle",
+  "a": null,
+  "b": {
+   "name": "Huggle",
+   "aliases": [
+    "Huggle (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Huggle (app) (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spoonr",
+  "a": null,
+  "b": {
+   "name": "Spoonr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spoonr (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pure",
+  "a": null,
+  "b": {
+   "name": "Pure",
+   "aliases": [
+    "Pure (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pure (app) (Wikipedia Category:Mobile social software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,1088 @@
+{
+ "apache-project": [
+  {
+   "name": "Axis",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apache Axis SOAP engine"
+  },
+  {
+   "name": "Axis2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Separate listed Axis2 project"
+  },
+  {
+   "name": "mod_perl",
+   "aliases": [
+    "Mod perl"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Jakarta",
+   "aliases": [
+    "Jakarta Project"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Retired umbrella; Jakarta EE ambiguity"
+  },
+  {
+   "name": "mod_python",
+   "aliases": [
+    "Mod python"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic project"
+  },
+  {
+   "name": "Qpid",
+   "aliases": [],
+   "judge": "race",
+   "why": "Listed ASF messaging project"
+  },
+  {
+   "name": "Wave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Attic project, named in scope"
+  },
+  {
+   "name": "ShardingSphere",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "SeaTunnel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Allura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "APISIX",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Archiva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project, retired"
+  },
+  {
+   "name": "Aries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF OSGi project"
+  },
+  {
+   "name": "AsterixDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Bahir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "Bigtop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Bloodhound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Attic ASF project"
+  },
+  {
+   "name": "BookKeeper",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Brooklyn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "BRPC",
+   "aliases": [
+    "bRPC"
+   ],
+   "judge": "heisenbug",
+   "why": "Listed ASF RPC project"
+  },
+  {
+   "name": "BuildStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Podling status unclear"
+  },
+  {
+   "name": "BVal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "CarbonData",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Celix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "cTAKES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Curator",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Daffodil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DataFu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DataFusion",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DataSketches",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DeltaSpike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "Directory",
+   "aliases": [
+    "Apache Directory"
+   ],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "DolphinScheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "ECharts",
+   "aliases": [],
+   "judge": "race",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Empire-db",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "EventMesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Fineract",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Top-level ASF project"
+  },
+  {
+   "name": "Flagon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed ASF project"
+  },
+  {
+   "name": "Fluo",
+   "aliases": [
+    "Apache Fluo"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project, Attic"
+  },
+  {
+   "name": "Gobblin",
+   "aliases": [
+    "Apache Gobblin"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Gora",
+   "aliases": [
+    "Apache Gora"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Griffin",
+   "aliases": [
+    "Apache Griffin"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "HAWQ",
+   "aliases": [
+    "Apache HAWQ"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Attic project"
+  },
+  {
+   "name": "Hop",
+   "aliases": [
+    "Apache Hop"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "HttpComponents",
+   "aliases": [
+    "Apache HttpComponents"
+   ],
+   "judge": "race",
+   "why": "ASF project; HttpClient is module"
+  },
+  {
+   "name": "InLong",
+   "aliases": [
+    "Apache InLong"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "IoTDB",
+   "aliases": [
+    "Apache IoTDB"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "jclouds",
+   "aliases": [
+    "Apache jclouds"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Johnzon",
+   "aliases": [
+    "Apache Johnzon"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "JSPWiki",
+   "aliases": [
+    "Apache JSPWiki"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Juneau",
+   "aliases": [
+    "Apache Juneau"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "Kibble",
+   "aliases": [
+    "Apache Kibble"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Attic project"
+  },
+  {
+   "name": "Knox",
+   "aliases": [
+    "Apache Knox"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Kvrocks",
+   "aliases": [
+    "Apache Kvrocks"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "MADlib",
+   "aliases": [
+    "Apache MADlib"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "ManifoldCF",
+   "aliases": [
+    "Apache ManifoldCF"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "Mnemonic",
+   "aliases": [
+    "Apache Mnemonic"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Attic project"
+  },
+  {
+   "name": "MyFaces",
+   "aliases": [
+    "Apache MyFaces"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Olingo",
+   "aliases": [
+    "Apache Olingo"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [
+    "Apache OpenJPA"
+   ],
+   "judge": "race",
+   "why": "ASF project"
+  },
+  {
+   "name": "OpenWebBeans",
+   "aliases": [
+    "Apache OpenWebBeans"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Pekko",
+   "aliases": [
+    "Apache Pekko"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Pivot",
+   "aliases": [
+    "Apache Pivot"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "PLC4X",
+   "aliases": [
+    "Apache PLC4X"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Portals",
+   "aliases": [
+    "Apache Portals"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "Ratis",
+   "aliases": [
+    "Apache Ratis"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Roller",
+   "aliases": [
+    "Apache Roller"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Royale",
+   "aliases": [
+    "Apache Royale"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Rya",
+   "aliases": [
+    "Apache Rya"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Attic project"
+  },
+  {
+   "name": "Santuario",
+   "aliases": [
+    "Apache Santuario"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "SDAP",
+   "aliases": [
+    "Apache SDAP"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "Sedona",
+   "aliases": [
+    "Apache Sedona"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Serf",
+   "aliases": [
+    "Apache Serf"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "ServiceComb",
+   "aliases": [
+    "Apache ServiceComb"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "ServiceMix",
+   "aliases": [
+    "Apache ServiceMix"
+   ],
+   "judge": "race",
+   "why": "ASF project"
+  },
+  {
+   "name": "ShenYu",
+   "aliases": [
+    "Apache ShenYu"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "SINGA",
+   "aliases": [
+    "Apache SINGA"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "SIS",
+   "aliases": [
+    "Spatial Information System",
+    "Apache SIS"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Steve",
+   "aliases": [
+    "STeVe",
+    "Apache STeVe"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF voting tools project"
+  },
+  {
+   "name": "StreamPipes",
+   "aliases": [
+    "Apache StreamPipes"
+   ],
+   "judge": "heisenbug",
+   "why": "Top-level ASF IoT project"
+  },
+  {
+   "name": "Streams",
+   "aliases": [
+    "Apache Streams"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real project; evidence line mismatched"
+  },
+  {
+   "name": "Submarine",
+   "aliases": [
+    "Apache Submarine"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF ML platform"
+  },
+  {
+   "name": "SystemDS",
+   "aliases": [
+    "Apache SystemDS",
+    "SystemML"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF ML project, ex-SystemML"
+  },
+  {
+   "name": "TinkerPop",
+   "aliases": [
+    "Apache TinkerPop"
+   ],
+   "judge": "race",
+   "why": "Top-level graph computing project"
+  },
+  {
+   "name": "Traffic Control",
+   "aliases": [
+    "Apache Traffic Control"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF CDN project"
+  },
+  {
+   "name": "Unomi",
+   "aliases": [
+    "Apache Unomi"
+   ],
+   "judge": "heisenbug",
+   "why": "Top-level ASF CDP project"
+  },
+  {
+   "name": "VCL",
+   "aliases": [
+    "Apache VCL"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF cloud project, Attic"
+  },
+  {
+   "name": "Yetus",
+   "aliases": [
+    "Apache Yetus"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF contribution tooling project"
+  },
+  {
+   "name": "YuniKorn",
+   "aliases": [
+    "Apache YuniKorn"
+   ],
+   "judge": "heisenbug",
+   "why": "Top-level ASF scheduler"
+  },
+  {
+   "name": "Axiom",
+   "aliases": [
+    "Apache Axiom"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Web Services XML project"
+  },
+  {
+   "name": "Woden",
+   "aliases": [
+    "Apache Woden"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF WSDL project, retired"
+  },
+  {
+   "name": "Torque",
+   "aliases": [
+    "Apache Torque"
+   ],
+   "judge": "race",
+   "why": "ASF Java ORM project"
+  },
+  {
+   "name": "JDO",
+   "aliases": [
+    "Apache JDO"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Java Data Objects project"
+  },
+  {
+   "name": "Kerby",
+   "aliases": [
+    "Apache Kerby"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Directory subproject, maybe not standalone"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [
+    "Apache Fortress"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Directory subproject, maybe not standalone"
+  },
+  {
+   "name": "FtpServer",
+   "aliases": [
+    "Apache FtpServer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MINA subproject, maybe not standalone"
+  },
+  {
+   "name": "Vysper",
+   "aliases": [
+    "Apache Vysper"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MINA subproject, maybe not standalone"
+  },
+  {
+   "name": "SSHD",
+   "aliases": [
+    "Apache SSHD"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MINA subproject, maybe not standalone"
+  },
+  {
+   "name": "mod_perl",
+   "aliases": [
+    "Apache mod_perl"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Listed project but module-like"
+  },
+  {
+   "name": "Abdera",
+   "aliases": [
+    "Apache Abdera"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Atom project, Attic"
+  },
+  {
+   "name": "ACE",
+   "aliases": [
+    "Apache ACE"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF distribution framework, Attic"
+  },
+  {
+   "name": "Apex",
+   "aliases": [
+    "Apache Apex"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF stream engine, Attic"
+  },
+  {
+   "name": "Chemistry",
+   "aliases": [
+    "Apache Chemistry"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF CMIS project"
+  },
+  {
+   "name": "Click",
+   "aliases": [
+    "Apache Click"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Java web framework, Attic"
+  },
+  {
+   "name": "Crunch",
+   "aliases": [
+    "Apache Crunch"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF MapReduce pipelines, Attic"
+  },
+  {
+   "name": "Deltacloud",
+   "aliases": [
+    "Apache Deltacloud"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF cloud API project, Attic"
+  },
+  {
+   "name": "DeviceMap",
+   "aliases": [
+    "Apache DeviceMap"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF device data project, Attic"
+  },
+  {
+   "name": "DirectMemory",
+   "aliases": [
+    "Apache DirectMemory"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF off-heap cache, Attic"
+  },
+  {
+   "name": "DRAT",
+   "aliases": [
+    "Apache DRAT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Status unclear, OODT-related"
+  },
+  {
+   "name": "Eagle",
+   "aliases": [
+    "Apache Eagle"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF analytics project, Attic"
+  },
+  {
+   "name": "Falcon",
+   "aliases": [
+    "Apache Falcon"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF data governance, Attic"
+  },
+  {
+   "name": "HiveMind",
+   "aliases": [
+    "Apache HiveMind"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF microkernel, Attic"
+  },
+  {
+   "name": "Joshua",
+   "aliases": [
+    "Apache Joshua"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Retired podling, listing unsure"
+  },
+  {
+   "name": "jUDDI",
+   "aliases": [
+    "Apache jUDDI"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real project; evidence mentions committee"
+  },
+  {
+   "name": "Lens",
+   "aliases": [
+    "Apache Lens"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF analytics interface, Attic"
+  },
+  {
+   "name": "Marmotta",
+   "aliases": [
+    "Apache Marmotta"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF linked data platform, Attic"
+  },
+  {
+   "name": "MetaModel",
+   "aliases": [
+    "Apache MetaModel"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF data source project, Attic"
+  },
+  {
+   "name": "Metron",
+   "aliases": [
+    "Apache Metron"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF security analytics, Attic"
+  },
+  {
+   "name": "MRUnit",
+   "aliases": [
+    "Apache MRUnit"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic project, listed"
+  },
+  {
+   "name": "ODE",
+   "aliases": [
+    "Apache ODE"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic WS-BPEL engine"
+  },
+  {
+   "name": "OJB",
+   "aliases": [
+    "ObJectRelationalBridge",
+    "Apache OJB"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired ASF ORM project"
+  },
+  {
+   "name": "Oltu",
+   "aliases": [
+    "Apache Oltu"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic OAuth project"
+  },
+  {
+   "name": "Onami",
+   "aliases": [
+    "Apache Onami"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic Guice extensions project"
+  },
+  {
+   "name": "OODT",
+   "aliases": [
+    "Apache OODT"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF data management project"
+  },
+  {
+   "name": "ORO",
+   "aliases": [
+    "Apache ORO"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Jakarta regex project"
+  },
+  {
+   "name": "Polygene",
+   "aliases": [
+    "Apache Polygene"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic project, listed"
+  },
+  {
+   "name": "REEF",
+   "aliases": [
+    "Apache REEF"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic big data project"
+  },
+  {
+   "name": "Regexp",
+   "aliases": [
+    "Apache Regexp"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Jakarta regex project"
+  },
+  {
+   "name": "River",
+   "aliases": [
+    "Apache River"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic Jini project"
+  },
+  {
+   "name": "Sentry",
+   "aliases": [
+    "Apache Sentry"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic Hadoop authorization project"
+  },
+  {
+   "name": "Stratos",
+   "aliases": [
+    "Apache Stratos"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic PaaS project"
+  },
+  {
+   "name": "Tajo",
+   "aliases": [
+    "Apache Tajo"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic data warehouse project"
+  },
+  {
+   "name": "Tiles",
+   "aliases": [
+    "Apache Tiles"
+   ],
+   "judge": "race",
+   "why": "Attic web templating project"
+  },
+  {
+   "name": "Trafodion",
+   "aliases": [
+    "Apache Trafodion"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic SQL-on-Hadoop project"
+  },
+  {
+   "name": "Twill",
+   "aliases": [
+    "Apache Twill"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic YARN abstraction project"
+  },
+  {
+   "name": "VXQuery",
+   "aliases": [
+    "Apache VXQuery"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic XML query project"
+  },
+  {
+   "name": "WS Muse",
+   "aliases": [
+    "Apache Muse"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic WSRF project"
+  },
+  {
+   "name": "Log4net",
+   "aliases": [
+    "Apache log4net"
+   ],
+   "judge": "race",
+   "why": "Listed Logging Services subproject"
+  },
+  {
+   "name": "Log4cxx",
+   "aliases": [
+    "Apache log4cxx"
+   ],
+   "judge": "race",
+   "why": "Listed Logging Services subproject"
+  },
+  {
+   "name": "Rivet",
+   "aliases": [
+    "Apache Rivet"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Tcl project, listed"
+  },
+  {
+   "name": "Websh",
+   "aliases": [
+    "Apache Websh"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Tcl project, listed"
+  }
+ ]
+}

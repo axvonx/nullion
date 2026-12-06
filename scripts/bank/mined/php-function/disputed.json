@@ -1,0 +1,35 @@
+[
+ {
+  "name": "diskfreespace",
+  "a": {
+   "name": "diskfreespace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "diskfreespace (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "diskfreespace",
+  "a": null,
+  "b": {
+   "name": "diskfreespace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "diskfreespace (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "stream_notification_callback",
+  "a": null,
+  "b": {
+   "name": "stream_notification_callback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-notification-callback (php/doc-en/reference/stream/functions (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

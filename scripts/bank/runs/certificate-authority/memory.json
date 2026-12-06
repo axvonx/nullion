@@ -1,0 +1,592 @@
+{
+ "subkinds": [
+  {
+   "name": "Current public CAs",
+   "answers": [
+    {
+     "name": "Let's Encrypt",
+     "aliases": [
+      "LetsEncrypt",
+      "ISRG",
+      "Internet Security Research Group",
+      "ISRG Root X1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DigiCert",
+     "aliases": [
+      "Digicert Inc",
+      "DigiCert Global Root"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GoDaddy",
+     "aliases": [
+      "Go Daddy",
+      "GoDaddy.com",
+      "Go Daddy Secure Certificate Authority"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sectigo",
+     "aliases": [
+      "Sectigo Limited",
+      "Sectigo RSA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GlobalSign",
+     "aliases": [
+      "Global Sign",
+      "GlobalSign nv-sa"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Entrust",
+     "aliases": [
+      "Entrust Datacard",
+      "Entrust Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IdenTrust",
+     "aliases": [
+      "Identrust",
+      "IdenTrust Commercial Root CA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Certum",
+     "aliases": [
+      "Asseco Data Systems",
+      "Unizeto Certum",
+      "Certum Trusted Network CA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SSL.com",
+     "aliases": [
+      "SSL com",
+      "SSLcom"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Buypass",
+     "aliases": [
+      "Buypass AS",
+      "Buypass Class 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Actalis",
+     "aliases": [
+      "Actalis S.p.A.",
+      "Actalis Authentication Root CA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HARICA",
+     "aliases": [
+      "Hellenic Academic and Research Institutions CA",
+      "Hellenic Academic and Research Institutions Certification Authority"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsec",
+     "aliases": [
+      "Microsec Ltd",
+      "e-Szigno",
+      "e-Szigno Root CA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "D-Trust",
+     "aliases": [
+      "D Trust",
+      "D-TRUST GmbH",
+      "Bundesdruckerei D-Trust"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Telia",
+     "aliases": [
+      "Telia Company",
+      "TeliaSonera",
+      "Telia Root CA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mozilla.org/CA/Included_Certificates",
+     "why": "Mozilla list of included CAs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Certificate authorities",
+     "why": "Wikipedia CA category"
+    }
+   ]
+  },
+  {
+   "name": "Cloud-provider and tech-company CAs",
+   "answers": [
+    {
+     "name": "Google Trust Services",
+     "aliases": [
+      "Google",
+      "GTS",
+      "Google CA",
+      "Google Trust Services LLC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Amazon Trust Services",
+     "aliases": [
+      "Amazon",
+      "Amazon Root CA",
+      "Amazon CA",
+      "ATS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft",
+     "aliases": [
+      "Microsoft PKI Services",
+      "Microsoft RSA Root Certificate Authority",
+      "Microsoft Corporation CA"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://pki.goog/repository/",
+     "why": "Google Trust Services roots"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.amazontrust.com/repository/",
+     "why": "Amazon Trust Services roots"
+    }
+   ]
+  },
+  {
+   "name": "Government and national CAs",
+   "answers": [
+    {
+     "name": "SwissSign",
+     "aliases": [
+      "SwissSign AG",
+      "SwissSign Gold CA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Telekom Security",
+     "aliases": [
+      "T-TeleSec",
+      "Deutsche Telekom Security",
+      "T-Systems",
+      "Deutsche Telekom Root CA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FNMT-RCM",
+     "aliases": [
+      "FNMT",
+      "Fábrica Nacional de Moneda y Timbre",
+      "AC RAIZ FNMT-RCM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Certipost",
+     "aliases": [
+      "Certipost NV",
+      "Belgium Root CA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chunghwa Telecom",
+     "aliases": [
+      "Chunghwa",
+      "CHT",
+      "ePKI Root Certification Authority"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Government of Taiwan GRCA",
+     "aliases": [
+      "GRCA",
+      "Taiwan GRCA",
+      "Government Root Certification Authority"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hongkong Post",
+     "aliases": [
+      "Hong Kong Post",
+      "Hongkong Post Root CA",
+      "Hong Kong Post Office"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kamu SM",
+     "aliases": [
+      "Kamu Sertifikasyon Merkezi",
+      "Government of Turkey Kamu SM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ACCV",
+     "aliases": [
+      "Autoritat de Certificacio de la Comunitat Valenciana",
+      "ACCVRAIZ1"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mozilla.org/CA/Included_Certificates",
+     "why": "Mozilla list includes national CAs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Certificate authorities",
+     "why": "Wikipedia CA category"
+    }
+   ]
+  },
+  {
+   "name": "Renamed and acquired CAs",
+   "answers": [
+    {
+     "name": "VeriSign",
+     "aliases": [
+      "Verisign Inc",
+      "Verisign Class 3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Comodo",
+     "aliases": [
+      "Comodo CA",
+      "Comodo Group",
+      "Comodo SSL"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thawte",
+     "aliases": [
+      "Thawte Consulting",
+      "thawte Primary Root CA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GeoTrust",
+     "aliases": [
+      "Geo Trust",
+      "GeoTrust Global CA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RapidSSL",
+     "aliases": [
+      "Rapid SSL",
+      "RapidSSL CA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Network Solutions",
+     "aliases": [
+      "NetSol",
+      "Network Solutions Certificate Authority"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QuoVadis",
+     "aliases": [
+      "Quo Vadis",
+      "QuoVadis Root CA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Starfield Technologies",
+     "aliases": [
+      "Starfield",
+      "Starfield Services Root"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Baltimore CyberTrust",
+     "aliases": [
+      "Baltimore CyberTrust Root",
+      "Baltimore Technologies"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "USERTrust",
+     "aliases": [
+      "USERTRUST",
+      "The USERTRUST Network",
+      "UserTrust RSA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AddTrust",
+     "aliases": [
+      "AddTrust AB",
+      "AddTrust External CA Root"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trustwave",
+     "aliases": [
+      "SecureTrust",
+      "Trustwave Holdings"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital Signature Trust",
+     "aliases": [
+      "DST",
+      "DST Root CA X3",
+      "Digital Signature Trust Co"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Certificate authorities",
+     "why": "Wikipedia CA category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://wiki.mozilla.org/CA/Included_Certificates",
+     "why": "Mozilla included CAs"
+    }
+   ]
+  },
+  {
+   "name": "Distrusted or removed CAs",
+   "answers": [
+    {
+     "name": "Symantec",
+     "aliases": [
+      "Symantec CA",
+      "Symantec Corporation",
+      "Symantec SSL"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DigiNotar",
+     "aliases": [
+      "Digi Notar",
+      "DigiNotar BV"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "StartCom",
+     "aliases": [
+      "StartSSL",
+      "Start Commercial",
+      "StartCom Ltd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WoSign",
+     "aliases": [
+      "Wosign CA",
+      "WoSign CA Limited",
+      "沃通"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CNNIC",
+     "aliases": [
+      "China Internet Network Information Center",
+      "CNNIC Root"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TrustCor",
+     "aliases": [
+      "TrustCor Systems",
+      "TrustCor RootCert CA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Camerfirma",
+     "aliases": [
+      "AC Camerfirma",
+      "AC Camerfirma SA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Certinomis",
+     "aliases": [
+      "Certinomis AC",
+      "Certinomis Root CA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TurkTrust",
+     "aliases": [
+      "Turktrust",
+      "TÜRKTRUST"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "e-Tugra",
+     "aliases": [
+      "E-Tugra",
+      "EBG Bilisim",
+      "e-Tuğra"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "India CCA",
+     "aliases": [
+      "Controller of Certifying Authorities",
+      "CCA India",
+      "NIC CA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetLock",
+     "aliases": [
+      "NetLock Kft",
+      "NetLock Arany"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://wiki.mozilla.org/CA/Removed_CAs",
+     "why": "Mozilla removed CAs list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Certificate authorities",
+     "why": "Wikipedia CA category"
+    }
+   ]
+  },
+  {
+   "name": "Brand aliases of included CAs",
+   "answers": [
+    {
+     "name": "Norton SSL",
+     "aliases": [
+      "Norton Secured",
+      "Norton Secured Seal",
+      "Norton Certificate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AWS Certificate Manager",
+     "aliases": [
+      "Amazon Certificate Manager",
+      "ACM",
+      "AWS ACM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZeroSSL",
+     "aliases": [
+      "Zero SSL",
+      "ZeroSSL CA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PositiveSSL",
+     "aliases": [
+      "Positive SSL",
+      "Comodo PositiveSSL",
+      "Sectigo PositiveSSL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TrustAsia",
+     "aliases": [
+      "Trust Asia",
+      "TrustAsia Technologies"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.amazontrust.com/repository/",
+     "why": "Amazon CA brand roots"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Certificate authorities",
+     "why": "Wikipedia CA category"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

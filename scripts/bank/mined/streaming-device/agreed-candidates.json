@@ -1,0 +1,198 @@
+{
+ "streaming-device": [
+  {
+   "name": "Amazon Fire TV",
+   "aliases": [
+    "Fire TV",
+    "Fire TV Stick",
+    "Fire Stick",
+    "Firestick",
+    "Amazon Fire Stick",
+    "Fire TV Cube"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV (device)",
+    "Apple TV 4K"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Chromecast",
+   "aliases": [
+    "Google Chromecast",
+    "Chromecast with Google TV"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Roku",
+   "aliases": [
+    "Roku Ultra",
+    "Roku Streaming Stick"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nvidia Shield TV",
+   "aliases": [
+    "Nvidia Shield",
+    "Shield TV"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Boxee Box",
+   "aliases": [
+    "Boxee"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nexus Player",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amkette EvoTV",
+   "aliases": [
+    "EvoTV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP MediaSmart Connect",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hauppauge MediaMVP",
+   "aliases": [
+    "MediaMVP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netgear Digital Entertainer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vero 4K",
+   "aliases": [
+    "Vero 4K+",
+    "OSMC Vero 4K",
+    "OSMC Vero"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WeTek Play",
+   "aliases": [
+    "WeTek Play 2",
+    "WeTek Hub",
+    "WeTek Core",
+    "WeTek Core2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Minix Neo",
+   "aliases": [
+    "Minix Neo U9-H"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mecool KII Pro",
+   "aliases": [
+    "Mecool KIII Pro",
+    "Mecool KI Pro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexbox A95X",
+   "aliases": [
+    "A95X",
+    "Nexbox A1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X96 Max",
+   "aliases": [
+    "X96 Air"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "H96 Max",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tronsmart Vega S95",
+   "aliases": [
+    "Vega S95",
+    "Vega S96"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beelink GT-King",
+   "aliases": [
+    "GT King",
+    "Beelink GT King Pro",
+    "Beelink GS King X",
+    "Beelink GT-King Pro",
+    "Beelink GT1 Ultimate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ugoos AM6",
+   "aliases": [
+    "Ugoos AM3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phicomm N1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hwacom AmazeTV",
+   "aliases": [
+    "AmazeTV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dreambox",
+   "aliases": [
+    "Dreambox One",
+    "Dreambox Two"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tanix TX3",
+   "aliases": [
+    "Tanix TX3 Mini",
+    "Tanix TX9 Pro",
+    "TX3 Mini"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

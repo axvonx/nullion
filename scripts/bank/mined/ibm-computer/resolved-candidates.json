@@ -1,0 +1,478 @@
+{
+ "ibm-computer": [
+  {
+   "name": "IBM 3790",
+   "aliases": [
+    "3790"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM distributed system, category listed"
+  },
+  {
+   "name": "IBM 700/7000 series",
+   "aliases": [
+    "IBM 7000 series"
+   ],
+   "judge": "race",
+   "why": "Named IBM computer line"
+  },
+  {
+   "name": "IBM Leapfrog",
+   "aliases": [
+    "Leapfrog"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM PC line, category listed"
+  },
+  {
+   "name": "IBM PS/2 Model 50",
+   "aliases": [
+    "PS/2 Model 50"
+   ],
+   "judge": "heisenbug",
+   "why": "Named PS/2 model"
+  },
+  {
+   "name": "IBM PS/2 Model 55 SX",
+   "aliases": [
+    "PS/2 Model 55 SX"
+   ],
+   "judge": "heisenbug",
+   "why": "Named PS/2 model"
+  },
+  {
+   "name": "IBM PS/2 Model 60",
+   "aliases": [
+    "PS/2 Model 60"
+   ],
+   "judge": "heisenbug",
+   "why": "Named PS/2 model"
+  },
+  {
+   "name": "IBM PS/2 Model 70",
+   "aliases": [
+    "PS/2 Model 70"
+   ],
+   "judge": "heisenbug",
+   "why": "Named PS/2 model"
+  },
+  {
+   "name": "IBM PS/2 Model CL57 SX",
+   "aliases": [
+    "PS/2 Model CL57 SX"
+   ],
+   "judge": "heisenbug",
+   "why": "Named PS/2 laptop model"
+  },
+  {
+   "name": "IBM PS/2 Model L40 SX",
+   "aliases": [
+    "PS/2 Model L40 SX"
+   ],
+   "judge": "heisenbug",
+   "why": "Named PS/2 laptop model"
+  },
+  {
+   "name": "IBM PS/2 E",
+   "aliases": [
+    "PS/2 E"
+   ],
+   "judge": "heisenbug",
+   "why": "Named PS/2 variant"
+  },
+  {
+   "name": "IBM PS/2 Note",
+   "aliases": [
+    "PS/note",
+    "PS/2 Note and PS/note"
+   ],
+   "judge": "heisenbug",
+   "why": "Named PS/2 notebook line"
+  },
+  {
+   "name": "IBM PS/55 Note",
+   "aliases": [
+    "PS/55 Note"
+   ],
+   "judge": "heisenbug",
+   "why": "Named IBM Japan notebook line"
+  },
+  {
+   "name": "ThinkPad 220",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 240",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 310",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 360",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 365",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 380",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 570",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 755",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad 760",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad G series",
+   "aliases": [
+    "ThinkPad G"
+   ],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad line"
+  },
+  {
+   "name": "ThinkPad T20 series",
+   "aliases": [
+    "ThinkPad T20"
+   ],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad line"
+  },
+  {
+   "name": "ThinkPad T30",
+   "aliases": [],
+   "judge": "race",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad T40",
+   "aliases": [],
+   "judge": "race",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad T41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad T42",
+   "aliases": [],
+   "judge": "race",
+   "why": "Pre-2005 IBM ThinkPad model"
+  },
+  {
+   "name": "ThinkPad T43",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Early 2005, near Lenovo sale"
+  },
+  {
+   "name": "IBM 1401",
+   "aliases": [
+    "1401"
+   ],
+   "judge": "npe",
+   "why": "Classic IBM business computer"
+  },
+  {
+   "name": "IBM 7094",
+   "aliases": [
+    "7094"
+   ],
+   "judge": "leak",
+   "why": "Classic IBM scientific machine"
+  },
+  {
+   "name": "IBM 704 Data Processing System",
+   "aliases": [
+    "IBM 704",
+    "704"
+   ],
+   "judge": "race",
+   "why": "Full name of IBM 704"
+  },
+  {
+   "name": "IBM 1410",
+   "aliases": [
+    "1410"
+   ],
+   "judge": "race",
+   "why": "IBM business computer"
+  },
+  {
+   "name": "IBM 7010",
+   "aliases": [
+    "7010"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM business computer"
+  },
+  {
+   "name": "IBM 1710",
+   "aliases": [
+    "IBM 1710 Control System"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM process control computer"
+  },
+  {
+   "name": "IBM System/370 Model 158",
+   "aliases": [
+    "370/158"
+   ],
+   "judge": "heisenbug",
+   "why": "Named System/370 model"
+  },
+  {
+   "name": "IBM System/370-XA",
+   "aliases": [
+    "370-XA",
+    "System/370-XA"
+   ],
+   "judge": "heisenbug",
+   "why": "Named System/370 line variant"
+  },
+  {
+   "name": "IBM Deep Thunder",
+   "aliases": [
+    "Deep Thunder"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Forecasting system, unclear if computer"
+  },
+  {
+   "name": "QCDOC",
+   "aliases": [
+    "QCD On a Chip"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM-built supercomputer for QCD"
+  },
+  {
+   "name": "Cyclops64",
+   "aliases": [
+    "IBM Cyclops64"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Research many-core system, chip-like"
+  },
+  {
+   "name": "IBM Pluggable Sequence Relay Calculator",
+   "aliases": [
+    "IBM Relay Calculator",
+    "Aberdeen Machine"
+   ],
+   "judge": "heisenbug",
+   "why": "Early relay calculator machine"
+  },
+  {
+   "name": "IBM 5280",
+   "aliases": [
+    "5280",
+    "Distributed Data System"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Small business system, maybe terminal"
+  },
+  {
+   "name": "System z10",
+   "aliases": [
+    "IBM System z10",
+    "z10 EC",
+    "z10 BC"
+   ],
+   "judge": "race",
+   "why": "Mainframe model line"
+  },
+  {
+   "name": "zEnterprise 114",
+   "aliases": [
+    "z114"
+   ],
+   "judge": "heisenbug",
+   "why": "Mainframe model"
+  },
+  {
+   "name": "zEnterprise EC12",
+   "aliases": [
+    "zEC12"
+   ],
+   "judge": "race",
+   "why": "Mainframe model"
+  },
+  {
+   "name": "zEnterprise BC12",
+   "aliases": [
+    "zBC12"
+   ],
+   "judge": "heisenbug",
+   "why": "Mainframe model"
+  },
+  {
+   "name": "IBM z14",
+   "aliases": [
+    "z14"
+   ],
+   "judge": "race",
+   "why": "Mainframe model"
+  },
+  {
+   "name": "IBM z15",
+   "aliases": [
+    "z15"
+   ],
+   "judge": "race",
+   "why": "Mainframe model, named in scope"
+  },
+  {
+   "name": "System z",
+   "aliases": [
+    "IBM System z"
+   ],
+   "judge": "leak",
+   "why": "Mainframe brand line"
+  },
+  {
+   "name": "IBM eServer 32x",
+   "aliases": [
+    "eServer 325",
+    "eServer 326"
+   ],
+   "judge": "heisenbug",
+   "why": "AMD-based server line"
+  },
+  {
+   "name": "IBM CPC-II",
+   "aliases": [
+    "CPC-II"
+   ],
+   "judge": "heisenbug",
+   "why": "Card Programmed Calculator, early electronic"
+  },
+  {
+   "name": "IBM 3033",
+   "aliases": [
+    "3033"
+   ],
+   "judge": "heisenbug",
+   "why": "Real mainframe processor complex"
+  },
+  {
+   "name": "IBM 3090",
+   "aliases": [
+    "3090"
+   ],
+   "judge": "leak",
+   "why": "Mainframe family in scope"
+  },
+  {
+   "name": "RS/6000",
+   "aliases": [
+    "IBM RS/6000",
+    "RS6000"
+   ],
+   "judge": "npe",
+   "why": "Midrange line in scope"
+  },
+  {
+   "name": "IBM Netfinity",
+   "aliases": [
+    "Netfinity",
+    "PC Server"
+   ],
+   "judge": "race",
+   "why": "x86 server line"
+  },
+  {
+   "name": "IBM eServer",
+   "aliases": [
+    "eServer"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Umbrella brand, not single line"
+  },
+  {
+   "name": "IBM 7532",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Industrial computer"
+  },
+  {
+   "name": "IBM 7552",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Industrial computer"
+  },
+  {
+   "name": "IBM 9003",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Industrial computer"
+  },
+  {
+   "name": "IBM SurePOS",
+   "aliases": [
+    "SurePOS 500",
+    "SurePOS 300",
+    "SurePOS 700"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "POS retail system, borderline"
+  }
+ ]
+}

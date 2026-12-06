@@ -1,0 +1,1246 @@
+## source: Repology opensuse_leap_15_6 category System/Management (package names)
+Modules
+ServiceReport
+amazon-ssm-agent
+amtterm
+aws-cli
+aws-efs-utils
+azure-cli
+azure-cli-acr
+azure-cli-acs
+azure-cli-advisor
+azure-cli-ams
+azure-cli-appservice
+azure-cli-backup
+azure-cli-batch
+azure-cli-batchai
+azure-cli-billing
+azure-cli-cdn
+azure-cli-cloud
+azure-cli-cognitiveservices
+azure-cli-command-modules-nspkg
+azure-cli-component
+azure-cli-configure
+azure-cli-consumption
+azure-cli-container
+azure-cli-core
+azure-cli-cosmosdb
+azure-cli-dla
+azure-cli-dls
+azure-cli-dms
+azure-cli-eventgrid
+azure-cli-eventhubs
+azure-cli-extension
+azure-cli-feedback
+azure-cli-find
+azure-cli-interactive
+azure-cli-iot
+azure-cli-keyvault
+azure-cli-lab
+azure-cli-monitor
+azure-cli-network
+azure-cli-nspkg
+azure-cli-profile
+azure-cli-rdbms
+azure-cli-redis
+azure-cli-reservations
+azure-cli-resource
+azure-cli-role
+azure-cli-search
+azure-cli-servicebus
+azure-cli-servicefabric
+azure-cli-sql
+azure-cli-storage
+azure-cli-taskhelp
+azure-cli-telemetry
+azure-cli-test
+azure-cli-vm
+azure-li-services
+azuremetadata
+buildah
+butane
+cadvisor
+calamares
+catatonit
+ceph-csi
+certstrap
+cf-cli
+cf-cli-test
+checkmedia
+chntpw
+cim-schema
+clone-master-clean-up
+cloud-init
+cloud-netconfig-azure
+cloud-netconfig-ec2
+cloud-netconfig-gce
+clustduct
+cmpi-provider-register
+cni
+cni-plugins
+combustion
+conmon
+container-diff
+containerd
+containment-rpm-docker
+cpuid
+cpuset
+cri-tools
+cryptctl
+csi-external-attacher
+csi-external-provisioner
+csi-external-resizer
+csi-external-snapshotter
+csi-node-driver-registrar
+data-partition-service
+dex-oidc
+distribution
+docker
+docker-credential-secretservice
+docker-img-store-setup
+docker-runc
+docker-runc-kubic
+docker-stable
+duf
+etcd
+etcd-for-k8s-image
+etckeeper
+flannel
+freeipmi
+fuse-overlayfs
+fwupd
+fwupd-efi
+genders
+gnome-firmware
+gnome-remote-desktop
+go-containerregistry
+golang-github-boynux-squid_exporter
+golang-github-lusitaniae-apache_exporter
+golang-github-prometheus-node_exporter
+golang-github-prometheus-promu
+golang-github-vpenso-prometheus_slurm_exporter
+golang-github-wrouesnel-postgres_exporter
+greetd
+growpart
+growpart-generator
+growpart-rootgrow
+helm-mirror
+hugo
+ibmrtpkgs
+ignition
+ignition-config-transpiler
+incus
+infos-creator-rpm
+instsource-susedata
+ipmctl
+ipmitool
+ipmiutil
+kail
+kiwi-boot-descriptions
+kiwi-templates-Minimal
+kiwi-templates-Minimal-s390x
+kubectl-who-can
+kubernetes
+kubernetes-old
+kubernetes1.17
+kubernetes1.18
+kubernetes1.19
+kubernetes1.20
+kubernetes1.23
+kubernetes1.24
+kubernetes1.25
+kubernetes1.26
+kubernetes1.27
+kubernetes1.28
+kured
+kustomize
+libcgroup
+libcontainers-common
+libvirt-cim
+lifecycle-data
+lifecycle-data-sle-module-development-tools
+lifecycle-data-sle-module-live-patching
+lifecycle-data-sle-module-python3
+live-fat-stick
+lxc
+lxcfs
+lxd
+mcstrans
+metallb
+mfgtools
+minikube
+mirrorsorcerer
+mkosi
+mlxbf-bootctl
+mtail
+multus
+numactl
+nvmetcli
+open-vmdk
+openSUSE-repos-Leap
+opensuse-migration-tool
+openwsman
+osinfo-db
+osinfo-db-tools
+pam-config
+pcsc-tools
+podman
+powerpc-utils
+product-builder
+product-builder-plugin-SLE_15
+product-builder-plugin-Tumbleweed
+prom2json
+prometheus-postgres_exporter
+prometheus-webhook-snmp
+pvirsh
+python-docker
+python-docker-compose
+python-dockerpty
+python-ec2imgutils
+python-etcd
+python-pywbem
+python3-azuremetadata
+python3-ec2deprecateimg
+python3-ec2imgutils
+python3-ec2metadata
+python3-ec2publishimg
+python3-ec2uploadimg
+python3-ec2utilsbase
+python3-gcemetadata
+python3-susepubliccloudinfo
+qos
+rakkess
+raspberrypi-rpiboot
+rbac-lookup
+redfish-finder
+reg
+rmw
+rpm-repos-openSUSE
+rshim
+runc
+salt
+salt-test
+saptune
+sblim-cmpi-base
+sblim-indication_helper
+sblim-sfcb
+sblim-sfcc
+sblim-wbemcli
+scc-hypervisor-collector
+sedutil
+servicelog
+setools
+skiboot
+skopeo
+slirp4netns
+snipl
+spu-tools
+sshpass
+suse-migration-rpm
+suse-migration-services
+suseconnect-ng
+targetcli-fb
+tcmu-runner
+terraform-provider-local
+terraform-provider-null
+terraform-provider-random
+terraform-provider-tls
+thunderbolt-user-space
+tini
+toolbox
+trivy
+tuigreet
+tunctl
+umoci
+update-alternatives
+vcsh
+virt-p2v
+virt-sandbox
+virt-scenario
+virt-top
+virt-v2v
+weave
+wf-recorder
+wicked
+withlock
+wlgreet
+wsmancli
+xplatproviders
+## source: Wikipedia Category:Job scheduling (article titles)
+Altair Accelerator
+Ansible (software)
+Attached Support Processor
+AutoMan
+Automate Schedule
+BMC Software
+Batch processing
+BatchPipes
+Beowulf cluster
+CFEngine
+Cloud-init
+Configuration linear program
+Continuous configuration automation
+Cron
+FOG Project
+Flowable
+Flux (software company)
+Fractional job scheduling
+Grid MP
+HTCondor
+Hilbert curve scheduling
+Houston Automatic Spooling Priority
+IBM Spectrum LSF
+IBM remote batch terminals
+Infrastructure as code
+Job (computing)
+Job Control Language
+Job queue
+Job scheduler
+Job stream
+Kubernetes
+MVS Job Entry Subsystems
+Maui Cluster Scheduler
+OpenHPC
+OpenLava
+OpenSAF
+OpenTofu
+Oracle Grid Engine
+Orchestration (computing)
+PTC Scheduler
+Pilot job
+Portable Batch System
+ProActive
+Processor affinity
+Progress Chef
+Puppet (software)
+Qsub
+Quartz (scheduler)
+Remote job entry
+Rex (software)
+S-graph
+Salt (software)
+Sar (Unix)
+Slurm Workload Manager
+Spooling
+StackStorm
+Supervisor Monitoring Scheduler
+SynfiniWay
+TORQUE
+Techila Grid
+Terraform (software)
+Univa
+Vinzant Software
+VisualCron
+Webcron
+Windows HPC Server 2008
+Work-conserving scheduler
+Xgrid
+## source: Wikipedia Category:Unix process- and task-management-related software (article titles)
+Anacron
+At (command)
+Chroot
+Conky (software)
+Cron
+Daemontools
+Exit (command)
+Fcron
+Fuser (Unix)
+GNU parallel
+Htop
+Init
+Kill (command)
+Killall
+Kudzu (computer daemon)
+LatencyTOP
+Launchd
+Login manager
+Monit
+Nice (Unix)
+Nmon
+OpenRC
+Pexec
+Pgrep
+Pkill
+PowerTOP
+Preload (software)
+Process Monitor
+Ps (Unix)
+Pstree
+Read (Unix)
+Runit
+Runlevel
+Service Management Facility
+Shutdown (computing)
+Sleep (command)
+Sysctl
+SystemStarter
+Systemd
+Time (Unix)
+Top (software)
+Upstart (software)
+Wait (command)
+Watch (command)
+## source: Wikipedia Category:Grid computing (article titles)
+Access Grid
+Advanced Resource Connector
+Altair Engineering
+AstroGrid
+Base One Foundation Component Library
+CDDLM
+CaBIG
+CineGrid
+D-Grid
+DIET
+DRMAA
+Data Format Description Language
+DiaGrid (distributed computing network)
+Discovery Net
+Dynamic infrastructure
+Décrypthon
+EMBRACE
+European Middleware Initiative
+GARUDA
+GLite
+GLite-AMGA
+GStat
+Global Information Grid
+Global Information Grid-Bandwidth Expansion
+Grid MP
+Grid Security Infrastructure
+Grid computing
+GridFTP
+GridPP
+GridRPC
+GridWay
+HTCondor
+IBM Spectrum LSF
+Incredibuild
+Internet Communications Engine
+Italian Grid Infrastructure
+Job Submission Description Language
+Joint Battlespace Infosphere
+LandWarNet
+MOSIX
+Meta-scheduling
+MyGrid
+National Grid Service
+Nimrod (distributed computing)
+Nordic Data Grid Facility
+NorduGrid
+OMII-UK
+Open Grid Forum
+Open Grid Services Architecture
+Open Grid Services Infrastructure
+Open Science Grid Consortium
+Oracle Grid Engine
+OurGrid
+Pilot job
+Platform Computing
+Polish Grid Infrastructure PL-Grid
+ProActive
+Péter Kacsuk
+Quasi-opportunistic supercomputing
+Remote component environment
+Remote evaluation
+SHIWA project
+Scalable Cluster Environment
+Semantic grid
+Simple API for Grid Applications
+Simple Grid Protocol
+Slurm Workload Manager
+Space-based architecture
+Starlink Project
+Storage Resource Broker
+Symphony (software)
+SynfiniWay
+Techila Grid
+TeraGrid
+UNICORE
+United Devices
+Univa
+Univa Grid Engine
+Urgent computing
+VOMS
+Vine Toolkit
+Virtual organization (grid computing)
+Web Services Distributed Management
+Web Services Resource Framework
+WestGrid
+Windows HPC Server 2008
+Xgrid
+ZetaGrid
+## source: Wikipedia Category:Parallel computing (article titles)
+3DNow!
+ABIT BP6
+AMD Am29000
+AMD FireStream
+AMD Instinct
+AMD K6
+AMD K6-2
+AMD K6-III
+APE100
+AVX-512
+Abstract additive Schwarz method
+Acceleware
+Adam Back
+Additive Schwarz method
+Advanced Matrix Extensions
+Advanced Synchronization Facility
+Advanced Vector Extensions
+Aerospike (database)
+Aggregate Level Simulation Protocol
+Aiyara cluster
+Akinori Yonezawa
+Albert Greenberg
+Alewife (multiprocessor)
+Alexander L. Wolf
+Algorithmic skeleton
+All nearest smaller values
+All-to-all (parallel pattern)
+Alpha 21064
+Alpha 21164
+Alpha 21264
+Alpha 21364
+Alpha 21464
+Alps (supercomputer)
+AltiVec
+Altibase
+Ambric
+Amdahl's law
+Amoeba (operating system)
+Amorphous computing
+Analysis of parallel algorithms
+Andrew Project
+Andy Stanford-Clark
+Anton (computer)
+AoS and SoA
+Apache Accumulo
+Apache CouchDB
+Apache Samza
+Apache Storm
+Apollo PRISM
+ArangoDB
+ArrayFire
+Asymmetric multiprocessing
+Asynchronous array of simple processors
+Athlon
+Automatic mutual exclusion
+Automatic parallelization
+Automatic parallelization tool
+Automatic vectorization
+Autonomic computing
+BBN Butterfly
+BDDC
+BIGSIM
+Balancing domain decomposition method
+Barbara Liskov
+Barrier (computer science)
+Baruch Awerbuch
+Baruch Schieber
+Beowulf cluster
+Bernadette Charron-Bost
+Binary Modular Dataflow Machine
+Bit-level parallelism
+Blitzen (computer)
+Branch predictor
+Broadcast (parallel pattern)
+BrookGPU
+Browser-based computing
+Bulk synchronous parallel
+Bulkhead pattern
+Burroughs Scientific Processor
+Bus snooping
+Butterfly network
+C++ AMP
+C.mmp
+CAL Actor Language
+CDC STAR-100
+CUDA
+Cache coherence
+Cache invalidation
+Cache stampede
+Cache-only memory architecture
+Calculus of broadcasting systems
+Caltech Cosmic Cube
+Calxeda
+Cell (processor)
+Cellular architecture
+Cellular multiprocessing
+Chaining (vector processing)
+Charles E. Leiserson
+Christophe Bisciglia
+Classic RISC pipeline
+ClearSpeed
+Client–server model
+Cluster manager
+Clusterpoint
+Coarse space (numerical analysis)
+Code mobility
+Collective operation
+Columbia (supercomputer)
+Communication-avoiding algorithm
+Compensating transaction
+Computation offloading
+Computer cluster
+Concurrent Collections
+Concurrent logic programming
+Connection Machine
+Connection broker
+Content-addressable parallel processor
+Convex Computer
+Coscheduling
+Cost efficiency
+Couchbase Server
+Cray C90
+Cray EL90
+Cray J90
+Cray SV1
+Cray T90
+Cray X-MP
+Cray X1
+Cray X2
+Cray XMS
+Cray Y-MP
+Cray-1
+Cray-2
+Cray-3
+Cray-3/SSS
+Cray-4
+Cydrome
+Cynthia Dwork
+Cyrix 6x86
+DAP FORTRAN
+DIG64
+DL Boost
+DOPIPE
+Dan Hirschberg
+Daniel Slotnick
+Danny Dolev
+Darknet
+Dask (software)
+Data dependency
+Data diffusion machine
+Data parallelism
+Data-centric programming language
+Data-intensive computing
+Database-centric architecture
+David Culler
+David P. Anderson
+David Peleg (computer scientist)
+Degree of parallelism
+Dew computing
+Dick Bulterman
+Diskless shared-root cluster
+Distributed Data Management Architecture
+Distributed Interactive Simulation
+Distributed R
+Distributed Social Networking Protocol
+Distributed data flow
+Distributed database
+Distributed design patterns
+Distributed lock manager
+Distributed memory
+Distributed object
+Distributed shared memory
+Distributed social network
+Domain decomposition methods
+Dragon protocol
+Dryad (programming)
+Dynamic infrastructure
+ETA10
+EVEX prefix
+Earth Simulator
+Edge computing
+Edsger W. Dijkstra
+Elbrus 2000
+Elbrus-2S+
+Elbrus-8S
+Embarrassingly parallel
+Encore Computer
+EncroChat
+Eric Brewer (scientist)
+Euler tour technique
+Evans & Sutherland ES-1
+Exclu
+Execution unit
+Expeed
+Explicit multi-threading
+Explicit parallelism
+Explicitly parallel instruction computing
+Extended MMX
+FETI
+FETI-DP
+FMA instruction set
+FPS AP-120B
+FR-V (microprocessor)
+Fabric computing
+Faith Ellen
+Fallacies of distributed computing
+False sharing
+Fictitious domain method
+Fifth Generation Computer Systems
+Finite element machine
+Firefly (cache coherence protocol)
+Flattening transformation
+Flow-based programming
+Flynn's taxonomy
+Fog computing
+Fork–join model
+FoundationDB
+Fragmented object
+Fred B. Schneider
+Fujitsu VP
+Fujitsu VP2000
+Futhark (programming language)
+GA144
+GARUDA
+GPI-Space
+GPU cluster
+GUN (graph database)
+Ganglia (software)
+Gather/scatter (vector addressing)
+Gelato Federation
+GemStone/S
+General-purpose computing on graphics processing units
+Geometric Arithmetic Parallel Processor
+George Varghese
+Goodyear MPP
+Google File System
+Grand Central Dispatch
+Granularity (parallel computing)
+Graph Coarsening Algorithm
+Graphics Core Next
+Grid MP
+GridMathematica
+Gustafson's law
+HAL SPARC64
+HBJ model
+HITAC S-3000
+HITAC S-810
+HITAC S-820
+HPCC
+HPCG benchmark
+HPE Integrity Servers
+HPX
+HTCondor
+Hagit Attiya
+Halide (programming language)
+Heterogeneous Element Processor
+High Level Architecture
+High Productivity Computing Systems
+High-performance computing
+High-performance technical computing
+High-throughput computing
+Hypercube (communication pattern)
+IA-64
+IBM 3090
+IBM Blue Gene
+IBM Kittyhawk
+IBM Parallel Sysplex
+IBM RS/6000 SP
+ICL Distributed Array Processor
+ILLIAC III
+ILLIAC IV
+ILNumerics
+IP Virtual Server
+ISP Formal Verification Tool
+IWOCL
+IWarp
+Ian Foster (computer scientist)
+Ignacio M. Llorente
+Implicit parallelism
+Instruction pipelining
+Instruction-level parallelism
+Intel Ct
+Intel Paragon
+Intel Tera-Scale
+Intel Xe
+Intel i860
+Intel i960
+Intel iPSC
+International Colloquium on Structural Information and Communication Complexity
+International Conference on Distributed Computing Systems
+International Conference on Formal Techniques for Networked and Distributed Systems
+International Conference on High Performance Computing
+International Parallel and Distributed Processing Symposium
+International Symposium on Distributed Computing
+International Symposium on Reliable Distributed Systems
+Itanium
+JUGENE
+James Mickens
+JanusGraph
+Jim Waldo
+John Day (computer scientist)
+Jonathan S. Turner
+Joseph Halpern
+Juan Bernabe Moreno
+Juan Pavón
+Julia (programming language)
+Jun'ichi Tsujii
+J–Machine
+Kalpana (supercomputer)
+Karp–Flatt metric
+Ken Kennedy (computer scientist)
+Kilocore
+LAM/MPI
+Larry Stockmeyer
+Lawbot
+Leslie Lamport
+Lib Sh
+Lightweight kernel operating system
+Linda-like systems
+Linked data
+Linux Virtual Server
+Linux-HA
+List ranking
+Live distributed object
+Livermore loops
+Load-Hit-Store
+Locale (computer hardware)
+LogP machine
+Loop dependence analysis
+Loop scheduling
+Loop unrolling
+Loop-level parallelism
+Lorenzo Alvisi
+MADNESS
+MAJC
+MATLAB
+MCDRAM
+MDMX
+MERSI protocol
+MESI protocol
+MESIF protocol
+MMX (instruction set)
+MOESI protocol
+MOSI protocol
+MOSIX
+MP6
+MSI protocol
+Many-task computing
+Manycore processor
+Map (parallel pattern)
+MapReduce
+Maple (software)
+MasPar
+Massively parallel
+Massively parallel communication
+Massively parallel processor array
+Master-checker
+Master–slave (technology)
+Matrix (app)
+Matt Blaze
+Maurice Herlihy
+Meiko Scientific
+Memory coherence
+Memory-level parallelism
+Message Passing Interface
+Message passing
+Messaging pattern
+Michael J. Fischer
+Michael J. Flynn
+Michael L. Scott
+Michael Luby
+Michael Reiter (computer scientist)
+Michel Raynal
+Micro-thread (multi-core)
+Microparallelism
+Microsoft Azure Quantum
+Mike Paterson
+Milbeaut
+Minisupercomputer
+Mobile agent
+Molecular modeling on GPUs
+MongoDB
+Moni Naor
+Montecito (processor)
+Mortar methods
+Motorola 68060
+Motorola 88100
+Multi-core network packet steering
+Multi-core processor
+Multi-master replication
+Multi-model database
+Multidimensional DSP with GPU acceleration
+Multiflow
+Multimedia Acceleration eXtensions
+Multiple instruction, multiple data
+Multiple instruction, single data
+Multiprocessing
+Multiprocessor system architecture
+Multistage interconnection networks
+Multithreading (computer architecture)
+Multitier architecture
+NCUBE
+NEC SX
+NEC SX-6
+NEC SX-8
+NEC SX-9
+NEC SX-ACE
+NEC SX-Aurora TSUBASA
+Nancy Lynch
+Ne-XVP
+Network on a chip
+Neumann–Dirichlet method
+Neumann–Neumann methods
+Nir Shavit
+Non-uniform memory access
+Numerical Wind Tunnel
+Nvidia DGX
+Nvidia Tesla
+Omni-Path
+Open Architecture Computing Environment
+Open Computer Forensics Architecture
+Open Source Cluster Application Resources
+OpenACC
+OpenCL
+OpenHMPP
+OpenHPC
+OpenMP
+OpenMosix
+OpenSSI
+OpenVMS
+Optical Multi-Tree with Shuffle Exchange
+Oracle Grid Engine
+OrientDB
+P6 (microarchitecture)
+PA-7100
+PA-7100LC
+PA-7200
+PA-8000
+PALLAS
+PERCS
+PEZY Computing
+POWER1
+POWER2
+POWER3
+POWER9
+PRODIGAL
+Pablo Rodriguez (computer scientist)
+Paddy Nixon
+Paradiseo
+Parallel Element Processing Ensemble
+Parallel RAM
+Parallel Virtual Machine
+Parallel algorithm
+Parallel algorithms for minimum spanning trees
+Parallel breadth-first search
+Parallel computation thesis
+Parallel computing
+Parallel external memory
+Parallel mesh generation
+Parallel processing (DSP implementation)
+Parallel programming model
+Parallel slowdown
+Parallelization contract
+Parareal
+Parasitic computing
+Parsytec
+Partitioned global address space
+Paul Vitányi
+PelicanHPC
+Pencil Code
+Penguin Solutions
+Pentium (original)
+Pentium II
+Pentium III
+Pentium Pro
+Peter Ružička
+Peter Todd (programmer)
+Pilot job
+Pixar Image Computer
+Plan 9 from Bell Labs
+PlayStation 3 cluster
+Poincaré–Steklov operator
+Pointer jumping
+Portable Distributed Objects
+Portable object (computing)
+Portals network programming application programming interface
+Power10
+PowerPC 600
+PowerPC 7xx
+PowerPC G4
+ProActive
+Program Composition Notation
+Program dependence graph
+Programming with Big Data in R
+Project Denver
+Project Monterey
+Pthreads
+Publish–subscribe pattern
+QCDOC
+QCDPAX
+QPACE
+QPACE2
+Qualcomm Hexagon
+R10000
+R4000
+R5000
+R8000
+RCUDA
+RDMA over Converged Ethernet
+RM-ODP
+ROCm
+RPR FOM
+Rachid Guerraoui
+Radeon HD 8000 series
+Raj Jain
+RapidMind
+RavenDB
+Red Storm (computing)
+Redis
+Reduction operator
+Relaxed sequential
+Remote component environment
+Rendezvous (Plan 9)
+RethinkDB
+Reynold Xin
+Robert G. Gallager
+Robert Shostak
+Rocks Cluster Distribution
+Runahead
+SGI Prism
+SHMEM
+SIMPL
+SPARC64 V
+SSE2
+SSE3
+SSE4
+SSE5
+SSSE3
+ST200 family
+SUPRENUM
+SWAR
+SYCL
+Sarita Adve
+Sassena
+ScREC
+Scalable Cluster Environment
+Scalable parallelism
+Scalasca
+Schur complement method
+Schwarz alternating method
+SciDB
+SciNet Consortium
+Semaphore (programming)
+SequenceL
+Shaheen (supercomputer)
+Shared memory
+Shared-disk architecture
+Shared-memory architecture
+Shared-nothing architecture
+Shay Kutten
+Shelving buffer
+Shlomi Dolev
+Shmuel Zaks
+SiCortex
+Simultaneous and heterogeneous multithreading
+Simultaneous multithreading
+Single instruction, multiple data
+Single instruction, multiple threads
+Single instruction, single data
+Single program, multiple data
+Single-chip Cloud Computer
+Single-core
+Slurm Workload Manager
+Space-based architecture
+Spatial architecture
+Speculative execution
+Speculative multithreading
+Speedup
+Standardization in Lab Automation
+Stanford DASH
+Stone Soupercomputer
+Stream processing
+Streaming SIMD Extensions
+Stub (distributed computing)
+Sunway SW26010
+Super Harvard Architecture Single-Chip Computer
+Supercomputer
+Supercomputer architecture
+Superscalar processor
+Supertek Computers
+Symmetric multiprocessing
+Symphony (software)
+Symposium on Parallelism in Algorithms and Architectures
+Symposium on Principles of Distributed Computing
+Systolic array
+TI Advanced Scientific Computer
+TILE-Gx
+TILE64
+TILEPro64
+TX-2
+Tarantool
+Task parallelism
+Temporal multithreading
+TeraScale (microarchitecture)
+Teraflops Research Chip
+Teramac
+Tesla (microarchitecture)
+Thinking Machines Corporation
+Thread block (CUDA programming)
+Thread pool
+Tile processor
+Tilera
+Torus interconnect
+Transactional Synchronization Extensions
+Transmeta Crusoe
+Transmeta Efficeon
+Transparency (human–computer interaction)
+Transputer
+Traversed edges per second
+TreadMarks
+Tree contraction
+TriMedia (media processor)
+Triton (programming language)
+Tukwila (processor)
+Tuple space
+UltraSPARC
+UltraSPARC II
+UltraSPARC III
+UltraSPARC IV
+Ultracomputer
+Unified Parallel C
+Uniform memory access
+Uniprocessor system
+Utility computing
+Uzi Vishkin
+VEGA Microprocessors
+VEX prefix
+Valkey
+Vector Fabrics, B.V.
+Vector processor
+Very long instruction word
+Virtual Object System
+Virtuoso Universal Server
+Visual Instruction Set
+Volunteer computing
+Von Neumann architecture
+WARP (systolic array)
+Wen-mei Hwu
+Wide-issue
+Work stealing
+Write-once (cache coherence)
+XOP instruction set
+Xeon Phi
+Xetal
+Yoram Moses
+Zero ASIC
+## source: src/systemd (head nouns: scheduler, Scheduler)
+     2  o scheduler
+## source: src/freebsd (head nouns: scheduler, Scheduler)
+     3  xr scheduler
+## source: src/illumos-gate (head nouns: scheduler, Scheduler)
+## source: src/win32 (head nouns: scheduler, Scheduler)
+     2  task scheduler
+## source: src/windows-driver-docs (head nouns: scheduler, Scheduler)
+## source: src/xnu (head nouns: scheduler, Scheduler)
+## source: kernel (head nouns: scheduler, Scheduler)
+    17  ip_vs_scheduler
+    16  unregister_ip_vs_scheduler
+    16  register_ip_vs_scheduler
+    15  io scheduler
+    12  packet scheduler
+    12  o scheduler
+     8  bpf scheduler
+     6  fair scheduler
+     6  cpu scheduler
+     6  extensible scheduler
+     5  inside scheduler
+     5  bpf extensible scheduler
+     5  since scheduler
+     4  connection scheduler
+     4  within scheduler
+     4  cfs scheduler
+     4  further scheduler
+     4  kernel scheduler
+     4  core scheduler
+     4  root scheduler
+     4  through scheduler
+     4  linux scheduler
+     3  priority scheduler
+     3  next scheduler
+     3  lets scheduler
+     3  tell scheduler
+     3  deadline scheduler
+     3  enter scheduler
+     3  calling scheduler
+     3  notify scheduler
+     3  under scheduler
+     3  access scheduler
+     3  drm scheduler
+     3  microengine scheduler
+     3  system scheduler
+     3  allows scheduler
+     3  completely fair scheduler
+     2  up scheduler
+     2  dev_init_scheduler
+     2  available scheduler
+     2  mptcp_get_scheduler
+     2  round-robin scheduler
+     2  least connection scheduler
+     2  ipvs scheduler
+     2  ip_vs_bind_scheduler
+     2  lookup scheduler
+     2  ip_vs_unbind_scheduler
+     2  hashing scheduler
+     2  done scheduler
+     2  SCTP_STREAM_SCHEDULER
+     2  drr scheduler
+     2  request scheduler
+     2  inform scheduler
+     2  transient scheduler
+     2  keep scheduler
+     2  against scheduler
+     2  perform scheduler
+     2  used scheduler
+     2  sure scheduler
+     2  behaving bpf scheduler
+     2  re scheduler
+     2  avoiding further scheduler
+     2  class scheduler
+     2  scx scheduler
+     2  normal scheduler
+     2  what scheduler
+     2  but scheduler
+     2  at scheduler
+     2  sched_ext scheduler
+     2  cid-form scheduler
+     2  different scheduler
+     2  parent scheduler
+     2  loaded scheduler
+     2  including scheduler
+     2  underlying scheduler
+     2  ask scheduler
+     2  once scheduler
+     2  mode scheduler
+     2  disable scheduler
+     2  previous scheduler
+     2  clear scheduler
+     2  deadline io scheduler
+     2  none scheduler
+     2  internal scheduler
+     2  between scheduler
+     2  index scheduler
+     2  gpu_scheduler
+     2  gpu scheduler
+     2  fair-class scheduler
+     2  remote scheduler
+     2  enables scheduler
+     2  directly scheduler
+     2  stop scheduler
+     2  stopping scheduler
+     2  allow scheduler
+     2  batch scheduler
+     2  transmit scheduler
+     2  into scheduler
+     2  how scheduler
+     2  edf scheduler
+     2  hierarchy scheduler
+     2  otherwise scheduler
+     2  example scheduler
+     2  switching scheduler
+     2  allowing scheduler
+     2  linux kernel scheduler
+     2  Noop_scheduler
+     2  kyber scheduler

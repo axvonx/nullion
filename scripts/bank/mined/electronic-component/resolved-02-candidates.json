@@ -1,0 +1,95 @@
+{
+ "electronic-component": [
+  {
+   "name": "photodetector",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "generic sensor class, not a part"
+  },
+  {
+   "name": "crystal detector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "historic cat's-whisker diode"
+  },
+  {
+   "name": "ultrasonic transducer",
+   "aliases": [],
+   "judge": "race",
+   "why": "sold sensor part"
+  },
+  {
+   "name": "passive infrared sensor",
+   "aliases": [
+    "PIR sensor"
+   ],
+   "judge": "race",
+   "why": "common sensor part"
+  },
+  {
+   "name": "thermopile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence names thermopile sensor"
+  },
+  {
+   "name": "thermostat",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "temperature switch, maybe whole device"
+  },
+  {
+   "name": "OLED",
+   "aliases": [
+    "organic light-emitting diode"
+   ],
+   "judge": "leak",
+   "why": "LED subtype"
+  },
+  {
+   "name": "rocker switch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "switch subtype"
+  },
+  {
+   "name": "analog switch",
+   "aliases": [],
+   "judge": "race",
+   "why": "single-function IC part"
+  },
+  {
+   "name": "operational transconductance amplifier",
+   "aliases": [
+    "OTA"
+   ],
+   "judge": "heisenbug",
+   "why": "single-function linear IC"
+  },
+  {
+   "name": "load cell",
+   "aliases": [],
+   "judge": "race",
+   "why": "strain-gauge sensor part"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "npe",
+   "why": "core electromechanical part"
+  },
+  {
+   "name": "chemical field-effect transistor",
+   "aliases": [
+    "ChemFET"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "FET subtype sensor, obscure"
+  }
+ ]
+}

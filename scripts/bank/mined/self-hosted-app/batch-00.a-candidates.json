@@ -1,0 +1,1192 @@
+{
+ "self-hosted-app": [
+  {
+   "name": "Nextcloud",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "nextcloud (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Plex",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "plex (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Jellyfin",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "jellyfin (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Pi-hole",
+   "aliases": [
+    "Pihole"
+   ],
+   "judge": "off-by-one",
+   "evidence": "pi-hole (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "HASS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "home-assistant (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mastodon (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "GitLab",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gitlab (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Gitea",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gitea (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Bitwarden",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bitwarden (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Emby",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "emby (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mattermost (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Immich",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "immich (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Paperless-ngx",
+   "aliases": [
+    "Paperless"
+   ],
+   "judge": "leak",
+   "evidence": "paperless-ngx (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Plausible Analytics",
+   "aliases": [
+    "Plausible"
+   ],
+   "judge": "leak",
+   "evidence": "plausible-analytics (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Discourse",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "discourse (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Joomla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "joomla! (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Drupal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "drupal (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Moodle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "moodle (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Ollama",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ollama (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Open WebUI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "open-webui (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "n8n",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "n8n (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Kodi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kodi (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Odoo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "odoo (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Joplin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "joplin (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Jitsi Meet",
+   "aliases": [
+    "Jitsi"
+   ],
+   "judge": "leak",
+   "evidence": "jitsi-meet (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Matomo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "matomo (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Calibre",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "calibre (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Radarr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "radarr (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "qBittorrent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "qbittorrent (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "PeerTube",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "peertube (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Ghost",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ghost (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "MediaWiki",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mediawiki (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "phpBB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "phpbb (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Redmine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "redmine (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Bugzilla",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bugzilla (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "ownCloud",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "owncloud (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "CyberChef",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cyberchef (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "PostHog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "posthog (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Magento Open Source",
+   "aliases": [
+    "Magento"
+   ],
+   "judge": "leak",
+   "evidence": "magento-open-source (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "PrestaShop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "prestashop (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "OpenCart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "opencart (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Diaspora",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "diaspora (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Resilio Sync",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "resilio-sync (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Heimdall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "heimdall (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Homer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homer (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Dashy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dashy (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Lidarr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lidarr (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Audiobookshelf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "audiobookshelf (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Navidrome",
+   "aliases": [
+    "Navidrome Music Server"
+   ],
+   "judge": "race",
+   "evidence": "navidrome-music-server (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Miniflux",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "miniflux (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "FreshRSS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "freshrss (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Forgejo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "forgejo (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Gogs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gogs (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Firefly III",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "firefly-iii (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Grocy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "grocy (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "BookStack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bookstack (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "HedgeDoc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "hedgedoc (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Etherpad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "etherpad (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Outline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "outline (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Penpot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "penpot (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Planka",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "planka (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Kanboard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kanboard (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Healthchecks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "healthchecks (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "ntfy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ntfy (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Gotify",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gotify (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Listmonk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "listmonk (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Memos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memos (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Karakeep",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "karakeep (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Linkwarden",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "linkwarden (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Komga",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "komga (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Koel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "koel (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Funkwhale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "funkwhale (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Pixelfed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pixelfed (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Lemmy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lemmy (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Misskey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "misskey (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Pleroma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pleroma (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Friendica",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "friendica (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Flarum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "flarum (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "NodeBB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nodebb (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "MyBB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mybb (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Owncast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "owncast (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Frigate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "frigate (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "OctoPrint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "octoprint (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Apache Guacamole",
+   "aliases": [
+    "Guacamole"
+   ],
+   "judge": "race",
+   "evidence": "guacamole (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "MeshCentral",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "meshcentral (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Ampache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ampache (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "PhotoPrism",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "photoprism (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Lychee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lychee (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Piwigo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "piwigo (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "ArchiveBox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "archivebox (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "changedetection.io",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "changedetection.io (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Huginn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "huginn (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "NocoDB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nocodb (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Baserow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "baserow (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Budibase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "budibase (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Appsmith",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "appsmith (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Metabase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "metabase (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Redash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "redash (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Apache Superset",
+   "aliases": [
+    "Superset"
+   ],
+   "judge": "race",
+   "evidence": "apache-superset (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Directus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "directus (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "PocketBase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pocketbase (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "CryptPad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cryptpad (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Passbolt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "passbolt (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Overleaf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "overleaf (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Invoice Ninja",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "invoice-ninja (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Akaunting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "akaunting (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Dolibarr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dolibarr (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "ERPNext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "erpnext (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "MantisBT",
+   "aliases": [
+    "Mantis"
+   ],
+   "judge": "race",
+   "evidence": "mantisbt (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "OpenProject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "openproject (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Chatwoot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "chatwoot (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Kutt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "kutt (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "openHAB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "openhab (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Domoticz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "domoticz (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mopidy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mopidy (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mumble",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mumble (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "mailcow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mailcow (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mail-in-a-Box",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mail-in-a-box (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Radicale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "radicale (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Deluge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "deluge (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Ombi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ombi (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Calibre-Web",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "calibre-web (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "code-server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "code-server (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "GlitchTip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "glitchtip (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Countly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "countly-community-edition (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "GoAccess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "goaccess (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Actual Budget",
+   "aliases": [
+    "Actual"
+   ],
+   "judge": "race",
+   "evidence": "actual (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Habitica",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "habitica (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mobilizon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mobilizon (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "pretix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pretix (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Koha",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "koha (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "draw.io",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "draw.io (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Homarr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homarr (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Glance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "glance (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Docmost",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "docmost-community-edition (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Filestash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "filestash (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Pydio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pydio (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Cloudreve",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cloudreve (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Jami",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jami (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Element",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "element (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "LibreChat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "librechat (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "AnythingLLM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "anythingllm (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "LocalAI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "localai (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "JupyterLab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jupyterlab (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mautic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mautic (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Medusa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "medusa (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Craft CMS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Plone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "plone (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Pterodactyl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pterodactyl (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Nginx Proxy Manager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nginx-proxy-manager (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Firezone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "firezone (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Kavita",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kavita (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mealie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mealie (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Linkding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linkding (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "DokuWiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dokuwiki (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Gerbera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gerbera (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Jirafeau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jirafeau (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Psono",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "psono (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "ioBroker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iobroker (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "FHEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fhem (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mailu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mailu (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Baïkal",
+   "aliases": [
+    "Baikal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "baïkal (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "LazyLibrarian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lazylibrarian (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mylar3",
+   "aliases": [
+    "Mylar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mylar3 (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Kapowarr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kapowarr (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Dawarich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dawarich (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Ghostfolio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ghostfolio (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Gancio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gancio (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Omeka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "omeka (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "DSpace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dspace (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Gramps Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gramps-web (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "HortusFox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hortusfox (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Donetick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "donetick (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Papermerge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "papermerge (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Mayan EDMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mayan-edms (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "OpenCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "opencloud (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Kiwix-serve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kiwix-serve (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Conduit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conduit (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Continuwuity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "continuwuity (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Bagisto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bagisto (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Contao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "contao (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Concrete CMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Kirby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kirby (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Bludit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bludit (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Pelican Panel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pelican-panel (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "PufferPanel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pufferpanel (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Crafty Controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "crafty-controller (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Pangolin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pangolin (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Kimai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kimai (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Leantime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "leantime (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "FreeScout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "freescout (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  {
+   "name": "Rallly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rallly (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "Heimdall",
+  "Gogs",
+  "Kodi"
+ ],
+ "bitflip_candidates": [
+  "Huginn",
+  "Gerbera",
+  "Jirafeau"
+ ]
+}

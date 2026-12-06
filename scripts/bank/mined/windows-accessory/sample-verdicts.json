@@ -1,0 +1,102 @@
+{
+ "tracert": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Command-line tool that shipped with Windows; named in the ReactOS source line and the Traceroute article. Leak tier fits."
+ },
+ "Windows Speech Recognition": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled with Vista and later, and listed in Wikipedia's Windows components category. Race tier is comparable to Magnifier."
+ },
+ "chkdsk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled command-line tool with a Wikipedia article. Leak tier fits."
+ },
+ "Windows Defender": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Bundled antivirus program, so it is a member. It is widely known, so npe fits better than leak."
+ },
+ "File Explorer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core bundled program listed in Windows components. Npe is similar to Task Manager."
+ },
+ "Outlook Express": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled email client, and the scope examples place it at race."
+ },
+ "Minesweeper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled game; the scope examples place it at off-by-one."
+ },
+ "Windows Mobility Center": {
+  "member": true,
+  "tier_ok": false,
+  "why": "A user-launched utility bundled with Vista and later, not an admin snap-in. Laptop users know it, so heisenbug is too deep and leak or race fits better."
+ },
+ "Microsoft Solitaire Collection": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled Solitaire game with a Wikipedia article. Off-by-one fits."
+ },
+ "Microsoft Clipchamp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Video editor bundled with Windows 11 and listed in Windows components. Race tier is plausible."
+ },
+ "pathping": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled command-line network tool with a Wikipedia article. Race tier is plausible."
+ },
+ "chcp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled command-line tool, named in the ReactOS cmdutils directory. Heisenbug is plausible because it is obscure."
+ },
+ "Microsoft Drive Optimizer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Disk Defragmenter, a bundled utility with a Wikipedia article. Leak tier fits."
+ },
+ "certutil": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled command-line certificate tool, named in the ReactOS source line. Race tier is plausible."
+ },
+ "COMMAND.COM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The bundled DOS and 9x command interpreter, with a Wikipedia article. Leak tier fits."
+ },
+ "Windows Messenger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled instant messenger, named in the scope examples. Race tier fits."
+ },
+ "Chess Titans": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled Windows 7 and Vista game, named in the scope. Leak tier is plausible."
+ },
+ "Windows Update Standalone Installer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "wusa.exe is a bundled command-line tool, named in the ReactOS source line. Heisenbug fits because it is obscure."
+ },
+ "Spider Solitaire": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled game named in the scope. Leak tier fits."
+ },
+ "Outlook for Windows": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The new Outlook app is bundled with Windows 11 and listed in Windows components. Race tier is plausible."
+ }
+}

@@ -1,0 +1,696 @@
+{
+ "subkinds": [
+  {
+   "name": "core cmdlets",
+   "answers": [
+    {
+     "name": "Get-ChildItem",
+     "aliases": [
+      "gci",
+      "ls",
+      "dir",
+      "childitem"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Get-Content",
+     "aliases": [
+      "cat",
+      "type"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Set-Location",
+     "aliases": [
+      "chdir"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Copy-Item",
+     "aliases": [
+      "copy",
+      "cpi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Remove-Item",
+     "aliases": [
+      "del",
+      "erase",
+      "rmdir"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Get-Item",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "New-Item",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Test-Path",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Move-Item",
+     "aliases": [
+      "move"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rename-Item",
+     "aliases": [
+      "ren",
+      "rni"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Set-Content",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-Location",
+     "aliases": [
+      "pwd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-ItemPropertyValue",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Clear-RecycleBin",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get-Acl",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Convert-Path",
+     "aliases": [
+      "cvpa"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Management",
+     "why": "Management module cmdlet pages (5.1)"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/Microsoft.PowerShell.Management",
+     "why": "Management module cmdlet pages (7.4)"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Security",
+     "why": "Security module cmdlets such as Get-Acl"
+    }
+   ]
+  },
+  {
+   "name": "pipeline and object cmdlets",
+   "answers": [
+    {
+     "name": "Where-Object",
+     "aliases": [
+      "where"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ForEach-Object",
+     "aliases": [
+      "foreach"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Select-Object",
+     "aliases": [
+      "select"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sort-Object",
+     "aliases": [
+      "sort"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Measure-Object",
+     "aliases": [
+      "measure"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Group-Object",
+     "aliases": [
+      "group"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Compare-Object",
+     "aliases": [
+      "compare",
+      "diff"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Select-String",
+     "aliases": [
+      "sls"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tee-Object",
+     "aliases": [
+      "tee"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Add-Member",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Register-ObjectEvent",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get-Unique",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Utility",
+     "why": "Utility module cmdlet pages (5.1)"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/Microsoft.PowerShell.Utility",
+     "why": "Utility module cmdlet pages (7.4)"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Core",
+     "why": "Core module holds Where-Object and ForEach-Object"
+    }
+   ]
+  },
+  {
+   "name": "output and formatting cmdlets",
+   "answers": [
+    {
+     "name": "Write-Host",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Out-File",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Format-Table",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "ConvertTo-Json",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Export-Csv",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Write-Output",
+     "aliases": [
+      "echo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Import-Csv",
+     "aliases": [
+      "ipcsv"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Out-GridView",
+     "aliases": [
+      "ogv"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Read-Host",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Format-Custom",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ConvertFrom-StringData",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Out-Printer",
+     "aliases": [
+      "lp"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Utility",
+     "why": "Format, Out, Export and Convert cmdlets (5.1)"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/Microsoft.PowerShell.Utility",
+     "why": "Same family including 7-only cmdlets"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Host",
+     "why": "Host cmdlets such as Start-Transcript"
+    }
+   ]
+  },
+  {
+   "name": "process, service and system cmdlets",
+   "answers": [
+    {
+     "name": "Get-Process",
+     "aliases": [
+      "gps",
+      "ps"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Stop-Process",
+     "aliases": [
+      "kill",
+      "spps"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Get-Service",
+     "aliases": [
+      "gsv"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Start-Process",
+     "aliases": [
+      "saps",
+      "start"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Restart-Computer",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Get-Date",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Get-WmiObject",
+     "aliases": [
+      "gwmi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-EventLog",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Start-Service",
+     "aliases": [
+      "sasv"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-CimInstance",
+     "aliases": [
+      "gcim"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-WinEvent",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-HotFix",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Checkpoint-Computer",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get-ControlPanelItem",
+     "aliases": [
+      "gcpi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Register-WmiEvent",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Management",
+     "why": "Process, service, computer and event log cmdlets"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Diagnostics",
+     "why": "Get-WinEvent and Get-Counter"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.LocalAccounts",
+     "why": "Local user and group cmdlets"
+    }
+   ]
+  },
+  {
+   "name": "web, network and remoting cmdlets",
+   "answers": [
+    {
+     "name": "Invoke-WebRequest",
+     "aliases": [
+      "iwr"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Invoke-RestMethod",
+     "aliases": [
+      "irm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Test-NetConnection",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Enter-PSSession",
+     "aliases": [
+      "etsn"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Invoke-Command",
+     "aliases": [
+      "icm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Get-NetAdapter",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Test-Connection",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Resolve-DnsName",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "New-PSSession",
+     "aliases": [
+      "nsn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Enable-PSRemoting",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Register-PSSessionConfiguration",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Send-MailMessage",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Core",
+     "why": "Remoting and session cmdlets"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.WSMan.Management",
+     "why": "WSMan cmdlets"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/Microsoft.PowerShell.Utility",
+     "why": "Invoke-WebRequest and Invoke-RestMethod"
+    }
+   ]
+  },
+  {
+   "name": "in-box Windows module cmdlets",
+   "answers": [
+    {
+     "name": "Get-AppxPackage",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Remove-AppxPackage",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-Disk",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-Volume",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-MpComputerStatus",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-NetIPAddress",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-StoragePool",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get-NetEventSession",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get-DeliveryOptimizationStatus",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get-BitLockerVolume",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get-PnpDevice",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "session, help and discovery cmdlets",
+   "answers": [
+    {
+     "name": "Get-Command",
+     "aliases": [
+      "gcm"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Get-Help",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Get-Member",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Import-Module",
+     "aliases": [
+      "ipmo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Set-ExecutionPolicy",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Get-Verb",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-Alias",
+     "aliases": [
+      "gal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Invoke-Expression",
+     "aliases": [
+      "iex"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Get-PSCallStack",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Trace-Command",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get-PSSnapin",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Core",
+     "why": "Get-Command, Get-Help, Import-Module and the like"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/7.4/Microsoft.PowerShell.Core",
+     "why": "Same family for 7.4"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/PowerShell-Docs",
+     "path": "reference/5.1/Microsoft.PowerShell.Utility",
+     "why": "Get-Member, Get-Alias, Trace-Command"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

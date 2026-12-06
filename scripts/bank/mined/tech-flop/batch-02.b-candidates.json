@@ -1,0 +1,116 @@
+{
+ "tech-flop": [
+  {
+   "name": "Google Wave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Wave (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Google+",
+   "aliases": [
+    "Google Plus"
+   ],
+   "judge": "npe",
+   "evidence": "Google Answers (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "IGTV",
+   "aliases": [
+    "Instagram TV"
+   ],
+   "judge": "race",
+   "evidence": "IGTV (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Path",
+   "aliases": [
+    "Path (social network)"
+   ],
+   "judge": "race",
+   "evidence": "Main path analysis (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "Peach (social network)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peach (social network) (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Jelly",
+   "aliases": [
+    "Jelly (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jelly (app) (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yik Yak (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Koo",
+   "aliases": [
+    "Koo (social network)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Koo (social network) (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hive Social (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Skype Qik",
+   "aliases": [
+    "Qik"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skype Qik (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Aardvark",
+   "aliases": [
+    "Aardvark (search engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aardvark (search engine) (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Mahalo.com",
+   "aliases": [
+    "Mahalo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mahalo.com (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "ZTE Open",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZTE Open (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Digg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digg (Wikipedia Category:Social information processing (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Google Wave",
+  "Digg",
+  "Yik Yak"
+ ],
+ "bitflip_candidates": [
+  "Skype Qik",
+  "ZTE Open",
+  "Peach"
+ ]
+}

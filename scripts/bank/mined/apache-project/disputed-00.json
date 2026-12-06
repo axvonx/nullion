@@ -1,0 +1,529 @@
+[
+ {
+  "name": "Axis",
+  "a": {
+   "name": "Axis",
+   "aliases": [
+    "Axis2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Axis (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  "b": {
+   "name": "Axis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Axis (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Axis2",
+  "a": null,
+  "b": {
+   "name": "Axis2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Axis2 (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mod_perl",
+  "a": null,
+  "b": {
+   "name": "mod_perl",
+   "aliases": [
+    "Mod perl"
+   ],
+   "judge": "race",
+   "evidence": "Mod perl (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jakarta",
+  "a": null,
+  "b": {
+   "name": "Jakarta",
+   "aliases": [
+    "Jakarta Project"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jakarta Project (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mod_python",
+  "a": null,
+  "b": {
+   "name": "mod_python",
+   "aliases": [
+    "Mod python"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mod python (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Directory LDAP API",
+  "a": null,
+  "b": {
+   "name": "Directory LDAP API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Qpid",
+  "a": {
+   "name": "Qpid",
+   "aliases": [
+    "Apache Qpid"
+   ],
+   "judge": "race",
+   "evidence": "Qpid: AMQP messaging system in Java and C++ (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wave",
+  "a": {
+   "name": "Wave",
+   "aliases": [
+    "Apache Wave"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WaveMaker (Wikipedia Category:Java development tools (article titles))"
+  },
+  "b": {
+   "name": "Wave",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WaveMaker (Wikipedia Category:Java development tools (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ShardingSphere",
+  "a": {
+   "name": "ShardingSphere",
+   "aliases": [
+    "Apache ShardingSphere"
+   ],
+   "judge": "race",
+   "evidence": "ShardingSphere: related to a database clustering system providing data sharding, distributed transactions, and distributed database management (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SeaTunnel",
+  "a": {
+   "name": "SeaTunnel",
+   "aliases": [
+    "Apache SeaTunnel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SeaTunnel: a very easy-to-use ultra-high-performance distributed data integration platform that supports real-time synchronization of massive data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Allura",
+  "a": {
+   "name": "Allura",
+   "aliases": [
+    "Apache Allura"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Allura: Python-based open source implementation of a software forge (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "APISIX",
+  "a": {
+   "name": "APISIX",
+   "aliases": [
+    "Apache APISIX"
+   ],
+   "judge": "race",
+   "evidence": "APISIX: cloud-native microservices API gateway (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Archiva",
+  "a": {
+   "name": "Archiva",
+   "aliases": [
+    "Apache Archiva"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Archiva: Build Artifact Repository Manager (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Aries",
+  "a": {
+   "name": "Aries",
+   "aliases": [
+    "Apache Aries"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aries: OSGi Enterprise Programming Model (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AsterixDB",
+  "a": {
+   "name": "AsterixDB",
+   "aliases": [
+    "Apache AsterixDB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AsterixDB: open source Big Data Management System (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Atlas",
+  "a": {
+   "name": "Atlas",
+   "aliases": [
+    "Apache Atlas"
+   ],
+   "judge": "race",
+   "evidence": "Atlas: scalable and extensible set of core foundational governance services (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bahir",
+  "a": {
+   "name": "Bahir",
+   "aliases": [
+    "Apache Bahir"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bahir: extensions to distributed analytic platforms such as Apache Spark (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bigtop",
+  "a": {
+   "name": "Bigtop",
+   "aliases": [
+    "Apache Bigtop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bigtop: a project for the development of packaging and tests of the Apache Hadoop ecosystem. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bloodhound",
+  "a": {
+   "name": "Bloodhound",
+   "aliases": [
+    "Apache Bloodhound"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bloodhound: defect tracker based on Trac (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BookKeeper",
+  "a": {
+   "name": "BookKeeper",
+   "aliases": [
+    "Apache BookKeeper"
+   ],
+   "judge": "race",
+   "evidence": "BookKeeper: a reliable replicated log service (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Brooklyn",
+  "a": {
+   "name": "Brooklyn",
+   "aliases": [
+    "Apache Brooklyn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Brooklyn: a framework for modelling, monitoring, and managing applications through autonomic blueprints (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BRPC",
+  "a": {
+   "name": "BRPC",
+   "aliases": [
+    "Apache BRPC",
+    "bRPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BRPC: industrial-grade RPC framework for building reliable and high-performance services (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BuildStream",
+  "a": {
+   "name": "BuildStream",
+   "aliases": [
+    "Apache BuildStream"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BuildStream: tool for building/integrating software stacks (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BVal",
+  "a": {
+   "name": "BVal",
+   "aliases": [
+    "Apache BVal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BVal: Bean Validation API Implementation (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CarbonData",
+  "a": {
+   "name": "CarbonData",
+   "aliases": [
+    "Apache CarbonData"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CarbonData: an indexed columnar data format for fast analytics on big data platform, e.g., Apache Hadoop, Apache Spark, etc. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Celix",
+  "a": {
+   "name": "Celix",
+   "aliases": [
+    "Apache Celix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Celix: implementation of the OSGi specification adapted to C and C++ (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cTAKES",
+  "a": {
+   "name": "cTAKES",
+   "aliases": [
+    "Apache cTAKES"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cTAKES: clinical \"Text Analysis Knowledge Extraction Software\" to extract information from electronic medical record clinical free-text (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Curator",
+  "a": {
+   "name": "Curator",
+   "aliases": [
+    "Apache Curator"
+   ],
+   "judge": "race",
+   "evidence": "Curator: builds on ZooKeeper and handles the complexity of managing connections to the ZooKeeper cluster and retrying operations (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Daffodil",
+  "a": {
+   "name": "Daffodil",
+   "aliases": [
+    "Apache Daffodil"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Daffodil: implementation of the Data Format Description Language (DFDL) used to convert between fixed format data and XML/JSON (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DataFu",
+  "a": {
+   "name": "DataFu",
+   "aliases": [
+    "Apache DataFu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DataFu: collection of libraries for working with large-scale data in Hadoop (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DataFusion",
+  "a": {
+   "name": "DataFusion",
+   "aliases": [
+    "Apache DataFusion"
+   ],
+   "judge": "race",
+   "evidence": "DataFusion: analytical query engine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DataSketches",
+  "a": {
+   "name": "DataSketches",
+   "aliases": [
+    "Apache DataSketches"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DataSketches: open source, high-performance library of stochastic streaming algorithms commonly called \"sketches\" in the data sciences (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DeltaSpike",
+  "a": {
+   "name": "DeltaSpike",
+   "aliases": [
+    "Apache DeltaSpike"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DeltaSpike: collection of JSR-299 (CDI) Extensions for building applications on the Java SE and EE platforms (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Directory",
+  "a": {
+   "name": "Directory",
+   "aliases": [
+    "Apache Directory"
+   ],
+   "judge": "race",
+   "evidence": "Apache Directory Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DolphinScheduler",
+  "a": {
+   "name": "DolphinScheduler",
+   "aliases": [
+    "Apache DolphinScheduler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DolphinScheduler: a distributed ETL scheduling engine with powerful DAG visualization interface (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ECharts",
+  "a": {
+   "name": "ECharts",
+   "aliases": [
+    "Apache ECharts"
+   ],
+   "judge": "race",
+   "evidence": "ECharts: charting and data visualization library written in JavaScript (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Empire-db",
+  "a": {
+   "name": "Empire-db",
+   "aliases": [
+    "Apache Empire-db"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Empire-db: a lightweight relational database abstraction layer and data persistence component (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "EventMesh",
+  "a": {
+   "name": "EventMesh",
+   "aliases": [
+    "Apache EventMesh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EventMesh: dynamic cloud-native basic service runtime used to decouple the application and middleware layer (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fineract",
+  "a": {
+   "name": "Fineract",
+   "aliases": [
+    "Apache Fineract"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fineract: Platform for Digital Financial Services (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Flagon",
+  "a": {
+   "name": "Flagon",
+   "aliases": [
+    "Apache Flagon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flagon: software tool usability testing platform (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

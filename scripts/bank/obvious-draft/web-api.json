@@ -1,0 +1,257 @@
+[
+ {
+  "name": "Fetch API",
+  "aliases": [
+   "fetch",
+   "Fetch",
+   "Request",
+   "Response"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "XMLHttpRequest",
+  "aliases": [
+   "XHR",
+   "AJAX",
+   "xhr request"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WebSocket",
+  "aliases": [
+   "WebSockets",
+   "WebSocket API",
+   "websockets api"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Web Storage API",
+  "aliases": [
+   "localStorage",
+   "sessionStorage",
+   "web storage",
+   "Storage"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IndexedDB",
+  "aliases": [
+   "IndexedDB API",
+   "indexed db",
+   "IDBDatabase",
+   "IDBFactory"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cache API",
+  "aliases": [
+   "CacheStorage",
+   "caches"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "File API",
+  "aliases": [
+   "FileReader",
+   "Blob",
+   "File"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Web Workers API",
+  "aliases": [
+   "Web Workers",
+   "Web Worker",
+   "Worker",
+   "dedicated worker"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Service Worker API",
+  "aliases": [
+   "Service Worker",
+   "Service Workers",
+   "ServiceWorker",
+   "serviceworker"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Push API",
+  "aliases": [
+   "PushManager",
+   "web push",
+   "push notifications api"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DOM",
+  "aliases": [
+   "Document Object Model",
+   "DOM API",
+   "Document",
+   "Window",
+   "Element"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Clipboard API",
+  "aliases": [
+   "Clipboard",
+   "navigator clipboard",
+   "ClipboardItem"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "History API",
+  "aliases": [
+   "History",
+   "pushState",
+   "session history"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MutationObserver",
+  "aliases": [
+   "Mutation Observer",
+   "mutation observer api"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intersection Observer API",
+  "aliases": [
+   "IntersectionObserver",
+   "intersection observer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Drag and Drop API",
+  "aliases": [
+   "HTML Drag and Drop",
+   "DataTransfer",
+   "drag and drop",
+   "dragdrop"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Canvas API",
+  "aliases": [
+   "Canvas",
+   "canvas element",
+   "CanvasRenderingContext2D",
+   "2D canvas"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WebGL",
+  "aliases": [
+   "WebGL API",
+   "WebGL2",
+   "WebGLRenderingContext"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Web Audio API",
+  "aliases": [
+   "AudioContext",
+   "web audio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WebRTC",
+  "aliases": [
+   "WebRTC API",
+   "RTCPeerConnection",
+   "web real-time communication"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Web Speech API",
+  "aliases": [
+   "SpeechRecognition",
+   "SpeechSynthesis",
+   "speech synthesis"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Geolocation API",
+  "aliases": [
+   "Geolocation",
+   "navigator.geolocation",
+   "geolocation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Gamepad API",
+  "aliases": [
+   "Gamepad",
+   "gamepads"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Web Crypto API",
+  "aliases": [
+   "SubtleCrypto",
+   "crypto.subtle",
+   "WebCrypto",
+   "web cryptography api"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Notifications API",
+  "aliases": [
+   "Notification",
+   "web notifications",
+   "notification api"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fullscreen API",
+  "aliases": [
+   "requestFullscreen",
+   "fullscreen"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Console API",
+  "aliases": [
+   "console",
+   "Console"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Performance API",
+  "aliases": [
+   "Performance",
+   "performance.now",
+   "PerformanceObserver"
+  ],
+  "tier": "npe"
+ }
+]

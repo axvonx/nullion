@@ -1,0 +1,100 @@
+{
+ "email-standard": [
+  {
+   "name": "MHTML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MIME-based web archive format"
+  },
+  {
+   "name": "T.37",
+   "aliases": [
+    "ITU-T T.37"
+   ],
+   "judge": "heisenbug",
+   "why": "Store-and-forward fax via email"
+  },
+  {
+   "name": "IMAP IDLE",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named IMAP extension, RFC 2177"
+  },
+  {
+   "name": "Nilsimsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Anti-spam locality-sensitive hash"
+  },
+  {
+   "name": "Address munging",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named anti-spam harvesting countermeasure"
+  },
+  {
+   "name": "Enriched text",
+   "aliases": [
+    "text/enriched"
+   ],
+   "judge": "heisenbug",
+   "why": "RFC 1896 email text format"
+  },
+  {
+   "name": "MMDF",
+   "aliases": [
+    "Multichannel Memorandum Distribution Facility"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Legacy mail system, maybe software"
+  },
+  {
+   "name": "Mail-11",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DECnet mail protocol"
+  },
+  {
+   "name": "Internet Mail 2000",
+   "aliases": [
+    "IM2000"
+   ],
+   "judge": "heisenbug",
+   "why": "Proposed email replacement standard"
+  },
+  {
+   "name": "QWK (file format)",
+   "aliases": [
+    "QWK"
+   ],
+   "judge": "heisenbug",
+   "why": "Offline mail packet format"
+  },
+  {
+   "name": "Aeronautical Message Handling System",
+   "aliases": [
+    "AMHS"
+   ],
+   "judge": "heisenbug",
+   "why": "X.400-based aviation messaging standard"
+  },
+  {
+   "name": "Military Message Handling System",
+   "aliases": [
+    "MMHS"
+   ],
+   "judge": "heisenbug",
+   "why": "X.400-based military messaging standard"
+  },
+  {
+   "name": "Message Oriented Text Interchange Systems",
+   "aliases": [
+    "MOTIS"
+   ],
+   "judge": "heisenbug",
+   "why": "ISO precursor of X.400"
+  }
+ ]
+}

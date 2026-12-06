@@ -1,0 +1,52 @@
+{
+ "bitflip": {
+  "name": "MAIL",
+  "why": "oddity: POSIX sh and bash poll the file named in MAIL (every 60 seconds by default in bash via MAILCHECK) and announce new mail at the prompt, a time-sharing-era feature still in modern shells."
+ },
+ "womm": [],
+ "womm_none": "Every proposed name is either a plain textbook variable that ordinary tech-literate players type sincerely (PS1, TEMP, PATHEXT, LD_LIBRARY_PATH, XDG_CONFIG_HOME) or an obscure one with no in-joke reputation (LOGONSERVER, INSTALL_MOD_PATH), so none passes all three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "PATHEXT",
+    "why": "oddity: Windows' default PATHEXT lists .COM before .EXE, so when foo.com and foo.exe sit in the same directory, typing 'foo' runs the .COM file, a DOS-era precedence that is still in force."
+   },
+   {
+    "name": "XDG_STATE_HOME",
+    "why": "first: XDG_STATE_HOME was added in version 0.8 of the XDG Base Directory Specification (2021), the first new base directory in that spec in over a decade."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "POSIX shells still poll the mailbox file named in MAIL and print a new-mail notice at the prompt; in bash the default interval (MAILCHECK) is 60 seconds, a holdover from time-sharing Unix.",
+   "why": "Strongest case against it: it is a plain POSIX variable, and the 'You have mail' story may be thin nostalgia rather than a real story. Strongest case for 'not rare': Unix veterans could type it. Still, players reach for PATH, HOME or LD_PRELOAD long before MAIL. Most modern users have never seen the notice, but recognise it once revealed, and the fact that the shell is still built to check your mail today is a real, checkable oddity."
+  },
+  "contenders": [
+   {
+    "name": "MAIL",
+    "kind": "oddity",
+    "famous_for": "POSIX sh and bash poll the file named in MAIL (every 60 seconds by default in bash via MAILCHECK) and announce new mail at the prompt, a time-sharing-era feature still in modern shells.",
+    "why": "Almost nobody types it; it is overshadowed by PATH and HOME and is invisible on modern systems."
+   },
+   {
+    "name": "PATHEXT",
+    "kind": "oddity",
+    "famous_for": "Windows' default PATHEXT lists .COM before .EXE, so when foo.com and foo.exe sit in the same directory, typing 'foo' runs the .COM file, a DOS-era precedence that is still in force.",
+    "why": "Windows-only and rarely seen; players default to PATH or %APPDATA%."
+   },
+   {
+    "name": "XDG_STATE_HOME",
+    "kind": "first",
+    "famous_for": "XDG_STATE_HOME was added in version 0.8 of the XDG Base Directory Specification (2021), the first new base directory in that spec in over a decade.",
+    "why": "It is the newest and least known XDG variable; players who name XDG at all pick XDG_CONFIG_HOME."
+   }
+  ],
+  "recommended": "MAIL",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

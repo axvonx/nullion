@@ -1,0 +1,3873 @@
+{
+ "keyboard-key": [
+  {
+   "name": "Alt",
+   "aliases": [
+    "Alt key",
+    "Alternate",
+    "Alt_L",
+    "Alt_R",
+    "Left Alt",
+    "Right Alt"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AltGr",
+   "aliases": [
+    "Alt Graph",
+    "AltGr key",
+    "SunAltGraph",
+    "ISO_Level3_Shift",
+    "Level3 Shift"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Arrow keys",
+   "aliases": [
+    "Arrow key",
+    "Cursor keys",
+    "cursor key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Backspace",
+   "aliases": [
+    "Backspace key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Break",
+   "aliases": [
+    "Break key",
+    "Pause/Break",
+    "Pause",
+    "XF86Break"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Caps Lock",
+   "aliases": [
+    "capslock key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Command",
+   "aliases": [
+    "Command key",
+    "Cmd"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Compose",
+   "aliases": [
+    "Compose key",
+    "Multi_key",
+    "SunCompose"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ctrl",
+   "aliases": [
+    "Control",
+    "Control key",
+    "Control_L",
+    "Control_R",
+    "Left Ctrl",
+    "Right Ctrl",
+    "ctrl key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Delete",
+   "aliases": [
+    "Delete key",
+    "Del"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "End",
+   "aliases": [
+    "End key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Enter",
+   "aliases": [
+    "Enter key",
+    "Return",
+    "Return key"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Escape",
+   "aliases": [
+    "Esc",
+    "Esc key"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "F-Lock",
+   "aliases": [
+    "Function Lock"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fn",
+   "aliases": [
+    "Fn key",
+    "Function",
+    "XF86Fn"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Function key",
+   "aliases": [
+    "F keys",
+    "F-key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gold",
+   "aliases": [
+    "Gold key",
+    "DEC Gold key"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Help",
+   "aliases": [
+    "Help key",
+    "Sun Help"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Home",
+   "aliases": [
+    "Home key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Insert",
+   "aliases": [
+    "Insert key",
+    "Ins"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Menu",
+   "aliases": [
+    "Menu key",
+    "Application key",
+    "Context Menu",
+    "XF86ContextMenu"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Meta",
+   "aliases": [
+    "Meta key",
+    "Meta_L",
+    "Meta_R",
+    "Win key",
+    "Left Meta",
+    "Right Meta",
+    "super key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Num Lock",
+   "aliases": [
+    "numlock key"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Option",
+   "aliases": [
+    "Option key",
+    "XF86Option"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Page Up",
+   "aliases": [
+    "PgUp",
+    "SunPageUp",
+    "Prior"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Page Down",
+   "aliases": [
+    "PgDn",
+    "SunPageDown",
+    "Next"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Power",
+   "aliases": [
+    "Power key",
+    "Sun Power Switch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Print Screen",
+   "aliases": [
+    "PrtSc",
+    "PrtScn",
+    "Print",
+    "SunPrint_Screen",
+    "3270_PrintScreen",
+    "Print Scr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Scroll Lock",
+   "aliases": [
+    "ScrLk"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shift",
+   "aliases": [
+    "Shift key",
+    "Shift_L",
+    "Shift_R",
+    "Left Shift",
+    "Right Shift"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Space bar",
+   "aliases": [
+    "Space",
+    "space key"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SysRq",
+   "aliases": [
+    "System request",
+    "System Request key",
+    "Sys_Req",
+    "SunSys_Req",
+    "sysrq key",
+    "magic sysrq key"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tab",
+   "aliases": [
+    "Tab key"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Windows key",
+   "aliases": [
+    "Windows logo key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Backslash",
+   "aliases": [
+    "Backslash key"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Backtick",
+   "aliases": [
+    "Grave",
+    "Grave accent key",
+    "Backquote",
+    "Tilde key"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Semicolon",
+   "aliases": [
+    "Semicolon key"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tilde",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apostrophe",
+   "aliases": [
+    "Apostrophe key",
+    "Quote key",
+    "Quote"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Comma",
+   "aliases": [
+    "Comma key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Hankaku/Zenkaku",
+   "aliases": [
+    "Zenkaku/Hankaku",
+    "Half-width/Full-width",
+    "Zenkaku",
+    "Hankaku",
+    "半角/全角",
+    "Zenkaku_Hankaku"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eisu",
+   "aliases": [
+    "Eisū",
+    "Alphanumeric key",
+    "Alphanumeric",
+    "Eisu_toggle",
+    "Eisu_Shift"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Muhenkan",
+   "aliases": [
+    "Non-conversion",
+    "Non-convert",
+    "Muhenkan key"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Henkan",
+   "aliases": [
+    "Conversion key",
+    "Convert",
+    "Conversion",
+    "Henkan_Mode",
+    "Henkan key"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Katakana/Hiragana/Romaji",
+   "aliases": [
+    "Kana",
+    "Hiragana",
+    "Katakana",
+    "Katakana/Hiragana/Rōmaji"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kanji",
+   "aliases": [
+    "Kanji key"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Han/Yeong",
+   "aliases": [
+    "Hangul",
+    "HanYeong",
+    "한/영",
+    "HANGEUL",
+    "HANGUEL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hanja",
+   "aliases": [
+    "Hanja key",
+    "Hangul_Hanja"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mode Switch",
+   "aliases": [
+    "Arabic_switch",
+    "Greek_switch",
+    "Hangul_switch",
+    "Hebrew_switch",
+    "script_switch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ISO Level 5 Shift",
+   "aliases": [
+    "Level5 Shift"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Back Tab",
+   "aliases": [
+    "ISO_Left_Tab",
+    "3270_BackTab",
+    "KP_BackTab",
+    "Left Tab",
+    "hpBackTab"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cancel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clear",
+   "aliases": [
+    "XF86Clear"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Up arrow",
+   "aliases": [
+    "up key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Down arrow",
+   "aliases": [
+    "Down",
+    "down key",
+    "down arrow key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Left arrow",
+   "aliases": [
+    "Left"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Right arrow",
+   "aliases": [
+    "Right"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Execute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Find",
+   "aliases": [
+    "SunFind"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Keypad Enter",
+   "aliases": [
+    "KP_Enter",
+    "3270_Enter",
+    "ISO_Enter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shift Lock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super",
+   "aliases": [
+    "Super_L",
+    "Super_R"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hyper",
+   "aliases": [
+    "Hyper_L",
+    "Hyper_R"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Hiragana/Katakana",
+   "aliases": [
+    "Hiragana_Katakana",
+    "Katakana/Hiragana",
+    "KATAKANAHIRAGANA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Romaji",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kana Lock",
+   "aliases": [
+    "Kana Shift"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Touroku",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Massyo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mae Koho",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code Input",
+   "aliases": [
+    "Hangul_Codeinput"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hangul Romaja",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hangul Jeonja",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hangul Banja",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Line Feed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Begin",
+   "aliases": [
+    "KP_Begin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Select",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Redo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Undo",
+   "aliases": [
+    "SunUndo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "F13",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "F14",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "F15",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "F16",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F17",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F18",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F19",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F20",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F21",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F22",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F23",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F24",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sun Again",
+   "aliases": [
+    "Again"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sun Props",
+   "aliases": [
+    "Props",
+    "Properties"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sun Front",
+   "aliases": [
+    "Front"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stop",
+   "aliases": [
+    "XF86Stop",
+    "Sun Stop"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sun Copy",
+   "aliases": [
+    "Copy",
+    "XF86Copy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sun Cut",
+   "aliases": [
+    "Cut",
+    "XF86Cut"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sun Paste",
+   "aliases": [
+    "Paste",
+    "XF86Paste"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Open",
+   "aliases": [
+    "XF86Open",
+    "Sun Open"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PA1",
+   "aliases": [
+    "3270_PA1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PA2",
+   "aliases": [
+    "3270_PA2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PA3",
+   "aliases": [
+    "3270_PA3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATTN",
+   "aliases": [
+    "3270_Attn",
+    "attention key",
+    "Attention"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erase EOF",
+   "aliases": [
+    "3270_EraseEOF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erase Input",
+   "aliases": [
+    "3270_EraseInput"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Field Mark",
+   "aliases": [
+    "3270_FieldMark"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dup",
+   "aliases": [
+    "3270_Duplicate",
+    "Duplicate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alt Cursor",
+   "aliases": [
+    "3270_AltCursor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cursor Select",
+   "aliases": [
+    "3270_CursorSelect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ident",
+   "aliases": [
+    "3270_Ident"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keypad Plus",
+   "aliases": [
+    "KP_Add",
+    "Keypad Add",
+    "KPPLUS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Keypad Minus",
+   "aliases": [
+    "KP_Subtract",
+    "Keypad Subtract",
+    "KPMINUS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Keypad Multiply",
+   "aliases": [
+    "KP_Multiply",
+    "Keypad Asterisk",
+    "KPASTERISK",
+    "Asterisk",
+    "Asterisk key"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Keypad Divide",
+   "aliases": [
+    "KP_Divide",
+    "Keypad Slash",
+    "KPSLASH"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Keypad Decimal",
+   "aliases": [
+    "KP_Decimal",
+    "KPDOT",
+    "Keypad Period",
+    "Keypad Dot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Keypad Equal",
+   "aliases": [
+    "KP_Equal",
+    "Keypad Equals",
+    "KP Equals"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Keypad Separator",
+   "aliases": [
+    "KP_Separator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Volume Up",
+   "aliases": [
+    "XF86AudioRaiseVolume",
+    "SunAudioRaiseVolume"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Volume Down",
+   "aliases": [
+    "XF86AudioLowerVolume",
+    "SunAudioLowerVolume"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mute",
+   "aliases": [
+    "XF86AudioMute",
+    "SunAudioMute"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mic Mute",
+   "aliases": [
+    "XF86AudioMicMute",
+    "Microphone Mute"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Play",
+   "aliases": [
+    "XF86AudioPlay"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Next Track",
+   "aliases": [
+    "XF86AudioNext",
+    "NEXTSONG"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Previous Track",
+   "aliases": [
+    "XF86AudioPrev",
+    "PREVIOUSSONG"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Audio Rewind",
+   "aliases": [
+    "XF86AudioRewind",
+    "Rewind"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Audio Record",
+   "aliases": [
+    "XF86AudioRecord",
+    "Record"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eject",
+   "aliases": [
+    "XF86Eject",
+    "EJECTCD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Calculator",
+   "aliases": [
+    "XF86Calculator",
+    "XF86Calculater",
+    "CALC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Calendar",
+   "aliases": [
+    "XF86Calendar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hibernate",
+   "aliases": [
+    "XF86Hibernate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Browser Back",
+   "aliases": [
+    "XF86Back",
+    "Back"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Browser Forward",
+   "aliases": [
+    "XF86Forward",
+    "Forward"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Home Page",
+   "aliases": [
+    "XF86HomePage",
+    "Browser Home"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Favorites",
+   "aliases": [
+    "XF86Favorites",
+    "Browser Favorites",
+    "Bookmarks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Emoji Picker",
+   "aliases": [
+    "XF86EmojiPicker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Keyboard Brightness Up",
+   "aliases": [
+    "XF86KbdBrightnessUp",
+    "Keyboard Backlight Up",
+    "Kbdillumup"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Keyboard Brightness Down",
+   "aliases": [
+    "XF86KbdBrightnessDown",
+    "Keyboard Backlight Down",
+    "Kbdillumdown"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Assistant",
+   "aliases": [
+    "XF86Assistant"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dictate",
+   "aliases": [
+    "XF86Dictate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [
+    "XF86Bluetooth"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Battery",
+   "aliases": [
+    "XF86Battery"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zen Koho",
+   "aliases": [
+    "Previous Candidate",
+    "Hangul_PreviousCandidate",
+    "前候補",
+    "Zenkōho"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Period",
+   "aliases": [
+    "Dot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Slash",
+   "aliases": [
+    "Forward slash",
+    "Slash key"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Minus",
+   "aliases": [
+    "Hyphen"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Equal",
+   "aliases": [
+    "Equals"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Left bracket",
+   "aliases": [
+    "bracketleft",
+    "LEFTBRACE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Right bracket",
+   "aliases": [
+    "bracketright",
+    "RIGHTBRACE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "A",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "C",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "G",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "H",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "I",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "M",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "N",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "O",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "U",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "W",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Y",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Z",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Suspend",
+   "aliases": [
+    "XF86Suspend"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sleep",
+   "aliases": [
+    "XF86Sleep"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mail",
+   "aliases": [
+    "XF86Mail",
+    "Launch Mail",
+    "Email"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Search",
+   "aliases": [
+    "XF86Search",
+    "Browser Search"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Refresh",
+   "aliases": [
+    "XF86Refresh",
+    "Reload",
+    "XF86Reload",
+    "Browser Refresh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Save",
+   "aliases": [
+    "XF86Save"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Standby",
+   "aliases": [
+    "XF86Standby"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wake Up",
+   "aliases": [
+    "XF86WakeUp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Power Off",
+   "aliases": [
+    "XF86PowerOff",
+    "XF86PowerDown"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Log Off",
+   "aliases": [
+    "XF86LogOff"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Screensaver",
+   "aliases": [
+    "XF86ScreenSaver"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brightness Up",
+   "aliases": [
+    "XF86MonBrightnessUp",
+    "Monitor Brightness Up"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Brightness Down",
+   "aliases": [
+    "XF86MonBrightnessDown",
+    "Monitor Brightness Down"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zoom In",
+   "aliases": [
+    "XF86ZoomIn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zoom Out",
+   "aliases": [
+    "XF86ZoomOut"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Touchpad Toggle",
+   "aliases": [
+    "XF86TouchpadToggle",
+    "XF86TouchpadOn",
+    "XF86TouchpadOff"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Webcam",
+   "aliases": [
+    "XF86WebCam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Messenger",
+   "aliases": [
+    "XF86Messenger"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Music",
+   "aliases": [
+    "XF86Music"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pictures",
+   "aliases": [
+    "XF86Pictures"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Video",
+   "aliases": [
+    "XF86Video"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phone",
+   "aliases": [
+    "XF86Phone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Word",
+   "aliases": [
+    "XF86Word"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Send",
+   "aliases": [
+    "XF86Send"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Reply",
+   "aliases": [
+    "XF86Reply"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spell",
+   "aliases": [
+    "XF86Spell",
+    "XF86SpellCheck"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Travel",
+   "aliases": [
+    "XF86Travel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shop",
+   "aliases": [
+    "XF86Shop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Support",
+   "aliases": [
+    "XF86Support"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tools",
+   "aliases": [
+    "XF86Tools"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Terminal",
+   "aliases": [
+    "XF86Terminal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Task Manager",
+   "aliases": [
+    "XF86Taskmanager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WWW",
+   "aliases": [
+    "XF86WWW"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "My Computer",
+   "aliases": [
+    "XF86MyComputer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Meeting",
+   "aliases": [
+    "XF86Meeting"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Memo",
+   "aliases": [
+    "XF86Memo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Market",
+   "aliases": [
+    "XF86Market"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "News",
+   "aliases": [
+    "XF86News"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iTouch",
+   "aliases": [
+    "XF86iTouch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mail Forward",
+   "aliases": [
+    "XF86MailForward"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Media Play/Pause",
+   "aliases": [
+    "XF86MediaPlayPause",
+    "Play/Pause",
+    "PLAYPAUSE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Media Player",
+   "aliases": [
+    "XF86MediaPlayer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WLAN",
+   "aliases": [
+    "XF86WLAN",
+    "Wi-Fi key"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RF Kill",
+   "aliases": [
+    "XF86RFKill",
+    "Airplane Mode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Privacy Screen Toggle",
+   "aliases": [
+    "XF86PrivacyScreenToggle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Notification Center",
+   "aliases": [
+    "XF86NotificationCenter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP System",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP User",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Reset",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clear Line",
+   "aliases": [
+    "hpClearLine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Insert Line",
+   "aliases": [
+    "hpInsertLine",
+    "Ins Line"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delete Line",
+   "aliases": [
+    "hpDeleteLine",
+    "Del Line"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Insert Char",
+   "aliases": [
+    "hpInsertChar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delete Char",
+   "aliases": [
+    "hpDeleteChar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alt Erase",
+   "aliases": [
+    "Alternate Erase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F1",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F4",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F6",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F8",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F9",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F10",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F11",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "F12",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Keypad Comma",
+   "aliases": [
+    "KPCOMMA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Keypad Plus/Minus",
+   "aliases": [
+    "KPPLUSMINUS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fast Forward",
+   "aliases": [
+    "XF86AudioForward"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yen",
+   "aliases": [
+    "Yen key"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ro",
+   "aliases": [
+    "Ro key"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macro key",
+   "aliases": [
+    "MACRO1",
+    "XF86Macro1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Status key",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiple Candidate",
+   "aliases": [
+    "Hangul_MultipleCandidate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Single Candidate",
+   "aliases": [
+    "Hangul_SingleCandidate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hangul Jamo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F25",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F26",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F27",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F28",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F29",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F30",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F31",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F33",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F34",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "F35",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Sun Video Degauss",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cursor Blink",
+   "aliases": [
+    "3270_CursorBlink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Key Click",
+   "aliases": [
+    "3270_KeyClick"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Change Screen",
+   "aliases": [
+    "3270_ChangeScreen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brightness Adjust",
+   "aliases": [
+    "XF86BrightnessAdjust"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Do Not Disturb",
+   "aliases": [
+    "XF86DoNotDisturb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Full Screen",
+   "aliases": [
+    "XF86FullScreen"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cycle Angle",
+   "aliases": [
+    "XF86CycleAngle"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Aspect Ratio",
+   "aliases": [
+    "XF86AspectRatio"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "0",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "1",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "2",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "3",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "4",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "5",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "6",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "7",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "8",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "9",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jump",
+   "aliases": [
+    "3270_Jump"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Media Stop",
+   "aliases": [
+    "XF86AudioStop"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "New",
+   "aliases": [
+    "XF86New"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "On-Screen Keyboard",
+   "aliases": [
+    "XF86OnScreenKeyboard"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Presentation",
+   "aliases": [
+    "XF86Presentation"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Kana Switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Subtitle",
+   "aliases": [
+    "XF86Subtitle"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "To Do List",
+   "aliases": [
+    "XF86ToDoList"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Xfer",
+   "aliases": [
+    "XF86Xfer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Launch key",
+   "aliases": [
+    "XF86Launch5",
+    "XF86LaunchA"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Voice Command",
+   "aliases": [
+    "XF86VoiceCommand"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Rotate Windows",
+   "aliases": [
+    "XF86RotateWindows"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Keypad JP Comma",
+   "aliases": [
+    "KPJPCOMMA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keypad Left Paren",
+   "aliases": [
+    "KPLEFTPAREN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keypad Right Paren",
+   "aliases": [
+    "KPRIGHTPAREN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "102nd key",
+   "aliases": [
+    "102ND"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erase to End of Line",
+   "aliases": [
+    "Del EOL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erase to End of Screen",
+   "aliases": [
+    "Del EOS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keyboard Backlight Toggle",
+   "aliases": [
+    "Kbdillumtoggle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Screen Lock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Camera",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coffee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Setup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Program function key",
+   "aliases": [
+    "PF key"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Enter ← Return",
+   "Hiragana/Katakana ← Katakana/Hiragana",
+   "Stop ← Sun Stop",
+   "Open ← Sun Open",
+   "Keyboard Brightness Up ← Keyboard Backlight Up",
+   "Keyboard Brightness Down ← Keyboard Backlight Down",
+   "Zen Koho ← Previous Candidate"
+  ],
+  "decisions": [
+   {
+    "a": "Alt",
+    "b": "AltGr",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alt",
+    "b": "Function key",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alt",
+    "b": "Alt Cursor",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alt",
+    "b": "L",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alt",
+    "b": "Alt Erase",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AltGr",
+    "b": "Function key",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow keys",
+    "b": "Function key",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow keys",
+    "b": "Down arrow",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Arrow keys",
+    "b": "Ro",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow keys",
+    "b": "Macro key",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backspace",
+    "b": "Function key",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backspace",
+    "b": "Space bar",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backspace",
+    "b": "Backslash",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backspace",
+    "b": "Browser Back",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Break",
+    "b": "Function key",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Break",
+    "b": "Sun Paste",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Break",
+    "b": "Media Play/Pause",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Caps Lock",
+    "b": "F-Lock",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Caps Lock",
+    "b": "Function key",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Command",
+    "b": "Function key",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Command",
+    "b": "Comma",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Command",
+    "b": "Voice Command",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Compose",
+    "b": "Function key",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ctrl",
+    "b": "Function key",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ctrl",
+    "b": "L",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Delete",
+    "b": "Function key",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Delete",
+    "b": "Delete Line",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Delete",
+    "b": "Delete Char",
+    "score": 1.8,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Delete",
+    "b": "Erase to End of Line",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Delete",
+    "b": "Erase to End of Screen",
+    "score": 1.46,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "End",
+    "b": "Function key",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "End",
+    "b": "Menu",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "End",
+    "b": "Yen",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "End",
+    "b": "Erase to End of Line",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "End",
+    "b": "Erase to End of Screen",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enter",
+    "b": "Return",
+    "score": 1.96,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Enter",
+    "b": "Function key",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enter",
+    "b": "Keypad Enter",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Return",
+    "b": "Function key",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Escape",
+    "b": "Function key",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-Lock",
+    "b": "Fn",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "F-Lock",
+    "b": "Function key",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-Lock",
+    "b": "Num Lock",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-Lock",
+    "b": "Scroll Lock",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-Lock",
+    "b": "Shift Lock",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-Lock",
+    "b": "Kana Lock",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-Lock",
+    "b": "F",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "F-Lock",
+    "b": "Screen Lock",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fn",
+    "b": "Function key",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fn",
+    "b": "New",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fn",
+    "b": "Program function key",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Gold",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Help",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Home",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Insert",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Menu",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Meta",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Num Lock",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Option",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Power",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Shift",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Space bar",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "SysRq",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Tab",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Windows key",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Backslash",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Backtick",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Semicolon",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Tilde",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Apostrophe",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Comma",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Eisu",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Muhenkan",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Henkan",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Kanji",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Hanja",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Up arrow",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Down arrow",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Super",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "ATTN",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Slash",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "F",
+    "score": 1.29,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "WLAN",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Yen",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Ro",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Macro key",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Status key",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Key Click",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Launch key",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "102nd key",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Function key",
+    "b": "Program function key",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Home",
+    "b": "Home Page",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Insert",
+    "b": "Insert Line",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Insert",
+    "b": "Insert Char",
+    "score": 1.81,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Menu",
+    "b": "Yen",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Meta",
+    "b": "Tab",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Meta",
+    "b": "L",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Meta",
+    "b": "R",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Option",
+    "b": "Open",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Page Down",
+    "b": "Down arrow",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Page Down",
+    "b": "Next Track",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Power",
+    "b": "Super",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Power",
+    "b": "Power Off",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Shift",
+    "b": "ISO Level 5 Shift",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Shift",
+    "b": "Shift Lock",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shift",
+    "b": "Kana Lock",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shift",
+    "b": "L",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shift",
+    "b": "R",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Space bar",
+    "b": "Super",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tab",
+    "b": "Back Tab",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows key",
+    "b": "Down arrow",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows key",
+    "b": "WLAN",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backslash",
+    "b": "Browser Back",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backslash",
+    "b": "Slash",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backtick",
+    "b": "Apostrophe",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Backtick",
+    "b": "Browser Back",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Comma",
+    "b": "Keypad Comma",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Comma",
+    "b": "Keypad JP Comma",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Muhenkan",
+    "b": "Henkan",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Katakana/Hiragana/Romaji",
+    "b": "Hiragana/Katakana",
+    "score": 1.74,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Katakana/Hiragana/Romaji",
+    "b": "Romaji",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Katakana/Hiragana/Romaji",
+    "b": "Kana Lock",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Katakana/Hiragana/Romaji",
+    "b": "Katakana/Hiragana",
+    "score": 1.66,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Katakana/Hiragana/Romaji",
+    "b": "Kana Switch",
+    "score": 1.86,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Kanji",
+    "b": "Hanja",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Hanja",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Mode Switch",
+    "score": 1.72,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Code Input",
+    "score": 1.62,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Hangul Romaja",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Hangul Jeonja",
+    "score": 1.73,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Hangul Banja",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Previous Candidate",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Multiple Candidate",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Single Candidate",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Han/Yeong",
+    "b": "Hangul Jamo",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hanja",
+    "b": "Hangul Romaja",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hanja",
+    "b": "Hangul Jeonja",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hanja",
+    "b": "Hangul Banja",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hanja",
+    "b": "Hangul Jamo",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ISO Level 5 Shift",
+    "b": "5",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Back Tab",
+    "b": "Left arrow",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Back Tab",
+    "b": "Browser Back",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clear",
+    "b": "Calendar",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clear",
+    "b": "Clear Line",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Up arrow",
+    "b": "Super",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Up arrow",
+    "b": "Program function key",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Down arrow",
+    "b": "Volume Down",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Down arrow",
+    "b": "Keyboard Brightness Down",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Down arrow",
+    "b": "Brightness Down",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Down arrow",
+    "b": "Keyboard Backlight Down",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Left arrow",
+    "b": "Left bracket",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Left arrow",
+    "b": "Keypad Left Paren",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Right arrow",
+    "b": "Right bracket",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Right arrow",
+    "b": "Keypad Right Paren",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keypad Enter",
+    "b": "Ident",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super",
+    "b": "L",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super",
+    "b": "R",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hyper",
+    "b": "L",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hyper",
+    "b": "R",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiragana/Katakana",
+    "b": "Katakana/Hiragana",
+    "score": 1.93,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Hangul Romaja",
+    "b": "Hangul Jeonja",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hangul Romaja",
+    "b": "Hangul Banja",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hangul Jeonja",
+    "b": "Hangul Banja",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hangul Banja",
+    "b": "Hangul Jamo",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Select",
+    "b": "Cursor Select",
+    "score": 1.43,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sun Stop",
+    "b": "Stop",
+    "score": 1.62,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Sun Copy",
+    "b": "Stop",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sun Copy",
+    "b": "Shop",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sun Copy",
+    "b": "Open",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sun Cut",
+    "b": "Eject",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sun Open",
+    "b": "Open",
+    "score": 1.55,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Keypad Plus",
+    "b": "Keypad Minus",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keypad Plus",
+    "b": "Keypad Divide",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keypad Plus",
+    "b": "Keypad Plus/Minus",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Keypad Minus",
+    "b": "Minus",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Keypad Minus",
+    "b": "Keypad Plus/Minus",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keypad Divide",
+    "b": "Slash",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Keypad Decimal",
+    "b": "Keypad Equal",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keypad Decimal",
+    "b": "Period",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Keypad Decimal",
+    "b": "Keypad Comma",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keypad Equal",
+    "b": "Equal",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Volume Up",
+    "b": "Volume Down",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mute",
+    "b": "Mic Mute",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mute",
+    "b": "Next Track",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mute",
+    "b": "Previous Track",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mute",
+    "b": "Media Stop",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mic Mute",
+    "b": "Phone",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Play",
+    "b": "Previous Track",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Play",
+    "b": "Media Play/Pause",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Play",
+    "b": "Media Player",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Play",
+    "b": "Media Stop",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Next Track",
+    "b": "Previous Track",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Next Track",
+    "b": "Media Stop",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Previous Track",
+    "b": "Audio Rewind",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Previous Track",
+    "b": "Audio Record",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Previous Track",
+    "b": "Media Stop",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Audio Rewind",
+    "b": "Audio Record",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Audio Rewind",
+    "b": "Fast Forward",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Audio Record",
+    "b": "Fast Forward",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Browser Back",
+    "b": "Search",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Browser Forward",
+    "b": "Slash",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Browser Forward",
+    "b": "Mail Forward",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Browser Forward",
+    "b": "Fast Forward",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyboard Brightness Up",
+    "b": "Keyboard Brightness Down",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyboard Brightness Up",
+    "b": "Brightness Up",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyboard Brightness Up",
+    "b": "Brightness Adjust",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyboard Brightness Up",
+    "b": "Keyboard Backlight Up",
+    "score": 1.63,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Keyboard Brightness Down",
+    "b": "Brightness Down",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyboard Brightness Down",
+    "b": "Keyboard Backlight Down",
+    "score": 1.61,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Zen Koho",
+    "b": "Previous Candidate",
+    "score": 1.64,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Minus",
+    "b": "Keypad Plus/Minus",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Suspend",
+    "b": "Sleep",
+    "score": 1.84,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Suspend",
+    "b": "Send",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mail",
+    "b": "Mail Forward",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Save",
+    "b": "Screensaver",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Save",
+    "b": "Send",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Save",
+    "b": "Travel",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stop",
+    "b": "Shop",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stop",
+    "b": "Open",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stop",
+    "b": "Media Stop",
+    "score": 1.52,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Brightness Up",
+    "b": "Brightness Down",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Brightness Up",
+    "b": "Brightness Adjust",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Zoom In",
+    "b": "Zoom Out",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Touchpad Toggle",
+    "b": "iTouch",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Messenger",
+    "b": "Meeting",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video",
+    "b": "Sun Video Degauss",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Phone",
+    "b": "New",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Send",
+    "b": "Open",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shop",
+    "b": "Open",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tools",
+    "b": "To Do List",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "News",
+    "b": "New",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mail Forward",
+    "b": "Fast Forward",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Media Play/Pause",
+    "b": "Media Player",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP System",
+    "b": "HP User",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HP System",
+    "b": "HP Reset",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Keypad Comma",
+    "b": "Keypad JP Comma",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ro",
+    "b": "Macro key",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Multiple Candidate",
+    "b": "Single Candidate",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keypad Left Paren",
+    "b": "Keypad Right Paren",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erase to End of Line",
+    "b": "Erase to End of Screen",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyboard Backlight Up",
+    "b": "Keyboard Backlight Down",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyboard Backlight Up",
+    "b": "Keyboard Backlight Toggle",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Keyboard Backlight Down",
+    "b": "Keyboard Backlight Toggle",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "keyboard-key": [
+   "key",
+   "keyboard"
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "SharePoint Workspace",
+  "why": "other: It began as Groove, made by Groove Networks, which Lotus Notes creator Ray Ozzie founded; Microsoft bought the company in 2005 and Ozzie went on to succeed Bill Gates as Chief Software Architect in 2006."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: FrontPage, Entourage and Binder are known to many tech-literate players and typed sincerely, while Groove, InfoPath and Sway have no clear in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Schedule+",
+    "why": "first: It was Office's calendar and scheduler before Outlook 97 took over that role, which makes it the forerunner of Outlook's calendar."
+   },
+   {
+    "name": "InterConnect",
+    "why": "oddity: It was an Office program sold only in Japanese editions of the suite and built around managing business-card contacts."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Entourage",
+    "kind": "insider",
+    "why": "Mac Office users who remember it as the pre-Outlook Mac mail client might type it to show deep knowledge, but it is too widely known to count as a shibboleth."
+   },
+   {
+    "name": "Binder",
+    "kind": "insider",
+    "why": "The long-gone Office Binder that grouped documents into one file is a nostalgic deep cut, but it has no strong in-joke reputation."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A desktop application (MODI) that shipped in Office XP, 2003 and 2007 for viewing, annotating and OCRing scanned TIFF/MDI documents, so it meets the scope's 'shipped in an Office edition, even if later dropped' rule.",
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "It was a scanned-document viewer with OCR that Office 2010 dropped, with Microsoft pointing users to Windows Fax and Scan or OneNote instead.",
+   "why": "It is certainly rare, but the only story is that it existed and was removed. The MDI format and the removal are trivia that nobody retells, so a reveal gets 'what is that?' and not 'great one'. It fails on obscurity without a story."
+  },
+  "contenders": [
+   {
+    "name": "SharePoint Workspace",
+    "member": true,
+    "member_why": "The Office 2010 name of Groove, a collaboration app that shipped in Office 2007 and 2010 Professional Plus. It is listed in scope as a renamed form.",
+    "kind": "other",
+    "famous_for": "It began as Groove, made by Groove Networks, which Lotus Notes creator Ray Ozzie founded; Microsoft bought the company in 2005 and Ozzie went on to succeed Bill Gates as Chief Software Architect in 2006.",
+    "why": "Hardly anyone remembers the SharePoint Workspace name, and even players who know Groove would not type it."
+   },
+   {
+    "name": "Schedule+",
+    "member": true,
+    "member_why": "A calendar and scheduling application that shipped as part of Office 95 (Schedule+ 7.0).",
+    "kind": "first",
+    "famous_for": "It was Office's calendar and scheduler before Outlook 97 took over that role, which makes it the forerunner of Outlook's calendar.",
+    "why": "It is a mid-1990s app that modern players never think of, yet anyone who used Office 95 will recognise it when it is revealed."
+   },
+   {
+    "name": "InterConnect",
+    "member": true,
+    "member_why": "A business-contact management application that shipped in Japanese editions of Office XP and 2003.",
+    "kind": "oddity",
+    "famous_for": "It was an Office program sold only in Japanese editions of the suite and built around managing business-card contacts.",
+    "why": "Players outside Japan essentially never encountered it, so almost nobody types it."
+   }
+  ],
+  "recommended": "SharePoint Workspace",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

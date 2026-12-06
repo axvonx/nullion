@@ -1,0 +1,206 @@
+{
+ "android-version": [
+  {
+   "name": "Cupcake",
+   "aliases": [
+    "Android Cupcake",
+    "Android 1.5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Donut",
+   "aliases": [
+    "Android Donut",
+    "Android 1.6"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Eclair",
+   "aliases": [
+    "Android Eclair",
+    "Android 2.0",
+    "Android 2.1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Froyo",
+   "aliases": [
+    "Android Froyo",
+    "Android 2.2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gingerbread",
+   "aliases": [
+    "Android Gingerbread",
+    "Android 2.3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Honeycomb",
+   "aliases": [
+    "Android Honeycomb",
+    "Android 3.0",
+    "Android 3.1",
+    "Android 3.2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ice Cream Sandwich",
+   "aliases": [
+    "Android Ice Cream Sandwich",
+    "ICS",
+    "Android 4.0"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jelly Bean",
+   "aliases": [
+    "Android Jelly Bean",
+    "Android 4.1",
+    "Android 4.2",
+    "Android 4.3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "KitKat",
+   "aliases": [
+    "Android KitKat",
+    "Android 4.4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lollipop",
+   "aliases": [
+    "Android Lollipop",
+    "Android 5.0",
+    "Android 5.1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Marshmallow",
+   "aliases": [
+    "Android Marshmallow",
+    "Android 6.0"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nougat",
+   "aliases": [
+    "Android Nougat",
+    "Android 7.0",
+    "Android 7.1"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Oreo",
+   "aliases": [
+    "Android Oreo",
+    "Android 8.0",
+    "Android 8.1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pie",
+   "aliases": [
+    "Android Pie",
+    "Android 9",
+    "Android 9 Pie"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Petit Four",
+   "aliases": [
+    "Android 1.1",
+    "Android Petit Four"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quince Tart",
+   "aliases": [
+    "Android 10",
+    "Android Quince Tart"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red Velvet Cake",
+   "aliases": [
+    "Android 11",
+    "Android Red Velvet Cake"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Snow Cone",
+   "aliases": [
+    "Android 12",
+    "Android Snow Cone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Snow Cone v2",
+   "aliases": [
+    "Android 12L",
+    "12L"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tiramisu",
+   "aliases": [
+    "Android 13",
+    "Android Tiramisu"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Upside Down Cake",
+   "aliases": [
+    "Android 14",
+    "Android Upside Down Cake"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vanilla Ice Cream",
+   "aliases": [
+    "Android 15",
+    "Android Vanilla Ice Cream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Baklava",
+   "aliases": [
+    "Android 16",
+    "Android Baklava"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cinnamon Bun",
+   "aliases": [
+    "Android 17",
+    "Android Cinnamon Bun"
+   ],
+   "judge": "race"
+  }
+ ]
+}

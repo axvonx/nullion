@@ -1,0 +1,63 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts",
+   "type": "dir"
+  },
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm/boot/dts",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:Fabless semiconductor companies",
+  "Category:Foundry semiconductor companies",
+  "Category:Taiwanese brands"
+ ],
+ "wikilist": [
+  "List of semiconductor fabrication plants"
+ ],
+ "context": [
+  "semiconductor",
+  "chip",
+  "integrated circuit",
+  "foundry",
+  "fabless"
+ ],
+ "covers": {
+  "integrated device manufacturers": [
+   "List of semiconductor fabrication plants",
+   "torvalds/linux/arch/arm64/boot/dts",
+   "torvalds/linux/arch/arm/boot/dts"
+  ],
+  "fabless designers": [
+   "Category:Fabless semiconductor companies",
+   "torvalds/linux/arch/arm64/boot/dts",
+   "torvalds/linux/arch/arm/boot/dts"
+  ],
+  "pure-play foundries": [
+   "Category:Foundry semiconductor companies",
+   "List of semiconductor fabrication plants"
+  ],
+  "microcontroller and embedded chipmakers": [
+   "Category:Fabless semiconductor companies",
+   "torvalds/linux/arch/arm64/boot/dts",
+   "torvalds/linux/arch/arm/boot/dts"
+  ],
+  "analog, power and RF chipmakers": [
+   "Category:Fabless semiconductor companies",
+   "List of semiconductor fabrication plants"
+  ],
+  "memory and storage chipmakers": [
+   "Category:Taiwanese brands",
+   "List of semiconductor fabrication plants",
+   "Category:Fabless semiconductor companies"
+  ],
+  "IP-core and chip-architecture designers that sell their own silicon-related designs": [
+   "Category:Fabless semiconductor companies",
+   "torvalds/linux/arch/arm64/boot/dts"
+  ]
+ }
+}

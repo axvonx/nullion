@@ -1,0 +1,61 @@
+{
+ "bitflip": {
+  "name": "Value America",
+  "why": "cautionary: Backed by Paul Allen and Fred Smith, it sold goods at or below cost and went bankrupt in August 2000, about 16 months after its April 1999 IPO."
+ },
+ "womm": [],
+ "womm_none": "Every plausible show-off pick is either a textbook answer (Pets.com, Webvan, Boo.com, eToys, Zappos) or too widely known to signal anything (Silk Road, Kozmo.com), so none passes all three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Half.com",
+    "why": "oddity: In 2000 the town of Halfway, Oregon agreed to rename itself 'Half.com, Oregon' for a year in exchange for payment and computers, the first town to rename itself after a dot-com."
+   },
+   {
+    "name": "CyberRebate",
+    "why": "oddity: CyberRebate sold goods at inflated full prices with promised 100% rebates, then filed for bankruptcy in 2001 leaving many rebates unpaid."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A defunct dot-com online retailer that sold consumer goods (computers, electronics, groceries) directly to shoppers online.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Founded by Craig Winn and backed by Paul Allen and FedEx's Fred Smith, Value America sold many goods at or below cost, went public in April 1999 and filed for Chapter 11 bankruptcy in August 2000.",
+   "why": "Players reach for Pets.com, Webvan or Boo.com for dot-com busts; Value America is almost never typed. The strongest case against it is that a cash-burning dot-com retailer is a common trope rather than a unique story. Still, its celebrity backers and its sell-below-cost model make it a recognisable cautionary tale."
+  },
+  "contenders": [
+   {
+    "name": "Value America",
+    "member": true,
+    "member_why": "Defunct consumer online retailer.",
+    "kind": "cautionary",
+    "famous_for": "Backed by Paul Allen and Fred Smith, it sold goods at or below cost and went bankrupt in August 2000, about 16 months after its April 1999 IPO.",
+    "why": "An overshadowed dot-com bust that is rarely typed next to Pets.com and Webvan."
+   },
+   {
+    "name": "Half.com",
+    "member": true,
+    "member_why": "Fixed-price online marketplace for used books, music and media, later owned by eBay.",
+    "kind": "oddity",
+    "famous_for": "In 2000 the town of Halfway, Oregon agreed to rename itself 'Half.com, Oregon' for a year in exchange for payment and computers, the first town to rename itself after a dot-com.",
+    "why": "Players type eBay, not its defunct spin-off, and the town-renaming stunt gets the 'oh, that one' reaction."
+   },
+   {
+    "name": "CyberRebate",
+    "member": true,
+    "member_why": "Defunct dot-com online shop selling consumer goods.",
+    "kind": "oddity",
+    "famous_for": "CyberRebate sold goods at inflated full prices with promised 100% rebates, then filed for bankruptcy in 2001 leaving many rebates unpaid.",
+    "why": "Almost unknown today, but its 'free after rebate' business model is a memorable dot-com absurdity."
+   }
+  ],
+  "recommended": "Value America",
+  "tricky": true,
+  "tricky_why": "Value America passes, but its story is a fairly generic dot-com cash-burn. Half.com's renaming of Halfway, Oregon is a more distinctive oddity and may be the better Bit Flip, so the owner should decide whether to keep Value America or switch."
+ },
+ "womm_dropped": []
+}

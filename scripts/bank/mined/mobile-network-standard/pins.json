@@ -1,0 +1,53 @@
+{
+ "bitflip": {
+  "name": "IEEE 802.20",
+  "why": "cautionary: In 2006 the IEEE-SA Standards Board suspended the 802.20 working group over allegations of procedural irregularities. The standard, finished in 2008, was never meaningfully deployed."
+ },
+ "womm": [],
+ "womm_none": "No candidate is typed deliberately as an in-joke or shibboleth. NMT, PDC and EV-DO are sincere deep answers, IMT-2000 and the fractional generations are obscure rather than known as clever, and 5G NR, LTE-Advanced, HSPA and 6G are ordinary answers.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Hicap",
+    "why": "first: Hicap was NTT's system, launched in Tokyo in December 1979 as the world's first commercial automated cellular network."
+   },
+   {
+    "name": "Autoradiopuhelin",
+    "why": "first: Finland's ARP network, launched in 1971, is often cited as the first public commercial mobile phone network to be successful."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "In 2006 the IEEE-SA Standards Board suspended the 802.20 Mobile Broadband Wireless Access working group over process irregularities. The standard was approved in 2008 and never saw meaningful deployment.",
+   "why": "Strongest case against it: it is a stillborn IEEE spec that most players have never heard of, and it sits at the edge of scope, since the spec lists WiMAX but not 802.20. Even so, nobody types it, and the suspension scandal is a real, checkable story rather than mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "IEEE 802.20",
+    "kind": "cautionary",
+    "famous_for": "In 2006 the IEEE-SA Standards Board suspended the 802.20 working group over allegations of procedural irregularities. The standard, finished in 2008, was never meaningfully deployed.",
+    "why": "Players typing IEEE numbers reach for 802.16 (WiMAX). 802.20 is almost never typed."
+   },
+   {
+    "name": "Hicap",
+    "kind": "first",
+    "famous_for": "Hicap was NTT's system, launched in Tokyo in December 1979 as the world's first commercial automated cellular network.",
+    "why": "Players know 1G as AMPS or NMT. The name of the Japanese system that came first is almost never typed."
+   },
+   {
+    "name": "Autoradiopuhelin",
+    "kind": "first",
+    "famous_for": "Finland's ARP network, launched in 1971, is often cited as the first public commercial mobile phone network to be successful.",
+    "why": "It is a Finnish-language pre-cellular (0G) name that almost no player would type."
+   }
+  ],
+  "recommended": "IEEE 802.20",
+  "tricky": true,
+  "tricky_why": "802.20 passes and is the confirmed pick, but it is borderline in scope: it is an IEEE MBWA spec, and the scope spec lists WiMAX but not 802.20. Hicap's world-first-cellular-network story is arguably the cleaner and more delightful reveal. The owner should decide whether to keep 802.20 or switch to Hicap."
+ },
+ "womm_dropped": []
+}

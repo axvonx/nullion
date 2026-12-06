@@ -1,0 +1,348 @@
+{
+ "windows-service": [
+  {
+   "name": "Windows Audio",
+   "aliases": [
+    "audiosrv",
+    "AudioSrv"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Computer Browser",
+   "aliases": [
+    "Browser",
+    "Browser service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCOM Server Process Launcher",
+   "aliases": [
+    "DcomLaunch",
+    "dcomlaunch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DHCP Client",
+   "aliases": [
+    "dhcpcsvc",
+    "Dhcp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DNS Client",
+   "aliases": [
+    "dnsrslvr",
+    "Dnscache"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Event Log",
+   "aliases": [
+    "Windows Event Log"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Netlogon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Remote Procedure Call",
+   "aliases": [
+    "RPC",
+    "rpcss",
+    "RpcSs",
+    "Remote Procedure Call (RPC)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Task Scheduler",
+   "aliases": [
+    "schedsvc",
+    "Schedule",
+    "Windows Task Scheduler"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Secondary Logon",
+   "aliases": [
+    "seclogon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Server",
+   "aliases": [
+    "srvsvc",
+    "LanmanServer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Simple TCP/IP Services",
+   "aliases": [
+    "tcpsvcs",
+    "SimpleTcp",
+    "SimpleTCP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Plug and Play",
+   "aliases": [
+    "umpnpmgr",
+    "PlugPlay"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Time",
+   "aliases": [
+    "w32time",
+    "W32Time"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Workstation",
+   "aliases": [
+    "wkssvc",
+    "LanmanWorkstation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WLAN AutoConfig",
+   "aliases": [
+    "wlansvc",
+    "WlanSvc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Management Instrumentation",
+   "aliases": [
+    "wmisvc",
+    "WMI",
+    "Winmgmt"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Update",
+   "aliases": [
+    "wuauserv"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Background Intelligent Transfer Service",
+   "aliases": [
+    "BITS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Multimedia Class Scheduler Service",
+   "aliases": [
+    "MMCSS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Application Layer Gateway Service",
+   "aliases": [
+    "Application-level gateway",
+    "ALG"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Volume Shadow Copy",
+   "aliases": [
+    "Shadow Copy",
+    "VSS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Error Reporting Service",
+   "aliases": [
+    "Windows Error Reporting",
+    "WerSvc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wireless Zero Configuration",
+   "aliases": [
+    "WZCSVC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Messenger",
+   "aliases": [
+    "Windows Messenger service",
+    "Microsoft Messenger service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indexing Service",
+   "aliases": [
+    "cisvc",
+    "CiSvc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Connection Sharing",
+   "aliases": [
+    "ICS",
+    "SharedAccess"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Link-Layer Topology Discovery Mapper",
+   "aliases": [
+    "Link Layer Topology Discovery",
+    "lltdsvc",
+    "LLTDSVC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Distributed Transaction Coordinator",
+   "aliases": [
+    "MSDTC",
+    "Microsoft Distributed Transaction Coordinator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Search",
+   "aliases": [
+    "WSearch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Firewall",
+   "aliases": [
+    "Windows Defender Firewall",
+    "mpssvc"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Installer",
+   "aliases": [
+    "msiserver"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Encrypting File System",
+   "aliases": [
+    "EFS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "File Replication Service",
+   "aliases": [
+    "NtFrs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Remote Management",
+   "aliases": [
+    "WinRM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Image Acquisition",
+   "aliases": [
+    "stisvc",
+    "WIA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Push Notifications System Service",
+   "aliases": [
+    "Windows Push Notification Service",
+    "WpnService",
+    "Windows Push Notifications Service"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Remote Desktop Services",
+   "aliases": [
+    "TermService"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SSDP Discovery",
+   "aliases": [
+    "Simple Service Discovery Protocol",
+    "SSDPSRV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Logical Disk Manager",
+   "aliases": [
+    "dmserver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virtual Disk",
+   "aliases": [
+    "Virtual Disk Service",
+    "VDS",
+    "vds"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Connection Manager",
+   "aliases": [
+    "Wcmsvc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Network List Service",
+   "aliases": [
+    "netprofm",
+    "Network List Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Defender Antivirus Service",
+   "aliases": [
+    "Windows Defender",
+    "Microsoft Defender Antivirus",
+    "WinDefend"
+   ],
+   "judge": "npe"
+  }
+ ]
+}

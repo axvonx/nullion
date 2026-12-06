@@ -1,0 +1,63 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py well-known-port` exited 1: d((f\"{spec['tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 337, in extract\n    raise RuntimeError(f\"extract {where}: not a whole-file registry ({f.suffix or 'no suffix'}), so the plan must say \"\n                       f\"\\\"partial\\\": <why the regex takes only some of its lines>\")\nRuntimeError: extract src/nmap/nmap-services: not a whole-file registry (no suffix), so the plan must say \"partial\": <why the regex takes only some of its lines>",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "nmap/nmap",
+    "dir": "nmap",
+    "paths": [
+     "nmap-services"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/nmap",
+    "file": "nmap-services",
+    "regex": "^(\\S+)\\s+(\\d{1,4})/(?:tcp|udp)\\s"
+   }
+  ],
+  "wikilist": [
+   "List of TCP and UDP port numbers"
+  ],
+  "context": [
+   "port",
+   "TCP",
+   "UDP"
+  ],
+  "covers": {
+   "web and transport security": [
+    "src/nmap",
+    "List of TCP and UDP port numbers"
+   ],
+   "remote access and shell": [
+    "src/nmap",
+    "List of TCP and UDP port numbers"
+   ],
+   "file transfer and sharing": [
+    "src/nmap",
+    "List of TCP and UDP port numbers"
+   ],
+   "mail": [
+    "src/nmap",
+    "List of TCP and UDP port numbers"
+   ],
+   "naming, addressing and time": [
+    "src/nmap",
+    "List of TCP and UDP port numbers"
+   ],
+   "network management and logging": [
+    "src/nmap",
+    "List of TCP and UDP port numbers"
+   ],
+   "databases and data stores": [
+    "src/nmap",
+    "List of TCP and UDP port numbers"
+   ],
+   "legacy and informational services": [
+    "src/nmap",
+    "List of TCP and UDP port numbers"
+   ]
+  }
+ }
+}

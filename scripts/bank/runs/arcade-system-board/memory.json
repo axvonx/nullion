@@ -1,0 +1,556 @@
+{
+ "subkinds": [
+  {
+   "name": "Sega boards",
+   "answers": [
+    {
+     "name": "NAOMI",
+     "aliases": [
+      "Sega NAOMI",
+      "New Arcade Operation Machine Idea"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sega Model 2",
+     "aliases": [
+      "Model 2",
+      "Model 2A",
+      "Model 2B",
+      "Model 2C"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "System 16",
+     "aliases": [
+      "Sega System 16",
+      "System 16A",
+      "System 16B"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sega Model 3",
+     "aliases": [
+      "Model 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sega System 32",
+     "aliases": [
+      "System 32",
+      "System 32 Multi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sega System 18",
+     "aliases": [
+      "System 18"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sega Model 1",
+     "aliases": [
+      "Model 1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Triforce",
+     "aliases": [
+      "Sega Triforce",
+      "Nintendo Triforce"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sega Lindbergh",
+     "aliases": [
+      "Lindbergh"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NAOMI 2",
+     "aliases": [
+      "Sega NAOMI 2",
+      "Naomi2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RingEdge",
+     "aliases": [
+      "Sega RingEdge",
+      "RingEdge 2",
+      "Ring Edge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sega Chihiro",
+     "aliases": [
+      "Chihiro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sega ST-V",
+     "aliases": [
+      "ST-V",
+      "Titan Video",
+      "Sega Titan Video"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sega System 24",
+     "aliases": [
+      "System 24"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sega Hikaru",
+     "aliases": [
+      "Hikaru"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/sega",
+     "why": "MAME driver dir for Sega boards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Arcade system boards",
+     "why": "Wikipedia category of arcade system boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_arcade_system_boards",
+     "why": "Wikipedia list of boards by maker"
+    }
+   ]
+  },
+  {
+   "name": "Capcom boards",
+   "answers": [
+    {
+     "name": "CPS-2",
+     "aliases": [
+      "CPS2",
+      "Capcom Play System 2",
+      "CP System II"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CPS-1",
+     "aliases": [
+      "CPS1",
+      "Capcom Play System",
+      "Capcom Play System 1",
+      "CP System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CPS-3",
+     "aliases": [
+      "CPS3",
+      "Capcom Play System 3",
+      "CP System III"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CPS Changer",
+     "aliases": [
+      "CP System Changer",
+      "CPS-Changer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/capcom",
+     "why": "MAME driver dir for Capcom boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_arcade_system_boards",
+     "why": "Wikipedia list includes Capcom boards"
+    }
+   ]
+  },
+  {
+   "name": "SNK boards",
+   "answers": [
+    {
+     "name": "Neo Geo",
+     "aliases": [
+      "Neo Geo MVS",
+      "MVS",
+      "Neo-Geo",
+      "NeoGeo",
+      "Neo Geo Multi Video System"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Hyper Neo Geo 64",
+     "aliases": [
+      "HNG64",
+      "Hyper NeoGeo 64",
+      "Hyper Neo-Geo 64"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/snk",
+     "why": "MAME driver dir for SNK boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_arcade_system_boards",
+     "why": "Wikipedia list includes SNK boards"
+    }
+   ]
+  },
+  {
+   "name": "Namco boards",
+   "answers": [
+    {
+     "name": "Namco System 22",
+     "aliases": [
+      "System 22"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Namco System 12",
+     "aliases": [
+      "System 12"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Namco System 11",
+     "aliases": [
+      "System 11"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Namco System 246",
+     "aliases": [
+      "System 246"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Namco NA-1",
+     "aliases": [
+      "NA-1",
+      "NA1",
+      "Namco NA1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Namco System 1",
+     "aliases": [
+      "System 1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Namco System 10",
+     "aliases": [
+      "System 10"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Namco System 256",
+     "aliases": [
+      "System 256"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Namco System 21",
+     "aliases": [
+      "System 21"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Namco System 23",
+     "aliases": [
+      "System 23",
+      "Super System 23"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/namco",
+     "why": "MAME driver dir for Namco boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_arcade_system_boards",
+     "why": "Wikipedia list includes Namco boards"
+    }
+   ]
+  },
+  {
+   "name": "Taito boards",
+   "answers": [
+    {
+     "name": "Taito F3",
+     "aliases": [
+      "F3 System",
+      "Taito F3 System",
+      "F3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Taito Type X",
+     "aliases": [
+      "Type X",
+      "TypeX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Taito F2 System",
+     "aliases": [
+      "Taito F2",
+      "F2 System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Taito Type X2",
+     "aliases": [
+      "Type X2",
+      "TypeX2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Taito Wolf System",
+     "aliases": [
+      "Wolf System",
+      "Taito Wolf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Taito G-NET",
+     "aliases": [
+      "G-NET",
+      "GNET"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/taito",
+     "why": "MAME driver dir for Taito boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_arcade_system_boards",
+     "why": "Wikipedia list includes Taito boards"
+    }
+   ]
+  },
+  {
+   "name": "Konami, Irem, Midway and Atari boards",
+   "answers": [
+    {
+     "name": "Konami GX",
+     "aliases": [
+      "GX System",
+      "Konami GX System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Atari System 1",
+     "aliases": [
+      "System 1 Atari"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Midway Y-Unit",
+     "aliases": [
+      "Y-Unit",
+      "Y Unit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Irem M72",
+     "aliases": [
+      "M72",
+      "Irem M-72"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Irem M92",
+     "aliases": [
+      "M92",
+      "Irem M-92"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari System 2",
+     "aliases": [
+      "System 2 Atari"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Midway T-Unit",
+     "aliases": [
+      "T-Unit",
+      "T Unit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/konami",
+     "why": "MAME driver dir for Konami boards"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/irem",
+     "why": "MAME driver dir for Irem boards"
+    },
+    {
+     "kind": "local",
+     "ref": "src/mame/midway",
+     "why": "MAME driver dir for Midway boards"
+    }
+   ]
+  },
+  {
+   "name": "Nintendo boards",
+   "answers": [
+    {
+     "name": "PlayChoice-10",
+     "aliases": [
+      "PlayChoice 10",
+      "PC-10",
+      "PlayChoice10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VS. System",
+     "aliases": [
+      "Vs. System",
+      "VS System",
+      "Nintendo VS System",
+      "Vs. Unisystem",
+      "VS UniSystem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nintendo Super System",
+     "aliases": [
+      "Super System Nintendo arcade",
+      "Nintendo Super System arcade"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/mame/nintendo",
+     "why": "MAME driver dir for Nintendo boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_arcade_system_boards",
+     "why": "Wikipedia list includes Nintendo boards"
+    }
+   ]
+  },
+  {
+   "name": "Console-chipset and PC-based arcade platforms",
+   "answers": [
+    {
+     "name": "Sony ZN-1",
+     "aliases": [
+      "ZN-1",
+      "ZN1",
+      "Capcom ZN-1",
+      "Sony ZN1",
+      "Sony ZiNc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Konami System 573",
+     "aliases": [
+      "System 573",
+      "Konami 573"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Namco System ES1",
+     "aliases": [
+      "System ES1",
+      "ES1"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Arcade system boards",
+     "why": "Wikipedia category of arcade system boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_arcade_system_boards",
+     "why": "Wikipedia list covers PS1 and PC-based boards"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

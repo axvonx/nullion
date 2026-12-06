@@ -1,0 +1,13 @@
+[
+ {
+  "name": "unsafe",
+  "a": {
+   "name": "unsafe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unsafe (golang/go/src (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

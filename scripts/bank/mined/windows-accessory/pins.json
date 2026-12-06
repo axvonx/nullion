@@ -1,0 +1,61 @@
+{
+ "bitflip": {
+  "name": "SULFNBK.EXE",
+  "why": "cautionary: A 2001 chain-email hoax persuaded users to delete SULFNBK.EXE, the real Windows 98/ME long-filename restore utility, by claiming it was a virus."
+ },
+ "womm": [
+  {
+   "name": "Edlin",
+   "kind": "joke",
+   "why": "DOS veterans tease it as the notoriously awkward line editor Tim Paterson wrote in a few weeks, so typing it signals shared pain, though ordinary players would not give it sincerely.",
+   "sceptic": "Strongest case against: a tech-literate player might name it sincerely as a DOS-bundled program, but few would since it is long gone, and the typical answers are Notepad or Paint; its reputation as THE clever answer is real: Tim Paterson's quickly written line editor, shipped with MS-DOS and Windows until 2000s versions, is a famous in-joke of awkwardness that veterans bring up to signal shared pain."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Dr. Watson",
+    "why": "oddity: Windows' crash-diagnosis tool was named Dr. Watson after Sherlock Holmes's assistant and wrote post-mortem logs of crashed programs from Windows 3.x through XP."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Dr. Watson",
+    "kind": "insider",
+    "why": "Windows veterans bring up its Sherlock Holmes name and its crash-dump role, but many tech-literate players would still type it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "In 2001 a widely forwarded hoax email told users that SULFNBK.EXE was a virus and to delete it, but it was the genuine Windows 98/ME utility for restoring long file names, so thousands of people deleted a real system file.",
+   "why": "Strongest case against: it is a background helper rather than a program users launch, and the hoax is familiar to 2001-era IT veterans. Even so, almost no player would type an 8.3 filename for this prompt, and the hoax is a well-known lesson in social engineering, so it is not merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "SULFNBK.EXE",
+    "kind": "cautionary",
+    "famous_for": "A 2001 chain-email hoax persuaded users to delete SULFNBK.EXE, the real Windows 98/ME long-filename restore utility, by claiming it was a virus.",
+    "why": "It is a bare system filename that players never reach for when naming Windows programs."
+   },
+   {
+    "name": "Edlin",
+    "kind": "other",
+    "famous_for": "Edlin was the line editor Tim Paterson wrote for 86-DOS in about two weeks, it became MS-DOS's only editor until version 5, and it still shipped with 32-bit Windows.",
+    "why": "Players type Notepad or the MS-DOS Editor; few remember that Windows carried a DOS line editor."
+   },
+   {
+    "name": "Dr. Watson",
+    "kind": "oddity",
+    "famous_for": "Windows' crash-diagnosis tool was named Dr. Watson after Sherlock Holmes's assistant and wrote post-mortem logs of crashed programs from Windows 3.x through XP.",
+    "why": "It ran mostly when programs crashed, so players rarely think of it as a program that came with Windows."
+   }
+  ],
+  "recommended": "SULFNBK.EXE",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

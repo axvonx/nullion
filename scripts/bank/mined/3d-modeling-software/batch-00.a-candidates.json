@@ -1,0 +1,68 @@
+{
+ "3d-modeling-software": [
+  {
+   "name": "Shade 3D",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shade 3D (Wikipedia page: Comparison of 3D computer graphics software (list entries))"
+  },
+  {
+   "name": "form-Z",
+   "aliases": [
+    "formZ"
+   ],
+   "judge": "race",
+   "evidence": "form-Z pro/jr/free (Wikipedia page: Comparison of 3D computer graphics software (list entries))"
+  },
+  {
+   "name": "SketchUp",
+   "aliases": [
+    "Google SketchUp"
+   ],
+   "judge": "npe",
+   "evidence": "SketchUp Desktop (Wikipedia page: Comparison of 3D computer graphics software (list entries))"
+  },
+  {
+   "name": "Tinkercad",
+   "aliases": [
+    "Autodesk Tinkercad"
+   ],
+   "judge": "leak",
+   "evidence": "Tinkercad (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "Xfrog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xfrog (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "SpeedTree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpeedTree (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "E-on Vue",
+   "aliases": [
+    "Vue"
+   ],
+   "judge": "race",
+   "evidence": "E-on Vue (Wikipedia Category:3D graphics software (article titles))"
+  },
+  {
+   "name": "CityEngine",
+   "aliases": [
+    "Esri CityEngine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CityEngine (Wikipedia page: Comparison of 3D computer graphics software (list entries))"
+  },
+  {
+   "name": "OpenFX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenFX (software) (Wikipedia Category:3D graphics software (article titles))"
+  }
+ ]
+}

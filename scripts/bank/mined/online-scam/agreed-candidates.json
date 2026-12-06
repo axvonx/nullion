@@ -1,0 +1,359 @@
+{
+ "online-scam": [
+  {
+   "name": "phishing",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "vishing",
+   "aliases": [
+    "voice phishing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "in-session phishing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "romance scam",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "lottery scam",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "tech support scam",
+   "aliases": [
+    "technical support scam"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "419 scam",
+   "aliases": [
+    "advance-fee scam",
+    "advance-fee fraud",
+    "Spanish Prisoner"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "pig butchering",
+   "aliases": [
+    "pig butchering scam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SIM swapping",
+   "aliases": [
+    "SIM swap attack",
+    "SIM swap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "exit scam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "overpayment scam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "account takeover",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "identity theft",
+   "aliases": [
+    "identity fraud"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "pretexting",
+   "aliases": [
+    "pretext"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ponzi scheme",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pyramid scheme",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pump and dump",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "escrow scam",
+   "aliases": [
+    "bogus escrow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "brushing scam",
+   "aliases": [
+    "brushing"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "government impersonation scam",
+   "aliases": [
+    "IRS impersonation scam",
+    "SSA impersonation scam",
+    "police impersonation"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "locksmith scam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "moving scam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "domain name scam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "work-at-home scheme",
+   "aliases": [
+    "work-at-home scam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "blessing scam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bride scam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "can you hear me scam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pension liberation fraud",
+   "aliases": [
+    "pension liberation",
+    "pension liberation scam"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "high-yield investment program",
+   "aliases": [
+    "HYIP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "foreign exchange fraud",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fortune telling fraud",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "credit card fraud",
+   "aliases": [
+    "carding"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "parcel mule scam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "black money scam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIM closure fraud",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "phishing",
+   "aliases": [
+    "bank login scam"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "lottery scam",
+   "aliases": [
+    "lottery fraud"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "romance scam",
+   "aliases": [
+    "romance fraud"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "grandparent scam",
+   "aliases": [
+    "grandparent fraud"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tech support scam",
+   "aliases": [
+    "fake support call",
+    "Fake support call"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "fake antivirus scam",
+   "aliases": [
+    "fake antivirus",
+    "scareware scam",
+    "Fake antivirus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "carding",
+   "aliases": [
+    "carding fraud"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Spanish prisoner scam",
+   "aliases": [
+    "Spanish prisoner",
+    "Spanish Prisoner",
+    "advance-fee fraud"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "call forwarding scam",
+   "aliases": [
+    "call forwarding fraud"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fake job scam",
+   "aliases": [
+    "phony job offer scam",
+    "fake casting agent scam",
+    "Phony job offer scam",
+    "fake job offer scam"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "government impersonation scam",
+   "aliases": [
+    "pay up or be arrested scam",
+    "Pay up or be arrested scam",
+    "arrest warrant scam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "rental scam",
+   "aliases": [
+    "rental scams",
+    "Rental scams",
+    "fake rental listing scam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "mystery shopper scam",
+   "aliases": [
+    "mystery shopping scam",
+    "Mystery shopping"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fake debt collector scam",
+   "aliases": [
+    "fraudulent collection agency",
+    "Fraudulent collection agencies",
+    "debt collection scam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "diploma mill",
+   "aliases": [
+    "fake degree scam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "directory scam",
+   "aliases": [
+    "fraudulent directory solicitation",
+    "Fraudulent directory solicitations",
+    "business directory scam"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iraqi dinar scam",
+   "aliases": [
+    "Iraqi dinar",
+    "Iraqi Dinar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "recovery room scam",
+   "aliases": [
+    "recovery room",
+    "Recovery room",
+    "recovery scam"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

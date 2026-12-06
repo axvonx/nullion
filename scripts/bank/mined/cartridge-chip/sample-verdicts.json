@@ -1,0 +1,102 @@
+{
+ "Sunsoft 5B": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Sunsoft 5B as a mapper with sound; race tier matches the scope example."
+ },
+ "Namco 163": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope names Namco 163 as a mapper with sound; leak tier matches the example."
+ },
+ "MMC1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core NES mapper, present in Mesen2 files; npe tier matches the example."
+ },
+ "Sunsoft FME-7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope; heisenbug tier matches the example."
+ },
+ "DSP-3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SNES DSP-n coprocessor, listed on the Wikipedia SNES chips list; used in few games, so race is plausible."
+ },
+ "VRC7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Konami mapper with sound; race tier matches the example."
+ },
+ "MBC3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game Boy memory bank controller, a scope example; npe tier matches. Kept from memory but well known."
+ },
+ "CNROM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named NES mapper in Mesen2 files; npe tier matches the example."
+ },
+ "DSP-2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SNES DSP-n coprocessor on the Wikipedia list; race is plausible."
+ },
+ "VRC5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Konami VRC5 is listed on the Wikipedia MMC page, so it is a named mapper chip; obscure, so heisenbug fits."
+ },
+ "Sunsoft 4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Sunsoft mapper on the Wikipedia MMC list; deep obscurity fits heisenbug."
+ },
+ "GxROM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named NES discrete-logic board, in Mesen2 files; race is plausible."
+ },
+ "VRC3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Konami VRC3 mapper on the Wikipedia MMC list (used in Salamander); deep tier fits."
+ },
+ "OBC-1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SNES coprocessor named in scope; race tier matches the example."
+ },
+ "AxROM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope; leak tier matches the example."
+ },
+ "DSP-1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example; off-by-one tier matches."
+ },
+ "GTROM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named board and mapper (Cheetahmen II, Mapper 111) on the Wikipedia MMC list; very obscure, so heisenbug fits."
+ },
+ "MMC6": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope; heisenbug tier matches the example."
+ },
+ "Namco 109": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Namco 109 is a named mapper ASIC on the Wikipedia MMC list; race is plausible."
+ },
+ "ST010": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SNES coprocessor named in scope; heisenbug tier matches the example. ST011 is a variant accepted under it."
+ }
+}

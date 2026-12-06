@@ -1,0 +1,452 @@
+{
+ "mac-bundled-app": [
+  {
+   "name": "Calculator",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Calendar",
+   "aliases": [
+    "iCal"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Contacts",
+   "aliases": [
+    "Address Book"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Font Book",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Front Row",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grapher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "iChat",
+   "aliases": [
+    "Messages"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iDVD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iMovie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhoto",
+   "aliases": [
+    "Photos"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "iSync",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iWeb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Keynote",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Numbers",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pages",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TextEdit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Time Machine",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sherlock",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Disk Copy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disk First Aid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacPaint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MacWrite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SimpleText",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TeachText",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HyperCard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple HD SC Setup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple File Exchange",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dashboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dictionary",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Automator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Photo Booth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GarageBand",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Stickies",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Safari",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Finder",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Disk Utility",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Keychain Access",
+   "aliases": [
+    "Keychain"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iTunes",
+   "aliases": [
+    "Apple Music",
+    "Music"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Preview",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mail",
+   "aliases": [
+    "Apple Mail"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Maps",
+   "aliases": [
+    "Apple Maps"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Podcasts",
+   "aliases": [
+    "Apple Podcasts"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Books",
+   "aliases": [
+    "Apple Books",
+    "iBooks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "News",
+   "aliases": [
+    "Apple News"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Notes",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Reminders",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Home",
+   "aliases": [
+    "Apple Home"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Weather",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Freeform",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Passwords",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Translate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shortcuts",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FaceTime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Boot Camp Assistant",
+   "aliases": [
+    "Boot Camp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Chess",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Terminal",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Activity Monitor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Console",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "QuickTime Player",
+   "aliases": [
+    "QuickTime"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Image Capture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Color Meter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Key Caps",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scrapbook",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chooser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iWork",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iLife",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Journal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Find My",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Note Pad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Puzzle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System Settings",
+   "aliases": [
+    "System Preferences"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cyberdog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleWorks",
+   "aliases": [
+    "ClarisWorks"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "iTunes ← Music"
+  ],
+  "decisions": [
+   {
+    "a": "iTunes",
+    "b": "Music",
+    "score": 1.2,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Mail",
+    "b": "Maps",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Books",
+    "b": "AppleWorks",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "mac-bundled-app": [
+   "Mac",
+   "macOS",
+   "Mac OS",
+   "Apple"
+  ]
+ }
+}

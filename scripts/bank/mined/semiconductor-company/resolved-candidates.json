@@ -1,0 +1,181 @@
+{
+ "semiconductor-company": [
+  {
+   "name": "Dynex Semiconductor",
+   "aliases": [
+    "Dynex"
+   ],
+   "judge": "heisenbug",
+   "why": "UK power semiconductor maker, operating"
+  },
+  {
+   "name": "EM Microelectronic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Swatch Group chipmaker, operating"
+  },
+  {
+   "name": "Cixtech",
+   "aliases": [
+    "cix"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Arm SoC firm; name uncertain"
+  },
+  {
+   "name": "Imagination Technologies",
+   "aliases": [],
+   "judge": "race",
+   "why": "GPU IP designer, still trading"
+  },
+  {
+   "name": "OmniVision",
+   "aliases": [
+    "OmniVision Technologies"
+   ],
+   "judge": "race",
+   "why": "Image sensor chip designer"
+  },
+  {
+   "name": "THine Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese fabless chip designer"
+  },
+  {
+   "name": "MCube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MEMS fabless; status unsure"
+  },
+  {
+   "name": "PEZY Computing",
+   "aliases": [
+    "PEZY"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Status unsure after 2017 fraud"
+  },
+  {
+   "name": "Chelsio Communications",
+   "aliases": [
+    "Chelsio"
+   ],
+   "judge": "heisenbug",
+   "why": "Network ASIC designer, operating"
+  },
+  {
+   "name": "Greenliant Systems",
+   "aliases": [
+    "Greenliant"
+   ],
+   "judge": "heisenbug",
+   "why": "Flash memory chip designer"
+  },
+  {
+   "name": "C-Media",
+   "aliases": [
+    "C-Media Electronics"
+   ],
+   "judge": "heisenbug",
+   "why": "Audio chip designer, operating"
+  },
+  {
+   "name": "SJ Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Foundry/packaging; membership unsure"
+  },
+  {
+   "name": "CEITEC",
+   "aliases": [
+    "Centro Nacional de Tecnologia Eletrônica Avançada"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Brazilian fab; status uncertain"
+  },
+  {
+   "name": "Silterra",
+   "aliases": [
+    "Silterra Malaysia"
+   ],
+   "judge": "heisenbug",
+   "why": "Malaysian foundry, operating"
+  },
+  {
+   "name": "Episil",
+   "aliases": [
+    "Episil Semiconductor",
+    "Episil Technologies"
+   ],
+   "judge": "heisenbug",
+   "why": "Taiwanese foundry, operating"
+  },
+  {
+   "name": "Lite-On Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Discrete semiconductor maker"
+  },
+  {
+   "name": "WIN Semiconductors",
+   "aliases": [
+    "Win Semiconductor"
+   ],
+   "judge": "heisenbug",
+   "why": "GaAs RF foundry, operating"
+  },
+  {
+   "name": "Visera Technologies",
+   "aliases": [
+    "Visera"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Optical filters; chipmaker unsure"
+  },
+  {
+   "name": "GTA Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shanghai foundry, formerly ASMC"
+  },
+  {
+   "name": "Shanghai Belling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese IC designer, operating"
+  },
+  {
+   "name": "CR Micro",
+   "aliases": [
+    "CRMicro",
+    "China Resources Microelectronics"
+   ],
+   "judge": "heisenbug",
+   "why": "Chinese IDM, operating"
+  },
+  {
+   "name": "Sanan Optoelectronics",
+   "aliases": [
+    "Sanan IC",
+    "San'an Optoelectronics"
+   ],
+   "judge": "heisenbug",
+   "why": "Compound semiconductor maker, operating"
+  },
+  {
+   "name": "Taiwan Semiconductor Company Limited",
+   "aliases": [
+    "Taiwan Semiconductor Co"
+   ],
+   "judge": "heisenbug",
+   "why": "Discrete device maker, operating"
+  }
+ ]
+}

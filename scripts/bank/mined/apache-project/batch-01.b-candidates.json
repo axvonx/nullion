@@ -1,0 +1,915 @@
+{
+ "apache-project": [
+  {
+   "name": "HTTP Server",
+   "aliases": [
+    "httpd",
+    "Apache web server",
+    "Apache HTTP Server"
+   ],
+   "judge": "off-by-one",
+   "evidence": "HTTP Server: The Apache HTTP Server application 'httpd' (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Tomcat",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Tomcat: web container for serving servlets and JSP (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Kafka",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Kafka: a message broker software (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Spark",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bahir: extensions to distributed analytic platforms such as Apache Spark (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Hadoop",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apache Hadoop (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Maven",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Maven (Wikipedia Category:Java development tools (article titles))"
+  },
+  {
+   "name": "Cassandra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cassandra: highly scalable second-generation distributed database (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Lucene",
+   "aliases": [
+    "Lucene Core"
+   ],
+   "judge": "npe",
+   "evidence": "Apache Lucene Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Solr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Solr: enterprise search server based on the Lucene Java search library (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Subversion",
+   "aliases": [
+    "SVN"
+   ],
+   "judge": "npe",
+   "evidence": "Subversion: open source version control (client/server) system (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Ant",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Ant (Wikipedia Category:Java development tools (article titles))"
+  },
+  {
+   "name": "Groovy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Groovy: an object-oriented, dynamic programming language for the Java platform (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "NetBeans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NetBeans (Wikipedia Category:Java development tools (article titles))"
+  },
+  {
+   "name": "OpenOffice",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "OpenOffice: an open-source, office-document productivity suite (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Struts",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Struts: Java web applications framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "CouchDB",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CouchDB: Document-oriented database (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "JMeter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache JMeter (Wikipedia Category:Java development tools (article titles))"
+  },
+  {
+   "name": "Log4j",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Log4j: Apache Log4j (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Cordova",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cordova: mobile development framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Thrift",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Thrift : Interface definition language and binary communication protocol that is used to define and create services for numerous languages (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Airflow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Airflow: Python-based platform to programmatically author, schedule and monitor workflows (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Flink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flink: fast and reliable large-scale data processing engine. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Camel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Camel: declarative routing and mediation rules engine which implements the Enterprise Integration Patterns using a Java-based domain specific language (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "ActiveMQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ActiveMQ: message broker supporting different communication protocols and clients, including a full Java Message Service (JMS) 1.1 client. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Hive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hive: the Apache Hive data warehouse software facilitates querying and managing large datasets residing in distributed storage. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "HBase",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HBase: Apache HBase software is the Hadoop database. Think of it as a distributed, scalable, big data store (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Pig",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pig: a platform for analyzing large data sets on Hadoop (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "ZooKeeper",
+   "aliases": [
+    "Zookeeper",
+    "Zoo Keeper"
+   ],
+   "judge": "leak",
+   "evidence": "Curator: builds on ZooKeeper and handles the complexity of managing connections to the ZooKeeper cluster and retrying operations (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Storm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Storm (Wikipedia Category:Cloud infrastructure (article titles))"
+  },
+  {
+   "name": "Beam",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Beam, an uber-API for big data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Ignite",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ignite: an In-Memory Data Fabric providing in-memory data caching, partitioning, processing, and querying components (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Superset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Superset: enterprise-ready web application for data exploration, data visualization and dashboarding (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "NiFi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NiFi: easy to use, powerful, and reliable system to process and distribute data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Mesos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Mesos (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "CloudStack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache CloudStack (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Velocity Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Xerces",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Xerces: validating XML parser (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "POI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache POI Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "PDFBox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PDFBox: Java based PDF library (reading, text extraction, manipulation, viewer) (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Derby",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Derby: pure Java relational database management system (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Geronimo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Geronimo: Java EE server (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Felix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Felix: implementation of the OSGi Release 5 core framework specification (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "TomEE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TomEE: an all-Apache Java EE 6 Web Profile stack for Apache Tomcat (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Karaf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Karaf: an OSGi distribution for server-side applications. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Parquet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Parquet: a general-purpose columnar storage format (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Avro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Avro: a data serialization system. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Nutch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nutch: a highly extensible and scalable open source web crawler (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Mahout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mahout: machine learning and data mining solution. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "SpamAssassin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SpamAssassin: email filter used to identify spam (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Traffic Server",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Traffic Control: Built around Apache Traffic Server as the caching software, Traffic Control implements all the core functions of a modern CDN. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Wicket",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wicket: component-based Java web framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "CXF",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CXF: web services framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Flume",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flume: large scale log aggregation framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Oozie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Oozie: a workflow scheduler system to manage Apache Hadoop jobs. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Sqoop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sqoop: a tool designed for efficiently transferring bulk data between Apache Hadoop and structured datastores such as relational databases (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Zeppelin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zeppelin: a collaborative data analytics and visualization tool for distributed, general-purpose data processing systems (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Ambari",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ambari: makes Hadoop cluster provisioning, managing, and monitoring dead simple (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Jena",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jena is an open source Semantic Web framework for Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Ivy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Ivy (Wikipedia Category:Java development tools (article titles))"
+  },
+  {
+   "name": "Axis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Axis Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Commons",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Commons: reusable Java libraries and utilities too small to merit their own project (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Wave",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WaveMaker (Wikipedia Category:Java development tools (article titles))"
+  },
+  {
+   "name": "Arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arrow: \"A high-performance cross-system data layer for columnar in-memory analytics\". (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Pulsar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pulsar: distributed pub-sub messaging system originally created at Yahoo (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Druid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Druid: high-performance, column-oriented, distributed data store (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Impala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Impala: a high-performance distributed SQL engine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "NuttX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NuttX: mature, real-time embedded operating system (RTOS) (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Drill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Drill (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Hudi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hudi: provides atomic upserts and incremental data streams on Big Data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Iceberg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Iceberg: an open standard for analytic SQL tables, designed for high performance and ease of use. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Kylin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kylin: distributed analytics engine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Shiro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shiro: a simple to use Java Security Framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tapestry: component-based Java web framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Flex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flex: cross-platform SDK for developing and deploying rich Internet applications. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Jackrabbit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jackrabbit: implementation of the Java Content Repository API (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "James",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "James: Java email and news server (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "MXNet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MXNet: Deep learning programming framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "TVM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TVM: an end to end machine learning compiler framework for CPUs, GPUs and accelerators (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Batik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Batik: pure Java library for SVG content manipulation (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "OpenNLP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenNLP: natural language processing toolkit (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Accumulo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Accumulo: secure implementation of Bigtable (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cayenne: Java ORM framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Calcite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Calcite: dynamic data management framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Doris",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Doris: MPP-based interactive SQL data warehousing for reporting and analysis, good for both high-throughput scenarios and high-concurrency point queries (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Dubbo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dubbo: high-performance, lightweight, Java-based RPC framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Geode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Geode: low latency, high concurrency data management solutions (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Guacamole",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Guacamole: HTML5 web application for accessing remote desktops (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Helix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Helix: a cluster management framework for partitioned and replicated distributed resources (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Kudu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kudu: a distributed columnar storage engine built for the Apache Hadoop ecosystem (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Libcloud",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Libcloud: a standard Python library that abstracts away differences among multiple cloud provider APIs. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Log4net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Log4net: provides logging services for .NET. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Log4cxx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Log4cxx: provides logging services for C++. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Lucene.NET",
+   "aliases": [
+    "Lucene.Net"
+   ],
+   "judge": "race",
+   "evidence": "Lucene.NET: a port of the Lucene search engine library, written in C# and targeted at .NET runtime users. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "MINA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache MINA Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Mynewt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mynewt: embedded OS optimized for networking and built for remote management of constrained devices (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "OFBiz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OFBiz: Open for Business: enterprise automation software (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "OpenWhisk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenWhisk: distributed Serverless computing platform (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "OpenMeetings",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenMeetings: video conferencing, instant messaging, white board and collaborative document editing application (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "ORC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ORC: columnar file format for big data workloads (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Ozone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ozone: scalable, redundant, and distributed object store for Hadoop (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Phoenix: SQL layer on HBase (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Pinot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pinot: a column-oriented, open-source, distributed data store written in Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Ranger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ranger: a framework to enable, monitor and manage comprehensive data security across the Hadoop platform (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Samza",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samza: Stream Processing Framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Sling",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sling: innovative Web framework based on JCR and OSGi (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "SkyWalking",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SkyWalking: application performance management and monitoring (APM) (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Synapse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Synapse: a lightweight and high-performance Enterprise Service Bus (ESB) (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Syncope",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Syncope: an Open Source system for managing digital identities in enterprise environments. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Turbine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Turbine: a servlet based framework that allows Java developers to quickly build web applications (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "UIMA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UIMA: unstructured content analytics framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Xalan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xalan: XSLT processors in Java and C++ (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "XMLBeans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache XMLBeans (Wikipedia Category:Java development tools (article titles))"
+  },
+  {
+   "name": "Continuum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Continuum (Wikipedia Category:Java development tools (article titles))"
+  },
+  {
+   "name": "Hama",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Hama (Wikipedia Category:Cloud infrastructure (article titles))"
+  },
+  {
+   "name": "Zipkin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zipkin: distributed tracing system (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Cocoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cocoon: XML publishing framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harmony: Java SE 5 and 6 runtime and development kit (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amazon Aurora (Wikipedia Category:Cloud infrastructure (article titles))"
+  },
+  {
+   "name": "Xindice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xindice: XML Database (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Crimson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crimson: Java XML parser which supports XML 1.0 via various APIs (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "ECS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ECS: API for generating elements for various markup languages (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Lenya",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lenya: content management system (CMS) based on Apache Cocoon (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Excalibur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Excalibur: Java inversion of control framework including containers and components (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Gump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gump: integration, dependencies, and versioning management (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Beehive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beehive: Java visual object model (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Buildr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buildr: a build system for Java-based applications, including support for Scala, Groovy and a growing number of JVM languages and tools (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Chukwa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chukwa: Chukwa is an open source data collection system for monitoring large distributed systems (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Etch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Etch: cross-platform, language- and transport-independent RPC-like messaging framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Forrest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forrest: documentation framework based upon Cocoon (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Giraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Giraph: scalable Graph Processing System (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Lucy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lucy: search engine library that provides full-text search for dynamic programming languages (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Shale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shale: web application framework based on JavaServer Faces (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Stanbol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stanbol: Software components for semantic content management (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Tuscany",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tuscany: SCA implementation, also providing other SOA implementations (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Whirr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whirr: set of libraries for running cloud services (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Wink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wink: RESTFul web services based on JAX-RS specification (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Wookie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wookie: parser, server and plugins for working with W3C Packaged Web Apps (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Jakarta",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jakarta: server side Java, including its own set of subprojects (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "iBATIS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iBATIS: Persistence framework which enables mapping SQL queries to POJOs (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Whimsy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whimsy: tools that display and visualize various bits of data related to ASF organizations and processes. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Causeway",
+   "aliases": [
+    "Isis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Causeway(formerly Isis): a framework for rapidly developing domain-driven apps in Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Rivet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rivet: Server-side Tcl programming system combining ease of use and power (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Websh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Websh: Websh is a rapid development environment for building powerful, fast, and reliable web applications in Tcl (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Xang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xang: XML Web Framework that aggregated multiple data sources, made that data URL addressable and defined custom methods to access that data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Rat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rat: improves accuracy and efficiency when reviewing and auditing releases. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "APR",
+   "aliases": [
+    "Apache Portable Runtime"
+   ],
+   "judge": "race",
+   "evidence": "APR: Apache Portable Runtime, a portability library written in C (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  {
+   "name": "Cactus",
+   "aliases": [
+    "Jakarta Cactus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jakarta Cactus: simple test framework for unit testing server-side Java code (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "ZooKeeper",
+  "Mesos",
+  "Wave"
+ ],
+ "bitflip_candidates": [
+  "POI",
+  "Xindice",
+  "Gump"
+ ]
+}

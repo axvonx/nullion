@@ -1,0 +1,775 @@
+{
+ "subkinds": [
+  {
+   "name": "image macros and reaction images",
+   "answers": [
+    {
+     "name": "Distracted Boyfriend",
+     "aliases": [
+      "distracted boyfriend meme",
+      "man looking back"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Grumpy Cat",
+     "aliases": [
+      "Tardar Sauce"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Success Kid",
+     "aliases": [
+      "I hate sandcastles",
+      "Baby fist"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "This Is Fine",
+     "aliases": [
+      "this is fine dog",
+      "fire room dog"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Drake Hotline Bling",
+     "aliases": [
+      "Drake meme",
+      "drakeposting",
+      "Drake no yes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Surprised Pikachu",
+     "aliases": [
+      "shocked pikachu"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Trollface",
+     "aliases": [
+      "troll face",
+      "Coolface"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Expanding Brain",
+     "aliases": [
+      "galaxy brain",
+      "big brain"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Woman Yelling at a Cat",
+     "aliases": [
+      "woman yelling at cat",
+      "Smudge the cat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scumbag Steve",
+     "aliases": [
+      "scumbag steve meme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bad Luck Brian",
+     "aliases": [
+      "bad luck brian meme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hide the Pain Harold",
+     "aliases": [
+      "Harold",
+      "hide the pain harold meme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Change My Mind",
+     "aliases": [
+      "change my mind table",
+      "Steven Crowder table"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Philosoraptor",
+     "aliases": [
+      "philosopher raptor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Overly Attached Girlfriend",
+     "aliases": [
+      "OAG",
+      "creepy girlfriend"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Condescending Wonka",
+     "aliases": [
+      "Creepy Wonka",
+      "Willy Wonka meme"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes",
+     "why": "main Wikipedia meme category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Internet_phenomena",
+     "why": "list including image macros and templates"
+    }
+   ]
+  },
+  {
+   "name": "characters and animals",
+   "answers": [
+    {
+     "name": "Doge",
+     "aliases": [
+      "Shiba",
+      "Shiba Inu meme",
+      "much wow"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pepe the Frog",
+     "aliases": [
+      "Pepe",
+      "Feels Good Man"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nyan Cat",
+     "aliases": [
+      "Poptart Cat",
+      "Pop-Tart Cat"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Keyboard Cat",
+     "aliases": [
+      "Play him off keyboard cat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wojak",
+     "aliases": [
+      "Feels Guy",
+      "Wojack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gigachad",
+     "aliases": [
+      "Chad",
+      "Giga Chad"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Harambe",
+     "aliases": [
+      "Harambe the gorilla",
+      "Dicks out for Harambe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cheems",
+     "aliases": [
+      "Balltze",
+      "Cheems dog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Salt Bae",
+     "aliases": [
+      "Nusret meme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Big Chungus",
+     "aliases": [
+      "Chungus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ceiling Cat",
+     "aliases": [
+      "Ceiling Cat watching"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Longcat",
+     "aliases": [
+      "Long cat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dat Boi",
+     "aliases": [
+      "Here come dat boi",
+      "O shit waddup"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes about cats",
+     "why": "cat memes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes about dogs",
+     "why": "dog memes incl. Doge"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes",
+     "why": "general meme category with character memes"
+    }
+   ]
+  },
+  {
+   "name": "catchphrases and quotes",
+   "answers": [
+    {
+     "name": "All your base are belong to us",
+     "aliases": [
+      "all your base",
+      "AYBABTU"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The cake is a lie",
+     "aliases": [
+      "cake is a lie",
+      "the cake is a lie portal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Press F to pay respects",
+     "aliases": [
+      "press f",
+      "F in chat",
+      "pay respects"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "One does not simply walk into Mordor",
+     "aliases": [
+      "one does not simply",
+      "Boromir meme"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ok boomer",
+     "aliases": [
+      "okay boomer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "I can has cheezburger",
+     "aliases": [
+      "can has cheezburger",
+      "icanhascheezburger",
+      "lolcat caption"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chuck Norris facts",
+     "aliases": [
+      "Chuck Norris jokes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ermahgerd",
+     "aliases": [
+      "Ermahgerd Berks",
+      "Gersberms"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cash me ousside",
+     "aliases": [
+      "Cash me outside",
+      "How bow dah"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hello fellow kids",
+     "aliases": [
+      "How do you do fellow kids"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes",
+     "why": "catchphrase memes included"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet slang",
+     "why": "spread phrases and slang"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Quotations from video games",
+     "why": "game quote memes"
+    }
+   ]
+  },
+  {
+   "name": "viral videos and dances",
+   "answers": [
+    {
+     "name": "Rickroll",
+     "aliases": [
+      "rick roll",
+      "rickrolling",
+      "Never Gonna Give You Up",
+      "Rick Astley"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Harlem Shake",
+     "aliases": [
+      "Harlem Shake video"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gangnam Style",
+     "aliases": [
+      "PSY",
+      "Psy Gangnam"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ice bucket challenge",
+     "aliases": [
+      "ALS ice bucket challenge"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Charlie Bit My Finger",
+     "aliases": [
+      "Charlie bit me",
+      "Charlie bit my finger again"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Numa Numa",
+     "aliases": [
+      "Numa Numa guy",
+      "Numa Numa dance"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Star Wars Kid",
+     "aliases": [
+      "Star Wars kid video"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Trololo",
+     "aliases": [
+      "Trololo guy",
+      "Mr. Trololo",
+      "Eduard Khil"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hampster Dance",
+     "aliases": [
+      "Hamster Dance",
+      "Hampsterdance"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Badger Badger Badger",
+     "aliases": [
+      "Badgers",
+      "Badger badger mushroom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bed Intruder Song",
+     "aliases": [
+      "Hide your kids hide your wife",
+      "Antoine Dodson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epic Sax Guy",
+     "aliases": [
+      "Sunstroke Project",
+      "Epic Sax"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Viral videos",
+     "why": "viral video articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_viral_videos",
+     "why": "list of viral videos"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Internet_phenomena",
+     "why": "phenomena list gates songs and challenges"
+    }
+   ]
+  },
+  {
+   "name": "dev and tech-culture memes",
+   "answers": [
+    {
+     "name": "It works on my machine",
+     "aliases": [
+      "works on my machine",
+      "works for me",
+      "works on my computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "I use Arch btw",
+     "aliases": [
+      "btw I use Arch",
+      "Arch Linux btw",
+      "I use Arch by the way"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "How to exit Vim",
+     "aliases": [
+      "exit vim",
+      "can't exit vim",
+      "quit vim"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bobby Tables",
+     "aliases": [
+      "Little Bobby Tables",
+      "Exploits of a Mom"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rewrite it in Rust",
+     "aliases": [
+      "RIIR",
+      "rewrite in rust"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "I'd just like to interject",
+     "aliases": [
+      "interject",
+      "GNU/Linux copypasta",
+      "I would just like to interject"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wat",
+     "aliases": [
+      "Gary Bernhardt Wat",
+      "JavaScript wat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rust Evangelism Strike Force",
+     "aliases": [
+      "RESF",
+      "Rust strike force"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lisp alien technology",
+     "aliases": [
+      "Lisp alien",
+      "Alien technology Lisp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Two hard things in computer science",
+     "aliases": [
+      "cache invalidation and naming things",
+      "two hard problems"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet humor",
+     "why": "general humor category that may include tech memes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer humor",
+     "why": "computing humor articles"
+    }
+   ]
+  },
+  {
+   "name": "gaming memes",
+   "answers": [
+    {
+     "name": "Leeroy Jenkins",
+     "aliases": [
+      "Leroy Jenkins",
+      "LEEEROOOY JENKINS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Amogus",
+     "aliases": [
+      "among us meme",
+      "sus",
+      "amogus meme"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arrow in the knee",
+     "aliases": [
+      "I took an arrow in the knee",
+      "Skyrim guard meme"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Can it run Crysis",
+     "aliases": [
+      "but can it run Crysis",
+      "can it run crysis"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Do a barrel roll",
+     "aliases": [
+      "barrel roll",
+      "Peppy Hare"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Press X to doubt",
+     "aliases": [
+      "X to doubt",
+      "LA Noire doubt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fus Ro Dah",
+     "aliases": [
+      "FUS RO DAH",
+      "Skyrim dragon shout"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nuclear Gandhi",
+     "aliases": [
+      "Nuclear Gandhi Civilization"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MissingNo",
+     "aliases": [
+      "Missingno.",
+      "MissingNo."
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hey Listen",
+     "aliases": [
+      "Hey! Listen!",
+      "Navi hey listen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Herobrine",
+     "aliases": [
+      "Herobrine Minecraft"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game memes",
+     "why": "video game memes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Quotations from video games",
+     "why": "game quote memes"
+    }
+   ]
+  },
+  {
+   "name": "recent memes",
+   "answers": [
+    {
+     "name": "Skibidi Toilet",
+     "aliases": [
+      "skibidi",
+      "skibidi toilet meme"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "67",
+     "aliases": [
+      "six seven",
+      "sixty-seven"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Barbenheimer",
+     "aliases": [
+      "Barbie Oppenheimer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Grimace Shake",
+     "aliases": [
+      "Grimace Shake trend"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tralalero Tralala",
+     "aliases": [
+      "Tralalero",
+      "Italian brainrot shark"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tung Tung Tung Sahur",
+     "aliases": [
+      "Tung Tung Sahur",
+      "tung tung"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Girl Dinner",
+     "aliases": [
+      "girl dinner trend"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pedro Pedro Pedro",
+     "aliases": [
+      "Pedro raccoon",
+      "Pedro meme"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2020s fads and trends",
+     "why": "recent trends and memes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet memes",
+     "why": "main meme category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Internet_phenomena",
+     "why": "list covering recent memes"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,955 @@
+## source: torvalds/linux/arch/arm64/boot/dts (dir names)
+actions
+airoha
+allwinner
+altera
+amazon
+amd
+amlogic
+apm
+apple
+arm
+aspeed
+axiado
+bitmain
+blaize
+broadcom
+bst
+cavium
+cix
+exynos
+freescale
+google
+hisilicon
+intel
+lg
+marvell
+mediatek
+microchip
+nuvoton
+nvidia
+qcom
+realtek
+renesas
+rockchip
+socionext
+sophgo
+sprd
+st
+synaptics
+tesla
+ti
+toshiba
+xilinx
+## source: torvalds/linux/arch/arm/boot/dts (dir names)
+actions
+airoha
+allwinner
+alphascale
+amazon
+amlogic
+arm
+aspeed
+axis
+broadcom
+calxeda
+cirrus
+cnxt
+gemini
+hisilicon
+hpe
+intel
+marvell
+mediatek
+microchip
+moxa
+nspire
+nuvoton
+nvidia
+nxp
+qcom
+realtek
+renesas
+rockchip
+samsung
+sigmastar
+socionext
+st
+sunplus
+synaptics
+ti
+unisoc
+vt8500
+xen
+xilinx
+zte
+## source: Wikipedia Category:Fabless semiconductor companies (article titles)
+3Dlabs
+3dfx
+ACC Micro
+ALi Corporation
+AMD
+AMD Live!
+AMD Platform Security Processor
+AMD–Chinese joint venture
+ARK Logic
+ASIX
+ASMedia
+ATI Rage
+ATI Technologies
+Abrizio
+Achronix
+Actel
+Actions Technology
+Advanced Micro Devices, Inc. v. Intel Corp.
+Ageia
+Agere Systems
+Alchip
+Alereon
+Allwinner Technology
+Alphamosaic
+Altair Semiconductor
+Ambric
+Amlogic
+Ampere Computing
+Annapurna Labs
+Anobit
+Applied Micro Circuits Corporation
+Arm Holdings
+Arm Norway
+Astera Labs
+Atheros
+Aureal Semiconductor
+AuthenTec
+Biren Technology
+Bourns, Inc.
+Brite Semiconductor
+BroadLight
+Broadcom
+Broadcom Corporation
+Broadcom Crystal HD
+Brocade Communications Systems
+C-Cube
+CSR plc
+Cambridge Semiconductor Limited
+Canesta
+Caustic Graphics
+Cavium
+Cerebras Systems
+Chelsio Communications
+Chips and Technologies
+Chromatic Research
+Cirrus Logic
+Computer Associates
+Conexant
+Cortina Systems
+Crocus Technology
+Cyrix
+DTS, Inc.
+DisplayLink
+ESilicon
+EZchip Semiconductor
+Emulex
+Energy Micro
+Espressif Systems
+FXT1
+Fabless manufacturing
+Formac Elektronik GmbH
+Gadzoox
+Gigle Networks
+Glide (API)
+Global Silicon
+Global Unichip Corporation
+Grandis, Inc.
+Graphcore
+GreenPeak Technologies
+Greenliant Systems
+Groq
+HD Radio
+HiSilicon
+Hifn
+Himax
+Hock Tan
+Hygon Information Technology
+IPtronics
+Icera
+Imagination Technologies
+InVisage Technologies
+InfoTM
+Ingenic Semiconductor
+Inprocomm
+Integrated Telecom Technology
+Intel Corp. v. Advanced Micro Devices, Inc.
+Intrinsity
+Java Portlet Specification
+LSI Logic
+Lantiq
+Lattice Semiconductor
+Leadcore Technology
+Luxtera
+MCube
+MStar
+MagnaCom
+Marvell Technology
+MathStar
+MaxLinear
+MediaTek
+Metalink Ltd.
+Microsemi
+MoSys
+Montalvo Systems
+Morse Micro
+Moto G (2025)
+Nambirajan Seshadri
+Nanoradio (company)
+NeoMagic
+NetLogic Microsystems
+NexGen
+Nordic Semiconductor
+Nufront
+Nvidia
+OPTi
+OmniVision Group
+OmniVision Technologies
+Open-Silicon
+Orbit Semiconductor
+P.A. Semi
+PEZY Computing
+PMC-Sierra
+PMD Technologies
+Peregrine Semiconductor
+Performance Rating
+Phison
+PicoChip
+Plurality (company)
+PortalPlayer
+PowerDsine
+Precision Monolithics
+PrimeSense
+Pulse~Link
+Pultronics
+Qualcomm
+RF Micro Devices
+RF Micropower
+RMI Corporation
+Rabbit Semiconductor
+Ralink
+Rambus
+Realtek
+Rebellions (company)
+Reticon
+Rockchip
+Ross Technology
+S3 Graphics
+SHA instruction set
+SPiDCOM
+SRS Labs
+ST-Ericsson
+STB Systems
+SandForce
+Scan-Line Interleave
+SeaMicro
+Semtech
+SensorDynamics
+ServerWorks
+Shockley Semiconductor Laboratory
+SiBeam
+SiFive
+SiTime
+SigmaTel
+Silicon Genesis Project
+Silicon Image
+Silicon Labs
+Silicon Optix
+Sinkclose
+Skyworks Solutions
+Socionext
+Solidum Systems
+Spansion
+Stac Electronics
+Stream Processors, Inc.
+THine Electronics
+Tabula, Inc.
+Tamarack Microelectronics
+Tarari, Inc.
+Techwell Inc.
+Telechips
+Tensilica
+Teridian Semiconductor
+TiVo Corporation
+Tongfu Microelectronics
+Torrenza
+Tsai Ming-kai
+UNISOC
+VIA Technologies
+VMware
+VideoCore
+Vimicro
+Virage Logic
+Virata Corporation
+Vivante Corporation
+Volterra Semiconductor
+Voodoo 5
+Voodoo2
+Voodoo3
+WiQuest Communications
+Wilocity
+Wolfson Microelectronics
+WonderMedia
+XMOS
+Xelerated
+Xilinx
+Xilleon
+Xperi
+ZMDI
+Zarlink
+Zhaoxin
+Zhong Feng Wang
+Zoran Corporation
+ZyMOS
+## source: Wikipedia Category:Foundry semiconductor companies (article titles)
+AMS-Osram
+AST Research
+Apple Inc. v. Samsung Electronics Co.
+ChangXin Memory Technologies
+Chartered Semiconductor Manufacturing
+DB HiTek
+Foundry model
+Galaxy AI
+GlobalFoundries
+Harman International
+Health Connect
+Hejian Technology Corporation
+IBM Microelectronics
+Intel
+Jazz Semiconductor
+Joyent
+Koh Dong-jin
+Luther Forest Technology Campus
+Nexchip
+Nuvoton
+Powerchip
+ProVisual Engine
+Rapidus
+SJ Semiconductor
+Samsung Bio Processor
+Samsung Catalyst Fund
+Samsung Electro-Mechanics
+Samsung Electronics
+Samsung Experience Store
+Samsung Flip
+Samsung Galaxy (esports)
+Samsung Galaxy Ecosystem
+Samsung Kies
+Samsung Medison
+Samsung Opera House
+Samsung R&D Institute India, Bengaluru
+Samsung Strategy and Innovation Center
+Samsung Telecommunications
+Samsung and unions
+Sanjay Jha (businessman)
+Semiconductor Manufacturing International Corporation
+Silicon Box
+SmartThings
+Systems on Silicon Manufacturing
+TSMC
+Toshiba Samsung Storage Technology
+Tower Semiconductor
+TriQuint Semiconductor
+Tsinghua Unigroup
+United Microelectronics Corporation
+United Nova Technology
+Vanguard International Semiconductor Corporation
+Viv (software)
+X-Fab
+## source: Wikipedia Category:Taiwanese brands (article titles)
+85°C Bakery Cafe
+A.S.O
+A4Tech
+AAEON
+ADATA
+ADI Corporation
+AG Neovo
+ALi Corporation
+AOC International
+AOpen
+ASE Group
+ASMedia
+ASRock
+ASUS ProArt
+ATP Electronics
+AVer Information
+Acer Inc.
+Adly
+Adonit
+Advanced Mobile Location
+Aeontek
+Airiti
+Airmate
+Albatron Technology
+Alchip
+Ambassador Theatres
+Apacer
+Apex Medical
+Apple Sidra
+Arphic Technology
+Asia Cement Corporation
+Asus
+Avex Taiwan
+B'in Music
+Bafang Dumpling
+Barista Coffee (Taiwan)
+Behavior Tech Computer
+BenQ
+Biostar
+Books.com.tw
+C-Media
+CTBC Bank
+Cafe!n
+Cama Café
+Carapelli Computers
+Carbotec Industrial
+Catcher Technology
+Cellina
+Century Asia Cinemas
+Chaintech
+Chatime
+Chicony Electronics
+China Airlines
+China Motor Corporation
+Chroma ATE
+Chuang Song Zong Pharmaceutical Co., Ltd.
+Chun Shui Tang
+Chunghwa Post
+Chunghwa Telecom
+Chuntex Electronic
+Clevo
+Columbia Records (Taiwan)
+Cooler Master
+Coretronic
+CyberLink
+D-Link
+DBTel
+DFI
+DTK Computer
+Dante Coffee
+Darlie
+DelSolar
+Delta Electronics
+Din Tai Fung
+Dixon Drums
+Don't Yell at Me
+DrayTek
+Dream Mall
+DronesVision
+DynaComware
+EMachines
+EVA Air
+Ecoffee
+Edimax
+Edison-Opto
+Elitegroup Computer Systems
+Epistar
+Eslite Bookstore
+Eternal (record label)
+Evergreen Marine Corporation
+Everlight Electronics
+FUNTORO
+Far EasTone
+Federal Corporation
+First International Computer
+Formosa Chang
+Formosa Plastics Corp
+Franz Collection
+Fu Wan Chocolate
+Fubon Financial Holding
+Funtech
+G.Skill
+Gainward
+Gamania
+Garmin-ASUS
+Getac
+Giant Bicycles
+Gigabyte GSmart G1305 Boston
+Gigabyte M912
+Gigabyte Technology
+Gogoro
+Gold Typhoon
+Guo Musical Instrument Company
+HIM International Music
+HIWIN
+HTC
+HTC Flyer
+HTC Jetstream
+HTC RE Camera
+HTC Sense
+HTC Touch family
+HTC Vive
+HTC–Highroad
+HannStar Display Corporation
+HeySong Corporation
+Hi-Life (convenience store)
+Hi-VAWT
+Himax
+Holtek
+Horizon Yacht
+Hsin Tung Yang
+Hylas Yachts
+I-Mei Foods
+Ichiran
+In Win Development
+In89 Cinemax
+Infortrend
+InnoLux Corporation
+Innodisk
+Insyde Software
+J&G Fried Chicken
+Jade Yachts
+Jadever
+Johnford
+Johnson Yachts
+Jupiter Band Instruments
+KGI Life Insurance
+KHS Bicycles
+KLG (restaurant chain)
+KWorld
+KYE Systems
+Kavalan Distillery
+Kdan Mobile
+Kenda Rubber Industrial Company
+King Car Group
+Kingmax
+Kinmen Kaoliang Liquor
+Kuai Kuai
+Kuo Yuan Ye
+Kura Sushi
+Kymco
+La New
+Lanner Electronics
+Lasonic
+Lativ
+Laya Burger
+Leadtek
+Lian Li
+Lite-On
+Liuli Gongfang
+Louisa Coffee
+Lungteh Shipbuilding
+Luxgen
+MAG InnoVision
+MIPRO
+MOS Burger
+MStar
+Ma La Sun (wine)
+Macronix
+Mandarin Airlines
+Mapex Drums
+Marugame Seimen
+Matsuya Foods
+Maxxis
+MediaTek
+Meet Fresh
+Mega International Commercial Bank
+Merida Bikes
+MiTAC
+MiTAC Computing Technology Corp.
+MiTAC Holdings
+Micro Genius
+Micro-Star International
+Microlife Corporation
+Microtek
+Milksha
+Mio Technology
+Miranew Cinemas
+Modern Toilet Restaurant
+Momo.com
+Motech
+Moxa Technologies
+Mr. Brown Coffee
+NET (brand)
+Namesake (brand)
+Nankang Rubber Tire
+Neo Solar Power
+Neobike
+Nuvoton
+OK Mart
+Ocean Alexander
+Optoma
+PGO Scooters
+Pathé Records (China)
+Pegatron
+Phalanx Biotech Group
+Phison
+Phonic Corporation
+Phở Hòa
+Plextor
+Plustek
+Pourquoi Pas Music
+PowerColor
+Powerchip
+ProKennex
+Promate
+Prost AP04
+Q Burger
+Q sweet
+QNAP Systems
+Quickly
+Realtek
+Regent Hotels & Resorts
+Republic of Gamers
+Ritek
+Sampo Corporation
+Sangean
+Sanyang Motor
+Science Noodles
+Sea Sonic
+Senao Networks
+Shiatzy Chen
+Shihlin Electric
+Shin Kong Cinemas
+Shin Kong Mitsukoshi
+Showtime Cinemas
+Shuttle Inc.
+Silicon Integrated Systems
+Silicon Power
+Sky-Watcher
+Smiling curve
+Sparkle Computer
+Starlux Airlines
+SunComm Technology
+Sunmerry Bakery
+Sunpentown
+Super Supau
+Sushi Express
+Sushiro
+Synology
+T.S. Mall
+TCI Bio
+TECO Electric and Machinery
+TKK Fried Chicken
+TSMC
+Ta Shing
+Taipei Fubon Bank
+Taiwan Beer
+Taiwan Cement
+Taiwan Dancer
+Taiwan Golden Bee
+Taiwan Mobile
+Taiwan Semiconductor Company Limited
+Taiwan Star Telecom
+Taiwan Tobacco and Liquor Corporation
+Tatung Company
+Tayana Yachts
+Techman
+Tecom
+Ten Ren Tea
+Thermalright
+Thermaltake
+Thunder Tiger
+Today Makes Tomorrow
+TouchFLO 3D
+Transcend Information
+Trend Micro
+Tyan
+Tzu-Hsien Tung
+UFO Record
+UMAX Technologies
+Ubee Interactive
+Ulead Systems
+Uni Air
+Uni-President Enterprises Corporation
+Uni-President International Tower
+Unison Healthcare Group
+United Microelectronics Corporation
+Universal Abit
+VIA Technologies
+Vanguard International Semiconductor Corporation
+Victor (sports company)
+Vieshow Cinemas
+Viverse
+Wan Hai Lines
+Want Want
+Wei Chuan Foods Corporation
+Wei-Chuan USA
+Winbond
+Wind Music (record label)
+Wintek
+Wistron
+Wu Pao Chun Bakery
+XGI Technology
+Xing Fu Tang
+Yageo
+Yang Ming Marine Transport Corporation
+Yifang Taiwan Fruit Tea
+Yoshinoya
+Yu Chocolatier
+Yuanta Securities
+Yupeng Shih
+Zyxel
+## source: Wikipedia page: List of semiconductor fabrication plants (list entries)
+Glossary of terms
+Wafer size – largest wafer diameter that a facility is capable of processing. (Semiconductor wafers are circular.)
+Process technology node – size of the smallest features that the facility is capable of etching onto the wafers.
+Production capacity – a manufacturing facility's nameplate capacity. Generally max wafers produced per month.
+Utilization – the number of wafers that a manufacturing plant processes in relation to its production capacity.
+Technology/products – Type of product that the facility is capable of producing, as not all plants can produce all products on the market.
+Open plants
+Company
+Teledyne Technologies
+STMicroelectronics
+nLIGHT
+Safran Sensing Technologies Switzerland (formerly Colibrys)
+Pure Wafer
+EM Microelectronic
+UMC – He Jian
+UMC
+UMC – United Semiconductor
+UMC – USJC
+Texas Instruments
+Texas Instruments (formerly Spansion)
+Texas Instruments (formerly National Semiconductor)
+Texas Instruments (formerly Micron) (formerly IM Flash)
+Tsinghua Unigroup
+Tsinghua Unigroup – XMC (formerly Xinxin)
+Tsinghua Unigroup – Yangtze Memory Technologies (YMTC) – XMC (formerly Xinxin)
+ChangXin Memory – (formerly Innotron Memory)
+SMIC
+SMIC – SMSC
+Wuxi Xichanweixin (formerly SMIC – ) (formerly Texas Instruments)
+Nanya
+MESA+ Institute
+Micron
+Micron (formerly Dominion Semiconductor)
+Micron (formerly TECH Semiconductor)
+Micron (formerly Elpida Memory)
+Intel
+Costa Rican Ministry of Innovation, Science, Technology and Telecommunications
+Tower Semiconductor
+Tower Semiconductor (formerly National Semiconductor)
+Tower Semiconductor (formerly Jazz Technologies)
+Tower Semiconductor – TPSCo (formerly Panasonic)
+Nuvoton
+ISRO
+STAR-C
+GAETEC
+BAE Systems
+Qorvo (formerly RF Micro Devices)
+Qorvo (formerly TriQuint Semiconductor) (formerly Texas Instruments) (formerly TwinStar Semiconductor)
+Qorvo (formerly TriQuint Semiconductor)
+Apple
+Analog Devices (formerly Maxim Integrated)
+Rohm
+Rohm (Lapis Semiconductor)(formerly Oki Semiconductor)(Oki Electric Industry)
+Rohm (Lapis Semiconductor)
+Rohm (Kionix) (formerly Renesas Kyoto)
+Fuji Electric
+Fujitsu
+Dynex Semiconductor
+Denso
+Canon Inc.
+Sharp Corporation
+Japan Semiconductor
+Japan Advanced Semiconductor Manufacturing, Inc
+Kioxia
+Kioxia/SanDisk
+MinebeaMitsumi
+Hitachi Energy (Formerly ABB)
+Mitsubishi Electric
+Powerchip Semiconductor
+Powerchip Semiconductor (formerly Macronix)
+SPIL (formerly ProMOS)
+Macronix (formerly ProMOS)
+Macronix
+Hon Young Semiconductor (formerly Macronix)
+Renesas
+Renesas – Intersil
+Bosch
+TDK – Micronas
+TDK
+TDK – Tronics
+Silanna (formerly Sapphicon Semiconductor)
+Silanna (formerly Sapphicon Semiconductor) (formerly Peregrine Semiconductor) (formerly Integrated Device Technology)
+Murata Manufacturing
+Murata Electronics (Finland) (formerly VTI, since 1979 Vaisalas int. semicon. line)
+Murata Integrated Passive Solutions
+Mitsumi Electric
+Sony
+Sony (formerly NEC Electronics)
+SK Hynix
+LG Innotek
+ON Semiconductor
+ON Semiconductor (formerly Fairchild Semiconductor) (formerly National Semiconductor) (formerly Fairchild Semiconductor)
+JS Foundry K.K.
+LA Semiconductor
+Diodes Incorporated (formerly ON Semiconductor) (formerly Fairchild Semiconductor) (formerly National Semiconductor) (formerly Fairchild Semiconductor)
+Diodes Incorporated (formerly Zetex Semiconductors)
+Diodes Incorporated (formerly BCD Semi)
+Lite-On Optoelectronics
+Lite-On Semiconductor
+Trumpf (formerly Philips Photonics)
+Philips
+Newport Wafer Fab (formerly Infineon Technologies)
+Nexperia (formerly NXP Semiconductors)
+NXP Semiconductors
+NXP Semiconductors - SSMC
+NXP Semiconductors – Jilin Semiconductor
+NXP Semiconductors (formerly Freescale Semiconductor)
+AWSC
+Skyworks Solutions
+Skyworks Solutions (formerly Alpha Industries)
+Win Semiconductor
+AMS-Osram
+AMS-Osram (formerly Osram Opto Semiconductors)
+Winbond
+Vanguard International Semiconductor
+Vanguard International Semiconductor Corporation (formerly GlobalFoundries)
+TSMC
+TSMC (formerly Acer Semiconductor Manufacturing Inc.) (formerly Texas Instruments)
+TSMC China Company
+Epistar
+GCS
+STMicroelectronics (formerly SGS Microelettronica)
+X-Fab
+X-Fab (formerly Texas Instruments)
+X-Fab France SAS (formerly Altis Semiconductor)
+IXYS
+Samsung
+Seagate
+Broadcom Inc. (formerly Avago)
+Wolfspeed (formerly Cree Inc.)
+SMART Modular Technologies
+Infineon Technologies
+D-Wave Systems
+GlobalFoundries
+GlobalFoundries (formerly IBM)
+SUNY Poly CNSE
+Skorpios Technologies
+Opto Diode
+Optek Technology
+II-VI (formerly NORTHERN TELECOM SEMICONDUCTOR
+Infinera
+Rogue Valley Microdevices
+Atomica
+Sensera
+Rigetti Computing
+Polar Semiconductor
+Orbit Semiconductor
+Entrepix
+Technologies and Devices International
+Soraa Inc
+Soraa Laser Diode
+Mirrorcle Technologies
+Unitec do Brasil
+Unitec Blue
+Everlight
+Optotech
+Arima Optoelectronics
+Episil Semiconductor
+Creative Sensor Inc.
+Visera Technologies
+Panjit
+Nanosystem Fabrication Facility
+GTA Semiconductor (formerly ASMC)
+GTA Semiconductor
+Shanghai Belling
+SiSemi
+CRMicro
+Nexchip
+Wandai
+San'an Optoelectronics
+Sanan IC
+Hua Hong Semiconductor
+Hua Hong Semiconductor (HLMC)
+HuaLei Optoelectronic
+Sino King Technology
+APT Electronics
+Aqualite
+Xiamen Jaysun Semiconductor Manufacturing
+Xiyue Electronics Technology
+Hanking Electronics
+CanSemi
+SensFab
+MIMOS
+Silterra Malaysia
+Pyongyang Semiconductor Factory
+DB HiTek
+Kodenshi AUK Group
+Kyocera
+Seiko Instruments
+Epson
+Olympus Corporation
+Olympus
+New Japan Radio
+Nichia
+Taiyo Yuden
+Silex Microsystems
+Elmos Semiconductor
+United Monolithic Semiconductors
+Innovative Ion Implant
+nanoPHAB
+Micron Semiconductor Ltd.
+Pragmatic Semiconductor
+INEX Microtechnology
+CSTG
+Photonix
+Integral
+VSP Mikron
+Vishay Intertechnology
+Semikron
+NM-Tech
+Angstrem
+Mikron Group
+Crocus Nano Electronics
+NIIIS
+NPP Istok
+Micran
+Kremny EL
+Syntez Microelectronics
+NZPP Vostok
+Russian Space Systems
+Ruselectronics
+OKB-Planeta
+FBK – Fondazione Bruno Kessler
+CEITEC – Centro Nacional de Tecnologia Electrônica Avançada S.A
+HT Micron (Hana Micron)
+Honeywell Aerospace Technologies
+Microchip (formerly Fujitsu Microelectronics)
+Microchip
+Microchip (part of Microsemi acquisition, formerly New England Semiconductor)
+Applied Optoelectronics
+Closed plants
+Thema Foundries (formerly BelGaN Group) (formerly ON Semiconductor) (formerly AMI Semiconductor) (formerly Alcatel Microelectronics)
+VEF
+Tower Semiconductor – Tacoma
+Fujian Jinhua (JHICC)
+Decoma
+Wuhan Hongxin Semiconductor Manufacturing (HSMC)
+Tsinghua Unigroup – Unigroup Guoxin (Unigroup, Xi'an UniIC Semiconductors Co., Ltd.)
+Symetrix – Panasonic
+Rohm (formerly Data General)
+NEC
+(formerly Renesas Electronics)
+France, Bouches-du-Rhône, Rousset
+Atmel (formerly Siemens)
+EI Niš
+Plessey Semiconductors (formerly MHS Electronics) (formerly Plessey Semiconductors)
+Heilbronn, HNO-Line
+Qimonda
+STMicroelectronics (formerly Nortel)
+Freescale Semiconductor
+Freescale Semiconductor (formerly Tohoku Semiconductor)
+Agere Systems
+GMT Microelectronics (formerly Commodore Semiconductor) (formerly MOS Technology)
+Integrated Device Technology
+ON Semiconductor (formerly Cherry Semiconductor)
+ON Semiconductor (formerly Motorola)
+Fairchild Semiconductor (formerly National Semiconductor)
+Texas Instruments (formerly Silicon Systems)
+Unknown (fortune 500 company)
+Diodes Incorporated (formerly Lite-On Power Semiconductor)
+GlobalFoundries – Chengdu
+Tondi Elektroonika
+Intersil (formerly Harris Semiconductor, formerly GE, formerly RCA)
+Microchip (formerly General Instrument)
+Microchip (formerly Digital Equipment Corporation, formerly GTE Corporation)
+Microchip (formerly Matsushita Semiconductor Corporation of America)

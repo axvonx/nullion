@@ -1,0 +1,257 @@
+[
+ {
+  "name": "EC2",
+  "aliases": [
+   "Amazon EC2",
+   "AWS EC2",
+   "Elastic Compute Cloud"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Lambda",
+  "aliases": [
+   "AWS Lambda"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ECS",
+  "aliases": [
+   "Amazon ECS",
+   "Elastic Container Service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EKS",
+  "aliases": [
+   "Amazon EKS",
+   "Elastic Kubernetes Service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fargate",
+  "aliases": [
+   "AWS Fargate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Elastic Beanstalk",
+  "aliases": [
+   "AWS Elastic Beanstalk",
+   "Beanstalk"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "S3",
+  "aliases": [
+   "Amazon S3",
+   "AWS S3",
+   "Simple Storage Service"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EBS",
+  "aliases": [
+   "Amazon EBS",
+   "Elastic Block Store"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EFS",
+  "aliases": [
+   "Amazon EFS",
+   "Elastic File System"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Glacier",
+  "aliases": [
+   "Amazon Glacier",
+   "S3 Glacier",
+   "AWS Glacier"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DynamoDB",
+  "aliases": [
+   "Amazon DynamoDB",
+   "AWS DynamoDB",
+   "Dynamo DB"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RDS",
+  "aliases": [
+   "Amazon RDS",
+   "Relational Database Service"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Aurora",
+  "aliases": [
+   "Amazon Aurora"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Redshift",
+  "aliases": [
+   "Amazon Redshift"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ElastiCache",
+  "aliases": [
+   "Amazon ElastiCache",
+   "Elasticache"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CloudFront",
+  "aliases": [
+   "Amazon CloudFront"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Route 53",
+  "aliases": [
+   "Amazon Route 53",
+   "Route53",
+   "AWS Route 53"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VPC",
+  "aliases": [
+   "Amazon VPC",
+   "Virtual Private Cloud"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "API Gateway",
+  "aliases": [
+   "Amazon API Gateway",
+   "AWS API Gateway"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Elastic Load Balancing",
+  "aliases": [
+   "ELB",
+   "AWS ELB",
+   "Elastic Load Balancer",
+   "Application Load Balancer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IAM",
+  "aliases": [
+   "AWS IAM",
+   "Identity and Access Management"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KMS",
+  "aliases": [
+   "AWS KMS",
+   "Key Management Service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cognito",
+  "aliases": [
+   "Amazon Cognito"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SQS",
+  "aliases": [
+   "Amazon SQS",
+   "Simple Queue Service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SNS",
+  "aliases": [
+   "Amazon SNS",
+   "Simple Notification Service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Athena",
+  "aliases": [
+   "Amazon Athena",
+   "AWS Athena"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kinesis",
+  "aliases": [
+   "Amazon Kinesis",
+   "Kinesis Data Streams"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SageMaker",
+  "aliases": [
+   "Amazon SageMaker",
+   "AWS SageMaker"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bedrock",
+  "aliases": [
+   "Amazon Bedrock",
+   "AWS Bedrock"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rekognition",
+  "aliases": [
+   "Amazon Rekognition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CloudFormation",
+  "aliases": [
+   "AWS CloudFormation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CloudWatch",
+  "aliases": [
+   "Amazon CloudWatch",
+   "AWS CloudWatch"
+  ],
+  "tier": "npe"
+ }
+]

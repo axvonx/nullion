@@ -1,0 +1,1613 @@
+{
+ "windows-command": [
+  {
+   "name": "dir",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cd",
+   "aliases": [
+    "chdir"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cls",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "echo",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "copy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "del",
+   "aliases": [
+    "erase"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "md",
+   "aliases": [
+    "mkdir"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "rd",
+   "aliases": [
+    "rmdir"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ren",
+   "aliases": [
+    "rename"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "move",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "type",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ping",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ipconfig",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tasklist",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "xcopy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "attrib",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "format",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "help",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ver",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "date",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cmd",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "exit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pause",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "color",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "title",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "shutdown",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tracert",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "goto",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "for",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "if",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "call",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rem",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "start",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "path",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "prompt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sort",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "more",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "find",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "vol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "label",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "comp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chkdsk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "robocopy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "netstat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "taskkill",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "findstr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "systeminfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nslookup",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "net",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hostname",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "whoami",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gpupdate",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diskpart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "defrag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sfc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "subst",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "doskey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "telnet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ftp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "arp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "route",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "netsh",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "schtasks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "reg",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "assoc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ftype",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mklink",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pushd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "popd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "setlocal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "endlocal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "shift",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "choice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "timeout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "clip",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "where",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chcp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cipher",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "convert",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "compact",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "expand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diskcopy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diskcomp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "print",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "replace",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "recover",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "verify",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "break",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "edit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "debug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fdisk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "scandisk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "undelete",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "unformat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sys",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "wmic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "runas",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cacls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "icacls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bcdedit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gpresult",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "certutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "driverquery",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "getmac",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nbtstat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "msiexec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "regsvr32",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rundll32",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "forfiles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "waitfor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "setx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wevtutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eventcreate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vssadmin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wbadmin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dism",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bitsadmin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cmdkey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "klist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "quser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "qwinsta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "logoff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "msg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "query",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "openfiles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "manage-bde",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pnputil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "secedit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "auditpol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mountvol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chkntfs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bcdboot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "makecab",
+   "aliases": [
+    "diantz"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "typeperf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "logman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tzutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "append",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "assign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "join",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "share",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "graphics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "graftabl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "backup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "restore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "msbackup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "keyb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "loadhigh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "memmaker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "smartdrv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "emm386",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "msav",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "vsafe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "msd",
+   "aliases": [
+    "microsoft diagnostics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "drvspace",
+   "aliases": [
+    "dblspace",
+    "drivespace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "pathping",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fsutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "takeown",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "finger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "atmadm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "autochk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "autoconv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "autofmt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bdehdcfg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bootcfg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "certreq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "change",
+   "aliases": [
+    "chglogon",
+    "chgport",
+    "chgusr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cmstp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dcdiag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dcgpofix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dcpromo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dfsdiag",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dfsrmig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dfsutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diskperf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diskraid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diskshadow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dispdiag",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dnscmd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dtrace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "evntcmd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "extract",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "flattemp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fondue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "freedisk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fveupdate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gpfixup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ipxroute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ksetup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ktmutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ktpass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lodctr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unlodctr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lpq",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lpr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "macfile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mapadmin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mofcomp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mqbkup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netcfg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netdom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nfsadmin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nfsshare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nfsstat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ntbackup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ntfrsutl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pagefileconfig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pbadmin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pentnt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "pktmon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pnpunattend",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prncnfg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prndrvr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prnjobs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prnmngr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prnport",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "prnqctl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pubprn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pushprinterconnections",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pwlauncher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qappsrv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qprocess",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rdpsign",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "refsutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "regini",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "relog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rexec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "risetup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rpcinfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rpcping",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rsh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rwinsta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "scwcmd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serverceipoptin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "servermanagercmd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "serverweroptin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "setspn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "showmount",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sxstrace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sysocmgr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tapicfg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tcmsetup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tftp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tlntadmn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tpmtool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tpmvscmgr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tracerpt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tscon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tsdiscon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tsecimp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tskill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tsprof",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "verifier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wdsutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "wecutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winnt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winnt32",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winrs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "winsat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ctty",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "exe2bin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fastopen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fasthelp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fakemous",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "interlnk",
+   "aliases": [
+    "intersvr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "loadfix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mirror",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mscdex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "msherc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nlsfunc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "printfix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "setver",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "truename",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "edlin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "deltree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "command.com",
+   "aliases": [
+    "command"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "at",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "adprep",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cleanmgr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "irftp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jetpack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ntcmdprompt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "repair-bde",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shadow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "kill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sleep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "tee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "uptime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "power",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "dosshell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "md",
+    "b": "msd",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "type",
+    "b": "typeperf",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "time",
+    "b": "timeout",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tracert",
+    "b": "tracerpt",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "path",
+    "b": "pathping",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "find",
+    "b": "findstr",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "comp",
+    "b": "compact",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diskpart",
+    "b": "diskperf",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "diskcopy",
+    "b": "diskcomp",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "print",
+    "b": "printfix",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "serverceipoptin",
+    "b": "serverweroptin",
+    "score": 1.41,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "winnt",
+    "b": "winnt32",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ }
+}

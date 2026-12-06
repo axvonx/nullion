@@ -1,0 +1,52 @@
+{
+ "bitflip": {
+  "name": "memset_explicit",
+  "why": "cautionary: It was standardized in C23 because compilers may remove a plain memset that clears secret data before the buffer dies, since the store is never read again."
+ },
+ "womm": [],
+ "womm_none": "Every plausible show-off pick (strtok, memmove, setvbuf, atexit) is either a sincere textbook answer or mid-depth knowledge that signals nothing, and none has a famous in-joke reputation as the clever answer.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "asctime",
+    "why": "oddity: The C standard's own sample implementation of asctime writes into a fixed 26-byte buffer with sprintf and overflows for out-of-range field values such as years above 9999, and C23 deprecated the function."
+   },
+   {
+    "name": "tmpnam",
+    "why": "cautionary: tmpnam is the textbook time-of-check-to-time-of-use race, because another process can create the file between name generation and fopen, so glibc's linker emits a warning that using it is dangerous."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "C23 added memset_explicit because optimizing compilers legally delete an ordinary memset that wipes a password or key buffer just before it goes out of scope (dead-store elimination), leaving secrets in memory.",
+   "why": "Strongest case against: it is a niche C23 variant of memset, and the secure-wipe story is shared with explicit_bzero, SecureZeroMemory and Annex K memset_s. Still, few players know C23's additions, almost nobody would type it over memset, and the optimizer-deletes-your-security-code lesson is a widely retold, checkable story."
+  },
+  "contenders": [
+   {
+    "name": "memset_explicit",
+    "kind": "cautionary",
+    "famous_for": "It was standardized in C23 because compilers may remove a plain memset that clears secret data before the buffer dies, since the store is never read again.",
+    "why": "It is a recent C23 addition overshadowed by memset, and almost no player knows it exists."
+   },
+   {
+    "name": "asctime",
+    "kind": "oddity",
+    "famous_for": "The C standard's own sample implementation of asctime writes into a fixed 26-byte buffer with sprintf and overflows for out-of-range field values such as years above 9999, and C23 deprecated the function.",
+    "why": "Players reach for strftime, time or localtime; asctime is a legacy function few remember."
+   },
+   {
+    "name": "tmpnam",
+    "kind": "cautionary",
+    "famous_for": "tmpnam is the textbook time-of-check-to-time-of-use race, because another process can create the file between name generation and fopen, so glibc's linker emits a warning that using it is dangerous.",
+    "why": "Players name tmpfile or fopen; tmpnam is a rarely used legacy call."
+   }
+  ],
+  "recommended": "memset_explicit",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

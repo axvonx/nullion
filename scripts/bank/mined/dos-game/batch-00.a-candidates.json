@@ -1,0 +1,2265 @@
+{
+ "dos-game": [
+  {
+   "name": "Doom",
+   "aliases": [
+    "Doom (1993 video game)",
+    "DOOM"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Marine Doom (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Doom II",
+   "aliases": [
+    "Doom 2"
+   ],
+   "judge": "npe",
+   "evidence": "Doom II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Final Doom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Final Doom (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [
+    "Wolf3D"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wolfenstein 3D (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Tetris Classic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tetris Classic (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "SimCity",
+   "aliases": [
+    "Sim City"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SimCity 2000",
+   "aliases": [
+    "Sim City 2000"
+   ],
+   "judge": "npe",
+   "evidence": "SimCity 2000 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Civilization",
+   "aliases": [
+    "Sid Meier's Civilization"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Zork",
+   "aliases": [
+    "Zork I"
+   ],
+   "judge": "npe",
+   "evidence": "Beyond Zork (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Alley Cat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Commander Keen",
+   "aliases": [
+    "Commander Keen in Invasion of the Vorticons",
+    "Commander Keen in Goodbye, Galaxy"
+   ],
+   "judge": "npe",
+   "evidence": "Commander Keen (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Duke Nukem",
+   "aliases": [
+    "Duke Nukem (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Duke Nukem (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Duke Nukem II",
+   "aliases": [
+    "Duke Nukem 2"
+   ],
+   "judge": "leak",
+   "evidence": "Duke Nukem II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Duke Nukem 3D",
+   "aliases": [
+    "Duke 3D"
+   ],
+   "judge": "leak",
+   "evidence": "Duke Nukem 3D (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Quake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Quake (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Gorillas",
+   "aliases": [
+    "QBasic Gorillas"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Nibbles",
+   "aliases": [
+    "QBasic Nibbles"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Pac-Man",
+   "aliases": [
+    "Pacman"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "King's Quest",
+   "aliases": [
+    "King's Quest I",
+    "King's Quest II",
+    "King's Quest IV",
+    "King's Quest V",
+    "King's Quest VI"
+   ],
+   "judge": "leak",
+   "evidence": "King's Quest I (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Space Quest",
+   "aliases": [
+    "Space Quest I",
+    "Space Quest II",
+    "Space Quest III",
+    "Space Quest IV",
+    "Space Quest V",
+    "Space Quest 6"
+   ],
+   "judge": "leak",
+   "evidence": "Space Quest V (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Police Quest",
+   "aliases": [
+    "Police Quest: In Pursuit of the Death Angel",
+    "Police Quest II: The Vengeance",
+    "Police Quest III: The Kindred",
+    "Police Quest: Open Season"
+   ],
+   "judge": "race",
+   "evidence": "Police Quest II: The Vengeance (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Quest for Glory",
+   "aliases": [
+    "Quest for Glory: So You Want to Be a Hero",
+    "Quest for Glory II: Trial by Fire",
+    "Quest for Glory III: Wages of War",
+    "Quest for Glory: Shadows of Darkness"
+   ],
+   "judge": "race",
+   "evidence": "Quest for Glory II: Trial by Fire (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Leisure Suit Larry",
+   "aliases": [
+    "Leisure Suit Larry: Love for Sail!"
+   ],
+   "judge": "race",
+   "evidence": "Leisure Suit Larry: Love for Sail! (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Ultima",
+   "aliases": [
+    "Ultima I: The First Age of Darkness",
+    "Ultima II: The Revenge of the Enchantress",
+    "Ultima III: Exodus",
+    "Ultima IV: Quest of the Avatar",
+    "Ultima V: Warriors of Destiny",
+    "Ultima VI: The False Prophet",
+    "Ultima VII: The Black Gate",
+    "Ultima VII Part Two: Serpent Isle",
+    "Ultima VIII: Pagan"
+   ],
+   "judge": "leak",
+   "evidence": "Ultima I: The First Age of Darkness (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Ultima Underworld",
+   "aliases": [
+    "Ultima Underworld: The Stygian Abyss",
+    "Ultima Underworld II: Labyrinth of Worlds"
+   ],
+   "judge": "race",
+   "evidence": "Ultima Underworld II: Labyrinth of Worlds (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Wizardry",
+   "aliases": [
+    "Wizardry VI: Bane of the Cosmic Forge",
+    "Wizardry VII: Crusaders of the Dark Savant"
+   ],
+   "judge": "race",
+   "evidence": "Wizardry VI: Bane of the Cosmic Forge (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Might and Magic",
+   "aliases": [
+    "Might and Magic Book One: The Secret of the Inner Sanctum",
+    "Might and Magic II: Gates to Another World",
+    "Might and Magic III: Isles of Terra",
+    "Might and Magic IV: Clouds of Xeen",
+    "Might and Magic V: Darkside of Xeen"
+   ],
+   "judge": "race",
+   "evidence": "Heroes of Might and Magic II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Eye of the Beholder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "X-COM: UFO Defense",
+   "aliases": [
+    "UFO: Enemy Unknown",
+    "X-COM",
+    "XCOM"
+   ],
+   "judge": "race",
+   "evidence": "UFO: Enemy Unknown (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "X-COM: Terror from the Deep",
+   "aliases": [
+    "Terror from the Deep"
+   ],
+   "judge": "race",
+   "evidence": "X-COM: Terror from the Deep (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "X-COM: Apocalypse",
+   "aliases": [
+    "Apocalypse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "X-COM: Apocalypse (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Dune II",
+   "aliases": [
+    "Dune 2"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Jill of the Jungle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jill of the Jungle (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "ZZT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZZT (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Rogue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Number Munchers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Where in the World Is Carmen Sandiego?",
+   "aliases": [
+    "Carmen Sandiego"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Mortal Kombat",
+   "aliases": [
+    "Mortal Kombat (1992 video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Mortal Kombat (1992 video game) (Wikipedia Category:DOS/4GW games (article titles))"
+  },
+  {
+   "name": "Mortal Kombat II",
+   "aliases": [
+    "Mortal Kombat 2"
+   ],
+   "judge": "leak",
+   "evidence": "Mortal Kombat II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Mortal Kombat 3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mortal Kombat 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Alone in the Dark",
+   "aliases": [
+    "Alone in the Dark (1992 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Alone in the Dark (1992 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Alone in the Dark 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alone in the Dark 2 (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Alone in the Dark 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alone in the Dark 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "System Shock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "System Shock (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Heretic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Heretic (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Hexen: Beyond Heretic",
+   "aliases": [
+    "Hexen"
+   ],
+   "judge": "leak",
+   "evidence": "Hexen: Beyond Heretic (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Descent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Descent II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Descent II",
+   "aliases": [
+    "Descent 2"
+   ],
+   "judge": "race",
+   "evidence": "Descent II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Rise of the Triad",
+   "aliases": [
+    "ROTT"
+   ],
+   "judge": "race",
+   "evidence": "Rise of the Triad (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Blood",
+   "aliases": [
+    "Blood (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Blood & Magic (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Shadow Warrior",
+   "aliases": [
+    "Shadow Warrior (1997 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Shadow Warrior (1997 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Redneck Rampage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Redneck Rampage (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Wars: Dark Forces",
+   "aliases": [
+    "Dark Forces"
+   ],
+   "judge": "leak",
+   "evidence": "Star Wars: Dark Forces (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Wars: X-Wing",
+   "aliases": [
+    "X-Wing"
+   ],
+   "judge": "leak",
+   "evidence": "Star Wars: X-Wing (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Wars: TIE Fighter",
+   "aliases": [
+    "TIE Fighter"
+   ],
+   "judge": "leak",
+   "evidence": "Star Wars: TIE Fighter (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Wars: Rebel Assault",
+   "aliases": [
+    "Rebel Assault"
+   ],
+   "judge": "race",
+   "evidence": "Star Wars: Rebel Assault (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Wars: Rebel Assault II: The Hidden Empire",
+   "aliases": [
+    "Rebel Assault II"
+   ],
+   "judge": "race",
+   "evidence": "Star Wars: Rebel Assault II: The Hidden Empire (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Wing Commander",
+   "aliases": [
+    "Wing Commander (video game)",
+    "Wing Commander II: Vengeance of the Kilrathi",
+    "Wing Commander III: Heart of the Tiger",
+    "Wing Commander IV: The Price of Freedom"
+   ],
+   "judge": "leak",
+   "evidence": "Wing Commander (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Wing Commander: Privateer",
+   "aliases": [
+    "Privateer"
+   ],
+   "judge": "race",
+   "evidence": "Privateer 2: The Darkening (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Wing Commander: Armada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wing Commander: Armada (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Strike Commander",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Strike Commander (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Blake Stone: Aliens of Gold",
+   "aliases": [
+    "Blake Stone"
+   ],
+   "judge": "race",
+   "evidence": "Blake Stone: Aliens of Gold (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Blake Stone: Planet Strike",
+   "aliases": [
+    "Planet Strike"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blake Stone: Planet Strike (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Catacomb 3-D",
+   "aliases": [
+    "Catacomb 3D"
+   ],
+   "judge": "race",
+   "evidence": "Catacomb 3-D (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Catacomb Abyss",
+   "aliases": [
+    "The Catacomb Abyss"
+   ],
+   "judge": "race",
+   "evidence": "Catacomb Abyss (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Hovertank One",
+   "aliases": [
+    "Hovertank 3D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hovertank One (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Dangerous Dave",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dangerous Dave (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Cosmo's Cosmic Adventure",
+   "aliases": [
+    "Cosmo"
+   ],
+   "judge": "race",
+   "evidence": "Cosmo's Cosmic Adventure (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Crystal Caves",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Crystal Caves (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Bio Menace",
+   "aliases": [
+    "BioMenace"
+   ],
+   "judge": "race",
+   "evidence": "Bio Menace (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Monster Bash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Monster Bash (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Secret Agent",
+   "aliases": [
+    "Secret Agent (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David Wolf: Secret Agent (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Math Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math Rescue (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Word Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Word Rescue (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Kroz",
+   "aliases": [
+    "Caverns of Kroz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kroz (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Raptor: Call of the Shadows",
+   "aliases": [
+    "Raptor"
+   ],
+   "judge": "race",
+   "evidence": "Raptor: Call of the Shadows (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Tyrian",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tyrian (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Wacky Wheels",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wacky Wheels (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Epic Pinball",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Epic Pinball (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Xargon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xargon (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Scorched Earth",
+   "aliases": [
+    "Scorched Earth (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Scorched Earth (video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "SkyRoads",
+   "aliases": [
+    "Skyroads"
+   ],
+   "judge": "race",
+   "evidence": "SkyRoads (video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Jazz Jackrabbit",
+   "aliases": [
+    "Jazz Jackrabbit (1994 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Jazz Jackrabbit (1994 video game) (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Jazz Jackrabbit 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jazz Jackrabbit 2 (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "One Must Fall: 2097",
+   "aliases": [
+    "OMF 2097",
+    "One Must Fall 2097"
+   ],
+   "judge": "race",
+   "evidence": "One Must Fall: 2097 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Stargunner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stargunner (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Terminal Velocity",
+   "aliases": [
+    "Terminal Velocity (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Terminal Velocity (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Duke Nukem 3D: Atomic Edition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Ken's Labyrinth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ken's Labyrinth (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Kiloblaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kiloblaster (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Electro Man",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electro Man (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "God of Thunder",
+   "aliases": [
+    "God of Thunder (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "God of Thunder (video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Hugo's House of Horrors",
+   "aliases": [
+    "Hugo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hugo's House of Horrors (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Captain Comic",
+   "aliases": [
+    "The Adventures of Captain Comic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Captain Comic II: Fractured Reality (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Chex Quest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chex Quest (Wikipedia Category:DOS/4GW games (article titles))"
+  },
+  {
+   "name": "Dr. Sbaitso",
+   "aliases": [
+    "Doctor Sbaitso"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dr. Sbaitso (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Rescue Rover",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rescue Rover (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Paganitzu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paganitzu (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Pharaoh's Tomb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pharaoh's Tomb (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Mystic Towers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mystic Towers (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Alien Carnage",
+   "aliases": [
+    "Halloween Harry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alien Carnage (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Major Stryker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Major Stryker (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Monuments of Mars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monuments of Mars (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Arctic Adventure",
+   "aliases": [
+    "Arctic Adventure (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Arctic Adventure (video game) (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Boppin'",
+   "aliases": [
+    "Boppin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Boppin' (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Death Rally",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Death Rally (Wikipedia Category:Apogee games (article titles))"
+  },
+  {
+   "name": "Abuse",
+   "aliases": [
+    "Abuse (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Abuse (video game) (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Castle of the Winds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Castle of the Winds (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Stars!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stars! (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Space Empires",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Space Empires (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Uplink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uplink (video game) (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Zone 66",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zone 66 (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Maelstrom",
+   "aliases": [
+    "Maelstrom (1992 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maelstrom (1992 video game) (Wikipedia Category:Shareware games (article titles))"
+  },
+  {
+   "name": "Hugo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Civilization II",
+   "aliases": [
+    "Civilization 2"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Master of Orion",
+   "aliases": [
+    "MOO"
+   ],
+   "judge": "race",
+   "evidence": "Master of Orion (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Master of Magic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Master of Magic (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Sid Meier's Colonization",
+   "aliases": [
+    "Colonization"
+   ],
+   "judge": "race",
+   "evidence": "Sid Meier's Colonization (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [
+    "Pirates!"
+   ],
+   "judge": "leak",
+   "evidence": "Spelljammer: Pirates of Realmspace (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Sid Meier's Covert Action",
+   "aliases": [
+    "Covert Action"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sid Meier's Covert Action (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Populous",
+   "aliases": [
+    "Populous (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Populous (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Populous II: Trials of the Olympian Gods",
+   "aliases": [
+    "Populous II"
+   ],
+   "judge": "race",
+   "evidence": "Populous II: Trials of the Olympian Gods (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Theme Park",
+   "aliases": [
+    "Theme Park (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Theme Park (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Theme Hospital",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Theme Hospital (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Settlers II",
+   "aliases": [
+    "Settlers II"
+   ],
+   "judge": "race",
+   "evidence": "The Settlers II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Syndicate",
+   "aliases": [
+    "Syndicate (1993 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Syndicate (1993 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Syndicate Wars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Syndicate Wars (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Magic Carpet",
+   "aliases": [
+    "Magic Carpet (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Magic Carpet (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Magic Carpet 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magic Carpet 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Cannon Fodder",
+   "aliases": [
+    "Cannon Fodder (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Cannon Fodder (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Worms",
+   "aliases": [
+    "Worms (1995 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Worms (1995 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Incredible Machine",
+   "aliases": [
+    "The Incredible Machine (1993 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "The Incredible Machine (1993 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Sensible World of Soccer",
+   "aliases": [
+    "SWOS"
+   ],
+   "judge": "race",
+   "evidence": "Sensible World of Soccer (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Earthworm Jim",
+   "aliases": [
+    "Earthworm Jim (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Earthworm Jim (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Earthworm Jim 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Earthworm Jim 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Rayman",
+   "aliases": [
+    "Rayman (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Rayman (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Tomb Raider",
+   "aliases": [
+    "Tomb Raider (1996 video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Tomb Raider (1996 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Carmageddon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Carmageddon (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Screamer",
+   "aliases": [
+    "Screamer (1995 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Screamer Rally (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Screamer 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Screamer 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Pinball Dreams",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pinball Dreams (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Pinball Fantasies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pinball Fantasies (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Alien Breed",
+   "aliases": [
+    "Alien Breed (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Alien Breed (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Little Big Adventure",
+   "aliases": [
+    "Relentless: Twinsen's Adventure",
+    "LBA"
+   ],
+   "judge": "race",
+   "evidence": "Little Big Adventure (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Little Big Adventure 2",
+   "aliases": [
+    "Twinsen's Odyssey"
+   ],
+   "judge": "race",
+   "evidence": "Little Big Adventure 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Gobliiins",
+   "aliases": [
+    "Gobliins"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gobliiins (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Beneath a Steel Sky",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beneath a Steel Sky (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Broken Sword: The Shadow of the Templars",
+   "aliases": [
+    "Broken Sword"
+   ],
+   "judge": "leak",
+   "evidence": "Broken Sword: The Shadow of the Templars (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Simon the Sorcerer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Simon the Sorcerer (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe",
+   "aliases": [
+    "Simon the Sorcerer II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Lure of the Temptress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lure of the Temptress (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Gabriel Knight: Sins of the Fathers",
+   "aliases": [
+    "Gabriel Knight"
+   ],
+   "judge": "race",
+   "evidence": "Gabriel Knight: Sins of the Fathers (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Beast Within: A Gabriel Knight Mystery",
+   "aliases": [
+    "The Beast Within"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Beast Within: A Gabriel Knight Mystery (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Phantasmagoria",
+   "aliases": [
+    "Phantasmagoria: A Puzzle of Flesh"
+   ],
+   "judge": "race",
+   "evidence": "Phantasmagoria: A Puzzle of Flesh (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Return to Zork",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Return to Zork (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Zork Zero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zork Zero (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Zork Nemesis",
+   "aliases": [
+    "Nemesis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zork Nemesis (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Beyond Zork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beyond Zork (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Softporn Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Softporn Adventure (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Akalabeth: World of Doom",
+   "aliases": [
+    "Akalabeth"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Akalabeth: World of Doom (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "The Bard's Tale (1985 video game)",
+    "The Bard's Tale II: The Destiny Knight",
+    "The Bard's Tale III: Thief of Fate"
+   ],
+   "judge": "race",
+   "evidence": "The Bard's Tale (1985 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Betrayal at Krondor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Betrayal at Krondor (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Darklands",
+   "aliases": [
+    "Darklands (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Darklands (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Dragon Wars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dragon Wars (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Lands of Lore: The Throne of Chaos",
+   "aliases": [
+    "Lands of Lore"
+   ],
+   "judge": "race",
+   "evidence": "Lands of Lore: Guardians of Destiny (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Lands of Lore: Guardians of Destiny",
+   "aliases": [
+    "Lands of Lore 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lands of Lore: Guardians of Destiny (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Elder Scrolls: Arena",
+   "aliases": [
+    "Arena",
+    "Elder Scrolls Arena"
+   ],
+   "judge": "leak",
+   "evidence": "The Elder Scrolls: Arena (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "The Elder Scrolls II: Daggerfall",
+   "aliases": [
+    "Daggerfall"
+   ],
+   "judge": "leak",
+   "evidence": "The Elder Scrolls II: Daggerfall (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "An Elder Scrolls Legend: Battlespire",
+   "aliases": [
+    "Battlespire"
+   ],
+   "judge": "race",
+   "evidence": "An Elder Scrolls Legend: Battlespire (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "The Elder Scrolls Adventures: Redguard",
+   "aliases": [
+    "Redguard"
+   ],
+   "judge": "race",
+   "evidence": "The Elder Scrolls Adventures: Redguard (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Champions of Krynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Champions of Krynn (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Death Knights of Krynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Death Knights of Krynn (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Dark Queen of Krynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Dark Queen of Krynn (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Dark Sun: Shattered Lands",
+   "aliases": [
+    "Shattered Lands"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dark Sun: Shattered Lands (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Dark Sun: Wake of the Ravager",
+   "aliases": [
+    "Wake of the Ravager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dark Sun: Wake of the Ravager (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Al-Qadim: The Genie's Curse",
+   "aliases": [
+    "Al-Qadim"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Al-Qadim: The Genie's Curse (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Buck Rogers: Matrix Cubed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buck Rogers: Matrix Cubed (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Realms of Arkania: Blade of Destiny",
+   "aliases": [
+    "Realms of Arkania"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realms of Arkania: Shadows over Riva (Wikipedia Category:DOS/4GW games (article titles))"
+  },
+  {
+   "name": "Realms of Arkania: Star Trail",
+   "aliases": [
+    "Star Trail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realms of Arkania: Star Trail (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Realms of Arkania: Shadows over Riva",
+   "aliases": [
+    "Shadows over Riva"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realms of Arkania: Shadows over Riva (Wikipedia Category:DOS/4GW games (article titles))"
+  },
+  {
+   "name": "Ravenloft: Strahd's Possession",
+   "aliases": [
+    "Strahd's Possession"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ravenloft: Strahd's Possession (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Ravenloft: Stone Prophet",
+   "aliases": [
+    "Stone Prophet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ravenloft: Stone Prophet (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Starflight",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Starflight (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Starflight 2: Trade Routes of the Cloud Nebula",
+   "aliases": [
+    "Starflight II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Starflight 2: Trade Routes of the Cloud Nebula (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Control",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Star Control (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Control II",
+   "aliases": [
+    "Star Control 2",
+    "The Ur-Quan Masters"
+   ],
+   "judge": "leak",
+   "evidence": "Star Control II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Control 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Star Control 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Trek: 25th Anniversary",
+   "aliases": [
+    "Star Trek: 25th Anniversary (computer game)"
+   ],
+   "judge": "race",
+   "evidence": "Star Trek: 25th Anniversary (computer game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Star Trek: Judgment Rites",
+   "aliases": [
+    "Judgment Rites"
+   ],
+   "judge": "race",
+   "evidence": "Star Trek: Judgment Rites (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Jagged Alliance",
+   "aliases": [
+    "Jagged Alliance (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Jagged Alliance (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Jagged Alliance: Deadly Games",
+   "aliases": [
+    "Deadly Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jagged Alliance: Deadly Games (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Fantasy General",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fantasy General (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Heroes of Might and Magic: A Strategic Quest",
+   "aliases": [
+    "Heroes of Might and Magic"
+   ],
+   "judge": "race",
+   "evidence": "Heroes of Might and Magic II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Heroes of Might and Magic II",
+   "aliases": [
+    "Heroes of Might and Magic II: The Succession Wars"
+   ],
+   "judge": "race",
+   "evidence": "Heroes of Might and Magic II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Warcraft: Orcs & Humans",
+   "aliases": [
+    "Warcraft",
+    "Warcraft: Orcs and Humans"
+   ],
+   "judge": "leak",
+   "evidence": "Warcraft: Orcs & Humans (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Lords of the Realm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lords of the Realm (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Afterlife",
+   "aliases": [
+    "Afterlife (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Afterlife (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Capitalism",
+   "aliases": [
+    "Capitalism (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Capitalism (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Castles",
+   "aliases": [
+    "Castles (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Castles (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Battle Chess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Battle Chess 4000 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Battle Isle",
+   "aliases": [
+    "Battle Isle (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Battle Isle 2200 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Defender of the Crown",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Defender of the Crown (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Rocket Ranger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocket Ranger (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Red Baron",
+   "aliases": [
+    "Red Baron (1990 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Red Baron (1990 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Silent Service",
+   "aliases": [
+    "Silent Service (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Silent Service (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Silent Service II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silent Service II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Falcon 3.0",
+   "aliases": [
+    "Falcon 3"
+   ],
+   "judge": "race",
+   "evidence": "Falcon 3.0 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Microsoft Flight Simulator",
+   "aliases": [
+    "Microsoft Flight Simulator 3.0"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Flight Simulator 3.0 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "F-15 Strike Eagle III",
+   "aliases": [
+    "F-15 Strike Eagle 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "F-15 Strike Eagle III (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "F-117A Nighthawk Stealth Fighter 2.0",
+   "aliases": [
+    "F-117A Nighthawk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "F-117A Nighthawk Stealth Fighter 2.0 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Aces of the Pacific",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aces of the Pacific (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Aces of the Deep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aces of the Deep (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Test Drive III: The Passion",
+   "aliases": [
+    "Test Drive III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Test Drive III: The Passion (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Grand Prix 2",
+   "aliases": [
+    "Formula One Grand Prix 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Grand Prix 2 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "IndyCar Racing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndyCar Racing (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Fatal Racing",
+   "aliases": [
+    "Whiplash"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fatal Racing (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "MegaRace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MegaRace 2 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Under a Killing Moon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Under a Killing Moon (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Pandora Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Pandora Directive (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Last Express",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Last Express (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Adventures of Willy Beamish",
+   "aliases": [
+    "Willy Beamish"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Adventures of Willy Beamish (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "I Have No Mouth, and I Must Scream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "I Have No Mouth, and I Must Scream (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Day of the Tentacle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "The Secret of Monkey Island",
+   "aliases": [
+    "Monkey Island"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Indiana Jones and the Fate of Atlantis",
+   "aliases": [
+    "Fate of Atlantis"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Maniac Mansion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sam & Max Hit the Road",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Full Throttle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Grim Fandango",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Rex Nebular and the Cosmic Gender Bender",
+   "aliases": [
+    "Rex Nebular"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rex Nebular and the Cosmic Gender Bender (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Dragon Lore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dragon Lore (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Dragonsphere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dragonsphere (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Atlantis: The Lost Tales",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atlantis: The Lost Tales (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Cyberia",
+   "aliases": [
+    "Cyberia (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cyberia (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Shadow of the Comet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shadow of the Comet (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Prisoner of Ice",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prisoner of Ice (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Torin's Passage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Torin's Passage (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Stonekeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stonekeep (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Crusader: No Remorse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Crusader: No Remorse (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Crusader: No Regret",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crusader: No Regret (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Crystals of Arborea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystals of Arborea (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Ishar: Legend of the Fortress",
+   "aliases": [
+    "Ishar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ishar 2: Messengers of Doom (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Realms of the Haunting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Realms of the Haunting (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Corridor 7: Alien Invasion",
+   "aliases": [
+    "Corridor 7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Corridor 7: Alien Invasion (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "ShadowCaster",
+   "aliases": [
+    "Shadowcaster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ShadowCaster (Wikipedia Category:DOS/4GW games (article titles))"
+  },
+  {
+   "name": "Witchaven",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Witchaven (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "William Shatner's TekWar",
+   "aliases": [
+    "TekWar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "William Shatner's TekWar (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Rise of the Robots",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rise of the Robots (Wikipedia Category:DOS/4GW games (article titles))"
+  },
+  {
+   "name": "Spycraft: The Great Game",
+   "aliases": [
+    "Spycraft"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spycraft: The Great Game (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "BioForge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BioForge (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Mean Streets",
+   "aliases": [
+    "Mean Streets (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mean Streets (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Martian Memorandum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Martian Memorandum (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Wizard Wars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wizard Wars (video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Hind",
+   "aliases": [
+    "Hind (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hind (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Apache",
+   "aliases": [
+    "Apache (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Shattered Steel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shattered Steel (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Time Commando",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Time Commando (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Superfrog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Superfrog (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Ultimate Body Blows",
+   "aliases": [
+    "Body Blows"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ultimate Body Blows (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Litil Divil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Litil Divil (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Teenagent",
+   "aliases": [
+    "Teen Agent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Teenagent (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Prehistorik",
+   "aliases": [
+    "Prehistorik 1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Prehistorik (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Prehistorik 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prehistorik 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Lollypop",
+   "aliases": [
+    "Lollypop (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lollypop (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Nitro Racers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nitro Racers (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Slipstream 5000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slipstream 5000 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Normality",
+   "aliases": [
+    "Normality (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Normality (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Eradicator",
+   "aliases": [
+    "Eradicator (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eradicator (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Robinson's Requiem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robinson's Requiem (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Subwar 2050",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Subwar 2050 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Zone Raiders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zone Raiders (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Operation Body Count",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Operation Body Count (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Tank: The M1A1 Abrams Battle Tank Simulation",
+   "aliases": [
+    "M1 Tank Platoon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tank: The M1A1 Abrams Battle Tank Simulation (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Ports of Call",
+   "aliases": [
+    "Ports of Call (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ports of Call (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Patrician",
+   "aliases": [
+    "The Patrician (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Patrician (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "The Seven Cities of Gold",
+   "aliases": [
+    "Seven Cities of Gold"
+   ],
+   "judge": "race",
+   "evidence": "The Seven Cities of Gold (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Sword of the Samurai",
+   "aliases": [
+    "Sword of the Samurai (1989 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sword of the Samurai (1989 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Personal Nightmare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Personal Nightmare (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Waxworks",
+   "aliases": [
+    "Waxworks (1992 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Waxworks (1992 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Mechanized Assault & Exploration",
+   "aliases": [
+    "MAX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mechanized Assault & Exploration (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Conquest of the New World",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Conquest of the New World (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "BloodNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BloodNet (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Challenge of the Five Realms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Challenge of the Five Realms (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Albion",
+   "aliases": [
+    "Albion (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Albion (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Iron & Blood: Warriors of Ravenloft",
+   "aliases": [
+    "Iron and Blood"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Iron & Blood: Warriors of Ravenloft (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Across the Rhine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Across the Rhine (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "World of Aden: Thunderscape",
+   "aliases": [
+    "Thunderscape"
+   ],
+   "judge": "heisenbug",
+   "evidence": "World of Aden: Thunderscape (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Privateer 2: The Darkening",
+   "aliases": [
+    "Privateer 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Privateer 2: The Darkening (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  {
+   "name": "Chip 'n Dale Rescue Rangers: The Adventures in Nimnul's Castle",
+   "aliases": [
+    "Chip 'n Dale Rescue Rangers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chip 'n Dale Rescue Rangers: The Adventures in Nimnul's Castle (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "BattleTech: The Crescent Hawk's Revenge",
+   "aliases": [
+    "The Crescent Hawk's Revenge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BattleTech: The Crescent Hawk's Revenge (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Metaltech: Earthsiege",
+   "aliases": [
+    "Earthsiege"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Metaltech: Earthsiege (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Neverwinter Nights",
+   "aliases": [
+    "Neverwinter Nights (1991 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Neverwinter Nights (1991 video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Spellcasting 101: Sorcerers Get All the Girls",
+   "aliases": [
+    "Spellcasting 101"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spellcasting 101: Sorcerers Get All the Girls (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Ecstatica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ecstatica (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Commander Blood",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Commander Blood (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "The Lost Files of Sherlock Holmes: The Case of the Rose Tattoo",
+   "aliases": [
+    "The Lost Files of Sherlock Holmes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Lost Files of Sherlock Holmes: The Case of the Rose Tattoo (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Terra Nova: Strike Force Centauri",
+   "aliases": [
+    "Terra Nova"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terra Nova: Strike Force Centauri (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "FX Fighter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FX Fighter (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Total Pinball 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Total Pinball 3D (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "SSN-21 Seawolf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSN-21 Seawolf (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Spellcross",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spellcross (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Gary Grigsby's War in Russia",
+   "aliases": [
+    "War in Russia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gary Grigsby's War in Russia (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Steel Panthers",
+   "aliases": [
+    "Steel Panthers (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Steel Panthers (video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Hoops",
+   "aliases": [
+    "Hoops (1986 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hoops (1986 video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  {
+   "name": "Dune II: The Building of a Dynasty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Jill of the Jungle",
+  "Scorched Earth",
+  "Kroz"
+ ],
+ "bitflip_candidates": [
+  "Dr. Sbaitso",
+  "Chex Quest",
+  "Hovertank One"
+ ]
+}

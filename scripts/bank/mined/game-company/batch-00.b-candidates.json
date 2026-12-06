@@ -1,0 +1,2493 @@
+{
+ "game-company": [
+  {
+   "name": "Nintendo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "My Nintendo (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Sega",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Sega (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Atari",
+   "aliases": [
+    "Atari Corporation",
+    "Atari, Inc.",
+    "Atari SA",
+    "Atari Interactive"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Atari (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Sony Interactive Entertainment",
+   "aliases": [
+    "Sony",
+    "SIE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Sony Imagesoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Xbox Game Studios",
+   "aliases": [
+    "Microsoft Game Studios",
+    "Microsoft"
+   ],
+   "judge": "npe",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Electronic Arts",
+   "aliases": [
+    "EA"
+   ],
+   "judge": "npe",
+   "evidence": "Criticism of Electronic Arts (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Ubisoft",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2020 Ubisoft sexual misconduct litigation and accusations (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Capcom",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Capcom (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Activision",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Konami",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Konami (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Take-Two Interactive",
+   "aliases": [
+    "Take-Two"
+   ],
+   "judge": "npe",
+   "evidence": "Take-Two Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Square Enix",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Localization of Square Enix video games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Bandai Namco Entertainment",
+   "aliases": [
+    "Bandai Namco"
+   ],
+   "judge": "npe",
+   "evidence": "Bandai Namco Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Blizzard Entertainment",
+   "aliases": [
+    "Blizzard"
+   ],
+   "judge": "leak",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Id Software",
+   "aliases": [
+    "id Software"
+   ],
+   "judge": "leak",
+   "evidence": "Id Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Valve Corporation",
+   "aliases": [
+    "Valve"
+   ],
+   "judge": "leak",
+   "evidence": "Valve Corporation (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Bethesda Softworks",
+   "aliases": [
+    "Bethesda"
+   ],
+   "judge": "leak",
+   "evidence": "Bethesda Game Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Rockstar Games",
+   "aliases": [
+    "Rockstar"
+   ],
+   "judge": "leak",
+   "evidence": "Rockstar Advanced Game Engine (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Epic Games",
+   "aliases": [
+    "Epic"
+   ],
+   "judge": "race",
+   "evidence": "Epic Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "CD Projekt Red",
+   "aliases": [
+    "CDPR",
+    "CD Projekt"
+   ],
+   "judge": "race",
+   "evidence": "CD Projekt Red (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "FromSoftware",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FromSoftware (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Bungie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bungie (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Riot Games",
+   "aliases": [
+    "Riot"
+   ],
+   "judge": "leak",
+   "evidence": "Riot Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Mojang Studios",
+   "aliases": [
+    "Mojang"
+   ],
+   "judge": "leak",
+   "evidence": "Mojang Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Acclaim Entertainment",
+   "aliases": [
+    "Acclaim"
+   ],
+   "judge": "leak",
+   "evidence": "Acclaim Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Midway Games",
+   "aliases": [
+    "Midway"
+   ],
+   "judge": "leak",
+   "evidence": "Midway Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Interplay Entertainment",
+   "aliases": [
+    "Interplay"
+   ],
+   "judge": "leak",
+   "evidence": "Interplay Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Sierra Entertainment",
+   "aliases": [
+    "Sierra On-Line",
+    "Sierra"
+   ],
+   "judge": "leak",
+   "evidence": "Sierra Entertainment (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Lucasfilm Games",
+   "aliases": [
+    "LucasArts"
+   ],
+   "judge": "race",
+   "evidence": "Lucasfilm Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Infocom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infocom (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Namco",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bandai Namco Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Taito",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Taito (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "SNK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SNK (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Koei Tecmo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Koei Tecmo (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Koei",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Koei (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Tecmo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Koei Tecmo (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "THQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "THQ (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "THQ Nordic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "THQ Nordic (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zynga (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "King",
+   "aliases": [
+    "King (company)"
+   ],
+   "judge": "leak",
+   "evidence": "Invincible King Tri-Zenon (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Gameloft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gameloft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Nexon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexon (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Netmarble",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Netmarble (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "NetEase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetEase (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Tencent Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tencent Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "MiHoYo",
+   "aliases": [
+    "HoYoverse"
+   ],
+   "judge": "race",
+   "evidence": "MiHoYo (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Naughty Dog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Gearbox Software",
+   "aliases": [
+    "Gearbox"
+   ],
+   "judge": "race",
+   "evidence": "Gearbox Software (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Firaxis Games",
+   "aliases": [
+    "Firaxis"
+   ],
+   "judge": "race",
+   "evidence": "Firaxis Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "2K",
+   "aliases": [
+    "2K Games",
+    "2K (company)"
+   ],
+   "judge": "npe",
+   "evidence": "2K (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Eidos Interactive",
+   "aliases": [
+    "Eidos"
+   ],
+   "judge": "race",
+   "evidence": "Eidos Hungary (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Eidos-Montréal",
+   "aliases": [
+    "Eidos Montreal"
+   ],
+   "judge": "race",
+   "evidence": "Eidos-Montréal (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Codemasters",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Codemasters (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Rare",
+   "aliases": [
+    "Rare (company)"
+   ],
+   "judge": "race",
+   "evidence": "Rare (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Treyarch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treyarch (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Infinity Ward",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Infinity Ward (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Sledgehammer Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sledgehammer Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Raven Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Raven Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Neversoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neversoft (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Double Fine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Double Fine (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Obsidian Entertainment",
+   "aliases": [
+    "Obsidian"
+   ],
+   "judge": "race",
+   "evidence": "Obsidian Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Larian Studios",
+   "aliases": [
+    "Larian"
+   ],
+   "judge": "race",
+   "evidence": "Larian Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Paradox Interactive",
+   "aliases": [
+    "Paradox"
+   ],
+   "judge": "race",
+   "evidence": "Paradox Development Studio (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Devolver Digital",
+   "aliases": [
+    "Devolver"
+   ],
+   "judge": "race",
+   "evidence": "Devolver Digital (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Team17",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Team17 (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Rocksteady Studios",
+   "aliases": [
+    "Rocksteady"
+   ],
+   "judge": "race",
+   "evidence": "Rocksteady Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Deep Silver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Deep Silver (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Warner Bros. Games",
+   "aliases": [
+    "WB Games"
+   ],
+   "judge": "race",
+   "evidence": "WB Games Boston (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Jagex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jagex (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Game Freak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Game Freak (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "HAL Laboratory",
+   "aliases": [
+    "HAL Labs"
+   ],
+   "judge": "race",
+   "evidence": "HAL Laboratory (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Intelligent Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intelligent Systems (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Level-5",
+   "aliases": [
+    "Level-5 (company)"
+   ],
+   "judge": "race",
+   "evidence": "Level-5 (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Atlus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atlus (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Arc System Works",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arc System Works (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Irem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Irem (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Jaleco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jaleco (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Kaneko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaneko (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Hudson Soft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hudson Soft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Treasure",
+   "aliases": [
+    "Treasure (company)"
+   ],
+   "judge": "race",
+   "evidence": "Treasure (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Nippon Ichi Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nippon Ichi Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Spike Chunsoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spike Chunsoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Marvelous",
+   "aliases": [
+    "Marvelous (company)"
+   ],
+   "judge": "race",
+   "evidence": "Marvelous (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Kemco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kemco (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Natsume Inc.",
+   "aliases": [
+    "Natsume"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Natsume Atari (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Natsume Atari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Natsume Atari (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Enix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enix (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Square",
+   "aliases": [
+    "Square (video game company)",
+    "Squaresoft"
+   ],
+   "judge": "race",
+   "evidence": "Localization of Square Enix video games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Kojima Productions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kojima Productions (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Grasshopper Manufacture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grasshopper Manufacture (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Platinum Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Clover Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clover Studio (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Tango Gameworks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tango Gameworks (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Arkane Studios",
+   "aliases": [
+    "Arkane"
+   ],
+   "judge": "race",
+   "evidence": "Arkane Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "MachineGames",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MachineGames (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Bethesda Game Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bethesda Game Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "ZeniMax Online Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZeniMax Online Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Halo Studios",
+   "aliases": [
+    "343 Industries"
+   ],
+   "judge": "race",
+   "evidence": "Halo Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Turn 10 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turn 10 Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Playground Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Playground Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Ninja Theory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ninja Theory (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Rockstar North",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rockstar North (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar San Diego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar San Diego (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar Leeds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Leeds (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar Toronto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Toronto (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar Vancouver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Vancouver (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar Lincoln",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Lincoln (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar London",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar London (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar New England",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar New England (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar Dundee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Dundee (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar India (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Rockstar Vienna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Vienna (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Visual Concepts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visual Concepts (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Irrational Games",
+   "aliases": [
+    "Ghost Story Games"
+   ],
+   "judge": "race",
+   "evidence": "Irrational Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Hangar 13",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hangar 13 (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cloud Chamber",
+   "aliases": [
+    "Cloud Chamber (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cloud Chamber (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "2K Marin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Marin (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "2K Australia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Australia (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "2K Czech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Czech (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "2K Los Angeles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Los Angeles (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "2K China",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K China (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "31st Union",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "31st Union (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Access Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Access Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Frog City Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frog City Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "PopTop Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PopTop Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "HB Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HB Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Gathering of Developers",
+   "aliases": [
+    "GOD Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gathering of Developers (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Global Star Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Global Star Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Gotham Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gotham Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "TDK Mediactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TDK Mediactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "TalonSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TalonSoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Venom Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Venom Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "NaturalMotion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NaturalMotion (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Nordeus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nordeus (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "OMGPop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OMGPop (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Page 44 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Page 44 Studios (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Peak Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SouthPeak Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Roll7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Roll7 (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Small Giant Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Small Giant Games (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Socialpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Socialpoint (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Floodgate Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Floodgate Entertainment (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Dhruva Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dhruva Interactive (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  {
+   "name": "Bizarre Creations",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bizarre Creations (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Budcat Creations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Budcat Creations (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Gray Matter Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gray Matter Studios (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Legend Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Legend Entertainment (Wikipedia Category:Video game publishing brands (article titles))"
+  },
+  {
+   "name": "Luxoflux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luxoflux (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Shaba Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shaba Games (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Underground Development",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Underground Development (Wikipedia Category:Defunct Activision subsidiaries (article titles))"
+  },
+  {
+   "name": "Digital Eclipse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Eclipse (Wikipedia Category:Video game publishing brands (article titles))"
+  },
+  {
+   "name": "Gremlin Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gremlin Interactive (Wikipedia Category:Video game publishing brands (article titles))"
+  },
+  {
+   "name": "Kee Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kee Games (Wikipedia Category:Video game publishing brands (article titles))"
+  },
+  {
+   "name": "Stern Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stern Electronics (Wikipedia Category:Video game publishing brands (article titles))"
+  },
+  {
+   "name": "Romantic Robot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Romantic Robot (Wikipedia Category:Video game publishing brands (article titles))"
+  },
+  {
+   "name": "Atarisoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atarisoft (Wikipedia Category:Video game publishing brands (article titles))"
+  },
+  {
+   "name": "Atari Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atari Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Nightdive Studios",
+   "aliases": [
+    "Nightdive"
+   ],
+   "judge": "race",
+   "evidence": "Nightdive Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Plaion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plaion (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Rising Star Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rising Star Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Strategy First",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strategy First (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Telarium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telarium (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Tengen",
+   "aliases": [
+    "Tengen (company)"
+   ],
+   "judge": "race",
+   "evidence": "Tengen (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Thunderful Group",
+   "aliases": [
+    "Thunderful"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thunderful Group (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Square Enix Collective",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Square Enix Collective (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Portkey Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Portkey Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Pulltop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pulltop (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "IRacing Studios",
+   "aliases": [
+    "iRacing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IRacing (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Buka Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buka Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Candy Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Candy Soft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Circoloco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Circoloco (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "ELF Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELF Corporation (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "AliceSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AliceSoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "EA Sports",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "EA Sports (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Hipster Whale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hipster Whale (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Fun4All",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fun4All (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "10tons",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "10tons (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "11 Bit Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "11 Bit Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "1C Company",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "1C Company (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "37Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "37Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "3D Realms",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3D Realms (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "505 Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "505 Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "704Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "704Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "ADK Corporation",
+   "aliases": [
+    "ADK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ADK Corporation (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "AGD Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AGD Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "AGEod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AGEod (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "AQ Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AQ Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "ASC Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASC Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "ASCII Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASCII Corporation (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Absolute Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Absolute Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Accolade",
+   "aliases": [
+    "Accolade, Inc."
+   ],
+   "judge": "heisenbug",
+   "evidence": "Accolade, Inc. (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Acornsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acornsoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Acquire",
+   "aliases": [
+    "Acquire (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Acquire (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Action Button Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Action Button Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "AdHoc Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AdHoc Studio (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Adult Swim Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adult Swim Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Adventure International",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adventure International (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Agatsuma Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agatsuma Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Agetec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agetec (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Aggro Crab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aggro Crab (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Aicom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aicom (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Aksys Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aksys Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Akupara Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akupara Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Alawar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alawar (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "All in! Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "All in! Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Amanita Design",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amanita Design (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Amazon Game Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amazon Game Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Ambrella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ambrella (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Ambrosia Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ambrosia Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Amsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amsoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Animoca Brands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Animoca Brands (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Annapurna Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Annapurna Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Apogee Entertainment",
+   "aliases": [
+    "Apogee Software"
+   ],
+   "judge": "race",
+   "evidence": "Apogee Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "ArenaNet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArenaNet (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Arika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arika (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Ariolasoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ariolasoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Armor Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Armor Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Artix Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artix Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Artoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artoon (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Aspyr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Aspyr (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Astragon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Astragon (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Audiogenic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Audiogenic (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Autumn Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Autumn Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Avalanche Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Avalanche Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Avalon Hill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Avalon Hill (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Aventurine SA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aventurine SA (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "BAM! Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BAM! Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Bandai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bandai (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Banpresto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Banpresto (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Beamdog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beamdog (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Beenox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beenox (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Big Ant Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Ant Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Big Huge Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Huge Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Black Isle Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Black Isle Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Blizzard North",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blizzard North (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Blue Tongue Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blue Tongue Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Bohemia Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bohemia Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Bongfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bongfish (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Brace Yourself Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brace Yourself Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Brash Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brash Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Broderbund",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Broderbund (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Bug-Byte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bug-Byte (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "CBS Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CBS Electronics (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "CDV Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CDV Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "CI Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CI Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "CRL Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRL Group (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Camerica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Camerica (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Capstone Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Capstone Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Carbine Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carbine Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cavedog Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cavedog Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cavia",
+   "aliases": [
+    "Cavia (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cavia (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cellius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cellius (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Centuri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Centuri (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Chucklefish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chucklefish (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cinematronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cinematronics (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Coffee Stain Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Coffee Stain Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Coleco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Coleco (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "CommaVid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CommaVid (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Conspiracy Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Conspiracy Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Core Design",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Core Design (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Crave Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crave Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cryo Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cryo Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cryptic Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cryptic Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Crystal Dynamics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Crystal Dynamics (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Culture Brain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Culture Brain (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Curve Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Curve Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cyanide",
+   "aliases": [
+    "Cyanide (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cyanide (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "CyberStep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CyberStep (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Cyberdreams",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberdreams (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "D3 Publisher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D3 Publisher (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "DeNA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DeNA (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Daedalic Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Daedalic Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Dambuster Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dambuster Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Data Age",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Age (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Deck13",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deck13 (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Destineer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Destineer (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Digital Bros",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Bros (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Digital Extremes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digital Extremes (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Digital Leisure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Leisure (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Dimps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dimps (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Disney Interactive Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disney Interactive Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Dotemu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dotemu (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Dovetail Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dovetail Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "DreamCatcher Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DreamCatcher Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Dreamhaven",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dreamhaven (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Drecom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Drecom (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Elite Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elite Systems (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Embark Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Embark Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Empire Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Empire Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Facepunch Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Facepunch Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Feral Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Feral Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Firemonkeys Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Firemonkeys Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Fishlabs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fishlabs (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Focus Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Focus Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Fox Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fox Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "FoxNext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FoxNext (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Free Radical Design",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Free Radical Design (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Freeverse Inc.",
+   "aliases": [
+    "Freeverse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Freeverse Inc. (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Frontier Developments",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frontier Developments (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "FuRyu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FuRyu (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "FunPlus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FunPlus (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Funcom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Funcom (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Gaelco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gaelco (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Gaijin Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gaijin Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Game Arts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Arts (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Game Science",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Game Science (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "GameTek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GameTek (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Gamecock Media Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gamecock Media Group (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Genius Sonority",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genius Sonority (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Glu Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Glu Mobile (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "GungHo Online Entertainment",
+   "aliases": [
+    "GungHo"
+   ],
+   "judge": "race",
+   "evidence": "GungHo Online Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Gust",
+   "aliases": [
+    "Gust (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gust (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Harebrained Schemes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Harebrained Schemes (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Headup Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Headup Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Hidden Path Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hidden Path Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "High Moon Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "High Moon Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "High Voltage Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "High Voltage Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Hinterland Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hinterland Studio (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Human Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Human Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Idea Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Idea Factory (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Imagic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imagic (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "InXile Entertainment",
+   "aliases": [
+    "inXile"
+   ],
+   "judge": "race",
+   "evidence": "InXile Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Incentive Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Incentive Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Inti Creates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inti Creates (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "IO Interactive",
+   "aliases": [
+    "IOI"
+   ],
+   "judge": "race",
+   "evidence": "IO Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Iron Galaxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iron Galaxy (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "JoWooD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JoWooD (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Kalypso Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kalypso Media (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Klei Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Klei Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Krisalis Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krisalis Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Kuro Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kuro Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Kylotonn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kylotonn (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Landfall",
+   "aliases": [
+    "Landfall (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Landfall (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Limited Run Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Limited Run Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Luminous Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luminous Productions (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Majesco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Majesco (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "MangaGamer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MangaGamer (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Matrix Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Matrix Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Maximum Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maximum Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "MicroProse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MicroProse (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Microids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microids (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Miniclip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Miniclip (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Monolith Productions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Monolith Productions (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Nacon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nacon (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "NetherRealm Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetherRealm Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Nicalis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nicalis (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "NimbleBit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NimbleBit (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Nival",
+   "aliases": [
+    "Nival (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nival (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Pangea Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pangea Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Pearl Abyss",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pearl Abyss (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Perfect World",
+   "aliases": [
+    "Perfect World (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perfect World (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Pocketpair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pocketpair (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Psygnosis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Psygnosis (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Radical Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Radical Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Raw Fury",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Raw Fury (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Romero Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Romero Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Runic Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Runic Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "SCi Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCi Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Sandfall Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sandfall Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Scopely",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scopely (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Shift Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shift Up (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Sir-Tech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sir-Tech (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Slitherine Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slitherine Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Smilegate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smilegate (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "SouthPeak Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SouthPeak Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Spectrum HoloByte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spectrum HoloByte (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Splash Damage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Splash Damage (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Starbreeze Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Starbreeze Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Stardock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stardock (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Strategic Simulations",
+   "aliases": [
+    "SSI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Strategic Simulations (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Surreal Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surreal Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "TT Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TT Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Techland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Techland (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Telltale Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Telltale Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Tequila Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tequila Works (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Traveller's Tales",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Traveller's Tales (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Tripwire Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tripwire Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Turtle Rock Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turtle Rock Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "U.S. Gold",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "U.S. Gold (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Ultimate Play the Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ultimate Play the Game (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Unknown Worlds Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Unknown Worlds Entertainment (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Vivendi Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vivendi Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Volition",
+   "aliases": [
+    "Volition (company)"
+   ],
+   "judge": "race",
+   "evidence": "Volition (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Wadjet Eye Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wadjet Eye Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "WayForward",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WayForward (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Webzen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webzen (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Working Designs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Working Designs (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Yacht Club Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yacht Club Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Xseed Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xseed Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  {
+   "name": "Zoo Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zoo Corporation (Wikipedia Category:Video game publishers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Infocom",
+  "Psygnosis",
+  "Black Isle Studios"
+ ],
+ "bitflip_candidates": [
+  "Sir-Tech",
+  "Cavedog Entertainment",
+  "Ultimate Play the Game"
+ ]
+}

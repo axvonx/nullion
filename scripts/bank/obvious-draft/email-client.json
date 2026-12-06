@@ -1,0 +1,224 @@
+[
+ {
+  "name": "Outlook",
+  "aliases": [
+   "Microsoft Outlook",
+   "MS Outlook"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Thunderbird",
+  "aliases": [
+   "Mozilla Thunderbird"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apple Mail",
+  "aliases": [
+   "Mail.app",
+   "macOS Mail"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Eudora",
+  "aliases": [
+   "Qualcomm Eudora",
+   "Eudora Pro"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Evolution",
+  "aliases": [
+   "GNOME Evolution",
+   "Ximian Evolution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Outlook Express",
+  "aliases": [
+   "OE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Live Mail",
+  "aliases": [
+   "WLM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KMail",
+  "aliases": [
+   "KDE Mail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Mail",
+  "aliases": [
+   "Microsoft Windows Mail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mailbird",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Pine",
+  "aliases": [
+   "Program for Internet News and Email"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mutt",
+  "aliases": [
+   "Mutt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Alpine",
+  "aliases": [
+   "Alternatively Licensed Program for Internet News and Email"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "elm",
+  "aliases": [
+   "ELM",
+   "Elm Mail System"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gmail",
+  "aliases": [
+   "Google Mail",
+   "Googlemail"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Yahoo Mail",
+  "aliases": [
+   "Yahoo! Mail",
+   "Ymail"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hotmail",
+  "aliases": [
+   "MSN Hotmail",
+   "Windows Live Hotmail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Outlook.com",
+  "aliases": [
+   "Outlook Web App",
+   "OWA",
+   "Outlook on the web"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ProtonMail",
+  "aliases": [
+   "Proton Mail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AOL Mail",
+  "aliases": [
+   "AOL",
+   "AIM Mail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iCloud Mail",
+  "aliases": [
+   "iCloud",
+   "MobileMe Mail",
+   "me.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Roundcube",
+  "aliases": [
+   "Roundcube Webmail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SquirrelMail",
+  "aliases": [
+   "Squirrel Mail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fastmail",
+  "aliases": [
+   "FastMail"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zoho Mail",
+  "aliases": [
+   "Zoho"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gmail app",
+  "aliases": [
+   "Gmail for Android",
+   "Gmail for iOS",
+   "Gmail mobile"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Spark",
+  "aliases": [
+   "Spark Mail",
+   "Readdle Spark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "K-9 Mail",
+  "aliases": [
+   "K9 Mail",
+   "K-9",
+   "K9"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lotus Notes",
+  "aliases": [
+   "IBM Notes",
+   "HCL Notes",
+   "IBM Lotus Notes",
+   "Domino Notes"
+  ],
+  "tier": "npe"
+ }
+]

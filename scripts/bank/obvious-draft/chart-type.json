@@ -1,0 +1,249 @@
+[
+ {
+  "name": "bar chart",
+  "aliases": [
+   "bar graph",
+   "bar plot",
+   "barchart"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "pie chart",
+  "aliases": [
+   "pie graph",
+   "pie plot",
+   "piechart"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "column chart",
+  "aliases": [
+   "column graph",
+   "vertical bar chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "donut chart",
+  "aliases": [
+   "doughnut chart",
+   "donut graph",
+   "ring chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "stacked bar chart",
+  "aliases": [
+   "stacked bar",
+   "stacked column chart",
+   "stacked bar graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "histogram",
+  "aliases": [
+   "frequency histogram",
+   "histogram chart",
+   "histogram plot"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "box plot",
+  "aliases": [
+   "boxplot",
+   "box and whisker plot",
+   "box-and-whisker plot",
+   "whisker plot",
+   "box chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "violin plot",
+  "aliases": [
+   "violin chart",
+   "violinplot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "density plot",
+  "aliases": [
+   "kernel density plot",
+   "KDE plot",
+   "density chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "scatter plot",
+  "aliases": [
+   "scatterplot",
+   "scatter chart",
+   "scatter graph",
+   "scattergram",
+   "scatter diagram",
+   "XY plot"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "bubble chart",
+  "aliases": [
+   "bubble plot",
+   "bubble graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "heatmap",
+  "aliases": [
+   "heat map",
+   "heat chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "line chart",
+  "aliases": [
+   "line graph",
+   "line plot",
+   "linechart",
+   "time series plot"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "area chart",
+  "aliases": [
+   "area graph",
+   "area plot",
+   "filled line chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "candlestick chart",
+  "aliases": [
+   "candlestick",
+   "candle chart",
+   "Japanese candlestick chart",
+   "candlestick plot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sparkline",
+  "aliases": [
+   "spark line",
+   "sparkline chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "treemap",
+  "aliases": [
+   "tree map",
+   "treemap chart",
+   "tree-map"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sankey diagram",
+  "aliases": [
+   "sankey chart",
+   "sankey",
+   "sankey graph",
+   "Sankey plot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "funnel chart",
+  "aliases": [
+   "funnel graph",
+   "sales funnel chart",
+   "funnel plot chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "flame graph",
+  "aliases": [
+   "flamegraph",
+   "flame chart",
+   "flame diagram"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "radar chart",
+  "aliases": [
+   "spider chart",
+   "spider graph",
+   "web chart",
+   "star chart",
+   "radar graph",
+   "star plot",
+   "polar chart",
+   "cobweb chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "choropleth map",
+  "aliases": [
+   "choropleth",
+   "choropleth chart",
+   "shaded map",
+   "filled map"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gantt chart",
+  "aliases": [
+   "gantt",
+   "gantt diagram",
+   "gantt graph",
+   "Gantt schedule"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "burndown chart",
+  "aliases": [
+   "burn down chart",
+   "burndown",
+   "sprint burndown chart",
+   "burn-down chart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "waterfall chart",
+  "aliases": [
+   "waterfall plot",
+   "bridge chart",
+   "cascade chart",
+   "waterfall graph"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "gauge chart",
+  "aliases": [
+   "speedometer chart",
+   "dial chart",
+   "gauge graph",
+   "gauge plot"
+  ],
+  "tier": "npe"
+ }
+]

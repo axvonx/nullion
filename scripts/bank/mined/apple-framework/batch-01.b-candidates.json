@@ -1,0 +1,214 @@
+{
+ "apple-framework": [
+  {
+   "name": "SwiftUI",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SwiftUI (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "UIKit",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "UIKit (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "AppKit",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AppKit (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Foundation",
+   "aliases": [
+    "Foundation Kit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AVFoundation (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Core Data",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Core Data (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Metal",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Metal (API) (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "AVFoundation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AVFoundation (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Core Animation",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Core Animation (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Cocoa",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Cocoa (API) (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "ARKit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ARKit (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Core Foundation",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Core Foundation (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Grand Central Dispatch",
+   "aliases": [
+    "libdispatch"
+   ],
+   "judge": "leak",
+   "evidence": "Grand Central Dispatch (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Core Audio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Core Audio (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Core Image",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Core Image (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Core Text",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Core Text (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "OpenGL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OpenGL (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "WebKit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  WebKit (src/llvm (head nouns: Kit, Foundation, Framework))"
+  },
+  {
+   "name": "Core Graphics",
+   "aliases": [
+    "Quartz 2D"
+   ],
+   "judge": "leak",
+   "evidence": "Quartz 2D (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Bonjour",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bonjour (software) (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Core Video",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Core Video (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Audio Units",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Audio Units (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Quick Look",
+   "aliases": [
+    "QuickLook"
+   ],
+   "judge": "race",
+   "evidence": "Quick Look (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "FSEvents",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FSEvents (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Uniform Type Identifiers",
+   "aliases": [
+    "Uniform Type Identifier"
+   ],
+   "judge": "race",
+   "evidence": "Uniform Type Identifier (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "iAd",
+   "aliases": [
+    "IAd"
+   ],
+   "judge": "race",
+   "evidence": "IAd (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carbon (API) (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "QuickTime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuickTime (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "ColorSync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ColorSync (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Inter-App Audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inter-App Audio (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Portable Distributed Objects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Portable Distributed Objects (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "ATSUI",
+   "aliases": [
+    "Apple Type Services for Unicode Imaging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Type Services for Unicode Imaging (Wikipedia Category:MacOS (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Carbon",
+  "QuickTime",
+  "iAd"
+ ],
+ "bitflip_candidates": [
+  "ATSUI",
+  "Portable Distributed Objects",
+  "Inter-App Audio"
+ ]
+}

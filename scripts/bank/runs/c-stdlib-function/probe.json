@@ -1,0 +1,702 @@
+[
+ {
+  "name": "printf",
+  "aliases": [
+   "print formatted",
+   "printf()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "common"
+ },
+ {
+  "name": "scanf",
+  "aliases": [
+   "scanf()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "common"
+ },
+ {
+  "name": "fgets",
+  "aliases": [
+   "fgets()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "common"
+ },
+ {
+  "name": "puts",
+  "aliases": [
+   "puts()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "common"
+ },
+ {
+  "name": "getchar",
+  "aliases": [
+   "getchar()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "common"
+ },
+ {
+  "name": "fprintf",
+  "aliases": [
+   "fprintf()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "snprintf",
+  "aliases": [
+   "snprintf()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "sscanf",
+  "aliases": [
+   "sscanf()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "mid"
+ },
+ {
+  "name": "gets",
+  "aliases": [
+   "gets()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "deep"
+ },
+ {
+  "name": "vsnprintf",
+  "aliases": [
+   "vsnprintf()"
+  ],
+  "sub_kind": "formatted and character I/O",
+  "depth": "deep"
+ },
+ {
+  "name": "fopen",
+  "aliases": [
+   "fopen()",
+   "file open"
+  ],
+  "sub_kind": "file and stream operations",
+  "depth": "common"
+ },
+ {
+  "name": "fclose",
+  "aliases": [
+   "fclose()",
+   "file close"
+  ],
+  "sub_kind": "file and stream operations",
+  "depth": "common"
+ },
+ {
+  "name": "fread",
+  "aliases": [
+   "fread()"
+  ],
+  "sub_kind": "file and stream operations",
+  "depth": "common"
+ },
+ {
+  "name": "fwrite",
+  "aliases": [
+   "fwrite()"
+  ],
+  "sub_kind": "file and stream operations",
+  "depth": "mid"
+ },
+ {
+  "name": "fseek",
+  "aliases": [
+   "fseek()"
+  ],
+  "sub_kind": "file and stream operations",
+  "depth": "mid"
+ },
+ {
+  "name": "setvbuf",
+  "aliases": [
+   "setvbuf()"
+  ],
+  "sub_kind": "file and stream operations",
+  "depth": "deep"
+ },
+ {
+  "name": "fgetpos",
+  "aliases": [
+   "fgetpos()"
+  ],
+  "sub_kind": "file and stream operations",
+  "depth": "deep"
+ },
+ {
+  "name": "malloc",
+  "aliases": [
+   "malloc()",
+   "memory allocate"
+  ],
+  "sub_kind": "memory management",
+  "depth": "common"
+ },
+ {
+  "name": "free",
+  "aliases": [
+   "free()"
+  ],
+  "sub_kind": "memory management",
+  "depth": "common"
+ },
+ {
+  "name": "calloc",
+  "aliases": [
+   "calloc()"
+  ],
+  "sub_kind": "memory management",
+  "depth": "common"
+ },
+ {
+  "name": "realloc",
+  "aliases": [
+   "realloc()"
+  ],
+  "sub_kind": "memory management",
+  "depth": "common"
+ },
+ {
+  "name": "aligned_alloc",
+  "aliases": [
+   "aligned_alloc()"
+  ],
+  "sub_kind": "memory management",
+  "depth": "mid"
+ },
+ {
+  "name": "free_sized",
+  "aliases": [
+   "free_sized()"
+  ],
+  "sub_kind": "memory management",
+  "depth": "deep"
+ },
+ {
+  "name": "strlen",
+  "aliases": [
+   "strlen()",
+   "string length"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "common"
+ },
+ {
+  "name": "strcpy",
+  "aliases": [
+   "strcpy()",
+   "string copy"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "common"
+ },
+ {
+  "name": "strcmp",
+  "aliases": [
+   "strcmp()",
+   "string compare"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "common"
+ },
+ {
+  "name": "memcpy",
+  "aliases": [
+   "memcpy()",
+   "memory copy"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "common"
+ },
+ {
+  "name": "memset",
+  "aliases": [
+   "memset()"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "common"
+ },
+ {
+  "name": "strcat",
+  "aliases": [
+   "strcat()"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "mid"
+ },
+ {
+  "name": "strtok",
+  "aliases": [
+   "strtok()",
+   "string tokenize"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "mid"
+ },
+ {
+  "name": "memmove",
+  "aliases": [
+   "memmove()"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "mid"
+ },
+ {
+  "name": "strcspn",
+  "aliases": [
+   "strcspn()"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "deep"
+ },
+ {
+  "name": "memccpy",
+  "aliases": [
+   "memccpy()"
+  ],
+  "sub_kind": "string and memory functions",
+  "depth": "deep"
+ },
+ {
+  "name": "atoi",
+  "aliases": [
+   "atoi()",
+   "ascii to integer"
+  ],
+  "sub_kind": "number conversion and utilities",
+  "depth": "common"
+ },
+ {
+  "name": "qsort",
+  "aliases": [
+   "qsort()",
+   "quick sort"
+  ],
+  "sub_kind": "number conversion and utilities",
+  "depth": "common"
+ },
+ {
+  "name": "rand",
+  "aliases": [
+   "rand()",
+   "random"
+  ],
+  "sub_kind": "number conversion and utilities",
+  "depth": "common"
+ },
+ {
+  "name": "abs",
+  "aliases": [
+   "abs()",
+   "absolute value"
+  ],
+  "sub_kind": "number conversion and utilities",
+  "depth": "common"
+ },
+ {
+  "name": "strtol",
+  "aliases": [
+   "strtol()"
+  ],
+  "sub_kind": "number conversion and utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "bsearch",
+  "aliases": [
+   "bsearch()",
+   "binary search"
+  ],
+  "sub_kind": "number conversion and utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "ldiv",
+  "aliases": [
+   "ldiv()"
+  ],
+  "sub_kind": "number conversion and utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "at_quick_exit",
+  "aliases": [
+   "at_quick_exit()"
+  ],
+  "sub_kind": "number conversion and utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "sqrt",
+  "aliases": [
+   "sqrt()",
+   "square root"
+  ],
+  "sub_kind": "math",
+  "depth": "common"
+ },
+ {
+  "name": "pow",
+  "aliases": [
+   "pow()",
+   "power"
+  ],
+  "sub_kind": "math",
+  "depth": "common"
+ },
+ {
+  "name": "sin",
+  "aliases": [
+   "sin()",
+   "sine"
+  ],
+  "sub_kind": "math",
+  "depth": "common"
+ },
+ {
+  "name": "floor",
+  "aliases": [
+   "floor()"
+  ],
+  "sub_kind": "math",
+  "depth": "common"
+ },
+ {
+  "name": "ceil",
+  "aliases": [
+   "ceil()",
+   "ceiling"
+  ],
+  "sub_kind": "math",
+  "depth": "mid"
+ },
+ {
+  "name": "fmod",
+  "aliases": [
+   "fmod()"
+  ],
+  "sub_kind": "math",
+  "depth": "mid"
+ },
+ {
+  "name": "nextafter",
+  "aliases": [
+   "nextafter()"
+  ],
+  "sub_kind": "math",
+  "depth": "deep"
+ },
+ {
+  "name": "tgamma",
+  "aliases": [
+   "tgamma()",
+   "gamma function"
+  ],
+  "sub_kind": "math",
+  "depth": "deep"
+ },
+ {
+  "name": "toupper",
+  "aliases": [
+   "toupper()",
+   "to upper"
+  ],
+  "sub_kind": "character classification",
+  "depth": "common"
+ },
+ {
+  "name": "isdigit",
+  "aliases": [
+   "isdigit()",
+   "is digit"
+  ],
+  "sub_kind": "character classification",
+  "depth": "common"
+ },
+ {
+  "name": "isalpha",
+  "aliases": [
+   "isalpha()",
+   "is alpha"
+  ],
+  "sub_kind": "character classification",
+  "depth": "mid"
+ },
+ {
+  "name": "isspace",
+  "aliases": [
+   "isspace()",
+   "is space"
+  ],
+  "sub_kind": "character classification",
+  "depth": "mid"
+ },
+ {
+  "name": "isxdigit",
+  "aliases": [
+   "isxdigit()"
+  ],
+  "sub_kind": "character classification",
+  "depth": "deep"
+ },
+ {
+  "name": "iscntrl",
+  "aliases": [
+   "iscntrl()"
+  ],
+  "sub_kind": "character classification",
+  "depth": "deep"
+ },
+ {
+  "name": "time",
+  "aliases": [
+   "time()"
+  ],
+  "sub_kind": "time",
+  "depth": "common"
+ },
+ {
+  "name": "strftime",
+  "aliases": [
+   "strftime()"
+  ],
+  "sub_kind": "time",
+  "depth": "mid"
+ },
+ {
+  "name": "mktime",
+  "aliases": [
+   "mktime()"
+  ],
+  "sub_kind": "time",
+  "depth": "mid"
+ },
+ {
+  "name": "difftime",
+  "aliases": [
+   "difftime()"
+  ],
+  "sub_kind": "time",
+  "depth": "deep"
+ },
+ {
+  "name": "gmtime",
+  "aliases": [
+   "gmtime()"
+  ],
+  "sub_kind": "time",
+  "depth": "deep"
+ },
+ {
+  "name": "timespec_get",
+  "aliases": [
+   "timespec_get()"
+  ],
+  "sub_kind": "time",
+  "depth": "deep"
+ },
+ {
+  "name": "exit",
+  "aliases": [
+   "exit()"
+  ],
+  "sub_kind": "program control and non-local jumps",
+  "depth": "common"
+ },
+ {
+  "name": "abort",
+  "aliases": [
+   "abort()"
+  ],
+  "sub_kind": "program control and non-local jumps",
+  "depth": "common"
+ },
+ {
+  "name": "assert",
+  "aliases": [
+   "assert()",
+   "assert.h"
+  ],
+  "sub_kind": "program control and non-local jumps",
+  "depth": "common"
+ },
+ {
+  "name": "signal",
+  "aliases": [
+   "signal()"
+  ],
+  "sub_kind": "program control and non-local jumps",
+  "depth": "mid"
+ },
+ {
+  "name": "setjmp",
+  "aliases": [
+   "setjmp()",
+   "set jump"
+  ],
+  "sub_kind": "program control and non-local jumps",
+  "depth": "mid"
+ },
+ {
+  "name": "longjmp",
+  "aliases": [
+   "longjmp()",
+   "long jump"
+  ],
+  "sub_kind": "program control and non-local jumps",
+  "depth": "mid"
+ },
+ {
+  "name": "quick_exit",
+  "aliases": [
+   "quick_exit()"
+  ],
+  "sub_kind": "program control and non-local jumps",
+  "depth": "deep"
+ },
+ {
+  "name": "_Exit",
+  "aliases": [
+   "_Exit()",
+   "underscore exit"
+  ],
+  "sub_kind": "program control and non-local jumps",
+  "depth": "deep"
+ },
+ {
+  "name": "va_start",
+  "aliases": [
+   "va_start()"
+  ],
+  "sub_kind": "variadic argument macros",
+  "depth": "mid"
+ },
+ {
+  "name": "va_arg",
+  "aliases": [
+   "va_arg()"
+  ],
+  "sub_kind": "variadic argument macros",
+  "depth": "mid"
+ },
+ {
+  "name": "va_end",
+  "aliases": [
+   "va_end()"
+  ],
+  "sub_kind": "variadic argument macros",
+  "depth": "mid"
+ },
+ {
+  "name": "va_copy",
+  "aliases": [
+   "va_copy()"
+  ],
+  "sub_kind": "variadic argument macros",
+  "depth": "deep"
+ },
+ {
+  "name": "wcslen",
+  "aliases": [
+   "wcslen()",
+   "wide string length"
+  ],
+  "sub_kind": "wide-character and multibyte functions",
+  "depth": "mid"
+ },
+ {
+  "name": "wcscpy",
+  "aliases": [
+   "wcscpy()"
+  ],
+  "sub_kind": "wide-character and multibyte functions",
+  "depth": "deep"
+ },
+ {
+  "name": "wctomb",
+  "aliases": [
+   "wctomb()"
+  ],
+  "sub_kind": "wide-character and multibyte functions",
+  "depth": "deep"
+ },
+ {
+  "name": "towupper",
+  "aliases": [
+   "towupper()"
+  ],
+  "sub_kind": "wide-character and multibyte functions",
+  "depth": "deep"
+ },
+ {
+  "name": "fgetwc",
+  "aliases": [
+   "fgetwc()"
+  ],
+  "sub_kind": "wide-character and multibyte functions",
+  "depth": "deep"
+ },
+ {
+  "name": "thrd_create",
+  "aliases": [
+   "thrd_create()"
+  ],
+  "sub_kind": "threads, atomics and complex math",
+  "depth": "mid"
+ },
+ {
+  "name": "mtx_lock",
+  "aliases": [
+   "mtx_lock()"
+  ],
+  "sub_kind": "threads, atomics and complex math",
+  "depth": "deep"
+ },
+ {
+  "name": "cnd_wait",
+  "aliases": [
+   "cnd_wait()"
+  ],
+  "sub_kind": "threads, atomics and complex math",
+  "depth": "deep"
+ },
+ {
+  "name": "atomic_load",
+  "aliases": [
+   "atomic_load()"
+  ],
+  "sub_kind": "threads, atomics and complex math",
+  "depth": "deep"
+ },
+ {
+  "name": "csqrt",
+  "aliases": [
+   "csqrt()"
+  ],
+  "sub_kind": "threads, atomics and complex math",
+  "depth": "deep"
+ },
+ {
+  "name": "call_once",
+  "aliases": [
+   "call_once()"
+  ],
+  "sub_kind": "threads, atomics and complex math",
+  "depth": "deep"
+ }
+]

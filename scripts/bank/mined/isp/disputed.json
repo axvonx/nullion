@@ -1,0 +1,1412 @@
+[
+ {
+  "name": "Comcast",
+  "a": {
+   "name": "Comcast",
+   "aliases": [
+    "Xfinity",
+    "Comcast Hometown Network"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Rogers Xfinity Internet (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AT&T",
+  "a": {
+   "name": "AT&T",
+   "aliases": [
+    "AT&T Corporation",
+    "AT&T Communications",
+    "AT&T Broadband"
+   ],
+   "judge": "off-by-one",
+   "evidence": "1983 AT&T strike (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Verizon",
+  "a": {
+   "name": "Verizon",
+   "aliases": [
+    "Verizon Fios",
+    "Verizon High Speed Internet",
+    "Verizon Business"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2009 Verizon Festival of Speed (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spectrum",
+  "a": {
+   "name": "Spectrum",
+   "aliases": [
+    "Charter Communications",
+    "Spectrum (brand)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Charter Communications (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AOL",
+  "a": {
+   "name": "AOL",
+   "aliases": [
+    "AOL Broadband",
+    "MSN Dial-Up Internet Access"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AOL (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EarthLink",
+  "a": {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "EarthLink (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BT",
+  "a": {
+   "name": "BT",
+   "aliases": [
+    "BT Broadband",
+    "BT Group",
+    "BT Business and Public Sector",
+    "BT Enterprise"
+   ],
+   "judge": "npe",
+   "evidence": "BT Broadband (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "T-Mobile",
+  "a": {
+   "name": "T-Mobile",
+   "aliases": [
+    "T-Mobile US",
+    "T-Mobile (brand)"
+   ],
+   "judge": "npe",
+   "evidence": "T-Mobile (brand) (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CenturyLink",
+  "a": {
+   "name": "CenturyLink",
+   "aliases": [
+    "Lumen Technologies",
+    "CenturyTel of Alabama"
+   ],
+   "judge": "leak",
+   "evidence": "CenturyTel of Alabama (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Fiber",
+  "a": {
+   "name": "Google Fiber",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Fiber (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Starlink",
+  "a": {
+   "name": "Starlink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Starlink (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NetZero",
+  "a": {
+   "name": "NetZero",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NetZero (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Frontier Communications",
+  "a": {
+   "name": "Frontier Communications",
+   "aliases": [
+    "Frontier Fiber"
+   ],
+   "judge": "leak",
+   "evidence": "Frontier Communications (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Optimum",
+  "a": {
+   "name": "Optimum",
+   "aliases": [
+    "Optimum (brand)"
+   ],
+   "judge": "leak",
+   "evidence": "Optimum (brand) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dish Network",
+  "a": {
+   "name": "Dish Network",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dish Network (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Prodigy",
+  "a": {
+   "name": "Prodigy",
+   "aliases": [
+    "Prodigy (online service)"
+   ],
+   "judge": "leak",
+   "evidence": "Prodigy (online service) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CompuServe",
+  "a": {
+   "name": "CompuServe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CompuServe (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Juno",
+  "a": {
+   "name": "Juno",
+   "aliases": [
+    "Juno Online Services"
+   ],
+   "judge": "race",
+   "evidence": "Juno Online Services (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jio",
+  "a": {
+   "name": "Jio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jio (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Demon Internet",
+  "a": {
+   "name": "Demon Internet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Demon Internet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HughesNet",
+  "a": {
+   "name": "HughesNet",
+   "aliases": [
+    "Hughes Network Systems"
+   ],
+   "judge": "race",
+   "evidence": "Hughes Network Systems (Wikipedia Category:Satellite Internet access (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Orange",
+  "a": {
+   "name": "Orange",
+   "aliases": [
+    "Orange UK"
+   ],
+   "judge": "race",
+   "evidence": "Orange UK (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Plusnet",
+  "a": {
+   "name": "Plusnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Plusnet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windstream",
+  "a": {
+   "name": "Windstream",
+   "aliases": [
+    "Windstream Kentucky East"
+   ],
+   "judge": "leak",
+   "evidence": "Windstream Kentucky East (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sonic",
+  "a": {
+   "name": "Sonic",
+   "aliases": [
+    "Sonic (ISP)"
+   ],
+   "judge": "race",
+   "evidence": "Sonic (ISP) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Helio",
+  "a": {
+   "name": "Helio",
+   "aliases": [
+    "Helio (wireless carrier)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Helio (wireless carrier) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MCI Communications",
+  "a": {
+   "name": "MCI Communications",
+   "aliases": [
+    "MCI"
+   ],
+   "judge": "race",
+   "evidence": "MCI Center (Los Angeles) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GTE",
+  "a": {
+   "name": "GTE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Continental Television, Inc. v. GTE Sylvania, Inc. (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NYNEX",
+  "a": {
+   "name": "NYNEX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NYNEX (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PSINet",
+  "a": {
+   "name": "PSINet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PSINet (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tele-Communications Inc.",
+  "a": {
+   "name": "Tele-Communications Inc.",
+   "aliases": [
+    "TCI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tele-Communications Inc. (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Deltacom",
+  "a": {
+   "name": "Deltacom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deltacom (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PAETEC",
+  "a": {
+   "name": "PAETEC",
+   "aliases": [
+    "PAETEC Holding Corp."
+   ],
+   "judge": "heisenbug",
+   "evidence": "PAETEC Holding Corp. (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "One Communications",
+  "a": {
+   "name": "One Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "One Communications (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Merit Network",
+  "a": {
+   "name": "Merit Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Merit Network (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WiscNet",
+  "a": {
+   "name": "WiscNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WiscNet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Brand X Internet",
+  "a": {
+   "name": "Brand X Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brand X Internet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ATMNet",
+  "a": {
+   "name": "ATMNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATMNet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aeneas Internet and Telephone",
+  "a": {
+   "name": "Aeneas Internet and Telephone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aeneas Internet and Telephone (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apex Global Internet Services",
+  "a": {
+   "name": "Apex Global Internet Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apex Global Internet Services (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Boston CitiNet",
+  "a": {
+   "name": "Boston CitiNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boston CitiNet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InterCon Systems Corporation",
+  "a": {
+   "name": "InterCon Systems Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InterCon Systems Corporation (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stargate Industries",
+  "a": {
+   "name": "Stargate Industries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stargate Industries (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Pipeline",
+  "a": {
+   "name": "The Pipeline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Pipeline (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SF Net",
+  "a": {
+   "name": "SF Net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SF Net (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Southwestern Bell Internet Services",
+  "a": {
+   "name": "Southwestern Bell Internet Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Southwestern Bell Internet Services (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NaviSoft",
+  "a": {
+   "name": "NaviSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NaviSoft (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dreamscape Online",
+  "a": {
+   "name": "Dreamscape Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dreamscape Online (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WorldWide Access",
+  "a": {
+   "name": "WorldWide Access",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WorldWide Access (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Joi Internet",
+  "a": {
+   "name": "Joi Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joi Internet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IAsiaWorks",
+  "a": {
+   "name": "IAsiaWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IAsiaWorks (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBAHN",
+  "a": {
+   "name": "IBAHN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBAHN (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Loop Internet",
+  "a": {
+   "name": "Loop Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loop Internet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fibernet Corp.",
+  "a": {
+   "name": "Fibernet Corp.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fibernet Corp. (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CloseCall America",
+  "a": {
+   "name": "CloseCall America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CloseCall America (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Emery Telcom",
+  "a": {
+   "name": "Emery Telcom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emery Telcom (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GWI.net",
+  "a": {
+   "name": "GWI.net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GWI.net (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Skyriver",
+  "a": {
+   "name": "Skyriver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skyriver (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Travel Wifi",
+  "a": {
+   "name": "Travel Wifi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Travel Wifi (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Karma",
+  "a": {
+   "name": "Karma",
+   "aliases": [
+    "Karma (telecom company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Karma (telecom company) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Click! Network",
+  "a": {
+   "name": "Click! Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Click! Network (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ImOn Communications",
+  "a": {
+   "name": "ImOn Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImOn Communications (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Armstrong Group of Companies",
+  "a": {
+   "name": "Armstrong Group of Companies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Armstrong Group of Companies (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ace Communication Group",
+  "a": {
+   "name": "Ace Communication Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ace Communication Group (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Greenlight Networks",
+  "a": {
+   "name": "Greenlight Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Greenlight Networks (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Viasat",
+  "a": {
+   "name": "Viasat",
+   "aliases": [
+    "Viasat (American company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Viasat (American company) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SkyDSL",
+  "a": {
+   "name": "SkyDSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SkyDSL (Wikipedia Category:Satellite Internet access (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tooway",
+  "a": {
+   "name": "Tooway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tooway (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Solstar",
+  "a": {
+   "name": "Solstar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Solstar (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Connexion by Boeing",
+  "a": {
+   "name": "Connexion by Boeing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Connexion by Boeing (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MobileStar",
+  "a": {
+   "name": "MobileStar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobileStar (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xohm",
+  "a": {
+   "name": "Xohm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xohm (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fon Wireless",
+  "a": {
+   "name": "Fon Wireless",
+   "aliases": [
+    "Fon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fon Wireless (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Personal Telco",
+  "a": {
+   "name": "Personal Telco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Personal Telco (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BigAir",
+  "a": {
+   "name": "BigAir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BigAir (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AirTalk Wireless",
+  "a": {
+   "name": "AirTalk Wireless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AirTalk Wireless (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Goodspeed",
+  "a": {
+   "name": "Goodspeed",
+   "aliases": [
+    "Goodspeed (internet provider)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Goodspeed (internet provider) (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ZAP Sherbrooke",
+  "a": {
+   "name": "ZAP Sherbrooke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZAP Sherbrooke (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Orbitel",
+  "a": {
+   "name": "Orbitel",
+   "aliases": [
+    "Orbitel (Bulgarian company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Orbitel (Bulgarian company) (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Digitel Wireless",
+  "a": {
+   "name": "Digitel Wireless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digitel Wireless (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vertel",
+  "a": {
+   "name": "Vertel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vertel (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Business-Broadband",
+  "a": {
+   "name": "Business-Broadband",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Business-Broadband (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Claranet",
+  "a": {
+   "name": "Claranet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Claranet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Colt Technology Services",
+  "a": {
+   "name": "Colt Technology Services",
+   "aliases": [
+    "Colt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Colt Technology Services (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Freeserve",
+  "a": {
+   "name": "Freeserve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Freeserve (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GreenNet",
+  "a": {
+   "name": "GreenNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GreenNet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NDO",
+  "a": {
+   "name": "NDO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NDO (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "One.Tel",
+  "a": {
+   "name": "One.Tel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "One.Tel (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Smallworld Cable",
+  "a": {
+   "name": "Smallworld Cable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smallworld Cable (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Phone Co-op",
+  "a": {
+   "name": "The Phone Co-op",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Phone Co-op (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Timico",
+  "a": {
+   "name": "Timico",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Timico (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Trunk Networks",
+  "a": {
+   "name": "Trunk Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trunk Networks (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Unipalm",
+  "a": {
+   "name": "Unipalm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unipalm (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Utility Warehouse",
+  "a": {
+   "name": "Utility Warehouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Utility Warehouse (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "X-Stream Network",
+  "a": {
+   "name": "X-Stream Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "X-Stream Network (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XLN",
+  "a": {
+   "name": "XLN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XLN (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zen Internet",
+  "a": {
+   "name": "Zen Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zen Internet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CIX",
+  "a": {
+   "name": "CIX",
+   "aliases": [
+    "CIX (website)",
+    "Compulink Information eXchange"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CIX (website) (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TWICS",
+  "a": {
+   "name": "TWICS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TWICS (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vicnet",
+  "a": {
+   "name": "Vicnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vicnet (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XLINK",
+  "a": {
+   "name": "XLINK",
+   "aliases": [
+    "XLINK (Internet service provider)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XLINK (Internet service provider) (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wilhelm.tel",
+  "a": {
+   "name": "Wilhelm.tel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wilhelm.tel (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Telecel Ghana",
+  "a": {
+   "name": "Telecel Ghana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telecel Ghana (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Loxley Pacific",
+  "a": {
+   "name": "Loxley Pacific",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loxley Pacific (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Speedy",
+  "a": {
+   "name": "Speedy",
+   "aliases": [
+    "Speedy (Telkom)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Speedy (Telkom) (Wikipedia Category:Internet service providers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robi",
+  "a": {
+   "name": "Robi",
+   "aliases": [
+    "Robi (company)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robi (company) (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Celtel",
+  "a": {
+   "name": "Celtel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Celtel (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sure",
+  "a": {
+   "name": "Sure",
+   "aliases": [
+    "Sure (mobile network operator)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sure (mobile network operator) (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEN Networks",
+  "a": {
+   "name": "DEN Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DEN Networks (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tata Teleservices",
+  "a": {
+   "name": "Tata Teleservices",
+   "aliases": [
+    "Tata Docomo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tata Docomo (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tata Communications",
+  "a": {
+   "name": "Tata Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tata Communications (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Telenor India",
+  "a": {
+   "name": "Telenor India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telenor India (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MTS India",
+  "a": {
+   "name": "MTS India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MTS India (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Videocon Telecom",
+  "a": {
+   "name": "Videocon Telecom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Videocon Telecom (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wifi Dabba",
+  "a": {
+   "name": "Wifi Dabba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wifi Dabba (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kerala Fiber Optic Network",
+  "a": {
+   "name": "Kerala Fiber Optic Network",
+   "aliases": [
+    "KFON"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kerala Fiber Optic Network (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CityFibre",
+  "a": null,
+  "b": {
+   "name": "CityFibre",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CityFibre (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Airtel",
+  "a": {
+   "name": "Airtel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dialog has acquired Airtel on 27 June 2024. (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Etisalat",
+  "a": {
+   "name": "Etisalat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hutch has acquired Etisalat on 30 November 2018. (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dialog",
+  "a": {
+   "name": "Dialog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dialog discontinued its 3G service on 15 November 2023. (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hutch",
+  "a": {
+   "name": "Hutch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hutch has acquired Etisalat on 30 November 2018. (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

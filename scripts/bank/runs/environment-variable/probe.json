@@ -1,0 +1,1106 @@
+[
+ {
+  "name": "PATH",
+  "aliases": [
+   "$PATH",
+   "search path"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "common"
+ },
+ {
+  "name": "HOME",
+  "aliases": [
+   "$HOME",
+   "home directory"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "common"
+ },
+ {
+  "name": "USER",
+  "aliases": [
+   "$USER"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "common"
+ },
+ {
+  "name": "SHELL",
+  "aliases": [
+   "$SHELL"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "common"
+ },
+ {
+  "name": "TERM",
+  "aliases": [
+   "$TERM"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "mid"
+ },
+ {
+  "name": "EDITOR",
+  "aliases": [
+   "$EDITOR"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "mid"
+ },
+ {
+  "name": "PWD",
+  "aliases": [
+   "$PWD"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "mid"
+ },
+ {
+  "name": "OLDPWD",
+  "aliases": [
+   "$OLDPWD"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "mid"
+ },
+ {
+  "name": "IFS",
+  "aliases": [
+   "$IFS"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "mid"
+ },
+ {
+  "name": "PS1",
+  "aliases": [
+   "$PS1"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "mid"
+ },
+ {
+  "name": "VISUAL",
+  "aliases": [
+   "$VISUAL"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "PAGER",
+  "aliases": [
+   "$PAGER"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "SHLVL",
+  "aliases": [
+   "$SHLVL"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "CDPATH",
+  "aliases": [
+   "$CDPATH"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "MANPATH",
+  "aliases": [
+   "$MANPATH"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "PROMPT_COMMAND",
+  "aliases": [
+   "$PROMPT_COMMAND"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "PS2",
+  "aliases": [
+   "$PS2"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "HISTSIZE",
+  "aliases": [
+   "$HISTSIZE"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "MAILCHECK",
+  "aliases": [
+   "$MAILCHECK"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "COLUMNS",
+  "aliases": [
+   "$COLUMNS"
+  ],
+  "sub_kind": "POSIX and shell basics",
+  "depth": "deep"
+ },
+ {
+  "name": "TZ",
+  "aliases": [
+   "$TZ",
+   "timezone"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "common"
+ },
+ {
+  "name": "LANG",
+  "aliases": [
+   "$LANG"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "common"
+ },
+ {
+  "name": "LC_ALL",
+  "aliases": [
+   "$LC_ALL"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "mid"
+ },
+ {
+  "name": "LC_CTYPE",
+  "aliases": [
+   "$LC_CTYPE"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "mid"
+ },
+ {
+  "name": "LC_MESSAGES",
+  "aliases": [
+   "$LC_MESSAGES"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "mid"
+ },
+ {
+  "name": "LC_COLLATE",
+  "aliases": [
+   "$LC_COLLATE"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "mid"
+ },
+ {
+  "name": "LC_TIME",
+  "aliases": [
+   "$LC_TIME"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "LC_NUMERIC",
+  "aliases": [
+   "$LC_NUMERIC"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "LC_MONETARY",
+  "aliases": [
+   "$LC_MONETARY"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "TZDIR",
+  "aliases": [
+   "$TZDIR"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "NLSPATH",
+  "aliases": [
+   "$NLSPATH"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "LANGUAGE",
+  "aliases": [
+   "$LANGUAGE"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "LOCPATH",
+  "aliases": [
+   "$LOCPATH"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "LC_PAPER",
+  "aliases": [
+   "$LC_PAPER"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "LC_MEASUREMENT",
+  "aliases": [
+   "$LC_MEASUREMENT"
+  ],
+  "sub_kind": "Locale and time",
+  "depth": "deep"
+ },
+ {
+  "name": "LD_LIBRARY_PATH",
+  "aliases": [
+   "$LD_LIBRARY_PATH"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "common"
+ },
+ {
+  "name": "LD_PRELOAD",
+  "aliases": [
+   "$LD_PRELOAD"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "mid"
+ },
+ {
+  "name": "DYLD_LIBRARY_PATH",
+  "aliases": [
+   "$DYLD_LIBRARY_PATH"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "mid"
+ },
+ {
+  "name": "MALLOC_ARENA_MAX",
+  "aliases": [
+   "$MALLOC_ARENA_MAX"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "mid"
+ },
+ {
+  "name": "LD_DEBUG",
+  "aliases": [
+   "$LD_DEBUG"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "DYLD_INSERT_LIBRARIES",
+  "aliases": [
+   "$DYLD_INSERT_LIBRARIES"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "MALLOC_CHECK_",
+  "aliases": [
+   "$MALLOC_CHECK_",
+   "MALLOC_CHECK"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "LD_BIND_NOW",
+  "aliases": [
+   "$LD_BIND_NOW"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "LD_AUDIT",
+  "aliases": [
+   "$LD_AUDIT"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "MALLOC_PERTURB_",
+  "aliases": [
+   "$MALLOC_PERTURB_",
+   "MALLOC_PERTURB"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "MALLOC_TRIM_THRESHOLD_",
+  "aliases": [
+   "MALLOC_TRIM_THRESHOLD"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "MALLOC_MMAP_THRESHOLD_",
+  "aliases": [
+   "MALLOC_MMAP_THRESHOLD"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "LD_TRACE_LOADED_OBJECTS",
+  "aliases": [
+   "$LD_TRACE_LOADED_OBJECTS"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "GLIBC_TUNABLES",
+  "aliases": [
+   "$GLIBC_TUNABLES"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "DYLD_FRAMEWORK_PATH",
+  "aliases": [
+   "$DYLD_FRAMEWORK_PATH"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "DYLD_FALLBACK_LIBRARY_PATH",
+  "aliases": [
+   "$DYLD_FALLBACK_LIBRARY_PATH"
+  ],
+  "sub_kind": "Dynamic loader and libc",
+  "depth": "deep"
+ },
+ {
+  "name": "CC",
+  "aliases": [
+   "$CC",
+   "C compiler"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "mid"
+ },
+ {
+  "name": "CFLAGS",
+  "aliases": [
+   "$CFLAGS"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "mid"
+ },
+ {
+  "name": "LDFLAGS",
+  "aliases": [
+   "$LDFLAGS"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "mid"
+ },
+ {
+  "name": "CXX",
+  "aliases": [
+   "$CXX"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "mid"
+ },
+ {
+  "name": "MAKEFLAGS",
+  "aliases": [
+   "$MAKEFLAGS"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "mid"
+ },
+ {
+  "name": "PKG_CONFIG_PATH",
+  "aliases": [
+   "$PKG_CONFIG_PATH"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "mid"
+ },
+ {
+  "name": "CPPFLAGS",
+  "aliases": [
+   "$CPPFLAGS"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "CXXFLAGS",
+  "aliases": [
+   "$CXXFLAGS"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "CPATH",
+  "aliases": [
+   "$CPATH"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "LIBRARY_PATH",
+  "aliases": [
+   "$LIBRARY_PATH"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "SOURCE_DATE_EPOCH",
+  "aliases": [
+   "$SOURCE_DATE_EPOCH"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "C_INCLUDE_PATH",
+  "aliases": [
+   "$C_INCLUDE_PATH"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "CPLUS_INCLUDE_PATH",
+  "aliases": [
+   "$CPLUS_INCLUDE_PATH"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "GCC_COLORS",
+  "aliases": [
+   "$GCC_COLORS"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "MAKELEVEL",
+  "aliases": [
+   "$MAKELEVEL"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "MFLAGS",
+  "aliases": [
+   "$MFLAGS"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "COMPILER_PATH",
+  "aliases": [
+   "$COMPILER_PATH"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "GCC_EXEC_PREFIX",
+  "aliases": [
+   "$GCC_EXEC_PREFIX"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "LD_RUN_PATH",
+  "aliases": [
+   "$LD_RUN_PATH"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "SDKROOT",
+  "aliases": [
+   "$SDKROOT"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "MACOSX_DEPLOYMENT_TARGET",
+  "aliases": [
+   "$MACOSX_DEPLOYMENT_TARGET"
+  ],
+  "sub_kind": "Toolchain",
+  "depth": "deep"
+ },
+ {
+  "name": "PYTHONPATH",
+  "aliases": [
+   "$PYTHONPATH"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "mid"
+ },
+ {
+  "name": "JAVA_HOME",
+  "aliases": [
+   "$JAVA_HOME"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "mid"
+ },
+ {
+  "name": "CLASSPATH",
+  "aliases": [
+   "$CLASSPATH"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "mid"
+ },
+ {
+  "name": "GOPATH",
+  "aliases": [
+   "$GOPATH"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "mid"
+ },
+ {
+  "name": "NODE_PATH",
+  "aliases": [
+   "$NODE_PATH"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "mid"
+ },
+ {
+  "name": "NODE_ENV",
+  "aliases": [
+   "$NODE_ENV"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "mid"
+ },
+ {
+  "name": "VIRTUAL_ENV",
+  "aliases": [
+   "$VIRTUAL_ENV"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "mid"
+ },
+ {
+  "name": "PYTHONHOME",
+  "aliases": [
+   "$PYTHONHOME"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "PYTHONUNBUFFERED",
+  "aliases": [
+   "$PYTHONUNBUFFERED"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "PYTHONDONTWRITEBYTECODE",
+  "aliases": [
+   "$PYTHONDONTWRITEBYTECODE"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "PYTHONSTARTUP",
+  "aliases": [
+   "$PYTHONSTARTUP"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "PYTHONHASHSEED",
+  "aliases": [
+   "$PYTHONHASHSEED"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "PYTHONIOENCODING",
+  "aliases": [
+   "$PYTHONIOENCODING"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "GOROOT",
+  "aliases": [
+   "$GOROOT"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "GOOS",
+  "aliases": [
+   "$GOOS"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "GOARCH",
+  "aliases": [
+   "$GOARCH"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "GOFLAGS",
+  "aliases": [
+   "$GOFLAGS"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "GOMAXPROCS",
+  "aliases": [
+   "$GOMAXPROCS"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "JAVA_TOOL_OPTIONS",
+  "aliases": [
+   "$JAVA_TOOL_OPTIONS"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "NODE_OPTIONS",
+  "aliases": [
+   "$NODE_OPTIONS"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "CARGO_HOME",
+  "aliases": [
+   "$CARGO_HOME"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "RUSTFLAGS",
+  "aliases": [
+   "$RUSTFLAGS"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "RUST_BACKTRACE",
+  "aliases": [
+   "$RUST_BACKTRACE"
+  ],
+  "sub_kind": "Runtime and language environment",
+  "depth": "deep"
+ },
+ {
+  "name": "DISPLAY",
+  "aliases": [
+   "$DISPLAY"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "TMPDIR",
+  "aliases": [
+   "$TMPDIR"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "LOGNAME",
+  "aliases": [
+   "$LOGNAME"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "SSH_AUTH_SOCK",
+  "aliases": [
+   "$SSH_AUTH_SOCK"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "XDG_CONFIG_HOME",
+  "aliases": [
+   "$XDG_CONFIG_HOME"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XDG_RUNTIME_DIR",
+  "aliases": [
+   "$XDG_RUNTIME_DIR"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XDG_DATA_HOME",
+  "aliases": [
+   "$XDG_DATA_HOME"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XDG_CACHE_HOME",
+  "aliases": [
+   "$XDG_CACHE_HOME"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XDG_STATE_HOME",
+  "aliases": [
+   "$XDG_STATE_HOME"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XDG_DATA_DIRS",
+  "aliases": [
+   "$XDG_DATA_DIRS"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XDG_CONFIG_DIRS",
+  "aliases": [
+   "$XDG_CONFIG_DIRS"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XDG_SESSION_TYPE",
+  "aliases": [
+   "$XDG_SESSION_TYPE"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XDG_CURRENT_DESKTOP",
+  "aliases": [
+   "$XDG_CURRENT_DESKTOP"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "WAYLAND_DISPLAY",
+  "aliases": [
+   "$WAYLAND_DISPLAY"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "XAUTHORITY",
+  "aliases": [
+   "$XAUTHORITY"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "DBUS_SESSION_BUS_ADDRESS",
+  "aliases": [
+   "$DBUS_SESSION_BUS_ADDRESS"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "SSH_CONNECTION",
+  "aliases": [
+   "$SSH_CONNECTION"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "SSH_TTY",
+  "aliases": [
+   "$SSH_TTY"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "NOTIFY_SOCKET",
+  "aliases": [
+   "$NOTIFY_SOCKET"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "LISTEN_FDS",
+  "aliases": [
+   "$LISTEN_FDS"
+  ],
+  "sub_kind": "Session and desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "%APPDATA%",
+  "aliases": [
+   "APPDATA"
+  ],
+  "sub_kind": "Windows",
+  "depth": "mid"
+ },
+ {
+  "name": "%USERPROFILE%",
+  "aliases": [
+   "USERPROFILE"
+  ],
+  "sub_kind": "Windows",
+  "depth": "mid"
+ },
+ {
+  "name": "%TEMP%",
+  "aliases": [
+   "TEMP"
+  ],
+  "sub_kind": "Windows",
+  "depth": "mid"
+ },
+ {
+  "name": "%SystemRoot%",
+  "aliases": [
+   "SystemRoot",
+   "%WINDIR%",
+   "WINDIR"
+  ],
+  "sub_kind": "Windows",
+  "depth": "mid"
+ },
+ {
+  "name": "%PATHEXT%",
+  "aliases": [
+   "PATHEXT"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%COMSPEC%",
+  "aliases": [
+   "COMSPEC"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%LOCALAPPDATA%",
+  "aliases": [
+   "LOCALAPPDATA"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%PROGRAMFILES%",
+  "aliases": [
+   "PROGRAMFILES"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%PROGRAMDATA%",
+  "aliases": [
+   "PROGRAMDATA"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%USERNAME%",
+  "aliases": [
+   "USERNAME"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%COMPUTERNAME%",
+  "aliases": [
+   "COMPUTERNAME"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%HOMEDRIVE%",
+  "aliases": [
+   "HOMEDRIVE"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%HOMEPATH%",
+  "aliases": [
+   "HOMEPATH"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%SystemDrive%",
+  "aliases": [
+   "SystemDrive"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%NUMBER_OF_PROCESSORS%",
+  "aliases": [
+   "NUMBER_OF_PROCESSORS"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%PROCESSOR_ARCHITECTURE%",
+  "aliases": [
+   "PROCESSOR_ARCHITECTURE"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%USERDOMAIN%",
+  "aliases": [
+   "USERDOMAIN"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%ALLUSERSPROFILE%",
+  "aliases": [
+   "ALLUSERSPROFILE"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%PUBLIC%",
+  "aliases": [
+   "PUBLIC"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%LOGONSERVER%",
+  "aliases": [
+   "LOGONSERVER"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%SESSIONNAME%",
+  "aliases": [
+   "SESSIONNAME"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ },
+ {
+  "name": "%PSModulePath%",
+  "aliases": [
+   "PSModulePath"
+  ],
+  "sub_kind": "Windows",
+  "depth": "deep"
+ }
+]

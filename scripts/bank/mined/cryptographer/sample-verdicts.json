@@ -1,0 +1,102 @@
+{
+ "Hugh Foss": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Cryptographers; British codebreaker (Japanese ciphers at Bletchley/GC&CS); deep tier fine."
+ },
+ "Claude Crépeau": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Two category source lines; academic cryptographer (zero-knowledge, quantum crypto); heisenbug fits."
+ },
+ "Moni Naor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "List of cryptographers entry; Naor–Yung CCA paradigm; specialist-level, heisenbug plausible."
+ },
+ "Nigel de Grey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Room 40 codebreaker, Zimmermann Telegram decryption; race is plausible."
+ },
+ "Landon Curt Noll": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category sources; cryptographer/mathematician (Cray prime, FNV hash co-author); obscure, heisenbug fine."
+ },
+ "Matthew K. Franklin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Modern cryptographers category; co-designed Boneh–Franklin IBE; deep tier fine."
+ },
+ "Laurance Safford": {
+  "member": true,
+  "tier_ok": true,
+  "why": "US Navy chief cryptographer per list entry; race plausible."
+ },
+ "Nicko van Someren": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Two category source lines; known for crypto work (nCipher, RSA key-size attacks); heisenbug fine."
+ },
+ "XiaoFeng Wang": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in both cryptographer categories; the alias is a disambiguation variant of the same entry; obscure."
+ },
+ "George B. Purdy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category sources; designed the Purdy polynomial one-way function for password hashing; obscure."
+ },
+ "Henryk Zygalski": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Polish Enigma codebreaker, Zygalski sheets; leak tier (peers of Rejewski) fits."
+ },
+ "George Blakley": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Invented Blakley secret sharing; two category lines; race is plausible."
+ },
+ "William Coffee": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Cryptographers; obscure, heisenbug fine."
+ },
+ "Lawrie Brown": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Two category lines; co-designed the LOKI cipher family; obscure."
+ },
+ "Lambros D. Callimahos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NSA cryptanalyst and teacher, worked with Friedman; list entry; race plausible."
+ },
+ "Shaun Wylie": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bletchley/GCHQ codebreaker per category lines; heisenbug fits."
+ },
+ "John Wilkins": {
+  "member": true,
+  "tier_ok": true,
+  "why": "17th-century bishop listed in the Cryptographers category; wrote on cryptography (Mercury); the article may concern a namesake, but the category source line names this person; deep tier fine."
+ },
+ "Arthur Unger": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Listed in the category, but I am unsure the Arthur Unger article is a cryptographer with notable cipher work (he's a TV critic/writer known for crosswords/puzzles); can't confirm, so false."
+ },
+ "Marian Rejewski": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Polish mathematician who broke Enigma; the scope spec lists him as a leak-tier example."
+ },
+ "Antoine Joux": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real cryptographer (Joux multicollisions, three-party Diffie–Hellman, discrete log records) but better known than heisenbug; race or leak is more plausible."
+ }
+}

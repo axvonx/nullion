@@ -1,0 +1,517 @@
+[
+ {
+  "name": "Google Translate",
+  "aliases": [
+   "Google Translator",
+   "translate.google.com"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "common"
+ },
+ {
+  "name": "DeepL",
+  "aliases": [
+   "DeepL Translator",
+   "DeepL Translate"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "common"
+ },
+ {
+  "name": "Bing Translator",
+  "aliases": [
+   "Bing Translate",
+   "Microsoft Bing Translator"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "common"
+ },
+ {
+  "name": "Microsoft Translator",
+  "aliases": [
+   "MS Translator",
+   "Microsoft Translate"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "common"
+ },
+ {
+  "name": "Yandex.Translate",
+  "aliases": [
+   "Yandex Translate",
+   "Yandex Translator"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "common"
+ },
+ {
+  "name": "Papago",
+  "aliases": [
+   "Naver Papago"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "common"
+ },
+ {
+  "name": "Reverso",
+  "aliases": [
+   "Reverso Translate",
+   "Reverso Context"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "common"
+ },
+ {
+  "name": "Baidu Translate",
+  "aliases": [
+   "Baidu Fanyi",
+   "Baidu Translator"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "mid"
+ },
+ {
+  "name": "Youdao Translate",
+  "aliases": [
+   "NetEase Youdao",
+   "Youdao Fanyi"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "mid"
+ },
+ {
+  "name": "LibreTranslate",
+  "aliases": [
+   "Libre Translate"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "deep"
+ },
+ {
+  "name": "Argos Translate",
+  "aliases": [
+   "ArgosTranslate"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "deep"
+ },
+ {
+  "name": "Sogou Translate",
+  "aliases": [
+   "Sogou Fanyi"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "deep"
+ },
+ {
+  "name": "WorldLingo",
+  "aliases": [
+   "World Lingo"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "deep"
+ },
+ {
+  "name": "Tencent TranSmart",
+  "aliases": [
+   "TranSmart",
+   "Tencent Translate"
+  ],
+  "sub_kind": "consumer web and app translators",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon Translate",
+  "aliases": [
+   "AWS Translate"
+  ],
+  "sub_kind": "cloud translation APIs and services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Cloud Translation",
+  "aliases": [
+   "Cloud Translation API",
+   "Google Translation API"
+  ],
+  "sub_kind": "cloud translation APIs and services",
+  "depth": "mid"
+ },
+ {
+  "name": "Azure Translator",
+  "aliases": [
+   "Azure Translator Text",
+   "Microsoft Azure Translator",
+   "Azure Cognitive Services Translator"
+  ],
+  "sub_kind": "cloud translation APIs and services",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM Watson Language Translator",
+  "aliases": [
+   "Watson Language Translator",
+   "Watson Translator"
+  ],
+  "sub_kind": "cloud translation APIs and services",
+  "depth": "mid"
+ },
+ {
+  "name": "ModernMT",
+  "aliases": [
+   "Modern MT"
+  ],
+  "sub_kind": "cloud translation APIs and services",
+  "depth": "mid"
+ },
+ {
+  "name": "Lilt",
+  "aliases": [
+   "Lilt MT"
+  ],
+  "sub_kind": "cloud translation APIs and services",
+  "depth": "mid"
+ },
+ {
+  "name": "Language Weaver",
+  "aliases": [
+   "RWS Language Weaver",
+   "SDL Language Weaver"
+  ],
+  "sub_kind": "cloud translation APIs and services",
+  "depth": "deep"
+ },
+ {
+  "name": "KantanMT",
+  "aliases": [
+   "Kantan MT"
+  ],
+  "sub_kind": "cloud translation APIs and services",
+  "depth": "deep"
+ },
+ {
+  "name": "Babel Fish",
+  "aliases": [
+   "Babelfish",
+   "AltaVista Babel Fish",
+   "Yahoo Babel Fish"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "common"
+ },
+ {
+  "name": "SYSTRAN",
+  "aliases": [
+   "Systran",
+   "Systran Translate"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "common"
+ },
+ {
+  "name": "Apertium",
+  "aliases": [
+   "Apertium MT"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "common"
+ },
+ {
+  "name": "METEO",
+  "aliases": [
+   "METEO System",
+   "TAUM-METEO",
+   "TAUM-METEO system"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Logos",
+  "aliases": [
+   "Logos Model",
+   "Logos MT"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "mid"
+ },
+ {
+  "name": "PROMT",
+  "aliases": [
+   "Promt Translator",
+   "PROMT Translator"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "mid"
+ },
+ {
+  "name": "Georgetown-IBM experiment",
+  "aliases": [
+   "Georgetown experiment",
+   "Georgetown-IBM",
+   "IBM-Georgetown experiment"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "deep"
+ },
+ {
+  "name": "EUROTRA",
+  "aliases": [
+   "Eurotra"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Lucy KWS",
+  "aliases": [
+   "Lucy Software",
+   "Lucy Translator",
+   "Lucy Language Technology"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "deep"
+ },
+ {
+  "name": "METAL",
+  "aliases": [
+   "Siemens METAL",
+   "METAL MT"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Weidner",
+  "aliases": [
+   "Weidner Communications",
+   "Weidner MT"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Ariane-78",
+  "aliases": [
+   "Ariane 78",
+   "GETA Ariane",
+   "ARIANE"
+  ],
+  "sub_kind": "historical and rule-based systems",
+  "depth": "deep"
+ },
+ {
+  "name": "Moses",
+  "aliases": [
+   "Moses SMT",
+   "Moses decoder",
+   "mosesdecoder"
+  ],
+  "sub_kind": "statistical MT toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Joshua",
+  "aliases": [
+   "Joshua decoder",
+   "Apache Joshua"
+  ],
+  "sub_kind": "statistical MT toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "cdec",
+  "aliases": [
+   "cdec decoder"
+  ],
+  "sub_kind": "statistical MT toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Phrasal",
+  "aliases": [
+   "Stanford Phrasal"
+  ],
+  "sub_kind": "statistical MT toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Pharaoh",
+  "aliases": [
+   "Pharaoh decoder"
+  ],
+  "sub_kind": "statistical MT toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "GNMT",
+  "aliases": [
+   "Google Neural Machine Translation",
+   "Google NMT"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenNMT",
+  "aliases": [
+   "Open NMT",
+   "OpenNMT-py"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Marian",
+  "aliases": [
+   "Marian NMT",
+   "MarianMT"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "NLLB",
+  "aliases": [
+   "No Language Left Behind",
+   "NLLB-200"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "M2M-100",
+  "aliases": [
+   "M2M100",
+   "Many-to-Many 100"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Sockeye",
+  "aliases": [
+   "AWS Sockeye"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Fairseq",
+  "aliases": [
+   "fairseq",
+   "Fairseq translation"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Tensor2Tensor",
+  "aliases": [
+   "T2T"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Nematus",
+  "aliases": [
+   "Nematus NMT"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Neural Monkey",
+  "aliases": [
+   "NeuralMonkey"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "THUMT",
+  "aliases": [
+   "Tsinghua THUMT"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "SeamlessM4T",
+  "aliases": [
+   "Seamless M4T",
+   "Meta SeamlessM4T"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Bergamot",
+  "aliases": [
+   "Firefox Translations",
+   "Bergamot Translator"
+  ],
+  "sub_kind": "neural MT systems and toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Skype Translator",
+  "aliases": [
+   "Skype Translate"
+  ],
+  "sub_kind": "on-device and speech translators",
+  "depth": "common"
+ },
+ {
+  "name": "iTranslate",
+  "aliases": [
+   "iTranslate Translator",
+   "iTranslate Voice"
+  ],
+  "sub_kind": "on-device and speech translators",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Translate",
+  "aliases": [
+   "Apple Translator",
+   "iOS Translate"
+  ],
+  "sub_kind": "on-device and speech translators",
+  "depth": "common"
+ },
+ {
+  "name": "SayHi",
+  "aliases": [
+   "SayHi Translate"
+  ],
+  "sub_kind": "on-device and speech translators",
+  "depth": "mid"
+ },
+ {
+  "name": "Jibbigo",
+  "aliases": [
+   "Jibbigo Translator"
+  ],
+  "sub_kind": "on-device and speech translators",
+  "depth": "deep"
+ },
+ {
+  "name": "Pocketalk",
+  "aliases": [
+   "Pocketalk Translator"
+  ],
+  "sub_kind": "on-device and speech translators",
+  "depth": "deep"
+ },
+ {
+  "name": "Timekettle",
+  "aliases": [
+   "Timekettle Translator",
+   "Timekettle earbuds"
+  ],
+  "sub_kind": "on-device and speech translators",
+  "depth": "deep"
+ }
+]

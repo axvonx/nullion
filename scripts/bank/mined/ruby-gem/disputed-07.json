@@ -1,0 +1,452 @@
+[
+ {
+  "name": "rdiscount",
+  "a": {
+   "name": "rdiscount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-rdiscount (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "pagy",
+  "a": {
+   "name": "pagy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-pagy (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "docile",
+  "a": {
+   "name": "docile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-docile (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "hashdiff",
+  "a": {
+   "name": "hashdiff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-hashdiff (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "crass",
+  "a": {
+   "name": "crass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-crass (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "rails-html-sanitizer",
+  "a": {
+   "name": "rails-html-sanitizer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rails-html-sanitizer (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "rails-dom-testing",
+  "a": {
+   "name": "rails-dom-testing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rails-dom-testing (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "marcel",
+  "a": {
+   "name": "marcel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-marcel (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "websocket-driver",
+  "a": {
+   "name": "websocket-driver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-websocket-driver-0_6 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "multipart-post",
+  "a": {
+   "name": "multipart-post",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-multipart-post (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "netrc",
+  "a": {
+   "name": "netrc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-netrc (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "ruby-progressbar",
+  "a": {
+   "name": "ruby-progressbar",
+   "aliases": [
+    "progressbar"
+   ],
+   "judge": "race",
+   "evidence": "ruby-progressbar (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "rqrcode",
+  "a": {
+   "name": "rqrcode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-rqrcode (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "chunky_png",
+  "a": {
+   "name": "chunky_png",
+   "aliases": [
+    "chunky png"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ruby-chunky-png (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "dotenv-rails",
+  "a": {
+   "name": "dotenv-rails",
+   "aliases": [
+    "dotenv"
+   ],
+   "judge": "leak",
+   "evidence": "ruby-dotenv-rails (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "ruby-lsp",
+  "a": {
+   "name": "ruby-lsp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-ruby-lsp (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "chronic",
+  "a": {
+   "name": "chronic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-chronic (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "htmlentities",
+  "a": {
+   "name": "htmlentities",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-htmlentities (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "git",
+  "a": {
+   "name": "git",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-git (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "gettext",
+  "a": {
+   "name": "gettext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-fast-gettext (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "polyglot",
+  "a": {
+   "name": "polyglot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-polyglot (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "slop",
+  "a": {
+   "name": "slop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-slop (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "airbrussh",
+  "a": {
+   "name": "airbrussh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-airbrussh (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "childprocess",
+  "a": {
+   "name": "childprocess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-childprocess (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "winrm",
+  "a": {
+   "name": "winrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-winrm (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "unf_ext",
+  "a": {
+   "name": "unf_ext",
+   "aliases": [
+    "unf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ruby-unf (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "domain_name",
+  "a": {
+   "name": "domain_name",
+   "aliases": [
+    "domain name"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ruby-domain-name (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "rack-proxy",
+  "a": {
+   "name": "rack-proxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-rack-proxy (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "mustermann",
+  "a": {
+   "name": "mustermann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-mustermann (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "bindata",
+  "a": {
+   "name": "bindata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-bindata (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "responders",
+  "a": {
+   "name": "responders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-responders (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "haml-rails",
+  "a": {
+   "name": "haml-rails",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-haml-rails (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "rspec-core",
+  "a": null,
+  "b": {
+   "name": "rspec-core",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-rspec-core (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "rspec-its",
+  "a": null,
+  "b": {
+   "name": "rspec-its",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rspec-its (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "chef",
+  "a": null,
+  "b": {
+   "name": "chef",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Progress Chef (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "geocoder",
+  "a": null,
+  "b": {
+   "name": "geocoder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Geocoder (Ruby) (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "webrick",
+  "a": null,
+  "b": {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-webrick (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "mechanize",
+  "a": null,
+  "b": {
+   "name": "mechanize",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-mechanize (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "term-ansicolor",
+  "a": null,
+  "b": {
+   "name": "term-ansicolor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-term-ansicolor (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "arel",
+  "a": null,
+  "b": {
+   "name": "arel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-arel (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

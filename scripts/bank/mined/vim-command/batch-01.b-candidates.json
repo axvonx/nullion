@@ -1,0 +1,3157 @@
+{
+ "vim-command": [
+  {
+   "name": ":substitute",
+   "aliases": [
+    ":s"
+   ],
+   "judge": "npe",
+   "evidence": ":s (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":global",
+   "aliases": [
+    ":g"
+   ],
+   "judge": "npe",
+   "evidence": ":g (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vglobal",
+   "aliases": [
+    ":v"
+   ],
+   "judge": "race",
+   "evidence": ":v (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":write",
+   "aliases": [
+    ":w"
+   ],
+   "judge": "off-by-one",
+   "evidence": ":w (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":quit",
+   "aliases": [
+    ":q"
+   ],
+   "judge": "off-by-one",
+   "evidence": ":count_quit (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":wall",
+   "aliases": [
+    ":wa"
+   ],
+   "judge": "leak",
+   "evidence": ":wa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":qall",
+   "aliases": [
+    ":qa",
+    "quitall"
+   ],
+   "judge": "leak",
+   "evidence": ":qa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":wqall",
+   "aliases": [
+    ":wqa",
+    "xall"
+   ],
+   "judge": "race",
+   "evidence": ":wqa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":xit",
+   "aliases": [
+    ":x",
+    "exit"
+   ],
+   "judge": "npe",
+   "evidence": ":X (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":edit",
+   "aliases": [
+    ":e"
+   ],
+   "judge": "npe",
+   "evidence": ":e (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":enew",
+   "aliases": [
+    ":ene"
+   ],
+   "judge": "race",
+   "evidence": ":ene (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":saveas",
+   "aliases": [
+    ":sav"
+   ],
+   "judge": "leak",
+   "evidence": ":sav (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":read",
+   "aliases": [
+    ":r"
+   ],
+   "judge": "leak",
+   "evidence": ":r (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":update",
+   "aliases": [
+    ":up"
+   ],
+   "judge": "race",
+   "evidence": ":Up (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":delete",
+   "aliases": [
+    ":d"
+   ],
+   "judge": "npe",
+   "evidence": ":d (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":yank",
+   "aliases": [
+    ":y"
+   ],
+   "judge": "leak",
+   "evidence": ":y (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":put",
+   "aliases": [
+    ":pu"
+   ],
+   "judge": "leak",
+   "evidence": ":pu (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":copy",
+   "aliases": [
+    ":co",
+    ":t"
+   ],
+   "judge": "leak",
+   "evidence": ":TOhtml (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":move",
+   "aliases": [
+    ":m"
+   ],
+   "judge": "leak",
+   "evidence": ":m (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":join",
+   "aliases": [
+    ":j"
+   ],
+   "judge": "race",
+   "evidence": ":j (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":normal",
+   "aliases": [
+    ":norm"
+   ],
+   "judge": "leak",
+   "evidence": ":norm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":earlier",
+   "aliases": [
+    ":ea"
+   ],
+   "judge": "leak",
+   "evidence": ":ea (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":later",
+   "aliases": [
+    ":lat"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lat (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":undo",
+   "aliases": [
+    ":u"
+   ],
+   "judge": "npe",
+   "evidence": ":u (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":redo",
+   "aliases": [
+    ":red"
+   ],
+   "judge": "leak",
+   "evidence": ":red (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":undojoin",
+   "aliases": [
+    ":undoj"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":undoj (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":undolist",
+   "aliases": [
+    ":undol"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":undol (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":wundo",
+   "aliases": [
+    ":wu"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":wu (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":rundo",
+   "aliases": [
+    ":rund"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":rund (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":set",
+   "aliases": [
+    ":se"
+   ],
+   "judge": "npe",
+   "evidence": ":CompilerSet (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":setlocal",
+   "aliases": [
+    ":setl"
+   ],
+   "judge": "race",
+   "evidence": ":setl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":setglobal",
+   "aliases": [
+    ":setg"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":setg (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":bufdo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":bufdo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":windo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":windo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabdo",
+   "aliases": [
+    ":tabd"
+   ],
+   "judge": "race",
+   "evidence": ":tabd (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":argdo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":argdo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cdo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":cdo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cfdo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":cfdo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ldo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":ldo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lfdo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":lfdo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":folddoopen",
+   "aliases": [
+    ":foldd"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":foldd (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":folddoclosed",
+   "aliases": [
+    ":folddoc"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":folddoc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":split",
+   "aliases": [
+    ":sp"
+   ],
+   "judge": "npe",
+   "evidence": ":sp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vsplit",
+   "aliases": [
+    ":vs"
+   ],
+   "judge": "npe",
+   "evidence": ":vs (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":new",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ":new (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vnew",
+   "aliases": [
+    ":vne"
+   ],
+   "judge": "race",
+   "evidence": ":vne (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":only",
+   "aliases": [
+    ":on"
+   ],
+   "judge": "leak",
+   "evidence": ":on (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":close",
+   "aliases": [
+    ":clo"
+   ],
+   "judge": "leak",
+   "evidence": ":clo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":hide",
+   "aliases": [
+    ":hid"
+   ],
+   "judge": "race",
+   "evidence": ":hide (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":resize",
+   "aliases": [
+    ":res"
+   ],
+   "judge": "leak",
+   "evidence": ":res (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":wincmd",
+   "aliases": [
+    ":winc"
+   ],
+   "judge": "race",
+   "evidence": ":winc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":sview",
+   "aliases": [
+    ":sv"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sv (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":view",
+   "aliases": [
+    ":vie"
+   ],
+   "judge": "race",
+   "evidence": ":vie (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":sfind",
+   "aliases": [
+    ":sf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":find",
+   "aliases": [
+    ":fin"
+   ],
+   "judge": "leak",
+   "evidence": ":GnatFind (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabnew",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":tabnew (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabedit",
+   "aliases": [
+    ":tabe"
+   ],
+   "judge": "leak",
+   "evidence": ":tabe (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabnext",
+   "aliases": [
+    ":tabn"
+   ],
+   "judge": "npe",
+   "evidence": ":tabN (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabprevious",
+   "aliases": [
+    ":tabp"
+   ],
+   "judge": "npe",
+   "evidence": ":tabp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabclose",
+   "aliases": [
+    ":tabc"
+   ],
+   "judge": "leak",
+   "evidence": ":tabc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabonly",
+   "aliases": [
+    ":tabo"
+   ],
+   "judge": "race",
+   "evidence": ":tabo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabmove",
+   "aliases": [
+    ":tabm"
+   ],
+   "judge": "race",
+   "evidence": ":tabm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabfirst",
+   "aliases": [
+    ":tabfir"
+   ],
+   "judge": "race",
+   "evidence": ":tabfir (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tablast",
+   "aliases": [
+    ":tabl"
+   ],
+   "judge": "race",
+   "evidence": ":tabl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabfind",
+   "aliases": [
+    ":tabf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":tabf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tabs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":tabs (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":buffer",
+   "aliases": [
+    ":b"
+   ],
+   "judge": "npe",
+   "evidence": ":b (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":buffers",
+   "aliases": [
+    ":ls",
+    ":files"
+   ],
+   "judge": "npe",
+   "evidence": ":buffers (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":bnext",
+   "aliases": [
+    ":bn"
+   ],
+   "judge": "npe",
+   "evidence": ":bN (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":bprevious",
+   "aliases": [
+    ":bp"
+   ],
+   "judge": "npe",
+   "evidence": ":bp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":bfirst",
+   "aliases": [
+    ":bf"
+   ],
+   "judge": "leak",
+   "evidence": ":bf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":blast",
+   "aliases": [
+    ":bl"
+   ],
+   "judge": "leak",
+   "evidence": ":bl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":bdelete",
+   "aliases": [
+    ":bd"
+   ],
+   "judge": "npe",
+   "evidence": ":bd (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":bwipeout",
+   "aliases": [
+    ":bw",
+    ":bwipe"
+   ],
+   "judge": "race",
+   "evidence": ":bw (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":bunload",
+   "aliases": [
+    ":bun"
+   ],
+   "judge": "race",
+   "evidence": ":bun (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":badd",
+   "aliases": [
+    ":bad"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":bad (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":balt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":balt (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ball",
+   "aliases": [
+    ":ba"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ba (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":bmodified",
+   "aliases": [
+    ":bm"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":bm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":sbuffer",
+   "aliases": [
+    ":sb"
+   ],
+   "judge": "race",
+   "evidence": ":sb (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":pbuffer",
+   "aliases": [
+    ":pb"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":pb (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":args",
+   "aliases": [
+    ":ar"
+   ],
+   "judge": "race",
+   "evidence": ":ar (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":argadd",
+   "aliases": [
+    ":arga"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":arga (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":argdelete",
+   "aliases": [
+    ":argd"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":argd (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":argedit",
+   "aliases": [
+    ":arge"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":arge (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":argdedupe",
+   "aliases": [
+    ":argded"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":argded (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":next",
+   "aliases": [
+    ":n"
+   ],
+   "judge": "leak",
+   "evidence": ":N (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":previous",
+   "aliases": [
+    ":prev"
+   ],
+   "judge": "leak",
+   "evidence": ":prev (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":rewind",
+   "aliases": [
+    ":rew"
+   ],
+   "judge": "race",
+   "evidence": ":rew (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":first",
+   "aliases": [
+    ":fir"
+   ],
+   "judge": "race",
+   "evidence": ":fir (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":last",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":last (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":wnext",
+   "aliases": [
+    ":wn"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":wN (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":marks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ":marks (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":delmarks",
+   "aliases": [
+    ":delm"
+   ],
+   "judge": "race",
+   "evidence": ":delm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":mark",
+   "aliases": [
+    ":ma",
+    ":k"
+   ],
+   "judge": "leak",
+   "evidence": ":k (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":jumps",
+   "aliases": [
+    ":ju"
+   ],
+   "judge": "leak",
+   "evidence": ":ju (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":clearjumps",
+   "aliases": [
+    ":cle"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cle (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":changes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":changes (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":registers",
+   "aliases": [
+    ":reg",
+    ":display",
+    ":di"
+   ],
+   "judge": "leak",
+   "evidence": ":di (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":keepjumps",
+   "aliases": [
+    ":keepj"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":keepj (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":keepmarks",
+   "aliases": [
+    ":kee",
+    ":keep"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":kee (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":keeppatterns",
+   "aliases": [
+    ":keepp"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":keepp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":keepalt",
+   "aliases": [
+    ":keepa"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":keepa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lockmarks",
+   "aliases": [
+    ":loc"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":loc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":noautocmd",
+   "aliases": [
+    ":noa"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":noa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":noswapfile",
+   "aliases": [
+    ":nos"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":nos (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":silent",
+   "aliases": [
+    ":sil"
+   ],
+   "judge": "race",
+   "evidence": ":sIl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":unsilent",
+   "aliases": [
+    ":uns"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":uns (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":verbose",
+   "aliases": [
+    ":verb"
+   ],
+   "judge": "race",
+   "evidence": ":verb (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vertical",
+   "aliases": [
+    ":vert"
+   ],
+   "judge": "race",
+   "evidence": ":vert (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":horizontal",
+   "aliases": [
+    ":hor"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":hor (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":aboveleft",
+   "aliases": [
+    ":abo",
+    ":leftabove",
+    ":lefta"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":abo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":belowright",
+   "aliases": [
+    ":bel",
+    ":rightbelow",
+    ":rightb"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":bel (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":topleft",
+   "aliases": [
+    ":to"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":RustInfoToFile (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":botright",
+   "aliases": [
+    ":bo"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":bo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":filter",
+   "aliases": [
+    ":filt"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":filt (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":sandbox",
+   "aliases": [
+    ":san"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":san (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":confirm",
+   "aliases": [
+    ":conf"
+   ],
+   "judge": "race",
+   "evidence": ":conf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tag",
+   "aliases": [
+    ":ta"
+   ],
+   "judge": "leak",
+   "evidence": ":AdaTagDir (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tags",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":GnatTags (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tselect",
+   "aliases": [
+    ":ts"
+   ],
+   "judge": "race",
+   "evidence": ":ts (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tjump",
+   "aliases": [
+    ":tj"
+   ],
+   "judge": "race",
+   "evidence": ":tj (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tnext",
+   "aliases": [
+    ":tn"
+   ],
+   "judge": "race",
+   "evidence": ":tN (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tprevious",
+   "aliases": [
+    ":tp",
+    ":tN"
+   ],
+   "judge": "race",
+   "evidence": ":tN (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":trewind",
+   "aliases": [
+    ":tr"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":tr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tfirst",
+   "aliases": [
+    ":tf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":tf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tlast",
+   "aliases": [
+    ":tl"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":tl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":stag",
+   "aliases": [
+    ":sta"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sta (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":stselect",
+   "aliases": [
+    ":sts"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sts (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":stjump",
+   "aliases": [
+    ":stj"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":stj (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ltag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":ltag (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":pop",
+   "aliases": [
+    ":po"
+   ],
+   "judge": "race",
+   "evidence": ":po (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ptag",
+   "aliases": [
+    ":pt"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":pt (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ptselect",
+   "aliases": [
+    ":pts"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":pts (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ptjump",
+   "aliases": [
+    ":ptj"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ptj (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ptnext",
+   "aliases": [
+    ":ptn"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ptN (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ptprevious",
+   "aliases": [
+    ":ptp"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ptp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ptfirst",
+   "aliases": [
+    ":ptf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ptf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ptlast",
+   "aliases": [
+    ":ptl"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ptl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ptrewind",
+   "aliases": [
+    ":ptr"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ptr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cstag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":cstag (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cscope",
+   "aliases": [
+    ":cs"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cs (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lcscope",
+   "aliases": [
+    ":lcs"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lcs (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":scscope",
+   "aliases": [
+    ":scs"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":scs (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":helptags",
+   "aliases": [
+    ":helpt"
+   ],
+   "judge": "race",
+   "evidence": ":helpt (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":help",
+   "aliases": [
+    ":h"
+   ],
+   "judge": "off-by-one",
+   "evidence": ":HelpToc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":helpgrep",
+   "aliases": [
+    ":helpg"
+   ],
+   "judge": "race",
+   "evidence": ":helpg (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lhelpgrep",
+   "aliases": [
+    ":lh"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lh (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":helpclose",
+   "aliases": [
+    ":helpc"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":helpc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":helpfind",
+   "aliases": [
+    ":helpf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":helpf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":grep",
+   "aliases": [
+    ":gr"
+   ],
+   "judge": "leak",
+   "evidence": ":gr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":grepadd",
+   "aliases": [
+    ":grepa"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":grepa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lgrep",
+   "aliases": [
+    ":lgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lgr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lgrepadd",
+   "aliases": [
+    ":lgrepa"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lgrepa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vimgrep",
+   "aliases": [
+    ":vim"
+   ],
+   "judge": "leak",
+   "evidence": ":GetLatestVimScripts_dat (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vimgrepadd",
+   "aliases": [
+    ":vimgrepa"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":vimgrepa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lvimgrep",
+   "aliases": [
+    ":lv"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lv (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lvimgrepadd",
+   "aliases": [
+    ":lvimgrepa"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lvimgrepa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":make",
+   "aliases": [
+    ":mak"
+   ],
+   "judge": "leak",
+   "evidence": ":mak (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lmake",
+   "aliases": [
+    ":lmak"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lmak (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":copen",
+   "aliases": [
+    ":cope"
+   ],
+   "judge": "npe",
+   "evidence": ":cope (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cclose",
+   "aliases": [
+    ":ccl"
+   ],
+   "judge": "leak",
+   "evidence": ":ccl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cwindow",
+   "aliases": [
+    ":cw"
+   ],
+   "judge": "race",
+   "evidence": ":cw (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cnext",
+   "aliases": [
+    ":cn"
+   ],
+   "judge": "npe",
+   "evidence": ":cN (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cprevious",
+   "aliases": [
+    ":cp",
+    ":cNext"
+   ],
+   "judge": "npe",
+   "evidence": ":cNext (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cfirst",
+   "aliases": [
+    ":cfir",
+    ":crewind"
+   ],
+   "judge": "race",
+   "evidence": ":cfir (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":clast",
+   "aliases": [
+    ":cla"
+   ],
+   "judge": "race",
+   "evidence": ":cla (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":cc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":clist",
+   "aliases": [
+    ":cl"
+   ],
+   "judge": "race",
+   "evidence": ":cl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cnfile",
+   "aliases": [
+    ":cnf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cNf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cpfile",
+   "aliases": [
+    ":cpf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cpf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cfile",
+   "aliases": [
+    ":cf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cgetfile",
+   "aliases": [
+    ":cg"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cg (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":caddfile",
+   "aliases": [
+    ":caddf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":caddf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cbuffer",
+   "aliases": [
+    ":cb"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cb (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cgetbuffer",
+   "aliases": [
+    ":cgetb"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cgetb (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":caddbuffer",
+   "aliases": [
+    ":caddb"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":caddbuffer (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cexpr",
+   "aliases": [
+    ":cex"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cex (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cgetexpr",
+   "aliases": [
+    ":cgete"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cgete (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":caddexpr",
+   "aliases": [
+    ":cadde"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cadde (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":colder",
+   "aliases": [
+    ":col"
+   ],
+   "judge": "race",
+   "evidence": ":col (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cnewer",
+   "aliases": [
+    ":cnew"
+   ],
+   "judge": "race",
+   "evidence": ":cnew (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":chistory",
+   "aliases": [
+    ":chi"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":chi (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cabove",
+   "aliases": [
+    ":cabo"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cabo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cbelow",
+   "aliases": [
+    ":cbel"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cbel (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cafter",
+   "aliases": [
+    ":caf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":caf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cbefore",
+   "aliases": [
+    ":cbe"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cbe (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cbottom",
+   "aliases": [
+    ":cbo"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cbo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cquit",
+   "aliases": [
+    ":cq"
+   ],
+   "judge": "race",
+   "evidence": ":cq (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":Cfilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":Cfilter (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":Lfilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":Lfilter (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lopen",
+   "aliases": [
+    ":lop"
+   ],
+   "judge": "leak",
+   "evidence": ":lop (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lclose",
+   "aliases": [
+    ":lcl"
+   ],
+   "judge": "race",
+   "evidence": ":lcl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lwindow",
+   "aliases": [
+    ":lw"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lw (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lnext",
+   "aliases": [
+    ":lne"
+   ],
+   "judge": "race",
+   "evidence": ":lNext (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lprevious",
+   "aliases": [
+    ":lp",
+    ":lNext"
+   ],
+   "judge": "race",
+   "evidence": ":LP (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":llist",
+   "aliases": [
+    ":lli"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lli (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lolder",
+   "aliases": [
+    ":lol"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lol (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lnewer",
+   "aliases": [
+    ":lnew"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lnew (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lfirst",
+   "aliases": [
+    ":lfir",
+    ":lrewind"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lfir (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":llast",
+   "aliases": [
+    ":lla"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lla (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lfile",
+   "aliases": [
+    ":lf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lbuffer",
+   "aliases": [
+    ":lb"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lb (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lexpr",
+   "aliases": [
+    ":lex"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lex (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lhistory",
+   "aliases": [
+    ":lhi"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lhi (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ijump",
+   "aliases": [
+    ":ij"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ij (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ilist",
+   "aliases": [
+    ":il"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":il (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":isearch",
+   "aliases": [
+    ":is"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":is (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":isplit",
+   "aliases": [
+    ":isp"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":isp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":djump",
+   "aliases": [
+    ":dj"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":dj (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":dlist",
+   "aliases": [
+    ":dli"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":dli (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":dsearch",
+   "aliases": [
+    ":ds"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ds (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":dsplit",
+   "aliases": [
+    ":dsp"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":dsp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":checkpath",
+   "aliases": [
+    ":chec"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":chec (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":psearch",
+   "aliases": [
+    ":ps"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ps (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":pedit",
+   "aliases": [
+    ":ped"
+   ],
+   "judge": "race",
+   "evidence": ":ped (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":pclose",
+   "aliases": [
+    ":pc"
+   ],
+   "judge": "race",
+   "evidence": ":pc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":nohlsearch",
+   "aliases": [
+    ":noh"
+   ],
+   "judge": "npe",
+   "evidence": ":noh (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":smagic",
+   "aliases": [
+    ":sm"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":snomagic",
+   "aliases": [
+    ":sno"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sno (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":sort",
+   "aliases": [
+    ":sor"
+   ],
+   "judge": "leak",
+   "evidence": ":sor (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":retab",
+   "aliases": [
+    ":ret"
+   ],
+   "judge": "leak",
+   "evidence": ":ret (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":left",
+   "aliases": [
+    ":le"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":le (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":center",
+   "aliases": [
+    ":ce"
+   ],
+   "judge": "race",
+   "evidence": ":ce (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":right",
+   "aliases": [
+    ":ri"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ri (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":append",
+   "aliases": [
+    ":a"
+   ],
+   "judge": "race",
+   "evidence": ":a (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":insert",
+   "aliases": [
+    ":i"
+   ],
+   "judge": "race",
+   "evidence": ":i (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":change",
+   "aliases": [
+    ":c"
+   ],
+   "judge": "race",
+   "evidence": ":c (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":print",
+   "aliases": [
+    ":p"
+   ],
+   "judge": "leak",
+   "evidence": ":P (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":number",
+   "aliases": [
+    ":nu",
+    "#"
+   ],
+   "judge": "race",
+   "evidence": ":nu (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":list",
+   "aliases": [
+    ":l"
+   ],
+   "judge": "race",
+   "evidence": ":VimballList (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ascii",
+   "aliases": [
+    ":as"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":as (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":digraphs",
+   "aliases": [
+    ":dig"
+   ],
+   "judge": "race",
+   "evidence": ":dig (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":fold",
+   "aliases": [
+    ":fo"
+   ],
+   "judge": "leak",
+   "evidence": ":fo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":foldopen",
+   "aliases": [
+    ":foldo"
+   ],
+   "judge": "race",
+   "evidence": ":foldo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":foldclose",
+   "aliases": [
+    ":foldc"
+   ],
+   "judge": "race",
+   "evidence": ":foldc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":diffthis",
+   "aliases": [
+    ":difft"
+   ],
+   "judge": "race",
+   "evidence": ":difft (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":diffoff",
+   "aliases": [
+    ":diffo"
+   ],
+   "judge": "race",
+   "evidence": ":diffo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":diffsplit",
+   "aliases": [
+    ":diffs"
+   ],
+   "judge": "race",
+   "evidence": ":diffs (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":diffget",
+   "aliases": [
+    ":diffg",
+    ":dg"
+   ],
+   "judge": "leak",
+   "evidence": ":diffg (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":diffput",
+   "aliases": [
+    ":diffpu"
+   ],
+   "judge": "leak",
+   "evidence": ":diffpu (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":diffupdate",
+   "aliases": [
+    ":dif"
+   ],
+   "judge": "race",
+   "evidence": ":dif (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":diffpatch",
+   "aliases": [
+    ":diffp"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":diffp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":syntax",
+   "aliases": [
+    ":sy"
+   ],
+   "judge": "npe",
+   "evidence": ":sy (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":syncbind",
+   "aliases": [
+    ":sync"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sync (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":syntime",
+   "aliases": [
+    ":synti"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":synti (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":highlight",
+   "aliases": [
+    ":hi"
+   ],
+   "judge": "npe",
+   "evidence": ":hi (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":colorscheme",
+   "aliases": [
+    ":colo"
+   ],
+   "judge": "npe",
+   "evidence": ":colo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":filetype",
+   "aliases": [
+    ":filet"
+   ],
+   "judge": "leak",
+   "evidence": ":filet (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":setfiletype",
+   "aliases": [
+    ":setf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":setf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":match",
+   "aliases": [
+    ":mat"
+   ],
+   "judge": "race",
+   "evidence": ":DoMatchParen (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":compiler",
+   "aliases": [
+    ":comp"
+   ],
+   "judge": "race",
+   "evidence": ":CompilerSet (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":autocmd",
+   "aliases": [
+    ":au"
+   ],
+   "judge": "npe",
+   "evidence": ":au (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":augroup",
+   "aliases": [
+    ":aug"
+   ],
+   "judge": "leak",
+   "evidence": ":aug (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":doautocmd",
+   "aliases": [
+    ":doau"
+   ],
+   "judge": "race",
+   "evidence": ":doau (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":doautoall",
+   "aliases": [
+    ":doautoa"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":doautoa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":map",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":map (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":noremap",
+   "aliases": [
+    ":nore"
+   ],
+   "judge": "npe",
+   "evidence": ":nore (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":unmap",
+   "aliases": [
+    ":unm"
+   ],
+   "judge": "leak",
+   "evidence": ":unm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":mapclear",
+   "aliases": [
+    ":mapc"
+   ],
+   "judge": "race",
+   "evidence": ":mapc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":abbreviate",
+   "aliases": [
+    ":ab"
+   ],
+   "judge": "leak",
+   "evidence": ":ab (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":noreabbrev",
+   "aliases": [
+    ":norea"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":norea (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":unabbreviate",
+   "aliases": [
+    ":una"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":una (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":abclear",
+   "aliases": [
+    ":abc"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":abc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":command",
+   "aliases": [
+    ":com"
+   ],
+   "judge": "leak",
+   "evidence": ":TermdebugCommand (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":delcommand",
+   "aliases": [
+    ":delc"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":delc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":comclear",
+   "aliases": [
+    ":comc"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":comc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":let",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":let (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":unlet",
+   "aliases": [
+    ":unl"
+   ],
+   "judge": "race",
+   "evidence": ":unl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":echo",
+   "aliases": [
+    ":ec"
+   ],
+   "judge": "npe",
+   "evidence": ":ec (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":echomsg",
+   "aliases": [
+    ":echom"
+   ],
+   "judge": "leak",
+   "evidence": ":echom (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":echoerr",
+   "aliases": [
+    ":echoe"
+   ],
+   "judge": "leak",
+   "evidence": ":echoe (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":echon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":echon (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":echohl",
+   "aliases": [
+    ":echoh"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":echoh (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":echowindow",
+   "aliases": [
+    ":echow"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":echow (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":echoconsole",
+   "aliases": [
+    ":echoc"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":echoc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":execute",
+   "aliases": [
+    ":exe"
+   ],
+   "judge": "leak",
+   "evidence": ":exe (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":eval",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":eval (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":call",
+   "aliases": [
+    ":cal"
+   ],
+   "judge": "leak",
+   "evidence": ":cal (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":function",
+   "aliases": [
+    ":fu"
+   ],
+   "judge": "leak",
+   "evidence": ":fu (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":delfunction",
+   "aliases": [
+    ":delf"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":delf (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":return",
+   "aliases": [
+    ":retu"
+   ],
+   "judge": "race",
+   "evidence": ":retu (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":if",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ":if (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":while",
+   "aliases": [
+    ":wh"
+   ],
+   "judge": "leak",
+   "evidence": ":wh (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":for",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ":for (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":try",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ":try (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":throw",
+   "aliases": [
+    ":th"
+   ],
+   "judge": "race",
+   "evidence": ":th (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":finish",
+   "aliases": [
+    ":fini"
+   ],
+   "judge": "race",
+   "evidence": ":Finish (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lockvar",
+   "aliases": [
+    ":lockv"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lockv (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":unlockvar",
+   "aliases": [
+    ":unlo"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":unlo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":source",
+   "aliases": [
+    ":so"
+   ],
+   "judge": "npe",
+   "evidence": ":Source (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":runtime",
+   "aliases": [
+    ":ru"
+   ],
+   "judge": "race",
+   "evidence": ":ru (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":packadd",
+   "aliases": [
+    ":pa"
+   ],
+   "judge": "race",
+   "evidence": ":pa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":packloadall",
+   "aliases": [
+    ":packl"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":packl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":scriptnames",
+   "aliases": [
+    ":scr"
+   ],
+   "judge": "race",
+   "evidence": ":scr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":scriptencoding",
+   "aliases": [
+    ":scripte"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":scripte (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":scriptversion",
+   "aliases": [
+    ":scriptv"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":scriptv (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":mksession",
+   "aliases": [
+    ":mks"
+   ],
+   "judge": "race",
+   "evidence": ":mks (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":mkview",
+   "aliases": [
+    ":mkvie"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":mkvie (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":loadview",
+   "aliases": [
+    ":lo"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lo (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":mkvimrc",
+   "aliases": [
+    ":mkv"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":mkv (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":mkexrc",
+   "aliases": [
+    ":mk"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":MkVimball (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":mkspell",
+   "aliases": [
+    ":mksp"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":mksp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":wviminfo",
+   "aliases": [
+    ":wv"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":wv (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":rviminfo",
+   "aliases": [
+    ":rv"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":rv (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":oldfiles",
+   "aliases": [
+    ":ol"
+   ],
+   "judge": "race",
+   "evidence": ":ol (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":browse",
+   "aliases": [
+    ":bro"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":bro (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":history",
+   "aliases": [
+    ":his"
+   ],
+   "judge": "leak",
+   "evidence": ":his (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":messages",
+   "aliases": [
+    ":mes"
+   ],
+   "judge": "leak",
+   "evidence": ":mes (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":redir",
+   "aliases": [
+    ":redi"
+   ],
+   "judge": "race",
+   "evidence": ":redi (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":redraw",
+   "aliases": [
+    ":redr"
+   ],
+   "judge": "race",
+   "evidence": ":redr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":redrawstatus",
+   "aliases": [
+    ":redraws"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":redraws (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":redrawtabline",
+   "aliases": [
+    ":redrawt"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":redrawt (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":sleep",
+   "aliases": [
+    ":sl"
+   ],
+   "judge": "race",
+   "evidence": ":sl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": ":cd (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lcd",
+   "aliases": [
+    ":lc"
+   ],
+   "judge": "race",
+   "evidence": ":lc (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tcd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":tcd (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":pwd",
+   "aliases": [
+    ":pw"
+   ],
+   "judge": "npe",
+   "evidence": ":pw (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":file",
+   "aliases": [
+    ":f"
+   ],
+   "judge": "leak",
+   "evidence": ":AdaTagFile (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":checktime",
+   "aliases": [
+    ":checkt"
+   ],
+   "judge": "race",
+   "evidence": ":checkt (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":recover",
+   "aliases": [
+    ":rec"
+   ],
+   "judge": "race",
+   "evidence": ":rec (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":preserve",
+   "aliases": [
+    ":pre"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":pre (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":swapname",
+   "aliases": [
+    ":sw"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sw (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":shell",
+   "aliases": [
+    ":sh"
+   ],
+   "judge": "leak",
+   "evidence": ":sh (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":suspend",
+   "aliases": [
+    ":sus",
+    ":stop"
+   ],
+   "judge": "race",
+   "evidence": ":ConTeXtStopJobs (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":terminal",
+   "aliases": [
+    ":ter"
+   ],
+   "judge": "leak",
+   "evidence": ":ter (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":startinsert",
+   "aliases": [
+    ":startinsert!",
+    ":star"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":star (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":stopinsert",
+   "aliases": [
+    ":stopi"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":stopi (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":startreplace",
+   "aliases": [
+    ":startr"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":startr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":startgreplace",
+   "aliases": [
+    ":startg"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":startg (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":visual",
+   "aliases": [
+    ":vi"
+   ],
+   "judge": "race",
+   "evidence": ":vi (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":ex (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":open",
+   "aliases": [
+    ":o"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":Open (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":drop",
+   "aliases": [
+    ":dr"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":dr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":goto",
+   "aliases": [
+    ":go"
+   ],
+   "judge": "race",
+   "evidence": ":go (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":language",
+   "aliases": [
+    ":lan"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lan (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":version",
+   "aliases": [
+    ":ve"
+   ],
+   "judge": "leak",
+   "evidence": ":ve (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":options",
+   "aliases": [
+    ":opt"
+   ],
+   "judge": "race",
+   "evidence": ":opt (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":hardcopy",
+   "aliases": [
+    ":ha"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ha (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":profile",
+   "aliases": [
+    ":prof"
+   ],
+   "judge": "race",
+   "evidence": ":prof (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":profdel",
+   "aliases": [
+    ":profd"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":profd (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":debug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":debug (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":breakadd",
+   "aliases": [
+    ":breaka"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":breaka (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":breakdel",
+   "aliases": [
+    ":breakd"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":breakd (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":breaklist",
+   "aliases": [
+    ":breakl"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":breakl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":debuggreedy",
+   "aliases": [
+    ":debugg"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":debugg (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":menu",
+   "aliases": [
+    ":me"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":me (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":popup",
+   "aliases": [
+    ":popu"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":popu (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":emenu",
+   "aliases": [
+    ":em"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":em (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tearoff",
+   "aliases": [
+    ":te"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ConTeXt (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":sign",
+   "aliases": [
+    ":sig"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sIg (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":spellgood",
+   "aliases": [
+    ":spe"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":spe (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":spellwrong",
+   "aliases": [
+    ":spellw"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":spellw (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":spellrare",
+   "aliases": [
+    ":spellra"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":spellra (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":spellundo",
+   "aliases": [
+    ":spellu"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":spellu (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":spellinfo",
+   "aliases": [
+    ":spelli"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":spelli (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":spelldump",
+   "aliases": [
+    ":spelld"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":spelld (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":spellrepall",
+   "aliases": [
+    ":spellr"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":spellr (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ownsyntax",
+   "aliases": [
+    ":ow"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ownsyntax (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":winsize",
+   "aliases": [
+    ":win"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":win (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":winpos",
+   "aliases": [
+    ":winp"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":winp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":simalt",
+   "aliases": [
+    ":sim"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":sim (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":loadkeymap",
+   "aliases": [
+    ":loadk"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":loadk (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":clipreset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":clipreset (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":python3",
+   "aliases": [
+    ":py3",
+    ":python",
+    ":py"
+   ],
+   "judge": "leak",
+   "evidence": ":py (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lua",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": ":lua (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":ruby",
+   "aliases": [
+    ":rub"
+   ],
+   "judge": "race",
+   "evidence": ":rub (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":perl",
+   "aliases": [
+    ":pe"
+   ],
+   "judge": "race",
+   "evidence": ":pe (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tcl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":tcl (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":mzscheme",
+   "aliases": [
+    ":mz"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":mz (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vim9script",
+   "aliases": [
+    ":vim9s"
+   ],
+   "judge": "race",
+   "evidence": ":vim9s (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vim9cmd",
+   "aliases": [
+    ":vim9"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":vim9 (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":legacy",
+   "aliases": [
+    ":leg"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":leg (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":def",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":def (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":defer",
+   "aliases": [
+    ":defe"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":defe (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":import",
+   "aliases": [
+    ":imp"
+   ],
+   "judge": "race",
+   "evidence": ":imp (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":export",
+   "aliases": [
+    ":exp"
+   ],
+   "judge": "race",
+   "evidence": ":export (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":disassemble",
+   "aliases": [
+    ":disa"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":disa (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":Explore",
+   "aliases": [
+    ":Ex"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":Explore (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":Lexplore",
+   "aliases": [
+    ":Lex"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":Lexplore (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":TOhtml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":TOhtml (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":Man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ":Man (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":Next",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":Next (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":wqa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": ":wq",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": ":wq (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":imap",
+   "aliases": [
+    ":im"
+   ],
+   "judge": "race",
+   "evidence": ":im (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":nmap",
+   "aliases": [
+    ":nm"
+   ],
+   "judge": "race",
+   "evidence": ":nm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vmap",
+   "aliases": [
+    ":vm"
+   ],
+   "judge": "race",
+   "evidence": ":vm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":xmap",
+   "aliases": [
+    ":xm"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":XMLent (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":omap",
+   "aliases": [
+    ":om"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":om (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cmap",
+   "aliases": [
+    ":cm"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":tmap",
+   "aliases": [
+    ":tma"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":tma (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":lmap",
+   "aliases": [
+    ":lm"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":lm (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":smap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ":smap (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":nnoremap",
+   "aliases": [
+    ":nn"
+   ],
+   "judge": "leak",
+   "evidence": ":nn (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":inoremap",
+   "aliases": [
+    ":ino"
+   ],
+   "judge": "leak",
+   "evidence": ":ino (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":vnoremap",
+   "aliases": [
+    ":vn"
+   ],
+   "judge": "leak",
+   "evidence": ":vn (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":xnoremap",
+   "aliases": [
+    ":xn"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":xn (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":onoremap",
+   "aliases": [
+    ":ono"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":ono (src/vim/runtime/doc/tags (registry lines))"
+  },
+  {
+   "name": ":cnoremap",
+   "aliases": [
+    ":cno"
+   ],
+   "judge": "heisenbug",
+   "evidence": ":cno (src/vim/runtime/doc/tags (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  ":normal",
+  ":bufdo",
+  ":cscope"
+ ],
+ "bitflip_candidates": [
+  ":undojoin",
+  ":lockmarks",
+  ":startgreplace"
+ ]
+}

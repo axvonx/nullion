@@ -1,0 +1,285 @@
+{
+ "keyboard-key": [
+  {
+   "name": "Slash",
+   "aliases": [
+    "Slash key"
+   ],
+   "judge": "leak",
+   "why": "named punctuation key"
+  },
+  {
+   "name": "Asterisk",
+   "aliases": [
+    "Asterisk key",
+    "Keypad Multiply"
+   ],
+   "judge": "leak",
+   "why": "named punctuation and keypad key"
+  },
+  {
+   "name": "Macro key",
+   "aliases": [],
+   "judge": "race",
+   "why": "Wikipedia computer keys article"
+  },
+  {
+   "name": "Status key",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wikipedia computer keys article"
+  },
+  {
+   "name": "Previous Candidate",
+   "aliases": [
+    "PreviousCandidate",
+    "Hangul_PreviousCandidate",
+    "前候補",
+    "Zenkōho"
+   ],
+   "judge": "heisenbug",
+   "why": "IME conversion key keysym"
+  },
+  {
+   "name": "Kana Shift",
+   "aliases": [
+    "Kana_Shift"
+   ],
+   "judge": "heisenbug",
+   "why": "X11 keysym, Japanese modifier"
+  },
+  {
+   "name": "Multiple Candidate",
+   "aliases": [
+    "MultipleCandidate",
+    "Hangul_MultipleCandidate"
+   ],
+   "judge": "heisenbug",
+   "why": "IME key keysym"
+  },
+  {
+   "name": "Single Candidate",
+   "aliases": [
+    "SingleCandidate",
+    "Hangul_SingleCandidate"
+   ],
+   "judge": "heisenbug",
+   "why": "IME key keysym"
+  },
+  {
+   "name": "Hangul Jamo",
+   "aliases": [
+    "Hangul_Jamo"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "mode keysym, may not be key"
+  },
+  {
+   "name": "Delete Char",
+   "aliases": [
+    "DeleteChar"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal editing key keysym"
+  },
+  {
+   "name": "Delete Line",
+   "aliases": [
+    "DeleteLine"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal editing key keysym"
+  },
+  {
+   "name": "Insert Char",
+   "aliases": [
+    "InsertChar"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal editing key keysym"
+  },
+  {
+   "name": "Insert Line",
+   "aliases": [
+    "InsertLine"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal editing key keysym"
+  },
+  {
+   "name": "Clear Line",
+   "aliases": [
+    "ClearLine"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal editing key keysym"
+  },
+  {
+   "name": "F1",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F2",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F3",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F4",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F5",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F6",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F7",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F8",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F9",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F10",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F11",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F12",
+   "aliases": [],
+   "judge": "npe",
+   "why": "function key"
+  },
+  {
+   "name": "F25",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F26",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F27",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F28",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F29",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F30",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F31",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F33",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F34",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "F35",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "keysym only, rare keyboards"
+  },
+  {
+   "name": "Power",
+   "aliases": [
+    "Sun Power Switch",
+    "SunPowerSwitch"
+   ],
+   "judge": "leak",
+   "why": "standard Power key; Sun variant"
+  },
+  {
+   "name": "Sun Video Degauss",
+   "aliases": [
+    "SunVideoDegauss"
+   ],
+   "judge": "heisenbug",
+   "why": "Sun keyboard key keysym"
+  }
+ ]
+}

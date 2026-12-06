@@ -1,0 +1,1156 @@
+{
+ "windows-accessory": [
+  {
+   "name": "Calculator",
+   "aliases": [
+    "calc",
+    "Windows Calculator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Notepad",
+   "aliases": [
+    "Windows Notepad",
+    "notepad.exe"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Paint",
+   "aliases": [
+    "mspaint",
+    "Microsoft Paint"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WordPad",
+   "aliases": [
+    "wordpad.exe"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Task Manager",
+   "aliases": [
+    "taskmgr"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [
+    "iexplore"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Media Player",
+   "aliases": [
+    "Windows Media Player (2022)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "File Explorer",
+   "aliases": [
+    "Windows Explorer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Control Panel",
+   "aliases": [
+    "control"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Command Prompt",
+   "aliases": [
+    "cmd",
+    "cmd.exe"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PowerShell",
+   "aliases": [
+    "Windows PowerShell"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Edge",
+   "aliases": [
+    "Edge",
+    "Microsoft Edge Legacy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Solitaire Collection",
+   "aliases": [
+    "Microsoft Solitaire",
+    "Solitaire"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Character Map",
+   "aliases": [
+    "charmap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Disk Cleanup",
+   "aliases": [
+    "cleanmgr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Registry Editor",
+   "aliases": [
+    "regedit",
+    "regedt32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sound Recorder",
+   "aliases": [
+    "sndrec32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Snipping Tool",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Remote Desktop Connection",
+   "aliases": [
+    "mstsc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "System Configuration",
+   "aliases": [
+    "msconfig",
+    "MSConfig"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DirectX Diagnostic Tool",
+   "aliases": [
+    "dxdiag"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Drive Optimizer",
+   "aliases": [
+    "Disk Defragmenter",
+    "defrag"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Terminal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sticky Notes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Magnifier",
+   "aliases": [
+    "magnify"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "On-Screen Keyboard",
+   "aliases": [
+    "osk"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Narrator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Movie Maker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Outlook Express",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Messenger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Photo Gallery",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Photo Viewer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows DVD Maker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Fax and Scan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Mail",
+   "aliases": [
+    "Mail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft ScanDisk",
+   "aliases": [
+    "ScanDisk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NTBackup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Defender",
+   "aliases": [
+    "Microsoft Defender Antivirus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Movies & TV",
+   "aliases": [
+    "Movies & TV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Photos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Store",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Clipchamp",
+   "aliases": [
+    "Clipchamp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Paint 3D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft 3D Viewer",
+   "aliases": [
+    "3D Viewer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Feedback Hub",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Tips",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quick Assist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OneDrive",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Camera",
+   "aliases": [
+    "Camera"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Maps",
+   "aliases": [
+    "Bing Maps",
+    "Maps"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Calendar",
+   "aliases": [
+    "Calendar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Contacts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Address Book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "People",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phone Companion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Speech Recognition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Mobility Center",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Easy Transfer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Meeting Space",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Chat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Package Manager",
+   "aliases": [
+    "winget"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Resource Monitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "System File Checker",
+   "aliases": [
+    "sfc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Journal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetMeeting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cardfile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClipBook Viewer",
+   "aliases": [
+    "Clipboard Viewer",
+    "clipbrd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CD Player",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DVD Player",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Volume Control",
+   "aliases": [
+    "sndvol32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Write",
+   "aliases": [
+    "Microsoft Write"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Program Manager",
+   "aliases": [
+    "progman"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "File Manager",
+   "aliases": [
+    "Windows File Manager",
+    "winfile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dr. Watson",
+   "aliases": [
+    "drwtsn32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WinHelp",
+   "aliases": [
+    "winhlp32",
+    "Windows Help"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Utility Manager",
+   "aliases": [
+    "utilman"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Version",
+   "aliases": [
+    "winver",
+    "Winver",
+    "About Windows"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quick View",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sysedit",
+   "aliases": [
+    "System Configuration Editor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MS-DOS Editor",
+   "aliases": [
+    "edit",
+    "edit.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Edlin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DriveSpace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hover!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reversi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chess Titans",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Purble Place",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InkBall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ping",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ipconfig",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "chkdsk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "xcopy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "attrib",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tracert",
+   "aliases": [
+    "Traceroute"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "netstat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nslookup",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diskpart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fdisk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "robocopy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "taskkill",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tasklist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "telnet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ftp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "netsh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "arp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "route",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "finger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "findstr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "debug",
+   "aliases": [
+    "debug.exe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "doskey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cacls",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "certutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cscript",
+   "aliases": [
+    "Windows Script Host",
+    "wscript"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fsutil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "schtasks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "shutdown",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "whoami",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "wmic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "runas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "forfiles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pathping",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "subst",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "regsvr32",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Snipping Tool",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sticky Notes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Chess Titans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Purble Place",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows DVD Maker",
+   "aliases": [
+    "DVD Maker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Backup and Restore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CD Player",
+   "aliases": [
+    "CD Player (Windows)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DVD Player",
+   "aliases": [
+    "DVD Player (Windows)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Movies & TV",
+   "aliases": [
+    "Movies & TV",
+    "Films & TV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Photos",
+   "aliases": [
+    "Photos (Windows)",
+    "Microsoft Photos"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Camera",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [
+    "Media Center"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Media Player",
+   "aliases": [
+    "Windows Media Player (2022)",
+    "WMP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Movie Maker",
+   "aliases": [
+    "Movie Maker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Photo Gallery",
+   "aliases": [
+    "Photo Gallery"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Edge",
+   "aliases": [
+    "Microsoft Edge Legacy",
+    "Edge"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Outlook Express",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NetMeeting",
+   "aliases": [
+    "Microsoft NetMeeting"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Address Book",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Messaging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sound Recorder",
+   "aliases": [
+    "Sound Recorder (software)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Command Prompt",
+   "aliases": [
+    "Command Prompt (Windows)",
+    "cmd",
+    "cmd.exe"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Windows Terminal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PowerShell",
+   "aliases": [
+    "Windows PowerShell"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "COMMAND.COM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CHKDSK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ScanDisk",
+   "aliases": [
+    "Microsoft ScanDisk"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ipconfig",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ping",
+   "aliases": [
+    "Ping (networking utility)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Netstat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nslookup",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PathPing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Netsh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Traceroute",
+   "aliases": [
+    "tracert"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "XCOPY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Robocopy",
+   "aliases": [
+    "Robust File Copy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ATTRIB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cacls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DELTREE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DOSKEY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Debug",
+   "aliases": [
+    "Debug (command)",
+    "DEBUG.EXE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Diskcomp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Diskcopy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Diskpart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DriveSpace",
+   "aliases": [
+    "DoubleSpace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Edlin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Exe2bin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fdisk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Findstr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Forfiles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Format",
+   "aliases": [
+    "Format (command)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MS-DOS Editor",
+   "aliases": [
+    "EDIT.COM",
+    "edit.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSCDEX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NTBackup",
+   "aliases": [
+    "Windows Backup"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Recovery Console",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Regsvr32",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Runas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SUBST",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SULFNBK.EXE",
+   "aliases": [
+    "sulfnbk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System File Checker",
+   "aliases": [
+    "sfc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tasklist",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Whoami",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WBAdmin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bootcfg",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows File Recovery",
+   "aliases": [
+    "winfr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Package Manager",
+   "aliases": [
+    "winget"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "curl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tar",
+   "aliases": [
+    "Tar (computing)"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

@@ -1,0 +1,450 @@
+{
+ "app-store": [
+  {
+   "name": "Steam",
+   "aliases": [
+    "Steam Store",
+    "Steam (service)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Steam (service) (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "App Store",
+   "aliases": [
+    "Apple App Store",
+    "iOS App Store",
+    "App Store (Apple)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "App Store (Apple) (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Google Play",
+   "aliases": [
+    "Play Store",
+    "Google Play Store",
+    "Android Market"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google Play (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Epic Games Store",
+   "aliases": [
+    "EGS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Epic Games Store (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Microsoft Store",
+   "aliases": [
+    "Windows Store"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Store (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "GOG",
+   "aliases": [
+    "GOG.com",
+    "Good Old Games"
+   ],
+   "judge": "npe",
+   "evidence": "GOG.com (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "itch.io",
+   "aliases": [
+    "Itch.io",
+    "itchio"
+   ],
+   "judge": "npe",
+   "evidence": "Itch.io (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "PlayStation Store",
+   "aliases": [
+    "PSN Store",
+    "PS Store"
+   ],
+   "judge": "npe",
+   "evidence": "PlayStation Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Nintendo eShop",
+   "aliases": [
+    "eShop"
+   ],
+   "judge": "npe",
+   "evidence": "Nintendo eShop (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Amazon Appstore",
+   "aliases": [
+    "Amazon App Store"
+   ],
+   "judge": "npe",
+   "evidence": "Amazon Appstore (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Mac App Store",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Xbox Games Store",
+   "aliases": [
+    "Xbox Store"
+   ],
+   "judge": "npe",
+   "evidence": "Xbox Games Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "F-Droid",
+   "aliases": [
+    "FDroid"
+   ],
+   "judge": "leak",
+   "evidence": "F-Droid (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Galaxy Store",
+   "aliases": [
+    "Samsung Galaxy Store",
+    "Samsung Apps"
+   ],
+   "judge": "leak",
+   "evidence": "Galaxy Store (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Huawei AppGallery",
+   "aliases": [
+    "AppGallery"
+   ],
+   "judge": "leak",
+   "evidence": "Huawei AppGallery (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Aptoide",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Aptoide (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Ubisoft Connect",
+   "aliases": [
+    "Uplay"
+   ],
+   "judge": "leak",
+   "evidence": "Ubisoft Connect (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Meta Horizon Store",
+   "aliases": [
+    "Oculus Store",
+    "Meta Quest Store"
+   ],
+   "judge": "leak",
+   "evidence": "Meta Horizon Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Humble Store",
+   "aliases": [
+    "Humble Bundle Store"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Origin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "EA App",
+   "aliases": [
+    "EA Desktop"
+   ],
+   "judge": "leak",
+   "evidence": "EA App (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Cydia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cydia (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "AltStore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AltStore (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Ovi Store",
+   "aliases": [
+    "Ovi (Nokia)",
+    "Nokia Store"
+   ],
+   "judge": "race",
+   "evidence": "Ovi (Nokia) (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Wii Shop Channel",
+   "aliases": [
+    "Wii Shop"
+   ],
+   "judge": "race",
+   "evidence": "Wii Shop Channel (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Windows Phone Store",
+   "aliases": [
+    "Windows Phone Marketplace"
+   ],
+   "judge": "race",
+   "evidence": "Windows Phone Store (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Green Man Gaming",
+   "aliases": [
+    "GMG"
+   ],
+   "judge": "race",
+   "evidence": "Green Man Gaming (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Cafe Bazaar",
+   "aliases": [
+    "Bazaar"
+   ],
+   "judge": "race",
+   "evidence": "Cafe Bazaar (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "RuStore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RuStore (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "TapTap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TapTap (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "IndieGala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IndieGala (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "GamersGate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GamersGate (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Nutaku",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nutaku (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Playism",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Playism (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Robot Cache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robot Cache (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Setapp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Setapp (Wikipedia Category:Software distribution (article titles))"
+  },
+  {
+   "name": "Ubuntu Software Center",
+   "aliases": [
+    "Ubuntu Software"
+   ],
+   "judge": "race",
+   "evidence": "Ubuntu Software Center (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Snap Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Flathub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "BlackBerry World",
+   "aliases": [
+    "BlackBerry App World"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BlackBerry World (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "GetJar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GetJar (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Desura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Desura (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Handango",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Handango (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Windows Marketplace for Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Marketplace for Mobile (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Windows Marketplace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Marketplace for Mobile (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Opera Mobile Store",
+   "aliases": [
+    "Opera Mobile Apps Store"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Opera Mobile Store (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "PlayNow Arena",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PlayNow Arena (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "N-Gage",
+   "aliases": [
+    "N-Gage (service)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "N-Gage (service) (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  {
+   "name": "Direct2Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct2Drive (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Impulse",
+   "aliases": [
+    "Impulse (software)",
+    "Stardock Impulse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Impulse (software) (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Intel AppUp",
+   "aliases": [
+    "AppUp center"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Intel AppUp (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Pokki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pokki (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Allmyapps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Allmyapps (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "GameHouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GameHouse (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Manifesto Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Manifesto Games (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "Metaboli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metaboli (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "RealArcade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RealArcade (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "GameLine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GameLine (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  {
+   "name": "GameTap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Palm App Catalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Mobile9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Cydia",
+  "itch.io",
+  "F-Droid"
+ ],
+ "bitflip_candidates": [
+  "Handango",
+  "GameLine",
+  "PlayNow Arena"
+ ]
+}

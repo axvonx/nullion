@@ -1,0 +1,47 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py vim-command` exited 1: (f\"{spec['tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 337, in extract\n    raise RuntimeError(f\"extract {where}: not a whole-file registry ({f.suffix or 'no suffix'}), so the plan must say \"\n                       f\"\\\"partial\\\": <why the regex takes only some of its lines>\")\nRuntimeError: extract src/vim/runtime/doc/tags: not a whole-file registry (no suffix), so the plan must say \"partial\": <why the regex takes only some of its lines>",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "vim/vim",
+    "dir": "vim",
+    "paths": [
+     "runtime/doc"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/vim",
+    "file": "runtime/doc/tags",
+    "regex": "^(\\S+)\\t"
+   }
+  ],
+  "covers": {
+   "operators": [
+    "src/vim"
+   ],
+   "motions": [
+    "src/vim"
+   ],
+   "text-object selections": [
+    "src/vim"
+   ],
+   "normal-mode actions": [
+    "src/vim"
+   ],
+   "Ex commands": [
+    "src/vim"
+   ],
+   "window, tab and buffer commands": [
+    "src/vim"
+   ],
+   "marks, registers and jumps": [
+    "src/vim"
+   ],
+   "folding, search and tag commands": [
+    "src/vim"
+   ]
+  }
+ }
+}

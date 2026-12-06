@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "deciban",
+  "why": "first: Turing introduced the deciban at Bletchley Park to score evidence in Banburismus against naval Enigma, and the ban is named after Banbury, where the sheets were printed."
+ },
+ "womm": [],
+ "womm_none": "Nibble, octet, word, dword and qword are textbook or sincere answers for tech-literate players, and the big SI prefixes are just popular answers. Shannon is the only near-miss and has no nameable in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "trit",
+    "why": "oddity: The Soviet Setun computer, built at Moscow State University in 1958, stored and processed data in balanced-ternary trits rather than bits."
+   },
+   {
+    "name": "ronnabyte",
+    "why": "first: The ronna- prefix was adopted at the 27th CGPM in November 2022, together with quetta-, ronto- and quecto-, the first new SI prefixes since 1991."
+   }
+  ],
+  "womm": [
+   {
+    "name": "shannon",
+    "kind": "insider",
+    "why": "Information-theory fans type it to show they know the unit named for Claude Shannon, but many tech-literate players know it sincerely, so its clever-answer reputation is weak."
+   },
+   {
+    "name": "nibble",
+    "kind": "joke",
+    "why": "Players type the half-byte as a pun on bite and byte, but it is so well known that it is often a sincere answer."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A unit of information (weight of evidence) in the information-theory family: one tenth of a ban. The scope names it under its information-theory sub-kind.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Alan Turing devised the ban and deciban at Bletchley Park to score weight of evidence in Banburismus, his procedure for breaking naval Enigma; the ban is named after Banbury, the town where the procedure's punched sheets were printed.",
+   "why": "Strongest case against: it is only a tenth of another unit, so it could be dismissed as a minor variant. That fails, because Turing scored evidence specifically in decibans, so the story belongs to this unit. It is very rare: almost no player knows information-theory units beyond the bit, and even the shannon and nat are uncommon answers."
+  },
+  "contenders": [
+   {
+    "name": "deciban",
+    "member": true,
+    "member_why": "An information-theory unit of information, one tenth of a ban, listed in the scope.",
+    "kind": "first",
+    "famous_for": "Turing introduced the deciban at Bletchley Park to score evidence in Banburismus against naval Enigma, and the ban is named after Banbury, where the sheets were printed.",
+    "why": "It is an obscure information-theory unit that players do not type, yet Enigma and Turing make it instantly satisfying when revealed."
+   },
+   {
+    "name": "trit",
+    "member": true,
+    "member_why": "A unit of information equal to one ternary digit, about 1.585 bits; it is the base-3 counterpart of the bit.",
+    "kind": "oddity",
+    "famous_for": "The Soviet Setun computer, built at Moscow State University in 1958, stored and processed data in balanced-ternary trits rather than bits.",
+    "why": "Players almost always reach for binary units, and ternary computing is a curiosity few think of."
+   },
+   {
+    "name": "ronnabyte",
+    "member": true,
+    "member_why": "An SI byte multiple, 10^27 bytes, listed in the scope's SI series.",
+    "kind": "first",
+    "famous_for": "The ronna- prefix was adopted at the 27th CGPM in November 2022, together with quetta-, ronto- and quecto-, the first new SI prefixes since 1991.",
+    "why": "It is a very new prefix that players rarely know; quettabyte is the more likely typed answer as the end of the series."
+   }
+  ],
+  "recommended": "deciban",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

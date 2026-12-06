@@ -1,0 +1,539 @@
+[
+ {
+  "name": "Stockfish",
+  "aliases": [
+   "stockfish chess",
+   "sf"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Komodo",
+  "aliases": [
+   "komodo chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Fritz",
+  "aliases": [
+   "fritz chess",
+   "fritz engine"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Rybka",
+  "aliases": [
+   "rybka chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Houdini",
+  "aliases": [
+   "houdini chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Crafty",
+  "aliases": [
+   "crafty chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "GNU Chess",
+  "aliases": [
+   "gnuchess",
+   "gnu-chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Fruit",
+  "aliases": [
+   "fruit chess",
+   "fruit 2.1"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Shredder",
+  "aliases": [
+   "shredder chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Hiarcs",
+  "aliases": [
+   "hiarcs chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Junior",
+  "aliases": [
+   "deep junior",
+   "junior chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "common"
+ },
+ {
+  "name": "Ethereal",
+  "aliases": [
+   "ethereal chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Berserk",
+  "aliases": [
+   "berserk chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Komodo Dragon",
+  "aliases": [
+   "dragon by komodo",
+   "komodo dragon chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Glaurung",
+  "aliases": [
+   "glaurung chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Rebel",
+  "aliases": [
+   "rebel chess",
+   "rebel decade"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Chess Tiger",
+  "aliases": [
+   "tiger chess",
+   "chess tiger engine"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Senpai",
+  "aliases": [
+   "senpai chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Igel",
+  "aliases": [
+   "igel chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Koivisto",
+  "aliases": [
+   "koivisto chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Texel",
+  "aliases": [
+   "texel chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Arasan",
+  "aliases": [
+   "arasan chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Viridithas",
+  "aliases": [
+   "viridithas chess"
+  ],
+  "sub_kind": "classical alpha-beta engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Leela Chess Zero",
+  "aliases": [
+   "lc0",
+   "leela",
+   "lczero"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "common"
+ },
+ {
+  "name": "AlphaZero",
+  "aliases": [
+   "alpha zero",
+   "deepmind alphazero"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "common"
+ },
+ {
+  "name": "Stockfish NNUE",
+  "aliases": [
+   "nnue",
+   "stockfish 12"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Maia",
+  "aliases": [
+   "maia chess"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Fat Fritz",
+  "aliases": [
+   "fatfritz"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "mid"
+ },
+ {
+  "name": "Allie",
+  "aliases": [
+   "allie chess"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Giraffe",
+  "aliases": [
+   "giraffe chess"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Torch",
+  "aliases": [
+   "torch chess"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Fat Fritz 2",
+  "aliases": [
+   "fatfritz2",
+   "fat fritz two"
+  ],
+  "sub_kind": "neural-network engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Sargon",
+  "aliases": [
+   "sargon chess"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "common"
+ },
+ {
+  "name": "Kaissa",
+  "aliases": [
+   "kaissa chess"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Turochamp",
+  "aliases": [
+   "turing chess program",
+   "turing paper machine"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Mac Hack",
+  "aliases": [
+   "mac hack vi",
+   "machack",
+   "mac hack 6"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Chess 4.x",
+  "aliases": [
+   "chess 4.5",
+   "chess 4.7",
+   "chess 4.0"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Cray Blitz",
+  "aliases": [
+   "crayblitz"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Los Alamos chess",
+  "aliases": [
+   "maniac chess",
+   "los alamos"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Bernstein's program",
+  "aliases": [
+   "bernstein chess",
+   "alex bernstein program"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Kotok-McCarthy program",
+  "aliases": [
+   "kotok mccarthy",
+   "mccarthy chess program"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Duchess",
+  "aliases": [
+   "duchess chess"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Ostrich",
+  "aliases": [
+   "ostrich chess"
+  ],
+  "sub_kind": "historical programs and early machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Deep Blue",
+  "aliases": [
+   "ibm deep blue",
+   "deepblue"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "common"
+ },
+ {
+  "name": "Deep Thought",
+  "aliases": [
+   "deepthought"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "common"
+ },
+ {
+  "name": "Belle",
+  "aliases": [
+   "belle chess",
+   "ken thompson belle"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "common"
+ },
+ {
+  "name": "Chess Challenger",
+  "aliases": [
+   "fidelity chess challenger",
+   "sensory chess challenger"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Mephisto",
+  "aliases": [
+   "mephisto chess",
+   "mephisto chess computer"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Hydra",
+  "aliases": [
+   "hydra chess",
+   "hydra machine"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Deeper Blue",
+  "aliases": [
+   "deeper blue chess"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Deep Fritz",
+  "aliases": [
+   "deepfritz"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "common"
+ },
+ {
+  "name": "Hitech",
+  "aliases": [
+   "hi-tech",
+   "hitech chess"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Fidelity Excel",
+  "aliases": [
+   "fidelity chess excel",
+   "excel chess computer"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "deep"
+ },
+ {
+  "name": "ChipTest",
+  "aliases": [
+   "chip test"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Brutus",
+  "aliases": [
+   "brutus chess"
+  ],
+  "sub_kind": "dedicated hardware and chess machines",
+  "depth": "deep"
+ },
+ {
+  "name": "TSCP",
+  "aliases": [
+   "tom kerrigan's simple chess program",
+   "simple chess program"
+  ],
+  "sub_kind": "hobby, teaching and tiny engines",
+  "depth": "common"
+ },
+ {
+  "name": "Sunfish",
+  "aliases": [
+   "sunfish python chess",
+   "sunfish chess"
+  ],
+  "sub_kind": "hobby, teaching and tiny engines",
+  "depth": "mid"
+ },
+ {
+  "name": "micro-Max",
+  "aliases": [
+   "micromax",
+   "micro max"
+  ],
+  "sub_kind": "hobby, teaching and tiny engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Vice",
+  "aliases": [
+   "vice chess",
+   "video instructional chess engine"
+  ],
+  "sub_kind": "hobby, teaching and tiny engines",
+  "depth": "deep"
+ },
+ {
+  "name": "CPW-Engine",
+  "aliases": [
+   "cpw engine",
+   "cpw chess engine"
+  ],
+  "sub_kind": "hobby, teaching and tiny engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Fairy-Stockfish",
+  "aliases": [
+   "fairy stockfish"
+  ],
+  "sub_kind": "hobby, teaching and tiny engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Mediocre Chess",
+  "aliases": [
+   "mediocre"
+  ],
+  "sub_kind": "hobby, teaching and tiny engines",
+  "depth": "deep"
+ },
+ {
+  "name": "Zurichess",
+  "aliases": [
+   "zurichess chess"
+  ],
+  "sub_kind": "hobby, teaching and tiny engines",
+  "depth": "deep"
+ }
+]

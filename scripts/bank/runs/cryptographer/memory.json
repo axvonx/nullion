@@ -1,0 +1,661 @@
+{
+ "subkinds": [
+  {
+   "name": "cipher, hash and public-key designers",
+   "answers": [
+    {
+     "name": "Ron Rivest",
+     "aliases": [
+      "Rivest",
+      "Ronald Rivest",
+      "Ronald L. Rivest"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Whitfield Diffie",
+     "aliases": [
+      "Diffie",
+      "Whit Diffie"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Adi Shamir",
+     "aliases": [
+      "Shamir"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bruce Schneier",
+     "aliases": [
+      "Schneier"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Leonard Adleman",
+     "aliases": [
+      "Adleman",
+      "Len Adleman"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Martin Hellman",
+     "aliases": [
+      "Hellman",
+      "Martin E. Hellman"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ralph Merkle",
+     "aliases": [
+      "Merkle"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Daniel J. Bernstein",
+     "aliases": [
+      "Bernstein",
+      "djb",
+      "Dan Bernstein",
+      "D. J. Bernstein"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Joan Daemen",
+     "aliases": [
+      "Daemen"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Vincent Rijmen",
+     "aliases": [
+      "Rijmen"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Neal Koblitz",
+     "aliases": [
+      "Koblitz"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Victor Miller",
+     "aliases": [
+      "Victor S. Miller"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Horst Feistel",
+     "aliases": [
+      "Feistel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Clifford Cocks",
+     "aliases": [
+      "Cocks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "James Ellis",
+     "aliases": [
+      "James H. Ellis"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Malcolm Williamson",
+     "aliases": [
+      "Williamson"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Taher Elgamal",
+     "aliases": [
+      "ElGamal",
+      "Taher ElGamal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shafi Goldwasser",
+     "aliases": [
+      "Goldwasser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Silvio Micali",
+     "aliases": [
+      "Micali"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dan Boneh",
+     "aliases": [
+      "Boneh"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ross Anderson",
+     "aliases": [
+      "Ross J. Anderson"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lars Knudsen",
+     "aliases": [
+      "Knudsen",
+      "Lars R. Knudsen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xuejia Lai",
+     "aliases": [
+      "Lai Xuejia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Don Coppersmith",
+     "aliases": [
+      "Coppersmith",
+      "Donald Coppersmith"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phillip Rogaway",
+     "aliases": [
+      "Rogaway",
+      "Phil Rogaway"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mihir Bellare",
+     "aliases": [
+      "Bellare"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jean-Philippe Aumasson",
+     "aliases": [
+      "Aumasson",
+      "JP Aumasson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tanja Lange",
+     "aliases": [
+      "Lange"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Craig Gentry",
+     "aliases": [
+      "Gentry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Colin Percival",
+     "aliases": [
+      "Percival"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Public-key cryptographers",
+     "why": "public-key scheme designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Modern cryptographers",
+     "why": "modern cipher and hash designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:International Association for Cryptologic Research fellows",
+     "why": "academic cryptographers"
+    }
+   ]
+  },
+  {
+   "name": "codebreakers and cryptanalysts",
+   "answers": [
+    {
+     "name": "Alan Turing",
+     "aliases": [
+      "Turing",
+      "Alan M. Turing"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Joan Clarke",
+     "aliases": [
+      "Clarke",
+      "Joan Murray"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Marian Rejewski",
+     "aliases": [
+      "Rejewski"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "William Friedman",
+     "aliases": [
+      "Friedman",
+      "William F. Friedman"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Elizebeth Friedman",
+     "aliases": [
+      "Elizabeth Friedman",
+      "Elizebeth Smith Friedman"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gordon Welchman",
+     "aliases": [
+      "Welchman"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bill Tutte",
+     "aliases": [
+      "Tutte",
+      "William Tutte",
+      "W. T. Tutte"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Al-Kindi",
+     "aliases": [
+      "Alkindi",
+      "Al Kindi",
+      "Abu Yusuf al-Kindi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dilly Knox",
+     "aliases": [
+      "Knox",
+      "Dillwyn Knox",
+      "Alfred Dillwyn Knox"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mavis Batey",
+     "aliases": [
+      "Batey",
+      "Mavis Lever"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "John Tiltman",
+     "aliases": [
+      "Tiltman",
+      "Brigadier Tiltman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xiaoyun Wang",
+     "aliases": [
+      "Wang Xiaoyun"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eli Biham",
+     "aliases": [
+      "Biham"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Henryk Zygalski",
+     "aliases": [
+      "Zygalski"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jerzy Różycki",
+     "aliases": [
+      "Rozycki",
+      "Jerzy Rozycki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Agnes Meyer Driscoll",
+     "aliases": [
+      "Driscoll",
+      "Agnes Driscoll"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frank Rowlett",
+     "aliases": [
+      "Rowlett",
+      "Frank B. Rowlett"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Genevieve Grotjan",
+     "aliases": [
+      "Grotjan",
+      "Genevieve Grotjan Feinstein"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Leo Marks",
+     "aliases": [
+      "Marks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Herbert Yardley",
+     "aliases": [
+      "Yardley",
+      "Herbert O. Yardley"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "François Viète",
+     "aliases": [
+      "Viete",
+      "Francois Viete",
+      "Vieta"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thomas Phelippes",
+     "aliases": [
+      "Phelippes",
+      "Thomas Phelips"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptanalysts",
+     "why": "people known for breaking ciphers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bletchley Park people",
+     "why": "WWII codebreakers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:GCHQ cryptographers",
+     "why": "British codebreakers and cryptographers"
+    }
+   ]
+  },
+  {
+   "name": "cypherpunks with crypto-system work",
+   "answers": [
+    {
+     "name": "Phil Zimmermann",
+     "aliases": [
+      "Zimmermann",
+      "Philip Zimmermann",
+      "Philip R. Zimmermann"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "David Chaum",
+     "aliases": [
+      "Chaum"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Adam Back",
+     "aliases": [
+      "Back",
+      "Adam Back hashcash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hal Finney",
+     "aliases": [
+      "Finney",
+      "Harold Finney"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Moxie Marlinspike",
+     "aliases": [
+      "Marlinspike",
+      "Moxie"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wei Dai",
+     "aliases": [
+      "Dai"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Trevor Perrin",
+     "aliases": [
+      "Perrin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ian Goldberg",
+     "aliases": [
+      "Goldberg"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cypherpunks",
+     "why": "cypherpunk members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Public-key cryptographers",
+     "why": "overlaps with protocol builders"
+    }
+   ]
+  },
+  {
+   "name": "pseudonymous cryptographers",
+   "answers": [
+    {
+     "name": "Satoshi Nakamoto",
+     "aliases": [
+      "Nakamoto",
+      "Satoshi",
+      "Nakamoto Satoshi"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nicolas van Saberhagen",
+     "aliases": [
+      "Saberhagen",
+      "Nicolas Van Saberhagen",
+      "Nicolas Saberhagen"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pseudonymous people",
+     "why": "pseudonymous people, filter to cryptographers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cypherpunks",
+     "why": "pseudonymous cypherpunk authors"
+    }
+   ]
+  },
+  {
+   "name": "pre-computer-era designers",
+   "answers": [
+    {
+     "name": "Blaise de Vigenère",
+     "aliases": [
+      "Vigenere",
+      "Blaise de Vigenere",
+      "Vigenère",
+      "Blaise Vigenere"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Charles Babbage",
+     "aliases": [
+      "Babbage"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Leon Battista Alberti",
+     "aliases": [
+      "Alberti",
+      "Leon Alberti"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Auguste Kerckhoffs",
+     "aliases": [
+      "Kerckhoffs",
+      "Kerckhoff"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Johannes Trithemius",
+     "aliases": [
+      "Trithemius"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arthur Scherbius",
+     "aliases": [
+      "Scherbius"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boris Hagelin",
+     "aliases": [
+      "Hagelin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Charles Wheatstone",
+     "aliases": [
+      "Wheatstone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lester Hill",
+     "aliases": [
+      "Lester S. Hill",
+      "Hill"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gilbert Vernam",
+     "aliases": [
+      "Vernam",
+      "Gilbert S. Vernam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Giovan Battista Bellaso",
+     "aliases": [
+      "Bellaso",
+      "Giovan Bellaso"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/wikipedia-lists/Timeline_of_cryptography.links.txt",
+     "why": "historical cryptography figures and ciphers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptographers",
+     "why": "top-level category with historical subcategories"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

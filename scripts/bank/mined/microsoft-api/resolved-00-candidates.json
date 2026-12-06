@@ -1,0 +1,164 @@
+{
+ "microsoft-api": [
+  {
+   "name": "Blazor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": ".NET web UI framework"
+  },
+  {
+   "name": "DCOM",
+   "aliases": [
+    "Distributed COM"
+   ],
+   "judge": "race",
+   "why": "Listed COM-family framework"
+  },
+  {
+   "name": "DirectShow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DirectX family media API"
+  },
+  {
+   "name": "DirectX Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DirectX media suite, unclear scope"
+  },
+  {
+   "name": "Framework Class Library",
+   "aliases": [
+    "FCL"
+   ],
+   "judge": "leak",
+   "why": ".NET base class library"
+  },
+  {
+   "name": "I/O completion port",
+   "aliases": [
+    "IOCP",
+    "Input/output completion port"
+   ],
+   "judge": "race",
+   "why": "Named Win32 async I/O API"
+  },
+  {
+   "name": "Overlapped I/O",
+   "aliases": [
+    "Overlapped IO"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Win32 technique, maybe not API"
+  },
+  {
+   "name": "Microsoft Detours",
+   "aliases": [
+    "Detours"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Win32 hooking library, tool-like"
+  },
+  {
+   "name": "Win32s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retired Win32 subset API"
+  },
+  {
+   "name": "Sensor API",
+   "aliases": [
+    "Windows Sensor API"
+   ],
+   "judge": "heisenbug",
+   "why": "Named Windows platform API"
+  },
+  {
+   "name": "HTTP Server API",
+   "aliases": [
+    "http.sys"
+   ],
+   "judge": "heisenbug",
+   "why": "Named Windows platform API"
+  },
+  {
+   "name": "Process Status API",
+   "aliases": [
+    "PSAPI"
+   ],
+   "judge": "heisenbug",
+   "why": "Named Win32 API"
+  },
+  {
+   "name": "Compression API",
+   "aliases": [
+    "Windows Compression API"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Win32 API, generic name"
+  },
+  {
+   "name": "Information Bridge Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure Office developer framework"
+  },
+  {
+   "name": "Infer.NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": ".NET probabilistic programming framework"
+  },
+  {
+   "name": "Roslyn",
+   "aliases": [
+    ".NET Compiler Platform"
+   ],
+   "judge": "heisenbug",
+   "why": ".NET compiler API platform"
+  },
+  {
+   "name": "Common Language Infrastructure",
+   "aliases": [
+    "CLI"
+   ],
+   "judge": "race",
+   "why": ".NET foundational specification"
+  },
+  {
+   "name": "IFilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named COM indexing interface"
+  },
+  {
+   "name": "Windows App SDK",
+   "aliases": [
+    "Project Reunion"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SDK but really a framework"
+  },
+  {
+   "name": "SQL CLR",
+   "aliases": [
+    "SQLCLR"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": ".NET hosting in SQL Server"
+  },
+  {
+   "name": "Network Diagnostics Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Win32 framework"
+  }
+ ]
+}

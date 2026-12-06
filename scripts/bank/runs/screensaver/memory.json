@@ -1,0 +1,684 @@
+{
+ "subkinds": [
+  {
+   "name": "OS-bundled screensavers",
+   "answers": [
+    {
+     "name": "3D Pipes",
+     "aliases": [
+      "Pipes",
+      "Windows Pipes",
+      "3D Pipes screensaver"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mystify",
+     "aliases": [
+      "Mystify Your Mind",
+      "Mystify screensaver"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Blank Screen",
+     "aliases": [
+      "Blank",
+      "Windows Blank",
+      "Black screen"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "3D Maze",
+     "aliases": [
+      "Windows Maze",
+      "Maze 3D"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bubbles",
+     "aliases": [
+      "Windows Bubbles",
+      "Bubbles screensaver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Flurry",
+     "aliases": [
+      "Apple Flurry",
+      "macOS Flurry"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "3D Text",
+     "aliases": [
+      "3D Text screensaver",
+      "Windows 3D Text"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ribbons",
+     "aliases": [
+      "Windows Ribbons",
+      "Vista Ribbons"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Aurora",
+     "aliases": [
+      "Windows Aurora",
+      "Vista Aurora"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Marquee",
+     "aliases": [
+      "Marquee screensaver",
+      "Scrolling Marquee"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arabesque",
+     "aliases": [
+      "Windows Arabesque",
+      "macOS Arabesque"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "3D Flying Objects",
+     "aliases": [
+      "Flying Objects",
+      "3D Flying Objects screensaver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Beziers",
+     "aliases": [
+      "Bezier",
+      "Beziers screensaver",
+      "Windows Beziers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Drift",
+     "aliases": [
+      "macOS Drift",
+      "Drift screensaver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vortex",
+     "aliases": [
+      "macOS Vortex",
+      "Vortex screensaver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Photos",
+     "aliases": [
+      "Photos screensaver",
+      "Windows Photos screensaver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shell Text",
+     "aliases": [
+      "Shell screensaver",
+      "macOS Shell"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spectrum",
+     "aliases": [
+      "macOS Spectrum",
+      "Spectrum screensaver"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Screensavers",
+     "path": "",
+     "why": "Wikipedia screensaver articles including Windows and macOS savers"
+    }
+   ]
+  },
+  {
+   "name": "Collection modules for X11",
+   "answers": [
+    {
+     "name": "Phosphor",
+     "aliases": [
+      "XScreenSaver Phosphor",
+      "Phosphor terminal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GLMatrix",
+     "aliases": [
+      "XScreenSaver GLMatrix",
+      "glmatrix hack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Maze",
+     "aliases": [
+      "XScreenSaver Maze",
+      "maze hack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hypercube",
+     "aliases": [
+      "XScreenSaver Hypercube",
+      "tesseract screensaver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Substrate",
+     "aliases": [
+      "XScreenSaver Substrate",
+      "substrate hack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Euphoria",
+     "aliases": [
+      "XScreenSaver Euphoria",
+      "euphoria hack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GLPlanet",
+     "aliases": [
+      "glplanet hack",
+      "XScreenSaver GLPlanet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple2",
+     "aliases": [
+      "XScreenSaver Apple2",
+      "apple2 hack",
+      "Apple II emulator saver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sproingies",
+     "aliases": [
+      "sproingiewrap",
+      "Sproingiewrap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atlantis",
+     "aliases": [
+      "XScreenSaver Atlantis",
+      "atlantis hack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hyperball",
+     "aliases": [
+      "XScreenSaver Hyperball",
+      "hyperball hack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bouncing Cow",
+     "aliases": [
+      "bouncingcow",
+      "XScreenSaver Bouncing Cow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lavalite",
+     "aliases": [
+      "XScreenSaver Lavalite",
+      "lavalite hack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Moebius",
+     "aliases": [
+      "XScreenSaver Moebius",
+      "moebius hack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cubenetic",
+     "aliases": [
+      "XScreenSaver Cubenetic",
+      "cubenetic hack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pedal",
+     "aliases": [
+      "XScreenSaver Pedal",
+      "pedal hack"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Zygo/xscreensaver",
+     "path": "hacks/config",
+     "why": "one XML config per XScreenSaver hack"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Screensavers",
+     "path": "",
+     "why": "includes XScreenSaver and related collections"
+    }
+   ]
+  },
+  {
+   "name": "Classic Mac and DOS savers",
+   "answers": [
+    {
+     "name": "Flying Toasters",
+     "aliases": [
+      "After Dark Flying Toasters",
+      "Flying Toaster",
+      "Toasters"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Johnny Castaway",
+     "aliases": [
+      "Screen Antics Johnny Castaway",
+      "Johnny Castaway screensaver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pyro",
+     "aliases": [
+      "Pyro screensaver",
+      "Pyro fireworks"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Moire",
+     "aliases": [
+      "Moire screensaver",
+      "Moiré"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Satori",
+     "aliases": [
+      "Satori screensaver",
+      "Satori Mac"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rain",
+     "aliases": [
+      "Rain screensaver",
+      "Mac Rain"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fish!",
+     "aliases": [
+      "After Dark Fish",
+      "Fish screensaver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lunatic Fringe",
+     "aliases": [
+      "After Dark Lunatic Fringe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mowing Man",
+     "aliases": [
+      "After Dark Mowing Man",
+      "Mowing the Lawn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bad Dog",
+     "aliases": [
+      "After Dark Bad Dog"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Screensavers",
+     "path": "",
+     "why": "includes After Dark and Johnny Castaway"
+    }
+   ]
+  },
+  {
+   "name": "Commercial and standalone savers",
+   "answers": [
+    {
+     "name": "Electric Sheep",
+     "aliases": [
+      "Electric Sheep screensaver",
+      "Draves Electric Sheep"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fliqlo",
+     "aliases": [
+      "Fliqlo flip clock",
+      "Fliqlo screensaver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Marine Aquarium",
+     "aliases": [
+      "SereneScreen Marine Aquarium",
+      "Marine Aquarium screensaver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fish Tank",
+     "aliases": [
+      "Fish Tank screensaver",
+      "Aquarium screensaver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Space Station 3D",
+     "aliases": [
+      "3Planesoft Space Station",
+      "Space Station screensaver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SETI@home Screensaver",
+     "aliases": [
+      "SETI screensaver",
+      "SETI@home saver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Padbury Clock",
+     "aliases": [
+      "Padbury Clock screensaver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BOINC Screensaver",
+     "aliases": [
+      "BOINC graphics saver",
+      "BOINC saver"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Screensavers",
+     "path": "",
+     "why": "includes Electric Sheep and commercial savers"
+    }
+   ]
+  },
+  {
+   "name": "Platform-specific savers",
+   "answers": [
+    {
+     "name": "Apple TV Aerial",
+     "aliases": [
+      "Aerial",
+      "Aerial screensaver",
+      "Apple Aerial"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Spotlight",
+     "aliases": [
+      "Spotlight",
+      "Windows Spotlight lock screen"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chromecast Ambient Mode",
+     "aliases": [
+      "Ambient Mode",
+      "Google TV Ambient Mode",
+      "Chromecast screensaver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ken Burns",
+     "aliases": [
+      "Ken Burns screensaver",
+      "macOS Ken Burns"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung Art Mode",
+     "aliases": [
+      "Art Mode",
+      "The Frame Art Mode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fire TV Ambient Experience",
+     "aliases": [
+      "Fire TV screensaver",
+      "Amazon Ambient Experience"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Backdrop",
+     "aliases": [
+      "Chromecast Backdrop",
+      "Google Backdrop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Photo Table",
+     "aliases": [
+      "Android Photo Table",
+      "Daydream Photo Table"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Origami",
+     "aliases": [
+      "macOS Origami",
+      "Origami screensaver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shifting Tiles",
+     "aliases": [
+      "macOS Shifting Tiles"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sliding Panels",
+     "aliases": [
+      "macOS Sliding Panels"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vintage Prints",
+     "aliases": [
+      "macOS Vintage Prints"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reflections",
+     "aliases": [
+      "macOS Reflections",
+      "Reflections screensaver"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "Classic-effect savers",
+   "answers": [
+    {
+     "name": "Starfield",
+     "aliases": [
+      "Starfield Simulation",
+      "Starfield screensaver",
+      "Stars"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Matrix Rain",
+     "aliases": [
+      "Matrix screensaver",
+      "Digital Rain",
+      "Matrix code rain"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bouncing Logo",
+     "aliases": [
+      "DVD screensaver",
+      "DVD logo",
+      "Bouncing DVD logo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Flying Windows",
+     "aliases": [
+      "Flying Windows screensaver",
+      "Windows flag"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Plasma",
+     "aliases": [
+      "Plasma screensaver",
+      "Plasma effect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lava Lamp",
+     "aliases": [
+      "Lava Lamp screensaver",
+      "Lavalamp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fireworks",
+     "aliases": [
+      "Fireworks screensaver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kaleidoscope",
+     "aliases": [
+      "Kaleidoscope screensaver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rotozoomer",
+     "aliases": [
+      "Rotozoom",
+      "Rotozoom screensaver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lissajous",
+     "aliases": [
+      "Lissajous screensaver",
+      "Lissajous curves saver"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Zygo/xscreensaver",
+     "path": "hacks/config",
+     "why": "many classic-effect hacks configured here"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

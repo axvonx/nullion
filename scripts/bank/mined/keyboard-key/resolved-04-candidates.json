@@ -1,0 +1,146 @@
+{
+ "keyboard-key": [
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, KEY_S exists"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "U",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "Y",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "Z",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Letter key, named in input-event-codes"
+  },
+  {
+   "name": "0",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "1",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "2",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "3",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "4",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "5",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "6",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "7",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "8",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "9",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Digit key, in scope"
+  },
+  {
+   "name": "Copy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sun/Linux KEY_COPY; weak evidence"
+  },
+  {
+   "name": "Program function key",
+   "aliases": [
+    "PF key"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "3270 PF keys; evidence is PF_KEY"
+  }
+ ]
+}

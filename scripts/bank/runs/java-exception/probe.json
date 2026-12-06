@@ -1,0 +1,874 @@
+[
+ {
+  "name": "NullPointerException",
+  "aliases": [
+   "NPE",
+   "null pointer exception",
+   "null pointer"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "ArrayIndexOutOfBoundsException",
+  "aliases": [
+   "array index out of bounds",
+   "index out of bounds array"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "IllegalArgumentException",
+  "aliases": [
+   "illegal argument",
+   "illegal argument exception"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "ClassCastException",
+  "aliases": [
+   "class cast exception",
+   "class cast"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "ArithmeticException",
+  "aliases": [
+   "arithmetic exception",
+   "divide by zero"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "IllegalStateException",
+  "aliases": [
+   "illegal state",
+   "illegal state exception"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "NumberFormatException",
+  "aliases": [
+   "number format exception",
+   "number format"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "IndexOutOfBoundsException",
+  "aliases": [
+   "index out of bounds",
+   "index out of bounds exception"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "StringIndexOutOfBoundsException",
+  "aliases": [
+   "string index out of bounds"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "UnsupportedOperationException",
+  "aliases": [
+   "unsupported operation",
+   "unsupported operation exception"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "RuntimeException",
+  "aliases": [
+   "runtime exception"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "NegativeArraySizeException",
+  "aliases": [
+   "negative array size"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "ArrayStoreException",
+  "aliases": [
+   "array store exception",
+   "array store"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "SecurityException",
+  "aliases": [
+   "security exception"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "IllegalMonitorStateException",
+  "aliases": [
+   "illegal monitor state",
+   "illegal monitor"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "IllegalThreadStateException",
+  "aliases": [
+   "illegal thread state"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "TypeNotPresentException",
+  "aliases": [
+   "type not present"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "EnumConstantNotPresentException",
+  "aliases": [
+   "enum constant not present"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "LayerInstantiationException",
+  "aliases": [
+   "layer instantiation"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "WrongThreadException",
+  "aliases": [
+   "wrong thread exception",
+   "wrong thread"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "MatchException",
+  "aliases": [
+   "match exception"
+  ],
+  "sub_kind": "unchecked runtime exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "IOException",
+  "aliases": [
+   "io exception",
+   "ioexception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "Exception",
+  "aliases": [
+   "java exception",
+   "exception class"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "FileNotFoundException",
+  "aliases": [
+   "file not found exception",
+   "file not found"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "InterruptedException",
+  "aliases": [
+   "interrupted exception",
+   "interrupted"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "ClassNotFoundException",
+  "aliases": [
+   "class not found exception",
+   "class not found"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "SQLException",
+  "aliases": [
+   "sql exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "Throwable",
+  "aliases": [
+   "throwable"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "TimeoutException",
+  "aliases": [
+   "timeout exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "CloneNotSupportedException",
+  "aliases": [
+   "clone not supported"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "InstantiationException",
+  "aliases": [
+   "instantiation exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "IllegalAccessException",
+  "aliases": [
+   "illegal access exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "NoSuchMethodException",
+  "aliases": [
+   "no such method exception",
+   "no such method"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "NoSuchFieldException",
+  "aliases": [
+   "no such field exception",
+   "no such field"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "InvocationTargetException",
+  "aliases": [
+   "invocation target exception",
+   "invocation target"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "EOFException",
+  "aliases": [
+   "end of file exception",
+   "eof exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "URISyntaxException",
+  "aliases": [
+   "uri syntax exception",
+   "uri syntax"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "ReflectiveOperationException",
+  "aliases": [
+   "reflective operation exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "GeneralSecurityException",
+  "aliases": [
+   "general security exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "UnsupportedEncodingException",
+  "aliases": [
+   "unsupported encoding"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "NotSerializableException",
+  "aliases": [
+   "not serializable exception",
+   "not serializable"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "InvalidClassException",
+  "aliases": [
+   "invalid class exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "UTFDataFormatException",
+  "aliases": [
+   "utf data format exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "LambdaConversionException",
+  "aliases": [
+   "lambda conversion exception"
+  ],
+  "sub_kind": "checked exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "OutOfMemoryError",
+  "aliases": [
+   "out of memory error",
+   "out of memory",
+   "OOM",
+   "OOME"
+  ],
+  "sub_kind": "errors",
+  "depth": "common"
+ },
+ {
+  "name": "StackOverflowError",
+  "aliases": [
+   "stack overflow error",
+   "stack overflow"
+  ],
+  "sub_kind": "errors",
+  "depth": "common"
+ },
+ {
+  "name": "NoClassDefFoundError",
+  "aliases": [
+   "no class def found error",
+   "no class def found"
+  ],
+  "sub_kind": "errors",
+  "depth": "common"
+ },
+ {
+  "name": "AssertionError",
+  "aliases": [
+   "assertion error"
+  ],
+  "sub_kind": "errors",
+  "depth": "common"
+ },
+ {
+  "name": "Error",
+  "aliases": [
+   "java error"
+  ],
+  "sub_kind": "errors",
+  "depth": "common"
+ },
+ {
+  "name": "UnsatisfiedLinkError",
+  "aliases": [
+   "unsatisfied link error",
+   "unsatisfied link"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "ExceptionInInitializerError",
+  "aliases": [
+   "exception in initializer error",
+   "exception in initializer"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "LinkageError",
+  "aliases": [
+   "linkage error"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "VirtualMachineError",
+  "aliases": [
+   "virtual machine error",
+   "vm error"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "InternalError",
+  "aliases": [
+   "internal error"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "NoSuchMethodError",
+  "aliases": [
+   "no such method error"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "ClassFormatError",
+  "aliases": [
+   "class format error"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "VerifyError",
+  "aliases": [
+   "verify error"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "AbstractMethodError",
+  "aliases": [
+   "abstract method error"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "UnsupportedClassVersionError",
+  "aliases": [
+   "unsupported class version error",
+   "unsupported class version"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "ThreadDeath",
+  "aliases": [
+   "thread death"
+  ],
+  "sub_kind": "errors",
+  "depth": "mid"
+ },
+ {
+  "name": "NoSuchFieldError",
+  "aliases": [
+   "no such field error"
+  ],
+  "sub_kind": "errors",
+  "depth": "deep"
+ },
+ {
+  "name": "ClassCircularityError",
+  "aliases": [
+   "class circularity error"
+  ],
+  "sub_kind": "errors",
+  "depth": "deep"
+ },
+ {
+  "name": "BootstrapMethodError",
+  "aliases": [
+   "bootstrap method error"
+  ],
+  "sub_kind": "errors",
+  "depth": "deep"
+ },
+ {
+  "name": "IncompatibleClassChangeError",
+  "aliases": [
+   "incompatible class change error",
+   "incompatible class change"
+  ],
+  "sub_kind": "errors",
+  "depth": "deep"
+ },
+ {
+  "name": "UnknownError",
+  "aliases": [
+   "unknown error"
+  ],
+  "sub_kind": "errors",
+  "depth": "deep"
+ },
+ {
+  "name": "ConcurrentModificationException",
+  "aliases": [
+   "concurrent modification exception",
+   "concurrent modification",
+   "CME"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "NoSuchElementException",
+  "aliases": [
+   "no such element exception",
+   "no such element"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "ExecutionException",
+  "aliases": [
+   "execution exception"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "CancellationException",
+  "aliases": [
+   "cancellation exception"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "RejectedExecutionException",
+  "aliases": [
+   "rejected execution exception",
+   "rejected execution"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "BrokenBarrierException",
+  "aliases": [
+   "broken barrier exception",
+   "broken barrier"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "CompletionException",
+  "aliases": [
+   "completion exception"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "EmptyStackException",
+  "aliases": [
+   "empty stack exception",
+   "empty stack"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "InputMismatchException",
+  "aliases": [
+   "input mismatch exception",
+   "input mismatch"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "MissingResourceException",
+  "aliases": [
+   "missing resource exception",
+   "missing resource"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "IllegalFormatException",
+  "aliases": [
+   "illegal format exception"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "UnknownFormatConversionException",
+  "aliases": [
+   "unknown format conversion"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "FormatterClosedException",
+  "aliases": [
+   "formatter closed exception"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "TooManyListenersException",
+  "aliases": [
+   "too many listeners exception",
+   "too many listeners"
+  ],
+  "sub_kind": "concurrency and collection exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "UncheckedIOException",
+  "aliases": [
+   "unchecked io exception",
+   "unchecked ioexception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "SocketTimeoutException",
+  "aliases": [
+   "socket timeout exception",
+   "socket timeout"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "DateTimeParseException",
+  "aliases": [
+   "date time parse exception",
+   "datetime parse exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "SSLException",
+  "aliases": [
+   "ssl exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "UnknownHostException",
+  "aliases": [
+   "unknown host exception",
+   "unknown host"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "MalformedURLException",
+  "aliases": [
+   "malformed url exception",
+   "malformed url"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "ConnectException",
+  "aliases": [
+   "connect exception",
+   "connection refused exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "SocketException",
+  "aliases": [
+   "socket exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "NoSuchFileException",
+  "aliases": [
+   "no such file exception",
+   "no such file"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "DateTimeException",
+  "aliases": [
+   "date time exception",
+   "datetime exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "SSLHandshakeException",
+  "aliases": [
+   "ssl handshake exception",
+   "ssl handshake"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "SQLTimeoutException",
+  "aliases": [
+   "sql timeout exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "BatchUpdateException",
+  "aliases": [
+   "batch update exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "PatternSyntaxException",
+  "aliases": [
+   "pattern syntax exception",
+   "regex syntax exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "BufferOverflowException",
+  "aliases": [
+   "buffer overflow exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "BufferUnderflowException",
+  "aliases": [
+   "buffer underflow exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "InvalidPathException",
+  "aliases": [
+   "invalid path exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "SQLIntegrityConstraintViolationException",
+  "aliases": [
+   "sql integrity constraint violation exception",
+   "integrity constraint violation"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "UnsupportedTemporalTypeException",
+  "aliases": [
+   "unsupported temporal type exception",
+   "unsupported temporal type"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "ZoneRulesException",
+  "aliases": [
+   "zone rules exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "ClosedWatchServiceException",
+  "aliases": [
+   "closed watch service exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "AtomicMoveNotSupportedException",
+  "aliases": [
+   "atomic move not supported exception"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectoryNotEmptyException",
+  "aliases": [
+   "directory not empty exception",
+   "directory not empty"
+  ],
+  "sub_kind": "package-specific exceptions",
+  "depth": "deep"
+ }
+]

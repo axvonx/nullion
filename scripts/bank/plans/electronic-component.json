@@ -1,0 +1,112 @@
+{
+ "heads": [
+  "resistor",
+  "capacitor",
+  "inductor",
+  "transformer",
+  "diode",
+  "transistor",
+  "thyristor",
+  "tube",
+  "relay",
+  "switch",
+  "sensor",
+  "thermistor",
+  "regulator"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux"
+ ],
+ "wiki": [
+  "Category:Resistive components",
+  "Category:Electrical components",
+  "Category:Electromagnetic components",
+  "Category:Capacitors",
+  "Category:Diodes",
+  "Category:Optical diodes",
+  "Category:Light-emitting diodes",
+  "Category:Voltage stability",
+  "Category:Transistor types",
+  "Category:Solid state switches",
+  "Category:Bipolar transistors",
+  "Category:MOSFETs",
+  "Category:Power electronics",
+  "Category:Vacuum tubes",
+  "Category:Vacuum tube displays",
+  "Category:Switches",
+  "Category:Sensors",
+  "Category:Transducers",
+  "Category:Linear integrated circuits",
+  "Category:Electronic amplifiers"
+ ],
+ "context": [
+  "electronic",
+  "circuit",
+  "component"
+ ],
+ "covers": {
+  "resistors and their variants": [
+   "Category:Resistive components",
+   "Category:Electrical components",
+   "Category:Sensors",
+   "kernel",
+   "src/linux"
+  ],
+  "capacitors": [
+   "Category:Capacitors",
+   "Category:Electrical components",
+   "kernel",
+   "src/linux"
+  ],
+  "inductors and transformers": [
+   "Category:Electromagnetic components",
+   "Category:Electrical components",
+   "kernel",
+   "src/linux"
+  ],
+  "diodes": [
+   "Category:Diodes",
+   "Category:Optical diodes",
+   "Category:Light-emitting diodes",
+   "Category:Voltage stability",
+   "kernel",
+   "src/linux"
+  ],
+  "transistors and thyristors": [
+   "Category:Transistor types",
+   "Category:Bipolar transistors",
+   "Category:MOSFETs",
+   "Category:Solid state switches",
+   "Category:Power electronics",
+   "kernel",
+   "src/linux"
+  ],
+  "vacuum and gas-discharge tubes": [
+   "Category:Vacuum tubes",
+   "Category:Vacuum tube displays",
+   "kernel"
+  ],
+  "electromechanical parts": [
+   "Category:Switches",
+   "Category:Electromagnetic components",
+   "Category:Electrical components",
+   "Category:Transducers",
+   "kernel",
+   "src/linux"
+  ],
+  "sensors and sources": [
+   "Category:Sensors",
+   "Category:Transducers",
+   "kernel",
+   "src/linux"
+  ],
+  "single-function ICs sold as parts": [
+   "Category:Linear integrated circuits",
+   "Category:Electronic amplifiers",
+   "Category:Voltage stability",
+   "kernel",
+   "src/linux"
+  ]
+ }
+}

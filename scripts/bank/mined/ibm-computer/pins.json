@@ -1,0 +1,72 @@
+{
+ "bitflip": {
+  "name": "IBM M44/44X",
+  "why": "first: One of the first virtual-machine systems: a modified IBM 7044 paged memory to give each user a simulated 44X machine, and it is often credited with coining the term \"virtual machine\"."
+ },
+ "womm": [
+  {
+   "name": "IBM 5100",
+   "kind": "joke",
+   "why": "Known as the machine the 'time traveler' John Titor claimed to need to fetch from 1975, so players bring it up as an in-joke, and an ordinary player would not sincerely type it.",
+   "sceptic": "Strongest case against: it's a 1975 portable computer that few players would type sincerely (IBM PC, System/360, Watson, Deep Blue are the normal answers), so it passes the sincerity test; its reputation as the clever answer is nameable and widely recognised in the field, namely the John Titor time-traveler legend (2000 forums) and its prominent role in the Steins;Gate anime, which makes people bring it up as an in-joke, so it holds."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "IBM 1620",
+    "why": "oddity: The IBM 1620 had no adder circuitry and did arithmetic by looking up results in tables held in core memory, which earned it the nickname CADET (\"Can't Add, Doesn't Even Try\")."
+   },
+   {
+    "name": "ThinkPad 701",
+    "why": "oddity: The ThinkPad 701 had the \"butterfly\" TrackWrite keyboard, which split and slid outward as the lid opened, so a full-size keyboard fit a subnotebook body."
+   }
+  ],
+  "womm": [
+   {
+    "name": "IBM 7030 Stretch",
+    "kind": "insider",
+    "why": "Insiders cite it as IBM's famous commercial failure that still seeded later designs, but it is a textbook answer that tech-literate players often type sincerely, so it only nearly passes."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An experimental computer system built by IBM Research: a modified IBM 7044 (the M44) hosting simulated 44X machines. It is a named one-off research machine, not software.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Built at IBM's Watson Research Center in the mid-1960s, the M44/44X was one of the first virtual-machine systems: a modified IBM 7044 used paging to give each user a simulated 44X computer, and it is often credited with introducing the term \"virtual machine\".",
+   "why": "Strongest case against membership: the 44X machines were virtual, so it might look like a technique rather than a computer. But the M44 was a physical, modified IBM computer, and the system is a named IBM research machine. Strongest case against the story: it could be dismissed as obscure, but its place in virtualization history is retold. Strongest case against rarity: players who know virtualization history might type it, but almost no one does; they reach for System/360 Model 67 or CP-67 instead."
+  },
+  "contenders": [
+   {
+    "name": "IBM M44/44X",
+    "member": true,
+    "member_why": "A one-off IBM research computer system built from a modified IBM 7044.",
+    "kind": "first",
+    "famous_for": "One of the first virtual-machine systems: a modified IBM 7044 paged memory to give each user a simulated 44X machine, and it is often credited with coining the term \"virtual machine\".",
+    "why": "An obscure research system, far from the PC, mainframe and supercomputer answers players reach for."
+   },
+   {
+    "name": "IBM 1620",
+    "member": true,
+    "member_why": "An IBM scientific computer model sold from 1959.",
+    "kind": "oddity",
+    "famous_for": "The IBM 1620 had no adder circuitry and did arithmetic by looking up results in tables held in core memory, which earned it the nickname CADET (\"Can't Add, Doesn't Even Try\").",
+    "why": "Even players who know vintage IBM machines name the 1401, 650 or 7090 before the 1620."
+   },
+   {
+    "name": "ThinkPad 701",
+    "member": true,
+    "member_why": "An IBM-made ThinkPad model from 1995, well before the 2005 Lenovo sale.",
+    "kind": "oddity",
+    "famous_for": "The ThinkPad 701 had the \"butterfly\" TrackWrite keyboard, which split and slid outward as the lid opened, so a full-size keyboard fit a subnotebook body.",
+    "why": "Players say \"ThinkPad\", not a specific 1995 model number."
+   }
+  ],
+  "recommended": "IBM M44/44X",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

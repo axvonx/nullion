@@ -1,0 +1,169 @@
+{
+ "ruby-gem": [
+  {
+   "name": "typeprof",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bundled gem, borderline downloads"
+  },
+  {
+   "name": "ruby_parser",
+   "aliases": [],
+   "judge": "race",
+   "why": "seattlerb parser, high downloads"
+  },
+  {
+   "name": "ruby2ruby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "borderline downloads"
+  },
+  {
+   "name": "sexp_processor",
+   "aliases": [],
+   "judge": "race",
+   "why": "ruby_parser dependency, high downloads"
+  },
+  {
+   "name": "language_server-protocol",
+   "aliases": [],
+   "judge": "race",
+   "why": "rubocop dependency, high downloads"
+  },
+  {
+   "name": "syntax_tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "borderline downloads"
+  },
+  {
+   "name": "prettier_print",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "borderline downloads"
+  },
+  {
+   "name": "thread_safe",
+   "aliases": [],
+   "judge": "race",
+   "why": "very high downloads"
+  },
+  {
+   "name": "ruby-prof",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "borderline downloads"
+  },
+  {
+   "name": "benchmark-ips",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular benchmarking gem"
+  },
+  {
+   "name": "daemons",
+   "aliases": [],
+   "judge": "race",
+   "why": "thin dependency, high downloads"
+  },
+  {
+   "name": "mustache",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular template gem"
+  },
+  {
+   "name": "rr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "older mocking gem, borderline"
+  },
+  {
+   "name": "gettext",
+   "aliases": [],
+   "judge": "race",
+   "why": "i18n gem, high downloads"
+  },
+  {
+   "name": "fast_gettext",
+   "aliases": [],
+   "judge": "race",
+   "why": "i18n gem, high downloads"
+  },
+  {
+   "name": "locale",
+   "aliases": [],
+   "judge": "race",
+   "why": "gettext dependency, high downloads"
+  },
+  {
+   "name": "mixlib-shellout",
+   "aliases": [],
+   "judge": "race",
+   "why": "chef dependency, high downloads"
+  },
+  {
+   "name": "mixlib-config",
+   "aliases": [],
+   "judge": "race",
+   "why": "chef dependency, high downloads"
+  },
+  {
+   "name": "chef-utils",
+   "aliases": [],
+   "judge": "race",
+   "why": "chef component, high downloads"
+  },
+  {
+   "name": "facter",
+   "aliases": [],
+   "judge": "race",
+   "why": "puppet tool, high downloads"
+  },
+  {
+   "name": "rubyntlm",
+   "aliases": [],
+   "judge": "race",
+   "why": "widely depended on"
+  },
+  {
+   "name": "dry-monads",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular dry-rb gem"
+  },
+  {
+   "name": "virtus",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular attributes gem"
+  },
+  {
+   "name": "equalizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtus dependency, borderline"
+  },
+  {
+   "name": "coercible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtus dependency, borderline"
+  },
+  {
+   "name": "axiom-types",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "virtus dependency, borderline"
+  }
+ ]
+}

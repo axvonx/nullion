@@ -1,0 +1,198 @@
+[
+ {
+  "name": "dial-up",
+  "aliases": [
+   "dialup",
+   "dial up",
+   "dial-up internet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ISDN",
+  "aliases": [
+   "Integrated Services Digital Network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DSL",
+  "aliases": [
+   "digital subscriber line",
+   "xDSL"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ADSL",
+  "aliases": [
+   "asymmetric digital subscriber line"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VDSL",
+  "aliases": [
+   "very high bit rate DSL",
+   "very-high-bit-rate digital subscriber line"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "G.fast",
+  "aliases": [
+   "G.fast DSL",
+   "Gfast",
+   "G.9701"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cable",
+  "aliases": [
+   "cable internet",
+   "cable broadband",
+   "cable modem internet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DOCSIS",
+  "aliases": [
+   "Data Over Cable Service Interface Specification"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fibre",
+  "aliases": [
+   "fiber",
+   "fibre optic",
+   "fiber optic",
+   "fibre internet",
+   "fiber internet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FTTH",
+  "aliases": [
+   "fiber to the home",
+   "fibre to the home"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FTTP",
+  "aliases": [
+   "fiber to the premises",
+   "fibre to the premises"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FTTC",
+  "aliases": [
+   "fiber to the cabinet",
+   "fibre to the cabinet",
+   "fiber to the curb",
+   "fibre to the kerb"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "satellite",
+  "aliases": [
+   "satellite internet",
+   "satellite broadband",
+   "sat internet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Starlink",
+  "aliases": [
+   "SpaceX Starlink"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fixed wireless",
+  "aliases": [
+   "fixed wireless access",
+   "FWA",
+   "fixed wireless internet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WiMAX",
+  "aliases": [
+   "IEEE 802.16",
+   "802.16"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Wi-Fi",
+  "aliases": [
+   "WiFi",
+   "wi fi",
+   "WLAN",
+   "wireless LAN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "2G",
+  "aliases": [
+   "second generation",
+   "2G data"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GPRS",
+  "aliases": [
+   "general packet radio service",
+   "2.5G"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "3G",
+  "aliases": [
+   "third generation",
+   "3G data"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "4G",
+  "aliases": [
+   "LTE",
+   "long term evolution",
+   "4G LTE",
+   "fourth generation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "5G",
+  "aliases": [
+   "5G NR",
+   "5G New Radio",
+   "fifth generation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ethernet",
+  "aliases": [
+   "wired Ethernet",
+   "Ethernet internet",
+   "wired connection"
+  ],
+  "tier": "npe"
+ }
+]

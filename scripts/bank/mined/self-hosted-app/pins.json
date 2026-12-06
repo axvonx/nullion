@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "CyberChef",
+  "why": "other: CyberChef was built by the British intelligence agency GCHQ and open-sourced on GitHub in 2016."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: the proposed ones (Pi-hole, Kodi, Gitea, Immich, Jitsi, phpBB) are sincere popular answers, and Heimdall, Gogs and Seafile have no in-joke reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Gitorious",
+    "why": "cautionary: Gitorious once hosted major projects such as Qt, but it was acquired by GitLab in 2015 and shut down, and its repositories were moved to GitLab."
+   },
+   {
+    "name": "Phorge",
+    "why": "other: Phorge is the community fork of Phabricator, the tool Facebook built internally, created after Phacility stopped maintaining Phabricator in 2021."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A self-hostable end-user web application: CyberChef is commonly run as a static site or Docker container on one's own server. The strongest case against it is that it runs entirely in the browser with no server-side component, so it is arguably a client-side tool rather than a server app. It also may not be on awesome-selfhosted, but owner-run hosting of it is common.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "CyberChef was written by GCHQ, the UK signals-intelligence agency, which released it as open source on GitHub in 2016 as 'The Cyber Swiss Army Knife'.",
+   "why": "Players answering 'self-hosted app' reach for media servers, Nextcloud and Pi-hole. A browser-based data-decoding tool is not what they think of as a 'server app', so almost nobody types it, but security-minded players recognise it at once."
+  },
+  "contenders": [
+   {
+    "name": "CyberChef",
+    "member": true,
+    "member_why": "A self-hostable end-user web application for encoding, decoding and data analysis, deployable on one's own server.",
+    "kind": "other",
+    "famous_for": "CyberChef was built by the British intelligence agency GCHQ and open-sourced on GitHub in 2016.",
+    "why": "It is a niche security and CTF tool that is rarely thought of as a self-hosted app, yet the spy-agency origin lands well when it is revealed."
+   },
+   {
+    "name": "Gitorious",
+    "member": true,
+    "member_why": "A self-hostable git hosting and code-review web application, one of the code forges in scope.",
+    "kind": "cautionary",
+    "famous_for": "Gitorious once hosted major projects such as Qt, but it was acquired by GitLab in 2015 and shut down, and its repositories were moved to GitLab.",
+    "why": "It has been defunct for a decade, so players naming git forges type GitLab, Gitea or Forgejo instead; older developers remember it once it is revealed."
+   },
+   {
+    "name": "Phorge",
+    "member": true,
+    "member_why": "A self-hostable software-development suite with code review, tasks and repositories, in the code-forge sub-kind.",
+    "kind": "other",
+    "famous_for": "Phorge is the community fork of Phabricator, the tool Facebook built internally, created after Phacility stopped maintaining Phabricator in 2021.",
+    "why": "Players rarely know the fork's name, although Phabricator's Facebook origin and Wikimedia's use of it are widely retold."
+   }
+  ],
+  "recommended": "CyberChef",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

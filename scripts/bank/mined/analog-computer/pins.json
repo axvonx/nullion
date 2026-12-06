@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "FERMIAC",
+  "why": "other: Enrico Fermi devised the FERMIAC around 1947 to run Monte Carlo neutron-transport simulations by hand while the ENIAC was being relocated."
+ },
+ "womm": [],
+ "womm_none": "The famous entries (Antikythera mechanism, Napier's bones, Norden bombsight) are sincere textbook answers that signal nothing. MONIAC is the only near-miss, but its in-joke reputation is too thin to name, so no pick passes all three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Genaille–Lucas rulers",
+    "why": "oddity: Henri Genaille's rulers, presented in 1885 in response to a problem posed by Édouard Lucas, let the user read a multiplication result directly by following printed triangles, with no mental carrying."
+   },
+   {
+    "name": "Torpedo Data Computer",
+    "why": "feat: The US Navy's WWII Torpedo Data Computer continuously tracked a target's position and automatically updated the torpedo gyro angle, a first among submarine torpedo fire-control systems."
+   }
+  ],
+  "womm": [
+   {
+    "name": "MONIAC",
+    "kind": "insider",
+    "why": "Phillips's hydraulic model of the British economy, with coloured water standing in for money, is the fun economics-meets-plumbing trivia pick. It is probably too widely known to count as a deep cut, and the in-joke reputation is thin."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named mechanical analog calculating aid: a brass trolley with drums, rolled over a scale drawing of a reactor to trace simulated neutron paths. The strongest case against membership is that it performs Monte Carlo sampling (the operator sets random choices from tables) rather than computing continuous quantities. It is still a mechanical device that computes neutron trajectories, so it fits the 'mechanical calculating device or aid' kind.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Enrico Fermi devised the FERMIAC around 1947 and had it built at Los Alamos to continue Monte Carlo neutron-transport calculations while the ENIAC was out of service during its move to the Ballistic Research Laboratory.",
+   "why": "Players reach for the abacus, slide rule, Curta or Antikythera mechanism. Almost nobody knows Fermi built a hand-pushed Monte Carlo trolley, and the Fermi/ENIAC/Monte Carlo link makes for a satisfying reveal."
+  },
+  "contenders": [
+   {
+    "name": "FERMIAC",
+    "member": true,
+    "member_why": "Mechanical analog calculating aid that traces neutron paths on a scale drawing.",
+    "kind": "other",
+    "famous_for": "Enrico Fermi devised the FERMIAC around 1947 to run Monte Carlo neutron-transport simulations by hand while the ENIAC was being relocated.",
+    "why": "Virtually unknown outside histories of Monte Carlo methods, and it carries a famous name and a famous method."
+   },
+   {
+    "name": "Genaille–Lucas rulers",
+    "member": true,
+    "member_why": "Calculating aid: a set of printed rulers for multiplication, a successor to Napier's bones.",
+    "kind": "oddity",
+    "famous_for": "Henri Genaille's rulers, presented in 1885 in response to a problem posed by Édouard Lucas, let the user read a multiplication result directly by following printed triangles, with no mental carrying.",
+    "why": "Players who know Napier's bones rarely know this improved variant, and the trick of building the carries into triangles is a surprising one."
+   },
+   {
+    "name": "Torpedo Data Computer",
+    "member": true,
+    "member_why": "Electromechanical analog fire-control computer, within the scope's fire-control computers sub-kind.",
+    "kind": "feat",
+    "famous_for": "The US Navy's WWII Torpedo Data Computer continuously tracked a target's position and automatically updated the torpedo gyro angle, a first among submarine torpedo fire-control systems.",
+    "why": "Players typing fire-control devices reach for the Norden bombsight or the Rangekeeper, so the submarine TDC is rarely named."
+   }
+  ],
+  "recommended": "FERMIAC",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

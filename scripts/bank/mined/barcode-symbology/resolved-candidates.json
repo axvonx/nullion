@@ -1,0 +1,60 @@
+{
+ "barcode-symbology": [
+  {
+   "name": "Pharmazentralnummer",
+   "aliases": [
+    "PZN"
+   ],
+   "judge": "heisenbug",
+   "why": "Code 39-based named symbology"
+  },
+  {
+   "name": "BC412",
+   "aliases": [
+    "bc412",
+    "IBM BC412"
+   ],
+   "judge": "heisenbug",
+   "why": "Named IBM linear symbology"
+  },
+  {
+   "name": "PANet",
+   "aliases": [
+    "Postal Alpha Numeric Encoding Technique"
+   ],
+   "judge": "heisenbug",
+   "why": "Named postal barcode"
+  },
+  {
+   "name": "MicroPDF417",
+   "aliases": [
+    "Micro PDF417"
+   ],
+   "judge": "race",
+   "why": "Listed stacked code variant"
+  },
+  {
+   "name": "DX film edge barcode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Film barcode, standard unclear"
+  },
+  {
+   "name": "Nintendo e-Reader dot code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Documented dot code, proprietary"
+  },
+  {
+   "name": "Boxing barcode",
+   "aliases": [
+    "Boxing"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Film-storage 2D encoding"
+  }
+ ]
+}

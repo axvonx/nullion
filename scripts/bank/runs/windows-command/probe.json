@@ -1,0 +1,795 @@
+[
+ {
+  "name": "dir",
+  "aliases": [
+   "directory",
+   "list directory"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "cd",
+  "aliases": [
+   "chdir",
+   "change directory"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "copy",
+  "aliases": [
+   "file copy"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "del",
+  "aliases": [
+   "delete",
+   "erase"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "mkdir",
+  "aliases": [
+   "make directory",
+   "make dir"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "ren",
+  "aliases": [
+   "rename"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "move",
+  "aliases": [
+   "move file"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "xcopy",
+  "aliases": [
+   "extended copy"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "robocopy",
+  "aliases": [
+   "robust file copy",
+   "robust copy"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "attrib",
+  "aliases": [
+   "attributes",
+   "file attributes"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "tree",
+  "aliases": [
+   "directory tree"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "common"
+ },
+ {
+  "name": "rmdir",
+  "aliases": [
+   "remove directory",
+   "remove dir"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "mid"
+ },
+ {
+  "name": "icacls",
+  "aliases": [
+   "integrity control acls"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "mid"
+ },
+ {
+  "name": "takeown",
+  "aliases": [
+   "take ownership"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "mid"
+ },
+ {
+  "name": "mklink",
+  "aliases": [
+   "make link",
+   "symlink"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "mid"
+ },
+ {
+  "name": "replace",
+  "aliases": [
+   "replace files"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "deep"
+ },
+ {
+  "name": "makecab",
+  "aliases": [
+   "make cabinet",
+   "make cab"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "deep"
+ },
+ {
+  "name": "forfiles",
+  "aliases": [
+   "for files"
+  ],
+  "sub_kind": "file and directory commands",
+  "depth": "deep"
+ },
+ {
+  "name": "chkdsk",
+  "aliases": [
+   "check disk",
+   "checkdisk"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "common"
+ },
+ {
+  "name": "format",
+  "aliases": [
+   "format disk"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "common"
+ },
+ {
+  "name": "diskpart",
+  "aliases": [
+   "disk partition"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "common"
+ },
+ {
+  "name": "defrag",
+  "aliases": [
+   "defragment",
+   "disk defragmenter"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "common"
+ },
+ {
+  "name": "fsutil",
+  "aliases": [
+   "file system utility"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "label",
+  "aliases": [
+   "volume label"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "vol",
+  "aliases": [
+   "volume"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "scandisk",
+  "aliases": [
+   "scan disk"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "convert",
+  "aliases": [
+   "convert fat to ntfs"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "chkntfs",
+  "aliases": [
+   "check ntfs"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "mountvol",
+  "aliases": [
+   "mount volume"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "fdisk",
+  "aliases": [
+   "dos fdisk"
+  ],
+  "sub_kind": "disk and filesystem utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "ipconfig",
+  "aliases": [
+   "ip config",
+   "ip configuration"
+  ],
+  "sub_kind": "network commands",
+  "depth": "common"
+ },
+ {
+  "name": "ping",
+  "aliases": [
+   "packet internet groper"
+  ],
+  "sub_kind": "network commands",
+  "depth": "common"
+ },
+ {
+  "name": "tracert",
+  "aliases": [
+   "trace route",
+   "traceroute"
+  ],
+  "sub_kind": "network commands",
+  "depth": "common"
+ },
+ {
+  "name": "netstat",
+  "aliases": [
+   "network statistics"
+  ],
+  "sub_kind": "network commands",
+  "depth": "common"
+ },
+ {
+  "name": "nslookup",
+  "aliases": [
+   "name server lookup"
+  ],
+  "sub_kind": "network commands",
+  "depth": "common"
+ },
+ {
+  "name": "arp",
+  "aliases": [
+   "address resolution protocol"
+  ],
+  "sub_kind": "network commands",
+  "depth": "mid"
+ },
+ {
+  "name": "route",
+  "aliases": [
+   "routing table"
+  ],
+  "sub_kind": "network commands",
+  "depth": "mid"
+ },
+ {
+  "name": "netsh",
+  "aliases": [
+   "network shell"
+  ],
+  "sub_kind": "network commands",
+  "depth": "mid"
+ },
+ {
+  "name": "pathping",
+  "aliases": [
+   "path ping"
+  ],
+  "sub_kind": "network commands",
+  "depth": "mid"
+ },
+ {
+  "name": "hostname",
+  "aliases": [
+   "host name"
+  ],
+  "sub_kind": "network commands",
+  "depth": "mid"
+ },
+ {
+  "name": "nbtstat",
+  "aliases": [
+   "netbios statistics"
+  ],
+  "sub_kind": "network commands",
+  "depth": "deep"
+ },
+ {
+  "name": "getmac",
+  "aliases": [
+   "get mac address"
+  ],
+  "sub_kind": "network commands",
+  "depth": "deep"
+ },
+ {
+  "name": "tftp",
+  "aliases": [
+   "trivial file transfer"
+  ],
+  "sub_kind": "network commands",
+  "depth": "deep"
+ },
+ {
+  "name": "tasklist",
+  "aliases": [
+   "task list"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "common"
+ },
+ {
+  "name": "taskkill",
+  "aliases": [
+   "task kill"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "common"
+ },
+ {
+  "name": "shutdown",
+  "aliases": [
+   "shut down"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "common"
+ },
+ {
+  "name": "systeminfo",
+  "aliases": [
+   "system info"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "common"
+ },
+ {
+  "name": "sfc",
+  "aliases": [
+   "system file checker",
+   "scannow"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "common"
+ },
+ {
+  "name": "bcdedit",
+  "aliases": [
+   "boot configuration data editor"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "mid"
+ },
+ {
+  "name": "dism",
+  "aliases": [
+   "deployment image servicing and management"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "mid"
+ },
+ {
+  "name": "sc",
+  "aliases": [
+   "service control"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "mid"
+ },
+ {
+  "name": "wmic",
+  "aliases": [
+   "wmi command line"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "mid"
+ },
+ {
+  "name": "schtasks",
+  "aliases": [
+   "scheduled tasks"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "mid"
+ },
+ {
+  "name": "bootrec",
+  "aliases": [
+   "boot recovery"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "deep"
+ },
+ {
+  "name": "driverquery",
+  "aliases": [
+   "driver query"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "deep"
+ },
+ {
+  "name": "openfiles",
+  "aliases": [
+   "open files"
+  ],
+  "sub_kind": "process, system and boot commands",
+  "depth": "deep"
+ },
+ {
+  "name": "echo",
+  "aliases": [
+   "print"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "common"
+ },
+ {
+  "name": "set",
+  "aliases": [
+   "set variable"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "common"
+ },
+ {
+  "name": "pause",
+  "aliases": [
+   "press any key"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "common"
+ },
+ {
+  "name": "if",
+  "aliases": [
+   "if statement"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "mid"
+ },
+ {
+  "name": "for",
+  "aliases": [
+   "for loop"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "mid"
+ },
+ {
+  "name": "goto",
+  "aliases": [
+   "go to"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "mid"
+ },
+ {
+  "name": "call",
+  "aliases": [
+   "call batch"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "mid"
+ },
+ {
+  "name": "rem",
+  "aliases": [
+   "remark",
+   "comment"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "mid"
+ },
+ {
+  "name": "title",
+  "aliases": [
+   "window title"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "mid"
+ },
+ {
+  "name": "prompt",
+  "aliases": [
+   "command prompt text"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "mid"
+ },
+ {
+  "name": "doskey",
+  "aliases": [
+   "dos key"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "mid"
+ },
+ {
+  "name": "setlocal",
+  "aliases": [
+   "set local"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "deep"
+ },
+ {
+  "name": "shift",
+  "aliases": [
+   "shift parameters"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "deep"
+ },
+ {
+  "name": "ftype",
+  "aliases": [
+   "file type"
+  ],
+  "sub_kind": "batch and shell built-ins",
+  "depth": "deep"
+ },
+ {
+  "name": "net",
+  "aliases": [
+   "net user",
+   "net use"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "common"
+ },
+ {
+  "name": "whoami",
+  "aliases": [
+   "who am i"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "common"
+ },
+ {
+  "name": "gpupdate",
+  "aliases": [
+   "group policy update"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "mid"
+ },
+ {
+  "name": "gpresult",
+  "aliases": [
+   "group policy result"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "mid"
+ },
+ {
+  "name": "runas",
+  "aliases": [
+   "run as"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "mid"
+ },
+ {
+  "name": "cacls",
+  "aliases": [
+   "change acls"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "mid"
+ },
+ {
+  "name": "cipher",
+  "aliases": [
+   "encrypt files"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "deep"
+ },
+ {
+  "name": "klist",
+  "aliases": [
+   "kerberos tickets"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "deep"
+ },
+ {
+  "name": "auditpol",
+  "aliases": [
+   "audit policy"
+  ],
+  "sub_kind": "user, policy and security commands",
+  "depth": "deep"
+ },
+ {
+  "name": "cls",
+  "aliases": [
+   "clear screen",
+   "clear"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "common"
+ },
+ {
+  "name": "type",
+  "aliases": [
+   "display file"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "common"
+ },
+ {
+  "name": "more",
+  "aliases": [
+   "page output"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "find",
+  "aliases": [
+   "find text"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "findstr",
+  "aliases": [
+   "find string"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "sort",
+  "aliases": [
+   "sort lines"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "mode",
+  "aliases": [
+   "console mode"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "mid"
+ },
+ {
+  "name": "edlin",
+  "aliases": [
+   "line editor"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "debug",
+  "aliases": [
+   "dos debug"
+  ],
+  "sub_kind": "text and console utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "deltree",
+  "aliases": [
+   "delete tree"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "mid"
+ },
+ {
+  "name": "subst",
+  "aliases": [
+   "substitute drive"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "mid"
+ },
+ {
+  "name": "mem",
+  "aliases": [
+   "memory"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "mid"
+ },
+ {
+  "name": "fc",
+  "aliases": [
+   "file compare"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "mid"
+ },
+ {
+  "name": "append",
+  "aliases": [
+   "append path"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "deep"
+ },
+ {
+  "name": "assign",
+  "aliases": [
+   "assign drive"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "deep"
+ },
+ {
+  "name": "join",
+  "aliases": [
+   "join drive"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "deep"
+ },
+ {
+  "name": "share",
+  "aliases": [
+   "file sharing"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "deep"
+ },
+ {
+  "name": "graphics",
+  "aliases": [
+   "graphics printing"
+  ],
+  "sub_kind": "legacy DOS commands",
+  "depth": "deep"
+ }
+]

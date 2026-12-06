@@ -1,0 +1,517 @@
+[
+ {
+  "name": "8",
+  "a": null,
+  "b": {
+   "name": "8",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "8 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "9",
+  "a": null,
+  "b": {
+   "name": "9",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "9 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Break",
+  "a": null,
+  "b": {
+   "name": "Break",
+   "aliases": [
+    "XF86Break"
+   ],
+   "judge": "race",
+   "evidence": "Break (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Jump",
+  "a": null,
+  "b": {
+   "name": "Jump",
+   "aliases": [
+    "3270_Jump"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3270_Jump (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Media Stop",
+  "a": null,
+  "b": {
+   "name": "Media Stop",
+   "aliases": [
+    "XF86AudioStop"
+   ],
+   "judge": "leak",
+   "evidence": "XF86AudioStop (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fast Forward",
+  "a": null,
+  "b": {
+   "name": "Fast Forward",
+   "aliases": [
+    "XF86AudioForward"
+   ],
+   "judge": "race",
+   "evidence": "XF86AudioForward (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "New",
+  "a": {
+   "name": "New",
+   "aliases": [
+    "XF86New"
+   ],
+   "judge": "race",
+   "evidence": "XF86New (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Option",
+  "a": {
+   "name": "Option",
+   "aliases": [
+    "XF86Option"
+   ],
+   "judge": "npe",
+   "evidence": "XF86Option (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "On-Screen Keyboard",
+  "a": {
+   "name": "On-Screen Keyboard",
+   "aliases": [
+    "XF86OnScreenKeyboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86OnScreenKeyboard (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Presentation",
+  "a": {
+   "name": "Presentation",
+   "aliases": [
+    "XF86Presentation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Presentation (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Kana Switch",
+  "a": null,
+  "b": {
+   "name": "Kana Switch",
+   "aliases": [
+    "kana_switch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kana_switch (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Mode Switch",
+  "a": null,
+  "b": {
+   "name": "Mode Switch",
+   "aliases": [
+    "script_switch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "script_switch (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Reload",
+  "a": null,
+  "b": {
+   "name": "Reload",
+   "aliases": [
+    "XF86Reload"
+   ],
+   "judge": "race",
+   "evidence": "XF86Reload (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Unmute",
+  "a": null,
+  "b": {
+   "name": "Unmute",
+   "aliases": [
+    "XF86Unmute"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Unmute (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Red",
+  "a": null,
+  "b": {
+   "name": "Red",
+   "aliases": [
+    "XF86Red"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Red (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Yellow",
+  "a": null,
+  "b": {
+   "name": "Yellow",
+   "aliases": [
+    "XF86Yellow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Yellow (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Subtitle",
+  "a": null,
+  "b": {
+   "name": "Subtitle",
+   "aliases": [
+    "XF86Subtitle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Subtitle (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "To Do List",
+  "a": null,
+  "b": {
+   "name": "To Do List",
+   "aliases": [
+    "XF86ToDoList"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86ToDoList (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xfer",
+  "a": null,
+  "b": {
+   "name": "Xfer",
+   "aliases": [
+    "XF86Xfer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Xfer (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Launch key",
+  "a": null,
+  "b": {
+   "name": "Launch key",
+   "aliases": [
+    "XF86Launch5",
+    "XF86LaunchA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Launch5 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Macro key",
+  "a": null,
+  "b": {
+   "name": "Macro key",
+   "aliases": [
+    "XF86Macro1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Macro1 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Voice Command",
+  "a": null,
+  "b": {
+   "name": "Voice Command",
+   "aliases": [
+    "XF86VoiceCommand"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86VoiceCommand (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rotate Windows",
+  "a": null,
+  "b": {
+   "name": "Rotate Windows",
+   "aliases": [
+    "XF86RotateWindows"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86RotateWindows (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Cancel",
+  "a": null,
+  "b": {
+   "name": "Motif Cancel",
+   "aliases": [
+    "osfCancel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfCancel (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Activate",
+  "a": null,
+  "b": {
+   "name": "Motif Activate",
+   "aliases": [
+    "osfActivate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfActivate (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Add Mode",
+  "a": null,
+  "b": {
+   "name": "Motif Add Mode",
+   "aliases": [
+    "osfAddMode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfAddMode (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Primary Paste",
+  "a": null,
+  "b": {
+   "name": "Motif Primary Paste",
+   "aliases": [
+    "osfPrimaryPaste"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfPrimaryPaste (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Quick Paste",
+  "a": null,
+  "b": {
+   "name": "Motif Quick Paste",
+   "aliases": [
+    "osfQuickPaste"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfQuickPaste (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Select All",
+  "a": null,
+  "b": {
+   "name": "Motif Select All",
+   "aliases": [
+    "osfSelectAll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfSelectAll (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Deselect All",
+  "a": null,
+  "b": {
+   "name": "Motif Deselect All",
+   "aliases": [
+    "osfDeselectAll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfDeselectAll (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Reselect",
+  "a": null,
+  "b": {
+   "name": "Motif Reselect",
+   "aliases": [
+    "osfReselect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfReselect (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "AltGr",
+  "a": {
+   "name": "AltGr",
+   "aliases": [
+    "Right Alt",
+    "Alt Graph"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Hyper",
+  "a": {
+   "name": "Hyper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad Equals",
+  "a": {
+   "name": "Keypad Equals",
+   "aliases": [
+    "KPEQUAL"
+   ],
+   "judge": "race",
+   "evidence": "KPEQUAL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad JP Comma",
+  "a": {
+   "name": "Keypad JP Comma",
+   "aliases": [
+    "KPJPCOMMA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPJPCOMMA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad Left Paren",
+  "a": {
+   "name": "Keypad Left Paren",
+   "aliases": [
+    "KPLEFTPAREN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPLEFTPAREN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad Right Paren",
+  "a": {
+   "name": "Keypad Right Paren",
+   "aliases": [
+    "KPRIGHTPAREN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPRIGHTPAREN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Redo",
+  "a": {
+   "name": "Redo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REDO (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "102nd key",
+  "a": {
+   "name": "102nd key",
+   "aliases": [
+    "102ND"
+   ],
+   "judge": "heisenbug",
+   "evidence": "102ND (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Windows key",
+  "a": null,
+  "b": {
+   "name": "Windows key",
+   "aliases": [
+    "Super",
+    "Win key"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-03.txt"
+ }
+]

@@ -1,0 +1,2203 @@
+[
+ {
+  "name": "Slash",
+  "a": {
+   "name": "Slash",
+   "aliases": [
+    "Slash key"
+   ],
+   "judge": "leak",
+   "evidence": "Slash (punctuation) (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Asterisk",
+  "a": {
+   "name": "Asterisk",
+   "aliases": [
+    "Asterisk key",
+    "Keypad Multiply"
+   ],
+   "judge": "leak",
+   "evidence": "Asterisk (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Macro key",
+  "a": null,
+  "b": {
+   "name": "Macro key",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macro key (Wikipedia Category:Computer keys (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Status key",
+  "a": null,
+  "b": {
+   "name": "Status key",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Status key (Wikipedia Category:Computer keys (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Previous Candidate",
+  "a": null,
+  "b": {
+   "name": "Previous Candidate",
+   "aliases": [
+    "前候補",
+    "Zenkōho"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kana Shift",
+  "a": {
+   "name": "Kana Shift",
+   "aliases": [
+    "Kana_Shift"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kana_Shift (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Multiple Candidate",
+  "a": {
+   "name": "Multiple Candidate",
+   "aliases": [
+    "MultipleCandidate",
+    "Hangul_MultipleCandidate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hangul_MultipleCandidate (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Previous Candidate",
+  "a": {
+   "name": "Previous Candidate",
+   "aliases": [
+    "PreviousCandidate",
+    "Hangul_PreviousCandidate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hangul_PreviousCandidate (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Single Candidate",
+  "a": {
+   "name": "Single Candidate",
+   "aliases": [
+    "SingleCandidate",
+    "Hangul_SingleCandidate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hangul_SingleCandidate (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hangul Jamo",
+  "a": {
+   "name": "Hangul Jamo",
+   "aliases": [
+    "Hangul_Jamo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hangul_Jamo (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Delete Char",
+  "a": {
+   "name": "Delete Char",
+   "aliases": [
+    "DeleteChar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DeleteChar (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Delete Line",
+  "a": {
+   "name": "Delete Line",
+   "aliases": [
+    "DeleteLine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DeleteLine (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Insert Char",
+  "a": {
+   "name": "Insert Char",
+   "aliases": [
+    "InsertChar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InsertChar (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Insert Line",
+  "a": {
+   "name": "Insert Line",
+   "aliases": [
+    "InsertLine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InsertLine (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Clear Line",
+  "a": {
+   "name": "Clear Line",
+   "aliases": [
+    "ClearLine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ClearLine (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F1",
+  "a": {
+   "name": "F1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F1 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F2",
+  "a": {
+   "name": "F2",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F2 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F3",
+  "a": {
+   "name": "F3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F3 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F4",
+  "a": {
+   "name": "F4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F4 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F5",
+  "a": {
+   "name": "F5",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F5 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F6",
+  "a": {
+   "name": "F6",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F6 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F7",
+  "a": {
+   "name": "F7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F7 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F8",
+  "a": {
+   "name": "F8",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F8 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F9",
+  "a": {
+   "name": "F9",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F9 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F10",
+  "a": {
+   "name": "F10",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F10 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F11",
+  "a": {
+   "name": "F11",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F11 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F12",
+  "a": {
+   "name": "F12",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F12 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F25",
+  "a": {
+   "name": "F25",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F25 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F26",
+  "a": {
+   "name": "F26",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F26 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F27",
+  "a": {
+   "name": "F27",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F27 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F28",
+  "a": {
+   "name": "F28",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F28 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F29",
+  "a": {
+   "name": "F29",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F29 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F30",
+  "a": {
+   "name": "F30",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F30 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F31",
+  "a": {
+   "name": "F31",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F31 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F32",
+  "a": {
+   "name": "F32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F32 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F33",
+  "a": {
+   "name": "F33",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F33 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F34",
+  "a": {
+   "name": "F34",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F34 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F35",
+  "a": {
+   "name": "F35",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F35 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sun Power Switch",
+  "a": {
+   "name": "Sun Power Switch",
+   "aliases": [
+    "SunPowerSwitch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SunPowerSwitch (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": {
+   "name": "Power",
+   "aliases": [
+    "SunPowerSwitch"
+   ],
+   "judge": "leak",
+   "evidence": "SunPowerSwitch (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sun Video Degauss",
+  "a": {
+   "name": "Sun Video Degauss",
+   "aliases": [
+    "SunVideoDegauss"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SunVideoDegauss (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cursor Blink",
+  "a": {
+   "name": "Cursor Blink",
+   "aliases": [
+    "3270_CursorBlink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3270_CursorBlink (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Key Click",
+  "a": {
+   "name": "Key Click",
+   "aliases": [
+    "3270_KeyClick"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3270_KeyClick (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Change Screen",
+  "a": {
+   "name": "Change Screen",
+   "aliases": [
+    "3270_ChangeScreen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3270_ChangeScreen (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Brightness Adjust",
+  "a": {
+   "name": "Brightness Adjust",
+   "aliases": [
+    "XF86BrightnessAdjust"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86BrightnessAdjust (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Do Not Disturb",
+  "a": {
+   "name": "Do Not Disturb",
+   "aliases": [
+    "XF86DoNotDisturb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86DoNotDisturb (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Full Screen",
+  "a": {
+   "name": "Full Screen",
+   "aliases": [
+    "XF86FullScreen"
+   ],
+   "judge": "race",
+   "evidence": "XF86FullScreen (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cycle Angle",
+  "a": {
+   "name": "Cycle Angle",
+   "aliases": [
+    "XF86CycleAngle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86CycleAngle (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Aspect Ratio",
+  "a": {
+   "name": "Aspect Ratio",
+   "aliases": [
+    "XF86AspectRatio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86AspectRatio (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "A",
+  "a": null,
+  "b": {
+   "name": "A",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "A (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "B",
+  "a": null,
+  "b": {
+   "name": "B",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "B (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "C",
+  "a": null,
+  "b": {
+   "name": "C",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "C (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "D",
+  "a": null,
+  "b": {
+   "name": "D",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "D (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "E",
+  "a": null,
+  "b": {
+   "name": "E",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Armenian_E (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F",
+  "a": null,
+  "b": {
+   "name": "F",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "F (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "G",
+  "a": null,
+  "b": {
+   "name": "G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "G (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "H",
+  "a": null,
+  "b": {
+   "name": "H",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "C_H (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "I",
+  "a": null,
+  "b": {
+   "name": "I",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cyrillic_I (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "J",
+  "a": null,
+  "b": {
+   "name": "J",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Hangul_J_Cieuc (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "K",
+  "a": null,
+  "b": {
+   "name": "K",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "K (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "L",
+  "a": null,
+  "b": {
+   "name": "L",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Alt_L (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "M",
+  "a": null,
+  "b": {
+   "name": "M",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "M (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "N",
+  "a": null,
+  "b": {
+   "name": "N",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "N (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "O",
+  "a": null,
+  "b": {
+   "name": "O",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Armenian_O (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "P",
+  "a": null,
+  "b": {
+   "name": "P",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "P (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Q",
+  "a": null,
+  "b": {
+   "name": "Q",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Q (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "R",
+  "a": null,
+  "b": {
+   "name": "R",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Alt_R (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "S",
+  "a": null,
+  "b": {
+   "name": "S",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "S (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "T",
+  "a": null,
+  "b": {
+   "name": "T",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "T (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "U",
+  "a": null,
+  "b": {
+   "name": "U",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cyrillic_U (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "V",
+  "a": null,
+  "b": {
+   "name": "V",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "V (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "W",
+  "a": null,
+  "b": {
+   "name": "W",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "W (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "X",
+  "a": null,
+  "b": {
+   "name": "X",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AccessX_Enable (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "0",
+  "a": null,
+  "b": {
+   "name": "0",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "0 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "1",
+  "a": null,
+  "b": {
+   "name": "1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "1 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "2",
+  "a": null,
+  "b": {
+   "name": "2",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "2 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "3",
+  "a": null,
+  "b": {
+   "name": "3",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "3 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "4",
+  "a": null,
+  "b": {
+   "name": "4",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "4 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "5",
+  "a": null,
+  "b": {
+   "name": "5",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "5 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "6",
+  "a": null,
+  "b": {
+   "name": "6",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "6 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "7",
+  "a": null,
+  "b": {
+   "name": "7",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "7 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "8",
+  "a": null,
+  "b": {
+   "name": "8",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "8 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "9",
+  "a": null,
+  "b": {
+   "name": "9",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "9 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Break",
+  "a": null,
+  "b": {
+   "name": "Break",
+   "aliases": [
+    "XF86Break"
+   ],
+   "judge": "race",
+   "evidence": "Break (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Jump",
+  "a": null,
+  "b": {
+   "name": "Jump",
+   "aliases": [
+    "3270_Jump"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3270_Jump (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Media Stop",
+  "a": null,
+  "b": {
+   "name": "Media Stop",
+   "aliases": [
+    "XF86AudioStop"
+   ],
+   "judge": "leak",
+   "evidence": "XF86AudioStop (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fast Forward",
+  "a": null,
+  "b": {
+   "name": "Fast Forward",
+   "aliases": [
+    "XF86AudioForward"
+   ],
+   "judge": "race",
+   "evidence": "XF86AudioForward (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "New",
+  "a": {
+   "name": "New",
+   "aliases": [
+    "XF86New"
+   ],
+   "judge": "race",
+   "evidence": "XF86New (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Option",
+  "a": {
+   "name": "Option",
+   "aliases": [
+    "XF86Option"
+   ],
+   "judge": "npe",
+   "evidence": "XF86Option (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "On-Screen Keyboard",
+  "a": {
+   "name": "On-Screen Keyboard",
+   "aliases": [
+    "XF86OnScreenKeyboard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86OnScreenKeyboard (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Presentation",
+  "a": {
+   "name": "Presentation",
+   "aliases": [
+    "XF86Presentation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Presentation (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Kana Switch",
+  "a": null,
+  "b": {
+   "name": "Kana Switch",
+   "aliases": [
+    "kana_switch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kana_switch (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Mode Switch",
+  "a": null,
+  "b": {
+   "name": "Mode Switch",
+   "aliases": [
+    "script_switch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "script_switch (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Reload",
+  "a": null,
+  "b": {
+   "name": "Reload",
+   "aliases": [
+    "XF86Reload"
+   ],
+   "judge": "race",
+   "evidence": "XF86Reload (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Unmute",
+  "a": null,
+  "b": {
+   "name": "Unmute",
+   "aliases": [
+    "XF86Unmute"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Unmute (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Red",
+  "a": null,
+  "b": {
+   "name": "Red",
+   "aliases": [
+    "XF86Red"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Red (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Yellow",
+  "a": null,
+  "b": {
+   "name": "Yellow",
+   "aliases": [
+    "XF86Yellow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Yellow (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Subtitle",
+  "a": null,
+  "b": {
+   "name": "Subtitle",
+   "aliases": [
+    "XF86Subtitle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Subtitle (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "To Do List",
+  "a": null,
+  "b": {
+   "name": "To Do List",
+   "aliases": [
+    "XF86ToDoList"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86ToDoList (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xfer",
+  "a": null,
+  "b": {
+   "name": "Xfer",
+   "aliases": [
+    "XF86Xfer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Xfer (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Launch key",
+  "a": null,
+  "b": {
+   "name": "Launch key",
+   "aliases": [
+    "XF86Launch5",
+    "XF86LaunchA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Launch5 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Macro key",
+  "a": null,
+  "b": {
+   "name": "Macro key",
+   "aliases": [
+    "XF86Macro1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86Macro1 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Voice Command",
+  "a": null,
+  "b": {
+   "name": "Voice Command",
+   "aliases": [
+    "XF86VoiceCommand"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86VoiceCommand (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rotate Windows",
+  "a": null,
+  "b": {
+   "name": "Rotate Windows",
+   "aliases": [
+    "XF86RotateWindows"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86RotateWindows (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Cancel",
+  "a": null,
+  "b": {
+   "name": "Motif Cancel",
+   "aliases": [
+    "osfCancel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfCancel (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Activate",
+  "a": null,
+  "b": {
+   "name": "Motif Activate",
+   "aliases": [
+    "osfActivate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfActivate (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Add Mode",
+  "a": null,
+  "b": {
+   "name": "Motif Add Mode",
+   "aliases": [
+    "osfAddMode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfAddMode (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Primary Paste",
+  "a": null,
+  "b": {
+   "name": "Motif Primary Paste",
+   "aliases": [
+    "osfPrimaryPaste"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfPrimaryPaste (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Quick Paste",
+  "a": null,
+  "b": {
+   "name": "Motif Quick Paste",
+   "aliases": [
+    "osfQuickPaste"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfQuickPaste (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Select All",
+  "a": null,
+  "b": {
+   "name": "Motif Select All",
+   "aliases": [
+    "osfSelectAll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfSelectAll (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Deselect All",
+  "a": null,
+  "b": {
+   "name": "Motif Deselect All",
+   "aliases": [
+    "osfDeselectAll"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfDeselectAll (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motif Reselect",
+  "a": null,
+  "b": {
+   "name": "Motif Reselect",
+   "aliases": [
+    "osfReselect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osfReselect (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "AltGr",
+  "a": {
+   "name": "AltGr",
+   "aliases": [
+    "Right Alt",
+    "Alt Graph"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Hyper",
+  "a": {
+   "name": "Hyper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad Equals",
+  "a": {
+   "name": "Keypad Equals",
+   "aliases": [
+    "KPEQUAL"
+   ],
+   "judge": "race",
+   "evidence": "KPEQUAL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad JP Comma",
+  "a": {
+   "name": "Keypad JP Comma",
+   "aliases": [
+    "KPJPCOMMA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPJPCOMMA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad Left Paren",
+  "a": {
+   "name": "Keypad Left Paren",
+   "aliases": [
+    "KPLEFTPAREN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPLEFTPAREN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad Right Paren",
+  "a": {
+   "name": "Keypad Right Paren",
+   "aliases": [
+    "KPRIGHTPAREN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPRIGHTPAREN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Redo",
+  "a": {
+   "name": "Redo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REDO (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "102nd key",
+  "a": {
+   "name": "102nd key",
+   "aliases": [
+    "102ND"
+   ],
+   "judge": "heisenbug",
+   "evidence": "102ND (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Windows key",
+  "a": null,
+  "b": {
+   "name": "Windows key",
+   "aliases": [
+    "Super",
+    "Win key"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Erase to End of Line",
+  "a": null,
+  "b": {
+   "name": "Erase to End of Line",
+   "aliases": [
+    "Del EOL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DEL_EOL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Erase to End of Screen",
+  "a": null,
+  "b": {
+   "name": "Erase to End of Screen",
+   "aliases": [
+    "Del EOS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DEL_EOS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Delete Line",
+  "a": null,
+  "b": {
+   "name": "Delete Line",
+   "aliases": [
+    "Del Line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DEL_LINE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Insert Line",
+  "a": null,
+  "b": {
+   "name": "Insert Line",
+   "aliases": [
+    "Ins Line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "INS_LINE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad Equal",
+  "a": null,
+  "b": {
+   "name": "Keypad Equal",
+   "aliases": [
+    "KP Equals"
+   ],
+   "judge": "race",
+   "evidence": "EQUAL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Play",
+  "a": null,
+  "b": {
+   "name": "Play",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PLAY (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Suspend",
+  "a": null,
+  "b": {
+   "name": "Suspend",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SUSPEND (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keyboard Backlight Up",
+  "a": null,
+  "b": {
+   "name": "Keyboard Backlight Up",
+   "aliases": [
+    "Kbdillumup"
+   ],
+   "judge": "race",
+   "evidence": "KBDILLUMUP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keyboard Backlight Down",
+  "a": null,
+  "b": {
+   "name": "Keyboard Backlight Down",
+   "aliases": [
+    "Kbdillumdown"
+   ],
+   "judge": "race",
+   "evidence": "KBDILLUMDOWN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keyboard Backlight Toggle",
+  "a": null,
+  "b": {
+   "name": "Keyboard Backlight Toggle",
+   "aliases": [
+    "Kbdillumtoggle"
+   ],
+   "judge": "race",
+   "evidence": "KBDILLUMTOGGLE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Bookmarks",
+  "a": null,
+  "b": {
+   "name": "Bookmarks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BOOKMARKS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Screen Lock",
+  "a": null,
+  "b": {
+   "name": "Screen Lock",
+   "aliases": [
+    "Screenlock"
+   ],
+   "judge": "race",
+   "evidence": "SCREENLOCK (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Airplane Mode",
+  "a": null,
+  "b": {
+   "name": "Airplane Mode",
+   "aliases": [
+    "RFKill"
+   ],
+   "judge": "race",
+   "evidence": "RFKILL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Bluetooth",
+  "a": null,
+  "b": {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BLUETOOTH (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "WLAN",
+  "a": null,
+  "b": {
+   "name": "WLAN",
+   "aliases": [
+    "Wi-Fi key"
+   ],
+   "judge": "race",
+   "evidence": "WLAN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Camera",
+  "a": null,
+  "b": {
+   "name": "Camera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CAMERA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Coffee",
+  "a": null,
+  "b": {
+   "name": "Coffee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COFFEE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Emoji Picker",
+  "a": null,
+  "b": {
+   "name": "Emoji Picker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EMOJI_PICKER (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Dictate",
+  "a": null,
+  "b": {
+   "name": "Dictate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DICTATE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Assistant",
+  "a": null,
+  "b": {
+   "name": "Assistant",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ASSISTANT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Notification Center",
+  "a": null,
+  "b": {
+   "name": "Notification Center",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NOTIFICATION_CENTER (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Do Not Disturb",
+  "a": null,
+  "b": {
+   "name": "Do Not Disturb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DO_NOT_DISTURB (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Touchpad Toggle",
+  "a": null,
+  "b": {
+   "name": "Touchpad Toggle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TOUCHPAD_TOGGLE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Setup",
+  "a": null,
+  "b": {
+   "name": "Setup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SETUP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exit",
+  "a": null,
+  "b": {
+   "name": "Exit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EXIT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "A",
+  "a": null,
+  "b": {
+   "name": "A",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "A (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "B",
+  "a": null,
+  "b": {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "B (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "C",
+  "a": null,
+  "b": {
+   "name": "C",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "C (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "D",
+  "a": null,
+  "b": {
+   "name": "D",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "3D_MODE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "E",
+  "a": null,
+  "b": {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "E (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "F",
+  "a": null,
+  "b": {
+   "name": "F",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "G",
+  "a": null,
+  "b": {
+   "name": "G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "G (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "H",
+  "a": null,
+  "b": {
+   "name": "H",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "H (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "I",
+  "a": null,
+  "b": {
+   "name": "I",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "I (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "J",
+  "a": null,
+  "b": {
+   "name": "J",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "J (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "K",
+  "a": null,
+  "b": {
+   "name": "K",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "K (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "L",
+  "a": null,
+  "b": {
+   "name": "L",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "L (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "M",
+  "a": null,
+  "b": {
+   "name": "M",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "M (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "N",
+  "a": null,
+  "b": {
+   "name": "N",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "N (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "O",
+  "a": null,
+  "b": {
+   "name": "O",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "O (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "P",
+  "a": null,
+  "b": {
+   "name": "P",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "P (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Q",
+  "a": null,
+  "b": {
+   "name": "Q",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Q (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "R",
+  "a": null,
+  "b": {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "R (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "S",
+  "a": null,
+  "b": {
+   "name": "S",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FN_S (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "T",
+  "a": null,
+  "b": {
+   "name": "T",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "T (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "U",
+  "a": null,
+  "b": {
+   "name": "U",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "U (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "V",
+  "a": null,
+  "b": {
+   "name": "V",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "V (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "W",
+  "a": null,
+  "b": {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "W (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "X",
+  "a": null,
+  "b": {
+   "name": "X",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "X (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Y",
+  "a": null,
+  "b": {
+   "name": "Y",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Y (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Z",
+  "a": null,
+  "b": {
+   "name": "Z",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Z (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "0",
+  "a": null,
+  "b": {
+   "name": "0",
+   "aliases": [
+    "Zero"
+   ],
+   "judge": "npe",
+   "evidence": "0 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "1",
+  "a": null,
+  "b": {
+   "name": "1",
+   "aliases": [
+    "One"
+   ],
+   "judge": "npe",
+   "evidence": "1 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "2",
+  "a": null,
+  "b": {
+   "name": "2",
+   "aliases": [
+    "Two"
+   ],
+   "judge": "npe",
+   "evidence": "2 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "3",
+  "a": null,
+  "b": {
+   "name": "3",
+   "aliases": [
+    "Three"
+   ],
+   "judge": "npe",
+   "evidence": "3 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "4",
+  "a": null,
+  "b": {
+   "name": "4",
+   "aliases": [
+    "Four"
+   ],
+   "judge": "npe",
+   "evidence": "4 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "5",
+  "a": null,
+  "b": {
+   "name": "5",
+   "aliases": [
+    "Five"
+   ],
+   "judge": "npe",
+   "evidence": "5 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "6",
+  "a": null,
+  "b": {
+   "name": "6",
+   "aliases": [
+    "Six"
+   ],
+   "judge": "npe",
+   "evidence": "6 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "7",
+  "a": null,
+  "b": {
+   "name": "7",
+   "aliases": [
+    "Seven"
+   ],
+   "judge": "npe",
+   "evidence": "7 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "8",
+  "a": null,
+  "b": {
+   "name": "8",
+   "aliases": [
+    "Eight"
+   ],
+   "judge": "npe",
+   "evidence": "8 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "9",
+  "a": null,
+  "b": {
+   "name": "9",
+   "aliases": [
+    "Nine"
+   ],
+   "judge": "npe",
+   "evidence": "9 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Function key",
+  "a": null,
+  "b": {
+   "name": "Function key",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "6  function key (kernel (head nouns: key))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Copy",
+  "a": null,
+  "b": {
+   "name": "Copy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4  copy key (kernel (head nouns: key))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Program function key",
+  "a": null,
+  "b": {
+   "name": "Program function key",
+   "aliases": [
+    "PF key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  PF_KEY (kernel (head nouns: key))"
+  },
+  "batch": "batch-04.txt"
+ }
+]

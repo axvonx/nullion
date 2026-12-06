@@ -1,0 +1,672 @@
+{
+ "subkinds": [
+  {
+   "name": "install and dependency management",
+   "answers": [
+    {
+     "name": "install",
+     "aliases": [
+      "npm install",
+      "npm i",
+      "add",
+      "isntall"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ci",
+     "aliases": [
+      "clean-install",
+      "install-clean",
+      "npm ci"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "uninstall",
+     "aliases": [
+      "remove",
+      "unlink",
+      "npm uninstall",
+      "npm rm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "update",
+     "aliases": [
+      "upgrade",
+      "npm update",
+      "npm up"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "link",
+     "aliases": [
+      "npm link"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dedupe",
+     "aliases": [
+      "find-dupes",
+      "ddp",
+      "deduplicate",
+      "npm dedupe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "prune",
+     "aliases": [
+      "npm prune"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rebuild",
+     "aliases": [
+      "npm rebuild"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "install-test",
+     "aliases": [
+      "install test",
+      "npm install-test"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "install-ci-test",
+     "aliases": [
+      "cit",
+      "install-clean-test",
+      "npm cit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "shrinkwrap",
+     "aliases": [
+      "npm shrinkwrap"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/commands",
+     "why": "one file per current command"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "command doc pages"
+    }
+   ]
+  },
+  {
+   "name": "running code",
+   "answers": [
+    {
+     "name": "run",
+     "aliases": [
+      "run-script",
+      "run script",
+      "npm run",
+      "npm run-script"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "start",
+     "aliases": [
+      "npm start"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "test",
+     "aliases": [
+      "tst",
+      "npm test"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "stop",
+     "aliases": [
+      "npm stop"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "restart",
+     "aliases": [
+      "npm restart"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "exec",
+     "aliases": [
+      "npm exec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "explore",
+     "aliases": [
+      "npm explore"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/commands",
+     "why": "one file per current command"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "command doc pages"
+    }
+   ]
+  },
+  {
+   "name": "project setup and metadata",
+   "answers": [
+    {
+     "name": "init",
+     "aliases": [
+      "create",
+      "innit",
+      "npm init"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "version",
+     "aliases": [
+      "npm version"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pkg",
+     "aliases": [
+      "npm pkg"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "edit",
+     "aliases": [
+      "npm edit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "root",
+     "aliases": [
+      "npm root"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "prefix",
+     "aliases": [
+      "npm prefix"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/commands",
+     "why": "one file per current command"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "command doc pages"
+    }
+   ]
+  },
+  {
+   "name": "registry and publishing",
+   "answers": [
+    {
+     "name": "publish",
+     "aliases": [
+      "npm publish"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "unpublish",
+     "aliases": [
+      "npm unpublish"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "deprecate",
+     "aliases": [
+      "npm deprecate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pack",
+     "aliases": [
+      "npm pack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dist-tag",
+     "aliases": [
+      "dist-tags",
+      "dist tag",
+      "disttag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "undeprecate",
+     "aliases": [
+      "npm undeprecate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "owner",
+     "aliases": [
+      "author",
+      "npm owner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "access",
+     "aliases": [
+      "npm access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "star",
+     "aliases": [
+      "npm star"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "unstar",
+     "aliases": [
+      "npm unstar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "team",
+     "aliases": [
+      "npm team"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "org",
+     "aliases": [
+      "npm org"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/commands",
+     "why": "one file per current command"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "command doc pages"
+    }
+   ]
+  },
+  {
+   "name": "account and auth",
+   "answers": [
+    {
+     "name": "login",
+     "aliases": [
+      "adduser",
+      "add-user",
+      "signin",
+      "sign-in",
+      "npm login"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "logout",
+     "aliases": [
+      "npm logout"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "whoami",
+     "aliases": [
+      "npm whoami"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "token",
+     "aliases": [
+      "npm token"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "profile",
+     "aliases": [
+      "npm profile"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/commands",
+     "why": "one file per current command"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "command doc pages"
+    }
+   ]
+  },
+  {
+   "name": "inspection and lookup",
+   "answers": [
+    {
+     "name": "list",
+     "aliases": [
+      "npm list",
+      "npm ls"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "outdated",
+     "aliases": [
+      "npm outdated"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "search",
+     "aliases": [
+      "find",
+      "npm search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "view",
+     "aliases": [
+      "info",
+      "show",
+      "npm view",
+      "npm info"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "diff",
+     "aliases": [
+      "npm diff"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "docs",
+     "aliases": [
+      "home",
+      "doc",
+      "npm docs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bugs",
+     "aliases": [
+      "issues",
+      "bug",
+      "npm bugs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "repo",
+     "aliases": [
+      "npm repo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "explain",
+     "aliases": [
+      "why",
+      "npm explain",
+      "npm why"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "query",
+     "aliases": [
+      "npm query"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ping",
+     "aliases": [
+      "npm ping"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/commands",
+     "why": "one file per current command"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "command doc pages"
+    }
+   ]
+  },
+  {
+   "name": "security and health",
+   "answers": [
+    {
+     "name": "audit",
+     "aliases": [
+      "npm audit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "doctor",
+     "aliases": [
+      "npm doctor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sbom",
+     "aliases": [
+      "npm sbom"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/commands",
+     "why": "one file per current command"
+    }
+   ]
+  },
+  {
+   "name": "configuration and cache",
+   "answers": [
+    {
+     "name": "config",
+     "aliases": [
+      "npm config"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "help",
+     "aliases": [
+      "npm help"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "cache",
+     "aliases": [
+      "npm cache"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "get",
+     "aliases": [
+      "npm get"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "set",
+     "aliases": [
+      "npm set"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "completion",
+     "aliases": [
+      "npm completion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "help-search",
+     "aliases": [
+      "help search",
+      "helpsearch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "lib/commands",
+     "why": "one file per current command"
+    },
+    {
+     "kind": "github",
+     "ref": "npm/cli",
+     "path": "docs/lib/content/commands",
+     "why": "command doc pages"
+    }
+   ]
+  },
+  {
+   "name": "removed and joke commands",
+   "answers": [
+    {
+     "name": "xmas",
+     "aliases": [
+      "npm xmas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "set-script",
+     "aliases": [
+      "set script",
+      "setscript"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bin",
+     "aliases": [
+      "npm bin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hook",
+     "aliases": [
+      "npm hook"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.npmjs.com/cli/v6/commands",
+     "why": "older CLI docs index listing removed commands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.npmjs.com/cli/v8/commands",
+     "why": "v8 index still has set-script and hook"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

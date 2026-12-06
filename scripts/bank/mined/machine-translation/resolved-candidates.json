@@ -1,0 +1,62 @@
+{
+ "machine-translation": [
+  {
+   "name": "TAUM system",
+   "aliases": [
+    "TAUM"
+   ],
+   "judge": "heisenbug",
+   "why": "Historic Montreal MT system, METEO's parent"
+  },
+  {
+   "name": "Talkman",
+   "aliases": [
+    "Talkman (Sony)"
+   ],
+   "judge": "heisenbug",
+   "why": "Sony PSP travel translation software"
+  },
+  {
+   "name": "IBM Watson Language Translator",
+   "aliases": [
+    "Watson Language Translator"
+   ],
+   "judge": "race",
+   "why": "Named IBM cloud translation API"
+  },
+  {
+   "name": "Amazon Translate",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Dedicated AWS translation service"
+  },
+  {
+   "name": "Skype Translator",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Speech translation product, in scope"
+  },
+  {
+   "name": "OpenNMT",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source neural MT toolkit"
+  },
+  {
+   "name": "Marian",
+   "aliases": [
+    "Marian NMT"
+   ],
+   "judge": "leak",
+   "why": "Open-source neural MT engine"
+  },
+  {
+   "name": "NLLB",
+   "aliases": [
+    "No Language Left Behind"
+   ],
+   "judge": "race",
+   "why": "Meta's named neural MT system"
+  }
+ ]
+}

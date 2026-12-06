@@ -1,0 +1,100 @@
+[
+ {
+  "name": "TAUM system",
+  "a": {
+   "name": "TAUM system",
+   "aliases": [
+    "TAUM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TAUM system (Wikipedia Category:Machine translation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Talkman",
+  "a": {
+   "name": "Talkman",
+   "aliases": [
+    "Talkman (Sony)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Talkman (Wikipedia Category:Machine translation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM Watson Language Translator",
+  "a": null,
+  "b": {
+   "name": "IBM Watson Language Translator",
+   "aliases": [
+    "IBM Watson"
+   ],
+   "judge": "race",
+   "evidence": "IBM Watson (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amazon Translate",
+  "a": null,
+  "b": {
+   "name": "Amazon Translate",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Skype Translator",
+  "a": null,
+  "b": {
+   "name": "Skype Translator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenNMT",
+  "a": null,
+  "b": {
+   "name": "OpenNMT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marian",
+  "a": null,
+  "b": {
+   "name": "Marian",
+   "aliases": [
+    "Marian NMT"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NLLB",
+  "a": null,
+  "b": {
+   "name": "NLLB",
+   "aliases": [
+    "No Language Left Behind"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

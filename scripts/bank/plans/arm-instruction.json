@@ -1,0 +1,74 @@
+{
+ "sparse": [
+  {
+   "repo": "golang/arch",
+   "dir": "golang-arch",
+   "paths": [
+    "arm64/arm64asm",
+    "arm/armasm"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/golang-arch",
+   "file": "arm64/arm64asm/tables.go",
+   "regex": "^\\s*[A-Z0-9_]+:\\s+\"([A-Z][A-Z0-9]*)\",",
+   "partial": "tables.go also holds decoder tables and argument data; only the opstr lines mapping an Op constant to its mnemonic string match the regex, and dotted condition forms are excluded"
+  },
+  {
+   "tree": "src/golang-arch",
+   "file": "arm/armasm/tables.go",
+   "regex": "^\\s*[A-Z0-9_]+:\\s+\"([A-Z][A-Z0-9]*)\",",
+   "partial": "tables.go also holds decoder tables and argument data; only the opstr lines mapping an Op constant to its mnemonic string match the regex, and dotted condition forms are excluded"
+  }
+ ],
+ "wikilist": [
+  "ARM architecture family"
+ ],
+ "context": [
+  "ARM",
+  "AArch64",
+  "Thumb",
+  "assembly",
+  "instruction"
+ ],
+ "covers": {
+  "data processing": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ],
+  "load and store": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ],
+  "branch and control flow": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ],
+  "multiply and divide": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ],
+  "conditional select and compare": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ],
+  "address generation and bitfield": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ],
+  "system, barrier and hint": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ],
+  "SIMD and floating point": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ],
+  "stack and architectural aliases": [
+   "src/golang-arch",
+   "ARM architecture family"
+  ]
+ }
+}

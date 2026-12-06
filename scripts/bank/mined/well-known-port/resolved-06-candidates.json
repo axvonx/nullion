@@ -1,0 +1,154 @@
+{
+ "well-known-port": [
+  {
+   "name": "4500",
+   "aliases": [
+    "ipsec-nat-t",
+    "sae-urn",
+    "ipsec nat-t"
+   ],
+   "judge": "race",
+   "why": "IPsec NAT-T, widely known"
+  },
+  {
+   "name": "508",
+   "aliases": [
+    "xvttp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "682",
+   "aliases": [
+    "xfr"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "677",
+   "aliases": [
+    "vpp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "672",
+   "aliases": [
+    "vpps-qua"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "676",
+   "aliases": [
+    "vpps-via"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "214",
+   "aliases": [
+    "vmpwscs"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "265",
+   "aliases": [
+    "x-bone-ctl"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "312",
+   "aliases": [
+    "vslmp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "317",
+   "aliases": [
+    "zannet"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "400",
+   "aliases": [
+    "work-sol"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "577",
+   "aliases": [
+    "vnas"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "780",
+   "aliases": [
+    "wpgs"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "911",
+   "aliases": [
+    "xact-backup"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "996",
+   "aliases": [
+    "vsinet",
+    "xtreelic"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range assignment"
+  },
+  {
+   "name": "9090",
+   "aliases": [
+    "websm",
+    "zeus-admin"
+   ],
+   "judge": "race",
+   "why": "Widely known registered port"
+  },
+  {
+   "name": "9200",
+   "aliases": [
+    "wap-wsp",
+    "Elasticsearch"
+   ],
+   "judge": "race",
+   "why": "Elasticsearch HTTP, widely known"
+  },
+  {
+   "name": "1512",
+   "aliases": [
+    "wins"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "WINS; registered, modestly known"
+  }
+ ]
+}

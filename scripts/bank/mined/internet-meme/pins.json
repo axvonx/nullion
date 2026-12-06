@@ -1,0 +1,68 @@
+{
+ "bitflip": {
+  "name": "Zalgo text",
+  "why": "other: Zalgo began as Shmorky's edited comics on Something Awful around 2004, and its stacked Unicode combining characters crown bobince's famous 2009 Stack Overflow answer against parsing HTML with regex."
+ },
+ "womm": [
+  {
+   "name": "It runs Doom",
+   "kind": "insider",
+   "why": "'Can it run Doom?' is the field's running in-joke, and typing it signals you know hackers have ported Doom to calculators, printers and pregnancy tests.",
+   "sceptic": "The strongest case against is that a tech-literate player might type it sincerely, but for \"internet meme\" they would reach for Rickroll, Doge or This is Fine first, so Doom is a deliberate insider flex; its reputation as the field's in-joke is well known, from Doom ports to calculators, printers, ATMs and Foone's 2020 pregnancy-test port."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Nuclear Gandhi",
+    "why": "oddity: The meme says an integer underflow bug made Gandhi nuke-happy in the original Civilization, but Sid Meier wrote in his 2020 memoir that the bug never existed."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Nuclear Gandhi",
+    "kind": "insider",
+    "why": "A Civilization lore deep cut about an integer-underflow bug, but many gamers type it sincerely, so it may fail the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named internet meme: creepy, glitch-styled text and the eldritch entity Zalgo, documented by Know Your Meme and widely recognized online.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Zalgo began as Shmorky's edited comic strips on the Something Awful forums around 2004, and its corrupted text style is the climax of bobince's famous 2009 Stack Overflow answer on why you can't parse HTML with regex.",
+   "why": "Strongest case against: tech-savvy players know it from that Stack Overflow answer, so some might type it. Still, it is rarely anyone's first reach for 'internet meme', and it is a dev-culture meme with a well-known, checkable origin story, not just an obscure one."
+  },
+  "contenders": [
+   {
+    "name": "Zalgo text",
+    "member": true,
+    "member_why": "A named internet meme (text style and character) documented by Know Your Meme.",
+    "kind": "other",
+    "famous_for": "Zalgo began as Shmorky's edited comics on Something Awful around 2004, and its stacked Unicode combining characters crown bobince's famous 2009 Stack Overflow answer against parsing HTML with regex.",
+    "why": "Players naming memes reach for Rickroll or Doge, and almost nobody types a Unicode text-corruption meme, yet developers instantly recognize it."
+   },
+   {
+    "name": "Nuclear Gandhi",
+    "member": true,
+    "member_why": "A gaming meme about the Civilization series, documented by Know Your Meme.",
+    "kind": "oddity",
+    "famous_for": "The meme says an integer underflow bug made Gandhi nuke-happy in the original Civilization, but Sid Meier wrote in his 2020 memoir that the bug never existed.",
+    "why": "Few players think of a Civilization legend when asked for an internet meme, and the twist that the famous bug is a myth delights tech-literate players."
+   },
+   {
+    "name": "It runs Doom",
+    "member": true,
+    "member_why": "A dev and gaming meme: the running joke of porting Doom to any device.",
+    "kind": "feat",
+    "famous_for": "Doom has been made to run on calculators, printers and a John Deere tractor display, and in 2024 even on E. coli bacteria cells, as a demonstration.",
+    "why": "It is a hacker in-joke more than a general meme, so players rarely type it, though everyone smiles when it is revealed."
+   }
+  ],
+  "recommended": "Zalgo text",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

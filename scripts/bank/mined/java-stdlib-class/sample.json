@@ -1,0 +1,106 @@
+[
+ {
+  "name": "ResponseCache",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Authenticator",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SelectableChannel",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SubmissionPublisher",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SortedSet",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SignatureSpi",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RenderingHints",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Font",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Runtime",
+  "aliases": [
+   "Runtime.getRuntime"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "URIParameter",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FileFilter",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LinearGradientPaint",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Appendable",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Button",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "JSlider",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Serializable",
+  "aliases": [
+   "java.io.Serializable"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AsynchronousByteChannel",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TextComponent",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JLayer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "JCheckBoxMenuItem",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

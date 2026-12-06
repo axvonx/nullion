@@ -1,0 +1,418 @@
+{
+ "npm-command": [
+  {
+   "name": "install",
+   "aliases": [
+    "isntall"
+   ],
+   "judge": "off-by-one",
+   "evidence": "install (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "run",
+   "aliases": [
+    "run-script"
+   ],
+   "judge": "off-by-one",
+   "evidence": "run (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "test",
+   "aliases": [
+    "tst"
+   ],
+   "judge": "off-by-one",
+   "evidence": "install-ci-test (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "start",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "start (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "init",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "init (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "publish",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "publish (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "update",
+   "aliases": [
+    "upgrade"
+   ],
+   "judge": "npe",
+   "evidence": "update (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "uninstall",
+   "aliases": [
+    "unlink"
+   ],
+   "judge": "npe",
+   "evidence": "uninstall (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "audit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "audit (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "list",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "outdated",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "outdated (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "link",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "link (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "login",
+   "aliases": [
+    "adduser"
+   ],
+   "judge": "leak",
+   "evidence": "login (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "logout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "logout (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "config",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "config (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "cache",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cache (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "ci",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ci (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "version",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "version (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "view",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "view (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "search",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "help-search (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "help",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "help (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "whoami",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "whoami (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "docs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "docs (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "bugs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bugs (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "repo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "repo (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "stop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "stop (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "dedupe",
+   "aliases": [
+    "ddp"
+   ],
+   "judge": "race",
+   "evidence": "dedupe (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "prune",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "prune (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "rebuild",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rebuild (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "pack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pack (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "dist-tag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dist-tag (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "access",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "completion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "completion (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "deprecate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "deprecate (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "diff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "diff (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "doctor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "doctor (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "edit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "edit (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "exec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "exec (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "explain",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "explain (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "explore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "explore (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "fund",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fund (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "get",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "set (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "org",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "owner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "owner (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "ping",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ping (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "pkg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pkg (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "prefix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "prefix (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "profile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "profile (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "query",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "query (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "restart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "restart (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "root",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "root (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "team",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "team (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "token",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "token (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "install-test",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "install-test (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "unpublish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unpublish (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "install-ci-test",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "install-ci-test (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "sbom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sbom (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "undeprecate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "undeprecate (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "find-dupes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "find-dupes (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "help-search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "help-search (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "approve-scripts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "approve-scripts (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "deny-scripts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "deny-scripts (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "install-scripts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "install-scripts (npm/cli/lib/commands (file names))"
+  },
+  {
+   "name": "patch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "patch (npm/cli/lib/commands (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "ping",
+  "doctor",
+  "dedupe"
+ ],
+ "bitflip_candidates": [
+  "undeprecate",
+  "install-ci-test",
+  "find-dupes"
+ ]
+}

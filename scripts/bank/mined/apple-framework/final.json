@@ -1,0 +1,229 @@
+{
+ "apple-framework": [
+  {
+   "name": "ARKit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AppKit",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Carbon",
+   "aliases": [
+    "Carbon API",
+    "Carbon (API)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CloudKit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cocoa",
+   "aliases": [
+    "Cocoa API",
+    "Cocoa (API)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MapKit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Metal",
+   "aliases": [
+    "Metal API",
+    "Metal (API)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "WebKit",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AVFoundation",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Type Services for Unicode Imaging",
+   "aliases": [
+    "ATSUI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Audio Units",
+   "aliases": [
+    "Audio Unit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ColorSync",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Core Animation",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Core Audio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Core Data",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Core Foundation",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Core Image",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Core Text",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Core Video",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Foundation",
+   "aliases": [
+    "Foundation Kit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OpenGL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Portable Distributed Objects",
+   "aliases": [
+    "PDO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Core Graphics",
+   "aliases": [
+    "Quartz 2D",
+    "Quartz",
+    "Quartz (graphics layer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "QuickTime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iAd",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Inter-App Audio",
+   "aliases": [
+    "IAA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CarPlay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SwiftUI",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UIKit",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Grand Central Dispatch",
+   "aliases": [
+    "GCD",
+    "libdispatch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bonjour",
+   "aliases": [
+    "Bonjour (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quick Look",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Uniform Type Identifier",
+   "aliases": [
+    "UniformTypeIdentifiers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FSEvents",
+   "aliases": [
+    "File System Events"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Core Foundation",
+    "b": "Foundation",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "apple-framework": [
+   "Apple",
+   "macOS",
+   "iOS",
+   "Cocoa",
+   "Xcode"
+  ]
+ }
+}

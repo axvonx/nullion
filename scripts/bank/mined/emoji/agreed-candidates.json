@@ -1,0 +1,4630 @@
+{
+ "emoji": [
+  {
+   "name": "face with tears of joy",
+   "aliases": [
+    "joy",
+    "crying laughing",
+    "laughing crying"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "pile of poo",
+   "aliases": [
+    "poop",
+    "poo",
+    "hankey"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "skull",
+   "aliases": [
+    "skull emoji"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fire",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "folded hands",
+   "aliases": [
+    "pray",
+    "praying hands",
+    "high five"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "hundred points",
+   "aliases": [
+    "100"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "loudly crying face",
+   "aliases": [
+    "sob"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "grinning face",
+   "aliases": [
+    "grinning"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "moai",
+   "aliases": [
+    "moyai"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "melting face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face holding back tears",
+   "aliases": [
+    "pleading face alt"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "face with peeking eye",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face with open eyes and hand over mouth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face with diagonal mouth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dotted line face",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face exhaling",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face with spiral eyes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "head shaking horizontally",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "head shaking vertically",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "goose",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "moose",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jellyfish",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hair pick",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "folding hand fan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "khanda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heart hands",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heart on fire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mending heart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "leftwards hand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "leftwards pushing hand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "palm down hand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "palm up hand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hamsa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hole",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mirror ball",
+   "aliases": [
+    "disco ball"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "identification card",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "empty nest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nest with eggs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "grey heart",
+   "aliases": [
+    "gray heart"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "light blue heart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pea pod",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ginger root",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blueberries",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "beans",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "maracas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dagger",
+   "aliases": [
+    "dagger knife"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "crossed swords",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "donkey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black bird",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hyacinth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "coral",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lotus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cockroach",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fly",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bug",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "lady beetle",
+   "aliases": [
+    "ladybug"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "honeybee",
+   "aliases": [
+    "bee"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "microbe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dna",
+   "aliases": [
+    "double helix"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "anatomical heart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lungs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "brain",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mechanical arm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mechanical leg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ear with hearing aid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "biting lip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "people hugging",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hugging face",
+   "aliases": [
+    "hugs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "face with monocle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "exploding head",
+   "aliases": [
+    "mind blown"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "partying face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "nerd face",
+   "aliases": [
+    "nerd"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "clown face",
+   "aliases": [
+    "clown"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "cowboy hat face",
+   "aliases": [
+    "cowboy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "hot face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cold face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "disguised face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with symbols on mouth",
+   "aliases": [
+    "cursing face"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "face with raised eyebrow",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "face with rolling eyes",
+   "aliases": [
+    "eye roll"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "face with hand over mouth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with steam from nose",
+   "aliases": [
+    "triumph"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "face vomiting",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "face screaming in fear",
+   "aliases": [
+    "scream"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "face savoring food",
+   "aliases": [
+    "yum"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "face in clouds",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lying face",
+   "aliases": [
+    "liar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "knocked-out face",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "drooling face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "money-mouth face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "grimacing face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hushed face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "anguished face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flushed face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pensive face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "angry face with horns",
+   "aliases": [
+    "imp"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "angry face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "alien",
+   "aliases": [
+    "extraterrestrial alien"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "alien monster",
+   "aliases": [
+    "space invader"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ghost",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "goblin",
+   "aliases": [
+    "japanese goblin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ogre",
+   "aliases": [
+    "japanese ogre"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ninja",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eggplant",
+   "aliases": [
+    "aubergine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "peach",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sparkles",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pineapple",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dumpling",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "lobster",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nail polish",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "wilted flower",
+   "aliases": [
+    "wilted rose"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "middle finger",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ok hand",
+   "aliases": [
+    "ok hand sign"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "call me hand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "love-you gesture",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crossed fingers",
+   "aliases": [
+    "fingers crossed"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "flexed biceps",
+   "aliases": [
+    "muscle"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "clapping hands",
+   "aliases": [
+    "clap"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "open hands",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "handshake",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eyes",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eye",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "foot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leg",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "footprints",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kiss mark",
+   "aliases": [
+    "kiss"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "beating heart",
+   "aliases": [
+    "heartbeat"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "broken heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "growing heart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heart with arrow",
+   "aliases": [
+    "cupid"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "heart with ribbon",
+   "aliases": [
+    "gift heart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "heart decoration",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heart exclamation",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "black heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "blue heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "green heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "orange heart",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "brown heart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "collision",
+   "aliases": [
+    "boom"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dizzy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "anger symbol",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dashing away",
+   "aliases": [
+    "dash"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "high voltage",
+   "aliases": [
+    "zap"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "cross mark",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "check mark button",
+   "aliases": [
+    "white check mark"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "check mark",
+   "aliases": [
+    "heavy check mark"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "check box with check",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cross mark button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "double exclamation mark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "exclamation question mark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "curly loop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "double curly loop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "part alternation mark",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "heavy dollar sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "heavy equals sign",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "multiply",
+   "aliases": [
+    "heavy multiplication sign"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "divide",
+   "aliases": [
+    "heavy division sign"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "minus",
+   "aliases": [
+    "heavy minus sign"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "infinity",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "copyright",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "information",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "circled m",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "atm sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "om",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "atom symbol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "peace symbol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "latin cross",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "orthodox cross",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "menorah",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "biohazard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "medical symbol",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fleur-de-lis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aries",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "aquarius",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cancer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "capricorn",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gemini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "libra",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ophiuchus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 0",
+   "aliases": [
+    "keycap: 0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 1",
+   "aliases": [
+    "keycap: 1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 2",
+   "aliases": [
+    "keycap: 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 3",
+   "aliases": [
+    "keycap: 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 4",
+   "aliases": [
+    "keycap: 4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 5",
+   "aliases": [
+    "keycap: 5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 6",
+   "aliases": [
+    "keycap: 6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 7",
+   "aliases": [
+    "keycap: 7"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 8",
+   "aliases": [
+    "keycap: 8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 9",
+   "aliases": [
+    "keycap: 9"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap 10",
+   "aliases": [
+    "keycap: 10"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "keycap asterisk",
+   "aliases": [
+    "keycap: *"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "keycap number sign",
+   "aliases": [
+    "keycap hashtag",
+    "keycap: #"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "airplane",
+   "aliases": [
+    "plane",
+    "aeroplane"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "airplane arrival",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "airplane departure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "alarm clock",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "alembic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ambulance",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "american football",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "amphora",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "anchor",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "abacus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "accordion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "adhesive bandage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "admission tickets",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aerial tramway",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "antenna bars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "articulated lorry",
+   "aliases": [
+    "semi truck"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "artist palette",
+   "aliases": [
+    "palette"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "auto rickshaw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "automobile",
+   "aliases": [
+    "car",
+    "red car"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "avocado",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "axe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baby",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "baby angel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baby bottle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baby chick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baby symbol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "back arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "backpack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bacon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "badger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "badminton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bagel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "baggage claim",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "baguette bread",
+   "aliases": [
+    "baguette"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "balance scale",
+   "aliases": [
+    "scales"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ballet shoes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "balloon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ballot box with ballot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "banana",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "banjo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bank",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bar chart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "barber pole",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "baseball",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "basket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "basketball",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bathtub",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "battery",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "beach with umbrella",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "beaver",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "beer mug",
+   "aliases": [
+    "beer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "bell",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bell pepper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bell with slash",
+   "aliases": [
+    "no bell"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bellhop bell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bento box",
+   "aliases": [
+    "bento"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "beverage box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bicycle",
+   "aliases": [
+    "bike"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "bikini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "billed cap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bird",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "birthday cake",
+   "aliases": [
+    "birthday"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "bison",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black cat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "black flag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "black nib",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "blossom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blowfish",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blue book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "boar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bomb",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bookmark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bookmark tabs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "books",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "boomerang",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bottle with popping cork",
+   "aliases": [
+    "champagne"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bouquet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bow and arrow",
+   "aliases": [
+    "archery"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bowl with spoon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bowling",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "boxing glove",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "boy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bread",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "breast feeding",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "brick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bridge at night",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "briefcase",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "briefs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bright button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "broccoli",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "broken chain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "broom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bubble tea",
+   "aliases": [
+    "boba"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "bubbles",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bucket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "building construction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bullet train",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bullseye",
+   "aliases": [
+    "direct hit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "burrito",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bus stop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bust in silhouette",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "busts in silhouette",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "butter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "butterfly",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cactus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "camel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "camera",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "camera with flash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "camping",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "candle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "candy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "canned food",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "canoe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "card file box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "card index",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "card index dividers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "carousel horse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "carp streamer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "carpentry saw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "carrot",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "castle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cat face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cat with tears of joy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cat with wry smile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chains",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chair",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chart decreasing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chart increasing",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chart increasing with yen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cheese wedge",
+   "aliases": [
+    "cheese"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "chequered flag",
+   "aliases": [
+    "checkered flag"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "cherries",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cherry blossom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chess pawn",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chestnut",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chicken",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "children crossing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chipmunk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chocolate bar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chopsticks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "christmas tree",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "church",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cigarette",
+   "aliases": [
+    "smoking"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "cinema",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "circus tent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cityscape",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cityscape at dusk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cl button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clamp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clapper board",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "classical building",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "clinking beer mugs",
+   "aliases": [
+    "beers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "clinking glasses",
+   "aliases": [
+    "champagne glass"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "clipboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "clockwise vertical arrows",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "closed book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "closed umbrella",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cloud",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cloud with lightning",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cloud with lightning and rain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cloud with rain",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cloud with snow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "club suit",
+   "aliases": [
+    "clubs"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "clutch bag",
+   "aliases": [
+    "pouch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "coat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cocktail glass",
+   "aliases": [
+    "cocktail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "coconut",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "coffin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "coin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "comet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "compass",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "computer disk",
+   "aliases": [
+    "minidisc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "computer mouse",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "confetti ball",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "construction",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "control knobs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "convenience store",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cooked rice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cookie",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cooking",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cool button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "couch and lamp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cow",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crab",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crayon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "credit card",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crescent moon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cricket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cricket game",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crocodile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "croissant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crossed flags",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crown",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crutch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crying cat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crying face",
+   "aliases": [
+    "cry"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "crystal ball",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cucumber",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cup with straw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cupcake",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "curling stone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "currency exchange",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "curry rice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "custard",
+   "aliases": [
+    "pudding"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "customs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cut of meat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cyclone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dango",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "deciduous tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "deer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "delivery truck",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "department store",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "derelict house",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "desert",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "desert island",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "desktop computer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "detective",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diamond suit",
+   "aliases": [
+    "diamonds"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "diamond with a dot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dim button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "disappointed face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diving mask",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "diya lamp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dodo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dog face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dollar banknote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dolphin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "door",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dotted six-pointed star",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "doughnut",
+   "aliases": [
+    "donut"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dove",
+   "aliases": [
+    "dove of peace"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "down arrow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "downcast face with sweat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dragon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dragon face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dress",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "drop of blood",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "droplet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "drum",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "duck",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dvd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "e-mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eagle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ear of corn",
+   "aliases": [
+    "corn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "egg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eight-pointed star",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eight-spoked asterisk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eject button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "electric plug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "elephant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "elevator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "end arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "envelope",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "envelope with arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "euro banknote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "evergreen tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ewe",
+   "aliases": [
+    "sheep"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "expressionless face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eye in speech bubble",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "face blowing a kiss",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "face with head-bandage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with medical mask",
+   "aliases": [
+    "mask"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "face with open mouth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with thermometer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face with tongue",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "face without mouth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "factory",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "falafel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fallen leaf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fast down button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fast reverse button",
+   "aliases": [
+    "rewind"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fast up button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fast-forward button",
+   "aliases": [
+    "fast forward"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fax machine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fearful face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "feather",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "female sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ferris wheel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ferry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "field hockey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "file cabinet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "file folder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "film frames",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "film projector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fire engine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fire extinguisher",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "firecracker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fireworks",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "first quarter moon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "first quarter moon face",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fish",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fish cake with swirl",
+   "aliases": [
+    "narutomaki"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fishing pole",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flag in hole",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flamingo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flashlight",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flat shoe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flatbread",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "floppy disk",
+   "aliases": [
+    "save"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "flower playing cards",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flying disc",
+   "aliases": [
+    "frisbee"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "flying saucer",
+   "aliases": [
+    "ufo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "foggy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fondue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fork and knife",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fork and knife with plate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fortune cookie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fountain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fountain pen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "four leaf clover",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fox",
+   "aliases": [
+    "fox face"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "framed picture",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "free button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "french fries",
+   "aliases": [
+    "fries"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fried shrimp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "frog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "front-facing baby chick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "frowning face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "frowning face with open mouth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fuel pump",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "full moon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "full moon face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "funeral urn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "game die",
+   "aliases": [
+    "die",
+    "dice"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "garlic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gear",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "gem stone",
+   "aliases": [
+    "gem",
+    "diamond"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "giraffe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "girl",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "glass of milk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "glasses",
+   "aliases": [
+    "eyeglasses"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "globe showing americas",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "globe showing asia-australia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "globe showing europe-africa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "globe with meridians",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gloves",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "glowing star",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "goal net",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "goat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "goggles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gorilla",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "graduation cap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "grapes",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "green apple",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "green book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "green salad",
+   "aliases": [
+    "salad"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "grinning cat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "grinning cat with smiling eyes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "grinning face with big eyes",
+   "aliases": [
+    "smiley"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "grinning face with smiling eyes",
+   "aliases": [
+    "smile"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "grinning face with sweat",
+   "aliases": [
+    "sweat smile"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "grinning squinting face",
+   "aliases": [
+    "laughing"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "beaming face with smiling eyes",
+   "aliases": [
+    "grin"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "guard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "guide dog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "guitar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hamburger",
+   "aliases": [
+    "burger"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "hammer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hammer and pick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hammer and wrench",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hamster",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hand with fingers splayed",
+   "aliases": [
+    "raised hand with fingers splayed"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hand with index finger and thumb crossed",
+   "aliases": [
+    "finger heart"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "handbag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hatching chick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "headphone",
+   "aliases": [
+    "headphones"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "headstone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "health worker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hear-no-evil monkey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hedgehog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "helicopter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "herb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hibiscus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "high-heeled shoe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "high-speed train",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hiking boot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hindu temple",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hippopotamus",
+   "aliases": [
+    "hippo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hollow red circle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "honey pot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "horizontal traffic light",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "horse",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "horse face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "horse racing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hospital",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hot beverage",
+   "aliases": [
+    "coffee"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hot dog",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hot pepper",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hot springs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hotel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hourglass done",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hourglass not done",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "house",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "house with garden",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "houses",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hut",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ice cream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ice hockey",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ice skate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "id button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "inbox tray",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "incoming envelope",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "index pointing at the viewer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "index pointing up",
+   "aliases": [
+    "point up"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "input latin letters",
+   "aliases": [
+    "abc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "input latin lowercase",
+   "aliases": [
+    "abcd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "input latin uppercase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "input numbers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "input symbols",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jack-o-lantern",
+   "aliases": [
+    "jack-o'-lantern"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "japanese castle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "japanese dolls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "japanese post office",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "japanese symbol for beginner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jeans",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "joker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "joystick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "judge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kaaba",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kangaroo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "key",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "keyboard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "kick scooter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kimono",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kissing cat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kissing face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kissing face with closed eyes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kissing face with smiling eyes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kitchen knife",
+   "aliases": [
+    "hocho"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "kite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kiwi fruit",
+   "aliases": [
+    "kiwi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "knot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "koala",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lab coat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "label",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lacrosse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ladder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "laptop",
+   "aliases": [
+    "laptop computer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "large blue diamond",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "large orange diamond",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "last quarter moon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "last quarter moon face",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "last track button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "leaf fluttering in wind",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leafy green",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ledger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "left arrow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "left arrow curving right",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "left luggage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "left speech bubble",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "left-facing fist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "left-right arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lemon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "leopard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "level slider",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "light bulb",
+   "aliases": [
+    "bulb"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "light rail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "link",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "linked paperclips",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lion",
+   "aliases": [
+    "lion face"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "lipstick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "litter in bin sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lizard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "llama",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "locked",
+   "aliases": [
+    "lock"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "locked with key",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "locked with pen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "locomotive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lollipop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "long drum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lotion bottle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "loudspeaker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "love hotel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "love letter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "low battery",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "luggage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "magic wand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "magnet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "magnifying glass tilted left",
+   "aliases": [
+    "mag"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "magnifying glass tilted right",
+   "aliases": [
+    "mag right"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "mahjong red dragon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "male sign",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mammoth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "man",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mango",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mans shoe",
+   "aliases": [
+    "man's shoe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mantelpiece clock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "manual wheelchair",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "map of japan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "maple leaf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "martial arts uniform",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "meat on bone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mechanic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "megaphone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "melon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "memo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mens room",
+   "aliases": [
+    "men's room"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "metro",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "microphone",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "microscope",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "military helmet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "military medal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "milky way",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "minibus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mirror",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mobile phone",
+   "aliases": [
+    "iphone"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "mobile phone off",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mobile phone with arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "money bag",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "money with wings",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "monkey",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "monkey face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "monorail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "moon cake",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "moon viewing ceremony",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mosque",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "motor boat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "motor scooter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "motorcycle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "motorized wheelchair",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "motorway",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mount fuji",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mountain",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mountain cableway",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mountain railway",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mouse",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mouse face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mouse trap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "movie camera",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mrs claus",
+   "aliases": [
+    "Mrs. Claus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mx claus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mushroom",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "musical keyboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "musical note",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "musical notes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "musical score",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "muted speaker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "name badge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "national park",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nauseated face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nazar amulet",
+   "aliases": [
+    "evil eye"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "necktie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nesting dolls",
+   "aliases": [
+    "matryoshka"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "neutral face",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "new button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "new moon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "new moon face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "newspaper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "next track button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ng button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "night with stars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no bicycles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no entry",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "no littering",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no mobile phones",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no one under eighteen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no pedestrians",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "no smoking",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "non-potable water",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "notebook",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "notebook with decorative cover",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nut and bolt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "octopus",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "oden",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "office building",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "oil drum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ok button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "old key",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "old man",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "old woman",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "older person",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "olive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "on! arrow",
+   "aliases": [
+    "on arrow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "oncoming automobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oncoming bus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oncoming fist",
+   "aliases": [
+    "fist",
+    "fist bump",
+    "punch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "oncoming police car",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oncoming taxi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "one-piece swimsuit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "onion",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "open book",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "open file folder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "optical disk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "orange book",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "orangutan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "otter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "outbox tray",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "owl",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "oyster",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "p button",
+   "aliases": [
+    "parking"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "package",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "page facing up",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "page with curl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pager",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "paintbrush",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "palm tree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "palms up together",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pancakes",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "panda",
+   "aliases": [
+    "panda face"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "paperclip",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "parachute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "parrot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "party popper",
+   "aliases": [
+    "tada"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "passenger ship",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "passport control",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pause button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "paw prints",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "peacock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "peanuts",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pear",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pen",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pencil",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "penguin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "performing arts",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "persevering face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "person bald",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "person fencing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "artist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "astronaut",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "astonished face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "anxious face with sweat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "construction worker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "confounded face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "confused face",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "farmer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "factory worker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "firefighter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "office worker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black large square",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black medium square",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black medium-small square",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black small square",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black square button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "black circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blue circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "blue square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "brown circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "brown square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "green circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "green square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "orange circle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "orange square",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "heart suit",
+   "aliases": [
+    "hearts"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "down-left arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "down-right arrow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "downwards button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "counterclockwise arrows button",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "closed mailbox with lowered flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "closed mailbox with raised flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "open mailbox with lowered flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "open mailbox with raised flag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "1st place medal",
+   "aliases": [
+    "first place medal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "2nd place medal",
+   "aliases": [
+    "second place medal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "3rd place medal",
+   "aliases": [
+    "third place medal"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

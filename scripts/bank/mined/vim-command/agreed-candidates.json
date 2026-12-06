@@ -1,0 +1,5868 @@
+{
+ "vim-command": [
+  {
+   "name": "p",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "u",
+   "aliases": [
+    ":undo"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CTRL-R",
+   "aliases": [
+    ":redo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ".",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "x",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "C",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cc",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "r",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "gr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "J",
+   "aliases": [
+    ":join"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "gJ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "~",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "g~",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "g?",
+   "aliases": [
+    "g??",
+    "g?g?"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ga",
+   "aliases": [
+    ":ascii"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "g8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g;",
+   "aliases": [
+    ":changes"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "g,",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "g0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g^",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g$",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g_",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "g&",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g*",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "g#",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gt",
+   "aliases": [
+    ":tabnext"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "g CTRL-G",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g CTRL-A",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g CTRL-X",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g@",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g]",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "g CTRL-]",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTRL-A",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-X",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-O",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-I",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-E",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-Y",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-F",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CTRL-B",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CTRL-D",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CTRL-U",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CTRL-V",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CTRL-G",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-L",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-]",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-T",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-^",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-Z",
+   "aliases": [
+    ":suspend",
+    ":stop",
+    ":sus",
+    ":st"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W h",
+   "aliases": [
+    "CTRL-W CTRL-H"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-W j",
+   "aliases": [
+    "CTRL-W CTRL-J"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-W k",
+   "aliases": [
+    "CTRL-W CTRL-K"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-W l",
+   "aliases": [
+    "CTRL-W CTRL-L"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-W w",
+   "aliases": [
+    "CTRL-W CTRL-W"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-W p",
+   "aliases": [
+    "CTRL-W CTRL-P"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W t",
+   "aliases": [
+    "CTRL-W CTRL-T"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W b",
+   "aliases": [
+    "CTRL-W CTRL-B"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":sp",
+   "aliases": [
+    ":split",
+    "CTRL-W s",
+    "CTRL-W CTRL-S"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":vs",
+   "aliases": [
+    ":vsplit",
+    "CTRL-W v",
+    "CTRL-W CTRL-V"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":new",
+   "aliases": [
+    "CTRL-W n"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":close",
+   "aliases": [
+    "CTRL-W c",
+    ":clo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":only",
+   "aliases": [
+    "CTRL-W o",
+    ":on"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL-W x",
+   "aliases": [
+    "CTRL-W CTRL-X"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W r",
+   "aliases": [
+    "CTRL-W CTRL-R"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W =",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W _",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W |",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W +",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W <",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W >",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W z",
+   "aliases": [
+    ":pclose",
+    "CTRL-W CTRL-Z"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTRL-W ]",
+   "aliases": [
+    "CTRL-W CTRL-]"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTRL-W f",
+   "aliases": [
+    "CTRL-W CTRL-F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTRL-W d",
+   "aliases": [
+    "CTRL-W CTRL-D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTRL-W i",
+   "aliases": [
+    "CTRL-W CTRL-I"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTRL-W ^",
+   "aliases": [
+    "CTRL-W CTRL-^"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CTRL-W N",
+   "aliases": [
+    "CTRL-W CTRL-N"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CTRL-W q",
+   "aliases": [
+    "CTRL-W CTRL-Q"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "h",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "l",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "w",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "b",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "e",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "0",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "^",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "$",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "_",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "|",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "+",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "(",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "{",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "[[",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "]]",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "[]",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "][",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "%",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "M",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "f",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "t",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ";",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ",",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "`",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "'",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "``",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "[(",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "[{",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "])",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "]}",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "[*",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "]*",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "[#",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "]#",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "[c",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "]c",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "[s",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "]s",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "[z",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "]z",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "[m",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "]m",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "[p",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "]p",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "[i",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "[d",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "aw",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iw",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "as",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "is",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ip",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "a(",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "a{",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "a[",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "a<",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "at",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "a\"",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "a'",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "a`",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "q",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "@",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "@@",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "@:",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "q:",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "q/",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZZ",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ZQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "v",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "o",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "i",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "a",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "n",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "*",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "#",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "/",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "?",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "&",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "!",
+   "aliases": [
+    "filter operator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "<",
+   "aliases": [
+    "< operator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ">",
+   "aliases": [
+    "> operator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "y",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "do",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "zc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "za",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "zR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zj",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zt",
+   "aliases": [
+    "z<CR>"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "zb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "z.",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zw",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zuw",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "z=",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":w",
+   "aliases": [
+    ":write"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ":q",
+   "aliases": [
+    ":quit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ":x",
+   "aliases": [
+    ":xit",
+    ":exit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":wa",
+   "aliases": [
+    ":wall"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":qa",
+   "aliases": [
+    ":qall",
+    ":quitall"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":wqa",
+   "aliases": [
+    ":wqall",
+    ":xa",
+    ":xall"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":cq",
+   "aliases": [
+    ":cquit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":e",
+   "aliases": [
+    ":edit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":r",
+   "aliases": [
+    ":read"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":v",
+   "aliases": [
+    ":vglobal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":d",
+   "aliases": [
+    ":delete"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":y",
+   "aliases": [
+    ":yank"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":pu",
+   "aliases": [
+    ":put"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":m",
+   "aliases": [
+    ":move"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":t",
+   "aliases": [
+    ":copy",
+    ":co"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":normal",
+   "aliases": [
+    ":norm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":earlier",
+   "aliases": [
+    ":ea"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":later",
+   "aliases": [
+    ":lat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":undolist",
+   "aliases": [
+    ":undol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":undojoin",
+   "aliases": [
+    ":undoj"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":wundo",
+   "aliases": [
+    ":wu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":rundo",
+   "aliases": [
+    ":rund"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":bufdo",
+   "aliases": [
+    ":bufd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":windo",
+   "aliases": [
+    ":wind"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tabdo",
+   "aliases": [
+    ":tabd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":argdo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":cdo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":cfdo",
+   "aliases": [
+    ":cfd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ldo",
+   "aliases": [
+    ":ld"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lfdo",
+   "aliases": [
+    ":lfd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":set",
+   "aliases": [
+    ":se"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":setlocal",
+   "aliases": [
+    ":setl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":setglobal",
+   "aliases": [
+    ":setg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":let",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":echo",
+   "aliases": [
+    ":ec"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":execute",
+   "aliases": [
+    ":exe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":eval",
+   "aliases": [
+    ":ev"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":autocmd",
+   "aliases": [
+    ":au"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":augroup",
+   "aliases": [
+    ":aug"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":doautocmd",
+   "aliases": [
+    ":do"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":noautocmd",
+   "aliases": [
+    ":noa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tabnew",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":tabe",
+   "aliases": [
+    ":tabedit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":tabc",
+   "aliases": [
+    ":tabclose"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":tabo",
+   "aliases": [
+    ":tabonly"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tabm",
+   "aliases": [
+    ":tabmove"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tabs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tabf",
+   "aliases": [
+    ":tabfind"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tabfirst",
+   "aliases": [
+    ":tabr",
+    ":tabrewind",
+    ":tabfir"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tablast",
+   "aliases": [
+    ":tabl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":b",
+   "aliases": [
+    ":buffer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":bn",
+   "aliases": [
+    ":bnext"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":bp",
+   "aliases": [
+    ":bprevious",
+    ":bN",
+    ":bNext"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":bd",
+   "aliases": [
+    ":bdelete"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":bw",
+   "aliases": [
+    ":bwipeout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":bun",
+   "aliases": [
+    ":bunload"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ls",
+   "aliases": [
+    ":buffers",
+    ":files"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":ball",
+   "aliases": [
+    ":ba",
+    ":sba",
+    ":sball"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":bfirst",
+   "aliases": [
+    ":bf",
+    ":brewind",
+    ":br"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":blast",
+   "aliases": [
+    ":bl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":bmodified",
+   "aliases": [
+    ":bm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":badd",
+   "aliases": [
+    ":bad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":balt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":sbuffer",
+   "aliases": [
+    ":sb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":hide",
+   "aliases": [
+    ":hid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":res",
+   "aliases": [
+    ":resize"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":wincmd",
+   "aliases": [
+    ":winc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":sview",
+   "aliases": [
+    ":sv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":view",
+   "aliases": [
+    ":vie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":vnew",
+   "aliases": [
+    ":vne"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":enew",
+   "aliases": [
+    ":ene"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":args",
+   "aliases": [
+    ":ar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":next",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":Next",
+   "aliases": [
+    ":previous",
+    ":prev"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":first",
+   "aliases": [
+    ":fir",
+    ":rewind",
+    ":rew"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":last",
+   "aliases": [
+    ":la"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":argadd",
+   "aliases": [
+    ":arga"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":argdelete",
+   "aliases": [
+    ":argd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":argedit",
+   "aliases": [
+    ":arge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":argdedupe",
+   "aliases": [
+    ":argded"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":argglobal",
+   "aliases": [
+    ":argg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":arglocal",
+   "aliases": [
+    ":argl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":argument",
+   "aliases": [
+    ":argu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":wnext",
+   "aliases": [
+    ":wn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":wNext",
+   "aliases": [
+    ":wp",
+    ":wprevious",
+    ":wN"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":snext",
+   "aliases": [
+    ":sn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cn",
+   "aliases": [
+    ":cnext"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":cp",
+   "aliases": [
+    ":cprevious",
+    ":cN",
+    ":cNext"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":cope",
+   "aliases": [
+    ":copen"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":ccl",
+   "aliases": [
+    ":cclose"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":cw",
+   "aliases": [
+    ":cwindow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":cl",
+   "aliases": [
+    ":clist"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cfir",
+   "aliases": [
+    ":cfirst",
+    ":crewind",
+    ":cr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cla",
+   "aliases": [
+    ":clast"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cnew",
+   "aliases": [
+    ":cnewer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":col",
+   "aliases": [
+    ":colder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cnf",
+   "aliases": [
+    ":cnfile",
+    ":cNfile",
+    ":cpf",
+    ":cpfile"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":chistory",
+   "aliases": [
+    ":chi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cfile",
+   "aliases": [
+    ":cf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cbuffer",
+   "aliases": [
+    ":cb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cexpr",
+   "aliases": [
+    ":cex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lopen",
+   "aliases": [
+    ":lop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lclose",
+   "aliases": [
+    ":lcl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lnext",
+   "aliases": [
+    ":lne"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lprevious",
+   "aliases": [
+    ":lp",
+    ":lNext",
+    ":lN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lwindow",
+   "aliases": [
+    ":lw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ll",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lgrep",
+   "aliases": [
+    ":lgr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lvimgrep",
+   "aliases": [
+    ":lv"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lhelpgrep",
+   "aliases": [
+    ":lh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lhistory",
+   "aliases": [
+    ":lhi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":make",
+   "aliases": [
+    ":mak"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":grep",
+   "aliases": [
+    ":gr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":vimgrep",
+   "aliases": [
+    ":vim"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":helpgrep",
+   "aliases": [
+    ":helpg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tag",
+   "aliases": [
+    ":ta"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":tn",
+   "aliases": [
+    ":tnext"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tp",
+   "aliases": [
+    ":tprevious",
+    ":tN",
+    ":tNext"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ts",
+   "aliases": [
+    ":tselect"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tj",
+   "aliases": [
+    ":tjump"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tf",
+   "aliases": [
+    ":tfirst",
+    ":tr",
+    ":trewind"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tl",
+   "aliases": [
+    ":tlast"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":pop",
+   "aliases": [
+    ":po"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":tags",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":ptag",
+   "aliases": [
+    ":pt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ptj",
+   "aliases": [
+    ":ptjump"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":stag",
+   "aliases": [
+    ":sta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cscope",
+   "aliases": [
+    ":cs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lcscope",
+   "aliases": [
+    ":lcs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":scscope",
+   "aliases": [
+    ":scs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cstag",
+   "aliases": [
+    ":cst"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":marks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":mark",
+   "aliases": [
+    ":ma"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":delmarks",
+   "aliases": [
+    ":delm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":jumps",
+   "aliases": [
+    ":ju"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":clearjumps",
+   "aliases": [
+    ":cle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":changes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":registers",
+   "aliases": [
+    ":reg",
+    ":display",
+    ":di"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":center",
+   "aliases": [
+    ":ce"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":left",
+   "aliases": [
+    ":le"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":right",
+   "aliases": [
+    ":ri"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":sort",
+   "aliases": [
+    ":sor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":uniq",
+   "aliases": [
+    ":uni"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":retab",
+   "aliases": [
+    ":ret"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":fold",
+   "aliases": [
+    ":fo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":foldopen",
+   "aliases": [
+    ":foldo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":foldclose",
+   "aliases": [
+    ":foldc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":folddoopen",
+   "aliases": [
+    ":foldd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":folddoclosed",
+   "aliases": [
+    ":folddoc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":nohlsearch",
+   "aliases": [
+    ":noh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":digraphs",
+   "aliases": [
+    ":dig"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":help",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":helptags",
+   "aliases": [
+    ":helpt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":helpclose",
+   "aliases": [
+    ":helpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":helpfind",
+   "aliases": [
+    ":helpf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":history",
+   "aliases": [
+    ":his"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":messages",
+   "aliases": [
+    ":mes"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":version",
+   "aliases": [
+    ":ve"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":sleep",
+   "aliases": [
+    ":sl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":source",
+   "aliases": [
+    ":so"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":runtime",
+   "aliases": [
+    ":ru"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":syntax",
+   "aliases": [
+    ":sy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":highlight",
+   "aliases": [
+    ":hi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":filetype",
+   "aliases": [
+    ":filet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":setfiletype",
+   "aliases": [
+    ":setf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":colorscheme",
+   "aliases": [
+    ":colo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":mksession",
+   "aliases": [
+    ":mks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":mkview",
+   "aliases": [
+    ":mkvie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":loadview",
+   "aliases": [
+    ":lo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":mkvimrc",
+   "aliases": [
+    ":mkv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":mkexrc",
+   "aliases": [
+    ":mk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":mkspell",
+   "aliases": [
+    ":mksp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":wviminfo",
+   "aliases": [
+    ":wv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":rviminfo",
+   "aliases": [
+    ":rv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":diffsplit",
+   "aliases": [
+    ":diffs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":diffthis",
+   "aliases": [
+    ":difft"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":diffupdate",
+   "aliases": [
+    ":dif"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":diffget",
+   "aliases": [
+    ":diffg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":diffput",
+   "aliases": [
+    ":diffpu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":diffoff",
+   "aliases": [
+    ":diffo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":diffpatch",
+   "aliases": [
+    ":diffp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":file",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":saveas",
+   "aliases": [
+    ":sav"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":update",
+   "aliases": [
+    ":up"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":preserve",
+   "aliases": [
+    ":pre"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":recover",
+   "aliases": [
+    ":rec"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":swapname",
+   "aliases": [
+    ":sw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cd",
+   "aliases": [
+    ":chdir",
+    ":chd"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":lcd",
+   "aliases": [
+    ":lc",
+    ":lchdir",
+    ":lch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tcd",
+   "aliases": [
+    ":tc",
+    ":tchdir",
+    ":tch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":pwd",
+   "aliases": [
+    ":pw"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":checktime",
+   "aliases": [
+    ":checkt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":checkpath",
+   "aliases": [
+    ":che"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ijump",
+   "aliases": [
+    ":ij"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":isearch",
+   "aliases": [
+    ":is"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ilist",
+   "aliases": [
+    ":il"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":isplit",
+   "aliases": [
+    ":isp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":djump",
+   "aliases": [
+    ":dj"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":dsearch",
+   "aliases": [
+    ":ds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":dlist",
+   "aliases": [
+    ":dli"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":dsplit",
+   "aliases": [
+    ":dsp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":psearch",
+   "aliases": [
+    ":ps"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":keepmarks",
+   "aliases": [
+    ":kee"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":keepjumps",
+   "aliases": [
+    ":keepj"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":keeppatterns",
+   "aliases": [
+    ":keepp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":keepalt",
+   "aliases": [
+    ":keepa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lockmarks",
+   "aliases": [
+    ":loc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":silent",
+   "aliases": [
+    ":sil"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":unsilent",
+   "aliases": [
+    ":uns"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":verbose",
+   "aliases": [
+    ":verb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":vertical",
+   "aliases": [
+    ":vert"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":horizontal",
+   "aliases": [
+    ":hor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":botright",
+   "aliases": [
+    ":bo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":topleft",
+   "aliases": [
+    ":to"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":aboveleft",
+   "aliases": [
+    ":abo",
+    ":leftabove",
+    ":lefta"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":belowright",
+   "aliases": [
+    ":bel",
+    ":rightbelow",
+    ":rightb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":browse",
+   "aliases": [
+    ":bro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":confirm",
+   "aliases": [
+    ":conf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":filter",
+   "aliases": [
+    ":filt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":sandbox",
+   "aliases": [
+    ":san"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":redir",
+   "aliases": [
+    ":redi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":redraw",
+   "aliases": [
+    ":redr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":redrawstatus",
+   "aliases": [
+    ":redraws"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":terminal",
+   "aliases": [
+    ":ter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":spellgood",
+   "aliases": [
+    ":spe",
+    ":spellg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellwrong",
+   "aliases": [
+    ":spellw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellundo",
+   "aliases": [
+    ":spellu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellrepall",
+   "aliases": [
+    ":spellr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellinfo",
+   "aliases": [
+    ":spelli"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spelldump",
+   "aliases": [
+    ":spelld"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":startinsert",
+   "aliases": [
+    ":star"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":stopinsert",
+   "aliases": [
+    ":stopi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":startreplace",
+   "aliases": [
+    ":startr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":append",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":insert",
+   "aliases": [
+    ":ins"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":change",
+   "aliases": [
+    ":ch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":print",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":list",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":number",
+   "aliases": [
+    ":nu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":=",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":&",
+   "aliases": [
+    ":&&"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":~",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":!",
+   "aliases": [
+    ":!!"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":z",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":>",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":goto",
+   "aliases": [
+    ":go"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":visual",
+   "aliases": [
+    ":vi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":shell",
+   "aliases": [
+    ":sh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":hardcopy",
+   "aliases": [
+    ":ha"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":exusage",
+   "aliases": [
+    ":exu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":viusage",
+   "aliases": [
+    ":viu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":intro",
+   "aliases": [
+    ":int"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":language",
+   "aliases": [
+    ":lan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":sign",
+   "aliases": [
+    ":sig"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":match",
+   "aliases": [
+    ":mat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":2match",
+   "aliases": [
+    ":2mat",
+    ":3match",
+    ":3mat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":packadd",
+   "aliases": [
+    ":pa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":profile",
+   "aliases": [
+    ":prof"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":profdel",
+   "aliases": [
+    ":profd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":debug",
+   "aliases": [
+    ":deb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":breakadd",
+   "aliases": [
+    ":breaka"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":breakdel",
+   "aliases": [
+    ":breakd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":breaklist",
+   "aliases": [
+    ":breakl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":if",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":while",
+   "aliases": [
+    ":wh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":for",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":throw",
+   "aliases": [
+    ":th"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":function",
+   "aliases": [
+    ":fu"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":return",
+   "aliases": [
+    ":retu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":finish",
+   "aliases": [
+    ":fini"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":unlet",
+   "aliases": [
+    ":unl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lockvar",
+   "aliases": [
+    ":lockv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":unlockvar",
+   "aliases": [
+    ":unlo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":call",
+   "aliases": [
+    ":cal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":lua",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":perl",
+   "aliases": [
+    ":pe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":python",
+   "aliases": [
+    ":py"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":python3",
+   "aliases": [
+    ":py3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ruby",
+   "aliases": [
+    ":rub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tcl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":mzscheme",
+   "aliases": [
+    ":mz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":vim9script",
+   "aliases": [
+    ":vim9s"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":vim9cmd",
+   "aliases": [
+    ":vim9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":def",
+   "aliases": [
+    ":enddef"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":gui",
+   "aliases": [
+    ":gvim",
+    ":gv",
+    ":gu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":winpos",
+   "aliases": [
+    ":winp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":winsize",
+   "aliases": [
+    ":wi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":popup",
+   "aliases": [
+    ":popu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":drop",
+   "aliases": [
+    ":dr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":mode",
+   "aliases": [
+    ":mod"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":smile",
+   "aliases": [
+    ":smi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":syncbind",
+   "aliases": [
+    ":sync"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":syntime",
+   "aliases": [
+    ":synti"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ownsyntax",
+   "aliases": [
+    ":ow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":scriptnames",
+   "aliases": [
+    ":scr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":options",
+   "aliases": [
+    ":opt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ascii",
+   "aliases": [
+    ":as"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":w",
+   "aliases": [
+    ":write"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ":q",
+   "aliases": [
+    ":quit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ":wq",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ":x",
+   "aliases": [
+    ":xit",
+    ":exit",
+    "exit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":wa",
+   "aliases": [
+    ":wall"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":qa",
+   "aliases": [
+    ":qall",
+    ":quita",
+    ":quitall",
+    "quitall"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":wqa",
+   "aliases": [
+    ":wqall",
+    ":xa",
+    ":xall",
+    "xall"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":cquit",
+   "aliases": [
+    ":cq"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":e",
+   "aliases": [
+    ":edit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":enew",
+   "aliases": [
+    ":ene"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":s",
+   "aliases": [
+    ":substitute"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":g",
+   "aliases": [
+    ":global"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":v",
+   "aliases": [
+    ":vglobal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":normal",
+   "aliases": [
+    ":norm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":earlier",
+   "aliases": [
+    ":ea"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":later",
+   "aliases": [
+    ":lat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":sp",
+   "aliases": [
+    ":split"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":vs",
+   "aliases": [
+    ":vsplit"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":new",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":vnew",
+   "aliases": [
+    ":vne"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":only",
+   "aliases": [
+    ":on"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":close",
+   "aliases": [
+    ":clo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":hide",
+   "aliases": [
+    ":hid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tabnew",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":tabedit",
+   "aliases": [
+    ":tabe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":tabnext",
+   "aliases": [
+    ":tabn"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":tabprevious",
+   "aliases": [
+    ":tabp",
+    ":tabNext"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":tabclose",
+   "aliases": [
+    ":tabc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":tabonly",
+   "aliases": [
+    ":tabo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tabdo",
+   "aliases": [
+    ":tabd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tabmove",
+   "aliases": [
+    ":tabm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tabfind",
+   "aliases": [
+    ":tabf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tabs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":tabfirst",
+   "aliases": [
+    ":tabfir",
+    ":tabrewind"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tablast",
+   "aliases": [
+    ":tabl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":bnext",
+   "aliases": [
+    ":bn"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":bprevious",
+   "aliases": [
+    ":bp",
+    ":bNext"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":bfirst",
+   "aliases": [
+    ":bf",
+    ":brewind"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":blast",
+   "aliases": [
+    ":bl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":bdelete",
+   "aliases": [
+    ":bd",
+    ":bdel"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":bwipeout",
+   "aliases": [
+    ":bw",
+    ":bwipe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":bunload",
+   "aliases": [
+    ":bun"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":buffer",
+   "aliases": [
+    ":buf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":sbuffer",
+   "aliases": [
+    ":sb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":badd",
+   "aliases": [
+    ":bad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ball",
+   "aliases": [
+    ":sball",
+    ":ba"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ls",
+   "aliases": [
+    ":buffers",
+    ":files"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":bufdo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":windo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":argdo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":args",
+   "aliases": [
+    ":ar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":argadd",
+   "aliases": [
+    ":arga"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":argdelete",
+   "aliases": [
+    ":argd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":argedit",
+   "aliases": [
+    ":arge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":argdedupe",
+   "aliases": [
+    ":argded"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":next",
+   "aliases": [
+    ":wnext"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":previous",
+   "aliases": [
+    ":prev",
+    ":Next"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":rewind",
+   "aliases": [
+    ":rew"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cdo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":cfdo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ldo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lfdo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":copen",
+   "aliases": [
+    ":cope"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":cclose",
+   "aliases": [
+    ":ccl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":cwindow",
+   "aliases": [
+    ":cw"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cnext",
+   "aliases": [
+    ":cn"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":cprevious",
+   "aliases": [
+    ":cprev",
+    ":cNext",
+    ":cp"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":cfirst",
+   "aliases": [
+    ":cfir",
+    ":crewind"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":clast",
+   "aliases": [
+    ":cla"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":clist",
+   "aliases": [
+    ":cli",
+    ":cl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cnfile",
+   "aliases": [
+    ":cnf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cpfile",
+   "aliases": [
+    ":cpf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":colder",
+   "aliases": [
+    ":col"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cnewer",
+   "aliases": [
+    ":cnew"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":chistory",
+   "aliases": [
+    ":chi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cbuffer",
+   "aliases": [
+    ":cb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cexpr",
+   "aliases": [
+    ":cex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cfile",
+   "aliases": [
+    ":cfi",
+    ":cf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":caddexpr",
+   "aliases": [
+    ":cadde"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":caddfile",
+   "aliases": [
+    ":caddf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":caddbuffer",
+   "aliases": [
+    ":caddb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cgetexpr",
+   "aliases": [
+    ":cgete"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cgetfile",
+   "aliases": [
+    ":cg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cgetbuffer",
+   "aliases": [
+    ":cgetb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cbefore",
+   "aliases": [
+    ":cbe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cafter",
+   "aliases": [
+    ":caf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cabove",
+   "aliases": [
+    ":cabo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cbelow",
+   "aliases": [
+    ":cbel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cbottom",
+   "aliases": [
+    ":cbo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lopen",
+   "aliases": [
+    ":lop"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":lclose",
+   "aliases": [
+    ":lcl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lwindow",
+   "aliases": [
+    ":lw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lnext",
+   "aliases": [
+    ":lne"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lprevious",
+   "aliases": [
+    ":lprev",
+    ":lNext",
+    ":lp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lfirst",
+   "aliases": [
+    ":lfir",
+    ":lrewind"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":llast",
+   "aliases": [
+    ":lla"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":llist",
+   "aliases": [
+    ":lli"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lolder",
+   "aliases": [
+    ":lol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lnewer",
+   "aliases": [
+    ":lnew"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lhistory",
+   "aliases": [
+    ":lhi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lmake",
+   "aliases": [
+    ":lmak"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lgrep",
+   "aliases": [
+    ":lgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lgrepadd",
+   "aliases": [
+    ":lgrepa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lvimgrep",
+   "aliases": [
+    ":lv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lvimgrepadd",
+   "aliases": [
+    ":lvimgrepa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lhelpgrep",
+   "aliases": [
+    ":lh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lexpr",
+   "aliases": [
+    ":lex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lbuffer",
+   "aliases": [
+    ":lb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lfile",
+   "aliases": [
+    ":lfi",
+    ":lf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":make",
+   "aliases": [
+    ":mak"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":grep",
+   "aliases": [
+    ":gr"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":grepadd",
+   "aliases": [
+    ":grepa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":vimgrep",
+   "aliases": [
+    ":vim"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":vimgrepadd",
+   "aliases": [
+    ":vimgrepa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":help",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ":helpgrep",
+   "aliases": [
+    ":helpg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":helptags",
+   "aliases": [
+    ":helpt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":helpclose",
+   "aliases": [
+    ":helpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":helpfind",
+   "aliases": [
+    ":helpf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":set",
+   "aliases": [
+    ":se"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":setlocal",
+   "aliases": [
+    ":setl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":setglobal",
+   "aliases": [
+    ":setg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":setfiletype",
+   "aliases": [
+    ":setf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":let",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":unlet",
+   "aliases": [
+    ":unl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lockvar",
+   "aliases": [
+    ":lockv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":unlockvar",
+   "aliases": [
+    ":unlo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":echo",
+   "aliases": [
+    ":ec"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":echon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":echohl",
+   "aliases": [
+    ":echoh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":echomsg",
+   "aliases": [
+    ":echom"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":echoerr",
+   "aliases": [
+    ":echoe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":echowindow",
+   "aliases": [
+    ":echow",
+    ":echowin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":echoconsole",
+   "aliases": [
+    ":echoc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":execute",
+   "aliases": [
+    ":exe"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":eval",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":call",
+   "aliases": [
+    ":cal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":function",
+   "aliases": [
+    ":fu"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":delfunction",
+   "aliases": [
+    ":delf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":return",
+   "aliases": [
+    ":retu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":if",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":while",
+   "aliases": [
+    ":wh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":for",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":try",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":throw",
+   "aliases": [
+    ":th"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":finish",
+   "aliases": [
+    ":fini"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":vim9script",
+   "aliases": [
+    ":vim9s"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":vim9cmd",
+   "aliases": [
+    ":vim9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":legacy",
+   "aliases": [
+    ":leg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":def",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":defer",
+   "aliases": [
+    ":defe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":import",
+   "aliases": [
+    ":imp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":export",
+   "aliases": [
+    ":exp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":source",
+   "aliases": [
+    ":so"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":runtime",
+   "aliases": [
+    ":ru"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":packadd",
+   "aliases": [
+    ":pa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":packloadall",
+   "aliases": [
+    ":packl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":scriptnames",
+   "aliases": [
+    ":scr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":scriptencoding",
+   "aliases": [
+    ":scripte"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":scriptversion",
+   "aliases": [
+    ":scriptv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":sandbox",
+   "aliases": [
+    ":san"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":undo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":redo",
+   "aliases": [
+    ":red"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":undolist",
+   "aliases": [
+    ":undol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":undojoin",
+   "aliases": [
+    ":undoj"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":wundo",
+   "aliases": [
+    ":wu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":rundo",
+   "aliases": [
+    ":rund"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":registers",
+   "aliases": [
+    ":reg",
+    ":display",
+    ":dis",
+    ":di"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":marks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":mark",
+   "aliases": [
+    ":ma"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":delmarks",
+   "aliases": [
+    ":delm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":jumps",
+   "aliases": [
+    ":ju"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":clearjumps",
+   "aliases": [
+    ":cle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":changes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":tag",
+   "aliases": [
+    ":ta"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":tags",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":tjump",
+   "aliases": [
+    ":tj"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tselect",
+   "aliases": [
+    ":ts"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tnext",
+   "aliases": [
+    ":tn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tprevious",
+   "aliases": [
+    ":tp",
+    ":tNext",
+    ":tN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tfirst",
+   "aliases": [
+    ":tf",
+    ":trewind"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tlast",
+   "aliases": [
+    ":tl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ltag",
+   "aliases": [
+    ":lt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":pop",
+   "aliases": [
+    ":po"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":stag",
+   "aliases": [
+    ":sta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":stjump",
+   "aliases": [
+    ":stj"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":stselect",
+   "aliases": [
+    ":sts"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ptag",
+   "aliases": [
+    ":pt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ptjump",
+   "aliases": [
+    ":ptj"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ptselect",
+   "aliases": [
+    ":pts"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ptnext",
+   "aliases": [
+    ":ptn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ptprevious",
+   "aliases": [
+    ":ptp",
+    ":ptNext"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ptfirst",
+   "aliases": [
+    ":ptf",
+    ":ptrewind"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ptlast",
+   "aliases": [
+    ":ptl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cscope",
+   "aliases": [
+    ":cs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lcscope",
+   "aliases": [
+    ":lcs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":scscope",
+   "aliases": [
+    ":scs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":cstag",
+   "aliases": [
+    ":cst"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":sort",
+   "aliases": [
+    ":sor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":retab",
+   "aliases": [
+    ":ret"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":center",
+   "aliases": [
+    ":ce"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":left",
+   "aliases": [
+    ":le"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":right",
+   "aliases": [
+    ":ri"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":join",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":yank",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":put",
+   "aliases": [
+    ":pu"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":delete",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":copy",
+   "aliases": [
+    ":co"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":move",
+   "aliases": [
+    ":mo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":read",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":append",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":insert",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":change",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":print",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":number",
+   "aliases": [
+    ":nu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":list",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":ascii",
+   "aliases": [
+    ":as"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":digraphs",
+   "aliases": [
+    ":dig"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":messages",
+   "aliases": [
+    ":mes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":history",
+   "aliases": [
+    ":his"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":nohlsearch",
+   "aliases": [
+    ":noh"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":syntax",
+   "aliases": [
+    ":syn",
+    ":sy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":syncbind",
+   "aliases": [
+    ":sync"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":syntime",
+   "aliases": [
+    ":synti"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":highlight",
+   "aliases": [
+    ":hi"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":filetype",
+   "aliases": [
+    ":filet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":colorscheme",
+   "aliases": [
+    ":colo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":compiler",
+   "aliases": [
+    ":comp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":autocmd",
+   "aliases": [
+    ":au"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":augroup",
+   "aliases": [
+    ":aug"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":doautocmd",
+   "aliases": [
+    ":doau"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":doautoall",
+   "aliases": [
+    ":doautoa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":noautocmd",
+   "aliases": [
+    ":noa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":map",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":noremap",
+   "aliases": [
+    ":nor",
+    ":nore"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":nmap",
+   "aliases": [
+    ":nm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":nnoremap",
+   "aliases": [
+    ":nn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":imap",
+   "aliases": [
+    ":im"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":inoremap",
+   "aliases": [
+    ":ino"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":vmap",
+   "aliases": [
+    ":vm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":vnoremap",
+   "aliases": [
+    ":vn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":xmap",
+   "aliases": [
+    ":xm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":xnoremap",
+   "aliases": [
+    ":xn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":omap",
+   "aliases": [
+    ":om"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":onoremap",
+   "aliases": [
+    ":ono"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cmap",
+   "aliases": [
+    ":cm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":cnoremap",
+   "aliases": [
+    ":cno"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lmap",
+   "aliases": [
+    ":lm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":smap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tmap",
+   "aliases": [
+    ":tm",
+    ":tma"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":unmap",
+   "aliases": [
+    ":unm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":mapclear",
+   "aliases": [
+    ":mapc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":abbreviate",
+   "aliases": [
+    ":ab"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":noreabbrev",
+   "aliases": [
+    ":norea"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":unabbreviate",
+   "aliases": [
+    ":una"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":abclear",
+   "aliases": [
+    ":abc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":command",
+   "aliases": [
+    ":com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":delcommand",
+   "aliases": [
+    ":delc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":comclear",
+   "aliases": [
+    ":comc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":menu",
+   "aliases": [
+    ":me"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":emenu",
+   "aliases": [
+    ":em"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":popup",
+   "aliases": [
+    ":popu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tearoff",
+   "aliases": [
+    ":te"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":silent",
+   "aliases": [
+    ":sil"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":unsilent",
+   "aliases": [
+    ":uns"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":verbose",
+   "aliases": [
+    ":verb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":vertical",
+   "aliases": [
+    ":vert"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":horizontal",
+   "aliases": [
+    ":hor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":topleft",
+   "aliases": [
+    ":to"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":botright",
+   "aliases": [
+    ":bo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":aboveleft",
+   "aliases": [
+    ":abo",
+    ":leftabove",
+    ":lefta"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":belowright",
+   "aliases": [
+    ":bel",
+    ":rightbelow",
+    ":rightb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":keepjumps",
+   "aliases": [
+    ":keepj"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":keepmarks",
+   "aliases": [
+    ":kee",
+    ":keep"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":keeppatterns",
+   "aliases": [
+    ":keepp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":keepalt",
+   "aliases": [
+    ":keepa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":lockmarks",
+   "aliases": [
+    ":loc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":noswapfile",
+   "aliases": [
+    ":nos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":filter",
+   "aliases": [
+    ":filt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":confirm",
+   "aliases": [
+    ":conf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":browse",
+   "aliases": [
+    ":bro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":diffthis",
+   "aliases": [
+    ":difft"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":diffoff",
+   "aliases": [
+    ":diffo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":diffget",
+   "aliases": [
+    ":diffg",
+    ":dg"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":diffput",
+   "aliases": [
+    ":diffpu"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":diffsplit",
+   "aliases": [
+    ":diffs"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":diffupdate",
+   "aliases": [
+    ":dif"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":diffpatch",
+   "aliases": [
+    ":diffp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":mksession",
+   "aliases": [
+    ":mks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":mkview",
+   "aliases": [
+    ":mkvie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":loadview",
+   "aliases": [
+    ":lo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":mkvimrc",
+   "aliases": [
+    ":mkv"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":mkexrc",
+   "aliases": [
+    ":mk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":mkspell",
+   "aliases": [
+    ":mksp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellgood",
+   "aliases": [
+    ":spe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":spellwrong",
+   "aliases": [
+    ":spellw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellundo",
+   "aliases": [
+    ":spellu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellrare",
+   "aliases": [
+    ":spellra"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellrepall",
+   "aliases": [
+    ":spellr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spelldump",
+   "aliases": [
+    ":spelld"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":spellinfo",
+   "aliases": [
+    ":spelli"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":terminal",
+   "aliases": [
+    ":ter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":sleep",
+   "aliases": [
+    ":sl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":suspend",
+   "aliases": [
+    ":sus",
+    ":stop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":shell",
+   "aliases": [
+    ":sh"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":wincmd",
+   "aliases": [
+    ":winc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":resize",
+   "aliases": [
+    ":res"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":winpos",
+   "aliases": [
+    ":winp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":winsize",
+   "aliases": [
+    ":win"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":recover",
+   "aliases": [
+    ":rec"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":preserve",
+   "aliases": [
+    ":pre"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":swapname",
+   "aliases": [
+    ":sw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":saveas",
+   "aliases": [
+    ":sav"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":file",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": ":update",
+   "aliases": [
+    ":up"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":wviminfo",
+   "aliases": [
+    ":wv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":rviminfo",
+   "aliases": [
+    ":rv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":oldfiles",
+   "aliases": [
+    ":ol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":checkpath",
+   "aliases": [
+    ":che",
+    ":chec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":checktime",
+   "aliases": [
+    ":checkt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ilist",
+   "aliases": [
+    ":il"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":dlist",
+   "aliases": [
+    ":dli"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":ijump",
+   "aliases": [
+    ":ij"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":djump",
+   "aliases": [
+    ":dj"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":isearch",
+   "aliases": [
+    ":is"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":dsearch",
+   "aliases": [
+    ":ds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":isplit",
+   "aliases": [
+    ":isp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":dsplit",
+   "aliases": [
+    ":dsp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":psearch",
+   "aliases": [
+    ":ps"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":pedit",
+   "aliases": [
+    ":ped"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":pclose",
+   "aliases": [
+    ":pc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":pbuffer",
+   "aliases": [
+    ":pb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":startinsert",
+   "aliases": [
+    ":star",
+    ":startinsert!"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":stopinsert",
+   "aliases": [
+    ":stopi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":startreplace",
+   "aliases": [
+    ":startr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":startgreplace",
+   "aliases": [
+    ":startg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":fold",
+   "aliases": [
+    ":fo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":foldopen",
+   "aliases": [
+    ":foldo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":foldclose",
+   "aliases": [
+    ":foldc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":folddoopen",
+   "aliases": [
+    ":folddo",
+    ":foldd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":folddoclosed",
+   "aliases": [
+    ":folddoc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":sview",
+   "aliases": [
+    ":sv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":view",
+   "aliases": [
+    ":vie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":visual",
+   "aliases": [
+    ":vi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":find",
+   "aliases": [
+    ":fin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":sfind",
+   "aliases": [
+    ":sf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":drop",
+   "aliases": [
+    ":dr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":goto",
+   "aliases": [
+    ":go"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":cd",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": ":lcd",
+   "aliases": [
+    ":lc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":tcd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":pwd",
+   "aliases": [
+    ":pw"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":python",
+   "aliases": [
+    ":py",
+    ":python3",
+    ":py3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":perl",
+   "aliases": [
+    ":pe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ruby",
+   "aliases": [
+    ":rub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":lua",
+   "aliases": [
+    ":lu"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":mzscheme",
+   "aliases": [
+    ":mz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":tcl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":version",
+   "aliases": [
+    ":ve",
+    ":ver"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ":options",
+   "aliases": [
+    ":opt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":language",
+   "aliases": [
+    ":lan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":sign",
+   "aliases": [
+    ":sig"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":match",
+   "aliases": [
+    ":mat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":ownsyntax",
+   "aliases": [
+    ":ow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":redir",
+   "aliases": [
+    ":redi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ":redraw",
+   "aliases": [
+    ":redr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":redrawstatus",
+   "aliases": [
+    ":redraws"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":redrawtabline",
+   "aliases": [
+    ":redrawt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":profile",
+   "aliases": [
+    ":prof"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":profdel",
+   "aliases": [
+    ":profd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":debug",
+   "aliases": [
+    ":de"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":debuggreedy",
+   "aliases": [
+    ":debugg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":breakadd",
+   "aliases": [
+    ":breaka"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":breakdel",
+   "aliases": [
+    ":breakd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":breaklist",
+   "aliases": [
+    ":breakl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":loadkeymap",
+   "aliases": [
+    ":loadk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":hardcopy",
+   "aliases": [
+    ":ha"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ":simalt",
+   "aliases": [
+    ":sim"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":smagic",
+   "aliases": [
+    ":sm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":snomagic",
+   "aliases": [
+    ":sno"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":Man",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":Explore",
+   "aliases": [
+    ":Ex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":Lexplore",
+   "aliases": [
+    ":Lex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":TOhtml",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": ":Cfilter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":Lfilter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ":Open",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

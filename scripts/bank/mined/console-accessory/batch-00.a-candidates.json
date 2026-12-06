@@ -1,0 +1,154 @@
+{
+ "console-accessory": [
+  {
+   "name": "Nostromo",
+   "aliases": [
+    "Razer Nostromo"
+   ],
+   "judge": "race",
+   "evidence": "Nostromo (game controller) (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "RedOctane X-Plorer Controller",
+   "aliases": [
+    "X-Plorer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RedOctane X-Plorer Controller (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "Steam Controller",
+   "aliases": [
+    "Steam Controller (2026)"
+   ],
+   "judge": "leak",
+   "evidence": "Steam Controller (1st generation) (Wikipedia Category:Game controllers (article titles))"
+  },
+  {
+   "name": "Dreamcast light gun",
+   "aliases": [
+    "Dreamcast light guns"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dreamcast light guns (Wikipedia Category:Game controllers (article titles))"
+  },
+  {
+   "name": "Motion controller",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Motion controller (Wikipedia Category:Game controllers (article titles))"
+  },
+  {
+   "name": "PlayStation controller",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PlayStation controller (Wikipedia Category:Game controllers (article titles))"
+  },
+  {
+   "name": "Batter Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Batter Up (game controller) (Wikipedia Category:Game controllers (article titles))"
+  },
+  {
+   "name": "Doctor V64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doctor V64 (Wikipedia Category:Nintendo 64 accessories (article titles))"
+  },
+  {
+   "name": "WingMan Warrior",
+   "aliases": [
+    "Logitech WingMan Warrior"
+   ],
+   "judge": "heisenbug",
+   "evidence": "warrior (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "Gravis GrIP",
+   "aliases": [
+    "GrIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "grip_mp (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "ThrustMaster DirectConnect",
+   "aliases": [
+    "TMDC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tmdc (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "Genius Flight 2000",
+   "aliases": [
+    "Flight2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Dreamcast controller",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Nintendo 64 controller",
+   "aliases": [
+    "N64 controller"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Nintendo Mouse",
+   "aliases": [
+    "SNES Mouse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mouse (mamedev/mame/src/devices/bus/snes_ctrl (file names))"
+  },
+  {
+   "name": "Commodore 1350",
+   "aliases": [
+    "Commodore 1350 mouse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mouse (mamedev/mame/src/devices/bus/snes_ctrl (file names))"
+  },
+  {
+   "name": "Subor Keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Joybooster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "joybooster (mamedev/mame/src/devices/bus/vcs_ctrl (file names))"
+  },
+  {
+   "name": "Gran Turismo official steering wheel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gran Turismo official steering wheel (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "Direct-drive sim racing wheel",
+   "aliases": [
+    "Direct-drive wheel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct-drive sim racing wheel (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "Toys-to-life",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Toys-to-life (Wikipedia Category:Video game accessories (article titles))"
+  }
+ ]
+}

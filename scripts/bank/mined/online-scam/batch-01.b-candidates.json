@@ -1,0 +1,180 @@
+{
+ "online-scam": [
+  {
+   "name": "Phishing",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Phishing (Wikipedia Category:Types of cyberattacks (article titles))"
+  },
+  {
+   "name": "Romance scam",
+   "aliases": [
+    "romance fraud"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Romance scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Lottery scam",
+   "aliases": [
+    "lottery fraud"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Lottery scam (Wikipedia Category:Types of cyberattacks (article titles))"
+  },
+  {
+   "name": "Fake support call",
+   "aliases": [
+    "tech support scam"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Fake support call (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Phony job offer scam",
+   "aliases": [
+    "fake job scam",
+    "fake job offer scam"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Phony job offer scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Grandparent scam",
+   "aliases": [
+    "grandparent fraud"
+   ],
+   "judge": "leak",
+   "evidence": "Grandparent scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Fake antivirus",
+   "aliases": [
+    "fake antivirus scam",
+    "scareware scam"
+   ],
+   "judge": "leak",
+   "evidence": "Fake antivirus (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Bank login scam",
+   "aliases": [
+    "bank impersonation scam"
+   ],
+   "judge": "npe",
+   "evidence": "Bank login scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Rental scams",
+   "aliases": [
+    "rental scam",
+    "fake rental listing scam"
+   ],
+   "judge": "leak",
+   "evidence": "Rental scams (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Carding",
+   "aliases": [
+    "carding fraud"
+   ],
+   "judge": "leak",
+   "evidence": "Carding (fraud) (Wikipedia Category:Types of cyberattacks (article titles))"
+  },
+  {
+   "name": "Pay up or be arrested scam",
+   "aliases": [
+    "arrest warrant scam",
+    "government impersonation scam"
+   ],
+   "judge": "race",
+   "evidence": "Pay up or be arrested scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Spanish Prisoner",
+   "aliases": [
+    "Spanish Prisoner scam",
+    "advance-fee fraud"
+   ],
+   "judge": "race",
+   "evidence": "Spanish Prisoner (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Call forwarding scam",
+   "aliases": [
+    "call forwarding fraud"
+   ],
+   "judge": "race",
+   "evidence": "Call forwarding scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Fake casting agent scam",
+   "aliases": [
+    "casting call scam"
+   ],
+   "judge": "race",
+   "evidence": "Fake casting agent scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Mystery shopping",
+   "aliases": [
+    "mystery shopper scam"
+   ],
+   "judge": "race",
+   "evidence": "Mystery shopping (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Recovery room",
+   "aliases": [
+    "recovery scam",
+    "recovery room scam"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Recovery room (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Fraudulent directory solicitations",
+   "aliases": [
+    "business directory scam",
+    "directory scam"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fraudulent directory solicitations (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Fraudulent collection agencies",
+   "aliases": [
+    "debt collection scam",
+    "fake debt collector scam"
+   ],
+   "judge": "race",
+   "evidence": "Fraudulent collection agencies (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Iraqi Dinar",
+   "aliases": [
+    "Iraqi dinar scam"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Iraqi Dinar (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Diploma mill",
+   "aliases": [
+    "fake degree scam"
+   ],
+   "judge": "race",
+   "evidence": "Diploma mill (Wikipedia page: List of confidence tricks (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Spanish Prisoner",
+  "Carding",
+  "Fake antivirus"
+ ],
+ "bitflip_candidates": [
+  "Iraqi Dinar",
+  "Recovery room",
+  "Fraudulent directory solicitations"
+ ]
+}

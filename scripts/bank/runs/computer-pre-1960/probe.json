@@ -1,0 +1,703 @@
+[
+ {
+  "name": "Z3",
+  "aliases": [
+   "Zuse Z3",
+   "Zuse's Z3"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "common"
+ },
+ {
+  "name": "Harvard Mark I",
+  "aliases": [
+   "Mark I",
+   "IBM ASCC",
+   "Automatic Sequence Controlled Calculator",
+   "Harvard Mark 1"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "common"
+ },
+ {
+  "name": "Zuse Z4",
+  "aliases": [
+   "Z4"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "common"
+ },
+ {
+  "name": "Bell Labs Model V",
+  "aliases": [
+   "Bell Model V",
+   "Model V"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "common"
+ },
+ {
+  "name": "Harvard Mark II",
+  "aliases": [
+   "Mark II",
+   "Aiken Mark II"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Complex Number Calculator",
+  "aliases": [
+   "Bell Labs Model I",
+   "Stibitz Complex Number Calculator",
+   "Model K"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Zuse Z2",
+  "aliases": [
+   "Z2"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "deep"
+ },
+ {
+  "name": "Bell Labs Model VI",
+  "aliases": [
+   "Bell Model VI",
+   "Model VI"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM SSEC",
+  "aliases": [
+   "Selective Sequence Electronic Calculator"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "deep"
+ },
+ {
+  "name": "BARK",
+  "aliases": [
+   "Binär Automatisk Relä Kalkylator"
+  ],
+  "sub_kind": "Relay and electromechanical computers",
+  "depth": "deep"
+ },
+ {
+  "name": "ENIAC",
+  "aliases": [
+   "Electronic Numerical Integrator and Computer",
+   "Electronic Numerical Integrator and Calculator"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "common"
+ },
+ {
+  "name": "Colossus",
+  "aliases": [
+   "Colossus computer",
+   "Colossus Mark 1",
+   "Colossus Mark 2",
+   "Colossus Mk II"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "common"
+ },
+ {
+  "name": "Manchester Baby",
+  "aliases": [
+   "SSEM",
+   "Small-Scale Experimental Machine",
+   "Manchester SSEM"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "common"
+ },
+ {
+  "name": "Manchester Mark 1",
+  "aliases": [
+   "Manchester Mark I",
+   "Mark 1 Manchester",
+   "MADM"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "common"
+ },
+ {
+  "name": "Atanasoff-Berry Computer",
+  "aliases": [
+   "ABC",
+   "Atanasoff Berry Computer",
+   "Atanasoff–Berry Computer"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "common"
+ },
+ {
+  "name": "Whirlwind",
+  "aliases": [
+   "Whirlwind I",
+   "MIT Whirlwind"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "common"
+ },
+ {
+  "name": "Heath Robinson",
+  "aliases": [
+   "Heath Robinson machine"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "common"
+ },
+ {
+  "name": "Harvard Mark III",
+  "aliases": [
+   "Mark III",
+   "Aiken Mark III"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "deep"
+ },
+ {
+  "name": "Harvard Mark IV",
+  "aliases": [
+   "Mark IV",
+   "Aiken Mark IV"
+  ],
+  "sub_kind": "Early electronic one-off computers",
+  "depth": "deep"
+ },
+ {
+  "name": "EDSAC",
+  "aliases": [
+   "Electronic Delay Storage Automatic Calculator",
+   "Cambridge EDSAC"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "LEO I",
+  "aliases": [
+   "LEO",
+   "Lyons Electronic Office",
+   "LEO 1"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "EDVAC",
+  "aliases": [
+   "Electronic Discrete Variable Automatic Computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "CSIRAC",
+  "aliases": [
+   "CSIR Mk 1",
+   "CSIRAC computer",
+   "CSIR Mark 1"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "BINAC",
+  "aliases": [
+   "Binary Automatic Computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "Pilot ACE",
+  "aliases": [
+   "Pilot Automatic Computing Engine",
+   "ACE Pilot Model"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "IAS machine",
+  "aliases": [
+   "IAS computer",
+   "Princeton IAS machine",
+   "von Neumann machine",
+   "Institute for Advanced Study computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "Harwell Dekatron Computer",
+  "aliases": [
+   "WITCH",
+   "Harwell computer",
+   "Wolverhampton Instrument for Teaching Computing from Harwell"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "SEAC",
+  "aliases": [
+   "Standards Eastern Automatic Computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "SWAC",
+  "aliases": [
+   "Standards Western Automatic Computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "ILLIAC I",
+  "aliases": [
+   "ILLIAC",
+   "Illinois Automatic Computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "common"
+ },
+ {
+  "name": "ORDVAC",
+  "aliases": [
+   "Ordnance Discrete Variable Automatic Computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "mid"
+ },
+ {
+  "name": "EDSAC 2",
+  "aliases": [
+   "EDSAC II"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "mid"
+ },
+ {
+  "name": "MESM",
+  "aliases": [
+   "Small Electronic Calculating Machine",
+   "МЭСМ"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "mid"
+ },
+ {
+  "name": "MANIAC I",
+  "aliases": [
+   "MANIAC",
+   "Los Alamos MANIAC",
+   "Mathematical Analyzer Numerical Integrator and Computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "mid"
+ },
+ {
+  "name": "JOHNNIAC",
+  "aliases": [
+   "RAND JOHNNIAC"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "deep"
+ },
+ {
+  "name": "ORACLE",
+  "aliases": [
+   "Oak Ridge Automatic Computer and Logical Engine"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "deep"
+ },
+ {
+  "name": "SILLIAC",
+  "aliases": [
+   "Sydney version of ILLIAC"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "deep"
+ },
+ {
+  "name": "WEIZAC",
+  "aliases": [
+   "Weizmann Automatic Computer"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "deep"
+ },
+ {
+  "name": "BESK",
+  "aliases": [
+   "Binär Elektronisk Sekvens Kalkylator"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "deep"
+ },
+ {
+  "name": "APEXC",
+  "aliases": [
+   "All Purpose Electronic X-ray Computer",
+   "Birkbeck APEXC"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "deep"
+ },
+ {
+  "name": "ERMETH",
+  "aliases": [
+   "Elektronische Rechenmaschine der ETH"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "deep"
+ },
+ {
+  "name": "DASK",
+  "aliases": [
+   "Dansk Aritmetisk Sekvens Kalkulator"
+  ],
+  "sub_kind": "Stored-program machines from the late 1940s and early 1950s",
+  "depth": "deep"
+ },
+ {
+  "name": "UNIVAC I",
+  "aliases": [
+   "UNIVAC",
+   "UNIVAC 1",
+   "Universal Automatic Computer",
+   "UNIVAC 1 computer"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "common"
+ },
+ {
+  "name": "IBM 701",
+  "aliases": [
+   "Defense Calculator",
+   "IBM Defense Calculator"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "common"
+ },
+ {
+  "name": "IBM 650",
+  "aliases": [
+   "IBM 650 Magnetic Drum Data Processing Machine"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "common"
+ },
+ {
+  "name": "IBM 704",
+  "aliases": [
+   "704"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "common"
+ },
+ {
+  "name": "Ferranti Mark 1",
+  "aliases": [
+   "Ferranti Mark I",
+   "Manchester Ferranti Mark 1",
+   "Ferranti Mark 1 Star"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "common"
+ },
+ {
+  "name": "Ferranti Pegasus",
+  "aliases": [
+   "Pegasus",
+   "Pegasus computer"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "LEO II",
+  "aliases": [
+   "LEO 2"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "Zuse Z22",
+  "aliases": [
+   "Z22"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "UNIVAC II",
+  "aliases": [
+   "UNIVAC 2"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM 702",
+  "aliases": [
+   "702"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM 709",
+  "aliases": [
+   "709"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "UNIVAC 1103",
+  "aliases": [
+   "ERA 1103",
+   "UNIVAC 1103A"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "Bendix G-15",
+  "aliases": [
+   "G-15",
+   "Bendix G15"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "LGP-30",
+  "aliases": [
+   "Librascope LGP-30",
+   "Royal McBee LGP-30"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "English Electric DEUCE",
+  "aliases": [
+   "DEUCE",
+   "Digital Electronic Universal Computing Engine"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "Ferranti Mercury",
+  "aliases": [
+   "Mercury"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "mid"
+ },
+ {
+  "name": "IBM 705",
+  "aliases": [
+   "705"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "deep"
+ },
+ {
+  "name": "Elliott 803",
+  "aliases": [
+   "803"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "deep"
+ },
+ {
+  "name": "EMIDEC 1100",
+  "aliases": [
+   "EMIDEC"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "deep"
+ },
+ {
+  "name": "Burroughs 220",
+  "aliases": [
+   "Burroughs B220",
+   "B220"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "deep"
+ },
+ {
+  "name": "Ural-1",
+  "aliases": [
+   "Ural 1",
+   "Урал-1"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "deep"
+ },
+ {
+  "name": "M-20",
+  "aliases": [
+   "M20",
+   "М-20"
+  ],
+  "sub_kind": "Commercial and production series",
+  "depth": "deep"
+ },
+ {
+  "name": "TX-0",
+  "aliases": [
+   "TX0",
+   "Transistorized Experimental computer zero"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "common"
+ },
+ {
+  "name": "SAGE AN/FSQ-7",
+  "aliases": [
+   "SAGE",
+   "AN/FSQ-7",
+   "FSQ-7",
+   "Semi-Automatic Ground Environment"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "common"
+ },
+ {
+  "name": "Harwell CADET",
+  "aliases": [
+   "CADET",
+   "Harwell Cadet",
+   "Transistor Computer"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "mid"
+ },
+ {
+  "name": "TRADIC",
+  "aliases": [
+   "Bell Labs TRADIC",
+   "Transistor Digital Computer"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "mid"
+ },
+ {
+  "name": "BESM",
+  "aliases": [
+   "BESM-1",
+   "BESM-2",
+   "Bolshaya Elektronno-Schetnaya Mashina"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Strela",
+  "aliases": [
+   "Strela-1",
+   "Strela computer",
+   "Стрела"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "mid"
+ },
+ {
+  "name": "Setun",
+  "aliases": [
+   "Setun computer",
+   "Сетунь"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "mid"
+ },
+ {
+  "name": "TX-2",
+  "aliases": [
+   "TX2"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "mid"
+ },
+ {
+  "name": "M-1",
+  "aliases": [
+   "M1 Soviet computer",
+   "М-1"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Metrovick 950",
+  "aliases": [
+   "Metropolitan-Vickers 950"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "deep"
+ },
+ {
+  "name": "NORC",
+  "aliases": [
+   "Naval Ordnance Research Calculator",
+   "IBM NORC"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Philco Transac S-2000",
+  "aliases": [
+   "Transac S-2000",
+   "Philco 2000",
+   "Philco S-2000"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "deep"
+ },
+ {
+  "name": "MOBIDIC",
+  "aliases": [
+   "Mobile Digital Computer"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "deep"
+ },
+ {
+  "name": "FUJIC",
+  "aliases": [
+   "FUJI Computer"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "deep"
+ },
+ {
+  "name": "Mailüfterl",
+  "aliases": [
+   "Mailufterl",
+   "Mailuefterl"
+  ],
+  "sub_kind": "Early transistorised and 1950s military machines",
+  "depth": "deep"
+ }
+]

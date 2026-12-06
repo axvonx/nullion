@@ -1,0 +1,999 @@
+[
+ {
+  "name": "80",
+  "aliases": [
+   "HTTP",
+   "port 80",
+   "www"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "common"
+ },
+ {
+  "name": "443",
+  "aliases": [
+   "HTTPS",
+   "port 443",
+   "SSL",
+   "TLS"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "common"
+ },
+ {
+  "name": "8080",
+  "aliases": [
+   "HTTP alternate",
+   "HTTP proxy",
+   "port 8080",
+   "http-alt"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "common"
+ },
+ {
+  "name": "853",
+  "aliases": [
+   "DNS over TLS",
+   "DoT",
+   "port 853"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "mid"
+ },
+ {
+  "name": "8443",
+  "aliases": [
+   "HTTPS alternate",
+   "https-alt",
+   "port 8443"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "mid"
+ },
+ {
+  "name": "5060",
+  "aliases": [
+   "SIP",
+   "Session Initiation Protocol",
+   "port 5060"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "mid"
+ },
+ {
+  "name": "5061",
+  "aliases": [
+   "SIPS",
+   "SIP over TLS",
+   "port 5061"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "deep"
+ },
+ {
+  "name": "8008",
+  "aliases": [
+   "HTTP alternate 8008",
+   "port 8008"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "deep"
+ },
+ {
+  "name": "8000",
+  "aliases": [
+   "http-alt 8000",
+   "port 8000"
+  ],
+  "sub_kind": "web and transport security",
+  "depth": "deep"
+ },
+ {
+  "name": "22",
+  "aliases": [
+   "SSH",
+   "Secure Shell",
+   "port 22",
+   "SFTP"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "common"
+ },
+ {
+  "name": "23",
+  "aliases": [
+   "Telnet",
+   "port 23"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "common"
+ },
+ {
+  "name": "3389",
+  "aliases": [
+   "RDP",
+   "Remote Desktop",
+   "port 3389",
+   "ms-wbt-server"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "common"
+ },
+ {
+  "name": "5900",
+  "aliases": [
+   "VNC",
+   "port 5900",
+   "RFB"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "common"
+ },
+ {
+  "name": "513",
+  "aliases": [
+   "rlogin",
+   "login",
+   "port 513"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "512",
+  "aliases": [
+   "rexec",
+   "exec",
+   "port 512"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "992",
+  "aliases": [
+   "telnets",
+   "Telnet over TLS",
+   "port 992"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "5985",
+  "aliases": [
+   "WinRM",
+   "WS-Management",
+   "port 5985"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "6000",
+  "aliases": [
+   "X11",
+   "X Window System",
+   "port 6000"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "177",
+  "aliases": [
+   "XDMCP",
+   "port 177"
+  ],
+  "sub_kind": "remote access and shell",
+  "depth": "deep"
+ },
+ {
+  "name": "21",
+  "aliases": [
+   "FTP",
+   "port 21",
+   "File Transfer Protocol"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "common"
+ },
+ {
+  "name": "20",
+  "aliases": [
+   "FTP data",
+   "ftp-data",
+   "port 20"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "common"
+ },
+ {
+  "name": "445",
+  "aliases": [
+   "SMB",
+   "CIFS",
+   "Microsoft-DS",
+   "port 445"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "common"
+ },
+ {
+  "name": "69",
+  "aliases": [
+   "TFTP",
+   "Trivial File Transfer Protocol",
+   "port 69"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "common"
+ },
+ {
+  "name": "139",
+  "aliases": [
+   "NetBIOS session",
+   "NetBIOS-SSN",
+   "SMB over NetBIOS",
+   "port 139"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "mid"
+ },
+ {
+  "name": "2049",
+  "aliases": [
+   "NFS",
+   "Network File System",
+   "port 2049"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "mid"
+ },
+ {
+  "name": "873",
+  "aliases": [
+   "rsync",
+   "port 873"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "mid"
+ },
+ {
+  "name": "989",
+  "aliases": [
+   "FTPS data",
+   "ftps-data",
+   "port 989"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "deep"
+ },
+ {
+  "name": "990",
+  "aliases": [
+   "FTPS",
+   "FTP over TLS",
+   "port 990"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "deep"
+ },
+ {
+  "name": "115",
+  "aliases": [
+   "SFTP simple",
+   "Simple File Transfer Protocol",
+   "port 115"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "deep"
+ },
+ {
+  "name": "548",
+  "aliases": [
+   "AFP",
+   "Apple Filing Protocol",
+   "port 548"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "deep"
+ },
+ {
+  "name": "138",
+  "aliases": [
+   "NetBIOS datagram",
+   "netbios-dgm",
+   "port 138"
+  ],
+  "sub_kind": "file transfer and sharing",
+  "depth": "deep"
+ },
+ {
+  "name": "25",
+  "aliases": [
+   "SMTP",
+   "port 25",
+   "Simple Mail Transfer Protocol"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "110",
+  "aliases": [
+   "POP3",
+   "port 110",
+   "Post Office Protocol"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "143",
+  "aliases": [
+   "IMAP",
+   "port 143",
+   "Internet Message Access Protocol"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "587",
+  "aliases": [
+   "SMTP submission",
+   "submission",
+   "port 587"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "465",
+  "aliases": [
+   "SMTPS",
+   "SMTP over TLS",
+   "port 465"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "993",
+  "aliases": [
+   "IMAPS",
+   "IMAP over TLS",
+   "port 993"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "995",
+  "aliases": [
+   "POP3S",
+   "POP3 over TLS",
+   "port 995"
+  ],
+  "sub_kind": "mail",
+  "depth": "common"
+ },
+ {
+  "name": "109",
+  "aliases": [
+   "POP2",
+   "port 109"
+  ],
+  "sub_kind": "mail",
+  "depth": "deep"
+ },
+ {
+  "name": "220",
+  "aliases": [
+   "IMAP3",
+   "port 220"
+  ],
+  "sub_kind": "mail",
+  "depth": "deep"
+ },
+ {
+  "name": "53",
+  "aliases": [
+   "DNS",
+   "Domain Name System",
+   "port 53"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "common"
+ },
+ {
+  "name": "123",
+  "aliases": [
+   "NTP",
+   "Network Time Protocol",
+   "port 123"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "common"
+ },
+ {
+  "name": "389",
+  "aliases": [
+   "LDAP",
+   "port 389"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "common"
+ },
+ {
+  "name": "67",
+  "aliases": [
+   "DHCP server",
+   "BOOTP server",
+   "bootps",
+   "port 67"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "common"
+ },
+ {
+  "name": "68",
+  "aliases": [
+   "DHCP client",
+   "BOOTP client",
+   "bootpc",
+   "port 68"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "mid"
+ },
+ {
+  "name": "636",
+  "aliases": [
+   "LDAPS",
+   "LDAP over TLS",
+   "port 636"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "mid"
+ },
+ {
+  "name": "88",
+  "aliases": [
+   "Kerberos",
+   "port 88"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "mid"
+ },
+ {
+  "name": "43",
+  "aliases": [
+   "WHOIS",
+   "port 43"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "mid"
+ },
+ {
+  "name": "5353",
+  "aliases": [
+   "mDNS",
+   "multicast DNS",
+   "Bonjour",
+   "port 5353"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "deep"
+ },
+ {
+  "name": "464",
+  "aliases": [
+   "kpasswd",
+   "Kerberos password change",
+   "port 464"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "deep"
+ },
+ {
+  "name": "546",
+  "aliases": [
+   "DHCPv6 client",
+   "port 546"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "deep"
+ },
+ {
+  "name": "547",
+  "aliases": [
+   "DHCPv6 server",
+   "port 547"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "deep"
+ },
+ {
+  "name": "3268",
+  "aliases": [
+   "LDAP global catalog",
+   "Global Catalog",
+   "port 3268"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "deep"
+ },
+ {
+  "name": "953",
+  "aliases": [
+   "rndc",
+   "BIND control",
+   "port 953"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "deep"
+ },
+ {
+  "name": "42",
+  "aliases": [
+   "nameserver",
+   "WINS",
+   "Host Name Server",
+   "port 42"
+  ],
+  "sub_kind": "naming, addressing and time",
+  "depth": "deep"
+ },
+ {
+  "name": "161",
+  "aliases": [
+   "SNMP",
+   "port 161"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "common"
+ },
+ {
+  "name": "514",
+  "aliases": [
+   "syslog",
+   "rsh",
+   "remote shell",
+   "port 514"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "common"
+ },
+ {
+  "name": "179",
+  "aliases": [
+   "BGP",
+   "Border Gateway Protocol",
+   "port 179"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "common"
+ },
+ {
+  "name": "162",
+  "aliases": [
+   "SNMP trap",
+   "snmptrap",
+   "port 162"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "mid"
+ },
+ {
+  "name": "520",
+  "aliases": [
+   "RIP",
+   "Routing Information Protocol",
+   "port 520"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "mid"
+ },
+ {
+  "name": "1812",
+  "aliases": [
+   "RADIUS",
+   "RADIUS authentication",
+   "port 1812"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "mid"
+ },
+ {
+  "name": "1813",
+  "aliases": [
+   "RADIUS accounting",
+   "port 1813"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "49",
+  "aliases": [
+   "TACACS",
+   "TACACS+",
+   "port 49"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "521",
+  "aliases": [
+   "RIPng",
+   "port 521"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "830",
+  "aliases": [
+   "NETCONF",
+   "NETCONF over SSH",
+   "port 830"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "646",
+  "aliases": [
+   "LDP",
+   "Label Distribution Protocol",
+   "port 646"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "4789",
+  "aliases": [
+   "VXLAN",
+   "port 4789"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "3784",
+  "aliases": [
+   "BFD",
+   "Bidirectional Forwarding Detection",
+   "port 3784"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "6343",
+  "aliases": [
+   "sFlow",
+   "port 6343"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "639",
+  "aliases": [
+   "MSDP",
+   "Multicast Source Discovery Protocol",
+   "port 639"
+  ],
+  "sub_kind": "network management and logging",
+  "depth": "deep"
+ },
+ {
+  "name": "3306",
+  "aliases": [
+   "MySQL",
+   "MariaDB",
+   "port 3306"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "common"
+ },
+ {
+  "name": "5432",
+  "aliases": [
+   "PostgreSQL",
+   "Postgres",
+   "port 5432"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "common"
+ },
+ {
+  "name": "6379",
+  "aliases": [
+   "Redis",
+   "port 6379"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "common"
+ },
+ {
+  "name": "1433",
+  "aliases": [
+   "SQL Server",
+   "MSSQL",
+   "Microsoft SQL Server",
+   "port 1433"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "common"
+ },
+ {
+  "name": "27017",
+  "aliases": [
+   "MongoDB",
+   "Mongo",
+   "port 27017"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "common"
+ },
+ {
+  "name": "1521",
+  "aliases": [
+   "Oracle",
+   "Oracle listener",
+   "TNS",
+   "port 1521"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "mid"
+ },
+ {
+  "name": "9200",
+  "aliases": [
+   "Elasticsearch",
+   "port 9200"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "mid"
+ },
+ {
+  "name": "11211",
+  "aliases": [
+   "Memcached",
+   "port 11211"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "mid"
+ },
+ {
+  "name": "5672",
+  "aliases": [
+   "AMQP",
+   "RabbitMQ",
+   "port 5672"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "mid"
+ },
+ {
+  "name": "9092",
+  "aliases": [
+   "Kafka",
+   "Apache Kafka",
+   "port 9092"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "mid"
+ },
+ {
+  "name": "5984",
+  "aliases": [
+   "CouchDB",
+   "port 5984"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "deep"
+ },
+ {
+  "name": "9042",
+  "aliases": [
+   "Cassandra",
+   "CQL",
+   "port 9042"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "deep"
+ },
+ {
+  "name": "2379",
+  "aliases": [
+   "etcd",
+   "etcd client",
+   "port 2379"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "deep"
+ },
+ {
+  "name": "2181",
+  "aliases": [
+   "ZooKeeper",
+   "Apache ZooKeeper",
+   "port 2181"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "deep"
+ },
+ {
+  "name": "7474",
+  "aliases": [
+   "Neo4j",
+   "Neo4j HTTP",
+   "port 7474"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "deep"
+ },
+ {
+  "name": "8086",
+  "aliases": [
+   "InfluxDB",
+   "port 8086"
+  ],
+  "sub_kind": "databases and data stores",
+  "depth": "deep"
+ },
+ {
+  "name": "79",
+  "aliases": [
+   "Finger",
+   "port 79"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "mid"
+ },
+ {
+  "name": "119",
+  "aliases": [
+   "NNTP",
+   "Usenet",
+   "Network News Transfer Protocol",
+   "port 119"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "mid"
+ },
+ {
+  "name": "7",
+  "aliases": [
+   "Echo",
+   "port 7"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "9",
+  "aliases": [
+   "Discard",
+   "port 9"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "13",
+  "aliases": [
+   "Daytime",
+   "port 13"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "19",
+  "aliases": [
+   "Chargen",
+   "Character Generator",
+   "port 19"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "37",
+  "aliases": [
+   "Time",
+   "Time protocol",
+   "port 37"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "17",
+  "aliases": [
+   "QOTD",
+   "Quote of the Day",
+   "port 17"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "11",
+  "aliases": [
+   "systat",
+   "Active Users",
+   "port 11"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "15",
+  "aliases": [
+   "netstat",
+   "port 15"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "70",
+  "aliases": [
+   "Gopher",
+   "port 70"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "113",
+  "aliases": [
+   "ident",
+   "auth",
+   "Identification Protocol",
+   "port 113"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "1",
+  "aliases": [
+   "tcpmux",
+   "TCP Port Service Multiplexer",
+   "port 1"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "101",
+  "aliases": [
+   "hostname",
+   "NIC Host Name Server",
+   "port 101"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ },
+ {
+  "name": "6667",
+  "aliases": [
+   "IRC",
+   "Internet Relay Chat",
+   "port 6667"
+  ],
+  "sub_kind": "legacy and informational services",
+  "depth": "deep"
+ }
+]

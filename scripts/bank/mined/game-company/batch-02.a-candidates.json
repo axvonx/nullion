@@ -1,0 +1,4678 @@
+{
+ "game-company": [
+  {
+   "name": "Nintendo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Nintendo (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sega",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Sega (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sony Interactive Entertainment",
+   "aliases": [
+    "Sony",
+    "SIE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Sony Interactive Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Electronic Arts",
+   "aliases": [
+    "EA"
+   ],
+   "judge": "npe",
+   "evidence": "EA Black Box (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Activision",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Activision (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ubisoft",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ubisoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Capcom",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Capcom (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Konami",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Konami (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Square Enix",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Square Enix (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bandai Namco Entertainment",
+   "aliases": [
+    "Bandai Namco"
+   ],
+   "judge": "npe",
+   "evidence": "Bandai Namco Entertainment Bandai Namco Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Xbox Game Studios",
+   "aliases": [
+    "Microsoft"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Casual Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Epic Games",
+   "aliases": [
+    "Epic"
+   ],
+   "judge": "npe",
+   "evidence": "Epic Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Blizzard Entertainment",
+   "aliases": [
+    "Blizzard"
+   ],
+   "judge": "npe",
+   "evidence": "Blizzard Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Valve",
+   "aliases": [
+    "Valve Corporation"
+   ],
+   "judge": "npe",
+   "evidence": "Valve (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar Games",
+   "aliases": [
+    "Rockstar"
+   ],
+   "judge": "npe",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bethesda Game Studios",
+   "aliases": [
+    "Bethesda"
+   ],
+   "judge": "leak",
+   "evidence": "Bethesda Game Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "id Software",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "id Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bungie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bungie (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "BioWare",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BioWare (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "CD Projekt Red",
+   "aliases": [
+    "CDPR"
+   ],
+   "judge": "leak",
+   "evidence": "CD Projekt Red (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Naughty Dog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Naughty Dog (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Supercell",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Supercell (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zynga (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "King",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "King (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rovio Entertainment",
+   "aliases": [
+    "Rovio"
+   ],
+   "judge": "leak",
+   "evidence": "Rovio Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Riot Games",
+   "aliases": [
+    "Riot"
+   ],
+   "judge": "leak",
+   "evidence": "Riot Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mojang AB",
+   "aliases": [
+    "Mojang"
+   ],
+   "judge": "leak",
+   "evidence": "Mojang AB (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Atari Interactive",
+   "aliases": [
+    "Hasbro Interactive"
+   ],
+   "judge": "leak",
+   "evidence": "Atari Interactive (formerly Hasbro Interactive) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rare",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rare (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Insomniac Games",
+   "aliases": [
+    "Insomniac"
+   ],
+   "judge": "leak",
+   "evidence": "Insomniac Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gearbox Software",
+   "aliases": [
+    "Gearbox"
+   ],
+   "judge": "leak",
+   "evidence": "Gearbox Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Infinity Ward",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infinity Ward (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Treyarch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Treyarch (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sledgehammer Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sledgehammer Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Firaxis Games",
+   "aliases": [
+    "Firaxis"
+   ],
+   "judge": "leak",
+   "evidence": "Firaxis Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Maxis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Maxis (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Westwood Studios",
+   "aliases": [
+    "Westwood"
+   ],
+   "judge": "leak",
+   "evidence": "Westwood Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "LucasArts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LucasArts (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Infocom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Infocom (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Atlus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Atlus (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Midway Games",
+   "aliases": [
+    "Midway"
+   ],
+   "judge": "leak",
+   "evidence": "Midway Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Acclaim Entertainment",
+   "aliases": [
+    "Acclaim"
+   ],
+   "judge": "leak",
+   "evidence": "Acclaim Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Interplay Entertainment",
+   "aliases": [
+    "Interplay"
+   ],
+   "judge": "leak",
+   "evidence": "Interplay Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sierra Entertainment",
+   "aliases": [
+    "Sierra On-Line",
+    "Sierra"
+   ],
+   "judge": "leak",
+   "evidence": "Sierra Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "THQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "THQ (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "THQ Nordic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "THQ Nordic (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Taito",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Taito (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "SNK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SNK (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Namco Tales Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Namco Tales Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bandai Namco Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bandai Namco Entertainment Bandai Namco Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Koei Tecmo Games",
+   "aliases": [
+    "Koei"
+   ],
+   "judge": "race",
+   "evidence": "Koei Tecmo Games (formerly Koei) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tecmo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Koei Tecmo Games (formerly Koei) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Team Ninja",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Team Ninja (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Game Freak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Game Freak (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "HAL Laboratory",
+   "aliases": [
+    "HAL"
+   ],
+   "judge": "race",
+   "evidence": "HAL Laboratory (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Intelligent Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Intelligent Systems (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Retro Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Retro Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Monolith Soft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Monolith Soft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Next Level Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Next Level Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nintendo Software Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nintendo Software Technology (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Level-5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Level-5 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cygames",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cygames (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arc System Works",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arc System Works (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "PlatinumGames",
+   "aliases": [
+    "Platinum Games"
+   ],
+   "judge": "race",
+   "evidence": "PlatinumGames (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "FromSoftware",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FromSoftware (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kojima Productions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kojima Productions (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nihon Falcom",
+   "aliases": [
+    "Falcom"
+   ],
+   "judge": "race",
+   "evidence": "Nihon Falcom (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nippon Ichi Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nippon Ichi Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Irem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Irem (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Jaleco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jaleco (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Hudson Soft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hudson Soft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sunsoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sunsoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Treasure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treasure (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cave",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cave (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Toaplan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Toaplan (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Compile Heart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compile Heart (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Idea Factory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Idea Factory (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Spike Chunsoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spike Chunsoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Spike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spike (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Chunsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chunsoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tri-Ace",
+   "aliases": [
+    "tri-Ace"
+   ],
+   "judge": "race",
+   "evidence": "tri-Ace (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Camelot Software Planning",
+   "aliases": [
+    "Camelot"
+   ],
+   "judge": "race",
+   "evidence": "Camelot Software Planning (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Grasshopper Manufacture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grasshopper Manufacture (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Clover Studio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clover Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Marvelous",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Marvelous (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Natsume Atari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Natsume Atari (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Natsume Inc.",
+   "aliases": [
+    "Natsume"
+   ],
+   "judge": "race",
+   "evidence": "Natsume Atari (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Inti Creates",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inti Creates (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Game Arts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Game Arts (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Genki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genki (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gust",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gust (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Acquire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acquire (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Access Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Access Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Alfa System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alfa System (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "AlphaDream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AlphaDream (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ancient",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ancient (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arika (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Artdink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artdink (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "ArtePiazza",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArtePiazza (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Artoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artoon (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arzest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arzest (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cavia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cavia (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cing (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Clap Hanz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clap Hanz (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Climax Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Climax Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "CyberConnect2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CyberConnect2 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "CyberStep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CyberStep (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Culture Brain Excel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Culture Brain Excel (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Dimps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dimps (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eighting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eighting (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "FuRyu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FuRyu (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Felistella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Felistella (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ganbarion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ganbarion (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Good-Feel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Good-Feel (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Granzella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Granzella (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Grezzo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grezzo (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "GungHo Online Entertainment",
+   "aliases": [
+    "GungHo"
+   ],
+   "judge": "race",
+   "evidence": "GungHo Online Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Human Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Human Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Imageepoch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imageepoch (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Imagineer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Imagineer (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Love-de-Lic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Love-de-Lic (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kairosoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kairosoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Media.Vision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Media.Vision (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mistwalker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mistwalker (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NanaOn-Sha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NanaOn-Sha (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Omega Force",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Omega Force (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Q-Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Q-Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Quintet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quintet (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sandlot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sandlot (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Shin'en Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shin'en Multimedia (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Silicon Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silicon Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tamsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tamsoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "T&E Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "T&E Soft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tose (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Vanillaware",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vanillaware (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Vanpool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vanpool (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Yuke's",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yuke's (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Vic Tokai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vic Tokai (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Westone Bit Entertainment",
+   "aliases": [
+    "Westone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Westone Bit Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "UEP Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UEP Systems (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sting Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sting Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Syn Sophia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Syn Sophia (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Too Kyo Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Too Kyo Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tokyo RPG Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tokyo RPG Factory (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Team Asobi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Team Asobi (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tango Gameworks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tango Gameworks (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "MAGES.",
+   "aliases": [
+    "5pb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MAGES. (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mitchell Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mitchell Corporation (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Minakuchi Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Minakuchi Engineering (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Matrix Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Matrix Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Millennium Kitchen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Millennium Kitchen (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Now Production",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Now Production (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nude Maker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nude Maker (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "0verflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "0verflow (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Examu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Examu (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "indieszero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "indieszero (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Aquria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aquria (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "AQ Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AQ Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Crafts & Meister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crafts & Meister (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "feelplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "feelplus (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "h.a.n.d.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "h.a.n.d. (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Hanaho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hanaho (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "HexaDrive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HexaDrive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sora Ltd.",
+   "aliases": [
+    "Sora"
+   ],
+   "judge": "race",
+   "evidence": "Project Sora (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "skip Ltd.",
+   "aliases": [
+    "skip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "skip Ltd. (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Success",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Success (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "SystemSoft Beta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SystemSoft Beta (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Neverland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neverland (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Japan Studio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Japan Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "PlayStation Studios",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PlayStation Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Santa Monica Studio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Santa Monica Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Polyphony Digital",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Polyphony Digital (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Media Molecule",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Media Molecule (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Guerrilla Games",
+   "aliases": [
+    "Guerrilla"
+   ],
+   "judge": "leak",
+   "evidence": "Guerrilla Cambridge (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Guerrilla Cambridge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guerrilla Cambridge (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sucker Punch Productions",
+   "aliases": [
+    "Sucker Punch"
+   ],
+   "judge": "race",
+   "evidence": "Sucker Punch Productions (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bend Studio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bend Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bluepoint Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bluepoint Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "London Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "London Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Studio Liverpool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Studio Liverpool (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Evolution Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evolution Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Zipper Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zipper Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "989 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "38 Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ready at Dawn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ready at Dawn (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Quantic Dream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quantic Dream (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Firesprite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Firesprite (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Halo Studios",
+   "aliases": [
+    "343 Industries"
+   ],
+   "judge": "race",
+   "evidence": "Halo Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "The Coalition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Coalition (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Turn 10 Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Turn 10 Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Playground Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Playground Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Undead Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Undead Labs (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ninja Theory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ninja Theory (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Compulsion Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compulsion Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "The Initiative",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Initiative (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Obsidian Entertainment",
+   "aliases": [
+    "Obsidian"
+   ],
+   "judge": "leak",
+   "evidence": "Obsidian Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "inXile Entertainment",
+   "aliases": [
+    "inXile"
+   ],
+   "judge": "race",
+   "evidence": "inXile Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Double Fine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Double Fine (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arkane Studios",
+   "aliases": [
+    "Arkane"
+   ],
+   "judge": "race",
+   "evidence": "Arkane Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "MachineGames",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MachineGames (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "ZeniMax Online Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ZeniMax Online Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Lionhead Studios",
+   "aliases": [
+    "Lionhead"
+   ],
+   "judge": "race",
+   "evidence": "Lionhead Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Wahoo Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wahoo Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ensemble Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ensemble Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Microsoft Casual Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Casual Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ion Storm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ion Storm (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ion Storm Austin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ion Storm Austin (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Looking Glass Studios",
+   "aliases": [
+    "Looking Glass"
+   ],
+   "judge": "race",
+   "evidence": "Looking Glass Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Origin Systems",
+   "aliases": [
+    "Origin"
+   ],
+   "judge": "race",
+   "evidence": "Origin Systems (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Black Isle Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Black Isle Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bullfrog Productions",
+   "aliases": [
+    "Bullfrog"
+   ],
+   "judge": "race",
+   "evidence": "Bullfrog Productions (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bizarre Creations",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bizarre Creations (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Black Rock Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Black Rock Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bitmap Brothers",
+   "aliases": [
+    "The Bitmap Brothers"
+   ],
+   "judge": "race",
+   "evidence": "The Bitmap Brothers (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Broderbund",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Broderbund (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Accolade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Accolade (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Access Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Access Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Epyx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Epyx (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "MicroProse Software",
+   "aliases": [
+    "MicroProse"
+   ],
+   "judge": "race",
+   "evidence": "MicroProse Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Strategic Simulations",
+   "aliases": [
+    "SSI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Strategic Simulations (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ocean Software",
+   "aliases": [
+    "Ocean"
+   ],
+   "judge": "race",
+   "evidence": "Ocean Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gremlin Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gremlin Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Core Design",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Core Design (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eidos-Montréal",
+   "aliases": [
+    "Eidos Montreal"
+   ],
+   "judge": "race",
+   "evidence": "Eidos-Montréal (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ultimate Play the Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ultimate Play the Game (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Elite Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elite Systems (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Llamasoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Llamasoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sensible Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sensible Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Psygnosis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Revolution Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Revolution Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Team17",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Team17 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Codemasters",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Codemasters (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Creative Assembly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Creative Assembly (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rebellion Developments",
+   "aliases": [
+    "Rebellion"
+   ],
+   "judge": "race",
+   "evidence": "Rebellion Developments (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rebellion Warwick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rebellion Warwick (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Frontier Developments",
+   "aliases": [
+    "Frontier"
+   ],
+   "judge": "race",
+   "evidence": "Frontier Developments (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Splash Damage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Splash Damage (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sumo Digital",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sumo Digital (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Traveller's Tales",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Traveller's Tales (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Hello Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hello Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Media Molecule",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Media Molecule (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mediatonic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mediatonic (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Jagex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jagex (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Introversion Software",
+   "aliases": [
+    "Introversion"
+   ],
+   "judge": "race",
+   "evidence": "Introversion Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kuju Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kuju Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Lift London",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lift London (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Realtime Worlds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Realtime Worlds (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Pivotal Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pivotal Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Slightly Mad Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slightly Mad Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Stainless Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stainless Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sports Interactive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sports Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Swordfish Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swordfish Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eurocom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eurocom (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Climax Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Climax Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Dambuster Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dambuster Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Criterion Games",
+   "aliases": [
+    "Criterion"
+   ],
+   "judge": "race",
+   "evidence": "Criterion Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cohort Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cohort Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cauldron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cauldron (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Digital Reality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Reality (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Digital Extremes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digital Extremes (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Digital Eclipse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digital Eclipse (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Dovetail Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dovetail Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Games Workshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "2K",
+   "aliases": [
+    "2K Games"
+   ],
+   "judge": "npe",
+   "evidence": "2K Czech (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "2K Czech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Czech (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Take-Two Interactive",
+   "aliases": [
+    "Take-Two"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Visual Concepts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Visual Concepts (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Firaxis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Firaxis Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Hangar 13",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hangar 13 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cloud Chamber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Rockstar North",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar London",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar Leeds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar Lincoln",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar New England",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar San Diego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar Toronto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rockstar Dundee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Dundee (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Private Division",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Private Division (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "EA DICE",
+   "aliases": [
+    "EA Digital Illusions",
+    "DICE",
+    "Digital Illusions CE"
+   ],
+   "judge": "race",
+   "evidence": "EA Digital Illusions (EA DICE) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "EA Black Box",
+   "aliases": [
+    "Black Box Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EA Black Box (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "EA Gothenburg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EA Gothenburg (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "EA Phenomic",
+   "aliases": [
+    "Phenomic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EA Phenomic (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "EA Salt Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EA Salt Lake (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "EA Tiburon",
+   "aliases": [
+    "EA Orlando",
+    "Tiburon Entertainment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EA Tiburon (formerly EA Orlando, Tiburon Entertainment) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "EA Vancouver",
+   "aliases": [
+    "Distinctive Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EA Vancouver (formerly Distinctive Software) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Respawn Entertainment",
+   "aliases": [
+    "Respawn"
+   ],
+   "judge": "leak",
+   "evidence": "Respawn Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Motive Studio",
+   "aliases": [
+    "EA Motive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motive Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Danger Close Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Danger Close Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Visceral Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Visceral Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Criterion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Criterion Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Pandemic Studios",
+   "aliases": [
+    "Pandemic"
+   ],
+   "judge": "race",
+   "evidence": "Pandemic Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Raven Software",
+   "aliases": [
+    "Raven"
+   ],
+   "judge": "race",
+   "evidence": "Raven Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Vicarious Visions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vicarious Visions (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Toys for Bob",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toys for Bob (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "High Moon Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "High Moon Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Beenox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beenox (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Neversoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neversoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Radical Entertainment",
+   "aliases": [
+    "Radical"
+   ],
+   "judge": "race",
+   "evidence": "Radical Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Blue Byte",
+   "aliases": [
+    "Ubisoft Blue Byte"
+   ],
+   "judge": "race",
+   "evidence": "Ubisoft Blue Byte (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ubisoft Reflections",
+   "aliases": [
+    "Reflections Interactive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ubisoft Reflections (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ubisoft Leamington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ubisoft Leamington (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Massive Entertainment",
+   "aliases": [
+    "Massive"
+   ],
+   "judge": "race",
+   "evidence": "Massive Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Red Storm Entertainment",
+   "aliases": [
+    "Red Storm"
+   ],
+   "judge": "race",
+   "evidence": "Red Storm Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gameloft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gameloft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ubisoft Montreal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Cryo Interactive",
+   "aliases": [
+    "Cryo"
+   ],
+   "judge": "race",
+   "evidence": "Cryo Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Coktel Vision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coktel Vision (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ankama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ankama (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Atelier 801",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atelier 801 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Don't Nod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Don't Nod (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Dotemu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dotemu (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eden Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eden Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Focus Entertainment",
+   "aliases": [
+    "Focus Home Interactive"
+   ],
+   "judge": "race",
+   "evidence": "Focus Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Étranges Libellules",
+   "aliases": [
+    "Etranges Libellules"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Étranges Libellules (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kylotonn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kylotonn (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Motion Twin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Motion Twin (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Shiro Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shiro Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Pendulo Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pendulo Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mercury Steam",
+   "aliases": [
+    "MercurySteam"
+   ],
+   "judge": "race",
+   "evidence": "Mercury Steam (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Neko Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neko Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cyanide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyanide (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eugen Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eugen Systems (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Amazon Games",
+   "aliases": [
+    "Amazon Game Studios"
+   ],
+   "judge": "race",
+   "evidence": "Amazon Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Amazon Game Studios, Orange County",
+   "aliases": [
+    "Double Helix Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amazon Game Studios, Orange County (formerly Double Helix Games) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Daedalic Entertainment",
+   "aliases": [
+    "Daedalic"
+   ],
+   "judge": "race",
+   "evidence": "Daedalic Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Deck13",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deck13 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Black Forest Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Black Forest Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Crytek",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crytek (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Crytek UK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crytek UK (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Egosoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Egosoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Yager Development",
+   "aliases": [
+    "Yager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yager Development (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Piranha Bytes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Piranha Bytes (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Reality Pump Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reality Pump Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bauhaus Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bauhaus Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ascaron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ascaron (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Attic Entertainment Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Attic Entertainment Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kalypso Media",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kalypso Media (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Limbic Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Limbic Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Spellbound Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spellbound Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Topware Interactive",
+   "aliases": [
+    "TopWare Interactive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TopWare Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Funcom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Funcom (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Remedy Entertainment",
+   "aliases": [
+    "Remedy"
+   ],
+   "judge": "race",
+   "evidence": "Remedy Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Housemarque",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Housemarque (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Supermassive Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Supermassive Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rovio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rovio Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "RedLynx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RedLynx (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Frozenbyte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frozenbyte (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Colossal Order",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Colossal Order (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Starbreeze Studios",
+   "aliases": [
+    "Starbreeze"
+   ],
+   "judge": "race",
+   "evidence": "Starbreeze Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Avalanche Studios Group",
+   "aliases": [
+    "Avalanche Studios"
+   ],
+   "judge": "race",
+   "evidence": "Avalanche Studios Group (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "IO Interactive",
+   "aliases": [
+    "IOI"
+   ],
+   "judge": "race",
+   "evidence": "IO Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Paradox Development Studio",
+   "aliases": [
+    "Paradox Interactive"
+   ],
+   "judge": "race",
+   "evidence": "Paradox Development Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Fatshark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fatshark (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Coffee Stain Studios",
+   "aliases": [
+    "Coffee Stain"
+   ],
+   "judge": "race",
+   "evidence": "Coffee Stain Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tarsier Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tarsier Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Hazelight Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hazelight Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Image & Form",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Image & Form (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Might and Delight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Might and Delight (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Press Play",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Press Play (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arrowhead Game Studios",
+   "aliases": [
+    "Arrowhead"
+   ],
+   "judge": "race",
+   "evidence": "Arrowhead Game Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bulkhead",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bulkhead (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Frictional Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Frictional Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mimimi Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mimimi Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bohemia Interactive",
+   "aliases": [
+    "Bohemia"
+   ],
+   "judge": "race",
+   "evidence": "Bohemia Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Warhorse Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Warhorse Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Croteam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Croteam (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Haemimont Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Haemimont Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "GSC Game World",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GSC Game World (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "4A Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4A Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "1C Company",
+   "aliases": [
+    "1C"
+   ],
+   "judge": "race",
+   "evidence": "1C Company (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Akella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Akella (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ice-Pick Lodge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ice-Pick Lodge (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nival",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nival (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gaijin Entertainment",
+   "aliases": [
+    "Gaijin"
+   ],
+   "judge": "race",
+   "evidence": "Gaijin Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Wargaming",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lesta Studio (formerly Wargaming Saint Petersburg) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Lesta Studio",
+   "aliases": [
+    "Wargaming Saint Petersburg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lesta Studio (formerly Wargaming Saint Petersburg) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Wargaming Chicago-Baltimore",
+   "aliases": [
+    "Day 1 Studios",
+    "Meyer/Glass Interactive",
+    "Wargaming West"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wargaming Chicago-Baltimore (formerly Meyer/Glass Interactive, Day 1 Studios, and Wargaming West Corporation) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Wargaming Seattle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wargaming Seattle (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Techland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Techland (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "People Can Fly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "People Can Fly (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bloober Team",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bloober Team (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "11 Bit Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "11 Bit Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "CI Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CI Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Flying Wild Hog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flying Wild Hog (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "The Farm 51",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Farm 51 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Teyon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Teyon (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ten Square Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ten Square Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rebel Wolves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rebel Wolves (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Pixel Federation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pixel Federation (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nordeus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nordeus (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Zen Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zen Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Moon Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "High Moon Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Epic Games",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Epic Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bluehole Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bluehole Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "PUBG Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PUBG Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Krafton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Shift Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shift Up (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Smilegate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Smilegate (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nexon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexon (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NCSoft",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NCSoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Com2uS",
+   "aliases": [
+    "Gamevil",
+    "Com2uS Holdings"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Com2uS (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Netmarble",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "WeMade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WeMade (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NDOORS Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NDOORS Corporation (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "KOG Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KOG Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eyedentity Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eyedentity Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Wizet",
+   "aliases": [
+    "Wizet studio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wizet studio (Nexon development 1st division) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Phantagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phantagram (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gravity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gravity (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "miHoYo",
+   "aliases": [
+    "HoYoverse"
+   ],
+   "judge": "race",
+   "evidence": "miHoYo (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tencent Games",
+   "aliases": [
+    "Tencent"
+   ],
+   "judge": "leak",
+   "evidence": "Tencent (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "TiMi Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TiMi Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NetEase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetEase (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Perfect World",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Perfect World (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Moonton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moonton (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Shengqu Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shengqu Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Snail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snail (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kongzhong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kongzhong (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NetDragon Websoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetDragon Websoft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Virtuos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtuos (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "DeNA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DeNA (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Asobo Studio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Asobo Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Behaviour Interactive",
+   "aliases": [
+    "Behaviour"
+   ],
+   "judge": "race",
+   "evidence": "Behaviour Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Behaviour Santiago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Behaviour Santiago (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Big Blue Bubble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Blue Bubble (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Big Huge Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Big Huge Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Big Ant Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Ant Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bluepoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bluepoint Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Blitz Games Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blitz Games Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Blue Fang Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blue Fang Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Blue Tongue Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blue Tongue Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Boss Fight Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boss Fight Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Boss Key Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boss Key Productions (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Budcat Creations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Budcat Creations (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bugbear Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bugbear Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Capcom Vancouver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Capcom Vancouver (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Carbine Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Carbine Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Certain Affinity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Certain Affinity (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Chair Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chair Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cloud Imperium Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cloud Imperium Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cryptic Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cryptic Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Crystal Dynamics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Crystal Dynamics (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cyan Worlds",
+   "aliases": [
+    "Cyan"
+   ],
+   "judge": "race",
+   "evidence": "Cyan Worlds (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cyberlore Studios",
+   "aliases": [
+    "Blueline Simulations"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cyberlore Studios (Blueline Simulations) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Daybreak Game Company",
+   "aliases": [
+    "Sony Online Entertainment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Daybreak Game Company (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Deadline Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deadline Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Demiurge Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Demiurge Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Die Gute Fabrik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Die Gute Fabrik (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Disney Interactive Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disney Interactive Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Don Bluth Entertainment",
+   "aliases": [
+    "Sullivan Bluth Studios"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Don Bluth Entertainment (formerly Sullivan Bluth Studios) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Dynamix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dynamix (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eagle Dynamics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eagle Dynamics (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eat Sleep Play",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eat Sleep Play (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Facepunch Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Facepunch Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "FASA Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FASA Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Firefly Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Firefly Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "First Star Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "First Star Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Flagship Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flagship Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Foundation 9 Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Foundation 9 Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Frogwares",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frogwares (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Frog City Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frog City Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "FTL Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FTL Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Fun Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fun Labs (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "GameHouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GameHouse (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Glu Mobile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Glu Mobile (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Goodgame Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Goodgame Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gray Matter Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gray Matter Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Grinding Gear Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grinding Gear Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Griptonite Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Griptonite Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gunfire Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gunfire Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Halfbrick",
+   "aliases": [
+    "Halfbrick Studios"
+   ],
+   "judge": "race",
+   "evidence": "Halfbrick (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Harebrained Schemes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Harebrained Schemes (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Harmonix Music Systems",
+   "aliases": [
+    "Harmonix"
+   ],
+   "judge": "race",
+   "evidence": "Harmonix Music Systems (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Heavy Iron Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heavy Iron Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "HB Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HB Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "High Impact Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "High Impact Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "High Voltage Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "High Voltage Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Hothead Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hothead Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Human Head Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Human Head Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Humongous Entertainment",
+   "aliases": [
+    "Humongous"
+   ],
+   "judge": "race",
+   "evidence": "Humongous Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Hyperion Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hyperion Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Idol Minds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Idol Minds (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Incognito Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Incognito Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Incredible Technologies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Incredible Technologies (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Innerloop Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Innerloop Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Iron Galaxy Studios",
+   "aliases": [
+    "Iron Galaxy"
+   ],
+   "judge": "race",
+   "evidence": "Iron Galaxy Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Iron Lore Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iron Lore Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Irrational Games",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Irrational Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ivory Tower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ivory Tower (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Jackbox Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jackbox Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Jam City",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jam City (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Javaground",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Javaground (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "JV Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JV Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kaos Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kaos Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Keen Software House",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keen Software House (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kesmai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kesmai (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kiloo Games",
+   "aliases": [
+    "Kiloo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kiloo Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Klei Entertainment",
+   "aliases": [
+    "Klei"
+   ],
+   "judge": "race",
+   "evidence": "Klei Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Krome Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krome Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kunos Simulazioni",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kunos Simulazioni (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kush Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kush Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Kuma Reality Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kuma Reality Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Larian Studios",
+   "aliases": [
+    "Larian"
+   ],
+   "judge": "race",
+   "evidence": "Larian Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Left Field Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Left Field Productions (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Legacy Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Legacy Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Legend Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Legend Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Legendo Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Legendo Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Liquid Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liquid Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Linden Lab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linden Lab (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Locomotive Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Locomotive Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Luxoflux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luxoflux (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Majesco",
+   "aliases": [
+    "Majesco Entertainment"
+   ],
+   "judge": "race",
+   "evidence": "Majesco (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Metropolis Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metropolis Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Midway Studios – Newcastle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Midway Studios – Newcastle (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Milestone",
+   "aliases": [
+    "Milestone srl"
+   ],
+   "judge": "race",
+   "evidence": "Milestone (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mode 7 Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mode 7 Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Monolith Productions",
+   "aliases": [
+    "Monolith"
+   ],
+   "judge": "race",
+   "evidence": "Monolith Productions (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Monster Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monster Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Monte Cristo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monte Cristo (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mythic Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mythic Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nadeo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nadeo (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nanobit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nanobit (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NaturalMotion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NaturalMotion (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NetDevil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetDevil (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NetherRealm Studios",
+   "aliases": [
+    "NetherRealm"
+   ],
+   "judge": "race",
+   "evidence": "NetherRealm Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "New World Computing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "New World Computing (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Niantic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Niantic (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nicalis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nicalis (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Night School Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Night School Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nimble Giant Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nimble Giant Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NovaLogic",
+   "aliases": [
+    "Novalogic"
+   ],
+   "judge": "race",
+   "evidence": "NovaLogic (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NuFX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NuFX (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "n-Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "n-Space (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Oddworld Inhabitants",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oddworld Inhabitants (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "OtherSide Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OtherSide Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Outfit7",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Outfit7 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Outrage Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Outrage Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Overkill Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Overkill Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Page 44 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Page 44 Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Pangea Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pangea Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Parallax Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parallax Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Penguin Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Penguin Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Petroglyph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Petroglyph (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Pipeworks Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pipeworks Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Piranha Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Piranha Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Playdom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playdom (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Playfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Playfish (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "PlayFirst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PlayFirst (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "PopCap Games",
+   "aliases": [
+    "PopCap"
+   ],
+   "judge": "leak",
+   "evidence": "PopCap Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "PopTop Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PopTop Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Psyonix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Psyonix (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rainbow Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rainbow Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Realtime Associates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Realtime Associates (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Red Thread Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Red Thread Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Relic Entertainment",
+   "aliases": [
+    "Relic"
+   ],
+   "judge": "race",
+   "evidence": "Relic Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rising Star Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rising Star Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Robomodo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robomodo (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Robot Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robot Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rocksteady Studios",
+   "aliases": [
+    "Rocksteady"
+   ],
+   "judge": "race",
+   "evidence": "Rocksteady Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Romero Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Romero Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Runic Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Runic Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Running with Scissors",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Running with Scissors (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Saber Interactive",
+   "aliases": [
+    "Saber"
+   ],
+   "judge": "race",
+   "evidence": "Saber Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sanzaru Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sanzaru Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sir-Tech",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sir-Tech (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Schell Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Schell Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "SCS Software",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SCS Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "San Diego Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "San Diego Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Shaba Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shaba Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "SingleTrac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SingleTrac (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Silicon Knights",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Silicon Knights (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Simtex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simtex (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "SkyBox Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SkyBox Labs (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Slant Six Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slant Six Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Snapshot Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snapshot Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Slipgate Ironworks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slipgate Ironworks (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Slitherine Software",
+   "aliases": [
+    "Slitherine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Slitherine Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "SMG Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMG Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Smoking Gun Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smoking Gun Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sobee Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sobee Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Snowblind Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Snowblind Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Software 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Software 2000 (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Spil Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spil Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sproing Interactive Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sproing Interactive Media (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Squad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Squad (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Stainless Steel Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stainless Steel Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Stardock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stardock (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Stoic Studio",
+   "aliases": [
+    "Stoic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stoic Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Strawdog Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strawdog Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Straylight Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Straylight Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Streamline Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Streamline Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Supergiant Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Supergiant Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "SuperVillain Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SuperVillain Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Survios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Survios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Studio Wildcard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Studio Wildcard (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Swingin' Ape Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swingin' Ape Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "StormRegion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StormRegion (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sunstorm Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sunstorm Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tag Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tag Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "TaleWorlds Entertainment",
+   "aliases": [
+    "TaleWorlds"
+   ],
+   "judge": "race",
+   "evidence": "TaleWorlds Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tantalus Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tantalus Media (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tate Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tate Multimedia (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Team Bondi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Team Bondi (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Team Soho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Team Soho (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Telltale Games",
+   "aliases": [
+    "Telltale"
+   ],
+   "judge": "leak",
+   "evidence": "Telltale Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tequila Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tequila Works (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Terminal Reality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terminal Reality (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Thatgamecompany",
+   "aliases": [
+    "thatgamecompany"
+   ],
+   "judge": "race",
+   "evidence": "Thatgamecompany (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "The Chinese Room",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Chinese Room (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Three Rings Design",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Three Rings Design (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tilted Mill Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tilted Mill Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "TimeGate Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TimeGate Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Toca Boca",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toca Boca (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "ToeJam & Earl Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ToeJam & Earl Productions (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Toolworks",
+   "aliases": [
+    "The Software Toolworks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Toolworks (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Torpex Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Torpex Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Torus Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Torus Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Trapdoor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trapdoor (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Transmission Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transmission Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Trion Worlds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trion Worlds (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tripwire Interactive",
+   "aliases": [
+    "Tripwire"
+   ],
+   "judge": "race",
+   "evidence": "Tripwire Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Triumph Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Triumph Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Turtle Rock Studios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Turtle Rock Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Two Point Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Two Point Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Two Tribes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Two Tribes (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Typhoon Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Typhoon Games (HK) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Underground Development",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Underground Development (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "United Front Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "United Front Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "United Game Artists",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "United Game Artists (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Universomo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Universomo (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Unknown Worlds Entertainment",
+   "aliases": [
+    "Unknown Worlds"
+   ],
+   "judge": "race",
+   "evidence": "Unknown Worlds Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Valhalla Game Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Valhalla Game Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Velan Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Velan Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "VG Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VG Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Vigil Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vigil Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Virtual Heroes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtual Heroes (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Volition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Volition (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Warner Bros. Interactive Entertainment",
+   "aliases": [
+    "WB Games"
+   ],
+   "judge": "leak",
+   "evidence": "Warner Bros. Interactive Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "WB Games Boston",
+   "aliases": [
+    "Turbine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WB Games Boston (formerly Turbine) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "WB Games Avalanche",
+   "aliases": [
+    "Avalanche Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WB Games - Avalanche (formerly Avalanche Software) (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Webfoot Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webfoot Technologies (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Wideload Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wideload Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Wolfire Games",
+   "aliases": [
+    "Wolfire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wolfire Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "World Forge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World Forge (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "XPEC Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XPEC Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Zombie Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zombie Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "ZootFly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZootFly (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "38 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "38 Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "3D Realms",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3D Realms (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "42 Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "42 Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "5th Cell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "5th Cell (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "ACE Team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ACE Team (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Action Forms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Action Forms (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Active Gaming Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Active Gaming Media (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "AdHoc Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AdHoc Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Adventure Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adventure Soft (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ambrella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ambrella (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Animation Magic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Animation Magic (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Anino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anino (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Appy Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Appy Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arcane Kids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arcane Kids (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arcen Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arcen Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arkedo Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkedo Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "ArenaNet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArenaNet (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Arkadium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkadium (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Artech Digital Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artech Digital Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Artificial Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artificial Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Aspyr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Aspyr (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Audiogenic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Audiogenic (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Aventurine SA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aventurine SA (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bandai Namco Forge Digitals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bandai Namco Forge Digitals (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Beamdog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beamdog (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Best Way",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Best Way (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Big Finish Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Big Finish Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Bits Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bits Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "BreakAway Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BreakAway Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Cattle Call",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cattle Call (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Crawfish Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crawfish Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Creat Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Creat Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Creatures Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Creatures Inc. (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Crea-Tech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crea-Tech (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Delphi Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delphi Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Dhruva Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dhruva Interactive (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Digital Happiness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Happiness (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Dr. Panda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dr. Panda (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Eko Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eko Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Elemental Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elemental Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Engine Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Engine Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Epicenter Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Epicenter Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Fenris Creations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fenris Creations (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Flight-Plan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flight-Plan (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Fox Digital Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fox Digital Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "FoxNext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FoxNext (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Gogii Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gogii Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Grin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Grin (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Headstrong Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Headstrong Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "ILCA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ILCA (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "JOY Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JOY Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Jupiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jupiter (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Little Green Men Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Little Green Men Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "LK Avalon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LK Avalon (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Luma Arcade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luma Arcade (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Magenta Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magenta Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Masthead Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Masthead Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Mean Hamster Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mean Hamster Software (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "MegaZebra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MegaZebra (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "MTO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MTO (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NAPS team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NAPS team (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "NMK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NMK (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nibris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nibris (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Nikita Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nikita Online (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Ninjabee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ninjabee (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Novarama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Novarama (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Out of the Park Developments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Out of the Park Developments (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Oxygen Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oxygen Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Panther Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Panther Games Pty Ltd (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Punch Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Punch Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Pyro Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pyro Mobile (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Q Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Q Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Quest Corporation",
+   "aliases": [
+    "Quest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quest Corporation (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Rage Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rage Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "RDI Video Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RDI Video Systems (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Red Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Red Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Reflexive Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reflexive Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Reto-Moto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reto-Moto (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Robinson Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robinson Technologies (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Sherman3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sherman3D (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Spiders",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spiders (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tetris Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tetris Online (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Tri-Crescendo",
+   "aliases": [
+    "tri-Crescendo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tri-Crescendo (Wikipedia page: List of video game developers (list entries))"
+  },
+  {
+   "name": "Wicked Workshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wicked Workshop (Wikipedia page: List of video game developers (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Bullfrog Productions",
+  "Infocom",
+  "Treasure"
+ ],
+ "bitflip_candidates": [
+  "Ultimate Play the Game",
+  "Love-de-Lic",
+  "Ice-Pick Lodge"
+ ]
+}

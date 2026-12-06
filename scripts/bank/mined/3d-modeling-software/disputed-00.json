@@ -1,0 +1,70 @@
+[
+ {
+  "name": "Tinkercad",
+  "a": {
+   "name": "Tinkercad",
+   "aliases": [
+    "Autodesk Tinkercad"
+   ],
+   "judge": "leak",
+   "evidence": "Tinkercad (Wikipedia Category:3D graphics software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xfrog",
+  "a": {
+   "name": "Xfrog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xfrog (Wikipedia Category:3D graphics software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SpeedTree",
+  "a": {
+   "name": "SpeedTree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpeedTree (Wikipedia Category:3D graphics software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Curvy 3D",
+  "a": null,
+  "b": {
+   "name": "Curvy 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Curvy 3D (Wikipedia page: Comparison of 3D computer graphics software (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SANDDE",
+  "a": null,
+  "b": {
+   "name": "SANDDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SANDDE (Wikipedia Category:3D graphics software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "solidThinking Evolve",
+  "a": null,
+  "b": {
+   "name": "solidThinking Evolve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "solidThinking Evolve (predecessor of Altair Inspire Studio) (Wikipedia page: Comparison of 3D computer graphics software (list entries))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,668 @@
+## source: kernel (head nouns: byte, bit, word, nibble, octet, qubit)
+2  x0 byte
+2  y8 byte
+2  m byte
+2  l byte
+2  x1 x0 byte
+2  r l byte
+2  y9 y8 byte
+2  xor bit
+2  value nibble
+2  polarity bit
+2  beep bit
+2  alert bit
+2  low nibble
+2  STATUS_WORD
+2  combination bit
+2  pec byte
+2  smbus send byte
+2  smbus read byte
+2  provide byte
+2  available option bit
+2  enabled remaining byte
+2  detected bit
+2  msgs remaining byte
+2  most byte
+2  condition detected bit
+2  pure status bit
+2  io register bit
+2  reasonable remaining byte
+2  supported byte
+2  last data byte
+2  decrypted bit
+2  consists bit
+2  affected bit
+2  shows bit
+2  priority bit
+2  tls payload byte
+2  corrected bit
+2  multicast byte
+2  broadcast byte
+2  unicast byte
+2  similar bit
+2  doorbell bit
+2  kernel memory byte
+2  hardware byte
+2  restriction bit
+2  particular bit
+2  transfer byte
+2  even byte
+2  out unused bit
+2  valid data bit
+2  raw bit
+2  bitrate bit
+2  rc5 bit
+2  byte byte
+2  plain data byte
+2  within bit
+2  hex byte
+2  default byte
+2  zn bit
+2  second double word
+2  instruction byte
+2  cpuid feature bit
+2  pin bit
+2  interrupt enable bit
+2  facility bit
+2  different word
+2  consecutive bit
+2  md_clear cpuid bit
+2  fixed width bit
+2  width bit
+2  outputs bit
+2  z0 bit
+2  z31 bit
+2  execute permission bit
+2  protocol bit
+2  additional padding bit
+2  e bit
+2  combinations bit
+2  defining bit
+2  denote bit
+2  expand bit
+2  component bit
+2  many padding byte
+2  where padding byte
+2  access padding byte
+2  including parity bit
+2  lsb bit
+2  meaning word
+2  compressed bit
+2  create byte
+2  though bit
+2  r bit
+2  iec958 status bit
+2  half word
+2  certain bit
+2  selects bit
+2  mode setting bit
+2  mpcc bit
+2  de byte
+2  il bit
+2  down bit
+## source: src/linux (head nouns: byte, bit, word, nibble, octet, qubit)
+31  size byte
+17  length byte
+16  feature bit
+13  flag bit
+11  network byte
+10  status bit
+9  significant bit
+7  host byte
+6  reserved byte
+6  data byte
+6  least significant bit
+6  mask bit
+6  bit word
+6  most significant bit
+5  mode bit
+5  status byte
+5  offset byte
+5  last byte
+5  high bit
+5  many byte
+4  dirty bit
+4  buffer byte
+4  setting bit
+4  set bit
+4  how many byte
+4  zero byte
+4  low bit
+4  len byte
+4  order bit
+4  out byte
+4  type bit
+4  are bit
+4  state bit
+4  flags word
+4  packet byte
+3  flags bit
+3  last bit
+3  both bit
+3  four byte
+3  four bit
+3  control bit
+3  additional byte
+3  lower bit
+3  total byte
+3  enable bit
+3  value bit
+3  low order bit
+3  reserved bit
+3  high order bit
+3  size bit
+3  are byte
+3  contains bit
+3  top bit
+3  valid bit
+3  padding byte
+3  received byte
+3  possible flag bit
+2  unused bit
+2  remaining byte
+2  command byte
+2  amount byte
+2  represents bit
+2  trailing byte
+2  error bit
+2  double word
+2  random byte
+2  than byte
+2  define bit
+2  capability bit
+2  ignore bit
+2  higher bit
+2  second byte
+2  tree byte
+2  speed bit
+2  define byte
+2  write byte
+2  toggle bit
+2  address bit
+2  vector bit
+2  length bit
+2  Elf32_Word
+2  Elf64_Word
+2  total octet
+2  where bit
+2  undefined bit
+2  determine byte
+2  upper byte
+2  reserved word
+2  payload byte
+2  filter bit
+2  interrupt bit
+2  current byte
+2  sgid bit
+2  reason bit
+2  format bit
+2  attribute bit
+2  transmitted byte
+2  array byte
+2  contain bit
+2  least-significant bit
+2  bitmask bit
+2  low byte
+2  unsupported bit
+2  lower word
+2  unknown bit
+2  status word
+2  key bit
+2  tag bit
+2  nine bit
+2  class bit
+2  control byte
+2  mask byte
+2  _BIT
+2  remaining bit
+2  per-word bit
+2  bits_per_word
+## source: src/freebsd (head nouns: byte, bit, word, nibble, octet, qubit)
+17  size byte
+15  len byte
+14  fa len byte
+11  fa size byte
+7  fractional bit
+6  length byte
+5  data bit
+4  sign bit
+4  control bit
+4  clears bit
+4  copy byte
+4  protection bit
+3  fractional data bit
+3  set bit
+3  fa bit
+3  clearing bit
+3  sets bit
+3  nd copy byte
+3  host byte
+3  valid bit
+3  flag bit
+3  buffer byte
+3  array byte
+2  reserved control bit
+2  integer bit
+2  integer data bit
+2  sign data bit
+2  cpusetsize byte
+2  fa cpusetsize byte
+2  relative bit
+2  pp bit
+2  nd bit
+2  sequence bit
+2  size_t bit
+2  fa length byte
+2  but bit
+2  component machine word
+2  clear bit
+2  machine word
+2  setting bit
+2  fa off byte
+2  off byte
+2  modified bit
+2  dirty bit
+2  range byte
+2  count byte
+2  permission bit
+2  following flag bit
+2  dv mlen byte
+2  mlen byte
+2  value byte
+2  sequence byte
+2  total byte
+2  width byte
+2  fa width byte
+2  offset byte
+2  long word
+2  memory byte
+2  bit word
+## source: src/nasm (head nouns: byte, bit, word, nibble, octet, qubit)
+## source: src/postgres (head nouns: byte, bit, word, nibble, octet, qubit)
+53  key word
+11  length byte
+11  noise word
+9  flag bit
+9  zero byte
+7  optional key word
+5  match word
+5  stop word
+5  many byte
+4  reserved word
+4  four byte
+4  high-order bit
+4  value byte
+4  significant bit
+4  network byte
+4  size byte
+3  contains flag bit
+3  space byte
+3  sql key word
+3  low-order bit
+3  map bit
+3  visibility map bit
+3  length word
+3  matches word
+3  unique word
+3  contains word
+3  contain word
+3  characters byte
+3  most significant byte
+3  data byte
+3  significant byte
+2  d bit
+2  terminating zero byte
+2  list bit
+2  second byte
+2  last byte
+2  stores bit
+2  blob byte
+2  specifies byte
+2  select word
+2  input word
+2  table word
+2  normalizing word
+2  additional word
+2  known word
+2  simple word
+2  frequent word
+2  are word
+2  normalize word
+2  how many byte
+2  generated byte
+2  integer word
+2  address bit
+2  raw byte
+2  most significant bit
+2  additional byte
+2  d byte
+2  second word
+2  special key word
+2  different bit
+2  integer bit
+2  out word
+2  hint bit
+2  are bit
+2  null byte
+2  few byte
+2  are reserved word
+2  high bit
+2  object occurrence octet
+2  occurrence octet
+2  set_bit
+2  get_bit
+2  least significant bit
+2  partition-number bit
+2  lose high-order bit
+## source: src/llvm (head nouns: byte, bit, word, nibble, octet, qubit)
+15  set bit
+14  high bit
+13  significant bit
+13  size byte
+10  least significant bit
+8  remaining bit
+8  at bit
+8  most significant bit
+8  low bit
+7  CHAR_BIT
+7  return bit
+6  are bit
+6  where bit
+6  n bit
+6  sign bit
+6  lowest bit
+6  specified bit
+6  size bit
+6  zero byte
+6  four byte
+6  little bit
+5  range bit
+5  unsigned bit
+5  zero bit
+5  raw byte
+5  into bit
+4  common bit
+4  unused bit
+4  returns bit
+4  many bit
+4  mask bit
+4  starting at bit
+4  order bit
+4  integer bit
+4  sequence byte
+4  within byte
+4  undefined bit
+4  upper bit
+4  block byte
+4  offset byte
+4  significant byte
+3  previous bit
+3  reset bit
+3  unsupported word
+3  element bit
+3  clear bit
+3  next set bit
+3  bit word
+3  stored bit
+3  BitWord
+3  out bit
+3  current bit
+3  last set bit
+3  storage bit
+3  setting bit
+3  too many bit
+3  active bit
+3  many byte
+3  low-order bit
+3  change bit
+3  top bit
+3  extra bit
+3  tag bit
+3  value bit
+3  preserve bit
+3  last byte
+3  null byte
+3  truncated bit
+3  quiet bit
+3  alignment byte
+3  larger bit
+3  stream bit
+3  represents byte
+3  memory byte
+3  address bit
+3  low order bit
+3  specifies byte
+3  typically byte
+3  most significant byte
+3  contains bit
+3  least-significant bit
+3  least significant byte
+3  quite bit
+3  instruction byte
+3  set byte
+3  policy bit
+3  t_byte
+3  hexadecimal byte
+2  has_single_bit
+2  off previous bit
+2  next unset bit
+2  out-of-bounds bit
+2  pop bit
+2  few bit
+2  push bit
+2  true bit
+2  add bit
+2  unset bit
+2  bitword word
+2  non-zero bit
+2  amount bit
+2  bitword bit
+2  subsequent word
+2  contain bit
+2  check subsequent word
+2  current word
+2  hash bit
+2  final word
+2  LastBit
+2  FirstBit
+2  used word
+2  start bit
+2  high-order bit
+2  significant set bit
+2  small bit
+2  x universe byte
+2  universe byte
+2  into byte
+2  extracted bit
+2  count bit
+2  equal bit
+2  returns byte
+2  different bit
+2  APINT_BITS_PER_WORD
+2  highest bit
+2  selects bit
+2  high order bit
+2  int bit
+2  integral bit
+2  padding bit
+2  contiguous byte
+2  least bit
+2  signaling bit
+2  payload bit
+2  shadow byte
+2  value byte
+2  lower bit
+2  aligned byte
+2  input bit
+2  stream byte
+2  bitmap bit
+2  represents bit
+2  actually reading byte
+2  entry byte
+2  updated bit
+2  extra upper bit
+2  n byte
+2  reads byte
+2  signed byte
+2  contiguous bit
+2  ordering bit
+2  location storage bit
+2  generic type bit
+2  zero-based bit
+2  hook reads byte
+2  integral byte
+2  retrieved bit
+2  significant ts bit
+2  than ts bit
+2  factored byte
+2  reading byte
+2  cfa byte
+2  type size bit
+2  retrieves bit
+2  leb128 factored byte
+2  old cfa byte
+2  part bit
+2  type bit
+2  ts bit
+2  section byte
+2  original bit
+2  encoding byte
+2  array byte
+2  input byte
+2  eight byte
+2  length byte
+2  random bit
+2  most-significant bit
+2  define bit
+2  sc0 bit
+2  than byte
+2  instructions bit
+2  msb bit
+2  allocated byte
+2  range byte
+2  cache policy bit
+2  series byte
+2  stack byte
+2  known bit
+2  bit byte
+2  num patch byte
+2  low byte
+2  reserved word
+2  patch byte
+2  changing bit
+2  second word
+2  expressed byte
+2  arbitrary bit
+2  like byte
+2  are byte
+2  whose bit
+2  support bit
+2  encoded bit
+2  variable bit
+2  sequence bit
+2  separate bit
+2  lds byte
+2  stop bit
+2  ia64 stop bit
+2  optimizations bit
+2  sequences bit
+2  at byte
+## source: src/cpython-docs (head nouns: byte, bit, word, nibble, octet, qubit)
+15  size byte
+13  return byte
+12  empty byte
+10  encoded byte
+9  string byte
+8  null byte
+8  sequence byte
+6  nul byte
+6  permission bit
+5  data byte
+5  file byte
+5  write byte
+5  non-ascii byte
+4  contain byte
+4  returned byte
+4  random byte
+4  significant bit
+4  native byte
+4  original byte
+4  least significant bit
+4  input byte
+4  into byte
+4  buffer byte
+4  returns byte
+3  send byte
+3  str byte
+3  raw byte
+3  utf-8 byte
+3  least byte
+3  stream byte
+3  sign bit
+3  many byte
+3  force byte
+3  containing byte
+3  allows byte
+3  encoded word
+3  than byte
+3  produce byte
+3  high bit
+2  convert byte
+2  specified byte
+2  accepts byte
+2  algorithm byte
+2  digest byte
+2  either byte
+2  unicode byte
+2  decoding byte
+2  little bit
+2  strings byte
+2  secret bit
+2  length byte
+2  converts byte
+2  arbitrary byte
+2  decode byte
+2  text byte
+2  determine byte
+2  support byte
+2  stored byte
+2  indicate byte
+2  read byte
+2  uncompressed byte
+2  serialized byte
+2  streams byte
+2  returning byte
+2  passed byte
+2  are bit
+2  how many byte
+2  are byte
+2  set byte
+2  non-zero padding bit
+2  padding bit
+2  value byte
+2  mode bit
+2  resulting byte
+2  leading bit
+2  low byte
+2  high byte
+2  additional byte
+2  integer byte
+2  character byte
+2  decoded byte
+2  writing byte
+2  contain non-ascii byte
+2  last byte
+2  reading byte
+2  alignment byte
+2  exact byte
+2  generated byte
+2  random bit
+2  packed byte
+2  time byte
+2  network byte
+2  four byte
+2  rather than byte
+2  environment byte
+2  non-native byte
+2  python byte
+2  contains byte

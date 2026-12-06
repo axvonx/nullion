@@ -1,0 +1,758 @@
+{
+ "computer-pre-1960": [
+  {
+   "name": "ENIAC",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Colossus",
+   "aliases": [
+    "Colossus computer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Z3",
+   "aliases": [
+    "Z3 (computer)",
+    "Zuse Z3"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Z4",
+   "aliases": [
+    "Z4 (computer)",
+    "Zuse Z4"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Z2",
+   "aliases": [
+    "Z2 (computer)",
+    "Zuse Z2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Z5",
+   "aliases": [
+    "Z5 (computer)",
+    "Zuse Z5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Z11",
+   "aliases": [
+    "Z11 (computer)",
+    "Zuse Z11"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zuse Z22",
+   "aliases": [
+    "Z22",
+    "Z22 (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "G1",
+   "aliases": [
+    "Göttingen G1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G2",
+   "aliases": [
+    "Göttingen G2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EDSAC",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EDSAC 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EDVAC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BINAC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CSIRAC",
+   "aliases": [
+    "CSIR Mk 1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Manchester Baby",
+   "aliases": [
+    "SSEM",
+    "Small-Scale Experimental Machine"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Manchester Mark 1",
+   "aliases": [
+    "Manchester Mark I"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Atanasoff–Berry Computer",
+   "aliases": [
+    "ABC",
+    "Atanasoff-Berry computer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Harvard Mark I",
+   "aliases": [
+    "IBM ASCC",
+    "Harvard Mark 1",
+    "Mark I"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Harvard Mark II",
+   "aliases": [
+    "Harvard Mark 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Harvard Mark III",
+   "aliases": [
+    "Harvard Mark 3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harvard Mark IV",
+   "aliases": [
+    "Harvard Mark 4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Model V",
+   "aliases": [
+    "Bell Model V",
+    "Bell Labs Model V"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM SSEC",
+   "aliases": [
+    "Selective Sequence Electronic Calculator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Whirlwind",
+   "aliases": [
+    "Whirlwind I"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IAS machine",
+   "aliases": [
+    "IAS computer",
+    "Von Neumann machine"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ILLIAC I",
+   "aliases": [
+    "ILLIAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ORDVAC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AVIDAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MANIAC I",
+   "aliases": [
+    "MANIAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MANIAC II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JOHNNIAC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MIDAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MISTIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SILLIAC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WEIZAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SEAC",
+   "aliases": [
+    "SEAC (computer)",
+    "Standards Eastern Automatic Computer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SWAC",
+   "aliases": [
+    "SWAC (computer)",
+    "Standards Western Automatic Computer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DYSEAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RAYDAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [
+    "Florida Automatic Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CALDIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UTEC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TREAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOSAIC",
+   "aliases": [
+    "MOSAIC (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harwell Dekatron Computer",
+   "aliases": [
+    "WITCH",
+    "Harwell computer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Harwell CADET",
+   "aliases": [
+    "CADET"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APEXC",
+   "aliases": [
+    "APE(H)C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hollerith Electronic Computer",
+   "aliases": [
+    "HEC 1",
+    "APE(H)C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEO I",
+   "aliases": [
+    "LEO",
+    "LEO (computer)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LEO II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ferranti Mark 1",
+   "aliases": [
+    "Ferranti Mark I",
+    "Manchester Ferranti Mark 1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ferranti Pegasus",
+   "aliases": [
+    "Pegasus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ferranti Mercury",
+   "aliases": [
+    "Mercury"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ferranti Perseus",
+   "aliases": [
+    "Perseus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pilot ACE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "English Electric DEUCE",
+   "aliases": [
+    "DEUCE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elliott 152",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elliott 153",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elliott 405",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elliott 803",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metrovick 950",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRADIC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MESM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BESM",
+   "aliases": [
+    "BESM-1",
+    "BESM-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strela",
+   "aliases": [
+    "Strela computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ural",
+   "aliases": [
+    "Ural series",
+    "Ural-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BESK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DASK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FACIT EDB",
+   "aliases": [
+    "FACIT EDB 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NUSSE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMIL",
+   "aliases": [
+    "SMIL (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARRA",
+   "aliases": [
+    "ARRA (computer)",
+    "ARRA II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ERMETH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailüfterl",
+   "aliases": [
+    "Mailufterl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FUJIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MUSASINO-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FACOM 100",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FACOM 128",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TIFR Pilot Machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIFA-1",
+   "aliases": [
+    "CIFA (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bull Gamma 3",
+   "aliases": [
+    "Gamma 3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bull Gamma 60",
+   "aliases": [
+    "Gamma 60"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZEBRA",
+   "aliases": [
+    "ZEBRA (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZRA 1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bendix G-15",
+   "aliases": [
+    "G-15"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LGP-30",
+   "aliases": [
+    "Librascope LGP-30",
+    "Royal McBee LGP-30"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Datatron",
+   "aliases": [
+    "Datatron 205"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALWAC III-E",
+   "aliases": [
+    "Axel Wenner-Gren ALWAC III-E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Burroughs 220",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM 650",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 701",
+   "aliases": [
+    "Defense Calculator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IBM 702",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 704",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IBM 705",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 709",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM NORC",
+   "aliases": [
+    "IBM Naval Ordnance Research Calculator",
+    "NORC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 305 RAMAC",
+   "aliases": [
+    "RAMAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM 610",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNIVAC I",
+   "aliases": [
+    "UNIVAC",
+    "UNIVAC 1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UNIVAC II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UNIVAC 1101",
+   "aliases": [
+    "ERA Atlas",
+    "ERA 1101"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UNIVAC 1102",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNIVAC 1103",
+   "aliases": [
+    "UNIVAC 1103A"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UNIVAC 1105",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Remington Rand 409",
+   "aliases": [
+    "UNIVAC 60"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BIZMAC",
+   "aliases": [
+    "RCA BIZMAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RCA 501",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NCR 304",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AN/FSQ-7",
+   "aliases": [
+    "AN/FSQ-7 Combat Direction Central",
+    "SAGE",
+    "Semi-Automatic Ground Environment"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TX-0",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TX-2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MADDIDA",
+   "aliases": [
+    "Magnetic Drum Digital Differential Analyzer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MTC",
+   "aliases": [
+    "Memory Test Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WISC",
+   "aliases": [
+    "Wisconsin Integrally Synchronized Computer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PERM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyclone",
+   "aliases": [
+    "Cyclone (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAPO",
+   "aliases": [
+    "SAPO (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EMIDEC 1100",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

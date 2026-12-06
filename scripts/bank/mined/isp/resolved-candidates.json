@@ -1,0 +1,817 @@
+{
+ "isp": [
+  {
+   "name": "Comcast",
+   "aliases": [
+    "Xfinity",
+    "Comcast Hometown Network"
+   ],
+   "judge": "off-by-one",
+   "why": "Major US cable ISP"
+  },
+  {
+   "name": "AT&T",
+   "aliases": [
+    "AT&T Corporation",
+    "AT&T Broadband"
+   ],
+   "judge": "off-by-one",
+   "why": "Major US telco ISP"
+  },
+  {
+   "name": "Verizon",
+   "aliases": [
+    "Verizon Fios",
+    "Verizon High Speed Internet",
+    "Verizon Business"
+   ],
+   "judge": "off-by-one",
+   "why": "Major US telco ISP"
+  },
+  {
+   "name": "Spectrum",
+   "aliases": [
+    "Charter Communications"
+   ],
+   "judge": "off-by-one",
+   "why": "Charter's consumer ISP brand"
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "AOL Broadband"
+   ],
+   "judge": "off-by-one",
+   "why": "Historic dial-up ISP"
+  },
+  {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Dial-up and broadband ISP"
+  },
+  {
+   "name": "BT",
+   "aliases": [
+    "BT Broadband",
+    "BT Group"
+   ],
+   "judge": "npe",
+   "why": "UK incumbent ISP"
+  },
+  {
+   "name": "T-Mobile",
+   "aliases": [
+    "T-Mobile US"
+   ],
+   "judge": "npe",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "CenturyLink",
+   "aliases": [
+    "Lumen Technologies"
+   ],
+   "judge": "leak",
+   "why": "US telco ISP"
+  },
+  {
+   "name": "Google Fiber",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Sells consumer fiber internet"
+  },
+  {
+   "name": "Starlink",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Satellite ISP"
+  },
+  {
+   "name": "NetZero",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic free dial-up ISP"
+  },
+  {
+   "name": "Frontier Communications",
+   "aliases": [
+    "Frontier Fiber"
+   ],
+   "judge": "leak",
+   "why": "US telco ISP"
+  },
+  {
+   "name": "Optimum",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Altice cable ISP brand"
+  },
+  {
+   "name": "Dish Network",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Mainly TV; some internet access"
+  },
+  {
+   "name": "Prodigy",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic online service and ISP"
+  },
+  {
+   "name": "CompuServe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic dial-up ISP"
+  },
+  {
+   "name": "Juno",
+   "aliases": [
+    "Juno Online Services"
+   ],
+   "judge": "race",
+   "why": "Historic dial-up ISP"
+  },
+  {
+   "name": "Jio",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian mobile and home ISP"
+  },
+  {
+   "name": "Demon Internet",
+   "aliases": [],
+   "judge": "race",
+   "why": "Historic UK ISP"
+  },
+  {
+   "name": "HughesNet",
+   "aliases": [
+    "Hughes Network Systems"
+   ],
+   "judge": "race",
+   "why": "Satellite ISP"
+  },
+  {
+   "name": "Orange",
+   "aliases": [
+    "Orange UK"
+   ],
+   "judge": "race",
+   "why": "Telecom and ISP"
+  },
+  {
+   "name": "Plusnet",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK ISP"
+  },
+  {
+   "name": "Windstream",
+   "aliases": [],
+   "judge": "leak",
+   "why": "US regional ISP"
+  },
+  {
+   "name": "Sonic",
+   "aliases": [
+    "Sonic (ISP)"
+   ],
+   "judge": "race",
+   "why": "California fiber ISP"
+  },
+  {
+   "name": "Helio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "MCI Communications",
+   "aliases": [
+    "MCI"
+   ],
+   "judge": "race",
+   "why": "Telco with internet access"
+  },
+  {
+   "name": "GTE",
+   "aliases": [],
+   "judge": "race",
+   "why": "Telco with GTE Internet"
+  },
+  {
+   "name": "NYNEX",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Regional telco; ISP role unclear"
+  },
+  {
+   "name": "PSINet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic commercial ISP"
+  },
+  {
+   "name": "Tele-Communications Inc.",
+   "aliases": [
+    "TCI"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cable operator; ISP via @Home"
+  },
+  {
+   "name": "Deltacom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional business ISP"
+  },
+  {
+   "name": "PAETEC",
+   "aliases": [
+    "PAETEC Holding Corp."
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Business telecom; internet unclear"
+  },
+  {
+   "name": "One Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Business telecom; internet unclear"
+  },
+  {
+   "name": "Merit Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nonprofit regional network, not retail"
+  },
+  {
+   "name": "WiscNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nonprofit regional network, not retail"
+  },
+  {
+   "name": "Brand X Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small US ISP"
+  },
+  {
+   "name": "ATMNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small US ISP"
+  },
+  {
+   "name": "Aeneas Internet and Telephone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small US ISP"
+  },
+  {
+   "name": "Apex Global Internet Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small US ISP"
+  },
+  {
+   "name": "Boston CitiNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct regional ISP"
+  },
+  {
+   "name": "InterCon Systems Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Software maker, ISP role unclear"
+  },
+  {
+   "name": "Stargate Industries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "The Pipeline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct NYC ISP"
+  },
+  {
+   "name": "SF Net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "Southwestern Bell Internet Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Telco ISP arm"
+  },
+  {
+   "name": "NaviSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Software/publishing firm, not clearly ISP"
+  },
+  {
+   "name": "Dreamscape Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "WorldWide Access",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "Joi Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "IAsiaWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Hosting/ISP mix unclear"
+  },
+  {
+   "name": "IBAHN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Hotel broadband provider"
+  },
+  {
+   "name": "Loop Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "Fibernet Corp.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Fiber carrier, retail unclear"
+  },
+  {
+   "name": "CloseCall America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP/telecom"
+  },
+  {
+   "name": "Emery Telcom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Telco selling internet"
+  },
+  {
+   "name": "GWI.net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "Skyriver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wireless ISP"
+  },
+  {
+   "name": "Travel Wifi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Travel hotspot rental, unsure"
+  },
+  {
+   "name": "Karma",
+   "aliases": [
+    "Karma (telecom company)"
+   ],
+   "judge": "heisenbug",
+   "why": "Sold wifi hotspot data"
+  },
+  {
+   "name": "Click! Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Municipal cable ISP"
+  },
+  {
+   "name": "ImOn Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional cable ISP"
+  },
+  {
+   "name": "Armstrong Group of Companies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cable/telco ISP"
+  },
+  {
+   "name": "Ace Communication Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "Greenlight Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fiber ISP"
+  },
+  {
+   "name": "Viasat",
+   "aliases": [
+    "Viasat (American company)"
+   ],
+   "judge": "heisenbug",
+   "why": "Satellite ISP"
+  },
+  {
+   "name": "SkyDSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Satellite ISP"
+  },
+  {
+   "name": "Tooway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Satellite broadband service"
+  },
+  {
+   "name": "Solstar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional ISP"
+  },
+  {
+   "name": "Connexion by Boeing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "In-flight internet provider"
+  },
+  {
+   "name": "MobileStar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Wi-Fi ISP"
+  },
+  {
+   "name": "Xohm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sprint WiMAX service"
+  },
+  {
+   "name": "Fon Wireless",
+   "aliases": [
+    "Fon"
+   ],
+   "judge": "heisenbug",
+   "why": "Wi-Fi access provider"
+  },
+  {
+   "name": "Personal Telco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Community wireless nonprofit"
+  },
+  {
+   "name": "BigAir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wireless ISP"
+  },
+  {
+   "name": "AirTalk Wireless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wireless ISP"
+  },
+  {
+   "name": "Goodspeed",
+   "aliases": [
+    "Goodspeed (internet provider)"
+   ],
+   "judge": "heisenbug",
+   "why": "Wireless ISP"
+  },
+  {
+   "name": "ZAP Sherbrooke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nonprofit wireless network"
+  },
+  {
+   "name": "Orbitel",
+   "aliases": [
+    "Orbitel (Bulgarian company)"
+   ],
+   "judge": "heisenbug",
+   "why": "Bulgarian ISP"
+  },
+  {
+   "name": "Digitel Wireless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Identity and retail unclear"
+  },
+  {
+   "name": "Vertel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "May be software firm, not ISP"
+  },
+  {
+   "name": "Business-Broadband",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK business broadband ISP"
+  },
+  {
+   "name": "Claranet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK business ISP"
+  },
+  {
+   "name": "Colt Technology Services",
+   "aliases": [
+    "Colt"
+   ],
+   "judge": "heisenbug",
+   "why": "Sells enterprise internet access"
+  },
+  {
+   "name": "Freeserve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic UK ISP"
+  },
+  {
+   "name": "GreenNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK ISP"
+  },
+  {
+   "name": "NDO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unclear"
+  },
+  {
+   "name": "One.Tel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct telco/ISP"
+  },
+  {
+   "name": "Smallworld Cable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cable broadband provider"
+  },
+  {
+   "name": "The Phone Co-op",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sells broadband"
+  },
+  {
+   "name": "Timico",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK business ISP"
+  },
+  {
+   "name": "Trunk Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Retail access unclear"
+  },
+  {
+   "name": "Unipalm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic UK ISP"
+  },
+  {
+   "name": "Utility Warehouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sells broadband to consumers"
+  },
+  {
+   "name": "X-Stream Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unclear"
+  },
+  {
+   "name": "XLN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Business broadband provider"
+  },
+  {
+   "name": "Zen Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK ISP"
+  },
+  {
+   "name": "CIX",
+   "aliases": [
+    "CIX (website)",
+    "Compulink Information eXchange"
+   ],
+   "judge": "heisenbug",
+   "why": "Historic UK ISP/online service"
+  },
+  {
+   "name": "TWICS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic Japanese ISP"
+  },
+  {
+   "name": "Vicnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Public network; retail unclear"
+  },
+  {
+   "name": "XLINK",
+   "aliases": [
+    "XLINK (Internet service provider)"
+   ],
+   "judge": "heisenbug",
+   "why": "Historic ISP"
+  },
+  {
+   "name": "Wilhelm.tel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German regional ISP"
+  },
+  {
+   "name": "Telecel Ghana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "Loxley Pacific",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Thai ISP"
+  },
+  {
+   "name": "Speedy",
+   "aliases": [
+    "Speedy (Telkom)"
+   ],
+   "judge": "heisenbug",
+   "why": "Telkom's broadband brand"
+  },
+  {
+   "name": "Robi",
+   "aliases": [
+    "Robi (company)"
+   ],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "Celtel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "Sure",
+   "aliases": [
+    "Sure (mobile network operator)"
+   ],
+   "judge": "heisenbug",
+   "why": "Island telco selling broadband"
+  },
+  {
+   "name": "DEN Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cable broadband provider"
+  },
+  {
+   "name": "Tata Teleservices",
+   "aliases": [
+    "Tata Docomo"
+   ],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "Tata Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly transit/enterprise carrier"
+  },
+  {
+   "name": "Telenor India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "MTS India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "Videocon Telecom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "Wifi Dabba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retail Wi-Fi provider"
+  },
+  {
+   "name": "Kerala Fiber Optic Network",
+   "aliases": [
+    "KFON"
+   ],
+   "judge": "heisenbug",
+   "why": "Regional fiber broadband provider"
+  },
+  {
+   "name": "CityFibre",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Largely wholesale fibre network"
+  },
+  {
+   "name": "Airtel",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Major mobile/broadband carrier"
+  },
+  {
+   "name": "Etisalat",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Major telecom carrier"
+  },
+  {
+   "name": "Dialog",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sri Lankan mobile carrier"
+  },
+  {
+   "name": "Hutch",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mobile carrier selling data; evidence confirms"
+  }
+ ]
+}

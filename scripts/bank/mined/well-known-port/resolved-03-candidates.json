@@ -1,0 +1,316 @@
+{
+ "well-known-port": [
+  {
+   "name": "155",
+   "aliases": [
+    "netsc-dev"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "154",
+   "aliases": [
+    "netsc-prod"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "729",
+   "aliases": [
+    "netviewdm1"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "730",
+   "aliases": [
+    "netviewdm2"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "731",
+   "aliases": [
+    "netviewdm3"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "396",
+   "aliases": [
+    "netware-ip"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "550",
+   "aliases": [
+    "new-rwho"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "144",
+   "aliases": [
+    "NeWS"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "376",
+   "aliases": [
+    "nip"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "308",
+   "aliases": [
+    "novastorbakcup"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "609",
+   "aliases": [
+    "npmp-trap"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "610",
+   "aliases": [
+    "npmp-local"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "611",
+   "aliases": [
+    "npmp-gui"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "261",
+   "aliases": [
+    "nsiiops"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "183",
+   "aliases": [
+    "ocbinder"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "184",
+   "aliases": [
+    "ocserver"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "429",
+   "aliases": [
+    "ocs_amu"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "428",
+   "aliases": [
+    "ocs_cmu"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "366",
+   "aliases": [
+    "odmr"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "506",
+   "aliases": [
+    "ohimsrv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "723",
+   "aliases": [
+    "omfs"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "764",
+   "aliases": [
+    "omserv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "417",
+   "aliases": [
+    "onmux"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "623",
+   "aliases": [
+    "oob-ws-http"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "536",
+   "aliases": [
+    "opalis-rdv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "314",
+   "aliases": [
+    "opalis-robot"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "423",
+   "aliases": [
+    "opc-job-start"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "424",
+   "aliases": [
+    "opc-job-track"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "557",
+   "aliases": [
+    "openvms-sysipc"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "900",
+   "aliases": [
+    "omginitialrefs"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "950",
+   "aliases": [
+    "oftep-rpc"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "716",
+   "aliases": [
+    "pana"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "627",
+   "aliases": [
+    "passgo-tivoli"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "345",
+   "aliases": [
+    "pawserv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "344",
+   "aliases": [
+    "pdap"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "583",
+   "aliases": [
+    "philips-vc"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "553",
+   "aliases": [
+    "pirp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "829",
+   "aliases": [
+    "pkix-3-ca-ra"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  },
+  {
+   "name": "485",
+   "aliases": [
+    "powerburst"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, evidence matches"
+  }
+ ]
+}

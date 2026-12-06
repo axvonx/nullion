@@ -1,0 +1,835 @@
+{
+ "audio-format": [
+  {
+   "name": "FLAC",
+   "aliases": [
+    "Free Lossless Audio Codec"
+   ],
+   "judge": "off-by-one",
+   "evidence": "audio/flac (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "MP3",
+   "aliases": [
+    "MPEG-1 Audio Layer III",
+    "L3enc"
+   ],
+   "judge": "off-by-one",
+   "evidence": "audio/mp3-archive-tools (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "AAC",
+   "aliases": [
+    "Advanced Audio Coding",
+    "Fraunhofer FDK AAC",
+    "Nero AAC Codec"
+   ],
+   "judge": "off-by-one",
+   "evidence": "audio/fdk-aac (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "WAV",
+   "aliases": [
+    "RIFF WAVE",
+    "WAVE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "audio/p5-Audio-Wav (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "MIDI",
+   "aliases": [
+    "SMF",
+    "Standard MIDI File"
+   ],
+   "judge": "off-by-one",
+   "evidence": "audio/jack-smf-utils (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "Opus",
+   "aliases": [
+    "Opus (audio format)"
+   ],
+   "judge": "npe",
+   "evidence": "audio/gstreamer1-plugins-opus (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "Vorbis",
+   "aliases": [
+    "Ogg Vorbis"
+   ],
+   "judge": "npe",
+   "evidence": "audio/gstreamer1-plugins-vorbis (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "Ogg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "audio/gstreamer1-plugins-ogg (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "AIFF",
+   "aliases": [
+    "Audio Interchange File Format"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "WMA",
+   "aliases": [
+    "Windows Media Audio"
+   ],
+   "judge": "npe",
+   "evidence": "audio/p5-Audio-WMA (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "PCM",
+   "aliases": [
+    "Pulse-code modulation"
+   ],
+   "judge": "npe",
+   "evidence": "Adaptive differential pulse-code modulation (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "ALAC",
+   "aliases": [
+    "Apple Lossless Audio Codec"
+   ],
+   "judge": "leak",
+   "evidence": "audio/alac (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "ATRAC",
+   "aliases": [
+    "Sony Dynamic Digital Sound"
+   ],
+   "judge": "leak",
+   "evidence": "ATRAC (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Musepack",
+   "aliases": [
+    "MPC",
+    "MPEGplus"
+   ],
+   "judge": "leak",
+   "evidence": "audio/musepack (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "AC-3",
+   "aliases": [
+    "Dolby Digital",
+    "A/52"
+   ],
+   "judge": "leak",
+   "evidence": "Dolby Digital (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "DTS",
+   "aliases": [
+    "DTS, Inc."
+   ],
+   "judge": "leak",
+   "evidence": "DTS, Inc. (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "AMR",
+   "aliases": [
+    "Adaptive Multi-Rate",
+    "Adaptive Multi-Rate audio codec",
+    "AMR-NB"
+   ],
+   "judge": "leak",
+   "evidence": "audio/opencore-amr (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "G.711",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "G.711 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "G.729",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "G.729 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "ADPCM",
+   "aliases": [
+    "Adaptive differential pulse-code modulation",
+    "IMA ADPCM"
+   ],
+   "judge": "leak",
+   "evidence": "Adaptive differential pulse-code modulation (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "SBC",
+   "aliases": [
+    "SBC (codec)",
+    "Sub-band codec"
+   ],
+   "judge": "leak",
+   "evidence": "SBC (codec) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "MP2",
+   "aliases": [
+    "MPEG-1 Audio Layer II",
+    "TooLAME",
+    "TwoLAME"
+   ],
+   "judge": "leak",
+   "evidence": "audio/gstreamer1-plugins-twolame (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "µ-law",
+   "aliases": [
+    "Mu-law algorithm",
+    "mu-law",
+    "ulaw"
+   ],
+   "judge": "leak",
+   "evidence": "A-law algorithm (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "A-law",
+   "aliases": [
+    "A-law algorithm",
+    "alaw"
+   ],
+   "judge": "leak",
+   "evidence": "A-law algorithm (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "aptX",
+   "aliases": [
+    "AptX",
+    "libfreeaptx"
+   ],
+   "judge": "race",
+   "evidence": "libfreeaptx (Repology solus category multimedia.codecs (package names))"
+  },
+  {
+   "name": "Speex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "audio/gstreamer1-plugins-speex (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "WavPack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "audio/gstreamer1-plugins-wavpack (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "race",
+   "evidence": "Monkey's Audio (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "LDAC",
+   "aliases": [
+    "LDAC (codec)"
+   ],
+   "judge": "race",
+   "evidence": "LDAC (codec) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "LC3",
+   "aliases": [
+    "LC3 (codec)",
+    "liblc3"
+   ],
+   "judge": "race",
+   "evidence": "liblc3 (Repology solus category multimedia.codecs (package names))"
+  },
+  {
+   "name": "MOD",
+   "aliases": [
+    "ProTracker module",
+    "Amiga module"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "XM",
+   "aliases": [
+    "FastTracker 2 Extended Module"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "S3M",
+   "aliases": [
+    "Scream Tracker 3 Module"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Impulse Tracker",
+   "aliases": [
+    "IT module"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "SID",
+   "aliases": [
+    "PSID",
+    "RSID",
+    "SID music"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "G.722",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "G.722 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "G.723.1",
+   "aliases": [
+    "G.723"
+   ],
+   "judge": "race",
+   "evidence": "G.723 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "G.726",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "G.726 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "GSM Full Rate",
+   "aliases": [
+    "GSM-FR",
+    "GSM 06.10",
+    "Full Rate"
+   ],
+   "judge": "race",
+   "evidence": "Enhanced full rate (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "AMR-WB",
+   "aliases": [
+    "Adaptive Multi-Rate Wideband",
+    "G.722.2"
+   ],
+   "judge": "race",
+   "evidence": "Adaptive Multi-Rate Wideband (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "HE-AAC",
+   "aliases": [
+    "High-Efficiency Advanced Audio Coding",
+    "AAC+"
+   ],
+   "judge": "race",
+   "evidence": "audio/fdk-aac (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "Dolby TrueHD",
+   "aliases": [
+    "Meridian Lossless Packing",
+    "MLP"
+   ],
+   "judge": "race",
+   "evidence": "Dolby TrueHD (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "DTS-HD Master Audio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DTS-HD Master Audio (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "E-AC-3",
+   "aliases": [
+    "Dolby Digital Plus"
+   ],
+   "judge": "race",
+   "evidence": "Dolby Digital Plus (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "RealAudio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RealAudio (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Direct Stream Digital",
+   "aliases": [
+    "DSD"
+   ],
+   "judge": "race",
+   "evidence": "Direct Stream Digital (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Au",
+   "aliases": [
+    "Au file format",
+    "Sun Au"
+   ],
+   "judge": "race",
+   "evidence": "Au file format (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "OptimFROG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OptimFROG (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "NSF",
+   "aliases": [
+    "NES Sound Format"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "SPC",
+   "aliases": [
+    "SPC700 sound format"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "VGM",
+   "aliases": [
+    "Video Game Music format"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "GBS",
+   "aliases": [
+    "Game Boy Sound"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "TTA",
+   "aliases": [
+    "True Audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "audio/tta (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "Codec 2",
+   "aliases": [
+    "Codec2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "audio/codec2 (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "Shorten",
+   "aliases": [
+    "Shorten (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shorten (codec) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "iLBC",
+   "aliases": [
+    "Internet Low Bitrate Codec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Low Bitrate Codec (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "iSAC",
+   "aliases": [
+    "Internet Speech Audio Codec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Speech Audio Codec (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "SILK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SILK (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "CELT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CELT (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Lyra",
+   "aliases": [
+    "Lyra (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lyra (codec) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "LHDC",
+   "aliases": [
+    "LHDC (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LHDC (codec) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "G.722.1",
+   "aliases": [
+    "Siren",
+    "Siren (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "audio/siren (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "G.728",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.728 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "G.718",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.718 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "G.719",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.719 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "GSM Half Rate",
+   "aliases": [
+    "Half Rate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Half Rate (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "GSM Enhanced Full Rate",
+   "aliases": [
+    "Enhanced full rate",
+    "GSM-EFR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced full rate (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "EVRC",
+   "aliases": [
+    "Enhanced Variable Rate Codec",
+    "Enhanced Variable Rate Codec B",
+    "EVRC-B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Variable Rate Codec (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "EVS",
+   "aliases": [
+    "Enhanced Voice Services"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enhanced Voice Services (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "QCELP",
+   "aliases": [
+    "Qualcomm code-excited linear prediction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Qualcomm code-excited linear prediction (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "4GV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4GV (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "SMV",
+   "aliases": [
+    "Selectable Mode Vocoder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Selectable Mode Vocoder (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "VMR-WB",
+   "aliases": [
+    "Variable-Rate Multimode Wideband"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Variable-Rate Multimode Wideband (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "MELP",
+   "aliases": [
+    "Mixed-excitation linear prediction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mixed-excitation linear prediction (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "MBE",
+   "aliases": [
+    "Multi-Band Excitation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multi-Band Excitation (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "IS-641",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IS-641 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "FS-1016",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FS-1016 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "CVSD",
+   "aliases": [
+    "Continuously variable slope delta modulation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Continuously variable slope delta modulation (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "NICAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NICAM (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "AAC-LD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AAC-LD (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "USAC",
+   "aliases": [
+    "Unified Speech and Audio Coding",
+    "MPEG-D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPEG-D (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "MPEG Surround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPEG Surround (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "MPEG-4 ALS",
+   "aliases": [
+    "Audio Lossless Coding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Audio Lossless Coding (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Dolby AC-4",
+   "aliases": [
+    "AC-4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dolby AC-4 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "mp3PRO",
+   "aliases": [
+    "Mp3PRO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mp3PRO (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "MP3 Surround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MP3 Surround (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Mp3HD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mp3HD (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "LTAC",
+   "aliases": [
+    "Lossless Transform Audio Compression"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lossless Transform Audio Compression (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "LPAC",
+   "aliases": [
+    "Lossless predictive audio compression"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lossless predictive audio compression (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "TwinVQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TwinVQ (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Truespeech",
+   "aliases": [
+    "DSP Group TrueSpeech"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Truespeech (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "ADX",
+   "aliases": [
+    "ADX (file format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ADX (file format) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "ACT",
+   "aliases": [
+    "ACT (audio format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ACT (audio format) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Digital Speech Standard",
+   "aliases": [
+    "DSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital Speech Standard (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Perceptual Audio Coder",
+   "aliases": [
+    "PAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perceptual Audio Coder (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Ogg Squish",
+   "aliases": [
+    "Squish"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ogg Squish (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Asao",
+   "aliases": [
+    "Asao (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Asao (codec) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "Satin",
+   "aliases": [
+    "Satin (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Satin (codec) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "SVOPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SVOPC (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "MusicDNA",
+   "aliases": [
+    "MusicDNA (file format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MusicDNA (file format) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "LPCNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "audio/lpcnet (Repology freebsd category audio (package names))"
+  },
+  {
+   "name": "AHX",
+   "aliases": [
+    "HivelyTracker",
+    "HVL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hivelytracker.lha (Repology os4depot category audio/tracker (package names))"
+  },
+  {
+   "name": "GSF",
+   "aliases": [
+    "Game Boy Advance Sound Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "HVXC",
+   "aliases": [
+    "Harmonic Vector Excitation Coding"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harmonic Vector Excitation Coding (Wikipedia Category:Audio codecs (article titles))"
+  },
+  {
+   "name": "HILN",
+   "aliases": [
+    "Harmonic and Individual Lines and Noise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harmonic and Individual Lines and Noise (Wikipedia Category:Audio codecs (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Monkey's Audio",
+  "Speex",
+  "ATRAC"
+ ],
+ "bitflip_candidates": [
+  "Ogg Squish",
+  "NICAM",
+  "Truespeech"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "listings": [
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libcxx/include",
+   "type": "file"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libcxx/include/__algorithm",
+   "type": "file"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libcxx/include/__memory",
+   "type": "file"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libcxx/include/__functional",
+   "type": "file"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libcxx/include/__iterator",
+   "type": "file"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libcxx/include/__utility",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "allocator",
+  "iterator",
+  "exception",
+  "error",
+  "stream",
+  "ptr"
+ ],
+ "trees": [
+  "src/llvm"
+ ],
+ "wiki": [
+  "Category:C++ Standard Library",
+  "Category:C++",
+  "Category:Abstract data types",
+  "Category:Concurrency control"
+ ],
+ "context": [
+  "C++",
+  "std::",
+  "standard library"
+ ],
+ "covers": {
+  "containers": [
+   "llvm/llvm-project/libcxx/include",
+   "Category:C++ Standard Library",
+   "Category:Abstract data types",
+   "src/llvm"
+  ],
+  "strings and views": [
+   "llvm/llvm-project/libcxx/include",
+   "Category:C++ Standard Library",
+   "src/llvm"
+  ],
+  "smart pointers and memory": [
+   "llvm/llvm-project/libcxx/include/__memory",
+   "llvm/llvm-project/libcxx/include",
+   "Category:C++ Standard Library",
+   "src/llvm"
+  ],
+  "streams and I/O objects": [
+   "llvm/llvm-project/libcxx/include",
+   "Category:C++ Standard Library",
+   "Category:C++",
+   "src/llvm"
+  ],
+  "algorithms": [
+   "llvm/llvm-project/libcxx/include/__algorithm",
+   "llvm/llvm-project/libcxx/include",
+   "src/llvm"
+  ],
+  "concurrency": [
+   "llvm/llvm-project/libcxx/include",
+   "Category:Concurrency control",
+   "Category:C++ Standard Library",
+   "src/llvm"
+  ],
+  "utilities and vocabulary types": [
+   "llvm/llvm-project/libcxx/include/__utility",
+   "llvm/llvm-project/libcxx/include/__functional",
+   "llvm/llvm-project/libcxx/include",
+   "src/llvm"
+  ],
+  "iterators and functors": [
+   "llvm/llvm-project/libcxx/include/__iterator",
+   "llvm/llvm-project/libcxx/include/__functional",
+   "src/llvm"
+  ],
+  "exceptions": [
+   "llvm/llvm-project/libcxx/include",
+   "Category:C++ Standard Library",
+   "src/llvm"
+  ]
+ }
+}

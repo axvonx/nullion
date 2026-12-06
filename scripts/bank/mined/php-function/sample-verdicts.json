@@ -1,0 +1,102 @@
+{
+ "bcscale": {
+  "member": true,
+  "tier_ok": true,
+  "why": "bc function in source list; specialist-level."
+ },
+ "fgetcsv": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core filesystem function in source list; domain-level knowledge."
+ },
+ "session_reset": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Session function in source list; obscure, deep tier fits."
+ },
+ "imagefontwidth": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GD function in source list; very obscure."
+ },
+ "extract": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Array function in source list; many PHP devs know it."
+ },
+ "dns_get_record": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Network function in source list; specialist."
+ },
+ "imagexbm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GD function in source list; very obscure."
+ },
+ "glob": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Filesystem function in source list and scope example; domain-level."
+ },
+ "array_first": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Newly documented array function in source list; little known, specialist tier plausible."
+ },
+ "set_file_buffer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented alias of stream_set_write_buffer, accepted on its own; obscure."
+ },
+ "ucwords": {
+  "member": true,
+  "tier_ok": true,
+  "why": "String function in source list; widely known."
+ },
+ "iconv_get_encoding": {
+  "member": true,
+  "tier_ok": true,
+  "why": "iconv function in source list; very obscure."
+ },
+ "array_walk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Array function in source list; mid-level knowledge."
+ },
+ "checkdate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Datetime function in source list; mid-level knowledge."
+ },
+ "imagecopymerge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GD function in source list; specialist."
+ },
+ "gmp_prob_prime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GMP function in source list; very obscure."
+ },
+ "curl_setopt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "curl function in source list; known to domain people."
+ },
+ "imageaffinematrixget": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GD function in source list; very obscure."
+ },
+ "stream_set_chunk_size": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Stream function in source list; deep internals."
+ },
+ "gmp_gcd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GMP function in source list; specialist."
+ }
+}

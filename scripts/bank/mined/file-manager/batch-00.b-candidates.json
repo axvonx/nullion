@@ -1,0 +1,474 @@
+{
+ "file-manager": [
+  {
+   "name": "File Explorer",
+   "aliases": [
+    "Windows Explorer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Little File Explorer (Repology fdroid category File Manager (package names))"
+  },
+  {
+   "name": "Finder",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Path Finder (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [
+    "GNOME Files"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GNOME Files (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Total Commander",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Total Commander (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "Midnight Commander",
+   "aliases": [
+    "mcamiga"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Midnight Commander (Repology npackd_stable category Tools/File Managers (package names))"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dolphin (file manager) (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "Thunar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Thunar (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Norton Commander",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Norton Commander (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "ranger",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ranger (file manager) (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Files by Google",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Files by Google (Wikipedia page: Comparison of file managers (list entries))"
+  },
+  {
+   "name": "Nemo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nemo (file manager) (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Krusader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "krusader (Repology epel_7 category Applications/File (package names))"
+  },
+  {
+   "name": "Far Manager",
+   "aliases": [
+    "FAR Manager"
+   ],
+   "judge": "leak",
+   "evidence": "FAR Manager (Repology npackd_stable category Tools/File Managers (package names))"
+  },
+  {
+   "name": "XTree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "XTree (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "nnn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nnn (file manager) (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Solid Explorer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "PCManFM",
+   "aliases": [
+    "PCMan File Manager"
+   ],
+   "judge": "race",
+   "evidence": "PCMan File Manager (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Directory Opus",
+   "aliases": [
+    "dopus5",
+    "dopus4"
+   ],
+   "judge": "race",
+   "evidence": "dopus4.lha (Repology os4depot category utility/filetool (package names))"
+  },
+  {
+   "name": "DOS Shell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DOS Shell (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "Double Commander",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Double Commander (Repology npackd_stable category Tools/File Managers (package names))"
+  },
+  {
+   "name": "ES File Explorer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ES File Explorer (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "Konqueror",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Konqueror (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Explorer++",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Little File Explorer (Repology fdroid category File Manager (package names))"
+  },
+  {
+   "name": "FreeCommander",
+   "aliases": [
+    "FreeCommanderXE"
+   ],
+   "judge": "race",
+   "evidence": "FreeCommander (Repology npackd_stable category Tools/File Managers (package names))"
+  },
+  {
+   "name": "Path Finder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Path Finder (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "ForkLift",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ForkLift (file manager) (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "Commander One",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Commander One (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "Files (Apple)",
+   "aliases": [
+    "Files app"
+   ],
+   "judge": "race",
+   "evidence": "Files (Apple) (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "Dired",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dired (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "vifm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Winfile",
+   "aliases": [
+    "Windows File Manager",
+    "File Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FileManagerSphere (Repology fdroid category File Manager (package names))"
+  },
+  {
+   "name": "Xplorer2",
+   "aliases": [
+    "Xplorer²"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xplorer² (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "yazi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "lf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Caja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Amaze File Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Q-Dir",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Q-Dir (Repology npackd_stable category Tools/File Managers (package names))"
+  },
+  {
+   "name": "muCommander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "muCommander (Repology npackd_stable category Tools/File Managers (package names))"
+  },
+  {
+   "name": "emelFM2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EmelFM2 (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "GNOME Commander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GNOME Commander (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "gentoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gentoo (file manager) (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "SpaceFM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpaceFM (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "ROX-Filer",
+   "aliases": [
+    "ROX Desktop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ROX Desktop (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Xfe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xfe (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Xfm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xfm (file manager) (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Tkdesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tkdesk (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Worker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Worker (file manager) (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "DOS Navigator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DOS Navigator (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "Altap Salamander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Altap Salamander (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "Demos Commander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Demos Commander (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "Lotus Magellan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lotus Magellan (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "MultiEx Commander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MultiEx Commander (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "Nomad.NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nomad.NET (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "PathMinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PathMinder (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "Volkov Commander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Volkov Commander (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "ViewMAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ViewMAX (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "STDU Explorer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STDU Explorer (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "Tabbles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tabbles (Wikipedia Category:File managers for Microsoft Windows (article titles))"
+  },
+  {
+   "name": "XYplorer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XYplorer (Wikipedia Category:File managers for Microsoft Windows (article titles))"
+  },
+  {
+   "name": "ZTreeWin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZTreeWin (Wikipedia Category:Navigational file managers (article titles))"
+  },
+  {
+   "name": "Ghost Commander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ghost Commander (Wikipedia page: Comparison of file managers (list entries))"
+  },
+  {
+   "name": "Samsung My Files",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Samsung My Files (Wikipedia page: Comparison of file managers (list entries))"
+  },
+  {
+   "name": "Xandros File Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xandros File Manager (Wikipedia page: Comparison of file managers (list entries))"
+  },
+  {
+   "name": "GeoManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeoManager (Wikipedia page: Comparison of file managers (list entries))"
+  },
+  {
+   "name": "PC Shell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC Shell (Wikipedia page: Comparison of file managers (list entries))"
+  },
+  {
+   "name": "Programmer and Operator Productivity Aid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Programmer and Operator Productivity Aid (Wikipedia Category:Orthodox file managers (article titles))"
+  },
+  {
+   "name": "File System Visualizer",
+   "aliases": [
+    "fsv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "File System Visualizer (Wikipedia Category:Free file managers (article titles))"
+  },
+  {
+   "name": "DiskMaster",
+   "aliases": [
+    "diskmaster2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "diskmaster2.lha (Repology os4depot category utility/filetool (package names))"
+  },
+  {
+   "name": "Fossify File Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fossify File Manager (Repology fdroid category File Manager (package names))"
+  },
+  {
+   "name": "Simple File Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simple File Manager (Repology fdroid category File Manager (package names))"
+  },
+  {
+   "name": "Little File Explorer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Little File Explorer (Repology fdroid category File Manager (package names))"
+  },
+  {
+   "name": "Voyager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voyager (Repology fdroid category File Manager (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "Norton Commander",
+  "ranger",
+  "Dired"
+ ],
+ "bitflip_candidates": [
+  "Lotus Magellan",
+  "Tkdesk",
+  "ViewMAX"
+ ]
+}

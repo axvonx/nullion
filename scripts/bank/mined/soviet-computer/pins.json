@@ -1,0 +1,63 @@
+{
+ "bitflip": {
+  "name": "MESM",
+  "why": "first: MESM, built by Sergei Lebedev's team in Kyiv and operational in 1950-51, was the first stored-program electronic computer in the USSR and in continental Europe."
+ },
+ "womm": [
+  {
+   "name": "Setun",
+   "kind": "insider",
+   "why": "The Moscow State University balanced-ternary computer of 1958, the field's go-to deep cut for 'a computer that wasn't binary', which clever players name to show they know ternary computing.",
+   "sceptic": "Strongest case against: it is a textbook-adjacent fact and an ordinary HN reader might type it sincerely, but in practice most tech-literate players would reach for Elektronika 60, ZX Spectrum clones or BESM, while Setun is the famous 'not binary' Soviet machine that people name specifically to show ternary-computing knowledge (the Brusentsov balanced-ternary lore, routinely raised in 'why binary?' threads), so it holds as an insider pick."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "MIR",
+    "why": "oddity: Glushkov's MIR-1 (1965) ran a high-level language, ALMIR-65, directly through its microprogrammed hardware rather than through a compiler."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A Soviet electronic computer, listed in the scope's experimental-designs sub-kind, so it is a machine and not a component or technique.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "MESM, built by Sergei Lebedev's team in Kyiv and operational in 1950-51, was the first stored-program electronic computer in the USSR and in continental Europe.",
+   "why": "Strongest case against: it could be dismissed as just an obscure prototype, or history buffs could type it. But players reach for BESM, Elbrus or Setun, not Lebedev's precursor. Its claim to be the first such machine in continental Europe is a clear, checkable story. It passes."
+  },
+  "contenders": [
+   {
+    "name": "MESM",
+    "member": true,
+    "member_why": "A Soviet experimental electronic computer (Kyiv, 1950).",
+    "kind": "first",
+    "famous_for": "MESM, built by Sergei Lebedev's team in Kyiv and operational in 1950-51, was the first stored-program electronic computer in the USSR and in continental Europe.",
+    "why": "Players name Lebedev's later BESM line or Elbrus. Almost nobody types the 1950 precursor."
+   },
+   {
+    "name": "MIR",
+    "member": true,
+    "member_why": "A Soviet engineering computer series designed at the Kyiv Institute of Cybernetics under Viktor Glushkov.",
+    "kind": "oddity",
+    "famous_for": "Glushkov's MIR-1 (1965) ran a high-level language, ALMIR-65, directly through its microprogrammed hardware rather than through a compiler.",
+    "why": "A short, little-known name from Ukrainian cybernetics history that ordinary players never reach for."
+   },
+   {
+    "name": "Setun",
+    "member": true,
+    "member_why": "A Soviet computer built at Moscow State University in 1958.",
+    "kind": "oddity",
+    "famous_for": "Setun, designed by Nikolay Brusentsov at Moscow State University in 1958, was a rare production computer that used balanced ternary logic instead of binary.",
+    "why": "Its ternary oddity makes it a show-off answer some knowledgeable players do type, so it is weaker on rarity than MESM."
+   }
+  ],
+  "recommended": "MESM",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

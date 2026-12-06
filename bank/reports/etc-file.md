@@ -1,0 +1,211 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: /etc, etc directory, configuration file.
+
+## etc-file
+
+58 candidates; 36 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| networks ⚠ counts said off-by-one | 95 | 20 | 4540 | 1.00 | heisenbug | judge (override) | heisenbug | — |
+| security ⚠ counts said off-by-one | 25 | 12 | 984 | 0.97 | race | judge (override) | race | — |
+| services ⚠ counts said off-by-one | 10 | 4 | 920 | 0.92 | leak | judge (override) | leak | — |
+| daily ⚠ counts said npe | 1 | 2 | 246 | 0.63 | race | judge (override) | race | — |
+| group ⚠ counts said leak | 23 | 0 | 737 | 0.55 | off-by-one | judge (override) | off-by-one | — |
+| protocols | 32 | 0 | 504 | 0.55 | leak | counts | leak | — |
+| hosts ⚠ counts said leak | 47 | 0 | 149 | 0.49 | off-by-one | judge (override) | off-by-one | — |
+| profile | 11 | 0 | 261 | 0.46 | leak | counts | leak | — |
+| remote ⚠ counts said leak | 11 | 0 | 257 | 0.45 | heisenbug | judge (override) | heisenbug | — |
+| defaults | 46 | 0 | 62 | 0.44 | leak | counts | race | — |
+| bluetooth | 6 | 0 | 34 | 0.31 | race | counts | race | — |
+| rc | 15 | 0 | 11 | 0.29 | race | counts | race | — |
+| phones | 0 | 0 | 136 | 0.29 | bitflip | pin | heisenbug | — |
+| shells ⚠ counts said race | 7 | 0 | 20 | 0.29 | npe | judge (override) | npe | — |
+| monthly | 0 | 0 | 21 | 0.18 | heisenbug | counts | race | — |
+| rpc | 4 | 0 | 4 | 0.18 | race | judge | race | — |
+| aliases | 3 | 0 | 4 | 0.17 | leak | judge | leak | — |
+| ssh | 2 | 0 | 4 | 0.15 | leak | judge | leak | — |
+| weekly | 0 | 0 | 12 | 0.15 | heisenbug | counts | race | — |
+| fstab ⚠ counts said heisenbug | 17 | 0 | 0 | 0.15 | off-by-one | judge (override) | off-by-one | — |
+| rc.d | 9 | 0 | 0 | 0.12 | race | judge | race | — |
+| moduli | 0 | 0 | 6 | 0.11 | race | judge | race | — |
+| passwd | 7 | 0 | 0 | 0.11 | off-by-one | judge | off-by-one | — |
+| syslog.conf | 6 | 0 | 0 | 0.10 | leak | judge | leak | — |
+| sysctl.conf | 6 | 0 | 0 | 0.10 | leak | judge | leak | — |
+| iscsi | 6 | 0 | 0 | 0.10 | heisenbug | judge | heisenbug | — |
+| ttys | 2 | 0 | 0 | 0.06 | race | judge | race | — |
+| resolv.conf | 1 | 0 | 0 | 0.04 | npe | judge | npe | — |
+| skel | 1 | 0 | 0 | 0.04 | leak | judge | leak | — |
+| netconfig | 1 | 0 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| auto_master | 1 | 0 | 0 | 0.04 | heisenbug | judge | heisenbug | — |
+| mtab ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| motd ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| crontab ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| nsswitch.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| pam.d ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| gettytab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ftpusers ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| disktab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| bootptab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| printcap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| changelist ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| netstart ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| newsyslog.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| inetd.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| pf.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| namedb ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| mtree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| powerd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ftpchroot ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| minfree ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ntpd.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| named.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| man.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| login.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| mailer.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| wscons.conf ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| shrc ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): hosts (counts said leak, now off-by-one), fstab (counts said heisenbug, now off-by-one), group (counts said leak, now off-by-one), shells (counts said race, now npe), services (counts said off-by-one, now leak), remote (counts said leak, now heisenbug), networks (counts said off-by-one, now heisenbug), daily (counts said npe, now race), security (counts said off-by-one, now race)
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+## etc-file
+_Name a file in /etc_
+
+Works on my machine:
+- [ ] mtab
+- [ ] motd
+- [ ] services
+- [ ] protocols
+- [ ] skel
+- [ ] rc.d
+- [ ] other: 
+
+Bit Flip:
+- [ ] moduli
+- [ ] disktab
+- [ ] phones
+- [ ] bootptab
+- [ ] ftpchroot
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 32 |
+| harvest | done | 17 |
+| filter | done | 24 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 43 |
+| aliases | done | 11 |
+| recall | failed | 123 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: udev (Udev is a device manager daemon; its config is /etc/udev directory, but the answer names the program, and the evidence is the Wikipedia article about the daemon.).
+
+## Pipeline report
+
+Generated 2026-12-05 19:57 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/etc-file.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip is TRICKY: The current pick 'moduli' fails the notable half. 'phones' and 'ftpusers' both rest on a modest oddity rather than a famous tale. The owner must decide whether a relic or an inverted-name quirk is story enough, or keep looking.
+- Bit Flip / Works on my machine are PRELIMINARY (phones; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 56, pass B kept 53 of 836 harvested lines |
+| obvious coverage | PASS | 19/19 obvious answers accepted |
+| head recall | PASS | head 15/18 well-known probe answers playable (83%, bar 80% for claude-sonnet-5-5); all depths 40/114 (35%); 73 Inbox-only, 1 added to the Inbox; misses: gshadow, login.defs, securetty, master.passwd, subuid, subgid, login.access, hosts.allow, hosts.deny, ethers, host.conf, netgroup ... (design/recall/etc-file-probe.md) |
+| link coverage | WARN | 12/71 answers have an article (12 found now) (17%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 71 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 5 | 5 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 10 | 10 |
+| Memory leak | 15 | 15 |
+| Race condition | 21 | 21 |
+| Heisenbug | 19 | 19 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 75.
+
+Source gaps (report only, adopting a source is the owner's call): 74 listed answers the bank lacks; 21 proposed sources exist (design/source-audit/etc-file.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: phones**: oddity: BSD systems still ship /etc/phones, a directory of phone numbers that tip(1) and cu(1) use to dial remote systems by modem, alongside /etc/remote.
+- **Works on my machine: none**: Every plausible pick (mtab, motd, services, protocols, skel, rc.d) is a textbook /etc file that tech-literate players type sincerely, and none has a joke or insider reputation of its own.
+
+Contenders:
+
+- Bit Flip: ftpusers: oddity: Despite its name, /etc/ftpusers lists the users who are denied FTP access; root is conventionally listed so it cannot log in over FTP.
+- Bit Flip: moduli: other: On OpenBSD, /etc/moduli holds the Diffie-Hellman primes used by sshd's group-exchange key exchange.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## etc-file
+_Name a file in /etc_
+
+Works on my machine:
+- [ ] mtab
+- [ ] motd
+- [ ] services
+- [ ] protocols
+- [ ] skel
+- [ ] rc.d
+- [ ] other: 
+
+Bit Flip:
+- [ ] moduli
+- [ ] disktab
+- [ ] phones
+- [ ] bootptab
+- [ ] ftpchroot
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 32 |
+| harvest | done | 17 |
+| filter | done | 24 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 43 |
+| aliases | done | 11 |
+| recall | done | 24 |
+| links | done | 0 |
+| precision | done | 9 |
+| search | done | 6 |
+| report | running |  |

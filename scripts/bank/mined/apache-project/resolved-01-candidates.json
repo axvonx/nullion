@@ -1,0 +1,325 @@
+{
+ "apache-project": [
+  {
+   "name": "Fluo",
+   "aliases": [
+    "Apache Fluo"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project, Attic"
+  },
+  {
+   "name": "Gobblin",
+   "aliases": [
+    "Apache Gobblin"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Gora",
+   "aliases": [
+    "Apache Gora"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Griffin",
+   "aliases": [
+    "Apache Griffin"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "HAWQ",
+   "aliases": [
+    "Apache HAWQ"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Attic project"
+  },
+  {
+   "name": "Hop",
+   "aliases": [
+    "Apache Hop"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "HttpComponents",
+   "aliases": [
+    "Apache HttpComponents"
+   ],
+   "judge": "race",
+   "why": "ASF project; HttpClient is module"
+  },
+  {
+   "name": "InLong",
+   "aliases": [
+    "Apache InLong"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "IoTDB",
+   "aliases": [
+    "Apache IoTDB"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "jclouds",
+   "aliases": [
+    "Apache jclouds"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Johnzon",
+   "aliases": [
+    "Apache Johnzon"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "JSPWiki",
+   "aliases": [
+    "Apache JSPWiki"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Juneau",
+   "aliases": [
+    "Apache Juneau"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "Kibble",
+   "aliases": [
+    "Apache Kibble"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Attic project"
+  },
+  {
+   "name": "Knox",
+   "aliases": [
+    "Apache Knox"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Kvrocks",
+   "aliases": [
+    "Apache Kvrocks"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "MADlib",
+   "aliases": [
+    "Apache MADlib"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "ManifoldCF",
+   "aliases": [
+    "Apache ManifoldCF"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "Mnemonic",
+   "aliases": [
+    "Apache Mnemonic"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Attic project"
+  },
+  {
+   "name": "MyFaces",
+   "aliases": [
+    "Apache MyFaces"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Olingo",
+   "aliases": [
+    "Apache Olingo"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [
+    "Apache OpenJPA"
+   ],
+   "judge": "race",
+   "why": "ASF project"
+  },
+  {
+   "name": "OpenWebBeans",
+   "aliases": [
+    "Apache OpenWebBeans"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Pekko",
+   "aliases": [
+    "Apache Pekko"
+   ],
+   "judge": "race",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Pivot",
+   "aliases": [
+    "Apache Pivot"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "PLC4X",
+   "aliases": [
+    "Apache PLC4X"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Portals",
+   "aliases": [
+    "Apache Portals"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "Ratis",
+   "aliases": [
+    "Apache Ratis"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Roller",
+   "aliases": [
+    "Apache Roller"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Royale",
+   "aliases": [
+    "Apache Royale"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Rya",
+   "aliases": [
+    "Apache Rya"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Attic project"
+  },
+  {
+   "name": "Santuario",
+   "aliases": [
+    "Apache Santuario"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "SDAP",
+   "aliases": [
+    "Apache SDAP"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "Sedona",
+   "aliases": [
+    "Apache Sedona"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "Serf",
+   "aliases": [
+    "Apache Serf"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF project"
+  },
+  {
+   "name": "ServiceComb",
+   "aliases": [
+    "Apache ServiceComb"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "ServiceMix",
+   "aliases": [
+    "Apache ServiceMix"
+   ],
+   "judge": "race",
+   "why": "ASF project"
+  },
+  {
+   "name": "ShenYu",
+   "aliases": [
+    "Apache ShenYu"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "SINGA",
+   "aliases": [
+    "Apache SINGA"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  },
+  {
+   "name": "SIS",
+   "aliases": [
+    "Spatial Information System",
+    "Apache SIS"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF top-level project"
+  }
+ ]
+}

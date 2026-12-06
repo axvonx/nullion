@@ -1,0 +1,1964 @@
+{
+ "javascript-builtin": [
+  {
+   "name": "AggregateError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Array",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ArrayBuffer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AsyncFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsyncGeneratorFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeneratorFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atomics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BigInt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Boolean",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DataView",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Date",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DisposableStack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsyncDisposableStack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SuppressedError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Error",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "FinalizationRegistry",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Function",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Infinity",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Iterator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JSON",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Map",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Math",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NaN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Number",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Object",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Promise",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Proxy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Reflect",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RegExp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Set",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SharedArrayBuffer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "String",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Symbol",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Temporal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TypedArray",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Uint8Array",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WeakMap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WeakRef",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WeakSet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "decodeURI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "decodeURIComponent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "encodeURI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "encodeURIComponent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eval",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "isFinite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "isNaN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "parseFloat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "parseInt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "undefined",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "globalThis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TypeError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RangeError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SyntaxError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ReferenceError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EvalError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "URIError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "escape",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unescape",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symbol.iterator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Symbol.unscopables",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Symbol.toPrimitive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Symbol.toStringTag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Symbol.species",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "at",
+   "aliases": [
+    "Array.prototype.at"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "concat",
+   "aliases": [
+    "Array.prototype.concat"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "copyWithin",
+   "aliases": [
+    "Array.prototype.copyWithin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "entries",
+   "aliases": [
+    "Array.prototype.entries",
+    "Object.entries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "every",
+   "aliases": [
+    "Array.prototype.every"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "fill",
+   "aliases": [
+    "Array.prototype.fill"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "filter",
+   "aliases": [
+    "Array.prototype.filter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "find",
+   "aliases": [
+    "Array.prototype.find"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "findIndex",
+   "aliases": [
+    "Array.prototype.findIndex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "findLast",
+   "aliases": [
+    "Array.prototype.findLast"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "findLastIndex",
+   "aliases": [
+    "Array.prototype.findLastIndex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "flat",
+   "aliases": [
+    "Array.prototype.flat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "flatMap",
+   "aliases": [
+    "Array.prototype.flatMap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "forEach",
+   "aliases": [
+    "Array.prototype.forEach"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "includes",
+   "aliases": [
+    "Array.prototype.includes"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "indexOf",
+   "aliases": [
+    "Array.prototype.indexOf"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "join",
+   "aliases": [
+    "Array.prototype.join"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "keys",
+   "aliases": [
+    "Array.prototype.keys",
+    "Object.keys"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "lastIndexOf",
+   "aliases": [
+    "Array.prototype.lastIndexOf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "map",
+   "aliases": [
+    "Array.prototype.map"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "pop",
+   "aliases": [
+    "Array.prototype.pop"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "push",
+   "aliases": [
+    "Array.prototype.push"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "reduce",
+   "aliases": [
+    "Array.prototype.reduce"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "reduceRight",
+   "aliases": [
+    "Array.prototype.reduceRight"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "reverse",
+   "aliases": [
+    "Array.prototype.reverse"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "shift",
+   "aliases": [
+    "Array.prototype.shift"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "slice",
+   "aliases": [
+    "Array.prototype.slice"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "some",
+   "aliases": [
+    "Array.prototype.some"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "sort",
+   "aliases": [
+    "Array.prototype.sort"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "splice",
+   "aliases": [
+    "Array.prototype.splice"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "toLocaleString",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "toReversed",
+   "aliases": [
+    "Array.prototype.toReversed"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "toSorted",
+   "aliases": [
+    "Array.prototype.toSorted"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "toSpliced",
+   "aliases": [
+    "Array.prototype.toSpliced"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "toString",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "unshift",
+   "aliases": [
+    "Array.prototype.unshift"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "values",
+   "aliases": [
+    "Array.prototype.values",
+    "Object.values"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "with",
+   "aliases": [
+    "Array.prototype.with"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "subarray",
+   "aliases": [
+    "TypedArray.prototype.subarray"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "byteLength",
+   "aliases": [
+    "ArrayBuffer.prototype.byteLength"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "byteOffset",
+   "aliases": [
+    "TypedArray.prototype.byteOffset"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "buffer",
+   "aliases": [
+    "TypedArray.prototype.buffer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "charAt",
+   "aliases": [
+    "String.prototype.charAt"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "charCodeAt",
+   "aliases": [
+    "String.prototype.charCodeAt"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "codePointAt",
+   "aliases": [
+    "String.prototype.codePointAt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "endsWith",
+   "aliases": [
+    "String.prototype.endsWith"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "isWellFormed",
+   "aliases": [
+    "String.prototype.isWellFormed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "localeCompare",
+   "aliases": [
+    "String.prototype.localeCompare"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "match",
+   "aliases": [
+    "String.prototype.match"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "matchAll",
+   "aliases": [
+    "String.prototype.matchAll"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "normalize",
+   "aliases": [
+    "String.prototype.normalize"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "padEnd",
+   "aliases": [
+    "String.prototype.padEnd"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "padStart",
+   "aliases": [
+    "String.prototype.padStart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "repeat",
+   "aliases": [
+    "String.prototype.repeat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "replace",
+   "aliases": [
+    "String.prototype.replace"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "replaceAll",
+   "aliases": [
+    "String.prototype.replaceAll"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "search",
+   "aliases": [
+    "String.prototype.search"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "split",
+   "aliases": [
+    "String.prototype.split"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "startsWith",
+   "aliases": [
+    "String.prototype.startsWith"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "substring",
+   "aliases": [
+    "String.prototype.substring"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "toLocaleLowerCase",
+   "aliases": [
+    "String.prototype.toLocaleLowerCase"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "toLocaleUpperCase",
+   "aliases": [
+    "String.prototype.toLocaleUpperCase"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "toLowerCase",
+   "aliases": [
+    "String.prototype.toLowerCase"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "toUpperCase",
+   "aliases": [
+    "String.prototype.toUpperCase"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "toWellFormed",
+   "aliases": [
+    "String.prototype.toWellFormed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trim",
+   "aliases": [
+    "String.prototype.trim"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "trimEnd",
+   "aliases": [
+    "String.prototype.trimEnd"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "trimStart",
+   "aliases": [
+    "String.prototype.trimStart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "valueOf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "anchor",
+   "aliases": [
+    "String.prototype.anchor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "big",
+   "aliases": [
+    "String.prototype.big"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "blink",
+   "aliases": [
+    "String.prototype.blink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bold",
+   "aliases": [
+    "String.prototype.bold"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fixed",
+   "aliases": [
+    "String.prototype.fixed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fontcolor",
+   "aliases": [
+    "String.prototype.fontcolor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fontsize",
+   "aliases": [
+    "String.prototype.fontsize"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "italics",
+   "aliases": [
+    "String.prototype.italics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "link",
+   "aliases": [
+    "String.prototype.link"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "small",
+   "aliases": [
+    "String.prototype.small"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strike",
+   "aliases": [
+    "String.prototype.strike"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sub",
+   "aliases": [
+    "String.prototype.sub"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "substr",
+   "aliases": [
+    "String.prototype.substr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sup",
+   "aliases": [
+    "String.prototype.sup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trimLeft",
+   "aliases": [
+    "String.prototype.trimLeft"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trimRight",
+   "aliases": [
+    "String.prototype.trimRight"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "getDate",
+   "aliases": [
+    "Date.prototype.getDate"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "getDay",
+   "aliases": [
+    "Date.prototype.getDay"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "getFullYear",
+   "aliases": [
+    "Date.prototype.getFullYear"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "getHours",
+   "aliases": [
+    "Date.prototype.getHours"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "getMilliseconds",
+   "aliases": [
+    "Date.prototype.getMilliseconds"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "getMinutes",
+   "aliases": [
+    "Date.prototype.getMinutes"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "getMonth",
+   "aliases": [
+    "Date.prototype.getMonth"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "getSeconds",
+   "aliases": [
+    "Date.prototype.getSeconds"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "getTime",
+   "aliases": [
+    "Date.prototype.getTime"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "getTimezoneOffset",
+   "aliases": [
+    "Date.prototype.getTimezoneOffset"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "getUTCDate",
+   "aliases": [
+    "Date.prototype.getUTCDate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "getUTCDay",
+   "aliases": [
+    "Date.prototype.getUTCDay"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "getUTCFullYear",
+   "aliases": [
+    "Date.prototype.getUTCFullYear"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "getUTCHours",
+   "aliases": [
+    "Date.prototype.getUTCHours"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "getUTCMilliseconds",
+   "aliases": [
+    "Date.prototype.getUTCMilliseconds"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "getUTCMinutes",
+   "aliases": [
+    "Date.prototype.getUTCMinutes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "getUTCMonth",
+   "aliases": [
+    "Date.prototype.getUTCMonth"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "getUTCSeconds",
+   "aliases": [
+    "Date.prototype.getUTCSeconds"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "setDate",
+   "aliases": [
+    "Date.prototype.setDate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "setFullYear",
+   "aliases": [
+    "Date.prototype.setFullYear"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "setHours",
+   "aliases": [
+    "Date.prototype.setHours"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "setMilliseconds",
+   "aliases": [
+    "Date.prototype.setMilliseconds"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setMinutes",
+   "aliases": [
+    "Date.prototype.setMinutes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "setMonth",
+   "aliases": [
+    "Date.prototype.setMonth"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "setSeconds",
+   "aliases": [
+    "Date.prototype.setSeconds"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "setTime",
+   "aliases": [
+    "Date.prototype.setTime"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "setUTCDate",
+   "aliases": [
+    "Date.prototype.setUTCDate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setUTCFullYear",
+   "aliases": [
+    "Date.prototype.setUTCFullYear"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setUTCHours",
+   "aliases": [
+    "Date.prototype.setUTCHours"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setUTCMilliseconds",
+   "aliases": [
+    "Date.prototype.setUTCMilliseconds"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setUTCMinutes",
+   "aliases": [
+    "Date.prototype.setUTCMinutes"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setUTCMonth",
+   "aliases": [
+    "Date.prototype.setUTCMonth"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "setUTCSeconds",
+   "aliases": [
+    "Date.prototype.setUTCSeconds"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "toDateString",
+   "aliases": [
+    "Date.prototype.toDateString"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "toISOString",
+   "aliases": [
+    "Date.prototype.toISOString"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "toJSON",
+   "aliases": [
+    "Date.prototype.toJSON"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "toLocaleDateString",
+   "aliases": [
+    "Date.prototype.toLocaleDateString"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "toLocaleTimeString",
+   "aliases": [
+    "Date.prototype.toLocaleTimeString"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "toTimeString",
+   "aliases": [
+    "Date.prototype.toTimeString"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "toUTCString",
+   "aliases": [
+    "Date.prototype.toUTCString"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "add",
+   "aliases": [
+    "Set.prototype.add"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "clear",
+   "aliases": [
+    "Map.prototype.clear",
+    "Set.prototype.clear"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "delete",
+   "aliases": [
+    "Map.prototype.delete",
+    "Set.prototype.delete"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "difference",
+   "aliases": [
+    "Set.prototype.difference"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "has",
+   "aliases": [
+    "Set.prototype.has"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "intersection",
+   "aliases": [
+    "Set.prototype.intersection"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "isDisjointFrom",
+   "aliases": [
+    "Set.prototype.isDisjointFrom"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "isSubsetOf",
+   "aliases": [
+    "Set.prototype.isSubsetOf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "isSupersetOf",
+   "aliases": [
+    "Set.prototype.isSupersetOf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "size",
+   "aliases": [
+    "Set.prototype.size"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "symmetricDifference",
+   "aliases": [
+    "Set.prototype.symmetricDifference"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "union",
+   "aliases": [
+    "Set.prototype.union"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Object.assign",
+   "aliases": [
+    "assign"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Object.create",
+   "aliases": [
+    "create"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Object.defineProperties",
+   "aliases": [
+    "defineProperties"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.defineProperty",
+   "aliases": [
+    "defineProperty"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Object.freeze",
+   "aliases": [
+    "freeze"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Object.fromEntries",
+   "aliases": [
+    "fromEntries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.getOwnPropertyDescriptor",
+   "aliases": [
+    "getOwnPropertyDescriptor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.getOwnPropertyDescriptors",
+   "aliases": [
+    "getOwnPropertyDescriptors"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Object.getOwnPropertyNames",
+   "aliases": [
+    "getOwnPropertyNames"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.getOwnPropertySymbols",
+   "aliases": [
+    "getOwnPropertySymbols"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Object.getPrototypeOf",
+   "aliases": [
+    "getPrototypeOf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.groupBy",
+   "aliases": [
+    "groupBy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Object.hasOwn",
+   "aliases": [
+    "hasOwn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.is",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.isExtensible",
+   "aliases": [
+    "isExtensible"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Object.isFrozen",
+   "aliases": [
+    "isFrozen"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.isSealed",
+   "aliases": [
+    "isSealed"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Object.preventExtensions",
+   "aliases": [
+    "preventExtensions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Object.seal",
+   "aliases": [
+    "seal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Object.setPrototypeOf",
+   "aliases": [
+    "setPrototypeOf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.E",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.LN10",
+   "aliases": [
+    "LN10"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.LN2",
+   "aliases": [
+    "LN2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.LOG10E",
+   "aliases": [
+    "LOG10E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.LOG2E",
+   "aliases": [
+    "LOG2E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.PI",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.SQRT1_2",
+   "aliases": [
+    "SQRT1_2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.SQRT2",
+   "aliases": [
+    "SQRT2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.abs",
+   "aliases": [
+    "abs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.acos",
+   "aliases": [
+    "acos"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.acosh",
+   "aliases": [
+    "acosh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.asin",
+   "aliases": [
+    "asin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.asinh",
+   "aliases": [
+    "asinh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.atan",
+   "aliases": [
+    "atan"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.atan2",
+   "aliases": [
+    "atan2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.atanh",
+   "aliases": [
+    "atanh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.cbrt",
+   "aliases": [
+    "cbrt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.ceil",
+   "aliases": [
+    "ceil"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.clz32",
+   "aliases": [
+    "clz32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.cos",
+   "aliases": [
+    "cos"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.cosh",
+   "aliases": [
+    "cosh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.exp",
+   "aliases": [
+    "exp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.expm1",
+   "aliases": [
+    "expm1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.f16round",
+   "aliases": [
+    "f16round"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.floor",
+   "aliases": [
+    "floor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.fround",
+   "aliases": [
+    "fround"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.hypot",
+   "aliases": [
+    "hypot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.imul",
+   "aliases": [
+    "imul"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.log",
+   "aliases": [
+    "log"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.log10",
+   "aliases": [
+    "log10"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.log1p",
+   "aliases": [
+    "log1p"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math.log2",
+   "aliases": [
+    "log2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.max",
+   "aliases": [
+    "max"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.min",
+   "aliases": [
+    "min"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.pow",
+   "aliases": [
+    "pow"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.random",
+   "aliases": [
+    "random"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.round",
+   "aliases": [
+    "round"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.sign",
+   "aliases": [
+    "sign"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.sin",
+   "aliases": [
+    "sin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.sinh",
+   "aliases": [
+    "sinh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.sqrt",
+   "aliases": [
+    "sqrt"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Math.tan",
+   "aliases": [
+    "tan"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Math.tanh",
+   "aliases": [
+    "tanh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math.trunc",
+   "aliases": [
+    "trunc"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Promise.all",
+   "aliases": [
+    "all"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Promise.allSettled",
+   "aliases": [
+    "allSettled"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Promise.any",
+   "aliases": [
+    "any"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Promise.race",
+   "aliases": [
+    "race"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Promise.reject",
+   "aliases": [
+    "reject"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Promise.resolve",
+   "aliases": [
+    "resolve"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Promise.try",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Promise.withResolvers",
+   "aliases": [
+    "withResolvers"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Reflect.apply",
+   "aliases": [
+    "apply",
+    "Function.prototype.apply"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Reflect.construct",
+   "aliases": [
+    "construct"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Reflect.deleteProperty",
+   "aliases": [
+    "deleteProperty"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Reflect.get",
+   "aliases": [
+    "get"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Reflect.ownKeys",
+   "aliases": [
+    "ownKeys"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Reflect.set",
+   "aliases": [
+    "set"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Atomics.and",
+   "aliases": [
+    "and"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atomics.compareExchange",
+   "aliases": [
+    "compareExchange"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atomics.exchange",
+   "aliases": [
+    "exchange"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atomics.isLockFree",
+   "aliases": [
+    "isLockFree"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atomics.load",
+   "aliases": [
+    "load"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atomics.notify",
+   "aliases": [
+    "notify"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atomics.or",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atomics.store",
+   "aliases": [
+    "store"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atomics.wait",
+   "aliases": [
+    "wait"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Atomics.waitAsync",
+   "aliases": [
+    "waitAsync"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atomics.xor",
+   "aliases": [
+    "xor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Intl.Collator",
+   "aliases": [
+    "Collator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intl.DateTimeFormat",
+   "aliases": [
+    "DateTimeFormat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intl.DisplayNames",
+   "aliases": [
+    "DisplayNames"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intl.DurationFormat",
+   "aliases": [
+    "DurationFormat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intl.ListFormat",
+   "aliases": [
+    "ListFormat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intl.Locale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Intl.NumberFormat",
+   "aliases": [
+    "NumberFormat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intl.PluralRules",
+   "aliases": [
+    "PluralRules"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intl.RelativeTimeFormat",
+   "aliases": [
+    "RelativeTimeFormat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intl.Segmenter",
+   "aliases": [
+    "Segmenter"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

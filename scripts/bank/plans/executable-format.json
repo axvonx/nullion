@@ -1,0 +1,84 @@
+{
+ "heads": [
+  "executable",
+  "binary",
+  "binaries",
+  "image"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/llvm",
+  "src/nasm",
+  "src/win32",
+  "src/illumos-gate",
+  "src/openjdk",
+  "src/rust"
+ ],
+ "wiki": [
+  "Category:Executable file formats"
+ ],
+ "wikilist": [
+  "Comparison of executable file formats"
+ ],
+ "context": [
+  "executable",
+  "binary",
+  "loader",
+  "file format",
+  "object file"
+ ],
+ "covers": {
+  "Native Unix and Linux loader formats": [
+   "Category:Executable file formats",
+   "Comparison of executable file formats",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/llvm",
+   "src/nasm"
+  ],
+  "Windows and DOS formats": [
+   "Category:Executable file formats",
+   "Comparison of executable file formats",
+   "src/win32",
+   "src/llvm",
+   "src/nasm"
+  ],
+  "Apple formats": [
+   "Category:Executable file formats",
+   "Comparison of executable file formats",
+   "src/xnu",
+   "src/llvm"
+  ],
+  "Other legacy and platform formats": [
+   "Category:Executable file formats",
+   "Comparison of executable file formats",
+   "src/llvm",
+   "src/nasm",
+   "src/freebsd"
+  ],
+  "Bytecode and VM executable formats": [
+   "Category:Executable file formats",
+   "Comparison of executable file formats",
+   "src/openjdk",
+   "src/rust",
+   "src/llvm"
+  ],
+  "Multi-architecture containers": [
+   "Category:Executable file formats",
+   "Comparison of executable file formats",
+   "src/xnu",
+   "src/llvm",
+   "src/linux"
+  ],
+  "Android and mobile application binaries": [
+   "Category:Executable file formats",
+   "Comparison of executable file formats",
+   "src/llvm"
+  ]
+ }
+}

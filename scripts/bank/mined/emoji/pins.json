@@ -1,0 +1,61 @@
+{
+ "bitflip": {
+  "name": "ophiuchus",
+  "why": "oddity: It is the emoji for the '13th zodiac' constellation the Sun passes through, which the 12-sign astrological zodiac excludes, yet it is encoded next to the twelve signs."
+ },
+ "womm": [],
+ "womm_none": "Moai and melting face are popular, meme-level answers any tech-literate player would type sincerely, and hamsa, nazar amulet and oncoming fist carry no in-joke reputation among developers.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "person in suit levitating",
+    "why": "other: The glyph came from Microsoft's 1997 Webdings font, where designer Vincent Connare based it on the 'Walt Jabsco' rude-boy logo of the ska label 2 Tone Records."
+   },
+   {
+    "name": "japanese symbol for beginner",
+    "why": "oddity: It is the shoshinsha mark, which Japanese law requires newly licensed drivers to display on their cars during their first year of driving."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "⛎ U+26CE is an emoji with the CLDR short name 'ophiuchus'. It came from the Japanese carrier emoji sets in Unicode 6.0 and sits with the 12 zodiac-sign emoji.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Ophiuchus is the constellation the Sun crosses that astrology leaves out of the 12-sign zodiac, yet it has its own emoji next to the twelve official signs.",
+   "why": "Strongest case against it: the story is just astronomy trivia, and astrology fans may know the '13th sign' meme. Even so, almost no player would name it. Players reach for faces, hearts and hands, and anyone thinking of zodiac signs types aries or leo. The story is real and checkable, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "ophiuchus",
+    "member": true,
+    "member_why": "Unicode emoji ⛎ (U+26CE) with CLDR short name 'ophiuchus', in the zodiac group of symbols.",
+    "kind": "oddity",
+    "famous_for": "It is the emoji for the '13th zodiac' constellation the Sun passes through, which the 12-sign astrological zodiac excludes, yet it is encoded next to the twelve signs.",
+    "why": "It is an obscure symbol-block emoji that nobody types as a first answer. Even zodiac-minded players name the twelve standard signs."
+   },
+   {
+    "name": "person in suit levitating",
+    "member": true,
+    "member_why": "Unicode emoji 🕴 (U+1F574) with CLDR short name 'person in suit levitating', in the people group.",
+    "kind": "other",
+    "famous_for": "The glyph came from Microsoft's 1997 Webdings font, where designer Vincent Connare based it on the 'Walt Jabsco' rude-boy logo of the ska label 2 Tone Records.",
+    "why": "Almost nobody knows this odd, rarely used figure exists, but its Webdings and ska-logo origin is a much-retold piece of emoji lore."
+   },
+   {
+    "name": "japanese symbol for beginner",
+    "member": true,
+    "member_why": "Unicode emoji 🔰 (U+1F530) with CLDR short name 'japanese symbol for beginner', in the symbols group.",
+    "kind": "oddity",
+    "famous_for": "It is the shoshinsha mark, which Japanese law requires newly licensed drivers to display on their cars during their first year of driving.",
+    "why": "Few non-Japanese players know what this green-and-yellow chevron is, so it almost never gets typed."
+   }
+  ],
+  "recommended": "ophiuchus",
+  "tricky": true,
+  "tricky_why": "Ophiuchus passes and is the confirmed pick, but 'person in suit levitating' arguably has the stronger story: Webdings in 1997, based on the 2 Tone Records rude-boy logo. Owner must decide whether to keep ophiuchus or switch."
+ },
+ "womm_dropped": []
+}

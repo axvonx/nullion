@@ -1,0 +1,72 @@
+{
+ "bitflip": {
+  "name": "GameLine",
+  "why": "first: GameLine (1983) delivered Atari 2600 games over phone lines, and its operator, Control Video Corporation, became Quantum Computer Services and then AOL."
+ },
+ "womm": [
+  {
+   "name": "Cydia",
+   "kind": "insider",
+   "why": "Saurik's jailbreak-era iOS store is the shibboleth of the jailbreak scene, and players type it to show they remember the unofficial App Store before Apple's own.",
+   "sceptic": "Strongest case against: it is a plain historical answer anyone who owned a jailbroken iPhone would type sincerely, and it is now fairly obscure to younger players; but it holds up as the shibboleth of the jailbreak scene, since Saurik's Cydia is the famous unofficial App Store that predated Apple's own, and people name it to show they were there, so it passes as an insider pick."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Wii Shop Channel",
+    "why": "other: The Wii Shop Channel's background music became a widely remixed internet meme, and Nintendo closed the store in January 2019."
+   },
+   {
+    "name": "Robot Cache",
+    "why": "oddity: Robot Cache, backed by Interplay founder Brian Fargo, let players resell digital games they had bought, a model that mainstream PC stores do not offer."
+   }
+  ],
+  "womm": [
+   {
+    "name": "F-Droid",
+    "kind": "insider",
+    "why": "Privacy and free-software fans type it to signal FOSS credentials, but it is admired and widely known among tech readers, so it probably fails the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A digital game storefront: Atari 2600 owners used a cartridge modem to browse a menu of games and download them over the phone line for a per-play fee.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "GameLine (1983), run by Control Video Corporation, was among the first services to sell game downloads; the company later became Quantum Computer Services and then America Online.",
+   "why": "Against membership: it worked as pay-per-play rental, since downloaded games expired after a few plays, so it was arguably a rental service rather than a store. It still sold digital game access from a browsable catalogue, which is the core of the kind. Against the story: none, because the AOL origin is a well-documented fact. Against rarity: it is a 1983 Atari peripheral that almost no player would think to type."
+  },
+  "contenders": [
+   {
+    "name": "GameLine",
+    "member": true,
+    "member_why": "A dial-up digital game download storefront for the Atari 2600.",
+    "kind": "first",
+    "famous_for": "GameLine (1983) delivered Atari 2600 games over phone lines, and its operator, Control Video Corporation, became Quantum Computer Services and then AOL.",
+    "why": "It is a short-lived 1983 Atari peripheral that sits outside most players' sense of what an app store is."
+   },
+   {
+    "name": "Wii Shop Channel",
+    "member": true,
+    "member_why": "Nintendo's console digital storefront for the Wii.",
+    "kind": "other",
+    "famous_for": "The Wii Shop Channel's background music became a widely remixed internet meme, and Nintendo closed the store in January 2019.",
+    "why": "Players think of the eShop or PlayStation Store first, but this one is less obscure than GameLine."
+   },
+   {
+    "name": "Robot Cache",
+    "member": true,
+    "member_why": "A PC digital game storefront.",
+    "kind": "oddity",
+    "famous_for": "Robot Cache, backed by Interplay founder Brian Fargo, let players resell digital games they had bought, a model that mainstream PC stores do not offer.",
+    "why": "It is a niche store with little mainstream visibility."
+   }
+  ],
+  "recommended": "GameLine",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

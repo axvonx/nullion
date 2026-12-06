@@ -1,0 +1,152 @@
+{
+ "tech-flop": [
+  {
+   "name": "Amazon Fire Phone",
+   "aliases": [
+    "Fire Phone"
+   ],
+   "judge": "leak",
+   "evidence": "Fire Phone (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [
+    "Windows Phone 7",
+    "Windows Phone 8",
+    "Windows Phone 8.1",
+    "Windows 10 Mobile"
+   ],
+   "judge": "npe",
+   "evidence": "HTC Windows Phone 8S (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Nokia N-Gage",
+   "aliases": [
+    "N-Gage",
+    "N-Gage (service)"
+   ],
+   "judge": "race",
+   "evidence": "N-Gage (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Palm Pre",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palm Pre (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "HP Veer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP Veer (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "webOS",
+   "aliases": [
+    "WebOS"
+   ],
+   "judge": "race",
+   "evidence": "WebOS (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "IBM Simon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM Simon (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Firefox OS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Firefox OS (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "BlackBerry Priv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlackBerry Priv (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "BlackBerry Passport",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlackBerry Passport (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "BlackBerry 10",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlackBerry 10 (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Dell Streak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dell Streak (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "HTC First",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HTC First (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Surface Duo",
+   "aliases": [
+    "Surface Duo 2"
+   ],
+   "judge": "race",
+   "evidence": "Surface Duo (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X platform"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia X (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "LG G5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LG G5 (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone Air (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "IGTV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IGTV (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Nextbit Robin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nextbit Robin (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Microsoft Lumia 950",
+   "aliases": [
+    "Lumia 950"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Lumia 950 (Wikipedia Category:Smartphones (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Nokia N-Gage",
+  "Firefox OS",
+  "BlackBerry Passport"
+ ],
+ "bitflip_candidates": [
+  "Nextbit Robin",
+  "HP Veer",
+  "Nokia X"
+ ]
+}

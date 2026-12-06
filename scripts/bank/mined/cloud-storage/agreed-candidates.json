@@ -1,0 +1,298 @@
+{
+ "cloud-storage": [
+  {
+   "name": "Dropbox",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Drive",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OneDrive",
+   "aliases": [
+    "Microsoft OneDrive",
+    "SkyDrive"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iCloud",
+   "aliases": [
+    "Apple iCloud"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mega",
+   "aliases": [
+    "Mega (service)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Box",
+   "aliases": [
+    "Box, Inc.",
+    "Box Sync"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nextcloud",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Syncthing",
+   "aliases": [
+    "Syncthing-Fork"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Proton Drive",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pCloud",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ownCloud",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Seafile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Samsung Cloud",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Photos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Baidu Netdisk",
+   "aliases": [
+    "Baidu Cloud"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Drive",
+   "aliases": [
+    "Amazon Cloud Drive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sync.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tresorit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yandex Disk",
+   "aliases": [
+    "Yandex.Disk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SugarSync",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Resilio Sync",
+   "aliases": [
+    "BitTorrent Sync"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Egnyte",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Syncplicity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Koofr",
+   "aliases": [
+    "koofr.eu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Filen",
+   "aliases": [
+    "filen.io"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Infomaniak kDrive",
+   "aliases": [
+    "kDrive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NordLocker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tencent Weiyun",
+   "aliases": [
+    "Weiyun"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pydio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Livedrive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ShareFile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CloudMe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SecureSafe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cryptee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenCloud",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ubuntu One",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wuala",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Live Mesh",
+   "aliases": [
+    "Live Mesh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Copy",
+   "aliases": [
+    "Copy.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cubby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bitcasa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZumoDrive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xdrive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iDisk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yahoo Briefcase",
+   "aliases": [
+    "Yahoo! Briefcase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Humyo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pogoplug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloudike",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zettabox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tonido",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SparkleShare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iFolder",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

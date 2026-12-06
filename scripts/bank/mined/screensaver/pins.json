@@ -1,0 +1,58 @@
+{
+ "bitflip": {
+  "name": "Lament",
+  "why": "other: Lament is an XScreenSaver hack that animates the Lament Configuration puzzle box from the Hellraiser films solving itself."
+ },
+ "womm": [],
+ "womm_none": "The proposed names (Phosphor, GLMatrix, Johnny Castaway, Electric Sheep, Flying Toasters) are well-known sincere answers that an ordinary tech-literate player would type, so none passes the sincere-answer test, and no other candidate is known as the clever or in-joke answer.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Unknown Pleasures",
+    "why": "other: Unknown Pleasures is an XScreenSaver hack that recreates Joy Division's Unknown Pleasures album cover, which is itself a plot of radio pulses from the first discovered pulsar, CP 1919."
+   },
+   {
+    "name": "BSOD",
+    "why": "oddity: BSOD is an XScreenSaver hack that does nothing but convincingly fake the crash screens of many operating systems, from the Windows Blue Screen of Death to Amiga Guru Meditation and Mac bombs."
+   }
+  ],
+  "womm": [
+   {
+    "name": "BSOD",
+    "kind": "joke",
+    "why": "Fake blue-screen-of-death savers are a classic prank that players bring up to be funny, but the name may be typed sincerely and its reputation is more a general Windows meme than a screensaver in-joke."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Lament is an XScreenSaver hack by Jamie Zawinski that renders the Lemarchand's box, the Lament Configuration puzzle box from Hellraiser, opening and transforming itself.",
+   "why": "Strongest case against: it is just one of hundreds of XScreenSaver modules, and its appeal depends on knowing a horror film. But almost no player would type it, and once revealed, a horror-movie puzzle box shipped as a stock Linux screensaver is a recognisable, retellable surprise rather than mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Lament",
+    "kind": "other",
+    "famous_for": "Lament is an XScreenSaver hack that animates the Lament Configuration puzzle box from the Hellraiser films solving itself.",
+    "why": "It is buried among hundreds of XScreenSaver modules, and only Linux/X11 users who browsed the full list would know it."
+   },
+   {
+    "name": "Unknown Pleasures",
+    "kind": "other",
+    "famous_for": "Unknown Pleasures is an XScreenSaver hack that recreates Joy Division's Unknown Pleasures album cover, which is itself a plot of radio pulses from the first discovered pulsar, CP 1919.",
+    "why": "It is a recent, niche X11 module that players reaching for screensavers would never think of."
+   },
+   {
+    "name": "BSOD",
+    "kind": "oddity",
+    "famous_for": "BSOD is an XScreenSaver hack that does nothing but convincingly fake the crash screens of many operating systems, from the Windows Blue Screen of Death to Amiga Guru Meditation and Mac bombs.",
+    "why": "The term is famous, but few players know a screensaver by that name exists, so it is rarely typed as an answer here."
+   }
+  ],
+  "recommended": "Lament",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

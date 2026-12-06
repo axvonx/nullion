@@ -1,0 +1,147 @@
+{
+ "pda": [
+  {
+   "name": "Sony Clié PEG-SL10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Palm OS Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-TG50",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Palm OS Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-TH55",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Palm OS Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-VZ90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Palm OS Clié model"
+  },
+  {
+   "name": "Trium Mondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2007 Windows Mobile PDA phone"
+  },
+  {
+   "name": "HP-71B",
+   "aliases": [
+    "HP 71B"
+   ],
+   "judge": "race",
+   "why": "BASIC handheld computer"
+  },
+  {
+   "name": "HP-75",
+   "aliases": [
+    "HP 75C"
+   ],
+   "judge": "heisenbug",
+   "why": "Handheld computer with keyboard"
+  },
+  {
+   "name": "TI-74",
+   "aliases": [
+    "TI-74 BASICALC"
+   ],
+   "judge": "heisenbug",
+   "why": "Programmable BASIC handheld computer"
+  },
+  {
+   "name": "Ockel Sirius B",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Handheld PC"
+  },
+  {
+   "name": "Vulcan FlipStart",
+   "aliases": [
+    "FlipStart"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Pocket PC, maybe beyond palmtop"
+  },
+  {
+   "name": "Handspring Visor",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Classic Palm OS PDA"
+  },
+  {
+   "name": "Psion Teklogix Workabout",
+   "aliases": [
+    "Workabout"
+   ],
+   "judge": "heisenbug",
+   "why": "Rugged industrial handheld"
+  },
+  {
+   "name": "Sharp PC-1500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pocket computer, in scope list"
+  },
+  {
+   "name": "Motorola Zoomer",
+   "aliases": [
+    "Zoomer"
+   ],
+   "judge": "race",
+   "why": "Early pen-based PDA"
+  },
+  {
+   "name": "Ruputer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wearable handheld, unsure PDA"
+  },
+  {
+   "name": "Toshiba Libretto",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mini handheld PC line"
+  },
+  {
+   "name": "Toshiba Dynapocket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Name tied to 2010 phone"
+  },
+  {
+   "name": "Mio P550",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows Mobile PDA phone"
+  },
+  {
+   "name": "Asus P535",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Date near 2007 cutoff"
+  },
+  {
+   "name": "Ericsson R380",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Early PDA-phone hybrid"
+  },
+  {
+   "name": "Sony Ericsson P800",
+   "aliases": [],
+   "judge": "race",
+   "why": "Pre-2007 PDA-phone hybrid"
+  }
+ ]
+}

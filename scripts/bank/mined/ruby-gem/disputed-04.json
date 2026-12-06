@@ -1,0 +1,449 @@
+[
+ {
+  "name": "descendants_tracker",
+  "a": null,
+  "b": {
+   "name": "descendants_tracker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/descendants_tracker (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ice_nine",
+  "a": null,
+  "b": {
+   "name": "ice_nine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/ice_nine (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "async",
+  "a": null,
+  "b": {
+   "name": "async",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/async (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "console",
+  "a": null,
+  "b": {
+   "name": "console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/console (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "io-event",
+  "a": null,
+  "b": {
+   "name": "io-event",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/io-event (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "fiber-local",
+  "a": null,
+  "b": {
+   "name": "fiber-local",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/fiber-local (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "traces",
+  "a": null,
+  "b": {
+   "name": "traces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/traces (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "timers",
+  "a": null,
+  "b": {
+   "name": "timers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/timers (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cri",
+  "a": null,
+  "b": {
+   "name": "cri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/cri (Repology liguros_develop category dev-ruby (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "haml",
+  "a": {
+   "name": "haml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-haml (Repology macports category ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "rdoc",
+  "a": {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-rdoc (Repology macports category ruby (package names))"
+  },
+  "b": {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-rdoc (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "treetop",
+  "a": {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-treetop (Repology macports category ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "protobuf",
+  "a": {
+   "name": "protobuf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-protobuf (Repology macports category ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "inotify",
+  "a": {
+   "name": "inotify",
+   "aliases": [
+    "rb-inotify"
+   ],
+   "judge": "race",
+   "evidence": "rb-inotify (Repology macports category ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "mongrel",
+  "a": {
+   "name": "mongrel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-mongrel (Repology macports category ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "mysql",
+  "a": {
+   "name": "mysql",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-mysql (Repology macports category ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "curb",
+  "a": {
+   "name": "curb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-curb (Repology macports category ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "net-dns",
+  "a": {
+   "name": "net-dns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-net-dns (Repology macports category ruby (package names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "i18n-tasks",
+  "a": null,
+  "b": {
+   "name": "i18n-tasks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "http-accept",
+  "a": null,
+  "b": {
+   "name": "http-accept",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-http-accept (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "tty-color",
+  "a": null,
+  "b": {
+   "name": "tty-color",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-color (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "tty-cursor",
+  "a": null,
+  "b": {
+   "name": "tty-cursor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-cursor (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "tty-reader",
+  "a": null,
+  "b": {
+   "name": "tty-reader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-reader (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "tty-screen",
+  "a": null,
+  "b": {
+   "name": "tty-screen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-screen (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ruby2ruby",
+  "a": null,
+  "b": {
+   "name": "ruby2ruby",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-ruby2ruby (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "locale",
+  "a": null,
+  "b": {
+   "name": "locale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-locale (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "terminal-notifier",
+  "a": null,
+  "b": {
+   "name": "terminal-notifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-terminal-notifier (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "rdiscount",
+  "a": null,
+  "b": {
+   "name": "rdiscount",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-rdiscount (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "xml-simple",
+  "a": null,
+  "b": {
+   "name": "xml-simple",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-xml-simple (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "drb",
+  "a": null,
+  "b": {
+   "name": "drb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-drb (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "observable",
+  "a": null,
+  "b": {
+   "name": "observable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-observable (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cri",
+  "a": null,
+  "b": {
+   "name": "cri",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-cri (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "factory_girl",
+  "a": null,
+  "b": {
+   "name": "factory_girl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-factory_girl (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "shoulda",
+  "a": null,
+  "b": {
+   "name": "shoulda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-shoulda (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "cucumber-rails",
+  "a": null,
+  "b": {
+   "name": "cucumber-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-cucumber-rails (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "gherkin",
+  "a": null,
+  "b": {
+   "name": "gherkin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-gherkin (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "reek",
+  "a": null,
+  "b": {
+   "name": "reek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-reek (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "flay",
+  "a": null,
+  "b": {
+   "name": "flay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-flay (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "flog",
+  "a": null,
+  "b": {
+   "name": "flog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-flog (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "authlogic",
+  "a": null,
+  "b": {
+   "name": "authlogic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-authlogic (Repology macports category ruby (package names))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

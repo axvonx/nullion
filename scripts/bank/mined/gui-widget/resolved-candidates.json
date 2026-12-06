@@ -1,0 +1,203 @@
+{
+ "gui-widget": [
+  {
+   "name": "navigation drawer",
+   "aliases": [
+    "drawer",
+    "slide-out menu"
+   ],
+   "judge": "race",
+   "why": "named Material/Android navigation widget"
+  },
+  {
+   "name": "adjustment handle",
+   "aliases": [
+    "grab handle",
+    "resize handle"
+   ],
+   "judge": "heisenbug",
+   "why": "Wikipedia graphical control element"
+  },
+  {
+   "name": "title bar",
+   "aliases": [
+    "caption bar",
+    "titlebar"
+   ],
+   "judge": "leak",
+   "why": "standard window widget"
+  },
+  {
+   "name": "health bar",
+   "aliases": [
+    "life bar"
+   ],
+   "judge": "race",
+   "why": "game HUD element"
+  },
+  {
+   "name": "minimap",
+   "aliases": [
+    "mini map"
+   ],
+   "judge": "race",
+   "why": "game HUD element"
+  },
+  {
+   "name": "overflow menu",
+   "aliases": [
+    "kebab menu",
+    "three dots menu"
+   ],
+   "judge": "race",
+   "why": "named menu kind"
+  },
+  {
+   "name": "action sheet",
+   "aliases": [],
+   "judge": "race",
+   "why": "iOS named transient widget"
+  },
+  {
+   "name": "chart",
+   "aliases": [],
+   "judge": "npe",
+   "why": "listed data display widget"
+  },
+  {
+   "name": "gauge",
+   "aliases": [],
+   "judge": "race",
+   "why": "dial value display widget"
+  },
+  {
+   "name": "calendar",
+   "aliases": [],
+   "judge": "npe",
+   "why": "calendar widget in libraries"
+  },
+  {
+   "name": "rich text editor",
+   "aliases": [
+    "wysiwyg editor"
+   ],
+   "judge": "leak",
+   "why": "listed text input kind"
+  },
+  {
+   "name": "sidebar",
+   "aliases": [
+    "side panel",
+    "side sheet"
+   ],
+   "judge": "leak",
+   "why": "listed navigation widget"
+  },
+  {
+   "name": "number input",
+   "aliases": [
+    "numeric input",
+    "numeric field"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "possibly just spinner"
+  },
+  {
+   "name": "list builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wikipedia graphical control element"
+  },
+  {
+   "name": "modal",
+   "aliases": [
+    "modal window"
+   ],
+   "judge": "leak",
+   "why": "listed transient window kind"
+  },
+  {
+   "name": "autocomplete",
+   "aliases": [
+    "auto-complete",
+    "autosuggest"
+   ],
+   "judge": "leak",
+   "why": "named text input widget"
+  },
+  {
+   "name": "balloon tip",
+   "aliases": [
+    "balloon help",
+    "balloon notification"
+   ],
+   "judge": "heisenbug",
+   "why": "listed transient message"
+  },
+  {
+   "name": "inspector window",
+   "aliases": [
+    "inspector"
+   ],
+   "judge": "race",
+   "why": "Wikipedia graphical control element"
+  },
+  {
+   "name": "palette window",
+   "aliases": [
+    "tool palette"
+   ],
+   "judge": "race",
+   "why": "Wikipedia graphical control element"
+  },
+  {
+   "name": "address bar",
+   "aliases": [
+    "url bar",
+    "location bar"
+   ],
+   "judge": "leak",
+   "why": "generic browser widget kind"
+  },
+  {
+   "name": "angle slider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "slider variant, Mantine only"
+  },
+  {
+   "name": "back to top",
+   "aliases": [
+    "back-top",
+    "scroll to top button"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "library component, unsure named kind"
+  },
+  {
+   "name": "tour",
+   "aliases": [
+    "product tour",
+    "coachmark"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "more technique than widget"
+  },
+  {
+   "name": "hover card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named popover-style component"
+  },
+  {
+   "name": "panel",
+   "aliases": [],
+   "judge": "npe",
+   "why": "common container widget"
+  }
+ ]
+}

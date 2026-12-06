@@ -1,0 +1,641 @@
+{
+ "sysinternals-tool": [
+  {
+   "name": "Process Explorer",
+   "aliases": [
+    "procexp",
+    "process-explorer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "process-explorer (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Process Monitor",
+   "aliases": [
+    "procmon",
+    "process-monitor"
+   ],
+   "judge": "off-by-one",
+   "evidence": "procmon (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Autoruns",
+   "aliases": [
+    "autorunsc"
+   ],
+   "judge": "off-by-one",
+   "evidence": "autoruns (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsExec",
+   "aliases": [
+    "ps exec"
+   ],
+   "judge": "off-by-one",
+   "evidence": "psexec (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "TCPView",
+   "aliases": [
+    "tcp view"
+   ],
+   "judge": "off-by-one",
+   "evidence": "tcpview (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Sysmon",
+   "aliases": [
+    "System Monitor"
+   ],
+   "judge": "npe",
+   "evidence": "sysmon (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "ZoomIt",
+   "aliases": [
+    "zoom it"
+   ],
+   "judge": "npe",
+   "evidence": "zoomit (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "ProcDump",
+   "aliases": [
+    "proc dump"
+   ],
+   "judge": "npe",
+   "evidence": "procdump (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "BgInfo",
+   "aliases": [
+    "bg info"
+   ],
+   "judge": "npe",
+   "evidence": "bginfo (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Sigcheck",
+   "aliases": [
+    "sig check"
+   ],
+   "judge": "npe",
+   "evidence": "sigcheck (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Handle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "handle (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "ListDLLs",
+   "aliases": [
+    "list dlls"
+   ],
+   "judge": "leak",
+   "evidence": "listdlls (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "AccessChk",
+   "aliases": [
+    "access chk"
+   ],
+   "judge": "leak",
+   "evidence": "accesschk (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "VMMap",
+   "aliases": [
+    "vm map"
+   ],
+   "judge": "leak",
+   "evidence": "vmmap (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "RAMMap",
+   "aliases": [
+    "ram map"
+   ],
+   "judge": "leak",
+   "evidence": "rammap (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Active Directory Explorer",
+   "aliases": [
+    "adexplorer",
+    "AD Explorer"
+   ],
+   "judge": "leak",
+   "evidence": "adexplorer (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Disk2vhd",
+   "aliases": [
+    "disk 2 vhd"
+   ],
+   "judge": "leak",
+   "evidence": "disk2vhd (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "DebugView",
+   "aliases": [
+    "debug view",
+    "dbgview"
+   ],
+   "judge": "leak",
+   "evidence": "debugview (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsKill",
+   "aliases": [
+    "ps kill"
+   ],
+   "judge": "race",
+   "evidence": "pskill (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsList",
+   "aliases": [
+    "ps list"
+   ],
+   "judge": "race",
+   "evidence": "pslist (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsInfo",
+   "aliases": [
+    "ps info"
+   ],
+   "judge": "race",
+   "evidence": "psinfo (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsLoggedOn",
+   "aliases": [
+    "ps logged on"
+   ],
+   "judge": "race",
+   "evidence": "psloggedon (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsService",
+   "aliases": [
+    "ps service"
+   ],
+   "judge": "race",
+   "evidence": "psservice (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsShutdown",
+   "aliases": [
+    "ps shutdown"
+   ],
+   "judge": "race",
+   "evidence": "psshutdown (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsPing",
+   "aliases": [
+    "ps ping"
+   ],
+   "judge": "race",
+   "evidence": "psping (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsSuspend",
+   "aliases": [
+    "ps suspend"
+   ],
+   "judge": "race",
+   "evidence": "pssuspend (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsGetSid",
+   "aliases": [
+    "ps get sid"
+   ],
+   "judge": "race",
+   "evidence": "psgetsid (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsPasswd",
+   "aliases": [
+    "ps passwd"
+   ],
+   "judge": "race",
+   "evidence": "pspasswd (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsLogList",
+   "aliases": [
+    "ps log list"
+   ],
+   "judge": "race",
+   "evidence": "psloglist (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PsFile",
+   "aliases": [
+    "ps file"
+   ],
+   "judge": "race",
+   "evidence": "psfile (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "WinObj",
+   "aliases": [
+    "win obj"
+   ],
+   "judge": "race",
+   "evidence": "winobj (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Streams",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "streams (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "SDelete",
+   "aliases": [
+    "secure delete"
+   ],
+   "judge": "race",
+   "evidence": "sdelete (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Contig",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "contig (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "DiskView",
+   "aliases": [
+    "disk view"
+   ],
+   "judge": "race",
+   "evidence": "diskview (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "CoreInfo",
+   "aliases": [
+    "core info"
+   ],
+   "judge": "race",
+   "evidence": "coreinfo (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Desktops",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "desktops (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "ShareEnum",
+   "aliases": [
+    "share enum"
+   ],
+   "judge": "race",
+   "evidence": "shareenum (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "AccessEnum",
+   "aliases": [
+    "access enum"
+   ],
+   "judge": "race",
+   "evidence": "accessenum (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Whois",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "whois (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "AutoLogon",
+   "aliases": [
+    "auto logon"
+   ],
+   "judge": "race",
+   "evidence": "autologon (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "LiveKd",
+   "aliases": [
+    "live kd"
+   ],
+   "judge": "race",
+   "evidence": "livekd (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "LogonSessions",
+   "aliases": [
+    "logon sessions"
+   ],
+   "judge": "race",
+   "evidence": "logonsessions (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Junction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "junction (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Strings",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strings (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Sync",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sync (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "ClockRes",
+   "aliases": [
+    "clock res"
+   ],
+   "judge": "race",
+   "evidence": "clockres (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PipeList",
+   "aliases": [
+    "pipe list"
+   ],
+   "judge": "race",
+   "evidence": "pipelist (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "NTFSInfo",
+   "aliases": [
+    "ntfs info"
+   ],
+   "judge": "race",
+   "evidence": "ntfsinfo (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Remote Desktop Connection Manager",
+   "aliases": [
+    "rdcman"
+   ],
+   "judge": "race",
+   "evidence": "rdcman (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "ShellRunas",
+   "aliases": [
+    "shell runas"
+   ],
+   "judge": "race",
+   "evidence": "shellrunas (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "FindLinks",
+   "aliases": [
+    "find links"
+   ],
+   "judge": "race",
+   "evidence": "findlinks (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Du",
+   "aliases": [
+    "Disk Usage"
+   ],
+   "judge": "race",
+   "evidence": "du (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "PendMoves",
+   "aliases": [
+    "pend moves"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pendmoves (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "AdRestore",
+   "aliases": [
+    "ad restore"
+   ],
+   "judge": "heisenbug",
+   "evidence": "adrestore (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "AdInsight",
+   "aliases": [
+    "ad insight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "adinsight (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "BlueScreen",
+   "aliases": [
+    "blue screen screen saver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bluescreen (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "CacheSet",
+   "aliases": [
+    "cache set"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cacheset (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "CPUSTRES",
+   "aliases": [
+    "cpu stress"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cpustres (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Ctrl2Cap",
+   "aliases": [
+    "ctrl 2 cap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ctrl2cap (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "DiskExt",
+   "aliases": [
+    "disk ext"
+   ],
+   "judge": "heisenbug",
+   "evidence": "diskext (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "EFSDump",
+   "aliases": [
+    "efs dump"
+   ],
+   "judge": "heisenbug",
+   "evidence": "efsdump (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Hex2dec",
+   "aliases": [
+    "hex 2 dec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hex2dec (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "JCD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jcd (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "LDMDump",
+   "aliases": [
+    "ldm dump"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ldmdump (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "LoadOrder",
+   "aliases": [
+    "load order"
+   ],
+   "judge": "heisenbug",
+   "evidence": "loadorder (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "NotMyFault",
+   "aliases": [
+    "not my fault"
+   ],
+   "judge": "heisenbug",
+   "evidence": "notmyfault (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "ProcFeatures",
+   "aliases": [
+    "proc features"
+   ],
+   "judge": "heisenbug",
+   "evidence": "procfeatures (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "RegDelNull",
+   "aliases": [
+    "reg del null"
+   ],
+   "judge": "heisenbug",
+   "evidence": "regdelnull (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "RegHide",
+   "aliases": [
+    "reg hide"
+   ],
+   "judge": "heisenbug",
+   "evidence": "reghide (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "RegJump",
+   "aliases": [
+    "reg jump"
+   ],
+   "judge": "heisenbug",
+   "evidence": "regjump (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "RU",
+   "aliases": [
+    "Registry Usage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ru (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "TestLimit",
+   "aliases": [
+    "test limit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "testlimit (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "VolumeID",
+   "aliases": [
+    "volume id"
+   ],
+   "judge": "heisenbug",
+   "evidence": "volumeid (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "DiskMon",
+   "aliases": [
+    "disk mon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "diskmon (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Filemon",
+   "aliases": [
+    "file mon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "filemon (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Regmon",
+   "aliases": [
+    "reg mon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "regmon (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "Portmon",
+   "aliases": [
+    "port mon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "portmon (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "NewSID",
+   "aliases": [
+    "new sid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "newsid (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  {
+   "name": "RootkitRevealer",
+   "aliases": [
+    "rootkit-revealer",
+    "rootkit revealer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rootkit-revealer (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "Filemon",
+  "RootkitRevealer",
+  "NewSID"
+ ],
+ "bitflip_candidates": [
+  "Ctrl2Cap",
+  "NotMyFault",
+  "Hex2dec"
+ ]
+}

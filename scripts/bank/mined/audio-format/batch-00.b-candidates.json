@@ -1,0 +1,754 @@
+{
+ "audio-format": [
+  {
+   "name": "AIFF",
+   "aliases": [
+    "Audio Interchange File Format"
+   ],
+   "judge": "npe",
+   "evidence": "aiff (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "ALAC",
+   "aliases": [
+    "Apple Lossless"
+   ],
+   "judge": "leak",
+   "evidence": "alac (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "A-law",
+   "aliases": [
+    "alaw",
+    "G.711 A-law"
+   ],
+   "judge": "leak",
+   "evidence": "alaw (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "µ-law",
+   "aliases": [
+    "ulaw",
+    "mu-law",
+    "G.711 µ-law"
+   ],
+   "judge": "leak",
+   "evidence": "ulaw (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "AU",
+   "aliases": [
+    "Sun AU",
+    "SND"
+   ],
+   "judge": "leak",
+   "evidence": "au (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "AVR",
+   "aliases": [
+    "Audio Visual Research"
+   ],
+   "judge": "heisenbug",
+   "evidence": "avr (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "CAF",
+   "aliases": [
+    "Core Audio Format"
+   ],
+   "judge": "race",
+   "evidence": "caf (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [
+    "Free Lossless Audio Codec"
+   ],
+   "judge": "off-by-one",
+   "evidence": "flac (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "DWVW",
+   "aliases": [
+    "Delta Word Variable Word"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dwvw (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "G.721",
+   "aliases": [
+    "G72x",
+    "G.723 ADPCM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "g72x (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "GSM-FR",
+   "aliases": [
+    "GSM 06.10",
+    "gsm610",
+    "GSM Full Rate",
+    "GSM"
+   ],
+   "judge": "race",
+   "evidence": "gsm610 (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "HTK",
+   "aliases": [
+    "HTK audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "htk (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "IMA ADPCM",
+   "aliases": [
+    "ima_adpcm",
+    "DVI ADPCM"
+   ],
+   "judge": "race",
+   "evidence": "ima_adpcm (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "OKI ADPCM",
+   "aliases": [
+    "Dialogic ADPCM",
+    "VOX ADPCM",
+    "vox_adpcm",
+    "ima_oki_adpcm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ima_oki_adpcm (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "IRCAM",
+   "aliases": [
+    "IRCAM SoundFile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ircam (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "MPC2K",
+   "aliases": [
+    "Akai MPC2000 sample"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mpc2k (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "MP3",
+   "aliases": [
+    "MPEG-1 Audio Layer III",
+    "MPEG Layer 3",
+    "libmp3lame",
+    "libshine",
+    "mpeg_l3_encode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "mpeg_l3_encode (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "MP2",
+   "aliases": [
+    "MPEG-1 Audio Layer II",
+    "MPEG Layer 2",
+    "libtwolame",
+    "TwoLAME"
+   ],
+   "judge": "leak",
+   "evidence": "libtwolame (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "MS ADPCM",
+   "aliases": [
+    "Microsoft ADPCM",
+    "ms_adpcm"
+   ],
+   "judge": "race",
+   "evidence": "ms_adpcm (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "NIST SPHERE",
+   "aliases": [
+    "NIST",
+    "SPHERE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nist (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "NMS ADPCM",
+   "aliases": [
+    "nms_adpcm",
+    "Nokia ADPCM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nms_adpcm (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "Ogg",
+   "aliases": [
+    "Ogg container",
+    "Ogg Vorbis"
+   ],
+   "judge": "npe",
+   "evidence": "ogg (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "Vorbis",
+   "aliases": [
+    "libvorbis",
+    "ogg_vorbis"
+   ],
+   "judge": "npe",
+   "evidence": "ogg_vorbis (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "Opus",
+   "aliases": [
+    "Ogg Opus",
+    "ogg_opus",
+    "libopus"
+   ],
+   "judge": "npe",
+   "evidence": "ogg_opus (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "Speex",
+   "aliases": [
+    "ogg_speex",
+    "libspeex"
+   ],
+   "judge": "race",
+   "evidence": "ogg_speex (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "PAF",
+   "aliases": [
+    "Ensoniq PARIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "paf (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "PCM",
+   "aliases": [
+    "raw PCM",
+    "raw",
+    "Pulse-code modulation"
+   ],
+   "judge": "npe",
+   "evidence": "ogg_pcm (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "PVF",
+   "aliases": [
+    "Portable Voice Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pvf (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "RF64",
+   "aliases": [
+    "RF-64"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rf64 (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "REX2",
+   "aliases": [
+    "rx2",
+    "ReCycle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rx2 (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "Sound Designer II",
+   "aliases": [
+    "sd2",
+    "SD2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sd2 (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "MIDI Sample Dump Standard",
+   "aliases": [
+    "sds",
+    "SDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sds (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "8SVX",
+   "aliases": [
+    "svx",
+    "IFF 8SVX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "svx (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "TX16W",
+   "aliases": [
+    "txw",
+    "Yamaha TX16W"
+   ],
+   "judge": "heisenbug",
+   "evidence": "txw (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "VOC",
+   "aliases": [
+    "Creative Voice File"
+   ],
+   "judge": "heisenbug",
+   "evidence": "voc (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "Wave64",
+   "aliases": [
+    "w64",
+    "Sony Wave64"
+   ],
+   "judge": "heisenbug",
+   "evidence": "w64 (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "WAV",
+   "aliases": [
+    "WAVE",
+    "RIFF WAVE",
+    "wavlike"
+   ],
+   "judge": "off-by-one",
+   "evidence": "wav (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "WVE",
+   "aliases": [
+    "Psion Series 3 sound"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wve (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "XI",
+   "aliases": [
+    "Extended Instrument",
+    "FastTracker 2 instrument"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xi (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "AAC",
+   "aliases": [
+    "Advanced Audio Coding",
+    "libfdk-aac"
+   ],
+   "judge": "off-by-one",
+   "evidence": "aac (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "AC-3",
+   "aliases": [
+    "Dolby Digital",
+    "ac3",
+    "A/52"
+   ],
+   "judge": "leak",
+   "evidence": "aac_ac3_parser (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "E-AC-3",
+   "aliases": [
+    "eac3",
+    "Dolby Digital Plus"
+   ],
+   "judge": "leak",
+   "evidence": "eac3_data (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "ADX",
+   "aliases": [
+    "CRI ADX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "adx (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "AHX",
+   "aliases": [
+    "CRI AHX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ahx_parser (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "MPEG-4 ALS",
+   "aliases": [
+    "ALS",
+    "alsdec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "alsdec (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "AMR",
+   "aliases": [
+    "AMR-NB",
+    "Adaptive Multi-Rate"
+   ],
+   "judge": "leak",
+   "evidence": "amr (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "AMR-WB",
+   "aliases": [
+    "G.722.2",
+    "libvo-amrwbenc"
+   ],
+   "judge": "leak",
+   "evidence": "libvo-amrwbenc (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE",
+    "apedec"
+   ],
+   "judge": "race",
+   "evidence": "apedec (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "APAC",
+   "aliases": [
+    "Marian's A-pac"
+   ],
+   "judge": "heisenbug",
+   "evidence": "apac (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "aptX",
+   "aliases": [
+    "apt-X"
+   ],
+   "judge": "race",
+   "evidence": "aptx (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "ATRAC",
+   "aliases": [
+    "ATRAC1",
+    "Adaptive Transform Acoustic Coding"
+   ],
+   "judge": "leak",
+   "evidence": "atrac (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "ATRAC3",
+   "aliases": [
+    "ATRAC3plus",
+    "ATRAC3+"
+   ],
+   "judge": "race",
+   "evidence": "atrac3 (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "ATRAC9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Bink Audio",
+   "aliases": [
+    "binkaudio",
+    "Bink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bink (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "Bonk",
+   "aliases": [
+    "Bonk audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bonk (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "Cook",
+   "aliases": [
+    "RealAudio Cook",
+    "RealAudio G2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cook (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "Codec2",
+   "aliases": [
+    "Codec 2",
+    "libcodec2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "libcodec2 (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "DTS",
+   "aliases": [
+    "DCA",
+    "DTS Coherent Acoustics"
+   ],
+   "judge": "leak",
+   "evidence": "dca (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "DTS-HD",
+   "aliases": [
+    "dca_xll",
+    "DTS-HD Master Audio"
+   ],
+   "judge": "race",
+   "evidence": "dca_xll (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "Dolby E",
+   "aliases": [
+    "dolby_e"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dolby_e (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "DFPWM",
+   "aliases": [
+    "dfpwmdec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dfpwmdec (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "DSD",
+   "aliases": [
+    "DSF",
+    "Direct Stream Digital",
+    "dsddec"
+   ],
+   "judge": "race",
+   "evidence": "dsd (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "DSS SP",
+   "aliases": [
+    "dss_sp",
+    "Digital Speech Standard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dss_sp (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "DV audio",
+   "aliases": [
+    "dvaudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dvaudio (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "EVRC",
+   "aliases": [
+    "Enhanced Variable Rate Codec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "codec (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "FastAudio",
+   "aliases": [
+    "fastaudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fastaudio (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "G.722",
+   "aliases": [
+    "g722"
+   ],
+   "judge": "leak",
+   "evidence": "g722 (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "G.723.1",
+   "aliases": [
+    "g723_1"
+   ],
+   "judge": "race",
+   "evidence": "g723_1 (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "G.726",
+   "aliases": [
+    "g726"
+   ],
+   "judge": "race",
+   "evidence": "g726 (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "G.728",
+   "aliases": [
+    "g728"
+   ],
+   "judge": "heisenbug",
+   "evidence": "g728_template (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "G.729",
+   "aliases": [
+    "g729"
+   ],
+   "judge": "leak",
+   "evidence": "g729 (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "HCA",
+   "aliases": [
+    "CRI HCA",
+    "High Compression Audio",
+    "hcadec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hca_data (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "HCOM",
+   "aliases": [
+    "Macintosh HCOM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hcom (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "iLBC",
+   "aliases": [
+    "Internet Low Bitrate Codec",
+    "libilbc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "libilbc (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "IMC",
+   "aliases": [
+    "Intel Music Coder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imc (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "Interplay ACM",
+   "aliases": [
+    "interplayacm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "interplayacm (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "LC3",
+   "aliases": [
+    "liblc3",
+    "Low Complexity Communication Codec"
+   ],
+   "judge": "race",
+   "evidence": "codec (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "MACE",
+   "aliases": [
+    "Macintosh Audio Compression and Expansion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mace (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "MLP",
+   "aliases": [
+    "Meridian Lossless Packing",
+    "TrueHD",
+    "Dolby TrueHD"
+   ],
+   "judge": "race",
+   "evidence": "mlp (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "TwinVQ",
+   "aliases": [
+    "metasound",
+    "VQF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "metasound (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "ADPCM",
+   "aliases": [
+    "adpcm",
+    "Adaptive Differential PCM"
+   ],
+   "judge": "leak",
+   "evidence": "ima_adpcm (libsndfile/libsndfile/src (file names))"
+  },
+  {
+   "name": "DPCM",
+   "aliases": [
+    "dpcm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dpcm (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "BMV audio",
+   "aliases": [
+    "bmvaudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bmvaudio (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "DSICIN audio",
+   "aliases": [
+    "dsicinaudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dsicinaudio (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "flac (libsndfile/libsndfile/src (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "Speex",
+  "ATRAC",
+  "aptX"
+ ],
+ "bitflip_candidates": [
+  "DFPWM",
+  "Bonk",
+  "HCA"
+ ]
+}

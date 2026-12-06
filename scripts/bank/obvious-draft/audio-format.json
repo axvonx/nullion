@@ -1,0 +1,268 @@
+[
+ {
+  "name": "MP3",
+  "aliases": [
+   "MPEG-1 Audio Layer III",
+   "MPEG Layer 3",
+   "mpeg audio layer 3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AAC",
+  "aliases": [
+   "Advanced Audio Coding",
+   "AAC-LC",
+   "MPEG-4 AAC"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MP2",
+  "aliases": [
+   "MPEG-1 Audio Layer II",
+   "MPEG Layer 2",
+   "MUSICAM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WMA",
+  "aliases": [
+   "Windows Media Audio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AC-3",
+  "aliases": [
+   "Dolby Digital",
+   "ATSC A/52",
+   "Dolby AC-3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DTS",
+  "aliases": [
+   "DTS Coherent Acoustics",
+   "DCA",
+   "DTS Digital Surround"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vorbis",
+  "aliases": [
+   "Ogg Vorbis",
+   "libvorbis"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Opus",
+  "aliases": [
+   "Opus codec",
+   "libopus",
+   "RFC 6716"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FLAC",
+  "aliases": [
+   "Free Lossless Audio Codec"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ALAC",
+  "aliases": [
+   "Apple Lossless",
+   "Apple Lossless Audio Codec"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WAV",
+  "aliases": [
+   "WAVE",
+   "Waveform Audio File Format",
+   "RIFF WAVE"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AIFF",
+  "aliases": [
+   "Audio Interchange File Format",
+   "AIF",
+   "AIFF-C"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AU",
+  "aliases": [
+   "Sun AU",
+   "NeXT SND",
+   "Sun audio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PCM",
+  "aliases": [
+   "Pulse-code modulation",
+   "raw PCM",
+   "LPCM",
+   "linear PCM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ogg",
+  "aliases": [
+   "Ogg container",
+   "OGA",
+   "Ogg bitstream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "M4A",
+  "aliases": [
+   "MPEG-4 Audio",
+   "MP4 audio",
+   "MPEG-4 Part 14 audio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MKA",
+  "aliases": [
+   "Matroska audio",
+   "Matroska"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ASF",
+  "aliases": [
+   "Advanced Systems Format",
+   "Advanced Streaming Format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WebM",
+  "aliases": [
+   "WebM audio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CAF",
+  "aliases": [
+   "Core Audio Format",
+   "Apple CAF"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "G.711",
+  "aliases": [
+   "G711",
+   "ITU G.711",
+   "PCMU",
+   "PCMA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AMR",
+  "aliases": [
+   "Adaptive Multi-Rate",
+   "AMR-NB"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Speex",
+  "aliases": [
+   "Speex codec",
+   "libspeex"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MIDI",
+  "aliases": [
+   "Musical Instrument Digital Interface",
+   "MIDI file",
+   "Standard MIDI File"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SMF",
+  "aliases": [
+   "Standard MIDI File",
+   "SMF format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MOD",
+  "aliases": [
+   "ProTracker module",
+   "Amiga MOD",
+   "module file"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SID",
+  "aliases": [
+   "SID music",
+   "Commodore 64 SID",
+   "PSID"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SBC",
+  "aliases": [
+   "Subband Codec",
+   "Low Complexity Subband Coding",
+   "sub-band codec"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "aptX",
+  "aliases": [
+   "Qualcomm aptX",
+   "apt-X",
+   "aptX HD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ADPCM",
+  "aliases": [
+   "Adaptive Differential PCM",
+   "adaptive differential pulse-code modulation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RealAudio",
+  "aliases": [
+   "Real Audio",
+   "RA",
+   "RealMedia audio"
+  ],
+  "tier": "npe"
+ }
+]

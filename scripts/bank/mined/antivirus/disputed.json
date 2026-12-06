@@ -1,0 +1,24 @@
+[
+ {
+  "name": "Symantec Endpoint Protection",
+  "a": {
+   "name": "Symantec Endpoint Protection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Symantec Endpoint Protection (Wikipedia Category:Antivirus software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Norton AntiBot",
+  "a": null,
+  "b": {
+   "name": "Norton AntiBot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Norton AntiBot (Wikipedia Category:Antivirus software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,839 @@
+{
+ "subkinds": [
+  {
+   "name": "memory and paging faults",
+   "answers": [
+    {
+     "name": "PAGE_FAULT_IN_NONPAGED_AREA",
+     "aliases": [
+      "0x00000050",
+      "0x50"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MEMORY_MANAGEMENT",
+     "aliases": [
+      "0x0000001A",
+      "0x1A"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KERNEL_DATA_INPAGE_ERROR",
+     "aliases": [
+      "0x0000007A",
+      "0x7A"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BAD_POOL_HEADER",
+     "aliases": [
+      "0x00000019",
+      "0x19"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BAD_POOL_CALLER",
+     "aliases": [
+      "0x000000C2",
+      "0xC2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KERNEL_STACK_INPAGE_ERROR",
+     "aliases": [
+      "0x00000077",
+      "0x77"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PFN_LIST_CORRUPT",
+     "aliases": [
+      "0x0000004E",
+      "0x4E"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DRIVER_CORRUPTED_EXPOOL",
+     "aliases": [
+      "0x000000C5",
+      "0xC5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NO_PAGES_AVAILABLE",
+     "aliases": [
+      "0x0000004D",
+      "0x4D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ATTEMPTED_WRITE_TO_READONLY_MEMORY",
+     "aliases": [
+      "0x000000BE",
+      "0xBE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DRIVER_OVERRAN_STACK_BUFFER",
+     "aliases": [
+      "0x000000F7",
+      "0xF7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KERNEL_MODE_HEAP_CORRUPTION",
+     "aliases": [
+      "0x0000013A",
+      "0x13A"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "INSTALL_MORE_MEMORY",
+     "aliases": [
+      "0x0000007D",
+      "0x7D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DRIVER_PAGE_FAULT_BEYOND_END_OF_ALLOCATION",
+     "aliases": [
+      "0x000000D6",
+      "0xD6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DRIVER_CORRUPTED_MMPOOL",
+     "aliases": [
+      "0x000000D0",
+      "0xD0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ATTEMPTED_EXECUTE_OF_NOEXECUTE_MEMORY",
+     "aliases": [
+      "0x000000FC",
+      "0xFC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPECIAL_POOL_DETECTED_MEMORY_CORRUPTION",
+     "aliases": [
+      "0x000000C1",
+      "0xC1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PAGE_FAULT_IN_FREED_SPECIAL_POOL",
+     "aliases": [
+      "0x000000CC",
+      "0xCC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "bug-check-0x* files list each bug check"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "local copy of the bug check docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2",
+     "why": "official bug check code reference"
+    }
+   ]
+  },
+  {
+   "name": "IRQL and driver faults",
+   "answers": [
+    {
+     "name": "IRQL_NOT_LESS_OR_EQUAL",
+     "aliases": [
+      "0x0000000A",
+      "0xA"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DRIVER_IRQL_NOT_LESS_OR_EQUAL",
+     "aliases": [
+      "0x000000D1",
+      "0xD1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DRIVER_POWER_STATE_FAILURE",
+     "aliases": [
+      "0x0000009F",
+      "0x9F"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DRIVER_VERIFIER_DETECTED_VIOLATION",
+     "aliases": [
+      "0x000000C4",
+      "0xC4"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VIDEO_TDR_FAILURE",
+     "aliases": [
+      "0x00000116",
+      "0x116"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DRIVER_VERIFIER_IOMANAGER_VIOLATION",
+     "aliases": [
+      "0x000000C9",
+      "0xC9"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IRQL_GT_ZERO_AT_SYSTEM_SERVICE",
+     "aliases": [
+      "0x0000004A",
+      "0x4A"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BUGCODE_USB_DRIVER",
+     "aliases": [
+      "0x000000FE",
+      "0xFE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VIDEO_SCHEDULER_INTERNAL_ERROR",
+     "aliases": [
+      "0x00000119",
+      "0x119"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VIDEO_DXGKRNL_FATAL_ERROR",
+     "aliases": [
+      "0x00000113",
+      "0x113"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DRIVER_VERIFIER_DMA_VIOLATION",
+     "aliases": [
+      "0x000000E6",
+      "0xE6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IRQL_NOT_DISPATCH_LEVEL",
+     "aliases": [
+      "0x00000008"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATIONS",
+     "aliases": [
+      "0x000000CE",
+      "0xCE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BUGCODE_NDIS_DRIVER",
+     "aliases": [
+      "0x0000007C",
+      "0x7C"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WDF_VIOLATION",
+     "aliases": [
+      "0x0000010D",
+      "0x10D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DRIVER_INVALID_STACK_ACCESS",
+     "aliases": [
+      "0x000000DC",
+      "0xDC"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "bug-check-0x* files list each bug check"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "local copy of the bug check docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2",
+     "why": "official bug check code reference"
+    }
+   ]
+  },
+  {
+   "name": "watchdog and timing faults",
+   "answers": [
+    {
+     "name": "SYSTEM_SERVICE_EXCEPTION",
+     "aliases": [
+      "0x0000003B",
+      "0x3B"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DPC_WATCHDOG_VIOLATION",
+     "aliases": [
+      "0x00000133",
+      "0x133"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CLOCK_WATCHDOG_TIMEOUT",
+     "aliases": [
+      "0x00000101",
+      "0x101"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VIDEO_TDR_TIMEOUT_DETECTED",
+     "aliases": [
+      "0x00000117",
+      "0x117"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "THREAD_STUCK_IN_DEVICE_DRIVER",
+     "aliases": [
+      "0x000000EA",
+      "0xEA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SPIN_LOCK_ALREADY_OWNED",
+     "aliases": [
+      "0x0000000F"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VIDEO_ENGINE_TIMEOUT_DETECTED",
+     "aliases": [
+      "0x00000141",
+      "0x141"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TIMER_OR_DPC_INVALID",
+     "aliases": [
+      "0x000000C7",
+      "0xC7"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPIN_LOCK_NOT_OWNED",
+     "aliases": [
+      "0x00000010"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "bug-check-0x* files list each bug check"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "local copy of the bug check docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2",
+     "why": "official bug check code reference"
+    }
+   ]
+  },
+  {
+   "name": "critical process and system faults",
+   "answers": [
+    {
+     "name": "CRITICAL_PROCESS_DIED",
+     "aliases": [
+      "0x000000EF",
+      "0xEF"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "KMODE_EXCEPTION_NOT_HANDLED",
+     "aliases": [
+      "0x0000001E",
+      "0x1E"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED",
+     "aliases": [
+      "0x0000007E",
+      "0x7E"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KERNEL_SECURITY_CHECK_FAILURE",
+     "aliases": [
+      "0x00000139",
+      "0x139"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CRITICAL_SERVICE_FAILED",
+     "aliases": [
+      "0x0000005A",
+      "0x5A"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UNEXPECTED_STORE_EXCEPTION",
+     "aliases": [
+      "0x00000154",
+      "0x154"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED",
+     "aliases": [
+      "0x0000008E",
+      "0x8E"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CRITICAL_STRUCTURE_CORRUPTION",
+     "aliases": [
+      "0x00000109",
+      "0x109"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FATAL_UNHANDLED_HARD_ERROR",
+     "aliases": [
+      "0x0000004C",
+      "0x4C"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "REGISTRY_ERROR",
+     "aliases": [
+      "0x00000051",
+      "0x51"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BAD_SYSTEM_CONFIG_INFO",
+     "aliases": [
+      "0x00000074",
+      "0x74"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CONFIG_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000067",
+      "0x67"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PHASE1_INITIALIZATION_FAILED",
+     "aliases": [
+      "0x00000032"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SYSTEM_LICENSE_VIOLATION",
+     "aliases": [
+      "0x0000009A",
+      "0x9A"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "APC_INDEX_MISMATCH",
+     "aliases": [
+      "0x00000001"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SECURE_KERNEL_ERROR",
+     "aliases": [
+      "0x0000018B",
+      "0x18B"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "bug-check-0x* files list each bug check"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "local copy of the bug check docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2",
+     "why": "official bug check code reference"
+    }
+   ]
+  },
+  {
+   "name": "storage and boot faults",
+   "answers": [
+    {
+     "name": "INACCESSIBLE_BOOT_DEVICE",
+     "aliases": [
+      "0x0000007B",
+      "0x7B"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "UNMOUNTABLE_BOOT_VOLUME",
+     "aliases": [
+      "0x000000ED",
+      "0xED"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NTFS_FILE_SYSTEM",
+     "aliases": [
+      "0x00000024",
+      "0x24"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FAT_FILE_SYSTEM",
+     "aliases": [
+      "0x00000023",
+      "0x23"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FILE_SYSTEM",
+     "aliases": [
+      "0x00000022",
+      "0x22"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CACHE_MANAGER",
+     "aliases": [
+      "0x00000034",
+      "0x34"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DISORDERLY_SHUTDOWN",
+     "aliases": [
+      "0x000000F3",
+      "0xF3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CDFS_FILE_SYSTEM",
+     "aliases": [
+      "0x00000026",
+      "0x26"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UDFS_FILE_SYSTEM",
+     "aliases": [
+      "0x0000009B",
+      "0x9B"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "REFS_FILE_SYSTEM",
+     "aliases": [
+      "0x00000149",
+      "0x149"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "bug-check-0x* files list each bug check"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "local copy of the bug check docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2",
+     "why": "official bug check code reference"
+    }
+   ]
+  },
+  {
+   "name": "hardware faults",
+   "answers": [
+    {
+     "name": "WHEA_UNCORRECTABLE_ERROR",
+     "aliases": [
+      "0x00000124",
+      "0x124"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MACHINE_CHECK_EXCEPTION",
+     "aliases": [
+      "0x0000009C",
+      "0x9C"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UNEXPECTED_KERNEL_MODE_TRAP",
+     "aliases": [
+      "0x0000007F",
+      "0x7F"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DATA_BUS_ERROR",
+     "aliases": [
+      "0x0000002E",
+      "0x2E"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NMI_HARDWARE_FAILURE",
+     "aliases": [
+      "0x00000080"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UNSUPPORTED_PROCESSOR",
+     "aliases": [
+      "0x0000005D",
+      "0x5D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ACPI_BIOS_ERROR",
+     "aliases": [
+      "0x000000A5",
+      "0xA5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HARDWARE_INTERRUPT_STORM",
+     "aliases": [
+      "0x000000F2",
+      "0xF2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WHEA_INTERNAL_ERROR",
+     "aliases": [
+      "0x00000122",
+      "0x122"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MICROCODE_REVISION_MISMATCH",
+     "aliases": [
+      "0x0000017E",
+      "0x17E"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "bug-check-0x* files list each bug check"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "local copy of the bug check docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2",
+     "why": "official bug check code reference"
+    }
+   ]
+  },
+  {
+   "name": "user-initiated and diagnostic bug checks",
+   "answers": [
+    {
+     "name": "MANUALLY_INITIATED_CRASH",
+     "aliases": [
+      "0x000000E2",
+      "0xE2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MANUALLY_INITIATED_POWER_BUTTON_HOLD",
+     "aliases": [
+      "0x000001C8",
+      "0x1C8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LIVE_SYSTEM_DUMP",
+     "aliases": [
+      "0x00000161",
+      "0x161"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KERNEL_LIVE_DUMP",
+     "aliases": [
+      "0x0000015C",
+      "0x15C"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VIDEO_DXGKRNL_LIVEDUMP",
+     "aliases": [
+      "0x00000193",
+      "0x193"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "bug-check-0x* files list each bug check"
+    },
+    {
+     "kind": "local",
+     "ref": "src/windows-driver-docs",
+     "path": "windows-driver-docs-pr/debugger",
+     "why": "local copy of the bug check docs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2",
+     "why": "official bug check code reference"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

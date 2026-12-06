@@ -1,0 +1,392 @@
+{
+ "wearable": [
+  {
+   "name": "Apple Watch",
+   "aliases": [
+    "Apple Watch SE",
+    "Apple Watch Ultra"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple Watch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Garmin",
+   "aliases": [
+    "Garmin Instinct",
+    "vivomovehr"
+   ],
+   "judge": "off-by-one",
+   "evidence": "garmin (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "Pebble",
+   "aliases": [
+    "Pebble Time",
+    "Pebble (watch)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "pebble (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "Samsung Galaxy Watch",
+   "aliases": [
+    "Galaxy Watch",
+    "Galaxy Watch Active"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Samsung Galaxy Watch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Pixel Watch",
+   "aliases": [
+    "Google Pixel Watch"
+   ],
+   "judge": "npe",
+   "evidence": "Pixel Watch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Xiaomi Mi Band",
+   "aliases": [
+    "Mi Band",
+    "Mi Smart Band",
+    "Xiaomi Smart Band",
+    "miband"
+   ],
+   "judge": "npe",
+   "evidence": "miband (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "Amazfit",
+   "aliases": [
+    "amazfitbip",
+    "Amazfit Bip"
+   ],
+   "judge": "npe",
+   "evidence": "amazfitbip (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "Polar",
+   "aliases": [
+    "Polar Electro"
+   ],
+   "judge": "npe",
+   "evidence": "Polar Electro (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "Withings",
+   "aliases": [
+    "Nokia Steel HR",
+    "withingssteelhr"
+   ],
+   "judge": "npe",
+   "evidence": "withingssteelhr (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "Huawei Watch",
+   "aliases": [
+    "Huawei Band"
+   ],
+   "judge": "leak",
+   "evidence": "Huawei Watch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Oura",
+   "aliases": [
+    "Oura Health"
+   ],
+   "judge": "leak",
+   "evidence": "Oura Health (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "Suunto",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Suunto (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "Microsoft Band",
+   "aliases": [
+    "Microsoft Band 2"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Band (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Samsung Gear",
+   "aliases": [
+    "Galaxy Gear",
+    "Samsung Gear S",
+    "Samsung Gear Fit",
+    "Samsung Gear 2",
+    "Samsung Gear Live",
+    "Samsung Gear Sport"
+   ],
+   "judge": "leak",
+   "evidence": "Samsung Galaxy Gear (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Samsung Galaxy Fit",
+   "aliases": [
+    "Samsung Galaxy Fit series"
+   ],
+   "judge": "race",
+   "evidence": "Samsung Galaxy Fit series (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Samsung Galaxy Ring",
+   "aliases": [
+    "Galaxy Ring"
+   ],
+   "judge": "race",
+   "evidence": "Samsung Galaxy Ring (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "Moto 360",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moto 360 (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Motoactv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Motoactv (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "LG G Watch",
+   "aliases": [
+    "LG G Watch R",
+    "LG Watch Sport",
+    "LG Watch Style",
+    "LG Watch Urbane"
+   ],
+   "judge": "race",
+   "evidence": "LG G Watch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Asus ZenWatch",
+   "aliases": [
+    "ZenWatch"
+   ],
+   "judge": "race",
+   "evidence": "Asus ZenWatch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Sony SmartWatch",
+   "aliases": [
+    "sonyswr12"
+   ],
+   "judge": "race",
+   "evidence": "sonyswr12 (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "COROS",
+   "aliases": [
+    "COROS Wearables Inc"
+   ],
+   "judge": "race",
+   "evidence": "COROS Wearables Inc (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Nike+ FuelBand",
+   "aliases": [
+    "FuelBand"
+   ],
+   "judge": "race",
+   "evidence": "Nike+ FuelBand (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "Misfit",
+   "aliases": [
+    "Misfit (company)"
+   ],
+   "judge": "race",
+   "evidence": "Misfit (company) (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "Fossil Q",
+   "aliases": [
+    "qhybrid"
+   ],
+   "judge": "race",
+   "evidence": "qhybrid (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "BodyMedia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BodyMedia (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "Lenovo Watch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lenovo Watch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "I'm Watch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "I'm Watch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Casio Databank",
+   "aliases": [
+    "Databank"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Casio Databank (Wikipedia Category:Watch brands (article titles))"
+  },
+  {
+   "name": "Timex Datalink",
+   "aliases": [
+    "Datalink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Timex Datalink (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "PineTime",
+   "aliases": [
+    "pinetime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pinetime (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "Bangle.js",
+   "aliases": [
+    "banglejs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "banglejs (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "Fossil Wrist PDA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fossil Wrist PDA (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "IBM WatchPad",
+   "aliases": [
+    "WatchPad"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM WatchPad (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Ruputer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ruputer (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Smart Personal Objects Technology",
+   "aliases": [
+    "SPOT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Smart Personal Objects Technology (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Kreyos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kreyos (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Martian Watches",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Martian Watches (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "MetaWatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MetaWatch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Neptune Pine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neptune Pine (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Olio",
+   "aliases": [
+    "Olio Model One"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Olio Model One (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Omate",
+   "aliases": [
+    "Omate TrueSmart"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Omate TrueSmart (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Qualcomm Toq",
+   "aliases": [
+    "Toq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Qualcomm Toq (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "WIMM One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WIMM One (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "ZYPAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZYPAD (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Simband",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simband (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "WakeMate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WakeMate (Wikipedia Category:Activity trackers (article titles))"
+  },
+  {
+   "name": "Colmi",
+   "aliases": [
+    "colmi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "colmi (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  {
+   "name": "CMF Watch",
+   "aliases": [
+    "cmfwatchpro",
+    "CMF Watch Pro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cmfwatchpro (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "Casio Databank",
+  "Microsoft Band",
+  "Moto 360"
+ ],
+ "bitflip_candidates": [
+  "IBM WatchPad",
+  "Ruputer",
+  "Smart Personal Objects Technology"
+ ]
+}

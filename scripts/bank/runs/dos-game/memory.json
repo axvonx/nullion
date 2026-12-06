@@ -1,0 +1,1074 @@
+{
+ "subkinds": [
+  {
+   "name": "action and platformers",
+   "answers": [
+    {
+     "name": "Prince of Persia",
+     "aliases": [
+      "PoP"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Commander Keen",
+     "aliases": [
+      "Keen",
+      "Commander Keen in Goodbye, Galaxy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Alley Cat",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Duke Nukem",
+     "aliases": [
+      "Duke Nukem 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jill of the Jungle",
+     "aliases": [
+      "Jill"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jazz Jackrabbit",
+     "aliases": [
+      "Jazz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dangerous Dave",
+     "aliases": [
+      "Dangerous Dave in the Haunted Mansion"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Crystal Caves",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Mortal Kombat",
+     "aliases": [
+      "MK"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SkyRoads",
+     "aliases": [
+      "Sky Roads"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Digger",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Lode Runner",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Secret Agent",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Bio Menace",
+     "aliases": [
+      "BioMenace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cosmo's Cosmic Adventure",
+     "aliases": [
+      "Cosmo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Monster Bash",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Xargon",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Captain Comic",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Prehistorik",
+     "aliases": [
+      "Prehistorik 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jetpack",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apogee games",
+     "why": "many DOS shareware platformers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Side-scrolling platformers",
+     "why": "platformers incl. DOS releases"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:DOS-only games",
+     "why": "games released only on DOS"
+    }
+   ]
+  },
+  {
+   "name": "first-person shooters",
+   "answers": [
+    {
+     "name": "Doom",
+     "aliases": [
+      "Doom 1",
+      "DOOM 1993"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Wolfenstein 3D",
+     "aliases": [
+      "Wolfenstein",
+      "Wolf3D",
+      "Wolfenstein 3-D"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Duke Nukem 3D",
+     "aliases": [
+      "Duke 3D",
+      "Duke Nukem 3-D"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Quake",
+     "aliases": [
+      "Quake 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Doom II",
+     "aliases": [
+      "Doom 2",
+      "Doom II: Hell on Earth"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Heretic",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Hexen",
+     "aliases": [
+      "Hexen: Beyond Heretic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blood",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Shadow Warrior",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Descent",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Rise of the Triad",
+     "aliases": [
+      "ROTT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Star Wars: Dark Forces",
+     "aliases": [
+      "Dark Forces"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blake Stone",
+     "aliases": [
+      "Blake Stone: Aliens of Gold"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Catacomb 3-D",
+     "aliases": [
+      "Catacomb 3D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Corridor 7",
+     "aliases": [
+      "Corridor 7: Alien Invasion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ken's Labyrinth",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Spear of Destiny",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Strife",
+     "aliases": [
+      "Strife: Quest for the Sigil"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chex Quest",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Redneck Rampage",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Id Software games",
+     "why": "Doom, Wolfenstein, Quake family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sprite-based first-person shooters",
+     "why": "DOS-era Build and Doom engine shooters"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:First-person shooters",
+     "why": "broad FPS list"
+    }
+   ]
+  },
+  {
+   "name": "strategy and simulation",
+   "answers": [
+    {
+     "name": "SimCity",
+     "aliases": [
+      "Sim City"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Civilization",
+     "aliases": [
+      "Sid Meier's Civilization",
+      "Civ",
+      "Civ 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "X-COM: UFO Defense",
+     "aliases": [
+      "X-COM",
+      "XCOM",
+      "UFO: Enemy Unknown",
+      "UFO Defense"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dune II",
+     "aliases": [
+      "Dune 2",
+      "Dune II: The Building of a Dynasty"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Command & Conquer",
+     "aliases": [
+      "Command and Conquer",
+      "C&C"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wing Commander",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Warcraft II",
+     "aliases": [
+      "Warcraft 2",
+      "Warcraft II: Tides of Darkness"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Master of Orion",
+     "aliases": [
+      "MOO"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Railroad Tycoon",
+     "aliases": [
+      "Sid Meier's Railroad Tycoon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SimCity 2000",
+     "aliases": [
+      "SimCity2000"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Populous",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Transport Tycoon",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Flight Simulator",
+     "aliases": [
+      "Flight Simulator",
+      "MSFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TIE Fighter",
+     "aliases": [
+      "Star Wars: TIE Fighter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sid Meier's Pirates!",
+     "aliases": [
+      "Pirates!"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dungeon Keeper",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "The Settlers",
+     "aliases": [
+      "Settlers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Theme Park",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Falcon 3.0",
+     "aliases": [
+      "Falcon 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sensible Soccer",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Stunts",
+     "aliases": [
+      "4D Sports Driving"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Real-time strategy video games",
+     "why": "RTS titles incl. DOS releases"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:4X video games",
+     "why": "Civilization-like DOS strategy"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft games",
+     "why": "Flight Simulator and others"
+    }
+   ]
+  },
+  {
+   "name": "adventure and interactive fiction",
+   "answers": [
+    {
+     "name": "Zork",
+     "aliases": [
+      "Zork I",
+      "Zork: The Great Underground Empire"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "King's Quest",
+     "aliases": [
+      "Kings Quest"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The Secret of Monkey Island",
+     "aliases": [
+      "Monkey Island",
+      "Secret of Monkey Island"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Leisure Suit Larry",
+     "aliases": [
+      "Larry",
+      "Leisure Suit Larry in the Land of the Lounge Lizards"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Space Quest",
+     "aliases": [
+      "Space Quest: The Sarien Encounter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Day of the Tentacle",
+     "aliases": [
+      "DOTT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maniac Mansion",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Sam & Max Hit the Road",
+     "aliases": [
+      "Sam and Max Hit the Road"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The Hitchhiker's Guide to the Galaxy",
+     "aliases": [
+      "Hitchhiker's Guide",
+      "Hitchhikers Guide to the Galaxy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Police Quest",
+     "aliases": [
+      "Police Quest: In Pursuit of the Death Angel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Indiana Jones and the Fate of Atlantis",
+     "aliases": [
+      "Fate of Atlantis"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The 7th Guest",
+     "aliases": [
+      "7th Guest",
+      "Seventh Guest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Full Throttle",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Quest for Glory",
+     "aliases": [
+      "Hero's Quest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gabriel Knight",
+     "aliases": [
+      "Gabriel Knight: Sins of the Fathers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Loom",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Beneath a Steel Sky",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Planetfall",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Leather Goddesses of Phobos",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Trinity",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Lure of the Temptress",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Infocom games",
+     "why": "text adventures released for DOS"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sierra Entertainment games",
+     "why": "Sierra DOS adventures"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LucasArts games",
+     "why": "SCUMM adventures with DOS releases"
+    }
+   ]
+  },
+  {
+   "name": "role-playing",
+   "answers": [
+    {
+     "name": "Ultima",
+     "aliases": [
+      "Ultima VII",
+      "Ultima IV"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wizardry",
+     "aliases": [
+      "Wizardry: Proving Grounds of the Mad Overlord"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Might and Magic",
+     "aliases": [
+      "Might & Magic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eye of the Beholder",
+     "aliases": [
+      "EOB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ultima Underworld",
+     "aliases": [
+      "Ultima Underworld: The Stygian Abyss"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The Bard's Tale",
+     "aliases": [
+      "Bards Tale"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pool of Radiance",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Dungeon Master",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "The Elder Scrolls: Arena",
+     "aliases": [
+      "Arena",
+      "Elder Scrolls Arena"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The Elder Scrolls II: Daggerfall",
+     "aliases": [
+      "Daggerfall"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fallout",
+     "aliases": [
+      "Fallout 1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Betrayal at Krondor",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Wasteland",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Lands of Lore",
+     "aliases": [
+      "Lands of Lore: The Throne of Chaos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Darklands",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Realms of Arkania",
+     "aliases": [
+      "Blade of Destiny"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Albion",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Stonekeep",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:First-person party-based dungeon crawler video games",
+     "why": "Wizardry, Eye of the Beholder style RPGs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Role-playing video games",
+     "why": "broad RPG list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple II games",
+     "why": "Ultima, Wizardry ported to DOS"
+    }
+   ]
+  },
+  {
+   "name": "educational and family",
+   "answers": [
+    {
+     "name": "The Oregon Trail",
+     "aliases": [
+      "Oregon Trail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Where in the World Is Carmen Sandiego?",
+     "aliases": [
+      "Carmen Sandiego",
+      "Where in the World is Carmen Sandiego"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Number Munchers",
+     "aliases": [
+      "Number Munchers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Word Munchers",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Math Blaster",
+     "aliases": [
+      "Math Blaster!"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Reader Rabbit",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Mavis Beacon Teaches Typing",
+     "aliases": [
+      "Mavis Beacon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Where in Time Is Carmen Sandiego?",
+     "aliases": [
+      "Where in Time is Carmen Sandiego"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gizmos & Gadgets",
+     "aliases": [
+      "Gizmos and Gadgets"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Operation Neptune",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Odell Down Under",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Rocky's Boots",
+     "aliases": [
+      "Rockys Boots"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational video games",
+     "why": "educational titles incl. DOS releases"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple II games",
+     "why": "MECC and Broderbund educational ports to DOS"
+    }
+   ]
+  },
+  {
+   "name": "puzzle and arcade ports",
+   "answers": [
+    {
+     "name": "Tetris",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Lemmings",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Pac-Man",
+     "aliases": [
+      "Pacman",
+      "Pac Man"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arkanoid",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Pinball Fantasies",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Boulder Dash",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Space Invaders",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Epic Pinball",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Klax",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Welltris",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Pipe Dream",
+     "aliases": [
+      "Pipe Mania"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Q*bert",
+     "aliases": [
+      "Qbert"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dig Dug",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Frogger",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Puzzle video games",
+     "why": "puzzle titles incl. DOS ports"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Arcade video games",
+     "why": "arcade games ported to DOS"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Shareware games",
+     "why": "shareware DOS puzzle and arcade games"
+    }
+   ]
+  },
+  {
+   "name": "bundled and hobbyist games",
+   "answers": [
+    {
+     "name": "Gorillas",
+     "aliases": [
+      "GORILLA.BAS",
+      "Gorilla.bas",
+      "QBasic Gorillas"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nibbles",
+     "aliases": [
+      "NIBBLES.BAS",
+      "QBasic Nibbles"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ZZT",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Rogue",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "NetHack",
+     "aliases": [
+      "Net Hack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Scorched Earth",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Kroz",
+     "aliases": [
+      "Caverns of Kroz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MegaZeux",
+     "aliases": [
+      "Mega Zeux"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Donkey",
+     "aliases": [
+      "DONKEY.BAS",
+      "Donkey.bas"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Liero",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Angband",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Moria",
+     "aliases": [
+      "Moria Dungeons of Doom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snipes",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Sopwith",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Tank Wars",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Larn",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Roguelike video games",
+     "why": "Rogue, NetHack, Angband and other DOS roguelikes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software programmed in BASIC",
+     "why": "QBasic-era games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Freeware games",
+     "why": "freeware DOS games"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

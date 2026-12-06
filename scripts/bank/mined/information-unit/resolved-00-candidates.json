@@ -1,0 +1,134 @@
+{
+ "information-unit": [
+  {
+   "name": "ban",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "information-theory unit named in scope"
+  },
+  {
+   "name": "deciban",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tenth of a ban; scope lists"
+  },
+  {
+   "name": "gigabit",
+   "aliases": [
+    "gbit"
+   ],
+   "judge": "race",
+   "why": "SI bit multiple"
+  },
+  {
+   "name": "terabit",
+   "aliases": [
+    "tbit"
+   ],
+   "judge": "race",
+   "why": "SI bit multiple"
+  },
+  {
+   "name": "petabit",
+   "aliases": [
+    "pbit"
+   ],
+   "judge": "heisenbug",
+   "why": "SI bit multiple"
+  },
+  {
+   "name": "kibibit",
+   "aliases": [
+    "Kibit"
+   ],
+   "judge": "heisenbug",
+   "why": "IEC bit multiple"
+  },
+  {
+   "name": "mebibit",
+   "aliases": [
+    "Mibit"
+   ],
+   "judge": "heisenbug",
+   "why": "IEC bit multiple"
+  },
+  {
+   "name": "gibibit",
+   "aliases": [
+    "Gibit"
+   ],
+   "judge": "heisenbug",
+   "why": "IEC bit multiple"
+  },
+  {
+   "name": "tebibit",
+   "aliases": [
+    "Tibit"
+   ],
+   "judge": "heisenbug",
+   "why": "IEC bit multiple"
+  },
+  {
+   "name": "tribit",
+   "aliases": [
+    "triad"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "3-bit unit; not standard"
+  },
+  {
+   "name": "halfword",
+   "aliases": [
+    "half word"
+   ],
+   "judge": "race",
+   "why": "architecture data-size unit"
+  },
+  {
+   "name": "longword",
+   "aliases": [
+    "long word"
+   ],
+   "judge": "race",
+   "why": "architecture data-size unit"
+  },
+  {
+   "name": "bit",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "base unit"
+  },
+  {
+   "name": "byte",
+   "aliases": [
+    "B"
+   ],
+   "judge": "off-by-one",
+   "why": "base unit"
+  },
+  {
+   "name": "nibble",
+   "aliases": [
+    "nybble",
+    "half byte"
+   ],
+   "judge": "npe",
+   "why": "architecture unit in scope"
+  },
+  {
+   "name": "word",
+   "aliases": [
+    "machine word"
+   ],
+   "judge": "npe",
+   "why": "architecture unit in scope"
+  },
+  {
+   "name": "octet",
+   "aliases": [],
+   "judge": "leak",
+   "why": "base/architecture unit in scope"
+  }
+ ]
+}

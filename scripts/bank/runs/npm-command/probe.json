@@ -1,0 +1,572 @@
+[
+ {
+  "name": "install",
+  "aliases": [
+   "npm install",
+   "npm i",
+   "add",
+   "isntall"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "common"
+ },
+ {
+  "name": "ci",
+  "aliases": [
+   "clean-install",
+   "install-clean",
+   "npm ci"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "common"
+ },
+ {
+  "name": "uninstall",
+  "aliases": [
+   "remove",
+   "unlink",
+   "npm uninstall",
+   "npm rm"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "common"
+ },
+ {
+  "name": "update",
+  "aliases": [
+   "upgrade",
+   "npm update",
+   "npm up"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "common"
+ },
+ {
+  "name": "link",
+  "aliases": [
+   "npm link"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "mid"
+ },
+ {
+  "name": "dedupe",
+  "aliases": [
+   "find-dupes",
+   "ddp",
+   "deduplicate",
+   "npm dedupe"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "mid"
+ },
+ {
+  "name": "prune",
+  "aliases": [
+   "npm prune"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "mid"
+ },
+ {
+  "name": "rebuild",
+  "aliases": [
+   "npm rebuild"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "mid"
+ },
+ {
+  "name": "install-test",
+  "aliases": [
+   "install test",
+   "npm install-test"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "deep"
+ },
+ {
+  "name": "install-ci-test",
+  "aliases": [
+   "cit",
+   "install-clean-test",
+   "npm cit"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "deep"
+ },
+ {
+  "name": "shrinkwrap",
+  "aliases": [
+   "npm shrinkwrap"
+  ],
+  "sub_kind": "install and dependency management",
+  "depth": "deep"
+ },
+ {
+  "name": "run",
+  "aliases": [
+   "run-script",
+   "run script",
+   "npm run",
+   "npm run-script"
+  ],
+  "sub_kind": "running code",
+  "depth": "common"
+ },
+ {
+  "name": "start",
+  "aliases": [
+   "npm start"
+  ],
+  "sub_kind": "running code",
+  "depth": "common"
+ },
+ {
+  "name": "test",
+  "aliases": [
+   "tst",
+   "npm test"
+  ],
+  "sub_kind": "running code",
+  "depth": "common"
+ },
+ {
+  "name": "stop",
+  "aliases": [
+   "npm stop"
+  ],
+  "sub_kind": "running code",
+  "depth": "common"
+ },
+ {
+  "name": "restart",
+  "aliases": [
+   "npm restart"
+  ],
+  "sub_kind": "running code",
+  "depth": "common"
+ },
+ {
+  "name": "exec",
+  "aliases": [
+   "npm exec"
+  ],
+  "sub_kind": "running code",
+  "depth": "mid"
+ },
+ {
+  "name": "explore",
+  "aliases": [
+   "npm explore"
+  ],
+  "sub_kind": "running code",
+  "depth": "deep"
+ },
+ {
+  "name": "init",
+  "aliases": [
+   "create",
+   "innit",
+   "npm init"
+  ],
+  "sub_kind": "project setup and metadata",
+  "depth": "common"
+ },
+ {
+  "name": "version",
+  "aliases": [
+   "npm version"
+  ],
+  "sub_kind": "project setup and metadata",
+  "depth": "common"
+ },
+ {
+  "name": "pkg",
+  "aliases": [
+   "npm pkg"
+  ],
+  "sub_kind": "project setup and metadata",
+  "depth": "mid"
+ },
+ {
+  "name": "edit",
+  "aliases": [
+   "npm edit"
+  ],
+  "sub_kind": "project setup and metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "root",
+  "aliases": [
+   "npm root"
+  ],
+  "sub_kind": "project setup and metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "prefix",
+  "aliases": [
+   "npm prefix"
+  ],
+  "sub_kind": "project setup and metadata",
+  "depth": "deep"
+ },
+ {
+  "name": "publish",
+  "aliases": [
+   "npm publish"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "common"
+ },
+ {
+  "name": "unpublish",
+  "aliases": [
+   "npm unpublish"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "mid"
+ },
+ {
+  "name": "deprecate",
+  "aliases": [
+   "npm deprecate"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "mid"
+ },
+ {
+  "name": "pack",
+  "aliases": [
+   "npm pack"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "mid"
+ },
+ {
+  "name": "dist-tag",
+  "aliases": [
+   "dist-tags",
+   "dist tag",
+   "disttag"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "mid"
+ },
+ {
+  "name": "undeprecate",
+  "aliases": [
+   "npm undeprecate"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "deep"
+ },
+ {
+  "name": "owner",
+  "aliases": [
+   "author",
+   "npm owner"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "deep"
+ },
+ {
+  "name": "access",
+  "aliases": [
+   "npm access"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "deep"
+ },
+ {
+  "name": "star",
+  "aliases": [
+   "npm star"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "deep"
+ },
+ {
+  "name": "unstar",
+  "aliases": [
+   "npm unstar"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "deep"
+ },
+ {
+  "name": "team",
+  "aliases": [
+   "npm team"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "deep"
+ },
+ {
+  "name": "org",
+  "aliases": [
+   "npm org"
+  ],
+  "sub_kind": "registry and publishing",
+  "depth": "deep"
+ },
+ {
+  "name": "login",
+  "aliases": [
+   "adduser",
+   "add-user",
+   "signin",
+   "sign-in",
+   "npm login"
+  ],
+  "sub_kind": "account and auth",
+  "depth": "common"
+ },
+ {
+  "name": "logout",
+  "aliases": [
+   "npm logout"
+  ],
+  "sub_kind": "account and auth",
+  "depth": "common"
+ },
+ {
+  "name": "whoami",
+  "aliases": [
+   "npm whoami"
+  ],
+  "sub_kind": "account and auth",
+  "depth": "common"
+ },
+ {
+  "name": "token",
+  "aliases": [
+   "npm token"
+  ],
+  "sub_kind": "account and auth",
+  "depth": "mid"
+ },
+ {
+  "name": "profile",
+  "aliases": [
+   "npm profile"
+  ],
+  "sub_kind": "account and auth",
+  "depth": "deep"
+ },
+ {
+  "name": "list",
+  "aliases": [
+   "npm list",
+   "npm ls"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "common"
+ },
+ {
+  "name": "outdated",
+  "aliases": [
+   "npm outdated"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "common"
+ },
+ {
+  "name": "search",
+  "aliases": [
+   "find",
+   "npm search"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "common"
+ },
+ {
+  "name": "view",
+  "aliases": [
+   "info",
+   "show",
+   "npm view",
+   "npm info"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "diff",
+  "aliases": [
+   "npm diff"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "docs",
+  "aliases": [
+   "home",
+   "doc",
+   "npm docs"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "bugs",
+  "aliases": [
+   "issues",
+   "bug",
+   "npm bugs"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "repo",
+  "aliases": [
+   "npm repo"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "explain",
+  "aliases": [
+   "why",
+   "npm explain",
+   "npm why"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "query",
+  "aliases": [
+   "npm query"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "ping",
+  "aliases": [
+   "npm ping"
+  ],
+  "sub_kind": "inspection and lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "audit",
+  "aliases": [
+   "npm audit"
+  ],
+  "sub_kind": "security and health",
+  "depth": "common"
+ },
+ {
+  "name": "doctor",
+  "aliases": [
+   "npm doctor"
+  ],
+  "sub_kind": "security and health",
+  "depth": "mid"
+ },
+ {
+  "name": "sbom",
+  "aliases": [
+   "npm sbom"
+  ],
+  "sub_kind": "security and health",
+  "depth": "deep"
+ },
+ {
+  "name": "config",
+  "aliases": [
+   "npm config"
+  ],
+  "sub_kind": "configuration and cache",
+  "depth": "common"
+ },
+ {
+  "name": "help",
+  "aliases": [
+   "npm help"
+  ],
+  "sub_kind": "configuration and cache",
+  "depth": "common"
+ },
+ {
+  "name": "cache",
+  "aliases": [
+   "npm cache"
+  ],
+  "sub_kind": "configuration and cache",
+  "depth": "mid"
+ },
+ {
+  "name": "get",
+  "aliases": [
+   "npm get"
+  ],
+  "sub_kind": "configuration and cache",
+  "depth": "mid"
+ },
+ {
+  "name": "set",
+  "aliases": [
+   "npm set"
+  ],
+  "sub_kind": "configuration and cache",
+  "depth": "mid"
+ },
+ {
+  "name": "completion",
+  "aliases": [
+   "npm completion"
+  ],
+  "sub_kind": "configuration and cache",
+  "depth": "deep"
+ },
+ {
+  "name": "help-search",
+  "aliases": [
+   "help search",
+   "helpsearch"
+  ],
+  "sub_kind": "configuration and cache",
+  "depth": "deep"
+ },
+ {
+  "name": "xmas",
+  "aliases": [
+   "npm xmas"
+  ],
+  "sub_kind": "removed and joke commands",
+  "depth": "deep"
+ },
+ {
+  "name": "set-script",
+  "aliases": [
+   "set script",
+   "setscript"
+  ],
+  "sub_kind": "removed and joke commands",
+  "depth": "deep"
+ },
+ {
+  "name": "bin",
+  "aliases": [
+   "npm bin"
+  ],
+  "sub_kind": "removed and joke commands",
+  "depth": "deep"
+ },
+ {
+  "name": "hook",
+  "aliases": [
+   "npm hook"
+  ],
+  "sub_kind": "removed and joke commands",
+  "depth": "deep"
+ }
+]

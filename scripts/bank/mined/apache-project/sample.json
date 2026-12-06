@@ -1,0 +1,147 @@
+[
+ {
+  "name": "Click",
+  "aliases": [
+   "Apache Click"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Groovy",
+  "aliases": [
+   "Apache Groovy"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HBase",
+  "aliases": [
+   "Apache HBase"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Buildr",
+  "aliases": [
+   "Apache Buildr"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Metron",
+  "aliases": [
+   "Apache Metron"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Pivot",
+  "aliases": [
+   "Apache Pivot"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Eagle",
+  "aliases": [
+   "Apache Eagle"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zeppelin",
+  "aliases": [
+   "Apache Zeppelin"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Syncope",
+  "aliases": [
+   "Apache Syncope"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Etch",
+  "aliases": [
+   "Apache Etch"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Xindice",
+  "aliases": [
+   "Apache Xindice"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Beam",
+  "aliases": [
+   "Apache Beam"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ZooKeeper",
+  "aliases": [
+   "Apache Zookeeper"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Kylin",
+  "aliases": [
+   "Apache Kylin"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wookie",
+  "aliases": [
+   "Apache Wookie"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Calcite",
+  "aliases": [
+   "Apache Calcite"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Harmony",
+  "aliases": [
+   "Apache Harmony"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HTTP Server",
+  "aliases": [
+   "httpd",
+   "Apache web server",
+   "Apache HTTP Server",
+   "Apache HTTPD",
+   "Apache HTTP"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Johnzon",
+  "aliases": [
+   "Apache Johnzon"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SystemDS",
+  "aliases": [
+   "Apache SystemDS",
+   "SystemML"
+  ],
+  "tier": "Heisenbug"
+ }
+]

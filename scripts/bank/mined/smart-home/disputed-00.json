@@ -1,0 +1,505 @@
+[
+ {
+  "name": "Home Connect",
+  "a": {
+   "name": "Home Connect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "home_connect (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Neato",
+  "a": {
+   "name": "Neato",
+   "aliases": [
+    "Neato Robotics"
+   ],
+   "judge": "race",
+   "evidence": "neato (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Decora Smart",
+  "a": {
+   "name": "Decora Smart",
+   "aliases": [
+    "Leviton Decora"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Govee",
+  "a": {
+   "name": "Govee",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "govee_ble (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BTHome",
+  "a": {
+   "name": "BTHome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bt_home_hub_5 (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LG ThinQ",
+  "a": {
+   "name": "LG ThinQ",
+   "aliases": [
+    "ThinQ"
+   ],
+   "judge": "race",
+   "evidence": "lg_thinq (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Leviton Decora Smart",
+  "a": null,
+  "b": {
+   "name": "Leviton Decora Smart",
+   "aliases": [
+    "decora_wifi",
+    "Decora Wi-Fi"
+   ],
+   "judge": "race",
+   "evidence": "decora_wifi (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Evohome",
+  "a": null,
+  "b": {
+   "name": "Evohome",
+   "aliases": [
+    "evohome",
+    "Honeywell Evohome"
+   ],
+   "judge": "race",
+   "evidence": "evohome (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EZVIZ",
+  "a": null,
+  "b": {
+   "name": "EZVIZ",
+   "aliases": [
+    "ezviz"
+   ],
+   "judge": "race",
+   "evidence": "ezviz (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flic",
+  "a": null,
+  "b": {
+   "name": "Flic",
+   "aliases": [
+    "flic",
+    "flic_button"
+   ],
+   "judge": "race",
+   "evidence": "flic (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Moen Flo",
+  "a": null,
+  "b": {
+   "name": "Moen Flo",
+   "aliases": [
+    "flo"
+   ],
+   "judge": "race",
+   "evidence": "flo (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Freedompro",
+  "a": null,
+  "b": {
+   "name": "Freedompro",
+   "aliases": [
+    "freedompro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "freedompro (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Assistant",
+  "a": null,
+  "b": {
+   "name": "Google Assistant",
+   "aliases": [
+    "google_assistant",
+    "google_assistant_sdk"
+   ],
+   "judge": "npe",
+   "evidence": "google_assistant (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Intesis",
+  "a": null,
+  "b": {
+   "name": "Intesis",
+   "aliases": [
+    "intesishome",
+    "IntesisHome"
+   ],
+   "judge": "heisenbug",
+   "evidence": "intesis_modbus (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Legrand",
+  "a": null,
+  "b": {
+   "name": "Legrand",
+   "aliases": [
+    "legrand"
+   ],
+   "judge": "race",
+   "evidence": "legrand (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MELCloud",
+  "a": null,
+  "b": {
+   "name": "MELCloud",
+   "aliases": [
+    "melcloud",
+    "melcloud_home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "melcloud (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NuHeat",
+  "a": null,
+  "b": {
+   "name": "NuHeat",
+   "aliases": [
+    "nuheat"
+   ],
+   "judge": "race",
+   "evidence": "nuheat (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BleBox",
+  "a": null,
+  "b": {
+   "name": "BleBox",
+   "aliases": [
+    "blebox"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blebox (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BTicino",
+  "a": null,
+  "b": {
+   "name": "BTicino",
+   "aliases": [
+    "bticino",
+    "Legrand BTicino"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bticino (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chacon DIO",
+  "a": null,
+  "b": {
+   "name": "Chacon DIO",
+   "aliases": [
+    "chacon_dio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "chacon_dio (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Comelit",
+  "a": null,
+  "b": {
+   "name": "Comelit",
+   "aliases": [
+    "comelit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "comelit (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Egardia",
+  "a": null,
+  "b": {
+   "name": "Egardia",
+   "aliases": [
+    "egardia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "egardia (home-assistant/core/homeassistant/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IFTTT Webhooks",
+  "a": null,
+  "b": {
+   "name": "IFTTT Webhooks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "openHAB",
+  "a": {
+   "name": "openHAB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TP-Link Kasa",
+  "a": {
+   "name": "TP-Link Kasa",
+   "aliases": [
+    "Kasa"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "deCONZ",
+  "a": {
+   "name": "deCONZ",
+   "aliases": [
+    "ConBee"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.deconz (openhab/openhab-addons/bundles (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sengled",
+  "a": null,
+  "b": {
+   "name": "Sengled",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sengled (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Innr",
+  "a": null,
+  "b": {
+   "name": "Innr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "innr (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tedee",
+  "a": null,
+  "b": {
+   "name": "Tedee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.tedee (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Loqed",
+  "a": null,
+  "b": {
+   "name": "Loqed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.loqed (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Danalock",
+  "a": null,
+  "b": {
+   "name": "Danalock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "danalock (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Schlage",
+  "a": null,
+  "b": {
+   "name": "Schlage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "schlage (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kwikset",
+  "a": null,
+  "b": {
+   "name": "Kwikset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kwikset (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yale",
+  "a": null,
+  "b": {
+   "name": "Yale",
+   "aliases": [
+    "Yale Smart Lock"
+   ],
+   "judge": "leak",
+   "evidence": "yale (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Evohome",
+  "a": null,
+  "b": {
+   "name": "Evohome",
+   "aliases": [
+    "Honeywell Evohome"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.evohome (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Drayton Wiser",
+  "a": null,
+  "b": {
+   "name": "Drayton Wiser",
+   "aliases": [
+    "draytonwiser",
+    "Wiser Heat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.draytonwiser (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Warmup",
+  "a": null,
+  "b": {
+   "name": "Warmup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.warmup (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sinope",
+  "a": null,
+  "b": {
+   "name": "Sinope",
+   "aliases": [
+    "Neviweb"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.sinope (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nobø Hub",
+  "a": null,
+  "b": {
+   "name": "Nobø Hub",
+   "aliases": [
+    "Nobo",
+    "nobohub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.nobohub (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Venstar",
+  "a": null,
+  "b": {
+   "name": "Venstar",
+   "aliases": [
+    "venstarthermostat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.venstarthermostat (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

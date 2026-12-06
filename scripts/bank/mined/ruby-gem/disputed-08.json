@@ -1,0 +1,94 @@
+[
+ {
+  "name": "simplecov-html",
+  "a": null,
+  "b": {
+   "name": "simplecov-html",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-simplecov-html (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "factory_girl",
+  "a": null,
+  "b": {
+   "name": "factory_girl",
+   "aliases": [
+    "factory girl"
+   ],
+   "judge": "race",
+   "evidence": "rubygem-factory_girl (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "rb-fsevent",
+  "a": null,
+  "b": {
+   "name": "rb-fsevent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-rb-fsevent (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "sigdump",
+  "a": null,
+  "b": {
+   "name": "sigdump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-sigdump (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "little-plugger",
+  "a": null,
+  "b": {
+   "name": "little-plugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-little-plugger (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "thread_safe",
+  "a": null,
+  "b": {
+   "name": "thread_safe",
+   "aliases": [
+    "thread-safe"
+   ],
+   "judge": "race",
+   "evidence": "rubygem-thread_safe (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "treetop",
+  "a": null,
+  "b": {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-treetop (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "io-event",
+  "a": null,
+  "b": {
+   "name": "io-event",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-io-event (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

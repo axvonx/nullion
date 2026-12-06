@@ -1,0 +1,571 @@
+{
+ "subkinds": [
+  {
+   "name": "NES/Famicom mappers",
+   "answers": [
+    {
+     "name": "MMC3",
+     "aliases": [
+      "Nintendo MMC3",
+      "TxROM",
+      "TLROM",
+      "TSROM"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MMC1",
+     "aliases": [
+      "Nintendo MMC1",
+      "SxROM",
+      "SNROM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UxROM",
+     "aliases": [
+      "UNROM",
+      "UOROM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CNROM",
+     "aliases": [
+      "CNROM board"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AxROM",
+     "aliases": [
+      "ANROM",
+      "AOROM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MMC2",
+     "aliases": [
+      "Nintendo MMC2",
+      "PxROM",
+      "PNROM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MMC4",
+     "aliases": [
+      "Nintendo MMC4",
+      "FxROM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MMC6",
+     "aliases": [
+      "Nintendo MMC6",
+      "HKROM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GxROM",
+     "aliases": [
+      "GNROM",
+      "MHROM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sunsoft FME-7",
+     "aliases": [
+      "FME-7",
+      "Sunsoft 5A",
+      "Sunsoft FME7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BNROM",
+     "aliases": [
+      "BNROM board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Taito TC0190",
+     "aliases": [
+      "TC0190",
+      "TC0190FMC",
+      "Taito TC0190FMC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Taito X1-005",
+     "aliases": [
+      "X1-005",
+      "Taito X1005"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Namco 118",
+     "aliases": [
+      "DxROM",
+      "Namco 109",
+      "Namco 118 mapper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bandai FCG",
+     "aliases": [
+      "Bandai FCG-1",
+      "FCG-2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bandai LZ93D50",
+     "aliases": [
+      "LZ93D50"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Irem G-101",
+     "aliases": [
+      "G-101",
+      "Irem G101"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Irem H-3001",
+     "aliases": [
+      "H-3001",
+      "Irem H3001"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sunsoft 4",
+     "aliases": [
+      "Sunsoft-4",
+      "Sunsoft 4 mapper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Camerica BF9093",
+     "aliases": [
+      "BF9093",
+      "Codemasters mapper",
+      "BF9097"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers/Nintendo",
+     "why": "one file per Nintendo mapper"
+    },
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers/Taito",
+     "why": "Taito mapper implementations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.nesdev.org/wiki/Mapper",
+     "why": "NESdev mapper index with chip names"
+    }
+   ]
+  },
+  {
+   "name": "Game Boy memory bank controllers",
+   "answers": [
+    {
+     "name": "MBC1",
+     "aliases": [
+      "Memory Bank Controller 1",
+      "MBC-1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MBC3",
+     "aliases": [
+      "Memory Bank Controller 3",
+      "MBC-3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MBC5",
+     "aliases": [
+      "Memory Bank Controller 5",
+      "MBC-5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MBC2",
+     "aliases": [
+      "Memory Bank Controller 2",
+      "MBC-2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MBC7",
+     "aliases": [
+      "Memory Bank Controller 7",
+      "MBC-7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HuC-1",
+     "aliases": [
+      "HuC1",
+      "Hudson HuC-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HuC-3",
+     "aliases": [
+      "HuC3",
+      "Hudson HuC-3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MMM01",
+     "aliases": [
+      "Mani 4 in 1 mapper",
+      "MMM-01"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MBC6",
+     "aliases": [
+      "Memory Bank Controller 6",
+      "MBC-6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MBC30",
+     "aliases": [
+      "MBC30"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TAMA5",
+     "aliases": [
+      "Bandai TAMA5"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://gbdev.io/pandocs/MBCs.html",
+     "why": "Pan Docs list of Game Boy MBC types"
+    }
+   ]
+  },
+  {
+   "name": "Genesis/Mega Drive mappers",
+   "answers": [
+    {
+     "name": "Sega mapper",
+     "aliases": [
+      "SSF2 mapper",
+      "Super Street Fighter II mapper",
+      "Sega bank switching mapper",
+      "Sega Mapper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Realtec mapper",
+     "aliases": [
+      "Realtec",
+      "Realtec bank switching"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "Mappers that also carry sound",
+   "answers": [
+    {
+     "name": "VRC6",
+     "aliases": [
+      "Konami VRC6",
+      "VRC-6"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MMC5",
+     "aliases": [
+      "Nintendo MMC5",
+      "ExROM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Namco 163",
+     "aliases": [
+      "Namco 129",
+      "N163",
+      "Namco163"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VRC7",
+     "aliases": [
+      "Konami VRC7",
+      "VRC-7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sunsoft 5B",
+     "aliases": [
+      "Sunsoft5B",
+      "FME-7 sound"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VRC2",
+     "aliases": [
+      "Konami VRC2",
+      "VRC-2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VRC4",
+     "aliases": [
+      "Konami VRC4",
+      "VRC-4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VRC1",
+     "aliases": [
+      "Konami VRC1",
+      "VRC-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VRC3",
+     "aliases": [
+      "Konami VRC3",
+      "VRC-3"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers/Konami",
+     "why": "Konami VRC mapper files"
+    },
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers/Namco",
+     "why": "Namco mapper files"
+    },
+    {
+     "kind": "github",
+     "ref": "SourMesen/Mesen2",
+     "path": "Core/NES/Mappers/Sunsoft",
+     "why": "Sunsoft mapper files"
+    }
+   ]
+  },
+  {
+   "name": "SNES coprocessors",
+   "answers": [
+    {
+     "name": "Super FX",
+     "aliases": [
+      "SuperFX",
+      "Super FX 2",
+      "GSU",
+      "GSU-1",
+      "GSU-2"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SA-1",
+     "aliases": [
+      "SA1",
+      "Super Accelerator 1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DSP-1",
+     "aliases": [
+      "DSP1",
+      "NEC DSP-1",
+      "uPD77C25"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cx4",
+     "aliases": [
+      "CX4",
+      "Capcom CX4",
+      "Cx4 chip"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "S-DD1",
+     "aliases": [
+      "SDD1",
+      "S-DD-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SPC7110",
+     "aliases": [
+      "SPC-7110",
+      "Epson SPC7110"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OBC-1",
+     "aliases": [
+      "OBC1",
+      "OBC 1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ST010",
+     "aliases": [
+      "ST-010",
+      "Seta ST010"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DSP-2",
+     "aliases": [
+      "DSP2",
+      "NEC DSP-2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DSP-3",
+     "aliases": [
+      "DSP3",
+      "NEC DSP-3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DSP-4",
+     "aliases": [
+      "DSP4",
+      "NEC DSP-4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ST011",
+     "aliases": [
+      "ST-011",
+      "Seta ST011"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ST018",
+     "aliases": [
+      "ST-018",
+      "Seta ST018"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "ares-emulator/ares",
+     "path": "ares/sfc/coprocessor",
+     "why": "one directory per SNES coprocessor"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips",
+     "why": "list of SNES enhancement chips"
+    }
+   ]
+  },
+  {
+   "name": "Other in-cartridge coprocessors and enhancers",
+   "answers": [
+    {
+     "name": "SVP",
+     "aliases": [
+      "Sega Virtua Processor",
+      "Virtua Processor",
+      "SVP chip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DPC",
+     "aliases": [
+      "Display Processor Chip",
+      "Atari DPC",
+      "Pitfall II chip"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sega_Virtua_Processor",
+     "why": "SVP article"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

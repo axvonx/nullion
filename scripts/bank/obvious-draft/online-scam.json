@@ -1,0 +1,144 @@
+[
+ {
+  "name": "phishing",
+  "aliases": [
+   "phish",
+   "phishing scam",
+   "phishing email"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "spear phishing",
+  "aliases": [
+   "spearphishing",
+   "spear-phishing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "smishing",
+  "aliases": [
+   "sms phishing",
+   "text message phishing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "vishing",
+  "aliases": [
+   "voice phishing",
+   "phone phishing"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "419 scam",
+  "aliases": [
+   "nigerian prince",
+   "nigerian scam",
+   "419 email scam",
+   "advance-fee fraud",
+   "advance fee scam",
+   "nigerian prince scam"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "lottery scam",
+  "aliases": [
+   "fake lottery scam",
+   "lottery fraud",
+   "sweepstakes scam"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "romance scam",
+  "aliases": [
+   "dating scam",
+   "online dating scam",
+   "love scam",
+   "sweetheart scam"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "catfishing",
+  "aliases": [
+   "catfish",
+   "catfish scam"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pig butchering",
+  "aliases": [
+   "pig butchering scam",
+   "sha zhu pan",
+   "romance baiting"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tech support scam",
+  "aliases": [
+   "technical support scam",
+   "microsoft support scam",
+   "fake tech support"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "identity theft",
+  "aliases": [
+   "id theft",
+   "identity fraud"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SIM swapping",
+  "aliases": [
+   "sim swap",
+   "sim swap scam",
+   "sim hijacking",
+   "sim jacking"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fake job scam",
+  "aliases": [
+   "job scam",
+   "fake job offer",
+   "employment scam",
+   "job offer scam"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "online shopping scam",
+  "aliases": [
+   "fake online store",
+   "shopping scam"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ponzi scheme",
+  "aliases": [
+   "ponzi",
+   "ponzi scam"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pyramid scheme",
+  "aliases": [
+   "pyramid scam",
+   "pyramid selling"
+  ],
+  "tier": "npe"
+ }
+]

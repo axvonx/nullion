@@ -1,0 +1,124 @@
+{
+ "listings": [
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/Array/prototype",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/String/prototype",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/Date/prototype",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/TypedArray/prototype",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/Set/prototype",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/Object",
+   "type": "dir",
+   "exclude": "^prototype$"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/Math",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/Promise",
+   "type": "dir",
+   "exclude": "^prototype$"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/Reflect",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/built-ins/Atomics",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/intl402",
+   "type": "dir"
+  },
+  {
+   "repo": "tc39/test262",
+   "path": "test/annexB/built-ins/String/prototype",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:JavaScript"
+ ],
+ "context": [
+  "JavaScript",
+  "ECMAScript"
+ ],
+ "covers": {
+  "global constructors": [
+   "tc39/test262/test/built-ins",
+   "tc39/test262/test/built-ins/Object",
+   "tc39/test262/test/built-ins/Promise",
+   "tc39/test262/test/built-ins/Set/prototype",
+   "tc39/test262/test/built-ins/TypedArray/prototype"
+  ],
+  "namespace objects": [
+   "tc39/test262/test/built-ins",
+   "tc39/test262/test/built-ins/Math",
+   "tc39/test262/test/built-ins/Reflect",
+   "tc39/test262/test/built-ins/Atomics",
+   "tc39/test262/test/intl402"
+  ],
+  "error types": [
+   "tc39/test262/test/built-ins",
+   "Category:JavaScript"
+  ],
+  "global functions": [
+   "tc39/test262/test/built-ins"
+  ],
+  "global value properties": [
+   "tc39/test262/test/built-ins"
+  ],
+  "static methods": [
+   "tc39/test262/test/built-ins/Object",
+   "tc39/test262/test/built-ins/Promise",
+   "tc39/test262/test/built-ins/Math",
+   "tc39/test262/test/built-ins/Reflect",
+   "tc39/test262/test/built-ins/Atomics",
+   "tc39/test262/test/intl402"
+  ],
+  "prototype methods": [
+   "tc39/test262/test/built-ins/Array/prototype",
+   "tc39/test262/test/built-ins/String/prototype",
+   "tc39/test262/test/built-ins/Date/prototype",
+   "tc39/test262/test/built-ins/TypedArray/prototype",
+   "tc39/test262/test/built-ins/Set/prototype"
+  ],
+  "Annex B legacy items": [
+   "tc39/test262/test/annexB/built-ins/String/prototype",
+   "tc39/test262/test/built-ins/Date/prototype",
+   "tc39/test262/test/built-ins"
+  ]
+ }
+}

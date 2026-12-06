@@ -1,0 +1,278 @@
+{
+ "audio-format": [
+  {
+   "name": "RealAudio",
+   "aliases": [
+    "RealAudio Cook"
+   ],
+   "judge": "leak",
+   "why": "named legacy codec family"
+  },
+  {
+   "name": "DST",
+   "aliases": [
+    "Direct Stream Transfer"
+   ],
+   "judge": "heisenbug",
+   "why": "SACD DSD lossless codec"
+  },
+  {
+   "name": "G.721",
+   "aliases": [
+    "G72x"
+   ],
+   "judge": "heisenbug",
+   "why": "ITU ADPCM speech codec"
+  },
+  {
+   "name": "MPEG-4 ALS",
+   "aliases": [
+    "ALS"
+   ],
+   "judge": "heisenbug",
+   "why": "MPEG-4 lossless codec"
+  },
+  {
+   "name": "APAC",
+   "aliases": [
+    "Marian's A-pac"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure FFmpeg codec"
+  },
+  {
+   "name": "DTS-HD",
+   "aliases": [
+    "DTS-HD Master Audio"
+   ],
+   "judge": "race",
+   "why": "DTS lossless extension"
+  },
+  {
+   "name": "FastAudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure FFmpeg codec"
+  },
+  {
+   "name": "ADPCM",
+   "aliases": [
+    "Adaptive Differential PCM"
+   ],
+   "judge": "leak",
+   "why": "named in scope"
+  },
+  {
+   "name": "BMV audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "game-specific FFmpeg codec"
+  },
+  {
+   "name": "DSICIN audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "game-specific FFmpeg codec"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "core lossless codec"
+  },
+  {
+   "name": "Audible AA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unverified, real Audible format"
+  },
+  {
+   "name": "Audible AAX",
+   "aliases": [
+    "AAX"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unverified, real Audible format"
+  },
+  {
+   "name": "Interplay ACM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game audio format, FFmpeg"
+  },
+  {
+   "name": "ACT",
+   "aliases": [
+    "ACT voice recorder format"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure recorder format"
+  },
+  {
+   "name": "PCM",
+   "aliases": [
+    "raw PCM"
+   ],
+   "judge": "npe",
+   "why": "uncompressed audio format"
+  },
+  {
+   "name": "RKAU",
+   "aliases": [
+    "RKA"
+   ],
+   "judge": "heisenbug",
+   "why": "RK Audio lossless format"
+  },
+  {
+   "name": "WavArc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "lossless audio archiver format"
+  },
+  {
+   "name": "FSB",
+   "aliases": [
+    "FMOD Sample Bank"
+   ],
+   "judge": "heisenbug",
+   "why": "FMOD audio container"
+  },
+  {
+   "name": "AVR",
+   "aliases": [
+    "Audio Visual Research format"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure sample format"
+  },
+  {
+   "name": "Matroska audio",
+   "aliases": [
+    "MKA"
+   ],
+   "judge": "race",
+   "why": "audio container in scope"
+  },
+  {
+   "name": "CD-ROM XA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XA ADPCM audio format"
+  },
+  {
+   "name": "VAG",
+   "aliases": [
+    "PlayStation VAG"
+   ],
+   "judge": "heisenbug",
+   "why": "PlayStation ADPCM format"
+  },
+  {
+   "name": "WSD",
+   "aliases": [
+    "Wideband Single-bit Data"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence weak; DSD variant"
+  },
+  {
+   "name": "AMR-WB+",
+   "aliases": [
+    "Extended Adaptive Multi-Rate – Wideband"
+   ],
+   "judge": "heisenbug",
+   "why": "AMR speech/audio codec"
+  },
+  {
+   "name": "SDDS",
+   "aliases": [
+    "Sony Dynamic Digital Sound"
+   ],
+   "judge": "heisenbug",
+   "why": "cinema audio format"
+  },
+  {
+   "name": "MQA",
+   "aliases": [
+    "Master Quality Authenticated"
+   ],
+   "judge": "race",
+   "why": "named lossy-ish audio codec"
+  },
+  {
+   "name": "OSQ",
+   "aliases": [
+    "Original Sound Quality"
+   ],
+   "judge": "heisenbug",
+   "why": "lossless audio codec"
+  },
+  {
+   "name": "DRA",
+   "aliases": [
+    "Digital Rise Audio"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "alias in evidence is wrong"
+  },
+  {
+   "name": "QCELP",
+   "aliases": [
+    "Qualcomm code-excited linear prediction"
+   ],
+   "judge": "heisenbug",
+   "why": "CDMA speech codec"
+  },
+  {
+   "name": "MBE",
+   "aliases": [
+    "Multi-Band Excitation"
+   ],
+   "judge": "heisenbug",
+   "why": "speech codec family"
+  },
+  {
+   "name": "FS-1016",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CELP speech codec standard"
+  },
+  {
+   "name": "NICAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "broadcast audio codec"
+  },
+  {
+   "name": "MP3 Surround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named MP3 extension"
+  },
+  {
+   "name": "SVOPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure speech codec"
+  },
+  {
+   "name": "MusicDNA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure file format"
+  }
+ ]
+}

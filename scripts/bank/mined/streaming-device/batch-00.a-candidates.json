@@ -1,0 +1,229 @@
+{
+ "streaming-device": [
+  {
+   "name": "Amazon Fire TV",
+   "aliases": [
+    "Fire TV",
+    "Fire TV Stick",
+    "Fire Stick",
+    "Firestick",
+    "Amazon Fire Stick",
+    "Fire TV Cube"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Amazon Fire TV (Wikipedia Category:Streaming media systems (article titles))"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV (device)",
+    "Apple TV 4K"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple TV (device) (Wikipedia Category:Streaming media systems (article titles))"
+  },
+  {
+   "name": "Chromecast",
+   "aliases": [
+    "Google Chromecast",
+    "Chromecast with Google TV"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Chromecast (Wikipedia Category:Streaming media systems (article titles))"
+  },
+  {
+   "name": "Roku",
+   "aliases": [
+    "Roku Ultra",
+    "Roku Streaming Stick"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Roku (Wikipedia Category:Streaming media systems (article titles))"
+  },
+  {
+   "name": "Nvidia Shield TV",
+   "aliases": [
+    "Nvidia Shield",
+    "Shield TV"
+   ],
+   "judge": "npe",
+   "evidence": "Nvidia Shield Portable (Wikipedia Category:Digital media players (article titles))"
+  },
+  {
+   "name": "Boxee Box",
+   "aliases": [
+    "Boxee"
+   ],
+   "judge": "leak",
+   "evidence": "Boxee (Wikipedia Category:Streaming media systems (article titles))"
+  },
+  {
+   "name": "Nexus Player",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexus Player (Wikipedia Category:Streaming media systems (article titles))"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexus Q (Wikipedia Category:Streaming media systems (article titles))"
+  },
+  {
+   "name": "Amkette EvoTV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amkette EvoTV (Wikipedia Category:Streaming media systems (article titles))"
+  },
+  {
+   "name": "HP MediaSmart Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP MediaSmart Connect (Wikipedia Category:Digital media players (article titles))"
+  },
+  {
+   "name": "Hauppauge MediaMVP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hauppauge MediaMVP (Wikipedia Category:Digital media players (article titles))"
+  },
+  {
+   "name": "Netgear Digital Entertainer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Netgear Digital Entertainer (Wikipedia Category:Digital media players (article titles))"
+  },
+  {
+   "name": "Vero 4K",
+   "aliases": [
+    "Vero 4K+",
+    "OSMC Vero 4K"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "WeTek Play",
+   "aliases": [
+    "WeTek Play 2",
+    "WeTek Hub",
+    "WeTek Core"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-gxbb-wetek-hub (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Minix Neo",
+   "aliases": [
+    "Minix Neo U9-H"
+   ],
+   "judge": "race",
+   "evidence": "meson-gxm-minix-neo-u9h (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Mecool KII Pro",
+   "aliases": [
+    "Mecool KIII Pro",
+    "Mecool Kii Pro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-gxl-s905d-mecool-kii-pro (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Nexbox A95X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "meson-gxbb-nexbox-a95x (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "X96 Max",
+   "aliases": [
+    "X96 Air"
+   ],
+   "judge": "race",
+   "evidence": "meson-g12a-x96-max (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "H96 Max",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "meson-sm1-h96-max (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Tronsmart Vega S95",
+   "aliases": [
+    "Vega S95",
+    "Vega S96"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-gxbb-vega-s95 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Beelink GT-King",
+   "aliases": [
+    "GT King",
+    "Beelink GT King Pro",
+    "Beelink GS King X"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Ugoos AM6",
+   "aliases": [
+    "Ugoos AM3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-g12b-ugoos-am6 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Phicomm N1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "meson-gxl-s905d-phicomm-n1 (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Hwacom AmazeTV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "meson-gxl-s905x-hwacom-amazetv (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Dreambox",
+   "aliases": [
+    "Dreambox One",
+    "Dreambox Two"
+   ],
+   "judge": "race",
+   "evidence": "meson-g12b-dreambox (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  {
+   "name": "Tanix TX3",
+   "aliases": [
+    "Tanix TX3 Mini",
+    "Tanix TX9 Pro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Xiaomi Mi Box",
+   "aliases": [
+    "Mi Box",
+    "Mi Box S"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Boxee Box",
+  "Nexus Q",
+  "Nexus Player"
+ ],
+ "bitflip_candidates": [
+  "Hauppauge MediaMVP",
+  "Netgear Digital Entertainer",
+  "Phicomm N1"
+ ]
+}

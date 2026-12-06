@@ -1,0 +1,70 @@
+{
+ "environment-variable": [
+  {
+   "name": "XDG_RUNTIME_DIR",
+   "aliases": [
+    "$XDG_RUNTIME_DIR"
+   ],
+   "judge": "race",
+   "evidence": "14  XDG_RUNTIME_DIR (src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  {
+   "name": "XDG_CONFIG_HOME",
+   "aliases": [
+    "$XDG_CONFIG_HOME"
+   ],
+   "judge": "race",
+   "evidence": "5  XDG_CONFIG_HOME (src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  {
+   "name": "XDG_STATE_HOME",
+   "aliases": [
+    "$XDG_STATE_HOME"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4  XDG_STATE_HOME (src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  {
+   "name": "XDG_CACHE_HOME",
+   "aliases": [
+    "$XDG_CACHE_HOME"
+   ],
+   "judge": "race",
+   "evidence": "3  XDG_CACHE_HOME (src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  {
+   "name": "XDG_DATA_HOME",
+   "aliases": [
+    "$XDG_DATA_HOME"
+   ],
+   "judge": "race",
+   "evidence": "3  XDG_DATA_HOME (src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  {
+   "name": "LD_LIBRARY_PATH",
+   "aliases": [
+    "$LD_LIBRARY_PATH"
+   ],
+   "judge": "npe",
+   "evidence": "2  LD_LIBRARY_PATH (src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  {
+   "name": "SYSTEMD_UNIT_PATH",
+   "aliases": [
+    "$SYSTEMD_UNIT_PATH"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  SYSTEMD_UNIT_PATH (src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  }
+ ],
+ "womm_candidates": [
+  "LD_LIBRARY_PATH",
+  "XDG_RUNTIME_DIR",
+  "XDG_CONFIG_HOME"
+ ],
+ "bitflip_candidates": [
+  "SYSTEMD_UNIT_PATH",
+  "XDG_STATE_HOME",
+  "XDG_RUNTIME_DIR"
+ ]
+}

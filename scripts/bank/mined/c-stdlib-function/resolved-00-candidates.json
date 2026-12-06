@@ -1,0 +1,23 @@
+{
+ "c-stdlib-function": [
+  {
+   "name": "exit",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Standard C program termination"
+  },
+  {
+   "name": "memalignment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "C23 stdlib.h function"
+  },
+  {
+   "name": "strndup",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "C23-added; sibling strdup ruled out"
+  }
+ ]
+}

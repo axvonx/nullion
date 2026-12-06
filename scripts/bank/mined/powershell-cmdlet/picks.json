@@ -1,0 +1,14 @@
+{
+ "womm_candidates": [
+  "Get-WmiObject",
+  "Out-Null",
+  "Invoke-Expression",
+  "Get-Random"
+ ],
+ "bitflip_candidates": [
+  "Switch-Process",
+  "Reset-ComputerMachinePassword",
+  "Get-ControlPanelItem",
+  "Wait-Debugger"
+ ]
+}

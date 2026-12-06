@@ -1,0 +1,54 @@
+{
+ "pre-web-online-service": [
+  {
+   "name": "The WELL",
+   "aliases": [
+    "Whole Earth 'Lectronic Link"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "National Capital FreeNet",
+   "aliases": [
+    "Ottawa Freenet"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Dialog",
+   "aliases": [
+    "ProQuest Dialog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NASCOM",
+   "aliases": [
+    "NASA Communications Network"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rede Nacional de Ensino e Pesquisa",
+   "aliases": [
+    "RNP"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Dialcom",
+    "b": "Dialog",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

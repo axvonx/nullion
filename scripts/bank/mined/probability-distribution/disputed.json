@@ -1,0 +1,712 @@
+[
+ {
+  "name": "triangular",
+  "a": {
+   "name": "triangular",
+   "aliases": [
+    "symtriangular"
+   ],
+   "judge": "npe",
+   "evidence": "symtriangular (JuliaStats/Distributions.jl/src/univariate/continuous (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kolmogorov distribution",
+  "a": {
+   "name": "Kolmogorov distribution",
+   "aliases": [
+    "kolmogorov_smirnov",
+    "Kolmogorov–Smirnov distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kolmogorov_smirnov (boostorg/math/include/boost/math/distributions (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Birnbaum–Saunders",
+  "a": {
+   "name": "Birnbaum–Saunders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Birnbaum–Saunders distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conway–Maxwell–binomial",
+  "a": {
+   "name": "Conway–Maxwell–binomial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Conway–Maxwell–binomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "noncentral hypergeometric",
+  "a": {
+   "name": "noncentral hypergeometric",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fisher's noncentral hypergeometric distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flory–Schulz",
+  "a": {
+   "name": "Flory–Schulz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flory–Schulz distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss–Kuzmin",
+  "a": {
+   "name": "Gauss–Kuzmin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gauss–Kuzmin distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Irwin–Hall",
+  "a": {
+   "name": "Irwin–Hall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Irwin–Hall distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marchenko–Pastur",
+  "a": {
+   "name": "Marchenko–Pastur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marchenko–Pastur distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marshall–Olkin exponential",
+  "a": {
+   "name": "Marshall–Olkin exponential",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marshall–Olkin exponential distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "relativistic Breit–Wigner",
+  "a": {
+   "name": "relativistic Breit–Wigner",
+   "aliases": [
+    "Breit–Wigner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Relativistic Breit–Wigner distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "soliton",
+  "a": {
+   "name": "soliton",
+   "aliases": [
+    "ideal soliton",
+    "robust soliton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Soliton distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tracy–Widom",
+  "a": {
+   "name": "Tracy–Widom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tracy–Widom distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stiefel manifold uniform",
+  "a": {
+   "name": "Stiefel manifold uniform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yule–Simon",
+  "a": {
+   "name": "Yule–Simon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yule–Simon distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zipf–Mandelbrot",
+  "a": {
+   "name": "Zipf–Mandelbrot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Zipf–Mandelbrot law is a discrete power law distribution which is a generalization of the Zipf distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hardy",
+  "a": {
+   "name": "Hardy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Hardy distribution, which describes the probabilities of the hole scores for a given golf player. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reciprocal",
+  "a": {
+   "name": "reciprocal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The reciprocal distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "von Mises–Fisher",
+  "a": {
+   "name": "von Mises–Fisher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The von Mises–Fisher distribution on the N-dimensional sphere has the von Mises distribution as a special case. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "exponential",
+  "a": {
+   "name": "exponential",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Double exponential distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gamma",
+  "a": {
+   "name": "gamma",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Gamma/Gompertz distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hartman–Watson",
+  "a": {
+   "name": "Hartman–Watson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Hartman–Watson distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Behrens–Fisher",
+  "a": {
+   "name": "Behrens–Fisher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Multivariate Behrens–Fisher problem (Wikipedia Category:Multivariate continuous distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gamma-difference",
+  "a": {
+   "name": "gamma-difference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The centralized inverse-Fano distribution, which is the distribution representing the ratio of independent normal and gamma-difference random variables. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hyperbolic",
+  "a": {
+   "name": "hyperbolic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Generalised hyperbolic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chen",
+  "a": {
+   "name": "Chen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Chen distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Balding–Nichols",
+  "a": {
+   "name": "Balding–Nichols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Balding–Nichols model (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Epanechnikov distribution",
+  "a": null,
+  "b": {
+   "name": "Epanechnikov distribution",
+   "aliases": [
+    "epanechnikov"
+   ],
+   "judge": "heisenbug",
+   "evidence": "epanechnikov (JuliaStats/Distributions.jl/src/univariate/continuous (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "biweight distribution",
+  "a": null,
+  "b": {
+   "name": "biweight distribution",
+   "aliases": [
+    "biweight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "biweight (JuliaStats/Distributions.jl/src/univariate/continuous (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "triweight distribution",
+  "a": null,
+  "b": {
+   "name": "triweight distribution",
+   "aliases": [
+    "triweight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "triweight (JuliaStats/Distributions.jl/src/univariate/continuous (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Birnbaum-Saunders",
+  "a": null,
+  "b": {
+   "name": "Birnbaum-Saunders",
+   "aliases": [
+    "Birnbaum–Saunders distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Birnbaum–Saunders distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conway-Maxwell-binomial",
+  "a": null,
+  "b": {
+   "name": "Conway-Maxwell-binomial",
+   "aliases": [
+    "Conway–Maxwell–binomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Conway–Maxwell–binomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flory-Schulz",
+  "a": null,
+  "b": {
+   "name": "Flory-Schulz",
+   "aliases": [
+    "Flory–Schulz distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flory–Schulz distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gauss-Kuzmin",
+  "a": null,
+  "b": {
+   "name": "Gauss-Kuzmin",
+   "aliases": [
+    "Gauss–Kuzmin distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gauss–Kuzmin distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Irwin-Hall",
+  "a": null,
+  "b": {
+   "name": "Irwin-Hall",
+   "aliases": [
+    "Irwin–Hall distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Irwin–Hall distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kaniadakis distribution",
+  "a": null,
+  "b": {
+   "name": "Kaniadakis distribution",
+   "aliases": [
+    "kappa distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kaniadakis distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marchenko-Pastur",
+  "a": null,
+  "b": {
+   "name": "Marchenko-Pastur",
+   "aliases": [
+    "Marchenko–Pastur distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marchenko–Pastur distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marshall-Olkin exponential",
+  "a": null,
+  "b": {
+   "name": "Marshall-Olkin exponential",
+   "aliases": [
+    "Marshall–Olkin exponential distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marshall–Olkin exponential distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cauchy",
+  "a": null,
+  "b": {
+   "name": "Cauchy",
+   "aliases": [
+    "Lorentz distribution",
+    "Breit-Wigner distribution",
+    "Relativistic Breit–Wigner distribution"
+   ],
+   "judge": "leak",
+   "evidence": "Log-Cauchy distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "soliton distribution",
+  "a": null,
+  "b": {
+   "name": "soliton distribution",
+   "aliases": [
+    "ideal soliton distribution",
+    "robust soliton distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Soliton distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tracy-Widom",
+  "a": null,
+  "b": {
+   "name": "Tracy-Widom",
+   "aliases": [
+    "Tracy–Widom distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tracy–Widom distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "type-2 Gumbel",
+  "a": null,
+  "b": {
+   "name": "type-2 Gumbel",
+   "aliases": [
+    "Type-2 Gumbel distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Type-2 Gumbel distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "type-1 Gumbel",
+  "a": null,
+  "b": {
+   "name": "type-1 Gumbel",
+   "aliases": [
+    "The type-1 Gumbel distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The type-1 Gumbel distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "uniform distribution on a Stiefel manifold",
+  "a": null,
+  "b": {
+   "name": "uniform distribution on a Stiefel manifold",
+   "aliases": [
+    "Uniform distribution on a Stiefel manifold"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uniform distribution on a Stiefel manifold (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yule-Simon",
+  "a": null,
+  "b": {
+   "name": "Yule-Simon",
+   "aliases": [
+    "Yule–Simon distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yule–Simon distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Taleb distribution",
+  "a": null,
+  "b": {
+   "name": "Taleb distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taleb distribution (Wikipedia Category:Types of probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zipf-Mandelbrot",
+  "a": null,
+  "b": {
+   "name": "Zipf-Mandelbrot",
+   "aliases": [
+    "Zipf–Mandelbrot law",
+    "Zipf–Mandelbrot distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Zipf–Mandelbrot law is a discrete power law distribution which is a generalization of the Zipf distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zipf",
+  "a": null,
+  "b": {
+   "name": "Zipf",
+   "aliases": [
+    "Zipf distribution",
+    "Zipf's law"
+   ],
+   "judge": "race",
+   "evidence": "The Zipf–Mandelbrot law is a discrete power law distribution which is a generalization of the Zipf distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maxwell-Boltzmann",
+  "a": null,
+  "b": {
+   "name": "Maxwell-Boltzmann",
+   "aliases": [
+    "Maxwell–Boltzmann distribution",
+    "Maxwell distribution"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "discrete compound Poisson",
+  "a": null,
+  "b": {
+   "name": "discrete compound Poisson",
+   "aliases": [
+    "The discrete compound Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The discrete compound Poisson distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hardy distribution",
+  "a": null,
+  "b": {
+   "name": "Hardy distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Hardy distribution, which describes the probabilities of the hole scores for a given golf player. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "von Mises-Fisher",
+  "a": null,
+  "b": {
+   "name": "von Mises-Fisher",
+   "aliases": [
+    "von Mises–Fisher distribution",
+    "vMF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The von Mises–Fisher distribution on the N-dimensional sphere has the von Mises distribution as a special case. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reciprocal distribution",
+  "a": null,
+  "b": {
+   "name": "reciprocal distribution",
+   "aliases": [
+    "log-uniform",
+    "loguniform"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The reciprocal distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hartman-Watson",
+  "a": null,
+  "b": {
+   "name": "Hartman-Watson",
+   "aliases": [
+    "Hartman–Watson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Hartman–Watson distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Behrens-Fisher",
+  "a": null,
+  "b": {
+   "name": "Behrens-Fisher",
+   "aliases": [
+    "Behrens–Fisher distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multivariate Behrens–Fisher problem (Wikipedia Category:Multivariate continuous distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hyperbolic distribution",
+  "a": null,
+  "b": {
+   "name": "hyperbolic distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Generalised hyperbolic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chen distribution",
+  "a": null,
+  "b": {
+   "name": "Chen distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Chen distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Balding-Nichols",
+  "a": null,
+  "b": {
+   "name": "Balding-Nichols",
+   "aliases": [
+    "Balding–Nichols model"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Balding–Nichols model (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

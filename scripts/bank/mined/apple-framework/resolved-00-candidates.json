@@ -1,0 +1,19 @@
+{
+ "apple-framework": [
+  {
+   "name": "Quartz",
+   "aliases": [
+    "Quartz (graphics layer)"
+   ],
+   "judge": "race",
+   "why": "Archive graphics technology; Quartz 2D/Core"
+  },
+  {
+   "name": "Portable Distributed Objects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Historic Cocoa distributed objects API; framework doubtful"
+  }
+ ]
+}

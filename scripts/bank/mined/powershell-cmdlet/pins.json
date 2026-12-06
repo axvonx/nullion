@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Convert-String",
+  "why": "oddity: It transforms text by learning from an example you give it, using Microsoft Research's PROSE/Flash Fill-style program synthesis inside a shell cmdlet."
+ },
+ "womm": [],
+ "womm_none": "The proposed picks are all popular, well-known cmdlets that people type sincerely (Invoke-Expression and Get-WmiObject are common in scripts, and Out-Null is routine); none is a nameable in-joke or shibboleth that signals cleverness.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "ConvertFrom-String",
+    "why": "oddity: Its template mode parses unstructured text into objects by learning from marked-up examples, using Microsoft Research's FlashExtract technology."
+   },
+   {
+    "name": "Start-Transaction",
+    "why": "oddity: PowerShell shipped a full transaction system (Start-, Complete-, Undo- and Use-Transaction), but in-box only the Registry provider ever supported it, and the feature was dropped from PowerShell 7."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A compiled cmdlet in Microsoft.PowerShell.Utility that ships with Windows PowerShell 5.0/5.1. It was not carried into PowerShell 7, and the scope accepts single-edition cmdlets.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Convert-String reformats strings from a before/after example rather than a pattern, using Microsoft Research's PROSE programming-by-example technology, the same family as Excel's Flash Fill.",
+   "why": "Strongest case against it: it is just a forgotten 5.1-only utility. But it has a real, checkable origin story that players enjoy once revealed. It is also almost never typed, because it never made it into PowerShell 7 and few scripters ever met it."
+  },
+  "contenders": [
+   {
+    "name": "Convert-String",
+    "member": true,
+    "member_why": "A Microsoft.PowerShell.Utility cmdlet in Windows PowerShell 5.1.",
+    "kind": "oddity",
+    "famous_for": "It transforms text by learning from an example you give it, using Microsoft Research's PROSE/Flash Fill-style program synthesis inside a shell cmdlet.",
+    "why": "It exists only in 5.1, is rarely used and is absent from PowerShell 7, so almost nobody recalls it."
+   },
+   {
+    "name": "ConvertFrom-String",
+    "member": true,
+    "member_why": "A Microsoft.PowerShell.Utility cmdlet in Windows PowerShell 5.1.",
+    "kind": "oddity",
+    "famous_for": "Its template mode parses unstructured text into objects by learning from marked-up examples, using Microsoft Research's FlashExtract technology.",
+    "why": "It exists only in 5.1, is overshadowed by regex and ConvertFrom-Csv, and is rarely typed. Its story is a near-twin of the current pick."
+   },
+   {
+    "name": "Start-Transaction",
+    "member": true,
+    "member_why": "A Microsoft.PowerShell.Management cmdlet in Windows PowerShell 5.1.",
+    "kind": "oddity",
+    "famous_for": "PowerShell shipped a full transaction system (Start-, Complete-, Undo- and Use-Transaction), but in-box only the Registry provider ever supported it, and the feature was dropped from PowerShell 7.",
+    "why": "It is an abandoned 5.1-only feature that almost no player knows exists."
+   }
+  ],
+  "recommended": "Convert-String",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,163 @@
+{
+ "ruby-gem": [
+  {
+   "name": "sass-rails",
+   "aliases": [
+    "sass_rails"
+   ],
+   "judge": "race",
+   "why": "huge downloads, Rails asset gem"
+  },
+  {
+   "name": "sassc",
+   "aliases": [],
+   "judge": "race",
+   "why": "huge downloads, libsass binding"
+  },
+  {
+   "name": "jquery-rails",
+   "aliases": [
+    "jquery_rails"
+   ],
+   "judge": "race",
+   "why": "huge downloads, Rails gem"
+  },
+  {
+   "name": "mini_magick",
+   "aliases": [
+    "mini-magick"
+   ],
+   "judge": "leak",
+   "why": "very high downloads"
+  },
+  {
+   "name": "parallel",
+   "aliases": [],
+   "judge": "leak",
+   "why": "huge downloads; evidence line mismatched"
+  },
+  {
+   "name": "tty-prompt",
+   "aliases": [
+    "tty_prompt"
+   ],
+   "judge": "race",
+   "why": "very high downloads"
+  },
+  {
+   "name": "friendly_id",
+   "aliases": [
+    "friendly-id"
+   ],
+   "judge": "race",
+   "why": "high downloads, popular Rails gem"
+  },
+  {
+   "name": "kgio",
+   "aliases": [],
+   "judge": "race",
+   "why": "unicorn dependency, high downloads"
+  },
+  {
+   "name": "ethon",
+   "aliases": [],
+   "judge": "race",
+   "why": "typhoeus dependency, huge downloads"
+  },
+  {
+   "name": "rbs",
+   "aliases": [],
+   "judge": "race",
+   "why": "bundled gem, huge downloads"
+  },
+  {
+   "name": "rubocop",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named in scope spec"
+  },
+  {
+   "name": "mysql2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named in scope spec"
+  },
+  {
+   "name": "redis",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named in scope spec"
+  },
+  {
+   "name": "json_pure",
+   "aliases": [],
+   "judge": "race",
+   "why": "high downloads, json fallback"
+  },
+  {
+   "name": "sanitize",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real gem, cap borderline"
+  },
+  {
+   "name": "test-kitchen",
+   "aliases": [
+    "test_kitchen"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Chef tool, cap borderline"
+  },
+  {
+   "name": "berkshelf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Chef tool, cap borderline"
+  },
+  {
+   "name": "minitar",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real gem, cap unsure"
+  },
+  {
+   "name": "hiera",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Puppet gem, cap unsure"
+  },
+  {
+   "name": "draper",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "decorator gem, cap borderline"
+  },
+  {
+   "name": "solargraph",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "language server, cap borderline"
+  },
+  {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "ImageMagick binding, cap borderline"
+  },
+  {
+   "name": "rack-cache",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "middleware gem, cap unsure"
+  }
+ ]
+}

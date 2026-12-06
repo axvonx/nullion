@@ -1,0 +1,387 @@
+{
+ "cloud-storage": [
+  {
+   "name": "Dropbox",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Dropbox (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Google Drive",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Google Drive (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "OneDrive",
+   "aliases": [
+    "Microsoft OneDrive",
+    "SkyDrive"
+   ],
+   "judge": "off-by-one",
+   "evidence": "OneDrive (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "iCloud",
+   "aliases": [
+    "Apple iCloud",
+    "ICloud"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ICloud (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Mega",
+   "aliases": [
+    "MEGA",
+    "Mega (service)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mega (service) (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Box",
+   "aliases": [
+    "Box, Inc."
+   ],
+   "judge": "npe",
+   "evidence": "ServerBox (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  {
+   "name": "Nextcloud",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Les Pas - Photo Album for Nextcloud (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  {
+   "name": "Syncthing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Syncthing-Fork (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  {
+   "name": "Proton Drive",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Proton Drive (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "pCloud",
+   "aliases": [
+    "PCloud"
+   ],
+   "judge": "npe",
+   "evidence": "PCloud (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "ownCloud",
+   "aliases": [
+    "OwnCloud"
+   ],
+   "judge": "leak",
+   "evidence": "ownCloud (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  {
+   "name": "Seafile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Seafile (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  {
+   "name": "Samsung Cloud",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Photos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Baidu Netdisk",
+   "aliases": [
+    "Baidu Cloud"
+   ],
+   "judge": "leak",
+   "evidence": "Baidu Netdisk (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Amazon Drive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Amazon Drive (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Sync.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Tresorit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tresorit (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Yandex Disk",
+   "aliases": [
+    "Yandex.Disk"
+   ],
+   "judge": "race",
+   "evidence": "Yandex Disk (Wikipedia Category:File hosting for Windows (article titles))"
+  },
+  {
+   "name": "SugarSync",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SugarSync (Wikipedia Category:Data synchronization software (article titles))"
+  },
+  {
+   "name": "Resilio Sync",
+   "aliases": [
+    "BitTorrent Sync"
+   ],
+   "judge": "race",
+   "evidence": "Resilio Sync (Wikipedia Category:File sharing services (article titles))"
+  },
+  {
+   "name": "Egnyte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Egnyte (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Syncplicity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Syncplicity (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "SpiderOak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpiderOak (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Koofr",
+   "aliases": [
+    "koofr.eu"
+   ],
+   "judge": "race",
+   "evidence": "Koofr Vault (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  {
+   "name": "Filen",
+   "aliases": [
+    "filen.io"
+   ],
+   "judge": "race",
+   "evidence": "filen.io (Wikipedia page: Comparison of file hosting services (list entries))"
+  },
+  {
+   "name": "Infomaniak kDrive",
+   "aliases": [
+    "kDrive"
+   ],
+   "judge": "race",
+   "evidence": "Infomaniak kDrive (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  {
+   "name": "NordLocker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NordLocker (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Tencent Weiyun",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tencent Weiyun (Wikipedia page: Comparison of file hosting services (list entries))"
+  },
+  {
+   "name": "Pydio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pydio (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Livedrive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Livedrive (Wikipedia Category:File hosting for Windows (article titles))"
+  },
+  {
+   "name": "ShareFile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ShareFile (Wikipedia Category:File sharing services (article titles))"
+  },
+  {
+   "name": "CloudMe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CloudMe (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "SecureSafe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SecureSafe (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Cryptee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cryptee (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "OpenCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenCloud (Repology fdroid category Cloud Storage & File Sync (package names))"
+  },
+  {
+   "name": "Ubuntu One",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ubuntu One (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Wuala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wuala (Wikipedia Category:File sharing services (article titles))"
+  },
+  {
+   "name": "Windows Live Mesh",
+   "aliases": [
+    "Live Mesh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Live Mesh (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Copy",
+   "aliases": [
+    "Copy.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Copy.com (Wikipedia page: Comparison of file hosting services (list entries))"
+  },
+  {
+   "name": "Cubby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Bitcasa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bitcasa (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "ZumoDrive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZumoDrive (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Xdrive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xdrive (Wikipedia page: Comparison of file hosting services (list entries))"
+  },
+  {
+   "name": "iDisk",
+   "aliases": [
+    "IDisk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IDisk (Wikipedia Category:File hosting (article titles))"
+  },
+  {
+   "name": "MobileMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MobileMe (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Yahoo Briefcase",
+   "aliases": [
+    "Yahoo! Briefcase"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Briefcase (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Humyo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Humyo (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Pogoplug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pogoplug (Wikipedia page: Comparison of file hosting services (list entries))"
+  },
+  {
+   "name": "Norton Zone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Norton Zone (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Cloudike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cloudike (Wikipedia Category:File hosting for Windows (article titles))"
+  },
+  {
+   "name": "Zettabox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zettabox (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Tonido",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tonido (Wikipedia page: Comparison of file synchronization software (list entries))"
+  },
+  {
+   "name": "SparkleShare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SparkleShare (Wikipedia Category:File hosting for Windows (article titles))"
+  },
+  {
+   "name": "iFolder",
+   "aliases": [
+    "IFolder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IFolder (Wikipedia Category:File hosting for Windows (article titles))"
+  },
+  {
+   "name": "Gladinet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gladinet (Wikipedia Category:Cloud storage (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Syncthing",
+  "Ubuntu One",
+  "Tresorit"
+ ],
+ "bitflip_candidates": [
+  "Xdrive",
+  "Humyo",
+  "Yahoo Briefcase"
+ ]
+}

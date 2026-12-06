@@ -1,0 +1,102 @@
+{
+ "anacron": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category source; OS-level cron variant, named in scope examples as npe."
+ },
+ "ProActive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ProActive Scheduler is in Wikipedia Category:Job scheduling; a niche grid/cluster job scheduler, so heisenbug is plausible."
+ },
+ "Slurm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Slurm Workload Manager is in the Job scheduling category; the most famous HPC scheduler, so off-by-one fits."
+ },
+ "Windows HPC Server": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows HPC Server 2008 is in Job scheduling category; it includes a job scheduler for clusters, a specialist-level answer."
+ },
+ "Airflow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apache Airflow is a workflow orchestrator with scheduling, named in the scope examples as off-by-one."
+ },
+ "Automate Schedule": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In the Job scheduling category; an obscure enterprise scheduler, so deep tier is plausible."
+ },
+ "TORQUE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In the Job scheduling category; the scope lists TORQUE as a heisenbug example."
+ },
+ "Grid Engine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Oracle Grid Engine is in the Job scheduling category; the scope lists it as a leak example. Univa is an alias."
+ },
+ "OpenLava": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In the Job scheduling category; an open-source LSF derivative known mainly to specialists."
+ },
+ "fcron": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category source; the scope lists fcron as a heisenbug example."
+ },
+ "Xgrid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In the Job scheduling and Grid computing categories; Apple's distributed computing system is known to specialists."
+ },
+ "VisualCron": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In the Job scheduling category; a Windows job automation and scheduling tool known to few."
+ },
+ "Windows Task Scheduler": {
+  "member": true,
+  "tier_ok": false,
+  "why": "The scope lists Windows Task Scheduler as an off-by-one example, since nearly everyone names it, so npe is too deep."
+ },
+ "JCL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The scope explicitly counts mainframe JCL, and lists it as heisenbug."
+ },
+ "GridWay": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In the Grid computing category; a grid metascheduler known only to specialists, so a deep tier fits."
+ },
+ "LSF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IBM Spectrum LSF is in the Job scheduling category; the scope lists LSF as npe."
+ },
+ "launchd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The scope explicitly counts launchd; Wikipedia article and category source. Leak is plausible for systems people."
+ },
+ "at": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The scope lists at as an off-by-one example and the At (command) article exists. The name is short but is an explicit scope example."
+ },
+ "systemd timers": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The scope says bare systemd is an alias of systemd timers, and lists them as npe."
+ },
+ "Kubernetes CronJob": {
+  "member": true,
+  "tier_ok": false,
+  "why": "The scope lists Kubernetes CronJob as a leak example, so npe is too shallow, though bare Kubernetes is a common answer."
+ }
+}

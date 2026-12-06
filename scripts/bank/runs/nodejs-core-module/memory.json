@@ -1,0 +1,636 @@
+{
+ "subkinds": [
+  {
+   "name": "I/O and filesystem",
+   "answers": [
+    {
+     "name": "fs",
+     "aliases": [
+      "node:fs",
+      "file system",
+      "fs/promises"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "path",
+     "aliases": [
+      "node:path",
+      "path/posix",
+      "path/win32"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "os",
+     "aliases": [
+      "node:os"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "stream",
+     "aliases": [
+      "node:stream",
+      "streams",
+      "stream/web",
+      "stream/promises"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "buffer",
+     "aliases": [
+      "node:buffer",
+      "buffers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "zlib",
+     "aliases": [
+      "node:zlib"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "readline",
+     "aliases": [
+      "node:readline",
+      "readline/promises"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tty",
+     "aliases": [
+      "node:tty"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api",
+     "why": "one markdown file per documented module"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib",
+     "why": "module source files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/index.html",
+     "path": "",
+     "why": "official API index"
+    }
+   ]
+  },
+  {
+   "name": "networking",
+   "answers": [
+    {
+     "name": "http",
+     "aliases": [
+      "node:http"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "https",
+     "aliases": [
+      "node:https"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "net",
+     "aliases": [
+      "node:net"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "dns",
+     "aliases": [
+      "node:dns",
+      "dns/promises"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tls",
+     "aliases": [
+      "node:tls"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dgram",
+     "aliases": [
+      "node:dgram",
+      "udp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "http2",
+     "aliases": [
+      "node:http2"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api",
+     "why": "module docs including http, net, dns"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib",
+     "why": "module source files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/index.html",
+     "path": "",
+     "why": "official API index"
+    }
+   ]
+  },
+  {
+   "name": "processes and threads",
+   "answers": [
+    {
+     "name": "child_process",
+     "aliases": [
+      "node:child_process",
+      "child process"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "worker_threads",
+     "aliases": [
+      "node:worker_threads",
+      "worker threads"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "process",
+     "aliases": [
+      "node:process"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "cluster",
+     "aliases": [
+      "node:cluster"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "vm",
+     "aliases": [
+      "node:vm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wasi",
+     "aliases": [
+      "node:wasi"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api",
+     "why": "module docs"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib",
+     "why": "module source files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/index.html",
+     "path": "",
+     "why": "official API index"
+    }
+   ]
+  },
+  {
+   "name": "security and encoding",
+   "answers": [
+    {
+     "name": "crypto",
+     "aliases": [
+      "node:crypto",
+      "cryptography"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "url",
+     "aliases": [
+      "node:url"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "querystring",
+     "aliases": [
+      "node:querystring",
+      "query string"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "string_decoder",
+     "aliases": [
+      "node:string_decoder",
+      "string decoder"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api",
+     "why": "module docs"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib",
+     "why": "module source files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/index.html",
+     "path": "",
+     "why": "official API index"
+    }
+   ]
+  },
+  {
+   "name": "utilities and diagnostics",
+   "answers": [
+    {
+     "name": "events",
+     "aliases": [
+      "node:events"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "util",
+     "aliases": [
+      "node:util",
+      "util/types"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "assert",
+     "aliases": [
+      "node:assert",
+      "assert/strict"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "console",
+     "aliases": [
+      "node:console"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "timers",
+     "aliases": [
+      "node:timers",
+      "timers/promises"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "perf_hooks",
+     "aliases": [
+      "node:perf_hooks",
+      "performance hooks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "async_hooks",
+     "aliases": [
+      "node:async_hooks",
+      "async hooks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "v8",
+     "aliases": [
+      "node:v8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "repl",
+     "aliases": [
+      "node:repl"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "module",
+     "aliases": [
+      "node:module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "diagnostics_channel",
+     "aliases": [
+      "node:diagnostics_channel",
+      "diagnostics channel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "inspector",
+     "aliases": [
+      "node:inspector",
+      "inspector/promises"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "trace_events",
+     "aliases": [
+      "node:trace_events",
+      "trace events"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api",
+     "why": "module docs"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib",
+     "why": "module source files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/index.html",
+     "path": "",
+     "why": "official API index"
+    }
+   ]
+  },
+  {
+   "name": "node:-only modules",
+   "answers": [
+    {
+     "name": "node:test",
+     "aliases": [
+      "test",
+      "node test",
+      "test runner"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "node:sqlite",
+     "aliases": [
+      "sqlite",
+      "node sqlite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "node:sea",
+     "aliases": [
+      "sea",
+      "single executable applications"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api",
+     "why": "test.md, sqlite.md, single-executable-applications.md"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib",
+     "why": "test.js, sqlite.js, sea.js"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/index.html",
+     "path": "",
+     "why": "official API index"
+    }
+   ]
+  },
+  {
+   "name": "deprecated or legacy modules",
+   "answers": [
+    {
+     "name": "punycode",
+     "aliases": [
+      "node:punycode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sys",
+     "aliases": [
+      "node:sys"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "domain",
+     "aliases": [
+      "node:domain",
+      "domains"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "constants",
+     "aliases": [
+      "node:constants"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_stream_readable",
+     "aliases": [
+      "node:_stream_readable",
+      "stream_readable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_stream_writable",
+     "aliases": [
+      "node:_stream_writable",
+      "stream_writable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_stream_duplex",
+     "aliases": [
+      "node:_stream_duplex",
+      "stream_duplex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_stream_transform",
+     "aliases": [
+      "node:_stream_transform",
+      "stream_transform"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_stream_passthrough",
+     "aliases": [
+      "node:_stream_passthrough",
+      "stream_passthrough"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_stream_wrap",
+     "aliases": [
+      "node:_stream_wrap",
+      "stream_wrap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_tls_common",
+     "aliases": [
+      "node:_tls_common",
+      "tls_common"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_tls_wrap",
+     "aliases": [
+      "node:_tls_wrap",
+      "tls_wrap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_http_agent",
+     "aliases": [
+      "node:_http_agent",
+      "http_agent"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_http_client",
+     "aliases": [
+      "node:_http_client",
+      "http_client"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_http_common",
+     "aliases": [
+      "node:_http_common",
+      "http_common"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_http_incoming",
+     "aliases": [
+      "node:_http_incoming",
+      "http_incoming"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_http_outgoing",
+     "aliases": [
+      "node:_http_outgoing",
+      "http_outgoing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_http_server",
+     "aliases": [
+      "node:_http_server",
+      "http_server"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "lib",
+     "why": "contains the _stream_* and _http_* legacy files"
+    },
+    {
+     "kind": "github",
+     "ref": "nodejs/node",
+     "path": "doc/api",
+     "why": "punycode.md, domain.md and deprecations"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/deprecations.html",
+     "path": "",
+     "why": "lists deprecated modules"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

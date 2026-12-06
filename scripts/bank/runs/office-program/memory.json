@@ -1,0 +1,607 @@
+{
+ "subkinds": [
+  {
+   "name": "core suite apps",
+   "answers": [
+    {
+     "name": "Word",
+     "aliases": [
+      "Microsoft Word",
+      "MS Word"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Excel",
+     "aliases": [
+      "Microsoft Excel",
+      "MS Excel"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PowerPoint",
+     "aliases": [
+      "Microsoft PowerPoint",
+      "MS PowerPoint",
+      "Power Point"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Outlook",
+     "aliases": [
+      "Microsoft Outlook",
+      "MS Outlook"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Access",
+     "aliases": [
+      "Microsoft Access",
+      "MS Access"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "OneNote",
+     "aliases": [
+      "Microsoft OneNote",
+      "One Note",
+      "MS OneNote"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Publisher",
+     "aliases": [
+      "Microsoft Publisher",
+      "MS Publisher"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft Office",
+     "why": "Office app articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office",
+     "why": "suite article lists apps by edition"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_365",
+     "why": "current app set"
+    }
+   ]
+  },
+  {
+   "name": "legacy suite apps",
+   "answers": [
+    {
+     "name": "FrontPage",
+     "aliases": [
+      "Microsoft FrontPage",
+      "MS FrontPage",
+      "Front Page"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "InfoPath",
+     "aliases": [
+      "Microsoft InfoPath",
+      "Info Path"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Binder",
+     "aliases": [
+      "Microsoft Binder",
+      "Office Binder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Groove",
+     "aliases": [
+      "Microsoft Groove",
+      "Office Groove",
+      "SharePoint Workspace"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Photo Editor",
+     "aliases": [
+      "Microsoft Photo Editor",
+      "MS Photo Editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Office Document Imaging",
+     "aliases": [
+      "Microsoft Office Document Imaging",
+      "MODI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Office Document Scanning",
+     "aliases": [
+      "Microsoft Office Document Scanning",
+      "Document Scanning"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Schedule+",
+     "aliases": [
+      "Schedule Plus",
+      "Microsoft Schedule+"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Query",
+     "aliases": [
+      "MS Query",
+      "MSQRY32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Graph",
+     "aliases": [
+      "MS Graph",
+      "Graph 97"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Organization Chart",
+     "aliases": [
+      "Org Chart",
+      "Organization Chart"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Office Shortcut Bar",
+     "aliases": [
+      "Microsoft Office Shortcut Bar",
+      "Shortcut Bar"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft Office",
+     "why": "includes discontinued apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Microsoft software",
+     "why": "FrontPage, InfoPath, Binder etc."
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office",
+     "why": "history and editions"
+    }
+   ]
+  },
+  {
+   "name": "bundled edition tools",
+   "answers": [
+    {
+     "name": "Office Picture Manager",
+     "aliases": [
+      "Microsoft Office Picture Manager",
+      "Picture Manager",
+      "MS Picture Manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clip Organizer",
+     "aliases": [
+      "Microsoft Clip Organizer",
+      "Office Clip Organizer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SharePoint Designer",
+     "aliases": [
+      "Microsoft SharePoint Designer",
+      "Office SharePoint Designer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clip Gallery",
+     "aliases": [
+      "Microsoft Clip Gallery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spreadsheet Compare",
+     "aliases": [
+      "Microsoft Spreadsheet Compare",
+      "Office Spreadsheet Compare"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Database Compare",
+     "aliases": [
+      "Microsoft Database Compare",
+      "Office Database Compare"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Office Upload Center",
+     "aliases": [
+      "Microsoft Office Upload Center",
+      "Upload Center"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Office Telemetry Dashboard",
+     "aliases": [
+      "Telemetry Dashboard",
+      "Office Telemetry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Save My Settings Wizard",
+     "aliases": [
+      "Office Profile Wizard",
+      "Save My Settings"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Office Application Recovery",
+     "aliases": [
+      "Microsoft Office Application Recovery",
+      "Application Recovery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Office Language Preferences",
+     "aliases": [
+      "Microsoft Office Language Preferences",
+      "Language Preferences"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Office Diagnostics",
+     "aliases": [
+      "Microsoft Office Diagnostics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital Certificate for VBA Projects",
+     "aliases": [
+      "SelfCert",
+      "SELFCERT.EXE"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft Office",
+     "why": "tool articles such as Picture Manager"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office",
+     "why": "edition contents"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_SharePoint_Designer",
+     "why": "SharePoint Designer article"
+    }
+   ]
+  },
+  {
+   "name": "Mac-only apps",
+   "answers": [
+    {
+     "name": "Entourage",
+     "aliases": [
+      "Microsoft Entourage",
+      "Office Entourage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Messenger for Mac",
+     "aliases": [
+      "Messenger for Mac",
+      "Office Messenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Document Connection",
+     "aliases": [
+      "Document Connection",
+      "Office Document Connection"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Office_for_Mac",
+     "why": "Mac editions and bundled apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Entourage",
+     "why": "Entourage article"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft Office",
+     "why": "Mac Office articles"
+    }
+   ]
+  },
+  {
+   "name": "renamed forms",
+   "answers": [
+    {
+     "name": "Skype for Business",
+     "aliases": [
+      "Lync",
+      "Microsoft Lync",
+      "Office Communicator",
+      "Skype Business"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft Lens",
+     "aliases": [
+      "Office Lens",
+      "MS Lens"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Viva Engage",
+     "aliases": [
+      "Yammer",
+      "Microsoft Yammer",
+      "Microsoft Viva Engage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft 365 app",
+     "aliases": [
+      "Office app",
+      "Office hub",
+      "Microsoft Office app"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Skype_for_Business",
+     "why": "Lync/Communicator rename history"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Lens",
+     "why": "Office Lens rename"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Yammer",
+     "why": "Yammer to Viva Engage"
+    }
+   ]
+  },
+  {
+   "name": "family members sold separately",
+   "answers": [
+    {
+     "name": "Visio",
+     "aliases": [
+      "Microsoft Visio",
+      "MS Visio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Project",
+     "aliases": [
+      "Microsoft Project",
+      "MS Project"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Visio",
+     "why": "Visio article"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Project",
+     "why": "Project article"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft Office",
+     "why": "family members"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft 365 apps",
+   "answers": [
+    {
+     "name": "Teams",
+     "aliases": [
+      "Microsoft Teams",
+      "MS Teams"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Planner",
+     "aliases": [
+      "Microsoft Planner",
+      "MS Planner"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Forms",
+     "aliases": [
+      "Microsoft Forms",
+      "MS Forms"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clipchamp",
+     "aliases": [
+      "Microsoft Clipchamp",
+      "Clip Champ"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sway",
+     "aliases": [
+      "Microsoft Sway",
+      "Office Sway"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Delve",
+     "aliases": [
+      "Microsoft Delve",
+      "Office Delve"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Loop",
+     "aliases": [
+      "Microsoft Loop",
+      "Loop components"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "To Do",
+     "aliases": [
+      "Microsoft To Do",
+      "Microsoft To-Do",
+      "Wunderlist"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Whiteboard",
+     "aliases": [
+      "Microsoft Whiteboard",
+      "MS Whiteboard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stream",
+     "aliases": [
+      "Microsoft Stream",
+      "Office 365 Video"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lists",
+     "aliases": [
+      "Microsoft Lists",
+      "MS Lists"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bookings",
+     "aliases": [
+      "Microsoft Bookings",
+      "Office Bookings"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Designer",
+     "aliases": [
+      "Microsoft Designer",
+      "MS Designer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shifts",
+     "aliases": [
+      "Microsoft Shifts",
+      "Teams Shifts"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_365",
+     "why": "lists the app set"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft Office",
+     "why": "365 app articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Microsoft_Teams",
+     "why": "Teams article"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

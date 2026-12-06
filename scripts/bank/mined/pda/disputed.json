@@ -1,0 +1,725 @@
+[
+ {
+  "name": "BlackBerry 950",
+  "a": {
+   "name": "BlackBerry 950",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlackBerry 950 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RIM-900",
+  "a": {
+   "name": "RIM-900",
+   "aliases": [
+    "RIM 900",
+    "Inter@ctive Pager 900"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RIM-900 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eMate 300",
+  "a": {
+   "name": "eMate 300",
+   "aliases": [
+    "Apple eMate",
+    "EMate 300"
+   ],
+   "judge": "leak",
+   "evidence": "EMate 300 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP 660LX",
+  "a": {
+   "name": "HP 660LX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP 660LX (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTC Artemis",
+  "a": {
+   "name": "HTC Artemis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Artemis (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTC Gene",
+  "a": {
+   "name": "HTC Gene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Gene (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTC P3600",
+  "a": {
+   "name": "HTC P3600",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC P3600 (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTC P4350",
+  "a": {
+   "name": "HTC P4350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC P4350 (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM WorkPad Z50",
+  "a": {
+   "name": "IBM WorkPad Z50",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM WorkPad Z50 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 9500 Communicator",
+  "a": {
+   "name": "Nokia 9500 Communicator",
+   "aliases": [
+    "Nokia 9500"
+   ],
+   "judge": "race",
+   "evidence": "Nokia 9500 Communicator (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 9300",
+  "a": {
+   "name": "Nokia 9300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 9300 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pilot 1000",
+  "a": {
+   "name": "Pilot 1000",
+   "aliases": [
+    "Palm Pilot 1000"
+   ],
+   "judge": "race",
+   "evidence": "Pilot 1000 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PalmPilot Professional",
+  "a": {
+   "name": "PalmPilot Professional",
+   "aliases": [
+    "Pilot Professional"
+   ],
+   "judge": "race",
+   "evidence": "PalmPilot Professional (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Palm IIIc",
+  "a": {
+   "name": "Palm IIIc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palm IIIc (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Palm IIIe",
+  "a": {
+   "name": "Palm IIIe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palm IIIe (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Palm IIIx",
+  "a": {
+   "name": "Palm IIIx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palm IIIx (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Palm IIIxe",
+  "a": {
+   "name": "Palm IIIxe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Palm IIIxe (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Palm VIIx",
+  "a": {
+   "name": "Palm VIIx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palm VIIx (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zire 31",
+  "a": {
+   "name": "Zire 31",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zire 31 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zire 72",
+  "a": {
+   "name": "Zire 72",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zire 72 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zire 22",
+  "a": {
+   "name": "Zire 22",
+   "aliases": [
+    "Z22"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Z22 (handheld) (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 90",
+  "a": {
+   "name": "Treo 90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Treo 90 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 180",
+  "a": {
+   "name": "Treo 180",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treo 180 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 600",
+  "a": {
+   "name": "Treo 600",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treo 600 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 650",
+  "a": {
+   "name": "Treo 650",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treo 650 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 680",
+  "a": {
+   "name": "Treo 680",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Treo 680 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 700p",
+  "a": {
+   "name": "Treo 700p",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treo 700p (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 700w",
+  "a": {
+   "name": "Treo 700w",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Treo 700w (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 700wx",
+  "a": {
+   "name": "Treo 700wx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Treo 700wx (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Treo 750",
+  "a": {
+   "name": "Treo 750",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Treo 750 (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "REX 6000",
+  "a": {
+   "name": "REX 6000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REX 6000 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Samsung SPH-i500",
+  "a": {
+   "name": "Samsung SPH-i500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Samsung SPH-i500 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié NR series",
+  "a": {
+   "name": "Sony Clié NR series",
+   "aliases": [
+    "Sony CLIÉ NR Series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ NR Series (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié NX series",
+  "a": {
+   "name": "Sony Clié NX series",
+   "aliases": [
+    "Sony CLIÉ NX Series"
+   ],
+   "judge": "race",
+   "evidence": "Sony CLIÉ NX Series (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié TJ series",
+  "a": {
+   "name": "Sony Clié TJ series",
+   "aliases": [
+    "Sony CLIÉ TJ Series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ TJ Series (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié UX series",
+  "a": {
+   "name": "Sony Clié UX series",
+   "aliases": [
+    "Sony CLIÉ UX Series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ UX Series (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-N760C",
+  "a": {
+   "name": "Sony Clié PEG-N760C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-N760C (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-NZ90",
+  "a": {
+   "name": "Sony Clié PEG-NZ90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-NZ90 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-SJ22",
+  "a": {
+   "name": "Sony Clié PEG-SJ22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-SJ22 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-SJ33",
+  "a": {
+   "name": "Sony Clié PEG-SJ33",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-SJ33 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-SL10",
+  "a": {
+   "name": "Sony Clié PEG-SL10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-SL10 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-TG50",
+  "a": {
+   "name": "Sony Clié PEG-TG50",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-TG50 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-TH55",
+  "a": {
+   "name": "Sony Clié PEG-TH55",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-TH55 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-VZ90",
+  "a": {
+   "name": "Sony Clié PEG-VZ90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-VZ90 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Trium Mondo",
+  "a": {
+   "name": "Trium Mondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trium Mondo (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP-71B",
+  "a": {
+   "name": "HP-71B",
+   "aliases": [
+    "HP 71B"
+   ],
+   "judge": "race",
+   "evidence": "HP-71B (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP-75",
+  "a": {
+   "name": "HP-75",
+   "aliases": [
+    "HP 75C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HP-75 (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI-74",
+  "a": {
+   "name": "TI-74",
+   "aliases": [
+    "TI-74 BASICALC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TI-74 (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ockel Sirius B",
+  "a": {
+   "name": "Ockel Sirius B",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ockel Sirius B (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vulcan FlipStart",
+  "a": {
+   "name": "Vulcan FlipStart",
+   "aliases": [
+    "FlipStart"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vulcan FlipStart (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Handspring Visor",
+  "a": null,
+  "b": {
+   "name": "Handspring Visor",
+   "aliases": [
+    "Visor"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Psion Teklogix Workabout",
+  "a": null,
+  "b": {
+   "name": "Psion Teklogix Workabout",
+   "aliases": [
+    "Workabout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sharp PC-1500",
+  "a": null,
+  "b": {
+   "name": "Sharp PC-1500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Motorola Zoomer",
+  "a": null,
+  "b": {
+   "name": "Motorola Zoomer",
+   "aliases": [
+    "Zoomer"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ruputer",
+  "a": null,
+  "b": {
+   "name": "Ruputer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ruputer (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Toshiba Libretto",
+  "a": null,
+  "b": {
+   "name": "Toshiba Libretto",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Toshiba Dynapocket",
+  "a": null,
+  "b": {
+   "name": "Toshiba Dynapocket",
+   "aliases": [
+    "Toshiba Dynapocket IS02"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Toshiba Dynapocket IS02 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mio P550",
+  "a": null,
+  "b": {
+   "name": "Mio P550",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mio P550 (Wikipedia Category:Windows Mobile Classic devices (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Asus P535",
+  "a": null,
+  "b": {
+   "name": "Asus P535",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asus P535 (Wikipedia Category:Windows Mobile Classic devices (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Acer Tempo",
+  "a": null,
+  "b": {
+   "name": "Acer Tempo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acer Tempo (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ericsson R380",
+  "a": null,
+  "b": {
+   "name": "Ericsson R380",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ericsson R380 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Ericsson P800",
+  "a": null,
+  "b": {
+   "name": "Sony Ericsson P800",
+   "aliases": [
+    "Sony Ericsson P900",
+    "Sony Ericsson P910"
+   ],
+   "judge": "race",
+   "evidence": "Sony Ericsson P800 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,97 @@
+{
+ "e-reader": [
+  {
+   "name": "Digital Reader 1000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "iRex model, not clearly a line"
+  },
+  {
+   "name": "Pocket eDGe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure dedicated ebook device"
+  },
+  {
+   "name": "Data Discman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Sony CD-ROM book player, not e-ink"
+  },
+  {
+   "name": "Tolino",
+   "aliases": [],
+   "judge": "leak",
+   "why": "mainstream e-reader line"
+  },
+  {
+   "name": "reMarkable",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "e-paper notetaker brand"
+  },
+  {
+   "name": "PocketBook",
+   "aliases": [],
+   "judge": "npe",
+   "why": "mainstream e-reader line"
+  },
+  {
+   "name": "Kobo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "mainstream e-reader line"
+  },
+  {
+   "name": "Boox",
+   "aliases": [
+    "Onyx Boox"
+   ],
+   "judge": "npe",
+   "why": "Android e-ink reader line"
+  },
+  {
+   "name": "Kobo Libra",
+   "aliases": [
+    "Kobo Libra Colour"
+   ],
+   "judge": "leak",
+   "why": "named Kobo sub-line"
+  },
+  {
+   "name": "Koobe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Hanlin rebadge brand, unsure"
+  },
+  {
+   "name": "iRex iLiad",
+   "aliases": [
+    "iLiad"
+   ],
+   "judge": "race",
+   "why": "historical dedicated reader"
+  },
+  {
+   "name": "Hanlin",
+   "aliases": [
+    "Hanlin eReader",
+    "Hanvon Hanlin"
+   ],
+   "judge": "heisenbug",
+   "why": "Hanvon e-reader line"
+  },
+  {
+   "name": "Boox Go",
+   "aliases": [
+    "BOOX Go Color"
+   ],
+   "judge": "race",
+   "why": "named Boox sub-line"
+  }
+ ]
+}

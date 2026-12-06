@@ -1,0 +1,45 @@
+{
+ "pda": [
+  {
+   "name": "Apple Newton",
+   "aliases": [
+    "MessagePad",
+    "Newton"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple Newton (Wikipedia Category:Computer-related introductions in 1993 (article titles))"
+  },
+  {
+   "name": "EO Personal Communicator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EO Personal Communicator (Wikipedia Category:Computer-related introductions in 1993 (article titles))"
+  },
+  {
+   "name": "Sharp Zaurus",
+   "aliases": [
+    "Zaurus"
+   ],
+   "judge": "npe",
+   "evidence": "Sharp Zaurus (Wikipedia Category:Computer-related introductions in 1993 (article titles))"
+  },
+  {
+   "name": "HP iPAQ",
+   "aliases": [
+    "iPAQ",
+    "compaq ipaq",
+    "Compaq iPAQ"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  compaq ipaq (kernel (head nouns: Zaurus, iPAQ, Psion, Palm, Newton, Jornada, Cassiopeia, Clie, Axim, Visor, Treo, Workabout))"
+  }
+ ],
+ "womm_candidates": [
+  "Sharp Zaurus",
+  "HP iPAQ",
+  "Apple Newton"
+ ],
+ "bitflip_candidates": [
+  "EO Personal Communicator"
+ ]
+}

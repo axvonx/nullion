@@ -1,0 +1,296 @@
+{
+ "well-known-ip-address": [
+  {
+   "name": "10.0.0.0/8",
+   "aliases": [
+    "10.0.0.0"
+   ],
+   "judge": "leak",
+   "evidence": "10.0.0.0/8 (Wikipedia page: List of assigned /8 IPv4 address blocks (list entries))"
+  },
+  {
+   "name": "127.0.0.0/8",
+   "aliases": [
+    "127.0.0.0"
+   ],
+   "judge": "race",
+   "evidence": "127.0.0.0/8 (Wikipedia page: List of assigned /8 IPv4 address blocks (list entries))"
+  },
+  {
+   "name": "0.0.0.0/8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "0.0.0.0/8 (Wikipedia page: List of assigned /8 IPv4 address blocks (list entries))"
+  },
+  {
+   "name": "224.0.0.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.0/8–239.0.0.0/8 (Wikipedia page: List of assigned /8 IPv4 address blocks (list entries))"
+  },
+  {
+   "name": "224.0.0.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "224.0.0.1 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.2 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.4 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "224.0.0.5 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.6 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.9",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "224.0.0.9 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.10 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.13",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.13 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.18",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.18 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.22 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.102",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.102 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.107",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.107 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.251",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "224.0.0.251 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.252",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.252 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.0.253",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.253 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.1.1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.1 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.1.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.22 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.1.35",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.35 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.1.39",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.39 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.1.40",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.40 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.1.41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.41 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "224.0.1.129",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.129–132 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "239.255.255.250",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "239.255.255.250 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "239.255.255.253",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "239.255.255.253 (Wikipedia page: Multicast address (list entries))"
+  },
+  {
+   "name": "64:ff9b::/96",
+   "aliases": [
+    "64:ff9b::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "64:ff9b::/96 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "64:ff9b:1::/48",
+   "aliases": [
+    "64:ff9b:1::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "64:ff9b:1::/48 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "100::/64",
+   "aliases": [
+    "100::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "100.0.0.0/8 (Wikipedia page: List of assigned /8 IPv4 address blocks (list entries))"
+  },
+  {
+   "name": "2001::/32",
+   "aliases": [
+    "2001::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2001::/32 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "2001:20::/28",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2001:20::/28 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "2001:db8::/32",
+   "aliases": [
+    "2001:db8::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2001:db8::/32 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "2002::/16",
+   "aliases": [
+    "2002::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2002::/16 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "3fff::/20",
+   "aliases": [
+    "3fff::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3fff::/20 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "5f00::/16",
+   "aliases": [
+    "5f00::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "5f00::/16 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "fc00::/7",
+   "aliases": [
+    "fc00::"
+   ],
+   "judge": "race",
+   "evidence": "fc00::/7 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "fe80::/10",
+   "aliases": [
+    "fe80::"
+   ],
+   "judge": "race",
+   "evidence": "fe80::/64 from fe80::/10 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "ff00::/8",
+   "aliases": [
+    "ff00::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ff00::/8 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "fec0::/10",
+   "aliases": [
+    "fec0::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fec0::/10 (Wikipedia page: IPv6 address (list entries))"
+  },
+  {
+   "name": "3ffe::/16",
+   "aliases": [
+    "3ffe::"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3ffe::/16 (Wikipedia page: IPv6 address (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "127.0.0.0/8",
+  "224.0.0.251",
+  "2001:db8::/32"
+ ],
+ "bitflip_candidates": [
+  "3ffe::/16",
+  "239.255.255.250",
+  "224.0.1.39"
+ ]
+}

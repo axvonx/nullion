@@ -1,0 +1,128 @@
+{
+ "listings": [
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System/IO",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System/Collections/Generic",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System/Threading",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System/Threading/Tasks",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System/Text",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System/Buffers",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System/Globalization",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Collections.Immutable/src/System/Collections/Immutable",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Collections/src/System/Collections/Generic",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Net.Http/src/System/Net/Http",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Net.Sockets/src/System/Net/Sockets",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  },
+  {
+   "repo": "dotnet/runtime",
+   "path": "src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions",
+   "type": "file",
+   "exclude": "Exception|\\.|^I[A-Z]|Resources|^SR$"
+  }
+ ],
+ "context": [
+  ".NET",
+  "C#",
+  "System"
+ ],
+ "covers": {
+  "static utility classes": [
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System",
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices",
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO"
+  ],
+  "core and base types": [
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System"
+  ],
+  "collections": [
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Collections/Generic",
+   "dotnet/runtime/src/libraries/System.Collections/src/System/Collections/Generic",
+   "dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable"
+  ],
+  "text and formatting": [
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text",
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization",
+   "dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions"
+  ],
+  "I/O and networking": [
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO",
+   "dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http",
+   "dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets",
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System"
+  ],
+  "threading and tasks": [
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading",
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks"
+  ],
+  "memory and value types": [
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Buffers",
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System",
+   "dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices"
+  ]
+ }
+}

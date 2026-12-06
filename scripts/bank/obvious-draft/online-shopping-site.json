@@ -1,0 +1,236 @@
+[
+ {
+  "name": "Amazon",
+  "aliases": [
+   "Amazon.com",
+   "Amazon marketplace"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "eBay",
+  "aliases": [
+   "ebay.com",
+   "e-bay"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Etsy",
+  "aliases": [
+   "etsy.com"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AliExpress",
+  "aliases": [
+   "Ali Express",
+   "aliexpress.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Temu",
+  "aliases": [
+   "temu.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Facebook Marketplace",
+  "aliases": [
+   "FB Marketplace",
+   "Meta Marketplace"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Wish",
+  "aliases": [
+   "wish.com",
+   "ContextLogic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TikTok Shop",
+  "aliases": [
+   "TikTokShop",
+   "TikTok marketplace"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rakuten",
+  "aliases": [
+   "Rakuten Ichiba",
+   "rakuten.co.jp"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Flipkart",
+  "aliases": [
+   "flipkart.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Taobao",
+  "aliases": [
+   "taobao.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JD.com",
+  "aliases": [
+   "JD",
+   "Jingdong",
+   "Jing Dong"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Walmart",
+  "aliases": [
+   "Walmart.com",
+   "Wal-Mart"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Target",
+  "aliases": [
+   "Target.com"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Best Buy",
+  "aliases": [
+   "BestBuy",
+   "bestbuy.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Costco",
+  "aliases": [
+   "Costco.com",
+   "Costco Wholesale"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IKEA",
+  "aliases": [
+   "ikea.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Home Depot",
+  "aliases": [
+   "The Home Depot",
+   "homedepot.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Newegg",
+  "aliases": [
+   "newegg.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Chewy",
+  "aliases": [
+   "chewy.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Wayfair",
+  "aliases": [
+   "wayfair.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Shein",
+  "aliases": [
+   "shein.com",
+   "SheIn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zappos",
+  "aliases": [
+   "zappos.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Craigslist",
+  "aliases": [
+   "craigslist.org",
+   "Craig's List"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Alibaba",
+  "aliases": [
+   "Alibaba.com",
+   "Alibaba Group"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Steam",
+  "aliases": [
+   "Steam Store",
+   "Valve Steam",
+   "steampowered.com"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Play",
+  "aliases": [
+   "Google Play Store",
+   "Play Store",
+   "Android Market"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "App Store",
+  "aliases": [
+   "Apple App Store",
+   "iOS App Store"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Epic Games Store",
+  "aliases": [
+   "Epic Store",
+   "EGS",
+   "Epic Games"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pets.com",
+  "aliases": [
+   "Pets dot com",
+   "Sock Puppet"
+  ],
+  "tier": "npe"
+ }
+]

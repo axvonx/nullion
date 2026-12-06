@@ -1,0 +1,69 @@
+{
+ "listings": [
+  {
+   "repo": "reactos/reactos",
+   "path": "base/services",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "Service",
+  "Services",
+  "Manager"
+ ],
+ "trees": [
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/microsoft-terminal"
+ ],
+ "wiki": [
+  "Category:Windows services",
+  "Category:Windows communication and services",
+  "Category:Windows components"
+ ],
+ "context": [
+  "Windows",
+  "service"
+ ],
+ "covers": {
+  "core system and RPC": [
+   "reactos/reactos/base/services",
+   "Category:Windows services",
+   "Category:Windows components",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "networking": [
+   "reactos/reactos/base/services",
+   "Category:Windows communication and services",
+   "Category:Windows services",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "security and identity": [
+   "Category:Windows components",
+   "Category:Windows services",
+   "src/win32",
+   "src/windows-driver-docs"
+  ],
+  "update, time and maintenance": [
+   "Category:Windows components",
+   "Category:Windows services",
+   "reactos/reactos/base/services",
+   "src/win32"
+  ],
+  "default-install client services": [
+   "Category:Windows components",
+   "Category:Windows services",
+   "src/win32",
+   "src/windows-driver-docs",
+   "src/microsoft-terminal"
+  ],
+  "removed or legacy services": [
+   "Category:Windows communication and services",
+   "Category:Windows services",
+   "reactos/reactos/base/services",
+   "src/win32"
+  ]
+ }
+}

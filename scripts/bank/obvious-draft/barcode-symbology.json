@@ -1,0 +1,170 @@
+[
+ {
+  "name": "UPC",
+  "aliases": [
+   "UPC-A",
+   "Universal Product Code",
+   "UPC A"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EAN-13",
+  "aliases": [
+   "EAN",
+   "EAN13",
+   "European Article Number",
+   "Bookland",
+   "ISBN barcode"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EAN-8",
+  "aliases": [
+   "EAN8",
+   "EAN 8"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UPC-E",
+  "aliases": [
+   "UPC E",
+   "UPCE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Code 128",
+  "aliases": [
+   "Code128",
+   "Code 128A",
+   "Code 128B",
+   "Code 128C",
+   "GS1-128"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Code 39",
+  "aliases": [
+   "Code39",
+   "Code 3 of 9",
+   "Code 3/9",
+   "Extended Code 39",
+   "LOGMARS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Interleaved 2 of 5",
+  "aliases": [
+   "ITF",
+   "ITF-14",
+   "I2of5",
+   "Interleaved 2/5",
+   "Interleaved Two of Five"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Codabar",
+  "aliases": [
+   "Code 2 of 7",
+   "NW-7",
+   "Ames Code",
+   "USD-4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Code 93",
+  "aliases": [
+   "Code93"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PDF417",
+  "aliases": [
+   "PDF 417",
+   "Portable Data File 417",
+   "Compact PDF417"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "QR Code",
+  "aliases": [
+   "QR",
+   "Quick Response code",
+   "Micro QR",
+   "rMQR",
+   "QR Model 2",
+   "QR Model 1",
+   "SPARQCode",
+   "QR-code"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Data Matrix",
+  "aliases": [
+   "DataMatrix",
+   "ECC200",
+   "Data Matrix code"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Aztec Code",
+  "aliases": [
+   "Aztec",
+   "Aztec barcode",
+   "Aztec Runes",
+   "Aztec Rune"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MaxiCode",
+  "aliases": [
+   "Maxi Code",
+   "UPS code",
+   "UPS MaxiCode"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "POSTNET",
+  "aliases": [
+   "Postnet",
+   "Postal Numeric Encoding Technique",
+   "USPS POSTNET"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Intelligent Mail barcode",
+  "aliases": [
+   "IMb",
+   "USPS Intelligent Mail",
+   "OneCode",
+   "USPS4CB",
+   "4-State Customer Barcode"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GS1 DataBar",
+  "aliases": [
+   "DataBar",
+   "RSS-14",
+   "Reduced Space Symbology",
+   "GS1 DataBar Omnidirectional",
+   "DataBar Omnidirectional"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": "MD5CRK",
+  "why": "cautionary: MD5CRK's distributed brute-force hunt for an MD5 collision was abandoned in 2004 when Xiaoyun Wang's team found MD5 collisions analytically."
+ },
+ "womm": [],
+ "womm_none": "the sceptic dropped every proposed pick (below)",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Minecraft@Home",
+    "why": "feat: In 2020 Minecraft@Home found the world seed used for Minecraft's original pack.png default-resource-pack image after a large volunteer-compute search."
+   },
+   {
+    "name": "Leela Chess Zero",
+    "why": "feat: Leela Chess Zero, an open-source reimplementation of DeepMind's AlphaZero trained on volunteer-generated self-play games, won the TCEC Season 15 superfinal in 2019."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Gridcoin",
+    "kind": "insider",
+    "why": "The cryptocurrency that rewards BOINC work is the in-joke linking crypto and science computing, but many tech-literate players would type it sincerely, so it may not pass the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A standalone volunteer computing project (2004) in which volunteers ran a client donating CPU time to a brute-force birthday-attack search for an MD5 collision.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "MD5CRK, started by Jean-Luc Cooke in 2004 to prove MD5 insecure by finding a collision through brute force, was shut down after Xiaoyun Wang and colleagues announced in August 2004 that they had found MD5 collisions analytically.",
+   "why": "Strongest case against: it is merely a defunct crypto side-project that a few crypto fans might type. But almost no player reaches for it over SETI@home, Folding@home or GIMPS, and its ending, made obsolete overnight by a mathematical break, is a well-retold lesson. It is a member and is both rare and storied."
+  },
+  "contenders": [
+   {
+    "name": "MD5CRK",
+    "member": true,
+    "member_why": "A standalone volunteer computing project using donated CPU time for a brute-force MD5 collision search.",
+    "kind": "cautionary",
+    "famous_for": "MD5CRK's distributed brute-force hunt for an MD5 collision was abandoned in 2004 when Xiaoyun Wang's team found MD5 collisions analytically.",
+    "why": "It is a short-lived 2004 crypto project that players rarely recall, yet cryptography fans recognise it at once."
+   },
+   {
+    "name": "Minecraft@Home",
+    "member": true,
+    "member_why": "A BOINC-based volunteer computing project that uses donated CPU and GPU time to search Minecraft world seeds.",
+    "kind": "feat",
+    "famous_for": "In 2020 Minecraft@Home found the world seed used for Minecraft's original pack.png default-resource-pack image after a large volunteer-compute search.",
+    "why": "It is a hobbyist BOINC project that players almost never name, although gamers enjoy the reveal."
+   },
+   {
+    "name": "Leela Chess Zero",
+    "member": true,
+    "member_why": "A volunteer computing effort in which contributors donate GPU and CPU time to generate self-play training games for a neural-network chess engine.",
+    "kind": "feat",
+    "famous_for": "Leela Chess Zero, an open-source reimplementation of DeepMind's AlphaZero trained on volunteer-generated self-play games, won the TCEC Season 15 superfinal in 2019.",
+    "why": "People know it as a chess engine, not as a volunteer computing project, so players rarely type it for this prompt."
+   }
+  ],
+  "recommended": "MD5CRK",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "Electric Sheep",
+   "kind": "insider",
+   "why": "Scott Draves's screensaver has volunteers' idle machines collectively render evolving fractal flames, and it is a known deep cut that players cite to show they know volunteer computing beyond science projects.",
+   "sceptic": "Strongest case: it is a mid-depth, niche answer that most tech-literate players would not reach for (they type SETI@home or Folding@home), and though it is a genuine deep cut, it lacks a widely recognised reputation as THE in-joke or signalling answer for volunteer computing, so it fails test 3 and the claim that players cite it to show off is unsupported."
+  }
+ ]
+}

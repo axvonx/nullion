@@ -1,0 +1,336 @@
+{
+ "well-known-port": [
+  {
+   "name": "75",
+   "aliases": [
+    "priv-dial"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA private dial service"
+  },
+  {
+   "name": "59",
+   "aliases": [
+    "priv-file"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA private file service"
+  },
+  {
+   "name": "24",
+   "aliases": [
+    "priv-mail"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA private mail service"
+  },
+  {
+   "name": "35",
+   "aliases": [
+    "priv-print"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA private print service"
+  },
+  {
+   "name": "77",
+   "aliases": [
+    "priv-rje"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA private RJE service"
+  },
+  {
+   "name": "57",
+   "aliases": [
+    "priv-term"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA private terminal access"
+  },
+  {
+   "name": "87",
+   "aliases": [
+    "priv-term-l"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA private terminal link"
+  },
+  {
+   "name": "752",
+   "aliases": [
+    "qrh"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "787",
+   "aliases": [
+    "qsc"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "5631",
+   "aliases": [
+    "pcanywheredata",
+    "pcAnywhere"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vendor registration, moderately known"
+  },
+  {
+   "name": "5632",
+   "aliases": [
+    "pcanywherestat"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vendor registration, moderately known"
+  },
+  {
+   "name": "8554",
+   "aliases": [
+    "rtsp-alt"
+   ],
+   "judge": "race",
+   "why": "Widely used RTSP alternate"
+  },
+  {
+   "name": "9001",
+   "aliases": [
+    "tor-orport"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Tor default ORPort, vendor-ish"
+  },
+  {
+   "name": "3689",
+   "aliases": [
+    "rendezvous",
+    "DAAP"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "iTunes DAAP, niche registration"
+  },
+  {
+   "name": "901",
+   "aliases": [
+    "samba-swat",
+    "SWAT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Samba SWAT, unofficial nmap name"
+  },
+  {
+   "name": "465",
+   "aliases": [
+    "smtps"
+   ],
+   "judge": "race",
+   "why": "SMTPS, named in scope"
+  },
+  {
+   "name": "26",
+   "aliases": [
+    "rsftp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "38",
+   "aliases": [
+    "Route Access Protocol",
+    "rap"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "50",
+   "aliases": [
+    "re-mail-ck"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "66",
+   "aliases": [
+    "sqlnet",
+    "Oracle SQL*NET"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "65",
+   "aliases": [
+    "tacacs-ds"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "89",
+   "aliases": [
+    "su-mit-tg"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "97",
+   "aliases": [
+    "swift-rvf"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "108",
+   "aliases": [
+    "snagas"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "118",
+   "aliases": [
+    "sqlserv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "122",
+   "aliases": [
+    "smakynet"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "126",
+   "aliases": [
+    "unitary"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Name differs from IANA's current"
+  },
+  {
+   "name": "133",
+   "aliases": [
+    "statsrv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "145",
+   "aliases": [
+    "uaac"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "150",
+   "aliases": [
+    "sql-net"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "153",
+   "aliases": [
+    "sgmp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "156",
+   "aliases": [
+    "sqlsrv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "160",
+   "aliases": [
+    "sgmp-traps"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "164",
+   "aliases": [
+    "smip-agent"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "166",
+   "aliases": [
+    "s-net"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "168",
+   "aliases": [
+    "rsvd"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "180",
+   "aliases": [
+    "ris"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "185",
+   "aliases": [
+    "remote-kis"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "193",
+   "aliases": [
+    "srmp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned system port"
+  },
+  {
+   "name": "199",
+   "aliases": [
+    "smux",
+    "SNMP Unix Multiplexer"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA-assigned SNMP multiplexer port"
+  }
+ ]
+}

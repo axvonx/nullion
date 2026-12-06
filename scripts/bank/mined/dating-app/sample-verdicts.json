@@ -1,0 +1,102 @@
+{
+ "OkCupid": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as a scope example (npe) and in Wikipedia dating-service categories; tier npe matches."
+ },
+ "Skout": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real dating/flirting app (Wikipedia online dating services category); race is plausible for a specialist-known app."
+ },
+ "Righter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia lists Righter (app) as an online dating service for specific interests; very obscure, so heisenbug fits."
+ },
+ "Facebook Dating": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope explicitly includes Facebook Dating as a named service; but it is widely known, so leak/memory leak is too deep; npe fits better."
+ },
+ "JDate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists JDate under race; Wikipedia category confirms."
+ },
+ "MillionaireMatch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real niche dating site per Wikipedia categories; race is plausible."
+ },
+ "Ashley Madison": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Well-known affair site, listed in scope; scope example puts it at leak, npe is a bit shallow but plausible since it is very widely known."
+ },
+ "MPWH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mate1-era niche site (Meet Parents Who Hook-up/Mingle2-like) listed in Wikipedia dating services category; obscure, heisenbug fits."
+ },
+ "Twoo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Twoo.com is a real social discovery/dating site (People Incorporated category); race is plausible."
+ },
+ "Hornet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real LGBTQ dating/social app in Wikipedia dating applications category; leak-level is plausible."
+ },
+ "Sniffies": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real LGBTQ cruising/hookup map site listed in Wikipedia LGBTQ online dating services; race plausible, leak also near."
+ },
+ "Tinder": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example for off-by-one; Wikipedia category confirms."
+ },
+ "Feeld": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Feeld as leak; Wikipedia categories confirm. Alias 3nder is its former name, fine."
+ },
+ "Maple Match": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canadian-themed dating service listed in Wikipedia categories; obscure, heisenbug fits."
+ },
+ "Clover": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Clover is a real dating app (Wikipedia Clover (mobile app)); race plausible."
+ },
+ "Duolicious": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Open-source dating app listed in Wikipedia dating applications; very obscure, heisenbug fits."
+ },
+ "SawYouAtSinai": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Jewish dating site listed in Wikipedia categories; very obscure, heisenbug fits."
+ },
+ "Paktor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Paktor as heisenbug; Wikipedia categories confirm."
+ },
+ "Shabbat.com": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Jewish dating site listed in Wikipedia categories; obscure, heisenbug fits."
+ },
+ "SingldOut": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Defunct US online dating service listed in Wikipedia category; obscure, heisenbug fits."
+ }
+}

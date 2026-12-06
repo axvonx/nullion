@@ -1,0 +1,30 @@
+{
+ "executable-format": [
+  {
+   "name": "VMS image",
+   "aliases": [
+    "OpenVMS image"
+   ],
+   "judge": "race",
+   "why": "Named in scope sub-kinds"
+  },
+  {
+   "name": ".oat",
+   "aliases": [
+    "OAT"
+   ],
+   "judge": "heisenbug",
+   "why": "ART format listed in scope"
+  },
+  {
+   "name": "Architecture Neutral Distribution Format",
+   "aliases": [
+    "ANDF",
+    "TenDRA Distribution Format"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Portable IR; loader format doubtful"
+  }
+ ]
+}

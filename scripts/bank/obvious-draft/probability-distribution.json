@@ -1,0 +1,248 @@
+[
+ {
+  "name": "normal",
+  "aliases": [
+   "Gaussian",
+   "standard normal",
+   "normal distribution",
+   "gaussian distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "uniform",
+  "aliases": [
+   "continuous uniform",
+   "rectangular",
+   "uniform distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "exponential",
+  "aliases": [
+   "negative exponential",
+   "exponential distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "gamma",
+  "aliases": [
+   "gamma distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "beta",
+  "aliases": [
+   "beta distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "lognormal",
+  "aliases": [
+   "log-normal",
+   "log normal",
+   "Galton distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Weibull",
+  "aliases": [
+   "Weibull distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cauchy",
+  "aliases": [
+   "Lorentz",
+   "Lorentzian",
+   "Breit-Wigner",
+   "Cauchy-Lorentz"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pareto",
+  "aliases": [
+   "Pareto distribution",
+   "power law"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Laplace",
+  "aliases": [
+   "double exponential",
+   "Laplace distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "logistic",
+  "aliases": [
+   "logistic distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "triangular",
+  "aliases": [
+   "triangle distribution",
+   "triangular distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rayleigh",
+  "aliases": [
+   "Rayleigh distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Erlang",
+  "aliases": [
+   "Erlang distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "binomial",
+  "aliases": [
+   "binomial distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Poisson",
+  "aliases": [
+   "Poisson distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bernoulli",
+  "aliases": [
+   "Bernoulli distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "geometric",
+  "aliases": [
+   "geometric distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "negative binomial",
+  "aliases": [
+   "Pascal",
+   "Pascal distribution",
+   "NB distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "hypergeometric",
+  "aliases": [
+   "hypergeometric distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "discrete uniform",
+  "aliases": [
+   "uniform discrete",
+   "discrete uniform distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "categorical",
+  "aliases": [
+   "generalized Bernoulli",
+   "categorical distribution",
+   "multinoulli"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zipf",
+  "aliases": [
+   "Zipfian",
+   "Zipf distribution",
+   "Zipf's law"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Student's t",
+  "aliases": [
+   "Student t",
+   "t-distribution",
+   "t distribution",
+   "Student's t-distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "chi-squared",
+  "aliases": [
+   "chi-square",
+   "chi squared",
+   "chi2",
+   "chi-squared distribution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "F",
+  "aliases": [
+   "F-distribution",
+   "Fisher-Snedecor",
+   "Snedecor's F",
+   "F distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "multivariate normal",
+  "aliases": [
+   "multivariate Gaussian",
+   "MVN",
+   "multinormal",
+   "bivariate normal"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "multinomial",
+  "aliases": [
+   "multinomial distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dirichlet",
+  "aliases": [
+   "Dirichlet distribution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Gaussian mixture",
+  "aliases": [
+   "GMM",
+   "mixture of Gaussians",
+   "Gaussian mixture model",
+   "normal mixture"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,495 @@
+[
+ {
+  "name": "CorDECT",
+  "a": {
+   "name": "CorDECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CorDECT (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TSMP",
+  "a": {
+   "name": "TSMP",
+   "aliases": [
+    "Time Synchronized Mesh Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TSMP (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IrDA",
+  "a": null,
+  "b": {
+   "name": "IrDA",
+   "aliases": [
+    "Infrared Data Association",
+    "IrMC"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIFARE",
+  "a": null,
+  "b": {
+   "name": "MIFARE",
+   "aliases": [
+    "Mifare"
+   ],
+   "judge": "race",
+   "evidence": "MIFARE (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CT1",
+  "a": null,
+  "b": {
+   "name": "CT1",
+   "aliases": [
+    "CT-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CT1 (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CT2",
+  "a": null,
+  "b": {
+   "name": "CT2",
+   "aliases": [
+    "CT-2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CT2 (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ReFLEX",
+  "a": null,
+  "b": {
+   "name": "ReFLEX",
+   "aliases": [
+    "REFLEX",
+    "Reflex paging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ReFLEX (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DataTAC",
+  "a": null,
+  "b": {
+   "name": "DataTAC",
+   "aliases": [
+    "Data TAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DataTAC (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WREL",
+  "a": null,
+  "b": {
+   "name": "WREL",
+   "aliases": [
+    "Wireless Resonant Energy Link",
+    "WREL (technology)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WREL (technology) (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RC-5",
+  "a": null,
+  "b": {
+   "name": "RC-5",
+   "aliases": [
+    "RC5",
+    "Philips RC-5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RC-5 (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microwave transmission",
+  "a": null,
+  "b": {
+   "name": "Microwave transmission",
+   "aliases": [
+    "Microwave link",
+    "Microwave point-to-point link"
+   ],
+   "judge": "race",
+   "evidence": "Microwave transmission (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Meteor burst communications",
+  "a": null,
+  "b": {
+   "name": "Meteor burst communications",
+   "aliases": [
+    "Meteor scatter communication"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Meteor burst communications (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tropospheric scatter",
+  "a": null,
+  "b": {
+   "name": "Tropospheric scatter",
+   "aliases": [
+    "Troposcatter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tropospheric scatter (Wikipedia Category:Wireless communication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NFC",
+  "a": {
+   "name": "NFC",
+   "aliases": [
+    "Near field communication"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RFID",
+  "a": {
+   "name": "RFID",
+   "aliases": [
+    "Radio-frequency identification"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Qi",
+  "a": {
+   "name": "Qi",
+   "aliases": [
+    "Qi wireless charging"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wi-Fi Direct",
+  "a": {
+   "name": "Wi-Fi Direct",
+   "aliases": [
+    "WiFi Direct"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FeliCa",
+  "a": {
+   "name": "FeliCa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wi-SUN",
+  "a": {
+   "name": "Wi-SUN",
+   "aliases": [
+    "Wi SUN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Rezence",
+  "a": {
+   "name": "Rezence",
+   "aliases": [
+    "A4WP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AirFuel",
+  "a": {
+   "name": "AirFuel",
+   "aliases": [
+    "AirFuel Resonant"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Weightless",
+  "a": {
+   "name": "Weightless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HiperMAN",
+  "a": null,
+  "b": {
+   "name": "HiperMAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HiperMAN (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CT1",
+  "a": null,
+  "b": {
+   "name": "CT1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CT1 (Wikipedia Category:Wireless communication systems (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CorDECT",
+  "a": null,
+  "b": {
+   "name": "CorDECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CorDECT (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Wireless Home Digital Interface",
+  "a": null,
+  "b": {
+   "name": "Wireless Home Digital Interface",
+   "aliases": [
+    "WHDI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wireless Home Digital Interface (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Packet radio",
+  "a": null,
+  "b": {
+   "name": "Packet radio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Packet Radio Van (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Automatic Packet Reporting System",
+  "a": null,
+  "b": {
+   "name": "Automatic Packet Reporting System",
+   "aliases": [
+    "APRS"
+   ],
+   "judge": "race",
+   "evidence": "APRS Calling (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "D-STAR",
+  "a": null,
+  "b": {
+   "name": "D-STAR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "D-STAR (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Digital mobile radio",
+  "a": null,
+  "b": {
+   "name": "Digital mobile radio",
+   "aliases": [
+    "DMR"
+   ],
+   "judge": "race",
+   "evidence": "Digital mobile radio (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TETRA",
+  "a": null,
+  "b": {
+   "name": "TETRA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TETRA (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "NXDN",
+  "a": null,
+  "b": {
+   "name": "NXDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NXDN (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "M17",
+  "a": null,
+  "b": {
+   "name": "M17",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M17 (amateur radio) (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PACTOR",
+  "a": null,
+  "b": {
+   "name": "PACTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACTOR (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AMTOR",
+  "a": null,
+  "b": {
+   "name": "AMTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMTOR (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CLOVER2000",
+  "a": null,
+  "b": {
+   "name": "CLOVER2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLOVER2000 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FT8",
+  "a": null,
+  "b": {
+   "name": "FT8",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FT8 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hellschreiber",
+  "a": null,
+  "b": {
+   "name": "Hellschreiber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hellschreiber (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Radioteletype",
+  "a": null,
+  "b": {
+   "name": "Radioteletype",
+   "aliases": [
+    "RTTY"
+   ],
+   "judge": "race",
+   "evidence": "Radioteletype (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Automatic link establishment",
+  "a": null,
+  "b": {
+   "name": "Automatic link establishment",
+   "aliases": [
+    "ALE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Automatic link establishment (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

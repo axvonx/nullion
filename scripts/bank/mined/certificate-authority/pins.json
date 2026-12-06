@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "TrustCor",
+  "why": "cautionary: Browsers distrusted TrustCor in 2022 after reports linked its owners to Measurement Systems, a spyware-SDK firm tied to US defense contracting."
+ },
+ "womm": [],
+ "womm_none": "None of the proposed names passes all three tests. DigiNotar, Thawte and StartCom are sincere answers that ordinary tech-literate players know, so typing them signals nothing. WoSign is a deep cut but has no real in-joke reputation as the clever answer.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "WoSign",
+    "why": "cautionary: WoSign was distrusted in 2016 after investigators found it had backdated SHA-1 certificates to evade the SHA-1 deprecation deadline and had secretly acquired StartCom."
+   },
+   {
+    "name": "DigiNotar",
+    "why": "cautionary: In 2011 attackers breached DigiNotar and issued a fraudulent *.google.com certificate that was used to intercept Iranian users' traffic, and the company went bankrupt within weeks."
+   }
+  ],
+  "womm": [
+   {
+    "name": "DigiNotar",
+    "kind": "insider",
+    "why": "Players would type it to show they know the 2011 Dutch CA breach that led to its collapse, but most tech-literate players know it, so it likely fails the sincere-answer test."
+   },
+   {
+    "name": "WoSign",
+    "kind": "insider",
+    "why": "Players would type it to show they know the backdating and StartCom-acquisition scandal behind the 2016 distrust, but it is a specialist fact with no widely shared in-joke reputation."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A public TLS CA whose roots were included in the Mozilla root store until Mozilla removed them, so it falls under the scope's distrusted-or-removed sub-kind.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "In late 2022 Mozilla and Microsoft distrusted TrustCor's roots after researchers and the Washington Post reported that it shared officers and addresses with Measurement Systems, a company linked to a spyware SDK and to a US defense contractor.",
+   "why": "The strongest case against it is obscurity: it was a tiny CA few people ever used. But almost no player would type it, and its story is a real trust scandal that security people retell, so it is not merely obscure. Membership is clear."
+  },
+  "contenders": [
+   {
+    "name": "TrustCor",
+    "member": true,
+    "member_why": "A formerly Mozilla-trusted public TLS CA that was later distrusted.",
+    "kind": "cautionary",
+    "famous_for": "Browsers distrusted TrustCor in 2022 after reports linked its owners to Measurement Systems, a spyware-SDK firm tied to US defense contracting.",
+    "why": "It was a small, little-used CA that most players have never heard of, unlike DigiNotar."
+   },
+   {
+    "name": "WoSign",
+    "member": true,
+    "member_why": "A Chinese public TLS CA once trusted by Mozilla, Apple and Google and later distrusted.",
+    "kind": "cautionary",
+    "famous_for": "WoSign was distrusted in 2016 after investigators found it had backdated SHA-1 certificates to evade the SHA-1 deprecation deadline and had secretly acquired StartCom.",
+    "why": "It is a regional CA that is rarely named outside PKI circles."
+   },
+   {
+    "name": "DigiNotar",
+    "member": true,
+    "member_why": "A Dutch public TLS CA that was trusted in root programs until its 2011 removal.",
+    "kind": "cautionary",
+    "famous_for": "In 2011 attackers breached DigiNotar and issued a fraudulent *.google.com certificate that was used to intercept Iranian users' traffic, and the company went bankrupt within weeks.",
+    "why": "It is rarely typed, but it is the textbook CA-breach case, so more players know it than know TrustCor."
+   }
+  ],
+  "recommended": "TrustCor",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

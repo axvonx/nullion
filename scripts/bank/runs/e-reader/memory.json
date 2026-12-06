@@ -1,0 +1,1175 @@
+{
+ "subkinds": [
+  {
+   "name": "Mainstream e-ink reader lines",
+   "answers": [
+    {
+     "name": "Kindle",
+     "aliases": [
+      "Amazon Kindle",
+      "kindle reader"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Kobo",
+     "aliases": [
+      "Rakuten Kobo",
+      "Kobo eReader"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nook",
+     "aliases": [
+      "Barnes & Noble Nook",
+      "Barnes and Noble Nook",
+      "B&N Nook"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sony Reader",
+     "aliases": [
+      "Sony eReader",
+      "Sony PRS",
+      "Sony e-reader"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PocketBook",
+     "aliases": [
+      "Pocket Book",
+      "PocketBook Era",
+      "PocketBook InkPad"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tolino",
+     "aliases": [
+      "Tolino Shine",
+      "Tolino Vision",
+      "Tolino Epos"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nook Glowlight",
+     "aliases": [
+      "GlowLight",
+      "Nook GlowLight Plus",
+      "Glowlight"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nook Simple Touch",
+     "aliases": [
+      "Simple Touch",
+      "Nook Touch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle Keyboard",
+     "aliases": [
+      "Kindle 3",
+      "Kindle Keyboard 3G"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle DX",
+     "aliases": [
+      "Amazon Kindle DX",
+      "DX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle Touch",
+     "aliases": [
+      "Amazon Kindle Touch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle Voyage",
+     "aliases": [
+      "Amazon Kindle Voyage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle Colorsoft",
+     "aliases": [
+      "Colorsoft",
+      "Amazon Kindle Colorsoft"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Aura",
+     "aliases": [
+      "Aura",
+      "Kobo Aura HD",
+      "Kobo Aura One"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Glo",
+     "aliases": [
+      "Glo",
+      "Kobo Glo HD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Touch",
+     "aliases": [
+      "Kobo eReader Touch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Mini",
+     "aliases": [
+      "Kobo eReader Mini"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bookeen Cybook",
+     "aliases": [
+      "Bookeen",
+      "Cybook Opus",
+      "Cybook Gen3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nook Color",
+     "aliases": [
+      "Barnes & Noble Nook Color"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle Oasis",
+     "aliases": [
+      "Amazon Kindle Oasis",
+      "Oasis"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kindle Paperwhite",
+     "aliases": [
+      "Paperwhite",
+      "Amazon Kindle Paperwhite",
+      "Kindle Paper White"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Kobo Clara",
+     "aliases": [
+      "Clara",
+      "Kobo Clara HD",
+      "Kobo Clara 2E",
+      "Kobo Clara BW",
+      "Kobo Clara Colour"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kobo Libra",
+     "aliases": [
+      "Libra",
+      "Kobo Libra H2O",
+      "Kobo Libra 2",
+      "Kobo Libra Colour"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kobo Forma",
+     "aliases": [
+      "Forma"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Sage",
+     "aliases": [
+      "Sage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Elipsa",
+     "aliases": [
+      "Elipsa",
+      "Kobo Elipsa 2E"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Nia",
+     "aliases": [
+      "Nia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Aura H2O",
+     "aliases": [
+      "Aura H2O"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Vox",
+     "aliases": [
+      "Vox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Arc",
+     "aliases": [
+      "Arc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PocketBook Touch",
+     "aliases": [
+      "PocketBook Touch Lux",
+      "Touch Lux"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PocketBook InkPad",
+     "aliases": [
+      "InkPad",
+      "InkPad Color"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PocketBook Era",
+     "aliases": [
+      "Era"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tolino Shine",
+     "aliases": [
+      "Shine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tolino Vision",
+     "aliases": [
+      "Vision"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tolino Epos",
+     "aliases": [
+      "Epos"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dedicated ebook devices",
+     "why": "Wikipedia category of dedicated e-book readers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Amazon Kindle",
+     "why": "Kindle device pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_e-readers",
+     "why": "Comparison table of e-readers across brands"
+    }
+   ]
+  },
+  {
+   "name": "Android-based e-ink readers",
+   "answers": [
+    {
+     "name": "Onyx Boox",
+     "aliases": [
+      "Boox",
+      "Onyx",
+      "Onyx International"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Boox Note",
+     "aliases": [
+      "Onyx Boox Note",
+      "Boox Note Air",
+      "Boox Note Max",
+      "Boox Note Pro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boox Leaf",
+     "aliases": [
+      "Onyx Boox Leaf",
+      "Boox Leaf2",
+      "Leaf 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boox Page",
+     "aliases": [
+      "Onyx Boox Page"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boox Poke",
+     "aliases": [
+      "Onyx Boox Poke",
+      "Poke"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boox Nova",
+     "aliases": [
+      "Onyx Boox Nova",
+      "Nova Air",
+      "Boox Nova Air"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boox Tab",
+     "aliases": [
+      "Onyx Boox Tab",
+      "Boox Tab Ultra",
+      "Tab Ultra"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boox Go",
+     "aliases": [
+      "Onyx Boox Go",
+      "Boox Go 10.3",
+      "Boox Go 6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boox Palma",
+     "aliases": [
+      "Onyx Boox Palma",
+      "Palma"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boox Max",
+     "aliases": [
+      "Onyx Boox Max",
+      "Boox Max Lumi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boox Mira",
+     "aliases": [
+      "Onyx Boox Mira"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boox Tab X",
+     "aliases": [
+      "Onyx Boox Tab X"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boox Note Air",
+     "aliases": [
+      "Note Air"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Likebook",
+     "aliases": [
+      "Meebook",
+      "Likebook Mimas",
+      "Meebook M6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hisense A5",
+     "aliases": [
+      "Hisense A7",
+      "Hisense e-ink phone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bigme",
+     "aliases": [
+      "Bigme Inknote",
+      "Bigme B6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Inkbook",
+     "aliases": [
+      "InkBook Obsidian",
+      "Inkbook Calypso"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Onyx_Boox",
+     "why": "Onyx Boox article listing product lines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_e-readers",
+     "why": "Includes Android e-ink readers"
+    }
+   ]
+  },
+  {
+   "name": "E-paper notetakers",
+   "answers": [
+    {
+     "name": "reMarkable",
+     "aliases": [
+      "reMarkable 2",
+      "reMarkable tablet",
+      "remarkable paper tablet",
+      "reMarkable Paper Pro",
+      "remarkable 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kindle Scribe",
+     "aliases": [
+      "Amazon Kindle Scribe",
+      "Scribe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Supernote",
+     "aliases": [
+      "Ratta Supernote",
+      "Supernote A5X",
+      "Supernote A6X",
+      "Supernote Nomad",
+      "Supernote Manta"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sony Digital Paper",
+     "aliases": [
+      "Sony DPT",
+      "DPT-RP1",
+      "DPT-S1",
+      "Digital Paper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Onyx Boox Note",
+     "aliases": [
+      "Boox Note Air",
+      "Boox Tab Ultra"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Elipsa",
+     "aliases": [
+      "Elipsa",
+      "Kobo Elipsa 2E"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Libra Colour",
+     "aliases": [
+      "Libra Colour"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Sage",
+     "aliases": [
+      "Sage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fujitsu Quaderno",
+     "aliases": [
+      "Quaderno",
+      "Fujitsu QUADERNO",
+      "Quaderno A5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Huawei MatePad Paper",
+     "aliases": [
+      "MatePad Paper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lenovo Smart Paper",
+     "aliases": [
+      "Lenovo Yoga Paper",
+      "Yoga Paper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mobiscribe",
+     "aliases": [
+      "MobiScribe",
+      "Mobiscribe Wave"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Remarkable Paper Pro Move",
+     "aliases": [
+      "Paper Pro Move",
+      "reMarkable Move"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boogie Board",
+     "aliases": [
+      "Boogie Board Sync",
+      "Boogie Board Jot",
+      "Kent Displays Boogie Board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ReMarkable Paper Pro",
+     "aliases": [
+      "Paper Pro",
+      "remarkable paper pro"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/ReMarkable",
+     "why": "reMarkable article"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_e-readers",
+     "why": "Lists notetaker-capable devices"
+    }
+   ]
+  },
+  {
+   "name": "Named sub-lines of a brand",
+   "answers": [
+    {
+     "name": "Kindle Paperwhite",
+     "aliases": [
+      "Paperwhite",
+      "Kindle Paper White"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Kindle Oasis",
+     "aliases": [
+      "Oasis"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kobo Clara",
+     "aliases": [
+      "Clara",
+      "Kobo Clara HD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kobo Libra",
+     "aliases": [
+      "Libra",
+      "Kobo Libra H2O"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kobo Forma",
+     "aliases": [
+      "Forma"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle Voyage",
+     "aliases": [
+      "Voyage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle Basic",
+     "aliases": [
+      "Kindle 11",
+      "Kindle 2022",
+      "Kindle entry level"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle Kids",
+     "aliases": [
+      "Kindle Kids Edition",
+      "Kindle for Kids"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle Colorsoft",
+     "aliases": [
+      "Colorsoft"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kindle Paperwhite Signature Edition",
+     "aliases": [
+      "Paperwhite Signature Edition",
+      "Signature Edition"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle Paperwhite Kids",
+     "aliases": [
+      "Paperwhite Kids"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle Scribe Colorsoft",
+     "aliases": [
+      "Scribe Colorsoft"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Aura One",
+     "aliases": [
+      "Aura One"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Aura Edition 2",
+     "aliases": [
+      "Aura Edition 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Glo HD",
+     "aliases": [
+      "Glo HD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Touch 2.0",
+     "aliases": [
+      "Touch 2.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Clara Colour",
+     "aliases": [
+      "Clara Colour"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Clara BW",
+     "aliases": [
+      "Clara BW"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Libra Colour",
+     "aliases": [
+      "Libra Colour"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kobo Elipsa 2E",
+     "aliases": [
+      "Elipsa 2E"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nook GlowLight 4",
+     "aliases": [
+      "Glowlight 4",
+      "Nook GlowLight 4 Plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nook GlowLight 3",
+     "aliases": [
+      "Glowlight 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nook GlowLight Plus",
+     "aliases": [
+      "Glowlight Plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle Oasis 3",
+     "aliases": [
+      "Oasis 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle 2",
+     "aliases": [
+      "Amazon Kindle 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle Fire",
+     "aliases": [
+      "Amazon Kindle Fire"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Amazon Kindle",
+     "why": "Kindle sub-line pages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Kobo eReaders",
+     "why": "Kobo sub-line pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Kindle",
+     "why": "Kindle article with model families"
+    }
+   ]
+  },
+  {
+   "name": "Historical dedicated readers",
+   "answers": [
+    {
+     "name": "Rocket eBook",
+     "aliases": [
+      "Rocket e-Book",
+      "NuvoMedia Rocket",
+      "Rocket ebook reader",
+      "RocketBook"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SoftBook",
+     "aliases": [
+      "SoftBook Reader",
+      "Softbook Press"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gemstar eBook",
+     "aliases": [
+      "Gemstar",
+      "GEB 1150",
+      "REB 1100",
+      "RCA eBook",
+      "RCA REB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Librié",
+     "aliases": [
+      "Librie",
+      "Sony Librie",
+      "PRS-LIBRIE",
+      "Sony Libre"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iRex iLiad",
+     "aliases": [
+      "iLiad",
+      "iRex",
+      "iRex Technologies"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cybook",
+     "aliases": [
+      "Bookeen Cybook",
+      "Cybook Gen3",
+      "Cybook Opus",
+      "Cybook Odyssey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nook Color",
+     "aliases": [
+      "Barnes & Noble Nook Color"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iRex DR1000",
+     "aliases": [
+      "DR1000",
+      "iRex Digital Reader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hanlin eReader",
+     "aliases": [
+      "Hanlin V3",
+      "Jinke Hanlin",
+      "Hanlin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Franklin eBookMan",
+     "aliases": [
+      "eBookMan",
+      "Franklin eBookman"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Everybook",
+     "aliases": [
+      "Everybook Reader",
+      "Everybook Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ectaco jetBook",
+     "aliases": [
+      "jetBook",
+      "JetBook",
+      "Ectaco JetBook"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Iliad Book",
+     "aliases": [
+      "Iliad e-reader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle DX",
+     "aliases": [
+      "DX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sony PRS-505",
+     "aliases": [
+      "PRS-505",
+      "PRS 505"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Reader Pocket Edition",
+     "aliases": [
+      "PRS-300",
+      "PRS-350",
+      "Pocket Edition"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Reader Touch Edition",
+     "aliases": [
+      "PRS-600",
+      "PRS-650",
+      "Touch Edition"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Data Discman",
+     "aliases": [
+      "Data Discman",
+      "Discman eBook",
+      "Sony Electronic Book Player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Reader Daily Edition",
+     "aliases": [
+      "PRS-900",
+      "Daily Edition"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Plastic Logic Que",
+     "aliases": [
+      "Que proReader",
+      "Que reader",
+      "Plastic Logic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Foxit eSlick",
+     "aliases": [
+      "eSlick",
+      "Foxit eSlick Reader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Barnes & Noble Nook 1st Edition",
+     "aliases": [
+      "Nook First Edition",
+      "Nook 1",
+      "Original Nook"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amazon Kindle 1",
+     "aliases": [
+      "Kindle First Generation",
+      "Original Kindle",
+      "Kindle 1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pandigital Novel",
+     "aliases": [
+      "Pandigital",
+      "Pandigital Personal eReader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Entourage eDGe",
+     "aliases": [
+      "eDGe",
+      "Entourage Edge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alex eReader",
+     "aliases": [
+      "Spring Design Alex",
+      "Alex ebook reader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Astak EZ Reader",
+     "aliases": [
+      "EZ Reader",
+      "Astak Mentor",
+      "Astak Pocket Pro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bebook",
+     "aliases": [
+      "BeBook",
+      "BeBook Neo",
+      "Endless Ideas BeBook"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cool-er",
+     "aliases": [
+      "Cool-er reader",
+      "Coolreader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Skiff Reader",
+     "aliases": [
+      "Skiff",
+      "Skiff e-reader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Txtr Beagle",
+     "aliases": [
+      "Beagle",
+      "txtr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Papyre",
+     "aliases": [
+      "Netronix Papyre",
+      "Grammata Papyre"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kyobo eBook",
+     "aliases": [
+      "Kyobo",
+      "Kyobo eReader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zeepad",
+     "aliases": [
+      "ZeePad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ectaco Jetbook Lite",
+     "aliases": [
+      "JetBook Lite"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hanvon WISEreader",
+     "aliases": [
+      "WISEreader",
+      "Hanvon",
+      "Hanvon N520"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bookeen Opus",
+     "aliases": [
+      "Opus",
+      "Cybook Opus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tolino Page",
+     "aliases": [
+      "Tolino Shine 2",
+      "Tolino Page 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kindle Fire HD",
+     "aliases": [
+      "Fire HD"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dedicated ebook devices",
+     "why": "Includes historical dedicated readers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_e-readers",
+     "why": "Includes discontinued devices"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/E-reader",
+     "why": "E-reader history section lists early devices"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

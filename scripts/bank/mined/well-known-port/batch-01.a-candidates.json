@@ -1,0 +1,63 @@
+{
+ "well-known-port": [
+  {
+   "name": "27017",
+   "aliases": [
+    "MongoDB"
+   ],
+   "judge": "leak",
+   "evidence": "27017 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "25565",
+   "aliases": [
+    "Minecraft"
+   ],
+   "judge": "leak",
+   "evidence": "25565 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "31337",
+   "aliases": [
+    "Back Orifice",
+    "eleet port"
+   ],
+   "judge": "leak",
+   "evidence": "31337 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "51820",
+   "aliases": [
+    "WireGuard"
+   ],
+   "judge": "race",
+   "evidence": "51820 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "33434",
+   "aliases": [
+    "traceroute"
+   ],
+   "judge": "heisenbug",
+   "evidence": "33434 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "47808",
+   "aliases": [
+    "BACnet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "47808–47823 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "31337",
+  "25565",
+  "27017"
+ ],
+ "bitflip_candidates": [
+  "33434",
+  "47808",
+  "51820"
+ ]
+}

@@ -1,0 +1,131 @@
+[
+ {
+  "name": "Sunsoft 5B",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Namco 163",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MMC1",
+  "aliases": [
+   "SxROM",
+   "Nintendo MMC1",
+   "SNROM"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Sunsoft FME-7",
+  "aliases": [
+   "FME-7"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DSP-3",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VRC7",
+  "aliases": [
+   "Konami VRC7"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MBC3",
+  "aliases": [
+   "Memory Bank Controller 3"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CNROM",
+  "aliases": [
+   "CNROM board"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DSP-2",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VRC5",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sunsoft 4",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GxROM",
+  "aliases": [
+   "GNROM",
+   "MHROM"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "VRC3",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OBC-1",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AxROM",
+  "aliases": [
+   "AOROM",
+   "ANROM"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DSP-1",
+  "aliases": [
+   "NEC DSP-1",
+   "uPD77C25"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "GTROM",
+  "aliases": [
+   "Cheetahmen II board"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MMC6",
+  "aliases": [
+   "HKROM"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Namco 109",
+  "aliases": [
+   "Namcot 109"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ST010",
+  "aliases": [
+   "ST011"
+  ],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "GPT-4Chan",
+  "why": "cautionary: It was trained on 4chan /pol/ posts and deployed as posting bots on /pol/, which led Hugging Face to restrict access to the model."
+ },
+ "womm": [],
+ "womm_none": "Tay, AlexNet and BERT are famous and sincerely typed by any tech-literate player; Eugene Goostman is the known 2014 Turing-test controversy but also a textbook answer, so no pick carries a reputation as a show-off move.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Galactica",
+    "why": "cautionary: Meta took Galactica's public demo offline after about three days in November 2022 because it produced confident, authoritative-sounding scientific misinformation."
+   },
+   {
+    "name": "AlphaDev",
+    "why": "feat: AlphaDev discovered faster sorting routines for short sequences, and these were merged into the LLVM libc++ standard library."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Eugene Goostman",
+    "kind": "insider",
+    "why": "Players type it to show they know the 2014 claim of passing the Turing test as a supposed 13-year-old Ukrainian boy, but it is a fairly well-known textbook answer and likely fails the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named language model (a GPT-J fine-tune released in 2022) with its own Wikipedia article. That makes it a specific model, not a technique or company.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "In 2022 YouTuber Yannic Kilcher fine-tuned GPT-J on years of 4chan /pol/ posts and ran it as bots that made tens of thousands of /pol/ posts. Hugging Face then restricted access to it, and AI researchers publicly condemned it.",
+   "why": "The strongest case against it is that it is only a minor fine-tune of GPT-J and a stunt rather than a system. It still has its own article and a widely retold ethics story, and almost no player would type it over ChatGPT-style names."
+  },
+  "contenders": [
+   {
+    "name": "GPT-4Chan",
+    "member": true,
+    "member_why": "A named fine-tuned language model with its own Wikipedia article.",
+    "kind": "cautionary",
+    "famous_for": "It was trained on 4chan /pol/ posts and deployed as posting bots on /pol/, which led Hugging Face to restrict access to the model.",
+    "why": "It is an obscure fine-tune that players don't reach for, but it is instantly memorable once revealed."
+   },
+   {
+    "name": "Galactica",
+    "member": true,
+    "member_why": "A named Meta large language model for science, released in 2022.",
+    "kind": "cautionary",
+    "famous_for": "Meta took Galactica's public demo offline after about three days in November 2022 because it produced confident, authoritative-sounding scientific misinformation.",
+    "why": "It was overshadowed by ChatGPT's launch weeks later, so players rarely name it."
+   },
+   {
+    "name": "AlphaDev",
+    "member": true,
+    "member_why": "A named DeepMind reinforcement-learning system, published in Nature in 2023.",
+    "kind": "feat",
+    "famous_for": "AlphaDev discovered faster sorting routines for short sequences, and these were merged into the LLVM libc++ standard library.",
+    "why": "Players type AlphaGo and AlphaFold; AlphaDev is a little-known sibling of theirs."
+   }
+  ],
+  "recommended": "GPT-4Chan",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

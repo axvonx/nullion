@@ -1,0 +1,29 @@
+[
+ {
+  "name": "Xiaomi Mi Box",
+  "a": {
+   "name": "Xiaomi Mi Box",
+   "aliases": [
+    "Mi Box",
+    "Mi Box S"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tanix TX9 Pro",
+  "a": null,
+  "b": {
+   "name": "Tanix TX9 Pro",
+   "aliases": [
+    "TX9 Pro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "meson-gxm-tx9-pro (torvalds/linux/arch/arm64/boot/dts/amlogic (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

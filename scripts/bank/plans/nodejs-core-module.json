@@ -1,0 +1,50 @@
+{
+ "listings": [
+  {
+   "repo": "nodejs/node",
+   "path": "doc/api",
+   "type": "file",
+   "exclude": "^(index|all|documentation|errors|globals|cli|deprecations|synopsis|intro|esm|modules|packages|addons|n-api|embedding|corepack|typescript|permissions|report|debugger|webcrypto|webstreams|single-executable-applications|process_binding|environment_variables|installation|releases|community|nodejs|json|stability|usage|test_runner_coverage|errors_list|cjs|commonjs|module|wasi|sea)$"
+  },
+  {
+   "repo": "nodejs/node",
+   "path": "lib",
+   "type": "file"
+  }
+ ],
+ "context": [
+  "Node.js",
+  "module",
+  "require"
+ ],
+ "covers": {
+  "I/O and filesystem": [
+   "nodejs/node/doc/api",
+   "nodejs/node/lib"
+  ],
+  "networking": [
+   "nodejs/node/doc/api",
+   "nodejs/node/lib"
+  ],
+  "processes and threads": [
+   "nodejs/node/doc/api",
+   "nodejs/node/lib"
+  ],
+  "security and encoding": [
+   "nodejs/node/doc/api",
+   "nodejs/node/lib"
+  ],
+  "utilities and diagnostics": [
+   "nodejs/node/doc/api",
+   "nodejs/node/lib"
+  ],
+  "node": [
+   "nodejs/node/lib",
+   "nodejs/node/doc/api"
+  ],
+  "deprecated or legacy modules": [
+   "nodejs/node/lib",
+   "nodejs/node/doc/api"
+  ]
+ }
+}

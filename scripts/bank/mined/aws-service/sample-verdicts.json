@@ -1,0 +1,102 @@
+{
+ "Cloud Map": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS Cloud Map is a real service; servicediscovery SDK dir. Race tier fits."
+ },
+ "IoT Core": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS IoT Core is a real service (iot SDK dir); named in scope sub-kinds. Memory leak is plausible."
+ },
+ "AWS HealthImaging": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS HealthImaging is a real service (CDK aws-healthimaging); obscure, so a deep tier fits."
+ },
+ "Clean Rooms": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS Clean Rooms is a real service (cleanrooms SDK dir); specialist tier fits."
+ },
+ "Macie": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon Macie is a real security service (macie2 SDK dir); race tier plausible."
+ },
+ "RDS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon RDS is a core service listed in the scope's off-by-one examples."
+ },
+ "Nova Act": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon Nova Act is an AWS agent service (client-nova-act, botocore nova-act); new and obscure, so heisenbug fits."
+ },
+ "Lookout for Equipment": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon Lookout for Equipment is a real service (lookoutequipment SDK dir); obscure, so heisenbug fits."
+ },
+ "Amazon VPC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon VPC is a core service named in the scope; the evidence shown is for VPC Lattice, but VPC itself is real. Well known, so npe fits."
+ },
+ "Image Builder": {
+  "member": true,
+  "tier_ok": true,
+  "why": "EC2 Image Builder is a real AWS service; race tier plausible."
+ },
+ "DataBrew": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS Glue DataBrew is a real, separately named service (databrew SDK dir); obscure, so heisenbug fits."
+ },
+ "Amazon Q Business": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon Q Business is a real AWS product (CDK aws-qbusiness); race tier plausible."
+ },
+ "SES": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon SES is a real, widely known service (ses SDK dir); memory leak tier fits."
+ },
+ "CodeArtifact": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS CodeArtifact is a real service (codeartifact SDK dir); race tier fits."
+ },
+ "Device Farm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS Device Farm is a real service (client-device-farm); race tier fits."
+ },
+ "AWS Panorama": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS Panorama is a real service (CDK aws-panorama), obscure and since retired; heisenbug fits."
+ },
+ "Athena": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon Athena is a real service, listed as a leak-tier example in the scope."
+ },
+ "Location Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon Location Service is a real service (location SDK dir); race tier fits."
+ },
+ "ECS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amazon ECS is a real, well-known service (ecs SDK dir); npe tier plausible."
+ },
+ "CodeBuild": {
+  "member": true,
+  "tier_ok": true,
+  "why": "AWS CodeBuild is a real service (codebuild SDK dir); memory leak tier plausible."
+ }
+}

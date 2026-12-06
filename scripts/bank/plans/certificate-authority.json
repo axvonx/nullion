@@ -1,0 +1,67 @@
+{
+ "heads": [
+  "Certification Authority",
+  "Certificate Authority",
+  "Trust Services",
+  "Root CA"
+ ],
+ "trees": [
+  "src/openjdk",
+  "src/golang",
+  "src/cpython",
+  "src/nmap",
+  "src/seclists"
+ ],
+ "wiki": [
+  "Category:Certificate authorities",
+  "Category:Former certificate authorities"
+ ],
+ "wikilist": [
+  "Certificate authority"
+ ],
+ "context": [
+  "certificate authority",
+  "root certificate",
+  "TLS",
+  "SSL",
+  "CA"
+ ],
+ "covers": {
+  "Current public CAs": [
+   "Category:Certificate authorities",
+   "Certificate authority",
+   "src/openjdk",
+   "src/golang"
+  ],
+  "Cloud-provider and tech-company CAs": [
+   "Certificate authority",
+   "Category:Certificate authorities",
+   "src/openjdk",
+   "src/golang"
+  ],
+  "Government and national CAs": [
+   "Certificate authority",
+   "Category:Certificate authorities",
+   "src/openjdk",
+   "src/seclists"
+  ],
+  "Renamed and acquired CAs": [
+   "Category:Former certificate authorities",
+   "Certificate authority",
+   "src/openjdk",
+   "src/cpython"
+  ],
+  "Distrusted or removed CAs": [
+   "Category:Former certificate authorities",
+   "Certificate authority",
+   "src/golang",
+   "src/openjdk"
+  ],
+  "Brand aliases of included CAs": [
+   "Certificate authority",
+   "Category:Certificate authorities",
+   "src/nmap",
+   "src/seclists"
+  ]
+ }
+}

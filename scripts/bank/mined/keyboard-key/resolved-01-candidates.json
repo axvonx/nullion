@@ -1,0 +1,264 @@
+{
+ "keyboard-key": [
+  {
+   "name": "Cursor Blink",
+   "aliases": [
+    "3270_CursorBlink"
+   ],
+   "judge": "heisenbug",
+   "why": "3270 keyboard key keysym"
+  },
+  {
+   "name": "Key Click",
+   "aliases": [
+    "3270_KeyClick"
+   ],
+   "judge": "heisenbug",
+   "why": "3270 keyboard key keysym"
+  },
+  {
+   "name": "Change Screen",
+   "aliases": [
+    "3270_ChangeScreen"
+   ],
+   "judge": "heisenbug",
+   "why": "3270 keyboard key keysym"
+  },
+  {
+   "name": "Brightness Adjust",
+   "aliases": [
+    "XF86BrightnessAdjust"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure XF86 keysym, unsure"
+  },
+  {
+   "name": "Do Not Disturb",
+   "aliases": [
+    "XF86DoNotDisturb"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure XF86 keysym, unsure"
+  },
+  {
+   "name": "Full Screen",
+   "aliases": [
+    "XF86FullScreen"
+   ],
+   "judge": "race",
+   "why": "XF86 media key"
+  },
+  {
+   "name": "Cycle Angle",
+   "aliases": [
+    "XF86CycleAngle"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure DVD remote keysym"
+  },
+  {
+   "name": "Aspect Ratio",
+   "aliases": [
+    "XF86AspectRatio"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure remote keysym, unsure"
+  },
+  {
+   "name": "A",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "C",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "H",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "I",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "M",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "N",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "O",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "U",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "W",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "letter key"
+  },
+  {
+   "name": "0",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "2",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "3",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "4",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "5",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "6",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  },
+  {
+   "name": "7",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "digit key"
+  }
+ ]
+}

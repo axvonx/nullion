@@ -1,0 +1,108 @@
+[
+ {
+  "name": "Alt-Used",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ETag",
+  "aliases": [
+   "Entity Tag"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Sec-Purpose",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Accept-Datetime",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NEL",
+  "aliases": [
+   "Network Error Logging"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Content-Encoding",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Connection",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Accept-Language",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Attribution-Reporting-Register-Source",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sec-CH-UA-Bitness",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Access-Control-Max-Age",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Content-Security-Policy",
+  "aliases": [
+   "CSP"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Permissions-Policy-Report-Only",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sec-CH-Device-Memory",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Use-As-Dictionary",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sec-Fetch-Site",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sec-WebSocket-Accept",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Retry-After",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Priority",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Content-DPR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

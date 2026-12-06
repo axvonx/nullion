@@ -1,0 +1,896 @@
+{
+ "smart-home": [
+  {
+   "name": "Amazon Alexa",
+   "aliases": [
+    "Alexa",
+    "Amazon Echo",
+    "Echo",
+    "Echo Dot",
+    "Amazon Astro"
+   ],
+   "judge": "off-by-one",
+   "evidence": "homeassistant-test-alexa (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Google Nest",
+   "aliases": [
+    "Nest",
+    "Nest Thermostat",
+    "Google Home",
+    "Google Assistant",
+    "Dropcam"
+   ],
+   "judge": "off-by-one",
+   "evidence": "homeassistant-test-google_assistant (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Philips Hue",
+   "aliases": [
+    "Hue",
+    "Hue Bridge"
+   ],
+   "judge": "off-by-one",
+   "evidence": "homeassistant-test-emulated_hue (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Apple HomeKit",
+   "aliases": [
+    "HomeKit",
+    "Apple Home"
+   ],
+   "judge": "off-by-one",
+   "evidence": "homeassistant-test-homekit (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [
+    "Apple HomePod",
+    "Siri"
+   ],
+   "judge": "npe",
+   "evidence": "HomePod (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "Ring",
+   "aliases": [
+    "Ring Doorbell"
+   ],
+   "judge": "off-by-one",
+   "evidence": "homeassistant-test-ring (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [
+    "ZHA"
+   ],
+   "judge": "npe",
+   "evidence": "homeassistant-test-zha (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [
+    "Z-Wave JS",
+    "Zwave"
+   ],
+   "judge": "npe",
+   "evidence": "homeassistant-test-zwave_js (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Matter",
+   "aliases": [
+    "Matter standard"
+   ],
+   "judge": "npe",
+   "evidence": "homeassistant-test-matter (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Thread",
+   "aliases": [
+    "Thread network protocol"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-thread (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "Hass.io",
+    "Home Assistant Green",
+    "Home Assistant Yellow",
+    "Home Assistant Sky Connect"
+   ],
+   "judge": "npe",
+   "evidence": "Home Assistant (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "SmartThings",
+   "aliases": [
+    "Aeotec",
+    "Samsung SmartThings"
+   ],
+   "judge": "npe",
+   "evidence": "homeassistant-test-smartthings (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Ecobee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "homeassistant-test-ecobee (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Wyze",
+   "aliases": [
+    "Wyze Labs"
+   ],
+   "judge": "leak",
+   "evidence": "Wyze Labs (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "openHAB",
+   "aliases": [
+    "OpenHAB"
+   ],
+   "judge": "leak",
+   "evidence": "OpenHAB (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "Tasmota",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-tasmota (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "X10",
+   "aliases": [
+    "X10 industry standard"
+   ],
+   "judge": "leak",
+   "evidence": "X10 (industry standard) (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Homebridge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-insteon (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Wink",
+   "aliases": [
+    "Wink platform"
+   ],
+   "judge": "race",
+   "evidence": "Wink (platform) (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "Hubitat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "ESPHome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-esphome (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Control4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-control4 (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Crestron",
+   "aliases": [
+    "Crestron Electronics"
+   ],
+   "judge": "race",
+   "evidence": "Crestron Electronics (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "KNX",
+   "aliases": [
+    "Instabus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-knx (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Lagotek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lagotek (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Domoticz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IFTTT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "homeassistant-test-ifttt (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Tuya",
+   "aliases": [
+    "Tuya Inc"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-tuya (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "TP-Link Kasa",
+   "aliases": [
+    "Kasa",
+    "TP-Link",
+    "Tapo"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-emulated_kasa (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "LIFX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-lifx (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Sonos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "homeassistant-test-sonos (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Roomba",
+   "aliases": [
+    "iRobot"
+   ],
+   "judge": "npe",
+   "evidence": "homeassistant-test-roomba (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Roborock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-roborock (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Ecovacs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-ecovacs (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Neato",
+   "aliases": [
+    "Neato Robotics"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-neato (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "August Home",
+   "aliases": [
+    "August",
+    "August lock"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-august (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Schlage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-schlage (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Nuki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-nuki (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Nanoleaf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-nanoleaf (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Twinkly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-twinkly (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Yeelight",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-yeelight (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "WiZ",
+   "aliases": [
+    "Wiz Connected"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-wiz (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "WLED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-wled (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Govee",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-govee_ble (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Shelly",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-shelly (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "SwitchBot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-switchbot (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Netatmo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-netatmo (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Tado",
+   "aliases": [
+    "Tado°"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-tado (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Sensibo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-sensibo (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Arlo",
+   "aliases": [
+    "Arlo Technologies"
+   ],
+   "judge": "leak",
+   "evidence": "Arlo Technologies (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Blink",
+   "aliases": [
+    "Blink Home"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-blink (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "SimpliSafe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "homeassistant-test-simplisafe (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Vivint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vivint (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "Alarm.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alarm.com (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Canary",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-canary (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Skybell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-skybell (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "DoorBird",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-doorbird (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Lutron",
+   "aliases": [
+    "Lutron Caseta",
+    "Caseta",
+    "HomeWorks"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-homeworks (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Somfy",
+   "aliases": [
+    "Somfy MyLink"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-somfy_mylink (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Hunter Douglas PowerView",
+   "aliases": [
+    "PowerView"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-hunterdouglas_powerview (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Velux",
+   "aliases": [
+    "Velux Active"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-velux (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "IKEA Tradfri",
+   "aliases": [
+    "Tradfri"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-tradfri (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Xiaomi Mi Home",
+   "aliases": [
+    "Xiaomi",
+    "Aqara",
+    "Xiaomi Aqara"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-xiaomi (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Eve Systems",
+   "aliases": [
+    "Eve"
+   ],
+   "judge": "race",
+   "evidence": "Eve Systems (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Wemo",
+   "aliases": [
+    "WEMO",
+    "Belkin Wemo"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-wemo (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Logitech Harmony",
+   "aliases": [
+    "Harmony"
+   ],
+   "judge": "leak",
+   "evidence": "homeassistant-test-harmony (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Homey",
+   "aliases": [
+    "Homey smart hub"
+   ],
+   "judge": "race",
+   "evidence": "Homey (smart hub) (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "HomeSeer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HomeSeer (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "HomeView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeView (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "HomeOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeOS (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "HomeRF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeRF (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "AllJoyn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AllJoyn (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-enocean (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft software"
+   ],
+   "judge": "race",
+   "evidence": "Mycroft (software) (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  {
+   "name": "Rhasspy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-rhasspy (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "MySensors",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-mysensors (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "ESP Easy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ESP Easy (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "deCONZ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-deconz (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Fibaro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-fibaro (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Vera",
+   "aliases": [
+    "Vera Control"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-vera (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Homematic",
+   "aliases": [
+    "Homematic IP"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-homematic (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Bosch Smart Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Devolo Home Control",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-devolo_home_control (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Qivicon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qivicon (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "homee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-homee (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Niko Home Control",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-niko_home_control (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Plugwise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-plugwise (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Hive Connected Home",
+   "aliases": [
+    "Hive"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-hive (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Nexia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-nexia (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "myQ",
+   "aliases": [
+    "Chamberlain myQ"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-myq (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Aladdin Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-aladdin_connect (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Bond",
+   "aliases": [
+    "Bond Home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-bond (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Broadlink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-broadlink (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Konnected",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-konnected (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Rachio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-rachio (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Awair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-awair (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Abode",
+   "aliases": [
+    "Abode Systems"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-abode (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Cync",
+   "aliases": [
+    "GE Cync"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-cync (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Deako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-deako (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "LG ThinQ",
+   "aliases": [
+    "ThinQ"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-lg_thinq (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Home Connect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-home_connect (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Verisure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-verisure (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Myfox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Myfox (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Dynalite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-dynalite (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Universal powerline bus",
+   "aliases": [
+    "UPB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-upb (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Universal Devices ISY",
+   "aliases": [
+    "ISY994",
+    "ISY"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-isy994 (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "LCN",
+   "aliases": [
+    "Local Control Network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-lcn (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "LiteJet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-litejet (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "Velbus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-velbus (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [
+    "Clipsal C-Bus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C-Bus (protocol) (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "LonWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LonWorks (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "EEBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EEBUS (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "OpenWebNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenWebNet (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "European Home Systems Protocol",
+   "aliases": [
+    "EHS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "European Home Systems Protocol (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "XAP Home Automation protocol",
+   "aliases": [
+    "xAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XAP Home Automation protocol (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "xPL Protocol",
+   "aliases": [
+    "xPL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XPL Protocol (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "One-Net",
+   "aliases": [
+    "ONE-NET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "One-Net (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "LinuxMCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LinuxMCE (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Butler in a Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Butler in a Box (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Muzzley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Muzzley (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "AlertMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlertMe (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Twine",
+   "aliases": [
+    "Twine device"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Twine (device) (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "Telldus",
+   "aliases": [
+    "TellStick",
+    "Tellduslive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-tellduslive (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "Insteon",
+  "X10",
+  "Tasmota"
+ ],
+ "bitflip_candidates": [
+  "Lagotek",
+  "European Home Systems Protocol",
+  "HomeOS"
+ ]
+}

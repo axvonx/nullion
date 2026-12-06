@@ -1,0 +1,2190 @@
+{
+ "sql-keyword": [
+  {
+   "name": "SELECT",
+   "aliases": [
+    "Select (SQL)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Select (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "FROM",
+   "aliases": [
+    "From (SQL)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "From (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "WHERE",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "where (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INSERT",
+   "aliases": [
+    "Insert (SQL)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Insert (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "UPDATE",
+   "aliases": [
+    "Update (SQL)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Update (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "DELETE",
+   "aliases": [
+    "Delete (SQL)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Delete (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "JOIN",
+   "aliases": [
+    "Join (SQL)"
+   ],
+   "judge": "npe",
+   "evidence": "Join (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "GROUP BY",
+   "aliases": [
+    "Group by (SQL)"
+   ],
+   "judge": "npe",
+   "evidence": "Group by (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "ORDER BY",
+   "aliases": [
+    "Order by"
+   ],
+   "judge": "npe",
+   "evidence": "Order by (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "HAVING",
+   "aliases": [
+    "Having (SQL)"
+   ],
+   "judge": "npe",
+   "evidence": "Having (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "DISTINCT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "distinct (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UNION",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "union (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "AND",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "and (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "or (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NOT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "not (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NULL",
+   "aliases": [
+    "Null (SQL)"
+   ],
+   "judge": "npe",
+   "evidence": "Null (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "AS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "as (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "IN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "in (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CREATE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "create (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DROP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "drop (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ALTER",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "alter (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TABLE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "json_table (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ON",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "on (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LIKE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "like (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "BETWEEN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "between (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SET",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Set operations (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "VALUES",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "values (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INTO",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "into (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LEFT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "left (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RIGHT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "right (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INNER",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "inner (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OUTER",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "outer (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ASC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "asc (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DESC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "desc (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LIMIT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "limit (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CASE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "case (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WHEN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "when (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "THEN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "then (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ELSE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "else (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "END",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "end (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PRIMARY KEY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "key (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FOREIGN KEY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "foreign (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXISTS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "exists (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TRUNCATE",
+   "aliases": [
+    "Truncate (SQL)"
+   ],
+   "judge": "leak",
+   "evidence": "Truncate (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "INDEX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "index (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VIEW",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "view (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UNIQUE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unique (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CHECK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "check (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DEFAULT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "default (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REFERENCES",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "references (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CASCADE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cascade (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "COMMIT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "commit (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ROLLBACK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rollback (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "BEGIN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "begin (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "GRANT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "grant (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REVOKE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "revoke (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FULL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "full (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CROSS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cross (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OFFSET",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "offset (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ALL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "all (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ANY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "any (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SOME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "some (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXCEPT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "except (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INTERSECT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "intersect (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TRIGGER",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "trigger (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SCHEMA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "current_schema (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DATABASE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "database (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SEQUENCE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sequence (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TRANSACTION",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "transaction (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "IS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FOR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "for (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WITH",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "with (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OVER",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "over (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "USING",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "using (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NATURAL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "natural (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXPLAIN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "explain (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VACUUM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "vacuum (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CONSTRAINT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "constraint (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "COLUMN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "column (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ADD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "add (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TEMPORARY",
+   "aliases": [
+    "TEMP"
+   ],
+   "judge": "leak",
+   "evidence": "temp (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "USER",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "current_user (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TRUE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "true (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FALSE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "false (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LOCK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lock (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CURSOR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cursor (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DECLARE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "declare (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PROCEDURE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "procedure (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FUNCTION",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "function (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RETURN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "return (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "IF",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "if (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ROW",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "row (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ROWS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rows (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RANGE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "range (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TO",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "to (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "COPY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "copy (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ANALYZE",
+   "aliases": [
+    "ANALYSE"
+   ],
+   "judge": "leak",
+   "evidence": "analyse (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RENAME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rename (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FETCH",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fetch (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FIRST",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "first (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LAST",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "last (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NEXT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "next (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PARTITION BY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "by (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WINDOW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "window (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RECURSIVE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "recursive (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MERGE",
+   "aliases": [
+    "Merge (SQL)"
+   ],
+   "judge": "race",
+   "evidence": "Merge (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "RETURNING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "returning (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SAVEPOINT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "savepoint (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LATERAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lateral (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ESCAPE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "escape (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ROLE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "current_role (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "GROUPING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "grouping (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ILIKE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ilike (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SERIALIZABLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "serializable (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ISOLATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "isolation (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "COMMITTED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "committed (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UNCOMMITTED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "uncommitted (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REPEATABLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "repeatable (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DEFERRABLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "deferrable (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DEFERRED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "deferred (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INITIALLY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "initially (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "IMMEDIATE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "immediate (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CLUSTER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cluster (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "COLLATE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "collate (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CUBE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cube (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ROLLUP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rollup (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TABLESAMPLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tablesample (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TABLESPACE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tablespace (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MATERIALIZED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "materialized (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OVERLAPS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "overlaps (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SIMILAR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "similar (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ONLY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "only (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CONFLICT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "conflict (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NOTHING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nothing (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXCLUDE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "exclude (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PRECEDING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "preceding (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FOLLOWING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "following (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UNBOUNDED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unbounded (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CURRENT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "current (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FILTER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "filter (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WITHIN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "within (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NULLS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nulls (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ORDINALITY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ordinality (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NOWAIT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nowait (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LOCKED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "locked (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SKIP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "skip (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SHARE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "share (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXCLUSIVE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "exclusive (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PREPARE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "prepare (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXECUTE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "execute (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DEALLOCATE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "deallocate (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LISTEN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "listen (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NOTIFY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "notify (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UNLISTEN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unlisten (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REINDEX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "reindex (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REFRESH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "refresh (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INHERITS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "inherits (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ATTACH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "attach (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DETACH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "detach (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RESTRICT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "restrict (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ACTION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "action (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DOMAIN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "domain (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TYPE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "type (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ENUM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "enum (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXTENSION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "extension (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SESSION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LOCAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "local (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "GLOBAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "global (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ABORT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "abort (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ASYMMETRIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "asymmetric (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SYMMETRIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "symmetric (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "BOTH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "both (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LEADING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "leading (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TRAILING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trailing (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INSENSITIVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "insensitive (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ASENSITIVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "asensitive (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SCROLL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "scroll (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "HOLD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "hold (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CLOSE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "close (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MOVE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "move (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PRIOR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "prior (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RELATIVE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "relative (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ABSOLUTE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "absolute (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "BACKWARD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "backward (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FORWARD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "forward (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VARIADIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "variadic (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INOUT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "inout (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OUT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "out (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INPUT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "input (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SECURITY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "security (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DEFINER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "definer (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INVOKER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "invoker (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "IMMUTABLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "immutable (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "STABLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stable (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VOLATILE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "volatile (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LEAKPROOF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "leakproof (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PARALLEL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "parallel (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "STRICT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strict (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LANGUAGE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "language (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "HANDLER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "handler (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VALIDATOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "validator (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "POLICY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "policy (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PUBLICATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "publication (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SUBSCRIPTION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "subscription (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "COMMENT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "comment (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SEARCH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "search (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "BREADTH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "breadth (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DEPTH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "depth (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CYCLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cycle (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MAXVALUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "maxvalue (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MINVALUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "minvalue (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INCREMENT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "increment (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "START",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "start (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RESTART",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "restart (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CACHE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cache (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OWNED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "owned (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OWNER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "owner (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "AUTHORIZATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "authorization (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ASSERTION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "assertion (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CATALOG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "catalog (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CHAIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chain (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CHECKPOINT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "checkpoint (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DISCARD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "discard (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RESET",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "reset (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SHOW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "show (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LOAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "load (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "IMPORT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "import (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SERVER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "server (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WRAPPER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wrapper (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MATCH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "match (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MATCHED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "matched (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NESTED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nested (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PASSING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "passing (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "COLUMNS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "columns (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PATH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "path (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EMPTY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "empty (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ERROR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "error (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CONDITIONAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conditional (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UNCONDITIONAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unconditional (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "GENERATED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "generated (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ALWAYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "always (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "STORED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stored (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VIRTUAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "virtual (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "IDENTITY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "identity (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OVERRIDING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "overriding (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SYSTEM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "system (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TIES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ties (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "GROUPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "groups (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXCLUDING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "excluding (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INCLUDING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "including (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INCLUDE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "include (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DEFAULTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "defaults (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ENABLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "enable (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DISABLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "disable (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FORCE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "force (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FREEZE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "freeze (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VERBOSE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "verbose (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UNLOGGED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unlogged (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LOGGED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "logged (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TRUSTED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "trusted (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WITHOUT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "without (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WORK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "work (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WRITE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "write (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "READ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "read (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VALID",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "valid (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VALIDATE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "validate (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SETOF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "setof (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SETS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sets (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TRANSFORM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "transform (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TREAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "treat (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "STATISTICS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "statistics (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "STORAGE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "storage (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SNAPSHOT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "snapshot (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REPLICA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "replica (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REASSIGN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "reassign (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CALL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "call (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CALLED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "called (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ROUTINE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "routine (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PROCEDURAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "procedural (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ATOMIC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "atomic (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INSTEAD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "instead (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RULE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rule (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "AFTER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "after (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "BEFORE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "before (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EACH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "each (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "STATEMENT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "statement (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REFERENCING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "referencing (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NEW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "new (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OLD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "old (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DELIMITER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "delimiter (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ENCODING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "encoding (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ENCRYPTED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "encrypted (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FAMILY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "family (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CLASS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "class (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OPERATOR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "operator (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OPTION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "option (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OPTIONS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "options (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ISNULL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "isnull (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NOTNULL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "notnull (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SIMPLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "simple (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PARTIAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "partial (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MODE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mode (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "KEY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "key (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LABEL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "label (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LEVEL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "level (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NAMES",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "names (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "NONE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "none (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OBJECT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "json_object (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OFF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "off (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OIDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "oids (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OMIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "omit (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PLAN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "plan (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PRESERVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "preserve (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PRIVILEGES",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "privileges (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SCALAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "json_scalar (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EVENT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "event (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "EXTERNAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "external (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "INHERIT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "inherit (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "TEMPLATE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "template (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UNKNOWN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unknown (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "WAIT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wait (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ENFORCED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "enforced (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "SQL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Delete (SQL) (Wikipedia Category:SQL keywords (article titles))"
+  },
+  {
+   "name": "COST",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cost (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PERIOD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "period (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ADMIN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "admin (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ACCESS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DATA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "data (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "DICTIONARY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dictionary (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CONFIGURATION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "configuration (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PARSER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "parser (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "MAPPING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mapping (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CONNECTION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "connection (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CONTINUE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "continue (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CONVERSION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "conversion (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "COLLATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "collation (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "CHARACTERISTICS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "characteristics (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ALSO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "also (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ASSIGNMENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "assignment (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ATTRIBUTE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "attribute (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PARAMETER",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "parameter (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "FORMAT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "format (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "KEEP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "keep (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LARGE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "large (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "LOCATION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "location (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PROGRAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "program (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RESPECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "respect (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "IGNORE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ignore (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "STDIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stdin (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "STDOUT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stdout (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "ZONE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "zone (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "REF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ref (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "RETURNS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "returns (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "VARYING",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "varying (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PRECISION",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "precision (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "PLACING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "placing (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "OTHERS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "others (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  },
+  {
+   "name": "UESCAPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "uescape (src/postgres-kw/src/include/parser/kwlist.h (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "LATERAL",
+  "SAVEPOINT",
+  "ILIKE"
+ ],
+ "bitflip_candidates": [
+  "LEAKPROOF",
+  "ORDINALITY",
+  "UESCAPE"
+ ]
+}

@@ -1,0 +1,1106 @@
+{
+ "subkinds": [
+  {
+   "name": "POSIX and shell basics",
+   "answers": [
+    {
+     "name": "PATH",
+     "aliases": [
+      "$PATH",
+      "search path"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HOME",
+     "aliases": [
+      "$HOME",
+      "home directory"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "USER",
+     "aliases": [
+      "$USER"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SHELL",
+     "aliases": [
+      "$SHELL"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TERM",
+     "aliases": [
+      "$TERM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EDITOR",
+     "aliases": [
+      "$EDITOR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PWD",
+     "aliases": [
+      "$PWD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OLDPWD",
+     "aliases": [
+      "$OLDPWD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IFS",
+     "aliases": [
+      "$IFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PS1",
+     "aliases": [
+      "$PS1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VISUAL",
+     "aliases": [
+      "$VISUAL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PAGER",
+     "aliases": [
+      "$PAGER"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SHLVL",
+     "aliases": [
+      "$SHLVL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CDPATH",
+     "aliases": [
+      "$CDPATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MANPATH",
+     "aliases": [
+      "$MANPATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PROMPT_COMMAND",
+     "aliases": [
+      "$PROMPT_COMMAND"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PS2",
+     "aliases": [
+      "$PS2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HISTSIZE",
+     "aliases": [
+      "$HISTSIZE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MAILCHECK",
+     "aliases": [
+      "$MAILCHECK"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "COLUMNS",
+     "aliases": [
+      "$COLUMNS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap08.html",
+     "why": "POSIX environment variable chapter"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages/man7/environ.7",
+     "why": "man page listing common environment variables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Environment_variable",
+     "why": "overview with Unix and Windows variable lists"
+    }
+   ]
+  },
+  {
+   "name": "Locale and time",
+   "answers": [
+    {
+     "name": "TZ",
+     "aliases": [
+      "$TZ",
+      "timezone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LANG",
+     "aliases": [
+      "$LANG"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LC_ALL",
+     "aliases": [
+      "$LC_ALL"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LC_CTYPE",
+     "aliases": [
+      "$LC_CTYPE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LC_MESSAGES",
+     "aliases": [
+      "$LC_MESSAGES"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LC_COLLATE",
+     "aliases": [
+      "$LC_COLLATE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LC_TIME",
+     "aliases": [
+      "$LC_TIME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LC_NUMERIC",
+     "aliases": [
+      "$LC_NUMERIC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LC_MONETARY",
+     "aliases": [
+      "$LC_MONETARY"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TZDIR",
+     "aliases": [
+      "$TZDIR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NLSPATH",
+     "aliases": [
+      "$NLSPATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LANGUAGE",
+     "aliases": [
+      "$LANGUAGE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LOCPATH",
+     "aliases": [
+      "$LOCPATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LC_PAPER",
+     "aliases": [
+      "$LC_PAPER"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LC_MEASUREMENT",
+     "aliases": [
+      "$LC_MEASUREMENT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages/man7/locale.7",
+     "why": "locale man page lists LC_* variables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap08.html",
+     "why": "POSIX defines LC_*, LANG, TZ, NLSPATH"
+    }
+   ]
+  },
+  {
+   "name": "Dynamic loader and libc",
+   "answers": [
+    {
+     "name": "LD_LIBRARY_PATH",
+     "aliases": [
+      "$LD_LIBRARY_PATH"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LD_PRELOAD",
+     "aliases": [
+      "$LD_PRELOAD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DYLD_LIBRARY_PATH",
+     "aliases": [
+      "$DYLD_LIBRARY_PATH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MALLOC_ARENA_MAX",
+     "aliases": [
+      "$MALLOC_ARENA_MAX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LD_DEBUG",
+     "aliases": [
+      "$LD_DEBUG"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DYLD_INSERT_LIBRARIES",
+     "aliases": [
+      "$DYLD_INSERT_LIBRARIES"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MALLOC_CHECK_",
+     "aliases": [
+      "$MALLOC_CHECK_",
+      "MALLOC_CHECK"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LD_BIND_NOW",
+     "aliases": [
+      "$LD_BIND_NOW"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LD_AUDIT",
+     "aliases": [
+      "$LD_AUDIT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MALLOC_PERTURB_",
+     "aliases": [
+      "$MALLOC_PERTURB_",
+      "MALLOC_PERTURB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MALLOC_TRIM_THRESHOLD_",
+     "aliases": [
+      "MALLOC_TRIM_THRESHOLD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MALLOC_MMAP_THRESHOLD_",
+     "aliases": [
+      "MALLOC_MMAP_THRESHOLD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LD_TRACE_LOADED_OBJECTS",
+     "aliases": [
+      "$LD_TRACE_LOADED_OBJECTS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GLIBC_TUNABLES",
+     "aliases": [
+      "$GLIBC_TUNABLES"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DYLD_FRAMEWORK_PATH",
+     "aliases": [
+      "$DYLD_FRAMEWORK_PATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DYLD_FALLBACK_LIBRARY_PATH",
+     "aliases": [
+      "$DYLD_FALLBACK_LIBRARY_PATH"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages/man8/ld.so.8",
+     "why": "ld.so man page ENVIRONMENT section"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages/man3/mallopt.3",
+     "why": "malloc tuning environment variables"
+    }
+   ]
+  },
+  {
+   "name": "Toolchain",
+   "answers": [
+    {
+     "name": "CC",
+     "aliases": [
+      "$CC",
+      "C compiler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CFLAGS",
+     "aliases": [
+      "$CFLAGS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LDFLAGS",
+     "aliases": [
+      "$LDFLAGS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CXX",
+     "aliases": [
+      "$CXX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MAKEFLAGS",
+     "aliases": [
+      "$MAKEFLAGS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PKG_CONFIG_PATH",
+     "aliases": [
+      "$PKG_CONFIG_PATH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CPPFLAGS",
+     "aliases": [
+      "$CPPFLAGS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CXXFLAGS",
+     "aliases": [
+      "$CXXFLAGS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CPATH",
+     "aliases": [
+      "$CPATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LIBRARY_PATH",
+     "aliases": [
+      "$LIBRARY_PATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SOURCE_DATE_EPOCH",
+     "aliases": [
+      "$SOURCE_DATE_EPOCH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "C_INCLUDE_PATH",
+     "aliases": [
+      "$C_INCLUDE_PATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CPLUS_INCLUDE_PATH",
+     "aliases": [
+      "$CPLUS_INCLUDE_PATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GCC_COLORS",
+     "aliases": [
+      "$GCC_COLORS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MAKELEVEL",
+     "aliases": [
+      "$MAKELEVEL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MFLAGS",
+     "aliases": [
+      "$MFLAGS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "COMPILER_PATH",
+     "aliases": [
+      "$COMPILER_PATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GCC_EXEC_PREFIX",
+     "aliases": [
+      "$GCC_EXEC_PREFIX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LD_RUN_PATH",
+     "aliases": [
+      "$LD_RUN_PATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SDKROOT",
+     "aliases": [
+      "$SDKROOT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MACOSX_DEPLOYMENT_TARGET",
+     "aliases": [
+      "$MACOSX_DEPLOYMENT_TARGET"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://reproducible-builds.org/docs/source-date-epoch/",
+     "why": "SOURCE_DATE_EPOCH specification"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Environment_variable",
+     "why": "overview including build variables"
+    }
+   ]
+  },
+  {
+   "name": "Runtime and language environment",
+   "answers": [
+    {
+     "name": "PYTHONPATH",
+     "aliases": [
+      "$PYTHONPATH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JAVA_HOME",
+     "aliases": [
+      "$JAVA_HOME"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CLASSPATH",
+     "aliases": [
+      "$CLASSPATH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GOPATH",
+     "aliases": [
+      "$GOPATH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NODE_PATH",
+     "aliases": [
+      "$NODE_PATH"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NODE_ENV",
+     "aliases": [
+      "$NODE_ENV"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VIRTUAL_ENV",
+     "aliases": [
+      "$VIRTUAL_ENV"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PYTHONHOME",
+     "aliases": [
+      "$PYTHONHOME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PYTHONUNBUFFERED",
+     "aliases": [
+      "$PYTHONUNBUFFERED"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PYTHONDONTWRITEBYTECODE",
+     "aliases": [
+      "$PYTHONDONTWRITEBYTECODE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PYTHONSTARTUP",
+     "aliases": [
+      "$PYTHONSTARTUP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PYTHONHASHSEED",
+     "aliases": [
+      "$PYTHONHASHSEED"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PYTHONIOENCODING",
+     "aliases": [
+      "$PYTHONIOENCODING"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GOROOT",
+     "aliases": [
+      "$GOROOT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GOOS",
+     "aliases": [
+      "$GOOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GOARCH",
+     "aliases": [
+      "$GOARCH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GOFLAGS",
+     "aliases": [
+      "$GOFLAGS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GOMAXPROCS",
+     "aliases": [
+      "$GOMAXPROCS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JAVA_TOOL_OPTIONS",
+     "aliases": [
+      "$JAVA_TOOL_OPTIONS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NODE_OPTIONS",
+     "aliases": [
+      "$NODE_OPTIONS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CARGO_HOME",
+     "aliases": [
+      "$CARGO_HOME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RUSTFLAGS",
+     "aliases": [
+      "$RUSTFLAGS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RUST_BACKTRACE",
+     "aliases": [
+      "$RUST_BACKTRACE"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/using/cmdline.html",
+     "why": "Python environment variables section"
+    },
+    {
+     "kind": "url",
+     "ref": "https://nodejs.org/api/cli.html",
+     "why": "Node.js CLI docs list environment variables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://pkg.go.dev/cmd/go",
+     "why": "go command environment variables"
+    }
+   ]
+  },
+  {
+   "name": "Session and desktop",
+   "answers": [
+    {
+     "name": "DISPLAY",
+     "aliases": [
+      "$DISPLAY"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TMPDIR",
+     "aliases": [
+      "$TMPDIR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LOGNAME",
+     "aliases": [
+      "$LOGNAME"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SSH_AUTH_SOCK",
+     "aliases": [
+      "$SSH_AUTH_SOCK"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XDG_CONFIG_HOME",
+     "aliases": [
+      "$XDG_CONFIG_HOME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XDG_RUNTIME_DIR",
+     "aliases": [
+      "$XDG_RUNTIME_DIR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XDG_DATA_HOME",
+     "aliases": [
+      "$XDG_DATA_HOME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XDG_CACHE_HOME",
+     "aliases": [
+      "$XDG_CACHE_HOME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XDG_STATE_HOME",
+     "aliases": [
+      "$XDG_STATE_HOME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XDG_DATA_DIRS",
+     "aliases": [
+      "$XDG_DATA_DIRS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XDG_CONFIG_DIRS",
+     "aliases": [
+      "$XDG_CONFIG_DIRS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XDG_SESSION_TYPE",
+     "aliases": [
+      "$XDG_SESSION_TYPE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XDG_CURRENT_DESKTOP",
+     "aliases": [
+      "$XDG_CURRENT_DESKTOP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WAYLAND_DISPLAY",
+     "aliases": [
+      "$WAYLAND_DISPLAY"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XAUTHORITY",
+     "aliases": [
+      "$XAUTHORITY"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DBUS_SESSION_BUS_ADDRESS",
+     "aliases": [
+      "$DBUS_SESSION_BUS_ADDRESS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SSH_CONNECTION",
+     "aliases": [
+      "$SSH_CONNECTION"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SSH_TTY",
+     "aliases": [
+      "$SSH_TTY"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NOTIFY_SOCKET",
+     "aliases": [
+      "$NOTIFY_SOCKET"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LISTEN_FDS",
+     "aliases": [
+      "$LISTEN_FDS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://specifications.freedesktop.org/basedir-spec/latest/",
+     "why": "XDG base directory variables"
+    },
+    {
+     "kind": "local",
+     "ref": "src/systemd",
+     "why": "systemd source and docs define session and socket-activation variables"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/git/man-pages/man1/ssh.1",
+     "why": "if present, ssh sets SSH_* variables"
+    }
+   ]
+  },
+  {
+   "name": "Windows",
+   "answers": [
+    {
+     "name": "%APPDATA%",
+     "aliases": [
+      "APPDATA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "%USERPROFILE%",
+     "aliases": [
+      "USERPROFILE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "%TEMP%",
+     "aliases": [
+      "TEMP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "%SystemRoot%",
+     "aliases": [
+      "SystemRoot",
+      "%WINDIR%",
+      "WINDIR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "%PATHEXT%",
+     "aliases": [
+      "PATHEXT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%COMSPEC%",
+     "aliases": [
+      "COMSPEC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%LOCALAPPDATA%",
+     "aliases": [
+      "LOCALAPPDATA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%PROGRAMFILES%",
+     "aliases": [
+      "PROGRAMFILES"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%PROGRAMDATA%",
+     "aliases": [
+      "PROGRAMDATA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%USERNAME%",
+     "aliases": [
+      "USERNAME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%COMPUTERNAME%",
+     "aliases": [
+      "COMPUTERNAME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%HOMEDRIVE%",
+     "aliases": [
+      "HOMEDRIVE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%HOMEPATH%",
+     "aliases": [
+      "HOMEPATH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%SystemDrive%",
+     "aliases": [
+      "SystemDrive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%NUMBER_OF_PROCESSORS%",
+     "aliases": [
+      "NUMBER_OF_PROCESSORS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%PROCESSOR_ARCHITECTURE%",
+     "aliases": [
+      "PROCESSOR_ARCHITECTURE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%USERDOMAIN%",
+     "aliases": [
+      "USERDOMAIN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%ALLUSERSPROFILE%",
+     "aliases": [
+      "ALLUSERSPROFILE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%PUBLIC%",
+     "aliases": [
+      "PUBLIC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%LOGONSERVER%",
+     "aliases": [
+      "LOGONSERVER"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%SESSIONNAME%",
+     "aliases": [
+      "SESSIONNAME"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "%PSModulePath%",
+     "aliases": [
+      "PSModulePath"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/set_1",
+     "why": "cmd set docs list default variables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Environment_variable",
+     "why": "Windows variables table"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

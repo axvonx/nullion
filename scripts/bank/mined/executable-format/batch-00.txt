@@ -1,0 +1,497 @@
+## source: Wikipedia Category:Executable file formats (article titles)
+.bss
+.exe
+A.out
+Amiga Hunk
+Architecture Neutral Distribution Format
+Arm Image Format
+Binary File Descriptor library
+CMD file (CP/M)
+COFF
+COM file
+Code segment
+DOS MZ executable
+Data segment
+ECOFF
+Executable and Linkable Format
+Executable compression
+Fat binary
+GOFF
+Linear Executable
+Mach-O
+NetWare Loadable Module
+New Executable
+OS/360 Object File Format
+Object Module Format (Intel)
+Object file
+Portable Executable
+Preferred Executable Format
+Program information file
+SQUOZE
+Shortcut (computing)
+System.map
+TenDRA Distribution Format
+UPX
+Universal Windows Platform apps
+Universal binary
+Windows System File
+XCOFF
+## source: Wikipedia page: Comparison of executable file formats (list entries)
+Format name
+ELF
+PE
+PE32+
+Mach-O
+OS/360
+GOFF
+a.out
+COFF
+ECOFF
+XCOFF
+SOM
+Amiga Hunk
+PEF
+CMD
+FlexOS 186
+FlexOS 286
+CP/M-68K
+COM (CP/M)
+COM (DOS)
+MZ (DOS)
+MZ (GEM)
+NE
+LE, (W3, W4)
+LX
+PIM/XIP
+scope="row" id=.exm | DL
+scope="row" id=.exp | MP
+P2
+P3
+GEOS
+## source: kernel (head nouns: executable, binary, binaries, image)
+   129  source binary
+   129  redistributions binary
+    64  kernel image
+    48  NLA_BINARY
+    27  firmware image
+    20  bzImage
+    16  zImage
+    14  filesystem image
+    13  video image
+    12  hibernation image
+    11  kernel binary
+     9  disk image
+     9  input image
+     9  embedded binary
+     8  compressed image
+     8  initramfs image
+     7  saving image
+     7  initrd image
+     7  where image
+     6  load_binary
+     6  into binary
+     6  mount image
+     6  captured image
+     6  uImage
+     6  still image
+     5  elf binary
+     5  firmware binary
+     5  output image
+     5  writing image
+     5  read binary
+     5  crafted image
+     5  kexec_crash_image
+     5  creating image
+     5  memory image
+     5  system image
+     5  build image
+     5  compressed kernel image
+     5  uncompressed image
+     5  processes image
+     5  processing image
+     5  application binary
+     5  capture image
+     5  cropping image
+     5  flash image
+     5  combined flash image
+     5  boot image
+     5  convert image
+     4  ramdisk image
+     4  ram disk image
+     4  string binary
+     4  are binary
+     4  overlaid image
+     4  containing image
+     4  elf binaries
+     4  load image
+     4  sysfs binary
+     4  ramdisk_image
+     4  create image
+     4  into image
+     4  core image
+     4  signed image
+     4  read image
+     4  return image
+     4  jited image
+     4  module image
+     4  suspend image
+     4  load_image
+     4  write image
+     4  firmware binaries
+     4  bios image
+     4  different image
+     4  between image
+     4  raw binary
+     4  init binary
+     4  current image
+     4  capturing image
+     4  move image
+     4  control image
+     4  digital image
+     3  trampoline image
+     3  DEVLINK_VAR_ATTR_TYPE_BINARY
+     3  MAP_EXECUTABLE
+     3  SNAPSHOT_CREATE_IMAGE
+     3  across image
+     3  whether image
+     3  list binary
+     3  userspace binaries
+     3  used image
+     3  entire image
+     3  means image
+     3  bit binaries
+     3  kexec image
+     3  running executable
+     3  currently running executable
+     3  elf executable
+     3  load_elf_binary
+     3  old image
+     3  valid image
+     3  large binary
+     3  kexec_image
+     3  out_free_image
+     3  during image
+     3  write binary
+     3  add binary
+     3  _image
+     3  source image
+     3  rom image
+     3  at image
+     3  efi image
+     3  setuid binary
+     3  resulting kernel image
+     3  cpio image
+     3  linux kernel image
+     3  vmlinux image
+     3  intel image
+     3  particular image
+     3  improve image
+     3  actual image
+     3  provided image
+     3  fpga image
+     3  center image
+     3  svg_image
+     3  format image
+     3  access image
+     3  effective image
+     3  container image
+     3  vbi image
+     3  grey-scale image
+     3  interleaved grey-scale image
+     3  how image
+     3  latter how image
+     3  rgb image
+     3  flat image
+     3  block image
+     3  unsorted block image
+     2  rd_load_image
+     2  BOOT_IMAGE
+     2  unsigned binary
+     2  bit binary
+     2  NL_ATTR_TYPE_BINARY
+     2  ethnl_update_binary
+     2  order binary
+     2  enclave image
+     2  allow binary
+     2  instead binary
+     2  size image
+     2  pointer image
+     2  value image
+     2  old binary
+     2  FSCONFIG_SET_BINARY
+     2  kdump image
+     2  file executable
+     2  data image
+     2  code image
+     2  both executable
+     2  PROCMAP_QUERY_VMA_EXECUTABLE
+     2  type image
+     2  than image
+     2  scaled image
+     2  planar image
+     2  windows platform binary
+     2  platform binary
+     2  ext_ramdisk_image
+     2  support executable
+     2  decoded binary
+     2  final image
+     2  tag executable
+     2  elf format executable
+     2  format executable
+     2  setuid binaries
+     2  style executable
+     2  map binary
+     2  userspace image
+     2  run binaries
+     2  how binary
+     2  runs binary
+     2  matched binary
+     2  run binary
+     2  remove binary
+     2  make binary
+     2  load binary
+     2  inode image
+     2  break executable
+     2  fuzzed image
+     2  structured binary
+     2  PS_CODE_SET_BINARY
+     2  send binary
+     2  compact binary
+     2  offline signed image
+     2  ubifs image
+     2  file-system image
+     2  create binary
+     2  corrupted image
+     2  raw image
+     2  device image
+     2  cramfs image
+     2  valid executable
+     2  points executable
+     2  via binary
+     2  dest_image
+     2  needed image
+     2  add image
+     2  crash image
+     2  add executable
+     2  requested image
+     2  loaded image
+     2  loading hibernation image
+     2  prepare_image
+     2  ensure image
+     2  smallest image
+     2  protect_image
+     2  trace binary
+     2  anonymous executable
+     2  rw_image
+     2  jit image
+     2  cur_image
+     2  bpf_tramp_image
+     2  last image
+     2  running image
+     2  copy binary
+     2  os image
+     2  snapshot image
+     2  within image
+     2  minimal image
+     2  contains binary
+     2  text binary
+     2  different binary
+     2  part image
+     2  fwsec image
+     2  microcode binary
+     2  existing binaries
+     2  svg image
+     2  are executable
+     2  master image
+     2  installkernel executable
+     2  sure binary
+     2  coff image
+     2  efi executable
+     2  bit executable
+     2  kernel core image
+     2  set executable
+     2  store image
+     2  nvm image
+     2  existing image
+     2  file system image
+     2  compressed cpio image
+     2  machine image
+     2  userspace binary
+     2  compiled executable
+     2  default image
+     2  vm image
+     2  pipeline image
+     2  atmel image
+     2  memory-to-memory image
+     2  pi image
+     2  isp processes image
+     2  obtain image
+     2  raspberry pi image
+     2  reads image
+     2  desired image
+     2  processed image
+     2  generation image
+     2  buffer image
+     2  rockchip image
+     2  retrieving image
+     2  contains image
+     2  quality image
+     2  better image
+     2  raw bayer image
+     2  bayer image
+     2  produce image
+     2  following image
+     2  file binary
+     2  generating image
+     2  cbcr image
+     2  cmos image
+     2  kernel executable
+     2  where executable
+     2  module binaries
+     2  bootloader image
+     2  interface binary
+     2  said binary
+     2  alternate binary
+     2  data binary
+     2  emp firmware image
+     2  provided binary
+     2  fw image
+     2  receive image
+     2  end image
+     2  just binary
+     2  system-on-chip image
+     2  screen image
+     2  resulting image
+     2  both image
+     2  yuv422p image
+     2  resulting binaries
+     2  bootable image
+     2  scalable image
+     2  inside image
+     2  possible image
+     2  target image
+     2  toolchain binaries
+     2  make image
+     2  linux image
+     2  tree binary
+     2  device tree binary
+     2  encode image
+     2  create executable
+     2  unit image
+     2  subsampled input image
+     2  enumerate image
+     2  raw vbi image
+     2  jpeg image
+     2  display image
+     2  v4l2 image
+     2  exchanging image
+     2  selected image
+     2  reading image
+     2  scale image
+     2  bit image
+     2  divides image
+     2  define how image
+     2  packed rgb image
+     2  adjusts image
+     2  hsv image
+     2  within binary
+     2  cmos digital image
+     2  pixel digital image
+     2  most binary
+## source: src/linux (head nouns: executable, binary, binaries, image)
+    38  redistributions binary
+    38  source binary
+     2  across image
+     2  size image
+     2  pointer image
+## source: src/freebsd (head nouns: executable, binary, binaries, image)
+   551  source binary
+   535  redistributions binary
+     2  distinction between executable
+     2  between executable
+     2  raw binary
+## source: src/xnu (head nouns: executable, binary, binaries, image)
+## source: src/llvm (head nouns: executable, binary, binaries, image)
+     6  final binary
+     6  enable binary
+     5  into binary
+     5  linked binary
+     5  final executable
+     4  fat binary
+     4  optimized binary
+     4  standard binary
+     4  universal binaries
+     4  f enable binary
+     3  via binary
+     3  built executable
+     3  instrumented binary
+     3  main executable
+     3  optimized binaries
+     3  debug binaries
+     3  output binary
+     3  build executable
+     3  native executable
+     3  llvm binaries
+     3  specified binary
+     3  into executable
+     3  resulting binary
+     3  clang binary
+     3  produced binary
+     3  install standard binary
+     3  universal binary
+     2  redistributions binary
+     2  llvm executable
+     2  contain executable
+     2  utility binaries
+     2  strip executable
+     2  current executable
+     2  time via binary
+     2  building image
+     2  opt binary
+     2  instrumented binaries
+     2  compiler executable
+     2  final linked binary
+     2  custom binary
+     2  device image
+     2  stores binary
+     2  represent binary
+     2  another executable
+     2  determine what executable
+     2  what executable
+     2  code executable
+     2  application binary
+     2  existing binaries
+     2  add_executable
+     2  generated binary
+     2  code binary
+     2  specifies image
+     2  particular binary
+     2  elf binary
+     2  encoded binary
+     2  specially encoded binary
+     2  library executable
+     2  debug binary
+     2  built binaries
+     2  final linked image
+     2  linked image
+     2  created binary
+     2  production binaries
+     2  object executable
+     2  code object executable
+     2  info binary
+     2  unary binary
+     2  tok_binary
+     2  allows binary
+     2  def binary
+     2  stripped binaries
+     2  default binary
+     2  raw binary
+     2  information binary
+## source: src/nasm (head nouns: executable, binary, binaries, image)
+## source: src/win32 (head nouns: executable, binary, binaries, image)
+     2  windows image
+## source: src/illumos-gate (head nouns: executable, binary, binaries, image)
+## source: src/openjdk (head nouns: executable, binary, binaries, image)
+     4  balanced binary
+## source: src/rust (head nouns: executable, binary, binaries, image)
+     2  current executable

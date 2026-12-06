@@ -1,0 +1,73 @@
+{
+ "wiki": [
+  "Category:Cloud storage",
+  "Category:File hosting for Windows",
+  "Category:File hosting for macOS",
+  "Category:File sharing services",
+  "Category:Online backup services",
+  "Category:File hosting",
+  "Category:Free software for cloud computing",
+  "Category:Data synchronization software",
+  "Category:Microsoft cloud services"
+ ],
+ "repology": [
+  {
+   "repo": "fdroid",
+   "category": "Cloud Storage & File Sync"
+  },
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "Productivity/Networking/File-Sharing"
+  }
+ ],
+ "wikilist": [
+  "Comparison of file hosting services",
+  "Comparison of online backup services",
+  "Comparison of file synchronization software",
+  "Comparison of cloud storage services"
+ ],
+ "context": [
+  "cloud storage",
+  "file sync",
+  "file hosting",
+  "synchronization",
+  "cloud"
+ ],
+ "covers": {
+  "hosted consumer and business storage": [
+   "Category:Cloud storage",
+   "Category:File hosting for Windows",
+   "Category:File hosting for macOS",
+   "Category:File sharing services",
+   "Category:File hosting",
+   "Category:Online backup services",
+   "Comparison of file hosting services",
+   "Comparison of cloud storage services"
+  ],
+  "platform-bundled storage": [
+   "Category:Cloud storage",
+   "Category:Microsoft cloud services",
+   "Category:File hosting for macOS",
+   "Category:File hosting for Windows",
+   "Comparison of cloud storage services",
+   "repology:fdroid/Cloud Storage & File Sync"
+  ],
+  "self-hosted storage and sync software": [
+   "Category:Free software for cloud computing",
+   "Category:Data synchronization software",
+   "repology:fdroid/Cloud Storage & File Sync",
+   "repology:opensuse_leap_15_6/Productivity/Networking/File-Sharing",
+   "Comparison of file synchronization software"
+  ],
+  "defunct services": [
+   "Category:Cloud storage",
+   "Category:File sharing services",
+   "Category:Data synchronization software",
+   "Category:File hosting for Windows",
+   "Category:File hosting for macOS",
+   "Category:File hosting",
+   "Comparison of file hosting services",
+   "Comparison of online backup services"
+  ]
+ }
+}

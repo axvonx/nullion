@@ -1,0 +1,342 @@
+[
+ {
+  "name": "side sheet",
+  "a": {
+   "name": "side sheet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sheet (flutter/flutter/packages/flutter/lib/src/cupertino (file names))"
+  },
+  "b": {
+   "name": "sidebar",
+   "aliases": [
+    "drawer",
+    "navigation drawer",
+    "side sheet",
+    "side panel"
+   ],
+   "judge": "leak",
+   "evidence": "Drawer (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "navigation drawer",
+  "a": {
+   "name": "navigation drawer",
+   "aliases": [
+    "drawer",
+    "slide-out menu"
+   ],
+   "judge": "race",
+   "evidence": "Drawer (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "adjustment handle",
+  "a": {
+   "name": "adjustment handle",
+   "aliases": [
+    "grab handle",
+    "resize handle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Adjustment handle (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "title bar",
+  "a": {
+   "name": "title bar",
+   "aliases": [
+    "caption bar",
+    "titlebar"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "health bar",
+  "a": {
+   "name": "health bar",
+   "aliases": [
+    "life bar"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "minimap",
+  "a": {
+   "name": "minimap",
+   "aliases": [
+    "mini map"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "overflow menu",
+  "a": {
+   "name": "overflow menu",
+   "aliases": [
+    "kebab menu",
+    "three dots menu"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "action sheet",
+  "a": {
+   "name": "action sheet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chart",
+  "a": {
+   "name": "chart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "gauge",
+  "a": {
+   "name": "gauge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "calendar",
+  "a": {
+   "name": "calendar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "calendar (ant-design/ant-design/components (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rich text editor",
+  "a": {
+   "name": "rich text editor",
+   "aliases": [
+    "wysiwyg editor"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sidebar",
+  "a": {
+   "name": "sidebar",
+   "aliases": [
+    "side panel"
+   ],
+   "judge": "leak",
+   "evidence": "Sidebar (computing) (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "number input",
+  "a": {
+   "name": "number input",
+   "aliases": [
+    "numeric input",
+    "numeric field"
+   ],
+   "judge": "race",
+   "evidence": "NumberInput (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "list builder",
+  "a": {
+   "name": "list builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "List builder (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "modal",
+  "a": null,
+  "b": {
+   "name": "modal",
+   "aliases": [
+    "modal window"
+   ],
+   "judge": "leak",
+   "evidence": "Modal (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "autocomplete",
+  "a": null,
+  "b": {
+   "name": "autocomplete",
+   "aliases": [
+    "auto-complete",
+    "autosuggest"
+   ],
+   "judge": "leak",
+   "evidence": "Autocomplete (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "balloon tip",
+  "a": null,
+  "b": {
+   "name": "balloon tip",
+   "aliases": [
+    "balloon help",
+    "balloon notification"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Balloon help (Wikipedia page: Graphical control element (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "inspector window",
+  "a": null,
+  "b": {
+   "name": "inspector window",
+   "aliases": [
+    "inspector"
+   ],
+   "judge": "race",
+   "evidence": "Inspector window (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "palette window",
+  "a": null,
+  "b": {
+   "name": "palette window",
+   "aliases": [
+    "tool palette"
+   ],
+   "judge": "race",
+   "evidence": "Palette window (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "address bar",
+  "a": null,
+  "b": {
+   "name": "address bar",
+   "aliases": [
+    "url bar",
+    "location bar"
+   ],
+   "judge": "leak",
+   "evidence": "Address bar (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "angle slider",
+  "a": null,
+  "b": {
+   "name": "angle slider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AngleSlider (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "back to top",
+  "a": null,
+  "b": {
+   "name": "back to top",
+   "aliases": [
+    "back-top",
+    "scroll to top button"
+   ],
+   "judge": "race",
+   "evidence": "back-top (ant-design/ant-design/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tour",
+  "a": null,
+  "b": {
+   "name": "tour",
+   "aliases": [
+    "product tour",
+    "coachmark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tour (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hover card",
+  "a": null,
+  "b": {
+   "name": "hover card",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HoverCard (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "panel",
+  "a": null,
+  "b": {
+   "name": "panel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "expansion_panel (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

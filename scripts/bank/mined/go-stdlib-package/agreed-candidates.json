@@ -1,0 +1,1012 @@
+{
+ "go-stdlib-package": [
+  {
+   "name": "bufio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "cmp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "context",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "crypto",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "embed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "errors",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "expvar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flag",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fmt",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "html",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "image",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "io",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "log",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "maps",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "math",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "net",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "os",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "path",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "plugin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "reflect",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "regexp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "runtime",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "slices",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sort",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "strconv",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "strings",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "structs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sync",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "syscall",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "testing",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "unicode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "unique",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "weak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "encoding/ascii85",
+   "aliases": [
+    "ascii85"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "encoding/asn1",
+   "aliases": [
+    "asn1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "encoding/base32",
+   "aliases": [
+    "base32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "encoding/base64",
+   "aliases": [
+    "base64"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/binary",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/csv",
+   "aliases": [
+    "csv"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/gob",
+   "aliases": [
+    "gob"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "encoding/hex",
+   "aliases": [
+    "hex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/json",
+   "aliases": [
+    "json"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "encoding/pem",
+   "aliases": [
+    "pem"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "encoding/xml",
+   "aliases": [
+    "xml"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "go/ast",
+   "aliases": [
+    "ast"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "go/build",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/build/constraint",
+   "aliases": [
+    "constraint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/constant",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/doc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/format",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/importer",
+   "aliases": [
+    "importer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/parser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/scanner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "go/token",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/types",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "go/version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/aes",
+   "aliases": [
+    "aes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/cipher",
+   "aliases": [
+    "cipher"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/des",
+   "aliases": [
+    "des"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/dsa",
+   "aliases": [
+    "dsa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/ecdh",
+   "aliases": [
+    "ecdh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/ecdsa",
+   "aliases": [
+    "ecdsa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/ed25519",
+   "aliases": [
+    "ed25519"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/elliptic",
+   "aliases": [
+    "elliptic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/fips140",
+   "aliases": [
+    "fips140"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/hkdf",
+   "aliases": [
+    "hkdf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/hmac",
+   "aliases": [
+    "hmac"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/hpke",
+   "aliases": [
+    "hpke"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/md5",
+   "aliases": [
+    "md5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/mlkem",
+   "aliases": [
+    "mlkem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/pbkdf2",
+   "aliases": [
+    "pbkdf2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crypto/rand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/rc4",
+   "aliases": [
+    "rc4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/rsa",
+   "aliases": [
+    "rsa"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/sha1",
+   "aliases": [
+    "sha1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/sha256",
+   "aliases": [
+    "sha256"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/sha3",
+   "aliases": [
+    "sha3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/sha512",
+   "aliases": [
+    "sha512"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/subtle",
+   "aliases": [
+    "subtle"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crypto/tls",
+   "aliases": [
+    "tls"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/x509",
+   "aliases": [
+    "x509"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "crypto/x509/pkix",
+   "aliases": [
+    "pkix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net/http",
+   "aliases": [
+    "http"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "net/mail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net/netip",
+   "aliases": [
+    "netip"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/rpc",
+   "aliases": [
+    "rpc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/smtp",
+   "aliases": [
+    "smtp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/textproto",
+   "aliases": [
+    "textproto"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/url",
+   "aliases": [
+    "url"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "net/http/cgi",
+   "aliases": [
+    "cgi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net/http/fcgi",
+   "aliases": [
+    "fcgi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "net/http/httptest",
+   "aliases": [
+    "httptest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/http/httputil",
+   "aliases": [
+    "httputil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "net/http/pprof",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net/rpc/jsonrpc",
+   "aliases": [
+    "jsonrpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/cgo",
+   "aliases": [
+    "cgo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/coverage",
+   "aliases": [
+    "coverage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/debug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "runtime/metrics",
+   "aliases": [
+    "metrics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/pprof",
+   "aliases": [
+    "pprof"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "runtime/race",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "runtime/trace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "archive/tar",
+   "aliases": [
+    "tar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "archive/zip",
+   "aliases": [
+    "zip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "compress/bzip2",
+   "aliases": [
+    "bzip2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "compress/flate",
+   "aliases": [
+    "flate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "compress/gzip",
+   "aliases": [
+    "gzip"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "compress/lzw",
+   "aliases": [
+    "lzw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "compress/zlib",
+   "aliases": [
+    "zlib"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "container/heap",
+   "aliases": [
+    "heap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "container/list",
+   "aliases": [
+    "list"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "container/ring",
+   "aliases": [
+    "ring"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "database/sql",
+   "aliases": [
+    "sql"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "database/sql/driver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "debug/dwarf",
+   "aliases": [
+    "dwarf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "debug/elf",
+   "aliases": [
+    "elf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "debug/gosym",
+   "aliases": [
+    "gosym"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "debug/macho",
+   "aliases": [
+    "macho"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "debug/pe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hash/adler32",
+   "aliases": [
+    "adler32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hash/crc32",
+   "aliases": [
+    "crc32"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "hash/crc64",
+   "aliases": [
+    "crc64"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "hash/fnv",
+   "aliases": [
+    "fnv"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hash/maphash",
+   "aliases": [
+    "maphash"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "html/template",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "image/color",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "image/draw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "image/gif",
+   "aliases": [
+    "gif"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "image/jpeg",
+   "aliases": [
+    "jpeg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "image/png",
+   "aliases": [
+    "png"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "index/suffixarray",
+   "aliases": [
+    "suffixarray"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "io/fs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "io/ioutil",
+   "aliases": [
+    "ioutil"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "log/slog",
+   "aliases": [
+    "slog"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "log/syslog",
+   "aliases": [
+    "syslog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "math/big",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "math/cmplx",
+   "aliases": [
+    "cmplx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "math/rand",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "math/rand/v2",
+   "aliases": [
+    "math/rand v2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mime/multipart",
+   "aliases": [
+    "multipart"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "os/exec",
+   "aliases": [
+    "exec"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "os/signal",
+   "aliases": [
+    "signal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "os/user",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "path/filepath",
+   "aliases": [
+    "filepath"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "regexp/syntax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sync/atomic",
+   "aliases": [
+    "atomic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "testing/fstest",
+   "aliases": [
+    "fstest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "testing/iotest",
+   "aliases": [
+    "iotest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "testing/quick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "testing/slogtest",
+   "aliases": [
+    "slogtest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "testing/synctest",
+   "aliases": [
+    "synctest"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "text/scanner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "text/tabwriter",
+   "aliases": [
+    "tabwriter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "text/template",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "text/template/parse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unicode/utf16",
+   "aliases": [
+    "utf16"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "unicode/utf8",
+   "aliases": [
+    "utf8"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

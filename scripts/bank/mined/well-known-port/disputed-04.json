@@ -1,0 +1,527 @@
+[
+ {
+  "name": "75",
+  "a": null,
+  "b": {
+   "name": "75",
+   "aliases": [
+    "priv-dial"
+   ],
+   "judge": "heisenbug",
+   "evidence": "priv-dial - 75 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "59",
+  "a": null,
+  "b": {
+   "name": "59",
+   "aliases": [
+    "priv-file"
+   ],
+   "judge": "heisenbug",
+   "evidence": "priv-file - 59 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "24",
+  "a": null,
+  "b": {
+   "name": "24",
+   "aliases": [
+    "priv-mail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "priv-mail - 24 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "35",
+  "a": null,
+  "b": {
+   "name": "35",
+   "aliases": [
+    "priv-print"
+   ],
+   "judge": "heisenbug",
+   "evidence": "priv-print - 35 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "77",
+  "a": null,
+  "b": {
+   "name": "77",
+   "aliases": [
+    "priv-rje"
+   ],
+   "judge": "heisenbug",
+   "evidence": "priv-rje - 77 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "57",
+  "a": null,
+  "b": {
+   "name": "57",
+   "aliases": [
+    "priv-term"
+   ],
+   "judge": "heisenbug",
+   "evidence": "priv-term - 57 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "87",
+  "a": null,
+  "b": {
+   "name": "87",
+   "aliases": [
+    "priv-term-l"
+   ],
+   "judge": "heisenbug",
+   "evidence": "priv-term-l - 87 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "752",
+  "a": null,
+  "b": {
+   "name": "752",
+   "aliases": [
+    "qrh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qrh - 752 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "787",
+  "a": null,
+  "b": {
+   "name": "787",
+   "aliases": [
+    "qsc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qsc - 787 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "5631",
+  "a": null,
+  "b": {
+   "name": "5631",
+   "aliases": [
+    "pcanywheredata",
+    "pcAnywhere"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pcanywheredata - 5631 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "5632",
+  "a": null,
+  "b": {
+   "name": "5632",
+   "aliases": [
+    "pcanywherestat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pcanywherestat - 5632 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "8554",
+  "a": {
+   "name": "8554",
+   "aliases": [
+    "rtsp-alt"
+   ],
+   "judge": "race",
+   "evidence": "rtsp-alt - 8554 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "9001",
+  "a": {
+   "name": "9001",
+   "aliases": [
+    "tor-orport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tor-orport - 9001 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "3689",
+  "a": {
+   "name": "3689",
+   "aliases": [
+    "rendezvous",
+    "DAAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rendezvous - 3689 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "901",
+  "a": {
+   "name": "901",
+   "aliases": [
+    "samba-swat",
+    "SWAT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "samba-swat - 901 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "465",
+  "a": {
+   "name": "465",
+   "aliases": [
+    "smtps"
+   ],
+   "judge": "race",
+   "evidence": "smtps - 465 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "26",
+  "a": {
+   "name": "26",
+   "aliases": [
+    "rsftp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rsftp - 26 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "38",
+  "a": {
+   "name": "38",
+   "aliases": [
+    "Route Access Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rap - 38 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "50",
+  "a": {
+   "name": "50",
+   "aliases": [
+    "re-mail-ck"
+   ],
+   "judge": "heisenbug",
+   "evidence": "re-mail-ck - 50 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "66",
+  "a": {
+   "name": "66",
+   "aliases": [
+    "sqlnet",
+    "Oracle SQL*NET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sqlnet - 66 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "65",
+  "a": {
+   "name": "65",
+   "aliases": [
+    "tacacs-ds"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tacacs-ds - 65 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "89",
+  "a": {
+   "name": "89",
+   "aliases": [
+    "su-mit-tg"
+   ],
+   "judge": "heisenbug",
+   "evidence": "su-mit-tg - 89 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "97",
+  "a": {
+   "name": "97",
+   "aliases": [
+    "swift-rvf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "swift-rvf - 97 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "108",
+  "a": {
+   "name": "108",
+   "aliases": [
+    "snagas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "snagas - 108 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "118",
+  "a": {
+   "name": "118",
+   "aliases": [
+    "sqlserv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sqlserv - 118 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "122",
+  "a": {
+   "name": "122",
+   "aliases": [
+    "smakynet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "smakynet - 122 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "126",
+  "a": {
+   "name": "126",
+   "aliases": [
+    "unitary"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unitary - 126 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "133",
+  "a": {
+   "name": "133",
+   "aliases": [
+    "statsrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "statsrv - 133 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "145",
+  "a": {
+   "name": "145",
+   "aliases": [
+    "uaac"
+   ],
+   "judge": "heisenbug",
+   "evidence": "uaac - 145 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "150",
+  "a": {
+   "name": "150",
+   "aliases": [
+    "sql-net"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sql-net - 150 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "153",
+  "a": {
+   "name": "153",
+   "aliases": [
+    "sgmp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sgmp - 153 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "156",
+  "a": {
+   "name": "156",
+   "aliases": [
+    "sqlsrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sqlsrv - 156 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "160",
+  "a": {
+   "name": "160",
+   "aliases": [
+    "sgmp-traps"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sgmp-traps - 160 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "164",
+  "a": {
+   "name": "164",
+   "aliases": [
+    "smip-agent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "smip-agent - 164 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "166",
+  "a": {
+   "name": "166",
+   "aliases": [
+    "s-net"
+   ],
+   "judge": "heisenbug",
+   "evidence": "s-net - 166 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "168",
+  "a": {
+   "name": "168",
+   "aliases": [
+    "rsvd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rsvd - 168 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "180",
+  "a": {
+   "name": "180",
+   "aliases": [
+    "ris"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ris - 180 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "185",
+  "a": {
+   "name": "185",
+   "aliases": [
+    "remote-kis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "remote-kis - 185 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "193",
+  "a": {
+   "name": "193",
+   "aliases": [
+    "srmp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "srmp - 193 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "199",
+  "a": {
+   "name": "199",
+   "aliases": [
+    "smux",
+    "SNMP Unix Multiplexer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "smux - 199 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ }
+]

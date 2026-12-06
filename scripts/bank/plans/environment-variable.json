@@ -1,0 +1,82 @@
+{
+ "heads": [
+  "PATH",
+  "HOME",
+  "DIR",
+  "FLAGS",
+  "TMPDIR",
+  "LIBRARY_PATH",
+  "ROOT"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/illumos-gate",
+  "src/cpython",
+  "src/systemd",
+  "src/llvm",
+  "src/openjdk",
+  "src/rust",
+  "src/linux-admin-guide",
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "wikilist": [
+  "Environment variable"
+ ],
+ "context": [
+  "environment variable",
+  "environment"
+ ],
+ "covers": {
+  "POSIX and shell basics": [
+   "Environment variable",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/linux-admin-guide"
+  ],
+  "Locale and time": [
+   "Environment variable",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/linux",
+   "src/xnu"
+  ],
+  "Dynamic loader and libc": [
+   "Environment variable",
+   "src/freebsd",
+   "src/xnu",
+   "src/illumos-gate",
+   "src/linux"
+  ],
+  "Toolchain": [
+   "Environment variable",
+   "src/llvm",
+   "src/freebsd",
+   "src/rust",
+   "src/linux"
+  ],
+  "Runtime and language environment": [
+   "Environment variable",
+   "src/cpython",
+   "src/openjdk",
+   "src/rust"
+  ],
+  "Session and desktop": [
+   "Environment variable",
+   "src/systemd",
+   "src/linux-admin-guide",
+   "src/freebsd"
+  ],
+  "Windows": [
+   "Environment variable",
+   "src/win32",
+   "src/windows-driver-docs"
+  ]
+ },
+ "main": {}
+}

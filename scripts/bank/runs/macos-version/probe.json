@@ -1,0 +1,550 @@
+[
+ {
+  "name": "System 7",
+  "aliases": [
+   "Mac OS 7",
+   "System Seven",
+   "System 7.0"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "common"
+ },
+ {
+  "name": "System 6",
+  "aliases": [
+   "System Software 6",
+   "Mac OS 6",
+   "System Six"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "mid"
+ },
+ {
+  "name": "System 7.5",
+  "aliases": [
+   "Mac OS 7.5",
+   "System 7.5.0",
+   "Mac OS 7.5.0"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "mid"
+ },
+ {
+  "name": "System 1",
+  "aliases": [
+   "System 1.0",
+   "System Software 1",
+   "Macintosh System Software 1.0"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "deep"
+ },
+ {
+  "name": "System 2",
+  "aliases": [
+   "System 2.0",
+   "System Software 2"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "deep"
+ },
+ {
+  "name": "System 3",
+  "aliases": [
+   "System 3.0",
+   "System Software 3"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "deep"
+ },
+ {
+  "name": "System 4",
+  "aliases": [
+   "System 4.0",
+   "System Software 4"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "deep"
+ },
+ {
+  "name": "System 5",
+  "aliases": [
+   "System 5.0",
+   "System Software 5"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "deep"
+ },
+ {
+  "name": "System 7.5.3",
+  "aliases": [
+   "Mac OS 7.5.3",
+   "7.5.3"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "deep"
+ },
+ {
+  "name": "System 7.5.5",
+  "aliases": [
+   "Mac OS 7.5.5",
+   "7.5.5"
+  ],
+  "sub_kind": "Classic Mac OS, System Software",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS 9",
+  "aliases": [
+   "Mac OS 9.0",
+   "OS 9",
+   "Mac OS Nine"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "common"
+ },
+ {
+  "name": "Mac OS 8",
+  "aliases": [
+   "Mac OS 8.0",
+   "OS 8",
+   "Mac OS Eight"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "common"
+ },
+ {
+  "name": "Mac OS 9.2",
+  "aliases": [
+   "Mac OS 9.2.1",
+   "OS 9.2"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "mid"
+ },
+ {
+  "name": "Mac OS 8.5",
+  "aliases": [
+   "OS 8.5",
+   "Mac OS 8.5.1"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "mid"
+ },
+ {
+  "name": "Mac OS 7.6",
+  "aliases": [
+   "System 7.6",
+   "OS 7.6",
+   "Mac OS 7.6.1"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "mid"
+ },
+ {
+  "name": "Mac OS 8.1",
+  "aliases": [
+   "OS 8.1"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS 8.6",
+  "aliases": [
+   "OS 8.6"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS 9.1",
+  "aliases": [
+   "OS 9.1"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS 8.0",
+  "aliases": [
+   "OS 8.0"
+  ],
+  "sub_kind": "Classic Mac OS, Mac OS 7.6 to 9",
+  "depth": "deep"
+ },
+ {
+  "name": "Snow Leopard",
+  "aliases": [
+   "Mac OS X Snow Leopard",
+   "OS X Snow Leopard",
+   "Mac OS X 10.6"
+  ],
+  "sub_kind": "Mac OS X cats",
+  "depth": "common"
+ },
+ {
+  "name": "Tiger",
+  "aliases": [
+   "Mac OS X Tiger",
+   "OS X Tiger",
+   "Mac OS X 10.4"
+  ],
+  "sub_kind": "Mac OS X cats",
+  "depth": "common"
+ },
+ {
+  "name": "Leopard",
+  "aliases": [
+   "Mac OS X Leopard",
+   "OS X Leopard",
+   "Mac OS X 10.5"
+  ],
+  "sub_kind": "Mac OS X cats",
+  "depth": "common"
+ },
+ {
+  "name": "Cheetah",
+  "aliases": [
+   "Mac OS X Cheetah",
+   "Mac OS X 10.0"
+  ],
+  "sub_kind": "Mac OS X cats",
+  "depth": "mid"
+ },
+ {
+  "name": "Puma",
+  "aliases": [
+   "Mac OS X Puma",
+   "Mac OS X 10.1"
+  ],
+  "sub_kind": "Mac OS X cats",
+  "depth": "mid"
+ },
+ {
+  "name": "Jaguar",
+  "aliases": [
+   "Mac OS X Jaguar",
+   "Mac OS X 10.2"
+  ],
+  "sub_kind": "Mac OS X cats",
+  "depth": "mid"
+ },
+ {
+  "name": "Panther",
+  "aliases": [
+   "Mac OS X Panther",
+   "Mac OS X 10.3"
+  ],
+  "sub_kind": "Mac OS X cats",
+  "depth": "mid"
+ },
+ {
+  "name": "Mac OS X Public Beta",
+  "aliases": [
+   "Public Beta",
+   "Kodiak",
+   "OS X Public Beta"
+  ],
+  "sub_kind": "Mac OS X cats",
+  "depth": "deep"
+ },
+ {
+  "name": "Lion",
+  "aliases": [
+   "Mac OS X Lion",
+   "OS X Lion",
+   "OS X 10.7"
+  ],
+  "sub_kind": "Mac OS X and OS X, later named releases",
+  "depth": "common"
+ },
+ {
+  "name": "Mavericks",
+  "aliases": [
+   "OS X Mavericks",
+   "OS X 10.9"
+  ],
+  "sub_kind": "Mac OS X and OS X, later named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "Mountain Lion",
+  "aliases": [
+   "OS X Mountain Lion",
+   "OS X 10.8"
+  ],
+  "sub_kind": "Mac OS X and OS X, later named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "Yosemite",
+  "aliases": [
+   "OS X Yosemite",
+   "OS X 10.10"
+  ],
+  "sub_kind": "Mac OS X and OS X, later named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "El Capitan",
+  "aliases": [
+   "OS X El Capitan",
+   "OS X 10.11",
+   "El Cap"
+  ],
+  "sub_kind": "Mac OS X and OS X, later named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "Catalina",
+  "aliases": [
+   "macOS Catalina",
+   "macOS 10.15"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "common"
+ },
+ {
+  "name": "Mojave",
+  "aliases": [
+   "macOS Mojave",
+   "macOS 10.14"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "common"
+ },
+ {
+  "name": "Big Sur",
+  "aliases": [
+   "macOS Big Sur",
+   "macOS 11"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "common"
+ },
+ {
+  "name": "Sonoma",
+  "aliases": [
+   "macOS Sonoma",
+   "macOS 14"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "common"
+ },
+ {
+  "name": "Sequoia",
+  "aliases": [
+   "macOS Sequoia",
+   "macOS 15"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "Sierra",
+  "aliases": [
+   "macOS Sierra",
+   "macOS 10.12"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "High Sierra",
+  "aliases": [
+   "macOS High Sierra",
+   "macOS 10.13"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "Monterey",
+  "aliases": [
+   "macOS Monterey",
+   "macOS 12"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "Ventura",
+  "aliases": [
+   "macOS Ventura",
+   "macOS 13"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "Tahoe",
+  "aliases": [
+   "macOS Tahoe",
+   "macOS 26"
+  ],
+  "sub_kind": "macOS, named releases",
+  "depth": "mid"
+ },
+ {
+  "name": "10.15",
+  "aliases": [
+   "macOS 10.15",
+   "OS X 10.15"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "mid"
+ },
+ {
+  "name": "10.4",
+  "aliases": [
+   "Mac OS X 10.4",
+   "OS X 10.4"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "mid"
+ },
+ {
+  "name": "10.6.8",
+  "aliases": [
+   "Mac OS X 10.6.8",
+   "Snow Leopard 10.6.8"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "macOS 12",
+  "aliases": [
+   "macOS 12.0"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "macOS 26",
+  "aliases": [
+   "macOS 26.0"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "System 7.1",
+  "aliases": [
+   "Mac OS 7.1",
+   "7.1"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS 9.2.2",
+  "aliases": [
+   "OS 9.2.2",
+   "9.2.2"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "10.9",
+  "aliases": [
+   "OS X 10.9",
+   "Mac OS X 10.9"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS X 10.3.9",
+  "aliases": [
+   "Panther 10.3.9",
+   "10.3.9"
+  ],
+  "sub_kind": "Version-number aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "Copland",
+  "aliases": [
+   "Mac OS 8 Copland",
+   "Project Copland"
+  ],
+  "sub_kind": "Cancelled or unshipped releases",
+  "depth": "mid"
+ },
+ {
+  "name": "Rhapsody",
+  "aliases": [
+   "Mac OS X Rhapsody",
+   "Rhapsody DR2"
+  ],
+  "sub_kind": "Cancelled or unshipped releases",
+  "depth": "deep"
+ },
+ {
+  "name": "Gershwin",
+  "aliases": [
+   "Project Gershwin",
+   "Mac OS Gershwin"
+  ],
+  "sub_kind": "Cancelled or unshipped releases",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS X Server 1.0",
+  "aliases": [
+   "Mac OS X Server 1",
+   "Rhapsody Server",
+   "OS X Server 1.0"
+  ],
+  "sub_kind": "Server and developer editions as base release",
+  "depth": "deep"
+ },
+ {
+  "name": "Tiger Server",
+  "aliases": [
+   "Mac OS X Server 10.4",
+   "Mac OS X Server Tiger"
+  ],
+  "sub_kind": "Server and developer editions as base release",
+  "depth": "deep"
+ },
+ {
+  "name": "macOS Server",
+  "aliases": [
+   "OS X Server",
+   "Mac OS X Server"
+  ],
+  "sub_kind": "Server and developer editions as base release",
+  "depth": "deep"
+ },
+ {
+  "name": "Snow Leopard Server",
+  "aliases": [
+   "Mac OS X Server 10.6",
+   "Mac OS X Server Snow Leopard"
+  ],
+  "sub_kind": "Server and developer editions as base release",
+  "depth": "deep"
+ },
+ {
+  "name": "Leopard Server",
+  "aliases": [
+   "Mac OS X Server 10.5",
+   "Mac OS X Server Leopard"
+  ],
+  "sub_kind": "Server and developer editions as base release",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac OS X Developer Preview",
+  "aliases": [
+   "Developer Preview",
+   "Mac OS X DP4"
+  ],
+  "sub_kind": "Server and developer editions as base release",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "Alt Erase": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Sun/Linux key (KEY_ALTERASE, Sun Alt Erase); no batch line, but I know it exists. Obscure, heisenbug fits."
+ },
+ "Mic Mute": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XF86AudioMicMute is a real media key; obscure, race fits."
+ },
+ "Hangul Banja": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hangul_Banja keysym names a Korean IME key; deep, heisenbug fits."
+ },
+ "Camera": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Camera key exists (KEY_CAMERA, XF86 camera keys); specialist-level."
+ },
+ "F19": {
+  "member": true,
+  "tier_ok": true,
+  "why": "F13-F24 are in scope; F19 in keysyms and Linux codes; race is plausible."
+ },
+ "F22": {
+  "member": true,
+  "tier_ok": true,
+  "why": "F22 in keysyms and Linux codes; deep, heisenbug fits like F24."
+ },
+ "Mode Switch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mode_switch is a real X11 key (Arabic_switch etc. are aliases); race fits."
+ },
+ "F16": {
+  "member": true,
+  "tier_ok": true,
+  "why": "F16 is a real extended function key in keysyms and Linux codes; race fits."
+ },
+ "Enter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example, the most common answer; Return and Enter key are aliases. NPE is plausible though off-by-one is the spec's own tier for it."
+ },
+ "Exit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "KEY_EXIT / XF86Exit is a real media-style key; fairly obscure, memory leak is acceptable."
+ },
+ "6": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Digit keys count as named keys per scope; common, npe fits."
+ },
+ "Shift Lock": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope lock keys; Shift_Lock keysym; race fits."
+ },
+ "Assistant": {
+  "member": true,
+  "tier_ok": true,
+  "why": "KEY_ASSISTANT and XF86Assistant exist as a key for the voice assistant; race fits."
+ },
+ "Print Screen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example and Wikipedia key article; widely known, leak fits."
+ },
+ "Left arrow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Arrow keys are navigation keys in scope; very common, npe fits."
+ },
+ "Browser Back": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists Browser Back as a media/hotkey key; XF86Back; memory leak plausible."
+ },
+ "Mail": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XF86Mail launch-mail key exists; moderately known, leak fits."
+ },
+ "Minus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Minus/hyphen key is a named punctuation key (KEY_MINUS, keypad minus); common, npe fits."
+ },
+ "4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Digit key named as a key; common, npe fits."
+ },
+ "Tools": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XF86Tools is a real key name (KEY_TOOLS); obscure, race fits."
+ }
+}

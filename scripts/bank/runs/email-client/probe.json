@@ -1,0 +1,961 @@
+[
+ {
+  "name": "Outlook",
+  "aliases": [
+   "Microsoft Outlook",
+   "MS Outlook"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Thunderbird",
+  "aliases": [
+   "Mozilla Thunderbird"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Mail",
+  "aliases": [
+   "Mail.app",
+   "macOS Mail"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Eudora",
+  "aliases": [
+   "Qualcomm Eudora",
+   "Eudora Pro"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Evolution",
+  "aliases": [
+   "GNOME Evolution",
+   "Ximian Evolution"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Outlook Express",
+  "aliases": [
+   "OE"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Live Mail",
+  "aliases": [
+   "WLM"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "KMail",
+  "aliases": [
+   "KDE Mail"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Mail",
+  "aliases": [
+   "Microsoft Windows Mail"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Mailbird",
+  "aliases": [],
+  "sub_kind": "desktop clients",
+  "depth": "common"
+ },
+ {
+  "name": "Claws Mail",
+  "aliases": [
+   "Claws-Mail"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Sylpheed",
+  "aliases": [],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Geary",
+  "aliases": [],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Postbox",
+  "aliases": [],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "eM Client",
+  "aliases": [
+   "eMClient"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Mailspring",
+  "aliases": [
+   "Nylas Mail",
+   "N1"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Opera Mail",
+  "aliases": [
+   "M2",
+   "Opera M2"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft Entourage",
+  "aliases": [
+   "Entourage"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Foxmail",
+  "aliases": [],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Mimestream",
+  "aliases": [],
+  "sub_kind": "desktop clients",
+  "depth": "mid"
+ },
+ {
+  "name": "The Bat!",
+  "aliases": [
+   "The Bat",
+   "TheBat"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Pegasus Mail",
+  "aliases": [
+   "Pegasus",
+   "Mercury Pegasus"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Becky! Internet Mail",
+  "aliases": [
+   "Becky",
+   "Becky Internet Mail"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Mulberry",
+  "aliases": [
+   "Mulberry Mail"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Claris Emailer",
+  "aliases": [
+   "Emailer"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "IncrediMail",
+  "aliases": [
+   "Incredimail"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Balsa",
+  "aliases": [
+   "GNOME Balsa"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Icedove",
+  "aliases": [
+   "Debian Icedove"
+  ],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Betterbird",
+  "aliases": [],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "DreamMail",
+  "aliases": [],
+  "sub_kind": "desktop clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Pine",
+  "aliases": [
+   "Program for Internet News and Email"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "common"
+ },
+ {
+  "name": "mutt",
+  "aliases": [
+   "Mutt"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "common"
+ },
+ {
+  "name": "Alpine",
+  "aliases": [
+   "Alternatively Licensed Program for Internet News and Email"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "common"
+ },
+ {
+  "name": "elm",
+  "aliases": [
+   "ELM",
+   "Elm Mail System"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "common"
+ },
+ {
+  "name": "mailx",
+  "aliases": [
+   "BSD mail",
+   "Unix mail",
+   "bsd-mailx"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "mid"
+ },
+ {
+  "name": "NeoMutt",
+  "aliases": [
+   "neomutt"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "mid"
+ },
+ {
+  "name": "notmuch",
+  "aliases": [
+   "Notmuch"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "mid"
+ },
+ {
+  "name": "aerc",
+  "aliases": [],
+  "sub_kind": "terminal clients",
+  "depth": "mid"
+ },
+ {
+  "name": "mh",
+  "aliases": [
+   "MH",
+   "Rand MH",
+   "RAND Message Handling System"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "nmh",
+  "aliases": [
+   "New MH"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Sup",
+  "aliases": [
+   "sup-mail"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Z-Mail",
+  "aliases": [
+   "Zmail"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "MUSH",
+  "aliases": [
+   "Mail User's Shell"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Cone",
+  "aliases": [
+   "Courier Cone"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Himalaya",
+  "aliases": [],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "meli",
+  "aliases": [],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Heirloom mailx",
+  "aliases": [
+   "heirloom-mailx"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "s-nail",
+  "aliases": [
+   "S-nail",
+   "nail"
+  ],
+  "sub_kind": "terminal clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Gmail",
+  "aliases": [
+   "Google Mail",
+   "Googlemail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "Yahoo Mail",
+  "aliases": [
+   "Yahoo! Mail",
+   "Ymail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "Hotmail",
+  "aliases": [
+   "MSN Hotmail",
+   "Windows Live Hotmail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "Outlook.com",
+  "aliases": [
+   "Outlook Web App",
+   "OWA",
+   "Outlook on the web"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "ProtonMail",
+  "aliases": [
+   "Proton Mail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "AOL Mail",
+  "aliases": [
+   "AOL",
+   "AIM Mail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "iCloud Mail",
+  "aliases": [
+   "iCloud",
+   "MobileMe Mail",
+   "me.com"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "Roundcube",
+  "aliases": [
+   "Roundcube Webmail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "SquirrelMail",
+  "aliases": [
+   "Squirrel Mail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "Fastmail",
+  "aliases": [
+   "FastMail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "Zoho Mail",
+  "aliases": [
+   "Zoho"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "common"
+ },
+ {
+  "name": "GMX Mail",
+  "aliases": [
+   "GMX",
+   "GMX.de"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "Mail.com",
+  "aliases": [
+   "mail.com"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "Tuta",
+  "aliases": [
+   "Tutanota",
+   "Tutamail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "Hushmail",
+  "aliases": [],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "Yandex Mail",
+  "aliases": [
+   "Yandex.Mail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "Mail.ru",
+  "aliases": [
+   "Mail.Ru"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "Inbox by Gmail",
+  "aliases": [
+   "Google Inbox"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "Hey",
+  "aliases": [
+   "HEY",
+   "hey.com"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "Rediffmail",
+  "aliases": [
+   "Rediff Mail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "mid"
+ },
+ {
+  "name": "RocketMail",
+  "aliases": [
+   "Rocketmail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "Horde",
+  "aliases": [
+   "Horde IMP",
+   "Horde Webmail",
+   "IMP"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "RainLoop",
+  "aliases": [
+   "Rainloop"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "SnappyMail",
+  "aliases": [],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "Mailfence",
+  "aliases": [],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenWebMail",
+  "aliases": [
+   "Open WebMail"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "Mailpile",
+  "aliases": [],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "Lycos Mail",
+  "aliases": [
+   "Lycos"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "Juno",
+  "aliases": [
+   "Juno Online",
+   "Juno Email"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "NetZero",
+  "aliases": [
+   "Net Zero"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "Excite Mail",
+  "aliases": [
+   "Excite"
+  ],
+  "sub_kind": "webmail and hosted services",
+  "depth": "deep"
+ },
+ {
+  "name": "Gmail app",
+  "aliases": [
+   "Gmail for Android",
+   "Gmail for iOS",
+   "Gmail mobile"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "common"
+ },
+ {
+  "name": "Spark",
+  "aliases": [
+   "Spark Mail",
+   "Readdle Spark"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "common"
+ },
+ {
+  "name": "K-9 Mail",
+  "aliases": [
+   "K9 Mail",
+   "K-9",
+   "K9"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "common"
+ },
+ {
+  "name": "Airmail",
+  "aliases": [
+   "Airmail app"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "mid"
+ },
+ {
+  "name": "BlueMail",
+  "aliases": [
+   "Blue Mail"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Edison Mail",
+  "aliases": [
+   "Edison"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Superhuman",
+  "aliases": [],
+  "sub_kind": "mobile clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Samsung Email",
+  "aliases": [
+   "Samsung Mail"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "mid"
+ },
+ {
+  "name": "FairEmail",
+  "aliases": [
+   "Fair Email"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Spike",
+  "aliases": [
+   "Spike Mail"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Canary Mail",
+  "aliases": [
+   "Canary"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Newton Mail",
+  "aliases": [
+   "Newton",
+   "CloudMagic"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Sparrow",
+  "aliases": [
+   "Sparrow Mail"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Aqua Mail",
+  "aliases": [
+   "AquaMail"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Polymail",
+  "aliases": [],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Dispatch",
+  "aliases": [
+   "Dispatch Mail"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Boxer",
+  "aliases": [
+   "Boxer Mail"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Nine",
+  "aliases": [
+   "Nine Mail",
+   "9Folders"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "TypeApp",
+  "aliases": [
+   "Type App"
+  ],
+  "sub_kind": "mobile clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Lotus Notes",
+  "aliases": [
+   "IBM Notes",
+   "HCL Notes",
+   "IBM Lotus Notes",
+   "Domino Notes"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "common"
+ },
+ {
+  "name": "GroupWise",
+  "aliases": [
+   "Novell GroupWise",
+   "Micro Focus GroupWise"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Netscape Messenger",
+  "aliases": [
+   "Netscape Mail",
+   "Netscape Communicator"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Zimbra Desktop",
+  "aliases": [
+   "Zimbra"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Kontact",
+  "aliases": [
+   "KDE Kontact"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "mid"
+ },
+ {
+  "name": "SeaMonkey",
+  "aliases": [
+   "SeaMonkey Mail",
+   "Mozilla Suite Mail"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "mid"
+ },
+ {
+  "name": "cc:Mail",
+  "aliases": [
+   "Lotus cc:Mail",
+   "ccMail"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "mid"
+ },
+ {
+  "name": "Microsoft Exchange Client",
+  "aliases": [
+   "Exchange Client",
+   "Windows Messaging",
+   "Windows 95 Inbox"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Mail",
+  "aliases": [
+   "MS Mail"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "deep"
+ },
+ {
+  "name": "BeyondMail",
+  "aliases": [
+   "Banyan BeyondMail"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Open-Xchange",
+  "aliases": [
+   "Open-Xchange App Suite",
+   "OX App Suite"
+  ],
+  "sub_kind": "groupware and suite clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Citrix Podio Mail",
+  "aliases": [],
+  "sub_kind": "groupware and suite clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Gnus",
+  "aliases": [
+   "Emacs Gnus"
+  ],
+  "sub_kind": "editor-based clients",
+  "depth": "mid"
+ },
+ {
+  "name": "rmail",
+  "aliases": [
+   "RMAIL",
+   "Emacs Rmail"
+  ],
+  "sub_kind": "editor-based clients",
+  "depth": "mid"
+ },
+ {
+  "name": "mu4e",
+  "aliases": [
+   "mu for emacs",
+   "mu"
+  ],
+  "sub_kind": "editor-based clients",
+  "depth": "deep"
+ },
+ {
+  "name": "VM",
+  "aliases": [
+   "View Mail",
+   "Emacs VM"
+  ],
+  "sub_kind": "editor-based clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Wanderlust",
+  "aliases": [
+   "Wanderlust Emacs"
+  ],
+  "sub_kind": "editor-based clients",
+  "depth": "deep"
+ },
+ {
+  "name": "MH-E",
+  "aliases": [
+   "mh-e",
+   "MHE"
+  ],
+  "sub_kind": "editor-based clients",
+  "depth": "deep"
+ },
+ {
+  "name": "Mew",
+  "aliases": [
+   "Messaging in the Emacs World"
+  ],
+  "sub_kind": "editor-based clients",
+  "depth": "deep"
+ },
+ {
+  "name": "ZMail",
+  "aliases": [
+   "Zmail",
+   "Symbolics Zmail"
+  ],
+  "sub_kind": "editor-based clients",
+  "depth": "deep"
+ }
+]

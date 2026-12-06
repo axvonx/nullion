@@ -1,0 +1,10 @@
+{
+ "go-stdlib-package": [
+  {
+   "name": "unsafe",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Top-level std package listed on pkg.go.dev"
+  }
+ ]
+}

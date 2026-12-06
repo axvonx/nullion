@@ -1,0 +1,566 @@
+{
+ "volunteer-computing": [
+  {
+   "name": "BOINC",
+   "aliases": [
+    "Berkeley Open Infrastructure for Network Computing",
+    "boinc-client"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SETI@home",
+   "aliases": [
+    "SETI",
+    "SETI@home beta"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Folding@home",
+   "aliases": [
+    "FAH"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GIMPS",
+   "aliases": [
+    "Great Internet Mersenne Prime Search",
+    "Prime95",
+    "PrimeNet"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "distributed.net",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Einstein@Home",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Rosetta@home",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "World Community Grid",
+   "aliases": [
+    "WCG"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Climateprediction.net",
+   "aliases": [
+    "CPDN"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LHC@home",
+   "aliases": [
+    "vLHCathome"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MilkyWay@home",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Asteroids@home",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Electric Sheep",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gridcoin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PrimeGrid",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Leela Chess Zero",
+   "aliases": [
+    "Lc0"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Charity Engine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPUGRID.net",
+   "aliases": [
+    "GPUGRID"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ABC@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AQUA@home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Africa@home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Artificial Intelligence System",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Big and Ugly Rendering Project",
+   "aliases": [
+    "BURP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cosmology@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Docking@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DreamLab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EOn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evolution@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FightAIDS@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Find-a-Drug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FreeHAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genome@home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GridRepublic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HashClash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Help Conquer Cancer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Help Cure Muscular Dystrophy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Help Defeat Cancer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Human Proteome Folding Project",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ibercivis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Leiden Classical",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MD5CRK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Malaria Control Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MindModeling@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OProject@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orbit@home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "POEM@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Predictor@home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Proteins@home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QMC@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quake-Catcher Network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SLinCA@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seasonal Attribution Project",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Similarity Matrix of Proteins",
+   "aliases": [
+    "SIMAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spinhenge@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Lattice Project",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TheSkyNet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Twin Prime Search",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UFluids@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cosm",
+   "aliases": [
+    "Cosm (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Grid.org",
+   "aliases": [
+    "United Devices"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Compute Against Cancer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PiHex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beacon@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DENIS@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fishnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fishtest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gaia@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gerasim@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iThena.Measurements",
+   "aliases": [
+    "iThena.Computational"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kessler@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Minecraft@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moo! Wrapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFS@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NumberFields@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RakeSearch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SheepIt Renderfarm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SiDock@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPACIOUS@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRBase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TN-Grid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USPEX@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WUProp@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YAFU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Albert@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amicable Numbers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATLAS@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CAS@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Collatz Conjecture",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DistrRTgen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Enigma@Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Five or Bust",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mersenne@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MLC@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Muon1 Distributed Particle Accelerator Design",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFSNET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Primaboinca",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radioactive@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RALPH@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Riesel Sieve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Renderfarm.fi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSA Lattice Siever",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stop@home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superlink@Technion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Universe@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wieferich@Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SZTAKI Desktop Grid",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

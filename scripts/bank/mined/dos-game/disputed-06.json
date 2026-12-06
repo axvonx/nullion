@@ -1,0 +1,488 @@
+[
+ {
+  "name": "Odell Lake",
+  "a": null,
+  "b": {
+   "name": "Odell Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odell Lake (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Phantasie",
+  "a": null,
+  "b": {
+   "name": "Phantasie",
+   "aliases": [
+    "Phantasie II",
+    "Phantasie III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phantasie (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Uninvited",
+  "a": null,
+  "b": {
+   "name": "Uninvited",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uninvited (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Robotfindskitten",
+  "a": null,
+  "b": {
+   "name": "Robotfindskitten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robotfindskitten (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Microsoft Adventure",
+  "a": {
+   "name": "Microsoft Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Microsoft Adventure",
+    "Adventure"
+   ],
+   "judge": "leak",
+   "evidence": "Mickey's Racing Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Pitfall!",
+  "a": {
+   "name": "Pitfall!",
+   "aliases": [
+    "Pitfall"
+   ],
+   "judge": "npe",
+   "evidence": "Pitfall! (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Colossal Cave Adventure",
+  "a": {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Adventure",
+    "Colossal Cave"
+   ],
+   "judge": "race",
+   "evidence": "Mickey's Racing Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Sargon",
+  "a": {
+   "name": "Sargon",
+   "aliases": [
+    "Sargon (chess)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sargon (chess) (Wikipedia Category:CP/M games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "The Elder Scrolls",
+  "a": null,
+  "b": {
+   "name": "The Elder Scrolls",
+   "aliases": [
+    "Elder Scrolls"
+   ],
+   "judge": "npe",
+   "evidence": "The Elder Scrolls (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Dragon's Lair",
+  "a": null,
+  "b": {
+   "name": "Dragon's Lair",
+   "aliases": [
+    "Dragon's Lair (1983 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Dragon's Lair (1983 video game) (Wikipedia Category:CP/M games (article titles))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Pac-Man",
+  "a": {
+   "name": "Pac-Man",
+   "aliases": [
+    "Pacman"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ms. Pac-Man (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": {
+   "name": "Pac-Man",
+   "aliases": [
+    "Pacman"
+   ],
+   "judge": "leak",
+   "evidence": "Ms. Pac-Man (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Arkanoid",
+  "a": {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Arkanoid (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "RoboCop 2",
+  "a": {
+   "name": "RoboCop 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RoboCop 2 (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "After Burner",
+  "a": {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "After Burner (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Alien Syndrome",
+  "a": {
+   "name": "Alien Syndrome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alien Syndrome (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Archon: The Light and the Dark",
+  "a": {
+   "name": "Archon: The Light and the Dark",
+   "aliases": [
+    "Archon"
+   ],
+   "judge": "race",
+   "evidence": "Archon II: Adept (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Bloodwych",
+  "a": {
+   "name": "Bloodwych",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bloodwych (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Boulder Dash Construction Kit",
+  "a": {
+   "name": "Boulder Dash Construction Kit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boulder Dash Construction Kit (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Buggy Boy",
+  "a": {
+   "name": "Buggy Boy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Buggy Boy (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Chase H.Q.",
+  "a": {
+   "name": "Chase H.Q.",
+   "aliases": [
+    "Chase HQ"
+   ],
+   "judge": "race",
+   "evidence": "Chase H.Q. (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Shufflepuck Café",
+  "a": {
+   "name": "Shufflepuck Café",
+   "aliases": [
+    "Shufflepuck Cafe"
+   ],
+   "judge": "race",
+   "evidence": "Shufflepuck Café (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "World Games",
+  "a": {
+   "name": "World Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alternative World Games (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "The Light Corridor",
+  "a": {
+   "name": "The Light Corridor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Light Corridor (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "War in Middle Earth",
+  "a": {
+   "name": "War in Middle Earth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "War in Middle Earth (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Dick Tracy",
+  "a": {
+   "name": "Dick Tracy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dick Tracy (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Corruption",
+  "a": {
+   "name": "Corruption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Corruption (1988 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Fish!",
+  "a": {
+   "name": "Fish!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fish! (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Pirate Adventure",
+  "a": {
+   "name": "Pirate Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pirate Adventure (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Hacker",
+  "a": null,
+  "b": {
+   "name": "Hacker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hacker (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Hacker II: The Doomsday Papers",
+  "a": null,
+  "b": {
+   "name": "Hacker II: The Doomsday Papers",
+   "aliases": [
+    "Hacker II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hacker II: The Doomsday Papers (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Operation Thunderbolt",
+  "a": null,
+  "b": {
+   "name": "Operation Thunderbolt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Operation Thunderbolt (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Pac-Mania",
+  "a": null,
+  "b": {
+   "name": "Pac-Mania",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pac-Mania (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Platoon",
+  "a": null,
+  "b": {
+   "name": "Platoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Platoon (1988 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Rampart",
+  "a": null,
+  "b": {
+   "name": "Rampart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rampart (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Rampage",
+  "a": null,
+  "b": {
+   "name": "Rampage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rampage (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Rainbow Islands",
+  "a": null,
+  "b": {
+   "name": "Rainbow Islands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rainbow Islands (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Sokoban",
+  "a": null,
+  "b": {
+   "name": "Sokoban",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sokoban (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Space Harrier",
+  "a": null,
+  "b": {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Harrier (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Spy vs. Spy",
+  "a": null,
+  "b": {
+   "name": "Spy vs. Spy",
+   "aliases": [
+    "Spy vs Spy"
+   ],
+   "judge": "race",
+   "evidence": "Spy vs. Spy (1984 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Super Cars",
+  "a": null,
+  "b": {
+   "name": "Super Cars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Cars (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ }
+]

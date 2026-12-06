@@ -1,0 +1,102 @@
+{
+ "iPad mini": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named iPad line in scope spec sub-kinds; Wikipedia article. Many know it (npe)."
+ },
+ "Color StyleWriter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple StyleWriter printer line; spec lists StyleWriter; Timeline source lines. Heisenbug fits."
+ },
+ "Apple Monochrome Monitor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple-branded display in Timeline of Apple products; obscure, heisenbug fits."
+ },
+ "AirPods": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example off-by-one; Wikipedia article."
+ },
+ "AirTag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example at leak tier; Wikipedia article."
+ },
+ "AirPower": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple's cancelled wireless charging mat, a failed hardware product with a Wikipedia article. Leak tier plausible."
+ },
+ "iPod touch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec sub-kind; Wikipedia article. Widely known, npe fits."
+ },
+ "PowerCD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple PowerCD portable CD drive, Wikipedia article; obscure, heisenbug fits."
+ },
+ "Xserve RAID": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple storage hardware, not a Mac, Wikipedia article; specialist-level, race fits."
+ },
+ "Apple Mouse IIc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple peripheral in Timeline source line; very obscure, heisenbug fits."
+ },
+ "Apple ColorMonitor IIe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple display in Timeline source line; very obscure, heisenbug fits."
+ },
+ "Apple Studio Display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists Studio Display and gives it at leak tier; the alias 'Studio Display' is the same entry."
+ },
+ "HomePod": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example at npe tier; Wikipedia article."
+ },
+ "Apple UniDisk 3.5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple floppy drive peripheral from Timeline; obscure, heisenbug fits."
+ },
+ "Apple Watch Ultra": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real wearable in the spec, but the spec places Apple Watch (off-by-one) above it. The Ultra is a sub-model many name only after Apple Watch; leak or npe is plausible, but npe is defensible. Tier is borderline; keep as is."
+ },
+ "Newton MessagePad": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example Newton at leak tier; named failed hardware. Memory leak fits."
+ },
+ "AppleDesign Powered Speakers": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple speaker accessory from Timeline source line; obscure, heisenbug fits."
+ },
+ "iSight": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple's webcam hardware, discontinued, Wikipedia article. Race plausible."
+ },
+ "HomePod mini": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec sub-kind home device; Wikipedia article. npe fits."
+ },
+ "Apple High-Resolution Monochrome Display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple display in Timeline source line; very obscure, heisenbug fits."
+ }
+}

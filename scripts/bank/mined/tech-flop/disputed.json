@@ -1,0 +1,531 @@
+[
+ {
+  "name": "Hasbro iON",
+  "a": {
+   "name": "Hasbro iON",
+   "aliases": [
+    "iON"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hasbro iON (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XBAND",
+  "a": {
+   "name": "XBAND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XBAND (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Action Max",
+  "a": {
+   "name": "Action Max",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Action Max (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TurboGrafx-16",
+  "a": {
+   "name": "TurboGrafx-16",
+   "aliases": [
+    "PC Engine"
+   ],
+   "judge": "race",
+   "evidence": "PC Engine Fan (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PSX (digital video recorder)",
+  "a": {
+   "name": "PSX (digital video recorder)",
+   "aliases": [
+    "Sony PSX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PSX (digital video recorder) (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FM Towns Marty",
+  "a": {
+   "name": "FM Towns Marty",
+   "aliases": [
+    "Marty"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FM Towns Marty (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atari Jaguar CD",
+  "a": null,
+  "b": {
+   "name": "Atari Jaguar CD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atari Jaguar CD (Wikipedia Category:Fifth-generation video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atari XEGS",
+  "a": null,
+  "b": {
+   "name": "Atari XEGS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atari XEGS (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vectrex",
+  "a": null,
+  "b": {
+   "name": "Vectrex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vectrex (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TeraDrive",
+  "a": null,
+  "b": {
+   "name": "TeraDrive",
+   "aliases": [
+    "Sega TeraDrive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TeraDrive (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amstrad Mega PC",
+  "a": null,
+  "b": {
+   "name": "Amstrad Mega PC",
+   "aliases": [
+    "Mega PC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amstrad Mega PC (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GX4000",
+  "a": null,
+  "b": {
+   "name": "GX4000",
+   "aliases": [
+    "Amstrad GX4000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GX4000 (Wikipedia Category:Home video game consoles (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Openmoko",
+  "a": {
+   "name": "Openmoko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Openmoko (Wikipedia Category:Smartphones (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ogo",
+  "a": {
+   "name": "Ogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ogo (handheld device) (Wikipedia Category:Smartphones (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "iPhone Air",
+  "a": {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IPhone Air (Wikipedia Category:Smartphones (article titles))"
+  },
+  "b": {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPhone Air (Wikipedia Category:Smartphones (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Kin",
+  "a": {
+   "name": "Microsoft Kin",
+   "aliases": [
+    "Kin"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HP Veer",
+  "a": null,
+  "b": {
+   "name": "HP Veer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP Veer (Wikipedia Category:Smartphones (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "webOS",
+  "a": null,
+  "b": {
+   "name": "webOS",
+   "aliases": [
+    "WebOS"
+   ],
+   "judge": "race",
+   "evidence": "WebOS (Wikipedia Category:Smartphones (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "BlackBerry Passport",
+  "a": null,
+  "b": {
+   "name": "BlackBerry Passport",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlackBerry Passport (Wikipedia Category:Smartphones (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Dell Streak",
+  "a": null,
+  "b": {
+   "name": "Dell Streak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dell Streak (Wikipedia Category:Smartphones (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia X",
+  "a": null,
+  "b": {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X platform"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia X (Wikipedia Category:Smartphones (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LG G5",
+  "a": null,
+  "b": {
+   "name": "LG G5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LG G5 (Wikipedia Category:Smartphones (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Lumia 950",
+  "a": null,
+  "b": {
+   "name": "Microsoft Lumia 950",
+   "aliases": [
+    "Lumia 950"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Lumia 950 (Wikipedia Category:Smartphones (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yahoo Go",
+  "a": {
+   "name": "Yahoo Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Go (Wikipedia Category:Smartphones (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Yik Yak",
+  "a": null,
+  "b": {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yik Yak (Wikipedia Category:Social information processing (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Hive Social",
+  "a": null,
+  "b": {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hive Social (Wikipedia Category:Social information processing (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Skype Qik",
+  "a": null,
+  "b": {
+   "name": "Skype Qik",
+   "aliases": [
+    "Qik"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skype Qik (Wikipedia Category:Social information processing (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Aardvark",
+  "a": null,
+  "b": {
+   "name": "Aardvark",
+   "aliases": [
+    "Aardvark (search engine)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aardvark (search engine) (Wikipedia Category:Social information processing (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Mahalo.com",
+  "a": null,
+  "b": {
+   "name": "Mahalo.com",
+   "aliases": [
+    "Mahalo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mahalo.com (Wikipedia Category:Social information processing (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Digg",
+  "a": null,
+  "b": {
+   "name": "Digg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digg (Wikipedia Category:Social information processing (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Game Boy Advance Video",
+  "a": {
+   "name": "Game Boy Advance Video",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Game Boy Advance Video (Wikipedia Category:Video storage (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Total Hi Def",
+  "a": {
+   "name": "Total Hi Def",
+   "aliases": [
+    "THD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Total Hi Def (Wikipedia Category:DVD (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Game Wave Family Entertainment System",
+  "a": null,
+  "b": {
+   "name": "Game Wave Family Entertainment System",
+   "aliases": [
+    "Game Wave"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Game Wave Family Entertainment System (Wikipedia Category:DVD (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "LaserDisc",
+  "a": {
+   "name": "LaserDisc",
+   "aliases": [
+    "Laserdisc",
+    "LaserDisc player"
+   ],
+   "judge": "leak",
+   "evidence": "LaserDisc player (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Rocket eBook",
+  "a": {
+   "name": "Rocket eBook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocket eBook (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Chumby",
+  "a": {
+   "name": "Chumby",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chumby (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Xohm",
+  "a": {
+   "name": "Xohm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xohm (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Pocket Rockers",
+  "a": {
+   "name": "Pocket Rockers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket Rockers (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "DVD-Audio",
+  "a": null,
+  "b": {
+   "name": "DVD-Audio",
+   "aliases": [
+    "DVD Audio",
+    "DVD-A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DVD-Audio (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Orkut",
+  "a": {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Orkut – social networking website. Discontinued on September 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Google OnHub",
+  "a": {
+   "name": "Google OnHub",
+   "aliases": [
+    "OnHub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google OnHub – stopped receiving support on December 19. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Google Video",
+  "a": {
+   "name": "Google Video",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Video Player – view videos from Google Video. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Nest Secure",
+  "a": {
+   "name": "Nest Secure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nest Secure – Pulled from Google Store in October 2020. Shut down on April 8. (Wikipedia page: List of Google products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Google Bulletin",
+  "a": null,
+  "b": {
+   "name": "Google Bulletin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Bulletin – \"Hyperlocal\" news service which allowed users to post news from their neighborhood. It was shut down on November 22. (Wikipedia page: List of Google products (list entries))"
+  },
+  "batch": "batch-05.txt"
+ }
+]

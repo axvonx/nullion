@@ -1,0 +1,57 @@
+{
+ "hardware-flaw": [
+  {
+   "name": "CMD640 bug",
+   "aliases": [
+    "CMD640"
+   ],
+   "judge": "race",
+   "evidence": "CMD640 (Wikipedia Category:Hardware bugs (article titles))"
+  },
+  {
+   "name": "Cyrix coma bug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cyrix coma bug (Wikipedia Category:Hardware bugs (article titles))"
+  },
+  {
+   "name": "Pentium F00F bug",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pentium F00F bug (Wikipedia Category:Hardware bugs (article titles))"
+  },
+  {
+   "name": "Pentium FDIV bug",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Pentium FDIV bug (Wikipedia Category:Hardware bugs (article titles))"
+  },
+  {
+   "name": "Rowhammer",
+   "aliases": [
+    "Row hammer"
+   ],
+   "judge": "leak",
+   "evidence": "Row hammer (Wikipedia Category:Hardware bugs (article titles))"
+  },
+  {
+   "name": "Red Ring of Death",
+   "aliases": [
+    "Xbox 360 overheating",
+    "E74 error"
+   ],
+   "judge": "off-by-one",
+   "evidence": "E74 error (Wikipedia page: Xbox 360 technical problems (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Pentium F00F bug",
+  "Rowhammer",
+  "Pentium FDIV bug"
+ ],
+ "bitflip_candidates": [
+  "CMD640 bug",
+  "Cyrix coma bug",
+  "Red Ring of Death"
+ ]
+}

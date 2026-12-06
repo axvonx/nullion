@@ -1,0 +1,122 @@
+[
+ {
+  "name": "bit",
+  "aliases": [
+   "binary digit",
+   "bits"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "byte",
+  "aliases": [
+   "bytes"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "octet",
+  "aliases": [
+   "octets"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "kilobyte",
+  "aliases": [
+   "kbyte",
+   "kilobytes"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "megabyte",
+  "aliases": [
+   "mbyte",
+   "megabytes"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "gigabyte",
+  "aliases": [
+   "gbyte",
+   "gigabytes",
+   "gig"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "terabyte",
+  "aliases": [
+   "tbyte",
+   "terabytes"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "petabyte",
+  "aliases": [
+   "pbyte",
+   "petabytes"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "kibibyte",
+  "aliases": [
+   "kib",
+   "kibibytes"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mebibyte",
+  "aliases": [
+   "mib",
+   "mebibytes"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "gibibyte",
+  "aliases": [
+   "gib",
+   "gibibytes"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "kilobit",
+  "aliases": [
+   "kbit",
+   "kilobits"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "megabit",
+  "aliases": [
+   "mbit",
+   "megabits"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "nibble",
+  "aliases": [
+   "nybble",
+   "nyble",
+   "half byte"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "word",
+  "aliases": [
+   "machine word",
+   "words"
+  ],
+  "tier": "npe"
+ }
+]

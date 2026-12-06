@@ -1,0 +1,77 @@
+{
+ "listings": [
+  {
+   "repo": "zint/zint",
+   "path": "backend",
+   "type": "file",
+   "exclude": "^(common|library|output|png|ps|svg|emf|gif|pcx|bmp|tif|raster|vector|dllversion|filemem|fonts|gs1|reedsol|rss_|large|zfile|zintconfig|config|eci|general_field|sjis|big5|gb2312|gb18030|gbk|ksx1001|dmatrix_|ultra_|tests|zint|0)"
+  },
+  {
+   "repo": "woo-j/OkapiBarcode",
+   "path": "src/main/java/uk/org/okapibarcode/backend",
+   "type": "file"
+  },
+  {
+   "repo": "zxing/zxing",
+   "path": "core/src/main/java/com/google/zxing/oned",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Barcodes",
+  "Category:Automatic identification and data capture",
+  "Category:Encodings"
+ ],
+ "wikilist": [
+  "Barcode"
+ ],
+ "context": [
+  "barcode",
+  "symbology",
+  "2D code"
+ ],
+ "covers": {
+  "linear retail and product codes": [
+   "zint/zint/backend",
+   "woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend",
+   "zxing/zxing/core/src/main/java/com/google/zxing/oned",
+   "Category:Barcodes",
+   "Barcode"
+  ],
+  "linear industrial and general-purpose codes": [
+   "zint/zint/backend",
+   "woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend",
+   "zxing/zxing/core/src/main/java/com/google/zxing/oned",
+   "Category:Barcodes",
+   "Barcode"
+  ],
+  "stacked and composite codes": [
+   "zint/zint/backend",
+   "woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend",
+   "Category:Barcodes",
+   "Category:Automatic identification and data capture",
+   "Barcode"
+  ],
+  "matrix (2D) codes": [
+   "zint/zint/backend",
+   "woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend",
+   "Category:Barcodes",
+   "Category:Automatic identification and data capture",
+   "Category:Encodings",
+   "Barcode"
+  ],
+  "postal codes": [
+   "zint/zint/backend",
+   "woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend",
+   "Category:Barcodes",
+   "Barcode"
+  ],
+  "GS1 DataBar family": [
+   "zint/zint/backend",
+   "woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend",
+   "zxing/zxing/core/src/main/java/com/google/zxing/oned",
+   "Category:Barcodes",
+   "Barcode"
+  ]
+ }
+}

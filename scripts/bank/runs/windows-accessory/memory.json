@@ -1,0 +1,1120 @@
+{
+ "subkinds": [
+  {
+   "name": "accessories and editors",
+   "answers": [
+    {
+     "name": "Notepad",
+     "aliases": [
+      "notepad.exe",
+      "Windows Notepad"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Paint",
+     "aliases": [
+      "MS Paint",
+      "Microsoft Paint",
+      "mspaint"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Calculator",
+     "aliases": [
+      "calc",
+      "Windows Calculator",
+      "calc.exe"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "WordPad",
+     "aliases": [
+      "Word Pad",
+      "write.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snipping Tool",
+     "aliases": [
+      "Snipping",
+      "Snip tool"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sticky Notes",
+     "aliases": [
+      "Stickies",
+      "Microsoft Sticky Notes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Character Map",
+     "aliases": [
+      "charmap",
+      "charmap.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Write",
+     "aliases": [
+      "Windows Write",
+      "Microsoft Write"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Paint 3D",
+     "aliases": [
+      "3D Paint",
+      "Microsoft Paint 3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Snip & Sketch",
+     "aliases": [
+      "Snip and Sketch",
+      "Snip n Sketch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Paintbrush",
+     "aliases": [
+      "PBrush",
+      "Windows Paintbrush"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cardfile",
+     "aliases": [
+      "Card file",
+      "cardfile.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Object Packager",
+     "aliases": [
+      "Packager",
+      "packager.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Private Character Editor",
+     "aliases": [
+      "eudcedit",
+      "EUDC editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Imaging",
+     "aliases": [
+      "Imaging for Windows",
+      "Kodak Imaging",
+      "Wang Imaging"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications",
+     "why": "ReactOS reimplementations of Windows accessories"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "why": "Windows bundled components"
+    }
+   ]
+  },
+  {
+   "name": "bundled games",
+   "answers": [
+    {
+     "name": "Minesweeper",
+     "aliases": [
+      "Mine Sweeper",
+      "winmine",
+      "Microsoft Minesweeper"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Solitaire",
+     "aliases": [
+      "Klondike",
+      "sol.exe",
+      "Windows Solitaire"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FreeCell",
+     "aliases": [
+      "Free Cell",
+      "freecell.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hearts",
+     "aliases": [
+      "Windows Hearts",
+      "Microsoft Hearts"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Space Cadet Pinball",
+     "aliases": [
+      "3D Pinball",
+      "Pinball",
+      "3D Pinball Space Cadet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Spider Solitaire",
+     "aliases": [
+      "Spider",
+      "Windows Spider Solitaire"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Reversi",
+     "aliases": [
+      "Windows Reversi",
+      "Microsoft Reversi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chess Titans",
+     "aliases": [
+      "Windows Chess",
+      "Chess"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mahjong Titans",
+     "aliases": [
+      "Mahjong",
+      "Windows Mahjong"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Purble Place",
+     "aliases": [
+      "Purble"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "InkBall",
+     "aliases": [
+      "Ink Ball"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Solitaire Collection",
+     "aliases": [
+      "Solitaire Collection",
+      "MS Solitaire Collection"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Internet Backgammon",
+     "aliases": [
+      "MSN Backgammon",
+      "Backgammon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Internet Checkers",
+     "aliases": [
+      "MSN Checkers",
+      "Checkers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Internet Spades",
+     "aliases": [
+      "MSN Spades",
+      "Spades"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Internet Reversi",
+     "aliases": [
+      "MSN Reversi"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications/games",
+     "why": "ReactOS clones of bundled games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft games",
+     "why": "Microsoft games incl. Windows-bundled ones"
+    }
+   ]
+  },
+  {
+   "name": "communication and internet",
+   "answers": [
+    {
+     "name": "Internet Explorer",
+     "aliases": [
+      "IE",
+      "MSIE",
+      "iexplore"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft Edge",
+     "aliases": [
+      "Edge",
+      "Edge browser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Outlook Express",
+     "aliases": [
+      "OE",
+      "msimn"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Messenger",
+     "aliases": [
+      "MSN Messenger",
+      "msmsgs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HyperTerminal",
+     "aliases": [
+      "Hyper Terminal",
+      "hypertrm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NetMeeting",
+     "aliases": [
+      "Net Meeting",
+      "Microsoft NetMeeting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Phone Dialer",
+     "aliases": [
+      "Dialer",
+      "dialer.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Mail",
+     "aliases": [
+      "Vista Mail",
+      "Microsoft Windows Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Telnet",
+     "aliases": [
+      "telnet.exe",
+      "Telnet client"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Remote Desktop Connection",
+     "aliases": [
+      "RDP",
+      "mstsc",
+      "Remote Desktop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Fax and Scan",
+     "aliases": [
+      "Fax and Scan",
+      "WFS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Chat",
+     "aliases": [
+      "Comic Chat",
+      "MS Chat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MSN Explorer",
+     "aliases": [
+      "MSN 8"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Messaging",
+     "aliases": [
+      "Microsoft Exchange Inbox",
+      "Exchange client",
+      "Windows Inbox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Personal Web Server",
+     "aliases": [
+      "PWS",
+      "Microsoft Personal Web Server"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Direct Cable Connection",
+     "aliases": [
+      "DirectCable",
+      "Direct Cable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Address Book",
+     "aliases": [
+      "Address Book",
+      "wab.exe"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet Explorer",
+     "why": "IE family and related"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows web browsers",
+     "why": "Browsers incl. bundled ones"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications/network",
+     "why": "ReactOS network tools"
+    }
+   ]
+  },
+  {
+   "name": "multimedia",
+   "answers": [
+    {
+     "name": "Windows Media Player",
+     "aliases": [
+      "WMP",
+      "Media Player",
+      "wmplayer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Movie Maker",
+     "aliases": [
+      "Movie Maker",
+      "WMM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sound Recorder",
+     "aliases": [
+      "sndrec32",
+      "Windows Sound Recorder"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Media Center",
+     "aliases": [
+      "Media Center",
+      "WMC",
+      "Vista Media Center"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Photo Gallery",
+     "aliases": [
+      "Photo Gallery",
+      "Vista Photo Gallery"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Groove Music",
+     "aliases": [
+      "Groove",
+      "Xbox Music"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Photo Viewer",
+     "aliases": [
+      "Photo Viewer",
+      "Windows 7 Photo Viewer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows DVD Maker",
+     "aliases": [
+      "DVD Maker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Movies & TV",
+     "aliases": [
+      "Movies and TV",
+      "Films & TV",
+      "Xbox Video"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Voice Recorder",
+     "aliases": [
+      "Windows Voice Recorder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CD Player",
+     "aliases": [
+      "cdplayer",
+      "Windows CD Player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Volume Control",
+     "aliases": [
+      "sndvol",
+      "Volume Mixer",
+      "sndvol32"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Picture and Fax Viewer",
+     "aliases": [
+      "Picture and Fax Viewer",
+      "shimgvw"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Media Player 6.4",
+     "aliases": [
+      "mplay32",
+      "Old Media Player"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows media players",
+     "why": "Windows media players"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft Windows multimedia technology",
+     "why": "Multimedia tools and tech"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications",
+     "why": "sndrec32, mplay32, sndvol32 clones"
+    }
+   ]
+  },
+  {
+   "name": "system utilities users run directly",
+   "answers": [
+    {
+     "name": "Task Manager",
+     "aliases": [
+      "taskmgr",
+      "Windows Task Manager"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "File Explorer",
+     "aliases": [
+      "Windows Explorer",
+      "Explorer",
+      "explorer.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Control Panel",
+     "aliases": [
+      "control.exe",
+      "Windows Control Panel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Command Prompt",
+     "aliases": [
+      "cmd",
+      "cmd.exe",
+      "DOS prompt",
+      "MS-DOS Prompt"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Registry Editor",
+     "aliases": [
+      "regedit",
+      "regedit.exe",
+      "regedt32"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Terminal",
+     "aliases": [
+      "wt.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PowerShell",
+     "aliases": [
+      "Windows PowerShell",
+      "powershell.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Disk Defragmenter",
+     "aliases": [
+      "Defrag",
+      "defrag.exe",
+      "Defragment"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ping",
+     "aliases": [
+      "ping.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ipconfig",
+     "aliases": [
+      "ipconfig.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Settings",
+     "aliases": [
+      "Windows Settings",
+      "PC Settings"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Disk Cleanup",
+     "aliases": [
+      "cleanmgr",
+      "Disk Cleanup Utility"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ScanDisk",
+     "aliases": [
+      "Scan Disk",
+      "scandisk.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Backup",
+     "aliases": [
+      "Windows Backup",
+      "NTBackup",
+      "Backup and Restore"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System Restore",
+     "aliases": [
+      "rstrui",
+      "Restore Points"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Resource Monitor",
+     "aliases": [
+      "resmon",
+      "Windows Resource Monitor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System Configuration",
+     "aliases": [
+      "msconfig",
+      "msconfig.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Defender",
+     "aliases": [
+      "Windows Security",
+      "Microsoft Defender"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "chkdsk",
+     "aliases": [
+      "check disk",
+      "chkdsk.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xcopy",
+     "aliases": [
+      "xcopy.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "robocopy",
+     "aliases": [
+      "Robust File Copy",
+      "robocopy.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Program Manager",
+     "aliases": [
+      "progman",
+      "Progman.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "File Manager",
+     "aliases": [
+      "winfile",
+      "Windows File Manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dr. Watson",
+     "aliases": [
+      "Dr Watson",
+      "drwtsn32",
+      "Doctor Watson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DriveSpace",
+     "aliases": [
+      "Drive Space",
+      "DoubleSpace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System Monitor",
+     "aliases": [
+      "sysmon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QBasic",
+     "aliases": [
+      "Q Basic",
+      "qbasic.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MS-DOS Editor",
+     "aliases": [
+      "edit.com",
+      "DOS Edit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications/cmdutils",
+     "why": "ReactOS command-line tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows commands",
+     "why": "Windows command-line programs"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/system",
+     "why": "ReactOS system programs"
+    }
+   ]
+  },
+  {
+   "name": "bundled Store-era apps",
+   "answers": [
+    {
+     "name": "Mail",
+     "aliases": [
+      "Windows Mail app",
+      "Mail app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Calendar",
+     "aliases": [
+      "Windows Calendar app",
+      "Calendar app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Maps",
+     "aliases": [
+      "Windows Maps",
+      "Bing Maps"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Photos",
+     "aliases": [
+      "Microsoft Photos",
+      "Windows Photos"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Clock",
+     "aliases": [
+      "Alarms & Clock",
+      "Alarms and Clock"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Weather",
+     "aliases": [
+      "MSN Weather",
+      "Bing Weather"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xbox",
+     "aliases": [
+      "Xbox app",
+      "Xbox Console Companion"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft Store",
+     "aliases": [
+      "Windows Store",
+      "Store"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cortana",
+     "aliases": [
+      "Cortana app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microsoft To Do",
+     "aliases": [
+      "To Do",
+      "Wunderlist"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Skype",
+     "aliases": [
+      "Skype app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Phone Link",
+     "aliases": [
+      "Your Phone",
+      "Your Phone Companion"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Camera",
+     "aliases": [
+      "Windows Camera"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "People",
+     "aliases": [
+      "People app",
+      "Contacts"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xbox Game Bar",
+     "aliases": [
+      "Game Bar",
+      "Game DVR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OneDrive",
+     "aliases": [
+      "SkyDrive",
+      "Microsoft OneDrive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Reading List",
+     "aliases": [
+      "Windows Reading List"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scan",
+     "aliases": [
+      "Windows Scan",
+      "Scan app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Food & Drink",
+     "aliases": [
+      "Food and Drink",
+      "Bing Food & Drink"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Universal Windows Platform apps",
+     "why": "UWP apps incl. bundled ones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "why": "Bundled Windows components"
+    }
+   ]
+  },
+  {
+   "name": "desktop gadgets and helpers",
+   "answers": [
+    {
+     "name": "Narrator",
+     "aliases": [
+      "Windows Narrator",
+      "narrator.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "On-Screen Keyboard",
+     "aliases": [
+      "OSK",
+      "Onscreen Keyboard",
+      "osk.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Magnifier",
+     "aliases": [
+      "Windows Magnifier",
+      "magnify.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Calendar",
+     "aliases": [
+      "Vista Calendar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Sidebar",
+     "aliases": [
+      "Sidebar",
+      "Desktop Gadgets",
+      "Vista Sidebar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Speech Recognition",
+     "aliases": [
+      "Speech Recognition",
+      "WSR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clipboard Viewer",
+     "aliases": [
+      "ClipBook Viewer",
+      "clipbrd",
+      "ClipBook"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Journal",
+     "aliases": [
+      "Journal",
+      "Journal Note"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Math Input Panel",
+     "aliases": [
+      "Math Input"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Easy Transfer",
+     "aliases": [
+      "Easy Transfer",
+      "migwiz"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Utility Manager",
+     "aliases": [
+      "utilman",
+      "Ease of Access Utility Manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3D Pipes",
+     "aliases": [
+      "Pipes screensaver",
+      "3D Pipes screensaver"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications",
+     "why": "ReactOS magnifier, osk and helper clones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "why": "Includes accessibility and gadget components"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

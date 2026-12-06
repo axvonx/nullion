@@ -1,0 +1,2655 @@
+{
+ "sql-keyword": [
+  {
+   "name": "SELECT",
+   "aliases": [
+    "Select (SQL)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "FROM",
+   "aliases": [
+    "From (SQL)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WHERE",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "INSERT",
+   "aliases": [
+    "Insert (SQL)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UPDATE",
+   "aliases": [
+    "Update (SQL)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DELETE",
+   "aliases": [
+    "Delete (SQL)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "JOIN",
+   "aliases": [
+    "Join (SQL)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GROUP BY",
+   "aliases": [
+    "Group by (SQL)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ORDER BY",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HAVING",
+   "aliases": [
+    "Having (SQL)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DISTINCT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "UNION",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CREATE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DROP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ALTER",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TABLE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AND",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NOT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NULL",
+   "aliases": [
+    "Null (SQL)",
+    "NULLS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LIKE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SET",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "VALUES",
+   "aliases": [
+    "VALUE"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "INTO",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ON",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "INNER JOIN",
+   "aliases": [
+    "inner"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LEFT JOIN",
+   "aliases": [
+    "left"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "RIGHT JOIN",
+   "aliases": [
+    "right"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ASC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DESC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "INDEX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VIEW",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LIMIT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CASE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EXISTS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TRUNCATE",
+   "aliases": [
+    "Truncate (SQL)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PRIMARY KEY",
+   "aliases": [
+    "primary"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FOREIGN KEY",
+   "aliases": [
+    "foreign"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "UNIQUE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CHECK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DEFAULT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "REFERENCES",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CONSTRAINT",
+   "aliases": [
+    "CONSTRAINTS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CASCADE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TRIGGER",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OFFSET",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BETWEEN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FULL JOIN",
+   "aliases": [
+    "full"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OUTER JOIN",
+   "aliases": [
+    "outer"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CROSS JOIN",
+   "aliases": [
+    "cross"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EXCEPT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "INTERSECT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GRANT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "REVOKE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "COMMIT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ROLLBACK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BEGIN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TRANSACTION",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WHEN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "THEN",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ELSE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "END",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ANY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ALL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SOME",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TRUE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FALSE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DATABASE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SCHEMA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SEQUENCE",
+   "aliases": [
+    "SEQUENCES"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "COLUMN",
+   "aliases": [
+    "COLUMNS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ADD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FOR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TO",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WITH",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OVER",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MERGE",
+   "aliases": [
+    "Merge (SQL)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LOCK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SAVEPOINT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NATURAL JOIN",
+   "aliases": [
+    "natural"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "USING",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EXPLAIN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ANALYZE",
+   "aliases": [
+    "analyse"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VACUUM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DECLARE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CURSOR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PROCEDURE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FUNCTION",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CALL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "COPY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TEMPORARY",
+   "aliases": [
+    "temp"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "USER",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RETURNING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LATERAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PARTITION BY",
+   "aliases": [
+    "partition"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RECURSIVE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WINDOW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FETCH",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ILIKE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ROW",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ROWS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RANGE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UNBOUNDED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PRECEDING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FOLLOWING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CURRENT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FILTER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CUBE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ROLLUP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GROUPING SETS",
+   "aliases": [
+    "sets"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GROUPS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CONFLICT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NOTHING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MATCHED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MATCH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MATERIALIZED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REFRESH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REINDEX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CLUSTER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RENAME",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RESTRICT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DEFERRABLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "INITIALLY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DEFERRED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IMMEDIATE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISOLATION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LEVEL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SERIALIZABLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REPEATABLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "COMMITTED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UNCOMMITTED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "READ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WRITE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ONLY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PREPARE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EXECUTE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DEALLOCATE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DISCARD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LISTEN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NOTIFY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UNLISTEN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CHECKPOINT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "COMMENT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DOMAIN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TYPE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ROLE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "POLICY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TABLESPACE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EXTENSION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RULE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AFTER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BEFORE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "INSTEAD OF",
+   "aliases": [
+    "instead"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EACH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REFERENCING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NEW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OLD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RETURN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RETURNS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LANGUAGE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CONTINUE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LOCAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GLOBAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SESSION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "START",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WORK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CHAIN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FIRST",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LAST",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NEXT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PRIOR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ABSOLUTE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RELATIVE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SCROLL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CLOSE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MOVE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HOLD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "INOUT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OUT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "COLLATE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ESCAPE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SIMILAR TO",
+   "aliases": [
+    "similar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OVERLAPS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISNULL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NOTNULL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SYMMETRIC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ASYMMETRIC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GENERATED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ALWAYS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IDENTITY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STORED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VIRTUAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "INCREMENT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MINVALUE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MAXVALUE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CYCLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CACHE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RESTART",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OWNED BY",
+   "aliases": [
+    "owned"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UNLOGGED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "INHERITS",
+   "aliases": [
+    "INHERIT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PARTIAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SIMPLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EXCLUDE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "INCLUDE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TIES",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NO ACTION",
+   "aliases": [
+    "action"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AUTHORIZATION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ASSERTION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LEADING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TRAILING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BOTH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SEARCH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BREADTH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DEPTH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WITHOUT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WITHIN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NOWAIT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SKIP LOCKED",
+   "aliases": [
+    "skip",
+    "locked"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SHARE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EXCLUSIVE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ACCESS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MODE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SECURITY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DEFINER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "INVOKER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IMMUTABLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STABLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VOLATILE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PARALLEL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STRICT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "COST",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VERBOSE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FORCE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DISABLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENABLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VALIDATE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ATTACH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DETACH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IMPORT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OPTION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OPERATOR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PRIVILEGES",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ADMIN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OWNER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SERVER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WRAPPER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TRANSFORM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ROUTINE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PUBLICATION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SUBSCRIPTION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SNAPSHOT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STATISTICS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TABLESAMPLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ORDINALITY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NESTED",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PASSING",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PATH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EMPTY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CONDITIONAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNCONDITIONAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OMIT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KEEP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UESCAPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LEAKPROOF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "ASENSITIVE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INSENSITIVE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OIDS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SETOF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VARIADIC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PERIOD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENFORCED",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RESPECT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IGNORE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ABORT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ATOMIC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DELIMITER",
+   "aliases": [
+    "delimiters"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FREEZE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STDIN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STDOUT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PROCEDURAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HANDLER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VALIDATOR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRUSTED",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENCRYPTED",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REASSIGN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNKNOWN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OVERRIDING",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLACING",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CALLED ON NULL INPUT",
+   "aliases": [
+    "called"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CHARACTERISTICS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BACKWARD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FORWARD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DICTIONARY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PARSER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TEMPLATE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CONFIGURATION",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CONVERSION",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COLLATION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EVENT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MAPPING",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOGGED",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STORAGE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SYSTEM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EXTERNAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VARYING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PRECISION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CATALOG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CONNECTION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EXCLUDING",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INCLUDING",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEFAULTS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DATA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KEY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LABEL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LARGE OBJECT",
+   "aliases": [
+    "large"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LOAD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LOCATION",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SHOW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RESET",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FORMAT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENCODING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ASSIGNMENT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCALAR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VALID",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ERROR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PRESERVE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INPUT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OTHERS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OFF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NONE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NAMES",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OBJECT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CLASS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FAMILY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATTRIBUTE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZONE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IF",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DO",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "REPLACE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RELEASE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ARRAY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CONCURRENTLY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PASSWORD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AGGREGATE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CAST",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "QUOTES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LSN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "NFC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFKC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFKD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STANDALONE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WHITESPACE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STRIP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FINALIZE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REPACK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ABSENT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HEADER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INLINE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SUPPORT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNENCRYPTED",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNTIL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEPENDS ON",
+   "aliases": [
+    "depends"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COMPRESSION",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DOCUMENT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CONTENT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NATIONAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TARGET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOURCE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXPRESSION",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMPLICIT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PREPARED",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLAN",
+   "aliases": [
+    "PLANS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "INDENT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NAME",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VERSION",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "METHOD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSTEM_USER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION_USER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STRING",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "YEAR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MONTH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DAY",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HOUR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MINUTE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SECOND",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "YES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GROUPING",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ENUM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TREAT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REPLICA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STATEMENT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OPTIONS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WAIT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SQL",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "ALSO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PARAMETER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PROGRAM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REF",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "NULL ← NULLS",
+   "VALUES ← VALUE",
+   "CONSTRAINT ← CONSTRAINTS",
+   "SEQUENCE ← SEQUENCES",
+   "COLUMN ← COLUMNS",
+   "INHERITS ← INHERIT",
+   "PLAN ← PLANS"
+  ],
+  "decisions": [
+   {
+    "a": "SELECT",
+    "b": "DELETE",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SELECT",
+    "b": "SQL",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FROM",
+    "b": "SQL",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "INSERT",
+    "b": "IS",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "INSERT",
+    "b": "SQL",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UPDATE",
+    "b": "SQL",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DELETE",
+    "b": "SQL",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JOIN",
+    "b": "INNER JOIN",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JOIN",
+    "b": "LEFT JOIN",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JOIN",
+    "b": "RIGHT JOIN",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JOIN",
+    "b": "FULL JOIN",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JOIN",
+    "b": "OUTER JOIN",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JOIN",
+    "b": "CROSS JOIN",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JOIN",
+    "b": "NATURAL JOIN",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JOIN",
+    "b": "SQL",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GROUP BY",
+    "b": "GROUPS",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GROUP BY",
+    "b": "SQL",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HAVING",
+    "b": "SQL",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TABLE",
+    "b": "TABLESPACE",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TABLE",
+    "b": "TABLESAMPLE",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NULL",
+    "b": "NULLS",
+    "score": 1.07,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "NULL",
+    "b": "CALLED ON NULL INPUT",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NULL",
+    "b": "SQL",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VALUES",
+    "b": "VALUE",
+    "score": 1.08,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "TRUNCATE",
+    "b": "SQL",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PRIMARY KEY",
+    "b": "KEY",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FOREIGN KEY",
+    "b": "KEY",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CHECK",
+    "b": "CHECKPOINT",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DEFAULT",
+    "b": "DEFAULTS",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "REFERENCES",
+    "b": "REFERENCING",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CONSTRAINT",
+    "b": "CONSTRAINTS",
+    "score": 1.18,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "COMMIT",
+    "b": "COMMITTED",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COMMIT",
+    "b": "COMMENT",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DATABASE",
+    "b": "DATA",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SEQUENCE",
+    "b": "SEQUENCES",
+    "score": 1.05,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "COLUMN",
+    "b": "COLUMNS",
+    "score": 1.09,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "WITH",
+    "b": "WITHOUT",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WITH",
+    "b": "WITHIN",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OVER",
+    "b": "OVERLAPS",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OVER",
+    "b": "OVERRIDING",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MERGE",
+    "b": "SQL",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LOCK",
+    "b": "SKIP LOCKED",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PROCEDURE",
+    "b": "PROCEDURAL",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CALL",
+    "b": "CALLED ON NULL INPUT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TEMPORARY",
+    "b": "TEMPLATE",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USER",
+    "b": "SYSTEM_USER",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "USER",
+    "b": "SESSION_USER",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RETURNING",
+    "b": "RETURN",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RETURNING",
+    "b": "RETURNS",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GROUPING SETS",
+    "b": "GROUPING",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MATCHED",
+    "b": "MATCH",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RESTRICT",
+    "b": "RESTART",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DEFERRABLE",
+    "b": "DEFERRED",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PREPARE",
+    "b": "PREPARED",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "TABLESPACE",
+    "b": "TABLESAMPLE",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RETURN",
+    "b": "RETURNS",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SESSION",
+    "b": "SESSION_USER",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "COLLATE",
+    "b": "COLLATION",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STORED",
+    "b": "STORAGE",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OWNED BY",
+    "b": "OWNER",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "INHERITS",
+    "b": "INHERIT",
+    "score": 1.08,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "EXCLUDE",
+    "b": "EXCLUSIVE",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EXCLUDE",
+    "b": "EXCLUDING",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "INCLUDE",
+    "b": "INCLUDING",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VALIDATE",
+    "b": "VALIDATOR",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VALIDATE",
+    "b": "VALID",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OPTION",
+    "b": "OPTIONS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VALIDATOR",
+    "b": "VALID",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CALLED ON NULL INPUT",
+    "b": "INPUT",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SYSTEM",
+    "b": "SYSTEM_USER",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LARGE OBJECT",
+    "b": "OBJECT",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "NAMES",
+    "b": "NAME",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLANS",
+    "b": "PLAN",
+    "score": 1.12,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "SYSTEM_USER",
+    "b": "SESSION_USER",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "sql-keyword": [
+   "SQL"
+  ]
+ }
+}

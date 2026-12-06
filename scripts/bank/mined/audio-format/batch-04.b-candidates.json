@@ -1,0 +1,724 @@
+{
+ "audio-format": [
+  {
+   "name": "AAC",
+   "aliases": [
+    "AAC-LC",
+    "Advanced Audio Coding"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "HE-AAC",
+   "aliases": [
+    "HE-AAC v1",
+    "AAC+"
+   ],
+   "judge": "race",
+   "evidence": "AAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "AC-3",
+   "aliases": [
+    "AC3",
+    "Dolby Digital"
+   ],
+   "judge": "leak",
+   "evidence": "AC-3 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "E-AC-3",
+   "aliases": [
+    "E-AC3",
+    "Enhanced AC-3",
+    "Dolby Digital Plus"
+   ],
+   "judge": "race",
+   "evidence": "Enhanced AC-3 (E-AC-3) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "AC-4",
+   "aliases": [
+    "AC4"
+   ],
+   "judge": "race",
+   "evidence": "AC-4 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "ALAC",
+   "aliases": [
+    "Apple Lossless"
+   ],
+   "judge": "leak",
+   "evidence": "ALAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "MPEG-4 ALS",
+   "aliases": [
+    "ALS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ALS (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "MPEG-4 SLS",
+   "aliases": [
+    "SLS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SLS (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  {
+   "name": "AMBE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMBE (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "AMR",
+   "aliases": [
+    "AMR-NB"
+   ],
+   "judge": "leak",
+   "evidence": "AMR (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "AMR-WB",
+   "aliases": [
+    "G.722.2",
+    "AMR-WB (G.722.2)"
+   ],
+   "judge": "race",
+   "evidence": "AMR-WB (G.722.2) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "AMR-WB+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMR-WB (G.722.2) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "aptX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "aptX (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Enhanced aptX",
+   "aliases": [
+    "E-aptX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "E-aptX (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "ATRAC",
+   "aliases": [
+    "ATRAC1"
+   ],
+   "judge": "leak",
+   "evidence": "ATRAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "ATRAC3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ATRAC3 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "ATRAC3plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATRAC3plus (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "ATRAC9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATRAC9 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "ATRAC Advanced Lossless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATRAC Advanced Lossless (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "BroadVoice",
+   "aliases": [
+    "BV16",
+    "BV32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BroadVoice (BV16, BV32) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "CELT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CELT (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Codec2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Codec2 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Eclipsa Audio",
+   "aliases": [
+    "IAMF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eclipsa Audio (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Encodec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Encodec (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "EVS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EVS (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "FLAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.711",
+   "aliases": [
+    "A-law",
+    "μ-law",
+    "mu-law",
+    "A-law PCM",
+    "μ-law PCM"
+   ],
+   "judge": "leak",
+   "evidence": "G.711 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.711.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.711.0 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.711.1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.711.1 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.722",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AMR-WB (G.722.2) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.722.1",
+   "aliases": [
+    "Siren 7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.722.1 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.722.1C",
+   "aliases": [
+    "Siren 14"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Siren 14 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.723",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.723.1 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.723.1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "G.723.1 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.726",
+   "aliases": [
+    "G.721"
+   ],
+   "judge": "race",
+   "evidence": "G.726 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.727",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.727 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.728",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.728 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.729",
+   "aliases": [
+    "G.729D",
+    "G.729E"
+   ],
+   "judge": "leak",
+   "evidence": "G.729 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.729.1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.729.1 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.718",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.718 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "G.719",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.719 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "GSM-FR",
+   "aliases": [
+    "GSM 06.10",
+    "GSM Full Rate"
+   ],
+   "judge": "race",
+   "evidence": "GSM-FR (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "GSM-HR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GSM-HR (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "GSM-EFR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GSM-EFR (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "iLBC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iLBC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "iSAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iSAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "LA",
+   "aliases": [
+    "Lossless Audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LA (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "LC3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LC3 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "LDAC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LDAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "LHDC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LHDC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "L2HC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "L2HC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Lyra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lyra (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "race",
+   "evidence": "Monkey's Audio (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "MP1",
+   "aliases": [
+    "MPEG Audio Layer I"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MP1 (MPEG-1/2 Audio Layer I) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "MP2",
+   "aliases": [
+    "MPEG Audio Layer II"
+   ],
+   "judge": "leak",
+   "evidence": "MP2 (MPEG-1/2 Audio Layer II) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "MP3",
+   "aliases": [
+    "MPEG Audio Layer III"
+   ],
+   "judge": "off-by-one",
+   "evidence": "MP3 (MPEG-1/2/2.5 Audio Layer III) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "MPEG-H 3D Audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPEG-H 3D Audio (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Musepack",
+   "aliases": [
+    "MPC"
+   ],
+   "judge": "leak",
+   "evidence": "Musepack (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Nellymoser Asao",
+   "aliases": [
+    "Asao"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nellymoser Asao (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "OptimFROG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OptimFROG (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Opus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Opus (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "OSQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OSQ (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "QOA",
+   "aliases": [
+    "Quite OK Audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QOA (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Sac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iSAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Satin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Satin (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "SBC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SBC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Shorten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shorten (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "SILK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SILK (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "SNAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Speex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Speex (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "SVOPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SVOPC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "TTA",
+   "aliases": [
+    "True Audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "True Audio (TTA) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "TSAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TSAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "TAK",
+   "aliases": [
+    "Tom's lossless Audio Kompressor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tom's lossless Audio Kompressor (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "TwinVQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TwinVQ (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "USAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Vorbis",
+   "aliases": [
+    "Ogg Vorbis"
+   ],
+   "judge": "npe",
+   "evidence": "Vorbis (Ogg) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "WAV",
+   "aliases": [
+    "WAVE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "WAV (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "WavPack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WavPack (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "WMA",
+   "aliases": [
+    "Windows Media Audio"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Media Audio (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "WMA Lossless",
+   "aliases": [
+    "Windows Media Audio Lossless"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Media Audio Lossless (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "WMA Pro",
+   "aliases": [
+    "Windows Media Audio Pro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Media Audio Pro (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "WMA Voice",
+   "aliases": [
+    "Windows Media Audio Voice"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Media Audio Voice (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "RealAudio",
+   "aliases": [
+    "Cook Codec"
+   ],
+   "judge": "leak",
+   "evidence": "RealAudio (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "RealAudio Lossless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RealAudio Lossless (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "8SVX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "8SVX (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "DTS",
+   "aliases": [
+    "DCA"
+   ],
+   "judge": "leak",
+   "evidence": "DCA aka DTS (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "DTS-HD Master Audio",
+   "aliases": [
+    "DTS-HD"
+   ],
+   "judge": "race",
+   "evidence": "DTS-HD (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "Dolby TrueHD",
+   "aliases": [
+    "TrueHD",
+    "MLP",
+    "Meridian Lossless Packing"
+   ],
+   "judge": "race",
+   "evidence": "Meridian Lossless Packing (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "TrueSpeech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Truespeech (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "QCELP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QCELP (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "HVXC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HVXC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "VMR-WB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VMR-WB (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "LPAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LPAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "QDesign Music",
+   "aliases": [
+    "QDesign Music 1 and 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QDesign Music 1 and 2 (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  {
+   "name": "PCM",
+   "aliases": [
+    "LPCM",
+    "raw PCM"
+   ],
+   "judge": "npe",
+   "evidence": "LPCM (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  {
+   "name": "Microsoft ADPCM",
+   "aliases": [
+    "ADPCM"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft ADPCM (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  {
+   "name": "SWF ADPCM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FLV only supports AAC, MP3, LPCM, A-law PCM, μ-law PCM, Speex, Asao and SWF ADPCM. (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  {
+   "name": "Ogg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Vorbis (Ogg) (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  {
+   "name": "RIFF",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RIFF (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  {
+   "name": "ASF",
+   "aliases": [
+    "Advanced Systems Format"
+   ],
+   "judge": "leak",
+   "evidence": "Advanced Systems Format (ASF) (Wikipedia page: Comparison of container formats (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Speex",
+  "ATRAC",
+  "Musepack"
+ ],
+ "bitflip_candidates": [
+  "Nellymoser Asao",
+  "Codec2",
+  "QOA"
+ ]
+}

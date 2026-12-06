@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": "Mugen Puchipuchi",
+  "why": "oddity: An electronic keychain that simulates endlessly popping bubble wrap, with a random sound effect every 100th pop; it sold over a million units in Japan."
+ },
+ "womm": [],
+ "womm_none": "the sceptic dropped every proposed pick (below)",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Teen Talk Barbie",
+    "why": "other: In 1992 some Teen Talk Barbies said 'Math class is tough!', which drew protests that led Mattel to offer exchanges, and the Barbie Liberation Organization later swapped voice boxes between Teen Talk Barbies and talking G.I. Joes."
+   },
+   {
+    "name": "My Friend Cayla",
+    "why": "cautionary: In 2017 Germany's Federal Network Agency classed My Friend Cayla as an illegal concealed surveillance device and urged parents to destroy it."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Mindflex",
+    "kind": "insider",
+    "why": "An EEG-controlled toy that hackers modded for brain-computer experiments, so some players would type it to show off, but its reputation is not widely established."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A chip-driven electronic keychain toy from Bandai (2007) with a sound chip and a counter, sold as a toy; it is not mechanical-only. The case against membership is that it is a one-function stress-relief novelty rather than a game, but the scope's interactive and novelty toy reading covers it.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Bandai's Mugen Puchipuchi ('infinite bubble wrap') is an electronic keychain that simulates popping bubble wrap forever, playing a random sound effect on every 100th pop, and it sold over a million units in Japan.",
+   "why": "Players outside Japanese novelty-toy circles almost never type it, and they are not reaching for an obvious answer. The case against it is that the story is just 'a gadget that pops fake bubble wrap', but that is a genuine, retold oddity, not mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Mugen Puchipuchi",
+    "member": true,
+    "member_why": "Chip-driven electronic novelty toy (Bandai keychain with sound chip and pop counter).",
+    "kind": "oddity",
+    "famous_for": "An electronic keychain that simulates endlessly popping bubble wrap, with a random sound effect every 100th pop; it sold over a million units in Japan.",
+    "why": "A Japan-centric novelty that Western players almost never recall, yet the bubble-wrap premise lands instantly when revealed."
+   },
+   {
+    "name": "Teen Talk Barbie",
+    "member": true,
+    "member_why": "Talking doll driven by a voice chip that picked 4 of 270 phrases per doll.",
+    "kind": "other",
+    "famous_for": "In 1992 some Teen Talk Barbies said 'Math class is tough!', which drew protests that led Mattel to offer exchanges, and the Barbie Liberation Organization later swapped voice boxes between Teen Talk Barbies and talking G.I. Joes.",
+    "why": "Players type Furby or Tickle Me Elmo, not this specific Barbie model, though the controversy is widely retold."
+   },
+   {
+    "name": "My Friend Cayla",
+    "member": true,
+    "member_why": "Internet-connected talking doll with an onboard microphone, speaker and Bluetooth chip.",
+    "kind": "cautionary",
+    "famous_for": "In 2017 Germany's Federal Network Agency classed My Friend Cayla as an illegal concealed surveillance device and urged parents to destroy it.",
+    "why": "A short-lived 2014-era doll that few players remember by name, although the ban story is a well-known security cautionary tale."
+   }
+  ],
+  "recommended": "Mugen Puchipuchi",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "Nabaztag",
+   "kind": "insider",
+   "why": "The Wi-Fi rabbit that was an early 'Internet of Things' icon and a hacker favourite, so it is a deep cut that signals you know the field from the inside, though it is only moderately known.",
+   "sceptic": "Strongest case against: it is a mid-depth, mostly obscure answer that few tech-literate players would type sincerely, and it fails test 2 as too obscure to signal anything; the 'early IoT icon' story is real but is a niche fact rather than a widely recognised in-joke or shibboleth, and the category's usual clever answers (Tamagotchi, Furby, Speak & Spell) are better known, so the case holds and it is dropped."
+  }
+ ]
+}

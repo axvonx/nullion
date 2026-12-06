@@ -1,0 +1,691 @@
+{
+ "subkinds": [
+  {
+   "name": "OS-bundled graphical file managers",
+   "answers": [
+    {
+     "name": "File Explorer",
+     "aliases": [
+      "Windows Explorer",
+      "Explorer",
+      "explorer.exe",
+      "Microsoft File Explorer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Finder",
+     "aliases": [
+      "Mac Finder",
+      "macOS Finder"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nautilus",
+     "aliases": [
+      "GNOME Files",
+      "GNOME Nautilus",
+      "Files"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dolphin",
+     "aliases": [
+      "KDE Dolphin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thunar",
+     "aliases": [
+      "Xfce Thunar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Konqueror",
+     "aliases": [
+      "KDE Konqueror"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nemo",
+     "aliases": [
+      "Cinnamon Nemo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PCManFM",
+     "aliases": [
+      "LXDE file manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pantheon Files",
+     "aliases": [
+      "Marlin",
+      "elementary Files"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Caja",
+     "aliases": [
+      "MATE Caja"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PCManFM-Qt",
+     "aliases": [
+      "LXQt file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SpaceFM",
+     "aliases": [
+      "Space FM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xfe",
+     "aliases": [
+      "X File Explorer",
+      "Xfe file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ROX-Filer",
+     "aliases": [
+      "ROX Filer",
+      "Rox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gentoo",
+     "aliases": [
+      "Gentoo file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tracker",
+     "aliases": [
+      "BeOS Tracker",
+      "Haiku Tracker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GWorkspace",
+     "aliases": [
+      "GNUstep Workspace",
+      "Workspace Manager"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free file managers",
+     "why": "free desktop file managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File managers for Microsoft Windows",
+     "why": "Windows-based managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_managers",
+     "why": "full comparison table"
+    }
+   ]
+  },
+  {
+   "name": "Dual-pane (orthodox) managers",
+   "answers": [
+    {
+     "name": "Total Commander",
+     "aliases": [
+      "Windows Commander",
+      "TotalCmd"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Midnight Commander",
+     "aliases": [
+      "mc",
+      "GNU Midnight Commander"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Double Commander",
+     "aliases": [
+      "DoubleCmd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Krusader",
+     "aliases": [
+      "KDE Krusader"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Far Manager",
+     "aliases": [
+      "FAR",
+      "Far",
+      "FarManager"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Directory Opus",
+     "aliases": [
+      "DOpus",
+      "Dopus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FreeCommander",
+     "aliases": [
+      "Free Commander"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XYplorer",
+     "aliases": [
+      "XY plorer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Path Finder",
+     "aliases": [
+      "PathFinder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Explorer++",
+     "aliases": [
+      "Explorerpp",
+      "Explorer plus plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Q-Dir",
+     "aliases": [
+      "Quad Explorer",
+      "QDir"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GNOME Commander",
+     "aliases": [
+      "gnome-commander"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Commander One",
+     "aliases": [
+      "CommanderOne"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ForkLift",
+     "aliases": [
+      "Forklift"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "muCommander",
+     "aliases": [
+      "mu Commander",
+      "muCmd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xplorer2",
+     "aliases": [
+      "Xplorer 2",
+      "xplorer²"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tux Commander",
+     "aliases": [
+      "TuxCommander"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "One Commander",
+     "aliases": [
+      "OneCommander"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Altap Salamander",
+     "aliases": [
+      "Salamander",
+      "Servant Salamander"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Unreal Commander",
+     "aliases": [
+      "UnrealCommander"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "emelFM2",
+     "aliases": [
+      "emelfm",
+      "EMelFM2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sunflower",
+     "aliases": [
+      "Sunflower file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Marta",
+     "aliases": [
+      "Marta file manager"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Orthodox file managers",
+     "why": "dual-pane managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:File managers that use GTK",
+     "why": "GTK-based managers incl. dual-pane"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_managers",
+     "why": "full comparison table"
+    }
+   ]
+  },
+  {
+   "name": "Terminal and TUI managers",
+   "answers": [
+    {
+     "name": "ranger",
+     "aliases": [
+      "ranger file manager"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "nnn",
+     "aliases": [
+      "n3 file manager",
+      "nnn file manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "vifm",
+     "aliases": [
+      "vi file manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dired",
+     "aliases": [
+      "Emacs Dired",
+      "Directory Editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "broot",
+     "aliases": [
+      "Broot file manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "yazi",
+     "aliases": [
+      "Yazi file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lf",
+     "aliases": [
+      "list files",
+      "lf file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "joshuto",
+     "aliases": [
+      "Joshuto file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "xplr",
+     "aliases": [
+      "xplr file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "clifm",
+     "aliases": [
+      "CliFM",
+      "clifm file manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fff",
+     "aliases": [
+      "fucking fast file manager",
+      "fff file manager"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Orthodox file managers",
+     "why": "includes Midnight Commander and TUI managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Navigational file managers",
+     "why": "ranger-style navigational managers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_managers",
+     "why": "full comparison table"
+    }
+   ]
+  },
+  {
+   "name": "Historical file managers",
+   "answers": [
+    {
+     "name": "Norton Commander",
+     "aliases": [
+      "NC",
+      "Norton Cmdr"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DOS Shell",
+     "aliases": [
+      "MS-DOS Shell",
+      "DOSSHELL"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "XTree",
+     "aliases": [
+      "XTree Gold",
+      "XTreeGold",
+      "Xtree Pro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PC Tools",
+     "aliases": [
+      "PCTools",
+      "Central Point PC Tools"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Volkov Commander",
+     "aliases": [
+      "VC",
+      "Volkov Cmdr"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows File Manager",
+     "aliases": [
+      "Winfile",
+      "File Manager",
+      "winfile.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DOS Navigator",
+     "aliases": [
+      "DN",
+      "Dos Navigator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magellan",
+     "aliases": [
+      "Quarterdeck Magellan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZTree",
+     "aliases": [
+      "ZTreeWin",
+      "Ztree Win"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:File managers for Microsoft Windows",
+     "why": "includes legacy Windows managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Orthodox file managers",
+     "why": "includes Norton Commander lineage"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_managers",
+     "why": "includes historical entries"
+    }
+   ]
+  },
+  {
+   "name": "Mobile file managers",
+   "answers": [
+    {
+     "name": "Files by Google",
+     "aliases": [
+      "Google Files",
+      "Files Go"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Files (iOS)",
+     "aliases": [
+      "Files app",
+      "iOS Files",
+      "iPhone Files"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ES File Explorer",
+     "aliases": [
+      "ES File Manager",
+      "ES Explorer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Solid Explorer",
+     "aliases": [
+      "Solid File Explorer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "My Files",
+     "aliases": [
+      "Samsung My Files"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Astro File Manager",
+     "aliases": [
+      "ASTRO",
+      "Astro Explorer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "X-plore File Manager",
+     "aliases": [
+      "X-plore",
+      "Xplore"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Root Explorer",
+     "aliases": [
+      "RootExplorer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cx File Explorer",
+     "aliases": [
+      "CX Explorer",
+      "Cx File Manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Amaze File Manager",
+     "aliases": [
+      "Amaze",
+      "AmazeFileManager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FX File Explorer",
+     "aliases": [
+      "FX Explorer",
+      "FX File Manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MiXplorer",
+     "aliases": [
+      "Mixplorer",
+      "MiX Explorer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Material Files",
+     "aliases": [
+      "MaterialFiles"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ghost Commander",
+     "aliases": [
+      "GhostCommander"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fossify File Manager",
+     "aliases": [
+      "Simple File Manager",
+      "Simple Mobile Tools File Manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OI File Manager",
+     "aliases": [
+      "OpenIntents File Manager",
+      "OIFileManager"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_managers",
+     "why": "lists mobile managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free file managers",
+     "why": "includes open-source Android managers"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

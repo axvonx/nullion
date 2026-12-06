@@ -1,0 +1,74 @@
+{
+ "bitflip": {
+  "name": "33434",
+  "why": "oddity: Traceroute's default base UDP destination port is 33434, defined in Van Jacobson's 1987 traceroute.c as 32768+666."
+ },
+ "womm": [
+  {
+   "name": "31337",
+   "kind": "joke",
+   "why": "'Elite' in leetspeak, the classic Back Orifice port, so hackers type it as an in-joke.",
+   "sceptic": "Strongest case against: it is obscure to ordinary players, but it is not a sincere answer for anyone, since nobody needs it as a real service port; its reputation is clear and widely known as 'eleet' leetspeak plus the Back Orifice default port, so showing off with it is the in-joke."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "70",
+    "why": "Gopher, the University of Minnesota protocol that lost to the Web after its licensing-fee announcement."
+   },
+   {
+    "name": "17",
+    "why": "QOTD (Quote of the Day), a whimsical legacy service that serves one quote per connection."
+   },
+   {
+    "name": "113",
+    "why": "The ident protocol, the old IRC and mail identity lookup, with a history of being trusted too much."
+   }
+  ],
+  "womm": [
+   {
+    "name": "19",
+    "kind": "insider",
+    "why": "Chargen, which dumps endless characters and later became a classic DDoS amplification vector; sysadmins bring it up to show Unix-lore depth, though a few players might type it sincerely."
+   },
+   {
+    "name": "79",
+    "kind": "insider",
+    "why": "Finger, the old Unix user-lookup service tied to the Morris worm; typed as a deep cut, but it is also a textbook legacy answer."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Van Jacobson's original traceroute sends its UDP probes to ports starting at 33434; the source sets it as 32768+666, a nod to the number of the beast, and IANA lists 33434 as 'traceroute'.",
+   "why": "The strongest case against it is that it is only obscure trivia, and that network engineers who know it might type it to show off. But most players reach for 22, 80 and 443, and the 32768+666 origin is a real, checkable story recorded in traceroute.c, so it passes both halves."
+  },
+  "contenders": [
+   {
+    "name": "33434",
+    "kind": "oddity",
+    "famous_for": "Traceroute's default base UDP destination port is 33434, defined in Van Jacobson's 1987 traceroute.c as 32768+666.",
+    "why": "It is a high, non-service-looking number that almost nobody types for a 'well-known port' prompt."
+   },
+   {
+    "name": "666",
+    "kind": "other",
+    "famous_for": "IANA assigns TCP/UDP port 666 to 'doom', registered by id Software for multiplayer Doom.",
+    "why": "666 sits among obscure system-range numbers; players would not expect it to be an official assignment, but it delights once revealed."
+   }
+  ],
+  "recommended": "33434",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "666",
+   "kind": "joke",
+   "why": "Registered to Doom (id Software), so players type it for the devilish gag.",
+   "sceptic": "Strongest case against: it is a mid-depth fact (Doom's registered port) that few players would type sincerely, but the devilish joke is a weak, thinly recognised reputation compared with 31337, and the field does not widely treat it as the go-to in-joke, so it fails test 3."
+  }
+ ]
+}

@@ -1,0 +1,524 @@
+[
+ {
+  "name": "Steve",
+  "a": {
+   "name": "Steve",
+   "aliases": [
+    "STeVe",
+    "Apache STeVe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Steve: STeVe is a collection of online voting tools, used by the ASF, to handle STV and other voting methods (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "StreamPipes",
+  "a": {
+   "name": "StreamPipes",
+   "aliases": [
+    "Apache StreamPipes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "StreamPipes: self-service (Industrial) IoT toolbox to enable non-technical users to connect, analyze and explore (Industrial) IoT data streams (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Streams",
+  "a": {
+   "name": "Streams",
+   "aliases": [
+    "Apache Streams"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hudi: provides atomic upserts and incremental data streams on Big Data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Submarine",
+  "a": {
+   "name": "Submarine",
+   "aliases": [
+    "Apache Submarine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Submarine: Cloud Native Machine Learning Platform (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SystemDS",
+  "a": {
+   "name": "SystemDS",
+   "aliases": [
+    "Apache SystemDS",
+    "SystemML"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SystemDS: scalable machine learning (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "TinkerPop",
+  "a": {
+   "name": "TinkerPop",
+   "aliases": [
+    "Apache TinkerPop"
+   ],
+   "judge": "race",
+   "evidence": "TinkerPop: A graph computing framework for both graph databases (OLTP) and graph analytic systems (OLAP) (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Traffic Control",
+  "a": {
+   "name": "Traffic Control",
+   "aliases": [
+    "Apache Traffic Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Traffic Control: Built around Apache Traffic Server as the caching software, Traffic Control implements all the core functions of a modern CDN. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Unomi",
+  "a": {
+   "name": "Unomi",
+   "aliases": [
+    "Apache Unomi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unomi: reference implementation of the OASIS customer data platform specification (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VCL",
+  "a": {
+   "name": "VCL",
+   "aliases": [
+    "Apache VCL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VCL: a cloud computing platform for provisioning and brokering access to dedicated remote compute resources. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yetus",
+  "a": {
+   "name": "Yetus",
+   "aliases": [
+    "Apache Yetus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yetus: a collection of libraries and tools that enable contribution and release processes for software projects (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "YuniKorn",
+  "a": {
+   "name": "YuniKorn",
+   "aliases": [
+    "Apache YuniKorn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "YuniKorn: standalone resource scheduler responsible for scheduling batch jobs and long-running services on large scale distributed systems (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Axiom",
+  "a": {
+   "name": "Axiom",
+   "aliases": [
+    "Apache Axiom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Axiom: an XML object model supporting deferred parsing. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Woden",
+  "a": {
+   "name": "Woden",
+   "aliases": [
+    "Apache Woden"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Woden: used to develop a Java class library for reading, manipulating, creating and writing WSDL documents. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Torque",
+  "a": {
+   "name": "Torque",
+   "aliases": [
+    "Apache Torque"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Torque: ORM for Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "JDO",
+  "a": {
+   "name": "JDO",
+   "aliases": [
+    "Apache JDO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JDO: Java Data Objects, persistence for Java objects (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kerby",
+  "a": {
+   "name": "Kerby",
+   "aliases": [
+    "Apache Kerby"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kerby: Kerberos binding in Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fortress",
+  "a": {
+   "name": "Fortress",
+   "aliases": [
+    "Apache Fortress"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fortress: a standards-based authorization platform that implements ANSI INCITS 359 Role-Based Access Control (RBAC) (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FtpServer",
+  "a": {
+   "name": "FtpServer",
+   "aliases": [
+    "Apache FtpServer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FtpServer: FTP server written entirely in Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Vysper",
+  "a": {
+   "name": "Vysper",
+   "aliases": [
+    "Apache Vysper"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vysper: aims to be a modular, full featured XMPP (Jabber) server. Vysper is implemented in Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SSHD",
+  "a": {
+   "name": "SSHD",
+   "aliases": [
+    "Apache SSHD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SSHD: a 100% pure Java library to support the SSH protocols on both the client and server side SSHD (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "mod_perl",
+  "a": {
+   "name": "mod_perl",
+   "aliases": [
+    "Apache mod_perl"
+   ],
+   "judge": "race",
+   "evidence": "Mod_perl: module that integrates the Perl interpreter into Apache server (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Abdera",
+  "a": {
+   "name": "Abdera",
+   "aliases": [
+    "Apache Abdera"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Abdera: implementation of the Atom Syndication Format and Atom Publishing Protocol (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ACE",
+  "a": {
+   "name": "ACE",
+   "aliases": [
+    "Apache ACE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ACE: a distribution framework that allows central management and distribution of software components, configuration data and other artefacts to target systems (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Apex",
+  "a": {
+   "name": "Apex",
+   "aliases": [
+    "Apache Apex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apex: Enterprise-grade unified stream and batch processing engine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Chemistry",
+  "a": {
+   "name": "Chemistry",
+   "aliases": [
+    "Apache Chemistry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chemistry: provides open source implementations of the Content Management Interoperability Services (CMIS) specification (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Click",
+  "a": {
+   "name": "Click",
+   "aliases": [
+    "Apache Click"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Click: simple and easy-to-use Java Web Framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Crunch",
+  "a": {
+   "name": "Crunch",
+   "aliases": [
+    "Apache Crunch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Crunch: Provides a framework for writing, testing, and running MapReduce pipelines (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Deltacloud",
+  "a": {
+   "name": "Deltacloud",
+   "aliases": [
+    "Apache Deltacloud"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Deltacloud: provides common front-end APIs to abstract differences between cloud providers (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DeviceMap",
+  "a": {
+   "name": "DeviceMap",
+   "aliases": [
+    "Apache DeviceMap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DeviceMap: device Data Repository and classification API (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DirectMemory",
+  "a": {
+   "name": "DirectMemory",
+   "aliases": [
+    "Apache DirectMemory"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DirectMemory: off-heap cache for the Java Virtual Machine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DRAT",
+  "a": {
+   "name": "DRAT",
+   "aliases": [
+    "Apache DRAT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DRAT: large scale code license analysis, auditing and reporting (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Eagle",
+  "a": {
+   "name": "Eagle",
+   "aliases": [
+    "Apache Eagle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eagle: open source analytics solution for identifying security and performance issues instantly on big data platforms (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Falcon",
+  "a": {
+   "name": "Falcon",
+   "aliases": [
+    "Apache Falcon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Falcon: data governance engine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HiveMind",
+  "a": {
+   "name": "HiveMind",
+   "aliases": [
+    "Apache HiveMind"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HiveMind: services and configuration microkernel (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Joshua",
+  "a": {
+   "name": "Joshua",
+   "aliases": [
+    "Apache Joshua"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Joshua: statistical machine translation toolkit (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "jUDDI",
+  "a": {
+   "name": "jUDDI",
+   "aliases": [
+    "Apache jUDDI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache jUDDI Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Lens",
+  "a": {
+   "name": "Lens",
+   "aliases": [
+    "Apache Lens"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lens: Unified Analytics Interface (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Marmotta",
+  "a": {
+   "name": "Marmotta",
+   "aliases": [
+    "Apache Marmotta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marmotta: An Open Platform for Linked Data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MetaModel",
+  "a": {
+   "name": "MetaModel",
+   "aliases": [
+    "Apache MetaModel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MetaModel: provides a common interface for discovery, exploration of metadata and querying of different types of data sources. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Metron",
+  "a": {
+   "name": "Metron",
+   "aliases": [
+    "Apache Metron"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Metron: Real-time big data security (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

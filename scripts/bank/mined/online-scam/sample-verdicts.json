@@ -1,0 +1,102 @@
+{
+ "phishing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core scam type, Wikipedia category lists it; nearly everyone names it first, so the NPE tier is a bit deep (the spec example puts it at off-by-one)."
+ },
+ "smishing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists smishing as a phishing variant, an npe example; kept from memory."
+ },
+ "high-yield investment program": {
+  "member": true,
+  "tier_ok": true,
+  "why": "HYIP is a Ponzi-style online investment scam with its own Wikipedia article; race fits."
+ },
+ "spear phishing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists it as a phishing variant and an npe example."
+ },
+ "diploma mill": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fake degree scam, often run online and listed among confidence tricks; race is plausible."
+ },
+ "bride scam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mail-order bride scams run online and are listed in the confidence tricks category; race is plausible."
+ },
+ "clone phishing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the spec as a phishing variant and a heisenbug example."
+ },
+ "romance scam": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid, but the spec lists it as off-by-one: nearly everyone names it first. NPE is too deep."
+ },
+ "cheque fraud": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A recognised fraud kind, still run by mail, phone and online (fake cheque and overpayment scams). Memory leak tier is plausible."
+ },
+ "Ponzi scheme": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The spec lists Ponzi scheme as an investment con; widely known, so npe fits."
+ },
+ "pretexting": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named social-engineering fraud with a Wikipedia article, usually run by phone; leak is plausible."
+ },
+ "catfishing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The spec lists it as an npe example and a relationship con."
+ },
+ "moving scam": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Mostly an in-person fraud by rogue movers, though fake moving companies are found online. Little evidence of a primarily online, phone or text channel, so I'm unsure it counts."
+ },
+ "fake debt collector scam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fraudulent collection agencies mostly operate by phone and text; a named kind, race is plausible."
+ },
+ "black money scam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named con with a Wikipedia article, also run by email and online; heisenbug is plausible."
+ },
+ "recovery room scam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named scam targeting past fraud victims, run by phone and online; heisenbug fits."
+ },
+ "grandparent scam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The spec lists it as a leak example and a trust con."
+ },
+ "locksmith scam": {
+  "member": false,
+  "tier_ok": true,
+  "why": "A rogue locksmith scam is carried out in person; the online part is only the fake listing used to find victims, so the channel rule doesn't clearly cover it."
+ },
+ "online shopping scam": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid and equal to the spec's fake shop scam, but a very common answer, so it sits above NPE, closer to off-by-one. No source line names it."
+ },
+ "reloading scam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named scam type (the Wikipedia article covers a telephone-based variant), heisenbug fits."
+ }
+}

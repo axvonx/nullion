@@ -1,0 +1,261 @@
+[
+ {
+  "name": "Object",
+  "aliases": [
+   "java.lang.Object"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "String",
+  "aliases": [
+   "java.lang.String"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "System",
+  "aliases": [
+   "java.lang.System"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Math",
+  "aliases": [
+   "java.lang.Math"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Integer",
+  "aliases": [
+   "java.lang.Integer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "StringBuilder",
+  "aliases": [
+   "string builder"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "java.lang.Thread"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Runnable",
+  "aliases": [
+   "java.lang.Runnable"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Comparable",
+  "aliases": [
+   "java.lang.Comparable"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Character",
+  "aliases": [
+   "java.lang.Character"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ArrayList",
+  "aliases": [
+   "array list"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HashMap",
+  "aliases": [
+   "hash map"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "List",
+  "aliases": [
+   "java.util.List"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Map",
+  "aliases": [
+   "java.util.Map"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Set",
+  "aliases": [
+   "java.util.Set"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HashSet",
+  "aliases": [
+   "hash set"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LinkedList",
+  "aliases": [
+   "linked list"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Optional",
+  "aliases": [
+   "java.util.Optional"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Random",
+  "aliases": [
+   "java.util.Random"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Arrays",
+  "aliases": [
+   "java.util.Arrays"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Collections",
+  "aliases": [
+   "java.util.Collections"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Scanner",
+  "aliases": [
+   "java.util.Scanner"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "File",
+  "aliases": [
+   "java.io.File"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "InputStream",
+  "aliases": [
+   "input stream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BufferedReader",
+  "aliases": [
+   "buffered reader"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ExecutorService",
+  "aliases": [
+   "executor service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ConcurrentHashMap",
+  "aliases": [
+   "concurrent hash map"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AtomicInteger",
+  "aliases": [
+   "atomic integer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Stream",
+  "aliases": [
+   "java.util.stream.Stream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LocalDate",
+  "aliases": [
+   "local date"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BigDecimal",
+  "aliases": [
+   "big decimal"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "URL",
+  "aliases": [
+   "java.net.URL"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Class",
+  "aliases": [
+   "java.lang.Class"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Socket",
+  "aliases": [
+   "java.net.Socket"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JFrame",
+  "aliases": [
+   "javax.swing.JFrame"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JButton",
+  "aliases": [
+   "javax.swing.JButton"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Override",
+  "aliases": [
+   "java.lang.Override"
+  ],
+  "tier": "npe"
+ }
+]

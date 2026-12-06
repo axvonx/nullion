@@ -1,0 +1,746 @@
+{
+ "FLAC": {
+  "score": 3.82,
+  "confidence": 0.38
+ },
+ "MP3": {
+  "score": 6.48,
+  "confidence": 0.76
+ },
+ "WAV": {
+  "score": 5.82,
+  "confidence": 0.76
+ },
+ "MIDI": {
+  "score": 3.17,
+  "confidence": 0.31
+ },
+ "AIFF": {
+  "score": 2.17,
+  "confidence": 0.64
+ },
+ "AU": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "Opus": {
+  "score": 3.15,
+  "confidence": 0.57
+ },
+ "PCM": {
+  "score": 2.78,
+  "confidence": 0.48
+ },
+ "AAC": {
+  "score": 4.0,
+  "confidence": 0.43
+ },
+ "AMR": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "AMR-WB": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "MLP": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "WMA": {
+  "score": 3.94,
+  "confidence": 0.34
+ },
+ "WebM": {
+  "score": 2.0,
+  "confidence": 0.46
+ },
+ "ALAC": {
+  "score": 2.4,
+  "confidence": 0.62
+ },
+ "G.711": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "A-law": {
+  "score": 1.56,
+  "confidence": 0.62
+ },
+ "CAF": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "GSM-FR": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "IMA ADPCM": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "Ogg": {
+  "score": 3.64,
+  "confidence": 0.29
+ },
+ "µ-law": {
+  "score": 1.94,
+  "confidence": 0.48
+ },
+ "AC-3": {
+  "score": 2.68,
+  "confidence": 0.54
+ },
+ "ATRAC": {
+  "score": 0.83,
+  "confidence": 0.79
+ },
+ "DTS": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "DSD": {
+  "score": 0.87,
+  "confidence": 0.81
+ },
+ "E-AC-3": {
+  "score": 1.88,
+  "confidence": 0.64
+ },
+ "G.722": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "G.729": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "MP2": {
+  "score": 1.99,
+  "confidence": 0.48
+ },
+ "DTS-HD": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "Musepack": {
+  "score": 0.99,
+  "confidence": 0.79
+ },
+ "ASF": {
+  "score": 1.67,
+  "confidence": 0.58
+ },
+ "RIFF": {
+  "score": 1.64,
+  "confidence": 0.6
+ },
+ "SID": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "GBS": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "VGM": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "HE-AAC": {
+  "score": 2.0,
+  "confidence": 0.63
+ },
+ "RealAudio": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "SoundFont": {
+  "score": 1.1,
+  "confidence": 0.78
+ },
+ "MP4": {
+  "score": 4.99,
+  "confidence": 0.45
+ },
+ "G.726": {
+  "score": 1.12,
+  "confidence": 0.69
+ },
+ "MS ADPCM": {
+  "score": 1.21,
+  "confidence": 0.71
+ },
+ "Speex": {
+  "score": 1.53,
+  "confidence": 0.65
+ },
+ "RF64": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Monkey's Audio": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "aptX": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "G.723.1": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "G.728": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "LC3": {
+  "score": 0.81,
+  "confidence": 0.73
+ },
+ "TwinVQ": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "AC-4": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "OSQ": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "SBC": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "WavPack": {
+  "score": 1.25,
+  "confidence": 0.78
+ },
+ "MOD": {
+  "score": 1.24,
+  "confidence": 0.75
+ },
+ "LDAC": {
+  "score": 1.21,
+  "confidence": 0.78
+ },
+ "XM": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "S3M": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Impulse Tracker": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "NSF": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "SPC": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "CELT": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "SILK": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "Broadcast Wave Format": {
+  "score": 1.0,
+  "confidence": 0.79
+ },
+ "MPEG-1 Audio Layer I": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "MQA": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "NICAM": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "WMA Pro": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "WMA Lossless": {
+  "score": 1.36,
+  "confidence": 0.73
+ },
+ "Matroska audio": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "AVR": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "DWVW": {
+  "score": 0.26,
+  "confidence": 0.86
+ },
+ "HTK": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "OKI ADPCM": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "IRCAM": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "MPC2000": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "NIST SPHERE": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "NMS ADPCM": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PAF": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "PVF": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "REX2": {
+  "score": 0.71,
+  "confidence": 0.75
+ },
+ "Sound Designer II": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "MIDI Sample Dump Standard": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "8SVX": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "TX16W": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "VOC": {
+  "score": 0.88,
+  "confidence": 0.75
+ },
+ "W64": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "WVE": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "XI": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "ADX": {
+  "score": 0.8,
+  "confidence": 0.73
+ },
+ "AHX": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Bink Audio": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "Bonk": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "DFPWM": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "DSS SP": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Dolby E": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "EVRC": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "HCA": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "HCOM": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "iLBC": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "IMC": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Interplay ACM": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Codec2": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MACE": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "APAC": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "IAMF": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "SMAF": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "OMA": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "QCELP": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "Shorten": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "TAK": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "TTA": {
+  "score": 0.73,
+  "confidence": 0.77
+ },
+ "xWMA": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "BRSTM": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "G.722.1": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "G.718": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "G.719": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "GSM-HR": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "GSM-EFR": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "CVSD": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "mp3PRO": {
+  "score": 1.09,
+  "confidence": 0.74
+ },
+ "MP3HD": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "MPEG Surround": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "USAC": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "MPEG-4 ALS": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "AAC-LD": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "LHDC": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "Lyra": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "iSAC": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "4GV": {
+  "score": 0.42,
+  "confidence": 0.76
+ },
+ "EVS": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "SMV": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "VMR-WB": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "ACT": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Truespeech": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Perceptual Audio Coder": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "LTAC": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "LPAC": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Ogg Squish": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "Nellymoser Asao": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "IS-641": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "MELP": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "HVXC": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "HILN": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "Satin": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "Downloadable Sounds": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "AMR-WB+": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "HDC": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "MP3 Surround": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "Portable Sound Format": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "SAP": {
+  "score": 0.53,
+  "confidence": 0.78
+ },
+ "SVOPC": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "ULD": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "XMF": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "MPEG-4 SLS": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "AMBE": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "E-aptX": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "ATRAC Advanced Lossless": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "BroadVoice": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Encodec": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "G.711.0": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "G.711.1": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "G.727": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "LA": {
+  "score": 1.35,
+  "confidence": 0.68
+ },
+ "L2HC": {
+  "score": 0.53,
+  "confidence": 0.71
+ },
+ "MPEG-H 3D Audio": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "Sac": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "SNAC": {
+  "score": 0.72,
+  "confidence": 0.61
+ },
+ "TSAC": {
+  "score": 0.55,
+  "confidence": 0.7
+ },
+ "WMA Voice": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "RealAudio Lossless": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "QDesign Music": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "DST": {
+  "score": 0.7,
+  "confidence": 0.75
+ },
+ "RKAU": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "WavArc": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "FSB": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "CD-ROM XA": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "VAG": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "DRA": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "MBE": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "FS-1016": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "General MIDI": {
+  "score": 1.23,
+  "confidence": 0.71
+ },
+ "HD-AAC": {
+  "score": 1.33,
+  "confidence": 0.63
+ },
+ "Siren 22": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "SWF ADPCM": {
+  "score": 0.61,
+  "confidence": 0.71
+ }
+}

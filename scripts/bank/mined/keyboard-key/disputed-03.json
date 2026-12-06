@@ -1,0 +1,464 @@
+[
+ {
+  "name": "Erase to End of Line",
+  "a": null,
+  "b": {
+   "name": "Erase to End of Line",
+   "aliases": [
+    "Del EOL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DEL_EOL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Erase to End of Screen",
+  "a": null,
+  "b": {
+   "name": "Erase to End of Screen",
+   "aliases": [
+    "Del EOS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DEL_EOS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Delete Line",
+  "a": null,
+  "b": {
+   "name": "Delete Line",
+   "aliases": [
+    "Del Line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DEL_LINE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Insert Line",
+  "a": null,
+  "b": {
+   "name": "Insert Line",
+   "aliases": [
+    "Ins Line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "INS_LINE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keypad Equal",
+  "a": null,
+  "b": {
+   "name": "Keypad Equal",
+   "aliases": [
+    "KP Equals"
+   ],
+   "judge": "race",
+   "evidence": "EQUAL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Play",
+  "a": null,
+  "b": {
+   "name": "Play",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PLAY (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Suspend",
+  "a": null,
+  "b": {
+   "name": "Suspend",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SUSPEND (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keyboard Backlight Up",
+  "a": null,
+  "b": {
+   "name": "Keyboard Backlight Up",
+   "aliases": [
+    "Kbdillumup"
+   ],
+   "judge": "race",
+   "evidence": "KBDILLUMUP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keyboard Backlight Down",
+  "a": null,
+  "b": {
+   "name": "Keyboard Backlight Down",
+   "aliases": [
+    "Kbdillumdown"
+   ],
+   "judge": "race",
+   "evidence": "KBDILLUMDOWN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Keyboard Backlight Toggle",
+  "a": null,
+  "b": {
+   "name": "Keyboard Backlight Toggle",
+   "aliases": [
+    "Kbdillumtoggle"
+   ],
+   "judge": "race",
+   "evidence": "KBDILLUMTOGGLE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Bookmarks",
+  "a": null,
+  "b": {
+   "name": "Bookmarks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BOOKMARKS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Screen Lock",
+  "a": null,
+  "b": {
+   "name": "Screen Lock",
+   "aliases": [
+    "Screenlock"
+   ],
+   "judge": "race",
+   "evidence": "SCREENLOCK (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Airplane Mode",
+  "a": null,
+  "b": {
+   "name": "Airplane Mode",
+   "aliases": [
+    "RFKill"
+   ],
+   "judge": "race",
+   "evidence": "RFKILL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Bluetooth",
+  "a": null,
+  "b": {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BLUETOOTH (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "WLAN",
+  "a": null,
+  "b": {
+   "name": "WLAN",
+   "aliases": [
+    "Wi-Fi key"
+   ],
+   "judge": "race",
+   "evidence": "WLAN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Camera",
+  "a": null,
+  "b": {
+   "name": "Camera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CAMERA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Coffee",
+  "a": null,
+  "b": {
+   "name": "Coffee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COFFEE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Emoji Picker",
+  "a": null,
+  "b": {
+   "name": "Emoji Picker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EMOJI_PICKER (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Dictate",
+  "a": null,
+  "b": {
+   "name": "Dictate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DICTATE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Assistant",
+  "a": null,
+  "b": {
+   "name": "Assistant",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ASSISTANT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Notification Center",
+  "a": null,
+  "b": {
+   "name": "Notification Center",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NOTIFICATION_CENTER (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Do Not Disturb",
+  "a": null,
+  "b": {
+   "name": "Do Not Disturb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DO_NOT_DISTURB (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Touchpad Toggle",
+  "a": null,
+  "b": {
+   "name": "Touchpad Toggle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TOUCHPAD_TOGGLE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Setup",
+  "a": null,
+  "b": {
+   "name": "Setup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SETUP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Exit",
+  "a": null,
+  "b": {
+   "name": "Exit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EXIT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "A",
+  "a": null,
+  "b": {
+   "name": "A",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "A (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "B",
+  "a": null,
+  "b": {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "B (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "C",
+  "a": null,
+  "b": {
+   "name": "C",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "C (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "D",
+  "a": null,
+  "b": {
+   "name": "D",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "3D_MODE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "E",
+  "a": null,
+  "b": {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "E (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "F",
+  "a": null,
+  "b": {
+   "name": "F",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "G",
+  "a": null,
+  "b": {
+   "name": "G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "G (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "H",
+  "a": null,
+  "b": {
+   "name": "H",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "H (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "I",
+  "a": null,
+  "b": {
+   "name": "I",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "I (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "J",
+  "a": null,
+  "b": {
+   "name": "J",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "J (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "K",
+  "a": null,
+  "b": {
+   "name": "K",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "K (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "L",
+  "a": null,
+  "b": {
+   "name": "L",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "L (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "M",
+  "a": null,
+  "b": {
+   "name": "M",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "M (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "N",
+  "a": null,
+  "b": {
+   "name": "N",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "N (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "O",
+  "a": null,
+  "b": {
+   "name": "O",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "O (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

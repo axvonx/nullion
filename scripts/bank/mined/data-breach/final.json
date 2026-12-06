@@ -1,0 +1,1086 @@
+{
+ "data-breach": [
+  {
+   "name": "Equifax",
+   "aliases": [
+    "2017 Equifax data breach"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Yahoo",
+   "aliases": [
+    "Yahoo data breaches",
+    "Yahoo!",
+    "Yahoo! Voices"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Target",
+   "aliases": [
+    "Target Corporation"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LinkedIn",
+   "aliases": [
+    "LinkedIn, eHarmony, Last.fm"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Adobe",
+   "aliases": [
+    "Adobe Systems Incorporated",
+    "Adobe Inc."
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ashley Madison",
+   "aliases": [
+    "Ashley Madison data breach"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OPM",
+   "aliases": [
+    "Office of Personnel Management data breach",
+    "2015 Office of Personnel Management data breach"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Marriott",
+   "aliases": [
+    "Marriott International",
+    "Starwood"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Capital One",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Home Depot",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Facebook",
+   "aliases": [
+    "Facebook Marketplace"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Uber",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Sony Pictures",
+   "aliases": [
+    "2014 Sony Pictures hack",
+    "Sony Pictures Entertainment hack",
+    "Sony Pictures hack"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sony PlayStation Network",
+   "aliases": [
+    "PlayStation Network",
+    "2011 PlayStation Network outage"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MOVEit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Collection #1",
+   "aliases": [
+    "Collection No. 1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Panama Papers",
+   "aliases": [
+    "Mossack Fonseca",
+    "Panama Papers case"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pandora Papers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paradise Papers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "T-Mobile",
+   "aliases": [
+    "T-Mobile data breach",
+    "T-Mobile, Deutsche Telekom",
+    "Metro by T-Mobile"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SolarWinds",
+   "aliases": [
+    "2020 United States federal government data breach",
+    "Sunburst"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [
+    "Snowflake data breach"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JPMorgan Chase",
+   "aliases": [
+    "2014 JPMorgan Chase data breach"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "British Airways",
+   "aliases": [
+    "British Airways data breach"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Optus",
+   "aliases": [
+    "2022 Optus data breach"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "23andMe",
+   "aliases": [
+    "23andMe data leak"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MySpace",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dropbox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RockYou",
+   "aliases": [
+    "RockYou!"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Democratic National Committee email leak",
+   "aliases": [
+    "2016 Democratic National Committee email leak",
+    "DNC leak",
+    "Democratic National Committee cyber attacks"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Podesta emails",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ticketmaster",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AT&T",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MGM Resorts",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LastPass",
+   "aliases": [
+    "LastPass 2022 data breach"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Twitter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Reddit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zappos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Neiman Marcus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wendy's",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Staples",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Evernote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LivingSocial",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gawker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Friend Finder Network",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MyHeritage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quora",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dubsmash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wattpad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heartland Payment Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Anthem",
+   "aliases": [
+    "Anthem Inc.",
+    "Anthem medical data breach"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TJX",
+   "aliases": [
+    "TK / TJ Maxx",
+    "TJ Maxx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ChoicePoint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Medibank",
+   "aliases": [
+    "Medibank & AHM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Epik",
+   "aliases": [
+    "2021 Epik data breach"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Exactis",
+   "aliases": [
+    "Exactis data breach"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Verifications.io",
+   "aliases": [
+    "Verifications.io (first leak)",
+    "Verifications.io (total leaks)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "National Public Data",
+   "aliases": [
+    "2024 National Public Data breach"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stratfor",
+   "aliases": [
+    "Stratfor email leak"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BlueLeaks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Football Leaks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Swiss Leaks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Suisse Secrets",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Syria Files",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Uber Files",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fishrot Files",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xinjiang Police Files",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shanghai police database leak",
+   "aliases": [
+    "Shanghai National Police Database"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zhenhua Data leak",
+   "aliases": [
+    "Zhenhua Data"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Climatic Research Unit email controversy",
+   "aliases": [
+    "Climategate",
+    "Climatic Research Unit documents"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sarah Palin email hack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2017 Macron e-mail leaks",
+   "aliases": [
+    "Macron leaks",
+    "Macron e-mail leaks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DCLeaks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "United Kingdom child benefit data breach",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Commission on Elections data breach",
+   "aliases": [
+    "COMELEC breach",
+    "Comelec"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DataSpii",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Deloitte",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quest Diagnostics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LifeLabs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Desjardins",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Latitude Financial",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MediSecure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Community Health Systems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Excellus BlueCross BlueShield",
+   "aliases": [
+    "Excellus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SingHealth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Global Payments",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hannaford Brothers",
+   "aliases": [
+    "Hannaford Brothers Supermarket Chain"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TalkTalk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VTech",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Clearview AI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2026 Canvas data breach",
+   "aliases": [
+    "Canvas"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CardSystems",
+   "aliases": [
+    "CardSystems Solutions Inc.",
+    "CardSystems Solutions"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Premera",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Change Healthcare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vastaamo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Canva",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Accellion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Korea Credit Bureau",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Benesse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dai Nippon Printing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cutout.Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Dedalus Biologie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Okta support system",
+   "aliases": [
+    "Okta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RockYou2021",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eBay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Experian",
+   "aliases": [
+    "Experian - T-Mobile US"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "First American Corporation",
+   "aliases": [
+    "First American"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Exchange Server data breach",
+   "aliases": [
+    "Microsoft Exchange servers"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nintendo data leak",
+   "aliases": [
+    "Nintendo (Club Nintendo)",
+    "Nintendo (Nintendo Account)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "I-Soon leak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "British Library cyberattack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kido International cyberattack",
+   "aliases": [
+    "Kido International"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HWL Ebsworth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ticketfly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Essar leaks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Abu Dhabi Secrets",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Surkov leaks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2023 Consumer Financial Protection Bureau data breach",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2026 FBI data breach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ManageMyHealth data breach",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Twitch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Twilio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Michaels",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Health Net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Medical Informatics Engineering",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Equifax",
+    "b": "Snowflake",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Equifax",
+    "b": "Optus",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Equifax",
+    "b": "LastPass",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Equifax",
+    "b": "Epik",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Equifax",
+    "b": "Exactis",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Equifax",
+    "b": "2026 Canvas data breach",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Equifax",
+    "b": "2026 FBI data breach",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Equifax",
+    "b": "ManageMyHealth data breach",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marriott",
+    "b": "Kido International cyberattack",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Uber",
+    "b": "Uber Files",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Panama Papers",
+    "b": "Pandora Papers",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "T-Mobile",
+    "b": "Experian",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Snowflake",
+    "b": "Optus",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowflake",
+    "b": "LastPass",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowflake",
+    "b": "Epik",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowflake",
+    "b": "Exactis",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowflake",
+    "b": "2026 Canvas data breach",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowflake",
+    "b": "2026 FBI data breach",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowflake",
+    "b": "ManageMyHealth data breach",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optus",
+    "b": "LastPass",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optus",
+    "b": "Epik",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optus",
+    "b": "Exactis",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optus",
+    "b": "2026 Canvas data breach",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optus",
+    "b": "2026 FBI data breach",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optus",
+    "b": "ManageMyHealth data breach",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "23andMe",
+    "b": "Zhenhua Data leak",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "23andMe",
+    "b": "Nintendo data leak",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RockYou",
+    "b": "RockYou2021",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LastPass",
+    "b": "Epik",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LastPass",
+    "b": "Exactis",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LastPass",
+    "b": "2026 Canvas data breach",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LastPass",
+    "b": "2026 FBI data breach",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LastPass",
+    "b": "ManageMyHealth data breach",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epik",
+    "b": "Exactis",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epik",
+    "b": "2026 Canvas data breach",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epik",
+    "b": "2026 FBI data breach",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Epik",
+    "b": "ManageMyHealth data breach",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exactis",
+    "b": "2026 Canvas data breach",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exactis",
+    "b": "2026 FBI data breach",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exactis",
+    "b": "ManageMyHealth data breach",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zhenhua Data leak",
+    "b": "Nintendo data leak",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2026 Canvas data breach",
+    "b": "Canva",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2026 Canvas data breach",
+    "b": "2026 FBI data breach",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2026 Canvas data breach",
+    "b": "ManageMyHealth data breach",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "2026 FBI data breach",
+    "b": "ManageMyHealth data breach",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "data-breach": [
+   "data breach",
+   "breach",
+   "leak",
+   "hack"
+  ]
+ }
+}

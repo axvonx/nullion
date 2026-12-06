@@ -1,0 +1,827 @@
+{
+ "semiconductor-company": [
+  {
+   "name": "Intel",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "intel (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "AMD",
+   "aliases": [
+    "Advanced Micro Devices"
+   ],
+   "judge": "off-by-one",
+   "evidence": "amd (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "NVIDIA",
+   "aliases": [
+    "Nvidia"
+   ],
+   "judge": "off-by-one",
+   "evidence": "nvidia (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Qualcomm",
+   "aliases": [
+    "qcom"
+   ],
+   "judge": "off-by-one",
+   "evidence": "qcom (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "TSMC",
+   "aliases": [
+    "Taiwan Semiconductor Manufacturing Company"
+   ],
+   "judge": "off-by-one",
+   "evidence": "TSMC (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Texas Instruments",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Texas Instruments (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Micron",
+   "aliases": [
+    "Micron Technology"
+   ],
+   "judge": "npe",
+   "evidence": "Texas Instruments (formerly Micron) (formerly IM Flash) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Broadcom",
+   "aliases": [
+    "Broadcom Corporation",
+    "Broadcom Inc."
+   ],
+   "judge": "npe",
+   "evidence": "broadcom (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Samsung",
+   "aliases": [
+    "Samsung Electronics"
+   ],
+   "judge": "npe",
+   "evidence": "samsung (torvalds/linux/arch/arm/boot/dts (dir names))"
+  },
+  {
+   "name": "Infineon",
+   "aliases": [
+    "Infineon Technologies"
+   ],
+   "judge": "npe",
+   "evidence": "Newport Wafer Fab (formerly Infineon Technologies) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Arm",
+   "aliases": [
+    "Arm Holdings"
+   ],
+   "judge": "npe",
+   "evidence": "arm (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "NXP",
+   "aliases": [
+    "NXP Semiconductors"
+   ],
+   "judge": "leak",
+   "evidence": "nxp (torvalds/linux/arch/arm/boot/dts (dir names))"
+  },
+  {
+   "name": "Renesas",
+   "aliases": [
+    "Renesas Electronics"
+   ],
+   "judge": "leak",
+   "evidence": "renesas (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "STMicroelectronics",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "STMicroelectronics (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "MediaTek",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mediatek (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Analog Devices",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Analog Devices (formerly Maxim Integrated) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Marvell",
+   "aliases": [
+    "Marvell Technology"
+   ],
+   "judge": "leak",
+   "evidence": "marvell (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "SK hynix",
+   "aliases": [
+    "SK Hynix",
+    "Hynix"
+   ],
+   "judge": "leak",
+   "evidence": "SK Hynix (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Microchip",
+   "aliases": [
+    "Microchip Technology"
+   ],
+   "judge": "leak",
+   "evidence": "microchip (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "GlobalFoundries",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GlobalFoundries (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Xilinx",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "xilinx (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Altera",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "altera (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Toshiba",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "toshiba (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Sony",
+   "aliases": [
+    "Sony Semiconductor Solutions"
+   ],
+   "judge": "leak",
+   "evidence": "Sony (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Skyworks",
+   "aliases": [
+    "Skyworks Solutions"
+   ],
+   "judge": "race",
+   "evidence": "Skyworks Solutions (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Silicon Labs",
+   "aliases": [
+    "Silicon Laboratories"
+   ],
+   "judge": "race",
+   "evidence": "Silicon Labs (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Wolfspeed",
+   "aliases": [
+    "Cree"
+   ],
+   "judge": "race",
+   "evidence": "Wolfspeed (formerly Cree Inc.) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "ON Semiconductor",
+   "aliases": [
+    "onsemi"
+   ],
+   "judge": "race",
+   "evidence": "ON Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Qorvo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Qorvo (formerly RF Micro Devices) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Realtek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "realtek (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Lattice Semiconductor",
+   "aliases": [
+    "Lattice"
+   ],
+   "judge": "race",
+   "evidence": "Lattice Semiconductor (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Cirrus Logic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cirrus Logic (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Semtech",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Semtech (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Rambus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rambus (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "UMC",
+   "aliases": [
+    "United Microelectronics Corporation"
+   ],
+   "judge": "race",
+   "evidence": "United Microelectronics Corporation (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "SMIC",
+   "aliases": [
+    "Semiconductor Manufacturing International Corporation"
+   ],
+   "judge": "race",
+   "evidence": "Semiconductor Manufacturing International Corporation (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Kioxia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kioxia (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Winbond",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Winbond (Wikipedia Category:Taiwanese brands (article titles))"
+  },
+  {
+   "name": "Vishay",
+   "aliases": [
+    "Vishay Intertechnology"
+   ],
+   "judge": "race",
+   "evidence": "Vishay Intertechnology (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Diodes Incorporated",
+   "aliases": [
+    "Diodes Inc"
+   ],
+   "judge": "race",
+   "evidence": "Diodes Incorporated (formerly ON Semiconductor) (formerly Fairchild Semiconductor) (formerly National Semiconductor) (formerly Fairchild Semiconductor) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Rohm",
+   "aliases": [
+    "ROHM Semiconductor"
+   ],
+   "judge": "race",
+   "evidence": "Rohm (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Synaptics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "synaptics (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Tower Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tower Semiconductor (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Amlogic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "amlogic (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Rockchip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rockchip (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "MaxLinear",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MaxLinear (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "SiFive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SiFive (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Cerebras",
+   "aliases": [
+    "Cerebras Systems"
+   ],
+   "judge": "race",
+   "evidence": "Cerebras Systems (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Graphcore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graphcore (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Nordic Semiconductor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nordic Semiconductor (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Nexperia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexperia (formerly NXP Semiconductors) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "AMS-Osram",
+   "aliases": [
+    "ams OSRAM"
+   ],
+   "judge": "race",
+   "evidence": "AMS-Osram (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "HiSilicon",
+   "aliases": [
+    "hisilicon"
+   ],
+   "judge": "race",
+   "evidence": "hisilicon (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Unisoc",
+   "aliases": [
+    "UNISOC",
+    "sprd"
+   ],
+   "judge": "race",
+   "evidence": "sprd (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Nanya",
+   "aliases": [
+    "Nanya Technology"
+   ],
+   "judge": "race",
+   "evidence": "Nanya (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Espressif Systems",
+   "aliases": [
+    "Espressif"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Espressif Systems (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Nuvoton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nuvoton (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Macronix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macronix (Wikipedia Category:Taiwanese brands (article titles))"
+  },
+  {
+   "name": "Allwinner",
+   "aliases": [
+    "Allwinner Technology"
+   ],
+   "judge": "heisenbug",
+   "evidence": "allwinner (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Socionext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "socionext (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Aspeed",
+   "aliases": [
+    "ASPEED Technology"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aspeed (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Airoha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "airoha (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Actions Technology",
+   "aliases": [
+    "Actions Semiconductor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Actions Technology (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Sophgo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sophgo (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "SigmaStar",
+   "aliases": [
+    "sigmastar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sigmastar (torvalds/linux/arch/arm/boot/dts (dir names))"
+  },
+  {
+   "name": "Sunplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sunplus (torvalds/linux/arch/arm/boot/dts (dir names))"
+  },
+  {
+   "name": "Ingenic Semiconductor",
+   "aliases": [
+    "Ingenic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ingenic Semiconductor (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Telechips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telechips (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Holtek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Holtek (Wikipedia Category:Taiwanese brands (article titles))"
+  },
+  {
+   "name": "Himax",
+   "aliases": [
+    "Himax Technologies"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Himax (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Phison",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phison (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "VIA Technologies",
+   "aliases": [
+    "VIA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VIA Technologies (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Silicon Integrated Systems",
+   "aliases": [
+    "SiS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silicon Integrated Systems (Wikipedia Category:Taiwanese brands (article titles))"
+  },
+  {
+   "name": "ASIX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASIX (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "ASMedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASMedia (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Vimicro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vimicro (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Achronix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Achronix (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Astera Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Astera Labs (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Ampere Computing",
+   "aliases": [
+    "Ampere"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ampere Computing (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Hygon",
+   "aliases": [
+    "Hygon Information Technology"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hygon Information Technology (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Zhaoxin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zhaoxin (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Alchip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alchip (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Global Unichip",
+   "aliases": [
+    "Global Unichip Corporation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Global Unichip Corporation (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Powerchip",
+   "aliases": [
+    "Powerchip Semiconductor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Powerchip (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Vanguard International Semiconductor",
+   "aliases": [
+    "VIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vanguard International Semiconductor Corporation (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Nexchip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nexchip (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Rapidus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rapidus (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "ChangXin Memory Technologies",
+   "aliases": [
+    "CXMT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ChangXin Memory Technologies (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Yangtze Memory Technologies",
+   "aliases": [
+    "YMTC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tsinghua Unigroup – Yangtze Memory Technologies (YMTC) – XMC (formerly Xinxin) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "X-Fab",
+   "aliases": [
+    "XFAB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "X-Fab (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "DB HiTek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DB HiTek (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Hua Hong Semiconductor",
+   "aliases": [
+    "Hua Hong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hua Hong Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Elmos Semiconductor",
+   "aliases": [
+    "Elmos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Elmos Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "SiTime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SiTime (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "XMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XMOS (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Epistar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Epistar (Wikipedia Category:Taiwanese brands (article titles))"
+  },
+  {
+   "name": "Biren Technology",
+   "aliases": [
+    "Biren"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Biren Technology (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Rebellions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rebellions (company) (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Groq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Groq (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Blaize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "blaize (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Axiado",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "axiado (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  {
+   "name": "Morse Micro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Morse Micro (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  {
+   "name": "Pragmatic Semiconductor",
+   "aliases": [
+    "Pragmatic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pragmatic Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Silicon Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silicon Box (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  {
+   "name": "Silanna",
+   "aliases": [
+    "Silanna Semiconductor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silanna (formerly Sapphicon Semiconductor) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Dynex Semiconductor",
+   "aliases": [
+    "Dynex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynex Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Semikron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Semikron (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "EM Microelectronic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EM Microelectronic (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Silex Microsystems",
+   "aliases": [
+    "Silex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silex Microsystems (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "United Monolithic Semiconductors",
+   "aliases": [
+    "UMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "United Monolithic Semiconductors (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Polar Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polar Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Mikron",
+   "aliases": [
+    "Mikron Group"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VSP Mikron (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Angstrem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Angstrem (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Micran",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micran (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Panjit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Panjit (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  {
+   "name": "Cixtech",
+   "aliases": [
+    "cix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cix (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "Espressif Systems",
+  "Nuvoton",
+  "Allwinner"
+ ],
+ "bitflip_candidates": [
+  "XMOS",
+  "Pragmatic Semiconductor",
+  "Morse Micro"
+ ]
+}

@@ -1,0 +1,679 @@
+[
+ {
+  "name": "PalmPilot",
+  "aliases": [
+   "Palm Pilot",
+   "Palm Pilot 1000",
+   "Pilot 5000"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Palm III",
+  "aliases": [
+   "Palm 3",
+   "PalmIII"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "HP iPAQ",
+  "aliases": [
+   "iPAQ",
+   "Compaq iPAQ",
+   "iPAQ Pocket PC"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Psion Organiser",
+  "aliases": [
+   "Psion Organizer",
+   "Organiser II",
+   "Psion Organiser II"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Palm Treo",
+  "aliases": [
+   "Treo",
+   "Treo 650",
+   "Treo 600",
+   "Handspring Treo"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Handspring Visor",
+  "aliases": [
+   "Visor",
+   "Handspring"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Sony Clié",
+  "aliases": [
+   "Sony Clie",
+   "Clie",
+   "Clié"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Dell Axim",
+  "aliases": [
+   "Axim",
+   "Dell Axim X50"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Casio Cassiopeia",
+  "aliases": [
+   "Cassiopeia",
+   "Casio Pocket PC"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Palm V",
+  "aliases": [
+   "Palm 5",
+   "Palm Vx"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Palm Zire",
+  "aliases": [
+   "Zire",
+   "Zire 71",
+   "Zire 31"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Palm Tungsten",
+  "aliases": [
+   "Tungsten",
+   "Tungsten T",
+   "Tungsten E",
+   "Tungsten C"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "common"
+ },
+ {
+  "name": "Palm m515",
+  "aliases": [
+   "m515",
+   "Palm m500",
+   "Palm m505"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Palm LifeDrive",
+  "aliases": [
+   "LifeDrive"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "mid"
+ },
+ {
+  "name": "O2 XDA",
+  "aliases": [
+   "XDA",
+   "XDA II",
+   "O2 XDA II"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Qtek 9090",
+  "aliases": [
+   "Qtek",
+   "Qtek 2020",
+   "Qtek S100"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Palm IIIc",
+  "aliases": [
+   "Palm 3c"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Fujitsu Siemens Pocket Loox",
+  "aliases": [
+   "Pocket Loox",
+   "Loox"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "mid"
+ },
+ {
+  "name": "Garmin iQue 3600",
+  "aliases": [
+   "iQue 3600",
+   "Garmin iQue"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Toshiba e740",
+  "aliases": [
+   "Toshiba e750",
+   "Toshiba Pocket PC e740"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Handspring Visor Edge",
+  "aliases": [
+   "Visor Edge",
+   "Visor Platinum",
+   "Visor Prism"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Sony Clié PEG-NR70",
+  "aliases": [
+   "PEG-NR70",
+   "Clie NR70"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Mitac Mio 168",
+  "aliases": [
+   "Mio 168",
+   "Mio A701"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Acer n10",
+  "aliases": [
+   "Acer n300",
+   "Acer n30"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "deep"
+ },
+ {
+  "name": "AlphaSmart Dana",
+  "aliases": [
+   "Dana Wireless",
+   "Dana"
+  ],
+  "sub_kind": "PDAs",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Newton MessagePad",
+  "aliases": [
+   "Apple Newton",
+   "Newton",
+   "MessagePad",
+   "Newton MessagePad"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "Sharp Zaurus",
+  "aliases": [
+   "Zaurus",
+   "Sharp Zaurus SL-5500"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "Sharp Wizard",
+  "aliases": [
+   "Sharp Wizard OZ-7000",
+   "Sharp OZ"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "Motorola Zoomer",
+  "aliases": [
+   "Zoomer",
+   "Tandy Zoomer",
+   "Casio Zoomer"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Amstrad PenPad",
+  "aliases": [
+   "PenPad",
+   "Amstrad PDA600",
+   "PDA600"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Newton eMate 300",
+  "aliases": [
+   "eMate 300",
+   "eMate",
+   "Apple eMate"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Newton MessagePad 2100",
+  "aliases": [
+   "MessagePad 2100",
+   "MP2100"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Sharp Zaurus SL-C3000",
+  "aliases": [
+   "SL-C3000",
+   "Zaurus C3000",
+   "Sharp Zaurus SL-C760"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "EO Personal Communicator",
+  "aliases": [
+   "EO 440",
+   "EO 880",
+   "EO Communicator"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "GRiDPad",
+  "aliases": [
+   "GRiD Pad",
+   "GRiDPad 2390"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Momenta Pentop",
+  "aliases": [
+   "Momenta",
+   "Momenta Pentop computer"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Sharp ExpertPad",
+  "aliases": [
+   "ExpertPad",
+   "Sharp PI-7000"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Casio B.O.S.S.",
+  "aliases": [
+   "Casio BOSS",
+   "Casio PF-3000"
+  ],
+  "sub_kind": "Pen-based and early handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Psion Series 3",
+  "aliases": [
+   "Psion 3",
+   "Series 3",
+   "Psion Series 3a",
+   "Psion 3a",
+   "Psion 3c"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "Psion Series 5",
+  "aliases": [
+   "Psion 5",
+   "Series 5",
+   "Psion 5mx",
+   "Series 5mx"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "HP 200LX",
+  "aliases": [
+   "HP200LX",
+   "200LX",
+   "HP Palmtop"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "HP Jornada",
+  "aliases": [
+   "Jornada",
+   "HP Jornada 720",
+   "Jornada 680"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "Atari Portfolio",
+  "aliases": [
+   "Portfolio",
+   "Atari Portfolio palmtop"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "Toshiba Libretto",
+  "aliases": [
+   "Libretto",
+   "Libretto 50",
+   "Libretto 100CT"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "common"
+ },
+ {
+  "name": "Psion Revo",
+  "aliases": [
+   "Revo",
+   "Psion Revo Plus",
+   "Diamond Mako"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Sharp PC-1500",
+  "aliases": [
+   "PC-1500",
+   "Sharp PC1500",
+   "Tandy PC-2"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "HP 95LX",
+  "aliases": [
+   "HP95LX",
+   "95LX"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Psion Series 7",
+  "aliases": [
+   "Psion 7",
+   "Series 7",
+   "Psion netBook"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Psion Siena",
+  "aliases": [
+   "Siena"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Nokia 9000 Communicator",
+  "aliases": [
+   "Nokia Communicator",
+   "Nokia 9000",
+   "Nokia 9210"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "NEC MobilePro",
+  "aliases": [
+   "MobilePro",
+   "NEC MobilePro 900",
+   "MobilePro 780"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "HP 100LX",
+  "aliases": [
+   "HP100LX",
+   "100LX",
+   "HP 1000CX"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Poqet PC",
+  "aliases": [
+   "Poqet",
+   "Fujitsu Poqet PC"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Vadem Clio",
+  "aliases": [
+   "Clio",
+   "Clio C-1000"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Ericsson MC218",
+  "aliases": [
+   "MC218",
+   "Psion Series 5 Ericsson"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "HP Jornada 568",
+  "aliases": [
+   "Jornada 568",
+   "Jornada 548"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Tandy PC-6",
+  "aliases": [
+   "Tandy Pocket Computer",
+   "Radio Shack PC-6"
+  ],
+  "sub_kind": "Palmtop and clamshell handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Zebra MC series",
+  "aliases": [
+   "Zebra MC3200",
+   "Zebra MC9300",
+   "Zebra MC9000",
+   "MC9300"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Honeywell Dolphin",
+  "aliases": [
+   "Dolphin 9900",
+   "Honeywell Dolphin 6000",
+   "Dolphin 99EX"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "mid"
+ },
+ {
+  "name": "Motorola MC9000",
+  "aliases": [
+   "MC9000",
+   "Motorola MC9090",
+   "Symbol MC9090"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Symbol PDT",
+  "aliases": [
+   "Symbol PDT 8100",
+   "PDT 8100",
+   "Symbol PDT 3100"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Psion Teklogix Workabout",
+  "aliases": [
+   "Workabout",
+   "Workabout Pro",
+   "Psion Workabout"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Intermec CK series",
+  "aliases": [
+   "Intermec CK3",
+   "Intermec CK71",
+   "Intermec CN70"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Symbol PPT 2800",
+  "aliases": [
+   "PPT 2800",
+   "Symbol PPT 8800"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Symbol SPT 1500",
+  "aliases": [
+   "SPT 1500",
+   "Symbol SPT 1700"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Datalogic Falcon",
+  "aliases": [
+   "Falcon X3",
+   "Datalogic Memor"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Trimble Juno",
+  "aliases": [
+   "Juno SB",
+   "Trimble Recon"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Juniper Allegro",
+  "aliases": [
+   "Allegro CX",
+   "Allegro MX"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Psion Teklogix Ikon",
+  "aliases": [
+   "Teklogix Ikon",
+   "Psion Ikon"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Unitech PA series",
+  "aliases": [
+   "Unitech PA960",
+   "Unitech PA700"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ },
+ {
+  "name": "Panasonic Toughbook FZ-N1",
+  "aliases": [
+   "FZ-N1",
+   "Toughbook N1"
+  ],
+  "sub_kind": "Rugged and industrial handhelds",
+  "depth": "deep"
+ }
+]

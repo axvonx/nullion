@@ -1,0 +1,288 @@
+{
+ "isp": [
+  {
+   "name": "Comcast",
+   "aliases": [
+    "Xfinity",
+    "Comcast Hometown Network"
+   ],
+   "judge": "off-by-one",
+   "why": "Major US cable ISP"
+  },
+  {
+   "name": "AT&T",
+   "aliases": [
+    "AT&T Corporation",
+    "AT&T Broadband"
+   ],
+   "judge": "off-by-one",
+   "why": "Major US telco ISP"
+  },
+  {
+   "name": "Verizon",
+   "aliases": [
+    "Verizon Fios",
+    "Verizon High Speed Internet",
+    "Verizon Business"
+   ],
+   "judge": "off-by-one",
+   "why": "Major US telco ISP"
+  },
+  {
+   "name": "Spectrum",
+   "aliases": [
+    "Charter Communications"
+   ],
+   "judge": "off-by-one",
+   "why": "Charter's consumer ISP brand"
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "AOL Broadband"
+   ],
+   "judge": "off-by-one",
+   "why": "Historic dial-up ISP"
+  },
+  {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Dial-up and broadband ISP"
+  },
+  {
+   "name": "BT",
+   "aliases": [
+    "BT Broadband",
+    "BT Group"
+   ],
+   "judge": "npe",
+   "why": "UK incumbent ISP"
+  },
+  {
+   "name": "T-Mobile",
+   "aliases": [
+    "T-Mobile US"
+   ],
+   "judge": "npe",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "CenturyLink",
+   "aliases": [
+    "Lumen Technologies"
+   ],
+   "judge": "leak",
+   "why": "US telco ISP"
+  },
+  {
+   "name": "Google Fiber",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Sells consumer fiber internet"
+  },
+  {
+   "name": "Starlink",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Satellite ISP"
+  },
+  {
+   "name": "NetZero",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic free dial-up ISP"
+  },
+  {
+   "name": "Frontier Communications",
+   "aliases": [
+    "Frontier Fiber"
+   ],
+   "judge": "leak",
+   "why": "US telco ISP"
+  },
+  {
+   "name": "Optimum",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Altice cable ISP brand"
+  },
+  {
+   "name": "Dish Network",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Mainly TV; some internet access"
+  },
+  {
+   "name": "Prodigy",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic online service and ISP"
+  },
+  {
+   "name": "CompuServe",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic dial-up ISP"
+  },
+  {
+   "name": "Juno",
+   "aliases": [
+    "Juno Online Services"
+   ],
+   "judge": "race",
+   "why": "Historic dial-up ISP"
+  },
+  {
+   "name": "Jio",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indian mobile and home ISP"
+  },
+  {
+   "name": "Demon Internet",
+   "aliases": [],
+   "judge": "race",
+   "why": "Historic UK ISP"
+  },
+  {
+   "name": "HughesNet",
+   "aliases": [
+    "Hughes Network Systems"
+   ],
+   "judge": "race",
+   "why": "Satellite ISP"
+  },
+  {
+   "name": "Orange",
+   "aliases": [
+    "Orange UK"
+   ],
+   "judge": "race",
+   "why": "Telecom and ISP"
+  },
+  {
+   "name": "Plusnet",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK ISP"
+  },
+  {
+   "name": "Windstream",
+   "aliases": [],
+   "judge": "leak",
+   "why": "US regional ISP"
+  },
+  {
+   "name": "Sonic",
+   "aliases": [
+    "Sonic (ISP)"
+   ],
+   "judge": "race",
+   "why": "California fiber ISP"
+  },
+  {
+   "name": "Helio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile carrier selling data"
+  },
+  {
+   "name": "MCI Communications",
+   "aliases": [
+    "MCI"
+   ],
+   "judge": "race",
+   "why": "Telco with internet access"
+  },
+  {
+   "name": "GTE",
+   "aliases": [],
+   "judge": "race",
+   "why": "Telco with GTE Internet"
+  },
+  {
+   "name": "NYNEX",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Regional telco; ISP role unclear"
+  },
+  {
+   "name": "PSINet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic commercial ISP"
+  },
+  {
+   "name": "Tele-Communications Inc.",
+   "aliases": [
+    "TCI"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cable operator; ISP via @Home"
+  },
+  {
+   "name": "Deltacom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Regional business ISP"
+  },
+  {
+   "name": "PAETEC",
+   "aliases": [
+    "PAETEC Holding Corp."
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Business telecom; internet unclear"
+  },
+  {
+   "name": "One Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Business telecom; internet unclear"
+  },
+  {
+   "name": "Merit Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nonprofit regional network, not retail"
+  },
+  {
+   "name": "WiscNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nonprofit regional network, not retail"
+  },
+  {
+   "name": "Brand X Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small US ISP"
+  },
+  {
+   "name": "ATMNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small US ISP"
+  },
+  {
+   "name": "Aeneas Internet and Telephone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small US ISP"
+  },
+  {
+   "name": "Apex Global Internet Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small US ISP"
+  }
+ ]
+}

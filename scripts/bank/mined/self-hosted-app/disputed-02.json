@@ -1,0 +1,177 @@
+[
+ {
+  "name": "Gerrit",
+  "a": null,
+  "b": {
+   "name": "Gerrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gerrit (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phorge",
+  "a": null,
+  "b": {
+   "name": "Phorge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phorge (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BTCPay Server",
+  "a": null,
+  "b": {
+   "name": "BTCPay Server",
+   "aliases": [
+    "btcpay-server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "btcpay-server (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Poste.io",
+  "a": null,
+  "b": {
+   "name": "Poste.io",
+   "aliases": [
+    "poste.io"
+   ],
+   "judge": "heisenbug",
+   "evidence": "poste.io (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vaultwarden",
+  "a": null,
+  "b": {
+   "name": "Vaultwarden",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyphanet",
+  "a": null,
+  "b": {
+   "name": "Hyphanet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hyphanet (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GNUnet",
+  "a": null,
+  "b": {
+   "name": "GNUnet",
+   "aliases": [
+    "gnunet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gnunet (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OnionShare",
+  "a": null,
+  "b": {
+   "name": "OnionShare",
+   "aliases": [
+    "onionshare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "onionshare (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Taiga",
+  "a": null,
+  "b": {
+   "name": "Taiga",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Anubis",
+  "a": null,
+  "b": {
+   "name": "Anubis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "anubis (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Navidrome",
+  "a": null,
+  "b": {
+   "name": "Navidrome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zarafa",
+  "a": {
+   "name": "Zarafa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zarafa (software) (Wikipedia Category:Groupware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "phpGroupWare",
+  "a": {
+   "name": "phpGroupWare",
+   "aliases": [
+    "PhpGroupWare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PhpGroupWare (Wikipedia Category:Groupware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gitorious",
+  "a": null,
+  "b": {
+   "name": "Gitorious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gitorious (Wikipedia Category:Open-source software hosting facilities (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenDesk",
+  "a": null,
+  "b": {
+   "name": "OpenDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenDesk (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

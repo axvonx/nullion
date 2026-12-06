@@ -1,0 +1,81 @@
+{
+ "listings": [
+  {
+   "repo": "plotly/plotly.js",
+   "path": "src/traces",
+   "type": "dir"
+  },
+  {
+   "repo": "apache/echarts",
+   "path": "src/chart",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:Statistical charts and diagrams",
+  "Category:Charts",
+  "Category:Financial charts",
+  "Category:Thematic maps",
+  "Category:Quality control tools",
+  "Category:Project management techniques",
+  "Category:Meta-analysis"
+ ],
+ "context": [
+  "chart",
+  "plot",
+  "graph",
+  "diagram",
+  "map"
+ ],
+ "covers": {
+  "basic comparison and part-to-whole charts": [
+   "Category:Statistical charts and diagrams",
+   "Category:Charts",
+   "plotly/plotly.js/src/traces",
+   "apache/echarts/src/chart"
+  ],
+  "distribution plots": [
+   "Category:Statistical charts and diagrams",
+   "plotly/plotly.js/src/traces",
+   "apache/echarts/src/chart"
+  ],
+  "relationship and correlation plots": [
+   "Category:Statistical charts and diagrams",
+   "plotly/plotly.js/src/traces",
+   "apache/echarts/src/chart"
+  ],
+  "time series and trend charts": [
+   "Category:Statistical charts and diagrams",
+   "Category:Financial charts",
+   "plotly/plotly.js/src/traces",
+   "apache/echarts/src/chart"
+  ],
+  "hierarchical and flow visualizations": [
+   "Category:Statistical charts and diagrams",
+   "plotly/plotly.js/src/traces",
+   "apache/echarts/src/chart"
+  ],
+  "multivariate and comparative charts": [
+   "Category:Statistical charts and diagrams",
+   "plotly/plotly.js/src/traces",
+   "apache/echarts/src/chart"
+  ],
+  "geographic and spatial graphics": [
+   "Category:Thematic maps",
+   "Category:Statistical charts and diagrams",
+   "plotly/plotly.js/src/traces",
+   "apache/echarts/src/chart"
+  ],
+  "statistical and quality-control charts": [
+   "Category:Statistical charts and diagrams",
+   "Category:Quality control tools",
+   "Category:Meta-analysis",
+   "plotly/plotly.js/src/traces"
+  ],
+  "project and schedule charts": [
+   "Category:Charts",
+   "Category:Project management techniques",
+   "plotly/plotly.js/src/traces"
+  ]
+ }
+}

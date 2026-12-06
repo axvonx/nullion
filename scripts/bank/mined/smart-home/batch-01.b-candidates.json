@@ -1,0 +1,827 @@
+{
+ "smart-home": [
+  {
+   "name": "Amazon Alexa",
+   "aliases": [
+    "Alexa",
+    "Amazon Echo",
+    "Echo Dot"
+   ],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Philips Hue",
+   "aliases": [
+    "Hue Bridge"
+   ],
+   "judge": "off-by-one",
+   "evidence": "philips (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Nest",
+   "aliases": [
+    "Google Nest",
+    "Nest Protect",
+    "Nest Thermostat"
+   ],
+   "judge": "off-by-one",
+   "evidence": "org.openhab.binding.nest (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Apple HomeKit",
+   "aliases": [
+    "HomeKit"
+   ],
+   "judge": "off-by-one",
+   "evidence": "org.openhab.binding.homekit (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Ring",
+   "aliases": [
+    "Ring Doorbell"
+   ],
+   "judge": "off-by-one",
+   "evidence": "org.openhab.binding.ring (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "HomeAssistant"
+   ],
+   "judge": "npe",
+   "evidence": "org.openhab.binding.homeassistant (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [
+    "Z-Wave JS",
+    "zwavejs"
+   ],
+   "judge": "npe",
+   "evidence": "org.openhab.binding.zwavejs (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Matter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "org.openhab.binding.matter (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "SmartThings",
+   "aliases": [
+    "Samsung SmartThings"
+   ],
+   "judge": "npe",
+   "evidence": "org.openhab.binding.smartthings (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Ecobee",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "org.openhab.binding.ecobee (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Zigbee2MQTT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "zigbee2mqtt-networkmap (Repology nix_unstable category home-assistant-custom-lovelace-modules (package names))"
+  },
+  {
+   "name": "Tasmota",
+   "aliases": [
+    "tasmotaplug"
+   ],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.tasmotaplug (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "X10",
+   "aliases": [
+    "CM11A"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.insteon (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "KNX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.knx (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Control4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "control4 (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "HomeSeer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeseer (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Zipato",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zipato (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Tuya",
+   "aliases": [
+    "Tuya Smart",
+    "localtuya"
+   ],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.tuya (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "LIFX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.lifx (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Nanoleaf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.nanoleaf (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Yeelight",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.yeelight (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "WiZ",
+   "aliases": [
+    "Wiz Connected"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.wiz (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "WLED",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.wled (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Govee",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.bluetooth.govee (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Sengled",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sengled (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Innr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "innr (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Shelly",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.shelly (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Sonoff",
+   "aliases": [
+    "eWeLink",
+    "ewelink"
+   ],
+   "judge": "leak",
+   "evidence": "ewelink (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Meross",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.meross (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "TP-Link Kasa",
+   "aliases": [
+    "Kasa",
+    "Tapo",
+    "tplinksmarthome",
+    "tapocontrol"
+   ],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.tapocontrol (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Wemo",
+   "aliases": [
+    "Belkin Wemo"
+   ],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.wemo (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Wyze",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "wyze (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Nuki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.nuki (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Tedee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.tedee (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Loqed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.loqed (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Danalock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "danalock (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Schlage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "schlage (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Kwikset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "kwikset (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Yale",
+   "aliases": [
+    "Yale Smart Lock"
+   ],
+   "judge": "leak",
+   "evidence": "yale (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Tado",
+   "aliases": [
+    "tado°"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.tado (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Netatmo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.netatmo (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Sensibo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.sensibo (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Evohome",
+   "aliases": [
+    "Honeywell Evohome"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.evohome (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Drayton Wiser",
+   "aliases": [
+    "draytonwiser",
+    "Wiser Heat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.draytonwiser (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Warmup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.warmup (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Sinope",
+   "aliases": [
+    "Neviweb"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.sinope (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Nobø Hub",
+   "aliases": [
+    "Nobo",
+    "nobohub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.nobohub (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Venstar",
+   "aliases": [
+    "venstarthermostat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.venstarthermostat (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Sensi",
+   "aliases": [
+    "Emerson Sensi"
+   ],
+   "judge": "race",
+   "evidence": "iprak/sensi (Repology nix_unstable category home-assistant-custom-components (package names))"
+  },
+  {
+   "name": "Hive",
+   "aliases": [
+    "Hive Active Heating",
+    "British Gas Hive"
+   ],
+   "judge": "leak",
+   "evidence": "hive (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Rachio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.rachio (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "OpenSprinkler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.opensprinkler (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Gardena Smart System",
+   "aliases": [
+    "Gardena"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.gardena (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Orbit B-hyve",
+   "aliases": [
+    "B-hyve",
+    "orbitbhyve"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.orbitbhyve (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Hydrawise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.hydrawise (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Roomba",
+   "aliases": [
+    "iRobot",
+    "irobot"
+   ],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.irobot (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Roborock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.roborock (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Ecovacs",
+   "aliases": [
+    "Deebot"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.ecovacs (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Neato",
+   "aliases": [
+    "Neato Botvac"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.neato (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Valetudo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hypfer/valetudo (Repology nix_unstable category home-assistant-custom-components (package names))"
+  },
+  {
+   "name": "Sonos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "org.openhab.binding.sonos (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft AI"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.mycroft (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Yandex Alice",
+   "aliases": [
+    "Yandex Station",
+    "Yandex Smart Home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AlexxIT/yandex_station (Repology nix_unstable category home-assistant-custom-components (package names))"
+  },
+  {
+   "name": "IKEA Tradfri",
+   "aliases": [
+    "Tradfri",
+    "Dirigera",
+    "IKEA Dirigera"
+   ],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.dirigera (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Xiaomi Mi Home",
+   "aliases": [
+    "Mi Home",
+    "Xiaomi Home",
+    "mihome",
+    "miio"
+   ],
+   "judge": "leak",
+   "evidence": "org.openhab.binding.mihome (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Aqara",
+   "aliases": [
+    "Lumi"
+   ],
+   "judge": "leak",
+   "evidence": "lumi (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "LG ThinQ",
+   "aliases": [
+    "lgthinq",
+    "SmartThinQ"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.lgthinq (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Bosch Smart Home",
+   "aliases": [
+    "boschshc"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.boschshc (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Home Connect",
+   "aliases": [
+    "homeconnect"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.homeconnect (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Homematic",
+   "aliases": [
+    "Homematic IP",
+    "homematicip_local"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.homematic (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Loxone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.loxone (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Digitalstrom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.digitalstrom (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "free@home",
+   "aliases": [
+    "freeathome",
+    "Busch-Jaeger free@home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.freeathome (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Niko Home Control",
+   "aliases": [
+    "nikohomecontrol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.nikohomecontrol (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Nikobus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.nikobus (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Velbus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.velbus (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "C-Bus",
+   "aliases": [
+    "Clipsal C-Bus",
+    "cbus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.cbus (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Lutron",
+   "aliases": [
+    "Lutron Caseta",
+    "Caseta"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.lutron (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Somfy",
+   "aliases": [
+    "Somfy TaHoma",
+    "TaHoma",
+    "somfytahoma",
+    "Somfy myLink"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.somfytahoma (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Hunter Douglas PowerView",
+   "aliases": [
+    "hdpowerview",
+    "PowerView"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.bluetooth.hdpowerview (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Velux Active",
+   "aliases": [
+    "veluxactive",
+    "Velux KLF200"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.veluxactive (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [
+    "enocean"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.enocean (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Plugwise",
+   "aliases": [
+    "plugwiseha"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.plugwise (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Tellstick",
+   "aliases": [
+    "Telldus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.tellstick (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Souliss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.souliss (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Homie",
+   "aliases": [
+    "Homie convention"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.homie (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "pilight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.pilight (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Konnected",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.konnected (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Verisure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.verisure (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Ajax Systems",
+   "aliases": [
+    "ajax_online"
+   ],
+   "judge": "race",
+   "evidence": "ajax_online (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "DoorBird",
+   "aliases": [
+    "dahuadoor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.dahuadoor (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Bond Home",
+   "aliases": [
+    "Bond Bridge",
+    "bondhome"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.bondhome (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Broadlink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.broadlink (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Mi-Light",
+   "aliases": [
+    "MiLight",
+    "LimitlessLED"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.milight (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "HomeWizard",
+   "aliases": [
+    "homewizard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.homewizard (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "UPB",
+   "aliases": [
+    "Universal Powerline Bus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.upb (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "LCN",
+   "aliases": [
+    "Local Control Network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.lcn (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "OpenWebNet",
+   "aliases": [
+    "BTicino MyHome",
+    "MyHome",
+    "openwebnet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.openwebnet (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Rademacher HomePilot",
+   "aliases": [
+    "Rademacher",
+    "HomePilot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rademacher (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Lowe's Iris",
+   "aliases": [
+    "Iris"
+   ],
+   "judge": "race",
+   "evidence": "iris (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Ninja Blocks",
+   "aliases": [
+    "Ninja Sphere"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ninja_blocks (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Quirky",
+   "aliases": [
+    "Quirky Aros"
+   ],
+   "judge": "race",
+   "evidence": "quirky (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Securifi Almond",
+   "aliases": [
+    "Securifi",
+    "Almond"
+   ],
+   "judge": "heisenbug",
+   "evidence": "securifi (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  {
+   "name": "Elro Connects",
+   "aliases": [
+    "elroconnects"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.elroconnects (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Orvibo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.orvibo (openhab/openhab-addons/bundles (dir names))"
+  },
+  {
+   "name": "Legrand Adorne",
+   "aliases": [
+    "Adorne"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.adorne (openhab/openhab-addons/bundles (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "X10",
+  "Insteon",
+  "KNX"
+ ],
+ "bitflip_candidates": [
+  "Ninja Blocks",
+  "Souliss",
+  "Quirky"
+ ]
+}

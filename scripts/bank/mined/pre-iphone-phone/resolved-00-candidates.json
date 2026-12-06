@@ -1,0 +1,267 @@
+{
+ "pre-iphone-phone": [
+  {
+   "name": "Nokia 6120 classic",
+   "aliases": [
+    "Nokia 6120"
+   ],
+   "judge": "heisenbug",
+   "why": "Shipped spring 2007"
+  },
+  {
+   "name": "HTC Artemis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2006 Windows Mobile phone"
+  },
+  {
+   "name": "HTC S710",
+   "aliases": [
+    "HTC Vox"
+   ],
+   "judge": "heisenbug",
+   "why": "Released before mid-2007"
+  },
+  {
+   "name": "Nokia 6500 classic",
+   "aliases": [
+    "Nokia 6500"
+   ],
+   "judge": "race",
+   "why": "Shipped spring 2007"
+  },
+  {
+   "name": "Nokia 6555",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2007 clamshell"
+  },
+  {
+   "name": "Nokia 7390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shipped spring 2007"
+  },
+  {
+   "name": "Nokia 6800 series",
+   "aliases": [
+    "Nokia 6800"
+   ],
+   "judge": "heisenbug",
+   "why": "2003 QWERTY line"
+  },
+  {
+   "name": "Sony Ericsson W610i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Released spring 2007"
+  },
+  {
+   "name": "Nokia Mobira Talkman",
+   "aliases": [
+    "Mobira Talkman",
+    "Mobira Talkman 900"
+   ],
+   "judge": "race",
+   "why": "1980s portable phone"
+  },
+  {
+   "name": "Nokia Cityman",
+   "aliases": [
+    "Mobira Cityman",
+    "Nokia Cityman 100",
+    "Mobira Cityman 150"
+   ],
+   "judge": "race",
+   "why": "1980s handheld phone"
+  },
+  {
+   "name": "Nokia 1101",
+   "aliases": [],
+   "judge": "race",
+   "why": "2005 basic phone"
+  },
+  {
+   "name": "Nokia 1110i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2006 basic phone"
+  },
+  {
+   "name": "Nokia 9000 Communicator",
+   "aliases": [
+    "Nokia 9000iL Communicator"
+   ],
+   "judge": "race",
+   "why": "1996 communicator"
+  },
+  {
+   "name": "Nokia N70",
+   "aliases": [
+    "Nokia N70 Music Edition"
+   ],
+   "judge": "race",
+   "why": "2005 N-series"
+  },
+  {
+   "name": "Nokia N73",
+   "aliases": [
+    "Nokia N73 Music Edition"
+   ],
+   "judge": "race",
+   "why": "2006 N-series"
+  },
+  {
+   "name": "Nokia 2125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s CDMA phone"
+  },
+  {
+   "name": "Nokia 2160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2007 phone"
+  },
+  {
+   "name": "Nokia 2170",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2007 phone"
+  },
+  {
+   "name": "Nokia 2280",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 2652",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2005 clamshell"
+  },
+  {
+   "name": "Nokia 3125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s phone"
+  },
+  {
+   "name": "Nokia 3152",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s phone"
+  },
+  {
+   "name": "Nokia 3155",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s phone"
+  },
+  {
+   "name": "Nokia 3205",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mid-2000s phone"
+  },
+  {
+   "name": "Nokia 3280",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Model details uncertain"
+  },
+  {
+   "name": "Nokia 3285",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3315",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Release date uncertain"
+  },
+  {
+   "name": "Nokia 3360",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3395",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3520",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3560",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3570",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3585",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3590",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 3595",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early 2000s phone"
+  },
+  {
+   "name": "Nokia 5110i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "5110 variant, pre-2007"
+  },
+  {
+   "name": "Nokia 5120",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  },
+  {
+   "name": "Nokia 5125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "1990s phone"
+  }
+ ]
+}

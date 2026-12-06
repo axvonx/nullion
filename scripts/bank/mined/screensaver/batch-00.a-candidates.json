@@ -1,0 +1,690 @@
+{
+ "screensaver": [
+  {
+   "name": "3D Pipes",
+   "aliases": [
+    "pipes"
+   ],
+   "judge": "off-by-one",
+   "evidence": "pipes (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Flying Toasters",
+   "aliases": [
+    "flyingtoasters",
+    "flyingtoasters_bl"
+   ],
+   "judge": "npe",
+   "evidence": "flyingtoasters (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Flurry",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "flurry (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Electric Sheep",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Electric Sheep (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "Johnny Castaway",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Johnny Castaway (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "3D Maze",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "3D Maze (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "After Dark",
+   "aliases": [
+    "After Dark (software)"
+   ],
+   "judge": "npe",
+   "evidence": "After Dark (software) (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "DVD Screensaver",
+   "aliases": [
+    "DVD screensaver"
+   ],
+   "judge": "npe",
+   "evidence": "DVD screensaver (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "Eric's Cascade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eric's Cascade (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "Razzle Dazzle",
+   "aliases": [
+    "razzledazzle"
+   ],
+   "judge": "race",
+   "evidence": "razzledazzle (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Roku City",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Roku City (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "Whereabouts Deluxe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Whereabouts Deluxe (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "Music Screeners",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Music Screeners (Wikipedia Category:Screensavers (article titles))"
+  },
+  {
+   "name": "Phosphor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "phosphor (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "GLMatrix",
+   "aliases": [
+    "glmatrix"
+   ],
+   "judge": "leak",
+   "evidence": "glmatrix (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "XMatrix",
+   "aliases": [
+    "xmatrix"
+   ],
+   "judge": "race",
+   "evidence": "xmatrix (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Substrate",
+   "aliases": [
+    "substrate"
+   ],
+   "judge": "race",
+   "evidence": "substrate (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Hypercube",
+   "aliases": [
+    "hypercube"
+   ],
+   "judge": "race",
+   "evidence": "hypercube (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Maze",
+   "aliases": [
+    "maze"
+   ],
+   "judge": "npe",
+   "evidence": "maze (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Euphoria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Pyro",
+   "aliases": [
+    "pyro"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pyro (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Drift",
+   "aliases": [
+    "drift"
+   ],
+   "judge": "race",
+   "evidence": "drift (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Bubbles",
+   "aliases": [
+    "bubbles"
+   ],
+   "judge": "npe",
+   "evidence": "bubbles (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Galaxy",
+   "aliases": [
+    "galaxy"
+   ],
+   "judge": "race",
+   "evidence": "galaxy (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Atlantis",
+   "aliases": [
+    "atlantis"
+   ],
+   "judge": "race",
+   "evidence": "atlantis (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Boing",
+   "aliases": [
+    "boing",
+    "glboing_bl"
+   ],
+   "judge": "race",
+   "evidence": "boing (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Blocktube",
+   "aliases": [
+    "blocktube",
+    "glblocktube_bl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blocktube (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Boxed",
+   "aliases": [
+    "boxed",
+    "glboxed_bl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "boxed (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Crackberg",
+   "aliases": [
+    "crackberg",
+    "glcrackberg_bl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "crackberg (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Spotlight",
+   "aliases": [
+    "spotlight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "spotlight (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Moire",
+   "aliases": [
+    "moire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "moire (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Metaballs",
+   "aliases": [
+    "metaballs"
+   ],
+   "judge": "race",
+   "evidence": "metaballs (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Worms",
+   "aliases": [
+    "worm",
+    "worms"
+   ],
+   "judge": "race",
+   "evidence": "worm (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Qix",
+   "aliases": [
+    "qix"
+   ],
+   "judge": "race",
+   "evidence": "qix (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Pong",
+   "aliases": [
+    "pong"
+   ],
+   "judge": "race",
+   "evidence": "pong (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Pacman",
+   "aliases": [
+    "pacman"
+   ],
+   "judge": "race",
+   "evidence": "pacman (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Starwars",
+   "aliases": [
+    "starwars",
+    "Star Wars Screen Entertainment"
+   ],
+   "judge": "race",
+   "evidence": "starwars (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Apple2",
+   "aliases": [
+    "apple2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "apple2 (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "BSOD",
+   "aliases": [
+    "bsod"
+   ],
+   "judge": "leak",
+   "evidence": "bsod (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Flag",
+   "aliases": [
+    "flag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "flag (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Flame",
+   "aliases": [
+    "flame"
+   ],
+   "judge": "race",
+   "evidence": "flame (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Fireworkx",
+   "aliases": [
+    "fireworkx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fireworkx (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Gears",
+   "aliases": [
+    "gears"
+   ],
+   "judge": "race",
+   "evidence": "gears (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "GLSnake",
+   "aliases": [
+    "glsnake"
+   ],
+   "judge": "leak",
+   "evidence": "glsnake (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "GLPlanet",
+   "aliases": [
+    "glplanet"
+   ],
+   "judge": "race",
+   "evidence": "glplanet (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "GLSlideshow",
+   "aliases": [
+    "glslideshow"
+   ],
+   "judge": "race",
+   "evidence": "glslideshow (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Gleidescope",
+   "aliases": [
+    "gleidescope"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gleidescope (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Gibson",
+   "aliases": [
+    "gibson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gibson (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Fluidballs",
+   "aliases": [
+    "fluidballs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fluidballs (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Fontglide",
+   "aliases": [
+    "fontglide"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fontglide (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Hyperball",
+   "aliases": [
+    "hyperball"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hyperball (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Hypertorus",
+   "aliases": [
+    "hypertorus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hypertorus (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Julia",
+   "aliases": [
+    "julia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "julia (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Kumppa",
+   "aliases": [
+    "kumppa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kumppa (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Lament",
+   "aliases": [
+    "lament"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lament (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Lavalite",
+   "aliases": [
+    "lavalite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lavalite (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Lisa",
+   "aliases": [
+    "lisa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lisa (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Menger",
+   "aliases": [
+    "menger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "menger (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Molecule",
+   "aliases": [
+    "molecule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "molecule (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Noseguy",
+   "aliases": [
+    "noseguy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "noseguy (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Penrose",
+   "aliases": [
+    "penrose"
+   ],
+   "judge": "heisenbug",
+   "evidence": "penrose (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Petri",
+   "aliases": [
+    "petri"
+   ],
+   "judge": "heisenbug",
+   "evidence": "petri (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Rorschach",
+   "aliases": [
+    "rorschach"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rorschach (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Rubik",
+   "aliases": [
+    "rubik"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rubik (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Sierpinski",
+   "aliases": [
+    "sierpinski"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sierpinski (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Sonar",
+   "aliases": [
+    "sonar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sonar (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Splitflap",
+   "aliases": [
+    "splitflap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "splitflap (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Sproingies",
+   "aliases": [
+    "sproingies"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sproingies (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Stonerview",
+   "aliases": [
+    "stonerview"
+   ],
+   "judge": "heisenbug",
+   "evidence": "stonerview (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Truchet",
+   "aliases": [
+    "truchet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "truchet (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Unknown Pleasures",
+   "aliases": [
+    "unknownpleasures"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unknownpleasures (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Webcollage",
+   "aliases": [
+    "webcollage",
+    "collageblanker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "webcollage (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "XAnalogTV",
+   "aliases": [
+    "xanalogtv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xanalogtv (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "XJack",
+   "aliases": [
+    "xjack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xjack (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Headroom",
+   "aliases": [
+    "headroom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "headroom (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Nakagin",
+   "aliases": [
+    "nakagin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nakagin (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Companion Cube",
+   "aliases": [
+    "companioncube"
+   ],
+   "judge": "heisenbug",
+   "evidence": "companioncube (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Dumpster Fire",
+   "aliases": [
+    "dumpsterfire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dumpsterfire (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Synthwave City",
+   "aliases": [
+    "synthwavecity"
+   ],
+   "judge": "heisenbug",
+   "evidence": "synthwavecity (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Hextrail",
+   "aliases": [
+    "hextrail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hextrail (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Voronoi",
+   "aliases": [
+    "voronoi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "voronoi (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Anemone",
+   "aliases": [
+    "anemone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "anemone (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Coral",
+   "aliases": [
+    "coral"
+   ],
+   "judge": "heisenbug",
+   "evidence": "coral (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  {
+   "name": "Acuario",
+   "aliases": [
+    "acuario"
+   ],
+   "judge": "heisenbug",
+   "evidence": "acuario.lha (Repology os4depot category graphics/screenblanker (package names))"
+  },
+  {
+   "name": "Fairies",
+   "aliases": [
+    "fairies"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fairies.lha (Repology os4depot category graphics/screenblanker (package names))"
+  },
+  {
+   "name": "Hadas",
+   "aliases": [
+    "hadas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hadas.lha (Repology os4depot category graphics/screenblanker (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "Phosphor",
+  "GLMatrix",
+  "Johnny Castaway"
+ ],
+ "bitflip_candidates": [
+  "Nakagin",
+  "Companion Cube",
+  "Eric's Cascade"
+ ]
+}

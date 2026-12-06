@@ -1,0 +1,102 @@
+{
+ "Zigbee": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope examples and sources; off-by-one fine as a commonly named wireless tech."
+ },
+ "IEEE 802.22": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wireless regional area network standard (TV white space), listed in source; obscure so deep tier fits."
+ },
+ "ISA100.11a": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Industrial wireless sensor network standard, article and source lines; specialist-only."
+ },
+ "Ambient backscatter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wireless communication technique with article; very obscure."
+ },
+ "Qi": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope example lists Qi as npe (many know it); Memory leak is one tier too deep."
+ },
+ "Thread": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists Thread as leak (systems people); NPE is too common."
+ },
+ "ONE-NET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Open-source wireless home control standard in sources; obscure."
+ },
+ "IQRF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wireless mesh technology for IoT, in sources; obscure."
+ },
+ "AirFuel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists AirFuel under wireless power; real alliance/standard, heisenbug-level obscurity plausible."
+ },
+ "Mioty": {
+  "member": true,
+  "tier_ok": true,
+  "why": "LPWAN telegram splitting standard, in sources; obscure."
+ },
+ "NB-Fi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Non-cellular LPWAN protocol (Waviot), in sources; obscure. Not NB-IoT."
+ },
+ "EnOcean": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists EnOcean as heisenbug; energy-harvesting wireless standard."
+ },
+ "Wi-Fi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canonical example, off-by-one. Aliases like 802.11 and WLAN fold in."
+ },
+ "Wi-SUN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Wi-SUN as heisenbug and in LPWAN sub-kind; real standard."
+ },
+ "DASH7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wireless sensor protocol with article, in sources; obscure."
+ },
+ "AX.25": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Amateur radio packet data link protocol, wireless; specialist knowledge fits race."
+ },
+ "Free-space optical communication": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope sub-kind optical wireless; sources list it; specialist tier fits."
+ },
+ "Bluetooth Low Energy": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists Bluetooth Low Energy as leak (systems people), which is the Memory leak tier... also it is a Bluetooth variant, but scope keeps it as named; tier matches leak."
+ },
+ "Ultra-wideband": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope lists UWB as leak; NPE is one tier too common."
+ },
+ "Dedicated short-range communications": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Vehicular wireless standard (802.11p) in sources; leak tier plausible."
+ }
+}

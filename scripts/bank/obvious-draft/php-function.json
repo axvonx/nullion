@@ -1,0 +1,410 @@
+[
+ {
+  "name": "strlen",
+  "aliases": [
+   "strlen()",
+   "string length"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "explode",
+  "aliases": [
+   "explode()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "implode",
+  "aliases": [
+   "implode()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "substr",
+  "aliases": [
+   "substr()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "str_replace",
+  "aliases": [
+   "str_replace()",
+   "strreplace"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "strpos",
+  "aliases": [
+   "strpos()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "trim",
+  "aliases": [
+   "trim()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sprintf",
+  "aliases": [
+   "sprintf()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "htmlspecialchars",
+  "aliases": [
+   "htmlspecialchars()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "strtolower",
+  "aliases": [
+   "strtolower()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "count",
+  "aliases": [
+   "count()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "array_map",
+  "aliases": [
+   "array_map()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "in_array",
+  "aliases": [
+   "in_array()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "array_merge",
+  "aliases": [
+   "array_merge()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "usort",
+  "aliases": [
+   "usort()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "array_keys",
+  "aliases": [
+   "array_keys()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "array_filter",
+  "aliases": [
+   "array_filter()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "array_push",
+  "aliases": [
+   "array_push()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "abs",
+  "aliases": [
+   "abs()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "round",
+  "aliases": [
+   "round()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "rand",
+  "aliases": [
+   "rand()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mt_rand",
+  "aliases": [
+   "mt_rand()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "floor",
+  "aliases": [
+   "floor()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "number_format",
+  "aliases": [
+   "number_format()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "random_int",
+  "aliases": [
+   "random_int()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "file_get_contents",
+  "aliases": [
+   "file_get_contents()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "fopen",
+  "aliases": [
+   "fopen()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "fwrite",
+  "aliases": [
+   "fwrite()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "file_put_contents",
+  "aliases": [
+   "file_put_contents()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "unlink",
+  "aliases": [
+   "unlink()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mkdir",
+  "aliases": [
+   "mkdir()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "date",
+  "aliases": [
+   "date()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "time",
+  "aliases": [
+   "time()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "strtotime",
+  "aliases": [
+   "strtotime()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mktime",
+  "aliases": [
+   "mktime()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "date_default_timezone_set",
+  "aliases": [
+   "date_default_timezone_set()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "microtime",
+  "aliases": [
+   "microtime()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "var_dump",
+  "aliases": [
+   "var_dump()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "print_r",
+  "aliases": [
+   "print_r()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "intval",
+  "aliases": [
+   "intval()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "is_array",
+  "aliases": [
+   "is_array()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "gettype",
+  "aliases": [
+   "gettype()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "call_user_func",
+  "aliases": [
+   "call_user_func()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "is_int",
+  "aliases": [
+   "is_int()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "preg_match",
+  "aliases": [
+   "preg_match()"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "json_encode",
+  "aliases": [
+   "json_encode()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "json_decode",
+  "aliases": [
+   "json_decode()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mysqli_query",
+  "aliases": [
+   "mysqli_query()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "curl_exec",
+  "aliases": [
+   "curl_exec()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mb_strlen",
+  "aliases": [
+   "mb_strlen()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "session_start",
+  "aliases": [
+   "session_start()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "preg_replace",
+  "aliases": [
+   "preg_replace()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mysql_query",
+  "aliases": [
+   "mysql_query()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mysql_connect",
+  "aliases": [
+   "mysql_connect()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ereg",
+  "aliases": [
+   "ereg()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mysql_fetch_array",
+  "aliases": [
+   "mysql_fetch_array()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sizeof",
+  "aliases": [
+   "sizeof()"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "join",
+  "aliases": [
+   "join()"
+  ],
+  "tier": "npe"
+ }
+]

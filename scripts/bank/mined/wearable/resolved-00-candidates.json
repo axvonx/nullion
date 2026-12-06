@@ -1,0 +1,66 @@
+{
+ "wearable": [
+  {
+   "name": "Fitbit",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Brand doubles as line"
+  },
+  {
+   "name": "Huawei Band",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Named in scope In list"
+  },
+  {
+   "name": "Jawbone UP",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historical tracker line"
+  },
+  {
+   "name": "TicWatch",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mobvoi smartwatch line"
+  },
+  {
+   "name": "Ultrahuman",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart ring brand"
+  },
+  {
+   "name": "Wahoo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sports watch brand"
+  },
+  {
+   "name": "Open Smartwatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open-hardware watch"
+  },
+  {
+   "name": "Seiko Data 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Databank wrist computer"
+  },
+  {
+   "name": "Smart Personal Objects Technology",
+   "aliases": [
+    "SPOT"
+   ],
+   "judge": "heisenbug",
+   "why": "Microsoft smartwatch line"
+  },
+  {
+   "name": "Colmi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smartwatch and ring brand"
+  }
+ ]
+}

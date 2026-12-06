@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "valarray",
+  "why": "cautionary: It was meant for vector-machine-style numeric computing, but its proposers left the committee before standardisation, so its specification was never properly validated and it is widely regarded as an abandoned corner of the library."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: auto_ptr and bitset are answers tech-literate players type sincerely, and valarray and the other deep cuts have no joke or shibboleth reputation to name.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "auto_ptr",
+    "why": "cautionary: Copying an auto_ptr silently transferred ownership and nulled the source, which made it unsafe in standard containers; it was deprecated in C++11 in favour of unique_ptr and removed in C++17."
+   },
+   {
+    "name": "boyer_moore_searcher",
+    "why": "first: It brings the 1977 Boyer-Moore string-search algorithm by Robert Boyer and J Strother Moore into the standard library as a pluggable searcher for std::search."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "std::valarray is a class template declared in the <valarray> header and listed in the cppreference Symbol index.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Nicolai Josuttis's The C++ Standard Library records that the people who introduced valarray to the standard left the committee long before it was finished, so nobody checked that the final specification worked, and it became the standard library's orphaned numeric array.",
+   "why": "Strongest case against: it is a numeric container some HPC and textbook readers know, and its story could read as mere neglect. Still, almost no player names valarray when vector, array and map come first. The orphaned-by-its-designers history is a real, checkable lesson that C++ players enjoy once it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "valarray",
+    "member": true,
+    "member_why": "Class template std::valarray in the <valarray> header.",
+    "kind": "cautionary",
+    "famous_for": "It was meant for vector-machine-style numeric computing, but its proposers left the committee before standardisation, so its specification was never properly validated and it is widely regarded as an abandoned corner of the library.",
+    "why": "A numeric oddity outside everyday container use; players reach for vector or array instead."
+   },
+   {
+    "name": "auto_ptr",
+    "member": true,
+    "member_why": "Class template std::auto_ptr in the <memory> header; deprecated in C++11 and removed in C++17.",
+    "kind": "cautionary",
+    "famous_for": "Copying an auto_ptr silently transferred ownership and nulled the source, which made it unsafe in standard containers; it was deprecated in C++11 in favour of unique_ptr and removed in C++17.",
+    "why": "Players type the modern smart pointers; this removed one is half-remembered, though better known than valarray."
+   },
+   {
+    "name": "boyer_moore_searcher",
+    "member": true,
+    "member_why": "Class template std::boyer_moore_searcher in the <functional> header (C++17), used with std::search.",
+    "kind": "first",
+    "famous_for": "It brings the 1977 Boyer-Moore string-search algorithm by Robert Boyer and J Strother Moore into the standard library as a pluggable searcher for std::search.",
+    "why": "A long, niche C++17 name almost nobody types, though the algorithm is famous."
+   }
+  ],
+  "recommended": "valarray",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

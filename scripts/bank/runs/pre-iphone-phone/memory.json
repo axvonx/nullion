@@ -1,0 +1,874 @@
+{
+ "subkinds": [
+  {
+   "name": "early analog and brick phones",
+   "answers": [
+    {
+     "name": "Motorola DynaTAC",
+     "aliases": [
+      "DynaTAC 8000X",
+      "Motorola DynaTAC 8000X",
+      "the Brick",
+      "Dynatac"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Motorola MicroTAC",
+     "aliases": [
+      "MicroTAC",
+      "MicroTAC 9800X",
+      "Motorola MicroTAC 9800X"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Motorola Bag Phone",
+     "aliases": [
+      "bag phone",
+      "Motorola 2900",
+      "Motorola 2900 Bag Phone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 2110",
+     "aliases": [
+      "Nokia2110"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia Mobira Cityman",
+     "aliases": [
+      "Cityman",
+      "Mobira Cityman",
+      "Cityman 900",
+      "Mobira Cityman 900"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia Mobira Talkman",
+     "aliases": [
+      "Talkman",
+      "Mobira Talkman"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Motorola International 3200",
+     "aliases": [
+      "International 3200",
+      "Motorola 3200"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 1011",
+     "aliases": [
+      "Nokia1011"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 101",
+     "aliases": [
+      "Nokia101"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Motorola mobile phones",
+     "why": "Motorola handsets including early analog models"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nokia mobile phones",
+     "why": "Nokia and Mobira handsets"
+    }
+   ]
+  },
+  {
+   "name": "classic feature phones",
+   "answers": [
+    {
+     "name": "Nokia 3310",
+     "aliases": [
+      "Nokia3310",
+      "3310"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nokia 1100",
+     "aliases": [
+      "Nokia1100",
+      "1100"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nokia 5110",
+     "aliases": [
+      "Nokia5110",
+      "5110"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia 3210",
+     "aliases": [
+      "Nokia3210",
+      "3210"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia 6110",
+     "aliases": [
+      "Nokia6110",
+      "6110"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia 8210",
+     "aliases": [
+      "Nokia8210",
+      "8210"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia 6310i",
+     "aliases": [
+      "Nokia 6310",
+      "6310i"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia 3510i",
+     "aliases": [
+      "Nokia3510i",
+      "3510i"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ericsson T28",
+     "aliases": [
+      "T28",
+      "Ericsson T28s",
+      "T28s"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ericsson T68",
+     "aliases": [
+      "T68",
+      "Ericsson T68i",
+      "T68i",
+      "Sony Ericsson T68i"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 6230",
+     "aliases": [
+      "Nokia6230",
+      "6230"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sony Ericsson T610",
+     "aliases": [
+      "T610"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Siemens C25",
+     "aliases": [
+      "C25"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Siemens S10",
+     "aliases": [
+      "Siemens S10 colour"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Siemens S35",
+     "aliases": [
+      "S35",
+      "Siemens S35i"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Benefon Esc!",
+     "aliases": [
+      "Benefon Esc",
+      "Esc!"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony CMD-Z1",
+     "aliases": [
+      "CMD-Z1",
+      "Sony CMD Z1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ericsson GH337",
+     "aliases": [
+      "GH337",
+      "Ericsson GH 337"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 6150",
+     "aliases": [
+      "Nokia6150",
+      "6150"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Nokia mobile phones",
+     "why": "most mass-market feature phones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sony Ericsson mobile phones",
+     "why": "Ericsson and Sony Ericsson handsets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Siemens mobile phones",
+     "why": "Siemens handsets"
+    }
+   ]
+  },
+  {
+   "name": "flip, clamshell and slider phones",
+   "answers": [
+    {
+     "name": "Motorola RAZR V3",
+     "aliases": [
+      "RAZR",
+      "Razr",
+      "Motorola RAZR",
+      "Motorola Razr V3",
+      "Razr V3",
+      "V3"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Motorola StarTAC",
+     "aliases": [
+      "StarTAC",
+      "Star TAC",
+      "Motorola Star TAC"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nokia 8110",
+     "aliases": [
+      "Nokia8110",
+      "8110",
+      "banana phone",
+      "Matrix phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Motorola KRZR",
+     "aliases": [
+      "KRZR",
+      "Motorola KRZR K1",
+      "KRZR K1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Motorola V60",
+     "aliases": [
+      "V60"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Motorola SLVR L7",
+     "aliases": [
+      "SLVR",
+      "Motorola SLVR",
+      "SLVR L7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung SGH-E700",
+     "aliases": [
+      "SGH-E700",
+      "Samsung E700",
+      "E700"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 8850",
+     "aliases": [
+      "Nokia8850",
+      "8850"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 6280",
+     "aliases": [
+      "Nokia6280",
+      "6280"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Motorola PEBL",
+     "aliases": [
+      "PEBL",
+      "Motorola PEBL U6",
+      "PEBL U6"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Motorola V70",
+     "aliases": [
+      "V70"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung SGH-D500",
+     "aliases": [
+      "SGH-D500",
+      "Samsung D500",
+      "D500"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 7280",
+     "aliases": [
+      "Nokia7280",
+      "7280",
+      "Nokia lipstick phone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 2650",
+     "aliases": [
+      "Nokia2650",
+      "2650"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Flip phones",
+     "why": "clamshell and flip handsets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Motorola mobile phones",
+     "why": "StarTAC, RAZR and other Motorola folders and sliders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Samsung mobile phones",
+     "why": "Samsung clamshell and slider models"
+    }
+   ]
+  },
+  {
+   "name": "early smartphones and messaging phones",
+   "answers": [
+    {
+     "name": "BlackBerry",
+     "aliases": [
+      "Blackberry",
+      "BlackBerry phone",
+      "RIM BlackBerry",
+      "Research In Motion BlackBerry"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Palm Treo",
+     "aliases": [
+      "Treo",
+      "Handspring Treo",
+      "Treo 650",
+      "Treo 600"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM Simon",
+     "aliases": [
+      "Simon",
+      "IBM Simon Personal Communicator",
+      "Simon Personal Communicator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia N95",
+     "aliases": [
+      "N95",
+      "Nokia N95 8GB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia 9000 Communicator",
+     "aliases": [
+      "Nokia 9000",
+      "9000 Communicator",
+      "Nokia Communicator",
+      "Nokia 9000i"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "T-Mobile Sidekick",
+     "aliases": [
+      "Sidekick",
+      "Danger Hiptop",
+      "Hiptop",
+      "Sidekick II"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Motorola Q",
+     "aliases": [
+      "Moto Q",
+      "Motorola Q9",
+      "Motorola MOTO Q"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BlackBerry Pearl",
+     "aliases": [
+      "Pearl",
+      "BlackBerry 8100",
+      "Blackberry Pearl 8100"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia E61",
+     "aliases": [
+      "Nokia E61i",
+      "E61"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlackBerry 5810",
+     "aliases": [
+      "Blackberry 5810",
+      "RIM 5810"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlackBerry 7100",
+     "aliases": [
+      "Blackberry 7100",
+      "BlackBerry 7100t",
+      "BlackBerry 7100v"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ericsson R380",
+     "aliases": [
+      "R380",
+      "Ericsson R380s",
+      "R380s"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 6600",
+     "aliases": [
+      "Nokia6600",
+      "6600"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia N73",
+     "aliases": [
+      "N73"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung BlackJack",
+     "aliases": [
+      "BlackJack",
+      "Samsung SGH-i607",
+      "SGH-i607"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia N-series",
+     "aliases": [
+      "Nokia Nseries",
+      "Nseries",
+      "N-series"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 9210 Communicator",
+     "aliases": [
+      "Nokia 9210",
+      "9210 Communicator",
+      "9210i"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 9500 Communicator",
+     "aliases": [
+      "Nokia 9500",
+      "9500 Communicator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Ericsson P910",
+     "aliases": [
+      "P910",
+      "P910i",
+      "Sony Ericsson P910i"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Ericsson P800",
+     "aliases": [
+      "P800",
+      "Sony Ericsson P802"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kyocera 6035",
+     "aliases": [
+      "Kyocera QCP 6035",
+      "Kyocera Smartphone 6035",
+      "QCP 6035"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Handspring Treo 180",
+     "aliases": [
+      "Treo 180",
+      "Treo 180g"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlackBerry 850",
+     "aliases": [
+      "Blackberry 850",
+      "RIM 850"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTC Universal",
+     "aliases": [
+      "O2 XDA Exec",
+      "XDA Exec",
+      "Qtek 9000",
+      "i-mate JASJAR",
+      "JasJar"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Symbian devices",
+     "why": "Nokia, Sony Ericsson and other Symbian smartphones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows Mobile Professional devices",
+     "why": "early Windows Mobile phones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile phones with an integrated hardware keyboard",
+     "why": "messaging phones and communicators"
+    }
+   ]
+  },
+  {
+   "name": "fashion, music and camera phones",
+   "answers": [
+    {
+     "name": "Sony Ericsson K750",
+     "aliases": [
+      "K750",
+      "K750i",
+      "Sony Ericsson K750i"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LG Chocolate",
+     "aliases": [
+      "Chocolate",
+      "LG KG800",
+      "KG800",
+      "LG VX8500",
+      "VX8500"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sony Ericsson W800",
+     "aliases": [
+      "W800",
+      "W800i",
+      "Sony Ericsson W800i",
+      "Walkman phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia 7110",
+     "aliases": [
+      "Nokia7110",
+      "7110"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Motorola ROKR E1",
+     "aliases": [
+      "ROKR",
+      "Motorola ROKR",
+      "ROKR E1",
+      "iTunes phone",
+      "Motorola iTunes phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sony Ericsson K800i",
+     "aliases": [
+      "K800",
+      "K800i",
+      "Sony Ericsson K800"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 8800",
+     "aliases": [
+      "Nokia8800",
+      "8800",
+      "Nokia 8800 Sirocco",
+      "Sirocco"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 3650",
+     "aliases": [
+      "Nokia3650",
+      "3650"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 7650",
+     "aliases": [
+      "Nokia7650",
+      "7650"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vertu Signature",
+     "aliases": [
+      "Vertu",
+      "Vertu Constellation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia N91",
+     "aliases": [
+      "N91"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nokia 5300 XpressMusic",
+     "aliases": [
+      "Nokia 5300",
+      "5300 XpressMusic",
+      "XpressMusic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sharp J-SH04",
+     "aliases": [
+      "J-SH04",
+      "Sharp J-SH04 camera phone",
+      "J-Phone J-SH04"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sanyo SCP-5300",
+     "aliases": [
+      "SCP-5300",
+      "Sanyo 5300",
+      "Sprint PCS Vision SCP-5300"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Ericsson K700i",
+     "aliases": [
+      "K700",
+      "K700i"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 7600",
+     "aliases": [
+      "Nokia7600",
+      "7600"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 5500 Sport",
+     "aliases": [
+      "Nokia 5500",
+      "5500 Sport"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Camera phones",
+     "why": "camera phones across makers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sony Ericsson mobile phones",
+     "why": "Walkman and Cyber-shot phones"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LG mobile phones",
+     "why": "LG fashion and music phones"
+    }
+   ]
+  },
+  {
+   "name": "gaming phones",
+   "answers": [
+    {
+     "name": "Nokia N-Gage",
+     "aliases": [
+      "N-Gage",
+      "NGage",
+      "N Gage",
+      "Nokia NGage"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nokia N-Gage QD",
+     "aliases": [
+      "N-Gage QD",
+      "NGage QD",
+      "N Gage QD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Siemens SX1",
+     "aliases": [
+      "SX1",
+      "Siemens SX-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nokia 3410",
+     "aliases": [
+      "Nokia3410",
+      "3410"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:N-Gage",
+     "why": "N-Gage platform and devices"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nokia mobile phones",
+     "why": "Nokia gaming-oriented handsets"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

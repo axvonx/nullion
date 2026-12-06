@@ -1,0 +1,796 @@
+[
+ {
+  "name": "button",
+  "aliases": [
+   "push button",
+   "command button",
+   "pushbutton"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "common"
+ },
+ {
+  "name": "checkbox",
+  "aliases": [
+   "check box",
+   "tick box",
+   "tickbox"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "common"
+ },
+ {
+  "name": "radio button",
+  "aliases": [
+   "option button",
+   "radio",
+   "radiobutton"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "common"
+ },
+ {
+  "name": "toggle switch",
+  "aliases": [
+   "switch",
+   "toggle",
+   "on/off switch"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "common"
+ },
+ {
+  "name": "toggle button",
+  "aliases": [
+   "togglebutton",
+   "latching button"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "mid"
+ },
+ {
+  "name": "split button",
+  "aliases": [
+   "splitbutton",
+   "dropdown button",
+   "drop-down button"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "mid"
+ },
+ {
+  "name": "segmented control",
+  "aliases": [
+   "segmented button",
+   "button bar"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "mid"
+ },
+ {
+  "name": "floating action button",
+  "aliases": [
+   "FAB",
+   "floating button"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "deep"
+ },
+ {
+  "name": "tri-state checkbox",
+  "aliases": [
+   "indeterminate checkbox",
+   "three-state checkbox",
+   "tristate checkbox"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "deep"
+ },
+ {
+  "name": "rocker switch",
+  "aliases": [
+   "rocker",
+   "rocker button"
+  ],
+  "sub_kind": "buttons and toggles",
+  "depth": "deep"
+ },
+ {
+  "name": "text field",
+  "aliases": [
+   "text box",
+   "textbox",
+   "input field",
+   "edit box",
+   "textfield"
+  ],
+  "sub_kind": "text input",
+  "depth": "common"
+ },
+ {
+  "name": "text area",
+  "aliases": [
+   "textarea",
+   "multiline text box",
+   "multi-line text field"
+  ],
+  "sub_kind": "text input",
+  "depth": "common"
+ },
+ {
+  "name": "password field",
+  "aliases": [
+   "password box",
+   "password input",
+   "secure text field"
+  ],
+  "sub_kind": "text input",
+  "depth": "common"
+ },
+ {
+  "name": "search box",
+  "aliases": [
+   "search bar",
+   "search field",
+   "search input"
+  ],
+  "sub_kind": "text input",
+  "depth": "common"
+ },
+ {
+  "name": "spinner",
+  "aliases": [
+   "spin box",
+   "spinbox",
+   "numeric up-down",
+   "up-down control"
+  ],
+  "sub_kind": "text input",
+  "depth": "common"
+ },
+ {
+  "name": "rich text editor",
+  "aliases": [
+   "WYSIWYG editor",
+   "rich text box",
+   "richtextbox"
+  ],
+  "sub_kind": "text input",
+  "depth": "mid"
+ },
+ {
+  "name": "autocomplete",
+  "aliases": [
+   "autosuggest",
+   "typeahead",
+   "auto-complete field"
+  ],
+  "sub_kind": "text input",
+  "depth": "mid"
+ },
+ {
+  "name": "masked input",
+  "aliases": [
+   "input mask",
+   "masked text box",
+   "masked edit"
+  ],
+  "sub_kind": "text input",
+  "depth": "deep"
+ },
+ {
+  "name": "token field",
+  "aliases": [
+   "tokenfield",
+   "tag input",
+   "tag field"
+  ],
+  "sub_kind": "text input",
+  "depth": "deep"
+ },
+ {
+  "name": "OTP input",
+  "aliases": [
+   "PIN input",
+   "pin field",
+   "verification code input"
+  ],
+  "sub_kind": "text input",
+  "depth": "deep"
+ },
+ {
+  "name": "drop-down list",
+  "aliases": [
+   "dropdown",
+   "drop-down menu",
+   "dropdown list",
+   "pull-down list",
+   "drop down"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "common"
+ },
+ {
+  "name": "combo box",
+  "aliases": [
+   "combobox",
+   "combo"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "common"
+ },
+ {
+  "name": "list box",
+  "aliases": [
+   "listbox",
+   "list control",
+   "select list"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "common"
+ },
+ {
+  "name": "date picker",
+  "aliases": [
+   "datepicker",
+   "calendar picker",
+   "date chooser"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "common"
+ },
+ {
+  "name": "color picker",
+  "aliases": [
+   "colour picker",
+   "color chooser",
+   "colorpicker"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "common"
+ },
+ {
+  "name": "file chooser",
+  "aliases": [
+   "file picker",
+   "file selector",
+   "file open dialog"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "mid"
+ },
+ {
+  "name": "time picker",
+  "aliases": [
+   "timepicker",
+   "time chooser",
+   "clock picker"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "mid"
+ },
+ {
+  "name": "dual list box",
+  "aliases": [
+   "transfer list",
+   "shuttle list",
+   "pick list",
+   "dual listbox"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "deep"
+ },
+ {
+  "name": "wheel picker",
+  "aliases": [
+   "scroll wheel picker",
+   "spinner wheel",
+   "drum picker"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "deep"
+ },
+ {
+  "name": "checked list box",
+  "aliases": [
+   "checkbox list",
+   "check list box",
+   "checklistbox"
+  ],
+  "sub_kind": "selection and lists",
+  "depth": "deep"
+ },
+ {
+  "name": "slider",
+  "aliases": [
+   "trackbar",
+   "track bar",
+   "slide control"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "common"
+ },
+ {
+  "name": "scroll bar",
+  "aliases": [
+   "scrollbar",
+   "scroll-bar"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "common"
+ },
+ {
+  "name": "range slider",
+  "aliases": [
+   "dual slider",
+   "double slider",
+   "two-thumb slider"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "mid"
+ },
+ {
+  "name": "stepper",
+  "aliases": [
+   "numeric stepper",
+   "increment stepper",
+   "NSStepper"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "mid"
+ },
+ {
+  "name": "seek bar",
+  "aliases": [
+   "seekbar",
+   "scrub bar",
+   "timeline slider"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "mid"
+ },
+ {
+  "name": "knob",
+  "aliases": [
+   "rotary knob",
+   "dial",
+   "rotary control"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "deep"
+ },
+ {
+  "name": "fader",
+  "aliases": [
+   "channel fader",
+   "audio fader",
+   "mixer fader"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "deep"
+ },
+ {
+  "name": "scrubber",
+  "aliases": [
+   "scrubbing bar",
+   "jog scrubber",
+   "playhead scrubber"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "deep"
+ },
+ {
+  "name": "jog dial",
+  "aliases": [
+   "jog wheel",
+   "shuttle dial"
+  ],
+  "sub_kind": "range and value controls",
+  "depth": "deep"
+ },
+ {
+  "name": "menu",
+  "aliases": [
+   "drop-down menu",
+   "menu list",
+   "dropdown menu"
+  ],
+  "sub_kind": "menus",
+  "depth": "common"
+ },
+ {
+  "name": "menu bar",
+  "aliases": [
+   "menubar",
+   "menu strip",
+   "main menu"
+  ],
+  "sub_kind": "menus",
+  "depth": "common"
+ },
+ {
+  "name": "context menu",
+  "aliases": [
+   "right-click menu",
+   "shortcut menu",
+   "popup menu",
+   "pop-up menu",
+   "contextual menu"
+  ],
+  "sub_kind": "menus",
+  "depth": "common"
+ },
+ {
+  "name": "hamburger menu",
+  "aliases": [
+   "hamburger button",
+   "hamburger icon",
+   "three-line menu"
+  ],
+  "sub_kind": "menus",
+  "depth": "common"
+ },
+ {
+  "name": "pie menu",
+  "aliases": [
+   "radial menu",
+   "pie chart menu",
+   "circular menu"
+  ],
+  "sub_kind": "menus",
+  "depth": "mid"
+ },
+ {
+  "name": "ribbon",
+  "aliases": [
+   "ribbon bar",
+   "ribbon interface",
+   "ribbon toolbar"
+  ],
+  "sub_kind": "menus",
+  "depth": "mid"
+ },
+ {
+  "name": "cascading menu",
+  "aliases": [
+   "submenu",
+   "sub-menu",
+   "nested menu",
+   "fly-out menu"
+  ],
+  "sub_kind": "menus",
+  "depth": "mid"
+ },
+ {
+  "name": "marking menu",
+  "aliases": [
+   "gesture menu",
+   "marking menus"
+  ],
+  "sub_kind": "menus",
+  "depth": "deep"
+ },
+ {
+  "name": "mega menu",
+  "aliases": [
+   "mega-menu",
+   "megamenu"
+  ],
+  "sub_kind": "menus",
+  "depth": "deep"
+ },
+ {
+  "name": "system menu",
+  "aliases": [
+   "window menu",
+   "control menu",
+   "system box menu"
+  ],
+  "sub_kind": "menus",
+  "depth": "deep"
+ },
+ {
+  "name": "tab",
+  "aliases": [
+   "tabs",
+   "tab page",
+   "tab strip"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "common"
+ },
+ {
+  "name": "tree view",
+  "aliases": [
+   "tree",
+   "treeview",
+   "tree control",
+   "outline view"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "common"
+ },
+ {
+  "name": "toolbar",
+  "aliases": [
+   "tool bar",
+   "button bar",
+   "tool strip"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "common"
+ },
+ {
+  "name": "status bar",
+  "aliases": [
+   "statusbar",
+   "status line",
+   "status strip"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "common"
+ },
+ {
+  "name": "sidebar",
+  "aliases": [
+   "side bar",
+   "side panel",
+   "navigation pane"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "common"
+ },
+ {
+  "name": "accordion",
+  "aliases": [
+   "accordion menu",
+   "collapsible panel",
+   "collapsible sections"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "mid"
+ },
+ {
+  "name": "breadcrumb",
+  "aliases": [
+   "breadcrumbs",
+   "breadcrumb trail",
+   "breadcrumb bar"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "mid"
+ },
+ {
+  "name": "pagination",
+  "aliases": [
+   "pager",
+   "page navigation",
+   "paginator"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "mid"
+ },
+ {
+  "name": "split pane",
+  "aliases": [
+   "splitter",
+   "split view",
+   "paned window",
+   "split container"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "deep"
+ },
+ {
+  "name": "navigation rail",
+  "aliases": [
+   "nav rail",
+   "side rail",
+   "navigationrail"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "deep"
+ },
+ {
+  "name": "disclosure triangle",
+  "aliases": [
+   "disclosure arrow",
+   "expander arrow",
+   "twisty"
+  ],
+  "sub_kind": "containers and navigation",
+  "depth": "deep"
+ },
+ {
+  "name": "table",
+  "aliases": [
+   "table view",
+   "tableview",
+   "grid table"
+  ],
+  "sub_kind": "data display",
+  "depth": "common"
+ },
+ {
+  "name": "progress bar",
+  "aliases": [
+   "progressbar",
+   "progress indicator",
+   "loading bar"
+  ],
+  "sub_kind": "data display",
+  "depth": "common"
+ },
+ {
+  "name": "label",
+  "aliases": [
+   "static text",
+   "text label",
+   "caption"
+  ],
+  "sub_kind": "data display",
+  "depth": "common"
+ },
+ {
+  "name": "tooltip",
+  "aliases": [
+   "tool tip",
+   "hover text",
+   "screentip",
+   "hint"
+  ],
+  "sub_kind": "data display",
+  "depth": "common"
+ },
+ {
+  "name": "data grid",
+  "aliases": [
+   "datagrid",
+   "grid view",
+   "gridview",
+   "spreadsheet grid"
+  ],
+  "sub_kind": "data display",
+  "depth": "mid"
+ },
+ {
+  "name": "badge",
+  "aliases": [
+   "notification badge",
+   "counter badge",
+   "badge count"
+  ],
+  "sub_kind": "data display",
+  "depth": "mid"
+ },
+ {
+  "name": "avatar",
+  "aliases": [
+   "profile picture",
+   "user avatar"
+  ],
+  "sub_kind": "data display",
+  "depth": "mid"
+ },
+ {
+  "name": "sparkline",
+  "aliases": [
+   "spark line",
+   "inline chart",
+   "spark chart"
+  ],
+  "sub_kind": "data display",
+  "depth": "deep"
+ },
+ {
+  "name": "throbber",
+  "aliases": [
+   "busy indicator",
+   "activity indicator",
+   "loading spinner"
+  ],
+  "sub_kind": "data display",
+  "depth": "deep"
+ },
+ {
+  "name": "property grid",
+  "aliases": [
+   "property sheet",
+   "property inspector",
+   "propertygrid"
+  ],
+  "sub_kind": "data display",
+  "depth": "deep"
+ },
+ {
+  "name": "dialog",
+  "aliases": [
+   "dialog box",
+   "dialogue",
+   "dialog window",
+   "dialogue box"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "common"
+ },
+ {
+  "name": "alert",
+  "aliases": [
+   "message box",
+   "messagebox",
+   "alert box",
+   "alert dialog"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "common"
+ },
+ {
+  "name": "modal",
+  "aliases": [
+   "modal dialog",
+   "modal window",
+   "modal popup"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "common"
+ },
+ {
+  "name": "toast",
+  "aliases": [
+   "toast notification",
+   "toast message",
+   "toast popup"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "common"
+ },
+ {
+  "name": "snackbar",
+  "aliases": [
+   "snack bar",
+   "snackbar message"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "mid"
+ },
+ {
+  "name": "popover",
+  "aliases": [
+   "pop-over",
+   "popup",
+   "popover window"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "mid"
+ },
+ {
+  "name": "balloon tip",
+  "aliases": [
+   "balloon notification",
+   "balloon tooltip",
+   "balloon help"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "deep"
+ },
+ {
+  "name": "sheet",
+  "aliases": [
+   "modal sheet",
+   "dialog sheet",
+   "bottom sheet"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "deep"
+ },
+ {
+  "name": "teaching tip",
+  "aliases": [
+   "coach mark",
+   "coachmark",
+   "feature tour tip"
+  ],
+  "sub_kind": "windows and transient messages",
+  "depth": "deep"
+ }
+]

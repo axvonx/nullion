@@ -1,0 +1,142 @@
+{
+ "tech-flop": [
+  {
+   "name": "Google Glass",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Google Glass (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Zune",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Zune (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "HD DVD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HD DVD (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "MiniDisc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MiniDisc (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "DIVX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIVX (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Apple Pippin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apple Pippin (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [
+    "Philips CD-i",
+    "Compact Disc Interactive"
+   ],
+   "judge": "leak",
+   "evidence": "CD-i (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "LaserDisc",
+   "aliases": [
+    "Laserdisc",
+    "LaserDisc player"
+   ],
+   "judge": "leak",
+   "evidence": "LaserDisc player (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexus Q (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Rabbit r1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Rabbit r1 (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Apple Interactive Television Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Interactive Television Box (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flexplay (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "DualDisc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DualDisc (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Super Audio CD",
+   "aliases": [
+    "SACD"
+   ],
+   "judge": "race",
+   "evidence": "Super Audio CD (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Rocket eBook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocket eBook (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Chumby",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chumby (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Xohm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xohm (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "EnTourage eDGe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EnTourage eDGe (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "VideoNow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VideoNow (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Pocket Rockers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket Rockers (Wikipedia Category:Consumer electronics (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Zune",
+  "Apple Pippin",
+  "MiniDisc"
+ ],
+ "bitflip_candidates": [
+  "Flexplay",
+  "Apple Interactive Television Box",
+  "Chumby"
+ ]
+}

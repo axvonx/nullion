@@ -1,0 +1,474 @@
+{
+ "early-video-game": [
+  {
+   "name": "Pong",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Doctor Pong (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Spacewar!",
+   "aliases": [
+    "Spacewar"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Spacewar! (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Space Invaders",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Space Invaders (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Asteroids",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Asteroids (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Colossal Cave"
+   ],
+   "judge": "npe",
+   "evidence": "Colossal Cave Adventure (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Computer Space",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Computer Space (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Breakout",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Breakout (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Galaxian",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Galaxian (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Lunar Lander",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lunar Lander (video game genre) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Hunt the Wumpus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hunt the Wumpus (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Star Trek",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Star Trek (1971 video game) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Gran Trak 10",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gran Trak 10 (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Space Race",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Space Race (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Night Driver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Night Driver (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Gun Fight",
+   "aliases": [
+    "Gunfight"
+   ],
+   "judge": "race",
+   "evidence": "Gun Fight (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Empire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Empire (1972 video game) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Maze War",
+   "aliases": [
+    "Maze"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maze (1973 video game) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Hamurabi",
+   "aliases": [
+    "Hammurabi"
+   ],
+   "judge": "leak",
+   "evidence": "Hamurabi (video game) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Lemonade Stand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lemonade Stand (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Mugwump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mugwump (video game) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Santa Paravia en Fiumaccio",
+   "aliases": [
+    "Santa Paravia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Santa Paravia en Fiumaccio (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Star Trader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Star Trader (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Trek73",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trek73 (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Dukedom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dukedom (video game) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Android Nim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Android Nim (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  {
+   "name": "Anti-Aircraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anti-Aircraft (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Crash 'N Score",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crash 'N Score (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Destruction Derby",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Destruction Derby (1975 video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Doctor Pong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doctor Pong (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Gotcha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gotcha (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Hi-way",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hi-way (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Indy 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Indy 4 (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Indy 800",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Indy 800 (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Jet Fighter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jet Fighter (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Monaco GP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Monaco GP (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Outlaw",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Outlaw (1976 video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Pursuit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pursuit (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Qwak!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qwak! (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Rebound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rebound (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Steeplechase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Steeplechase (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Stunt Cycle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stunt Cycle (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Basketball (Atari)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Canyon Bomber",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Canyon Bomber (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Fire Truck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fire Truck (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Football (Atari)",
+   "aliases": [
+    "Atari Football"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "LeMans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LeMans (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Sky Diver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sky Diver (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Sprint 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sprint 2 (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Starship 1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starship 1 (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Super Bug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Bug (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Tank",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tank (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Touch Me",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Touch Me (arcade game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Tournament Table",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tournament Table (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Triple Hunt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Triple Hunt (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Dominos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dominos (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Avalanche",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Avalanche (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Super Breakout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Breakout (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Shark Jaws",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shark Jaws (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Gee Bee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gee Bee (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Blockade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blockade (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Blast Off",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blast Off (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Bomb Bee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bomb Bee (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Cutie Q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cutie Q (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "280 ZZZAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "280 ZZZAP (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Boot Hill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boot Hill (video game) (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Depthcharge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Depthcharge (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Galaxy Wars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Galaxy Wars (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Lunar Rescue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lunar Rescue (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Space Invaders Part II",
+   "aliases": [
+    "Space Invaders Part 2"
+   ],
+   "judge": "race",
+   "evidence": "Space Invaders Part II (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Speed Race",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Speed Race (Wikipedia Category:Taito arcade games (article titles))"
+  },
+  {
+   "name": "Frogs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frogs (video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Head On",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Head On (video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Heavyweight Champ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Heavyweight Champ (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Heiankyo Alien",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heiankyo Alien (Wikipedia Category:Sega arcade games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Computer Space",
+  "Hunt the Wumpus",
+  "Gun Fight"
+ ],
+ "bitflip_candidates": [
+  "Maze War",
+  "Heiankyo Alien",
+  "Qwak!"
+ ]
+}

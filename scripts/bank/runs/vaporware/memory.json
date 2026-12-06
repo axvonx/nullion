@@ -1,0 +1,725 @@
+{
+ "subkinds": [
+  {
+   "name": "unreleased software and operating systems",
+   "answers": [
+    {
+     "name": "Copland",
+     "aliases": [
+      "Apple Copland",
+      "Mac OS Copland",
+      "Copland OS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Project Xanadu",
+     "aliases": [
+      "Xanadu",
+      "Ted Nelson Xanadu"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows Cairo",
+     "aliases": [
+      "Cairo",
+      "Microsoft Cairo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Neptune",
+     "aliases": [
+      "Neptune",
+      "Microsoft Neptune"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Blackcomb",
+     "aliases": [
+      "Blackcomb",
+      "Microsoft Blackcomb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Pink",
+     "aliases": [
+      "Pink",
+      "Project Pink",
+      "Taligent Pink"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Star Trek",
+     "aliases": [
+      "Star Trek project",
+      "Star Trek Mac OS on Intel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Netscape Navigator 5",
+     "aliases": [
+      "Netscape 5",
+      "Navigator 5"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Workplace OS",
+     "aliases": [
+      "Workplace OS",
+      "IBM Workplace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Project Monterey",
+     "aliases": [
+      "Monterey",
+      "Monterey 64",
+      "AIX 5L Monterey"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Hailstorm",
+     "aliases": [
+      "Hailstorm",
+      "HailStorm",
+      "My Services",
+      "NET My Services"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Project Green",
+     "aliases": [
+      "Project Green",
+      "Green ERP"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vaporware",
+     "why": "core vaporware category, includes software and OSes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vaporware",
+     "why": "main article with lists of notable vaporware by type"
+    }
+   ]
+  },
+  {
+   "name": "unreleased hardware",
+   "answers": [
+    {
+     "name": "Phantom",
+     "aliases": [
+      "Phantom console",
+      "Infinium Phantom",
+      "Phantom game console"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AirPower",
+     "aliases": [
+      "Apple AirPower",
+      "Air Power"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ubuntu Edge",
+     "aliases": [
+      "Edge phone",
+      "Canonical Ubuntu Edge"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Project Ara",
+     "aliases": [
+      "Google Ara",
+      "Ara phone",
+      "Ara modular phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atari Jaguar VR",
+     "aliases": [
+      "Jaguar VR",
+      "Atari VR",
+      "Virtuality Jaguar VR"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atari Cosmos",
+     "aliases": [
+      "Cosmos console",
+      "Cosmos"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Konix Multisystem",
+     "aliases": [
+      "Multisystem",
+      "Konix console",
+      "Slipstream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Palm Foleo",
+     "aliases": [
+      "Foleo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intel Larrabee",
+     "aliases": [
+      "Larrabee"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HP The Machine",
+     "aliases": [
+      "The Machine",
+      "HP Machine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Commodore 65",
+     "aliases": [
+      "C65",
+      "C64DX",
+      "Commodore 64DX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Atari Panther",
+     "aliases": [
+      "Panther console",
+      "Panther"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Panasonic M2",
+     "aliases": [
+      "3DO M2",
+      "M2 console",
+      "Matsushita M2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sinclair Pandora",
+     "aliases": [
+      "Pandora",
+      "Sinclair flat screen portable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amiga Hombre",
+     "aliases": [
+      "Hombre",
+      "Hombre chipset",
+      "Commodore Hombre"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sega VR",
+     "aliases": [
+      "Sega VR headset",
+      "Sega Virtual Reality"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Tejas",
+     "aliases": [
+      "Tejas",
+      "Tejas and Jayhawk",
+      "Pentium 4 Tejas"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vaporware",
+     "why": "core vaporware category, includes hardware"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Vaporware video game consoles",
+     "why": "announced consoles never released"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vaporware",
+     "why": "main article with lists of notable vaporware by type"
+    }
+   ]
+  },
+  {
+   "name": "unreleased games",
+   "answers": [
+    {
+     "name": "Half-Life 2: Episode Three",
+     "aliases": [
+      "Half-Life 3",
+      "Half Life 3",
+      "HL3",
+      "Episode Three",
+      "Episode 3",
+      "Half-Life 2 Episode 3"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Silent Hills",
+     "aliases": [
+      "P.T.",
+      "PT Silent Hills",
+      "Silent Hills PT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Prey 2",
+     "aliases": [
+      "Prey 2 Human Head"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Star Wars 1313",
+     "aliases": [
+      "1313",
+      "Star Wars: 1313"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scalebound",
+     "aliases": [
+      "Scalebound Platinum"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "StarCraft: Ghost",
+     "aliases": [
+      "Starcraft Ghost",
+      "Ghost StarCraft"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fable Legends",
+     "aliases": [
+      "Fable Legends Lionhead"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mega Man Legends 3",
+     "aliases": [
+      "Megaman Legends 3",
+      "Rockman DASH 3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Project Offset",
+     "aliases": [
+      "Offset Engine game",
+      "Offset Software Project Offset"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Agent",
+     "aliases": [
+      "Rockstar Agent",
+      "Agent Rockstar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Earthbound 64",
+     "aliases": [
+      "Mother 3 64DD",
+      "EarthBound 64 64DD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dinosaur Planet",
+     "aliases": [
+      "Dinosaur Planet Rare",
+      "Star Fox Adventures prototype"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sonic Xtreme",
+     "aliases": [
+      "Sonic X-treme",
+      "Sonic Saturn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fallout Van Buren",
+     "aliases": [
+      "Van Buren",
+      "Fallout 3 Van Buren",
+      "Black Isle Fallout 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Star Wars: Battlefront III",
+     "aliases": [
+      "Battlefront 3",
+      "Free Radical Battlefront III",
+      "Star Wars Battlefront III"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Warcraft Adventures: Lord of the Clans",
+     "aliases": [
+      "Warcraft Adventures",
+      "Lord of the Clans"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Torn",
+     "aliases": [
+      "Black Isle Torn",
+      "Torn Black Isle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ultima Worlds Online: Origin",
+     "aliases": [
+      "Ultima Worlds Online",
+      "Origin Ultima MMO",
+      "Ultima Origin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aliens: Crucible",
+     "aliases": [
+      "Aliens Crucible",
+      "Obsidian Aliens"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Propeller Arena",
+     "aliases": [
+      "Propeller Arena Dreamcast",
+      "Propeller Arena: Aviation Battle Championship"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tiberium",
+     "aliases": [
+      "Tiberium FPS",
+      "Command and Conquer Tiberium"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rainbow Six: Patriots",
+     "aliases": [
+      "Rainbow Six Patriots",
+      "Patriots Rainbow Six"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vaporware video games",
+     "why": "announced games never released"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cancelled video games",
+     "why": "cancelled titles including announced ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_cancelled_video_games",
+     "why": "large list of cancelled games by platform"
+    }
+   ]
+  },
+  {
+   "name": "late-shipped games",
+   "answers": [
+    {
+     "name": "Duke Nukem Forever",
+     "aliases": [
+      "DNF",
+      "Duke Forever",
+      "Duke Nukem 4ever"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Team Fortress 2",
+     "aliases": [
+      "TF2",
+      "Team Fortress Brotherhood of Arms",
+      "Team Fortress 2 Brotherhood of Arms"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Daikatana",
+     "aliases": [
+      "John Romero's Daikatana",
+      "Daikatana Ion Storm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The Last Guardian",
+     "aliases": [
+      "Last Guardian",
+      "Project Trico",
+      "Trico game"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Prey",
+     "aliases": [
+      "Prey 2006",
+      "Prey Human Head",
+      "Prey 3D Realms"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hollow Knight: Silksong",
+     "aliases": [
+      "Silksong",
+      "Hollow Knight Silksong"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Final Fantasy XV",
+     "aliases": [
+      "Final Fantasy Versus XIII",
+      "Versus XIII",
+      "FFXV",
+      "FF15"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Too Human",
+     "aliases": [
+      "Too Human Silicon Knights"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Stonekeep",
+     "aliases": [
+      "Stonekeep Interplay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Battlecruiser 3000AD",
+     "aliases": [
+      "Battlecruiser 3000",
+      "BC3000AD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Black Mesa",
+     "aliases": [
+      "Black Mesa Source",
+      "Black Mesa Half-Life remake"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Star Fox 2",
+     "aliases": [
+      "StarFox 2",
+      "Starwing 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Heart of Darkness",
+     "aliases": [
+      "Heart of Darkness Amazing Studio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+     "aliases": [
+      "Stalker Shadow of Chernobyl",
+      "STALKER",
+      "Stalker Oblivion Lost"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ultima IX: Ascension",
+     "aliases": [
+      "Ultima 9",
+      "Ultima IX",
+      "Ultima Ascension"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Vaporware video games",
+     "why": "includes delayed games such as Duke Nukem Forever"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vaporware",
+     "why": "main article lists notably late games"
+    }
+   ]
+  },
+  {
+   "name": "late-shipped software or hardware",
+   "answers": [
+    {
+     "name": "Windows Vista",
+     "aliases": [
+      "Longhorn",
+      "Windows Longhorn",
+      "Vista"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Perl 6",
+     "aliases": [
+      "Raku",
+      "Perl6",
+      "Raku language"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chandler",
+     "aliases": [
+      "Chandler PIM",
+      "OSAF Chandler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 95",
+     "aliases": [
+      "Chicago",
+      "Windows Chicago",
+      "Win95"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lotus 1-2-3 Release 3",
+     "aliases": [
+      "Lotus 123 Release 3",
+      "Lotus 1-2-3 3.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dBase IV",
+     "aliases": [
+      "dBASE IV",
+      "dBase 4",
+      "Ashton-Tate dBase IV"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SQL Server 2005",
+     "aliases": [
+      "Yukon",
+      "SQL Server Yukon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Debian Sarge",
+     "aliases": [
+      "Debian 3.1",
+      "Sarge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wine 1.0",
+     "aliases": [
+      "Wine 1",
+      "Wine Is Not an Emulator 1.0"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Vaporware",
+     "why": "main article covers products shipped after long delays"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Vaporware",
+     "why": "core category, includes late-shipped products"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

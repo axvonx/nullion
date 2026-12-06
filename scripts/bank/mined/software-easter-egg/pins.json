@@ -1,0 +1,72 @@
+{
+ "bitflip": {
+  "name": "The Book of Mozilla",
+  "why": "other: about:mozilla shows verses from the fictional 'Book of Mozilla' that tell the Netscape vs Microsoft browser war, with Microsoft as 'Mammon', and the rebirth of Mozilla as an open-source project."
+ },
+ "womm": [
+  {
+   "name": "Emacs M-x doctor",
+   "kind": "insider",
+   "why": "Emacs users bring up the built-in Eliza-style therapist to show they know the editor's kitchen-sink lore, and it is not a textbook answer.",
+   "sceptic": "Strongest case against: it is obscure to ordinary HN readers, but that is the point, since nobody types it sincerely as the generic Easter egg; its reputation is well known in the field as Emacs's Eliza therapist (Weizenbaum's ELIZA lineage, 'Emacs is an OS lacking a good editor' kitchen-sink jokes, and the doctor appearing in Emacs lore and in Zork-era hacker culture), so it is the insider deep cut and the case held."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Diablo II cow level",
+    "why": "other: Diablo players kept repeating a false rumour that the game had a secret cow level, and Blizzard joked back with the StarCraft cheat 'there is no cow level' before building a real Secret Cow Level into Diablo II."
+   },
+   {
+    "name": "Emacs dunnet",
+    "why": "oddity: Dunnet is a full text adventure by Ron Schnell that ships inside GNU Emacs; he first wrote it in 1982 in MacLisp on a DEC-20 and later rewrote it in Emacs Lisp."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Emacs M-x tetris",
+    "kind": "insider",
+    "why": "Emacs fans cite it as a joke about the editor's bloat, but it is more common and less distinctive than doctor."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A hidden page that browser developers placed at about:mozilla in Netscape and later Mozilla and Firefox. It is a deliberate Easter egg in the maker's own software.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Entering about:mozilla in Netscape and later Firefox shows a verse from the fictional 'Book of Mozilla', and the verses tell the browser wars as allegory: the beast Mozilla fights Mammon (Microsoft), then rises again from the ashes as the open-source Mozilla project.",
+   "why": "Strongest case against: the scope lists 'Firefox about:mozilla' as an example answer, so some players may type it. Even so, most players reach for Chrome Dino, barrel roll or the Konami Code. The full name 'The Book of Mozilla' is rarely typed, and the story behind it is rich and checkable."
+  },
+  "contenders": [
+   {
+    "name": "The Book of Mozilla",
+    "member": true,
+    "member_why": "A hidden about:mozilla page that Netscape and Mozilla developers deliberately placed in their browsers.",
+    "kind": "other",
+    "famous_for": "about:mozilla shows verses from the fictional 'Book of Mozilla' that tell the Netscape vs Microsoft browser war, with Microsoft as 'Mammon', and the rebirth of Mozilla as an open-source project.",
+    "why": "A browser-internals egg that few players know by name, unlike Chrome Dino or barrel roll."
+   },
+   {
+    "name": "Diablo II cow level",
+    "member": true,
+    "member_why": "A secret level hidden on purpose by Blizzard's developers in Diablo II.",
+    "kind": "other",
+    "famous_for": "Diablo players kept repeating a false rumour that the game had a secret cow level, and Blizzard joked back with the StarCraft cheat 'there is no cow level' before building a real Secret Cow Level into Diablo II.",
+    "why": "Well known among PC gamers, but general tech players rarely type it next to the obvious eggs."
+   },
+   {
+    "name": "Emacs dunnet",
+    "member": true,
+    "member_why": "A text adventure game hidden inside GNU Emacs and started with M-x dunnet.",
+    "kind": "oddity",
+    "famous_for": "Dunnet is a full text adventure by Ron Schnell that ships inside GNU Emacs; he first wrote it in 1982 in MacLisp on a DEC-20 and later rewrote it in Emacs Lisp.",
+    "why": "Even Emacs users who know M-x tetris and M-x doctor seldom know the editor contains a whole adventure game."
+   }
+  ],
+  "recommended": "The Book of Mozilla",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

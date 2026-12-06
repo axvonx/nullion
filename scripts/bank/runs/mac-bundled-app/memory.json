@@ -1,0 +1,666 @@
+{
+ "subkinds": [
+  {
+   "name": "Everyday macOS apps",
+   "answers": [
+    {
+     "name": "Safari",
+     "aliases": [
+      "Apple Safari"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mail",
+     "aliases": [
+      "Apple Mail",
+      "Mail.app"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Notes",
+     "aliases": [
+      "Apple Notes"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Calculator",
+     "aliases": [
+      "Calc",
+      "Calculator.app"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Preview",
+     "aliases": [
+      "Preview.app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TextEdit",
+     "aliases": [
+      "Text Edit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Maps",
+     "aliases": [
+      "Apple Maps"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Reminders",
+     "aliases": [
+      "Apple Reminders"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Screenshot",
+     "aliases": [
+      "Screenshot app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Podcasts",
+     "aliases": [
+      "Apple Podcasts"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FaceTime",
+     "aliases": [
+      "Face Time"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chess",
+     "aliases": [
+      "Apple Chess"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stickies",
+     "aliases": [
+      "Sticky Notes",
+      "Stickies app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dictionary",
+     "aliases": [
+      "Apple Dictionary"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Font Book",
+     "aliases": [
+      "FontBook"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Automator",
+     "aliases": [
+      "Automator.app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Time Machine",
+     "aliases": [
+      "TimeMachine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dashboard",
+     "aliases": [
+      "Dashboard widgets"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Front Row",
+     "aliases": [
+      "FrontRow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Grab",
+     "aliases": [
+      "Grab.app"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS-only software made by Apple Inc.",
+     "why": "macOS apps by Apple"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Inc. software",
+     "why": "broad Apple software"
+    }
+   ]
+  },
+  {
+   "name": "Utilities-folder apps",
+   "answers": [
+    {
+     "name": "Terminal",
+     "aliases": [
+      "Terminal.app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Activity Monitor",
+     "aliases": [
+      "Activity Monitor.app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Disk Utility",
+     "aliases": [
+      "Disk Utility.app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Console",
+     "aliases": [
+      "Console.app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Keychain Access",
+     "aliases": [
+      "Keychain"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Digital Color Meter",
+     "aliases": [
+      "Color Meter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Grapher",
+     "aliases": [
+      "Grapher.app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Script Editor",
+     "aliases": [
+      "AppleScript Editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boot Camp Assistant",
+     "aliases": [
+      "Boot Camp",
+      "BootCamp"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System Information",
+     "aliases": [
+      "System Profiler",
+      "Apple System Profiler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ColorSync Utility",
+     "aliases": [
+      "ColorSync"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bluetooth File Exchange",
+     "aliases": [
+      "Bluetooth Exchange"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Audio MIDI Setup",
+     "aliases": [
+      "MIDI Setup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Migration Assistant",
+     "aliases": [
+      "Setup Assistant Migration"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VoiceOver Utility",
+     "aliases": [
+      "VoiceOver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AirPort Utility",
+     "aliases": [
+      "AirPort"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Directory Utility",
+     "aliases": [
+      "Directory Access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Archive Utility",
+     "aliases": [
+      "BOMArchiveHelper"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Utilities for macOS",
+     "why": "macOS utilities"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS-only software made by Apple Inc.",
+     "why": "macOS apps by Apple"
+    }
+   ]
+  },
+  {
+   "name": "The Finder",
+   "answers": [
+    {
+     "name": "Finder",
+     "aliases": [
+      "Mac Finder",
+      "Finder.app"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MultiFinder",
+     "aliases": [
+      "Multi Finder"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS-only software made by Apple Inc.",
+     "why": "includes Finder"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS-only software made by Apple Inc.",
+     "why": "includes classic Finder"
+    }
+   ]
+  },
+  {
+   "name": "Classic Mac OS apps and desk accessories",
+   "answers": [
+    {
+     "name": "MacPaint",
+     "aliases": [
+      "Mac Paint"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MacWrite",
+     "aliases": [
+      "Mac Write"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HyperCard",
+     "aliases": [
+      "Hyper Card"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SimpleText",
+     "aliases": [
+      "Simple Text"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Key Caps",
+     "aliases": [
+      "KeyCaps"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scrapbook",
+     "aliases": [
+      "Scrap Book"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Puzzle",
+     "aliases": [
+      "Sliding Puzzle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chooser",
+     "aliases": [
+      "The Chooser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Note Pad",
+     "aliases": [
+      "Notepad",
+      "NotePad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alarm Clock",
+     "aliases": [
+      "Alarm Clock desk accessory"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TeachText",
+     "aliases": [
+      "Teach Text"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sherlock",
+     "aliases": [
+      "Sherlock search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Disk First Aid",
+     "aliases": [
+      "First Aid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Graphing Calculator",
+     "aliases": [
+      "Pacific Graphing Calculator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cyberdog",
+     "aliases": [
+      "Cyber Dog"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple CD Audio Player",
+     "aliases": [
+      "CD Audio Player",
+      "AppleCD Audio Player"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS-only software made by Apple Inc.",
+     "why": "classic Apple apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS-only software",
+     "why": "classic Mac OS apps"
+    }
+   ]
+  },
+  {
+   "name": "iLife and bundled creative apps",
+   "answers": [
+    {
+     "name": "GarageBand",
+     "aliases": [
+      "Garage Band"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iMovie",
+     "aliases": [
+      "i Movie"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Photo Booth",
+     "aliases": [
+      "PhotoBooth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iDVD",
+     "aliases": [
+      "i DVD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iWeb",
+     "aliases": [
+      "i Web"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Inc. software",
+     "why": "covers iLife apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video editing software for macOS",
+     "why": "includes iMovie"
+    }
+   ]
+  },
+  {
+   "name": "iWork and other preinstalled Apple suites",
+   "answers": [
+    {
+     "name": "Keynote",
+     "aliases": [
+      "Apple Keynote"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pages",
+     "aliases": [
+      "Apple Pages"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Numbers",
+     "aliases": [
+      "Apple Numbers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "QuickTime Player",
+     "aliases": [
+      "QuickTime",
+      "Quick Time"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Image Capture",
+     "aliases": [
+      "ImageCapture"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DVD Player",
+     "aliases": [
+      "Apple DVD Player"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AppleWorks",
+     "aliases": [
+      "ClarisWorks",
+      "Apple Works"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iSync",
+     "aliases": [
+      "i Sync"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS-only software made by Apple Inc.",
+     "why": "Apple suite apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Inc. software",
+     "why": "broad Apple software"
+    }
+   ]
+  },
+  {
+   "name": "Renamed or successor apps",
+   "answers": [
+    {
+     "name": "Music",
+     "aliases": [
+      "iTunes",
+      "Apple Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Photos",
+     "aliases": [
+      "iPhoto",
+      "Apple Photos"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Messages",
+     "aliases": [
+      "iChat",
+      "AIM iChat",
+      "Apple Messages"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Contacts",
+     "aliases": [
+      "Address Book",
+      "AddressBook"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Calendar",
+     "aliases": [
+      "iCal",
+      "Apple Calendar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Books",
+     "aliases": [
+      "iBooks",
+      "Apple Books"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS-only software made by Apple Inc.",
+     "why": "current and former app names"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apple Inc. software",
+     "why": "broad Apple software"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

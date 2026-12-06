@@ -1,0 +1,359 @@
+{
+ "information-unit": [
+  {
+   "name": "bit",
+   "aliases": [
+    "binary digit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "byte",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "nibble",
+   "aliases": [
+    "nybble",
+    "nyble"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "octet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "word",
+   "aliases": [
+    "machine word"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "dword",
+   "aliases": [
+    "double word"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "qword",
+   "aliases": [
+    "quad word",
+    "quadword"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hextet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qubit",
+   "aliases": [
+    "quantum bit",
+    "qbit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qutrit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "qudit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trit",
+   "aliases": [
+    "ternary digit",
+    "trinary digit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shannon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nat",
+   "aliases": [
+    "nit",
+    "nepit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "hartley",
+   "aliases": [
+    "dit",
+    "ban"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kilobyte",
+   "aliases": [
+    "kbyte",
+    "kilo"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "megabyte",
+   "aliases": [
+    "mbyte",
+    "mega"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "gigabyte",
+   "aliases": [
+    "gbyte",
+    "giga"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "terabyte",
+   "aliases": [
+    "tbyte",
+    "tera"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "petabyte",
+   "aliases": [
+    "pbyte",
+    "peta"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "exabyte",
+   "aliases": [
+    "ebyte",
+    "exa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "zettabyte",
+   "aliases": [
+    "zbyte",
+    "zetta"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "yottabyte",
+   "aliases": [
+    "ybyte",
+    "yotta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ronnabyte",
+   "aliases": [
+    "ronna"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "quettabyte",
+   "aliases": [
+    "quetta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kibibyte",
+   "aliases": [
+    "KiB",
+    "kibi"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "mebibyte",
+   "aliases": [
+    "MiB",
+    "mebi"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "gibibyte",
+   "aliases": [
+    "GiB",
+    "gibi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "tebibyte",
+   "aliases": [
+    "TiB",
+    "tebi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "pebibyte",
+   "aliases": [
+    "PiB",
+    "pebi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "exbibyte",
+   "aliases": [
+    "EiB",
+    "exbi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "zebibyte",
+   "aliases": [
+    "ZiB",
+    "zebi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "yobibyte",
+   "aliases": [
+    "YiB",
+    "yobi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "robibyte",
+   "aliases": [
+    "RiB",
+    "robi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "quebibyte",
+   "aliases": [
+    "QiB",
+    "quebi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "kilobit",
+   "aliases": [
+    "kbit"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "megabit",
+   "aliases": [
+    "mbit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "exabit",
+   "aliases": [
+    "ebit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bit",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "byte",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "kilobyte",
+   "aliases": [
+    "KByte"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "megabyte",
+   "aliases": [
+    "MByte"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "gigabyte",
+   "aliases": [
+    "GByte"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "nibble",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "word",
+   "aliases": [
+    "machine word"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "octet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dword",
+   "aliases": [
+    "double word"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "qword",
+   "aliases": [
+    "quad word"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "megabit",
+   "aliases": [
+    "MBit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "dword",
+   "aliases": [
+    "double word",
+    "doubleword"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

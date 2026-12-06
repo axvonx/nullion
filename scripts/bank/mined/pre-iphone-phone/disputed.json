@@ -1,0 +1,1586 @@
+[
+ {
+  "name": "Nokia 6120 classic",
+  "a": {
+   "name": "Nokia 6120 classic",
+   "aliases": [
+    "Nokia 6120"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6120 classic (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTC Artemis",
+  "a": {
+   "name": "HTC Artemis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Artemis (Wikipedia Category:HTC mobile phones (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTC S710",
+  "a": {
+   "name": "HTC S710",
+   "aliases": [
+    "HTC Vox"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HTC S710 (Wikipedia Category:Mobile phones with an integrated hardware keyboard (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 6500 classic",
+  "a": null,
+  "b": {
+   "name": "Nokia 6500 classic",
+   "aliases": [
+    "Nokia 6500"
+   ],
+   "judge": "race",
+   "evidence": "Nokia 6500 classic (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 6555",
+  "a": null,
+  "b": {
+   "name": "Nokia 6555",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6555 (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 7390",
+  "a": null,
+  "b": {
+   "name": "Nokia 7390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 7390 (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia 6800 series",
+  "a": null,
+  "b": {
+   "name": "Nokia 6800 series",
+   "aliases": [
+    "Nokia 6800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6800 series (Wikipedia Category:Nokia mobile phones (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Ericsson W610i",
+  "a": null,
+  "b": {
+   "name": "Sony Ericsson W610i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony Ericsson W610i (Wikipedia Category:Mobile phones with infrared transmitter (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nokia Mobira Talkman",
+  "a": {
+   "name": "Nokia Mobira Talkman",
+   "aliases": [
+    "Mobira Talkman",
+    "Mobira Talkman 900"
+   ],
+   "judge": "race",
+   "evidence": "Nokia Mobira Talkman (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia Cityman",
+  "a": {
+   "name": "Nokia Cityman",
+   "aliases": [
+    "Mobira Cityman",
+    "Nokia Cityman 100",
+    "Mobira Cityman 150"
+   ],
+   "judge": "race",
+   "evidence": "Nokia Cityman 100 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 1101",
+  "a": {
+   "name": "Nokia 1101",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nokia 1101 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": {
+   "name": "Nokia 1101",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 1101 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 1110i",
+  "a": {
+   "name": "Nokia 1110i",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nokia 1110i (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": {
+   "name": "Nokia 1110i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 1110i (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 9000 Communicator",
+  "a": {
+   "name": "Nokia 9000 Communicator",
+   "aliases": [
+    "Nokia 9000iL Communicator"
+   ],
+   "judge": "race",
+   "evidence": "Nokia 9000iL Communicator (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia N70",
+  "a": {
+   "name": "Nokia N70",
+   "aliases": [
+    "Nokia N70 Music Edition"
+   ],
+   "judge": "race",
+   "evidence": "Nokia N70 Music Edition (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia N73",
+  "a": {
+   "name": "Nokia N73",
+   "aliases": [
+    "Nokia N73 Music Edition"
+   ],
+   "judge": "race",
+   "evidence": "Nokia N73 Music Edition (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2125",
+  "a": null,
+  "b": {
+   "name": "Nokia 2125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2125 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2160",
+  "a": null,
+  "b": {
+   "name": "Nokia 2160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2160 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2170",
+  "a": null,
+  "b": {
+   "name": "Nokia 2170",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2170 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2280",
+  "a": null,
+  "b": {
+   "name": "Nokia 2280",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2280 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 2652",
+  "a": null,
+  "b": {
+   "name": "Nokia 2652",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 2652 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3125",
+  "a": null,
+  "b": {
+   "name": "Nokia 3125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3125 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3152",
+  "a": null,
+  "b": {
+   "name": "Nokia 3152",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3152 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3155",
+  "a": null,
+  "b": {
+   "name": "Nokia 3155",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3155 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3205",
+  "a": null,
+  "b": {
+   "name": "Nokia 3205",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3205 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3280",
+  "a": null,
+  "b": {
+   "name": "Nokia 3280",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3280 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3285",
+  "a": null,
+  "b": {
+   "name": "Nokia 3285",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3285 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3315",
+  "a": null,
+  "b": {
+   "name": "Nokia 3315",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3315 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3350",
+  "a": null,
+  "b": {
+   "name": "Nokia 3350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3350 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3360",
+  "a": null,
+  "b": {
+   "name": "Nokia 3360",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3360 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3390",
+  "a": null,
+  "b": {
+   "name": "Nokia 3390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3390 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3395",
+  "a": null,
+  "b": {
+   "name": "Nokia 3395",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3395 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3520",
+  "a": null,
+  "b": {
+   "name": "Nokia 3520",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3520 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3560",
+  "a": null,
+  "b": {
+   "name": "Nokia 3560",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3560 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3570",
+  "a": null,
+  "b": {
+   "name": "Nokia 3570",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3570 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3585",
+  "a": null,
+  "b": {
+   "name": "Nokia 3585",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3585 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3590",
+  "a": null,
+  "b": {
+   "name": "Nokia 3590",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3590 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 3595",
+  "a": null,
+  "b": {
+   "name": "Nokia 3595",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 3595 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5110i",
+  "a": null,
+  "b": {
+   "name": "Nokia 5110i",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5110i (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5120",
+  "a": null,
+  "b": {
+   "name": "Nokia 5120",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5120 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5125",
+  "a": null,
+  "b": {
+   "name": "Nokia 5125",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5125 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5160",
+  "a": null,
+  "b": {
+   "name": "Nokia 5160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5160 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5170",
+  "a": null,
+  "b": {
+   "name": "Nokia 5170",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5170 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5180",
+  "a": null,
+  "b": {
+   "name": "Nokia 5180",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5180 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5185",
+  "a": null,
+  "b": {
+   "name": "Nokia 5185",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5185 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 5190",
+  "a": null,
+  "b": {
+   "name": "Nokia 5190",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 5190 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6012",
+  "a": null,
+  "b": {
+   "name": "Nokia 6012",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6012 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6015",
+  "a": null,
+  "b": {
+   "name": "Nokia 6015",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6015 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6060",
+  "a": null,
+  "b": {
+   "name": "Nokia 6060",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6060 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6061",
+  "a": null,
+  "b": {
+   "name": "Nokia 6061",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6061 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6085",
+  "a": null,
+  "b": {
+   "name": "Nokia 6085",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6085 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6086",
+  "a": null,
+  "b": {
+   "name": "Nokia 6086",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6086 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6108",
+  "a": null,
+  "b": {
+   "name": "Nokia 6108",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6108 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6151",
+  "a": null,
+  "b": {
+   "name": "Nokia 6151",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6151 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6152",
+  "a": null,
+  "b": {
+   "name": "Nokia 6152",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6152 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6155",
+  "a": null,
+  "b": {
+   "name": "Nokia 6155",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6155 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6160",
+  "a": null,
+  "b": {
+   "name": "Nokia 6160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6160 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6161",
+  "a": null,
+  "b": {
+   "name": "Nokia 6161",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6161 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6162",
+  "a": null,
+  "b": {
+   "name": "Nokia 6162",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6162 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6185",
+  "a": null,
+  "b": {
+   "name": "Nokia 6185",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6185 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6188",
+  "a": null,
+  "b": {
+   "name": "Nokia 6188",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6188 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6190",
+  "a": null,
+  "b": {
+   "name": "Nokia 6190",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6190 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6200",
+  "a": null,
+  "b": {
+   "name": "Nokia 6200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6200 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6235",
+  "a": null,
+  "b": {
+   "name": "Nokia 6235",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6235 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6260",
+  "a": null,
+  "b": {
+   "name": "Nokia 6260",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nokia 6260 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6263",
+  "a": null,
+  "b": {
+   "name": "Nokia 6263",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6263 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6265",
+  "a": null,
+  "b": {
+   "name": "Nokia 6265",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6265 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6275",
+  "a": null,
+  "b": {
+   "name": "Nokia 6275",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6275 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6282",
+  "a": null,
+  "b": {
+   "name": "Nokia 6282",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6282 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6350",
+  "a": null,
+  "b": {
+   "name": "Nokia 6350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6350 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6360",
+  "a": null,
+  "b": {
+   "name": "Nokia 6360",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6360 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6370",
+  "a": null,
+  "b": {
+   "name": "Nokia 6370",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6370 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6385",
+  "a": null,
+  "b": {
+   "name": "Nokia 6385",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6385 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6555",
+  "a": null,
+  "b": {
+   "name": "Nokia 6555",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6555 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6560",
+  "a": null,
+  "b": {
+   "name": "Nokia 6560",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6560 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6585",
+  "a": null,
+  "b": {
+   "name": "Nokia 6585",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6585 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6638",
+  "a": null,
+  "b": {
+   "name": "Nokia 6638",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6638 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6651",
+  "a": null,
+  "b": {
+   "name": "Nokia 6651",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6651 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 6822",
+  "a": null,
+  "b": {
+   "name": "Nokia 6822",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 6822 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 7070 Prism",
+  "a": null,
+  "b": {
+   "name": "Nokia 7070 Prism",
+   "aliases": [
+    "Nokia 7070"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nokia 7070 Prism (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 7088",
+  "a": null,
+  "b": {
+   "name": "Nokia 7088",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 7088 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 7160",
+  "a": null,
+  "b": {
+   "name": "Nokia 7160",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 7160 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 7190",
+  "a": null,
+  "b": {
+   "name": "Nokia 7190",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 7190 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 7230",
+  "a": null,
+  "b": {
+   "name": "Nokia 7230",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 7230 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 7376",
+  "a": null,
+  "b": {
+   "name": "Nokia 7376",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 7376 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8146",
+  "a": null,
+  "b": {
+   "name": "Nokia 8146",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8146 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8148",
+  "a": null,
+  "b": {
+   "name": "Nokia 8148",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8148 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8277",
+  "a": null,
+  "b": {
+   "name": "Nokia 8277",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8277 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8390",
+  "a": null,
+  "b": {
+   "name": "Nokia 8390",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8390 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8587",
+  "a": null,
+  "b": {
+   "name": "Nokia 8587",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8587 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8855",
+  "a": null,
+  "b": {
+   "name": "Nokia 8855",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8855 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8860",
+  "a": null,
+  "b": {
+   "name": "Nokia 8860",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8860 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8877",
+  "a": null,
+  "b": {
+   "name": "Nokia 8877",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8877 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia 8887",
+  "a": null,
+  "b": {
+   "name": "Nokia 8887",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia 8887 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nokia N92",
+  "a": null,
+  "b": {
+   "name": "Nokia N92",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nokia N92 (Wikipedia page: List of Nokia products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Motorola International 1000",
+  "a": {
+   "name": "Motorola International 1000",
+   "aliases": [
+    "International 1000",
+    "International 2000",
+    "International 2200",
+    "International 2700"
+   ],
+   "judge": "heisenbug",
+   "evidence": "International 1000/2000/2200/2700 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola Accompli 009",
+  "a": {
+   "name": "Motorola Accompli 009",
+   "aliases": [
+    "Accompli 009",
+    "A009"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A009 (Accompli 009) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola A925",
+  "a": {
+   "name": "Motorola A925",
+   "aliases": [
+    "A925"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A925 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola A830",
+  "a": {
+   "name": "Motorola A830",
+   "aliases": [
+    "A830"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A830 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola A835",
+  "a": {
+   "name": "Motorola A835",
+   "aliases": [
+    "A835"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A835 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola Timeport P7389",
+  "a": {
+   "name": "Motorola Timeport P7389",
+   "aliases": [
+    "P7389"
+   ],
+   "judge": "heisenbug",
+   "evidence": "P7389 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola Timeport P8767",
+  "a": {
+   "name": "Motorola Timeport P8767",
+   "aliases": [
+    "P8767"
+   ],
+   "judge": "heisenbug",
+   "evidence": "P8767 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola ROKR E6",
+  "a": {
+   "name": "Motorola ROKR E6",
+   "aliases": [
+    "ROKR E6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ROKR E6 (Linux based - Qt + OpenEZX) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola ROKR W5",
+  "a": {
+   "name": "Motorola ROKR W5",
+   "aliases": [
+    "ROKR W5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ROKR W5 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola MPx",
+  "a": {
+   "name": "Motorola MPx",
+   "aliases": [
+    "MPx300",
+    "MPx200"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPx300/MPx (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola E365",
+  "a": {
+   "name": "Motorola E365",
+   "aliases": [
+    "E365"
+   ],
+   "judge": "heisenbug",
+   "evidence": "E365 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola V8088",
+  "a": {
+   "name": "Motorola V8088",
+   "aliases": [
+    "V8088"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V8088 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola V80",
+  "a": {
+   "name": "Motorola V80",
+   "aliases": [
+    "V80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V80 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola V551",
+  "a": {
+   "name": "Motorola V551",
+   "aliases": [
+    "V551"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V551 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola V710",
+  "a": {
+   "name": "Motorola V710",
+   "aliases": [
+    "V710"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V710 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola V980",
+  "a": {
+   "name": "Motorola V980",
+   "aliases": [
+    "V980"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V980 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola V360",
+  "a": {
+   "name": "Motorola V360",
+   "aliases": [
+    "V360",
+    "V360v"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V360 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola V3620",
+  "a": {
+   "name": "Motorola V3620",
+   "aliases": [
+    "V3620"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V3620 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola T280i",
+  "a": {
+   "name": "Motorola T280i",
+   "aliases": [
+    "T280i"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T280i (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola T191",
+  "a": {
+   "name": "Motorola T191",
+   "aliases": [
+    "T191"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T191 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola T2288",
+  "a": {
+   "name": "Motorola T2288",
+   "aliases": [
+    "T2288"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T2288 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola C115",
+  "a": {
+   "name": "Motorola C115",
+   "aliases": [
+    "C115"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C115 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola C168",
+  "a": {
+   "name": "Motorola C168",
+   "aliases": [
+    "C168"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C168 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola C350",
+  "a": {
+   "name": "Motorola C350",
+   "aliases": [
+    "C350g"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C350g (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola C975",
+  "a": {
+   "name": "Motorola C975",
+   "aliases": [
+    "C975"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C975 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola C380",
+  "a": {
+   "name": "Motorola C380",
+   "aliases": [
+    "C380"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C380 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i830",
+  "a": {
+   "name": "Motorola i830",
+   "aliases": [
+    "i830"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i830 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i860",
+  "a": {
+   "name": "Motorola i860",
+   "aliases": [
+    "i860"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i860 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i870",
+  "a": {
+   "name": "Motorola i870",
+   "aliases": [
+    "i870"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i870 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i880",
+  "a": {
+   "name": "Motorola i880",
+   "aliases": [
+    "i880"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i880 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i920",
+  "a": {
+   "name": "Motorola i920",
+   "aliases": [
+    "i920"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i920 (Windows Mobile 2003) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i930",
+  "a": {
+   "name": "Motorola i930",
+   "aliases": [
+    "i930"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i930 (Windows Mobile 2003) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola i85s",
+  "a": {
+   "name": "Motorola i85s",
+   "aliases": [
+    "i85s"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i85s (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola MicroTAC Elite",
+  "a": null,
+  "b": {
+   "name": "Motorola MicroTAC Elite",
+   "aliases": [
+    "MicroTAC Elite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroTAC Elite (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola MicroTAC Lite",
+  "a": null,
+  "b": {
+   "name": "Motorola MicroTAC Lite",
+   "aliases": [
+    "MicroTAC Lite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroTAC Lite (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola A768",
+  "a": null,
+  "b": {
+   "name": "Motorola A768",
+   "aliases": [
+    "A768",
+    "A768i"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A768 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola RAZR V3i",
+  "a": null,
+  "b": {
+   "name": "Motorola RAZR V3i",
+   "aliases": [
+    "RAZR V3i",
+    "V3i"
+   ],
+   "judge": "race",
+   "evidence": "RAZR V3i (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola RAZR V3x",
+  "a": null,
+  "b": {
+   "name": "Motorola RAZR V3x",
+   "aliases": [
+    "RAZR V3x",
+    "V3x"
+   ],
+   "judge": "race",
+   "evidence": "RAZR V3x (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motorola RAZR V3xx",
+  "a": null,
+  "b": {
+   "name": "Motorola RAZR V3xx",
+   "aliases": [
+    "RAZR V3xx",
+    "V3xx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RAZR V3xx (Wikipedia page: List of Motorola products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "Attic",
+  "why": "first: BorgBackup began in 2015 as a fork of Attic, Jonas Borgström's deduplicating backup program."
+ },
+ "womm": [],
+ "womm_none": "The famous names (Bacula, Duplicity, Amanda, Norton Ghost, NTBackup) are answers a tech-literate player would type sincerely, and none is known as an in-joke or shibboleth.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Tarsnap",
+    "why": "other: Colin Percival, a former FreeBSD security officer, created the scrypt key-derivation function to protect Tarsnap's key files."
+   },
+   {
+    "name": "zpaq",
+    "why": "oddity: A ZPAQ archive stores its decompression algorithm as ZPAQL bytecode inside the archive, so future versions of the compressor can still read old archives."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Tarsnap",
+    "kind": "insider",
+    "why": "HN readers bring it up for Colin Percival's picodollar pricing and 'online backups for the truly paranoid', but many would also type it sincerely."
+   },
+   {
+    "name": "dd",
+    "kind": "joke",
+    "why": "Nicknamed 'disk destroyer' in Unix lore, but most tech-literate players would type it sincerely for imaging."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A deduplicating, versioned file and directory backup program that keeps restorable archives.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Attic, written by Jonas Borgström, was the deduplicating backup program that BorgBackup forked from in 2015, so it is the direct ancestor of Borg.",
+   "why": "The case against it is that its fame is borrowed from Borg and that some Borg users know the lineage. Still, players type Borg, not its dormant predecessor, and the fork origin is a checkable story that gets an 'oh, of course' reaction."
+  },
+  "contenders": [
+   {
+    "name": "Attic",
+    "member": true,
+    "member_why": "A deduplicating, versioned file backup program.",
+    "kind": "first",
+    "famous_for": "BorgBackup began in 2015 as a fork of Attic, Jonas Borgström's deduplicating backup program.",
+    "why": "Players name Borg or restic. Attic itself has been largely unmaintained since the fork, so almost nobody types it."
+   },
+   {
+    "name": "Tarsnap",
+    "member": true,
+    "member_why": "An online encrypted backup service with restorable, deduplicated archives.",
+    "kind": "other",
+    "famous_for": "Colin Percival, a former FreeBSD security officer, created the scrypt key-derivation function to protect Tarsnap's key files.",
+    "why": "It is a niche paid service known mainly on Hacker News and in BSD circles, far less typed than Backblaze or CrashPlan."
+   },
+   {
+    "name": "zpaq",
+    "member": true,
+    "member_why": "Matt Mahoney's incremental, journaling backup archiver, which keeps every past version for point-in-time restore.",
+    "kind": "oddity",
+    "famous_for": "A ZPAQ archive stores its decompression algorithm as ZPAQL bytecode inside the archive, so future versions of the compressor can still read old archives.",
+    "why": "It is known almost only to compression enthusiasts, and few players think of it as a backup tool."
+   }
+  ],
+  "recommended": "Attic",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

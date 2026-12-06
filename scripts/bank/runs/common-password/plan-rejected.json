@@ -1,0 +1,50 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/score-candidates.py /Users/axvon/nullion/scripts/bank/mined/common-password/final.json` exited 1: bankedit.py\", line 571, in write\n    check(before, after, path, owner, approved, released, recased)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/axvon/nullion/scripts/bank/bankedit.py\", line 374, in check\n    raise BankEditError(f\"{path.name}: {n!r} ({s}) and {game[k][1]!r} are the same answer to the game's \"\n                        f\"matcher (key {k!r}): it throws at load\")\nbankedit.BankEditError: common-password.md: 'iloveyou!' (Heisenbug) and 'iloveyou (Null pointer exception)' are the same answer to the game's matcher (key 'iloveyou'): it throws at load",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "danielmiessler/SecLists",
+    "dir": "seclists",
+    "paths": [
+     "Passwords/Common-Credentials/10k-most-common.txt"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/seclists",
+    "file": "Passwords/Common-Credentials/10k-most-common.txt",
+    "regex": "^(\\S.*)$"
+   }
+  ],
+  "wiki": [
+   "Category:Latin-script keyboard layouts",
+   "Category:Password authentication"
+  ],
+  "context": [
+   "password"
+  ],
+  "covers": {
+   "numeric sequences and runs": [
+    "src/seclists"
+   ],
+   "keyboard walks": [
+    "src/seclists",
+    "Category:Latin-script keyboard layouts"
+   ],
+   "dictionary words and the word \"password\"": [
+    "src/seclists",
+    "Category:Password authentication"
+   ],
+   "word plus digits": [
+    "src/seclists"
+   ],
+   "names, phrases and sentiments": [
+    "src/seclists"
+   ],
+   "default-style credentials that are on the list": [
+    "src/seclists"
+   ]
+  }
+ }
+}

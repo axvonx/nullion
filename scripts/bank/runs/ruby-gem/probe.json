@@ -1,0 +1,732 @@
+[
+ {
+  "name": "rails",
+  "aliases": [
+   "ruby on rails",
+   "ror"
+  ],
+  "sub_kind": "frameworks and umbrella gems",
+  "depth": "common"
+ },
+ {
+  "name": "sinatra",
+  "aliases": [],
+  "sub_kind": "frameworks and umbrella gems",
+  "depth": "common"
+ },
+ {
+  "name": "hanami",
+  "aliases": [],
+  "sub_kind": "frameworks and umbrella gems",
+  "depth": "mid"
+ },
+ {
+  "name": "grape",
+  "aliases": [],
+  "sub_kind": "frameworks and umbrella gems",
+  "depth": "mid"
+ },
+ {
+  "name": "padrino",
+  "aliases": [
+   "padrino-core"
+  ],
+  "sub_kind": "frameworks and umbrella gems",
+  "depth": "deep"
+ },
+ {
+  "name": "roda",
+  "aliases": [],
+  "sub_kind": "frameworks and umbrella gems",
+  "depth": "deep"
+ },
+ {
+  "name": "cuba",
+  "aliases": [],
+  "sub_kind": "frameworks and umbrella gems",
+  "depth": "deep"
+ },
+ {
+  "name": "activerecord",
+  "aliases": [
+   "active record"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "common"
+ },
+ {
+  "name": "actionpack",
+  "aliases": [
+   "action pack"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "common"
+ },
+ {
+  "name": "activesupport",
+  "aliases": [
+   "active support"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "common"
+ },
+ {
+  "name": "railties",
+  "aliases": [],
+  "sub_kind": "Rails component gems",
+  "depth": "mid"
+ },
+ {
+  "name": "actionmailer",
+  "aliases": [
+   "action mailer"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "mid"
+ },
+ {
+  "name": "activejob",
+  "aliases": [
+   "active job"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "mid"
+ },
+ {
+  "name": "activemodel",
+  "aliases": [
+   "active model"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "deep"
+ },
+ {
+  "name": "actionview",
+  "aliases": [
+   "action view"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "deep"
+ },
+ {
+  "name": "actioncable",
+  "aliases": [
+   "action cable"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "deep"
+ },
+ {
+  "name": "activestorage",
+  "aliases": [
+   "active storage"
+  ],
+  "sub_kind": "Rails component gems",
+  "depth": "deep"
+ },
+ {
+  "name": "puma",
+  "aliases": [],
+  "sub_kind": "web servers and middleware",
+  "depth": "common"
+ },
+ {
+  "name": "unicorn",
+  "aliases": [],
+  "sub_kind": "web servers and middleware",
+  "depth": "common"
+ },
+ {
+  "name": "thin",
+  "aliases": [],
+  "sub_kind": "web servers and middleware",
+  "depth": "common"
+ },
+ {
+  "name": "rack",
+  "aliases": [],
+  "sub_kind": "web servers and middleware",
+  "depth": "common"
+ },
+ {
+  "name": "passenger",
+  "aliases": [
+   "phusion passenger"
+  ],
+  "sub_kind": "web servers and middleware",
+  "depth": "deep"
+ },
+ {
+  "name": "rack-test",
+  "aliases": [
+   "rack test"
+  ],
+  "sub_kind": "web servers and middleware",
+  "depth": "deep"
+ },
+ {
+  "name": "webrick",
+  "aliases": [],
+  "sub_kind": "web servers and middleware",
+  "depth": "deep"
+ },
+ {
+  "name": "falcon",
+  "aliases": [],
+  "sub_kind": "web servers and middleware",
+  "depth": "deep"
+ },
+ {
+  "name": "rackup",
+  "aliases": [],
+  "sub_kind": "web servers and middleware",
+  "depth": "deep"
+ },
+ {
+  "name": "rspec",
+  "aliases": [
+   "r spec"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "common"
+ },
+ {
+  "name": "minitest",
+  "aliases": [
+   "mini test"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "common"
+ },
+ {
+  "name": "capybara",
+  "aliases": [],
+  "sub_kind": "testing and quality",
+  "depth": "common"
+ },
+ {
+  "name": "factory_bot",
+  "aliases": [
+   "factorybot",
+   "factory girl",
+   "factory_girl"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "common"
+ },
+ {
+  "name": "rubocop",
+  "aliases": [
+   "ruby cop"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "common"
+ },
+ {
+  "name": "simplecov",
+  "aliases": [
+   "simple cov"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "mid"
+ },
+ {
+  "name": "webmock",
+  "aliases": [
+   "web mock"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "mid"
+ },
+ {
+  "name": "cucumber",
+  "aliases": [],
+  "sub_kind": "testing and quality",
+  "depth": "mid"
+ },
+ {
+  "name": "vcr",
+  "aliases": [],
+  "sub_kind": "testing and quality",
+  "depth": "mid"
+ },
+ {
+  "name": "rspec-rails",
+  "aliases": [
+   "rspec rails"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "mid"
+ },
+ {
+  "name": "rspec-core",
+  "aliases": [
+   "rspec core"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "mid"
+ },
+ {
+  "name": "selenium-webdriver",
+  "aliases": [
+   "selenium"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "deep"
+ },
+ {
+  "name": "shoulda-matchers",
+  "aliases": [
+   "shoulda"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "deep"
+ },
+ {
+  "name": "database_cleaner",
+  "aliases": [
+   "database cleaner"
+  ],
+  "sub_kind": "testing and quality",
+  "depth": "deep"
+ },
+ {
+  "name": "timecop",
+  "aliases": [],
+  "sub_kind": "testing and quality",
+  "depth": "deep"
+ },
+ {
+  "name": "nokogiri",
+  "aliases": [],
+  "sub_kind": "data and parsing",
+  "depth": "common"
+ },
+ {
+  "name": "json",
+  "aliases": [],
+  "sub_kind": "data and parsing",
+  "depth": "common"
+ },
+ {
+  "name": "faraday",
+  "aliases": [],
+  "sub_kind": "data and parsing",
+  "depth": "common"
+ },
+ {
+  "name": "httparty",
+  "aliases": [
+   "http party"
+  ],
+  "sub_kind": "data and parsing",
+  "depth": "common"
+ },
+ {
+  "name": "csv",
+  "aliases": [],
+  "sub_kind": "data and parsing",
+  "depth": "mid"
+ },
+ {
+  "name": "bigdecimal",
+  "aliases": [
+   "big decimal"
+  ],
+  "sub_kind": "data and parsing",
+  "depth": "mid"
+ },
+ {
+  "name": "mime-types",
+  "aliases": [
+   "mime types"
+  ],
+  "sub_kind": "data and parsing",
+  "depth": "mid"
+ },
+ {
+  "name": "oj",
+  "aliases": [
+   "optimized json"
+  ],
+  "sub_kind": "data and parsing",
+  "depth": "deep"
+ },
+ {
+  "name": "addressable",
+  "aliases": [],
+  "sub_kind": "data and parsing",
+  "depth": "deep"
+ },
+ {
+  "name": "multi_json",
+  "aliases": [
+   "multijson",
+   "multi json"
+  ],
+  "sub_kind": "data and parsing",
+  "depth": "deep"
+ },
+ {
+  "name": "set",
+  "aliases": [],
+  "sub_kind": "data and parsing",
+  "depth": "deep"
+ },
+ {
+  "name": "rexml",
+  "aliases": [],
+  "sub_kind": "data and parsing",
+  "depth": "deep"
+ },
+ {
+  "name": "pg",
+  "aliases": [
+   "postgres",
+   "postgresql"
+  ],
+  "sub_kind": "database and storage",
+  "depth": "common"
+ },
+ {
+  "name": "mysql2",
+  "aliases": [
+   "mysql"
+  ],
+  "sub_kind": "database and storage",
+  "depth": "common"
+ },
+ {
+  "name": "sqlite3",
+  "aliases": [
+   "sqlite"
+  ],
+  "sub_kind": "database and storage",
+  "depth": "common"
+ },
+ {
+  "name": "redis",
+  "aliases": [],
+  "sub_kind": "database and storage",
+  "depth": "common"
+ },
+ {
+  "name": "sequel",
+  "aliases": [],
+  "sub_kind": "database and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "mongoid",
+  "aliases": [],
+  "sub_kind": "database and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "dalli",
+  "aliases": [],
+  "sub_kind": "database and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "connection_pool",
+  "aliases": [
+   "connection pool"
+  ],
+  "sub_kind": "database and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "devise",
+  "aliases": [],
+  "sub_kind": "auth and security",
+  "depth": "common"
+ },
+ {
+  "name": "bcrypt",
+  "aliases": [
+   "bcrypt-ruby"
+  ],
+  "sub_kind": "auth and security",
+  "depth": "common"
+ },
+ {
+  "name": "omniauth",
+  "aliases": [
+   "omni auth"
+  ],
+  "sub_kind": "auth and security",
+  "depth": "mid"
+ },
+ {
+  "name": "jwt",
+  "aliases": [
+   "ruby-jwt",
+   "json web token"
+  ],
+  "sub_kind": "auth and security",
+  "depth": "mid"
+ },
+ {
+  "name": "cancancan",
+  "aliases": [
+   "cancan",
+   "can can can"
+  ],
+  "sub_kind": "auth and security",
+  "depth": "mid"
+ },
+ {
+  "name": "pundit",
+  "aliases": [],
+  "sub_kind": "auth and security",
+  "depth": "mid"
+ },
+ {
+  "name": "warden",
+  "aliases": [],
+  "sub_kind": "auth and security",
+  "depth": "deep"
+ },
+ {
+  "name": "doorkeeper",
+  "aliases": [
+   "door keeper"
+  ],
+  "sub_kind": "auth and security",
+  "depth": "deep"
+ },
+ {
+  "name": "oauth2",
+  "aliases": [
+   "oauth"
+  ],
+  "sub_kind": "auth and security",
+  "depth": "deep"
+ },
+ {
+  "name": "sidekiq",
+  "aliases": [
+   "side kiq"
+  ],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "common"
+ },
+ {
+  "name": "resque",
+  "aliases": [],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "mid"
+ },
+ {
+  "name": "delayed_job",
+  "aliases": [
+   "delayed job"
+  ],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "mid"
+ },
+ {
+  "name": "fluentd",
+  "aliases": [
+   "fluent d"
+  ],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "mid"
+ },
+ {
+  "name": "aws-sdk-core",
+  "aliases": [
+   "aws sdk core",
+   "aws sdk"
+  ],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "mid"
+ },
+ {
+  "name": "aws-sdk-s3",
+  "aliases": [
+   "aws sdk s3"
+  ],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "deep"
+ },
+ {
+  "name": "capistrano",
+  "aliases": [
+   "cap"
+  ],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "deep"
+ },
+ {
+  "name": "whenever",
+  "aliases": [],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "deep"
+ },
+ {
+  "name": "good_job",
+  "aliases": [
+   "good job",
+   "goodjob"
+  ],
+  "sub_kind": "background jobs and infrastructure",
+  "depth": "deep"
+ },
+ {
+  "name": "bundler",
+  "aliases": [
+   "bundle"
+  ],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "common"
+ },
+ {
+  "name": "rake",
+  "aliases": [],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "common"
+ },
+ {
+  "name": "jekyll",
+  "aliases": [],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "common"
+ },
+ {
+  "name": "pry",
+  "aliases": [],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "common"
+ },
+ {
+  "name": "thor",
+  "aliases": [],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "mid"
+ },
+ {
+  "name": "rdoc",
+  "aliases": [
+   "r doc"
+  ],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "mid"
+ },
+ {
+  "name": "yard",
+  "aliases": [],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "mid"
+ },
+ {
+  "name": "byebug",
+  "aliases": [
+   "bye bug"
+  ],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "mid"
+ },
+ {
+  "name": "bootsnap",
+  "aliases": [
+   "boot snap"
+  ],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "deep"
+ },
+ {
+  "name": "foreman",
+  "aliases": [],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "deep"
+ },
+ {
+  "name": "guard",
+  "aliases": [],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "deep"
+ },
+ {
+  "name": "spring",
+  "aliases": [],
+  "sub_kind": "build, packaging and dev tooling",
+  "depth": "deep"
+ },
+ {
+  "name": "cocoapods",
+  "aliases": [
+   "cocoa pods"
+  ],
+  "sub_kind": "app-style gems",
+  "depth": "common"
+ },
+ {
+  "name": "metasploit-framework",
+  "aliases": [
+   "metasploit",
+   "msf"
+  ],
+  "sub_kind": "app-style gems",
+  "depth": "mid"
+ },
+ {
+  "name": "chef",
+  "aliases": [],
+  "sub_kind": "app-style gems",
+  "depth": "mid"
+ },
+ {
+  "name": "fastlane",
+  "aliases": [
+   "fast lane"
+  ],
+  "sub_kind": "app-style gems",
+  "depth": "mid"
+ },
+ {
+  "name": "brakeman",
+  "aliases": [],
+  "sub_kind": "app-style gems",
+  "depth": "deep"
+ },
+ {
+  "name": "asciidoctor",
+  "aliases": [
+   "ascii doctor"
+  ],
+  "sub_kind": "app-style gems",
+  "depth": "deep"
+ },
+ {
+  "name": "kramdown",
+  "aliases": [],
+  "sub_kind": "app-style gems",
+  "depth": "deep"
+ },
+ {
+  "name": "redcarpet",
+  "aliases": [
+   "red carpet"
+  ],
+  "sub_kind": "app-style gems",
+  "depth": "deep"
+ },
+ {
+  "name": "sass",
+  "aliases": [
+   "sassc"
+  ],
+  "sub_kind": "app-style gems",
+  "depth": "deep"
+ },
+ {
+  "name": "github-pages",
+  "aliases": [
+   "github pages"
+  ],
+  "sub_kind": "app-style gems",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,1654 @@
+{
+ "aws-service": [
+  {
+   "name": "S3",
+   "aliases": [
+    "Simple Storage Service",
+    "s3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "s3 (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "EC2",
+   "aliases": [
+    "Elastic Compute Cloud",
+    "ec2"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ec2 (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Lambda",
+   "aliases": [
+    "AWS Lambda"
+   ],
+   "judge": "off-by-one",
+   "evidence": "lambda (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "DynamoDB",
+   "aliases": [
+    "dynamodb"
+   ],
+   "judge": "off-by-one",
+   "evidence": "dynamodb (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "RDS",
+   "aliases": [
+    "Relational Database Service",
+    "rds"
+   ],
+   "judge": "off-by-one",
+   "evidence": "rds (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "SQS",
+   "aliases": [
+    "Simple Queue Service",
+    "sqs"
+   ],
+   "judge": "npe",
+   "evidence": "sqs (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "SNS",
+   "aliases": [
+    "Simple Notification Service",
+    "sns"
+   ],
+   "judge": "npe",
+   "evidence": "sns (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CloudFront",
+   "aliases": [
+    "cloudfront"
+   ],
+   "judge": "npe",
+   "evidence": "cloudfront (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Route 53",
+   "aliases": [
+    "route53"
+   ],
+   "judge": "npe",
+   "evidence": "route53 (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "IAM",
+   "aliases": [
+    "Identity and Access Management",
+    "iam"
+   ],
+   "judge": "npe",
+   "evidence": "iam (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CloudWatch",
+   "aliases": [
+    "cloudwatch"
+   ],
+   "judge": "npe",
+   "evidence": "cloudwatch (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CloudFormation",
+   "aliases": [
+    "cloudformation"
+   ],
+   "judge": "npe",
+   "evidence": "cloudformation (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "API Gateway",
+   "aliases": [
+    "apigateway"
+   ],
+   "judge": "npe",
+   "evidence": "apigateway (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "EBS",
+   "aliases": [
+    "Elastic Block Store",
+    "ebs"
+   ],
+   "judge": "npe",
+   "evidence": "ebs (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "ECS",
+   "aliases": [
+    "Elastic Container Service",
+    "ecs"
+   ],
+   "judge": "npe",
+   "evidence": "ecs (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "EKS",
+   "aliases": [
+    "Elastic Kubernetes Service",
+    "eks"
+   ],
+   "judge": "npe",
+   "evidence": "eks (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Elastic Load Balancing",
+   "aliases": [
+    "ELB",
+    "elasticloadbalancing"
+   ],
+   "judge": "npe",
+   "evidence": "elasticloadbalancing (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Bedrock",
+   "aliases": [
+    "bedrock"
+   ],
+   "judge": "npe",
+   "evidence": "bedrock (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Redshift",
+   "aliases": [
+    "redshift"
+   ],
+   "judge": "leak",
+   "evidence": "redshift (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Kinesis",
+   "aliases": [
+    "kinesis"
+   ],
+   "judge": "leak",
+   "evidence": "kinesis (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Athena",
+   "aliases": [
+    "athena"
+   ],
+   "judge": "leak",
+   "evidence": "athena (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Cognito",
+   "aliases": [
+    "cognito"
+   ],
+   "judge": "leak",
+   "evidence": "client-cognito-identity (aws/aws-sdk-js-v3/clients (dir names))"
+  },
+  {
+   "name": "Elastic Beanstalk",
+   "aliases": [
+    "elasticbeanstalk",
+    "Beanstalk"
+   ],
+   "judge": "leak",
+   "evidence": "elasticbeanstalk (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "SageMaker",
+   "aliases": [
+    "sagemaker"
+   ],
+   "judge": "leak",
+   "evidence": "sagemaker (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Secrets Manager",
+   "aliases": [
+    "secretsmanager"
+   ],
+   "judge": "leak",
+   "evidence": "secretsmanager (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "KMS",
+   "aliases": [
+    "Key Management Service",
+    "kms"
+   ],
+   "judge": "leak",
+   "evidence": "kms (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "ECR",
+   "aliases": [
+    "Elastic Container Registry",
+    "ecr"
+   ],
+   "judge": "leak",
+   "evidence": "ecr (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "EFS",
+   "aliases": [
+    "Elastic File System",
+    "efs"
+   ],
+   "judge": "leak",
+   "evidence": "efs (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "FSx",
+   "aliases": [
+    "fsx"
+   ],
+   "judge": "leak",
+   "evidence": "fsx (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Glacier",
+   "aliases": [
+    "glacier"
+   ],
+   "judge": "leak",
+   "evidence": "glacier (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "ElastiCache",
+   "aliases": [
+    "elasticache"
+   ],
+   "judge": "leak",
+   "evidence": "elasticache (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "DocumentDB",
+   "aliases": [
+    "docdb"
+   ],
+   "judge": "leak",
+   "evidence": "docdb (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Neptune",
+   "aliases": [
+    "neptune"
+   ],
+   "judge": "leak",
+   "evidence": "neptune (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Lightsail",
+   "aliases": [
+    "lightsail"
+   ],
+   "judge": "leak",
+   "evidence": "lightsail (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CloudTrail",
+   "aliases": [
+    "cloudtrail"
+   ],
+   "judge": "leak",
+   "evidence": "cloudtrail (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CodeBuild",
+   "aliases": [
+    "codebuild"
+   ],
+   "judge": "leak",
+   "evidence": "codebuild (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CodeCommit",
+   "aliases": [
+    "codecommit"
+   ],
+   "judge": "leak",
+   "evidence": "codecommit (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CodeDeploy",
+   "aliases": [
+    "codedeploy"
+   ],
+   "judge": "leak",
+   "evidence": "codedeploy (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CodePipeline",
+   "aliases": [
+    "codepipeline"
+   ],
+   "judge": "leak",
+   "evidence": "codepipeline (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Batch",
+   "aliases": [
+    "AWS Batch"
+   ],
+   "judge": "leak",
+   "evidence": "batch (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Backup",
+   "aliases": [
+    "AWS Backup"
+   ],
+   "judge": "leak",
+   "evidence": "backup (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "EMR",
+   "aliases": [
+    "Elastic MapReduce",
+    "emr"
+   ],
+   "judge": "leak",
+   "evidence": "emr (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Firehose",
+   "aliases": [
+    "Kinesis Data Firehose",
+    "firehose"
+   ],
+   "judge": "leak",
+   "evidence": "firehose (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "OpenSearch Service",
+   "aliases": [
+    "opensearch",
+    "Elasticsearch Service",
+    "elasticsearchservice"
+   ],
+   "judge": "leak",
+   "evidence": "elasticsearchservice (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "QuickSight",
+   "aliases": [
+    "quicksight"
+   ],
+   "judge": "leak",
+   "evidence": "quicksight (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Polly",
+   "aliases": [
+    "polly"
+   ],
+   "judge": "leak",
+   "evidence": "polly (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Rekognition",
+   "aliases": [
+    "rekognition"
+   ],
+   "judge": "leak",
+   "evidence": "rekognition (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Textract",
+   "aliases": [
+    "textract"
+   ],
+   "judge": "leak",
+   "evidence": "textract (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Transcribe",
+   "aliases": [
+    "transcribe"
+   ],
+   "judge": "leak",
+   "evidence": "transcribe (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Translate",
+   "aliases": [
+    "Amazon Translate"
+   ],
+   "judge": "leak",
+   "evidence": "translate (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Comprehend",
+   "aliases": [
+    "comprehend"
+   ],
+   "judge": "leak",
+   "evidence": "comprehend (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "SES",
+   "aliases": [
+    "Simple Email Service",
+    "ses",
+    "sesv2"
+   ],
+   "judge": "leak",
+   "evidence": "ses (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "WorkSpaces",
+   "aliases": [
+    "workspaces"
+   ],
+   "judge": "leak",
+   "evidence": "workspaces (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "ACM",
+   "aliases": [
+    "Certificate Manager",
+    "acm"
+   ],
+   "judge": "leak",
+   "evidence": "acm (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Amplify",
+   "aliases": [
+    "amplify"
+   ],
+   "judge": "leak",
+   "evidence": "amplify (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Step Functions",
+   "aliases": [
+    "sfn",
+    "stepfunctions"
+   ],
+   "judge": "race",
+   "evidence": "sfn (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "EventBridge",
+   "aliases": [
+    "eventbridge",
+    "CloudWatch Events"
+   ],
+   "judge": "race",
+   "evidence": "eventbridge (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Glue",
+   "aliases": [
+    "glue"
+   ],
+   "judge": "race",
+   "evidence": "glue (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "GuardDuty",
+   "aliases": [
+    "guardduty"
+   ],
+   "judge": "race",
+   "evidence": "guardduty (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Systems Manager",
+   "aliases": [
+    "ssm"
+   ],
+   "judge": "race",
+   "evidence": "ssm (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Direct Connect",
+   "aliases": [
+    "directconnect"
+   ],
+   "judge": "race",
+   "evidence": "directconnect (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Access Analyzer",
+   "aliases": [
+    "accessanalyzer",
+    "IAM Access Analyzer"
+   ],
+   "judge": "race",
+   "evidence": "accessanalyzer (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Private CA",
+   "aliases": [
+    "acmpca",
+    "Private Certificate Authority"
+   ],
+   "judge": "race",
+   "evidence": "acmpca (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "AppConfig",
+   "aliases": [
+    "appconfig"
+   ],
+   "judge": "race",
+   "evidence": "appconfig (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "AppFlow",
+   "aliases": [
+    "appflow"
+   ],
+   "judge": "race",
+   "evidence": "appflow (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "App Mesh",
+   "aliases": [
+    "appmesh"
+   ],
+   "judge": "race",
+   "evidence": "appmesh (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "App Runner",
+   "aliases": [
+    "apprunner"
+   ],
+   "judge": "race",
+   "evidence": "apprunner (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "AppStream",
+   "aliases": [
+    "appstream",
+    "AppStream 2.0"
+   ],
+   "judge": "race",
+   "evidence": "appstream (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "AppSync",
+   "aliases": [
+    "appsync"
+   ],
+   "judge": "race",
+   "evidence": "appsync (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Application Auto Scaling",
+   "aliases": [
+    "applicationautoscaling"
+   ],
+   "judge": "race",
+   "evidence": "applicationautoscaling (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Auto Scaling",
+   "aliases": [
+    "autoscaling",
+    "EC2 Auto Scaling"
+   ],
+   "judge": "race",
+   "evidence": "autoscaling (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Audit Manager",
+   "aliases": [
+    "auditmanager"
+   ],
+   "judge": "race",
+   "evidence": "auditmanager (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Budgets",
+   "aliases": [
+    "AWS Budgets"
+   ],
+   "judge": "race",
+   "evidence": "budgets (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Chime",
+   "aliases": [
+    "chime"
+   ],
+   "judge": "race",
+   "evidence": "chime (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CloudHSM",
+   "aliases": [
+    "cloudhsm"
+   ],
+   "judge": "race",
+   "evidence": "cloudhsm (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CodeArtifact",
+   "aliases": [
+    "codeartifact"
+   ],
+   "judge": "race",
+   "evidence": "codeartifact (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Config",
+   "aliases": [
+    "AWS Config"
+   ],
+   "judge": "race",
+   "evidence": "client-config-service (aws/aws-sdk-js-v3/clients (dir names))"
+  },
+  {
+   "name": "Connect",
+   "aliases": [
+    "Amazon Connect"
+   ],
+   "judge": "race",
+   "evidence": "connect (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Control Tower",
+   "aliases": [
+    "controltower"
+   ],
+   "judge": "race",
+   "evidence": "controltower (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Cost Explorer",
+   "aliases": [
+    "costexplorer"
+   ],
+   "judge": "race",
+   "evidence": "costexplorer (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Database Migration Service",
+   "aliases": [
+    "DMS",
+    "databasemigrationservice"
+   ],
+   "judge": "race",
+   "evidence": "databasemigrationservice (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "DataSync",
+   "aliases": [
+    "datasync"
+   ],
+   "judge": "race",
+   "evidence": "datasync (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "DAX",
+   "aliases": [
+    "DynamoDB Accelerator",
+    "dax"
+   ],
+   "judge": "race",
+   "evidence": "dax (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Detective",
+   "aliases": [
+    "Amazon Detective"
+   ],
+   "judge": "race",
+   "evidence": "detective (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Device Farm",
+   "aliases": [
+    "devicefarm"
+   ],
+   "judge": "race",
+   "evidence": "devicefarm (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Directory Service",
+   "aliases": [
+    "directoryservice"
+   ],
+   "judge": "race",
+   "evidence": "directoryservice (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Firewall Manager",
+   "aliases": [
+    "fms"
+   ],
+   "judge": "race",
+   "evidence": "fms (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "GameLift",
+   "aliases": [
+    "gamelift"
+   ],
+   "judge": "race",
+   "evidence": "gamelift (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Global Accelerator",
+   "aliases": [
+    "globalaccelerator"
+   ],
+   "judge": "race",
+   "evidence": "globalaccelerator (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Greengrass",
+   "aliases": [
+    "greengrass"
+   ],
+   "judge": "race",
+   "evidence": "greengrass (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "IAM Identity Center",
+   "aliases": [
+    "AWS SSO",
+    "identitystore"
+   ],
+   "judge": "race",
+   "evidence": "identitystore (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Inspector",
+   "aliases": [
+    "inspector",
+    "inspector2"
+   ],
+   "judge": "race",
+   "evidence": "inspector (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "IoT Core",
+   "aliases": [
+    "iot"
+   ],
+   "judge": "race",
+   "evidence": "iot (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Managed Streaming for Apache Kafka",
+   "aliases": [
+    "MSK",
+    "kafka"
+   ],
+   "judge": "race",
+   "evidence": "kafka (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Lake Formation",
+   "aliases": [
+    "lakeformation"
+   ],
+   "judge": "race",
+   "evidence": "lakeformation (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Lex",
+   "aliases": [
+    "Amazon Lex",
+    "lexmodelsv2"
+   ],
+   "judge": "race",
+   "evidence": "lexmodelsv2 (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Macie",
+   "aliases": [
+    "macie2"
+   ],
+   "judge": "race",
+   "evidence": "macie2 (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "MemoryDB",
+   "aliases": [
+    "memorydb"
+   ],
+   "judge": "race",
+   "evidence": "memorydb (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Migration Hub",
+   "aliases": [
+    "migrationhub"
+   ],
+   "judge": "race",
+   "evidence": "migrationhub (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Amazon MQ",
+   "aliases": [
+    "mq"
+   ],
+   "judge": "race",
+   "evidence": "mq (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Mechanical Turk",
+   "aliases": [
+    "mturk",
+    "MTurk"
+   ],
+   "judge": "race",
+   "evidence": "mturk (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Network Firewall",
+   "aliases": [
+    "networkfirewall"
+   ],
+   "judge": "race",
+   "evidence": "networkfirewall (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Organizations",
+   "aliases": [
+    "AWS Organizations"
+   ],
+   "judge": "race",
+   "evidence": "organizations (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Outposts",
+   "aliases": [
+    "outposts"
+   ],
+   "judge": "race",
+   "evidence": "outposts (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Pinpoint",
+   "aliases": [
+    "pinpoint"
+   ],
+   "judge": "race",
+   "evidence": "pinpoint (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Resource Access Manager",
+   "aliases": [
+    "RAM"
+   ],
+   "judge": "race",
+   "evidence": "ram (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Security Hub",
+   "aliases": [
+    "securityhub"
+   ],
+   "judge": "race",
+   "evidence": "securityhub (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Service Catalog",
+   "aliases": [
+    "servicecatalog"
+   ],
+   "judge": "race",
+   "evidence": "servicecatalog (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Shield",
+   "aliases": [
+    "AWS Shield"
+   ],
+   "judge": "race",
+   "evidence": "shield (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Snowball",
+   "aliases": [
+    "snowball"
+   ],
+   "judge": "race",
+   "evidence": "snowball (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Storage Gateway",
+   "aliases": [
+    "storagegateway"
+   ],
+   "judge": "race",
+   "evidence": "storagegateway (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Security Token Service",
+   "aliases": [
+    "STS"
+   ],
+   "judge": "race",
+   "evidence": "sts (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Simple Workflow Service",
+   "aliases": [
+    "SWF",
+    "swf"
+   ],
+   "judge": "race",
+   "evidence": "swf (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Transfer Family",
+   "aliases": [
+    "AWS Transfer",
+    "transfer"
+   ],
+   "judge": "race",
+   "evidence": "transfer (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Trusted Advisor",
+   "aliases": [
+    "trustedadvisor"
+   ],
+   "judge": "race",
+   "evidence": "trustedadvisor (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "WAF",
+   "aliases": [
+    "Web Application Firewall",
+    "waf",
+    "wafv2"
+   ],
+   "judge": "race",
+   "evidence": "waf (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "WorkMail",
+   "aliases": [
+    "workmail"
+   ],
+   "judge": "race",
+   "evidence": "workmail (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "X-Ray",
+   "aliases": [
+    "xray"
+   ],
+   "judge": "race",
+   "evidence": "xray (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Braket",
+   "aliases": [
+    "braket"
+   ],
+   "judge": "heisenbug",
+   "evidence": "braket (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Ground Station",
+   "aliases": [
+    "groundstation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "groundstation (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "SimpleDB",
+   "aliases": [
+    "sdb",
+    "simpledbv2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "simpledbv2 (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Cloud9",
+   "aliases": [
+    "cloud9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cloud9 (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Data Pipeline",
+   "aliases": [
+    "datapipeline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "datapipeline (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "AppFabric",
+   "aliases": [
+    "appfabric"
+   ],
+   "judge": "heisenbug",
+   "evidence": "appfabric (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Application Discovery Service",
+   "aliases": [
+    "applicationdiscoveryservice",
+    "discovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "applicationdiscoveryservice (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Application Insights",
+   "aliases": [
+    "applicationinsights"
+   ],
+   "judge": "heisenbug",
+   "evidence": "applicationinsights (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Application Signals",
+   "aliases": [
+    "applicationsignals"
+   ],
+   "judge": "heisenbug",
+   "evidence": "applicationsignals (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Application Cost Profiler",
+   "aliases": [
+    "applicationcostprofiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "applicationcostprofiler (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "B2B Data Interchange",
+   "aliases": [
+    "b2bi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "b2bi (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Billing Conductor",
+   "aliases": [
+    "billingconductor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "billingconductor (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Chatbot",
+   "aliases": [
+    "AWS Chatbot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "chatbot (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Clean Rooms",
+   "aliases": [
+    "cleanrooms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cleanrooms (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Cloud Directory",
+   "aliases": [
+    "clouddirectory"
+   ],
+   "judge": "heisenbug",
+   "evidence": "clouddirectory (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CloudSearch",
+   "aliases": [
+    "cloudsearch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cloudsearch (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CodeCatalyst",
+   "aliases": [
+    "codecatalyst"
+   ],
+   "judge": "heisenbug",
+   "evidence": "codecatalyst (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CodeGuru",
+   "aliases": [
+    "codeguruprofiler",
+    "codegurureviewer",
+    "CodeGuru Profiler",
+    "CodeGuru Reviewer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "codeguruprofiler (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "CodeStar",
+   "aliases": [
+    "codestarconnections"
+   ],
+   "judge": "heisenbug",
+   "evidence": "codestarconnections (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Comprehend Medical",
+   "aliases": [
+    "comprehendmedical"
+   ],
+   "judge": "heisenbug",
+   "evidence": "comprehendmedical (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Compute Optimizer",
+   "aliases": [
+    "computeoptimizer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "computeoptimizer (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "DataBrew",
+   "aliases": [
+    "Glue DataBrew",
+    "databrew"
+   ],
+   "judge": "heisenbug",
+   "evidence": "databrew (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Data Exchange",
+   "aliases": [
+    "dataexchange"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dataexchange (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "DataZone",
+   "aliases": [
+    "datazone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "datazone (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Deadline Cloud",
+   "aliases": [
+    "deadline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "deadline (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "DevOps Guru",
+   "aliases": [
+    "devopsguru"
+   ],
+   "judge": "heisenbug",
+   "evidence": "devopsguru (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Aurora DSQL",
+   "aliases": [
+    "dsql"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dsql (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Elastic Disaster Recovery",
+   "aliases": [
+    "drs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "drs (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Entity Resolution",
+   "aliases": [
+    "entityresolution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "entityresolution (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Fault Injection Service",
+   "aliases": [
+    "fis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fis (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Forecast",
+   "aliases": [
+    "Amazon Forecast"
+   ],
+   "judge": "heisenbug",
+   "evidence": "forecast (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Fraud Detector",
+   "aliases": [
+    "frauddetector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "frauddetector (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Managed Grafana",
+   "aliases": [
+    "grafana"
+   ],
+   "judge": "heisenbug",
+   "evidence": "grafana (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "HealthLake",
+   "aliases": [
+    "healthlake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "healthlake (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Image Builder",
+   "aliases": [
+    "imagebuilder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imagebuilder (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Import/Export",
+   "aliases": [
+    "importexport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "importexport (boto/botocore/botocore/data (dir names))"
+  },
+  {
+   "name": "Internet Monitor",
+   "aliases": [
+    "internetmonitor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "internetmonitor (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "IoT FleetWise",
+   "aliases": [
+    "iotfleetwise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iotfleetwise (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "IoT SiteWise",
+   "aliases": [
+    "iotsitewise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iotsitewise (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "IoT TwinMaker",
+   "aliases": [
+    "iottwinmaker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iottwinmaker (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "IoT Things Graph",
+   "aliases": [
+    "iotthingsgraph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iotthingsgraph (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Interactive Video Service",
+   "aliases": [
+    "IVS",
+    "ivs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ivs (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Kendra",
+   "aliases": [
+    "kendra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kendra (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Keyspaces",
+   "aliases": [
+    "keyspaces"
+   ],
+   "judge": "heisenbug",
+   "evidence": "keyspaces (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Kinesis Data Analytics",
+   "aliases": [
+    "kinesisanalytics",
+    "kinesisanalyticsv2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kinesisanalytics (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Kinesis Video Streams",
+   "aliases": [
+    "kinesisvideo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kinesisvideo (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Launch Wizard",
+   "aliases": [
+    "launchwizard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "launchwizard (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "License Manager",
+   "aliases": [
+    "licensemanager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "licensemanager (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Location Service",
+   "aliases": [
+    "Amazon Location"
+   ],
+   "judge": "heisenbug",
+   "evidence": "location (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Lookout for Equipment",
+   "aliases": [
+    "lookoutequipment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lookoutequipment (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Mainframe Modernization",
+   "aliases": [
+    "m2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "m2 (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Amazon Machine Learning",
+   "aliases": [
+    "machinelearning"
+   ],
+   "judge": "heisenbug",
+   "evidence": "machinelearning (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Managed Blockchain",
+   "aliases": [
+    "managedblockchain"
+   ],
+   "judge": "heisenbug",
+   "evidence": "managedblockchain (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "MediaConnect",
+   "aliases": [
+    "mediaconnect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mediaconnect (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "MediaConvert",
+   "aliases": [
+    "mediaconvert"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mediaconvert (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "MediaLive",
+   "aliases": [
+    "medialive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "medialive (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "MediaPackage",
+   "aliases": [
+    "mediapackage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mediapackage (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "MediaStore",
+   "aliases": [
+    "mediastore"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mediastore (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "MediaTailor",
+   "aliases": [
+    "mediatailor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mediatailor (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "HealthImaging",
+   "aliases": [
+    "medicalimaging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "medicalimaging (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Application Migration Service",
+   "aliases": [
+    "mgn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mgn (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Managed Workflows for Apache Airflow",
+   "aliases": [
+    "MWAA",
+    "mwaa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mwaa (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Omics",
+   "aliases": [
+    "HealthOmics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "omics (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Payment Cryptography",
+   "aliases": [
+    "paymentcryptography"
+   ],
+   "judge": "heisenbug",
+   "evidence": "paymentcryptography (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Parallel Computing Service",
+   "aliases": [
+    "pcs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pcs (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Personalize",
+   "aliases": [
+    "personalize"
+   ],
+   "judge": "heisenbug",
+   "evidence": "personalize (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Proton",
+   "aliases": [
+    "proton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "proton (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Managed Service for Prometheus",
+   "aliases": [
+    "amp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "amp (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Q Business",
+   "aliases": [
+    "qbusiness"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qbusiness (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Resilience Hub",
+   "aliases": [
+    "resiliencehub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "resiliencehub (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Security Lake",
+   "aliases": [
+    "securitylake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "securitylake (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Serverless Application Repository",
+   "aliases": [
+    "serverlessapplicationrepository"
+   ],
+   "judge": "heisenbug",
+   "evidence": "serverlessapplicationrepository (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Cloud Map",
+   "aliases": [
+    "servicediscovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "servicediscovery (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Signer",
+   "aliases": [
+    "AWS Signer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "signer (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Supply Chain",
+   "aliases": [
+    "supplychain"
+   ],
+   "judge": "heisenbug",
+   "evidence": "supplychain (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Timestream",
+   "aliases": [
+    "timestreamwrite",
+    "timestreamquery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "timestreamquery (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Verified Permissions",
+   "aliases": [
+    "verifiedpermissions"
+   ],
+   "judge": "heisenbug",
+   "evidence": "verifiedpermissions (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Voice ID",
+   "aliases": [
+    "voiceid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "voiceid (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "VPC Lattice",
+   "aliases": [
+    "vpclattice"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vpclattice (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "Wickr",
+   "aliases": [
+    "wickr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wickr (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  {
+   "name": "WorkDocs",
+   "aliases": [
+    "workdocs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "workdocs (aws/aws-sdk-go-v2/service (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "Braket",
+  "SimpleDB",
+  "Snowball"
+ ],
+ "bitflip_candidates": [
+  "Ground Station",
+  "Mechanical Turk",
+  "Fault Injection Service"
+ ]
+}

@@ -1,0 +1,537 @@
+[
+ {
+  "name": "uBlock Origin",
+  "aliases": [
+   "ublock",
+   "uBO",
+   "ublock orgin"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "common"
+ },
+ {
+  "name": "AdBlock",
+  "aliases": [
+   "adblock",
+   "ad block"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "common"
+ },
+ {
+  "name": "Adblock Plus",
+  "aliases": [
+   "ABP",
+   "adblockplus",
+   "adblock+"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "common"
+ },
+ {
+  "name": "Ghostery",
+  "aliases": [
+   "ghostery tracker blocker"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "common"
+ },
+ {
+  "name": "HTTPS Everywhere",
+  "aliases": [
+   "https-everywhere",
+   "EFF HTTPS Everywhere"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "common"
+ },
+ {
+  "name": "NoScript",
+  "aliases": [
+   "no script",
+   "noscript security suite"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "mid"
+ },
+ {
+  "name": "Privacy Badger",
+  "aliases": [
+   "privacybadger",
+   "EFF Privacy Badger"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "mid"
+ },
+ {
+  "name": "Decentraleyes",
+  "aliases": [
+   "decentral eyes"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "mid"
+ },
+ {
+  "name": "uMatrix",
+  "aliases": [
+   "umatrix",
+   "u matrix"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "deep"
+ },
+ {
+  "name": "Cookie AutoDelete",
+  "aliases": [
+   "cookie auto delete",
+   "autodelete"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "deep"
+ },
+ {
+  "name": "ClearURLs",
+  "aliases": [
+   "clear urls"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "deep"
+ },
+ {
+  "name": "Disconnect",
+  "aliases": [
+   "disconnect.me"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "deep"
+ },
+ {
+  "name": "Lightbeam",
+  "aliases": [
+   "mozilla lightbeam",
+   "collusion"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "deep"
+ },
+ {
+  "name": "FoxyProxy",
+  "aliases": [
+   "foxy proxy"
+  ],
+  "sub_kind": "content blockers and privacy",
+  "depth": "deep"
+ },
+ {
+  "name": "Tampermonkey",
+  "aliases": [
+   "tamper monkey"
+  ],
+  "sub_kind": "userscript and style managers",
+  "depth": "common"
+ },
+ {
+  "name": "Greasemonkey",
+  "aliases": [
+   "grease monkey"
+  ],
+  "sub_kind": "userscript and style managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Violentmonkey",
+  "aliases": [
+   "violent monkey"
+  ],
+  "sub_kind": "userscript and style managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Stylus",
+  "aliases": [
+   "stylus userstyles"
+  ],
+  "sub_kind": "userscript and style managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Stylebot",
+  "aliases": [
+   "style bot"
+  ],
+  "sub_kind": "userscript and style managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Honey",
+  "aliases": [
+   "honey coupons",
+   "joinhoney"
+  ],
+  "sub_kind": "appearance and reading helpers",
+  "depth": "common"
+ },
+ {
+  "name": "Dark Reader",
+  "aliases": [
+   "darkreader",
+   "dark mode reader"
+  ],
+  "sub_kind": "appearance and reading helpers",
+  "depth": "common"
+ },
+ {
+  "name": "Pocket",
+  "aliases": [
+   "getpocket",
+   "read it later"
+  ],
+  "sub_kind": "appearance and reading helpers",
+  "depth": "common"
+ },
+ {
+  "name": "Mercury Reader",
+  "aliases": [
+   "mercury"
+  ],
+  "sub_kind": "appearance and reading helpers",
+  "depth": "mid"
+ },
+ {
+  "name": "ColorZilla",
+  "aliases": [
+   "color zilla"
+  ],
+  "sub_kind": "appearance and reading helpers",
+  "depth": "deep"
+ },
+ {
+  "name": "Imagus",
+  "aliases": [
+   "imagus hover zoom"
+  ],
+  "sub_kind": "appearance and reading helpers",
+  "depth": "deep"
+ },
+ {
+  "name": "Grammarly",
+  "aliases": [
+   "grammerly",
+   "grammarly for chrome"
+  ],
+  "sub_kind": "writing and productivity tools",
+  "depth": "common"
+ },
+ {
+  "name": "Evernote Web Clipper",
+  "aliases": [
+   "evernote clipper",
+   "evernote"
+  ],
+  "sub_kind": "writing and productivity tools",
+  "depth": "common"
+ },
+ {
+  "name": "Momentum",
+  "aliases": [
+   "momentum dashboard"
+  ],
+  "sub_kind": "writing and productivity tools",
+  "depth": "common"
+ },
+ {
+  "name": "LanguageTool",
+  "aliases": [
+   "language tool"
+  ],
+  "sub_kind": "writing and productivity tools",
+  "depth": "mid"
+ },
+ {
+  "name": "OneTab",
+  "aliases": [
+   "one tab"
+  ],
+  "sub_kind": "writing and productivity tools",
+  "depth": "mid"
+ },
+ {
+  "name": "SponsorBlock",
+  "aliases": [
+   "sponsor block"
+  ],
+  "sub_kind": "video and site enhancers",
+  "depth": "mid"
+ },
+ {
+  "name": "Return YouTube Dislike",
+  "aliases": [
+   "youtube dislike",
+   "RYD"
+  ],
+  "sub_kind": "video and site enhancers",
+  "depth": "mid"
+ },
+ {
+  "name": "Enhancer for YouTube",
+  "aliases": [
+   "youtube enhancer"
+  ],
+  "sub_kind": "video and site enhancers",
+  "depth": "mid"
+ },
+ {
+  "name": "Steam Inventory Helper",
+  "aliases": [
+   "SIH",
+   "steam helper"
+  ],
+  "sub_kind": "video and site enhancers",
+  "depth": "deep"
+ },
+ {
+  "name": "BetterTTV",
+  "aliases": [
+   "better ttv",
+   "BTTV"
+  ],
+  "sub_kind": "video and site enhancers",
+  "depth": "deep"
+ },
+ {
+  "name": "Video DownloadHelper",
+  "aliases": [
+   "video download helper",
+   "downloadhelper"
+  ],
+  "sub_kind": "video and site enhancers",
+  "depth": "deep"
+ },
+ {
+  "name": "DownThemAll!",
+  "aliases": [
+   "downthemall",
+   "down them all"
+  ],
+  "sub_kind": "video and site enhancers",
+  "depth": "deep"
+ },
+ {
+  "name": "Refined GitHub",
+  "aliases": [
+   "refined-github"
+  ],
+  "sub_kind": "video and site enhancers",
+  "depth": "deep"
+ },
+ {
+  "name": "React Developer Tools",
+  "aliases": [
+   "react devtools",
+   "react dev tools"
+  ],
+  "sub_kind": "developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Firebug",
+  "aliases": [
+   "fire bug"
+  ],
+  "sub_kind": "developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Wappalyzer",
+  "aliases": [
+   "wappalizer"
+  ],
+  "sub_kind": "developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Redux DevTools",
+  "aliases": [
+   "redux dev tools",
+   "redux devtools extension"
+  ],
+  "sub_kind": "developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Web Developer",
+  "aliases": [
+   "web developer toolbar",
+   "webdeveloper"
+  ],
+  "sub_kind": "developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Vue.js devtools",
+  "aliases": [
+   "vue devtools",
+   "vue dev tools"
+  ],
+  "sub_kind": "developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "EditThisCookie",
+  "aliases": [
+   "edit this cookie"
+  ],
+  "sub_kind": "developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Octotree",
+  "aliases": [
+   "octo tree"
+  ],
+  "sub_kind": "developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "LastPass",
+  "aliases": [
+   "last pass"
+  ],
+  "sub_kind": "password and security tools",
+  "depth": "common"
+ },
+ {
+  "name": "Bitwarden",
+  "aliases": [
+   "bit warden"
+  ],
+  "sub_kind": "password and security tools",
+  "depth": "common"
+ },
+ {
+  "name": "1Password",
+  "aliases": [
+   "one password",
+   "onepassword"
+  ],
+  "sub_kind": "password and security tools",
+  "depth": "common"
+ },
+ {
+  "name": "Dashlane",
+  "aliases": [
+   "dash lane"
+  ],
+  "sub_kind": "password and security tools",
+  "depth": "common"
+ },
+ {
+  "name": "KeePassXC-Browser",
+  "aliases": [
+   "keepassxc",
+   "keepassxc browser"
+  ],
+  "sub_kind": "password and security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "NordPass",
+  "aliases": [
+   "nord pass"
+  ],
+  "sub_kind": "password and security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "RoboForm",
+  "aliases": [
+   "robo form"
+  ],
+  "sub_kind": "password and security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Keeper",
+  "aliases": [
+   "keeper security",
+   "keeper password manager"
+  ],
+  "sub_kind": "password and security tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Vimium",
+  "aliases": [
+   "vimium chrome"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "common"
+ },
+ {
+  "name": "Tree Style Tab",
+  "aliases": [
+   "treestyletab",
+   "tst"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Session Buddy",
+  "aliases": [
+   "sessionbuddy"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "mid"
+ },
+ {
+  "name": "The Great Suspender",
+  "aliases": [
+   "great suspender",
+   "greatsuspender"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Auto Tab Discard",
+  "aliases": [
+   "tab discard"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Tab Session Manager",
+  "aliases": [
+   "tab session"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Vimperator",
+  "aliases": [
+   "vimperator firefox"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Surfingkeys",
+  "aliases": [
+   "surfing keys"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Tab Mix Plus",
+  "aliases": [
+   "tabmix plus",
+   "tab mix"
+  ],
+  "sub_kind": "tab and session managers",
+  "depth": "deep"
+ }
+]

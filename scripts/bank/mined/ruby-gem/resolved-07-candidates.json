@@ -1,0 +1,243 @@
+{
+ "ruby-gem": [
+  {
+   "name": "pagy",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "popular pagination gem, cap unsure"
+  },
+  {
+   "name": "docile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "simplecov dependency, huge downloads"
+  },
+  {
+   "name": "hashdiff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "webmock dependency, huge downloads"
+  },
+  {
+   "name": "crass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "loofah dependency, huge downloads"
+  },
+  {
+   "name": "rails-html-sanitizer",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails dependency, huge downloads"
+  },
+  {
+   "name": "rails-dom-testing",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails dependency, huge downloads"
+  },
+  {
+   "name": "marcel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rails MIME detection, huge downloads"
+  },
+  {
+   "name": "websocket-driver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Action Cable dependency, huge downloads"
+  },
+  {
+   "name": "multipart-post",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "faraday dependency, huge downloads"
+  },
+  {
+   "name": "netrc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "high-download dependency gem"
+  },
+  {
+   "name": "ruby-progressbar",
+   "aliases": [
+    "progressbar"
+   ],
+   "judge": "race",
+   "why": "rubocop dependency, huge downloads"
+  },
+  {
+   "name": "rqrcode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "moderate downloads, cap unsure"
+  },
+  {
+   "name": "chunky_png",
+   "aliases": [
+    "chunky png"
+   ],
+   "judge": "heisenbug",
+   "why": "high-download PNG library"
+  },
+  {
+   "name": "dotenv-rails",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known env gem, high downloads"
+  },
+  {
+   "name": "ruby-lsp",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "growing, cap unsure"
+  },
+  {
+   "name": "chronic",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "older date parser, cap unsure"
+  },
+  {
+   "name": "htmlentities",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "high-download HTML entity gem"
+  },
+  {
+   "name": "git",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real gem, name ambiguous with Git"
+  },
+  {
+   "name": "polyglot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "treetop dependency, high downloads"
+  },
+  {
+   "name": "slop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "pry dependency, high downloads"
+  },
+  {
+   "name": "airbrussh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "capistrano dependency, cap unsure"
+  },
+  {
+   "name": "childprocess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "selenium dependency, high downloads"
+  },
+  {
+   "name": "winrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "moderate downloads, cap unsure"
+  },
+  {
+   "name": "unf_ext",
+   "aliases": [
+    "unf"
+   ],
+   "judge": "heisenbug",
+   "why": "high-download dependency gem"
+  },
+  {
+   "name": "domain_name",
+   "aliases": [
+    "domain name"
+   ],
+   "judge": "heisenbug",
+   "why": "http-cookie dependency, huge downloads"
+  },
+  {
+   "name": "rack-proxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "moderate downloads, cap unsure"
+  },
+  {
+   "name": "mustermann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "sinatra dependency, huge downloads"
+  },
+  {
+   "name": "bindata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "high-download binary parsing gem"
+  },
+  {
+   "name": "responders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rails extracted gem, high downloads"
+  },
+  {
+   "name": "rspec-core",
+   "aliases": [],
+   "judge": "npe",
+   "why": "core RSpec sub-gem"
+  },
+  {
+   "name": "rspec-its",
+   "aliases": [],
+   "judge": "race",
+   "why": "RSpec add-on, high downloads"
+  },
+  {
+   "name": "chef",
+   "aliases": [],
+   "judge": "leak",
+   "why": "app-style gem, well known"
+  },
+  {
+   "name": "geocoder",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "popular gem, cap unsure"
+  },
+  {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bundled gem, huge downloads"
+  },
+  {
+   "name": "mechanize",
+   "aliases": [],
+   "judge": "race",
+   "why": "well-known scraping gem"
+  },
+  {
+   "name": "term-ansicolor",
+   "aliases": [],
+   "judge": "race",
+   "why": "high-download color gem"
+  },
+  {
+   "name": "arel",
+   "aliases": [],
+   "judge": "race",
+   "why": "old Rails dependency, high downloads"
+  }
+ ]
+}

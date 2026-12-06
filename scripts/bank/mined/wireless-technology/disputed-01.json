@@ -1,0 +1,70 @@
+[
+ {
+  "name": "IEEE 802.22",
+  "a": null,
+  "b": {
+   "name": "IEEE 802.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.22 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IEEE 802.20",
+  "a": null,
+  "b": {
+   "name": "IEEE 802.20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.20 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WaveLAN",
+  "a": null,
+  "b": {
+   "name": "WaveLAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WaveLAN (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Local multipoint distribution service",
+  "a": null,
+  "b": {
+   "name": "Local multipoint distribution service",
+   "aliases": [
+    "LMDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Local multipoint distribution service (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microwave transmission",
+  "a": null,
+  "b": {
+   "name": "Microwave transmission",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microwave transmission (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OCARI",
+  "a": null,
+  "b": {
+   "name": "OCARI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OCARI (Wikipedia Category:Wireless networking (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

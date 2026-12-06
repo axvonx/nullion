@@ -1,0 +1,9022 @@
+{
+ "game-company": [
+  {
+   "name": "Supercell",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mobile studio, Clash of Clans"
+  },
+  {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile/social games firm"
+  },
+  {
+   "name": "Rovio",
+   "aliases": [
+    "Rovio Entertainment"
+   ],
+   "judge": "npe",
+   "why": "Angry Birds developer"
+  },
+  {
+   "name": "NCSoft",
+   "aliases": [
+    "NC (company)"
+   ],
+   "judge": "race",
+   "why": "Korean MMO publisher"
+  },
+  {
+   "name": "Yostar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Gacha game publisher"
+  },
+  {
+   "name": "Shanda",
+   "aliases": [
+    "Shanda Games"
+   ],
+   "judge": "heisenbug",
+   "why": "Chinese online games publisher"
+  },
+  {
+   "name": "Gravity",
+   "aliases": [
+    "Gravity Interactive",
+    "Gravity (video game company)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ragnarok Online publisher; generic name"
+  },
+  {
+   "name": "Wemade Entertainment",
+   "aliases": [
+    "Wemade"
+   ],
+   "judge": "heisenbug",
+   "why": "Korean game developer/publisher"
+  },
+  {
+   "name": "Kakao Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean game publisher"
+  },
+  {
+   "name": "Genki",
+   "aliases": [
+    "Genki (company)"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Sacnoth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shadow Hearts developer"
+  },
+  {
+   "name": "Nichibutsu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese arcade game maker"
+  },
+  {
+   "name": "NMK",
+   "aliases": [
+    "NMK (company)"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese arcade developer"
+  },
+  {
+   "name": "Tose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese contract developer"
+  },
+  {
+   "name": "Westwood Studios",
+   "aliases": [
+    "Westwood"
+   ],
+   "judge": "heisenbug",
+   "why": "Command & Conquer developer"
+  },
+  {
+   "name": "Team Cherry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hollow Knight indie studio"
+  },
+  {
+   "name": "Quicksilva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early British publisher"
+  },
+  {
+   "name": "Palace Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "British publisher, Barbarian"
+  },
+  {
+   "name": "Martech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "British publisher"
+  },
+  {
+   "name": "Starpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 Supercharger games"
+  },
+  {
+   "name": "Xonox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 publisher"
+  },
+  {
+   "name": "Tradewest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct US publisher"
+  },
+  {
+   "name": "SubLogic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Flight Simulator developer"
+  },
+  {
+   "name": "New World Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Might and Magic developer"
+  },
+  {
+   "name": "Titus Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French publisher"
+  },
+  {
+   "name": "Loriciel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French publisher"
+  },
+  {
+   "name": "Rainbow Arts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German publisher"
+  },
+  {
+   "name": "Mindscape",
+   "aliases": [
+    "Mindscape (company)"
+   ],
+   "judge": "heisenbug",
+   "why": "Defunct game publisher"
+  },
+  {
+   "name": "Gearbox Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Gearbox's publishing label"
+  },
+  {
+   "name": "TinyBuild",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indie game publisher"
+  },
+  {
+   "name": "Hooded Horse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Strategy game publisher"
+  },
+  {
+   "name": "Colossal Order",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cities: Skylines developer"
+  },
+  {
+   "name": "Fatshark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vermintide developer"
+  },
+  {
+   "name": "ZeniMax Media",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bethesda parent, game publisher"
+  },
+  {
+   "name": "Grinding Gear Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Path of Exile developer"
+  },
+  {
+   "name": "Vigil Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Darksiders developer, defunct"
+  },
+  {
+   "name": "Rainbow Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ATV Offroad Fury developer"
+  },
+  {
+   "name": "Snowblind Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Baldur's Gate: Dark Alliance developer"
+  },
+  {
+   "name": "Kaos Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Frontlines developer, defunct"
+  },
+  {
+   "name": "Haemimont Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bulgarian studio, Tropico"
+  },
+  {
+   "name": "Voodoo",
+   "aliases": [
+    "Voodoo (company)"
+   ],
+   "judge": "race",
+   "why": "Hyper-casual mobile publisher"
+  },
+  {
+   "name": "Playtika",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mobile social casino game developer"
+  },
+  {
+   "name": "Universal Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Universal's game publishing label"
+  },
+  {
+   "name": "Mattel Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mattel's PC game publisher"
+  },
+  {
+   "name": "Tiger Electronics",
+   "aliases": [],
+   "judge": "race",
+   "why": "Handheld game maker, Game.com"
+  },
+  {
+   "name": "Time Warner Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade and game publisher"
+  },
+  {
+   "name": "Cyan Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Atari R&D lab, mostly hardware"
+  },
+  {
+   "name": "Epoch Co.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese console and game maker"
+  },
+  {
+   "name": "Konami Cross Media NY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Konami US publishing subsidiary"
+  },
+  {
+   "name": "Bergsala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nintendo distributor, publisher unclear"
+  },
+  {
+   "name": "Wisdom Tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unlicensed NES game publisher"
+  },
+  {
+   "name": "Outright Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Family game publisher"
+  },
+  {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Major publisher, Microsoft subsidiary"
+  },
+  {
+   "name": "THQ Nordic",
+   "aliases": [],
+   "judge": "race",
+   "why": "Embracer publisher and developer"
+  },
+  {
+   "name": "Tencent Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Tencent's game developing/publishing division"
+  },
+  {
+   "name": "Kemco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Halo Studios",
+   "aliases": [
+    "343 Industries"
+   ],
+   "judge": "race",
+   "why": "Microsoft first-party studio"
+  },
+  {
+   "name": "Rockstar Lincoln",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar Dundee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar Vienna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Rockstar studio"
+  },
+  {
+   "name": "2K Marin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K studio"
+  },
+  {
+   "name": "2K Australia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K studio"
+  },
+  {
+   "name": "2K Czech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K studio"
+  },
+  {
+   "name": "2K Los Angeles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K studio"
+  },
+  {
+   "name": "2K China",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K studio"
+  },
+  {
+   "name": "31st Union",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two publishing label"
+  },
+  {
+   "name": "Frog City Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct strategy game developer"
+  },
+  {
+   "name": "PopTop Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct developer, Railroad Tycoon"
+  },
+  {
+   "name": "HB Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian sports game developer"
+  },
+  {
+   "name": "Gathering of Developers",
+   "aliases": [
+    "GOD Games"
+   ],
+   "judge": "heisenbug",
+   "why": "Defunct PC game publisher"
+  },
+  {
+   "name": "Global Star Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two publishing label"
+  },
+  {
+   "name": "Gotham Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two publishing label"
+  },
+  {
+   "name": "TDK Mediactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct game publisher"
+  },
+  {
+   "name": "TalonSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wargame developer and publisher"
+  },
+  {
+   "name": "Venom Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct UK developer"
+  },
+  {
+   "name": "NaturalMotion",
+   "aliases": [],
+   "judge": "race",
+   "why": "Zynga mobile developer"
+  },
+  {
+   "name": "Nordeus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Serbian mobile developer"
+  },
+  {
+   "name": "OMGPop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Draw Something developer"
+  },
+  {
+   "name": "Page 44 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct developer"
+  },
+  {
+   "name": "Peak Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence cites SouthPeak; real firm"
+  },
+  {
+   "name": "Roll7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two studio"
+  },
+  {
+   "name": "Small Giant Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two mobile studio"
+  },
+  {
+   "name": "Socialpoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two mobile studio"
+  },
+  {
+   "name": "Floodgate Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two subsidiary publisher"
+  },
+  {
+   "name": "Dhruva Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two Indian studio"
+  },
+  {
+   "name": "Underground Development",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Activision studio"
+  },
+  {
+   "name": "Romantic Robot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Publishing brand"
+  },
+  {
+   "name": "Strategy First",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Telarium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Publishing label"
+  },
+  {
+   "name": "Thunderful Group",
+   "aliases": [
+    "Thunderful"
+   ],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Square Enix Collective",
+   "aliases": [],
+   "judge": "race",
+   "why": "Square Enix indie label"
+  },
+  {
+   "name": "Portkey Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "WB publishing label"
+  },
+  {
+   "name": "Pulltop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "iRacing",
+   "aliases": [
+    "IRacing Studios"
+   ],
+   "judge": "race",
+   "why": "Sim racing developer-publisher"
+  },
+  {
+   "name": "Candy Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Circoloco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unsure"
+  },
+  {
+   "name": "ELF Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "AliceSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "EA Sports",
+   "aliases": [],
+   "judge": "npe",
+   "why": "EA publishing label"
+  },
+  {
+   "name": "Hipster Whale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Crossy Road developer"
+  },
+  {
+   "name": "Fun4All",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; category-listed only"
+  },
+  {
+   "name": "10tons",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Finnish game publisher"
+  },
+  {
+   "name": "37Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "704Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Racing game publisher"
+  },
+  {
+   "name": "ADK Corporation",
+   "aliases": [
+    "ADK"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese arcade developer"
+  },
+  {
+   "name": "AGD Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Adventure remake studio"
+  },
+  {
+   "name": "AGEod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French strategy publisher"
+  },
+  {
+   "name": "AQ Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "ASC Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "ASCII Corporation",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese publisher"
+  },
+  {
+   "name": "Acquire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Action Button Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie game publisher"
+  },
+  {
+   "name": "AdHoc Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie studio"
+  },
+  {
+   "name": "Adult Swim Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Publishing label"
+  },
+  {
+   "name": "Adventure International",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical game publisher"
+  },
+  {
+   "name": "Agatsuma Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Aggro Crab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie studio"
+  },
+  {
+   "name": "Aicom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Akupara Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie publisher"
+  },
+  {
+   "name": "Alawar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "casual game developer and publisher"
+  },
+  {
+   "name": "All in! Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish game publisher"
+  },
+  {
+   "name": "Amazon Game Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Amazon's game development arm"
+  },
+  {
+   "name": "Ambrella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mobile game publisher"
+  },
+  {
+   "name": "Amsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Amstrad's software label"
+  },
+  {
+   "name": "Animoca Brands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "mobile/blockchain games, unsure fit"
+  },
+  {
+   "name": "Apogee Entertainment",
+   "aliases": [
+    "Apogee Software"
+   ],
+   "judge": "race",
+   "why": "shareware game publisher"
+  },
+  {
+   "name": "Ariolasoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historic game publisher"
+  },
+  {
+   "name": "Artoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Astragon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German simulation game publisher"
+  },
+  {
+   "name": "Audiogenic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Autumn Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "Avalon Hill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "board game firm, some video games"
+  },
+  {
+   "name": "Aventurine SA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Greek game developer"
+  },
+  {
+   "name": "BAM! Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "defunct game publisher"
+  },
+  {
+   "name": "Beamdog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game developer and publisher"
+  },
+  {
+   "name": "Blizzard North",
+   "aliases": [],
+   "judge": "race",
+   "why": "Blizzard studio, Diablo developer"
+  },
+  {
+   "name": "Blue Tongue Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian game developer"
+  },
+  {
+   "name": "Bongfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Austrian game developer"
+  },
+  {
+   "name": "Brace Yourself Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "indie studio"
+  },
+  {
+   "name": "Brash Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "defunct game publisher"
+  },
+  {
+   "name": "CBS Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari-era game publisher"
+  },
+  {
+   "name": "CDV Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German game publisher"
+  },
+  {
+   "name": "CRL Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Cellius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Centuri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "arcade game maker"
+  },
+  {
+   "name": "CommaVid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 game publisher"
+  },
+  {
+   "name": "Conspiracy Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game developer and publisher"
+  },
+  {
+   "name": "Curve Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Cyanide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French game developer"
+  },
+  {
+   "name": "CyberStep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese online game developer"
+  },
+  {
+   "name": "D3 Publisher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "DeNA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mobile game developer and publisher"
+  },
+  {
+   "name": "Dambuster Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deep Silver game developer"
+  },
+  {
+   "name": "Destineer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game developer and publisher"
+  },
+  {
+   "name": "Digital Bros",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Italian publisher, 505 Games parent"
+  },
+  {
+   "name": "Digital Leisure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "Dovetail Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Train Simulator developer-publisher"
+  },
+  {
+   "name": "DreamCatcher Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "adventure game publisher"
+  },
+  {
+   "name": "Dreamhaven",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game studio and publisher"
+  },
+  {
+   "name": "Drecom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese mobile game publisher"
+  },
+  {
+   "name": "Empire Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK defunct game publisher"
+  },
+  {
+   "name": "Firemonkeys Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian mobile game developer"
+  },
+  {
+   "name": "Fishlabs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German game developer"
+  },
+  {
+   "name": "FoxNext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fox games division, publisher"
+  },
+  {
+   "name": "Freeverse Inc.",
+   "aliases": [
+    "Freeverse"
+   ],
+   "judge": "heisenbug",
+   "why": "Mac and iOS game publisher"
+  },
+  {
+   "name": "FuRyu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "FunPlus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game developer and publisher"
+  },
+  {
+   "name": "GameTek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct game publisher"
+  },
+  {
+   "name": "Gamecock Media Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct game publisher"
+  },
+  {
+   "name": "GungHo Online Entertainment",
+   "aliases": [
+    "GungHo"
+   ],
+   "judge": "race",
+   "why": "Puzzle & Dragons publisher"
+  },
+  {
+   "name": "Headup Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German indie publisher"
+  },
+  {
+   "name": "Hidden Path Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Developer, Counter-Strike: GO work"
+  },
+  {
+   "name": "High Voltage Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US game developer"
+  },
+  {
+   "name": "Hinterland Studio",
+   "aliases": [],
+   "judge": "race",
+   "why": "The Long Dark developer"
+  },
+  {
+   "name": "JoWooD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Austrian game publisher"
+  },
+  {
+   "name": "Krisalis Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK defunct game developer"
+  },
+  {
+   "name": "Kylotonn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French racing game developer"
+  },
+  {
+   "name": "Luminous Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Square Enix subsidiary studio"
+  },
+  {
+   "name": "MangaGamer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Visual novel publisher"
+  },
+  {
+   "name": "Matrix Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wargame publisher"
+  },
+  {
+   "name": "Maximum Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Console game publisher"
+  },
+  {
+   "name": "Nicalis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cave Story publisher"
+  },
+  {
+   "name": "Romero Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie studio, John Romero's"
+  },
+  {
+   "name": "Runic Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Torchlight developer"
+  },
+  {
+   "name": "SCi Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher, Eidos predecessor"
+  },
+  {
+   "name": "Slitherine Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Strategy game publisher"
+  },
+  {
+   "name": "SouthPeak Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US game publisher"
+  },
+  {
+   "name": "Stardock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Developer and publisher, Ashes"
+  },
+  {
+   "name": "TT Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "LEGO games developer"
+  },
+  {
+   "name": "Tequila Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish game developer"
+  },
+  {
+   "name": "Turtle Rock Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Left 4 Dead developer"
+  },
+  {
+   "name": "WayForward",
+   "aliases": [],
+   "judge": "race",
+   "why": "Shantae developer"
+  },
+  {
+   "name": "Zoo Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Oculus Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Meta VR first-party label"
+  },
+  {
+   "name": "Amazon Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Amazon's game developer/publisher"
+  },
+  {
+   "name": "The Pokémon Company",
+   "aliases": [],
+   "judge": "race",
+   "why": "Publishes Pokémon games"
+  },
+  {
+   "name": "Disney Interactive Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Disney's game publishing arm"
+  },
+  {
+   "name": "Warner Bros. Interactive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Warner game publishing division"
+  },
+  {
+   "name": "Céidot Game Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; only category listing evidence"
+  },
+  {
+   "name": "Datam Polystar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Japanese game publisher"
+  },
+  {
+   "name": "Innerloop Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Norwegian game developer"
+  },
+  {
+   "name": "Lighthouse Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dutch game publisher"
+  },
+  {
+   "name": "Locomotive Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "OGPlanet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online game publisher"
+  },
+  {
+   "name": "Paragon 5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer/publisher"
+  },
+  {
+   "name": "Suzy Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "THQ San Diego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "THQ subsidiary studio"
+  },
+  {
+   "name": "THQ Studio Australia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "THQ subsidiary studio"
+  },
+  {
+   "name": "Treco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Tri Synergy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PC game publisher"
+  },
+  {
+   "name": "Universomo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Finnish mobile game developer"
+  },
+  {
+   "name": "Valcon Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Vision Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name, unclear identity"
+  },
+  {
+   "name": "2K China",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K subsidiary studio"
+  },
+  {
+   "name": "CDC Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online game publisher"
+  },
+  {
+   "name": "Changyou.com",
+   "aliases": [
+    "Changyou"
+   ],
+   "judge": "race",
+   "why": "Chinese online game developer"
+  },
+  {
+   "name": "Cmune",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UberStrike developer"
+  },
+  {
+   "name": "Duoyi Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese online game company"
+  },
+  {
+   "name": "HomDGCat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Hoolai Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese mobile game developer"
+  },
+  {
+   "name": "Key",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Visual Novel developer label"
+  },
+  {
+   "name": "Kongzhong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile portal, partly games"
+  },
+  {
+   "name": "Leyou",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Owned Digital Extremes"
+  },
+  {
+   "name": "LightSpeed Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Tencent game studio"
+  },
+  {
+   "name": "Mattel163",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game publisher"
+  },
+  {
+   "name": "NeoBards Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "NetDragon Websoft",
+   "aliases": [],
+   "judge": "race",
+   "why": "Chinese online game company"
+  },
+  {
+   "name": "S-Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Phantom Blade developer"
+  },
+  {
+   "name": "Shengqu Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese game company"
+  },
+  {
+   "name": "Snail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Snail Games developer/publisher"
+  },
+  {
+   "name": "Spicy Horse",
+   "aliases": [],
+   "judge": "race",
+   "why": "American McGee's studio"
+  },
+  {
+   "name": "Star Union",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure developer, uncertain"
+  },
+  {
+   "name": "The9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese online game company"
+  },
+  {
+   "name": "TiMi Studio Group",
+   "aliases": [
+    "TiMi"
+   ],
+   "judge": "race",
+   "why": "Tencent studio"
+  },
+  {
+   "name": "Typhoon Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Valhalla Game Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure studio, category oddity"
+  },
+  {
+   "name": "Visual Arts",
+   "aliases": [
+    "VisualArt's"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese game company"
+  },
+  {
+   "name": "ZQGame",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese game company"
+  },
+  {
+   "name": "20th Century Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear, only list entry"
+  },
+  {
+   "name": "The 3DO Company",
+   "aliases": [
+    "3DO"
+   ],
+   "judge": "race",
+   "why": "Real publisher and platform holder"
+  },
+  {
+   "name": "7th Level",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real 1990s PC publisher"
+  },
+  {
+   "name": "Aackosoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dutch MSX publisher"
+  },
+  {
+   "name": "Aardvark Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real home computer publisher"
+  },
+  {
+   "name": "ABC Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name, identity unclear"
+  },
+  {
+   "name": "Absolute Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real defunct publisher"
+  },
+  {
+   "name": "Acquire",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese developer, Tenchu"
+  },
+  {
+   "name": "Active Gaming Media",
+   "aliases": [
+    "AGM"
+   ],
+   "judge": "heisenbug",
+   "why": "Real Japanese publisher"
+  },
+  {
+   "name": "Addictive Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real UK publisher"
+  },
+  {
+   "name": "The Adventure Company",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real adventure game publisher"
+  },
+  {
+   "name": "Adventure International",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scott Adams' text adventure publisher"
+  },
+  {
+   "name": "Adventure Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real UK developer, Simon the Sorcerer"
+  },
+  {
+   "name": "Agatsuma Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Japanese publisher"
+  },
+  {
+   "name": "Âge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese visual novel brand"
+  },
+  {
+   "name": "AGEod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real French strategy developer"
+  },
+  {
+   "name": "Agetec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real publisher, Ace Combat era"
+  },
+  {
+   "name": "Aggro Crab",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indie studio, Going Under"
+  },
+  {
+   "name": "Akabeisoft2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Japanese visual novel developer"
+  },
+  {
+   "name": "Akella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Russian developer-publisher"
+  },
+  {
+   "name": "Akupara Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real indie publisher"
+  },
+  {
+   "name": "ALcot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Japanese eroge brand"
+  },
+  {
+   "name": "Alawar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real casual games publisher"
+  },
+  {
+   "name": "AlphaDream",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mario & Luigi developer, defunct"
+  },
+  {
+   "name": "ADK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real arcade/Neo Geo company"
+  },
+  {
+   "name": "Alchemist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Generic name, uncertain identity"
+  },
+  {
+   "name": "All in! Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Polish publisher"
+  },
+  {
+   "name": "Alligata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real UK 8-bit publisher"
+  },
+  {
+   "name": "Alten8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Japanese publisher"
+  },
+  {
+   "name": "Alternative Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real UK budget publisher"
+  },
+  {
+   "name": "American Game Cartridges",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Atari 2600 publisher"
+  },
+  {
+   "name": "American Laser Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real arcade laserdisc developer"
+  },
+  {
+   "name": "American Video Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real unlicensed NES publisher"
+  },
+  {
+   "name": "Amsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Amstrad's software label"
+  },
+  {
+   "name": "ANALOG Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Magazine's software label, unsure"
+  },
+  {
+   "name": "Antic Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Magazine's software label, unsure"
+  },
+  {
+   "name": "APF Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Console maker with own games"
+  },
+  {
+   "name": "Aquaplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Japanese developer, Utawarerumono"
+  },
+  {
+   "name": "AQ Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Japanese publisher"
+  },
+  {
+   "name": "Arcadia Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Amiga publisher"
+  },
+  {
+   "name": "Arcen Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real indie developer, AI War"
+  },
+  {
+   "name": "Argus Press",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher, Argus Press Software"
+  },
+  {
+   "name": "Arika",
+   "aliases": [],
+   "judge": "race",
+   "why": "Tetris TGM developer"
+  },
+  {
+   "name": "Ariolasoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German publisher"
+  },
+  {
+   "name": "Aristocrat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Slot maker, mobile games arm"
+  },
+  {
+   "name": "Armor Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Browser game publisher"
+  },
+  {
+   "name": "Arsys Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "Artdink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer-publisher"
+  },
+  {
+   "name": "Artic Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ZX81 era publisher"
+  },
+  {
+   "name": "Arush Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Arxel Tribe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French developer"
+  },
+  {
+   "name": "Ascaron",
+   "aliases": [],
+   "judge": "race",
+   "why": "German developer-publisher"
+  },
+  {
+   "name": "Asmik Corporation of America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US game publisher"
+  },
+  {
+   "name": "Astragon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German simulation publisher"
+  },
+  {
+   "name": "Astra Logical",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, unsure it's real"
+  },
+  {
+   "name": "Atlantis Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK budget publisher"
+  },
+  {
+   "name": "Artech Digital Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian developer"
+  },
+  {
+   "name": "ASCII Corporation",
+   "aliases": [
+    "ASCII"
+   ],
+   "judge": "race",
+   "why": "Japanese publisher"
+  },
+  {
+   "name": "Attic Entertainment Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German developer"
+  },
+  {
+   "name": "Audiogenic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Auran Development",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian developer, Trainz"
+  },
+  {
+   "name": "Autumn Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US publisher"
+  },
+  {
+   "name": "Aventuras AD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish adventure publisher"
+  },
+  {
+   "name": "Aventurine SA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Greek developer"
+  },
+  {
+   "name": "BAM! Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US publisher"
+  },
+  {
+   "name": "Bandai Games",
+   "aliases": [
+    "Bandai"
+   ],
+   "judge": "leak",
+   "why": "Bandai game publishing arm"
+  },
+  {
+   "name": "Banpresto",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bandai subsidiary publisher"
+  },
+  {
+   "name": "BBC Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BBC games publishing label"
+  },
+  {
+   "name": "Beach Bum Ltd.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unfamiliar, unverified"
+  },
+  {
+   "name": "Beagle Bros",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II software publisher"
+  },
+  {
+   "name": "Bergsala Lightweight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Distributor, publishing doubtful"
+  },
+  {
+   "name": "Berkeley Systems",
+   "aliases": [],
+   "judge": "race",
+   "why": "You Don't Know Jack developer"
+  },
+  {
+   "name": "Big Five Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "TRS-80 game publisher"
+  },
+  {
+   "name": "Bilibili",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Video platform, publishes games"
+  },
+  {
+   "name": "Blue Byte",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Settlers developer"
+  },
+  {
+   "name": "Black Legend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, unsure"
+  },
+  {
+   "name": "Blue Ribbon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ambiguous name"
+  },
+  {
+   "name": "Blumhouse Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Horror game publishing label"
+  },
+  {
+   "name": "Box Office, Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure publisher"
+  },
+  {
+   "name": "Brash Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct US publisher"
+  },
+  {
+   "name": "Broccoli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Bug-Byte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK 1980s publisher"
+  },
+  {
+   "name": "Bubble Bus Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK 1980s publisher"
+  },
+  {
+   "name": "BudgeCo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari-era publisher"
+  },
+  {
+   "name": "Buka Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian game publisher"
+  },
+  {
+   "name": "BulkyPix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game publisher"
+  },
+  {
+   "name": "Bullet-Proof Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tetris publisher, Japan"
+  },
+  {
+   "name": "C&E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure Taiwanese publisher"
+  },
+  {
+   "name": "California Pacific Computer Company",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early Apple II publisher"
+  },
+  {
+   "name": "Camerica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NES unlicensed publisher"
+  },
+  {
+   "name": "Canal+ Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Media firm's games arm"
+  },
+  {
+   "name": "Candy Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Capstone Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IntraCorp PC publisher"
+  },
+  {
+   "name": "Casady & Greene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mac game publisher"
+  },
+  {
+   "name": "Cases Computer Simulations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wargame publisher"
+  },
+  {
+   "name": "CBS Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Published Atari 2600 games"
+  },
+  {
+   "name": "CDS Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK 8-bit publisher"
+  },
+  {
+   "name": "CDV Software Entertainment AG",
+   "aliases": [
+    "CDV Software"
+   ],
+   "judge": "heisenbug",
+   "why": "German publisher"
+  },
+  {
+   "name": "Centuri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade game maker"
+  },
+  {
+   "name": "ChessBase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Chess software, borderline"
+  },
+  {
+   "name": "Cinemax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear game publisher"
+  },
+  {
+   "name": "CI Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Polish developer-publisher"
+  },
+  {
+   "name": "Club Kidsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Kids software publisher"
+  },
+  {
+   "name": "Coktel Vision",
+   "aliases": [],
+   "judge": "race",
+   "why": "French adventure developer"
+  },
+  {
+   "name": "Color Dreams",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unlicensed NES developer"
+  },
+  {
+   "name": "CommaVid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 publisher"
+  },
+  {
+   "name": "Commercial Data Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, uncertain"
+  },
+  {
+   "name": "Compile",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese developer, Puyo Puyo"
+  },
+  {
+   "name": "Compile Heart",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese RPG publisher"
+  },
+  {
+   "name": "Conspiracy Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US budget publisher"
+  },
+  {
+   "name": "Crave Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "why": "US publisher"
+  },
+  {
+   "name": "CM Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, uncertain"
+  },
+  {
+   "name": "CRL Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Cronosoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK budget publisher"
+  },
+  {
+   "name": "Culture Brain Excel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Culture Brain publishing label"
+  },
+  {
+   "name": "Crystal Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK 8-bit publisher"
+  },
+  {
+   "name": "Crytivo Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie game publisher"
+  },
+  {
+   "name": "CTW Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, uncertain"
+  },
+  {
+   "name": "Cybersoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NES-era publisher"
+  },
+  {
+   "name": "D3 Publisher",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese budget publisher"
+  },
+  {
+   "name": "DarXabre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, uncertain"
+  },
+  {
+   "name": "Datamost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II game publisher"
+  },
+  {
+   "name": "Datasoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real 1980s game publisher"
+  },
+  {
+   "name": "Data Age",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 third-party publisher"
+  },
+  {
+   "name": "Data Becker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly software; some games"
+  },
+  {
+   "name": "Davidson & Associates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Edutainment game publisher"
+  },
+  {
+   "name": "Davilex Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dutch game publisher"
+  },
+  {
+   "name": "Davka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Educational software; games unclear"
+  },
+  {
+   "name": "Daybreak Game Company",
+   "aliases": [
+    "Daybreak"
+   ],
+   "judge": "race",
+   "why": "EverQuest, PlanetSide developer-publisher"
+  },
+  {
+   "name": "dB-SOFT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Delta 4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Destination Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Budget game publisher"
+  },
+  {
+   "name": "Destineer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher and developer"
+  },
+  {
+   "name": "Digital Chocolate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game company"
+  },
+  {
+   "name": "Digital Fantasia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Digital Integration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK flight sim developer"
+  },
+  {
+   "name": "Digital Jesters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Digital Leisure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher, FMV ports"
+  },
+  {
+   "name": "Digital Pictures",
+   "aliases": [],
+   "judge": "race",
+   "why": "FMV game publisher"
+  },
+  {
+   "name": "Dinamic Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish game company"
+  },
+  {
+   "name": "Dinamic Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish game company"
+  },
+  {
+   "name": "Dinosaur Polo Club",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mini Metro indie studio"
+  },
+  {
+   "name": "Discis Knowledge Research",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Educational interactive books"
+  },
+  {
+   "name": "DK'Tronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spectrum game publisher"
+  },
+  {
+   "name": "Domark",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Dovetail Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Train Simulator developer-publisher"
+  },
+  {
+   "name": "DreadXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie horror publisher"
+  },
+  {
+   "name": "DreamCatcher Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Adventure game publisher"
+  },
+  {
+   "name": "DreamWorks Interactive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Medal of Honor developer"
+  },
+  {
+   "name": "Drecom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese mobile game company"
+  },
+  {
+   "name": "DROsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership uncertain"
+  },
+  {
+   "name": "Dtp entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German game publisher"
+  },
+  {
+   "name": "Dynamic Planning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Edge Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Game publisher, Langdell dispute"
+  },
+  {
+   "name": "Edu-Ware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II game publisher"
+  },
+  {
+   "name": "eGames",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Budget PC game publisher"
+  },
+  {
+   "name": "Electric Dreams Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Electronic Arts Victor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "EA Japan joint venture"
+  },
+  {
+   "name": "Square Electronic Arts",
+   "aliases": [
+    "Electronic Arts Square"
+   ],
+   "judge": "heisenbug",
+   "why": "Square-EA joint venture publisher"
+  },
+  {
+   "name": "Electro Brain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NES/SNES game publisher"
+  },
+  {
+   "name": "The Elektrik Keyboard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unknown obscure publisher"
+  },
+  {
+   "name": "ELF Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Elite Systems",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK publisher, Paperboy ports"
+  },
+  {
+   "name": "Empire Interactive",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK publisher"
+  },
+  {
+   "name": "English Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK Atari 8-bit publisher"
+  },
+  {
+   "name": "Enterbrain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese publisher, RPG Maker"
+  },
+  {
+   "name": "Durell Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK 8-bit publisher"
+  },
+  {
+   "name": "Eighting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "Emerald Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure publisher, unsure"
+  },
+  {
+   "name": "Encore, Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US budget publisher"
+  },
+  {
+   "name": "Entertainment Software Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "En Masse Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "TERA publisher"
+  },
+  {
+   "name": "Eolith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean arcade developer"
+  },
+  {
+   "name": "Eon Digital Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "Epoch Co.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese toy and game maker"
+  },
+  {
+   "name": "ERE Informatique",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French game publisher"
+  },
+  {
+   "name": "ESA",
+   "aliases": [
+    "Softmax"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ambiguous with industry body"
+  },
+  {
+   "name": "Europress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Examu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese arcade developer"
+  },
+  {
+   "name": "FASA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "tabletop firm, some games"
+  },
+  {
+   "name": "Family Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean game publisher"
+  },
+  {
+   "name": "Fantasy Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Fathammer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Finnish mobile game company"
+  },
+  {
+   "name": "Firebird Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "First Star Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Boulder Dash publisher"
+  },
+  {
+   "name": "Fellow Traveller Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "indie publisher"
+  },
+  {
+   "name": "Fill-in-Cafe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "Fishtank Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "Flair Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Flight-Plan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "Flying Edge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Acclaim publishing label"
+  },
+  {
+   "name": "Focus Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "FormGen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Blake Stone publisher"
+  },
+  {
+   "name": "The Fourth Dimension",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "Fox Interactive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Fox games publishing arm"
+  },
+  {
+   "name": "Freeverse Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mac game developer"
+  },
+  {
+   "name": "French Bread",
+   "aliases": [],
+   "judge": "race",
+   "why": "Melty Blood developer"
+  },
+  {
+   "name": "Froggo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, unsure"
+  },
+  {
+   "name": "Front Wing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese visual novel developer"
+  },
+  {
+   "name": "FTL Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dungeon Master developer"
+  },
+  {
+   "name": "Fujisankei Communications International",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "media firm, published games"
+  },
+  {
+   "name": "Full on Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Obscure publisher, listed"
+  },
+  {
+   "name": "Future Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Czech publisher"
+  },
+  {
+   "name": "G.rev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "G5 Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "why": "Casual games publisher"
+  },
+  {
+   "name": "Gaelco",
+   "aliases": [],
+   "judge": "race",
+   "why": "Spanish arcade developer"
+  },
+  {
+   "name": "Game Designers' Workshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mainly tabletop publisher"
+  },
+  {
+   "name": "Gaijinworks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Localization publisher"
+  },
+  {
+   "name": "Games by Apollo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 publisher"
+  },
+  {
+   "name": "GameHouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual games publisher"
+  },
+  {
+   "name": "GameTek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct US publisher"
+  },
+  {
+   "name": "Game Arts",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "The Game Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Danish publisher"
+  },
+  {
+   "name": "Game Park",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean developer"
+  },
+  {
+   "name": "General Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear identity, generic name"
+  },
+  {
+   "name": "Gamecock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Texan publisher"
+  },
+  {
+   "name": "Genki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "Gebelli Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II developer"
+  },
+  {
+   "name": "Giga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ambiguous short name"
+  },
+  {
+   "name": "Global VR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade game maker"
+  },
+  {
+   "name": "GN Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese publisher"
+  },
+  {
+   "name": "GOG Ltd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly storefront, some publishing"
+  },
+  {
+   "name": "Gogii Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual games developer"
+  },
+  {
+   "name": "Good Shepherd Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie publisher"
+  },
+  {
+   "name": "Gotham Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two label"
+  },
+  {
+   "name": "Got Game Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct publisher"
+  },
+  {
+   "name": "Grandslam Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "British publisher"
+  },
+  {
+   "name": "Graphsim Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct publisher"
+  },
+  {
+   "name": "Gravity",
+   "aliases": [],
+   "judge": "race",
+   "why": "Korean publisher, Ragnarok Online"
+  },
+  {
+   "name": "Great Wave Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Educational game publisher"
+  },
+  {
+   "name": "Gremlin Industries",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade game maker"
+  },
+  {
+   "name": "Grolier Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Educational game publisher"
+  },
+  {
+   "name": "Groove Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PC publisher"
+  },
+  {
+   "name": "GSC World Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Publishing arm of GSC"
+  },
+  {
+   "name": "GTE Interactive Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct 1990s publisher"
+  },
+  {
+   "name": "GungHo Online Entertainment",
+   "aliases": [
+    "GungHo"
+   ],
+   "judge": "race",
+   "why": "Puzzle & Dragons publisher"
+  },
+  {
+   "name": "Gust",
+   "aliases": [
+    "Gust Co. Ltd."
+   ],
+   "judge": "race",
+   "why": "Atelier series developer"
+  },
+  {
+   "name": "Hacker International",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unlicensed Famicom publisher"
+  },
+  {
+   "name": "Hamster Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade Archives publisher"
+  },
+  {
+   "name": "HanbitSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean publisher"
+  },
+  {
+   "name": "Hasbro Interactive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Hasbro games label"
+  },
+  {
+   "name": "Headup Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German indie publisher"
+  },
+  {
+   "name": "HeR Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Nancy Drew games developer"
+  },
+  {
+   "name": "Heureka-Klett",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Educational publisher, games unclear"
+  },
+  {
+   "name": "Hewson Consultants",
+   "aliases": [
+    "Hewson"
+   ],
+   "judge": "heisenbug",
+   "why": "British 8-bit game publisher"
+  },
+  {
+   "name": "Home Entertainment Suppliers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure Australian publisher/distributor"
+  },
+  {
+   "name": "HopeLab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nonprofit; made Re-Mission"
+  },
+  {
+   "name": "Human Engineered Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Commodore-era game publisher"
+  },
+  {
+   "name": "Human Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer/publisher, defunct"
+  },
+  {
+   "name": "HummingBirdSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer/publisher"
+  },
+  {
+   "name": "Iceberg Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dutch game publisher"
+  },
+  {
+   "name": "ICOM Simulations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Adventure game developer, defunct"
+  },
+  {
+   "name": "Idea Factory",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese RPG developer/publisher"
+  },
+  {
+   "name": "Ignition Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher, defunct"
+  },
+  {
+   "name": "Illusion Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer/publisher"
+  },
+  {
+   "name": "Imageepoch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese RPG developer, defunct"
+  },
+  {
+   "name": "Image Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mirrorsoft game label"
+  },
+  {
+   "name": "Incentive Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "British developer, Freescape engine"
+  },
+  {
+   "name": "Incredible Technologies",
+   "aliases": [],
+   "judge": "race",
+   "why": "Golden Tee arcade developer"
+  },
+  {
+   "name": "indiePub Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie game publisher"
+  },
+  {
+   "name": "Innerprise Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early PC game publisher"
+  },
+  {
+   "name": "Intellivision Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Modern Intellivision games company"
+  },
+  {
+   "name": "Interactive Magic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Simulation game publisher, defunct"
+  },
+  {
+   "name": "Interceptor Micros",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "British 8-bit game publisher"
+  },
+  {
+   "name": "Interchannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "INTV Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Intellivision publisher, defunct"
+  },
+  {
+   "name": "ITE Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "JAST USA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Visual novel publisher"
+  },
+  {
+   "name": "Jester Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "British budget game publisher"
+  },
+  {
+   "name": "JoWooD Productions",
+   "aliases": [
+    "JoWooD"
+   ],
+   "judge": "heisenbug",
+   "why": "Austrian game publisher"
+  },
+  {
+   "name": "JumpStart Games",
+   "aliases": [
+    "Knowledge Adventure"
+   ],
+   "judge": "heisenbug",
+   "why": "Educational game developer/publisher"
+  },
+  {
+   "name": "K2 Network",
+   "aliases": [
+    "Gamersfirst"
+   ],
+   "judge": "heisenbug",
+   "why": "Online game publisher"
+  },
+  {
+   "name": "Kadokawa Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher label"
+  },
+  {
+   "name": "Kakao Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean game publisher"
+  },
+  {
+   "name": "Kalisto Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French developer, defunct"
+  },
+  {
+   "name": "Kaneko",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese arcade game maker"
+  },
+  {
+   "name": "Kee Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari arcade subsidiary"
+  },
+  {
+   "name": "Kemco",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Ketchapp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game publisher"
+  },
+  {
+   "name": "Kepler Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie game publisher"
+  },
+  {
+   "name": "Kingsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese software and games firm"
+  },
+  {
+   "name": "Koch Media",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real publisher, Deep Silver parent"
+  },
+  {
+   "name": "Kogado Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese PC game publisher"
+  },
+  {
+   "name": "Krisalis Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher, Manchester"
+  },
+  {
+   "name": "KSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; identity uncertain"
+  },
+  {
+   "name": "Kure Software Koubou",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer and publisher"
+  },
+  {
+   "name": "Lankhor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French adventure game studio"
+  },
+  {
+   "name": "Kwalee",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK mobile publisher"
+  },
+  {
+   "name": "Legacy Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US casual game publisher"
+  },
+  {
+   "name": "Legendo Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual game developer publisher"
+  },
+  {
+   "name": "Lego Interactive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Lego's games label"
+  },
+  {
+   "name": "Leland Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade game maker"
+  },
+  {
+   "name": "Level 9 Computing",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK text adventure publisher"
+  },
+  {
+   "name": "Linux Game Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Linux port publisher"
+  },
+  {
+   "name": "LJN",
+   "aliases": [],
+   "judge": "race",
+   "why": "Notorious NES-era publisher"
+  },
+  {
+   "name": "LK Avalon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Czech game publisher"
+  },
+  {
+   "name": "Lock 'n Load Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly board wargames"
+  },
+  {
+   "name": "Logotron Ltd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK software publisher"
+  },
+  {
+   "name": "Loriciel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French publisher"
+  },
+  {
+   "name": "Lump of Sugar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese visual novel developer"
+  },
+  {
+   "name": "MacPlay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Interplay's Mac publishing label"
+  },
+  {
+   "name": "MacSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mac game publisher"
+  },
+  {
+   "name": "Magical Company",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Magic Bytes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German publisher"
+  },
+  {
+   "name": "Mages",
+   "aliases": [
+    "5pb."
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese publisher, formerly 5pb."
+  },
+  {
+   "name": "Mr Chip Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK home computer publisher"
+  },
+  {
+   "name": "magnussoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German retro publisher"
+  },
+  {
+   "name": "Mandarin Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher, Kick Off"
+  },
+  {
+   "name": "MangaGamer",
+   "aliases": [],
+   "judge": "race",
+   "why": "Visual novel localizer publisher"
+  },
+  {
+   "name": "Martech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK 8-bit publisher"
+  },
+  {
+   "name": "Majesco",
+   "aliases": [],
+   "judge": "race",
+   "why": "US publisher, Majesco Entertainment"
+  },
+  {
+   "name": "Mastiff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie game publisher"
+  },
+  {
+   "name": "Matrix Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wargame publisher"
+  },
+  {
+   "name": "Maximum Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US publisher"
+  },
+  {
+   "name": "Max Design",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Austrian developer"
+  },
+  {
+   "name": "MC Lothlorien",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK wargame publisher"
+  },
+  {
+   "name": "MECC",
+   "aliases": [],
+   "judge": "race",
+   "why": "Oregon Trail educational publisher"
+  },
+  {
+   "name": "Med Systems Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early adventure game publisher"
+  },
+  {
+   "name": "MediaWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly magazine publisher"
+  },
+  {
+   "name": "Media Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly books, some games"
+  },
+  {
+   "name": "Media Rings",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Mega Enterprise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real publisher, listed"
+  },
+  {
+   "name": "Megatech Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Meldac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese publisher"
+  },
+  {
+   "name": "Metro3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US publisher"
+  },
+  {
+   "name": "Metropolis Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish developer"
+  },
+  {
+   "name": "MGM Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Film studio's game publisher"
+  },
+  {
+   "name": "Microdeal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Microforum International",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian publisher"
+  },
+  {
+   "name": "Microids",
+   "aliases": [],
+   "judge": "race",
+   "why": "French publisher"
+  },
+  {
+   "name": "MicroIllusions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Amiga-era publisher"
+  },
+  {
+   "name": "Microsphere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Microcabin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "Micro Genius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Famiclone brand, unsure publisher"
+  },
+  {
+   "name": "Micro Power",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Midway Manufacturing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade maker, Midway predecessor"
+  },
+  {
+   "name": "Mikro-Gen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK developer-publisher"
+  },
+  {
+   "name": "MileStone Inc.",
+   "aliases": [
+    "MileStone"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese developer-publisher"
+  },
+  {
+   "name": "Millennium Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK developer"
+  },
+  {
+   "name": "Mindcraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RPG developer-publisher"
+  },
+  {
+   "name": "Minori",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese visual novel developer"
+  },
+  {
+   "name": "Mirrorsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher"
+  },
+  {
+   "name": "Mitchell Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese arcade developer"
+  },
+  {
+   "name": "Mode 7 Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie studio and publisher"
+  },
+  {
+   "name": "Modus Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Publisher label"
+  },
+  {
+   "name": "monochrom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Art collective, few games"
+  },
+  {
+   "name": "Monte Cristo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French publisher"
+  },
+  {
+   "name": "Motown Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US publisher"
+  },
+  {
+   "name": "Mountain King Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Publisher label"
+  },
+  {
+   "name": "MTO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese publisher"
+  },
+  {
+   "name": "MTV Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Music game publisher"
+  },
+  {
+   "name": "Mud Duck Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Budget publisher"
+  },
+  {
+   "name": "Muse Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II publisher"
+  },
+  {
+   "name": "MumboJumbo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual game publisher"
+  },
+  {
+   "name": "Mystique",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 publisher"
+  },
+  {
+   "name": "Natsume Inc.",
+   "aliases": [
+    "Natsume"
+   ],
+   "judge": "race",
+   "why": "Japanese publisher"
+  },
+  {
+   "name": "Navel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese visual novel developer"
+  },
+  {
+   "name": "Naxat Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese publisher"
+  },
+  {
+   "name": "Neko Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French developer"
+  },
+  {
+   "name": "Netbabyworld",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, unsure membership"
+  },
+  {
+   "name": "New Generation Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer/publisher"
+  },
+  {
+   "name": "NewKidCo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Kids' game publisher"
+  },
+  {
+   "name": "Nichibutsu",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese arcade game maker"
+  },
+  {
+   "name": "Novagen Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mercenary developer, UK"
+  },
+  {
+   "name": "No More Robots",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indie game publisher"
+  },
+  {
+   "name": "Nordcurrent",
+   "aliases": [],
+   "judge": "race",
+   "why": "Casual game developer/publisher"
+  },
+  {
+   "name": "NTDEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unlicensed NES publisher"
+  },
+  {
+   "name": "Nutting Associates",
+   "aliases": [],
+   "judge": "race",
+   "why": "Computer Space arcade publisher"
+  },
+  {
+   "name": "Ocean State Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; unsure of games role"
+  },
+  {
+   "name": "Odin Computer Graphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK 1980s game publisher"
+  },
+  {
+   "name": "Ongakukan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Opera Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish 1980s game developer"
+  },
+  {
+   "name": "Orion Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Out of the Park Developments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "OOTP baseball developer"
+  },
+  {
+   "name": "OziSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian game publisher"
+  },
+  {
+   "name": "Pacific Novelty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade game maker"
+  },
+  {
+   "name": "Pack-In-Video",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Palace Software",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK publisher, Barbarian"
+  },
+  {
+   "name": "Panesian Taiwan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; uncertain membership"
+  },
+  {
+   "name": "Panther Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; uncertain membership"
+  },
+  {
+   "name": "Paragon Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher, MegaTraveller"
+  },
+  {
+   "name": "Penguin Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II game publisher"
+  },
+  {
+   "name": "Pentavision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Korean developer, unsure"
+  },
+  {
+   "name": "Personal Software Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK wargame publisher"
+  },
+  {
+   "name": "PF.Magic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Petz developer"
+  },
+  {
+   "name": "Phantagram",
+   "aliases": [],
+   "judge": "race",
+   "why": "Kingdom Under Fire developer"
+  },
+  {
+   "name": "Piranha Interactive Publishing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PC game publisher"
+  },
+  {
+   "name": "Piranha Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; uncertain membership"
+  },
+  {
+   "name": "PikPok",
+   "aliases": [],
+   "judge": "race",
+   "why": "NZ mobile game studio"
+  },
+  {
+   "name": "PlayFirst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual game publisher"
+  },
+  {
+   "name": "Playlogic Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dutch game publisher"
+  },
+  {
+   "name": "Playmates Toys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Toy firm with game label"
+  },
+  {
+   "name": "Plug in Digital",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French digital game publisher"
+  },
+  {
+   "name": "Polyhedra Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; uncertain membership"
+  },
+  {
+   "name": "Pony Canyon",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Portkey Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Warner Bros. games label"
+  },
+  {
+   "name": "Positech Games",
+   "aliases": [
+    "Positech"
+   ],
+   "judge": "race",
+   "why": "UK indie publisher"
+  },
+  {
+   "name": "Presto Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Journeyman Project developer"
+  },
+  {
+   "name": "PrincessSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese adult game brand"
+  },
+  {
+   "name": "Prism Leisure Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "UK budget publisher, unsure"
+  },
+  {
+   "name": "Private Division",
+   "aliases": [],
+   "judge": "race",
+   "why": "Take-Two publishing label"
+  },
+  {
+   "name": "Probe Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK developer/publisher"
+  },
+  {
+   "name": "Programma International",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "80s software publisher, games partial"
+  },
+  {
+   "name": "Psytronik Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "retro C64 game publisher"
+  },
+  {
+   "name": "Pulltop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese visual novel developer"
+  },
+  {
+   "name": "Purple Moon",
+   "aliases": [],
+   "judge": "race",
+   "why": "girls' game developer"
+  },
+  {
+   "name": "Quality Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II game publisher"
+  },
+  {
+   "name": "Quantum Quality Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari-era game publisher"
+  },
+  {
+   "name": "Quest Corporation",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ogre Battle developer"
+  },
+  {
+   "name": "Quicksilva",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK 80s game publisher"
+  },
+  {
+   "name": "QuinRose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "otome game developer"
+  },
+  {
+   "name": "Quintet",
+   "aliases": [],
+   "judge": "race",
+   "why": "SNES RPG developer"
+  },
+  {
+   "name": "Q Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Rabbit Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK home computer publisher"
+  },
+  {
+   "name": "Radica Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "handheld electronic games maker"
+  },
+  {
+   "name": "Ravensburger Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher arm"
+  },
+  {
+   "name": "Raw Thrills",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "arcade game developer"
+  },
+  {
+   "name": "Red Ant Enterprises",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PC game publisher"
+  },
+  {
+   "name": "Red Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "RedOctane",
+   "aliases": [],
+   "judge": "race",
+   "why": "Guitar Hero publisher"
+  },
+  {
+   "name": "Red Orb Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Broderbund publishing label"
+  },
+  {
+   "name": "Red Rat Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer"
+  },
+  {
+   "name": "Red Shift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unclear video game role"
+  },
+  {
+   "name": "Regista",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "reLINE Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "Renegade Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mirrorsoft game label"
+  },
+  {
+   "name": "Renovation Products",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Genesis game publisher"
+  },
+  {
+   "name": "Richard Shepherd Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Rising Star Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Harvest Moon EU publisher"
+  },
+  {
+   "name": "Riverhillsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Rock-Ola",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "jukebox maker, some arcade games"
+  },
+  {
+   "name": "Romstar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "arcade game publisher"
+  },
+  {
+   "name": "Romtech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game publisher"
+  },
+  {
+   "name": "Saga Planets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Sammy Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sammy's US game studio"
+  },
+  {
+   "name": "Sanctuary Woods",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "educational game publisher"
+  },
+  {
+   "name": "Scavenger, Inc.",
+   "aliases": [
+    "Scavenger"
+   ],
+   "judge": "heisenbug",
+   "why": "game developer"
+  },
+  {
+   "name": "SCi Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK publisher, Eidos parent"
+  },
+  {
+   "name": "SCS Software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Euro Truck Simulator developer"
+  },
+  {
+   "name": "Seibu Kaihatsu",
+   "aliases": [],
+   "judge": "race",
+   "why": "arcade developer, Raiden"
+  },
+  {
+   "name": "Serenity Forge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "indie developer and publisher"
+  },
+  {
+   "name": "SETA Corporation",
+   "aliases": [
+    "SETA"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese game developer and publisher"
+  },
+  {
+   "name": "Seven45 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Power Gig developer"
+  },
+  {
+   "name": "SFB Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK indie studio"
+  },
+  {
+   "name": "Sherston Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "educational software publisher, unsure"
+  },
+  {
+   "name": "Shoeisha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "mainly book publisher"
+  },
+  {
+   "name": "Silicon Beach Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dark Castle developer"
+  },
+  {
+   "name": "Simon & Schuster Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "published licensed PC games"
+  },
+  {
+   "name": "SIMS Co., Ltd.",
+   "aliases": [
+    "SIMS"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese developer and publisher"
+  },
+  {
+   "name": "Simulations Canada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "wargame publisher"
+  },
+  {
+   "name": "Sirius Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple II game publisher"
+  },
+  {
+   "name": "Sir-Tech",
+   "aliases": [
+    "Sir-Tech Software"
+   ],
+   "judge": "race",
+   "why": "Wizardry publisher"
+  },
+  {
+   "name": "Skybound Entertainment",
+   "aliases": [
+    "Skybound Games"
+   ],
+   "judge": "heisenbug",
+   "why": "publishes games, Walking Dead"
+  },
+  {
+   "name": "SOFEL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Soft-World",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese game publisher"
+  },
+  {
+   "name": "Softape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "early home computer game publisher"
+  },
+  {
+   "name": "Softdisk",
+   "aliases": [],
+   "judge": "race",
+   "why": "id Software's origin publisher"
+  },
+  {
+   "name": "SoftKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "educational software firm, unsure"
+  },
+  {
+   "name": "Softek International Ltd",
+   "aliases": [
+    "Softek"
+   ],
+   "judge": "heisenbug",
+   "why": "Spectrum game publisher"
+  },
+  {
+   "name": "SoftSide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "magazine, sold software"
+  },
+  {
+   "name": "Softstar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese developer, Chinese Paladin"
+  },
+  {
+   "name": "Software 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "unclear game involvement"
+  },
+  {
+   "name": "The Software Exchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, unverified publisher"
+  },
+  {
+   "name": "Software Projects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Manic Miner publisher"
+  },
+  {
+   "name": "Sony Imagesoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony's 1990s game label"
+  },
+  {
+   "name": "Sony Pictures Digital",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "media arm, some games"
+  },
+  {
+   "name": "SouthPeak Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "US game publisher"
+  },
+  {
+   "name": "Spectral Associates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "TRS-80 game publisher"
+  },
+  {
+   "name": "Spike",
+   "aliases": [
+    "Spike Chunsoft"
+   ],
+   "judge": "race",
+   "why": "Japanese developer and publisher"
+  },
+  {
+   "name": "Spil Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dutch casual browser games"
+  },
+  {
+   "name": "Spinnaker Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "educational and game publisher"
+  },
+  {
+   "name": "Starpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 Supercharger maker"
+  },
+  {
+   "name": "Starwave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Paul Allen's game developer"
+  },
+  {
+   "name": "Stern Electronics",
+   "aliases": [],
+   "judge": "race",
+   "why": "arcade game maker"
+  },
+  {
+   "name": "StickyLock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, unverified"
+  },
+  {
+   "name": "Sting Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer and publisher"
+  },
+  {
+   "name": "Storm Impact",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, unverified"
+  },
+  {
+   "name": "Storm8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mobile game publisher"
+  },
+  {
+   "name": "Strategic Studies Group",
+   "aliases": [
+    "SSG"
+   ],
+   "judge": "heisenbug",
+   "why": "Australian wargame developer"
+  },
+  {
+   "name": "Stormfront Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "US developer, Neverwinter Nights"
+  },
+  {
+   "name": "Strategy First",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian PC game publisher"
+  },
+  {
+   "name": "Studio e.go!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Sublogic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Flight Simulator developer/publisher"
+  },
+  {
+   "name": "Sunflowers Interactive Entertainment Software",
+   "aliases": [
+    "Sunflowers"
+   ],
+   "judge": "heisenbug",
+   "why": "German Anno publisher"
+  },
+  {
+   "name": "Sunrise Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher per list"
+  },
+  {
+   "name": "Superior Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BBC Micro game publisher"
+  },
+  {
+   "name": "Supersoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early UK game publisher"
+  },
+  {
+   "name": "Sydney Development Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian game publisher"
+  },
+  {
+   "name": "Super Fighter Team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie retro console publisher"
+  },
+  {
+   "name": "Synapse Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 8-bit game publisher"
+  },
+  {
+   "name": "Synergistic Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer/publisher"
+  },
+  {
+   "name": "SystemSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Japanese vs US BIOS firm ambiguity"
+  },
+  {
+   "name": "System 3",
+   "aliases": [],
+   "judge": "race",
+   "why": "Last Ninja publisher"
+  },
+  {
+   "name": "System Sacom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Takara",
+   "aliases": [],
+   "judge": "race",
+   "why": "Toy maker, published games"
+  },
+  {
+   "name": "TalonSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wargame publisher"
+  },
+  {
+   "name": "Tamsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Taxan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Published NES games"
+  },
+  {
+   "name": "TDK Mediactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "TDK game publishing arm"
+  },
+  {
+   "name": "Technical Group Laboratory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Technology and Entertainment Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Technosoft",
+   "aliases": [],
+   "judge": "race",
+   "why": "Herzog Zwei developer"
+  },
+  {
+   "name": "TecMagik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Tectoy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Brazilian Sega distributor/publisher"
+  },
+  {
+   "name": "Telarium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Adventure game label"
+  },
+  {
+   "name": "Telesys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 publisher"
+  },
+  {
+   "name": "Telenet Japan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer/publisher"
+  },
+  {
+   "name": "Thalion Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari ST/Amiga developer"
+  },
+  {
+   "name": "The Learning Company",
+   "aliases": [],
+   "judge": "race",
+   "why": "Educational game publisher"
+  },
+  {
+   "name": "Thin Chen Enterprise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese unlicensed publisher"
+  },
+  {
+   "name": "Thinking Rabbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sokoban developer/publisher"
+  },
+  {
+   "name": "Thorn EMI Computer Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct UK game publisher"
+  },
+  {
+   "name": "Three-Sixty Pacific",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Strategy game publisher"
+  },
+  {
+   "name": "Tiertex Design Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK port developer"
+  },
+  {
+   "name": "Tilting Point",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game publisher"
+  },
+  {
+   "name": "Time Warner Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade game publisher"
+  },
+  {
+   "name": "Timeworks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly productivity software"
+  },
+  {
+   "name": "Tokuma Shoten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Publishing firm, some games"
+  },
+  {
+   "name": "Tommo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retro game publisher"
+  },
+  {
+   "name": "Tonkin House",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Topologika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK text adventure publisher"
+  },
+  {
+   "name": "Topo Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish game developer"
+  },
+  {
+   "name": "TopWare Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German game publisher"
+  },
+  {
+   "name": "Towa Chiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Tradewest",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic US publisher"
+  },
+  {
+   "name": "Triangle Service",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Tru Blu Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian game publisher"
+  },
+  {
+   "name": "Tsunami Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct game publisher"
+  },
+  {
+   "name": "Twilight Frontier",
+   "aliases": [],
+   "judge": "race",
+   "why": "Touhou doujin developer"
+  },
+  {
+   "name": "Tynesoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "UEP Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "UFO Interactive Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Ultrasoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unsure"
+  },
+  {
+   "name": "Ultra Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Konami NES label"
+  },
+  {
+   "name": "Universal Entertainment Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Pachinko firm; games unclear"
+  },
+  {
+   "name": "UserJoy Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese game publisher"
+  },
+  {
+   "name": "US Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 publisher"
+  },
+  {
+   "name": "Varie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "VEB Polytechnik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "East German arcade maker"
+  },
+  {
+   "name": "Vectorbeam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early arcade developer"
+  },
+  {
+   "name": "Versus Evil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie game publisher"
+  },
+  {
+   "name": "Victor Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game publisher"
+  },
+  {
+   "name": "Virgin Play",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish game publisher"
+  },
+  {
+   "name": "Visco Corporation",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese arcade developer"
+  },
+  {
+   "name": "VisiCorp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Software firm; games incidental"
+  },
+  {
+   "name": "The Vision Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Vivarium Inc.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Seaman developer"
+  },
+  {
+   "name": "Vortex Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer"
+  },
+  {
+   "name": "Wales Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Welsh game publisher"
+  },
+  {
+   "name": "Walnut Creek CDROM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CD distributor; publisher unsure"
+  },
+  {
+   "name": "Warashi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "WARP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Kenji Eno's studio"
+  },
+  {
+   "name": "Webfoot Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GBA game developer"
+  },
+  {
+   "name": "Wemade Max",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean game publisher"
+  },
+  {
+   "name": "WildTangent",
+   "aliases": [],
+   "judge": "race",
+   "why": "Casual game publisher"
+  },
+  {
+   "name": "Windham Classics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Classic literature game label"
+  },
+  {
+   "name": "Wired Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Wisdom Tree",
+   "aliases": [],
+   "judge": "race",
+   "why": "Unlicensed NES publisher"
+  },
+  {
+   "name": "WizardWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Budget PC game publisher"
+  },
+  {
+   "name": "Wolf Team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Working Designs",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real US publisher"
+  },
+  {
+   "name": "Xonox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari 2600 publisher"
+  },
+  {
+   "name": "Xseed Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real publisher"
+  },
+  {
+   "name": "XS Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real publisher"
+  },
+  {
+   "name": "Yogscast Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real publisher"
+  },
+  {
+   "name": "Yuke's",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Zaccaria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade and pinball maker"
+  },
+  {
+   "name": "ZAPiT Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real publisher"
+  },
+  {
+   "name": "ZeniMax Media",
+   "aliases": [
+    "ZeniMax"
+   ],
+   "judge": "race",
+   "why": "Bethesda parent, publishes games"
+  },
+  {
+   "name": "Zenobi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spectrum publisher"
+  },
+  {
+   "name": "Zeppelin Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Budget publisher"
+  },
+  {
+   "name": "Zigurat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish publisher"
+  },
+  {
+   "name": "ZiMAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual game publisher"
+  },
+  {
+   "name": "Zuxxez Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German publisher"
+  },
+  {
+   "name": "Zushi Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real publisher"
+  },
+  {
+   "name": "Supercell",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mobile studio, in scope"
+  },
+  {
+   "name": "Naughty Dog",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "Team Cherry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie studio, in scope"
+  },
+  {
+   "name": "THQ Nordic",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real publisher"
+  },
+  {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Major publisher"
+  },
+  {
+   "name": "Gainax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Anime studio, some games"
+  },
+  {
+   "name": "Bullfrog Productions",
+   "aliases": [
+    "Bullfrog"
+   ],
+   "judge": "race",
+   "why": "Defunct studio"
+  },
+  {
+   "name": "Sensible Software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Defunct studio"
+  },
+  {
+   "name": "Coleco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Platform holder, defunct"
+  },
+  {
+   "name": "Gizmondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Handheld maker, publisher?"
+  },
+  {
+   "name": "Epic Games",
+   "aliases": [
+    "Epic"
+   ],
+   "judge": "npe",
+   "why": "Developer and publisher"
+  },
+  {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Mobile firm, in scope"
+  },
+  {
+   "name": "Atari Interactive",
+   "aliases": [
+    "Hasbro Interactive"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Atari label, near-duplicate"
+  },
+  {
+   "name": "Westwood Studios",
+   "aliases": [
+    "Westwood"
+   ],
+   "judge": "leak",
+   "why": "Defunct studio, in scope"
+  },
+  {
+   "name": "LucasArts",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Defunct label, in scope"
+  },
+  {
+   "name": "Infocom",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Defunct, in scope"
+  },
+  {
+   "name": "Namco Tales Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Namco subsidiary studio"
+  },
+  {
+   "name": "Bandai Namco Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Subsidiary studio"
+  },
+  {
+   "name": "Koei Tecmo Games",
+   "aliases": [
+    "Koei",
+    "Koei Tecmo"
+   ],
+   "judge": "race",
+   "why": "Publisher; Koei folded in"
+  },
+  {
+   "name": "Tecmo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Historical publisher"
+  },
+  {
+   "name": "Team Ninja",
+   "aliases": [],
+   "judge": "race",
+   "why": "Koei Tecmo studio"
+  },
+  {
+   "name": "Retro Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Nintendo subsidiary studio"
+  },
+  {
+   "name": "Monolith Soft",
+   "aliases": [],
+   "judge": "race",
+   "why": "Nintendo subsidiary studio"
+  },
+  {
+   "name": "Next Level Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Nintendo second-party developer"
+  },
+  {
+   "name": "Nintendo Software Technology",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Nintendo of America studio"
+  },
+  {
+   "name": "Cygames",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Major mobile/console developer-publisher"
+  },
+  {
+   "name": "Arc System Works",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Fighting game developer"
+  },
+  {
+   "name": "Kojima Productions",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Studio, not the person"
+  },
+  {
+   "name": "Nippon Ichi Software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese RPG developer-publisher"
+  },
+  {
+   "name": "Sunsoft",
+   "aliases": [],
+   "judge": "race",
+   "why": "Classic NES-era publisher"
+  },
+  {
+   "name": "Cave",
+   "aliases": [],
+   "judge": "race",
+   "why": "Shmup developer"
+  },
+  {
+   "name": "Compile Heart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "Idea Factory",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese developer-publisher"
+  },
+  {
+   "name": "Spike Chunsoft",
+   "aliases": [],
+   "judge": "race",
+   "why": "Danganronpa developer-publisher"
+  },
+  {
+   "name": "Spike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real company, generic name"
+  },
+  {
+   "name": "Chunsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dragon Quest developer, merged"
+  },
+  {
+   "name": "Tri-Ace",
+   "aliases": [
+    "tri-Ace"
+   ],
+   "judge": "race",
+   "why": "Star Ocean developer"
+  },
+  {
+   "name": "Camelot Software Planning",
+   "aliases": [
+    "Camelot"
+   ],
+   "judge": "race",
+   "why": "Golden Sun developer"
+  },
+  {
+   "name": "Grasshopper Manufacture",
+   "aliases": [],
+   "judge": "race",
+   "why": "Suda51's studio"
+  },
+  {
+   "name": "Marvelous",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese publisher, Story of Seasons"
+  },
+  {
+   "name": "Natsume Atari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "Natsume Inc.",
+   "aliases": [
+    "Natsume"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Publisher; evidence names Atari"
+  },
+  {
+   "name": "Inti Creates",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mega Man developer"
+  },
+  {
+   "name": "Game Arts",
+   "aliases": [],
+   "judge": "race",
+   "why": "Grandia developer"
+  },
+  {
+   "name": "Genki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "Gust",
+   "aliases": [],
+   "judge": "race",
+   "why": "Atelier series developer"
+  },
+  {
+   "name": "Acquire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tenchu developer"
+  },
+  {
+   "name": "Access Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deadly Premonition developer"
+  },
+  {
+   "name": "Alfa System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "AlphaDream",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mario & Luigi RPG developer"
+  },
+  {
+   "name": "Ancient",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Yuzo Koshiro's studio, generic name"
+  },
+  {
+   "name": "Arika",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Street Fighter EX developer"
+  },
+  {
+   "name": "Artdink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer"
+  },
+  {
+   "name": "ArtePiazza",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dragon Quest remake developer"
+  },
+  {
+   "name": "Artoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Blinx developer"
+  },
+  {
+   "name": "Arzest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Yoshi's New Island developer"
+  },
+  {
+   "name": "Cavia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Drakengard developer"
+  },
+  {
+   "name": "Clap Hanz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Everybody's Golf developer"
+  },
+  {
+   "name": "Climax Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Landstalker developer"
+  },
+  {
+   "name": "CyberConnect2",
+   "aliases": [],
+   "judge": "race",
+   "why": "Naruto Ultimate Ninja developer"
+  },
+  {
+   "name": "CyberStep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese online game developer"
+  },
+  {
+   "name": "Culture Brain Excel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Culture Brain subsidiary, uncertain"
+  },
+  {
+   "name": "Dimps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sonic Advance developer"
+  },
+  {
+   "name": "Eighting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "FuRyu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer and publisher"
+  },
+  {
+   "name": "Felistella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "Ganbarion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, One Piece games"
+  },
+  {
+   "name": "Good-Feel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Yoshi's Woolly World"
+  },
+  {
+   "name": "Granzella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese shmup developer"
+  },
+  {
+   "name": "Grezzo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Zelda remake developer"
+  },
+  {
+   "name": "GungHo Online Entertainment",
+   "aliases": [
+    "GungHo"
+   ],
+   "judge": "race",
+   "why": "Puzzle & Dragons publisher"
+  },
+  {
+   "name": "Human Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Japanese developer"
+  },
+  {
+   "name": "Imageepoch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Japanese RPG developer"
+  },
+  {
+   "name": "Imagineer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer and publisher"
+  },
+  {
+   "name": "Kairosoft",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mobile sim game developer"
+  },
+  {
+   "name": "Media.Vision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wild Arms developer"
+  },
+  {
+   "name": "NanaOn-Sha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "PaRappa developer"
+  },
+  {
+   "name": "Omega Force",
+   "aliases": [],
+   "judge": "race",
+   "why": "Koei Tecmo Warriors studio"
+  },
+  {
+   "name": "Q-Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "PixelJunk developer"
+  },
+  {
+   "name": "Sandlot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Earth Defense Force developer"
+  },
+  {
+   "name": "Shin'en Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German Nintendo-focused developer"
+  },
+  {
+   "name": "Silicon Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Bravely Default"
+  },
+  {
+   "name": "Tamsoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Senran Kagura developer"
+  },
+  {
+   "name": "T&E Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Japanese developer"
+  },
+  {
+   "name": "Tose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese contract developer"
+  },
+  {
+   "name": "Vanpool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Fantasy Life"
+  },
+  {
+   "name": "Yuke's",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "WWE games developer"
+  },
+  {
+   "name": "Vic Tokai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Japanese developer"
+  },
+  {
+   "name": "Westone Bit Entertainment",
+   "aliases": [
+    "Westone"
+   ],
+   "judge": "heisenbug",
+   "why": "Wonder Boy developer"
+  },
+  {
+   "name": "UEP Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "Sting Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Riviera"
+  },
+  {
+   "name": "Syn Sophia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "Too Kyo Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Danganronpa creators' studio"
+  },
+  {
+   "name": "Tokyo RPG Factory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Square Enix subsidiary studio"
+  },
+  {
+   "name": "Team Asobi",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sony first-party, Astro Bot"
+  },
+  {
+   "name": "Tango Gameworks",
+   "aliases": [],
+   "judge": "race",
+   "why": "The Evil Within developer"
+  },
+  {
+   "name": "MAGES.",
+   "aliases": [
+    "5pb"
+   ],
+   "judge": "heisenbug",
+   "why": "Steins;Gate publisher"
+  },
+  {
+   "name": "Mitchell Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Arcade developer, Puzzle Bobble"
+  },
+  {
+   "name": "Minakuchi Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "Matrix Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "Millennium Kitchen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "Now Production",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "Nude Maker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Wikipedia list"
+  },
+  {
+   "name": "0verflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese visual novel developer"
+  },
+  {
+   "name": "Examu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "indieszero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Nintendo partner"
+  },
+  {
+   "name": "Aquria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "AQ Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese developer/publisher"
+  },
+  {
+   "name": "Crafts & Meister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "feelplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "h.a.n.d.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Hanaho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "HexaDrive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Sora Ltd.",
+   "aliases": [
+    "Sora"
+   ],
+   "judge": "race",
+   "why": "Kid Icarus Uprising developer"
+  },
+  {
+   "name": "skip Ltd.",
+   "aliases": [
+    "skip"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Captain Rainbow"
+  },
+  {
+   "name": "Success",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game company"
+  },
+  {
+   "name": "SystemSoft Beta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Neverland",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lufia developer, Japan"
+  },
+  {
+   "name": "Japan Studio",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "PlayStation Studios",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Sony first-party label"
+  },
+  {
+   "name": "Guerrilla Cambridge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "Bend Studio",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "Bluepoint Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "London Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "Studio Liverpool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "Evolution Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony racing studio"
+  },
+  {
+   "name": "Zipper Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony defunct studio"
+  },
+  {
+   "name": "989 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real Sony label; evidence mismatched"
+  },
+  {
+   "name": "Ready at Dawn",
+   "aliases": [],
+   "judge": "race",
+   "why": "Studio, Order 1886"
+  },
+  {
+   "name": "Firesprite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "Halo Studios",
+   "aliases": [
+    "343 Industries"
+   ],
+   "judge": "race",
+   "why": "Xbox first-party studio"
+  },
+  {
+   "name": "The Coalition",
+   "aliases": [],
+   "judge": "race",
+   "why": "Xbox studio, Gears of War"
+  },
+  {
+   "name": "Turn 10 Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Xbox studio, Forza"
+  },
+  {
+   "name": "Playground Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Xbox studio, Forza Horizon"
+  },
+  {
+   "name": "Undead Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xbox studio, State of Decay"
+  },
+  {
+   "name": "Ninja Theory",
+   "aliases": [],
+   "judge": "race",
+   "why": "Xbox studio, Hellblade"
+  },
+  {
+   "name": "Compulsion Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Xbox studio, South of Midnight"
+  },
+  {
+   "name": "The Initiative",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Xbox studio"
+  },
+  {
+   "name": "inXile Entertainment",
+   "aliases": [
+    "inXile"
+   ],
+   "judge": "race",
+   "why": "Xbox studio, Wasteland"
+  },
+  {
+   "name": "Arkane Studios",
+   "aliases": [
+    "Arkane"
+   ],
+   "judge": "race",
+   "why": "Bethesda studio, Dishonored"
+  },
+  {
+   "name": "MachineGames",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bethesda studio, Wolfenstein"
+  },
+  {
+   "name": "ZeniMax Online Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bethesda studio, ESO"
+  },
+  {
+   "name": "Wahoo Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Microsoft-linked studio"
+  },
+  {
+   "name": "Microsoft Casual Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Microsoft division; unsure standalone company"
+  },
+  {
+   "name": "Ion Storm Austin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Deus Ex studio"
+  },
+  {
+   "name": "Bizarre Creations",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real developer studio"
+  },
+  {
+   "name": "Black Rock Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer studio"
+  },
+  {
+   "name": "Access Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Elite Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer/publisher"
+  },
+  {
+   "name": "Sensible Software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real developer"
+  },
+  {
+   "name": "Psygnosis",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real publisher; no batch line"
+  },
+  {
+   "name": "Revolution Software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real developer"
+  },
+  {
+   "name": "Creative Assembly",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real developer"
+  },
+  {
+   "name": "Rebellion Developments",
+   "aliases": [
+    "Rebellion"
+   ],
+   "judge": "race",
+   "why": "Real developer/publisher"
+  },
+  {
+   "name": "Rebellion Warwick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rebellion subsidiary studio"
+  },
+  {
+   "name": "Frontier Developments",
+   "aliases": [
+    "Frontier"
+   ],
+   "judge": "race",
+   "why": "Real developer/publisher"
+  },
+  {
+   "name": "Splash Damage",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real developer"
+  },
+  {
+   "name": "Sumo Digital",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real developer"
+  },
+  {
+   "name": "Traveller's Tales",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real developer"
+  },
+  {
+   "name": "Hello Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "No Man's Sky indie studio"
+  },
+  {
+   "name": "Media Molecule",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "Mediatonic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Jagex",
+   "aliases": [],
+   "judge": "race",
+   "why": "RuneScape developer/publisher"
+  },
+  {
+   "name": "Kuju Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Lift London",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Realtime Worlds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real defunct developer"
+  },
+  {
+   "name": "Pivotal Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real defunct developer"
+  },
+  {
+   "name": "Slightly Mad Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Stainless Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Sports Interactive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Football Manager developer"
+  },
+  {
+   "name": "Swordfish Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Eurocom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Climax Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Dambuster Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Criterion Games",
+   "aliases": [
+    "Criterion"
+   ],
+   "judge": "race",
+   "why": "Burnout developer, EA studio"
+  },
+  {
+   "name": "Cohort Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Cauldron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Digital Reality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "Digital Extremes",
+   "aliases": [],
+   "judge": "race",
+   "why": "Warframe developer"
+  },
+  {
+   "name": "Digital Eclipse",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real developer"
+  },
+  {
+   "name": "Dovetail Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Train Simulator developer/publisher"
+  },
+  {
+   "name": "2K Czech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K subsidiary studio"
+  },
+  {
+   "name": "Take-Two Interactive",
+   "aliases": [
+    "Take-Two"
+   ],
+   "judge": "npe",
+   "why": "major publisher"
+  },
+  {
+   "name": "Visual Concepts",
+   "aliases": [],
+   "judge": "race",
+   "why": "2K sports studio"
+  },
+  {
+   "name": "Firaxis",
+   "aliases": [
+    "Firaxis Games"
+   ],
+   "judge": "leak",
+   "why": "2K studio, Civilization"
+  },
+  {
+   "name": "Hangar 13",
+   "aliases": [],
+   "judge": "race",
+   "why": "2K studio"
+  },
+  {
+   "name": "Cloud Chamber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K studio, real"
+  },
+  {
+   "name": "Rockstar North",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar London",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar Leeds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar Lincoln",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar New England",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar San Diego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar Toronto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Rockstar Dundee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rockstar studio"
+  },
+  {
+   "name": "Private Division",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Take-Two publishing label"
+  },
+  {
+   "name": "EA DICE",
+   "aliases": [
+    "EA Digital Illusions",
+    "Digital Illusions CE"
+   ],
+   "judge": "race",
+   "why": "EA studio"
+  },
+  {
+   "name": "EA Black Box",
+   "aliases": [
+    "Black Box Games"
+   ],
+   "judge": "heisenbug",
+   "why": "EA studio"
+  },
+  {
+   "name": "EA Gothenburg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "EA studio"
+  },
+  {
+   "name": "EA Phenomic",
+   "aliases": [
+    "Phenomic"
+   ],
+   "judge": "heisenbug",
+   "why": "EA studio"
+  },
+  {
+   "name": "EA Salt Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "EA studio"
+  },
+  {
+   "name": "EA Tiburon",
+   "aliases": [
+    "EA Orlando",
+    "Tiburon Entertainment"
+   ],
+   "judge": "heisenbug",
+   "why": "EA studio"
+  },
+  {
+   "name": "EA Vancouver",
+   "aliases": [
+    "Distinctive Software"
+   ],
+   "judge": "heisenbug",
+   "why": "EA studio"
+  },
+  {
+   "name": "Motive Studio",
+   "aliases": [
+    "EA Motive"
+   ],
+   "judge": "heisenbug",
+   "why": "EA studio"
+  },
+  {
+   "name": "Danger Close Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "EA studio"
+  },
+  {
+   "name": "Visceral Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "EA studio, defunct"
+  },
+  {
+   "name": "Criterion",
+   "aliases": [
+    "Criterion Games"
+   ],
+   "judge": "race",
+   "why": "EA studio"
+  },
+  {
+   "name": "Vicarious Visions",
+   "aliases": [],
+   "judge": "race",
+   "why": "Activision studio"
+  },
+  {
+   "name": "Toys for Bob",
+   "aliases": [],
+   "judge": "race",
+   "why": "developer studio"
+  },
+  {
+   "name": "High Moon Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Activision studio"
+  },
+  {
+   "name": "Beenox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Activision studio"
+  },
+  {
+   "name": "Radical Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "why": "developer studio"
+  },
+  {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "npe",
+   "why": "historical publisher"
+  },
+  {
+   "name": "Blue Byte",
+   "aliases": [
+    "Ubisoft Blue Byte"
+   ],
+   "judge": "race",
+   "why": "Ubisoft studio"
+  },
+  {
+   "name": "Ubisoft Reflections",
+   "aliases": [
+    "Reflections Interactive"
+   ],
+   "judge": "heisenbug",
+   "why": "Ubisoft studio"
+  },
+  {
+   "name": "Ubisoft Leamington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ubisoft studio"
+  },
+  {
+   "name": "Massive Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ubisoft studio"
+  },
+  {
+   "name": "Red Storm Entertainment",
+   "aliases": [
+    "Red Storm"
+   ],
+   "judge": "race",
+   "why": "Ubisoft studio"
+  },
+  {
+   "name": "Ubisoft Montreal",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ubisoft studio"
+  },
+  {
+   "name": "Ankama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French game developer"
+  },
+  {
+   "name": "Atelier 801",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "developer, Transformice"
+  },
+  {
+   "name": "Don't Nod",
+   "aliases": [],
+   "judge": "race",
+   "why": "French developer, Life is Strange"
+  },
+  {
+   "name": "Dotemu",
+   "aliases": [],
+   "judge": "race",
+   "why": "French publisher/developer, Streets of Rage 4"
+  },
+  {
+   "name": "Eden Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French racing game developer"
+  },
+  {
+   "name": "Focus Entertainment",
+   "aliases": [
+    "Focus Home Interactive"
+   ],
+   "judge": "race",
+   "why": "French publisher"
+  },
+  {
+   "name": "Étranges Libellules",
+   "aliases": [
+    "Etranges Libellules"
+   ],
+   "judge": "heisenbug",
+   "why": "French game developer"
+  },
+  {
+   "name": "Kylotonn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French racing developer"
+  },
+  {
+   "name": "Motion Twin",
+   "aliases": [],
+   "judge": "race",
+   "why": "Dead Cells developer"
+  },
+  {
+   "name": "Shiro Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French indie, Evoland"
+  },
+  {
+   "name": "Pendulo Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish adventure game developer"
+  },
+  {
+   "name": "Mercury Steam",
+   "aliases": [
+    "MercurySteam"
+   ],
+   "judge": "race",
+   "why": "Spanish developer, Metroid Dread"
+  },
+  {
+   "name": "Neko Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French game developer"
+  },
+  {
+   "name": "Cyanide",
+   "aliases": [
+    "Cyanide Studio"
+   ],
+   "judge": "heisenbug",
+   "why": "French game developer"
+  },
+  {
+   "name": "Eugen Systems",
+   "aliases": [],
+   "judge": "race",
+   "why": "French RTS developer"
+  },
+  {
+   "name": "Amazon Games",
+   "aliases": [
+    "Amazon Game Studios"
+   ],
+   "judge": "race",
+   "why": "Amazon's games publisher/developer"
+  },
+  {
+   "name": "Amazon Game Studios, Orange County",
+   "aliases": [
+    "Double Helix Games"
+   ],
+   "judge": "heisenbug",
+   "why": "Amazon studio, ex-Double Helix"
+  },
+  {
+   "name": "Daedalic Entertainment",
+   "aliases": [
+    "Daedalic"
+   ],
+   "judge": "race",
+   "why": "German adventure developer/publisher"
+  },
+  {
+   "name": "Deck13",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German developer, The Surge"
+  },
+  {
+   "name": "Black Forest Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German developer"
+  },
+  {
+   "name": "Crytek",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Crysis developer"
+  },
+  {
+   "name": "Crytek UK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Crytek's UK studio"
+  },
+  {
+   "name": "Egosoft",
+   "aliases": [],
+   "judge": "race",
+   "why": "X series developer"
+  },
+  {
+   "name": "Yager Development",
+   "aliases": [
+    "Yager"
+   ],
+   "judge": "heisenbug",
+   "why": "German developer, Spec Ops"
+  },
+  {
+   "name": "Piranha Bytes",
+   "aliases": [],
+   "judge": "race",
+   "why": "Gothic developer"
+  },
+  {
+   "name": "Reality Pump Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish developer, Earth 2160"
+  },
+  {
+   "name": "Bauhaus Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German game developer"
+  },
+  {
+   "name": "Ascaron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German developer, Sacred"
+  },
+  {
+   "name": "Attic Entertainment Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German RPG developer"
+  },
+  {
+   "name": "Kalypso Media",
+   "aliases": [],
+   "judge": "race",
+   "why": "German publisher"
+  },
+  {
+   "name": "Limbic Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German developer"
+  },
+  {
+   "name": "Spellbound Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German developer, Desperados"
+  },
+  {
+   "name": "Topware Interactive",
+   "aliases": [
+    "TopWare Interactive"
+   ],
+   "judge": "heisenbug",
+   "why": "German publisher/developer"
+  },
+  {
+   "name": "Funcom",
+   "aliases": [],
+   "judge": "race",
+   "why": "Norwegian developer, Conan Exiles"
+  },
+  {
+   "name": "Housemarque",
+   "aliases": [],
+   "judge": "race",
+   "why": "Finnish developer, Returnal"
+  },
+  {
+   "name": "Supermassive Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "British developer, Until Dawn"
+  },
+  {
+   "name": "Rovio",
+   "aliases": [
+    "Rovio Entertainment"
+   ],
+   "judge": "leak",
+   "why": "Angry Birds maker"
+  },
+  {
+   "name": "RedLynx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Finnish developer, Trials"
+  },
+  {
+   "name": "Frozenbyte",
+   "aliases": [],
+   "judge": "race",
+   "why": "Finnish developer, Trine"
+  },
+  {
+   "name": "Colossal Order",
+   "aliases": [],
+   "judge": "race",
+   "why": "Cities: Skylines developer"
+  },
+  {
+   "name": "Starbreeze Studios",
+   "aliases": [
+    "Starbreeze"
+   ],
+   "judge": "race",
+   "why": "Swedish developer, Payday"
+  },
+  {
+   "name": "Avalanche Studios Group",
+   "aliases": [
+    "Avalanche Studios"
+   ],
+   "judge": "race",
+   "why": "Swedish developer, Just Cause"
+  },
+  {
+   "name": "IO Interactive",
+   "aliases": [
+    "IOI"
+   ],
+   "judge": "race",
+   "why": "Danish studio, Hitman developer"
+  },
+  {
+   "name": "Fatshark",
+   "aliases": [],
+   "judge": "race",
+   "why": "Swedish studio, Vermintide developer"
+  },
+  {
+   "name": "Coffee Stain Studios",
+   "aliases": [
+    "Coffee Stain"
+   ],
+   "judge": "race",
+   "why": "Swedish studio and publisher"
+  },
+  {
+   "name": "Tarsier Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Swedish studio, Little Nightmares"
+  },
+  {
+   "name": "Hazelight Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Swedish co-op studio"
+  },
+  {
+   "name": "Image & Form",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Swedish studio, SteamWorld developer"
+  },
+  {
+   "name": "Might and Delight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Swedish studio, Shiny the Firefly"
+  },
+  {
+   "name": "Press Play",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Danish studio, Max: Curse of Brotherhood"
+  },
+  {
+   "name": "Arrowhead Game Studios",
+   "aliases": [
+    "Arrowhead"
+   ],
+   "judge": "race",
+   "why": "Swedish studio, Helldivers developer"
+  },
+  {
+   "name": "Bulkhead",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK studio, Battalion 1944"
+  },
+  {
+   "name": "Frictional Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Swedish studio, Amnesia developer"
+  },
+  {
+   "name": "Mimimi Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German studio, Shadow Tactics"
+  },
+  {
+   "name": "Warhorse Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Czech studio, Kingdom Come"
+  },
+  {
+   "name": "Croteam",
+   "aliases": [],
+   "judge": "race",
+   "why": "Croatian studio, Serious Sam"
+  },
+  {
+   "name": "Haemimont Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bulgarian studio, Tropico"
+  },
+  {
+   "name": "GSC Game World",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ukrainian studio, STALKER"
+  },
+  {
+   "name": "4A Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Metro series developer"
+  },
+  {
+   "name": "1C Company",
+   "aliases": [
+    "1C"
+   ],
+   "judge": "race",
+   "why": "Russian publisher and developer"
+  },
+  {
+   "name": "Akella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian developer and publisher"
+  },
+  {
+   "name": "Nival",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian studio, Heroes V"
+  },
+  {
+   "name": "Gaijin Entertainment",
+   "aliases": [
+    "Gaijin"
+   ],
+   "judge": "race",
+   "why": "War Thunder developer"
+  },
+  {
+   "name": "Wargaming",
+   "aliases": [],
+   "judge": "race",
+   "why": "World of Tanks publisher"
+  },
+  {
+   "name": "Lesta Studio",
+   "aliases": [
+    "Wargaming Saint Petersburg"
+   ],
+   "judge": "heisenbug",
+   "why": "Former Wargaming St Petersburg studio"
+  },
+  {
+   "name": "Wargaming Chicago-Baltimore",
+   "aliases": [
+    "Day 1 Studios",
+    "Meyer/Glass Interactive",
+    "Wargaming West"
+   ],
+   "judge": "heisenbug",
+   "why": "Wargaming US studio, renamed"
+  },
+  {
+   "name": "Wargaming Seattle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wargaming US studio"
+  },
+  {
+   "name": "People Can Fly",
+   "aliases": [],
+   "judge": "race",
+   "why": "Polish studio, Bulletstorm"
+  },
+  {
+   "name": "Bloober Team",
+   "aliases": [],
+   "judge": "race",
+   "why": "Polish studio, Layers of Fear"
+  },
+  {
+   "name": "11 Bit Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Polish studio, This War of Mine"
+  },
+  {
+   "name": "CI Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish publisher, Sniper Ghost Warrior"
+  },
+  {
+   "name": "Flying Wild Hog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish studio, Shadow Warrior"
+  },
+  {
+   "name": "The Farm 51",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish studio, Chernobylite"
+  },
+  {
+   "name": "Teyon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish studio, Rambo game"
+  },
+  {
+   "name": "Ten Square Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish mobile game firm"
+  },
+  {
+   "name": "Rebel Wolves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish studio, Dawn of Fear"
+  },
+  {
+   "name": "Pixel Federation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Slovak mobile game studio"
+  },
+  {
+   "name": "Nordeus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Serbian studio, Top Eleven"
+  },
+  {
+   "name": "Zen Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hungarian studio, Pinball FX"
+  },
+  {
+   "name": "Moon Studios",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Real (Ori); evidence names High Moon"
+  },
+  {
+   "name": "Epic Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Fortnite developer, Unreal publisher"
+  },
+  {
+   "name": "Bluehole Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean studio, PUBG origin"
+  },
+  {
+   "name": "PUBG Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Krafton PUBG developer studio"
+  },
+  {
+   "name": "Krafton",
+   "aliases": [],
+   "judge": "race",
+   "why": "Major Korean publisher, PUBG parent"
+  },
+  {
+   "name": "Shift Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean developer, Stellar Blade"
+  },
+  {
+   "name": "Smilegate",
+   "aliases": [],
+   "judge": "race",
+   "why": "Korean developer-publisher, Crossfire"
+  },
+  {
+   "name": "NCSoft",
+   "aliases": [],
+   "judge": "race",
+   "why": "Korean MMO publisher, Lineage"
+  },
+  {
+   "name": "Com2uS",
+   "aliases": [
+    "Com2uS Holdings"
+   ],
+   "judge": "heisenbug",
+   "why": "Korean mobile game publisher"
+  },
+  {
+   "name": "Netmarble",
+   "aliases": [],
+   "judge": "race",
+   "why": "Korean mobile game publisher"
+  },
+  {
+   "name": "WeMade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean developer, Legend of Mir"
+  },
+  {
+   "name": "NDOORS Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean game developer"
+  },
+  {
+   "name": "KOG Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean developer, Grand Chase"
+  },
+  {
+   "name": "Eyedentity Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean developer, Dragon Nest"
+  },
+  {
+   "name": "Wizet",
+   "aliases": [
+    "Wizet studio"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Nexon MapleStory studio, subsidiary"
+  },
+  {
+   "name": "Phantagram",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Korean developer, Kingdom Under Fire"
+  },
+  {
+   "name": "Gravity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ragnarok Online company, generic name"
+  },
+  {
+   "name": "TiMi Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tencent-owned developer studio"
+  },
+  {
+   "name": "Perfect World",
+   "aliases": [],
+   "judge": "race",
+   "why": "Chinese MMO developer-publisher"
+  },
+  {
+   "name": "Moonton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile Legends developer"
+  },
+  {
+   "name": "Shengqu Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese online game company"
+  },
+  {
+   "name": "Snail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese game developer-publisher"
+  },
+  {
+   "name": "Kongzhong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Chinese mobile games and media"
+  },
+  {
+   "name": "NetDragon Websoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chinese online game developer"
+  },
+  {
+   "name": "Virtuos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game co-development and port studio"
+  },
+  {
+   "name": "DeNA",
+   "aliases": [],
+   "judge": "race",
+   "why": "Japanese mobile game publisher"
+  },
+  {
+   "name": "Asobo Studio",
+   "aliases": [],
+   "judge": "race",
+   "why": "French developer, Flight Simulator"
+  },
+  {
+   "name": "Behaviour Interactive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Canadian developer, Dead by Daylight"
+  },
+  {
+   "name": "Behaviour Santiago",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Behaviour subsidiary studio"
+  },
+  {
+   "name": "Big Blue Bubble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian mobile developer"
+  },
+  {
+   "name": "Big Huge Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rise of Nations developer"
+  },
+  {
+   "name": "Big Ant Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian sports game developer"
+  },
+  {
+   "name": "Bluepoint",
+   "aliases": [
+    "Bluepoint Games"
+   ],
+   "judge": "race",
+   "why": "Remake studio, Sony first-party"
+  },
+  {
+   "name": "Blitz Games Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct UK developer"
+  },
+  {
+   "name": "Blue Fang Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zoo Tycoon developer, defunct"
+  },
+  {
+   "name": "Blue Tongue Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Australian developer"
+  },
+  {
+   "name": "Boss Fight Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game developer"
+  },
+  {
+   "name": "Boss Key Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Cliff Bleszinski studio"
+  },
+  {
+   "name": "Budcat Creations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Guitar Hero port developer"
+  },
+  {
+   "name": "Bugbear Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Finnish developer, FlatOut"
+  },
+  {
+   "name": "Capcom Vancouver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Capcom subsidiary studio"
+  },
+  {
+   "name": "Carbine Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NCSoft studio, WildStar"
+  },
+  {
+   "name": "Certain Affinity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Independent developer, Halo multiplayer"
+  },
+  {
+   "name": "Chair Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Infinity Blade developer"
+  },
+  {
+   "name": "Cloud Imperium Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Star Citizen developer"
+  },
+  {
+   "name": "Cryptic Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "City of Heroes developer"
+  },
+  {
+   "name": "Cyberlore Studios",
+   "aliases": [
+    "Blueline Simulations"
+   ],
+   "judge": "heisenbug",
+   "why": "Majesty developer"
+  },
+  {
+   "name": "Daybreak Game Company",
+   "aliases": [
+    "Sony Online Entertainment"
+   ],
+   "judge": "heisenbug",
+   "why": "EverQuest publisher"
+  },
+  {
+   "name": "Deadline Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Danish developer, defunct"
+  },
+  {
+   "name": "Demiurge Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Boston game developer"
+  },
+  {
+   "name": "Die Gute Fabrik",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie Copenhagen studio"
+  },
+  {
+   "name": "Disney Interactive Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Disney games label"
+  },
+  {
+   "name": "Don Bluth Entertainment",
+   "aliases": [
+    "Sullivan Bluth Studios"
+   ],
+   "judge": "heisenbug",
+   "why": "Dragon's Lair developer",
+   "confidence": "low"
+  },
+  {
+   "name": "Dynamix",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sierra subsidiary developer"
+  },
+  {
+   "name": "Eagle Dynamics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DCS World developer"
+  },
+  {
+   "name": "Eat Sleep Play",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Twisted Metal studio"
+  },
+  {
+   "name": "Facepunch Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rust, Garry's Mod developer"
+  },
+  {
+   "name": "FASA Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Microsoft studio, Shadowrun"
+  },
+  {
+   "name": "Firefly Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Stronghold developer"
+  },
+  {
+   "name": "First Star Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Boulder Dash publisher"
+  },
+  {
+   "name": "Flagship Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hellgate London developer"
+  },
+  {
+   "name": "Foundation 9 Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Studio holding group"
+  },
+  {
+   "name": "Frogwares",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sherlock Holmes games developer"
+  },
+  {
+   "name": "Frog City Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Tropico 1 developer"
+  },
+  {
+   "name": "FTL Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dungeon Master developer"
+  },
+  {
+   "name": "Fun Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Activision studio"
+  },
+  {
+   "name": "GameHouse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual game publisher"
+  },
+  {
+   "name": "Glu Mobile",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mobile game publisher"
+  },
+  {
+   "name": "Goodgame Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Browser game developer"
+  },
+  {
+   "name": "Gray Matter Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Return to Castle Wolfenstein"
+  },
+  {
+   "name": "Grinding Gear Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Path of Exile developer"
+  },
+  {
+   "name": "Griptonite Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Handheld game developer"
+  },
+  {
+   "name": "Gunfire Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Remnant developer"
+  },
+  {
+   "name": "Halfbrick",
+   "aliases": [
+    "Halfbrick Studios"
+   ],
+   "judge": "race",
+   "why": "Fruit Ninja developer"
+  },
+  {
+   "name": "Harebrained Schemes",
+   "aliases": [],
+   "judge": "race",
+   "why": "Shadowrun Returns developer"
+  },
+  {
+   "name": "Harmonix Music Systems",
+   "aliases": [
+    "Harmonix"
+   ],
+   "judge": "race",
+   "why": "Rock Band developer"
+  },
+  {
+   "name": "Heavy Iron Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "THQ internal studio"
+  },
+  {
+   "name": "HB Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian sports game developer"
+  },
+  {
+   "name": "High Impact Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ratchet-style PSP developer"
+  },
+  {
+   "name": "High Voltage Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chicago game developer"
+  },
+  {
+   "name": "Human Head Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Prey developer"
+  },
+  {
+   "name": "Hyperion Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Amiga game developer"
+  },
+  {
+   "name": "Idol Minds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cool Boarders developer"
+  },
+  {
+   "name": "Incognito Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony first-party developer"
+  },
+  {
+   "name": "Incredible Technologies",
+   "aliases": [],
+   "judge": "race",
+   "why": "Golden Tee arcade developer"
+  },
+  {
+   "name": "Innerloop Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Norwegian developer, Codename Eagle"
+  },
+  {
+   "name": "Iron Galaxy Studios",
+   "aliases": [
+    "Iron Galaxy"
+   ],
+   "judge": "race",
+   "why": "Developer studio"
+  },
+  {
+   "name": "Iron Lore Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Titan Quest developer"
+  },
+  {
+   "name": "Irrational Games",
+   "aliases": [],
+   "judge": "leak",
+   "why": "BioShock developer"
+  },
+  {
+   "name": "Ivory Tower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French developer, The Crew"
+  },
+  {
+   "name": "Jackbox Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Party game developer-publisher"
+  },
+  {
+   "name": "Jam City",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game company"
+  },
+  {
+   "name": "Javaground",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game developer"
+  },
+  {
+   "name": "JV Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Kaos Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Frontlines developer"
+  },
+  {
+   "name": "Keen Software House",
+   "aliases": [],
+   "judge": "race",
+   "why": "Space Engineers developer"
+  },
+  {
+   "name": "Kesmai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early online game developer"
+  },
+  {
+   "name": "Kiloo Games",
+   "aliases": [
+    "Kiloo"
+   ],
+   "judge": "heisenbug",
+   "why": "Subway Surfers co-developer"
+  },
+  {
+   "name": "Klei Entertainment",
+   "aliases": [
+    "Klei"
+   ],
+   "judge": "race",
+   "why": "Indie studio, Don't Starve"
+  },
+  {
+   "name": "Krome Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian game developer"
+  },
+  {
+   "name": "Kunos Simulazioni",
+   "aliases": [],
+   "judge": "race",
+   "why": "Assetto Corsa developer"
+  },
+  {
+   "name": "Kush Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2K sports label"
+  },
+  {
+   "name": "Kuma Reality Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Kuma\\War developer"
+  },
+  {
+   "name": "Larian Studios",
+   "aliases": [
+    "Larian"
+   ],
+   "judge": "race",
+   "why": "Baldur's Gate 3 developer"
+  },
+  {
+   "name": "Left Field Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Developer, Excitebike 64"
+  },
+  {
+   "name": "Legacy Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual game publisher"
+  },
+  {
+   "name": "Legend Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "why": "Defunct adventure game developer"
+  },
+  {
+   "name": "Legendo Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer-publisher"
+  },
+  {
+   "name": "Liquid Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Battle Realms developer"
+  },
+  {
+   "name": "Linden Lab",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Second Life: virtual world, not game"
+  },
+  {
+   "name": "Locomotive Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Luxoflux",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Activision studio"
+  },
+  {
+   "name": "Majesco",
+   "aliases": [
+    "Majesco Entertainment"
+   ],
+   "judge": "race",
+   "why": "Game publisher"
+  },
+  {
+   "name": "Metropolis Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish game developer"
+  },
+  {
+   "name": "Midway Studios – Newcastle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Midway subsidiary studio"
+  },
+  {
+   "name": "Milestone",
+   "aliases": [
+    "Milestone srl"
+   ],
+   "judge": "race",
+   "why": "Italian racing game developer"
+  },
+  {
+   "name": "Mode 7 Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie developer-publisher"
+  },
+  {
+   "name": "Monolith Productions",
+   "aliases": [
+    "Monolith"
+   ],
+   "judge": "race",
+   "why": "F.E.A.R. developer"
+  },
+  {
+   "name": "Monster Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Racing game developer"
+  },
+  {
+   "name": "Monte Cristo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French game developer-publisher"
+  },
+  {
+   "name": "Mythic Entertainment",
+   "aliases": [],
+   "judge": "race",
+   "why": "Dark Age of Camelot developer"
+  },
+  {
+   "name": "Nadeo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "TrackMania developer"
+  },
+  {
+   "name": "Nanobit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Croatian mobile developer"
+  },
+  {
+   "name": "NaturalMotion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Zynga-owned mobile studio"
+  },
+  {
+   "name": "NetDevil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct LEGO Universe developer"
+  },
+  {
+   "name": "NetherRealm Studios",
+   "aliases": [
+    "NetherRealm"
+   ],
+   "judge": "race",
+   "why": "Mortal Kombat developer"
+  },
+  {
+   "name": "New World Computing",
+   "aliases": [],
+   "judge": "race",
+   "why": "Defunct Heroes of Might developer"
+  },
+  {
+   "name": "Nicalis",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indie developer/publisher"
+  },
+  {
+   "name": "Night School Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Oxenfree developer"
+  },
+  {
+   "name": "Nimble Giant Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Small studio, Wikipedia-listed"
+  },
+  {
+   "name": "NovaLogic",
+   "aliases": [
+    "Novalogic"
+   ],
+   "judge": "race",
+   "why": "Delta Force developer"
+  },
+  {
+   "name": "NuFX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "EA sports studio"
+  },
+  {
+   "name": "n-Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct developer"
+  },
+  {
+   "name": "OtherSide Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "System Shock 3 studio"
+  },
+  {
+   "name": "Outfit7",
+   "aliases": [],
+   "judge": "race",
+   "why": "Talking Tom mobile firm"
+  },
+  {
+   "name": "Outrage Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Descent 3 developer"
+  },
+  {
+   "name": "Overkill Software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Payday developer"
+  },
+  {
+   "name": "Page 44 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct developer"
+  },
+  {
+   "name": "Pangea Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mac game developer"
+  },
+  {
+   "name": "Parallax Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Descent developer"
+  },
+  {
+   "name": "Penguin Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct 1980s publisher"
+  },
+  {
+   "name": "Petroglyph",
+   "aliases": [],
+   "judge": "race",
+   "why": "Ex-Westwood RTS studio"
+  },
+  {
+   "name": "Pipeworks Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Developer, Wikipedia-listed"
+  },
+  {
+   "name": "Piranha Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MechWarrior Online developer"
+  },
+  {
+   "name": "Playdom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Social game developer"
+  },
+  {
+   "name": "Playfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Social game developer"
+  },
+  {
+   "name": "PlayFirst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual game publisher"
+  },
+  {
+   "name": "PopTop Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Railroad Tycoon developer"
+  },
+  {
+   "name": "Psyonix",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rocket League developer"
+  },
+  {
+   "name": "Rainbow Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ATV Unleashed developer"
+  },
+  {
+   "name": "Realtime Associates",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Contract developer"
+  },
+  {
+   "name": "Red Thread Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dreamfall Chapters developer"
+  },
+  {
+   "name": "Rising Star Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Publisher"
+  },
+  {
+   "name": "Robomodo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct developer"
+  },
+  {
+   "name": "Robot Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Orcs Must Die developer"
+  },
+  {
+   "name": "Rocksteady Studios",
+   "aliases": [
+    "Rocksteady"
+   ],
+   "judge": "race",
+   "why": "Batman Arkham developer"
+  },
+  {
+   "name": "Romero Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie studio"
+  },
+  {
+   "name": "Runic Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Torchlight developer"
+  },
+  {
+   "name": "Running with Scissors",
+   "aliases": [],
+   "judge": "race",
+   "why": "Postal developer"
+  },
+  {
+   "name": "Saber Interactive",
+   "aliases": [
+    "Saber"
+   ],
+   "judge": "race",
+   "why": "Developer/publisher"
+  },
+  {
+   "name": "Sanzaru Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sly Cooper port developer"
+  },
+  {
+   "name": "Sir-Tech",
+   "aliases": [],
+   "judge": "race",
+   "why": "Wizardry publisher"
+  },
+  {
+   "name": "Schell Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "I Expect You To Die developer"
+  },
+  {
+   "name": "SCS Software",
+   "aliases": [],
+   "judge": "race",
+   "why": "Truck simulator developer"
+  },
+  {
+   "name": "San Diego Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony first-party studio"
+  },
+  {
+   "name": "Shaba Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Activision-owned developer, defunct"
+  },
+  {
+   "name": "SingleTrac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Twisted Metal developer, defunct"
+  },
+  {
+   "name": "Simtex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Master of Orion developer"
+  },
+  {
+   "name": "SkyBox Labs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian developer studio"
+  },
+  {
+   "name": "Slant Six Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SOCOM developer, defunct"
+  },
+  {
+   "name": "Snapshot Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Phoenix Point developer"
+  },
+  {
+   "name": "Slipgate Ironworks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Retro shooter developer"
+  },
+  {
+   "name": "Slitherine Software",
+   "aliases": [
+    "Slitherine"
+   ],
+   "judge": "heisenbug",
+   "why": "Strategy game publisher"
+  },
+  {
+   "name": "SMG Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Developer of Football Manager?"
+  },
+  {
+   "name": "Smoking Gun Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie game developer"
+  },
+  {
+   "name": "Sobee Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Snowblind Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Baldur's Gate: Dark Alliance developer"
+  },
+  {
+   "name": "Software 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "German game developer"
+  },
+  {
+   "name": "Spil Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Browser games publisher"
+  },
+  {
+   "name": "Sproing Interactive Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Austrian game developer"
+  },
+  {
+   "name": "Squad",
+   "aliases": [],
+   "judge": "race",
+   "why": "Kerbal Space Program developer"
+  },
+  {
+   "name": "Stainless Steel Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Empire Earth developer"
+  },
+  {
+   "name": "Stardock",
+   "aliases": [],
+   "judge": "race",
+   "why": "Galactic Civilizations developer"
+  },
+  {
+   "name": "Stoic Studio",
+   "aliases": [
+    "Stoic"
+   ],
+   "judge": "heisenbug",
+   "why": "Banner Saga developer"
+  },
+  {
+   "name": "Strawdog Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer"
+  },
+  {
+   "name": "Straylight Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Streamline Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Supergiant Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Indie studio, Hades developer"
+  },
+  {
+   "name": "SuperVillain Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer"
+  },
+  {
+   "name": "Survios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VR game developer"
+  },
+  {
+   "name": "Studio Wildcard",
+   "aliases": [],
+   "judge": "race",
+   "why": "ARK developer"
+  },
+  {
+   "name": "Swingin' Ape Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Metal Arms developer"
+  },
+  {
+   "name": "StormRegion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian strategy developer"
+  },
+  {
+   "name": "Sunstorm Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Quake expansion developer"
+  },
+  {
+   "name": "Tag Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scottish mobile developer"
+  },
+  {
+   "name": "TaleWorlds Entertainment",
+   "aliases": [
+    "TaleWorlds"
+   ],
+   "judge": "race",
+   "why": "Mount & Blade developer"
+  },
+  {
+   "name": "Tantalus Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian game developer"
+  },
+  {
+   "name": "Tate Multimedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish game developer"
+  },
+  {
+   "name": "Team Bondi",
+   "aliases": [],
+   "judge": "race",
+   "why": "L.A. Noire developer"
+  },
+  {
+   "name": "Team Soho",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sony London studio"
+  },
+  {
+   "name": "Tequila Works",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Rime developer"
+  },
+  {
+   "name": "Terminal Reality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ghostbusters game developer"
+  },
+  {
+   "name": "Thatgamecompany",
+   "aliases": [],
+   "judge": "race",
+   "why": "Journey developer"
+  },
+  {
+   "name": "The Chinese Room",
+   "aliases": [],
+   "judge": "race",
+   "why": "UK studio, Dear Esther"
+  },
+  {
+   "name": "Three Rings Design",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer, Puzzle Pirates"
+  },
+  {
+   "name": "Tilted Mill Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real city-builder developer"
+  },
+  {
+   "name": "TimeGate Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer, Section 8"
+  },
+  {
+   "name": "Toca Boca",
+   "aliases": [],
+   "judge": "race",
+   "why": "Swedish kids' app developer"
+  },
+  {
+   "name": "ToeJam & Earl Productions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real studio, ToeJam & Earl"
+  },
+  {
+   "name": "Toolworks",
+   "aliases": [
+    "The Software Toolworks"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical publisher, Software Toolworks"
+  },
+  {
+   "name": "Torpex Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer, Schizoid"
+  },
+  {
+   "name": "Torus Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian developer"
+  },
+  {
+   "name": "Trapdoor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; identity uncertain"
+  },
+  {
+   "name": "Transmission Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian developer, Ford Racing"
+  },
+  {
+   "name": "Trion Worlds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Developer/publisher, Rift"
+  },
+  {
+   "name": "Tripwire Interactive",
+   "aliases": [
+    "Tripwire"
+   ],
+   "judge": "race",
+   "why": "Killing Floor developer"
+  },
+  {
+   "name": "Triumph Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Dutch developer, Age of Wonders"
+  },
+  {
+   "name": "Turtle Rock Studios",
+   "aliases": [],
+   "judge": "race",
+   "why": "Left 4 Dead developer"
+  },
+  {
+   "name": "Two Point Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Two Point Hospital developer"
+  },
+  {
+   "name": "Two Tribes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dutch developer, Toki Tori"
+  },
+  {
+   "name": "Typhoon Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Hong Kong developer, obscure"
+  },
+  {
+   "name": "Underground Development",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer"
+  },
+  {
+   "name": "United Front Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sleeping Dogs developer"
+  },
+  {
+   "name": "United Game Artists",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Sega studio, Rez"
+  },
+  {
+   "name": "Universomo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Finnish mobile developer"
+  },
+  {
+   "name": "Unknown Worlds Entertainment",
+   "aliases": [
+    "Unknown Worlds"
+   ],
+   "judge": "race",
+   "why": "Subnautica developer"
+  },
+  {
+   "name": "Valhalla Game Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer, Spec Ops"
+  },
+  {
+   "name": "Velan Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mario Kart Live developer"
+  },
+  {
+   "name": "VG Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; identity uncertain"
+  },
+  {
+   "name": "Vigil Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Darksiders developer"
+  },
+  {
+   "name": "Virtual Heroes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real serious-games developer"
+  },
+  {
+   "name": "Volition",
+   "aliases": [],
+   "judge": "race",
+   "why": "Saints Row developer"
+  },
+  {
+   "name": "Warner Bros. Interactive Entertainment",
+   "aliases": [
+    "WB Games"
+   ],
+   "judge": "leak",
+   "why": "Major publisher, WB Games"
+  },
+  {
+   "name": "WB Games Boston",
+   "aliases": [
+    "Turbine"
+   ],
+   "judge": "heisenbug",
+   "why": "Studio formerly Turbine"
+  },
+  {
+   "name": "WB Games Avalanche",
+   "aliases": [
+    "Avalanche Software"
+   ],
+   "judge": "heisenbug",
+   "why": "Studio, Hogwarts Legacy"
+  },
+  {
+   "name": "Webfoot Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real Game Boy Advance developer"
+  },
+  {
+   "name": "Wideload Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer, Stubbs"
+  },
+  {
+   "name": "Wolfire Games",
+   "aliases": [
+    "Wolfire"
+   ],
+   "judge": "heisenbug",
+   "why": "Indie, Overgrowth"
+  },
+  {
+   "name": "World Forge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; identity uncertain"
+  },
+  {
+   "name": "XPEC Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Taiwanese developer"
+  },
+  {
+   "name": "Zombie Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer, Blacklight"
+  },
+  {
+   "name": "ZootFly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real developer, Dead Space"
+  },
+  {
+   "name": "38 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct, Kingdoms of Amalur"
+  },
+  {
+   "name": "3D Realms",
+   "aliases": [],
+   "judge": "race",
+   "why": "Duke Nukem developer/publisher"
+  },
+  {
+   "name": "42 Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly ARGs, borderline video games"
+  },
+  {
+   "name": "5th Cell",
+   "aliases": [],
+   "judge": "race",
+   "why": "Scribblenauts developer"
+  },
+  {
+   "name": "ACE Team",
+   "aliases": [],
+   "judge": "race",
+   "why": "Chilean indie, Rock of Ages"
+  },
+  {
+   "name": "Action Forms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ukrainian game developer"
+  },
+  {
+   "name": "Active Gaming Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed game developer"
+  },
+  {
+   "name": "AdHoc Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie studio, Dispatch"
+  },
+  {
+   "name": "Adventure Soft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Simon the Sorcerer developer"
+  },
+  {
+   "name": "Ambrella",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed game developer"
+  },
+  {
+   "name": "Animation Magic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CD-i game developer"
+  },
+  {
+   "name": "Anino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Philippine game studio"
+  },
+  {
+   "name": "Appy Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mobile game developer"
+  },
+  {
+   "name": "Arcane Kids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie game studio"
+  },
+  {
+   "name": "Arcen Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie strategy developer"
+  },
+  {
+   "name": "Arkedo Studio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French indie developer"
+  },
+  {
+   "name": "ArenaNet",
+   "aliases": [],
+   "judge": "race",
+   "why": "Guild Wars developer"
+  },
+  {
+   "name": "Arkadium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Casual web game developer"
+  },
+  {
+   "name": "Artech Digital Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Canadian game developer"
+  },
+  {
+   "name": "Artificial Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer, Reality engine"
+  },
+  {
+   "name": "Aspyr",
+   "aliases": [],
+   "judge": "race",
+   "why": "Port developer and publisher"
+  },
+  {
+   "name": "Audiogenic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game publisher"
+  },
+  {
+   "name": "Aventurine SA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Greek MMO developer"
+  },
+  {
+   "name": "Bandai Namco Forge Digitals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bandai Namco subsidiary studio"
+  },
+  {
+   "name": "Beamdog",
+   "aliases": [],
+   "judge": "race",
+   "why": "Enhanced Edition developer"
+  },
+  {
+   "name": "Best Way",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, hard to verify"
+  },
+  {
+   "name": "Big Finish Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed game developer"
+  },
+  {
+   "name": "Bits Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer"
+  },
+  {
+   "name": "BreakAway Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Simulation game developer"
+  },
+  {
+   "name": "Cattle Call",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Crawfish Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK Game Boy developer"
+  },
+  {
+   "name": "Creat Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Game developer listed"
+  },
+  {
+   "name": "Creatures Inc.",
+   "aliases": [
+    "Creatures"
+   ],
+   "judge": "heisenbug",
+   "why": "Pokémon-linked game developer"
+  },
+  {
+   "name": "Crea-Tech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed game developer"
+  },
+  {
+   "name": "Delphi Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed game developer"
+  },
+  {
+   "name": "Dhruva Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indian game developer"
+  },
+  {
+   "name": "Digital Happiness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed game developer"
+  },
+  {
+   "name": "Dr. Panda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Kids' app game developer"
+  },
+  {
+   "name": "Eko Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "French game developer"
+  },
+  {
+   "name": "Elemental Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed game developer"
+  },
+  {
+   "name": "Engine Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dutch game developer"
+  },
+  {
+   "name": "Epicenter Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "Fenris Creations",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "Flight-Plan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer"
+  },
+  {
+   "name": "Fox Digital Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fox games label"
+  },
+  {
+   "name": "FoxNext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fox games division"
+  },
+  {
+   "name": "Gogii Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "casual game developer"
+  },
+  {
+   "name": "Grin",
+   "aliases": [],
+   "judge": "race",
+   "why": "Swedish studio, Bionic Commando"
+  },
+  {
+   "name": "Headstrong Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer"
+  },
+  {
+   "name": "ILCA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "JOY Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "Jupiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Japanese developer, generic name"
+  },
+  {
+   "name": "Little Green Men Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "LK Avalon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "Luma Arcade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "Magenta Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer"
+  },
+  {
+   "name": "Masthead Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bulgarian game developer"
+  },
+  {
+   "name": "Mean Hamster Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "MegaZebra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "MTO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "NAPS team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "small team, company status unclear"
+  },
+  {
+   "name": "NMK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "arcade game developer"
+  },
+  {
+   "name": "Nibris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Polish game developer"
+  },
+  {
+   "name": "Nikita Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian game developer"
+  },
+  {
+   "name": "Ninjabee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Novarama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Spanish game developer"
+  },
+  {
+   "name": "Out of the Park Developments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Out of the Park Baseball maker"
+  },
+  {
+   "name": "Oxygen Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "Panther Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Australian game developer"
+  },
+  {
+   "name": "Punch Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed game developer"
+  },
+  {
+   "name": "Pyro Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mobile game developer"
+  },
+  {
+   "name": "Q Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Quest Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ogre Battle developer"
+  },
+  {
+   "name": "Rage Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "UK game developer"
+  },
+  {
+   "name": "RDI Video Systems",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dragon's Lair arcade maker"
+  },
+  {
+   "name": "Red Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Japanese game developer"
+  },
+  {
+   "name": "Reflexive Entertainment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "casual game developer"
+  },
+  {
+   "name": "Reto-Moto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Russian game developer"
+  },
+  {
+   "name": "Robinson Technologies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure, developer status uncertain"
+  },
+  {
+   "name": "Sherman3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Singapore game developer"
+  },
+  {
+   "name": "Spiders",
+   "aliases": [],
+   "judge": "race",
+   "why": "French studio, GreedFall"
+  },
+  {
+   "name": "Tetris Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Company or game title? unsure"
+  },
+  {
+   "name": "Tri-Crescendo",
+   "aliases": [
+    "tri-Crescendo"
+   ],
+   "judge": "heisenbug",
+   "why": "Japanese developer, Eternal Sonata"
+  },
+  {
+   "name": "Wicked Workshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Listed game developer studio"
+  },
+  {
+   "name": "Team Ico",
+   "aliases": [],
+   "judge": "race",
+   "why": "Sony studio behind Ico"
+  }
+ ]
+}

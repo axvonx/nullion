@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Shortcuts",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Stickies",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Terminal",
+  "aliases": [
+   "Terminal.app"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "iDVD",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "QuickTime Player",
+  "aliases": [
+   "QuickTime"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Scrapbook",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Maps",
+  "aliases": [
+   "Apple Maps"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Photo Booth",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SimpleText",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TeachText",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MacPaint",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Time Machine",
+  "aliases": [
+   "Time Machine backup"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Reminders",
+  "aliases": [
+   "Apple Reminders"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Disk Utility",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "HyperCard",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FaceTime",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Weather",
+  "aliases": [
+   "Weather app"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Dictionary",
+  "aliases": [
+   "Apple Dictionary"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "iMovie",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "iWeb",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

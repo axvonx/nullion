@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Video Chess",
+  "a": {
+   "name": "Video Chess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Video Chess (Wikipedia Category:Chess software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fritz",
+  "a": null,
+  "b": {
+   "name": "Fritz",
+   "aliases": [
+    "X3D Fritz"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Fritz and Chesster (Wikipedia Category:Chess software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

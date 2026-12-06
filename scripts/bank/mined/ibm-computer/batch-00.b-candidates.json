@@ -1,0 +1,1516 @@
+{
+ "ibm-computer": [
+  {
+   "name": "IBM PC",
+   "aliases": [
+    "IBM Personal Computer",
+    "IBM 5150",
+    "IBM PC 5150",
+    "IBM PC Series"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IBM PC Network (Wikipedia Category:IBM computer hardware (article titles))"
+  },
+  {
+   "name": "IBM System/360",
+   "aliases": [
+    "System/360",
+    "IBM 360",
+    "S/360"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IBM System/360 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM AS/400",
+   "aliases": [
+    "AS/400",
+    "AS400"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IBM AS/400 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "ThinkPad",
+   "aliases": [
+    "IBM ThinkPad"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ThinkPad (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM 701",
+   "aliases": [
+    "IBM 701 Defense Calculator",
+    "Defense Calculator"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IBM 701 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Deep Blue",
+   "aliases": [
+    "Deep Blue (chess computer)",
+    "IBM Deep Blue"
+   ],
+   "judge": "npe",
+   "evidence": "Deep Blue (chess computer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM PS/2",
+   "aliases": [
+    "PS/2",
+    "Personal System/2"
+   ],
+   "judge": "npe",
+   "evidence": "IBM PS/2 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM RS/6000",
+   "aliases": [
+    "RS/6000",
+    "RS6000"
+   ],
+   "judge": "npe",
+   "evidence": "rs6000_type7xxx (mamedev/mame/src/mame/ibm (file names))"
+  },
+  {
+   "name": "IBM PCjr",
+   "aliases": [
+    "PCjr",
+    "PC Junior"
+   ],
+   "judge": "npe",
+   "evidence": "IBM PCjr (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM Watson",
+   "aliases": [
+    "Watson"
+   ],
+   "judge": "npe",
+   "evidence": "IBM Watson (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM PC XT",
+   "aliases": [
+    "PC XT",
+    "IBM Personal Computer XT",
+    "IBM 5160"
+   ],
+   "judge": "npe",
+   "evidence": "IBM Personal Computer XT (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM PC AT",
+   "aliases": [
+    "PC AT",
+    "IBM Personal Computer AT",
+    "IBM 5170"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Personal Computer AT (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM 7090",
+   "aliases": [
+    "7090"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 7090 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/370",
+   "aliases": [
+    "System/370",
+    "IBM 370",
+    "S/370"
+   ],
+   "judge": "leak",
+   "evidence": "IBM System/370 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM Blue Gene",
+   "aliases": [
+    "Blue Gene"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Blue Gene (Wikipedia Category:IBM supercomputers (article titles))"
+  },
+  {
+   "name": "IBM Z",
+   "aliases": [
+    "zSeries",
+    "IBM zSeries",
+    "System z",
+    "IBM System z"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Z (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 1401",
+   "aliases": [
+    "1401"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IBM 650",
+   "aliases": [
+    "650",
+    "IBM 650 Magnetic Drum Data-Processing Machine"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 650 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 704",
+   "aliases": [
+    "704"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 704 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Harvard Mark I",
+   "aliases": [
+    "ASCC",
+    "IBM ASCC",
+    "Automatic Sequence Controlled Calculator"
+   ],
+   "judge": "leak",
+   "evidence": "Harvard Mark I (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/390",
+   "aliases": [
+    "System/390",
+    "S/390"
+   ],
+   "judge": "leak",
+   "evidence": "IBM System/390 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM 3090",
+   "aliases": [
+    "3090"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 3090 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM Portable Personal Computer",
+   "aliases": [
+    "IBM Portable PC",
+    "IBM 5155"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Portable Personal Computer (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM Aptiva",
+   "aliases": [
+    "Aptiva"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Aptiva (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM PC Convertible",
+   "aliases": [
+    "PC Convertible",
+    "IBM 5140"
+   ],
+   "judge": "leak",
+   "evidence": "IBM PC Convertible (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM System p",
+   "aliases": [
+    "System p",
+    "pSeries",
+    "IBM pSeries",
+    "p Series"
+   ],
+   "judge": "leak",
+   "evidence": "IBM System p (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Power Systems",
+   "aliases": [
+    "Power Systems"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Power Systems (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System x",
+   "aliases": [
+    "System x",
+    "xSeries",
+    "IBM xSeries",
+    "Lenovo System x"
+   ],
+   "judge": "leak",
+   "evidence": "Lenovo System x (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM BladeCenter",
+   "aliases": [
+    "BladeCenter"
+   ],
+   "judge": "race",
+   "evidence": "IBM BladeCenter (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 7030 Stretch",
+   "aliases": [
+    "7030 Stretch",
+    "IBM Stretch",
+    "Stretch",
+    "IBM 7030"
+   ],
+   "judge": "race",
+   "evidence": "IBM 7030 Stretch (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/38",
+   "aliases": [
+    "System/38",
+    "S/38"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/38 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Roadrunner",
+   "aliases": [
+    "Roadrunner (supercomputer)",
+    "IBM Roadrunner"
+   ],
+   "judge": "race",
+   "evidence": "Roadrunner (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 5100",
+   "aliases": [
+    "5100",
+    "IBM 5100 Portable Computer"
+   ],
+   "judge": "race",
+   "evidence": "IBM 5100 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM PS/1",
+   "aliases": [
+    "PS/1",
+    "Personal System/1"
+   ],
+   "judge": "race",
+   "evidence": "IBM PS/1 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM Summit",
+   "aliases": [
+    "Summit",
+    "Summit (supercomputer)",
+    "OLCF-4"
+   ],
+   "judge": "race",
+   "evidence": "Summit (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Sierra",
+   "aliases": [
+    "Sierra",
+    "Sierra (supercomputer)"
+   ],
+   "judge": "race",
+   "evidence": "Sierra (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "ASCI White",
+   "aliases": [
+    "IBM ASCI White"
+   ],
+   "judge": "race",
+   "evidence": "ASCI White (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Naval Ordnance Research Calculator",
+   "aliases": [
+    "NORC",
+    "IBM NORC"
+   ],
+   "judge": "race",
+   "evidence": "IBM Naval Ordnance Research Calculator (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 1620",
+   "aliases": [
+    "1620",
+    "IBM 1620 CADET"
+   ],
+   "judge": "race",
+   "evidence": "IBM 1620 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 7094",
+   "aliases": [
+    "7094"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IBM 702",
+   "aliases": [
+    "702"
+   ],
+   "judge": "race",
+   "evidence": "IBM 702 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 704 Data Processing System",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IBM 709",
+   "aliases": [
+    "709"
+   ],
+   "judge": "race",
+   "evidence": "IBM 709 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 7040",
+   "aliases": [
+    "7040"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7040 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 7070",
+   "aliases": [
+    "7070"
+   ],
+   "judge": "race",
+   "evidence": "IBM 7070 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 7080",
+   "aliases": [
+    "7080"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7080 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 1410",
+   "aliases": [
+    "1410"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IBM 7010",
+   "aliases": [
+    "7010"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IBM 305 RAMAC",
+   "aliases": [
+    "RAMAC",
+    "IBM RAMAC",
+    "IBM 305"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 305 RAMAC (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 1130",
+   "aliases": [
+    "1130"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1130 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 1800 Data Acquisition and Control System",
+   "aliases": [
+    "IBM 1800",
+    "1800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1800 Data Acquisition and Control System (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 1500",
+   "aliases": [
+    "IBM 1500 Instructional System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1500 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 1710",
+   "aliases": [
+    "IBM 1710 Control System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1710 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 7700 Data Acquisition System",
+   "aliases": [
+    "IBM 7700"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7700 Data Acquisition System (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 7950 Harvest",
+   "aliases": [
+    "IBM Harvest",
+    "Harvest",
+    "IBM 7950"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7950 Harvest (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 4020 Military Computer",
+   "aliases": [
+    "IBM 4020"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 4020 Military Computer (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 5110",
+   "aliases": [
+    "5110"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5110 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 5120",
+   "aliases": [
+    "5120"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5120 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 5280 Distributed Data System",
+   "aliases": [
+    "IBM 5280"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5280 Distributed Data System (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 5520",
+   "aliases": [
+    "IBM 5520 Administrative System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5520 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 5550",
+   "aliases": [
+    "5550",
+    "IBM 5550 Multistation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5550 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM 8100",
+   "aliases": [
+    "8100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 8100 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 801",
+   "aliases": [
+    "801 minicomputer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 801 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 8000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM 8000 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 603",
+   "aliases": [
+    "603 Electronic Multiplier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 603 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "IBM 604",
+   "aliases": [
+    "604",
+    "IBM 604 Electronic Calculating Punch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 604 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 608",
+   "aliases": [
+    "608"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 608 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM 610",
+   "aliases": [
+    "610",
+    "IBM 610 Auto-Point Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 610 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM SSEC",
+   "aliases": [
+    "SSEC",
+    "Selective Sequence Electronic Calculator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM SSEC (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM CPC",
+   "aliases": [
+    "Card Programmed Calculator",
+    "CPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM CPC (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Series/1",
+   "aliases": [
+    "Series/1"
+   ],
+   "judge": "race",
+   "evidence": "IBM Series/1 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/3",
+   "aliases": [
+    "System/3",
+    "S/3"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/3 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/7",
+   "aliases": [
+    "System/7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/7 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/32",
+   "aliases": [
+    "System/32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/32 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/34",
+   "aliases": [
+    "System/34"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/34 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/36",
+   "aliases": [
+    "System/36"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/36 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Advanced/36",
+   "aliases": [
+    "Advanced/36",
+    "AS/Entry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Advanced/36 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/23 Datamaster",
+   "aliases": [
+    "Datamaster",
+    "IBM Datamaster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/23 Datamaster (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System 9000",
+   "aliases": [
+    "System 9000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System 9000 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM System/4 Pi",
+   "aliases": [
+    "System/4 Pi",
+    "AP-101"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/4 Pi (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Displaywriter System",
+   "aliases": [
+    "Displaywriter",
+    "IBM 6580",
+    "IBM Displaywriter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Displaywriter System (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM RT PC",
+   "aliases": [
+    "RT PC",
+    "IBM RT",
+    "RT/PC",
+    "RTPC"
+   ],
+   "judge": "race",
+   "evidence": "rtpc (mamedev/mame/src/mame/ibm (file names))"
+  },
+  {
+   "name": "IBM RAD6000",
+   "aliases": [
+    "RAD6000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM RAD6000 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM M44/44X",
+   "aliases": [
+    "M44/44X"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM M44/44X (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Q System One",
+   "aliases": [
+    "Q System One"
+   ],
+   "judge": "race",
+   "evidence": "IBM Q System One (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Q System Two",
+   "aliases": [
+    "Q System Two"
+   ],
+   "judge": "race",
+   "evidence": "IBM Q System Two (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM IntelliStation",
+   "aliases": [
+    "IntelliStation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM IntelliStation (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM NetVista",
+   "aliases": [
+    "NetVista"
+   ],
+   "judge": "race",
+   "evidence": "IBM NetVista (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM JX",
+   "aliases": [
+    "PCjr JX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM JX (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM 3270 PC",
+   "aliases": [
+    "3270 PC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3270 PC (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM PS/55",
+   "aliases": [
+    "PS/55"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/55 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM PS/ValuePoint",
+   "aliases": [
+    "PS/ValuePoint",
+    "ValuePoint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/ValuePoint (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM Palm Top PC 110",
+   "aliases": [
+    "Palm Top PC 110",
+    "PC110"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Palm Top PC 110 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM PCradio",
+   "aliases": [
+    "PCradio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PCradio (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM PS/2 Model 30",
+   "aliases": [
+    "PS/2 Model 30"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model 30 (Wikipedia Category:X86 IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM PS/2 Model 80",
+   "aliases": [
+    "PS/2 Model 80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model 80 (Wikipedia Category:X86 IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM PS/2 Model 25",
+   "aliases": [
+    "PS/2 Model 25"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model 25 (Wikipedia Category:X86 IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad 701",
+   "aliases": [
+    "IBM ThinkPad 701",
+    "ThinkPad 701C",
+    "Butterfly ThinkPad"
+   ],
+   "judge": "race",
+   "evidence": "ThinkPad 701 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad 700",
+   "aliases": [
+    "IBM ThinkPad 700"
+   ],
+   "judge": "race",
+   "evidence": "ThinkPad 700 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad 750",
+   "aliases": [
+    "IBM ThinkPad 750"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 750 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad 600",
+   "aliases": [
+    "IBM ThinkPad 600"
+   ],
+   "judge": "race",
+   "evidence": "ThinkPad 600 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad 770",
+   "aliases": [
+    "IBM ThinkPad 770"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 770 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad 560",
+   "aliases": [
+    "IBM ThinkPad 560"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 560 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad TransNote",
+   "aliases": [
+    "TransNote"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad TransNote (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad T series",
+   "aliases": [
+    "ThinkPad T30",
+    "ThinkPad T40"
+   ],
+   "judge": "race",
+   "evidence": "ThinkPad T series (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad X series",
+   "aliases": [
+    "ThinkPad X40"
+   ],
+   "judge": "race",
+   "evidence": "ThinkPad X series (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad A series",
+   "aliases": [
+    "ThinkPad A30"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad A series (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad R series",
+   "aliases": [
+    "ThinkPad R50"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad R series (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad i Series",
+   "aliases": [
+    "ThinkPad 1400"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad i Series (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "ThinkPad Power Series",
+   "aliases": [
+    "ThinkPad 850"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad Power Series (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 30",
+   "aliases": [
+    "System/360 Model 30",
+    "360/30"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/360 Model 30 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 40",
+   "aliases": [
+    "System/360 Model 40",
+    "360/40"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/360 Model 40 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 50",
+   "aliases": [
+    "System/360 Model 50",
+    "360/50"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/360 Model 50 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 65",
+   "aliases": [
+    "System/360 Model 65",
+    "360/65"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/360 Model 65 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 67",
+   "aliases": [
+    "System/360 Model 67",
+    "360/67"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/360 Model 67 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 91",
+   "aliases": [
+    "System/360 Model 91",
+    "360/91"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/360 Model 91 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 195",
+   "aliases": [
+    "System/360 Model 195",
+    "360/195"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/360 Model 195 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 20",
+   "aliases": [
+    "System/360 Model 20",
+    "360/20"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/360 Model 20 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 22",
+   "aliases": [
+    "System/360 Model 22",
+    "360/22"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/360 Model 22 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 25",
+   "aliases": [
+    "System/360 Model 25",
+    "360/25"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/360 Model 25 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 44",
+   "aliases": [
+    "System/360 Model 44",
+    "360/44"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/360 Model 44 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 75",
+   "aliases": [
+    "System/360 Model 75",
+    "360/75"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/360 Model 75 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/360 Model 85",
+   "aliases": [
+    "System/360 Model 85",
+    "360/85"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/360 Model 85 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/370 Model 145",
+   "aliases": [
+    "System/370 Model 145",
+    "370/145"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/370 Model 145 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/370 Model 155",
+   "aliases": [
+    "System/370 Model 155",
+    "370/155"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/370 Model 155 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/370 Model 158",
+   "aliases": [
+    "370/158"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IBM System/370 Model 165",
+   "aliases": [
+    "System/370 Model 165",
+    "370/165"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/370 Model 165 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/370 Model 168",
+   "aliases": [
+    "System/370 Model 168",
+    "370/168"
+   ],
+   "judge": "race",
+   "evidence": "IBM System/370 Model 168 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/370 Model 115",
+   "aliases": [
+    "System/370 Model 115",
+    "370/115"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/370 Model 115 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/370 Model 135",
+   "aliases": [
+    "System/370 Model 135",
+    "370/135"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/370 Model 135 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/370 Model 148",
+   "aliases": [
+    "System/370 Model 148",
+    "370/148"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/370 Model 148 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System/370-XA",
+   "aliases": [
+    "370-XA",
+    "System/370-XA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/370-XA (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM 303X",
+   "aliases": [
+    "IBM 3033",
+    "303X series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 303X (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM 308X",
+   "aliases": [
+    "IBM 3081",
+    "308X series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 308X (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM 4300",
+   "aliases": [
+    "4300",
+    "IBM 4341"
+   ],
+   "judge": "race",
+   "evidence": "IBM 4300 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM 9370",
+   "aliases": [
+    "9370"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 9370 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM 9020",
+   "aliases": [
+    "9020"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 9020 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM Multiprise",
+   "aliases": [
+    "Multiprise 3000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Multiprise (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System z9",
+   "aliases": [
+    "System z9",
+    "z9"
+   ],
+   "judge": "race",
+   "evidence": "IBM System z9 (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  {
+   "name": "IBM System z10",
+   "aliases": [
+    "System z10",
+    "z10",
+    "IBM z10"
+   ],
+   "judge": "race",
+   "evidence": "IBM z10 (Wikipedia Category:IBM computer hardware (article titles))"
+  },
+  {
+   "name": "IBM z196",
+   "aliases": [
+    "zEnterprise 196",
+    "z196"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM z196 (Wikipedia Category:IBM computer hardware (article titles))"
+  },
+  {
+   "name": "IBM zEC12",
+   "aliases": [
+    "zEnterprise EC12",
+    "zEC12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM zEC12 (Wikipedia Category:IBM computer hardware (article titles))"
+  },
+  {
+   "name": "IBM z13",
+   "aliases": [
+    "z13"
+   ],
+   "judge": "race",
+   "evidence": "IBM z13 (Wikipedia Category:IBM computer hardware (article titles))"
+  },
+  {
+   "name": "IBM z14",
+   "aliases": [
+    "z14"
+   ],
+   "judge": "race",
+   "evidence": "IBM z14 (Wikipedia Category:IBM computer hardware (article titles))"
+  },
+  {
+   "name": "IBM z15",
+   "aliases": [
+    "z15"
+   ],
+   "judge": "race",
+   "evidence": "IBM z15 (Wikipedia Category:IBM computer hardware (article titles))"
+  },
+  {
+   "name": "IBM eServer",
+   "aliases": [
+    "eServer",
+    "e-server"
+   ],
+   "judge": "race",
+   "evidence": "IBM eServer (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM PureSystems",
+   "aliases": [
+    "PureSystems",
+    "PureFlex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PureSystems (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM RS/6000 SP",
+   "aliases": [
+    "RS/6000 SP",
+    "SP2",
+    "IBM SP"
+   ],
+   "judge": "race",
+   "evidence": "IBM RS/6000 SP (Wikipedia Category:IBM supercomputers (article titles))"
+  },
+  {
+   "name": "IBM Intelligent Cluster",
+   "aliases": [
+    "Intelligent Cluster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Intelligent Cluster (Wikipedia Category:IBM supercomputers (article titles))"
+  },
+  {
+   "name": "IBM Deep Thought",
+   "aliases": [
+    "Deep Thought (chess computer)",
+    "Deep Thought"
+   ],
+   "judge": "race",
+   "evidence": "Deep Thought (chess computer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "IBM Deep Thunder",
+   "aliases": [
+    "Deep Thunder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Deep Thunder (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "AN/FSQ-7",
+   "aliases": [
+    "AN/FSQ-7 Combat Direction Central",
+    "SAGE computer",
+    "AN/FSQ-7 SAGE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-7 Combat Direction Central (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "AN/FSQ-8",
+   "aliases": [
+    "AN/FSQ-8 Combat Control Central"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-8 Combat Control Central (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "AN/FSQ-31",
+   "aliases": [
+    "AN/FSQ-31 SAC Data Processing System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-31 SAC Data Processing System (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "AN/FSQ-32",
+   "aliases": [
+    "AN/FSQ-32 SAGE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-32 (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "ASC Purple",
+   "aliases": [
+    "ASC Purple supercomputer"
+   ],
+   "judge": "race",
+   "evidence": "ASC Purple (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "ASCI Blue Pacific",
+   "aliases": [
+    "Blue Pacific"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ASCI Blue Pacific (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Aquasar",
+   "aliases": [
+    "IBM Aquasar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aquasar (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Bluefire",
+   "aliases": [
+    "Bluefire Supercomputer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bluefire Supercomputer (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Fermi",
+   "aliases": [
+    "Fermi (supercomputer)",
+    "CINECA Fermi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fermi (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Galileo",
+   "aliases": [
+    "Galileo (supercomputer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Galileo (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Gemini Guidance Computer",
+   "aliases": [
+    "Gemini Spacecraft On-Board Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gemini Guidance Computer (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Launch Vehicle Digital Computer",
+   "aliases": [
+    "LVDC",
+    "Saturn V LVDC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Launch Vehicle Digital Computer (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "JUGENE",
+   "aliases": [
+    "Blue Gene/P JUGENE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JUGENE (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "JUQUEEN",
+   "aliases": [
+    "Blue Gene/Q JUQUEEN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JUQUEEN (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "MareNostrum",
+   "aliases": [
+    "Mare Nostrum"
+   ],
+   "judge": "race",
+   "evidence": "MareNostrum (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Magerit",
+   "aliases": [
+    "Magerit supercomputer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magerit (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Mira",
+   "aliases": [
+    "Mira (supercomputer)"
+   ],
+   "judge": "race",
+   "evidence": "Mira (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Sequoia",
+   "aliases": [
+    "Sequoia (supercomputer)"
+   ],
+   "judge": "race",
+   "evidence": "Sequoia (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Shaheen",
+   "aliases": [
+    "Shaheen (supercomputer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shaheen (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "SuperMUC",
+   "aliases": [
+    "SuperMUC Phase 1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SuperMUC (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Yellowstone",
+   "aliases": [
+    "Yellowstone (supercomputer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yellowstone (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "Pico",
+   "aliases": [
+    "Pico (supercomputer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pico (supercomputer) (Wikipedia Category:IBM computers (article titles))"
+  },
+  {
+   "name": "QCDOC",
+   "aliases": [
+    "QCD On a Chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QCDOC (Wikipedia Category:IBM supercomputers (article titles))"
+  },
+  {
+   "name": "Cyclops64",
+   "aliases": [
+    "IBM Cyclops64"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cyclops64 (Wikipedia Category:IBM computer hardware (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "IBM 7030 Stretch",
+  "IBM Blue Gene",
+  "IBM 5100"
+ ],
+ "bitflip_candidates": [
+  "Gemini Guidance Computer",
+  "IBM System/4 Pi",
+  "IBM M44/44X"
+ ]
+}

@@ -1,0 +1,817 @@
+{
+ "isp": [
+  {
+   "name": "@Home Network",
+   "aliases": [
+    "Excite@Home"
+   ],
+   "judge": "race",
+   "evidence": "@Home Network (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Chello",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chello (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Cyta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyta (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Erol's",
+   "aliases": [
+    "Erols Internet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Erol's (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Netcom",
+   "aliases": [
+    "Netcom On-Line"
+   ],
+   "judge": "race",
+   "evidence": "Netcom (United States) (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "BowieNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BowieNet (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "ClarkNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClarkNet (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Freei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Freei (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "SpryNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpryNet (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Ireland On-Line",
+   "aliases": [
+    "IOL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ireland On-Line (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Ya.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ya.com (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "World Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World Online (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Swisscom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Swisscom (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Telecom Egypt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telecom Egypt (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Ooredoo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ooredoo (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Yota",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yota (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Invitel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Invitel (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Cellcard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cellcard (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Smart Axiata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Smart Axiata (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Internet Solutions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Internet Solutions (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Sahara Net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sahara Net (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "WorldLink Communications",
+   "aliases": [
+    "WorldLink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WorldLink Communications (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Vianet Communications",
+   "aliases": [
+    "Vianet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vianet Communications (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "VTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VTR (telecom company) (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Airtel",
+   "aliases": [
+    "Bharti Airtel",
+    "Airtel India"
+   ],
+   "judge": "leak",
+   "evidence": "Airtel Africa (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Aircel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aircel (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "BSNL",
+   "aliases": [
+    "BSNL Broadband",
+    "Bharat Sanchar Nigam"
+   ],
+   "judge": "race",
+   "evidence": "BSNL (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Hathway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hathway (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Excitel Broadband",
+   "aliases": [
+    "Excitel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Excitel Broadband (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Atria Convergence Technologies",
+   "aliases": [
+    "ACT Fibernet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Atria Convergence Technologies (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Tikona Infinet",
+   "aliases": [
+    "Tikona"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tikona Infinet Limited (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Reliance Communications",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reliance Communications (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Idea Cellular",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Idea Cellular (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Mahanagar Telephone Nigam Limited",
+   "aliases": [
+    "MTNL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MTNL Perfect Health Mela (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Siti Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Siti Networks (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "DishnetDSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DishnetDSL (Wikipedia Category:Internet service providers of India (article titles))"
+  },
+  {
+   "name": "Boingo Wireless",
+   "aliases": [
+    "Boingo"
+   ],
+   "judge": "race",
+   "evidence": "Boingo Wireless (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  {
+   "name": "The Cloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Cloud (company) (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  {
+   "name": "Wayport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wayport, Inc. (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  {
+   "name": "MetroFi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MetroFi (Wikipedia Category:Wireless Internet service providers (article titles))"
+  },
+  {
+   "name": "Clearwire",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clearwire (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Starry Internet",
+   "aliases": [
+    "Starry"
+   ],
+   "judge": "race",
+   "evidence": "Starry Internet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "StarBand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StarBand (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Towerstream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Towerstream (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Adelphia Communications",
+   "aliases": [
+    "Adelphia"
+   ],
+   "judge": "race",
+   "evidence": "Adelphia Communications Corporation (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Altafiber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Altafiber (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "BendBroadband",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BendBroadband (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Cable One",
+   "aliases": [
+    "Sparklight"
+   ],
+   "judge": "race",
+   "evidence": "Cable One (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Comporium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Comporium (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Covad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Covad (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "EPB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EPB (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Embarq",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Embarq (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "FairPoint Communications",
+   "aliases": [
+    "FairPoint"
+   ],
+   "judge": "race",
+   "evidence": "FairPoint Communications (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Fidium Fiber",
+   "aliases": [
+    "Fidium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fidium Fiber (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Grande Communications",
+   "aliases": [
+    "Grande"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Grande Communications (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Hargray",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hargray (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Hawaiian Telcom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hawaiian Telcom (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Mediacom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mediacom (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Midco",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Midco (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Qwest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Qwest (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "RCN Corporation",
+   "aliases": [
+    "RCN"
+   ],
+   "judge": "race",
+   "evidence": "RCN Corporation (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Panix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Panix (ISP) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Speakeasy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Speakeasy (ISP) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "TDS Telecom",
+   "aliases": [
+    "TDS"
+   ],
+   "judge": "race",
+   "evidence": "TDS Telecom (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Verio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verio (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "UUNET",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UUNET (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Wide Open West",
+   "aliases": [
+    "WideOpenWest",
+    "WOW"
+   ],
+   "judge": "race",
+   "evidence": "Wide Open West (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Wave Broadband",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wave Broadband (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "XMission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XMission (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "WorldCom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WorldCom (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Brightspeed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brightspeed of Missouri (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "MediaOne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MediaOne (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "SNET America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SNET America (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Delphi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delphi (online service) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Mint Mobile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mint Mobile (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "US Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "US Mobile (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Ultra Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ultra Mobile (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "FreedomPop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FreedomPop (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Boost Mobile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Boost Mobile (Wikipedia Category:Communications satellite operators (article titles))"
+  },
+  {
+   "name": "Ting Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ting Mobile (Wikipedia Category:Communications satellite operators (article titles))"
+  },
+  {
+   "name": "Gogo Inflight Internet",
+   "aliases": [
+    "Gogo"
+   ],
+   "judge": "race",
+   "evidence": "Gogo Business Aviation (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Etheric Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Etheric Networks (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Stealth Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stealth Communications (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Tachus Fiber Internet",
+   "aliases": [
+    "Tachus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tachus Fiber Internet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Texas.net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Texas.net (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Telerama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telerama (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "The World",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The World (Internet service provider) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "OmniSky",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OmniSky (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "PeoplePC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PeoplePC (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "NorthPoint Communications",
+   "aliases": [
+    "NorthPoint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NorthPoint Communications (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Rhythms NetConnections",
+   "aliases": [
+    "Rhythms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rhythms NetConnections (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "CERFnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CERFnet (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Eastlink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Eastlink (company) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Claro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Claro (telecommunications company) (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Sky UK",
+   "aliases": [
+    "Sky Broadband"
+   ],
+   "judge": "leak",
+   "evidence": "Sky UK (Wikipedia Category:Internet service providers of the United States (article titles))"
+  },
+  {
+   "name": "Virgin Media",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Virgin Media (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "TalkTalk",
+   "aliases": [
+    "TalkTalk Group"
+   ],
+   "judge": "leak",
+   "evidence": "2015 TalkTalk data breach (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "EE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EENet (Wikipedia Category:Internet service providers (article titles))"
+  },
+  {
+   "name": "Hyperoptic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hyperoptic (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "CityFibre",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CityFibre (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Andrews & Arnold",
+   "aliases": [
+    "A&A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Andrews & Arnold (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Pipex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pipex (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Telewest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Telewest (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "NTL",
+   "aliases": [
+    "NTL Incorporated"
+   ],
+   "judge": "race",
+   "evidence": "NTL Incorporated (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Easynet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Easynet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "LineOne",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LineOne (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Be Un Limited",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Be Un Limited (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Eclipse Internet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eclipse Internet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Entanet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Entanet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "KCOM",
+   "aliases": [
+    "KCOM Group"
+   ],
+   "judge": "race",
+   "evidence": "KCOM Group (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Zetnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zetnet (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Poptel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poptel (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Planet Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Planet Online (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "UK Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UK Online (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Virgin.net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virgin.net (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Bigblu Broadband",
+   "aliases": [
+    "Bigblu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bigblu Broadband (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "WightFibre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WightFibre (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Vorboss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vorboss (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Netvigator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Netvigator (Wikipedia Category:Internet service providers of the United Kingdom (article titles))"
+  },
+  {
+   "name": "Amazon Leo",
+   "aliases": [
+    "Project Kuiper"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon Leo (Wikipedia Category:Satellite Internet access (article titles))"
+  },
+  {
+   "name": "Qiniq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qiniq (company) (Wikipedia Category:Satellite Internet access (article titles))"
+  },
+  {
+   "name": "Kacific Broadband Satellites",
+   "aliases": [
+    "Kacific"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kacific Broadband Satellites (Wikipedia Category:Communications satellite operators (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Netcom",
+  "Panix",
+  "Pipex"
+ ],
+ "bitflip_candidates": [
+  "BowieNet",
+  "Freei",
+  "Ireland On-Line"
+ ]
+}

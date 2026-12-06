@@ -1,0 +1,76 @@
+{
+ "fractal": [
+  {
+   "name": "Mandelbrot set",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Plotting algorithms for the Mandelbrot set (Wikipedia Category:Fractals (article titles))"
+  },
+  {
+   "name": "Julia set",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Julia set - derived from complex quadratic map (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Koch snowflake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Koch snowflake - special case of de Rham curve (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Tricorn",
+   "aliases": [
+    "Mandelbar"
+   ],
+   "judge": "leak",
+   "evidence": "Tricorn (mathematics) (Wikipedia Category:Fractals (article titles))"
+  },
+  {
+   "name": "Nova fractal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nova fractal - derived from Newton fractal (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Quaternion Julia set",
+   "aliases": [
+    "Quaternionic fractal"
+   ],
+   "judge": "race",
+   "evidence": "Quaternionic fractal - three dimensional complex quadratic map (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Mitchell-Green gravity set",
+   "aliases": [
+    "Gravity set"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gravity set, or Mitchell-Green gravity set (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Lakes of Wada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lakes of Wada (Wikipedia Category:Fractals (article titles))"
+  },
+  {
+   "name": "Sakarya chaotic attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sakarya chaotic attractor (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Genesio-Tesi chaotic attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genesio-Tesi chaotic attractor (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Sprott-Linz attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Attractor (Wikipedia Category:Complex dynamics (article titles))"
+  }
+ ]
+}

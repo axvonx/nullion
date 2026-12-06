@@ -1,0 +1,268 @@
+[
+ {
+  "name": "Apache HTTP Server",
+  "aliases": [
+   "httpd",
+   "Apache web server",
+   "Apache HTTPD",
+   "Apache HTTP"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Tomcat",
+  "aliases": [
+   "Apache Tomcat",
+   "Catalina"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Hadoop",
+  "aliases": [
+   "Apache Hadoop"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Spark",
+  "aliases": [
+   "Apache Spark"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Flink",
+  "aliases": [
+   "Apache Flink"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hive",
+  "aliases": [
+   "Apache Hive"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pig",
+  "aliases": [
+   "Apache Pig"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Beam",
+  "aliases": [
+   "Apache Beam"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Storm",
+  "aliases": [
+   "Apache Storm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Arrow",
+  "aliases": [
+   "Apache Arrow"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kafka",
+  "aliases": [
+   "Apache Kafka"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ActiveMQ",
+  "aliases": [
+   "Apache ActiveMQ",
+   "Active MQ"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Camel",
+  "aliases": [
+   "Apache Camel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NiFi",
+  "aliases": [
+   "Apache NiFi",
+   "Nifi"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cassandra",
+  "aliases": [
+   "Apache Cassandra"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CouchDB",
+  "aliases": [
+   "Apache CouchDB",
+   "Couch DB"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HBase",
+  "aliases": [
+   "Apache HBase",
+   "H Base"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lucene",
+  "aliases": [
+   "Apache Lucene"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Solr",
+  "aliases": [
+   "Apache Solr"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Maven",
+  "aliases": [
+   "Apache Maven"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ant",
+  "aliases": [
+   "Apache Ant"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Groovy",
+  "aliases": [
+   "Apache Groovy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Subversion",
+  "aliases": [
+   "Apache Subversion",
+   "SVN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NetBeans",
+  "aliases": [
+   "Apache NetBeans",
+   "Net Beans"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JMeter",
+  "aliases": [
+   "Apache JMeter",
+   "J Meter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cordova",
+  "aliases": [
+   "Apache Cordova",
+   "PhoneGap"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Struts",
+  "aliases": [
+   "Apache Struts"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Log4j",
+  "aliases": [
+   "Apache Log4j",
+   "Log4j 2",
+   "Log4j2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Commons",
+  "aliases": [
+   "Apache Commons",
+   "Jakarta Commons"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "POI",
+  "aliases": [
+   "Apache POI"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ZooKeeper",
+  "aliases": [
+   "Apache ZooKeeper",
+   "Zookeeper",
+   "Zoo Keeper"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Airflow",
+  "aliases": [
+   "Apache Airflow"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Superset",
+  "aliases": [
+   "Apache Superset"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OpenOffice",
+  "aliases": [
+   "Apache OpenOffice",
+   "Open Office",
+   "OpenOffice.org",
+   "AOO"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SpamAssassin",
+  "aliases": [
+   "Apache SpamAssassin",
+   "Spam Assassin"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,126 @@
+{
+ "cheat-code": [
+  {
+   "name": "Konami Code",
+   "aliases": [
+    "up up down down left right left right B A",
+    "upupdowndownleftrightleftrightba"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Konami Code (Wikipedia Category:Cheating in video games (article titles))"
+  },
+  {
+   "name": "iddqd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "iddqd (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "idkfa",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "idkfa (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "idfa",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "idfa (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "idclip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "idclip (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "idspispopd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "idspispopd (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "iddt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iddt (src/chocolate-doom/src/doom/am_map.c (registry lines))"
+  },
+  {
+   "name": "idbehold",
+   "aliases": [
+    "idbeholda",
+    "idbeholdi",
+    "idbeholdl",
+    "idbeholdr",
+    "idbeholds",
+    "idbeholdv"
+   ],
+   "judge": "race",
+   "evidence": "idbehold (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "idchoppers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "idchoppers (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "idclev",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "idclev (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "idmus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "idmus (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "idmypos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "idmypos (src/chocolate-doom/src/doom/st_stuff.c (registry lines))"
+  },
+  {
+   "name": "noclip",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "noclip (src/quake/WinQuake/host_cmd.c (registry lines))"
+  },
+  {
+   "name": "god",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "god (src/quake/WinQuake/host_cmd.c (registry lines))"
+  },
+  {
+   "name": "notarget",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "notarget (src/quake/WinQuake/host_cmd.c (registry lines))"
+  },
+  {
+   "name": "fly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fly (src/quake/WinQuake/host_cmd.c (registry lines))"
+  },
+  {
+   "name": "give",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "give (src/quake/WinQuake/host_cmd.c (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "idkfa",
+  "idclip",
+  "god"
+ ],
+ "bitflip_candidates": [
+  "idspispopd",
+  "idmypos",
+  "idchoppers"
+ ]
+}

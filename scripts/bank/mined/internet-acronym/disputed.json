@@ -1,0 +1,72 @@
+[
+ {
+  "name": "NFBSK",
+  "a": {
+   "name": "NFBSK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NFBSK (Wikipedia Category:Internet slang (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ZOMFG",
+  "a": {
+   "name": "ZOMFG",
+   "aliases": [
+    "Zomfg"
+   ],
+   "judge": "race",
+   "evidence": "Zomfg (Wikipedia Category:Internet slang (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ACAB",
+  "a": {
+   "name": "ACAB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACAB (Wikipedia Category:Acronyms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LARP",
+  "a": null,
+  "b": {
+   "name": "LARP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ASL",
+  "a": null,
+  "b": {
+   "name": "ASL",
+   "aliases": [
+    "A/S/L"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ALOL",
+  "a": null,
+  "b": {
+   "name": "ALOL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALOL (Wikipedia Category:Internet slang (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

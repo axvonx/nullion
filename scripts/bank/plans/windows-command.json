@@ -1,0 +1,77 @@
+{
+ "listings": [
+  {
+   "repo": "MicrosoftDocs/windowsserverdocs",
+   "path": "WindowsServerDocs/administration/windows-commands",
+   "type": "file",
+   "exclude": "^(windows-commands|command-line-syntax-key|windows-commands-by-server-role|index|toc)$"
+  },
+  {
+   "repo": "reactos/reactos",
+   "path": "base/applications/cmdutils",
+   "type": "dir"
+  },
+  {
+   "repo": "reactos/reactos",
+   "path": "base/applications/network",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:Windows commands",
+  "Category:External DOS commands",
+  "Category:ReactOS commands"
+ ],
+ "wikilist": [
+  "List of DOS commands"
+ ],
+ "covers": {
+  "file and directory commands": [
+   "MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands",
+   "Category:Windows commands",
+   "Category:ReactOS commands",
+   "Category:External DOS commands",
+   "List of DOS commands"
+  ],
+  "disk and filesystem utilities": [
+   "MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands",
+   "Category:Windows commands",
+   "Category:External DOS commands",
+   "List of DOS commands"
+  ],
+  "network commands": [
+   "MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands",
+   "reactos/reactos/base/applications/network",
+   "Category:Windows commands"
+  ],
+  "process, system and boot commands": [
+   "MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands",
+   "Category:Windows commands",
+   "Category:ReactOS commands",
+   "reactos/reactos/base/applications/cmdutils"
+  ],
+  "batch and shell built-ins": [
+   "MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands",
+   "Category:Windows commands",
+   "Category:ReactOS commands",
+   "List of DOS commands"
+  ],
+  "user, policy and security commands": [
+   "MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands",
+   "Category:Windows commands",
+   "Category:ReactOS commands"
+  ],
+  "text and console utilities": [
+   "MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands",
+   "reactos/reactos/base/applications/cmdutils",
+   "Category:Windows commands",
+   "List of DOS commands"
+  ],
+  "legacy DOS commands": [
+   "Category:External DOS commands",
+   "List of DOS commands",
+   "Category:Windows commands",
+   "Category:ReactOS commands"
+  ]
+ }
+}

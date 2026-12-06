@@ -1,0 +1,28 @@
+{
+ "pre-web-online-service": [
+  {
+   "name": "CIX",
+   "aliases": [
+    "Compulink Information eXchange"
+   ],
+   "judge": "race",
+   "evidence": "CIX (website) (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  },
+  {
+   "name": "The WELL",
+   "aliases": [
+    "Whole Earth 'Lectronic Link"
+   ],
+   "judge": "leak",
+   "evidence": "The WELL (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  },
+  {
+   "name": "National Capital FreeNet",
+   "aliases": [
+    "Ottawa Freenet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "National Capital FreeNet (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  }
+ ]
+}

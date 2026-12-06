@@ -1,0 +1,478 @@
+[
+ {
+  "name": "SwiftUI",
+  "aliases": [
+   "swift ui"
+  ],
+  "sub_kind": "UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "UIKit",
+  "aliases": [
+   "ui kit"
+  ],
+  "sub_kind": "UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "AppKit",
+  "aliases": [
+   "app kit"
+  ],
+  "sub_kind": "UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "WidgetKit",
+  "aliases": [
+   "widget kit"
+  ],
+  "sub_kind": "UI frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "WatchKit",
+  "aliases": [
+   "watch kit"
+  ],
+  "sub_kind": "UI frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "TVUIKit",
+  "aliases": [
+   "tv ui kit"
+  ],
+  "sub_kind": "UI frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "ActivityKit",
+  "aliases": [
+   "activity kit",
+   "live activities"
+  ],
+  "sub_kind": "UI frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Carbon",
+  "aliases": [
+   "carbon api"
+  ],
+  "sub_kind": "UI frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Foundation",
+  "aliases": [
+   "foundation framework",
+   "nsfoundation"
+  ],
+  "sub_kind": "Umbrella and foundation frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Core Data",
+  "aliases": [
+   "coredata"
+  ],
+  "sub_kind": "Umbrella and foundation frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Cocoa",
+  "aliases": [
+   "cocoa touch",
+   "cocoa framework"
+  ],
+  "sub_kind": "Umbrella and foundation frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "CloudKit",
+  "aliases": [
+   "cloud kit"
+  ],
+  "sub_kind": "Umbrella and foundation frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Core Foundation",
+  "aliases": [
+   "corefoundation",
+   "cf"
+  ],
+  "sub_kind": "Umbrella and foundation frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "SwiftData",
+  "aliases": [
+   "swift data"
+  ],
+  "sub_kind": "Umbrella and foundation frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Metal",
+  "aliases": [
+   "metal api"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "common"
+ },
+ {
+  "name": "AVFoundation",
+  "aliases": [
+   "av foundation"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "common"
+ },
+ {
+  "name": "Core Animation",
+  "aliases": [
+   "coreanimation",
+   "quartz core"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "common"
+ },
+ {
+  "name": "ARKit",
+  "aliases": [
+   "ar kit"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "common"
+ },
+ {
+  "name": "Core Graphics",
+  "aliases": [
+   "coregraphics",
+   "quartz 2d"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "mid"
+ },
+ {
+  "name": "SpriteKit",
+  "aliases": [
+   "sprite kit"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "mid"
+ },
+ {
+  "name": "SceneKit",
+  "aliases": [
+   "scene kit"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "mid"
+ },
+ {
+  "name": "RealityKit",
+  "aliases": [
+   "reality kit"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "mid"
+ },
+ {
+  "name": "Core Audio",
+  "aliases": [
+   "coreaudio"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Core Image",
+  "aliases": [
+   "coreimage"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Core Text",
+  "aliases": [
+   "coretext"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Core MIDI",
+  "aliases": [
+   "coremidi"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Metal Performance Shaders",
+  "aliases": [
+   "mps",
+   "metalperformanceshaders"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Model I/O",
+  "aliases": [
+   "model io",
+   "modelio"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenGL ES",
+  "aliases": [
+   "opengles",
+   "gles"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "QuickTime",
+  "aliases": [
+   "quick time"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "QuickDraw",
+  "aliases": [
+   "quick draw"
+  ],
+  "sub_kind": "Graphics, games and media",
+  "depth": "deep"
+ },
+ {
+  "name": "Core ML",
+  "aliases": [
+   "coreml"
+  ],
+  "sub_kind": "Machine learning and vision",
+  "depth": "mid"
+ },
+ {
+  "name": "Vision",
+  "aliases": [
+   "vision framework"
+  ],
+  "sub_kind": "Machine learning and vision",
+  "depth": "mid"
+ },
+ {
+  "name": "Accelerate",
+  "aliases": [
+   "accelerate framework",
+   "vdsp"
+  ],
+  "sub_kind": "Machine learning and vision",
+  "depth": "mid"
+ },
+ {
+  "name": "Create ML",
+  "aliases": [
+   "createml"
+  ],
+  "sub_kind": "Machine learning and vision",
+  "depth": "deep"
+ },
+ {
+  "name": "Natural Language",
+  "aliases": [
+   "naturallanguage",
+   "nl framework"
+  ],
+  "sub_kind": "Machine learning and vision",
+  "depth": "deep"
+ },
+ {
+  "name": "Foundation Models",
+  "aliases": [
+   "foundationmodels",
+   "apple intelligence framework"
+  ],
+  "sub_kind": "Machine learning and vision",
+  "depth": "deep"
+ },
+ {
+  "name": "Grand Central Dispatch",
+  "aliases": [
+   "gcd",
+   "libdispatch"
+  ],
+  "sub_kind": "System, concurrency and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "Core Location",
+  "aliases": [
+   "corelocation"
+  ],
+  "sub_kind": "System, concurrency and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "Combine",
+  "aliases": [
+   "combine framework"
+  ],
+  "sub_kind": "System, concurrency and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "IOKit",
+  "aliases": [
+   "io kit"
+  ],
+  "sub_kind": "System, concurrency and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "Core Bluetooth",
+  "aliases": [
+   "corebluetooth",
+   "cb"
+  ],
+  "sub_kind": "System, concurrency and hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "Core Motion",
+  "aliases": [
+   "coremotion"
+  ],
+  "sub_kind": "System, concurrency and hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Network",
+  "aliases": [
+   "network framework",
+   "nwconnection"
+  ],
+  "sub_kind": "System, concurrency and hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Multipeer Connectivity",
+  "aliases": [
+   "multipeerconnectivity",
+   "mpc"
+  ],
+  "sub_kind": "System, concurrency and hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "StoreKit",
+  "aliases": [
+   "store kit"
+  ],
+  "sub_kind": "Networking and services",
+  "depth": "mid"
+ },
+ {
+  "name": "Bonjour",
+  "aliases": [
+   "zeroconf",
+   "mdns"
+  ],
+  "sub_kind": "Networking and services",
+  "depth": "mid"
+ },
+ {
+  "name": "MapKit",
+  "aliases": [
+   "map kit"
+  ],
+  "sub_kind": "Networking and services",
+  "depth": "common"
+ },
+ {
+  "name": "HealthKit",
+  "aliases": [
+   "health kit"
+  ],
+  "sub_kind": "Networking and services",
+  "depth": "mid"
+ },
+ {
+  "name": "HomeKit",
+  "aliases": [
+   "home kit"
+  ],
+  "sub_kind": "Networking and services",
+  "depth": "deep"
+ },
+ {
+  "name": "CallKit",
+  "aliases": [
+   "call kit"
+  ],
+  "sub_kind": "Networking and services",
+  "depth": "deep"
+ },
+ {
+  "name": "WeatherKit",
+  "aliases": [
+   "weather kit"
+  ],
+  "sub_kind": "Networking and services",
+  "depth": "deep"
+ },
+ {
+  "name": "iAd",
+  "aliases": [
+   "iad framework"
+  ],
+  "sub_kind": "Networking and services",
+  "depth": "deep"
+ },
+ {
+  "name": "CryptoKit",
+  "aliases": [
+   "crypto kit"
+  ],
+  "sub_kind": "Security and privacy",
+  "depth": "mid"
+ },
+ {
+  "name": "Security",
+  "aliases": [
+   "security framework",
+   "keychain services"
+  ],
+  "sub_kind": "Security and privacy",
+  "depth": "deep"
+ },
+ {
+  "name": "LocalAuthentication",
+  "aliases": [
+   "local authentication",
+   "laContext"
+  ],
+  "sub_kind": "Security and privacy",
+  "depth": "deep"
+ },
+ {
+  "name": "AuthenticationServices",
+  "aliases": [
+   "authentication services",
+   "sign in with apple"
+  ],
+  "sub_kind": "Security and privacy",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "actionview": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Rails component gem, high downloads; listed in Repology ruby packages. Race-level (specialist) is plausible, though Memory leak is the nearer fit for a Rails sub-gem; accepted."
+ },
+ "io-console": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Default gem on RubyGems.org with very high downloads; obscure to most people, so race is plausible."
+ },
+ "cocoapods-core": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sub-gem of cocoapods, published with high downloads; specialist tier fits."
+ },
+ "gherkin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cucumber's gherkin gem, widely downloaded; Repology gem-cucumber-gherkin; specialist tier fits."
+ },
+ "logger": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Default gem on RubyGems.org with huge downloads, but known mostly to Ruby devs who read Gemfile.lock; Race condition fits better than Memory leak."
+ },
+ "simpleidn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dependency gem with high downloads (via addressable/mail); very obscure, but heisenbug is a bit deep. Acceptable for a deep-tier name."
+ },
+ "set": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope explicitly lists set as an In default/bundled gem; it is a core class most Rubyists know, but as a gem name it is obscure, so Race condition is a better fit than Memory leak."
+ },
+ "cgi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Default gem on RubyGems.org with high downloads; specialist-level as a gem name."
+ },
+ "timers": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Widely downloaded dependency (celluloid, async); specialist tier fits."
+ },
+ "connection_pool": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mike Perham's gem, a Sidekiq/Rails dependency with very high downloads; specialist tier fits."
+ },
+ "factory_bot_rails": {
+  "member": true,
+  "tier_ok": false,
+  "why": "High-download gem in the Rails testing sub-gems; the scope lists factory_bot as leak and the rails variant is more specialist, so Race condition is better."
+ },
+ "mixlib-config": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chef ecosystem gem with high downloads; specialist tier fits."
+ },
+ "view_component": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GitHub's ViewComponent gem, popular with notable downloads; specialist tier fits."
+ },
+ "fog-core": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core gem of the fog cloud library with high downloads; specialist tier fits."
+ },
+ "sequel": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Popular database toolkit gem, listed in scope as a database gem; many Rubyists know it but not nearly everyone, so leak is closer than Memory leak."
+ },
+ "oj": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Optimized JSON gem with very high downloads, known by Ruby performance-minded developers; leak fits better than Memory leak."
+ },
+ "builder": {
+  "member": true,
+  "tier_ok": false,
+  "why": "XML builder gem, a Rails dependency with very high downloads, but a generic word less known by name to most; Race condition fits better."
+ },
+ "sqlite3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope under database gems and a Rails default; the alias sqlite3-ruby is an old gem name. NPE tier is plausible."
+ },
+ "matrix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled gem since Ruby 3.1 with high downloads; specialist tier fits."
+ },
+ "http-form_data": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dependency of the http gem with high downloads; very obscure, so Race condition is plausible."
+ }
+}

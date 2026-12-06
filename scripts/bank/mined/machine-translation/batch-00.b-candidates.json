@@ -1,0 +1,309 @@
+{
+ "machine-translation": [
+  {
+   "name": "Google Translate",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Google Translate (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "DeepL",
+   "aliases": [
+    "DeepL Translator"
+   ],
+   "judge": "off-by-one",
+   "evidence": "DeepL Translator (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Babel Fish",
+   "aliases": [
+    "Babel Fish (website)",
+    "AltaVista Babel Fish"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Babel Fish (website) (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "GNMT",
+   "aliases": [
+    "Google Neural Machine Translation"
+   ],
+   "judge": "leak",
+   "evidence": "Google Neural Machine Translation (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Microsoft Translator",
+   "aliases": [
+    "Bing Translator"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Translator (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Yandex Translate",
+   "aliases": [
+    "Yandex.Translate"
+   ],
+   "judge": "npe",
+   "evidence": "Yandex Translate (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Baidu Translate",
+   "aliases": [
+    "Baidu Fanyi"
+   ],
+   "judge": "race",
+   "evidence": "Baidu Fanyi (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Papago",
+   "aliases": [
+    "Naver Papago"
+   ],
+   "judge": "npe",
+   "evidence": "Naver Papago (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Reverso",
+   "aliases": [
+    "Reverso (language tools)"
+   ],
+   "judge": "npe",
+   "evidence": "Reverso (language tools) (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Moses",
+   "aliases": [
+    "Moses (machine translation)"
+   ],
+   "judge": "leak",
+   "evidence": "Moses (machine translation) (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Moses for Mere Mortals",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moses for Mere Mortals (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Apertium",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apertium (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "SYSTRAN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SYSTRAN (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "METEO",
+   "aliases": [
+    "METEO System",
+    "TAUM-METEO",
+    "TAUM system"
+   ],
+   "judge": "leak",
+   "evidence": "METEO System (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Eurotra",
+   "aliases": [
+    "EUROTRA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eurotra (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Georgetown-IBM experiment",
+   "aliases": [
+    "Georgetown–IBM experiment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Georgetown–IBM experiment (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "AN/GSQ-16 Automatic Language Translator",
+   "aliases": [
+    "AN/GSQ-16"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/GSQ-16 Automatic Language Translator (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Adi Vaani",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adi Vaani (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Anusaaraka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anusaaraka (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Babylon",
+   "aliases": [
+    "Babylon (software)"
+   ],
+   "judge": "race",
+   "evidence": "Babylon (software) (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Caitra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Caitra (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "ETAP-3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ETAP-3 (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "GramTrans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GramTrans (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Internettolken",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Internettolken (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "METAL",
+   "aliases": [
+    "METAL MT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "METAL MT (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "MedSLT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MedSLT (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "NiuTrans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NiuTrans (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "OpenLogos",
+   "aliases": [
+    "Logos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OpenLogos (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "PROMT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PROMT (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Phraselator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Phraselator (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Project Bergamot",
+   "aliases": [
+    "Bergamot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Project Bergamot (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Apple Translate",
+   "aliases": [
+    "Translate (Apple)"
+   ],
+   "judge": "npe",
+   "evidence": "Translate (Apple) (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Verbmobil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Verbmobil (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Weidner Multi-Lingual Word Processing System",
+   "aliases": [
+    "Weidner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Weidner Multi-Lingual Word Processing System (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "Distributed Language Translation",
+   "aliases": [
+    "DLT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Distributed Language Translation (Wikipedia Category:Machine translation (article titles))"
+  },
+  {
+   "name": "IBM Watson Language Translator",
+   "aliases": [
+    "IBM Watson"
+   ],
+   "judge": "race",
+   "evidence": "IBM Watson (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  {
+   "name": "Amazon Translate",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Skype Translator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "OpenNMT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Marian",
+   "aliases": [
+    "Marian NMT"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "NLLB",
+   "aliases": [
+    "No Language Left Behind"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Babel Fish",
+  "SYSTRAN",
+  "Moses"
+ ],
+ "bitflip_candidates": [
+  "AN/GSQ-16 Automatic Language Translator",
+  "Verbmobil",
+  "Anusaaraka"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "ZYPAD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Smartwatches lists ZYPAD, a wrist computer line; obscure so heisenbug is plausible."
+ },
+ "Huawei Watch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope In list and in Wikipedia smartwatch categories; Huawei Band and GT are aliases; npe fits."
+ },
+ "Olio Model One": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia smartwatch article; Olio is the brand/line and the Model One its only product; obscure, heisenbug fits."
+ },
+ "Kreyos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Smartwatches category lists Kreyos (Meteor smartwatch brand); obscure."
+ },
+ "Jawbone UP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope explicitly names Jawbone UP as a historical fitness band line; leak tier matches the scope examples."
+ },
+ "Garmin": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Brand-level answer per scope, with sub-lines as aliases; scope examples place Garmin at off-by-one, since nearly everyone names it first, so npe is too deep."
+ },
+ "Fitbit": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Fitbit is a core line; scope examples list it as off-by-one, not npe."
+ },
+ "Pixel Watch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope names Pixel Watch as a mainstream line and gives it npe; Wikipedia article exists."
+ },
+ "Pebble": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pebble is a historical smartwatch line and off-by-one in the scope examples."
+ },
+ "Oura": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Smart ring named in scope; leak tier matches the scope examples."
+ },
+ "Sony SmartWatch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Smartwatches category article; a historical line known to fewer people, so race is plausible."
+ },
+ "WIMM One": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia smartwatch article; a short-lived, obscure device, so heisenbug fits."
+ },
+ "Omate TrueSmart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia smartwatch article; Omate's obscure Kickstarter watch, so heisenbug fits."
+ },
+ "Samsung Galaxy Ring": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Smart ring named in scope as an accepted ring; scope examples place Galaxy Ring at race."
+ },
+ "Samsung Galaxy Fit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia lists the Galaxy Fit series as a fitness tracker line; less known than Galaxy Watch, so race is plausible."
+ },
+ "Martian Watches": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article about a smartwatch brand line; obscure, so heisenbug fits."
+ },
+ "Timex Datalink": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a wrist computer line; heisenbug matches the scope examples."
+ },
+ "Misfit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Misfit made Shine trackers and smartwatches; Wikipedia lists it under Activity trackers. A brand that doubles as the line; race is plausible."
+ },
+ "Amazfit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named brand-level line in scope; Huami is the maker and an alias; scope examples give npe."
+ },
+ "Coros": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sports watch brand named in scope; race matches the scope examples."
+ }
+}

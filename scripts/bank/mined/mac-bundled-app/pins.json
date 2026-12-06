@@ -1,0 +1,61 @@
+{
+ "bitflip": {
+  "name": "Grapher",
+  "why": "Descends from the Graphing Calculator that Ron Avitzur kept building at Apple after his contract ended, sneaking into the building to finish it, until it shipped on Power Macs."
+ },
+ "womm": [
+  {
+   "name": "Sherlock",
+   "kind": "joke",
+   "why": "Sherlock gave the industry the verb 'getting Sherlocked', for an Apple feature wiping out a third-party app (Watson), so typing it is a knowing nod.",
+   "sceptic": "Strongest case against: it's a mid-depth Mac app that few players would type sincerely, and a tech-literate player might just know it as the old search tool; but it has a clear, widely recognised reputation as the origin of the verb 'getting Sherlocked' (Apple absorbing Watson's features), which people bring up to signal insider knowledge, so the case against fails."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "HyperCard",
+    "why": "first: HyperCard was created by Bill Atkinson, and the original Myst was built with it."
+   }
+  ],
+  "womm": [
+   {
+    "name": "HyperCard",
+    "kind": "insider",
+    "why": "Atkinson's HyperCard is a revered deep cut, but many tech-literate players would type it sincerely, so it likely fails the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A graphical 2D/3D equation-plotting application bundled in the Utilities folder of Mac OS X since 10.4 Tiger.",
+   "verdict": "fail",
+   "kind": "none",
+   "famous_for": "Grapher began as Curvus Pro X from Arizona Software, which Apple acquired and shipped as Grapher in Mac OS X 10.4 Tiger.",
+   "why": "It is rare and a member, but its only checkable story is a routine acquisition that nobody retells, so it fails as merely obscure. It is also often confused with Graphing Calculator, whose famous 'snuck into Apple to finish it' story belongs to a different program."
+  },
+  "contenders": [
+   {
+    "name": "Sherlock",
+    "member": true,
+    "member_why": "A graphical search application bundled with Mac OS 8.5 through Mac OS X 10.4.",
+    "kind": "other",
+    "famous_for": "Sherlock 3 reproduced the features of Karelia's third-party app Watson, which gave rise to the developer term 'Sherlocked' for Apple building a third-party app's function into its own OS.",
+    "why": "Few players remember Sherlock as an app name, but anyone who knows the 'Sherlocked' meme recognises it right away."
+   },
+   {
+    "name": "HyperCard",
+    "member": true,
+    "member_why": "A graphical hypermedia authoring application bundled free with Macs from 1987.",
+    "kind": "first",
+    "famous_for": "HyperCard was created by Bill Atkinson, and the original Myst was built with it.",
+    "why": "It is better known than Sherlock and sits in the race tier, so it is less rare but has a strong story."
+   }
+  ],
+  "recommended": "Sherlock",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

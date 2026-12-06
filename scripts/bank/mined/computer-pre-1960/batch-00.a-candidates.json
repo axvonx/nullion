@@ -1,0 +1,986 @@
+{
+ "computer-pre-1960": [
+  {
+   "name": "ENIAC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ENIAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Colossus",
+   "aliases": [
+    "Colossus computer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Colossus computer (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Z3",
+   "aliases": [
+    "Z3 (computer)",
+    "Zuse Z3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Z3 (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Z4",
+   "aliases": [
+    "Z4 (computer)",
+    "Zuse Z4"
+   ],
+   "judge": "leak",
+   "evidence": "Z4 (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Z2",
+   "aliases": [
+    "Z2 (computer)",
+    "Zuse Z2"
+   ],
+   "judge": "race",
+   "evidence": "Z2 (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Z5",
+   "aliases": [
+    "Z5 (computer)",
+    "Zuse Z5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Z5 (computer) (Wikipedia Category:Serial computers (article titles))"
+  },
+  {
+   "name": "Z11",
+   "aliases": [
+    "Z11 (computer)",
+    "Zuse Z11"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Z11 (computer) (Wikipedia Category:1950s computers (article titles))"
+  },
+  {
+   "name": "Zuse Z22",
+   "aliases": [
+    "Z22",
+    "Z22 (computer)"
+   ],
+   "judge": "race",
+   "evidence": "Z22 (computer) (Wikipedia Category:Serial computers (article titles))"
+  },
+  {
+   "name": "G1",
+   "aliases": [
+    "Göttingen G1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G1 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "G2",
+   "aliases": [
+    "Göttingen G2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G2 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "G3",
+   "aliases": [
+    "Göttingen G3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G3 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "EDSAC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "EDSAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "EDSAC 2",
+   "aliases": [
+    "EDSAC2"
+   ],
+   "judge": "leak",
+   "evidence": "EDSAC 2 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "EDVAC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EDVAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "BINAC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BINAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "CSIRAC",
+   "aliases": [
+    "CSIR Mk 1"
+   ],
+   "judge": "leak",
+   "evidence": "CSIRAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Manchester Baby",
+   "aliases": [
+    "SSEM",
+    "Small-Scale Experimental Machine"
+   ],
+   "judge": "npe",
+   "evidence": "Manchester Baby (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Manchester Mark 1",
+   "aliases": [
+    "Manchester Mark I"
+   ],
+   "judge": "leak",
+   "evidence": "Manchester Mark 1 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Atanasoff–Berry Computer",
+   "aliases": [
+    "ABC",
+    "Atanasoff-Berry computer"
+   ],
+   "judge": "leak",
+   "evidence": "Atanasoff–Berry computer (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Harvard Mark I",
+   "aliases": [
+    "IBM ASCC",
+    "Harvard Mark 1"
+   ],
+   "judge": "npe",
+   "evidence": "Harvard Mark I (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Harvard Mark II",
+   "aliases": [
+    "Harvard Mark 2"
+   ],
+   "judge": "race",
+   "evidence": "Harvard Mark II (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Harvard Mark III",
+   "aliases": [
+    "Harvard Mark 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harvard Mark III (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Harvard Mark IV",
+   "aliases": [
+    "Harvard Mark 4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harvard Mark IV (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Model V",
+   "aliases": [
+    "Bell Model V",
+    "Bell Labs Model V"
+   ],
+   "judge": "race",
+   "evidence": "Model V (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "IBM SSEC",
+   "aliases": [
+    "Selective Sequence Electronic Calculator"
+   ],
+   "judge": "race",
+   "evidence": "IBM SSEC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Whirlwind",
+   "aliases": [
+    "Whirlwind I"
+   ],
+   "judge": "npe",
+   "evidence": "Whirlwind I (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "IAS machine",
+   "aliases": [
+    "IAS computer",
+    "Von Neumann machine"
+   ],
+   "judge": "leak",
+   "evidence": "IAS machine (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "ILLIAC I",
+   "aliases": [
+    "ILLIAC"
+   ],
+   "judge": "race",
+   "evidence": "ILLIAC I (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "ORDVAC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ORDVAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "AVIDAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AVIDAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "MANIAC I",
+   "aliases": [
+    "MANIAC"
+   ],
+   "judge": "race",
+   "evidence": "MANIAC I (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "MANIAC II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MANIAC II (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "JOHNNIAC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JOHNNIAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "MIDAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIDAC (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "MISTIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MISTIC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "SILLIAC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SILLIAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "WEIZAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WEIZAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "SEAC",
+   "aliases": [
+    "SEAC (computer)",
+    "Standards Eastern Automatic Computer"
+   ],
+   "judge": "race",
+   "evidence": "SEAC (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "SWAC",
+   "aliases": [
+    "SWAC (computer)",
+    "Standards Western Automatic Computer"
+   ],
+   "judge": "leak",
+   "evidence": "SWAC (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "DYSEAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DYSEAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "RAYDAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RAYDAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [
+    "Florida Automatic Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Florida Automatic Computer (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "ORACLE",
+   "aliases": [
+    "ORACLE (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ORACLE (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "CALDIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CALDIC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "UTEC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UTEC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "TREAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TREAC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "MOSAIC",
+   "aliases": [
+    "MOSAIC (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MOSAIC (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Harwell Dekatron Computer",
+   "aliases": [
+    "WITCH",
+    "Harwell computer"
+   ],
+   "judge": "race",
+   "evidence": "Harwell computer (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Harwell CADET",
+   "aliases": [
+    "CADET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Harwell CADET (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "APEXC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APEXC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Hollerith Electronic Computer",
+   "aliases": [
+    "HEC 1",
+    "APE(H)C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hollerith Electronic Computer (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "LEO I",
+   "aliases": [
+    "LEO",
+    "LEO (computer)"
+   ],
+   "judge": "npe",
+   "evidence": "LEO (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "LEO II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LEO II (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "Ferranti Mark 1",
+   "aliases": [
+    "Ferranti Mark I"
+   ],
+   "judge": "leak",
+   "evidence": "Ferranti Mark 1 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Ferranti Pegasus",
+   "aliases": [
+    "Pegasus"
+   ],
+   "judge": "race",
+   "evidence": "Ferranti Pegasus (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Ferranti Mercury",
+   "aliases": [
+    "Mercury"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ferranti Mercury (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Ferranti Perseus",
+   "aliases": [
+    "Perseus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ferranti Perseus (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Pilot ACE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pilot ACE (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "English Electric DEUCE",
+   "aliases": [
+    "DEUCE"
+   ],
+   "judge": "race",
+   "evidence": "English Electric DEUCE (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Elliott 152",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elliott 152 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Elliott 153",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elliott 153 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "Elliott 405",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elliott 405 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "Elliott 803",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elliott 803 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Metrovick 950",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metrovick 950 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "TRADIC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TRADIC (Wikipedia Category:Transistorized computers (article titles))"
+  },
+  {
+   "name": "MESM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MESM (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "BESM",
+   "aliases": [
+    "BESM-1",
+    "BESM-2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BESM (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "Strela",
+   "aliases": [
+    "Strela computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Strela computer (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "M-1",
+   "aliases": [
+    "Automatic Digital Computer M-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Automatic Digital Computer M-1 (Wikipedia Category:Computer-related introductions in 1951 (article titles))"
+  },
+  {
+   "name": "Ural",
+   "aliases": [
+    "Ural series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ural series (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "Minsk-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Minsk-1 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "BESK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BESK (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "DASK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DASK (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "FACIT EDB",
+   "aliases": [
+    "FACIT EDB 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FACIT EDB (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "NUSSE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NUSSE (Wikipedia Category:1950s computers (article titles))"
+  },
+  {
+   "name": "SMIL",
+   "aliases": [
+    "SMIL (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMIL (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "ARRA",
+   "aliases": [
+    "ARRA (computer)",
+    "ARRA II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ARRA (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "ERMETH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ERMETH (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Mailüfterl",
+   "aliases": [
+    "Mailufterl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mailüfterl (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "FUJIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FUJIC (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "MUSASINO-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MUSASINO-1 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "FACOM 100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FACOM 100 (Wikipedia Category:1950s computers (article titles))"
+  },
+  {
+   "name": "FACOM 128",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FACOM 128 (Wikipedia Category:1950s computers (article titles))"
+  },
+  {
+   "name": "TIFRAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TIFRAC (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "TIFR Pilot Machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TIFR Pilot Machine (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "CIFA-1",
+   "aliases": [
+    "CIFA (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CIFA (computer) (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "CER-10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CER-10 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "Bull Gamma 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bull Gamma 3 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "Bull Gamma 60",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bull Gamma 60 (Wikipedia Category:1950s computers (article titles))"
+  },
+  {
+   "name": "CAB 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAB 2000 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "CAB 3000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAB 3000 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "Odra 1001",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odra 1001 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "ZEBRA",
+   "aliases": [
+    "ZEBRA (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ZEBRA (computer) (Wikipedia Category:Serial computers (article titles))"
+  },
+  {
+   "name": "ZRA 1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZRA 1 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "Bendix G-15",
+   "aliases": [
+    "G-15"
+   ],
+   "judge": "race",
+   "evidence": "Bendix G-15 (Wikipedia Category:Serial computers (article titles))"
+  },
+  {
+   "name": "LGP-30",
+   "aliases": [
+    "Librascope LGP-30"
+   ],
+   "judge": "race",
+   "evidence": "LGP-30 (Wikipedia Category:Serial computers (article titles))"
+  },
+  {
+   "name": "Datatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Datatron (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "ALWAC III-E",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ALWAC III-E (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "Burroughs 220",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Burroughs 220 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "IBM 650",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IBM 650 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "IBM 701",
+   "aliases": [
+    "Defense Calculator"
+   ],
+   "judge": "npe",
+   "evidence": "IBM 701 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "IBM 702",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM 702 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "IBM 704",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IBM 704 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "IBM 705",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM 705 (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "IBM 709",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBM 709 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "IBM NORC",
+   "aliases": [
+    "IBM Naval Ordnance Research Calculator",
+    "NORC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Naval Ordnance Research Calculator (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "IBM 305 RAMAC",
+   "aliases": [
+    "RAMAC"
+   ],
+   "judge": "race",
+   "evidence": "IBM 305 RAMAC (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "IBM 610",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM 610 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "UNIVAC I",
+   "aliases": [
+    "UNIVAC",
+    "UNIVAC 1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "UNIVAC 1102 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "UNIVAC II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UNIVAC II (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "UNIVAC 1101",
+   "aliases": [
+    "ERA Atlas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ERA Atlas (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "UNIVAC 1102",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNIVAC 1102 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "UNIVAC 1103",
+   "aliases": [
+    "UNIVAC 1103A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UNIVAC 1103 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "UNIVAC 1105",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNIVAC 1105 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "Remington Rand 409",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Remington Rand 409 (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "BIZMAC",
+   "aliases": [
+    "RCA BIZMAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BIZMAC (Wikipedia Category:1950s computers (article titles))"
+  },
+  {
+   "name": "RCA 501",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RCA 501 (Wikipedia Category:1950s computers (article titles))"
+  },
+  {
+   "name": "MOBIDIC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOBIDIC (Wikipedia Category:1950s computers (article titles))"
+  },
+  {
+   "name": "NCR 304",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NCR 304 (Wikipedia Category:Transistorized computers (article titles))"
+  },
+  {
+   "name": "Olivetti Elea",
+   "aliases": [
+    "Elea 9003"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Olivetti Elea (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "AN/FSQ-7",
+   "aliases": [
+    "AN/FSQ-7 Combat Direction Central",
+    "SAGE",
+    "Semi-Automatic Ground Environment"
+   ],
+   "judge": "race",
+   "evidence": "AN/FSQ-7 Combat Direction Central (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "AN/FSQ-8",
+   "aliases": [
+    "AN/FSQ-8 Combat Control Central"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-8 Combat Control Central (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "TX-0",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TX-0 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "TX-2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TX-2 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "SPEEDAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPEEDAC (Wikipedia Category:Vacuum tube computers (article titles))"
+  },
+  {
+   "name": "MADDIDA",
+   "aliases": [
+    "Magnetic Drum Digital Differential Analyzer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magnetic Drum Digital Differential Analyzer (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "MTC",
+   "aliases": [
+    "Memory Test Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MTC (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "WISC",
+   "aliases": [
+    "Wisconsin Integrally Synchronized Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wisconsin Integrally Synchronized Computer (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "PERM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PERM (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "Rice Institute Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rice Institute Computer (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "Cyclone",
+   "aliases": [
+    "Cyclone (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cyclone (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "OSAGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OSAGE (Wikipedia page: List of vacuum-tube computers (list entries))"
+  },
+  {
+   "name": "SAPO",
+   "aliases": [
+    "SAPO (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAPO (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "EMIDEC 1100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EMIDEC 1100 (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "DATAR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DATAR (Wikipedia Category:One-of-a-kind computers (article titles))"
+  },
+  {
+   "name": "GEORGE",
+   "aliases": [
+    "GEORGE (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GEORGE (computer) (Wikipedia Category:One-of-a-kind computers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Colossus",
+  "Manchester Baby",
+  "Z3"
+ ],
+ "bitflip_candidates": [
+  "Mailüfterl",
+  "Harwell Dekatron Computer",
+  "SAPO"
+ ]
+}

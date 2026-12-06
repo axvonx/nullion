@@ -1,0 +1,117 @@
+[
+ {
+  "name": "100.64.0.0/10",
+  "a": null,
+  "b": {
+   "name": "100.64.0.0/10",
+   "aliases": [
+    "IPv4 shared address space",
+    "100.64.0.0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "::ffff:0:0/96",
+  "a": {
+   "name": "::ffff:0:0/96",
+   "aliases": [
+    "ffff:0:0/96"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ffff:0:0/96 (Wikipedia page: IPv6 address (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "224.0.0.0",
+  "a": null,
+  "b": {
+   "name": "224.0.0.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.0/8–239.0.0.0/8 (Wikipedia page: List of assigned /8 IPv4 address blocks (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "224.0.0.107",
+  "a": null,
+  "b": {
+   "name": "224.0.0.107",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.0.107 (Wikipedia page: Multicast address (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "224.0.1.22",
+  "a": null,
+  "b": {
+   "name": "224.0.1.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.22 (Wikipedia page: Multicast address (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "224.0.1.35",
+  "a": null,
+  "b": {
+   "name": "224.0.1.35",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.35 (Wikipedia page: Multicast address (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "224.0.1.39",
+  "a": null,
+  "b": {
+   "name": "224.0.1.39",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.39 (Wikipedia page: Multicast address (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "224.0.1.41",
+  "a": null,
+  "b": {
+   "name": "224.0.1.41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.41 (Wikipedia page: Multicast address (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "224.0.1.129",
+  "a": null,
+  "b": {
+   "name": "224.0.1.129",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "224.0.1.129–132 (Wikipedia page: Multicast address (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "239.255.255.253",
+  "a": null,
+  "b": {
+   "name": "239.255.255.253",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "239.255.255.253 (Wikipedia page: Multicast address (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

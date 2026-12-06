@@ -1,0 +1,189 @@
+{
+ "apache-project": [
+  {
+   "name": "MRUnit",
+   "aliases": [
+    "Apache MRUnit"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic project, listed"
+  },
+  {
+   "name": "ODE",
+   "aliases": [
+    "Apache ODE"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic WS-BPEL engine"
+  },
+  {
+   "name": "OJB",
+   "aliases": [
+    "ObJectRelationalBridge",
+    "Apache OJB"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired ASF ORM project"
+  },
+  {
+   "name": "Oltu",
+   "aliases": [
+    "Apache Oltu"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic OAuth project"
+  },
+  {
+   "name": "Onami",
+   "aliases": [
+    "Apache Onami"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic Guice extensions project"
+  },
+  {
+   "name": "OODT",
+   "aliases": [
+    "Apache OODT"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF data management project"
+  },
+  {
+   "name": "ORO",
+   "aliases": [
+    "Apache ORO"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Jakarta regex project"
+  },
+  {
+   "name": "Polygene",
+   "aliases": [
+    "Apache Polygene"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic project, listed"
+  },
+  {
+   "name": "REEF",
+   "aliases": [
+    "Apache REEF"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic big data project"
+  },
+  {
+   "name": "Regexp",
+   "aliases": [
+    "Apache Regexp"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired Jakarta regex project"
+  },
+  {
+   "name": "River",
+   "aliases": [
+    "Apache River"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic Jini project"
+  },
+  {
+   "name": "Sentry",
+   "aliases": [
+    "Apache Sentry"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic Hadoop authorization project"
+  },
+  {
+   "name": "Stratos",
+   "aliases": [
+    "Apache Stratos"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic PaaS project"
+  },
+  {
+   "name": "Tajo",
+   "aliases": [
+    "Apache Tajo"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic data warehouse project"
+  },
+  {
+   "name": "Tiles",
+   "aliases": [
+    "Apache Tiles"
+   ],
+   "judge": "race",
+   "why": "Attic web templating project"
+  },
+  {
+   "name": "Trafodion",
+   "aliases": [
+    "Apache Trafodion"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic SQL-on-Hadoop project"
+  },
+  {
+   "name": "Twill",
+   "aliases": [
+    "Apache Twill"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic YARN abstraction project"
+  },
+  {
+   "name": "VXQuery",
+   "aliases": [
+    "Apache VXQuery"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic XML query project"
+  },
+  {
+   "name": "WS Muse",
+   "aliases": [
+    "Apache Muse"
+   ],
+   "judge": "heisenbug",
+   "why": "Attic WSRF project"
+  },
+  {
+   "name": "Log4net",
+   "aliases": [
+    "Apache log4net"
+   ],
+   "judge": "race",
+   "why": "Listed Logging Services subproject"
+  },
+  {
+   "name": "Log4cxx",
+   "aliases": [
+    "Apache log4cxx"
+   ],
+   "judge": "race",
+   "why": "Listed Logging Services subproject"
+  },
+  {
+   "name": "Rivet",
+   "aliases": [
+    "Apache Rivet"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Tcl project, listed"
+  },
+  {
+   "name": "Websh",
+   "aliases": [
+    "Apache Websh"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Tcl project, listed"
+  }
+ ]
+}

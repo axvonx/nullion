@@ -1,0 +1,3352 @@
+{
+ "ruby-gem": [
+  {
+   "name": "rails",
+   "aliases": [
+    "ruby on rails"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "rake",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bundler",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "rspec",
+   "aliases": [
+    "rspec-core"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "nokogiri",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "puma",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "activerecord",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sinatra",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rubocop",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "minitest",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "json",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pry",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "jekyll",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "capybara",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "thor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mysql2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sqlite3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "redis",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sequel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "jwt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "omniauth",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pundit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "faker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "faraday",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "httparty",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rest-client",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "simplecov",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "webmock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "vcr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mocha",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "byebug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "capistrano",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "selenium-webdriver",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cocoapods",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "activesupport",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "actionpack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "actionmailer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "activejob",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "activemodel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "activestorage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "actioncable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "actionmailbox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "actiontext",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "actionview",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "railties",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rack-test",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rack-protection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rack-session",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rackup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rspec-expectations",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rspec-mocks",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rspec-support",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rspec-rails",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "shoulda-matchers",
+   "aliases": [
+    "shoulda"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "i18n",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "addressable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "concurrent-ruby",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "connection_pool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tzinfo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "zeitwerk",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "globalid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "builder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mime-types",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mime-types-data",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mini_mime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "marcel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mini_portile2",
+   "aliases": [
+    "mini_portile"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "multi_json",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "loofah",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rails-html-sanitizer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rails-dom-testing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crass",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "racc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rainbow",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "yard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "parser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rubocop-ast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rubocop-performance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "standard",
+   "aliases": [
+    "standardrb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ruby-progressbar",
+   "aliases": [
+    "progressbar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "rubyzip",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ffi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eventmachine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nio4r",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "websocket-driver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "websocket-extensions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "excon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "typhoeus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ethon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net-ssh",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "net-scp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "net-sftp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "net-http",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net-imap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net-smtp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net-pop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net-protocol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "netrc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "public_suffix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "domain_name",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "http-cookie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multipart-post",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "faraday-net_http",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mustermann",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tilt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "temple",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "haml",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "erubi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "liquid",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "kramdown",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "redcarpet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rouge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "coderay",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sass",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sassc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "uglifier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "execjs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sprockets",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sprockets-rails",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jbuilder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "listen",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rb-inotify",
+   "aliases": [
+    "inotify"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "rb-fsevent",
+   "aliases": [
+    "fsevent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "method_source",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "diff-lcs",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "docile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "simplecov-html",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "simplecov_json_formatter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hashie",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "highline",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "optimist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "slop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "parallel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pastel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tty-color",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tty-prompt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "terminal-table",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-display_width",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "regexp_parser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "reline",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "irb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "debug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rbs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prism",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "psych",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rexml",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "csv",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bigdecimal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "date",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "base64",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "benchmark",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "drb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "erb",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "io-console",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "logger",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "matrix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mutex_m",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "observer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ostruct",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prettyprint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "securerandom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "singleton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stringio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "strscan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "timeout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tsort",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "uri",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ruby2_keywords",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "forwardable",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "msgpack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "jmespath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "json_pure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "json-schema",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "childprocess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xpath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "octokit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sawyer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "xcodeproj",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "claide",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cocoapods-core",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "molinillo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "nanaimo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "colorator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mercenary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pathutil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "safe_yaml",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jekyll-feed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jekyll-seo-tag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jekyll-sass-converter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jekyll-watch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "awesome_print",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dotenv",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "timecop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "database_cleaner",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "dalli",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bunny",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bootsnap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pry-byebug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ruby-lsp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "solargraph",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "redis-client",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "request_store",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "curb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hitimes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thrift",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "grpc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "google-protobuf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aws-sigv4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aws-eventstream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "aws-partitions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dry-core",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dry-inflector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dry-logic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dry-types",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dry-struct",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hpricot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "camping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "jekyll-sitemap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cucumber",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "unicorn",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "guard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "foreman",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mechanize",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "arel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "chronic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "colorize",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "daemons",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "erubis",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "gettext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hoe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "htmlentities",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "http",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "http_parser.rb",
+   "aliases": [
+    "http_parser",
+    "http_parser_rb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "kramdown-parser-gfm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "launchy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mustache",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net-ftp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oauth",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "redcloth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ruby_parser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sass-embedded",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sexp_processor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thread_safe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unf_ext",
+   "aliases": [
+    "unf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "will_paginate",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "zentest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "tins",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "term-ansicolor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "yajl",
+   "aliases": [
+    "yajl-ruby"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "trollop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "uuidtools",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "plist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "posix-spawn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pkg-config",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fiddle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "forwardable-extended",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "em-websocket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sass-listen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "sidekiq",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "factory_bot",
+   "aliases": [
+    "factory_girl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "factory_bot_rails",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bcrypt",
+   "aliases": [
+    "bcrypt-ruby"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "chef",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "thin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "resque",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "delayed_job",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mongo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fluentd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oj",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "stackprof",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "parslet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "coffee-script",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fakeweb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jeweler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bson",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "turbolinks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "doorkeeper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "graphql",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "puppet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "facter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ohai",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mongrel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "polyglot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "devise",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "passenger",
+   "aliases": [
+    "phusion passenger"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "metasploit-framework",
+   "aliases": [
+    "metasploit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "watir",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "padrino",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "grape",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "net-ldap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "httpclient",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "httpx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "oauth2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "warden",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "slim",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "asciidoctor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "roda",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rodauth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "shrine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "view_component",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "binding_of_caller",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sass-rails",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "coffee-rails",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "jquery-rails",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "web-console",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "webpacker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "spring",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "test-unit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "prawn",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "pdf-reader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rubocop-rails",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rubocop-minitest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kamal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rake-compiler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sshkit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bindata",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "useragent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "colored2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "importmap-rails",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "commonmarker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rack-attack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rack-cache",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "http-accept",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "http-form_data",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "net-http-persistent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "faraday-multipart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "faraday-retry",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "faraday_middleware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "simpleidn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mini_magick",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "image_processing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ruby-vips",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "chunky_png",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rqrcode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rqrcode_core",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "rotp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pdf-core",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ttfunk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "afm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ascii85",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "hashery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "jaro_winkler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unicode-emoji",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "tty-screen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tty-cursor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tty-command",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "tty-reader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "commander",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "cocoapods-downloader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "CFPropertyList",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "fastlane",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "airbrussh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "bcrypt_pbkdf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ed25519",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rbnacl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "googleapis-common-protos-types",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "amq-protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "elasticsearch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "elasticsearch-api",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "elasticsearch-transport",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "elastic-transport",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "docker-api",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "fog-core",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fog-json",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "formatador",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "acts_as_list",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sanitize",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "climate_control",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "memoist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "hashdiff",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "crack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multi_xml",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "libxml-ruby",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "ox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tomlrb",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "xml-simple",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cgi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "digest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fileutils",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "getoptlong",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "resolv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pstore",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "ipaddr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "zlib",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "abbrev",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "nkf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "syslog",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "openssl",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "did_you_mean",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "power_assert",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "typeprof",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ruby2ruby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "language_server-protocol",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "syntax_tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "prettier_print",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ruby-prof",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "benchmark-ips",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "fast_gettext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "locale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mixlib-shellout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mixlib-config",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chef-utils",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rubyntlm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "dry-monads",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "virtus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "equalizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "coercible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "axiom-types",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "descendants_tracker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ice_nine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "async",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "console",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "io-event",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fiber-local",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "traces",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "timers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "cri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "protobuf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "i18n-tasks",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "terminal-notifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "observable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gherkin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "reek",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "authlogic",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "linecache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "columnize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "memoizable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "version_gem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "snaky_hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "hiredis",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flexmock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "friendly_id",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "kgio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "test-kitchen",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "berkshelf",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "minitar",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "hiera",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "draper",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "pagy",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "dotenv-rails",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "git",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "winrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "rack-proxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "responders",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rspec-its",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "geocoder",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "sigdump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "little-plugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "rails",
+    "b": "railties",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "rspec-rails",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "rails-html-sanitizer",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "rails-dom-testing",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "sprockets-rails",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "factory_bot_rails",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "sass-rails",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "coffee-rails",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "jquery-rails",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "rubocop-rails",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "importmap-rails",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "rr",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rails",
+    "b": "dotenv-rails",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rake",
+    "b": "rake-compiler",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rspec",
+    "b": "rspec-expectations",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rspec",
+    "b": "rspec-mocks",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rspec",
+    "b": "rspec-support",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rspec",
+    "b": "rspec-rails",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rspec",
+    "b": "rspec-its",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack",
+    "b": "rack-test",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack",
+    "b": "rack-protection",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack",
+    "b": "rack-session",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack",
+    "b": "rackup",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rack",
+    "b": "rack-attack",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack",
+    "b": "rack-cache",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack",
+    "b": "rack-proxy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rubocop",
+    "b": "rubocop-ast",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rubocop",
+    "b": "rubocop-performance",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rubocop",
+    "b": "rubocop-rails",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rubocop",
+    "b": "rubocop-minitest",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "minitest",
+    "b": "rubocop-minitest",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "json",
+    "b": "multi_json",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "json",
+    "b": "simplecov_json_formatter",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "json",
+    "b": "json_pure",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "json",
+    "b": "json-schema",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "json",
+    "b": "fog-json",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pry",
+    "b": "pry-byebug",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "jekyll",
+    "b": "jekyll-feed",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "jekyll",
+    "b": "jekyll-seo-tag",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jekyll",
+    "b": "jekyll-sass-converter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jekyll",
+    "b": "jekyll-watch",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "jekyll",
+    "b": "jekyll-sitemap",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "redis",
+    "b": "redis-client",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "faraday",
+    "b": "faraday-net_http",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "faraday",
+    "b": "faraday-multipart",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "faraday",
+    "b": "faraday-retry",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "faraday",
+    "b": "faraday_middleware",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "httparty",
+    "b": "http",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rest-client",
+    "b": "redis-client",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "simplecov",
+    "b": "simplecov-html",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "simplecov",
+    "b": "simplecov_json_formatter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "byebug",
+    "b": "pry-byebug",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cocoapods",
+    "b": "cocoapods-core",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cocoapods",
+    "b": "cocoapods-downloader",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "actionmailer",
+    "b": "actioncable",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "actionmailer",
+    "b": "actionmailbox",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack-test",
+    "b": "rack-attack",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack-protection",
+    "b": "rack-attack",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack-session",
+    "b": "rack-attack",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rspec-rails",
+    "b": "rr",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rspec-rails",
+    "b": "rspec-its",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "i18n",
+    "b": "i18n-tasks",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mime-types",
+    "b": "mime-types-data",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "parser",
+    "b": "regexp_parser",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "parser",
+    "b": "http_parser.rb",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "parser",
+    "b": "kramdown-parser-gfm",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "parser",
+    "b": "ruby_parser",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "parser",
+    "b": "parslet",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ast",
+    "b": "rubocop-ast",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rubocop-ast",
+    "b": "rubocop-rails",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rubyzip",
+    "b": "ruby-vips",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-ssh",
+    "b": "net-protocol",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-scp",
+    "b": "net-sftp",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-scp",
+    "b": "net-smtp",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-scp",
+    "b": "net-protocol",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-sftp",
+    "b": "net-smtp",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-sftp",
+    "b": "net-protocol",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-sftp",
+    "b": "net-ftp",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-http",
+    "b": "net-protocol",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-http",
+    "b": "faraday-net_http",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-http",
+    "b": "http",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "net-http",
+    "b": "net-ftp",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-http",
+    "b": "net-http-persistent",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-imap",
+    "b": "net-protocol",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-smtp",
+    "b": "net-protocol",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-smtp",
+    "b": "net-ftp",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-pop",
+    "b": "net-protocol",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-protocol",
+    "b": "faraday-net_http",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-protocol",
+    "b": "net-ftp",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-protocol",
+    "b": "net-ldap",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "net-protocol",
+    "b": "net-http-persistent",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http-cookie",
+    "b": "http",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "faraday-net_http",
+    "b": "http",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "faraday-net_http",
+    "b": "net-http-persistent",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "erubi",
+    "b": "erubis",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "kramdown",
+    "b": "kramdown-parser-gfm",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "sass",
+    "b": "sassc",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "sass",
+    "b": "jekyll-sass-converter",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sass",
+    "b": "sass-embedded",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "sass",
+    "b": "sass-listen",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sass",
+    "b": "sass-rails",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "sprockets",
+    "b": "sprockets-rails",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "listen",
+    "b": "sass-listen",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "hashie",
+    "b": "hashery",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "benchmark",
+    "b": "benchmark-ips",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "io-console",
+    "b": "console",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "observer",
+    "b": "observable",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "pp",
+    "b": "passenger",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pp",
+    "b": "prettier_print",
+    "score": 1.85,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "prettyprint",
+    "b": "prettier_print",
+    "score": 1.5,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "forwardable",
+    "b": "forwardable-extended",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "dotenv",
+    "b": "dotenv-rails",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "google-protobuf",
+    "b": "protobuf",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "colorize",
+    "b": "colored2",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "gettext",
+    "b": "fast_gettext",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "http_parser.rb",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "httpclient",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "httpx",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "http-accept",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "http-form_data",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "http",
+    "b": "net-http-persistent",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "oauth",
+    "b": "oauth2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "factory_bot",
+    "b": "factory_bot_rails",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bcrypt",
+    "b": "bcrypt_pbkdf",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "chef",
+    "b": "chef-utils",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "roda",
+    "b": "rodauth",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "web-console",
+    "b": "console",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rubocop-rails",
+    "b": "rr",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack-attack",
+    "b": "rack-cache",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rack-attack",
+    "b": "rack-proxy",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rqrcode",
+    "b": "rqrcode_core",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "elasticsearch",
+    "b": "elasticsearch-api",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "elasticsearch",
+    "b": "elasticsearch-transport",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "elasticsearch-api",
+    "b": "elasticsearch-transport",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elasticsearch-transport",
+    "b": "elastic-transport",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "ruby-gem": [
+   "Ruby",
+   "gem",
+   "RubyGems"
+  ]
+ }
+}

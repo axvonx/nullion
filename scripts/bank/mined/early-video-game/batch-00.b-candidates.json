@@ -1,0 +1,305 @@
+{
+ "early-video-game": [
+  {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Adventure",
+    "open-adventure",
+    "ADVENT"
+   ],
+   "judge": "npe",
+   "evidence": "adventure (NetBSD/src/games (dir names))"
+  },
+  {
+   "name": "Hunt the Wumpus",
+   "aliases": [
+    "Wumpus",
+    "wump"
+   ],
+   "judge": "leak",
+   "evidence": "wump (NetBSD/src/games (dir names))"
+  },
+  {
+   "name": "Star Trek",
+   "aliases": [
+    "Trek",
+    "Star Trek (1971)"
+   ],
+   "judge": "leak",
+   "evidence": "trek (NetBSD/src/games (dir names))"
+  },
+  {
+   "name": "Zork",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zork (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Bertie the Brain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bertie the Brain (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Bouncing Ball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bouncing Ball (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Chase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chase (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Cathode-ray tube amusement device",
+   "aliases": [
+    "Cathode ray tube amusement device"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cathode-ray tube amusement device (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Darwin (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Decwar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Decwar (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Empire",
+   "aliases": [
+    "vms-empire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "games/vms-empire (Repology freebsd category games (package names))"
+  },
+  {
+   "name": "Galaxy Game",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Galaxy Game (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "HAUNT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HAUNT (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Hamurabi",
+   "aliases": [
+    "Hammurabi"
+   ],
+   "judge": "race",
+   "evidence": "Hamurabi (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Lemonade Stand",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lemonade Stand (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Lunar Lander",
+   "aliases": [
+    "Lunar",
+    "lander",
+    "moonlander"
+   ],
+   "judge": "race",
+   "evidence": "games/lander (Repology freebsd category games (package names))"
+  },
+  {
+   "name": "MUD1",
+   "aliases": [
+    "MUD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MUD1 (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Marienbad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Marienbad (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Maze War",
+   "aliases": [
+    "Maze"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maze (1973 video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Mission Thunderbolt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mission Thunderbolt (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Mugwump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mugwump (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "OXO",
+   "aliases": [
+    "Noughts and Crosses"
+   ],
+   "judge": "leak",
+   "evidence": "OXO (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Space Travel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Space Travel (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Spacewar!",
+   "aliases": [
+    "Spacewar",
+    "pyspacewar"
+   ],
+   "judge": "off-by-one",
+   "evidence": "games/pyspacewar (Repology freebsd category games (package names))"
+  },
+  {
+   "name": "Tanktics",
+   "aliases": [
+    "Tanktics: Computer Game of Armored Combat on the Eastern Front"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tanktics: Computer Game of Armored Combat on the Eastern Front (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Tennis for Two",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Tennis for Two (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "The Cottage",
+   "aliases": [
+    "Cottage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Cottage (video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "npe",
+   "evidence": "The Oregon Trail (1971 video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "The Sumerian Game",
+   "aliases": [
+    "Sumerian Game"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Sumerian Game (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Trek73",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trek73 (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Wander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wander (1974 video game) (Wikipedia Category:Early history of video games (article titles))"
+  },
+  {
+   "name": "Avatar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Avatar (1979 video game) (Wikipedia Category:Mainframe games (article titles))"
+  },
+  {
+   "name": "Airfight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Airfight (Wikipedia Category:Mainframe games (article titles))"
+  },
+  {
+   "name": "dnd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dnd (1975 video game) (Wikipedia Category:Mainframe games (article titles))"
+  },
+  {
+   "name": "Moria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "games/moria (Repology freebsd category games (package names))"
+  },
+  {
+   "name": "Oubliette",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oubliette (video game) (Wikipedia Category:Mainframe games (article titles))"
+  },
+  {
+   "name": "Panther",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Panther (1975 video game) (Wikipedia Category:Mainframe games (article titles))"
+  },
+  {
+   "name": "Pedit5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pedit5 (Wikipedia Category:Mainframe games (article titles))"
+  },
+  {
+   "name": "Spasim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spasim (Wikipedia Category:Mainframe games (article titles))"
+  },
+  {
+   "name": "Dungeon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "games/dungeon (Repology freebsd category games (package names))"
+  },
+  {
+   "name": "Aklabeth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "games/aklabeth (Repology freebsd category games (package names))"
+  },
+  {
+   "name": "Star Traders",
+   "aliases": [
+    "star_traders"
+   ],
+   "judge": "heisenbug",
+   "evidence": "games/star_traders (Repology freebsd category games (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "Zork",
+  "Hunt the Wumpus",
+  "OXO"
+ ],
+ "bitflip_candidates": [
+  "Cathode-ray tube amusement device",
+  "Spasim",
+  "Mugwump"
+ ]
+}

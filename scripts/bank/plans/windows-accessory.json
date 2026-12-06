@@ -1,0 +1,76 @@
+{
+ "listings": [
+  {
+   "repo": "reactos/reactos",
+   "path": "base/applications",
+   "type": "dir"
+  },
+  {
+   "repo": "reactos/reactos",
+   "path": "base/applications/cmdutils",
+   "type": "dir"
+  },
+  {
+   "repo": "reactos/reactos",
+   "path": "base/applications/network",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:Windows components",
+  "Category:Microsoft games",
+  "Category:Windows commands",
+  "Category:Windows 7",
+  "Category:Windows media players",
+  "Category:Windows Live",
+  "Category:Windows web browsers",
+  "Category:Internet Explorer",
+  "Category:Microsoft Windows multimedia technology"
+ ],
+ "context": [
+  "Windows"
+ ],
+ "covers": {
+  "accessories and editors": [
+   "Category:Windows components",
+   "Category:Windows 7",
+   "reactos/reactos/base/applications"
+  ],
+  "bundled games": [
+   "Category:Microsoft games",
+   "reactos/reactos/base/applications"
+  ],
+  "communication and internet": [
+   "Category:Windows components",
+   "Category:Internet Explorer",
+   "Category:Windows web browsers",
+   "Category:Windows Live",
+   "reactos/reactos/base/applications/network"
+  ],
+  "multimedia": [
+   "Category:Windows components",
+   "Category:Windows media players",
+   "Category:Microsoft Windows multimedia technology",
+   "Category:Windows Live",
+   "reactos/reactos/base/applications"
+  ],
+  "system utilities users run directly": [
+   "Category:Windows components",
+   "Category:Windows commands",
+   "reactos/reactos/base/applications",
+   "reactos/reactos/base/applications/cmdutils",
+   "reactos/reactos/base/applications/network",
+   "src/microsoft-terminal"
+  ],
+  "bundled Store-era apps": [
+   "Category:Windows components",
+   "Category:Windows 7",
+   "Category:Windows Live"
+  ],
+  "desktop gadgets and helpers": [
+   "Category:Windows components",
+   "Category:Windows 7",
+   "reactos/reactos/base/applications"
+  ]
+ }
+}

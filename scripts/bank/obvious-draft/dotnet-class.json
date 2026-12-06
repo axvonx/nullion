@@ -1,0 +1,245 @@
+[
+ {
+  "name": "Console",
+  "aliases": [
+   "System.Console"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Math",
+  "aliases": [
+   "System.Math"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Convert",
+  "aliases": [
+   "System.Convert"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Environment",
+  "aliases": [
+   "System.Environment"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GC",
+  "aliases": [
+   "System.GC",
+   "garbage collector"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Object",
+  "aliases": [
+   "System.Object"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "String",
+  "aliases": [
+   "System.String"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Array",
+  "aliases": [
+   "System.Array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Type",
+  "aliases": [
+   "System.Type"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Random",
+  "aliases": [
+   "System.Random"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Enum",
+  "aliases": [
+   "System.Enum"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Stopwatch",
+  "aliases": [
+   "System.Diagnostics.Stopwatch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "List",
+  "aliases": [
+   "List<T>",
+   "System.Collections.Generic.List"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Dictionary",
+  "aliases": [
+   "Dictionary<TKey,TValue>",
+   "System.Collections.Generic.Dictionary"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HashSet",
+  "aliases": [
+   "HashSet<T>"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Queue",
+  "aliases": [
+   "Queue<T>"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Stack",
+  "aliases": [
+   "Stack<T>"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "StringBuilder",
+  "aliases": [
+   "System.Text.StringBuilder"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Regex",
+  "aliases": [
+   "System.Text.RegularExpressions.Regex",
+   "regular expression"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Encoding",
+  "aliases": [
+   "System.Text.Encoding"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "File",
+  "aliases": [
+   "System.IO.File"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Path",
+  "aliases": [
+   "System.IO.Path"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Stream",
+  "aliases": [
+   "System.IO.Stream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HttpClient",
+  "aliases": [
+   "System.Net.Http.HttpClient"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Directory",
+  "aliases": [
+   "System.IO.Directory"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "StreamReader",
+  "aliases": [
+   "System.IO.StreamReader"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "System.Threading.Thread"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Task",
+  "aliases": [
+   "System.Threading.Tasks.Task"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Parallel",
+  "aliases": [
+   "System.Threading.Tasks.Parallel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ThreadPool",
+  "aliases": [
+   "System.Threading.ThreadPool"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Timer",
+  "aliases": [
+   "System.Threading.Timer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DateTime",
+  "aliases": [
+   "System.DateTime"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TimeSpan",
+  "aliases": [
+   "System.TimeSpan"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Guid",
+  "aliases": [
+   "System.Guid",
+   "uuid"
+  ],
+  "tier": "npe"
+ }
+]

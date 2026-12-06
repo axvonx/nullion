@@ -1,0 +1,1674 @@
+{
+ "IRQL_NOT_LESS_OR_EQUAL": {
+  "score": 4.27,
+  "confidence": 0.5
+ },
+ "SYSTEM_SERVICE_EXCEPTION": {
+  "score": 3.07,
+  "confidence": 0.59
+ },
+ "PAGE_FAULT_IN_NONPAGED_AREA": {
+  "score": 3.82,
+  "confidence": 0.43
+ },
+ "INACCESSIBLE_BOOT_DEVICE": {
+  "score": 3.65,
+  "confidence": 0.46
+ },
+ "CRITICAL_PROCESS_DIED": {
+  "score": 3.27,
+  "confidence": 0.54
+ },
+ "MEMORY_MANAGEMENT": {
+  "score": 3.61,
+  "confidence": 0.5
+ },
+ "KMODE_EXCEPTION_NOT_HANDLED": {
+  "score": 3.19,
+  "confidence": 0.54
+ },
+ "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED": {
+  "score": 3.31,
+  "confidence": 0.5
+ },
+ "KERNEL_MODE_EXCEPTION_NOT_HANDLED": {
+  "score": 3.04,
+  "confidence": 0.54
+ },
+ "DRIVER_IRQL_NOT_LESS_OR_EQUAL": {
+  "score": 3.69,
+  "confidence": 0.48
+ },
+ "UNMOUNTABLE_BOOT_VOLUME": {
+  "score": 2.69,
+  "confidence": 0.58
+ },
+ "VIDEO_TDR_FAILURE": {
+  "score": 2.75,
+  "confidence": 0.58
+ },
+ "KERNEL_SECURITY_CHECK_FAILURE": {
+  "score": 2.99,
+  "confidence": 0.59
+ },
+ "BAD_POOL_HEADER": {
+  "score": 2.47,
+  "confidence": 0.55
+ },
+ "NTFS_FILE_SYSTEM": {
+  "score": 2.83,
+  "confidence": 0.57
+ },
+ "PFN_LIST_CORRUPT": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "CRITICAL_SERVICE_FAILED": {
+  "score": 2.09,
+  "confidence": 0.55
+ },
+ "KERNEL_STACK_INPAGE_ERROR": {
+  "score": 2.36,
+  "confidence": 0.55
+ },
+ "KERNEL_DATA_INPAGE_ERROR": {
+  "score": 2.74,
+  "confidence": 0.57
+ },
+ "ATTEMPTED_WRITE_TO_READONLY_MEMORY": {
+  "score": 2.41,
+  "confidence": 0.52
+ },
+ "BAD_POOL_CALLER": {
+  "score": 2.1,
+  "confidence": 0.6
+ },
+ "CRITICAL_OBJECT_TERMINATION": {
+  "score": 2.08,
+  "confidence": 0.59
+ },
+ "VIDEO_TDR_TIMEOUT_DETECTED": {
+  "score": 2.01,
+  "confidence": 0.6
+ },
+ "WHEA_UNCORRECTABLE_ERROR": {
+  "score": 2.54,
+  "confidence": 0.56
+ },
+ "DPC_WATCHDOG_VIOLATION": {
+  "score": 3.1,
+  "confidence": 0.58
+ },
+ "UNEXPECTED_STORE_EXCEPTION": {
+  "score": 2.53,
+  "confidence": 0.54
+ },
+ "IRQL_NOT_DISPATCH_LEVEL": {
+  "score": 3.24,
+  "confidence": 0.59
+ },
+ "IRQL_NOT_GREATER_OR_EQUAL": {
+  "score": 3.53,
+  "confidence": 0.54
+ },
+ "SPIN_LOCK_ALREADY_OWNED": {
+  "score": 1.2,
+  "confidence": 0.65
+ },
+ "DATA_BUS_ERROR": {
+  "score": 1.72,
+  "confidence": 0.51
+ },
+ "PHASE1_INITIALIZATION_FAILED": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "NO_MORE_IRP_STACK_LOCATIONS": {
+  "score": 1.85,
+  "confidence": 0.49
+ },
+ "INTERRUPT_EXCEPTION_NOT_HANDLED": {
+  "score": 2.33,
+  "confidence": 0.53
+ },
+ "NO_MORE_SYSTEM_PTES": {
+  "score": 2.19,
+  "confidence": 0.55
+ },
+ "MULTIPLE_IRP_COMPLETE_REQUESTS": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "IRQL_GT_ZERO_AT_SYSTEM_SERVICE": {
+  "score": 1.84,
+  "confidence": 0.48
+ },
+ "FATAL_UNHANDLED_HARD_ERROR": {
+  "score": 0.9,
+  "confidence": 0.67
+ },
+ "NO_PAGES_AVAILABLE": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "REGISTRY_ERROR": {
+  "score": 2.16,
+  "confidence": 0.55
+ },
+ "UNSUPPORTED_PROCESSOR": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "BAD_SYSTEM_CONFIG_INFO": {
+  "score": 2.65,
+  "confidence": 0.53
+ },
+ "MISMATCHED_HAL": {
+  "score": 1.67,
+  "confidence": 0.57
+ },
+ "INSTALL_MORE_MEMORY": {
+  "score": 1.86,
+  "confidence": 0.43
+ },
+ "UNEXPECTED_KERNEL_MODE_TRAP": {
+  "score": 2.75,
+  "confidence": 0.45
+ },
+ "NMI_HARDWARE_FAILURE": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "SYSTEM_LICENSE_VIOLATION": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "MACHINE_CHECK_EXCEPTION": {
+  "score": 1.82,
+  "confidence": 0.51
+ },
+ "DRIVER_POWER_STATE_FAILURE": {
+  "score": 2.67,
+  "confidence": 0.58
+ },
+ "INTERNAL_POWER_ERROR": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "ACPI_BIOS_ERROR": {
+  "score": 1.69,
+  "confidence": 0.58
+ },
+ "VIDEO_DRIVER_INIT_FAILURE": {
+  "score": 1.97,
+  "confidence": 0.6
+ },
+ "ATTEMPTED_SWITCH_FROM_DPC": {
+  "score": 1.18,
+  "confidence": 0.66
+ },
+ "MUTEX_ALREADY_OWNED": {
+  "score": 1.38,
+  "confidence": 0.63
+ },
+ "WINLOGON_FATAL_ERROR": {
+  "score": 1.92,
+  "confidence": 0.42
+ },
+ "SPECIAL_POOL_DETECTED_MEMORY_CORRUPTION": {
+  "score": 2.12,
+  "confidence": 0.58
+ },
+ "DRIVER_VERIFIER_DETECTED_VIOLATION": {
+  "score": 2.06,
+  "confidence": 0.58
+ },
+ "DRIVER_CAUGHT_MODIFYING_FREED_POOL": {
+  "score": 1.42,
+  "confidence": 0.64
+ },
+ "DRIVER_VERIFIER_IOMANAGER_VIOLATION": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATIONS": {
+  "score": 1.21,
+  "confidence": 0.63
+ },
+ "DRIVER_PAGE_FAULT_BEYOND_END_OF_ALLOCATION": {
+  "score": 1.8,
+  "confidence": 0.52
+ },
+ "THREAD_STUCK_IN_DEVICE_DRIVER": {
+  "score": 1.83,
+  "confidence": 0.53
+ },
+ "HARDWARE_INTERRUPT_STORM": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "DISORDERLY_SHUTDOWN": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "DRIVER_OVERRAN_STACK_BUFFER": {
+  "score": 2.12,
+  "confidence": 0.58
+ },
+ "ATTEMPTED_EXECUTE_OF_NOEXECUTE_MEMORY": {
+  "score": 1.58,
+  "confidence": 0.58
+ },
+ "BUGCODE_USB_DRIVER": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "CLOCK_WATCHDOG_TIMEOUT": {
+  "score": 2.38,
+  "confidence": 0.54
+ },
+ "VIDEO_MEMORY_MANAGEMENT_INTERNAL": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "VIDEO_DXGKRNL_FATAL_ERROR": {
+  "score": 2.05,
+  "confidence": 0.61
+ },
+ "VIDEO_SCHEDULER_INTERNAL_ERROR": {
+  "score": 2.27,
+  "confidence": 0.62
+ },
+ "WHEA_INTERNAL_ERROR": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "KERNEL_MODE_HEAP_CORRUPTION": {
+  "score": 1.83,
+  "confidence": 0.52
+ },
+ "VIDEO_ENGINE_TIMEOUT_DETECTED": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "SECURE_BOOT_VIOLATION": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "DRIVER_PNP_WATCHDOG": {
+  "score": 2.16,
+  "confidence": 0.6
+ },
+ "HYPERVISOR_ERROR": {
+  "score": 1.47,
+  "confidence": 0.65
+ },
+ "APC_INDEX_MISMATCH": {
+  "score": 1.61,
+  "confidence": 0.56
+ },
+ "DEVICE_QUEUE_NOT_BUSY": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "INVALID_AFFINITY_SET": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "INVALID_DATA_ACCESS_TRAP": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "INVALID_PROCESS_ATTACH_ATTEMPT": {
+  "score": 1.87,
+  "confidence": 0.47
+ },
+ "INVALID_PROCESS_DETACH_ATTEMPT": {
+  "score": 1.62,
+  "confidence": 0.55
+ },
+ "INVALID_SOFTWARE_INTERRUPT": {
+  "score": 1.22,
+  "confidence": 0.62
+ },
+ "NO_EXCEPTION_HANDLING_SUPPORT": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "MAXIMUM_WAIT_OBJECTS_EXCEEDED": {
+  "score": 1.37,
+  "confidence": 0.6
+ },
+ "MUTEX_LEVEL_NUMBER_VIOLATION": {
+  "score": 1.64,
+  "confidence": 0.56
+ },
+ "NO_USER_MODE_CONTEXT": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "SPIN_LOCK_NOT_OWNED": {
+  "score": 1.51,
+  "confidence": 0.57
+ },
+ "THREAD_NOT_MUTEX_OWNER": {
+  "score": 0.96,
+  "confidence": 0.69
+ },
+ "TRAP_CAUSE_UNKNOWN": {
+  "score": 1.02,
+  "confidence": 0.65
+ },
+ "EMPTY_THREAD_REAPER_LIST": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "CREATE_DELETE_LOCK_NOT_LOCKED": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "LAST_CHANCE_CALLED_FROM_KMODE": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "CID_HANDLE_CREATION": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "CID_HANDLE_DELETION": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "REFERENCE_BY_POINTER": {
+  "score": 1.2,
+  "confidence": 0.64
+ },
+ "PFN_SHARE_COUNT": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "PFN_REFERENCE_COUNT": {
+  "score": 1.65,
+  "confidence": 0.52
+ },
+ "NO_SPIN_LOCK_AVAILABLE": {
+  "score": 1.21,
+  "confidence": 0.63
+ },
+ "SHARED_RESOURCE_CONV_ERROR": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "KERNEL_APC_PENDING_DURING_EXIT": {
+  "score": 1.21,
+  "confidence": 0.65
+ },
+ "QUOTA_UNDERFLOW": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "FILE_SYSTEM": {
+  "score": 2.37,
+  "confidence": 0.5
+ },
+ "FAT_FILE_SYSTEM": {
+  "score": 1.84,
+  "confidence": 0.5
+ },
+ "NPFS_FILE_SYSTEM": {
+  "score": 0.93,
+  "confidence": 0.66
+ },
+ "CDFS_FILE_SYSTEM": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "RDR_FILE_SYSTEM": {
+  "score": 1.15,
+  "confidence": 0.67
+ },
+ "CORRUPT_ACCESS_TOKEN": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "SECURITY_SYSTEM": {
+  "score": 1.13,
+  "confidence": 0.61
+ },
+ "INCONSISTENT_IRP": {
+  "score": 1.45,
+  "confidence": 0.57
+ },
+ "PANIC_STACK_SWITCH": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "PORT_DRIVER_INTERNAL": {
+  "score": 1.27,
+  "confidence": 0.65
+ },
+ "SCSI_DISK_DRIVER_INTERNAL": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "INSTRUCTION_BUS_ERROR": {
+  "score": 1.02,
+  "confidence": 0.66
+ },
+ "SET_OF_INVALID_CONTEXT": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "PHASE0_INITIALIZATION_FAILED": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "UNEXPECTED_INITIALIZATION_CALL": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "CACHE_MANAGER": {
+  "score": 1.62,
+  "confidence": 0.57
+ },
+ "DEVICE_REFERENCE_COUNT_NOT_ZERO": {
+  "score": 0.99,
+  "confidence": 0.66
+ },
+ "FLOPPY_INTERNAL_ERROR": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "SERIAL_DRIVER_INTERNAL": {
+  "score": 1.34,
+  "confidence": 0.62
+ },
+ "SYSTEM_EXIT_OWNED_MUTEX": {
+  "score": 1.66,
+  "confidence": 0.56
+ },
+ "SYSTEM_UNWIND_PREVIOUS_USER": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "INTERRUPT_UNWIND_ATTEMPTED": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "MULTIPROCESSOR_CONFIGURATION_NOT_SUPPORTED": {
+  "score": 1.78,
+  "confidence": 0.47
+ },
+ "TARGET_MDL_TOO_SMALL": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "MUST_SUCCEED_POOL_EMPTY": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "ATDISK_DRIVER_INTERNAL": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "NO_SUCH_PARTITION": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "INSUFFICIENT_SYSTEM_MAP_REGS": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "DEREF_UNKNOWN_LOGON_SESSION": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "REF_UNKNOWN_LOGON_SESSION": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "CANCEL_STATE_IN_COMPLETED_IRP": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "PAGE_FAULT_WITH_INTERRUPTS_OFF": {
+  "score": 1.7,
+  "confidence": 0.51
+ },
+ "STREAMS_INTERNAL_ERROR": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "NDIS_INTERNAL_ERROR": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "MAILSLOT_FILE_SYSTEM": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "NO_BOOT_DEVICE": {
+  "score": 2.12,
+  "confidence": 0.6
+ },
+ "LM_SERVER_INTERNAL_ERROR": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "DATA_COHERENCY_EXCEPTION": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "INSTRUCTION_COHERENCY_EXCEPTION": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "XNS_INTERNAL_ERROR": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "FTDISK_INTERNAL_ERROR": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "PINBALL_FILE_SYSTEM": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "SET_ENV_VAR_FAILED": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "HAL_INITIALIZATION_FAILED": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "OBJECT_INITIALIZATION_FAILED": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "SECURITY_INITIALIZATION_FAILED": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "PROCESS_INITIALIZATION_FAILED": {
+  "score": 1.34,
+  "confidence": 0.63
+ },
+ "HAL1_INITIALIZATION_FAILED": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "OBJECT1_INITIALIZATION_FAILED": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "SECURITY1_INITIALIZATION_FAILED": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "SYMBOLIC_INITIALIZATION_FAILED": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "MEMORY1_INITIALIZATION_FAILED": {
+  "score": 1.18,
+  "confidence": 0.63
+ },
+ "CACHE_INITIALIZATION_FAILED": {
+  "score": 1.13,
+  "confidence": 0.69
+ },
+ "CONFIG_INITIALIZATION_FAILED": {
+  "score": 1.09,
+  "confidence": 0.69
+ },
+ "FILE_INITIALIZATION_FAILED": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "IO1_INITIALIZATION_FAILED": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "LPC_INITIALIZATION_FAILED": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "PROCESS1_INITIALIZATION_FAILED": {
+  "score": 1.79,
+  "confidence": 0.51
+ },
+ "REFMON_INITIALIZATION_FAILED": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "SESSION1_INITIALIZATION_FAILED": {
+  "score": 1.38,
+  "confidence": 0.64
+ },
+ "SESSION2_INITIALIZATION_FAILED": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "SESSION3_INITIALIZATION_FAILED": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "SESSION4_INITIALIZATION_FAILED": {
+  "score": 1.31,
+  "confidence": 0.62
+ },
+ "SESSION5_INITIALIZATION_FAILED": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "ASSIGN_DRIVE_LETTERS_FAILED": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "CONFIG_LIST_FAILED": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "CANNOT_WRITE_CONFIGURATION": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ "PROCESS_HAS_LOCKED_PAGES": {
+  "score": 1.34,
+  "confidence": 0.64
+ },
+ "PHASE0_EXCEPTION": {
+  "score": 0.94,
+  "confidence": 0.65
+ },
+ "BUGCODE_NDIS_DRIVER": {
+  "score": 1.01,
+  "confidence": 0.69
+ },
+ "SPIN_LOCK_INIT_FAILURE": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "DFS_FILE_SYSTEM": {
+  "score": 0.88,
+  "confidence": 0.66
+ },
+ "SETUP_FAILURE": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "MBR_CHECKSUM_MISMATCH": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "PP0_INITIALIZATION_FAILED": {
+  "score": 1.09,
+  "confidence": 0.65
+ },
+ "PP1_INITIALIZATION_FAILED": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "UP_DRIVER_ON_MP_SYSTEM": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "INVALID_KERNEL_HANDLE": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "KERNEL_STACK_LOCKED_AT_EXIT": {
+  "score": 1.0,
+  "confidence": 0.66
+ },
+ "INVALID_WORK_QUEUE_ITEM": {
+  "score": 1.82,
+  "confidence": 0.5
+ },
+ "BOUND_IMAGE_UNSUPPORTED": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "INVALID_REGION_OR_SEGMENT": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "UDFS_FILE_SYSTEM": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "USER_MODE_HEALTH_MONITOR": {
+  "score": 1.49,
+  "confidence": 0.6
+ },
+ "PCI_BUS_DRIVER_INTERNAL": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "MEMORY_IMAGE_CORRUPT": {
+  "score": 1.42,
+  "confidence": 0.63
+ },
+ "ACPI_DRIVER_INTERNAL": {
+  "score": 0.81,
+  "confidence": 0.69
+ },
+ "CNSS_FILE_SYSTEM_FILTER": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "BAD_EXHANDLE": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "SESSION_HAS_VALID_POOL_ON_EXIT": {
+  "score": 0.97,
+  "confidence": 0.67
+ },
+ "HAL_MEMORY_ALLOCATION": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "VIDEO_DRIVER_DEBUG_REPORT_REQUEST": {
+  "score": 0.94,
+  "confidence": 0.67
+ },
+ "BGI_DETECTED_VIOLATION": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "CHIPSET_DETECTED_ERROR": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "SESSION_HAS_VALID_VIEWS_ON_EXIT": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "NETWORK_BOOT_INITIALIZATION_FAILED": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "NETWORK_BOOT_DUPLICATE_ADDRESS": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "INVALID_HIBERNATED_STATE": {
+  "score": 0.77,
+  "confidence": 0.69
+ },
+ "BC_BLUETOOTH_VERIFIER_FAULT": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "BC_BTHMINI_VERIFIER_FAULT": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "STATUS_CANNOT_LOAD_REGISTRY_FILE": {
+  "score": 1.16,
+  "confidence": 0.67
+ },
+ "STATUS_IMAGE_CHECKSUM_MISMATCH": {
+  "score": 1.34,
+  "confidence": 0.6
+ },
+ "DRIVER_CORRUPTED_EXPOOL": {
+  "score": 2.46,
+  "confidence": 0.51
+ },
+ "TIMER_OR_DPC_INVALID": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "IRQL_UNEXPECTED_VALUE": {
+  "score": 2.74,
+  "confidence": 0.55
+ },
+ "PNP_DETECTED_FATAL_ERROR": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "DRIVER_LEFT_LOCKED_PAGES_IN_PROCESS": {
+  "score": 0.81,
+  "confidence": 0.59
+ },
+ "PAGE_FAULT_IN_FREED_SPECIAL_POOL": {
+  "score": 2.12,
+  "confidence": 0.56
+ },
+ "PAGE_FAULT_BEYOND_END_OF_ALLOCATION": {
+  "score": 2.09,
+  "confidence": 0.41
+ },
+ "TERMINAL_SERVER_DRIVER_MADE_INCORRECT_MEMORY_REFERENCE": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "DRIVER_CORRUPTED_MMPOOL": {
+  "score": 1.87,
+  "confidence": 0.49
+ },
+ "BUGCODE_ID_DRIVER": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "DRIVER_PORTION_MUST_BE_NONPAGED": {
+  "score": 1.46,
+  "confidence": 0.6
+ },
+ "SYSTEM_SCAN_AT_RAISED_IRQL_CAUGHT_IMPROPER_DRIVER_UNLOAD": {
+  "score": 0.95,
+  "confidence": 0.65
+ },
+ "DRIVER_PAGE_FAULT_IN_FREED_SPECIAL_POOL": {
+  "score": 1.86,
+  "confidence": 0.49
+ },
+ "DRIVER_UNMAPPING_INVALID_VIEW": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "DRIVER_USED_EXCESSIVE_PTES": {
+  "score": 0.89,
+  "confidence": 0.7
+ },
+ "LOCKED_PAGES_TRACKER_CORRUPTION": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "SYSTEM_PTE_MISUSE": {
+  "score": 1.73,
+  "confidence": 0.5
+ },
+ "DRIVER_CORRUPTED_SYSPTES": {
+  "score": 2.3,
+  "confidence": 0.31
+ },
+ "DRIVER_INVALID_STACK_ACCESS": {
+  "score": 1.74,
+  "confidence": 0.54
+ },
+ "POOL_CORRUPTION_IN_FILE_AREA": {
+  "score": 1.8,
+  "confidence": 0.5
+ },
+ "MANUALLY_INITIATED_CRASH1": {
+  "score": 1.23,
+  "confidence": 0.4
+ },
+ "IMPERSONATING_WORKER_THREAD": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "ACPI_BIOS_FATAL_ERROR": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "WORKER_THREAD_RETURNED_AT_BAD_IRQL": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "RESOURCE_NOT_OWNED": {
+  "score": 1.23,
+  "confidence": 0.66
+ },
+ "WORKER_INVALID": {
+  "score": 0.89,
+  "confidence": 0.71
+ },
+ "DRIVER_VERIFIER_DMA_VIOLATION": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "INVALID_FLOATING_POINT_STATE": {
+  "score": 1.29,
+  "confidence": 0.65
+ },
+ "INVALID_CANCEL_OF_FILE_OPEN": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "ACTIVE_EX_WORKER_THREAD_TERMINATION": {
+  "score": 1.1,
+  "confidence": 0.65
+ },
+ "DIRTY_MAPPED_PAGES_CONGESTION": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "SESSION_HAS_VALID_SPECIAL_POOL_ON_EXIT": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "STORAGE_MINIPORT_ERROR": {
+  "score": 1.52,
+  "confidence": 0.61
+ },
+ "SCSI_VERIFIER_DETECTED_VIOLATION": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "FLTMGR_FILE_SYSTEM": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "PCI_VERIFIER_DETECTED_VIOLATION": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "RAMDISK_BOOT_INITIALIZATION_FAILED": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "DRIVER_RETURNED_STATUS_REPARSE_FOR_VOLUME_OPEN": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "HTTP_DRIVER_CORRUPTED": {
+  "score": 1.32,
+  "confidence": 0.57
+ },
+ "DIRTY_NOWRITE_PAGES_CONGESTION": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "RESERVE_QUEUE_OVERFLOW": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "LOADER_BLOCK_MISMATCH": {
+  "score": 0.86,
+  "confidence": 0.59
+ },
+ "DPC_WATCHDOG_TIMEOUT": {
+  "score": 2.69,
+  "confidence": 0.61
+ },
+ "MUP_FILE_SYSTEM": {
+  "score": 1.28,
+  "confidence": 0.67
+ },
+ "AGP_INVALID_ACCESS": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "AGP_GART_CORRUPTION": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "AGP_ILLEGALLY_REPROGRAMMED": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "THIRD_PARTY_FILE_SYSTEM_FAILURE": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "CRITICAL_STRUCTURE_CORRUPTION": {
+  "score": 1.98,
+  "confidence": 0.6
+ },
+ "APP_TAGGING_INITIALIZATION_FAILED": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "FSRTL_EXTRA_CREATE_PARAMETER_VIOLATION": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "WDF_VIOLATION": {
+  "score": 1.73,
+  "confidence": 0.55
+ },
+ "RESOURCE_MANAGER_EXCEPTION_NOT_HANDLED": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "RECURSIVE_NMI": {
+  "score": 0.98,
+  "confidence": 0.68
+ },
+ "MSRPC_STATE_VIOLATION": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "VIDEO_SHADOW_DRIVER_FATAL_ERROR": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "AGP_INTERNAL": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "EM_INITIALIZATION_FAILURE": {
+  "score": 1.11,
+  "confidence": 0.66
+ },
+ "DRIVER_RETURNED_HOLDING_CANCEL_LOCK": {
+  "score": 0.82,
+  "confidence": 0.59
+ },
+ "ATTEMPTED_WRITE_TO_CM_PROTECTED_STORAGE": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "EVENT_TRACING_FATAL_ERROR": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "TOO_MANY_RECURSIVE_FAULTS": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "INVALID_DRIVER_HANDLE": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ "BITLOCKER_FATAL_ERROR": {
+  "score": 1.03,
+  "confidence": 0.73
+ },
+ "DRIVER_VIOLATION": {
+  "score": 2.64,
+  "confidence": 0.45
+ },
+ "CRYPTO_SELF_TEST_FAILURE": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "NMR_INVALID_STATE": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "NETIO_INVALID_POOL_CALLER": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "PAGE_NOT_ZERO": {
+  "score": 1.47,
+  "confidence": 0.5
+ },
+ "WORKER_THREAD_RETURNED_WITH_BAD_IO_PRIORITY": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "WORKER_THREAD_RETURNED_WITH_BAD_PAGING_IO_PRIORITY": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "MUI_NO_VALID_SYSTEM_LANGUAGE": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "FAULTY_HARDWARE_CORRUPTED_PAGE": {
+  "score": 1.06,
+  "confidence": 0.65
+ },
+ "EXFAT_FILE_SYSTEM": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "VOLSNAP_OVERLAPPED_TABLE_ACCESS": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "INVALID_MDL_RANGE": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "VHD_BOOT_INITIALIZATION_FAILED": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "DYNAMIC_ADD_PROCESSOR_MISMATCH": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "INVALID_EXTENDED_PROCESSOR_STATE": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "RESOURCE_OWNER_POINTER_INVALID": {
+  "score": 1.21,
+  "confidence": 0.67
+ },
+ "DRIVE_EXTENDER": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "REGISTRY_FILTER_DRIVER_EXCEPTION": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "VHD_BOOT_HOST_VOLUME_NOT_ENOUGH_SPACE": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "WIN32K_HANDLE_MANAGER": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "GPIO_CONTROLLER_DRIVER_ERROR": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "PASSIVE_INTERRUPT_ERROR": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "INVALID_IO_BOOST_STATE": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "CRITICAL_INITIALIZATION_FAILURE": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "STORAGE_DEVICE_ABNORMALITY_DETECTED": {
+  "score": 1.75,
+  "confidence": 0.52
+ },
+ "VIDEO_TDR_APPLICATION_BLOCKED": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "PROCESSOR_DRIVER_INTERNAL": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "BUGCODE_USB3_DRIVER": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "ABNORMAL_RESET_DETECTED": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "REFS_FILE_SYSTEM": {
+  "score": 1.54,
+  "confidence": 0.59
+ },
+ "KERNEL_WMI_INTERNAL": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "SOC_SUBSYSTEM_FAILURE": {
+  "score": 1.08,
+  "confidence": 0.68
+ },
+ "FATAL_ABNORMAL_RESET_ERROR": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "EXCEPTION_SCOPE_INVALID": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "SOC_CRITICAL_DEVICE_REMOVED": {
+  "score": 1.15,
+  "confidence": 0.68
+ },
+ "PDC_WATCHDOG_TIMEOUT": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "TCPIP_AOAC_NIC_ACTIVE_REFERENCE_LEAK": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "UNSUPPORTED_INSTRUCTION_MODE": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "INVALID_PUSH_LOCK_FLAGS": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "KERNEL_LOCK_ENTRY_LEAKED_ON_THREAD_TERMINATION": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "OS_DATA_TAMPERING": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "WINSOCK_DETECTED_HUNG_CLOSESOCKET_LIVEDUMP": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "KERNEL_THREAD_PRIORITY_FLOOR_VIOLATION": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "ILLEGAL_IOMMU_PAGE_FAULT": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "HAL_ILLEGAL_IOMMU_PAGE_FAULT": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "SDBUS_INTERNAL_ERROR": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "WORKER_THREAD_RETURNED_WITH_SYSTEM_PAGE_PRIORITY_ACTIVE": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "PDC_WATCHDOG_TIMEOUT_LIVEDUMP": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "SOC_SUBSYSTEM_FAILURE_LIVEDUMP": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "BUGCODE_NDIS_DRIVER_LIVE_DUMP": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "CONNECTED_STANDBY_WATCHDOG_TIMEOUT_LIVEDUMP": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "WIN32K_ATOMIC_CHECK_FAILURE": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "LIVE_SYSTEM_DUMP": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "KERNEL_AUTO_BOOST_INVALID_LOCK_RELEASE": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "WORKER_THREAD_TEST_CONDITION": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "WIN32K_CRITICAL_FAILURE": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "CLUSTER_CSV_STATUS_IO_TIMEOUT_LIVEDUMP": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "CLUSTER_RESOURCE_CALL_TIMEOUT_LIVEDUMP": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CLUSTER_CSV_SNAPSHOT_DEVICE_INFO_TIMEOUT_LIVEDUMP": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "CLUSTER_CSV_STATE_TRANSITION_TIMEOUT_LIVEDUMP": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "CLUSTER_CSV_VOLUME_ARRIVAL_LIVEDUMP": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "CLUSTER_CSV_VOLUME_REMOVAL_LIVEDUMP": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "CLUSTER_CSV_CLUSTER_WATCHDOG_LIVEDUMP": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "INVALID_RUNDOWN_PROTECTION_FLAGS": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "INVALID_SLOT_ALLOCATOR_FLAGS": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "ERESOURCE_INVALID_RELEASE": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "CLUSTER_CSV_CLUSSVC_DISCONNECT_WATCHDOG": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "CRYPTO_LIBRARY_INTERNAL_ERROR": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "COREMSGCALL_INTERNAL_ERROR": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "COREMSG_INTERNAL_ERROR": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PREVIOUS_FATAL_ABNORMAL_RESET_ERROR": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "ELAM_DRIVER_DETECTED_FATAL_ERROR": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "CLUSTER_CLUSPORT_STATUS_IO_TIMEOUT_LIVEDUMP": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "PROFILER_CONFIGURATION_ILLEGAL": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "PDC_LOCK_WATCHDOG_LIVEDUMP": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "UNEXPECTED_REVOCATION_LIVEDUMP": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "MICROCODE_REVISION_MISMATCH": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "VIDEO_DWMINIT_TIMEOUT_FALLBACK_BDD": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "CLUSTER_CSVFS_LIVEDUMP": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "BAD_OBJECT_HEADER": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "SECURE_KERNEL_ERROR": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "HYPERGUARD_VIOLATION": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "SECURE_FAULT_UNHANDLED": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "KERNEL_PARTITION_REFERENCE_VIOLATION": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "WIN32K_CRITICAL_FAILURE_LIVEDUMP": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "PF_DETECTED_CORRUPTION": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "KERNEL_AUTO_BOOST_LOCK_ACQUISITION_WITH_RAISED_IRQL": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "VIDEO_DXGKRNL_LIVEDUMP": {
+  "score": 1.21,
+  "confidence": 0.66
+ },
+ "SMB_SERVER_LIVEDUMP": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "LOADER_ROLLBACK_DETECTED": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "WIN32K_SECURITY_FAILURE": {
+  "score": 0.98,
+  "confidence": 0.69
+ },
+ "UFX_LIVEDUMP": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "KERNEL_STORAGE_SLOT_IN_USE": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "WORKER_THREAD_RETURNED_WHILE_ATTACHED_TO_SILO": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "TTM_FATAL_ERROR": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "WIN32K_POWER_WATCHDOG_TIMEOUT": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "CLUSTER_SVHDX_LIVEDUMP": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "TTM_WATCHDOG_TIMEOUT": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "WIN32K_CALLOUT_WATCHDOG_LIVEDUMP": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "WIN32K_CALLOUT_WATCHDOG_BUGCHECK": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "CALL_HAS_NOT_RETURNED_WATCHDOG_TIMEOUT_LIVEDUMP": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "DRIPS_SW_HW_DIVERGENCE_LIVEDUMP": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "USB_DRIPS_BLOCKER_SURPRISE_REMOVAL_LIVEDUMP": {
+  "score": 0.26,
+  "confidence": 0.87
+ },
+ "BLUETOOTH_ERROR_RECOVERY_LIVEDUMP": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "SMB_REDIRECTOR_LIVEDUMP": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "VIDEO_DXGKRNL_BLACK_SCREEN_LIVEDUMP": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "DIRECTED_FX_TRANSITION_LIVEDUMP": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "EXCEPTION_ON_INVALID_STACK": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "UNWIND_ON_INVALID_STACK": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "VIDEO_MINIPORT_FAILED_LIVEDUMP": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "VIDEO_MINIPORT_BLACK_SCREEN_LIVEDUMP": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "DRIVER_VERIFIER_DETECTED_VIOLATION_LIVEDUMP": {
+  "score": 1.11,
+  "confidence": 0.69
+ },
+ "IO_THREADPOOL_DEADLOCK_LIVEDUMP": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "FAST_ERESOURCE_PRECONDITION_VIOLATION": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "STORE_DATA_STRUCTURE_CORRUPTION": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "MANUALLY_INITIATED_POWER_BUTTON_HOLD": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "USER_MODE_HEALTH_MONITOR_LIVEDUMP": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "SYNTHETIC_WATCHDOG_TIMEOUT": {
+  "score": 1.52,
+  "confidence": 0.6
+ },
+ "INVALID_SILO_DETACH": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "EXRESOURCE_TIMEOUT_LIVEDUMP": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "INVALID_CALLBACK_STACK_ADDRESS": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "INVALID_KERNEL_STACK_ADDRESS": {
+  "score": 1.14,
+  "confidence": 0.65
+ },
+ "HARDWARE_WATCHDOG_TIMEOUT": {
+  "score": 1.78,
+  "confidence": 0.56
+ },
+ "ACPI_FIRMWARE_WATCHDOG_TIMEOUT": {
+  "score": 1.03,
+  "confidence": 0.7
+ },
+ "TELEMETRY_ASSERTS_LIVEDUMP": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "WORKER_THREAD_INVALID_STATE": {
+  "score": 0.92,
+  "confidence": 0.69
+ },
+ "WFP_INVALID_OPERATION": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "UCMUCSI_LIVEDUMP": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "WORKER_THREAD_RETURNED_WITH_NON_DEFAULT_WORKLOAD_CLASS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "EFS_FATAL_ERROR": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "UCMUCSI_FAILURE": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "HAL_IOMMU_INTERNAL_ERROR": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "HAL_BLOCKED_PROCESSOR_INTERNAL_ERROR": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "IPI_WATCHDOG_TIMEOUT": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "DMA_COMMON_BUFFER_VECTOR_ERROR": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "BUGCODE_MBBADAPTER_DRIVER": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "BUGCODE_WIFIADAPTER_DRIVER": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "PROCESSOR_START_TIMEOUT": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "DEVICE_DIAGNOSTIC_LOG_LIVEDUMP": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "VIDEO_DXGKRNL_SYSMM_FATAL_ERROR": {
+  "score": 1.55,
+  "confidence": 0.59
+ },
+ "ILLEGAL_ATS_INITIALIZATION": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "SECURE_PCI_CONFIG_SPACE_ACCESS_VIOLATION": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "DAM_WATCHDOG_TIMEOUT": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "HANDLE_ERROR_ON_CRITICAL_THREAD": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "KASAN_ENLIGHTENMENT_VIOLATION": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "KASAN_ILLEGAL_ACCESS": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "APPLICATION_HANG_KERNEL_LIVEDUMP": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "MANUALLY_INITIATED_BLACKSCREEN_HOTKEY_LIVE_DUMP": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "XBOX_ERACTRL_CS_TIMEOUT": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "THREAD_TERMINATE_HELD_MUTEX": {
+  "score": 0.89,
+  "confidence": 0.54
+ }
+}

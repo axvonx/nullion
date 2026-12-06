@@ -1,0 +1,737 @@
+[
+ {
+  "name": "Windows Backup",
+  "a": {
+   "name": "Windows Backup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Backup (2023) (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cortana",
+  "a": {
+   "name": "Cortana",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cortana (virtual assistant) (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Outlook for Windows",
+  "a": {
+   "name": "Outlook for Windows",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Outlook for Windows (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows File Recovery",
+  "a": {
+   "name": "Windows File Recovery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows File Recovery (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System Information",
+  "a": {
+   "name": "System Information",
+   "aliases": [
+    "msinfo32"
+   ],
+   "judge": "race",
+   "evidence": "System Information (Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Media Player",
+  "a": {
+   "name": "Media Player",
+   "aliases": [
+    "mplay32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mplay32 (reactos/reactos/base/applications (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Font Viewer",
+  "a": {
+   "name": "Font Viewer",
+   "aliases": [
+    "fontview"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fontview (reactos/reactos/base/applications (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Update Standalone Installer",
+  "a": {
+   "name": "Windows Update Standalone Installer",
+   "aliases": [
+    "wusa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wusa (reactos/reactos/base/applications (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "3D Maze",
+  "a": {
+   "name": "3D Maze",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3D Maze (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "COMMAND.COM",
+  "a": {
+   "name": "COMMAND.COM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "COMMAND.COM (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "format",
+  "a": {
+   "name": "format",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Advanced Systems Format (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "net",
+  "a": {
+   "name": "net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "net (reactos/reactos/base/applications/network (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "find",
+  "a": {
+   "name": "find",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "find (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "more",
+  "a": {
+   "name": "more",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "more (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sort",
+  "a": {
+   "name": "sort",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sort (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "fc",
+  "a": {
+   "name": "fc",
+   "aliases": [
+    "File Compare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fc (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "comp",
+  "a": {
+   "name": "comp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "comp (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "diskcopy",
+  "a": {
+   "name": "diskcopy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diskcopy (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "diskcomp",
+  "a": {
+   "name": "diskcomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diskcomp (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "exe2bin",
+  "a": {
+   "name": "exe2bin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exe2bin (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chcp",
+  "a": {
+   "name": "chcp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chcp (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "clip",
+  "a": {
+   "name": "clip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "clip (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wscript",
+  "a": {
+   "name": "wscript",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wscript (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eventcreate",
+  "a": {
+   "name": "eventcreate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "eventcreate (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hostname",
+  "a": {
+   "name": "hostname",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "hostname (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "label",
+  "a": {
+   "name": "label",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "label (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mode",
+  "a": {
+   "name": "mode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mode (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reg",
+  "a": {
+   "name": "reg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "reg (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "replace",
+  "a": {
+   "name": "replace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "replace (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "at",
+  "a": {
+   "name": "at",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "at (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sc",
+  "a": {
+   "name": "sc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sc (reactos/reactos/base/applications (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "timeout",
+  "a": {
+   "name": "timeout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timeout (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "where",
+  "a": {
+   "name": "where",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "where (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "extrac32",
+  "a": {
+   "name": "extrac32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "extrac32 (reactos/reactos/base/applications (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "deltree",
+  "a": {
+   "name": "deltree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DELTREE (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ftype",
+  "a": {
+   "name": "ftype",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ftype (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Minesweeper",
+  "a": null,
+  "b": {
+   "name": "Minesweeper",
+   "aliases": [
+    "Microsoft Minesweeper"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Minesweeper (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FreeCell",
+  "a": null,
+  "b": {
+   "name": "FreeCell",
+   "aliases": [
+    "Microsoft FreeCell"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft FreeCell (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hearts",
+  "a": null,
+  "b": {
+   "name": "Hearts",
+   "aliases": [
+    "Microsoft Hearts"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Hearts (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spider Solitaire",
+  "a": null,
+  "b": {
+   "name": "Spider Solitaire",
+   "aliases": [
+    "Microsoft Spider Solitaire"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Spider Solitaire (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Space Cadet Pinball",
+  "a": null,
+  "b": {
+   "name": "Space Cadet Pinball",
+   "aliases": [
+    "Full Tilt! Pinball",
+    "3D Pinball for Windows"
+   ],
+   "judge": "race",
+   "evidence": "Full Tilt! Pinball (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mahjong Titans",
+  "a": null,
+  "b": {
+   "name": "Mahjong Titans",
+   "aliases": [
+    "Microsoft Mahjong"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Mahjong (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyperbowl Plus! Edition",
+  "a": null,
+  "b": {
+   "name": "Hyperbowl Plus! Edition",
+   "aliases": [
+    "Hyperbowl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hyperbowl Plus! Edition (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTML Help",
+  "a": null,
+  "b": {
+   "name": "HTML Help",
+   "aliases": [
+    "hh.exe",
+    "Microsoft Compiled HTML Help"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Compiled HTML Help (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Briefcase",
+  "a": null,
+  "b": {
+   "name": "Briefcase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Briefcase (Microsoft Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Direct Cable Connection",
+  "a": null,
+  "b": {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct cable connection (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HyperTerminal",
+  "a": null,
+  "b": {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phone Dialer",
+  "a": null,
+  "b": {
+   "name": "Phone Dialer",
+   "aliases": [
+    "dialer.exe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Backup and Restore",
+  "a": null,
+  "b": {
+   "name": "Backup and Restore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Backup and Restore (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System Restore",
+  "a": null,
+  "b": {
+   "name": "System Restore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "System Restore (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Recovery Console",
+  "a": null,
+  "b": {
+   "name": "Recovery Console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Recovery Console (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mshta",
+  "a": null,
+  "b": {
+   "name": "Mshta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mshta (reactos/reactos/base/applications (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Net",
+  "a": {
+   "name": "Net",
+   "aliases": [
+    "Net (command)"
+   ],
+   "judge": "race",
+   "evidence": "Net (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Route",
+  "a": {
+   "name": "Route",
+   "aliases": [
+    "Route (command)"
+   ],
+   "judge": "race",
+   "evidence": "Route (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Finger",
+  "a": {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Finger (protocol) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Comp",
+  "a": {
+   "name": "Comp",
+   "aliases": [
+    "File Compare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Comp (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Convert",
+  "a": {
+   "name": "Convert",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Convert (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Find",
+  "a": {
+   "name": "Find",
+   "aliases": [
+    "Find (Windows)"
+   ],
+   "judge": "race",
+   "evidence": "Find (Windows) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ftype",
+  "a": {
+   "name": "Ftype",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ftype (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tree",
+  "a": {
+   "name": "Tree",
+   "aliases": [
+    "Tree (command)"
+   ],
+   "judge": "race",
+   "evidence": "Tree (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenSSH",
+  "a": {
+   "name": "OpenSSH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenSSH (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Windows Backup",
+  "a": {
+   "name": "Windows Backup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MSN Messenger",
+  "a": null,
+  "b": {
+   "name": "MSN Messenger",
+   "aliases": [
+    "Windows Messenger"
+   ],
+   "judge": "race",
+   "evidence": "MSN Messenger (Wikipedia Category:Windows Live (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

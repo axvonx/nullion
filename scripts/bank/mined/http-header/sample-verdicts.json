@@ -1,0 +1,102 @@
+{
+ "Alt-Used": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN header dir name alt-used; obscure, heisenbug fits."
+ },
+ "ETag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN etag and Wikipedia HTTP ETag; leak matches the spec example."
+ },
+ "Sec-Purpose": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN header sec-purpose; deep-internals tier plausible."
+ },
+ "Accept-Datetime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia's list of HTTP header fields (Memento); obscure."
+ },
+ "NEL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN nel header (Network Error Logging); obscure, heisenbug fits. The alias is the expansion of the same header."
+ },
+ "Content-Encoding": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN and Wikipedia list it; it is a representation header that developers meet often but not everyone names it, so leak is plausible."
+ },
+ "Connection": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real header per MDN, but it is a single common word and less often named first than Content-Type or Host; npe is a bit high, leak or race fits better."
+ },
+ "Accept-Language": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN and Wikipedia list it; named in the spec's request context sub-kind; leak plausible."
+ },
+ "Attribution-Reporting-Register-Source": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN header dir name; very obscure."
+ },
+ "Sec-CH-UA-Bitness": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN client hint header; very obscure."
+ },
+ "Access-Control-Max-Age": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN CORS header; specialist knowledge, race fits."
+ },
+ "Content-Security-Policy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN header; well known to web security people, leak fits. CSP is an abbreviation alias."
+ },
+ "Permissions-Policy-Report-Only": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN lists permissions-policy-report-only; obscure."
+ },
+ "Sec-CH-Device-Memory": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN client hint header; obscure."
+ },
+ "Use-As-Dictionary": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN header for compression dictionaries; very obscure."
+ },
+ "Sec-Fetch-Site": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN header and named in the spec; the spec lists Sec-Fetch-Dest as heisenbug, so Sec-Fetch-Site fits too."
+ },
+ "Sec-WebSocket-Accept": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN header used in the WebSocket handshake; deep tier fits."
+ },
+ "Retry-After": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN and Wikipedia list it; the spec lists it as race."
+ },
+ "Priority": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN priority header (RFC 9218); a real header though a plain word; race is plausible."
+ },
+ "Content-DPR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN lists content-dpr (deprecated client hint); obscure."
+ }
+}

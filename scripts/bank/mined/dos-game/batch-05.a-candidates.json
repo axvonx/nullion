@@ -1,0 +1,235 @@
+{
+ "dos-game": [
+  {
+   "name": "Doom",
+   "aliases": [
+    "Doom (franchise)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Doom (franchise) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [
+    "Wolfenstein"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Wolfenstein (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake (series)"
+   ],
+   "judge": "npe",
+   "evidence": "Quake (series) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Duke Nukem 3D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Duke Nukem 3D (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Fallout",
+   "aliases": [
+    "Fallout (franchise)"
+   ],
+   "judge": "leak",
+   "evidence": "Fallout (American TV series) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Zork",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zork (Wikipedia Category:CP/M games (article titles))"
+  },
+  {
+   "name": "Rogue",
+   "aliases": [
+    "Rogue (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rogue (video game) (Wikipedia Category:CP/M games (article titles))"
+  },
+  {
+   "name": "Gorillas",
+   "aliases": [
+    "Gorillas (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Gorillas (video game) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Nibbles",
+   "aliases": [
+    "Nibbles (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Nibbles (video game) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Donkey",
+   "aliases": [
+    "DONKEY.BAS"
+   ],
+   "judge": "race",
+   "evidence": "DONKEY.BAS (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Flight Simulator",
+   "aliases": [
+    "Flight Simulator"
+   ],
+   "judge": "npe",
+   "evidence": "Combat Flight Simulator 2 (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Microsoft Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Pitfall!",
+   "aliases": [
+    "Pitfall"
+   ],
+   "judge": "npe",
+   "evidence": "Pitfall! (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Pipe Mania",
+   "aliases": [
+    "Pipe Dream"
+   ],
+   "judge": "leak",
+   "evidence": "Pipe Mania (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [
+    "Pirates!"
+   ],
+   "judge": "leak",
+   "evidence": "Sid Meier's Pirates! (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Links: The Challenge of Golf",
+   "aliases": [
+    "Links"
+   ],
+   "judge": "race",
+   "evidence": "Links (series) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "Bard's Tale"
+   ],
+   "judge": "race",
+   "evidence": "The Bard's Tale (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Wasteland",
+   "aliases": [
+    "Wasteland (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Wasteland (video game series) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Jordan vs. Bird: One on One",
+   "aliases": [
+    "One on One"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jordan vs. Bird: One on One (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Who Framed Roger Rabbit",
+   "aliases": [
+    "Who Framed Roger Rabbit (1989 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Who Framed Roger Rabbit (1989 video game) (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "MechWarrior",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MechWarrior (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Planetfall",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Planetfall (Wikipedia Category:CP/M games (article titles))"
+  },
+  {
+   "name": "Deadline",
+   "aliases": [
+    "Deadline (1982 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Deadline (1982 video game) (Wikipedia Category:CP/M games (article titles))"
+  },
+  {
+   "name": "Enchanter",
+   "aliases": [
+    "Enchanter (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enchanter (video game) (Wikipedia Category:CP/M games (article titles))"
+  },
+  {
+   "name": "Sorcerer",
+   "aliases": [
+    "Sorcerer (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sorcerer (video game) (Wikipedia Category:CP/M games (article titles))"
+  },
+  {
+   "name": "The Hitchhiker's Guide to the Galaxy",
+   "aliases": [
+    "Hitchhiker's Guide to the Galaxy"
+   ],
+   "judge": "leak",
+   "evidence": "The Hitchhiker's Guide to the Galaxy (video game) (Wikipedia Category:CP/M games (article titles))"
+  },
+  {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Adventure",
+    "Colossal Cave"
+   ],
+   "judge": "race",
+   "evidence": "Mickey's Racing Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  {
+   "name": "Telengard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telengard (Wikipedia Category:CP/M games (article titles))"
+  },
+  {
+   "name": "Sargon",
+   "aliases": [
+    "Sargon (chess)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sargon (chess) (Wikipedia Category:CP/M games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Rogue",
+  "Colossal Cave Adventure",
+  "Pitfall!"
+ ],
+ "bitflip_candidates": [
+  "Donkey",
+  "Microsoft Adventure",
+  "Telengard"
+ ]
+}

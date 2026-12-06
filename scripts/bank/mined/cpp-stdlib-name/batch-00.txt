@@ -1,0 +1,1387 @@
+## source: llvm/llvm-project/libcxx/include (file names)
+CMakeLists
+__assert
+__bit_reference
+__config
+__config_site
+__hash_table
+__log_hardening_failure
+__mbstate_t
+__node_handle
+__split_buffer
+__std_mbstate_t
+__tree
+__undef_macros
+__verbose_abort
+__verbose_trap
+algorithm
+any
+array
+atomic
+barrier
+bit
+bitset
+cassert
+ccomplex
+cctype
+cerrno
+cfenv
+cfloat
+charconv
+chrono
+cinttypes
+ciso646
+climits
+clocale
+cmath
+codecvt
+compare
+complex
+concepts
+condition_variable
+coroutine
+csetjmp
+csignal
+cstdalign
+cstdarg
+cstdbool
+cstddef
+cstdint
+cstdio
+cstdlib
+cstring
+ctgmath
+ctime
+cuchar
+cwchar
+cwctype
+debugging
+deque
+errno
+exception
+execution
+expected
+filesystem
+flat_map
+flat_set
+format
+forward_list
+fstream
+functional
+future
+initializer_list
+iomanip
+ios
+iosfwd
+iostream
+istream
+iterator
+latch
+limits
+list
+locale
+map
+math
+mdspan
+memory
+memory_resource
+module.modulemap
+mutex
+new
+numbers
+numeric
+optional
+ostream
+print
+queue
+random
+ranges
+ratio
+rcu
+regex
+scoped_allocator
+semaphore
+set
+shared_mutex
+source_location
+span
+sstream
+stack
+stdatomic
+stddef
+stdexcept
+stdio
+stdlib
+stop_token
+streambuf
+string
+string_view
+strstream
+syncstream
+system_error
+target
+text_encoding
+tgmath
+thread
+tuple
+type_traits
+typeindex
+typeinfo
+uchar
+unordered_map
+unordered_set
+utility
+valarray
+variant
+vector
+version
+wchar
+wctype
+## source: llvm/llvm-project/libcxx/include/__algorithm (file names)
+adjacent_find
+all_of
+any_of
+binary_search
+clamp
+comp
+comp_ref_type
+copy
+copy_backward
+copy_if
+copy_move_common
+copy_n
+count
+count_if
+equal
+equal_range
+fill
+fill_n
+find
+find_end
+find_first_of
+find_if
+find_if_not
+find_segment_if
+for_each
+for_each_n
+for_each_n_segment
+for_each_segment
+generate
+generate_n
+half_positive
+in_found_result
+in_fun_result
+in_in_out_result
+in_in_result
+in_out_out_result
+in_out_result
+includes
+inplace_merge
+is_heap
+is_heap_until
+is_partitioned
+is_permutation
+is_sorted
+is_sorted_until
+iter_swap
+iterator_operations
+lexicographical_compare
+lexicographical_compare_three_way
+lower_bound
+make_heap
+make_projected
+max
+max_element
+merge
+min
+min_element
+min_max_result
+minmax
+minmax_element
+mismatch
+move
+move_backward
+next_permutation
+none_of
+nth_element
+out_value_result
+partial_sort
+partial_sort_copy
+partition
+partition_copy
+partition_point
+pop_heap
+prev_permutation
+pstl
+push_heap
+radix_sort
+ranges_adjacent_find
+ranges_all_of
+ranges_any_of
+ranges_binary_search
+ranges_clamp
+ranges_contains
+ranges_contains_subrange
+ranges_copy
+ranges_copy_backward
+ranges_copy_if
+ranges_copy_n
+ranges_count
+ranges_count_if
+ranges_ends_with
+ranges_equal
+ranges_equal_range
+ranges_fill
+ranges_fill_n
+ranges_find
+ranges_find_end
+ranges_find_first_of
+ranges_find_if
+ranges_find_if_not
+ranges_find_last
+ranges_fold
+ranges_for_each
+ranges_for_each_n
+ranges_generate
+ranges_generate_n
+ranges_includes
+ranges_inplace_merge
+ranges_is_heap
+ranges_is_heap_until
+ranges_is_partitioned
+ranges_is_permutation
+ranges_is_sorted
+ranges_is_sorted_until
+ranges_iterator_concept
+ranges_lexicographical_compare
+ranges_lower_bound
+ranges_make_heap
+ranges_max
+ranges_max_element
+ranges_merge
+ranges_min
+ranges_min_element
+ranges_minmax
+ranges_minmax_element
+ranges_mismatch
+ranges_move
+ranges_move_backward
+ranges_next_permutation
+ranges_none_of
+ranges_nth_element
+ranges_partial_sort
+ranges_partial_sort_copy
+ranges_partition
+ranges_partition_copy
+ranges_partition_point
+ranges_pop_heap
+ranges_prev_permutation
+ranges_push_heap
+ranges_remove
+ranges_remove_copy
+ranges_remove_copy_if
+ranges_remove_if
+ranges_replace
+ranges_replace_copy
+ranges_replace_copy_if
+ranges_replace_if
+ranges_reverse
+ranges_reverse_copy
+ranges_rotate
+ranges_rotate_copy
+ranges_sample
+ranges_search
+ranges_search_n
+ranges_set_difference
+ranges_set_intersection
+ranges_set_symmetric_difference
+ranges_set_union
+ranges_shift_left
+ranges_shift_right
+ranges_shuffle
+ranges_sort
+ranges_sort_heap
+ranges_stable_partition
+ranges_stable_sort
+ranges_starts_with
+ranges_swap_ranges
+ranges_transform
+ranges_unique
+ranges_unique_copy
+ranges_upper_bound
+remove
+remove_copy
+remove_copy_if
+remove_if
+replace
+replace_copy
+replace_copy_if
+replace_if
+reverse
+reverse_copy
+rotate
+rotate_copy
+sample
+search
+search_n
+set_difference
+set_intersection
+set_symmetric_difference
+set_union
+shift_left
+shift_right
+shuffle
+sift_down
+simd_utils
+sort
+sort_heap
+specialized_algorithms
+stable_partition
+stable_sort
+swap_ranges
+three_way_comp_ref_type
+transform
+uniform_random_bit_generator_adaptor
+unique
+unique_copy
+unwrap_iter
+unwrap_range
+upper_bound
+## source: llvm/llvm-project/libcxx/include/__memory (file names)
+addressof
+align
+allocate_at_least
+allocation_guard
+allocator
+allocator_arg_t
+allocator_destructor
+allocator_traits
+array_cookie
+assume_aligned
+auto_ptr
+compressed_pair
+concepts
+construct_at
+destroy
+destruct_n
+inout_ptr
+is_sufficiently_aligned
+noexcept_move_assign_container
+out_ptr
+pointer_traits
+pstl
+ranges_construct_at
+ranges_destroy
+ranges_uninitialized_algorithms
+raw_storage_iterator
+shared_count
+shared_ptr
+swap_allocator
+temp_value
+temporary_buffer
+uninitialized_algorithms
+uninitialized_multidimensional_algorithms
+unique_ptr
+unique_temporary_buffer
+uses_allocator
+uses_allocator_construction
+valid_range
+## source: llvm/llvm-project/libcxx/include/__functional (file names)
+binary_function
+binary_negate
+bind
+bind_back
+bind_front
+binder1st
+binder2nd
+boyer_moore_searcher
+compose
+default_searcher
+function
+function_ref
+function_ref_common
+function_ref_impl
+hash
+identity
+invoke
+is_transparent
+mem_fn
+mem_fun_ref
+not_fn
+operations
+perfect_forward
+pointer_to_binary_function
+pointer_to_unary_function
+ranges_operations
+reference_wrapper
+unary_function
+unary_negate
+weak_result_type
+## source: llvm/llvm-project/libcxx/include/__iterator (file names)
+access
+advance
+aliasing_iterator
+back_insert_iterator
+bounded_iter
+capacity_aware_iterator
+common_iterator
+concepts
+counted_iterator
+cpp17_iterator_concepts
+data
+default_sentinel
+distance
+empty
+erase_if_container
+front_insert_iterator
+incrementable_traits
+indirectly_comparable
+insert_iterator
+istream_iterator
+istreambuf_iterator
+iter_move
+iter_swap
+iterator
+iterator_traits
+iterator_with_data
+mergeable
+move_iterator
+move_sentinel
+next
+ostream_iterator
+ostreambuf_iterator
+permutable
+prev
+product_iterator
+projected
+ranges_iterator_traits
+readable_traits
+reverse_access
+reverse_iterator
+segmented_iterator
+size
+sortable
+static_bounded_iter
+static_packed_bounded_iter
+unreachable_sentinel
+wrap_iter
+## source: llvm/llvm-project/libcxx/include/__utility (file names)
+as_const
+as_lvalue
+assume
+auto_cast
+checked_int
+cmp
+constant_wrapper
+convert_to_integral
+cpo
+declval
+default_three_way_comparator
+element_count
+empty
+exception_guard
+exchange
+forward
+forward_like
+ignore_argument
+in_place
+integer_sequence
+is_pointer_in_range
+lazy_synth_three_way_comparator
+move
+no_destroy
+pair
+piecewise_construct
+priority_tag
+private_constructor_tag
+rel_ops
+scope_guard
+small_buffer
+swap
+to_underlying
+try_key_extraction
+unreachable
+## source: Wikipedia Category:C++ Standard Library (article titles)
+Algorithm (C++)
+Allocator (C++)
+Associative containers (C++)
+Auto ptr
+C++ Standard Library
+C++ Technical Report 1
+C++ input/output library
+C++ string handling
+Functional (C++)
+Seekg
+Sequence container (C++)
+Sort (C++)
+Standard Template Library
+Unordered associative containers (C++)
+Utility (C++)
+## source: Wikipedia Category:C++ (article titles)
+ACCU (organisation)
+AIPS++
+AMD Optimizing C/C++ Compiler
+ANGLE (software)
+ATL Server
+Ableton Live
+Abseil (C++ libraries)
+Abstract factory pattern
+Acorn C/C++
+Active Template Library
+Adaptive Communication Environment
+Adept (C++ library)
+Adobe Animate
+Adobe Dreamweaver
+Adobe Fireworks
+Adobe Flash
+Adobe FrameMaker
+Adobe GoLive
+Adobe Illustrator
+Adobe ImageReady
+Adobe PageMill
+Adobe Photoshop
+Adobe Scout
+Alexander Stepanov
+Algorithm (C++)
+Algorithmic skeleton
+Allocator (C++)
+Altap Salamander
+AndreaMosaic
+Andrei Alexandrescu
+Anonymous function
+Apache Xerces
+Aphelion (software)
+Argument-dependent name lookup
+Arithmetic shift
+Armadillo (C++ library)
+As-if rule
+Aseprite
+Asio (C++ library)
+Assert.h
+Assignment operator (C++)
+AudioMulch
+Auto ptr
+Auto-linking
+Automatic differentiation
+Automatic variable
+Autovivification
+BALL
+Baby-step giant-step
+Barton–Nackman trick
+Bicom Systems
+Binary search tree
+BitComet
+BitTorrent (software)
+Bjarne Stroustrup
+BlackBerry
+BlackBerry OS
+Bloom Image Editor
+Boehm garbage collector
+Boost (C++ libraries)
+Borland C++
+Borland Graphics Interface
+Botan (programming library)
+Boxing (computer programming)
+Box–Muller transform
+Bridge pattern
+C Sharp (programming language)
+C dynamic memory allocation
+C mathematical functions
+C standard library
+C syntax
+C with Classes
+C++
+C++ AMP
+C++ Report
+C++ Technical Report 1
+C++ classes
+C++ input/output library
+C++ string handling
+C++ syntax
+C++/CX
+C++/WinRT
+C++03
+C++11
+C++14
+C++17
+C++20
+C++23
+C++26
+C++29
+C++Builder
+C3D Toolkit
+CAPD library
+CFLAGS
+CGAL
+CLAM (audio software)
+Callable object
+Callback (computer programming)
+Carbide.c++
+Carbon (programming language)
+Cassowary (software)
+Cfront
+Cinder (programming library)
+CintaNotes
+Circular dependency
+ClanLib
+Clang
+Class implementation file
+Class variable
+Closure (computer programming)
+CodeSynthesis XSD
+CodeSynthesis XSD/e
+CodeWarrior
+Codelobster
+Comeau C/C++
+Comma operator
+Common Intermediate Language
+Compatibility of C and C++
+Compile-time function execution
+Composite data type
+Concepts (C++)
+Confidential Consortium Framework
+Const
+Constant (computer programming)
+Constexpr
+Control flow
+Copy constructor (C++)
+Copy elision
+Copy-on-write
+CppUnit
+Crypto++
+Curiously recurring template pattern
+Cycle sort
+D-Bus
+DCMTK
+Data transformation (computing)
+DaviX
+David Abrahams (computer programmer)
+Ddrescue
+Decltype
+DeepSpeed
+Default argument
+Delegation pattern
+Destructor (computer programming)
+Dev-C++
+Digital Mars
+Digital differential analyzer (graphics algorithm)
+Dlib
+Dominance (C++)
+Double dispatch
+Drogon (software)
+Dune (mathematics software)
+E-aksharayan
+Edison Design Group
+Eigen (C++ library)
+Erase–remove idiom
+Examples of anonymous functions
+Exception handling (programming)
+Exception handling syntax
+Exception safety
+Export (disambiguation)
+Expression templates
+FBReader
+FIDYST
+FREELANG Dictionary
+FarPlay
+Feature Selection Toolbox
+Fixed-point combinator
+Free Download Manager
+Free Studio
+Friend function
+Fuchsia (operating system)
+Function object
+Function overloading
+Function pointer
+Functional (C++)
+GDAL
+GNU Compiler Collection
+GNU E
+GNU Multiple Precision Arithmetic Library
+GPhoto
+GROMOS
+Generic programming
+GiNaC
+Google Chrome
+Google Test
+Graphics Environment for Multimedia
+Grok (JPEG 2000)
+Gtkmm
+HOOPS Visualize
+HP aC++
+HPX
+Hamming distance
+Header-only
+Herb Sutter
+Here document
+High Integrity C++
+Higher-order function
+Hopsan
+IBM Open Class
+IBM XL C/C++ Compilers
+Immutable object
+Imperative programming
+Include directive
+Index of object-oriented programming articles
+Indexer (programming)
+Inner class
+Integer (computer science)
+Integrated Performance Primitives
+Intel Array Building Blocks
+Intel C++ Compiler
+Internet Download Manager
+Iterator
+Iterator pattern
+JUCE
+KDE Frameworks
+KDE Plasma 6
+KFRlib
+KInfoCenter
+Kakadu (software)
+LEMON (C++ library)
+LIBSVM
+LIVE555
+LL parser
+LaNet-vi
+Lazy evaluation
+Lazy initialization
+LevelDB
+Lexer hack
+LibLAS
+LibRaw
+LibSBML
+Libdash
+Libsigc++
+Libx (graphics library)
+List comprehension
+Mentat (computing)
+MeshInspector
+MeshLib
+Metakit
+Method (computer programming)
+Method chaining
+Method overriding
+Microsoft Detours
+Microsoft Foundation Class Library
+Microsoft Visual C++
+MinGW
+Mingw-w64
+Mkstemp
+Mlpack
+Mobile Robot Programming Toolkit
+Modern C++ Design
+Modules (C++)
+Modulo
+Most vexing parse
+Move assignment operator
+Mozilla Sunbird
+Mp3tag
+Multiple dispatch
+Mutator method
+MyInfo
+Name mangling
+Namespace
+Negation
+Netscape Navigator 9
+Neural Designer
+New and delete (C++)
+Nmap
+Norcroft C compiler
+Number Theory Library
+Object Windows Library
+Object lifetime
+Object slicing
+One Definition Rule
+Opaque pointer
+Open Asset Import Library
+Open Inventor
+Open64
+OpenCV
+OpenFOAM
+OpenH264
+OpenH323
+OpenImageIO
+OpenLB
+OpenNN
+OpenVDB
+Opera (web browser)
+Operators in C and C++
+Option type
+Oracle Developer Studio
+Oracle Template Library
+Orfeo toolbox
+PAM library
+POCO C++ Libraries
+PTGui
+PagePlus
+Panoweaver
+Parallel Patterns Library
+Partial application
+Partial template specialization
+Passive data structure
+PathScale
+Pete Becker
+PhantomJS
+Placement syntax
+Plain Old C++ Object
+Pointer (computer programming)
+Poppler (software)
+PowerBuilder
+Pragma once
+Precompiled header
+Prefix header
+Pro*C
+Project Unreality
+Property (programming)
+QOCA
+Qt (software)
+Queue (abstract data type)
+ROOT
+ROSE (compiler framework)
+RealSense
+Reference (C++)
+Reflection (C++)
+Resource acquisition is initialization
+RocksDB
+Rule of three (C++ programming)
+Run-time type information
+Rust (programming language)
+Rust syntax
+SIMDIS
+SYCL
+SYSTAT (statistics package)
+Scaleform GFx
+Scope resolution operator
+Scott Meyers
+Seekg
+Sequence container (C++)
+Sequence point
+Serif PhotoPlus
+Shape analysis (program analysis)
+Shazam (econometrics software)
+Shed Skin
+Shogun (toolbox)
+Simple and Fast Multimedia Library
+Single compilation unit
+Single-serving visitor pattern
+Sizeof
+Smart pointer
+Snappy (compression)
+Sound Credit
+Sound Object Library
+Source 2
+Source Filmmaker
+Sparksee (graph database)
+Special member functions
+Specification pattern
+Sputnik (search engine)
+Standard Template Library
+Stapl
+Static (keyword)
+Static cast
+Stoer–Wagner algorithm
+String (computer science)
+Strongly typed identifier
+Sublime Text
+Substitution failure is not an error
+SymbolicC++
+SystemC AMS
+TDM-GCC
+THINK C
+TVPaint Animation
+Tagged union
+Template (C++)
+Template metaprogramming
+TenDRA Compiler
+The C++ Programming Language
+The Portland Group
+Thor Vector Graphics
+Threading Building Blocks
+Tkrzw
+Tone mapping
+Trailing return type
+Trait (computer programming)
+Turbo C++
+Type aliasing
+Type class
+Type introspection
+Type punning
+Type qualifier
+Type safety
+Type variable
+Typedef
+Typename
+Ultimate++
+Undefined behavior
+Unity build
+Unordered associative containers (C++)
+Unspecified behavior
+Utility (C++)
+VTD-XML
+Value type and reference type
+Variable shadowing
+Variadic function
+Variadic macro
+Variadic template
+Verlet integration
+VideoPad Video Editor
+Virtual function
+Virtual inheritance
+Virtual method table
+Visitor pattern
+Visual Assist
+VisualAge
+Wallpaper Engine
+Watcom C/C++
+WavePad Audio Editor
+WebWatcher
+Wide character
+Windows Phone
+Windows Phone 8.1
+Windows Template Library
+Windows Update MiniTool
+Write!
+Wt (web toolkit)
+WxWidgets
+X265
+Xcas
+Yandex Browser
+ΜTorrent
+## source: Wikipedia Category:Abstract data types (article titles)
+AF-heap
+Abstract data type
+Associative array
+Bucket queue
+Calendar queue
+Collection (abstract data type)
+Container (abstract data type)
+Double-ended priority queue
+Double-ended queue
+Graph (abstract data type)
+Iterator
+Kinetic priority queue
+Leftist tree
+List (abstract data type)
+Min-max heap
+Monotone priority queue
+Multimap
+Pagoda (data structure)
+Peek (data type operation)
+Pile (abstract data type)
+Priority queue
+Queue (abstract data type)
+Randomized meldable heap
+Retrieval Data Structure
+Set (abstract data type)
+Skew binomial heap
+Stack (abstract data type)
+Tree (abstract data type)
+U-form
+Van Emde Boas tree
+## source: Wikipedia Category:Concurrency control (article titles)
+ACID
+Advanced Synchronization Facility
+Array Based Queuing Locks
+Asynchronous I/O
+Atomic commit
+Atomic semantics
+Atomicity (database systems)
+Banker's algorithm
+Barrier (computer science)
+Big data
+Big memory
+Blind write
+Broadwell (microarchitecture)
+Busy waiting
+CICS
+Cambridge Analytica
+Cannon Lake (microprocessor)
+Cascade Lake
+Change vector
+Civis Analytics
+CloudTran
+Coffee Lake
+Commit (data management)
+Commitment ordering
+Compare-and-swap
+Compensating transaction
+Concurrency control
+Consistency (database systems)
+Consistency model
+Construction and Analysis of Distributed Processes
+Cooper Lake (microprocessor)
+Critical section
+Customer integrated system
+DUCS (software)
+Data integrity
+Data preservation
+Database transaction
+Database transaction schedule
+Dekker's algorithm
+Distributed concurrency control
+Distributed transaction
+Double compare-and-swap
+Double-checked locking
+Durability (database systems)
+E-LOTOS
+Ease (programming language)
+Eisenberg & McGuire algorithm
+Encina (software)
+Error account
+FASTER (software)
+Fetch-and-add
+FoundationDB
+Funnel (concurrent computing)
+Futex
+Giant lock
+Global interpreter lock
+Global serializability
+HP RTR
+Haswell (microarchitecture)
+Hazelcast
+IBM A2
+IBM Blue Gene
+IBM MTCS
+IBM TXSeries
+IBM Z
+IBM zEC12
+Ice Lake (microprocessor)
+In-database processing
+Index locking
+Intent log
+Isolation (database systems)
+Kaby Lake
+Kernel Transaction Manager
+Lamport's bakery algorithm
+Lamport's distributed mutual exclusion algorithm
+Language of Temporal Ordering Specification
+Lease (computer science)
+Linearizability
+Load-link/store-conditional
+Lock (computer science)
+Lock convoy
+Locks with ordered sharing
+Long-lived transaction
+Long-running transaction
+Maekawa's algorithm
+Memory semantics (computing)
+Microsoft Distributed Transaction Coordinator
+Microsoft Transaction Server
+Monitor (synchronization)
+Multi-model database
+Multiple granularity locking
+Multiversion concurrency control
+Mutual exclusion
+Naimi–Trehel algorithm
+Nested transaction
+Non-blocking algorithm
+Non-lock concurrency control
+Online transaction processing
+Operational transformation
+Optimistic concurrency control
+Oracle Coherence
+Ordered key–value store
+Overlapped I/O
+POWER8
+POWER9
+Path expression
+Peterson's algorithm
+Priority ceiling protocol
+Priority inheritance
+Priority inversion
+Pseudoconversational transaction
+Purchase-to-pay
+Quorum (distributed computing)
+Raymond's algorithm
+Read-copy-update
+Readers–writer lock
+Read–modify–write
+Read–write conflict
+Record locking
+Redo log
+Reentrant mutex
+Regular semantics
+Rock (processor)
+Rollback (data management)
+Room synchronization
+Safe semantics
+Same-day affirmation
+Savepoint
+Semaphore (programming)
+Seqlock
+Serializing tokens
+Skylake (microarchitecture)
+Snapshot isolation
+Software lockout
+Speculative multithreading
+Spinlock
+Squatting attack
+Straight-through processing
+Stride scheduling
+Szymański's algorithm
+TATP Benchmark
+Tandem Computers
+Teleprocessing monitor
+Temporal database
+Test and test-and-set
+Test-and-set
+The Groundwork
+Thomas write rule
+Three-phase commit protocol
+Thundering herd problem
+Ticket lock
+Tiger Lake
+Timestamp-based concurrency control
+Timestamping (computing)
+Transaction Processing Facility
+Transaction Workflow Innovation Standards Team
+Transaction data
+Transaction log
+Transaction processing
+Transaction processing system
+Transaction time
+Transactional NTFS
+Transactional Synchronization Extensions
+Transactional memory
+Transactions per second
+Tuxedo (software)
+Two-phase commit protocol
+Two-phase locking
+Volatile (computer programming)
+WS-Transaction
+Wait-for graph
+Westi
+Write–read conflict
+Write–write conflict
+X/Open XA
+## source: src/llvm (head nouns: allocator, iterator, exception, error, stream, ptr)
+   132  llvm exception
+    37  const_iterator
+    27  unique_ptr
+    24  return iterator
+    19  output stream
+    18  reverse_iterator
+    17  register allocator
+    14  const_reverse_iterator
+    13  instruction stream
+    13  input stream
+    12  class iterator
+    12  standard error
+    12  standard input stream
+    10  returns iterator
+     9  BumpPtrAllocator
+     9  end iterator
+     9  const iterator
+     9  report error
+     8  invalid iterator
+     8  GetElementPtr
+     8  throw exception
+     7  fatal error
+     7  are exception
+     7  return error
+     7  standard output stream
+     6  memory error
+     6  forward iterator
+     6  throws exception
+     6  store ptr
+     6  call ptr
+     6  ipi stream
+     5  non-const iterator
+     5  emit error
+     5  pdb stream
+     5  dbi stream
+     5  symbol stream
+     4  scan register allocator
+     4  report_fatal_error
+     4  incomparable iterator
+     4  ilist_iterator
+     4  IntrusiveRefCntPtr
+     4  reverse iterator
+     4  getAllocator
+     4  c++ exception
+     4  type stream
+     4  define ptr
+     4  ret ptr
+     4  check error
+     4  takeError
+     4  LogError
+     4  tpi stream
+     4  info stream
+     3  runtime allocator
+     3  sjlj exception
+     3  invalidates iterator
+     3  invalidate iterator
+     3  getIterator
+     3  getNodePtr
+     3  dereferencing iterator
+     3  explicit iterator
+     3  current iterator
+     3  list iterator
+     3  comparing iterator
+     3  ForwardIterator
+     3  underlying iterator
+     3  random-access iterator
+     3  begin iterator
+     3  make_reverse_iterator
+     3  MallocAllocator
+     3  typename allocator
+     3  handle error
+     3  c++ iterator
+     3  linker error
+     3  provide exception
+     3  floating-point exception
+     3  ScudoHardenedAllocator
+     3  throwing exception
+     3  windows exception
+     3  support exception
+     3  based exception
+     3  compiler error
+     3  evaluation error
+     3  few exception
+     3  declare ptr
+     3  are error
+     3  load ptr
+     3  llvm define ptr
+     3  following exception
+     3  issue error
+     3  notable exception
+     3  definition error
+     3  toPtr
+     3  add ptr
+     3  atomicrmw add ptr
+     3  alloca ptr
+     3  were error
+     3  PdbStream
+     3  module info stream
+     3  ModiStream
+     3  DbiStream
+     3  TpiStream
+     3  GlobalStream
+     3  PublicStream
+     3  public symbol stream
+     3  global symbol stream
+     2  FATAL_ERROR
+     2  emitting error
+     2  c runtime allocator
+     2  fast register allocator
+     2  greedy register allocator
+     2  inst_iterator
+     2  construct iterator
+     2  create iterator
+     2  makeIterator
+     2  set_iterator
+     2  const_set_bits_iterator
+     2  decrementing iterator
+     2  getValuePtr
+     2  move iterator
+     2  used iterator
+     2  ImutAVLValueIterator
+     2  graph iterator
+     2  idf_iterator
+     2  provide iterator
+     2  df_iterator
+     2  make error
+     2  pair iterator
+     2  returned iterator
+     2  pointee_iterator
+     2  into iterator
+     2  compile-time error
+     2  non-end iterator
+     2  typename iterator
+     2  through iterator
+     2  expose non-const iterator
+     2  copy allocator
+     2  valid iterator
+     2  but iterator
+     2  are iterator
+     2  incrementing iterator
+     2  ownsAllocator
+     2  uintptr_t allocator
+     2  name iterator
+     2  const ptr
+     2  resulting iterator
+     2  invalidating iterator
+     2  input iterator
+     2  insertion iterator
+     2  DepthFirstIterator
+     2  return ptr
+     2  redundant error
+     2  fallible_iterator
+     2  fallible iterator
+     2  default exception
+     2  operation exception
+     2  special error
+     2  invalid operation exception
+     2  what exception
+     2  reporting error
+     2  reports error
+     2  memory allocator
+     2  syntax error
+     2  raises exception
+     2  handling exception
+     2  where exception
+     2  raise exception
+     2  active exception
+     2  describe error
+     2  array_ptr
+     2  linear stream
+     2  encounter error
+     2  simple register allocator
+     2  local register allocator
+     2  produce error
+     2  main exception
+     2  warnings error
+     2  recoverable error
+     2  returns error
+     2  memory exception
+     2  better error
+     2  scudo hardened allocator
+     2  hardened allocator
+     2  llvm declare ptr
+     2  runtime error
+     2  default allocator
+     2  primary allocator
+     2  output error
+     2  ne ptr
+     2  icmp ne ptr
+     2  swift error
+     2  phi ptr
+     2  optimize swift error
+     2  otherwise error
+     2  cause error
+     2  generate error
+     2  type error
+     2  out error
+     2  false error
+     2  registration exception
+     2  c++ error
+     2  duplicate definition error
+     2  true error
+     2  ExitOnError
+     2  createStringError
+     2  string error
+     2  printing error
+     2  const_arg_iterator
+     2  print error
+     2  point exception
+     2  getelementptr ptr
+     2  floating point exception
+     2  atomicrmw fadd ptr
+     2  fadd ptr
+     2  how stream
+     2  bitcode stream
+     2  token error
+     2  program error
+     2  internal program error
+     2  dxcontainer stream
+     2  hash stream
+     2  tpi hash stream
+     2  various stream
+     2  module information stream
+     2  information stream
+     2  global stream
+     2  module stream
+     2  important stream
+     2  pdb info stream
+     2  named stream
+     2  msf stream

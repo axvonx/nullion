@@ -1,0 +1,1190 @@
+{
+ "go-stdlib-package": [
+  {
+   "name": "bufio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bufio (golang/go/src (dir names))"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "bytes (golang/go/src (dir names))"
+  },
+  {
+   "name": "cmp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cmp (golang/go/src (dir names))"
+  },
+  {
+   "name": "context",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "context (golang/go/src (dir names))"
+  },
+  {
+   "name": "crypto",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "crypto (golang/go/src (dir names))"
+  },
+  {
+   "name": "embed",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "embed (golang/go/src (dir names))"
+  },
+  {
+   "name": "encoding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "encoding (golang/go/src (dir names))"
+  },
+  {
+   "name": "errors",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "errors (golang/go/src (dir names))"
+  },
+  {
+   "name": "expvar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "expvar (golang/go/src (dir names))"
+  },
+  {
+   "name": "flag",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "flag (golang/go/src (dir names))"
+  },
+  {
+   "name": "fmt",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "fmt (golang/go/src (dir names))"
+  },
+  {
+   "name": "hash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hash (golang/go/src (dir names))"
+  },
+  {
+   "name": "html",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "html (golang/go/src (dir names))"
+  },
+  {
+   "name": "image",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "image (golang/go/src (dir names))"
+  },
+  {
+   "name": "io",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "io (golang/go/src (dir names))"
+  },
+  {
+   "name": "iter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iter (golang/go/src (dir names))"
+  },
+  {
+   "name": "log",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "log (golang/go/src (dir names))"
+  },
+  {
+   "name": "maps",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "maps (golang/go/src (dir names))"
+  },
+  {
+   "name": "math",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "math (golang/go/src (dir names))"
+  },
+  {
+   "name": "mime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mime (golang/go/src (dir names))"
+  },
+  {
+   "name": "net",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "net (golang/go/src (dir names))"
+  },
+  {
+   "name": "os",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "os (golang/go/src (dir names))"
+  },
+  {
+   "name": "path",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "path (golang/go/src (dir names))"
+  },
+  {
+   "name": "plugin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "plugin (golang/go/src (dir names))"
+  },
+  {
+   "name": "reflect",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "reflect (golang/go/src (dir names))"
+  },
+  {
+   "name": "regexp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "regexp (golang/go/src (dir names))"
+  },
+  {
+   "name": "runtime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "runtime (golang/go/src (dir names))"
+  },
+  {
+   "name": "slices",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "slices (golang/go/src (dir names))"
+  },
+  {
+   "name": "sort",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sort (golang/go/src (dir names))"
+  },
+  {
+   "name": "strconv",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strconv (golang/go/src (dir names))"
+  },
+  {
+   "name": "strings",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "strings (golang/go/src (dir names))"
+  },
+  {
+   "name": "structs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "structs (golang/go/src (dir names))"
+  },
+  {
+   "name": "sync",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sync (golang/go/src (dir names))"
+  },
+  {
+   "name": "syscall",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "syscall (golang/go/src (dir names))"
+  },
+  {
+   "name": "testing",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "testing (golang/go/src (dir names))"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "time (golang/go/src (dir names))"
+  },
+  {
+   "name": "unicode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unicode (golang/go/src (dir names))"
+  },
+  {
+   "name": "unique",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unique (golang/go/src (dir names))"
+  },
+  {
+   "name": "unsafe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unsafe (golang/go/src (dir names))"
+  },
+  {
+   "name": "weak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "weak (golang/go/src (dir names))"
+  },
+  {
+   "name": "encoding/ascii85",
+   "aliases": [
+    "ascii85"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ascii85 (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/asn1",
+   "aliases": [
+    "asn1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "asn1 (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/base32",
+   "aliases": [
+    "base32"
+   ],
+   "judge": "race",
+   "evidence": "base32 (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/base64",
+   "aliases": [
+    "base64"
+   ],
+   "judge": "leak",
+   "evidence": "base64 (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/binary",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "encoding/binary (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "encoding/csv",
+   "aliases": [
+    "csv"
+   ],
+   "judge": "leak",
+   "evidence": "csv (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/gob",
+   "aliases": [
+    "gob"
+   ],
+   "judge": "race",
+   "evidence": "gob (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/hex",
+   "aliases": [
+    "hex"
+   ],
+   "judge": "leak",
+   "evidence": "hex (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/json",
+   "aliases": [
+    "json"
+   ],
+   "judge": "leak",
+   "evidence": "json (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/pem",
+   "aliases": [
+    "pem"
+   ],
+   "judge": "race",
+   "evidence": "pem (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "encoding/xml",
+   "aliases": [
+    "xml"
+   ],
+   "judge": "leak",
+   "evidence": "xml (golang/go/src/encoding (dir names))"
+  },
+  {
+   "name": "go/ast",
+   "aliases": [
+    "ast"
+   ],
+   "judge": "race",
+   "evidence": "ast (golang/go/src/go (dir names))"
+  },
+  {
+   "name": "go/build",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "go/build (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "go/build/constraint",
+   "aliases": [
+    "constraint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "go/build/constraint (src/golang/api/go1.21.txt (registry lines))"
+  },
+  {
+   "name": "go/constant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "go (golang/go/src (dir names))"
+  },
+  {
+   "name": "go/doc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "go/doc (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "go/format",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "go (golang/go/src (dir names))"
+  },
+  {
+   "name": "go/importer",
+   "aliases": [
+    "importer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "importer (golang/go/src/go (dir names))"
+  },
+  {
+   "name": "go/parser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "go/parser (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "go/printer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "go/printer (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "go/scanner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "go/scanner (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "go/token",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "go/token (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "go/types",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "go/types (src/golang/api/go1.21.txt (registry lines))"
+  },
+  {
+   "name": "go/version",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "go/version (src/golang/api/go1.22.txt (registry lines))"
+  },
+  {
+   "name": "crypto/aes",
+   "aliases": [
+    "aes"
+   ],
+   "judge": "leak",
+   "evidence": "aes (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/cipher",
+   "aliases": [
+    "cipher"
+   ],
+   "judge": "leak",
+   "evidence": "cipher (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/des",
+   "aliases": [
+    "des"
+   ],
+   "judge": "race",
+   "evidence": "des (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/dsa",
+   "aliases": [
+    "dsa"
+   ],
+   "judge": "race",
+   "evidence": "dsa (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/ecdh",
+   "aliases": [
+    "ecdh"
+   ],
+   "judge": "race",
+   "evidence": "ecdh (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/ecdsa",
+   "aliases": [
+    "ecdsa"
+   ],
+   "judge": "race",
+   "evidence": "ecdsa (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/ed25519",
+   "aliases": [
+    "ed25519"
+   ],
+   "judge": "race",
+   "evidence": "ed25519 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/elliptic",
+   "aliases": [
+    "elliptic"
+   ],
+   "judge": "race",
+   "evidence": "elliptic (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/fips140",
+   "aliases": [
+    "fips140"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fips140 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/hkdf",
+   "aliases": [
+    "hkdf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hkdf (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/hmac",
+   "aliases": [
+    "hmac"
+   ],
+   "judge": "leak",
+   "evidence": "hmac (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/hpke",
+   "aliases": [
+    "hpke"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hpke (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/md5",
+   "aliases": [
+    "md5"
+   ],
+   "judge": "leak",
+   "evidence": "md5 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/mlkem",
+   "aliases": [
+    "mlkem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mlkem (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/pbkdf2",
+   "aliases": [
+    "pbkdf2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pbkdf2 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/rand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "crypto/rand (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "crypto/rc4",
+   "aliases": [
+    "rc4"
+   ],
+   "judge": "race",
+   "evidence": "rc4 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/rsa",
+   "aliases": [
+    "rsa"
+   ],
+   "judge": "leak",
+   "evidence": "rsa (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/sha1",
+   "aliases": [
+    "sha1"
+   ],
+   "judge": "leak",
+   "evidence": "sha1 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/sha256",
+   "aliases": [
+    "sha256"
+   ],
+   "judge": "leak",
+   "evidence": "sha256 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/sha3",
+   "aliases": [
+    "sha3"
+   ],
+   "judge": "race",
+   "evidence": "sha3 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/sha512",
+   "aliases": [
+    "sha512"
+   ],
+   "judge": "leak",
+   "evidence": "sha512 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/subtle",
+   "aliases": [
+    "subtle"
+   ],
+   "judge": "race",
+   "evidence": "subtle (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/tls",
+   "aliases": [
+    "tls"
+   ],
+   "judge": "leak",
+   "evidence": "tls (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/x509",
+   "aliases": [
+    "x509"
+   ],
+   "judge": "leak",
+   "evidence": "x509 (golang/go/src/crypto (dir names))"
+  },
+  {
+   "name": "crypto/x509/pkix",
+   "aliases": [
+    "pkix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "crypto/x509/pkix (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "net/http",
+   "aliases": [
+    "http"
+   ],
+   "judge": "npe",
+   "evidence": "http (golang/go/src/net (dir names))"
+  },
+  {
+   "name": "net/mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "net/mail (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "net/netip",
+   "aliases": [
+    "netip"
+   ],
+   "judge": "race",
+   "evidence": "netip (golang/go/src/net (dir names))"
+  },
+  {
+   "name": "net/rpc",
+   "aliases": [
+    "rpc"
+   ],
+   "judge": "race",
+   "evidence": "rpc (golang/go/src/net (dir names))"
+  },
+  {
+   "name": "net/smtp",
+   "aliases": [
+    "smtp"
+   ],
+   "judge": "race",
+   "evidence": "smtp (golang/go/src/net (dir names))"
+  },
+  {
+   "name": "net/textproto",
+   "aliases": [
+    "textproto"
+   ],
+   "judge": "heisenbug",
+   "evidence": "textproto (golang/go/src/net (dir names))"
+  },
+  {
+   "name": "net/url",
+   "aliases": [
+    "url"
+   ],
+   "judge": "leak",
+   "evidence": "url (golang/go/src/net (dir names))"
+  },
+  {
+   "name": "net/http/cgi",
+   "aliases": [
+    "cgi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "net/http/cgi (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "net/http/fcgi",
+   "aliases": [
+    "fcgi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "net/http/fcgi (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "net/http/httptest",
+   "aliases": [
+    "httptest"
+   ],
+   "judge": "race",
+   "evidence": "net/http/httptest (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "net/http/httputil",
+   "aliases": [
+    "httputil"
+   ],
+   "judge": "race",
+   "evidence": "net/http/httputil (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "net/http/pprof",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "net/http/pprof (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "net/rpc/jsonrpc",
+   "aliases": [
+    "jsonrpc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "net/rpc/jsonrpc (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "runtime/cgo",
+   "aliases": [
+    "cgo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cgo (golang/go/src/runtime (dir names))"
+  },
+  {
+   "name": "runtime/coverage",
+   "aliases": [
+    "coverage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "coverage (golang/go/src/runtime (dir names))"
+  },
+  {
+   "name": "runtime/debug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "runtime/debug (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "runtime/metrics",
+   "aliases": [
+    "metrics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "metrics (golang/go/src/runtime (dir names))"
+  },
+  {
+   "name": "runtime/pprof",
+   "aliases": [
+    "pprof"
+   ],
+   "judge": "race",
+   "evidence": "pprof (golang/go/src/runtime (dir names))"
+  },
+  {
+   "name": "runtime/race",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "runtime (golang/go/src (dir names))"
+  },
+  {
+   "name": "runtime/trace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "runtime/trace (src/golang/api/go1.25.txt (registry lines))"
+  },
+  {
+   "name": "archive/tar",
+   "aliases": [
+    "tar"
+   ],
+   "judge": "leak",
+   "evidence": "archive/tar (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "archive/zip",
+   "aliases": [
+    "zip"
+   ],
+   "judge": "leak",
+   "evidence": "archive/zip (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "compress/bzip2",
+   "aliases": [
+    "bzip2"
+   ],
+   "judge": "race",
+   "evidence": "compress/bzip2 (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "compress/flate",
+   "aliases": [
+    "flate"
+   ],
+   "judge": "race",
+   "evidence": "compress/flate (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "compress/gzip",
+   "aliases": [
+    "gzip"
+   ],
+   "judge": "leak",
+   "evidence": "compress/gzip (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "compress/lzw",
+   "aliases": [
+    "lzw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "compress/lzw (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "compress/zlib",
+   "aliases": [
+    "zlib"
+   ],
+   "judge": "leak",
+   "evidence": "compress/zlib (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "container/heap",
+   "aliases": [
+    "heap"
+   ],
+   "judge": "leak",
+   "evidence": "container/heap (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "container/list",
+   "aliases": [
+    "list"
+   ],
+   "judge": "leak",
+   "evidence": "container/list (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "container/ring",
+   "aliases": [
+    "ring"
+   ],
+   "judge": "heisenbug",
+   "evidence": "container/ring (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "database/sql",
+   "aliases": [
+    "sql"
+   ],
+   "judge": "leak",
+   "evidence": "database/sql (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "database/sql/driver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "database/sql/driver (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "debug/dwarf",
+   "aliases": [
+    "dwarf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "debug/dwarf (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "debug/elf",
+   "aliases": [
+    "elf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "debug/elf (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "debug/gosym",
+   "aliases": [
+    "gosym"
+   ],
+   "judge": "heisenbug",
+   "evidence": "debug/gosym (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "debug/macho",
+   "aliases": [
+    "macho"
+   ],
+   "judge": "heisenbug",
+   "evidence": "debug/macho (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "debug/pe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "debug/pe (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "hash/adler32",
+   "aliases": [
+    "adler32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hash/adler32 (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "hash/crc32",
+   "aliases": [
+    "crc32"
+   ],
+   "judge": "race",
+   "evidence": "hash/crc32 (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "hash/crc64",
+   "aliases": [
+    "crc64"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hash/crc64 (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "hash/fnv",
+   "aliases": [
+    "fnv"
+   ],
+   "judge": "race",
+   "evidence": "hash/fnv (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "hash/maphash",
+   "aliases": [
+    "maphash"
+   ],
+   "judge": "race",
+   "evidence": "hash/maphash (src/golang/api/go1.24.txt (registry lines))"
+  },
+  {
+   "name": "html/template",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "html/template (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "image/color",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "image/color (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "image/draw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "image/draw (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "image/gif",
+   "aliases": [
+    "gif"
+   ],
+   "judge": "race",
+   "evidence": "image/gif (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "image/jpeg",
+   "aliases": [
+    "jpeg"
+   ],
+   "judge": "race",
+   "evidence": "image/jpeg (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "image/png",
+   "aliases": [
+    "png"
+   ],
+   "judge": "race",
+   "evidence": "image/png (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "index/suffixarray",
+   "aliases": [
+    "suffixarray"
+   ],
+   "judge": "heisenbug",
+   "evidence": "index/suffixarray (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "io/fs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "io/fs (src/golang/api/go1.21.txt (registry lines))"
+  },
+  {
+   "name": "io/ioutil",
+   "aliases": [
+    "ioutil"
+   ],
+   "judge": "leak",
+   "evidence": "io/ioutil (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "log/slog",
+   "aliases": [
+    "slog"
+   ],
+   "judge": "leak",
+   "evidence": "log/slog (src/golang/api/go1.21.txt (registry lines))"
+  },
+  {
+   "name": "log/syslog",
+   "aliases": [
+    "syslog"
+   ],
+   "judge": "race",
+   "evidence": "log/syslog (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "math/big",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "math/big (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "math/cmplx",
+   "aliases": [
+    "cmplx"
+   ],
+   "judge": "race",
+   "evidence": "math/cmplx (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "math/rand",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "math/rand (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "math/rand/v2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "math/rand/v2 (src/golang/api/go1.22.txt (registry lines))"
+  },
+  {
+   "name": "mime/multipart",
+   "aliases": [
+    "multipart"
+   ],
+   "judge": "race",
+   "evidence": "mime/multipart (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "os/exec",
+   "aliases": [
+    "exec"
+   ],
+   "judge": "leak",
+   "evidence": "os/exec (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "os/signal",
+   "aliases": [
+    "signal"
+   ],
+   "judge": "leak",
+   "evidence": "os/signal (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "os/user",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "os/user (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "path/filepath",
+   "aliases": [
+    "filepath"
+   ],
+   "judge": "leak",
+   "evidence": "path/filepath (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "regexp/syntax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "regexp/syntax (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "sync/atomic",
+   "aliases": [
+    "atomic"
+   ],
+   "judge": "race",
+   "evidence": "sync/atomic (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "testing/fstest",
+   "aliases": [
+    "fstest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "testing/fstest (src/golang/api/go1.25.txt (registry lines))"
+  },
+  {
+   "name": "testing/iotest",
+   "aliases": [
+    "iotest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "testing/iotest (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "testing/quick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "testing/quick (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "testing/slogtest",
+   "aliases": [
+    "slogtest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "testing/slogtest (src/golang/api/go1.21.txt (registry lines))"
+  },
+  {
+   "name": "testing/synctest",
+   "aliases": [
+    "synctest"
+   ],
+   "judge": "race",
+   "evidence": "testing/synctest (src/golang/api/go1.25.txt (registry lines))"
+  },
+  {
+   "name": "text/scanner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "text/scanner (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "text/tabwriter",
+   "aliases": [
+    "tabwriter"
+   ],
+   "judge": "race",
+   "evidence": "text/tabwriter (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "text/template",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "text/template (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "text/template/parse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "text/template/parse (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "unicode/utf16",
+   "aliases": [
+    "utf16"
+   ],
+   "judge": "race",
+   "evidence": "unicode/utf16 (src/golang/api/go1.txt (registry lines))"
+  },
+  {
+   "name": "unicode/utf8",
+   "aliases": [
+    "utf8"
+   ],
+   "judge": "leak",
+   "evidence": "unicode/utf8 (src/golang/api/go1.txt (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "container/ring",
+  "unsafe",
+  "plugin"
+ ],
+ "bitflip_candidates": [
+  "index/suffixarray",
+  "encoding/ascii85",
+  "text/tabwriter"
+ ]
+}

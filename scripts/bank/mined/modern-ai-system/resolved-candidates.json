@@ -1,0 +1,267 @@
+{
+ "modern-ai-system": [
+  {
+   "name": "GPT-5.3-Codex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "specific version; article uncertain"
+  },
+  {
+   "name": "Midjourney",
+   "aliases": [],
+   "judge": "npe",
+   "why": "image generator, 2022"
+  },
+  {
+   "name": "Recraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AI image generator with article"
+  },
+  {
+   "name": "Cube 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Roblox generative 3D model"
+  },
+  {
+   "name": "Google Neural Machine Translation",
+   "aliases": [
+    "GNMT"
+   ],
+   "judge": "race",
+   "why": "2016 translation system"
+  },
+  {
+   "name": "Gemini Robotics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Gemini-family model, has article"
+  },
+  {
+   "name": "Claude Mythos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Claude model with article"
+  },
+  {
+   "name": "OpenClaw",
+   "aliases": [],
+   "judge": "race",
+   "why": "AI agent product with article"
+  },
+  {
+   "name": "Muse Spark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Meta LLM with article"
+  },
+  {
+   "name": "IBM watsonx",
+   "aliases": [
+    "Watsonx"
+   ],
+   "judge": "heisenbug",
+   "why": "post-2012 Watson product"
+  },
+  {
+   "name": "Viv",
+   "aliases": [
+    "Viv (software)"
+   ],
+   "judge": "heisenbug",
+   "why": "2016 virtual assistant"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (chatbot)"
+   ],
+   "judge": "heisenbug",
+   "why": "DeepMind chatbot"
+  },
+  {
+   "name": "Xiaomi MiMo",
+   "aliases": [
+    "MiMo"
+   ],
+   "judge": "heisenbug",
+   "why": "LLM family with article"
+  },
+  {
+   "name": "Apertus",
+   "aliases": [
+    "Apertus (LLM)"
+   ],
+   "judge": "heisenbug",
+   "why": "Swiss open LLM"
+  },
+  {
+   "name": "Amália",
+   "aliases": [
+    "Amália (LLM)"
+   ],
+   "judge": "heisenbug",
+   "why": "Portuguese LLM with article"
+  },
+  {
+   "name": "Alice AI",
+   "aliases": [
+    "Alice AI (AI model family)"
+   ],
+   "judge": "heisenbug",
+   "why": "Yandex model family"
+  },
+  {
+   "name": "Velvet AI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Italian LLM family"
+  },
+  {
+   "name": "DeepArt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2015 style transfer app"
+  },
+  {
+   "name": "U-Net",
+   "aliases": [
+    "UNet"
+   ],
+   "judge": "race",
+   "why": "landmark 2015 segmentation model"
+  },
+  {
+   "name": "Artbreeder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GAN image tool, 2018"
+  },
+  {
+   "name": "Wombo",
+   "aliases": [
+    "Dream by Wombo"
+   ],
+   "judge": "heisenbug",
+   "why": "AI art app"
+  },
+  {
+   "name": "Libratus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "poker AI named in scope"
+  },
+  {
+   "name": "Kling AI",
+   "aliases": [
+    "Kling"
+   ],
+   "judge": "race",
+   "why": "video generation model, 2024"
+  },
+  {
+   "name": "Nemotron",
+   "aliases": [
+    "Nemotron-4"
+   ],
+   "judge": "heisenbug",
+   "why": "Nvidia LLM family"
+  },
+  {
+   "name": "Granite",
+   "aliases": [
+    "Granite 13b",
+    "IBM Granite"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM LLM family"
+  },
+  {
+   "name": "GPT-OSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "OpenAI open-weight models"
+  },
+  {
+   "name": "Llama 2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named version in scope"
+  },
+  {
+   "name": "DeepSeek-R1",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known reasoning model"
+  },
+  {
+   "name": "DeepSeek-V3",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known DeepSeek model"
+  },
+  {
+   "name": "Claude 2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Claude version"
+  },
+  {
+   "name": "Claude 3",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Claude version"
+  },
+  {
+   "name": "GPT Image",
+   "aliases": [],
+   "judge": "race",
+   "why": "OpenAI image model family"
+  },
+  {
+   "name": "Chameleon",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Meta model; article unsure"
+  },
+  {
+   "name": "YouChat",
+   "aliases": [],
+   "judge": "race",
+   "why": "You.com chatbot, 2022"
+  },
+  {
+   "name": "Cerebras-GPT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "own article unsure"
+  },
+  {
+   "name": "PanGu-Σ",
+   "aliases": [
+    "PanGu-Sigma"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "own article unsure"
+  },
+  {
+   "name": "Xiaowei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "chatbot list entry; unsure"
+  },
+  {
+   "name": "Chai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "chatbot app; article unsure"
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+## source: JuliaStats/Distributions.jl/src/univariate/continuous (file names)
+biweight
+cosine
+epanechnikov
+fdist
+ksonesided
+normalcanon
+symtriangular
+triweight
+## source: JuliaStats/Distributions.jl/src/univariate/discrete (file names)
+bernoullilogit
+discretenonparametric
+## source: boostorg/math/include/boost/math/distributions (file names)
+complement
+empirical_cumulative_distribution_function
+find_location
+find_scale
+fwd
+kolmogorov_smirnov
+saspoint5
+## source: pytorch/pytorch/torch/distributions (file names)
+one_hot_categorical
+## source: Wikipedia Category:Probability distributions (article titles)
+(a,b,0) class of distributions
+Asymmetric Laplace distribution
+Benktander type I distribution
+Benktander type II distribution
+Bernoulli trial
+Besov measure
+Beta prime distribution
+Beta rectangular distribution
+Beta-binomial distribution
+Bhatia–Davis inequality
+Birnbaum–Saunders distribution
+Bivariate von Mises distribution
+Box–Cox distribution
+Circular uniform distribution
+Cokurtosis
+Combinant
+Comonotonicity
+Complex Wishart distribution
+Complex inverse Wishart distribution
+Complex normal distribution
+Compound Poisson distribution
+Compound probability distribution
+Concomitant (statistics)
+Conditional probability distribution
+Conditional variance
+Conjugate prior
+Continuity correction
+Continuous Bernoulli distribution
+Continuous binomial distribution
+Continuous uniform distribution
+Convolution of probability distributions
+Conway–Maxwell–Poisson distribution
+Conway–Maxwell–binomial distribution
+Copula (statistics)
+Coskewness
+Crystal Ball function
+Data generating process
+Dirichlet-multinomial distribution
+Discrete Weibull distribution
+Discrete phase-type distribution
+Discrete uniform distribution
+Discrete-stable distribution
+Displaced Poisson distribution
+Distance correlation
+Double exponential distribution
+Dyadic distribution
+Elliptical distribution
+Energy distance
+Evidence lower bound
+Expected return
+Expected value
+Expectile
+Exponential family
+Exponential-logarithmic distribution
+Exponentially modified Gaussian distribution
+Exponentiated Weibull distribution
+Extended negative binomial distribution
+Fabius function
+Fisher's noncentral hypergeometric distribution
+Flory–Schulz distribution
+Folded-t and half-t distributions
+Gamma/Gompertz distribution
+Gaussian distribution on a locally compact Abelian group
+Gauss–Kuzmin distribution
+Generalised hyperbolic distribution
+Generalized Dirichlet distribution
+Generalized Pareto distribution
+Generalized Poisson distribution on a locally compact Abelian group
+Generalized beta distribution
+Generalized chi-squared distribution
+Generalized extreme value distribution
+Generalized gamma distribution
+Generalized integer gamma distribution
+Generalized inverse Gaussian distribution
+Generalized logistic distribution
+Generalized multivariate log-gamma distribution
+Generalized normal distribution
+Geometric stable distribution
+German tank problem
+Glivenko's theorem (probability theory)
+Group actions in computational anatomy
+Grouped Dirichlet distribution
+Half-logistic distribution
+Half-normal distribution
+Harmonic distribution
+Hellinger distance
+Hotelling's T-squared distribution
+Hubbert curve
+Hyper-Erlang distribution
+Hyperbolic secant distribution
+Infinite divisibility (probability)
+Integral probability metric
+Inverse Dirichlet distribution
+Inverse Gaussian distribution
+Inverse matrix gamma distribution
+Inverse-Wishart distribution
+Inverse-chi-squared distribution
+Inverse-gamma distribution
+Inverted Dirichlet distribution
+Inverted bell curve
+Irwin–Hall distribution
+Johnson's SU-distribution
+Joint probability distribution
+Kaniadakis Erlang distribution
+Kaniadakis Gamma distribution
+Kaniadakis Gaussian distribution
+Kaniadakis Weibull distribution
+Kaniadakis distribution
+Kaniadakis exponential distribution
+Kaniadakis logistic distribution
+Kernel embedding of distributions
+Khinchin's theorem on the factorization of distributions
+Khmaladze transformation
+Kirkwood approximation
+Kirkwood-Dirac quasiprobability
+Law of the unconscious statistician
+Law of total covariance
+Law of total cumulance
+Law of total expectation
+Law of total variance
+Limiting density of discrete points
+Linnik class
+Location–scale family
+Log-Cauchy distribution
+Log-Laplace distribution
+Log-logistic distribution
+Log-normal distribution
+Log-t distribution
+Logarithmic distribution
+Logit-normal distribution
+Lévy metric
+Marchenko–Pastur distribution
+Marginal distribution
+Marshall–Olkin exponential distribution
+Matrix gamma distribution
+Matrix normal distribution
+Matrix variate Dirichlet distribution
+Matrix-exponential distribution
+Maximum entropy probability distribution
+McCullagh's parametrization of the Cauchy distributions
+Mean absolute difference
+Mean-preserving spread
+Memorylessness
+Mills ratio
+Misconceptions about the normal distribution
+Mixed Poisson distribution
+Mixture (probability)
+Mixture distribution
+Modified Kumaraswamy distribution
+Monotone likelihood ratio
+Multimodal distribution
+Multivariate Laplace distribution
+Multivariate normal distribution
+Multivariate stable distribution
+Nearest neighbour distribution
+Negative binomial distribution
+Neutral vector
+Noncentral F-distribution
+Noncentral beta distribution
+Noncentral chi distribution
+Noncentral chi-squared distribution
+Noncentral distribution
+Noncentral hypergeometric distributions
+Noncentral t-distribution
+Normal-Wishart distribution
+Normal-exponential-gamma distribution
+Normal-gamma distribution
+Normal-inverse Gaussian distribution
+Normal-inverse-Wishart distribution
+Normal-inverse-gamma distribution
+Normalizing constant
+Null distribution
+Pairwise independence
+Panjer recursion
+Parabolic fractal distribution
+Parametric family
+Pareto interpolation
+Poisson binomial distribution
+Poly-Weibull distribution
+Polynomial Wigner–Ville distribution
+Popoviciu's inequality on variances
+Posterior predictive distribution
+Power law
+ProbOnto
+Probabilistic metric space
+Probability distribution
+Probability integral transform
+Probability management
+Probable error
+Projected normal distribution
+Q-Gaussian distribution
+Q-Gaussian process
+Q-Weibull distribution
+Q-exponential distribution
+Quantile
+Quantile-parameterized distribution
+Raised cosine distribution
+Rayleigh mixture distribution
+Rayleigh test
+Rectified Gaussian distribution
+Regular distribution (economics)
+Relationships among probability distributions
+Relativistic Breit–Wigner distribution
+Rencontres numbers
+Scaled inverse chi-squared distribution
+Schrödinger method
+Seneca effect
+Shape of a probability distribution
+Shifted Gompertz distribution
+Shifted log-logistic distribution
+Skew normal distribution
+Skewed generalized t distribution
+Smoothness (probability theory)
+Soliton distribution
+Split normal distribution
+Stability (probability)
+Stein discrepancy
+Stein's method
+Student's t-distribution
+Studentized range distribution
+Sub-Gaussian distribution
+Subexponential distribution (light-tailed)
+Sum of normally distributed random variables
+Tail dependence
+Tracy–Widom distribution
+Truncated distribution
+Truncation (statistics)
+Type-2 Gumbel distribution
+U-quadratic distribution
+Uniform distribution on a Stiefel manifold
+Unimodality
+Unit Gompertz distribution
+Unit Weibull distribution
+Univariate
+Ursell function
+Van Houtum distribution
+Vine copula
+Wallenius' noncentral hypergeometric distribution
+Wasserstein metric
+Wigner quasiprobability distribution
+Wigner semicircle distribution
+Wilks's lambda distribution
+Wrapped Lévy distribution
+Wrapped asymmetric Laplace distribution
+Wrapped exponential distribution
+Yates's correction for continuity
+Yule–Simon distribution
+Zero bias transform
+Zero degrees of freedom
+## source: Wikipedia Category:Types of probability distributions (article titles)
+2-EPT probability density function
+Asymptotic distribution
+Circular distribution
+Compound probability distribution
+Directional statistics
+Discrete phase-type distribution
+Discrete-stable distribution
+Distribution of the product of two random variables
+Dyadic distribution
+Elliptical distribution
+Exchangeable random variables
+Exponential family
+Group family
+Heavy-tailed distribution
+Indecomposable distribution
+Infinite divisibility (probability)
+Inverse distribution
+Joint probability distribution
+Location–scale family
+Maximum entropy probability distribution
+Mixed Poisson distribution
+Natural exponential family
+Occupancy frequency distribution
+Probability mass function
+Ratio distribution
+Singular distribution
+Super-Poissonian distribution
+Symmetric probability distribution
+Taleb distribution
+Truncated distribution
+Univariate distribution
+Utilization distribution
+Wrapped distribution
+## source: Wikipedia Category:Compound probability distributions (article titles)
+Beta prime distribution
+Beta rectangular distribution
+Beta-binomial distribution
+Compound Poisson distribution
+Compound probability distribution
+Dirichlet-multinomial distribution
+Exponentially modified Gaussian distribution
+Mixed Poisson distribution
+Mixture (probability)
+Negative binomial distribution
+Normal-exponential-gamma distribution
+Panjer recursion
+Rayleigh mixture distribution
+Student's t-distribution
+Yule–Simon distribution
+## source: Wikipedia Category:Multivariate continuous distributions (article titles)
+Bivariate von Mises distribution
+Complex Wishart distribution
+Complex inverse Wishart distribution
+Complex normal distribution
+Generalized Dirichlet distribution
+Generalized multivariate log-gamma distribution
+Grouped Dirichlet distribution
+Inverse matrix gamma distribution
+Inverse-Wishart distribution
+Inverted Dirichlet distribution
+Matrix F-distribution
+Matrix gamma distribution
+Matrix normal distribution
+Matrix variate beta distribution
+Mehler kernel
+Multivariate Behrens–Fisher problem
+Multivariate Laplace distribution
+Multivariate Pareto distribution
+Multivariate normal distribution
+Multivariate stable distribution
+Normal-Wishart distribution
+Normal-gamma distribution
+Normal-inverse-Wishart distribution
+Normal-inverse-gamma distribution
+## source: Wikipedia page: List of probability distributions (list entries)
+Discrete distributions
+With finite support
+The Bernoulli distribution, which takes value 1 with probability p and value 0 with probability q = 1 &minus; p.
+The Rademacher distribution, which takes value 1 with probability 1/2 and value &minus;1 with probability 1/2.
+The binomial distribution, which describes the number of successes in a series of independent Yes/No experiments all with the same probability of success.
+The Poisson binomial distribution, which describes the number of successes in a series of independent Yes/No experiments with different success probabilities.
+Fisher's noncentral hypergeometric distribution
+Wallenius' noncentral hypergeometric distribution
+Benford's law, which describes the frequency of the first digit of many naturally occurring data.
+The ideal and robust soliton distributions.
+The Zipf–Mandelbrot law is a discrete power law distribution which is a generalization of the Zipf distribution.
+With infinite support
+The beta negative binomial distribution
+The Maxwell&ndash;Boltzmann distribution is a special case.
+The Borel distribution
+The extended negative binomial distribution
+The generalized log-series distribution
+The Gauss–Kuzmin distribution
+The Hermite distribution
+The logarithmic (series) distribution
+The mixed Poisson distribution
+The negative binomial distribution or Pascal distribution, a generalization of the geometric distribution to the nth success.
+The discrete compound Poisson distribution
+The parabolic fractal distribution
+The Conway&ndash;Maxwell&ndash;Poisson distribution, a two-parameter extension of the Poisson distribution with an adjustable rate of decay.
+The zero-truncated Poisson distribution, for processes in which zero counts are not observed
+The Polya–Eggenberger distribution
+The Skellam distribution, the distribution of the difference between two independent Poisson-distributed random variables.
+The skew elliptical distribution
+The Yule–Simon distribution
+The Hardy distribution, which describes the probabilities of the hole scores for a given golf player.
+Absolutely continuous distributions
+Supported on a bounded interval
+The four-parameter Beta distribution, a straight-forward generalization of the Beta distribution to arbitrary bounded intervals [a, b].
+The arcsine distribution on [a,b], which is a special case of the Beta distribution if α = β = 1/2, a = 0, and b = 1.
+The PERT distribution is a special case of the four-parameter beta distribution.
+The Irwin–Hall distribution is the distribution of the sum of n independent random variables, each of which having the uniform distribution on [0,1].
+The Bates distribution is the distribution of the mean of n independent random variables, each of which having the uniform distribution on [0,1].
+The logit-normal distribution on (0,1).
+The Kent distribution on the two-dimensional sphere.
+The Kumaraswamy distribution is as versatile as the Beta distribution but has simple closed forms for both the cdf and the pdf.
+The logit metalog distribution, which is highly shape-flexible, has simple closed forms, and can be parameterized with data using linear least squares.
+The Marchenko–Pastur distribution is important in the theory of random matrices.
+The raised cosine distribution on [\mu-s,\mu+s]
+The reciprocal distribution
+The trapezoidal distribution
+The truncated normal distribution on [a, b].
+The U-quadratic distribution on [a, b].
+The von Mises–Fisher distribution on the N-dimensional sphere has the von Mises distribution as a special case.
+The Bingham distribution on the N-dimensional sphere.
+The Wigner semicircle distribution is important in the theory of random matrices.
+Supported on intervals of length 2 – directional distributions
+The Henyey–Greenstein phase function
+The Mie phase function
+The von Mises distribution
+The wrapped normal distribution
+The wrapped exponential distribution
+The wrapped Lévy distribution
+The wrapped Cauchy distribution
+The wrapped Laplace distribution
+The wrapped asymmetric Laplace distribution
+Supported on semi-infinite intervals, usually [0,&infin;)
+The Beta prime distribution
+The chi distribution
+The noncentral chi distribution
+The inverse-chi-squared distribution
+The noncentral chi-squared distribution
+The scaled inverse chi-squared distribution
+The Dagum distribution
+The exponential distribution, which describes the time between consecutive rare random events in a process with no memory.
+The exponential-logarithmic distribution
+The noncentral F-distribution
+The folded normal distribution
+The Fréchet distribution
+The Gamma distribution, which describes the time until n consecutive rare random events occur in a process with no memory.
+The Erlang distribution, which is a special case of the gamma distribution with integral shape parameter, developed to predict waiting times in queuing systems
+The inverse-gamma distribution
+The generalized gamma distribution
+The generalized Pareto distribution
+The Gamma/Gompertz distribution
+The Gompertz distribution
+The half-normal distribution
+The Hartman–Watson distribution
+Hotelling's T-squared distribution
+The inverse Gaussian distribution, also known as the Wald distribution
+The Lévy distribution
+The log-Cauchy distribution
+The log-Laplace distribution
+The log-logistic distribution
+The log-normal distribution, describing variables which can be modelled as the product of many small independent positive variables.
+The Lomax distribution
+The Mittag-Leffler distribution
+The Nakagami distribution
+The Pareto distribution, or "power law" distribution, used in the analysis of financial data and critical behavior.
+The Pearson Type III distribution
+The phase-type distribution, used in queueing theory
+The phased bi-exponential distribution is commonly used in pharmacokinetics
+The phased bi-Weibull distribution
+The semi-bounded quantile-parameterized distributions, which are highly shape-flexible and can be parameterized with data using linear least squares (see
+The Rayleigh distribution
+The Rayleigh mixture distribution
+The Rice distribution
+The shifted Gompertz distribution
+The type-2 Gumbel distribution
+Supported on the whole real line
+The Behrens–Fisher distribution, which arises in the Behrens–Fisher problem.
+The centralized inverse-Fano distribution, which is the distribution representing the ratio of independent normal and gamma-difference random variables.
+The expectile distribution, which nests the Gaussian distribution in the symmetric case.
+The Fisher–Tippett, extreme value, or log-Weibull distribution
+The skewed generalized t distribution
+The gamma-difference distribution, which is the distribution of the difference of independent gamma random variables.
+The generalized logistic distribution
+The generalized normal distribution
+The geometric stable distribution
+The Gumbel distribution
+The Holtsmark distribution, an example of a distribution that has a finite expected value but infinite variance.
+The hyperbolic distribution
+The hyperbolic secant distribution
+The Johnson SU distribution
+The Landau distribution
+The Laplace distribution
+The Linnik distribution
+The logistic distribution
+The map-Airy distribution
+The metalog distribution, which is highly shape-flexible, has simple closed forms, and can be parameterized with data using linear least squares.
+The normal-exponential-gamma distribution
+The normal-inverse Gaussian distribution
+The Pearson Type IV distribution (see Pearson distributions)
+The Quantile-parameterized distributions, which are highly shape-flexible and can be parameterized with data using linear least squares.
+The skew normal distribution
+Student's t-distribution, useful for estimating unknown means of Gaussian populations.
+The noncentral t-distribution
+The skew t distribution
+The Champernowne distribution
+The type-1 Gumbel distribution
+The Tracy–Widom distribution
+The Chen distribution.
+With variable support
+The generalized Pareto distribution has a support which is either bounded below only, or bounded both above and below
+The Wakeby distribution
+Mixed discrete/continuous distributions
+The rectified Gaussian distribution replaces negative values from a normal distribution with a discrete component at zero.
+The compound poisson-gamma or Tweedie distribution is continuous over the strictly positive real numbers, with a mass at zero.
+Joint distributions
+Two or more random variables on the same sample space
+The Dirichlet distribution, a generalization of the beta distribution.
+The Ewens's sampling formula is a probability distribution on the set of all partitions of an integer n, arising in population genetics.
+The Balding–Nichols model
+The multinomial distribution, a generalization of the binomial distribution.
+The multivariate normal distribution, a generalization of the normal distribution.
+The multivariate t-distribution, a generalization of the Student's t-distribution.
+The negative multinomial distribution, a generalization of the negative binomial distribution.
+The Dirichlet negative multinomial distribution, a generalization of the beta negative binomial distribution.
+The generalized multivariate log-gamma distribution
+The Marshall–Olkin exponential distribution
+The continuous-categorical distribution, an exponential family supported on the simplex that generalizes the continuous Bernoulli distribution.
+Distributions of matrix-valued random variables
+The Wishart distribution
+The inverse-Wishart distribution
+The Lewandowski-Kurowicka-Joe distribution
+The matrix normal distribution
+The matrix t-distribution
+The Matrix Langevin distribution
+The matrix variate beta distribution
+The Uniform distribution on a Stiefel manifold
+Non-numeric distributions
+The categorical distribution
+Miscellaneous distributions
+The Cantor distribution
+The generalized logistic distribution family
+The metalog distribution family
+The Pearson distribution family
+The phase-type distribution
+## source: src/cpython-docs (head nouns: distribution)
+5  python distribution
+3  linux distribution
+2  probability distribution
+2  cumulative distribution
+## source: src/rust (head nouns: distribution)

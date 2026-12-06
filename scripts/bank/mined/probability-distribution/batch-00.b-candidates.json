@@ -1,0 +1,1789 @@
+{
+ "probability-distribution": [
+  {
+   "name": "Epanechnikov distribution",
+   "aliases": [
+    "epanechnikov"
+   ],
+   "judge": "heisenbug",
+   "evidence": "epanechnikov (JuliaStats/Distributions.jl/src/univariate/continuous (file names))"
+  },
+  {
+   "name": "biweight distribution",
+   "aliases": [
+    "biweight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "biweight (JuliaStats/Distributions.jl/src/univariate/continuous (file names))"
+  },
+  {
+   "name": "triweight distribution",
+   "aliases": [
+    "triweight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "triweight (JuliaStats/Distributions.jl/src/univariate/continuous (file names))"
+  },
+  {
+   "name": "F distribution",
+   "aliases": [
+    "F-distribution",
+    "Fisher-Snedecor distribution",
+    "fdist"
+   ],
+   "judge": "leak",
+   "evidence": "fdist (JuliaStats/Distributions.jl/src/univariate/continuous (file names))"
+  },
+  {
+   "name": "one-hot categorical",
+   "aliases": [
+    "one_hot_categorical",
+    "OneHotCategorical"
+   ],
+   "judge": "heisenbug",
+   "evidence": "one_hot_categorical (pytorch/pytorch/torch/distributions (file names))"
+  },
+  {
+   "name": "asymmetric Laplace",
+   "aliases": [
+    "Asymmetric Laplace distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Asymmetric Laplace distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Benktander type I",
+   "aliases": [
+    "Benktander type I distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Benktander type I distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Benktander type II",
+   "aliases": [
+    "Benktander type II distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Benktander type II distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "beta prime",
+   "aliases": [
+    "Beta prime distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beta prime distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "beta rectangular",
+   "aliases": [
+    "Beta rectangular distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beta rectangular distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "beta-binomial",
+   "aliases": [
+    "Beta-binomial distribution",
+    "Polya-Eggenberger distribution",
+    "Pólya–Eggenberger distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beta-binomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Birnbaum-Saunders",
+   "aliases": [
+    "Birnbaum–Saunders distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Birnbaum–Saunders distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "bivariate von Mises",
+   "aliases": [
+    "Bivariate von Mises distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bivariate von Mises distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "circular uniform",
+   "aliases": [
+    "Circular uniform distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Circular uniform distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "complex Wishart",
+   "aliases": [
+    "Complex Wishart distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Complex Wishart distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "complex inverse Wishart",
+   "aliases": [
+    "Complex inverse Wishart distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Complex inverse Wishart distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "complex normal",
+   "aliases": [
+    "Complex normal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Complex normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "compound Poisson",
+   "aliases": [
+    "Compound Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Compound Poisson distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "continuous Bernoulli",
+   "aliases": [
+    "Continuous Bernoulli distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Continuous Bernoulli distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "continuous binomial",
+   "aliases": [
+    "Continuous binomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Continuous binomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "uniform",
+   "aliases": [
+    "continuous uniform",
+    "Continuous uniform distribution",
+    "rectangular distribution"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Beta rectangular distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "discrete uniform",
+   "aliases": [
+    "Discrete uniform distribution"
+   ],
+   "judge": "npe",
+   "evidence": "Discrete uniform distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Conway-Maxwell-Poisson",
+   "aliases": [
+    "Conway–Maxwell–Poisson distribution",
+    "COM-Poisson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Conway–Maxwell–Poisson distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Conway-Maxwell-binomial",
+   "aliases": [
+    "Conway–Maxwell–binomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Conway–Maxwell–binomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Crystal Ball",
+   "aliases": [
+    "Crystal Ball function",
+    "Crystal Ball distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Crystal Ball function (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Dirichlet-multinomial",
+   "aliases": [
+    "Dirichlet-multinomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dirichlet-multinomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "discrete Weibull",
+   "aliases": [
+    "Discrete Weibull distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Discrete Weibull distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "discrete phase-type",
+   "aliases": [
+    "Discrete phase-type distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Discrete phase-type distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "discrete stable",
+   "aliases": [
+    "Discrete-stable distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Discrete-stable distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "displaced Poisson",
+   "aliases": [
+    "Displaced Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Displaced Poisson distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Laplace",
+   "aliases": [
+    "double exponential",
+    "Double exponential distribution",
+    "Laplace distribution"
+   ],
+   "judge": "race",
+   "evidence": "Asymmetric Laplace distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "exponential-logarithmic",
+   "aliases": [
+    "Exponential-logarithmic distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exponential-logarithmic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "exponentially modified Gaussian",
+   "aliases": [
+    "Exponentially modified Gaussian distribution",
+    "ex-Gaussian",
+    "EMG distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exponentially modified Gaussian distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "exponentiated Weibull",
+   "aliases": [
+    "Exponentiated Weibull distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exponentiated Weibull distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "extended negative binomial",
+   "aliases": [
+    "Extended negative binomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extended negative binomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Fisher's noncentral hypergeometric",
+   "aliases": [
+    "Fisher's noncentral hypergeometric distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fisher's noncentral hypergeometric distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Flory-Schulz",
+   "aliases": [
+    "Flory–Schulz distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flory–Schulz distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "half-t",
+   "aliases": [
+    "Folded-t and half-t distributions",
+    "folded t",
+    "half-t distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Folded-t and half-t distributions (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Gamma/Gompertz",
+   "aliases": [
+    "Gamma/Gompertz distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gamma/Gompertz distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Gauss-Kuzmin",
+   "aliases": [
+    "Gauss–Kuzmin distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gauss–Kuzmin distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized hyperbolic",
+   "aliases": [
+    "Generalised hyperbolic distribution",
+    "Generalized hyperbolic distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalised hyperbolic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized Dirichlet",
+   "aliases": [
+    "Generalized Dirichlet distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized Dirichlet distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized Pareto",
+   "aliases": [
+    "Generalized Pareto distribution",
+    "GPD"
+   ],
+   "judge": "race",
+   "evidence": "Generalized Pareto distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized beta",
+   "aliases": [
+    "Generalized beta distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized beta distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized chi-squared",
+   "aliases": [
+    "Generalized chi-squared distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized chi-squared distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized extreme value",
+   "aliases": [
+    "Generalized extreme value distribution",
+    "GEV distribution"
+   ],
+   "judge": "race",
+   "evidence": "Generalized extreme value distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized gamma",
+   "aliases": [
+    "Generalized gamma distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized integer gamma",
+   "aliases": [
+    "Generalized integer gamma distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized integer gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized inverse Gaussian",
+   "aliases": [
+    "Generalized inverse Gaussian distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized inverse Gaussian distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized logistic",
+   "aliases": [
+    "Generalized logistic distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized logistic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized multivariate log-gamma",
+   "aliases": [
+    "Generalized multivariate log-gamma distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized multivariate log-gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "generalized normal",
+   "aliases": [
+    "Generalized normal distribution",
+    "exponential power distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Generalized normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "geometric stable",
+   "aliases": [
+    "Geometric stable distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Geometric stable distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "grouped Dirichlet",
+   "aliases": [
+    "Grouped Dirichlet distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Grouped Dirichlet distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "half-logistic",
+   "aliases": [
+    "Half-logistic distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Half-logistic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "half-normal",
+   "aliases": [
+    "Half-normal distribution"
+   ],
+   "judge": "race",
+   "evidence": "Half-normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Hotelling's T-squared",
+   "aliases": [
+    "Hotelling's T-squared distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hotelling's T-squared distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "hyper-Erlang",
+   "aliases": [
+    "Hyper-Erlang distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hyper-Erlang distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "hyperbolic secant",
+   "aliases": [
+    "Hyperbolic secant distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hyperbolic secant distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "inverted Dirichlet",
+   "aliases": [
+    "Inverse Dirichlet distribution",
+    "Inverted Dirichlet distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Inverse Dirichlet distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "inverse Gaussian",
+   "aliases": [
+    "Inverse Gaussian distribution",
+    "Wald distribution"
+   ],
+   "judge": "race",
+   "evidence": "Generalized inverse Gaussian distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "inverse matrix gamma",
+   "aliases": [
+    "Inverse matrix gamma distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Inverse matrix gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "inverse-Wishart",
+   "aliases": [
+    "Inverse-Wishart distribution",
+    "inverse Wishart"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Complex inverse Wishart distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "inverse-chi-squared",
+   "aliases": [
+    "Inverse-chi-squared distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Inverse-chi-squared distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "inverse-gamma",
+   "aliases": [
+    "Inverse-gamma distribution",
+    "inverse gamma"
+   ],
+   "judge": "race",
+   "evidence": "Inverse-gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Irwin-Hall",
+   "aliases": [
+    "Irwin–Hall distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Irwin–Hall distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Johnson's SU",
+   "aliases": [
+    "Johnson's SU-distribution",
+    "Johnson SU distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Johnson's SU-distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Kaniadakis Erlang",
+   "aliases": [
+    "Kaniadakis Erlang distribution",
+    "kappa-Erlang"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kaniadakis Erlang distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Kaniadakis gamma",
+   "aliases": [
+    "Kaniadakis Gamma distribution",
+    "kappa-gamma"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kaniadakis Gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Kaniadakis Gaussian",
+   "aliases": [
+    "Kaniadakis Gaussian distribution",
+    "kappa-Gaussian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kaniadakis Gaussian distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Kaniadakis Weibull",
+   "aliases": [
+    "Kaniadakis Weibull distribution",
+    "kappa-Weibull"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kaniadakis Weibull distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Kaniadakis exponential",
+   "aliases": [
+    "Kaniadakis exponential distribution",
+    "kappa-exponential"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kaniadakis exponential distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Kaniadakis logistic",
+   "aliases": [
+    "Kaniadakis logistic distribution",
+    "kappa-logistic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kaniadakis logistic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Kaniadakis distribution",
+   "aliases": [
+    "kappa distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kaniadakis distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "log-Cauchy",
+   "aliases": [
+    "Log-Cauchy distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Log-Cauchy distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "log-Laplace",
+   "aliases": [
+    "Log-Laplace distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Log-Laplace distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "log-logistic",
+   "aliases": [
+    "Log-logistic distribution",
+    "Fisk distribution"
+   ],
+   "judge": "race",
+   "evidence": "Log-logistic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "lognormal",
+   "aliases": [
+    "Log-normal distribution",
+    "log-normal"
+   ],
+   "judge": "leak",
+   "evidence": "Log-normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "log-t",
+   "aliases": [
+    "Log-t distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Log-t distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "logarithmic distribution",
+   "aliases": [
+    "log-series distribution",
+    "logarithmic series distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Exponential-logarithmic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "logit-normal",
+   "aliases": [
+    "Logit-normal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Logit-normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Marchenko-Pastur",
+   "aliases": [
+    "Marchenko–Pastur distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marchenko–Pastur distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Marshall-Olkin exponential",
+   "aliases": [
+    "Marshall–Olkin exponential distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marshall–Olkin exponential distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "matrix gamma",
+   "aliases": [
+    "Matrix gamma distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Inverse matrix gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "matrix normal",
+   "aliases": [
+    "Matrix normal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Matrix normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "matrix variate Dirichlet",
+   "aliases": [
+    "Matrix variate Dirichlet distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Matrix variate Dirichlet distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "matrix-exponential",
+   "aliases": [
+    "Matrix-exponential distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Matrix-exponential distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "matrix F",
+   "aliases": [
+    "Matrix F-distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Matrix F-distribution (Wikipedia Category:Multivariate continuous distributions (article titles))"
+  },
+  {
+   "name": "matrix variate beta",
+   "aliases": [
+    "Matrix variate beta distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Matrix variate beta distribution (Wikipedia Category:Multivariate continuous distributions (article titles))"
+  },
+  {
+   "name": "matrix t",
+   "aliases": [
+    "matrix t-distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The matrix t-distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Matrix Langevin",
+   "aliases": [
+    "Matrix Langevin distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Matrix Langevin distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "modified Kumaraswamy",
+   "aliases": [
+    "Modified Kumaraswamy distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Modified Kumaraswamy distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Kumaraswamy",
+   "aliases": [
+    "Kumaraswamy distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Modified Kumaraswamy distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "multivariate Laplace",
+   "aliases": [
+    "Multivariate Laplace distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multivariate Laplace distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "multivariate normal",
+   "aliases": [
+    "Multivariate normal distribution",
+    "multivariate Gaussian"
+   ],
+   "judge": "leak",
+   "evidence": "Multivariate normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "multivariate stable",
+   "aliases": [
+    "Multivariate stable distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multivariate stable distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "multivariate Pareto",
+   "aliases": [
+    "Multivariate Pareto distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multivariate Pareto distribution (Wikipedia Category:Multivariate continuous distributions (article titles))"
+  },
+  {
+   "name": "multivariate t",
+   "aliases": [
+    "multivariate t-distribution",
+    "multivariate Student's t"
+   ],
+   "judge": "race",
+   "evidence": "The multivariate t-distribution, a generalization of the Student's t-distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "negative binomial",
+   "aliases": [
+    "Negative binomial distribution",
+    "Pascal distribution"
+   ],
+   "judge": "leak",
+   "evidence": "Extended negative binomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "noncentral F",
+   "aliases": [
+    "Noncentral F-distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noncentral F-distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "noncentral beta",
+   "aliases": [
+    "Noncentral beta distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noncentral beta distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "noncentral chi",
+   "aliases": [
+    "Noncentral chi distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Noncentral chi distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "noncentral chi-squared",
+   "aliases": [
+    "Noncentral chi-squared distribution"
+   ],
+   "judge": "race",
+   "evidence": "Noncentral chi-squared distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "noncentral t",
+   "aliases": [
+    "Noncentral t-distribution"
+   ],
+   "judge": "race",
+   "evidence": "Noncentral t-distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Normal-Wishart",
+   "aliases": [
+    "Normal-Wishart distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Normal-Wishart distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "normal-exponential-gamma",
+   "aliases": [
+    "Normal-exponential-gamma distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Normal-exponential-gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "normal-gamma",
+   "aliases": [
+    "Normal-gamma distribution",
+    "Gaussian-gamma"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Normal-gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "normal-inverse Gaussian",
+   "aliases": [
+    "Normal-inverse Gaussian distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Normal-inverse Gaussian distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "normal-inverse-Wishart",
+   "aliases": [
+    "Normal-inverse-Wishart distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Normal-inverse-Wishart distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "normal-inverse-gamma",
+   "aliases": [
+    "Normal-inverse-gamma distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Normal-inverse-gamma distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Poisson binomial",
+   "aliases": [
+    "Poisson binomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Poisson binomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "poly-Weibull",
+   "aliases": [
+    "Poly-Weibull distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Poly-Weibull distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "projected normal",
+   "aliases": [
+    "Projected normal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Projected normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "q-Gaussian",
+   "aliases": [
+    "Q-Gaussian distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Q-Gaussian distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "q-Weibull",
+   "aliases": [
+    "Q-Weibull distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Q-Weibull distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "q-exponential",
+   "aliases": [
+    "Q-exponential distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Q-exponential distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "raised cosine",
+   "aliases": [
+    "Raised cosine distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Raised cosine distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Rayleigh mixture",
+   "aliases": [
+    "Rayleigh mixture distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rayleigh mixture distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "rectified Gaussian",
+   "aliases": [
+    "Rectified Gaussian distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rectified Gaussian distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Cauchy",
+   "aliases": [
+    "Lorentz distribution",
+    "Breit-Wigner distribution",
+    "Relativistic Breit–Wigner distribution"
+   ],
+   "judge": "leak",
+   "evidence": "Log-Cauchy distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "scaled inverse chi-squared",
+   "aliases": [
+    "Scaled inverse chi-squared distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scaled inverse chi-squared distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "shifted Gompertz",
+   "aliases": [
+    "Shifted Gompertz distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shifted Gompertz distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "shifted log-logistic",
+   "aliases": [
+    "Shifted log-logistic distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shifted log-logistic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "skew normal",
+   "aliases": [
+    "Skew normal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skew normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "skewed generalized t",
+   "aliases": [
+    "Skewed generalized t distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skewed generalized t distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "soliton distribution",
+   "aliases": [
+    "ideal soliton distribution",
+    "robust soliton distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Soliton distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "split normal",
+   "aliases": [
+    "Split normal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Split normal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Student's t",
+   "aliases": [
+    "Student's t-distribution",
+    "Student t",
+    "t-distribution"
+   ],
+   "judge": "leak",
+   "evidence": "Log-t distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "studentized range",
+   "aliases": [
+    "Studentized range distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Studentized range distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Tracy-Widom",
+   "aliases": [
+    "Tracy–Widom distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tracy–Widom distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "type-2 Gumbel",
+   "aliases": [
+    "Type-2 Gumbel distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Type-2 Gumbel distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "type-1 Gumbel",
+   "aliases": [
+    "The type-1 Gumbel distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The type-1 Gumbel distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Gumbel",
+   "aliases": [
+    "Fisher–Tippett distribution",
+    "log-Weibull distribution",
+    "extreme value distribution"
+   ],
+   "judge": "race",
+   "evidence": "Generalized extreme value distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "U-quadratic",
+   "aliases": [
+    "U-quadratic distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "U-quadratic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "uniform distribution on a Stiefel manifold",
+   "aliases": [
+    "Uniform distribution on a Stiefel manifold"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uniform distribution on a Stiefel manifold (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "unit Gompertz",
+   "aliases": [
+    "Unit Gompertz distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unit Gompertz distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "unit Weibull",
+   "aliases": [
+    "Unit Weibull distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Unit Weibull distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Van Houtum",
+   "aliases": [
+    "Van Houtum distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Van Houtum distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Wallenius' noncentral hypergeometric",
+   "aliases": [
+    "Wallenius' noncentral hypergeometric distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wallenius' noncentral hypergeometric distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Wigner semicircle",
+   "aliases": [
+    "Wigner semicircle distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wigner semicircle distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Wilks's lambda",
+   "aliases": [
+    "Wilks's lambda distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wilks's lambda distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "wrapped Lévy",
+   "aliases": [
+    "Wrapped Lévy distribution",
+    "wrapped Levy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wrapped Lévy distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "wrapped asymmetric Laplace",
+   "aliases": [
+    "Wrapped asymmetric Laplace distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wrapped asymmetric Laplace distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "wrapped exponential",
+   "aliases": [
+    "Wrapped exponential distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wrapped exponential distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "wrapped normal",
+   "aliases": [
+    "Wrapped normal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The wrapped normal distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "wrapped Cauchy",
+   "aliases": [
+    "Wrapped Cauchy distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The wrapped Cauchy distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "wrapped Laplace",
+   "aliases": [
+    "Wrapped Laplace distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The wrapped Laplace distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Yule-Simon",
+   "aliases": [
+    "Yule–Simon distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yule–Simon distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Taleb distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taleb distribution (Wikipedia Category:Types of probability distributions (article titles))"
+  },
+  {
+   "name": "Rademacher",
+   "aliases": [
+    "Rademacher distribution"
+   ],
+   "judge": "race",
+   "evidence": "The Rademacher distribution, which takes value 1 with probability 1/2 and value &minus;1 with probability 1/2. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Benford's law",
+   "aliases": [
+    "Benford distribution",
+    "first-digit law"
+   ],
+   "judge": "leak",
+   "evidence": "Benford's law, which describes the frequency of the first digit of many naturally occurring data. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Zipf-Mandelbrot",
+   "aliases": [
+    "Zipf–Mandelbrot law",
+    "Zipf–Mandelbrot distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Zipf–Mandelbrot law is a discrete power law distribution which is a generalization of the Zipf distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Zipf",
+   "aliases": [
+    "Zipf distribution",
+    "Zipf's law"
+   ],
+   "judge": "race",
+   "evidence": "The Zipf–Mandelbrot law is a discrete power law distribution which is a generalization of the Zipf distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "beta negative binomial",
+   "aliases": [
+    "The beta negative binomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The beta negative binomial distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Maxwell-Boltzmann",
+   "aliases": [
+    "Maxwell–Boltzmann distribution",
+    "Maxwell distribution"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Borel",
+   "aliases": [
+    "Borel distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Borel distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "generalized log-series",
+   "aliases": [
+    "The generalized log-series distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The generalized log-series distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Hermite",
+   "aliases": [
+    "Hermite distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Hermite distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "discrete compound Poisson",
+   "aliases": [
+    "The discrete compound Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The discrete compound Poisson distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "mixed Poisson",
+   "aliases": [
+    "Mixed Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mixed Poisson distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "parabolic fractal",
+   "aliases": [
+    "Parabolic fractal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Parabolic fractal distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "zero-truncated Poisson",
+   "aliases": [
+    "The zero-truncated Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The zero-truncated Poisson distribution, for processes in which zero counts are not observed (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Skellam",
+   "aliases": [
+    "Skellam distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Skellam distribution, the distribution of the difference between two independent Poisson-distributed random variables. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "skew elliptical",
+   "aliases": [
+    "The skew elliptical distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The skew elliptical distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Hardy distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Hardy distribution, which describes the probabilities of the hole scores for a given golf player. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "four-parameter beta",
+   "aliases": [
+    "The four-parameter Beta distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The four-parameter Beta distribution, a straight-forward generalization of the Beta distribution to arbitrary bounded intervals [a, b]. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "arcsine",
+   "aliases": [
+    "arcsine distribution"
+   ],
+   "judge": "race",
+   "evidence": "The arcsine distribution on [a,b], which is a special case of the Beta distribution if α = β = 1/2, a = 0, and b = 1. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "PERT distribution",
+   "aliases": [
+    "PERT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The PERT distribution is a special case of the four-parameter beta distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Bates",
+   "aliases": [
+    "Bates distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Bates distribution is the distribution of the mean of n independent random variables, each of which having the uniform distribution on [0,1]. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Kent",
+   "aliases": [
+    "Kent distribution",
+    "FB5 distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Kent distribution on the two-dimensional sphere. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "von Mises-Fisher",
+   "aliases": [
+    "von Mises–Fisher distribution",
+    "vMF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The von Mises–Fisher distribution on the N-dimensional sphere has the von Mises distribution as a special case. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Bingham",
+   "aliases": [
+    "Bingham distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Bingham distribution on the N-dimensional sphere. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "von Mises",
+   "aliases": [
+    "von Mises distribution",
+    "circular normal"
+   ],
+   "judge": "race",
+   "evidence": "Bivariate von Mises distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "reciprocal distribution",
+   "aliases": [
+    "log-uniform",
+    "loguniform"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The reciprocal distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "trapezoidal",
+   "aliases": [
+    "trapezoidal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The trapezoidal distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "truncated normal",
+   "aliases": [
+    "The truncated normal distribution"
+   ],
+   "judge": "race",
+   "evidence": "The truncated normal distribution on [a, b]. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "chi",
+   "aliases": [
+    "chi distribution"
+   ],
+   "judge": "race",
+   "evidence": "Generalized chi-squared distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Dagum",
+   "aliases": [
+    "Dagum distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Dagum distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "folded normal",
+   "aliases": [
+    "The folded normal distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The folded normal distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Fréchet",
+   "aliases": [
+    "Frechet distribution",
+    "Fréchet distribution"
+   ],
+   "judge": "race",
+   "evidence": "The Fréchet distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Erlang",
+   "aliases": [
+    "Erlang distribution"
+   ],
+   "judge": "leak",
+   "evidence": "Hyper-Erlang distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Gompertz",
+   "aliases": [
+    "Gompertz distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gamma/Gompertz distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Hartman-Watson",
+   "aliases": [
+    "Hartman–Watson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Hartman–Watson distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Lévy",
+   "aliases": [
+    "Levy distribution",
+    "Lévy distribution"
+   ],
+   "judge": "race",
+   "evidence": "Lévy metric (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Lomax",
+   "aliases": [
+    "Lomax distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Lomax distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Mittag-Leffler",
+   "aliases": [
+    "Mittag-Leffler distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Mittag-Leffler distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Nakagami",
+   "aliases": [
+    "Nakagami distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Nakagami distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Pareto",
+   "aliases": [
+    "Pareto distribution"
+   ],
+   "judge": "race",
+   "evidence": "Generalized Pareto distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Pearson Type III",
+   "aliases": [
+    "Pearson Type III distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Pearson Type III distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Pearson Type IV",
+   "aliases": [
+    "Pearson Type IV distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Pearson Type IV distribution (see Pearson distributions) (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "phase-type",
+   "aliases": [
+    "phase-type distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Discrete phase-type distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Rayleigh",
+   "aliases": [
+    "Rayleigh distribution"
+   ],
+   "judge": "leak",
+   "evidence": "Rayleigh mixture distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Rice",
+   "aliases": [
+    "Rice distribution",
+    "Rician distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Rice distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Behrens-Fisher",
+   "aliases": [
+    "Behrens–Fisher distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multivariate Behrens–Fisher problem (Wikipedia Category:Multivariate continuous distributions (article titles))"
+  },
+  {
+   "name": "Holtsmark",
+   "aliases": [
+    "Holtsmark distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Holtsmark distribution, an example of a distribution that has a finite expected value but infinite variance. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "hyperbolic distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Generalised hyperbolic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Landau",
+   "aliases": [
+    "Landau distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Landau distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Linnik",
+   "aliases": [
+    "Linnik distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Linnik class (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "logistic",
+   "aliases": [
+    "logistic distribution"
+   ],
+   "judge": "leak",
+   "evidence": "Generalized logistic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "map-Airy",
+   "aliases": [
+    "map-Airy distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The map-Airy distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "metalog",
+   "aliases": [
+    "metalog distribution",
+    "logit metalog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The logit metalog distribution, which is highly shape-flexible, has simple closed forms, and can be parameterized with data using linear least squares. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "skew t",
+   "aliases": [
+    "skew t distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The skew t distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Champernowne",
+   "aliases": [
+    "Champernowne distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Champernowne distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Chen distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Chen distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Wakeby",
+   "aliases": [
+    "Wakeby distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Wakeby distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Tweedie",
+   "aliases": [
+    "Tweedie distribution",
+    "compound Poisson-gamma"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The compound poisson-gamma or Tweedie distribution is continuous over the strictly positive real numbers, with a mass at zero. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Dirichlet",
+   "aliases": [
+    "Dirichlet distribution"
+   ],
+   "judge": "race",
+   "evidence": "Dirichlet-multinomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "Ewens's sampling formula",
+   "aliases": [
+    "Ewens distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Ewens's sampling formula is a probability distribution on the set of all partitions of an integer n, arising in population genetics. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Balding-Nichols",
+   "aliases": [
+    "Balding–Nichols model"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Balding–Nichols model (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "multinomial",
+   "aliases": [
+    "multinomial distribution"
+   ],
+   "judge": "leak",
+   "evidence": "Dirichlet-multinomial distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "negative multinomial",
+   "aliases": [
+    "The negative multinomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The negative multinomial distribution, a generalization of the negative binomial distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Dirichlet negative multinomial",
+   "aliases": [
+    "The Dirichlet negative multinomial distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Dirichlet negative multinomial distribution, a generalization of the beta negative binomial distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "continuous-categorical",
+   "aliases": [
+    "The continuous-categorical distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The continuous-categorical distribution, an exponential family supported on the simplex that generalizes the continuous Bernoulli distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "Wishart",
+   "aliases": [
+    "Wishart distribution"
+   ],
+   "judge": "race",
+   "evidence": "Complex Wishart distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  {
+   "name": "LKJ",
+   "aliases": [
+    "Lewandowski-Kurowicka-Joe distribution",
+    "LKJ distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Lewandowski-Kurowicka-Joe distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  {
+   "name": "categorical",
+   "aliases": [
+    "categorical distribution"
+   ],
+   "judge": "leak",
+   "evidence": "one_hot_categorical (pytorch/pytorch/torch/distributions (file names))"
+  },
+  {
+   "name": "Cantor distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Cantor distribution (Wikipedia page: List of probability distributions (list entries))"
+  }
+ ]
+}

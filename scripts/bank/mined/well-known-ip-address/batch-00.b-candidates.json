@@ -1,0 +1,35 @@
+{
+ "well-known-ip-address": [
+  {
+   "name": "0.0.0.0",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "0.0.0.0 (Wikipedia Category:IP addresses (article titles))"
+  },
+  {
+   "name": "1.1.1.1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "1.1.1.1 (Wikipedia Category:IP addresses (article titles))"
+  },
+  {
+   "name": "100.64.0.0/10",
+   "aliases": [
+    "IPv4 shared address space",
+    "100.64.0.0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "0.0.0.0",
+  "1.1.1.1",
+  "100.64.0.0/10"
+ ],
+ "bitflip_candidates": [
+  "100.64.0.0/10",
+  "0.0.0.0",
+  "1.1.1.1"
+ ]
+}

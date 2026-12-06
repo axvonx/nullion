@@ -1,0 +1,937 @@
+{
+ "microsoft-api": [
+  {
+   "name": ".NET",
+   "aliases": [
+    "dotnet",
+    ".NET Core"
+   ],
+   "judge": "off-by-one",
+   "evidence": ".NET (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": ".NET Framework",
+   "aliases": [
+    "Framework Class Library",
+    "FCL"
+   ],
+   "judge": "npe",
+   "evidence": ".NET Framework (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": ".NET Remoting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": ".NET Remoting (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": ".NET Micro Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".NET Micro Framework (Wikipedia Category:Microsoft free software (article titles))"
+  },
+  {
+   "name": ".NET Gadgeteer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": ".NET Gadgeteer (Wikipedia Category:Microsoft free software (article titles))"
+  },
+  {
+   "name": ".NET My Services",
+   "aliases": [
+    "HailStorm"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".NET My Services (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "ADO.NET",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ADO.NET (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "ASP.NET",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ASP.NET (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "ASP.NET Core",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ASP.NET Core (Wikipedia Category:ASP.NET (article titles))"
+  },
+  {
+   "name": "ASP.NET MVC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ASP.NET MVC (Wikipedia Category:ASP.NET (article titles))"
+  },
+  {
+   "name": "ASP.NET Web Forms",
+   "aliases": [
+    "WebForms"
+   ],
+   "judge": "leak",
+   "evidence": "ASP.NET Web Forms (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "ASP.NET Razor",
+   "aliases": [
+    "Razor"
+   ],
+   "judge": "race",
+   "evidence": "ASP.NET Razor (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "ASP.NET AJAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASP.NET AJAX (Wikipedia Category:ASP.NET (article titles))"
+  },
+  {
+   "name": "ASP.NET Dynamic Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASP.NET Dynamic Data (Wikipedia Category:ASP.NET (article titles))"
+  },
+  {
+   "name": "SignalR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SignalR (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Blazor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blazor (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Active Template Library",
+   "aliases": [
+    "ATL"
+   ],
+   "judge": "race",
+   "evidence": "Active Template Library (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Template Library",
+   "aliases": [
+    "WTL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Template Library (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "ActiveX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ActiveX (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "ActiveX Data Objects",
+   "aliases": [
+    "ADO"
+   ],
+   "judge": "race",
+   "evidence": "ADO.NET (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Data Access Objects",
+   "aliases": [
+    "DAO",
+    "Jet Data Access Objects"
+   ],
+   "judge": "race",
+   "evidence": "Jet Data Access Objects (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Address Windowing Extensions",
+   "aliases": [
+    "AWE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Address Windowing Extensions (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "CAPICOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAPICOM (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Collaboration Data Objects",
+   "aliases": [
+    "CDO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Collaboration Data Objects (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Common Log File System",
+   "aliases": [
+    "CLFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Common Log File System (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Component Object Model",
+   "aliases": [
+    "COM"
+   ],
+   "judge": "off-by-one",
+   "evidence": "COM Structured Storage (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "COM Structured Storage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COM Structured Storage (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "COM Interop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COM Interop (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "D3DX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "D3DX (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Data Protection API",
+   "aliases": [
+    "DPAPI"
+   ],
+   "judge": "race",
+   "evidence": "Data Protection API (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Direct2D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Direct2D (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Direct3D",
+   "aliases": [
+    "D3D"
+   ],
+   "judge": "npe",
+   "evidence": "Direct3D (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectCompute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectCompute (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectDraw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectDraw (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectInput",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectInput (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectMusic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirectMusic (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectPlay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectPlay (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectShow",
+   "aliases": [
+    "ActiveMovie"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ActiveMovie (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectSound",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectSound (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectWrite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectWrite (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DirectX (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectX Raytracing",
+   "aliases": [
+    "DXR"
+   ],
+   "judge": "race",
+   "evidence": "DirectX Raytracing (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectX Video Acceleration",
+   "aliases": [
+    "DXVA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DirectX Video Acceleration (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "DirectX Graphics Infrastructure",
+   "aliases": [
+    "DXGI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DirectX Graphics Infrastructure (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Managed DirectX",
+   "aliases": [
+    "MDX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Managed DirectX (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "XAudio2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XAudio2 (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "XACT",
+   "aliases": [
+    "Cross-platform Audio Creation Tool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cross-platform Audio Creation Tool (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "XInput",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  xinput api (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  {
+   "name": "Media Foundation",
+   "aliases": [
+    "Microsoft Media Foundation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Media Foundation (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Media Control Interface",
+   "aliases": [
+    "MCI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Media Control Interface (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Dynamic Data Exchange",
+   "aliases": [
+    "DDE"
+   ],
+   "judge": "race",
+   "evidence": "Dynamic Data Exchange (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Dynamic Language Runtime",
+   "aliases": [
+    "DLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamic Language Runtime (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Common Language Runtime",
+   "aliases": [
+    "CLR"
+   ],
+   "judge": "leak",
+   "evidence": "SQL CLR (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Common Language Infrastructure",
+   "aliases": [
+    "CLI"
+   ],
+   "judge": "race",
+   "evidence": "Assembly (CLI) (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "Entity Framework",
+   "aliases": [
+    "EF Core"
+   ],
+   "judge": "leak",
+   "evidence": "Entity Framework (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Extensible Storage Engine",
+   "aliases": [
+    "ESE",
+    "JET Blue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extensible Storage Engine (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Extensible Application Markup Language",
+   "aliases": [
+    "XAML"
+   ],
+   "judge": "leak",
+   "evidence": "Extensible Application Markup Language (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Fahrenheit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fahrenheit (graphics API) (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Graphics Device Interface",
+   "aliases": [
+    "GDI"
+   ],
+   "judge": "leak",
+   "evidence": "Graphics Device Interface (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "IFilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IFilter (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Internet Server Application Programming Interface",
+   "aliases": [
+    "ISAPI"
+   ],
+   "judge": "race",
+   "evidence": "Internet Server Application Programming Interface (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Kernel-Mode Driver Framework",
+   "aliases": [
+    "KMDF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kernel-Mode Driver Framework (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "User-Mode Driver Framework",
+   "aliases": [
+    "UMDF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "User-Mode Driver Framework (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Driver Frameworks",
+   "aliases": [
+    "WDF",
+    "Windows Driver Foundation"
+   ],
+   "judge": "race",
+   "evidence": "Windows Driver Frameworks (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Driver Model",
+   "aliases": [
+    "WDM"
+   ],
+   "judge": "race",
+   "evidence": "Windows Driver Model (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Display Driver Model",
+   "aliases": [
+    "WDDM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Display Driver Model (Wikipedia Category:Device drivers (article titles))"
+  },
+  {
+   "name": "Network Driver Interface Specification",
+   "aliases": [
+    "NDIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Network Driver Interface Specification (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "VxD",
+   "aliases": [
+    "Virtual Device Driver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VxD (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Layered Service Provider",
+   "aliases": [
+    "LSP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Layered Service Provider (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "MAPI",
+   "aliases": [
+    "Messaging Application Programming Interface"
+   ],
+   "judge": "race",
+   "evidence": "MAPI (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "MSXML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSXML (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microsoft Data Access Components",
+   "aliases": [
+    "MDAC"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Data Access Components (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microsoft Foundation Class Library",
+   "aliases": [
+    "MFC"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Foundation Class Library (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microsoft Enterprise Library",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Enterprise Library (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microsoft RPC",
+   "aliases": [
+    "MSRPC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft RPC (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Silverlight",
+   "aliases": [
+    "Microsoft Silverlight"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Silverlight (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microsoft Speech API",
+   "aliases": [
+    "SAPI"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Speech API (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microsoft Sync Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Sync Framework (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microsoft Transaction Server",
+   "aliases": [
+    "MTS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Transaction Server (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microsoft Active Accessibility",
+   "aliases": [
+    "MSAA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Active Accessibility (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "UI Automation",
+   "aliases": [
+    "Microsoft UI Automation",
+    "UIA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft UI Automation (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "CryptoAPI",
+   "aliases": [
+    "Microsoft CryptoAPI",
+    "CAPI"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft CryptoAPI (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "XNA",
+   "aliases": [
+    "Microsoft XNA",
+    "XNA Game Studio"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft XNA (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "OLE Automation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OLE Automation (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "OLE DB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OLE DB (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Object Linking and Embedding",
+   "aliases": [
+    "OLE"
+   ],
+   "judge": "leak",
+   "evidence": "OLE Automation (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Open Database Connectivity",
+   "aliases": [
+    "ODBC"
+   ],
+   "judge": "npe",
+   "evidence": "Open Database Connectivity (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Security Support Provider Interface",
+   "aliases": [
+    "SSPI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Security Support Provider Interface (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Telephony Application Programming Interface",
+   "aliases": [
+    "TAPI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Telephony Application Programming Interface (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Text Object Model",
+   "aliases": [
+    "TOM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Text Object Model (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Universal Windows Platform",
+   "aliases": [
+    "UWP"
+   ],
+   "judge": "leak",
+   "evidence": "Universal Windows Platform (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Runtime",
+   "aliases": [
+    "WinRT"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Runtime (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "C++/WinRT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "C++/WinRT (Wikipedia Category:Microsoft free software (article titles))"
+  },
+  {
+   "name": "Win32",
+   "aliases": [
+    "Windows API",
+    "WinAPI",
+    "Win32 API"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Win32 Thread Information Block (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Native API",
+   "aliases": [
+    "NT Native API"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Native API (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "WinG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinG (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "WinJS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WinJS (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows UI Library",
+   "aliases": [
+    "WinUI"
+   ],
+   "judge": "race",
+   "evidence": "Windows UI Library (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows App SDK",
+   "aliases": [
+    "Project Reunion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows App SDK (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Communication Foundation",
+   "aliases": [
+    "WCF"
+   ],
+   "judge": "leak",
+   "evidence": "WCF Data Services (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "WCF Data Services",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WCF Data Services (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Web Services Enhancements",
+   "aliases": [
+    "WSE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Services Enhancements (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Presentation Foundation",
+   "aliases": [
+    "WPF"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Windows Presentation Foundation (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Forms",
+   "aliases": [
+    "WinForms"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Forms (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Workflow Foundation",
+   "aliases": [
+    "WF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Workflow Foundation (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "Windows Identity Foundation",
+   "aliases": [
+    "WIF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Identity Foundation (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "Windows Image Acquisition",
+   "aliases": [
+    "WIA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Image Acquisition (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Imaging Component",
+   "aliases": [
+    "WIC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Imaging Component (Wikipedia Category:Graphics libraries (article titles))"
+  },
+  {
+   "name": "Windows Management Instrumentation",
+   "aliases": [
+    "WMI"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Management Instrumentation (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Winsock",
+   "aliases": [
+    "Windows Sockets"
+   ],
+   "judge": "leak",
+   "evidence": "Winsock (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Managed Extensibility Framework",
+   "aliases": [
+    "MEF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Managed Extensibility Framework (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "Language Integrated Query",
+   "aliases": [
+    "LINQ"
+   ],
+   "judge": "npe",
+   "evidence": "Language Integrated Query (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "ClickOnce",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ClickOnce (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "Platform Invocation Services",
+   "aliases": [
+    "P/Invoke",
+    "PInvoke"
+   ],
+   "judge": "race",
+   "evidence": "Platform Invocation Services (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "Parallel Extensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Parallel Extensions (Wikipedia Category:.NET terminology (article titles))"
+  },
+  {
+   "name": "ML.NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ML.NET (Wikipedia Category:Microsoft free software (article titles))"
+  },
+  {
+   "name": "Orleans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Orleans (software framework) (Wikipedia Category:Microsoft free software (article titles))"
+  },
+  {
+   "name": "SQL CLR",
+   "aliases": [
+    "SQLCLR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQL CLR (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Windows Biometric Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  windows biometric framework (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  {
+   "name": "Windows Ribbon Framework",
+   "aliases": [
+    "Ribbon framework"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  ribbon framework (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  {
+   "name": "Text Services Framework",
+   "aliases": [
+    "TSF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  text services framework (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  {
+   "name": "Network Diagnostics Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  network diagnostics framework (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  {
+   "name": "Power Management Framework",
+   "aliases": [
+    "PoFx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "13  power management framework (src/windows-driver-docs (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  {
+   "name": "Image Mastering API",
+   "aliases": [
+    "IMAPI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  image mastering api (src/win32 (head nouns: API, APIs, Framework, Foundation, Library))"
+  },
+  {
+   "name": "Core Audio APIs",
+   "aliases": [
+    "WASAPI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ],
+ "womm_candidates": [
+  "Silverlight",
+  "XNA",
+  "DirectPlay"
+ ],
+ "bitflip_candidates": [
+  "Fahrenheit",
+  ".NET My Services",
+  "WinG"
+ ]
+}

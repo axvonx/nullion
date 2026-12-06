@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Markus Hess",
+  "why": "first: Clifford Stoll traced Hess from a 75-cent accounting error at LBL and caught him with a bait file of fake SDI documents, an early honeypot recounted in The Cuckoo's Egg."
+ },
+ "womm": [],
+ "womm_none": "This is a people category, and naming a hacker shows knowledge rather than a clever move; Joybubbles and Kevin Poulsen are sincere, well-known answers, so none passes.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Karl Koch",
+    "why": "other: Karl Koch, a member of the Hanover hacker ring that sold data to the KGB, was found burned to death in a forest near Gifhorn in 1989; his story became the German film 23."
+   },
+   {
+    "name": "Chris Lamprecht",
+    "why": "oddity: In 1995 Chris Lamprecht became the first person banned by a court from using the internet, as a condition of his supervised release."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A real individual intruder: a West German hacker who broke into US military and research computers.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "In 1986-87 Markus Hess broke into US military computers through Lawrence Berkeley Laboratory and sold data to the KGB; Clifford Stoll caught him with fake SDI files, one of the first documented honeypots, a story told in the book The Cuckoo's Egg.",
+   "why": "Players remember the book and Stoll but almost never the intruder's name. The strongest case against him is that Cuckoo's Egg readers might type him. That is a small, self-selected group, and the honeypot story is a real first, not obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Markus Hess",
+    "member": true,
+    "member_why": "A real individual intruder who broke into computer systems for espionage.",
+    "kind": "first",
+    "famous_for": "Clifford Stoll traced Hess from a 75-cent accounting error at LBL and caught him with a bait file of fake SDI documents, an early honeypot recounted in The Cuckoo's Egg.",
+    "why": "The book is well known, but the hacker's name is rarely recalled; ordinary players reach for Mitnick or Snowden first."
+   },
+   {
+    "name": "Karl Koch",
+    "member": true,
+    "member_why": "A real individual intruder in the same Hanover ring that sold hacked data to the KGB.",
+    "kind": "other",
+    "famous_for": "Karl Koch, a member of the Hanover hacker ring that sold data to the KGB, was found burned to death in a forest near Gifhorn in 1989; his story became the German film 23.",
+    "why": "He is almost unknown outside Germany, and his name is overshadowed by Hess and the Cuckoo's Egg story."
+   },
+   {
+    "name": "Chris Lamprecht",
+    "member": true,
+    "member_why": "A real individual hacker (handle Minor Threat), convicted over crimes tied to his hacking activity.",
+    "kind": "oddity",
+    "famous_for": "In 1995 Chris Lamprecht became the first person banned by a court from using the internet, as a condition of his supervised release.",
+    "why": "Almost nobody types his name, but the first-ever internet ban is instantly appreciated when revealed."
+   }
+  ],
+  "recommended": "Markus Hess",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

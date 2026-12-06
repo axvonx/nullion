@@ -1,0 +1,97 @@
+{
+ "listings": [
+  {
+   "repo": "openbsd/src",
+   "path": "etc",
+   "type": "file",
+   "exclude": "^(Makefile.*|README.*|MAKEDEV.*|\\..*)$"
+  },
+  {
+   "repo": "NetBSD/src",
+   "path": "etc",
+   "type": "file",
+   "exclude": "^(Makefile.*|README.*|MAKEDEV.*|\\..*)$"
+  },
+  {
+   "repo": "NetBSD/src",
+   "path": "etc",
+   "type": "dir"
+  }
+ ],
+ "heads": [
+  "conf",
+  "passwd",
+  "hosts",
+  "fstab"
+ ],
+ "trees": [
+  "src/linux-admin-guide",
+  "src/freebsd",
+  "src/illumos-gate",
+  "src/systemd",
+  "kernel"
+ ],
+ "wiki": [
+  "Category:Unix user management and support-related utilities",
+  "Category:Domain Name System",
+  "Category:Unix file system technology",
+  "Category:GNU Project software",
+  "Category:Unix process- and task-management-related software"
+ ],
+ "context": [
+  "/etc",
+  "etc directory",
+  "configuration file"
+ ],
+ "covers": {
+  "account and auth databases": [
+   "openbsd/src/etc",
+   "NetBSD/src/etc",
+   "Category:Unix user management and support-related utilities",
+   "src/linux-admin-guide",
+   "src/freebsd"
+  ],
+  "host and network lookup": [
+   "openbsd/src/etc",
+   "NetBSD/src/etc",
+   "Category:Domain Name System",
+   "src/linux-admin-guide",
+   "src/freebsd"
+  ],
+  "filesystem and boot": [
+   "openbsd/src/etc",
+   "NetBSD/src/etc",
+   "Category:Unix file system technology",
+   "src/linux-admin-guide",
+   "src/systemd"
+  ],
+  "system identity and locale": [
+   "openbsd/src/etc",
+   "NetBSD/src/etc",
+   "src/systemd",
+   "src/linux-admin-guide",
+   "kernel"
+  ],
+  "shell and login settings": [
+   "openbsd/src/etc",
+   "NetBSD/src/etc",
+   "Category:GNU Project software",
+   "src/linux-admin-guide",
+   "src/freebsd"
+  ],
+  "scheduling and logging config": [
+   "openbsd/src/etc",
+   "NetBSD/src/etc",
+   "src/freebsd",
+   "src/linux-admin-guide",
+   "src/illumos-gate"
+  ],
+  "top-level config directories": [
+   "NetBSD/src/etc",
+   "openbsd/src/etc",
+   "Category:Unix process- and task-management-related software",
+   "src/systemd",
+   "src/freebsd"
+  ]
+ }
+}

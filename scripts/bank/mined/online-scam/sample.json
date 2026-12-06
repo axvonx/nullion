@@ -1,0 +1,145 @@
+[
+ {
+  "name": "phishing",
+  "aliases": [
+   "bank login scam",
+   "bank impersonation scam",
+   "phish",
+   "phishing scam",
+   "phishing email"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "smishing",
+  "aliases": [
+   "sms phishing",
+   "text message phishing"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "high-yield investment program",
+  "aliases": [
+   "HYIP"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "spear phishing",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "diploma mill",
+  "aliases": [
+   "fake degree scam"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "bride scam",
+  "aliases": [
+   "mail order bride scam"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "clone phishing",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "romance scam",
+  "aliases": [
+   "romance fraud",
+   "dating scam",
+   "online dating scam",
+   "love scam",
+   "sweetheart scam"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "cheque fraud",
+  "aliases": [
+   "check fraud"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ponzi scheme",
+  "aliases": [
+   "Ponzi",
+   "ponzi scam"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "pretexting",
+  "aliases": [
+   "pretext"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "catfishing",
+  "aliases": [
+   "catfish",
+   "catfish scam"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "moving scam",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fake debt collector scam",
+  "aliases": [
+   "fraudulent collection agency",
+   "Fraudulent collection agencies",
+   "debt collection scam"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "black money scam",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "recovery room scam",
+  "aliases": [
+   "recovery room",
+   "recovery scam"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "grandparent scam",
+  "aliases": [
+   "grandparent fraud"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "locksmith scam",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "online shopping scam",
+  "aliases": [
+   "fake online store",
+   "shopping scam"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "reloading scam",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

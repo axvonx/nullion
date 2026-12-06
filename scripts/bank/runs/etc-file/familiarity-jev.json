@@ -1,0 +1,282 @@
+{
+ "passwd": {
+  "score": 4.9,
+  "confidence": 0.64
+ },
+ "hosts": {
+  "score": 5.04,
+  "confidence": 0.68
+ },
+ "fstab": {
+  "score": 4.3,
+  "confidence": 0.56
+ },
+ "group": {
+  "score": 4.0,
+  "confidence": 0.41
+ },
+ "shadow": {
+  "score": 3.86,
+  "confidence": 0.64
+ },
+ "resolv.conf": {
+  "score": 4.43,
+  "confidence": 0.61
+ },
+ "motd": {
+  "score": 3.33,
+  "confidence": 0.64
+ },
+ "shells": {
+  "score": 2.79,
+  "confidence": 0.66
+ },
+ "sudoers": {
+  "score": 3.78,
+  "confidence": 0.5
+ },
+ "hostname": {
+  "score": 3.76,
+  "confidence": 0.5
+ },
+ "os-release": {
+  "score": 3.44,
+  "confidence": 0.62
+ },
+ "issue": {
+  "score": 3.01,
+  "confidence": 0.58
+ },
+ "localtime": {
+  "score": 3.93,
+  "confidence": 0.56
+ },
+ "bashrc": {
+  "score": 3.63,
+  "confidence": 0.26
+ },
+ "init.d": {
+  "score": 3.73,
+  "confidence": 0.47
+ },
+ "mtab": {
+  "score": 2.29,
+  "confidence": 0.53
+ },
+ "profile": {
+  "score": 3.93,
+  "confidence": 0.4
+ },
+ "protocols": {
+  "score": 2.49,
+  "confidence": 0.28
+ },
+ "services": {
+  "score": 4.07,
+  "confidence": 0.4
+ },
+ "crontab": {
+  "score": 3.74,
+  "confidence": 0.51
+ },
+ "nsswitch.conf": {
+  "score": 2.99,
+  "confidence": 0.68
+ },
+ "aliases": {
+  "score": 3.15,
+  "confidence": 0.44
+ },
+ "pam.d": {
+  "score": 3.06,
+  "confidence": 0.62
+ },
+ "skel": {
+  "score": 2.33,
+  "confidence": 0.55
+ },
+ "ssh": {
+  "score": 3.23,
+  "confidence": 0.45
+ },
+ "syslog.conf": {
+  "score": 3.44,
+  "confidence": 0.63
+ },
+ "inetd.conf": {
+  "score": 2.57,
+  "confidence": 0.65
+ },
+ "sysctl.conf": {
+  "score": 2.79,
+  "confidence": 0.66
+ },
+ "defaults": {
+  "score": 2.32,
+  "confidence": 0.24
+ },
+ "systemd": {
+  "score": 2.43,
+  "confidence": 0.2
+ },
+ "ttys": {
+  "score": 2.75,
+  "confidence": 0.52
+ },
+ "rc": {
+  "score": 2.45,
+  "confidence": 0.43
+ },
+ "rc.d": {
+  "score": 2.33,
+  "confidence": 0.47
+ },
+ "rpc": {
+  "score": 1.92,
+  "confidence": 0.4
+ },
+ "moduli": {
+  "score": 1.23,
+  "confidence": 0.41
+ },
+ "ftpusers": {
+  "score": 2.02,
+  "confidence": 0.42
+ },
+ "printcap": {
+  "score": 2.12,
+  "confidence": 0.51
+ },
+ "netstart": {
+  "score": 1.37,
+  "confidence": 0.53
+ },
+ "daily": {
+  "score": 2.12,
+  "confidence": 0.28
+ },
+ "newsyslog.conf": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ "pf.conf": {
+  "score": 2.02,
+  "confidence": 0.46
+ },
+ "namedb": {
+  "score": 1.39,
+  "confidence": 0.48
+ },
+ "security": {
+  "score": 2.56,
+  "confidence": 0.09
+ },
+ "bluetooth": {
+  "score": 1.73,
+  "confidence": 0.46
+ },
+ "ntpd.conf": {
+  "score": 2.65,
+  "confidence": 0.68
+ },
+ "named.conf": {
+  "score": 2.58,
+  "confidence": 0.7
+ },
+ "login.conf": {
+  "score": 1.93,
+  "confidence": 0.47
+ },
+ "inittab": {
+  "score": 3.35,
+  "confidence": 0.65
+ },
+ "inputrc": {
+  "score": 2.38,
+  "confidence": 0.57
+ },
+ "udev": {
+  "score": 2.18,
+  "confidence": 0.4
+ },
+ "selinux": {
+  "score": 2.05,
+  "confidence": 0.37
+ },
+ "gettytab": {
+  "score": 1.33,
+  "confidence": 0.56
+ },
+ "disktab": {
+  "score": 1.47,
+  "confidence": 0.55
+ },
+ "bootptab": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "remote": {
+  "score": 1.97,
+  "confidence": 0.31
+ },
+ "networks": {
+  "score": 3.42,
+  "confidence": 0.37
+ },
+ "netconfig": {
+  "score": 1.79,
+  "confidence": 0.45
+ },
+ "changelist": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "weekly": {
+  "score": 1.95,
+  "confidence": 0.29
+ },
+ "monthly": {
+  "score": 1.51,
+  "confidence": 0.24
+ },
+ "mtree": {
+  "score": 1.42,
+  "confidence": 0.5
+ },
+ "powerd": {
+  "score": 1.4,
+  "confidence": 0.51
+ },
+ "iscsi": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "ftpchroot": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "minfree": {
+  "score": 1.29,
+  "confidence": 0.56
+ },
+ "man.conf": {
+  "score": 1.62,
+  "confidence": 0.46
+ },
+ "wscons.conf": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "auto_master": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "shrc": {
+  "score": 2.21,
+  "confidence": 0.24
+ },
+ "vfstab": {
+  "score": 2.3,
+  "confidence": 0.53
+ }
+}

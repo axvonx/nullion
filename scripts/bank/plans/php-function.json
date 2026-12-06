@@ -1,0 +1,173 @@
+{
+ "listings": [
+  {
+   "repo": "php/doc-en",
+   "path": "reference/strings/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/array/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/math/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/filesystem/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/datetime/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/var/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/funchand/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/mbstring/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/pcre/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/curl/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/image/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/ctype/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/url/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/bc/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/gmp/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/network/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/misc/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/info/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/outcontrol/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/session/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/stream/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/classobj/functions",
+   "type": "file"
+  },
+  {
+   "repo": "php/doc-en",
+   "path": "reference/iconv/functions",
+   "type": "file"
+  }
+ ],
+ "context": [
+  "PHP"
+ ],
+ "covers": {
+  "string functions": [
+   "php/doc-en/reference/strings/functions",
+   "php/doc-en/reference/ctype/functions",
+   "php/doc-en/reference/iconv/functions"
+  ],
+  "array functions": [
+   "php/doc-en/reference/array/functions"
+  ],
+  "math and number functions": [
+   "php/doc-en/reference/math/functions",
+   "php/doc-en/reference/bc/functions",
+   "php/doc-en/reference/gmp/functions"
+  ],
+  "filesystem and stream functions": [
+   "php/doc-en/reference/filesystem/functions",
+   "php/doc-en/reference/stream/functions"
+  ],
+  "date and time functions": [
+   "php/doc-en/reference/datetime/functions"
+  ],
+  "variable, type and function-handling functions": [
+   "php/doc-en/reference/var/functions",
+   "php/doc-en/reference/funchand/functions",
+   "php/doc-en/reference/classobj/functions"
+  ],
+  "bundled-extension functions": [
+   "php/doc-en/reference/mbstring/functions",
+   "php/doc-en/reference/pcre/functions",
+   "php/doc-en/reference/curl/functions",
+   "php/doc-en/reference/image/functions",
+   "php/doc-en/reference/url/functions",
+   "php/doc-en/reference/network/functions",
+   "php/doc-en/reference/misc/functions",
+   "php/doc-en/reference/info/functions",
+   "php/doc-en/reference/outcontrol/functions",
+   "php/doc-en/reference/session/functions"
+  ],
+  "removed or deprecated functions": [
+   "php/doc-en/reference/strings/functions",
+   "php/doc-en/reference/array/functions",
+   "php/doc-en/reference/funchand/functions",
+   "php/doc-en/reference/misc/functions"
+  ],
+  "documented aliases": [
+   "php/doc-en/reference/array/functions",
+   "php/doc-en/reference/strings/functions",
+   "php/doc-en/reference/var/functions",
+   "php/doc-en/reference/filesystem/functions"
+  ]
+ }
+}

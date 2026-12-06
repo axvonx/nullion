@@ -1,0 +1,22 @@
+{
+ "email-standard": [
+  {
+   "name": "DNSBL",
+   "aliases": [
+    "Domain Name System blocklist",
+    "DNS blocklist",
+    "DNS blacklist",
+    "RBL",
+    "DNSBL"
+   ],
+   "judge": "leak",
+   "evidence": "Domain Name System blocklist (Wikipedia Category:Internet terminology (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "DNSBL"
+ ],
+ "bitflip_candidates": [
+  "DNSBL"
+ ]
+}

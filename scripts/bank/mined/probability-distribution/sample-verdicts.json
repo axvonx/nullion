@@ -1,0 +1,102 @@
+{
+ "beta negative binomial": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and category lines; named compound distribution, obscure."
+ },
+ "negative binomial": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Boost and PyTorch files; Pascal is an alias; leak is plausible, perhaps npe, but acceptable."
+ },
+ "Hermite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hermite distribution is a named discrete distribution in the Wikipedia category; obscure."
+ },
+ "Cantor": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Cantor distribution is a real named distribution, but few people know it; Heisenbug fits better than race."
+ },
+ "generalized chi-squared": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article in the category; specialist name."
+ },
+ "shifted Gompertz": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and list entry; obscure."
+ },
+ "Dirichlet-multinomial": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named compound multivariate distribution in the Wikipedia category; specialist."
+ },
+ "Tweedie": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tweedie distribution is in the category; used in GLMs by specialists."
+ },
+ "exponential-logarithmic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and list entry; obscure."
+ },
+ "log-Cauchy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and list entry; obscure."
+ },
+ "Wakeby": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wakeby distribution is in the category; hydrology niche."
+ },
+ "q-Gaussian": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Q-Gaussian distribution article; Tsallis alias; obscure."
+ },
+ "reciprocal": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Reciprocal distribution is real (scipy reciprocal, loguniform), but obscure; Race or Heisenbug fits better than leak."
+ },
+ "Balding-Nichols": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Balding–Nichols is listed as a distribution; obscure."
+ },
+ "Burr": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Burr distribution is real and in scipy; specialists know it, so race fits better than leak."
+ },
+ "discrete Weibull": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article; obscure."
+ },
+ "Skellam": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real distribution; the scope spec lists Skellam as a heisenbug example."
+ },
+ "Benford's law": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Benford's law is a discrete distribution in the category; commonly known by name, but the tier is acceptable."
+ },
+ "Gauss-Kuzmin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and list entry; obscure."
+ },
+ "Kaniadakis Erlang": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article in the category; very obscure."
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "electronic-toy": [
+  {
+   "name": "Tamagotchi",
+   "aliases": [
+    "Tamagotchi!",
+    "Tamagotchi Connection"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Furby",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Simon",
+   "aliases": [
+    "Simon (game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Speak & Spell",
+   "aliases": [
+    "Speak & Spell (toy)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lego Mindstorms",
+   "aliases": [
+    "Lego Mindstorms EV3",
+    "Lego Mindstorms NXT"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Big Trak",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Teddy Ruxpin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tickle Me Elmo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bop It",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Game & Watch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Giga Pet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Merlin",
+   "aliases": [
+    "Merlin (console)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Little Professor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Leapster",
+   "aliases": [
+    "Leapster Explorer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sphero",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LeapPad",
+   "aliases": [
+    "LeapPad Explorer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Digimon",
+   "aliases": [
+    "Digital Monster"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Poo-Chi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tiger Electronics",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hexbug",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FurReal Friends",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pleo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AIBO",
+   "aliases": [
+    "ERS-7"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ZhuZhu Pets",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nabaztag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lego Boost",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pokémon Pikachu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tonies",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cozmo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "20Q",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robosapien",
+   "aliases": [
+    "Robosapien v2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Roboraptor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Roboquad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Roboboa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robopanda",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Roboreptile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FemiSapien",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spykee",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Omnibot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "2-XL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yak Bak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Speak & Math",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Speak & Read",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lights Out",
+   "aliases": [
+    "Lights Out (game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Skannerz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sifteo Cubes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cubelets",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mindflex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "My Friend Cayla",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HitClips",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pocket Rockers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sing-a-ma-jigs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Teen Talk Barbie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pixter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Electronic Quarterback",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dataman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alphie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LeapFrog Tag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LeapFrog Didj",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wappy Dog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iDog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "I-Cybie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Genibo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tekno the Robotic Puppy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Squawkers McCaw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toby Terrier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kota the triceratops",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Milton",
+   "aliases": [
+    "Milton (game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dungeons & Dragons Computer Fantasy Game",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mattel Auto Race",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Munchman",
+   "aliases": [
+    "Munchman (tabletop electronic game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mini-Munchman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bemani Pocket",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Astro Wars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pixel Chix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cindy Smart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hackaball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paper Jamz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Playmation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Push the Talking Trash Can",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Talk 'n Play",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mugen Puchipuchi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tuttuki Bako",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rubik's WOWCube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lego Smart Play",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

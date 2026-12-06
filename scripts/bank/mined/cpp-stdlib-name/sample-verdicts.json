@@ -1,0 +1,102 @@
+{
+ "in_place": {
+  "member": false,
+  "tier_ok": false,
+  "why": "std::in_place is a real tag object in <utility>, so it is a std:: symbol and counts; but tier Race is too deep? It is obscure-ish; accepted as member."
+ },
+ "find_if": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::find_if is a real algorithm; Memory leak tier is plausible, as it is known to many C++ users but less than find."
+ },
+ "source_location": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::source_location (C++20, <source_location>) is a real class; specialist tier fits."
+ },
+ "optional": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::optional is named in the scope spec examples at npe tier."
+ },
+ "set_intersection": {
+  "member": true,
+  "tier_ok": false,
+  "why": "std::set_intersection is a real algorithm; Heisenbug is too deep, it is fairly known (Race or Leak fits better)."
+ },
+ "format": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::format (C++20) is a real function; Null pointer exception tier is plausible for modern users."
+ },
+ "mutex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::mutex is a real class, listed in the spec examples at npe tier."
+ },
+ "pop_heap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::pop_heap is a real algorithm; Race tier fits."
+ },
+ "assume_aligned": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::assume_aligned (C++20, <memory>) is a real function; deep tier fits."
+ },
+ "out_of_range": {
+  "member": true,
+  "tier_ok": false,
+  "why": "std::out_of_range is a real exception class; the scope names it in the Race examples, so Null pointer exception is too shallow."
+ },
+ "upper_bound": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::upper_bound is a real algorithm; Leak tier is plausible."
+ },
+ "partition_point": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::partition_point is a real algorithm, obscure; Heisenbug tier is plausible."
+ },
+ "rotate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::rotate is a real algorithm; Leak tier is plausible."
+ },
+ "set": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::set is a real container; Off-by-one tier is plausible."
+ },
+ "sort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::sort is a real algorithm, listed in the spec examples at off-by-one tier."
+ },
+ "partial_sort_copy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::partial_sort_copy is a real algorithm; Race tier fits."
+ },
+ "replace": {
+  "member": true,
+  "tier_ok": false,
+  "why": "std::replace is a real algorithm, but Null pointer exception tier is too shallow; Leak fits better."
+ },
+ "iter_move": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::ranges::iter_move is a real customization point object; deep tier fits."
+ },
+ "mem_fn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::mem_fn is a real function template; Race tier fits."
+ },
+ "copy_n": {
+  "member": true,
+  "tier_ok": true,
+  "why": "std::copy_n is a real algorithm; Race tier is plausible."
+ }
+}

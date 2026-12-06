@@ -1,0 +1,71 @@
+{
+ "listings": [
+  {
+   "repo": "MicrosoftDocs/sysinternals",
+   "path": "sysinternals/downloads",
+   "type": "file",
+   "exclude": "^(index|sysinternals-suite|sysinternals-suite-.*|toc|includes|media|.*-for-linux|.*-linux)$"
+  }
+ ],
+ "wiki": [
+  "Category:Windows administration",
+  "Category:Microsoft free software",
+  "Category:System monitors",
+  "Category:System administration",
+  "Category:Security testing tools",
+  "Category:Console applications"
+ ],
+ "context": [
+  "Sysinternals",
+  "Windows",
+  "Russinovich"
+ ],
+ "covers": {
+  "process tools": [
+   "MicrosoftDocs/sysinternals/sysinternals/downloads",
+   "Category:Windows administration",
+   "Category:Microsoft free software",
+   "Category:System monitors"
+  ],
+  "file and disk tools": [
+   "MicrosoftDocs/sysinternals/sysinternals/downloads",
+   "Category:Windows administration",
+   "Category:Microsoft free software"
+  ],
+  "security tools": [
+   "MicrosoftDocs/sysinternals/sysinternals/downloads",
+   "Category:Security testing tools",
+   "Category:Windows administration",
+   "Category:Microsoft free software"
+  ],
+  "network tools": [
+   "MicrosoftDocs/sysinternals/sysinternals/downloads",
+   "Category:Windows administration",
+   "Category:Microsoft free software"
+  ],
+  "system information tools": [
+   "MicrosoftDocs/sysinternals/sysinternals/downloads",
+   "Category:System monitors",
+   "Category:System administration",
+   "Category:Windows administration"
+  ],
+  "PsTools remote and admin utilities": [
+   "MicrosoftDocs/sysinternals/sysinternals/downloads",
+   "Category:Windows administration",
+   "Category:System administration",
+   "Category:Console applications"
+  ],
+  "desktop utilities": [
+   "MicrosoftDocs/sysinternals/sysinternals/downloads",
+   "Category:Microsoft free software",
+   "Category:Windows administration"
+  ],
+  "retired tools": [
+   "Category:System monitors",
+   "Category:Windows administration",
+   "Category:System administration",
+   "Category:Console applications",
+   "Category:Microsoft free software"
+  ]
+ }
+}

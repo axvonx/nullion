@@ -1,0 +1,801 @@
+{
+ "subkinds": [
+  {
+   "name": "algorithm and technique inventors",
+   "answers": [
+    {
+     "name": "Ken Perlin",
+     "aliases": [
+      "Perlin",
+      "Kenneth Perlin"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Jim Blinn",
+     "aliases": [
+      "Blinn",
+      "James Blinn",
+      "James F. Blinn"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bui Tuong Phong",
+     "aliases": [
+      "Phong",
+      "Bui Phong"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Henri Gouraud",
+     "aliases": [
+      "Gouraud"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Turner Whitted",
+     "aliases": [
+      "Whitted",
+      "J. Turner Whitted"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "James Kajiya",
+     "aliases": [
+      "Kajiya",
+      "Jim Kajiya"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jack Bresenham",
+     "aliases": [
+      "Bresenham",
+      "Jim Bresenham",
+      "Jack Elton Bresenham"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Martin Newell",
+     "aliases": [
+      "Newell",
+      "Martin E. Newell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "John Warnock",
+     "aliases": [
+      "Warnock",
+      "John E. Warnock"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lance Williams",
+     "aliases": [
+      "Williams",
+      "Lance J. Williams"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Craig Reynolds",
+     "aliases": [
+      "Reynolds",
+      "Craig W. Reynolds"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Frank Crow",
+     "aliases": [
+      "Crow",
+      "Franklin Crow",
+      "Franklin C. Crow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Henrik Wann Jensen",
+     "aliases": [
+      "Jensen",
+      "Henrik Jensen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jos Stam",
+     "aliases": [
+      "Stam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Marc Levoy",
+     "aliases": [
+      "Levoy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Thomas Porter",
+     "aliases": [
+      "Tom Porter",
+      "Porter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eric Veach",
+     "aliases": [
+      "Veach"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jim Arvo",
+     "aliases": [
+      "Arvo",
+      "James Arvo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arthur Appel",
+     "aliases": [
+      "Appel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wolfgang Straßer",
+     "aliases": [
+      "Strasser",
+      "Wolfgang Strasser",
+      "Strasser Wolfgang"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kenneth Torrance",
+     "aliases": [
+      "Torrance",
+      "Kenneth E. Torrance"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gary Hodgman",
+     "aliases": [
+      "Hodgman",
+      "Gary W. Hodgman"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Paul Heckbert",
+     "aliases": [
+      "Heckbert",
+      "Paul S. Heckbert"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics researchers",
+     "why": "researchers behind rendering and raster methods"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics professionals",
+     "why": "broad list of graphics people"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Academy Award for Technical Achievement winners",
+     "why": "technique inventors credited by the Academy"
+    }
+   ]
+  },
+  {
+   "name": "curve and surface mathematicians",
+   "answers": [
+    {
+     "name": "Pierre Bézier",
+     "aliases": [
+      "Bezier",
+      "Pierre Bezier",
+      "Bézier"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Paul de Casteljau",
+     "aliases": [
+      "de Casteljau",
+      "Casteljau",
+      "Paul de Faget de Casteljau"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Carl de Boor",
+     "aliases": [
+      "de Boor",
+      "Boor",
+      "Carl R. de Boor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Steven Coons",
+     "aliases": [
+      "Coons",
+      "Steven Anson Coons",
+      "Steven A. Coons"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gerald Farin",
+     "aliases": [
+      "Farin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Charles Loop",
+     "aliases": [
+      "Loop",
+      "Charles T. Loop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tony DeRose",
+     "aliases": [
+      "DeRose",
+      "Anthony DeRose"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Isaac Jacob Schoenberg",
+     "aliases": [
+      "Schoenberg",
+      "I. J. Schoenberg",
+      "Isaac Schoenberg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Richard Riesenfeld",
+     "aliases": [
+      "Riesenfeld",
+      "Richard F. Riesenfeld"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Les Piegl",
+     "aliases": [
+      "Piegl",
+      "Leslie Piegl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thomas Sederberg",
+     "aliases": [
+      "Sederberg",
+      "Tom Sederberg",
+      "Thomas W. Sederberg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Malcolm Sabin",
+     "aliases": [
+      "Sabin",
+      "Malcolm A. Sabin"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics researchers",
+     "why": "includes geometric modelling researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fellows of the Association for Computing Machinery",
+     "why": "covers many CAGD researchers"
+    }
+   ]
+  },
+  {
+   "name": "interactive graphics and system pioneers",
+   "answers": [
+    {
+     "name": "Ivan Sutherland",
+     "aliases": [
+      "Sutherland",
+      "Ivan Edward Sutherland"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Douglas Engelbart",
+     "aliases": [
+      "Engelbart",
+      "Doug Engelbart",
+      "Douglas Carl Engelbart"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bill Atkinson",
+     "aliases": [
+      "Atkinson",
+      "William Atkinson"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "William Fetter",
+     "aliases": [
+      "Fetter",
+      "William A. Fetter",
+      "Bill Fetter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Larry Roberts",
+     "aliases": [
+      "Roberts",
+      "Lawrence Roberts",
+      "Lawrence G. Roberts"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Steve Russell",
+     "aliases": [
+      "Russell",
+      "Stephen Russell",
+      "Slug Russell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Andries van Dam",
+     "aliases": [
+      "van Dam",
+      "Andy van Dam",
+      "Andries Van Dam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robert Sproull",
+     "aliases": [
+      "Sproull",
+      "Bob Sproull",
+      "Robert F. Sproull"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tom DeFanti",
+     "aliases": [
+      "DeFanti",
+      "Thomas DeFanti",
+      "Thomas A. DeFanti"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics professionals",
+     "why": "includes early interactive graphics people"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fellows of the Association for Computing Machinery",
+     "why": "many HCI and graphics system builders"
+    }
+   ]
+  },
+  {
+   "name": "hardware and architecture pioneers",
+   "answers": [
+    {
+     "name": "Jim Clark",
+     "aliases": [
+      "Clark",
+      "James H. Clark",
+      "James Clark"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kurt Akeley",
+     "aliases": [
+      "Akeley"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Henry Fuchs",
+     "aliases": [
+      "Fuchs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Marc Hannah",
+     "aliases": [
+      "Hannah",
+      "Marc R. Hannah"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "David Evans",
+     "aliases": [
+      "Dave Evans",
+      "Evans",
+      "David C. Evans"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Curtis Priem",
+     "aliases": [
+      "Priem"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "John Poulton",
+     "aliases": [
+      "Poulton"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Scott Sellers",
+     "aliases": [
+      "Sellers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Michael Deering",
+     "aliases": [
+      "Deering",
+      "Michael F. Deering"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer hardware engineers",
+     "why": "engineers incl. graphics chip designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Members of the United States National Academy of Engineering",
+     "why": "several graphics hardware designers"
+    }
+   ]
+  },
+  {
+   "name": "graphics group founders with technical credit",
+   "answers": [
+    {
+     "name": "Ed Catmull",
+     "aliases": [
+      "Catmull",
+      "Edwin Catmull",
+      "Edwin E. Catmull"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Alvy Ray Smith",
+     "aliases": [
+      "Alvy Smith",
+      "Alvy",
+      "Smith Alvy Ray"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pat Hanrahan",
+     "aliases": [
+      "Hanrahan",
+      "Patrick Hanrahan"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rob Cook",
+     "aliases": [
+      "Robert Cook",
+      "Robert L. Cook",
+      "Cook"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Loren Carpenter",
+     "aliases": [
+      "Carpenter",
+      "Loren C. Carpenter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bill Reeves",
+     "aliases": [
+      "Reeves",
+      "William Reeves",
+      "William T. Reeves"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Paul Debevec",
+     "aliases": [
+      "Debevec"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Matt Pharr",
+     "aliases": [
+      "Pharr",
+      "Matthew Pharr"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Donald Greenberg",
+     "aliases": [
+      "Greenberg",
+      "Don Greenberg",
+      "Donald P. Greenberg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Larry Gritz",
+     "aliases": [
+      "Gritz",
+      "Larry Gritz BMRT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pixar people",
+     "why": "Pixar founders and technical staff"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics researchers",
+     "why": "lab founders and researchers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Academy Award for Technical Achievement winners",
+     "why": "studio graphics group engineers"
+    }
+   ]
+  },
+  {
+   "name": "real-time and game graphics engineers",
+   "answers": [
+    {
+     "name": "John Carmack",
+     "aliases": [
+      "Carmack",
+      "John D. Carmack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Michael Abrash",
+     "aliases": [
+      "Abrash",
+      "Mike Abrash"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tim Sweeney",
+     "aliases": [
+      "Sweeney",
+      "Timothy Sweeney"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Brian Karis",
+     "aliases": [
+      "Karis"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Inigo Quilez",
+     "aliases": [
+      "Quilez",
+      "iq",
+      "Iñigo Quílez"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chris Hecker",
+     "aliases": [
+      "Hecker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Eric Haines",
+     "aliases": [
+      "Haines",
+      "Eric A. Haines"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sean Barrett",
+     "aliases": [
+      "Barrett",
+      "Sean T. Barrett"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game programmers",
+     "why": "game engine and rendering programmers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics professionals",
+     "why": "real-time graphics people"
+    }
+   ]
+  },
+  {
+   "name": "landmark CGI creators",
+   "answers": [
+    {
+     "name": "John Whitney",
+     "aliases": [
+      "Whitney",
+      "John Whitney Sr.",
+      "John Whitney Sr"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Charles Csuri",
+     "aliases": [
+      "Csuri",
+      "Chuck Csuri",
+      "Charles A. Csuri"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Karl Sims",
+     "aliases": [
+      "Sims"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lillian Schwartz",
+     "aliases": [
+      "Schwartz",
+      "Lillian F. Schwartz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vera Molnár",
+     "aliases": [
+      "Molnar",
+      "Vera Molnar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frieder Nake",
+     "aliases": [
+      "Nake"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Georg Nees",
+     "aliases": [
+      "Nees"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "A. Michael Noll",
+     "aliases": [
+      "Michael Noll",
+      "Noll",
+      "Noll A. Michael"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ken Knowlton",
+     "aliases": [
+      "Knowlton",
+      "Kenneth Knowlton",
+      "Kenneth C. Knowlton"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Larry Cuba",
+     "aliases": [
+      "Cuba",
+      "Lawrence Cuba"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yoichiro Kawaguchi",
+     "aliases": [
+      "Kawaguchi"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer artists",
+     "why": "code-based computer art pioneers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer graphics professionals",
+     "why": "includes early CGI makers"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

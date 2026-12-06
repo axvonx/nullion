@@ -1,0 +1,61 @@
+{
+ "bitflip": {
+  "name": "IBM WatchPad",
+  "why": "first: IBM Research demonstrated a Linux-powered wristwatch in 2000 and followed it with the Citizen co-developed WatchPad 1.5."
+ },
+ "womm": [],
+ "womm_none": "Casio Databank is already named in the prompt's accepted examples, so typing it signals nothing. Jawbone UP, Moto 360 and Microsoft Band are sincere answers any tech-literate player would give, and no wearable has a joke or insider reputation the field teases people about.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Timex Datalink",
+    "why": "oddity: The Timex Datalink, developed with Microsoft, loaded data optically: you held it up to a CRT monitor while the screen flashed patterns of bars."
+   },
+   {
+    "name": "Kreyos",
+    "why": "cautionary: Kreyos raised about $1.5 million on Indiegogo in 2013 for its Meteor smartwatch, then shipped late, buggy units and collapsed, a classic crowdfunding cautionary tale."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named series of IBM Research Linux wristwatches (the 2000 prototype, then WatchPad 1.5 with Citizen). The case against: it was a research prototype that was never sold, so it may not be a 'product line'.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "IBM Research showed a wristwatch running Linux in 2000, then developed the WatchPad 1.5 with Citizen as a Bluetooth-connected wrist computer.",
+   "why": "A never-sold research prototype that almost no player would type, yet 'IBM put Linux on a watch in 2000' lands instantly with technical players."
+  },
+  "contenders": [
+   {
+    "name": "IBM WatchPad",
+    "member": true,
+    "member_why": "A named IBM/Citizen smartwatch series (prototype wrist computer).",
+    "kind": "first",
+    "famous_for": "IBM Research demonstrated a Linux-powered wristwatch in 2000 and followed it with the Citizen co-developed WatchPad 1.5.",
+    "why": "Unknown outside Linux-history circles, never commercially sold."
+   },
+   {
+    "name": "Timex Datalink",
+    "member": true,
+    "member_why": "A Timex wrist-computer watch line (1994 onward).",
+    "kind": "oddity",
+    "famous_for": "The Timex Datalink, developed with Microsoft, loaded data optically: you held it up to a CRT monitor while the screen flashed patterns of bars.",
+    "why": "Few players remember 1990s databank watches, and the screen-flashing sync is a delightful reveal."
+   },
+   {
+    "name": "Kreyos",
+    "member": true,
+    "member_why": "A crowdfunded smartwatch line (Kreyos Meteor).",
+    "kind": "cautionary",
+    "famous_for": "Kreyos raised about $1.5 million on Indiegogo in 2013 for its Meteor smartwatch, then shipped late, buggy units and collapsed, a classic crowdfunding cautionary tale.",
+    "why": "A forgotten Kickstarter-era watch that players never type, but crowdfunding veterans will recognise the saga."
+   }
+  ],
+  "recommended": "IBM WatchPad",
+  "tricky": true,
+  "tricky_why": "WatchPad was a research prototype that was never sold. Owner: should an unsold prototype series count as a 'product line'? If it does not, Timex Datalink is the clean replacement, with a strong, well-documented CRT-sync oddity."
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "name": "ST011",
+  "a": {
+   "name": "ST011",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ST011 (Wikipedia page: List of Super NES enhancement chips (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TxSROM",
+  "a": {
+   "name": "TxSROM",
+   "aliases": [
+    "TxSRom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TxSRom (SourMesen/Mesen2/Core/NES/Mappers/Nintendo (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

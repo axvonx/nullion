@@ -1,0 +1,998 @@
+[
+ {
+  "name": "MOV",
+  "aliases": [
+   "MOVS",
+   "MOVZ",
+   "MOVK",
+   "MOVN"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "ADD",
+  "aliases": [
+   "ADDS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "SUB",
+  "aliases": [
+   "SUBS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "CMP",
+  "aliases": [
+   "compare"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "ANDS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "ORR",
+  "aliases": [
+   "ORRS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "EOR",
+  "aliases": [
+   "EORS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "MVN",
+  "aliases": [
+   "MVNS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "LSL",
+  "aliases": [
+   "LSLS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "LSR",
+  "aliases": [
+   "LSRS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "BIC",
+  "aliases": [
+   "BICS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "common"
+ },
+ {
+  "name": "ASR",
+  "aliases": [
+   "ASRS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "mid"
+ },
+ {
+  "name": "ROR",
+  "aliases": [
+   "RORS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "mid"
+ },
+ {
+  "name": "ADC",
+  "aliases": [
+   "ADCS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "mid"
+ },
+ {
+  "name": "SBC",
+  "aliases": [
+   "SBCS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "mid"
+ },
+ {
+  "name": "RSB",
+  "aliases": [
+   "RSBS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "mid"
+ },
+ {
+  "name": "TST",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "mid"
+ },
+ {
+  "name": "CLZ",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "mid"
+ },
+ {
+  "name": "REV",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "mid"
+ },
+ {
+  "name": "TEQ",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "deep"
+ },
+ {
+  "name": "CMN",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "deep"
+ },
+ {
+  "name": "ORN",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "deep"
+ },
+ {
+  "name": "RBIT",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "deep"
+ },
+ {
+  "name": "RRX",
+  "aliases": [
+   "RRXS"
+  ],
+  "sub_kind": "data processing",
+  "depth": "deep"
+ },
+ {
+  "name": "SXTB",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "deep"
+ },
+ {
+  "name": "UXTB",
+  "aliases": [],
+  "sub_kind": "data processing",
+  "depth": "deep"
+ },
+ {
+  "name": "LDR",
+  "aliases": [
+   "load register"
+  ],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "STR",
+  "aliases": [
+   "store register"
+  ],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "LDP",
+  "aliases": [
+   "load pair"
+  ],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "STP",
+  "aliases": [
+   "store pair"
+  ],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "LDRB",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "STRB",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "LDRH",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "LDM",
+  "aliases": [
+   "LDMIA"
+  ],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "STM",
+  "aliases": [
+   "STMIA"
+  ],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "LDREX",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "STREX",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "LDXR",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "STXR",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "LDUR",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "LDAR",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "STLR",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "LDADD",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "SWP",
+  "aliases": [
+   "SWPB"
+  ],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "CAS",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "PRFM",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "LDTR",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "LDAXR",
+  "aliases": [],
+  "sub_kind": "load and store",
+  "depth": "deep"
+ },
+ {
+  "name": "B",
+  "aliases": [
+   "BEQ",
+   "BNE",
+   "BGT",
+   "BLT",
+   "BGE",
+   "BLE",
+   "branch"
+  ],
+  "sub_kind": "branch and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "BL",
+  "aliases": [
+   "BLEQ",
+   "branch with link"
+  ],
+  "sub_kind": "branch and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "BX",
+  "aliases": [
+   "BXEQ",
+   "branch exchange"
+  ],
+  "sub_kind": "branch and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "RET",
+  "aliases": [
+   "return"
+  ],
+  "sub_kind": "branch and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "CBZ",
+  "aliases": [
+   "compare and branch if zero"
+  ],
+  "sub_kind": "branch and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "CBNZ",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "mid"
+ },
+ {
+  "name": "BLX",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "mid"
+ },
+ {
+  "name": "BLR",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "mid"
+ },
+ {
+  "name": "BR",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "mid"
+ },
+ {
+  "name": "TBZ",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "TBNZ",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "BXJ",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "BTI",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "BRAA",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "RETAA",
+  "aliases": [],
+  "sub_kind": "branch and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "MUL",
+  "aliases": [
+   "MULS"
+  ],
+  "sub_kind": "multiply and divide",
+  "depth": "common"
+ },
+ {
+  "name": "MLA",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "mid"
+ },
+ {
+  "name": "SDIV",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "mid"
+ },
+ {
+  "name": "UDIV",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "mid"
+ },
+ {
+  "name": "UMULL",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "mid"
+ },
+ {
+  "name": "SMULL",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "mid"
+ },
+ {
+  "name": "MADD",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "MSUB",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "UMLAL",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "SMLAL",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "MLS",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "SMULH",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "UMULH",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "MNEG",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "SMMUL",
+  "aliases": [],
+  "sub_kind": "multiply and divide",
+  "depth": "deep"
+ },
+ {
+  "name": "CSEL",
+  "aliases": [
+   "conditional select"
+  ],
+  "sub_kind": "conditional select and compare",
+  "depth": "mid"
+ },
+ {
+  "name": "CSET",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "mid"
+ },
+ {
+  "name": "IT",
+  "aliases": [
+   "if then"
+  ],
+  "sub_kind": "conditional select and compare",
+  "depth": "mid"
+ },
+ {
+  "name": "CSINC",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "deep"
+ },
+ {
+  "name": "CSINV",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "deep"
+ },
+ {
+  "name": "CSNEG",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "deep"
+ },
+ {
+  "name": "CCMP",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "deep"
+ },
+ {
+  "name": "CCMN",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "deep"
+ },
+ {
+  "name": "CINC",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "deep"
+ },
+ {
+  "name": "CNEG",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "deep"
+ },
+ {
+  "name": "CSETM",
+  "aliases": [],
+  "sub_kind": "conditional select and compare",
+  "depth": "deep"
+ },
+ {
+  "name": "ADR",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "mid"
+ },
+ {
+  "name": "ADRP",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "mid"
+ },
+ {
+  "name": "UBFX",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "SBFX",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "BFI",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "BFC",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "UBFM",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "SBFM",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "BFM",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "BFXIL",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "UBFIZ",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "SBFIZ",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "EXTR",
+  "aliases": [],
+  "sub_kind": "address generation and bitfield",
+  "depth": "deep"
+ },
+ {
+  "name": "NOP",
+  "aliases": [
+   "no operation"
+  ],
+  "sub_kind": "system, barrier and hint",
+  "depth": "common"
+ },
+ {
+  "name": "SVC",
+  "aliases": [
+   "SWI",
+   "supervisor call"
+  ],
+  "sub_kind": "system, barrier and hint",
+  "depth": "common"
+ },
+ {
+  "name": "WFI",
+  "aliases": [
+   "wait for interrupt"
+  ],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "WFE",
+  "aliases": [
+   "wait for event"
+  ],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "DMB",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "DSB",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "ISB",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "MRS",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "MSR",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "BRK",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "BKPT",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "YIELD",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "mid"
+ },
+ {
+  "name": "SEV",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "HVC",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "SMC",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "ERET",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "TLBI",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "CPSID",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "CPSIE",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "UDF",
+  "aliases": [],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "SB",
+  "aliases": [
+   "speculation barrier"
+  ],
+  "sub_kind": "system, barrier and hint",
+  "depth": "deep"
+ },
+ {
+  "name": "FADD",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "FMUL",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "FSUB",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "FDIV",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "FMOV",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "FCVT",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "FCMP",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "LD1",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "VADD",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "VLDR",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "VMOV",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "mid"
+ },
+ {
+  "name": "VMUL",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "ST1",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "FSQRT",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "FMADD",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "FABS",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "FMLA",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "SCVTF",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "DUP",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "TBL",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "VLD1",
+  "aliases": [],
+  "sub_kind": "SIMD and floating point",
+  "depth": "deep"
+ },
+ {
+  "name": "PUSH",
+  "aliases": [],
+  "sub_kind": "stack and architectural aliases",
+  "depth": "common"
+ },
+ {
+  "name": "POP",
+  "aliases": [],
+  "sub_kind": "stack and architectural aliases",
+  "depth": "common"
+ },
+ {
+  "name": "VPUSH",
+  "aliases": [],
+  "sub_kind": "stack and architectural aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "VPOP",
+  "aliases": [],
+  "sub_kind": "stack and architectural aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "STMDB",
+  "aliases": [],
+  "sub_kind": "stack and architectural aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "NEG",
+  "aliases": [
+   "NEGS"
+  ],
+  "sub_kind": "stack and architectural aliases",
+  "depth": "mid"
+ },
+ {
+  "name": "NGC",
+  "aliases": [
+   "NGCS"
+  ],
+  "sub_kind": "stack and architectural aliases",
+  "depth": "deep"
+ }
+]

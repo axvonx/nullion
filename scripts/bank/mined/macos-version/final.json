@@ -1,0 +1,2123 @@
+{
+ "macos-version": [
+  {
+   "name": "Cheetah",
+   "aliases": [
+    "Mac OS X 10.0",
+    "10.0",
+    "Mac OS X Cheetah",
+    "OS X Cheetah"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Puma",
+   "aliases": [
+    "Mac OS X 10.1",
+    "10.1",
+    "Mac OS X Puma",
+    "OS X Puma"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jaguar",
+   "aliases": [
+    "Mac OS X Jaguar",
+    "Mac OS X 10.2",
+    "10.2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Panther",
+   "aliases": [
+    "Mac OS X Panther",
+    "Mac OS X 10.3",
+    "10.3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tiger",
+   "aliases": [
+    "Mac OS X Tiger",
+    "Mac OS X 10.4",
+    "10.4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Leopard",
+   "aliases": [
+    "Mac OS X Leopard",
+    "Mac OS X 10.5",
+    "10.5"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Snow Leopard",
+   "aliases": [
+    "Mac OS X Snow Leopard",
+    "Mac OS X 10.6",
+    "10.6"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lion",
+   "aliases": [
+    "OS X Lion",
+    "Mac OS X 10.7",
+    "10.7",
+    "Mac OS X Lion"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mountain Lion",
+   "aliases": [
+    "OS X Mountain Lion",
+    "OS X 10.8",
+    "10.8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mavericks",
+   "aliases": [
+    "OS X Mavericks",
+    "OS X 10.9",
+    "10.9"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yosemite",
+   "aliases": [
+    "OS X Yosemite",
+    "OS X 10.10",
+    "10.10"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "El Capitan",
+   "aliases": [
+    "OS X El Capitan",
+    "OS X 10.11",
+    "10.11"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sierra",
+   "aliases": [
+    "macOS Sierra",
+    "macOS 10.12",
+    "10.12"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "High Sierra",
+   "aliases": [
+    "macOS High Sierra",
+    "macOS 10.13",
+    "10.13"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mojave",
+   "aliases": [
+    "macOS Mojave",
+    "macOS 10.14",
+    "10.14"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Catalina",
+   "aliases": [
+    "macOS Catalina",
+    "macOS 10.15",
+    "10.15"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Big Sur",
+   "aliases": [
+    "macOS Big Sur",
+    "macOS 11"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Monterey",
+   "aliases": [
+    "macOS Monterey",
+    "macOS 12"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ventura",
+   "aliases": [
+    "macOS Ventura",
+    "macOS 13"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sonoma",
+   "aliases": [
+    "macOS Sonoma",
+    "macOS 14"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sequoia",
+   "aliases": [
+    "macOS Sequoia",
+    "macOS 15"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tahoe",
+   "aliases": [
+    "macOS Tahoe",
+    "macOS 26"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Golden Gate",
+   "aliases": [
+    "macOS Golden Gate",
+    "macOS 27"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mac OS X Public Beta",
+   "aliases": [
+    "Public Beta",
+    "Kodiak"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System 1",
+   "aliases": [
+    "System Software 1",
+    "System Software 1.0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System 6",
+   "aliases": [
+    "System Software 6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System 7",
+   "aliases": [
+    "System Software 7",
+    "Mac OS 7"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mac OS 8",
+   "aliases": [
+    "Mac OS 8.0"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mac OS 9",
+   "aliases": [
+    "Mac OS 9.0"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rhapsody",
+   "aliases": [
+    "Rhapsody (operating system)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS X Server 1.0",
+   "aliases": [
+    "Mac OS X Server"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Copland",
+   "aliases": [
+    "Mac OS Copland"
+   ],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "Gershwin",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Cheetah",
+    "b": "Puma",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Jaguar",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Panther",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Tiger",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Leopard",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Snow Leopard",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Lion",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Mountain Lion",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Mavericks",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Yosemite",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "El Capitan",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Sierra",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "High Sierra",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Mojave",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Catalina",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Big Sur",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Monterey",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Ventura",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Sonoma",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Sequoia",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Mac OS X Public Beta",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Mac OS 8",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Mac OS 9",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cheetah",
+    "b": "Mac OS X Server 1.0",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Jaguar",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Panther",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Tiger",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Leopard",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Snow Leopard",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Lion",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Mountain Lion",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Mavericks",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Yosemite",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "El Capitan",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Sierra",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "High Sierra",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Mojave",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Catalina",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Big Sur",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Monterey",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Ventura",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Sonoma",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Sequoia",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Mac OS X Public Beta",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "System 1",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Mac OS 8",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Mac OS 9",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Puma",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Panther",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Tiger",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Leopard",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Snow Leopard",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Lion",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Mountain Lion",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Mavericks",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Yosemite",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "El Capitan",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Sierra",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "High Sierra",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Mojave",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Catalina",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Big Sur",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Monterey",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Ventura",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Sonoma",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Sequoia",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Tahoe",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Golden Gate",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Mac OS X Public Beta",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Mac OS 8",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Mac OS 9",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jaguar",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Tiger",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Leopard",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Snow Leopard",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Lion",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Mountain Lion",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Mavericks",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Yosemite",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "El Capitan",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Sierra",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "High Sierra",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Mojave",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Catalina",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Big Sur",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Monterey",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Ventura",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Sonoma",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Sequoia",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Mac OS X Public Beta",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Mac OS 8",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Mac OS 9",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Panther",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Leopard",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Snow Leopard",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Lion",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Mountain Lion",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Mavericks",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Yosemite",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "El Capitan",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Sierra",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "High Sierra",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Mojave",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Catalina",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Big Sur",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Monterey",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Ventura",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Sonoma",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Sequoia",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Mac OS X Public Beta",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Mac OS 8",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Mac OS 9",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiger",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Snow Leopard",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Lion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Mountain Lion",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Mavericks",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Yosemite",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "El Capitan",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Sierra",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "High Sierra",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Mojave",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Catalina",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Big Sur",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Monterey",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Ventura",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Sonoma",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Sequoia",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Mac OS X Public Beta",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Mac OS 8",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Mac OS 9",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Leopard",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Lion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Mountain Lion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Mavericks",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Yosemite",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "El Capitan",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Sierra",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "High Sierra",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Mojave",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Catalina",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Big Sur",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Monterey",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Ventura",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Sonoma",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Sequoia",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Tahoe",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "System 6",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Mac OS 8",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Mac OS 9",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Leopard",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Mountain Lion",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Mavericks",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Yosemite",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "El Capitan",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Sierra",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "High Sierra",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Mojave",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Catalina",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Big Sur",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Monterey",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Ventura",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Sonoma",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Sequoia",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Golden Gate",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "System 7",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Mac OS 8",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Mac OS 9",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lion",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mountain Lion",
+    "b": "Mavericks",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mountain Lion",
+    "b": "Yosemite",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mountain Lion",
+    "b": "El Capitan",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mavericks",
+    "b": "Yosemite",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mavericks",
+    "b": "El Capitan",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yosemite",
+    "b": "El Capitan",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yosemite",
+    "b": "Sierra",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yosemite",
+    "b": "High Sierra",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yosemite",
+    "b": "Mojave",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yosemite",
+    "b": "Catalina",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "El Capitan",
+    "b": "Sierra",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "El Capitan",
+    "b": "High Sierra",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "El Capitan",
+    "b": "Mojave",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "El Capitan",
+    "b": "Catalina",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "High Sierra",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Mojave",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Catalina",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Big Sur",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Monterey",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Ventura",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Sonoma",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Sequoia",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Tahoe",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Golden Gate",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Mac OS 8",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Mac OS 9",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sierra",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Mojave",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Catalina",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Big Sur",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Monterey",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Ventura",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Sonoma",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Sequoia",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Mac OS 8",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "High Sierra",
+    "b": "Mac OS 9",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mojave",
+    "b": "Catalina",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mojave",
+    "b": "Big Sur",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mojave",
+    "b": "Monterey",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mojave",
+    "b": "Ventura",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mojave",
+    "b": "Sonoma",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mojave",
+    "b": "Sequoia",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mojave",
+    "b": "Mac OS 8",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mojave",
+    "b": "Mac OS 9",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Catalina",
+    "b": "Big Sur",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Catalina",
+    "b": "Monterey",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Catalina",
+    "b": "Ventura",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Catalina",
+    "b": "Sonoma",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Catalina",
+    "b": "Sequoia",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Catalina",
+    "b": "Mac OS 8",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Catalina",
+    "b": "Mac OS 9",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Big Sur",
+    "b": "Monterey",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Big Sur",
+    "b": "Ventura",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Big Sur",
+    "b": "Sonoma",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Big Sur",
+    "b": "Sequoia",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Big Sur",
+    "b": "System 7",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Big Sur",
+    "b": "Mac OS 8",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Big Sur",
+    "b": "Mac OS 9",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monterey",
+    "b": "Ventura",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monterey",
+    "b": "Sonoma",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monterey",
+    "b": "Sequoia",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monterey",
+    "b": "Tahoe",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monterey",
+    "b": "Golden Gate",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monterey",
+    "b": "System 7",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monterey",
+    "b": "Mac OS 8",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monterey",
+    "b": "Mac OS 9",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ventura",
+    "b": "Sonoma",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ventura",
+    "b": "Sequoia",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ventura",
+    "b": "System 7",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ventura",
+    "b": "Mac OS 8",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ventura",
+    "b": "Mac OS 9",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sonoma",
+    "b": "Sequoia",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sonoma",
+    "b": "System 7",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sonoma",
+    "b": "Mac OS 8",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sonoma",
+    "b": "Mac OS 9",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sequoia",
+    "b": "System 7",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sequoia",
+    "b": "Mac OS 8",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sequoia",
+    "b": "Mac OS 9",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tahoe",
+    "b": "Golden Gate",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tahoe",
+    "b": "System 7",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tahoe",
+    "b": "Mac OS 8",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tahoe",
+    "b": "Mac OS 9",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Golden Gate",
+    "b": "System 7",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Golden Gate",
+    "b": "Mac OS 8",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Golden Gate",
+    "b": "Mac OS 9",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mac OS X Public Beta",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "System 1",
+    "b": "Mac OS X Server 1.0",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "System 7",
+    "b": "Mac OS 8",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "System 7",
+    "b": "Mac OS 9",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "System 7",
+    "b": "Copland",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mac OS 8",
+    "b": "Copland",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mac OS 9",
+    "b": "Copland",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "macos-version": [
+   "macOS",
+   "Mac OS",
+   "Mac OS X",
+   "OS X",
+   "System Software",
+   "Macintosh"
+  ]
+ }
+}

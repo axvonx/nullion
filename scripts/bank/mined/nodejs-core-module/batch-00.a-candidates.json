@@ -1,0 +1,423 @@
+{
+ "nodejs-core-module": [
+  {
+   "name": "fs",
+   "aliases": [
+    "node:fs",
+    "fs/promises"
+   ],
+   "judge": "off-by-one",
+   "evidence": "fs (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "path",
+   "aliases": [
+    "node:path",
+    "path/posix",
+    "path/win32"
+   ],
+   "judge": "off-by-one",
+   "evidence": "path (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "http",
+   "aliases": [
+    "node:http"
+   ],
+   "judge": "off-by-one",
+   "evidence": "http (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "os",
+   "aliases": [
+    "node:os"
+   ],
+   "judge": "off-by-one",
+   "evidence": "os (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "events",
+   "aliases": [
+    "node:events"
+   ],
+   "judge": "off-by-one",
+   "evidence": "events (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "crypto",
+   "aliases": [
+    "node:crypto"
+   ],
+   "judge": "npe",
+   "evidence": "crypto (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "util",
+   "aliases": [
+    "node:util",
+    "util/types"
+   ],
+   "judge": "npe",
+   "evidence": "util (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "stream",
+   "aliases": [
+    "node:stream",
+    "stream/promises",
+    "stream/web",
+    "stream/consumers"
+   ],
+   "judge": "npe",
+   "evidence": "stream (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "child_process",
+   "aliases": [
+    "node:child_process"
+   ],
+   "judge": "npe",
+   "evidence": "child_process (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "url",
+   "aliases": [
+    "node:url"
+   ],
+   "judge": "npe",
+   "evidence": "url (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "https",
+   "aliases": [
+    "node:https"
+   ],
+   "judge": "npe",
+   "evidence": "https (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "assert",
+   "aliases": [
+    "node:assert",
+    "assert/strict"
+   ],
+   "judge": "npe",
+   "evidence": "assert (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "buffer",
+   "aliases": [
+    "node:buffer"
+   ],
+   "judge": "leak",
+   "evidence": "buffer (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "console",
+   "aliases": [
+    "node:console"
+   ],
+   "judge": "leak",
+   "evidence": "console (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "process",
+   "aliases": [
+    "node:process"
+   ],
+   "judge": "leak",
+   "evidence": "child_process (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "timers",
+   "aliases": [
+    "node:timers",
+    "timers/promises"
+   ],
+   "judge": "leak",
+   "evidence": "timers (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "module",
+   "aliases": [
+    "node:module"
+   ],
+   "judge": "leak",
+   "evidence": "module (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "v8",
+   "aliases": [
+    "node:v8"
+   ],
+   "judge": "leak",
+   "evidence": "v8 (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "vm",
+   "aliases": [
+    "node:vm"
+   ],
+   "judge": "leak",
+   "evidence": "vm (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "http2",
+   "aliases": [
+    "node:http2"
+   ],
+   "judge": "leak",
+   "evidence": "http2 (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "test",
+   "aliases": [
+    "node:test",
+    "test/reporters"
+   ],
+   "judge": "leak",
+   "evidence": "test (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "net",
+   "aliases": [
+    "node:net"
+   ],
+   "judge": "leak",
+   "evidence": "net (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "zlib",
+   "aliases": [
+    "node:zlib"
+   ],
+   "judge": "leak",
+   "evidence": "zlib (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "readline",
+   "aliases": [
+    "node:readline",
+    "readline/promises"
+   ],
+   "judge": "leak",
+   "evidence": "readline (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "worker_threads",
+   "aliases": [
+    "node:worker_threads"
+   ],
+   "judge": "leak",
+   "evidence": "worker_threads (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "querystring",
+   "aliases": [
+    "node:querystring"
+   ],
+   "judge": "leak",
+   "evidence": "querystring (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "tty",
+   "aliases": [
+    "node:tty"
+   ],
+   "judge": "race",
+   "evidence": "tty (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "dgram",
+   "aliases": [
+    "node:dgram"
+   ],
+   "judge": "race",
+   "evidence": "dgram (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "dns",
+   "aliases": [
+    "node:dns",
+    "dns/promises"
+   ],
+   "judge": "race",
+   "evidence": "dns (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "tls",
+   "aliases": [
+    "node:tls"
+   ],
+   "judge": "race",
+   "evidence": "tls (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "string_decoder",
+   "aliases": [
+    "node:string_decoder"
+   ],
+   "judge": "race",
+   "evidence": "string_decoder (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "cluster",
+   "aliases": [
+    "node:cluster"
+   ],
+   "judge": "race",
+   "evidence": "cluster (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "perf_hooks",
+   "aliases": [
+    "node:perf_hooks"
+   ],
+   "judge": "race",
+   "evidence": "perf_hooks (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "async_hooks",
+   "aliases": [
+    "node:async_hooks"
+   ],
+   "judge": "race",
+   "evidence": "async_hooks (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "inspector",
+   "aliases": [
+    "node:inspector",
+    "inspector/promises"
+   ],
+   "judge": "race",
+   "evidence": "inspector (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "repl",
+   "aliases": [
+    "node:repl"
+   ],
+   "judge": "race",
+   "evidence": "repl (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "trace_events",
+   "aliases": [
+    "node:trace_events"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trace_events (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "wasi",
+   "aliases": [
+    "node:wasi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wasi (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "sea",
+   "aliases": [
+    "node:sea"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sea (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "sqlite",
+   "aliases": [
+    "node:sqlite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sqlite (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "punycode",
+   "aliases": [
+    "node:punycode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "punycode (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "domain",
+   "aliases": [
+    "node:domain"
+   ],
+   "judge": "heisenbug",
+   "evidence": "domain (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "sys",
+   "aliases": [
+    "node:sys"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sys (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "constants",
+   "aliases": [
+    "node:constants"
+   ],
+   "judge": "heisenbug",
+   "evidence": "constants (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "diagnostics_channel",
+   "aliases": [
+    "node:diagnostics_channel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "diagnostics_channel (nodejs/node/doc/api (file names))"
+  },
+  {
+   "name": "_http_agent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_http_agent (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "_http_client",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_http_client (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "_http_common",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_http_common (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "_http_incoming",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_http_incoming (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "_http_outgoing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_http_outgoing (nodejs/node/lib (file names))"
+  },
+  {
+   "name": "_http_server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "_http_server (nodejs/node/lib (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "punycode",
+  "domain",
+  "sys"
+ ],
+ "bitflip_candidates": [
+  "wasi",
+  "_http_incoming",
+  "trace_events"
+ ]
+}

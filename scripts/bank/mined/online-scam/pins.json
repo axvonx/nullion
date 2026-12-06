@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "brushing scam",
+  "why": "oddity: In July 2020, unsolicited seed packets mailed from China reached people across the US and other countries, and the USDA said they were probably part of a brushing scam."
+ },
+ "womm": [],
+ "womm_none": "Every candidate is either a textbook or news-headline answer (phishing, 419 scam, pig butchering, SIM swapping, Ponzi scheme) that players type sincerely, or an obscure type with no in-joke reputation, so none passes all three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "exit scam",
+    "why": "cautionary: In March 2015, the administrators of the Evolution darknet market vanished with about $12 million in users' bitcoin escrow."
+   },
+   {
+    "name": "Secret Sister",
+    "why": "other: In 2015 the Better Business Bureau warned that Facebook's viral 'Secret Sister' gift exchange is an illegal pyramid scheme, a form of chain-letter gambling."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named marketplace fraud type: sellers mail unordered goods to real addresses so they can post 'verified buyer' fake reviews online, and FTC, BBB and USPS consumer guidance list it as a scam.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "In July 2020, thousands of people in the US and other countries received unsolicited packets of seeds mailed from China, and the USDA said the likely explanation was a brushing scam.",
+   "why": "Strongest case against it: the parcel recipient loses no money, so it is arguably review fraud against shoppers rather than a con on the victim, and the reviews are posted online even though the goods arrive by post. It still fits the marketplace-fraud sub-kind. Players reach for phishing, romance or tech support scams, almost never brushing, and the mystery-seeds story is widely remembered once revealed."
+  },
+  "contenders": [
+   {
+    "name": "brushing scam",
+    "member": true,
+    "member_why": "Marketplace review fraud run on online shopping platforms, named in FTC and BBB consumer guidance.",
+    "kind": "oddity",
+    "famous_for": "In July 2020, unsolicited seed packets mailed from China reached people across the US and other countries, and the USDA said they were probably part of a brushing scam.",
+    "why": "Almost nobody types it, but the mystery-seeds scare is memorable once revealed."
+   },
+   {
+    "name": "exit scam",
+    "member": true,
+    "member_why": "A fraud type in which an online marketplace or crypto project takes customers' money and then disappears.",
+    "kind": "cautionary",
+    "famous_for": "In March 2015, the administrators of the Evolution darknet market vanished with about $12 million in users' bitcoin escrow.",
+    "why": "Only darknet and crypto followers know the term, and ordinary players do not reach for it."
+   },
+   {
+    "name": "Secret Sister",
+    "member": true,
+    "member_why": "A gift-exchange chain letter spread on social media, which works as a pyramid scheme.",
+    "kind": "other",
+    "famous_for": "In 2015 the Better Business Bureau warned that Facebook's viral 'Secret Sister' gift exchange is an illegal pyramid scheme, a form of chain-letter gambling.",
+    "why": "It looks like a harmless holiday meme, so players rarely think of it as a scam type."
+   }
+  ],
+  "recommended": "brushing scam",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,47 @@
+{
+ "pre-web-online-service": [
+  {
+   "name": "The WELL",
+   "aliases": [
+    "Whole Earth 'Lectronic Link"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Single-site board; arguable per scope"
+  },
+  {
+   "name": "National Capital FreeNet",
+   "aliases": [
+    "Ottawa Freenet"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Community freenet; 1992 start, single-site"
+  },
+  {
+   "name": "Dialog",
+   "aliases": [
+    "ProQuest Dialog",
+    "DIALOG"
+   ],
+   "judge": "race",
+   "why": "Online database service since 1972"
+  },
+  {
+   "name": "NASCOM",
+   "aliases": [
+    "NASA Communications Network"
+   ],
+   "judge": "heisenbug",
+   "why": "Institutional WAN, pre-1993"
+  },
+  {
+   "name": "Rede Nacional de Ensino e Pesquisa",
+   "aliases": [
+    "RNP"
+   ],
+   "judge": "heisenbug",
+   "why": "Brazilian research network, founded 1989"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "listings": [
+  {
+   "repo": "npm/cli",
+   "path": "lib/commands",
+   "type": "file"
+  }
+ ],
+ "context": [
+  "npm"
+ ],
+ "covers": {
+  "install and dependency management": [
+   "npm/cli/lib/commands"
+  ],
+  "running code": [
+   "npm/cli/lib/commands"
+  ],
+  "project setup and metadata": [
+   "npm/cli/lib/commands"
+  ],
+  "registry and publishing": [
+   "npm/cli/lib/commands"
+  ],
+  "account and auth": [
+   "npm/cli/lib/commands"
+  ],
+  "inspection and lookup": [
+   "npm/cli/lib/commands"
+  ],
+  "security and health": [
+   "npm/cli/lib/commands"
+  ],
+  "configuration and cache": [
+   "npm/cli/lib/commands"
+  ],
+  "removed and joke commands": [
+   "npm/cli/lib/commands"
+  ]
+ }
+}

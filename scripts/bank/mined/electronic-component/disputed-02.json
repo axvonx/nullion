@@ -1,0 +1,190 @@
+[
+ {
+  "name": "photodetector",
+  "a": null,
+  "b": {
+   "name": "photodetector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Photodetector (Wikipedia Category:Sensors (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Bio-FET",
+  "a": null,
+  "b": {
+   "name": "Bio-FET",
+   "aliases": [
+    "BioFET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bio-FET (Wikipedia Category:Sensors (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "crystal detector",
+  "a": null,
+  "b": {
+   "name": "crystal detector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystal detector (Wikipedia Category:Sensors (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "electrolytic detector",
+  "a": null,
+  "b": {
+   "name": "electrolytic detector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electrolytic detector (Wikipedia Category:Sensors (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "ultrasonic transducer",
+  "a": null,
+  "b": {
+   "name": "ultrasonic transducer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ultrasonic transducer (Wikipedia Category:Sensors (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "passive infrared sensor",
+  "a": null,
+  "b": {
+   "name": "passive infrared sensor",
+   "aliases": [
+    "PIR sensor"
+   ],
+   "judge": "race",
+   "evidence": "Passive infrared sensor (Wikipedia Category:Sensors (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "thermopile",
+  "a": null,
+  "b": {
+   "name": "thermopile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thermopile laser sensor (Wikipedia Category:Sensors (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "thermostat",
+  "a": null,
+  "b": {
+   "name": "thermostat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thermostat (Wikipedia Category:Switches (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OLED",
+  "a": {
+   "name": "OLED",
+   "aliases": [
+    "organic light-emitting diode"
+   ],
+   "judge": "leak",
+   "evidence": "Flexible organic light-emitting diode (Wikipedia Category:Transducers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "rocker switch",
+  "a": {
+   "name": "rocker switch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  rocker switch (kernel (head nouns: resistor, capacitor, inductor, transformer, diode, transistor, thyristor, tube, relay, switch, sensor, thermistor, regulator))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "analog switch",
+  "a": {
+   "name": "analog switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  analog switch (kernel (head nouns: resistor, capacitor, inductor, transformer, diode, transistor, thyristor, tube, relay, switch, sensor, thermistor, regulator))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "operational transconductance amplifier",
+  "a": {
+   "name": "operational transconductance amplifier",
+   "aliases": [
+    "OTA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Operational transconductance amplifier (Wikipedia Category:Linear integrated circuits (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "passive infrared sensor",
+  "a": {
+   "name": "passive infrared sensor",
+   "aliases": [
+    "PIR sensor"
+   ],
+   "judge": "race",
+   "evidence": "Passive infrared sensor (Wikipedia Category:Transducers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "load cell",
+  "a": null,
+  "b": {
+   "name": "load cell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Load cell (Wikipedia Category:Transducers (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "relay",
+  "a": null,
+  "b": {
+   "name": "relay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "5  frame relay (kernel (head nouns: resistor, capacitor, inductor, transformer, diode, transistor, thyristor, tube, relay, switch, sensor, thermistor, regulator))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "chemical field-effect transistor",
+  "a": null,
+  "b": {
+   "name": "chemical field-effect transistor",
+   "aliases": [
+    "ChemFET"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chemical field-effect transistor (Wikipedia Category:Transducers (article titles))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

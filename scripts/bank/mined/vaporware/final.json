@@ -1,0 +1,569 @@
+{
+ "vaporware": [
+  {
+   "name": "AirPower",
+   "aliases": [
+    "Apple AirPower",
+    "AirPower (Apple)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amiga Walker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ApeXtreme",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asus Transformer Book Duet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari 2700",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari Cosmos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atari Game Brain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari Mindlink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari Panther",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beyond Good and Evil 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Cairo",
+   "aliases": [
+    "Cairo (operating system)",
+    "Cairo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CherryOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chromeffects",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chronicles of Elyria",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Consortium: The Tower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Control-Vision",
+   "aliases": [
+    "Sega Control-Vision"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Copland",
+   "aliases": [
+    "Copland (operating system)",
+    "Copland OS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CyberVirus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deep Down",
+   "aliases": [
+    "Deep Down (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Distributed Objects Everywhere",
+   "aliases": [
+    "DOE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dorke and Ymp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dudebro II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Duke Nukem Forever",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Earth No More",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Earthworm Jim 4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elysian Shadows",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fittipaldi EF7",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Glaze3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Xpander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Halcyon",
+   "aliases": [
+    "Halcyon (console)",
+    "NEO Halcyon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Haystack",
+   "aliases": [
+    "Haystack (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hellraid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hex Heroes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Holographic Versatile Card",
+   "aliases": [
+    "HVC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Holographic Versatile Disc",
+   "aliases": [
+    "HVD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hyper CD-ROM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iLoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Indrema",
+   "aliases": [
+    "Indrema L600",
+    "Indrema Entertainment System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Intellivision Amico",
+   "aliases": [
+    "Amico"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jungle",
+   "aliases": [
+    "Jungle (console)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Konix Multisystem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Little Devil Inside",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Memory of a Broken Dimension",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Talisman",
+   "aliases": [
+    "Talisman"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Venus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Vizact",
+   "aliases": [
+    "Vizact",
+    "Vizact 2000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft at Work",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Miegakure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MoMA Eve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mya",
+   "aliases": [
+    "Mya (program)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "N1RV Ann-A",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nightmare Cops",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia Lumia McLaren",
+   "aliases": [
+    "McLaren"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panasonic M2",
+   "aliases": [
+    "3DO M2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phantom",
+   "aliases": [
+    "Phantom Entertainment",
+    "Phantom console",
+    "Infinium Phantom"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Project Phoenix",
+   "aliases": [
+    "Project Phoenix (upcoming video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project Xanadu",
+   "aliases": [
+    "Xanadu"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Radio the Universe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red Jade",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Samsung Galaxy Home",
+   "aliases": [
+    "Galaxy Home"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sauna2000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scivelation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sega VR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sendo Z100",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stacked Volumetric Optical Disc",
+   "aliases": [
+    "SVOD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super NES CD-ROM",
+   "aliases": [
+    "Nintendo PlayStation",
+    "SNES CD-ROM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Surface Neo",
+   "aliases": [
+    "Microsoft Surface Neo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tesla Roadster",
+   "aliases": [
+    "Tesla Roadster (second generation)",
+    "Tesla Roadster 2020",
+    "new Tesla Roadster",
+    "second-generation Tesla Roadster"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Lord of the Rings: The White Council",
+   "aliases": [
+    "The White Council"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ultravision Video Arcade System",
+   "aliases": [
+    "Ultravision"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XGP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZuPaPa!",
+   "aliases": [
+    "ZuPaPa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Six Days in Fallujah",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Society",
+   "aliases": [
+    "Society (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thor-CD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UniDIMM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project Ara",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ubuntu Edge",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Half-Life 2: Episode Three",
+   "aliases": [
+    "Half-Life 3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Chameleon",
+   "aliases": [
+    "Chameleon (console)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cablesoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Samsung Ativ Q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Abandoned",
+   "aliases": [
+    "Abandoned (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "'90s Super GP",
+   "aliases": [
+    "90s Super GP"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Windows Cairo",
+    "b": "Copland",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halcyon",
+    "b": "Chameleon",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Holographic Versatile Card",
+    "b": "Holographic Versatile Disc",
+    "score": 1.27,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hyper CD-ROM",
+    "b": "Super NES CD-ROM",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Project Xanadu",
+    "b": "Project Ara",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Society",
+    "b": "Abandoned",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "vaporware": [
+   "vaporware",
+   "cancelled",
+   "delayed",
+   "announced",
+   "unreleased"
+  ]
+ }
+}

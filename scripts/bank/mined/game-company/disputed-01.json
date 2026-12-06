@@ -1,0 +1,448 @@
+[
+ {
+  "name": "Voodoo",
+  "a": {
+   "name": "Voodoo",
+   "aliases": [
+    "Voodoo (company)"
+   ],
+   "judge": "race",
+   "evidence": "Voodoo (company) (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Playtika",
+  "a": {
+   "name": "Playtika",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Universal Interactive",
+  "a": {
+   "name": "Universal Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Universal Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mattel Interactive",
+  "a": {
+   "name": "Mattel Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mattel Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tiger Electronics",
+  "a": {
+   "name": "Tiger Electronics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tiger Electronics (Wikipedia Category:Electronic game manufacturers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Time Warner Interactive",
+  "a": {
+   "name": "Time Warner Interactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Time Warner Interactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cyan Engineering",
+  "a": {
+   "name": "Cyan Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyan Engineering (Wikipedia Category:Video game publishing brands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Epoch Co.",
+  "a": {
+   "name": "Epoch Co.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Epoch Co. (Wikipedia Category:Electronic game manufacturers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Konami Cross Media NY",
+  "a": {
+   "name": "Konami Cross Media NY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Konami Cross Media NY (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bergsala",
+  "a": {
+   "name": "Bergsala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bergsala (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wisdom Tree",
+  "a": {
+   "name": "Wisdom Tree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wisdom Tree (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Outright Games",
+  "a": {
+   "name": "Outright Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Outright Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Activision Blizzard",
+  "a": null,
+  "b": {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Acquisition of Activision Blizzard by Microsoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "THQ Nordic",
+  "a": null,
+  "b": {
+   "name": "THQ Nordic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "THQ Nordic (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tencent Games",
+  "a": null,
+  "b": {
+   "name": "Tencent Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tencent Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kemco",
+  "a": null,
+  "b": {
+   "name": "Kemco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kemco (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Halo Studios",
+  "a": null,
+  "b": {
+   "name": "Halo Studios",
+   "aliases": [
+    "343 Industries"
+   ],
+   "judge": "race",
+   "evidence": "Halo Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rockstar Lincoln",
+  "a": null,
+  "b": {
+   "name": "Rockstar Lincoln",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Lincoln (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rockstar Dundee",
+  "a": null,
+  "b": {
+   "name": "Rockstar Dundee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Dundee (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rockstar India",
+  "a": null,
+  "b": {
+   "name": "Rockstar India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar India (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rockstar Vienna",
+  "a": null,
+  "b": {
+   "name": "Rockstar Vienna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Vienna (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "2K Marin",
+  "a": null,
+  "b": {
+   "name": "2K Marin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Marin (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "2K Australia",
+  "a": null,
+  "b": {
+   "name": "2K Australia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Australia (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "2K Czech",
+  "a": null,
+  "b": {
+   "name": "2K Czech",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Czech (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "2K Los Angeles",
+  "a": null,
+  "b": {
+   "name": "2K Los Angeles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K Los Angeles (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "2K China",
+  "a": null,
+  "b": {
+   "name": "2K China",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2K China (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "31st Union",
+  "a": null,
+  "b": {
+   "name": "31st Union",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "31st Union (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Frog City Software",
+  "a": null,
+  "b": {
+   "name": "Frog City Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frog City Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PopTop Software",
+  "a": null,
+  "b": {
+   "name": "PopTop Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PopTop Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HB Studios",
+  "a": null,
+  "b": {
+   "name": "HB Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HB Studios (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gathering of Developers",
+  "a": null,
+  "b": {
+   "name": "Gathering of Developers",
+   "aliases": [
+    "GOD Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gathering of Developers (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Global Star Software",
+  "a": null,
+  "b": {
+   "name": "Global Star Software",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Global Star Software (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gotham Games",
+  "a": null,
+  "b": {
+   "name": "Gotham Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gotham Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TDK Mediactive",
+  "a": null,
+  "b": {
+   "name": "TDK Mediactive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TDK Mediactive (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TalonSoft",
+  "a": null,
+  "b": {
+   "name": "TalonSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TalonSoft (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Venom Games",
+  "a": null,
+  "b": {
+   "name": "Venom Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Venom Games (Wikipedia Category:Video game publishers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NaturalMotion",
+  "a": null,
+  "b": {
+   "name": "NaturalMotion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NaturalMotion (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nordeus",
+  "a": null,
+  "b": {
+   "name": "Nordeus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nordeus (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OMGPop",
+  "a": null,
+  "b": {
+   "name": "OMGPop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OMGPop (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Page 44 Studios",
+  "a": null,
+  "b": {
+   "name": "Page 44 Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Page 44 Studios (Wikipedia Category:Take-Two Interactive divisions and subsidiaries (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,329 @@
+{
+ "well-known-port": [
+  {
+   "name": "505",
+   "aliases": [
+    "mailbox-lm"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, historical"
+  },
+  {
+   "name": "269",
+   "aliases": [
+    "manet"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "224",
+   "aliases": [
+    "masqdialer"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "350",
+   "aliases": [
+    "matip-type-a"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "351",
+   "aliases": [
+    "matip-type-b"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "265",
+   "aliases": [
+    "maybe-fw1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "nmap guess; IANA assignment doubtful"
+  },
+  {
+   "name": "802",
+   "aliases": [
+    "mbap-s",
+    "Modbus secure"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "638",
+   "aliases": [
+    "mcns-sec"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "800",
+   "aliases": [
+    "mdbs_daemon"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "685",
+   "aliases": [
+    "mdc-portmapper"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "668",
+   "aliases": [
+    "mecomm"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "669",
+   "aliases": [
+    "meregister"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "349",
+   "aliases": [
+    "mftp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "83",
+   "aliases": [
+    "mit-ml-dev"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "85",
+   "aliases": [
+    "mit-ml-dev"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence line cites 83 only"
+  },
+  {
+   "name": "534",
+   "aliases": [
+    "mm-admin"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "434",
+   "aliases": [
+    "mobileip-agent"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "435",
+   "aliases": [
+    "mobilip-mn"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "471",
+   "aliases": [
+    "mondex"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "44",
+   "aliases": [
+    "mpm-flags"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "46",
+   "aliases": [
+    "mpm-snd"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "679",
+   "aliases": [
+    "mrm"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "569",
+   "aliases": [
+    "ms-rome"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "568",
+   "aliases": [
+    "ms-shuttle"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "691",
+   "aliases": [
+    "msexch-routing"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "5351",
+   "aliases": [
+    "NAT-PMP"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "registered port; not widely named"
+  },
+  {
+   "name": "404",
+   "aliases": [
+    "nced"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "405",
+   "aliases": [
+    "ncld"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "353",
+   "aliases": [
+    "ndsauth"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "489",
+   "aliases": [
+    "nest-protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "831",
+   "aliases": [
+    "netconf-beep"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "832",
+   "aliases": [
+    "netconfsoaphttp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "833",
+   "aliases": [
+    "netconfsoapbeep"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "395",
+   "aliases": [
+    "netcp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "740",
+   "aliases": [
+    "netcp"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence line cites 395 only"
+  },
+  {
+   "name": "741",
+   "aliases": [
+    "netgw"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "742",
+   "aliases": [
+    "netrcs"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "72",
+   "aliases": [
+    "netrjs-2"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "73",
+   "aliases": [
+    "netrjs-3"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "74",
+   "aliases": [
+    "netrjs-4"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  }
+ ]
+}

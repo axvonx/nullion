@@ -1,0 +1,458 @@
+{
+ "java-exception": [
+  {
+   "name": "NullPointerException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "196  NullPointerException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalArgumentException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "151  IllegalArgumentException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalStateException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "83  IllegalStateException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IOException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "79  IOException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "NoSuchElementException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "68  NoSuchElementException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "UnsupportedOperationException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "66  UnsupportedOperationException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ClassCastException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "56  ClassCastException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ClassNotFoundException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "44  ClassNotFoundException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "InterruptedException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "41  InterruptedException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ConcurrentModificationException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "32  ConcurrentModificationException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "RuntimeException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "28  RuntimeException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IndexOutOfBoundsException",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "27  IndexOutOfBoundsException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "InternalError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "26  InternalError (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ArrayStoreException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "23  ArrayStoreException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "CloneNotSupportedException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "22  CloneNotSupportedException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "RejectedExecutionException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "18  RejectedExecutionException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "OutOfMemoryError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "16  OutOfMemoryError (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ExecutionException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "18  RejectedExecutionException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalFormatException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "15  IllegalFormatException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "InvalidObjectException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "14  InvalidObjectException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "TimeoutException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "13  TimeoutException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ZipException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "12  ZipException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ArrayIndexOutOfBoundsException",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "11  ArrayIndexOutOfBoundsException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ExceptionInInitializerError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "8  ExceptionInInitializerError (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "AssertionError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "8  AssertionError (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "CancellationException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "8  CancellationException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalMonitorStateException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "7  IllegalMonitorStateException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "StreamCorruptedException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "6  StreamCorruptedException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IdentityException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "6  IdentityException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "SecurityException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "5  SecurityException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ArithmeticException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "5  ArithmeticException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "StackOverflowError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "5  StackOverflowError (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "EOFException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "5  EOFException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "DataFormatException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "5  DataFormatException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ReflectiveOperationException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "5  ReflectiveOperationException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalAccessException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "4  IllegalAccessException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "NumberFormatException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "4  NumberFormatException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ObjectStreamException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4  ObjectStreamException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "CompletionException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "4  CompletionException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "MissingResourceException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3  MissingResourceException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "UnknownFormatConversionException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  UnknownFormatConversionException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalFormatWidthException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  IllegalFormatWidthException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ServiceConfigurationError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  ServiceConfigurationError (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "MissingFormatWidthException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  MissingFormatWidthException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "UnsupportedCharsetException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  UnsupportedCharsetException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalCharsetNameException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  IllegalCharsetNameException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "PatternSyntaxException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3  PatternSyntaxException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalFormatConversionException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  IllegalFormatConversionException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalFormatCodePointException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  IllegalFormatCodePointException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "MissingFormatArgumentException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  MissingFormatArgumentException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "UncheckedIOException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3  UncheckedIOException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "NotSerializableException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "3  NotSerializableException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  IllegalFormatFlagsException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "DuplicateFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  DuplicateFormatFlagsException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllegalFormatPrecisionException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  IllegalFormatPrecisionException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "UnknownFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  UnknownFormatFlagsException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "FormatterClosedException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  FormatterClosedException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "IllformedLocaleException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  IllformedLocaleException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "LinkageError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  LinkageError (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "InvocationTargetException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  InvocationTargetException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "NoSuchMethodException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  NoSuchMethodException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "NegativeArraySizeException",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "2  NegativeArraySizeException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "InputMismatchException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  InputMismatchException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "FileNotFoundException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  FileNotFoundException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "NoSuchAlgorithmException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  NoSuchAlgorithmException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "UnsupportedEncodingException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  UnsupportedEncodingException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "DateTimeException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  DateTimeException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "InvalidPropertiesFormatException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  InvalidPropertiesFormatException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "EmptyStackException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  EmptyStackException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "JarException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  JarException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "ReadOnlyBufferException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  ReadOnlyBufferException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "StructureViolationException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  StructureViolationException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "BrokenBarrierException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  BrokenBarrierException (src/openjdk (head nouns: Exception, Error))"
+  },
+  {
+   "name": "WrongThreadException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "2  WrongThreadException (src/openjdk (head nouns: Exception, Error))"
+  }
+ ],
+ "womm_candidates": [
+  "IllegalMonitorStateException",
+  "ArrayStoreException",
+  "CloneNotSupportedException"
+ ],
+ "bitflip_candidates": [
+  "StructureViolationException",
+  "IllformedLocaleException",
+  "IdentityException"
+ ]
+}

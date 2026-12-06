@@ -1,0 +1,270 @@
+{
+ "keyboard-key": [
+  {
+   "name": "Erase to End of Line",
+   "aliases": [
+    "Del EOL"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal EOL-erase key, Linux keycode"
+  },
+  {
+   "name": "Erase to End of Screen",
+   "aliases": [
+    "Del EOS"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal EOS-erase key, Linux keycode"
+  },
+  {
+   "name": "Delete Line",
+   "aliases": [
+    "Del Line"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal edit key"
+  },
+  {
+   "name": "Insert Line",
+   "aliases": [
+    "Ins Line"
+   ],
+   "judge": "heisenbug",
+   "why": "terminal edit key"
+  },
+  {
+   "name": "Keypad Equal",
+   "aliases": [
+    "KP Equals"
+   ],
+   "judge": "race",
+   "why": "keypad key in HID/Linux"
+  },
+  {
+   "name": "Play",
+   "aliases": [],
+   "judge": "leak",
+   "why": "media key"
+  },
+  {
+   "name": "Suspend",
+   "aliases": [
+    "Sleep"
+   ],
+   "judge": "race",
+   "why": "power/sleep hotkey"
+  },
+  {
+   "name": "Keyboard Backlight Up",
+   "aliases": [
+    "Kbdillumup"
+   ],
+   "judge": "race",
+   "why": "backlight hotkey"
+  },
+  {
+   "name": "Keyboard Backlight Down",
+   "aliases": [
+    "Kbdillumdown"
+   ],
+   "judge": "race",
+   "why": "backlight hotkey"
+  },
+  {
+   "name": "Keyboard Backlight Toggle",
+   "aliases": [
+    "Kbdillumtoggle"
+   ],
+   "judge": "race",
+   "why": "backlight hotkey"
+  },
+  {
+   "name": "Bookmarks",
+   "aliases": [],
+   "judge": "race",
+   "why": "browser hotkey"
+  },
+  {
+   "name": "Screen Lock",
+   "aliases": [
+    "Screenlock"
+   ],
+   "judge": "race",
+   "why": "lock hotkey"
+  },
+  {
+   "name": "Airplane Mode",
+   "aliases": [
+    "RFKill"
+   ],
+   "judge": "race",
+   "why": "radio-kill hotkey"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "race",
+   "why": "wireless hotkey"
+  },
+  {
+   "name": "WLAN",
+   "aliases": [
+    "Wi-Fi key"
+   ],
+   "judge": "race",
+   "why": "wireless hotkey"
+  },
+  {
+   "name": "Camera",
+   "aliases": [],
+   "judge": "race",
+   "why": "hotkey on laptops"
+  },
+  {
+   "name": "Coffee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure Linux lock-screen key"
+  },
+  {
+   "name": "Emoji Picker",
+   "aliases": [],
+   "judge": "race",
+   "why": "modern hotkey"
+  },
+  {
+   "name": "Dictate",
+   "aliases": [],
+   "judge": "race",
+   "why": "voice input hotkey"
+  },
+  {
+   "name": "Assistant",
+   "aliases": [],
+   "judge": "race",
+   "why": "assistant hotkey"
+  },
+  {
+   "name": "Notification Center",
+   "aliases": [],
+   "judge": "race",
+   "why": "hotkey"
+  },
+  {
+   "name": "Do Not Disturb",
+   "aliases": [],
+   "judge": "race",
+   "why": "hotkey"
+  },
+  {
+   "name": "Touchpad Toggle",
+   "aliases": [],
+   "judge": "race",
+   "why": "laptop hotkey"
+  },
+  {
+   "name": "Setup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "historical setup key"
+  },
+  {
+   "name": "Exit",
+   "aliases": [],
+   "judge": "race",
+   "why": "Linux exit key"
+  },
+  {
+   "name": "A",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "C",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "D",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "letter key; evidence line mismatched"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "G",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "H",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "I",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "J",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "M",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "N",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  },
+  {
+   "name": "O",
+   "aliases": [],
+   "judge": "npe",
+   "why": "letter key"
+  }
+ ]
+}

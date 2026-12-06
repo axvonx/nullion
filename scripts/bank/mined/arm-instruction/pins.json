@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "BXJ",
+  "why": "oddity: BXJ enters Jazelle state, which let ARM926EJ-S and other ARMv5TEJ cores execute Java bytecode directly in hardware."
+ },
+ "womm": [],
+ "womm_none": "No candidate is a known show-off answer: ADRP, CSEL and WFI are listed in the prompt's own examples, so players type them sincerely, and no other ARM mnemonic has a famous in-joke or shibboleth reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "SETEND",
+    "why": "oddity: SETEND lets even user-mode code flip the CPU's data endianness between little and big endian with a single instruction; ARMv8 deprecated it, and Linux can trap and emulate it."
+   },
+   {
+    "name": "SWP",
+    "why": "cautionary: SWP, Arm's original atomic swap, was deprecated in ARMv6 in favour of LDREX/STREX and dropped from ARMv8 AArch32, so the Linux kernel offers an option to emulate it for old binaries."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "BXJ (Branch and Exchange Jazelle) is a base A32/T32 branch mnemonic in the Arm Architecture Reference Manual.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "BXJ switches the processor into Jazelle state, where ARMv5TEJ cores such as the ARM926EJ-S executed Java bytecode directly in hardware; on later cores with a trivial Jazelle implementation it simply behaves like BX.",
+   "why": "The strongest case against it is that it is merely a BX variant. It still has its own mnemonic and reference page, so it is a member. Hardly any player knows Arm once ran Java bytecode natively, so almost nobody types it, yet the Jazelle story lands well once revealed."
+  },
+  "contenders": [
+   {
+    "name": "BXJ",
+    "member": true,
+    "member_why": "A32/T32 branch instruction with its own reference page.",
+    "kind": "oddity",
+    "famous_for": "BXJ enters Jazelle state, which let ARM926EJ-S and other ARMv5TEJ cores execute Java bytecode directly in hardware.",
+    "why": "It is an obscure, deprecated branch form that ordinary players never reach for, and Jazelle itself is little known."
+   },
+   {
+    "name": "SETEND",
+    "member": true,
+    "member_why": "A32/T32 system instruction mnemonic.",
+    "kind": "oddity",
+    "famous_for": "SETEND lets even user-mode code flip the CPU's data endianness between little and big endian with a single instruction; ARMv8 deprecated it, and Linux can trap and emulate it.",
+    "why": "It is a niche ARMv6 instruction that almost nobody types."
+   },
+   {
+    "name": "SWP",
+    "member": true,
+    "member_why": "A32 atomic swap load/store instruction.",
+    "kind": "cautionary",
+    "famous_for": "SWP, Arm's original atomic swap, was deprecated in ARMv6 in favour of LDREX/STREX and dropped from ARMv8 AArch32, so the Linux kernel offers an option to emulate it for old binaries.",
+    "why": "Players type LDR, STR or LDREX for memory access, not this legacy instruction."
+   }
+  ],
+  "recommended": "BXJ",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

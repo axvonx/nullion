@@ -1,0 +1,4658 @@
+{
+ "java-stdlib-class": [
+  {
+   "name": "Appendable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Appendable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "AutoCloseable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AutoCloseable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Boolean",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Boolean (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Byte",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Byte (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "CharSequence",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CharSequence (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Character",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Character (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Class",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Class (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ClassLoader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ClassLoader (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ClassValue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClassValue (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Cloneable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cloneable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Comparable",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Comparable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Deprecated",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Deprecated (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Double",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Double (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Enum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Enum (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Float",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Float (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "FunctionalInterface",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FunctionalInterface (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IO (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "InheritableThreadLocal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InheritableThreadLocal (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Integer",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Integer (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Iterable",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Iterable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Long",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Long (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Math",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Math (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Module",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Module (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ModuleLayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ModuleLayer (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Number",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Number (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Object",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Object (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Override",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Override (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Package",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NamedPackage (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Process",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Process (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ProcessBuilder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ProcessBuilder (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ProcessHandle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProcessHandle (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Readable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Readable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Record",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Record (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Runnable",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Runnable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Runtime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Runtime (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "RuntimePermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RuntimePermission (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "SafeVarargs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SafeVarargs (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ScopedValue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ScopedValue (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "SecurityManager",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SecurityManager (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Short",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Short (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StackTraceElement",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StackTraceElement (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StackWalker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StackWalker (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StrictMath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StrictMath (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "String",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AbstractStringBuilder (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StringBuffer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "StringBuffer (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StringBuilder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AbstractStringBuilder (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "SuppressWarnings",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SuppressWarnings (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "System",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "System (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Thread",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BaseVirtualThread (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ThreadGroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThreadGroup (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ThreadLocal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InheritableThreadLocal (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Void",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Void (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "AbstractCollection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AbstractCollection (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "AbstractList",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AbstractList (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "AbstractMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AbstractMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "AbstractQueue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractQueue (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "AbstractSequentialList",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractSequentialList (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "AbstractSet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AbstractSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "ArrayDeque",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArrayDeque (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "ArrayList",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ArrayList (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Arrays",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Arrays (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Base64",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Base64 (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "BitSet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BitSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Calendar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Calendar (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Collection",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AbstractCollection (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Collections",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Collections (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Comparator",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Comparator (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Currency",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Currency (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Date",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Date (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Deque",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArrayDeque (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Dictionary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dictionary (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "DoubleSummaryStatistics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleSummaryStatistics (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "EnumMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EnumMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "EnumSet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EnumSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Enumeration",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Enumeration (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "EventListener",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EventListener (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "EventListenerProxy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EventListenerProxy (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "EventObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EventObject (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Formattable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Formattable (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "FormattableFlags",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FormattableFlags (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Formatter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Formatter (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "GregorianCalendar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GregorianCalendar (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "HashMap",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HashMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "HashSet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HashSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Hashtable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hashtable (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "HexFormat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HexFormat (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IdentityHashMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IdentityHashMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IntSummaryStatistics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IntSummaryStatistics (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Iterator",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Iterator (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "LinkedHashMap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LinkedHashMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "LinkedHashSet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LinkedHashSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "LinkedList",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LinkedList (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "List",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AbstractList (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "ListIterator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ListIterator (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "ListResourceBundle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ListResourceBundle (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Locale",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Locale (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "LongSummaryStatistics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongSummaryStatistics (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Map",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "WeakPairMap (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "NavigableMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NavigableMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "NavigableSet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NavigableSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Objects",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Objects (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Observable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Observable (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Observer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Observer (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Optional",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Optional (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "OptionalDouble",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OptionalDouble (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "OptionalInt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OptionalInt (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "OptionalLong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OptionalLong (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "PrimitiveIterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PrimitiveIterator (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "PriorityQueue",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PriorityQueue (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Properties",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Properties (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "PropertyPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PropertyPermission (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "PropertyResourceBundle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PropertyResourceBundle (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Queue",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AbstractQueue (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Random",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Random (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "RandomAccess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RandomAccess (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "ResourceBundle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ListResourceBundle (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Scanner",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Scanner (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "SequencedCollection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SequencedCollection (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "SequencedMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SequencedMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "SequencedSet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SequencedSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "ServiceLoader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ServiceLoader (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Set",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AbstractSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "SimpleTimeZone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SimpleTimeZone (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "SortedMap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ReverseOrderSortedMapView (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "SortedSet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ReverseOrderSortedSetView (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Spliterator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spliterator (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Spliterators",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spliterators (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "SplittableRandom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SplittableRandom (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Stack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LiveStackFrame (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StringJoiner",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StringJoiner (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "StringTokenizer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StringTokenizer (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "TimeZone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SimpleTimeZone (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Timer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Timer (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "TimerTask",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TimerTask (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "TreeMap",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TreeMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "TreeSet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TreeSet (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "UUID",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UUID (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "Vector",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Vector (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "WeakHashMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WeakHashMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "BufferedInputStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BufferedInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "BufferedOutputStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BufferedOutputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "BufferedReader",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BufferedReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "BufferedWriter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BufferedWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ByteArrayInputStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ByteArrayInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ByteArrayOutputStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ByteArrayOutputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "CharArrayReader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CharArrayReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "CharArrayWriter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CharArrayWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "Closeable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AutoCloseable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Console (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "DataInput",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DataInput (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "DataInputStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DataInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "DataOutput",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DataOutput (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "DataOutputStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DataOutputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "Externalizable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Externalizable (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "File",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "File (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FileDescriptor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileDescriptor (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FileFilter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileFilter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FileInputStream",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FileInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FileOutputStream",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FileOutputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FilePermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FilePermission (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FileReader",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FileReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FileWriter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FileWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FilenameFilter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FilenameFilter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FilterInputStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FilterInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FilterOutputStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FilterOutputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FilterReader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FilterReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FilterWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FilterWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "Flushable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flushable (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "InputStream",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BufferedInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "InputStreamReader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "InputStreamReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "LineNumberInputStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LineNumberInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "LineNumberReader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LineNumberReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectInput",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ObjectInput (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectInputFilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjectInputFilter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectInputStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ObjectInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectInputValidation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjectInputValidation (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectOutput",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ObjectOutput (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectOutputStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ObjectOutputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectStreamClass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjectStreamClass (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectStreamConstants",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjectStreamConstants (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectStreamField",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjectStreamField (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "OutputStream",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BufferedOutputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "OutputStreamWriter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OutputStreamWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "PipedInputStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PipedInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "PipedOutputStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PipedOutputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "PipedReader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PipedReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "PipedWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PipedWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "PrintStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PrintStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "PrintWriter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PrintWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "PushbackInputStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PushbackInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "PushbackReader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PushbackReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "RandomAccessFile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RandomAccessFile (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "Reader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BufferedReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "SequenceInputStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SequenceInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "Serial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Serial (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "Serializable",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Serializable (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "SerializablePermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SerializablePermission (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "StreamTokenizer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StreamTokenizer (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "StringBufferInputStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StringBufferInputStream (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "StringReader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StringReader (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "StringWriter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StringWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "Writer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BufferedWriter (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "AccessMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AccessMode (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "CopyOption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CopyOption (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "DirectoryStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectoryStream (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileStore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FileStore (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileSystem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileSystem (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FileSystems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileSystems (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileVisitOption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FileVisitOption (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileVisitResult",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileVisitResult (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileVisitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileVisitor (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "Files",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Files (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "LinkOption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LinkOption (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "LinkPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LinkPermission (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "OpenOption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenOption (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "Path",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Path (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "PathMatcher",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PathMatcher (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "Paths",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paths (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "SecureDirectoryStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureDirectoryStream (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "SimpleFileVisitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SimpleFileVisitor (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "StandardCopyOption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StandardCopyOption (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "StandardOpenOption",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StandardOpenOption (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "StandardWatchEventKinds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StandardWatchEventKinds (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "WatchEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StandardWatchEventKinds (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "WatchKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WatchKey (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "WatchService",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WatchService (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "Watchable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Watchable (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "AsynchronousByteChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsynchronousByteChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "AsynchronousChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsynchronousChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "AsynchronousChannelGroup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsynchronousChannelGroup (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "AsynchronousFileChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsynchronousFileChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "AsynchronousServerSocketChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsynchronousServerSocketChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "AsynchronousSocketChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsynchronousSocketChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "ByteChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AsynchronousByteChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "Channel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FileChannelLinesSpliterator (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "Channels",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Channels (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "CompletionHandler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompletionHandler (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "DatagramChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DatagramChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "FileChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileChannelLinesSpliterator (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileLock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileLock (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "GatheringByteChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GatheringByteChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "InterruptibleChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InterruptibleChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "MembershipKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MembershipKey (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "MulticastChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MulticastChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "NetworkChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetworkChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "Pipe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pipe (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "ReadableByteChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ReadableByteChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "ScatteringByteChannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ScatteringByteChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "SeekableByteChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SeekableByteChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "SelectableChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SelectableChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "SelectionKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SelectionKey (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "Selector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Selector (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "ServerSocketChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AsynchronousServerSocketChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "SocketChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AsynchronousServerSocketChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "WritableByteChannel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WritableByteChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "AbstractExecutorService",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractExecutorService (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ArrayBlockingQueue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArrayBlockingQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "BlockingDeque",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlockingDeque (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "BlockingQueue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArrayBlockingQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Callable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Callable (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CompletableFuture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompletableFuture (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CompletionService",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompletionService (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CompletionStage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompletionStage (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ConcurrentHashMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ConcurrentHashMap (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ConcurrentLinkedDeque",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConcurrentLinkedDeque (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ConcurrentLinkedQueue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ConcurrentLinkedQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ConcurrentMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ConcurrentMap (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ConcurrentNavigableMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConcurrentNavigableMap (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ConcurrentSkipListMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConcurrentSkipListMap (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ConcurrentSkipListSet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConcurrentSkipListSet (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CopyOnWriteArrayList",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CopyOnWriteArrayList (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CopyOnWriteArraySet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CopyOnWriteArraySet (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CountDownLatch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CountDownLatch (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CountedCompleter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CountedCompleter (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CyclicBarrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CyclicBarrier (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "DelayQueue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DelayQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Delayed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delayed (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Exchanger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exchanger (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Executor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AbstractExecutorService (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ExecutorCompletionService",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ExecutorCompletionService (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ExecutorService",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AbstractExecutorService (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Executors",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Executors (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Flow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flow (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ForkJoinPool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ForkJoinPool (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ForkJoinTask",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ForkJoinTask (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ForkJoinWorkerThread",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ForkJoinWorkerThread (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Future",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CompletableFuture (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "FutureTask",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FutureTask (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "LinkedBlockingDeque",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LinkedBlockingDeque (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "LinkedBlockingQueue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LinkedBlockingQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "LinkedTransferQueue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LinkedTransferQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Phaser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phaser (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "PriorityBlockingQueue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PriorityBlockingQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "RecursiveAction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RecursiveAction (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "RecursiveTask",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RecursiveTask (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "RejectedExecutionHandler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RejectedExecutionHandler (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "RunnableFuture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RunnableFuture (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "RunnableScheduledFuture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RunnableScheduledFuture (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ScheduledExecutorService",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ScheduledExecutorService (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ScheduledFuture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RunnableScheduledFuture (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ScheduledThreadPoolExecutor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ScheduledThreadPoolExecutor (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "Semaphore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Semaphore (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "StructuredTaskScope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StructuredTaskScope (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "SubmissionPublisher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SubmissionPublisher (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "SynchronousQueue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SynchronousQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ThreadFactory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThreadFactory (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ThreadLocalRandom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThreadLocalRandom (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ThreadPoolExecutor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ScheduledThreadPoolExecutor (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "TimeUnit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TimeUnit (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "TransferQueue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LinkedTransferQueue (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "BaseStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BaseStream (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "Collector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Collector (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "Collectors",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Collectors (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "DoubleStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DoubleStream (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "Gatherer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gatherer (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "Gatherers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gatherers (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "IntStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IntStream (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "LongStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LongStream (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "Stream",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "StackStreamFactory (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StreamSupport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StreamSupport (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "BiConsumer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BiConsumer (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "BiFunction",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BiFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "BiPredicate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BiPredicate (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "BinaryOperator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BinaryOperator (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "BooleanSupplier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BooleanSupplier (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "Consumer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BiConsumer (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "DoubleBinaryOperator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleBinaryOperator (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "DoubleConsumer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleConsumer (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "DoubleFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "DoublePredicate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoublePredicate (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "DoubleSupplier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleSupplier (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "DoubleToIntFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleToIntFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "DoubleToLongFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleToLongFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "DoubleUnaryOperator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleUnaryOperator (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "Function",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BiFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "IntBinaryOperator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IntBinaryOperator (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "IntConsumer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IntConsumer (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "IntFunction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DoubleToIntFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "IntPredicate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IntPredicate (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "IntSupplier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IntSupplier (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "IntToDoubleFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IntToDoubleFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "IntToLongFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IntToLongFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "IntUnaryOperator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IntUnaryOperator (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "LongBinaryOperator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongBinaryOperator (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "LongConsumer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongConsumer (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "LongFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DoubleToLongFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "LongPredicate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongPredicate (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "LongSupplier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongSupplier (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "LongToDoubleFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongToDoubleFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "LongToIntFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongToIntFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "LongUnaryOperator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LongUnaryOperator (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ObjDoubleConsumer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjDoubleConsumer (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ObjIntConsumer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjIntConsumer (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ObjLongConsumer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjLongConsumer (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "Predicate",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BiPredicate (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "Supplier",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BooleanSupplier (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ToDoubleBiFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ToDoubleBiFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ToDoubleFunction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IntToDoubleFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ToIntBiFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ToIntBiFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ToIntFunction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DoubleToIntFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ToLongBiFunction",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ToLongBiFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "ToLongFunction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DoubleToLongFunction (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "UnaryOperator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DoubleUnaryOperator (openjdk/jdk/src/java.base/share/classes/java/util/function (file names))"
+  },
+  {
+   "name": "Clock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clock (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "DayOfWeek",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DayOfWeek (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "Duration",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Duration (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "Instant",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Instant (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "InstantSource",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InstantSource (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "LocalDate",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LocalDate (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "LocalDateTime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LocalDateTime (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "LocalTime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LocalTime (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "Month",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Month (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "MonthDay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MonthDay (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "OffsetDateTime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OffsetDateTime (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "OffsetTime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OffsetTime (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "Period",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Period (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "Year",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Year (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "YearMonth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "YearMonth (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "ZoneId",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ZoneId (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "ZoneOffset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ZoneOffset (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "ZonedDateTime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ZonedDateTime (openjdk/jdk/src/java.base/share/classes/java/time (file names))"
+  },
+  {
+   "name": "Annotation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Annotation (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "AttributedCharacterIterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AttributedCharacterIterator (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "AttributedString",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AttributedString (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "Bidi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bidi (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "BreakIterator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BreakIterator (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "CharacterIterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AttributedCharacterIterator (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "ChoiceFormat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ChoiceFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "CollationElementIterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CollationElementIterator (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "CollationKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CollationKey (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "Collator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Collator (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "CompactNumberFormat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompactNumberFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "DateFormat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DateFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "DateFormatSymbols",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DateFormatSymbols (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "DecimalFormat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DecimalFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "DecimalFormatSymbols",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DecimalFormatSymbols (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "FieldPosition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DontCareFieldPosition (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "Format",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HexFormat (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "MessageFormat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MessageFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "Normalizer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Normalizer (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "NumberFormat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CompactNumberFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "ParsePosition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ParsePosition (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "RuleBasedCollator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RuleBasedCollator (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "SimpleDateFormat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SimpleDateFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "StringCharacterIterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StringCharacterIterator (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "Authenticator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Authenticator (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "CacheRequest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CacheRequest (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "CacheResponse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CacheResponse (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "ContentHandler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ContentHandler (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "ContentHandlerFactory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ContentHandlerFactory (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "CookieHandler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CookieHandler (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "CookieManager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CookieManager (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "CookiePolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CookiePolicy (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "CookieStore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CookieStore (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "DatagramPacket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DatagramPacket (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "DatagramSocket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DatagramSocket (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "DatagramSocketImpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DatagramSocketImpl (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "DatagramSocketImplFactory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DatagramSocketImplFactory (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "FileNameMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FileNameMap (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "HttpCookie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HttpCookie (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "HttpURLConnection",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HttpURLConnection (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "IDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IDN (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "Inet4Address",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inet4Address (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "Inet6Address",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inet6Address (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "InetAddress",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "InetAddress (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "InetSocketAddress",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InetSocketAddress (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "InterfaceAddress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InterfaceAddress (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "JarURLConnection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JarURLConnection (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "MulticastSocket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MulticastSocket (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "NetPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetPermission (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "NetworkInterface",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetworkInterface (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "PasswordAuthentication",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PasswordAuthentication (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "ProtocolFamily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProtocolFamily (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "Proxy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EventListenerProxy (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "ProxySelector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ProxySelector (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "ResponseCache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ResponseCache (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "SecureCacheResponse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureCacheResponse (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "ServerSocket",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AsynchronousServerSocketChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "Socket",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AsynchronousServerSocketChannel (openjdk/jdk/src/java.base/share/classes/java/nio/channels (file names))"
+  },
+  {
+   "name": "SocketAddress",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InetSocketAddress (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "SocketImpl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DatagramSocketImpl (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "SocketImplFactory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DatagramSocketImplFactory (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "SocketOption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketOption (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "SocketOptions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketOptions (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "SocketPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketPermission (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "StandardProtocolFamily",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StandardProtocolFamily (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "StandardSocketOptions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StandardSocketOptions (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "URI (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HttpURLConnection (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URLClassLoader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "URLClassLoader (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URLConnection",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HttpURLConnection (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URLDecoder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "URLDecoder (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URLEncoder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "URLEncoder (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URLPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URLPermission (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URLStreamHandler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URLStreamHandler (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URLStreamHandlerFactory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URLStreamHandlerFactory (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "UnixDomainSocketAddress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnixDomainSocketAddress (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "AccessControlContext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AccessControlContext (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AccessController",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AccessController (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AlgorithmConstraints",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlgorithmConstraints (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AlgorithmParameterGenerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlgorithmParameterGenerator (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AlgorithmParameterGeneratorSpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlgorithmParameterGeneratorSpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AlgorithmParameters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlgorithmParameters (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AlgorithmParametersSpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlgorithmParametersSpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AllPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AllPermission (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AsymmetricKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AsymmetricKey (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AuthProvider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AuthProvider (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "BasicPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BasicPermission (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Certificate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Certificate (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "CodeSigner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CodeSigner (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "CodeSource",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CodeSource (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "CryptoPrimitive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CryptoPrimitive (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "DigestInputStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DigestInputStream (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "DigestOutputStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DigestOutputStream (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "DomainCombiner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DomainCombiner (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "DomainLoadStoreParameter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DomainLoadStoreParameter (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "DrbgParameters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DrbgParameters (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Guard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guard (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "GuardedObject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GuardedObject (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Identity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IdentityHashMap (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IdentityScope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IdentityScope (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Key",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeyValueHolder (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "KeyFactory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeyFactory (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyFactorySpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeyFactorySpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyPair",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeyPair (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyPairGenerator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeyPairGenerator (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyPairGeneratorSpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeyPairGeneratorSpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyRep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeyRep (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyStore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeyStore (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyStoreSpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeyStoreSpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "MessageDigest",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MessageDigest (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "MessageDigestSpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MessageDigestSpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "PKCS12Attribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PKCS12Attribute (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Permission",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RuntimePermission (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "PermissionCollection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PermissionCollection (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Permissions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Permissions (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Policy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CookiePolicy (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "PolicySpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PolicySpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Principal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Principal (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "PrivateKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PrivateKey (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "PrivilegedAction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PrivilegedAction (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "PrivilegedExceptionAction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PrivilegedExceptionAction (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "ProtectionDomain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProtectionDomain (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Provider",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AuthProvider (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "PublicKey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PublicKey (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "SecureClassLoader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureClassLoader (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "SecureRandom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SecureRandom (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "SecureRandomParameters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureRandomParameters (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "SecureRandomSpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecureRandomSpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Security",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SecurityManager (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "SecurityPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecurityPermission (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Signature",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Signature (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "SignatureSpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SignatureSpi (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "SignedObject",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SignedObject (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Signer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CodeSigner (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "Timestamp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Timestamp (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "URIParameter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URIParameter (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "UnresolvedPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnresolvedPermission (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "AccessFlag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AccessFlag (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "AccessibleObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AccessibleObject (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "AnnotatedArrayType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AnnotatedArrayType (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "AnnotatedElement",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AnnotatedElement (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "AnnotatedParameterizedType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AnnotatedParameterizedType (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "AnnotatedType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AnnotatedType (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "AnnotatedTypeVariable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AnnotatedTypeVariable (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "AnnotatedWildcardType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AnnotatedWildcardType (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Array",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArrayDeque (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "ClassFileFormatVersion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClassFileFormatVersion (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Constructor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Constructor (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Executable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Executable (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Field",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ObjectStreamField (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "GenericArrayType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GenericArrayType (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "GenericDeclaration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GenericDeclaration (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "InvocationHandler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InvocationHandler (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Member",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Member (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Method",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Method (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Modifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Modifier (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Parameter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AlgorithmParameterGenerator (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "ParameterizedType",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AnnotatedParameterizedType (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "RecordComponent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RecordComponent (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "ReflectPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ReflectPermission (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "Type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AnnotatedArrayType (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "TypeVariable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AnnotatedTypeVariable (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "WildcardType",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AnnotatedWildcardType (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "AWTEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AWTEvent (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "AWTEventMulticaster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AWTEventMulticaster (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "AWTKeyStroke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AWTKeyStroke (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "AWTPermission",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AWTPermission (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "ActiveEvent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ActiveEvent (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Adjustable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adjustable (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "AlphaComposite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AlphaComposite (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "BasicStroke",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BasicStroke (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "BorderLayout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BorderLayout (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "BufferCapabilities",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BufferCapabilities (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Button (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Canvas",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Canvas (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "CardLayout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CardLayout (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Checkbox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Checkbox (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "CheckboxGroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CheckboxGroup (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "CheckboxMenuItem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CheckboxMenuItem (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Choice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ChoiceFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  {
+   "name": "Color",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Color (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Component",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RecordComponent (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "ComponentOrientation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComponentOrientation (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Composite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AlphaComposite (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "CompositeContext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompositeContext (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Container",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Container (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "ContainerOrderFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ContainerOrderFocusTraversalPolicy (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Cursor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cursor (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "DefaultFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultFocusTraversalPolicy (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "DefaultKeyboardFocusManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultKeyboardFocusManager (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Desktop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Desktop (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Dialog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dialog (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Dimension",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dimension (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "DisplayMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DisplayMode (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Event",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EventListener (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "EventQueue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EventQueue (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "FileDialog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileDialog (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "FlowLayout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FlowLayout (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "FocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ContainerOrderFocusTraversalPolicy (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Font",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Font (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "FontMetrics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FontMetrics (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Frame",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ClassFrameInfo (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "GradientPaint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GradientPaint (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Graphics",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Graphics (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Graphics2D",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Graphics2D (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "GraphicsConfigTemplate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GraphicsConfigTemplate (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "GraphicsConfiguration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GraphicsConfiguration (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "GraphicsDevice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GraphicsDevice (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "GraphicsEnvironment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GraphicsEnvironment (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "GridBagConstraints",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GridBagConstraints (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "GridBagLayout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GridBagLayout (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "GridLayout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GridLayout (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Image",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Image (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "ImageCapabilities",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImageCapabilities (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Insets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Insets (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "ItemSelectable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ItemSelectable (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "JobAttributes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JobAttributes (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "KeyEventDispatcher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeyEventDispatcher (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "KeyEventPostProcessor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeyEventPostProcessor (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "KeyboardFocusManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultKeyboardFocusManager (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Label",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Label (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "LayoutManager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LayoutManager (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "LayoutManager2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LayoutManager2 (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "LinearGradientPaint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LinearGradientPaint (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "MediaTracker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MediaTracker (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Menu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CheckboxMenuItem (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "MenuBar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MenuBar (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "MenuComponent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MenuComponent (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "MenuContainer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MenuContainer (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "MenuItem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CheckboxMenuItem (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "MenuShortcut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MenuShortcut (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "MouseInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MouseInfo (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "MultipleGradientPaint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MultipleGradientPaint (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "PageAttributes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PageAttributes (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Paint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ColorPaintContext (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "PaintContext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ColorPaintContext (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Panel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Panel (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Point",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Point (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "PointerInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PointerInfo (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Polygon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Polygon (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "PopupMenu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PopupMenu (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "PrintGraphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PrintGraphics (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "PrintJob",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PrintJob (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "RadialGradientPaint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RadialGradientPaint (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Rectangle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rectangle (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "RenderingHints",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RenderingHints (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Robot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robot (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "ScrollPane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ScrollPane (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Scrollbar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scrollbar (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "SecondaryLoop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SecondaryLoop (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Shape",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StreamShape (openjdk/jdk/src/java.base/share/classes/java/util/stream (file names))"
+  },
+  {
+   "name": "SplashScreen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SplashScreen (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Stroke",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AWTKeyStroke (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "SystemColor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SystemColor (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "SystemTray",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SystemTray (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Taskbar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taskbar (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "TextArea",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TextArea (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "TextComponent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TextComponent (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "TextField",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TextField (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "TexturePaint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TexturePaint (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Toolkit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toolkit (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Transparency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Transparency (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "TrayIcon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TrayIcon (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "Window",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Window (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "AbstractAction",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AbstractAction (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "AbstractButton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AbstractButton (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "AbstractCellEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractCellEditor (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "AbstractListModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractListModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "AbstractSpinnerModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractSpinnerModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "Action",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RecursiveAction (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ActionMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ActionMap (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "BorderFactory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BorderFactory (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "BoundedRangeModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BoundedRangeModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "Box",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Box (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "BoxLayout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BoxLayout (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ButtonGroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ButtonGroup (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ButtonModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ButtonModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "CellEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractCellEditor (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "CellRendererPane",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CellRendererPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ComboBoxEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComboBoxEditor (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ComboBoxModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComboBoxModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ComponentInputMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComponentInputMap (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DebugGraphics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DebugGraphics (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultBoundedRangeModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultBoundedRangeModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultButtonModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultButtonModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultCellEditor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultCellEditor (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultComboBoxModel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DefaultComboBoxModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultDesktopManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultDesktopManager (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultFocusManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultFocusManager (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultListCellRenderer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DefaultListCellRenderer (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultListModel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DefaultListModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultListSelectionModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultListSelectionModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultRowSorter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultRowSorter (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DefaultSingleSelectionModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultSingleSelectionModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DesktopManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultDesktopManager (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "DropMode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DropMode (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "FocusManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultKeyboardFocusManager (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "GrayFilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GrayFilter (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "GroupLayout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GroupLayout (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "Icon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TrayIcon (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "ImageIcon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ImageIcon (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "InputMap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ComponentInputMap (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "InputVerifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InputVerifier (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JButton",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JButton (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JCheckBox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JCheckBox (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JCheckBoxMenuItem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JCheckBoxMenuItem (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JColorChooser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JColorChooser (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JComboBox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JComboBox (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JComponent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JComponent (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JDesktopPane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JDesktopPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JDialog",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JDialog (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JEditorPane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JEditorPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JFileChooser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JFileChooser (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JFormattedTextField",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JFormattedTextField (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JFrame",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JFrame (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JInternalFrame",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JInternalFrame (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JLabel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JLabel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JLayer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JLayer (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JLayeredPane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JLayeredPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JList",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JList (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JMenu",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JMenu (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JMenuBar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JMenuBar (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JMenuItem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JMenuItem (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JOptionPane",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JOptionPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JPanel",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JPanel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JPasswordField",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JPasswordField (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JPopupMenu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JPopupMenu (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JProgressBar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JProgressBar (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JRadioButton",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JRadioButton (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JRadioButtonMenuItem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JRadioButtonMenuItem (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JRootPane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JRootPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JScrollBar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JScrollBar (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JScrollPane",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JScrollPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JSeparator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JSeparator (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JSlider",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JSlider (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JSpinner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JSpinner (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JSplitPane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JSplitPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JTabbedPane",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JTabbedPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JTable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JTable (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JTextArea",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JTextArea (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JTextField",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JTextField (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JTextPane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JTextPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JToggleButton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JToggleButton (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JToolBar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JToolBar (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JToolTip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JToolTip (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JTree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JTree (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JViewport",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JViewport (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "JWindow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JWindow (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "KeyStroke",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AWTKeyStroke (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "LayoutFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LayoutFocusTraversalPolicy (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "LayoutStyle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LayoutStyle (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ListCellRenderer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DefaultListCellRenderer (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ListModel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AbstractListModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ListSelectionModel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DefaultListSelectionModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "LookAndFeel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LookAndFeel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "MenuElement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MenuElement (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "MenuSelectionManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MenuSelectionManager (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "MutableComboBoxModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MutableComboBoxModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "OverlayLayout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OverlayLayout (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "Painter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Painter (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "Popup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PopupMenu (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  {
+   "name": "PopupFactory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PopupFactory (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ProgressMonitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProgressMonitor (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ProgressMonitorInputStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProgressMonitorInputStream (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "Renderer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CellRendererPane (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "RepaintManager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RepaintManager (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "RootPaneContainer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RootPaneContainer (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "RowFilter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RowFilter (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "RowSorter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultRowSorter (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ScrollPaneConstants",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ScrollPaneConstants (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ScrollPaneLayout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ScrollPaneLayout (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "Scrollable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scrollable (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SingleSelectionModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultSingleSelectionModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SizeRequirements",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SizeRequirements (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SizeSequence",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SizeSequence (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SortOrder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SortOrder (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SortingFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SortingFocusTraversalPolicy (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SpinnerDateModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpinnerDateModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SpinnerListModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpinnerListModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SpinnerModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractSpinnerModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SpinnerNumberModel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpinnerNumberModel (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "Spring",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spring (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SpringLayout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpringLayout (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SwingConstants",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SwingConstants (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SwingContainer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SwingContainer (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SwingUtilities",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SwingUtilities (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "SwingWorker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SwingWorker (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ToolTipManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ToolTipManager (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "TransferHandler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TransferHandler (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "UIDefaults",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MultiUIDefaults (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "UIManager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UIManager (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "ViewportLayout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ViewportLayout (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  {
+   "name": "WindowConstants",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WindowConstants (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "Phaser",
+  "Hashtable",
+  "Exchanger"
+ ],
+ "bitflip_candidates": [
+  "Robot",
+  "SplashScreen",
+  "ClassValue"
+ ]
+}

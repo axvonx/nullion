@@ -1,0 +1,3146 @@
+{
+ "electronic-component": [
+  {
+   "name": "resistor",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [
+    "condenser"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "diode",
+   "aliases": [
+    "Fleming valve",
+    "thermionic diode"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "transistor",
+   "aliases": [
+    "trancitor"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "light-emitting diode",
+    "SMD LED"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "inductor",
+   "aliases": [
+    "coil"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "switch",
+   "aliases": [
+    "miniature snap-action switch",
+    "microswitch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "transformer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "fuse",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "potentiometer",
+   "aliases": [
+    "variable resistor",
+    "pot"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "thermistor",
+   "aliases": [
+    "sensistor",
+    "NTC thermistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "varistor",
+   "aliases": [
+    "MOV"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "photoresistor",
+   "aliases": [
+    "LDR",
+    "photocell",
+    "light-dependent resistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "force-sensing resistor",
+   "aliases": [
+    "FSR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "digital potentiometer",
+   "aliases": [
+    "digipot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "trimmer",
+   "aliases": [
+    "trimpot",
+    "trimmer potentiometer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "humistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resettable fuse",
+   "aliases": [
+    "polyfuse",
+    "PPTC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "liquid rheostat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "voltage-controlled resistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "electrolytic capacitor",
+   "aliases": [
+    "aluminum electrolytic capacitor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ceramic capacitor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "tantalum capacitor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "supercapacitor",
+   "aliases": [
+    "ultracapacitor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "variable capacitor",
+   "aliases": [
+    "tuning capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "film capacitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "polymer capacitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "silver mica capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "niobium capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "motor capacitor",
+   "aliases": [
+    "run capacitor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "vacuum variable capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leyden jar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "choke",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "autotransformer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "current transformer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flyback transformer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "isolation transformer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "balun",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rogowski coil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ignition coil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "voice coil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "solenoid",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "linear variable differential transformer",
+   "aliases": [
+    "LVDT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "saturable reactor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "loading coil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "induction coil",
+   "aliases": [
+    "Ruhmkorff coil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Schottky diode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zener diode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "photodiode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "avalanche photodiode",
+   "aliases": [
+    "APD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "varactor",
+   "aliases": [
+    "varicap",
+    "varicap diode",
+    "varactor diode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "laser diode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TVS diode",
+   "aliases": [
+    "transient-voltage-suppression diode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PIN diode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "tunnel diode",
+   "aliases": [
+    "Esaki diode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gunn diode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMPATT diode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BARITT diode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "backward diode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "step recovery diode",
+   "aliases": [
+    "snap diode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shockley diode",
+   "aliases": [
+    "four-layer diode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "avalanche diode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "constant-current diode",
+   "aliases": [
+    "current-regulator diode"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resonant tunneling diode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "superluminescent diode",
+   "aliases": [
+    "SLED"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rectifier",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "selenium rectifier",
+   "aliases": [
+    "metal rectifier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crystal detector",
+   "aliases": [
+    "cat's whisker",
+    "cat's whisker detector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "single-photon avalanche diode",
+   "aliases": [
+    "SPAD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "diac",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "stabistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OLED",
+   "aliases": [
+    "organic light-emitting diode"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "Power MOSFET",
+    "metal-oxide-semiconductor field-effect transistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BJT",
+   "aliases": [
+    "bipolar junction transistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JFET",
+   "aliases": [
+    "junction field-effect transistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IGBT",
+   "aliases": [
+    "insulated-gate bipolar transistor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "phototransistor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "thyristor",
+   "aliases": [
+    "SCR",
+    "Silicon controlled rectifier"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "triac",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FinFET",
+   "aliases": [
+    "fin field-effect transistor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "static induction transistor",
+   "aliases": [
+    "SIT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "static induction thyristor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "quadrac",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "memristor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "memistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "solaristor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vacuum tube",
+   "aliases": [
+    "thermionic valve",
+    "valve"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "triode",
+   "aliases": [
+    "Audion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "tetrode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pentode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "beam tetrode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pentagrid converter",
+   "aliases": [
+    "heptode",
+    "pentagrid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "compactron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nuvistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "acorn tube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "klystron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "magnetron",
+   "aliases": [
+    "cavity magnetron"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "gyrotron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "traveling-wave tube",
+   "aliases": [
+    "TWT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "twystron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "krytron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "thyratron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [
+    "Nixie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "voltage-regulator tube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "photomultiplier tube",
+   "aliases": [
+    "PMT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "phototube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "inductive output tube",
+   "aliases": [
+    "klystrode",
+    "IOT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cathode-ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Selectron tube",
+   "aliases": [
+    "Selectron"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "neon lamp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mercury-arc valve",
+   "aliases": [
+    "mercury arc rectifier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "additron tube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "beam deflection tube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "double diode triode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "protective relay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "reed switch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "buzzer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "rotary switch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "push-button",
+   "aliases": [
+    "push switch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "mercury switch",
+   "aliases": [
+    "tilt switch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "float switch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "membrane switch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "circuit breaker",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "thermal cutoff",
+   "aliases": [
+    "thermal fuse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [
+    "quartz crystal",
+    "crystal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ceramic resonator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "speaker",
+   "aliases": [
+    "loudspeaker"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "microphone",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "thermopile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "resistance thermometer",
+   "aliases": [
+    "RTD",
+    "resistance temperature detector"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hall-effect sensor",
+   "aliases": [
+    "Hall sensor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "microbolometer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Golay cell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "photodetector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "silicon photomultiplier",
+   "aliases": [
+    "SiPM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "solar cell",
+   "aliases": [
+    "photovoltaic cell"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "battery",
+   "aliases": [
+    "electric battery",
+    "primary battery"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "op amp",
+   "aliases": [
+    "operational amplifier"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "555 timer",
+   "aliases": [
+    "555 timer IC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "voltage regulator",
+   "aliases": [
+    "switching regulator",
+    "buck regulator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "comparator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "optocoupler",
+   "aliases": [
+    "opto-isolator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "thermocouple",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ferrite bead",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stepping switch",
+   "aliases": [
+    "uniselector"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "knife switch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "telegraph sounder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vacuum interrupter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cryotron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "strain gauge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Field-effect transistor",
+   "aliases": [
+    "FET"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Darlington transistor",
+   "aliases": [
+    "Darlington pair"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Trisil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geometric diode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unijunction transistor",
+   "aliases": [
+    "UJT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Programmable unijunction transistor",
+   "aliases": [
+    "PUT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Point-contact transistor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alloy-junction transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grown-junction transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diffused junction transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Drift-field transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Surface-barrier transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heterojunction bipolar transistor",
+   "aliases": [
+    "HBT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "High-electron-mobility transistor",
+   "aliases": [
+    "HEMT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MESFET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISFET",
+   "aliases": [
+    "ion-sensitive field-effect transistor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thin-film transistor",
+   "aliases": [
+    "TFT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Single-electron transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Avalanche transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spacistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tetrode transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDMOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gate turn-off thyristor",
+   "aliases": [
+    "GTO thyristor",
+    "GTO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOS-controlled thyristor",
+   "aliases": [
+    "MCT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Integrated gate-commutated thyristor",
+   "aliases": [
+    "IGCT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Emitter turn off thyristor",
+   "aliases": [
+    "ETO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solid-state relay",
+   "aliases": [
+    "SSR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ignitron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Diode bridge",
+   "aliases": [
+    "Bridge rectifier"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Magnetic amplifier",
+   "aliases": [
+    "transductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vibrator",
+   "aliases": [
+    "electronic vibrator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "nonode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dekatron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trigatron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "backward-wave oscillator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "magic eye tube",
+   "aliases": [
+    "magic eye"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crookes tube",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Geissler tube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "spark gap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "reed relay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mercury relay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buchholz relay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "contactor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "limit switch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "load cell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "chemiresistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bolometer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pellistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "barretter",
+   "aliases": [
+    "hot-wire barretter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "coherer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rotary variable differential transformer",
+   "aliases": [
+    "RVDT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resolver",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rotary encoder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "string potentiometer",
+   "aliases": [
+    "string pot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "carbon microphone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ribbon microphone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "force-sensing capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "low-dropout regulator",
+   "aliases": [
+    "LDO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "shunt resistor",
+   "aliases": [
+    "sense resistor",
+    "current sense resistor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bleeder resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "pull-up resistor",
+   "aliases": [
+    "pull-down resistor"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "photoflash capacitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Tesla coil",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "flyback diode",
+   "aliases": [
+    "freewheeling diode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Williams tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "synchro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "thermophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "rheostat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "photoreflector",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "neutristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "oscillistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "motorized potentiometer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "trimmer capacitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "voltage transformer",
+   "aliases": [
+    "potential transformer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Helmholtz coil",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "trigger transformer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "monoscope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barkhausen–Kurz tube",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "centrifugal switch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cam switch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "touch switch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "key switch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "piezo switch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "electric bell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ambient light sensor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stretch sensor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "piezoelectric accelerometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "analogue switch",
+   "aliases": [
+    "analog switch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "electrical ballast",
+   "aliases": [
+    "ballast"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "floating-gate MOSFET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Schottky transistor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pentode transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "chemical field-effect transistor",
+   "aliases": [
+    "ChemFET"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "resistive opto-isolator",
+   "aliases": [
+    "vactrol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "crossatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "crossed-field amplifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "pseudospark switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "latching switch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "inertial switch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "safety relay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "piezoelectric sensor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ultrasonic transducer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "passive infrared sensor",
+   "aliases": [
+    "PIR sensor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "thermostat",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "rocker switch",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "operational transconductance amplifier",
+   "aliases": [
+    "OTA"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "diode ← Fleming valve",
+   "transistor ← trancitor",
+   "switch ← miniature snap-action switch",
+   "analogue switch ← analog switch"
+  ],
+  "decisions": [
+   {
+    "a": "resistor",
+    "b": "potentiometer",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "photoresistor",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "force-sensing resistor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "voltage-controlled resistor",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "shunt resistor",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "bleeder resistor",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resistor",
+    "b": "pull-up resistor",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "electrolytic capacitor",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "ceramic capacitor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "tantalum capacitor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "variable capacitor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "film capacitor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "polymer capacitor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "silver mica capacitor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "niobium capacitor",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "motor capacitor",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "vacuum variable capacitor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "force-sensing capacitor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "photoflash capacitor",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "decoupling capacitor",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "capacitor",
+    "b": "trimmer capacitor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "LED",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "Schottky diode",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "Zener diode",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "varactor",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "laser diode",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "TVS diode",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "PIN diode",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "tunnel diode",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "Gunn diode",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "IMPATT diode",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "BARITT diode",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "backward diode",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "step recovery diode",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "Shockley diode",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "avalanche diode",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "constant-current diode",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "resonant tunneling diode",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "superluminescent diode",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "single-photon avalanche diode",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "OLED",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "double diode triode",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "Fleming valve",
+    "score": 1.73,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "diode",
+    "b": "Geometric diode",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "Diode bridge",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "diode",
+    "b": "flyback diode",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "MOSFET",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "BJT",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "JFET",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "IGBT",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "FinFET",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "static induction transistor",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "trancitor",
+    "score": 1.98,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "transistor",
+    "b": "Field-effect transistor",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Darlington transistor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Unijunction transistor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Programmable unijunction transistor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Point-contact transistor",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Alloy-junction transistor",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Grown-junction transistor",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Diffused junction transistor",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Drift-field transistor",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Surface-barrier transistor",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Heterojunction bipolar transistor",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "High-electron-mobility transistor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "ISFET",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Thin-film transistor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Single-electron transistor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Avalanche transistor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Tetrode transistor",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Magnetic amplifier",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "Schottky transistor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "pentode transistor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transistor",
+    "b": "chemical field-effect transistor",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LED",
+    "b": "superluminescent diode",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LED",
+    "b": "OLED",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LED",
+    "b": "double diode triode",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inductor",
+    "b": "Rogowski coil",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "inductor",
+    "b": "ignition coil",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "inductor",
+    "b": "voice coil",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "inductor",
+    "b": "loading coil",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "inductor",
+    "b": "induction coil",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "inductor",
+    "b": "Tesla coil",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "inductor",
+    "b": "Helmholtz coil",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "relay",
+    "b": "protective relay",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "relay",
+    "b": "Solid-state relay",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "relay",
+    "b": "reed relay",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "relay",
+    "b": "mercury relay",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "relay",
+    "b": "Buchholz relay",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "relay",
+    "b": "safety relay",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "reed switch",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "rotary switch",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "DIP switch",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "push-button",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "mercury switch",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "float switch",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "membrane switch",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "voltage regulator",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "stepping switch",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "knife switch",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "limit switch",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "centrifugal switch",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "cam switch",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "touch switch",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "key switch",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "piezo switch",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "analogue switch",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "pseudospark switch",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "latching switch",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "inertial switch",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "miniature snap-action switch",
+    "score": 1.13,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "switch",
+    "b": "rocker switch",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "switch",
+    "b": "analog switch",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transformer",
+    "b": "current transformer",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transformer",
+    "b": "flyback transformer",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transformer",
+    "b": "isolation transformer",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transformer",
+    "b": "linear variable differential transformer",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transformer",
+    "b": "rotary variable differential transformer",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transformer",
+    "b": "voltage transformer",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "transformer",
+    "b": "trigger transformer",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fuse",
+    "b": "resettable fuse",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fuse",
+    "b": "thermal cutoff",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "potentiometer",
+    "b": "digital potentiometer",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "potentiometer",
+    "b": "trimmer",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "potentiometer",
+    "b": "string potentiometer",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "potentiometer",
+    "b": "motorized potentiometer",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "potentiometer",
+    "b": "voltage transformer",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "thermistor",
+    "b": "shunt resistor",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "varistor",
+    "b": "varactor",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "photoresistor",
+    "b": "phototransistor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "photoresistor",
+    "b": "low-dropout regulator",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "photoresistor",
+    "b": "shunt resistor",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "force-sensing resistor",
+    "b": "force-sensing capacitor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "digital potentiometer",
+    "b": "string potentiometer",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trimmer",
+    "b": "string potentiometer",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trimmer",
+    "b": "motorized potentiometer",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trimmer",
+    "b": "trimmer capacitor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "liquid rheostat",
+    "b": "rheostat",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ceramic capacitor",
+    "b": "silver mica capacitor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "variable capacitor",
+    "b": "motor capacitor",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "variable capacitor",
+    "b": "vacuum variable capacitor",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "variable capacitor",
+    "b": "decoupling capacitor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "film capacitor",
+    "b": "polymer capacitor",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "film capacitor",
+    "b": "silver mica capacitor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "film capacitor",
+    "b": "niobium capacitor",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "film capacitor",
+    "b": "trimmer capacitor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "polymer capacitor",
+    "b": "trimmer capacitor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ignition coil",
+    "b": "induction coil",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "linear variable differential transformer",
+    "b": "rotary variable differential transformer",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Schottky diode",
+    "b": "Shockley diode",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "photodiode",
+    "b": "avalanche photodiode",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "avalanche photodiode",
+    "b": "avalanche diode",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "laser diode",
+    "b": "Shockley diode",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "tunnel diode",
+    "b": "Gunn diode",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "avalanche diode",
+    "b": "single-photon avalanche diode",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "resonant tunneling diode",
+    "b": "resistance thermometer",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "superluminescent diode",
+    "b": "OLED",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rectifier",
+    "b": "selenium rectifier",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rectifier",
+    "b": "thyristor",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rectifier",
+    "b": "mercury-arc valve",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rectifier",
+    "b": "Diode bridge",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "crystal detector",
+    "b": "crystal oscillator",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MOSFET",
+    "b": "Field-effect transistor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MOSFET",
+    "b": "floating-gate MOSFET",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BJT",
+    "b": "Unijunction transistor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BJT",
+    "b": "Alloy-junction transistor",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BJT",
+    "b": "Grown-junction transistor",
+    "score": 1.55,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BJT",
+    "b": "Diffused junction transistor",
+    "score": 1.53,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BJT",
+    "b": "Heterojunction bipolar transistor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JFET",
+    "b": "FinFET",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JFET",
+    "b": "Field-effect transistor",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JFET",
+    "b": "ISFET",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "JFET",
+    "b": "chemical field-effect transistor",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IGBT",
+    "b": "Integrated gate-commutated thyristor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "thyristor",
+    "b": "static induction thyristor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "thyristor",
+    "b": "Gate turn-off thyristor",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "thyristor",
+    "b": "MOS-controlled thyristor",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "thyristor",
+    "b": "Integrated gate-commutated thyristor",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "thyristor",
+    "b": "Emitter turn off thyristor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FinFET",
+    "b": "Field-effect transistor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FinFET",
+    "b": "ISFET",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FinFET",
+    "b": "chemical field-effect transistor",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "static induction transistor",
+    "b": "static induction thyristor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "static induction transistor",
+    "b": "ISFET",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "trancitor",
+    "b": "Magnetic amplifier",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vacuum tube",
+    "b": "mercury-arc valve",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "vacuum tube",
+    "b": "Fleming valve",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "triode",
+    "b": "double diode triode",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tetrode",
+    "b": "beam tetrode",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "tetrode",
+    "b": "Tetrode transistor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "pentode",
+    "b": "pentode transistor",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "klystron",
+    "b": "inductive output tube",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "voltage-regulator tube",
+    "b": "voltage regulator",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "rotary switch",
+    "b": "rocker switch",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "push-button",
+    "b": "touch switch",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mercury switch",
+    "b": "float switch",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mercury switch",
+    "b": "limit switch",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mercury switch",
+    "b": "inertial switch",
+    "score": 1.58,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "microphone",
+    "b": "carbon microphone",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "microphone",
+    "b": "ribbon microphone",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "thermopile",
+    "b": "thermocouple",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "thermopile",
+    "b": "thermophone",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Golay cell",
+    "b": "solar cell",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "photodetector",
+    "b": "photoreflector",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "op amp",
+    "b": "operational transconductance amplifier",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "optocoupler",
+    "b": "resistive opto-isolator",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "knife switch",
+    "b": "key switch",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Field-effect transistor",
+    "b": "Drift-field transistor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Field-effect transistor",
+    "b": "ISFET",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Field-effect transistor",
+    "b": "chemical field-effect transistor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Unijunction transistor",
+    "b": "Programmable unijunction transistor",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Unijunction transistor",
+    "b": "Alloy-junction transistor",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unijunction transistor",
+    "b": "Grown-junction transistor",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unijunction transistor",
+    "b": "Diffused junction transistor",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Programmable unijunction transistor",
+    "b": "Grown-junction transistor",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alloy-junction transistor",
+    "b": "Grown-junction transistor",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Alloy-junction transistor",
+    "b": "Diffused junction transistor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grown-junction transistor",
+    "b": "Diffused junction transistor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ISFET",
+    "b": "chemical field-effect transistor",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tetrode transistor",
+    "b": "pentode transistor",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gate turn-off thyristor",
+    "b": "Emitter turn off thyristor",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "string potentiometer",
+    "b": "motorized potentiometer",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "carbon microphone",
+    "b": "ribbon microphone",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "voltage transformer",
+    "b": "trigger transformer",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "key switch",
+    "b": "rocker switch",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "electric bell",
+    "b": "electrical ballast",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "analogue switch",
+    "b": "analog switch",
+    "score": 2.0,
+    "vetted": "same",
+    "same": true
+   }
+  ]
+ },
+ "_context": {
+  "electronic-component": [
+   "electronic",
+   "circuit",
+   "component"
+  ]
+ }
+}

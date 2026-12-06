@@ -1,0 +1,398 @@
+{
+ "wireless-technology": [
+  {
+   "name": "Wi-Fi",
+   "aliases": [
+    "WiFi",
+    "Wi Fi",
+    "802.11",
+    "IEEE 802.11",
+    "Wireless LAN",
+    "WLAN",
+    "Wi-Fi 7"
+   ],
+   "judge": "off-by-one",
+   "evidence": "LTE-WLAN Aggregation (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [
+    "Bluetooth Classic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Bluetooth (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Bluetooth Low Energy",
+   "aliases": [
+    "BLE",
+    "Bluetooth LE",
+    "Bluetooth Smart"
+   ],
+   "judge": "leak",
+   "evidence": "Bluetooth Low Energy (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "NFC",
+   "aliases": [
+    "Near-field communication",
+    "Near field communication"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Near-field communication (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "RFID",
+   "aliases": [
+    "Radio-frequency identification",
+    "Radio frequency identification"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Radio-frequency identification (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [
+    "ZigBee",
+    "802.15.4",
+    "IEEE 802.15.4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zigbee (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [
+    "ZWave",
+    "Z Wave"
+   ],
+   "judge": "npe",
+   "evidence": "Z-Wave (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Thread",
+   "aliases": [
+    "Thread (network protocol)"
+   ],
+   "judge": "leak",
+   "evidence": "Thread (network protocol) (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "UWB",
+   "aliases": [
+    "Ultra-wideband",
+    "Ultra wideband"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sigfox",
+   "aliases": [
+    "SigFox"
+   ],
+   "judge": "leak",
+   "evidence": "Sigfox (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "DECT",
+   "aliases": [
+    "DECT-2020",
+    "IP-DECT",
+    "CorDECT"
+   ],
+   "judge": "leak",
+   "evidence": "CorDECT (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "LoRa",
+   "aliases": [
+    "Long Range radio"
+   ],
+   "judge": "npe",
+   "evidence": "LoRa (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "LoRaWAN",
+   "aliases": [
+    "LoRa WAN"
+   ],
+   "judge": "race",
+   "evidence": "LoRaWAN (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "IrDA",
+   "aliases": [
+    "Infrared Data Association",
+    "IrMC"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Qi",
+   "aliases": [
+    "Qi (standard)",
+    "Qi wireless charging"
+   ],
+   "judge": "npe",
+   "evidence": "Qi (standard) (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Li-Fi",
+   "aliases": [
+    "LiFi",
+    "Li Fi",
+    "IEEE 802.11bb",
+    "Li-Fi Consortium"
+   ],
+   "judge": "leak",
+   "evidence": "IEEE 802.11bb (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Free-space optical communication",
+   "aliases": [
+    "FSO",
+    "Optical wireless",
+    "Optical wireless communications"
+   ],
+   "judge": "race",
+   "evidence": "Free-space optical communication (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "WiGig",
+   "aliases": [
+    "IEEE 802.11ad",
+    "IEEE 802.11ay",
+    "Wireless Gigabit Alliance"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.11ad (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Weightless",
+   "aliases": [
+    "Weightless (wireless communications)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Weightless (wireless communications) (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "WirelessHART",
+   "aliases": [
+    "Wireless HART",
+    "WiHART"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WirelessHART (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Rezence",
+   "aliases": [
+    "Rezence (wireless charging standard)",
+    "A4WP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rezence (wireless charging standard) (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "MIFARE",
+   "aliases": [
+    "Mifare"
+   ],
+   "judge": "race",
+   "evidence": "MIFARE (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Dedicated short-range communications",
+   "aliases": [
+    "DSRC"
+   ],
+   "judge": "race",
+   "evidence": "Dedicated short-range communications (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "CT1",
+   "aliases": [
+    "CT-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CT1 (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "CT2",
+   "aliases": [
+    "CT-2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CT2 (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "WiSA",
+   "aliases": [
+    "Wireless Speaker and Audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WiSA (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "NearLink",
+   "aliases": [
+    "SparkLink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NearLink (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "IQRF",
+   "aliases": [
+    "IQRF mesh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IQRF (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Mioty",
+   "aliases": [
+    "mioty"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mioty (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "NB-Fi",
+   "aliases": [
+    "NB Fi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NB-Fi (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "HiperMAN",
+   "aliases": [
+    "Hiper MAN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HiperMAN (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "WaveLAN",
+   "aliases": [
+    "Wave LAN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WaveLAN (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Gi-Fi",
+   "aliases": [
+    "GiFi",
+    "Gi Fi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gi-Fi (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "ReFLEX",
+   "aliases": [
+    "REFLEX",
+    "Reflex paging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ReFLEX (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "DataTAC",
+   "aliases": [
+    "Data TAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DataTAC (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Near-field magnetic induction communication",
+   "aliases": [
+    "NFMI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Near-field magnetic induction communication (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Local multipoint distribution service",
+   "aliases": [
+    "LMDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Local multipoint distribution service (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "WREL",
+   "aliases": [
+    "Wireless Resonant Energy Link",
+    "WREL (technology)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WREL (technology) (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "SAE J2954",
+   "aliases": [
+    "J2954"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SAE J2954 (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "RC-5",
+   "aliases": [
+    "RC5",
+    "Philips RC-5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RC-5 (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Power Matters Alliance",
+   "aliases": [
+    "PMA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Power Matters Alliance (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Microwave transmission",
+   "aliases": [
+    "Microwave link",
+    "Microwave point-to-point link"
+   ],
+   "judge": "race",
+   "evidence": "Microwave transmission (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Meteor burst communications",
+   "aliases": [
+    "Meteor scatter communication"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Meteor burst communications (Wikipedia Category:Wireless communication (article titles))"
+  },
+  {
+   "name": "Tropospheric scatter",
+   "aliases": [
+    "Troposcatter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tropospheric scatter (Wikipedia Category:Wireless communication (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "IrDA",
+  "Z-Wave",
+  "Zigbee"
+ ],
+ "bitflip_candidates": [
+  "WREL",
+  "Meteor burst communications",
+  "Gi-Fi"
+ ]
+}

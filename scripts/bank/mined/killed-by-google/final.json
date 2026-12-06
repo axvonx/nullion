@@ -1,0 +1,2412 @@
+{
+ "killed-by-google": [
+  {
+   "name": "Google Reader",
+   "aliases": [
+    "Reader"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google+",
+   "aliases": [
+    "Google Plus"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Stadia",
+   "aliases": [
+    "Google Stadia",
+    "Stadia Controller"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Picasa",
+   "aliases": [
+    "Google Picasa",
+    "Picasa Web Albums"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [
+    "Wave"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Buzz",
+   "aliases": [
+    "Buzz"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Jaiku",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Glass",
+   "aliases": [
+    "Glass"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Talk",
+   "aliases": [
+    "GTalk"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Hangouts",
+   "aliases": [
+    "Hangouts"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Allo",
+   "aliases": [
+    "Allo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Nexus",
+   "aliases": [
+    "Nexus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Notebook",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Answers",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Health",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Play Music",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Podcasts",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iGoogle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Latitude",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Code",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Cloud Print",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Optimize",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Chromecast",
+   "aliases": [
+    "Chromecast"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Jamboard",
+   "aliases": [
+    "Google Jamboard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Cardboard",
+   "aliases": [
+    "Cardboard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Daydream View",
+   "aliases": [
+    "Google Daydream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Clips",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google OnHub",
+   "aliases": [
+    "OnHub"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Search Appliance",
+   "aliases": [
+    "Google Mini"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google TV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Video",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Knol",
+   "aliases": [
+    "Google Knol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Squared",
+   "aliases": [
+    "Squared"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Desktop",
+   "aliases": [
+    "Desktop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Sidewiki",
+   "aliases": [
+    "Sidewiki"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Web Accelerator",
+   "aliases": [
+    "Web Accelerator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Pack",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dodgeball",
+   "aliases": [
+    "Dodgeball (service)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Friend Connect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Lively",
+   "aliases": [
+    "Lively"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Fusion Tables",
+   "aliases": [
+    "Fusion Tables"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Helpouts",
+   "aliases": [
+    "Helpouts"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Moderator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Flu Trends",
+   "aliases": [
+    "Flu Trends"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Currents",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Spaces",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Bulletin",
+   "aliases": [
+    "Bulletin (service)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Offers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Schemer",
+   "aliases": [
+    "Schemer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Chrome Frame",
+   "aliases": [
+    "Chrome Frame"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Code Search",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Blog Search",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Fast Flip",
+   "aliases": [
+    "Fast Flip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google PowerMeter",
+   "aliases": [
+    "PowerMeter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Labs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Dictionary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Script Converter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Hotpot",
+   "aliases": [
+    "Hotpot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Real Estate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GOOG-411",
+   "aliases": [
+    "Google Voice Local Search",
+    "Voice Local Search"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Google SearchWiki",
+   "aliases": [
+    "SearchWiki"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marratech e-Meeting",
+   "aliases": [
+    "Marratech"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Living Stories",
+   "aliases": [
+    "Living Stories"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Mashup Editor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Catalogs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SearchMash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Browser Sync",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Send to Phone",
+   "aliases": [
+    "Send to Phone"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Hello",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Video Marketplace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Deskbar",
+   "aliases": [
+    "Deskbar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Notifier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Building Maker",
+   "aliases": [
+    "Building Maker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Map Maker",
+   "aliases": [
+    "Map Maker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Maps Engine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Earth Enterprise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Swiffy",
+   "aliases": [
+    "Swiffy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trendalyzer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Gesture Search",
+   "aliases": [
+    "Gesture Search"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Hands Free",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Compare",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Showtimes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MyTracks",
+   "aliases": [
+    "Google My Tracks"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wildfire by Google",
+   "aliases": [
+    "Wildfire"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BebaPay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Questions and Answers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quickoffice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meebo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Picnik",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Slide.com",
+   "aliases": [
+    "Slide"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMS Search",
+   "aliases": [
+    "Google SMS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Insights for Search",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Listen",
+   "aliases": [
+    "Listen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BumpTop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Website Optimizer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gears",
+   "aliases": [
+    "Google Gears"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Cloud IoT Core",
+   "aliases": [
+    "IoT Core"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Tables",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Sky",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VPN by Google One",
+   "aliases": [
+    "Google One VPN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dropcam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nest Secure",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Keen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Earth View",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Album Archive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Code Competitions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grasshopper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Now Launcher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jacquard",
+   "aliases": [
+    "Project Jacquard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "YouTube Originals",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Surveys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Assistant Snapshot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cameos on Google",
+   "aliases": [
+    "Google Cameos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Android Things",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Bookmarks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tour Builder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Poly",
+   "aliases": [
+    "Google Poly"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tour Creator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timely",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Go Links",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google App Maker",
+   "aliases": [
+    "App Maker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Station",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hire by Google",
+   "aliases": [
+    "Google Hire"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Password Checkup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shoelace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neighbourly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Material Theme Editor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fiber TV",
+   "aliases": [
+    "Google Fiber TV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "One Today",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Androidify",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Pinyin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mr. Jingles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Jump",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Touring Bird",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Correlate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Native Client",
+   "aliases": [
+    "NaCl",
+    "Native Client",
+    "PNaCl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Datally",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Build with Chrome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "City Tours",
+   "aliases": [
+    "Google City Tours"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joga Bonito",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visigami",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quick Search Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Domains",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Project Ara",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Toolbar for Firefox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Earth Plugin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Pixel Pass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blogger Web Comments",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Dashboard Widgets for Mac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Google Duo",
+   "aliases": [
+    "Duo"
+   ],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "Tango",
+   "aliases": [
+    "Project Tango",
+    "Tango (platform)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Firebase Dynamic Links",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Universal Analytics",
+   "aliases": [
+    "Google Universal Analytics"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "YouTube for Wii U",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Works with Nest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YouTube Leanback",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Google Reader",
+    "b": "Google+",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Reader",
+    "b": "Gears",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Stadia",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Picasa",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Wave",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Buzz",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Glass",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Talk",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Hangouts",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Allo",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Nexus",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Notebook",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Answers",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Health",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Play Music",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Podcasts",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Latitude",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Code",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Cloud Print",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Optimize",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Chromecast",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Jamboard",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Cardboard",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Daydream View",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Clips",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google OnHub",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Search Appliance",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google TV",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Video",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Knol",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Squared",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Desktop",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Sidewiki",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Web Accelerator",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Pack",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Friend Connect",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Lively",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Fusion Tables",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Helpouts",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Moderator",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Flu Trends",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Currents",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Spaces",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Bulletin",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Offers",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Schemer",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Chrome Frame",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Code Search",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Blog Search",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Fast Flip",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google PowerMeter",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Labs",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Dictionary",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Script Converter",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Hotpot",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Real Estate",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "GOOG-411",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google SearchWiki",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Living Stories",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Mashup Editor",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Catalogs",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Browser Sync",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Send to Phone",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Hello",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Video Marketplace",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Deskbar",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Notifier",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Building Maker",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Map Maker",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Maps Engine",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Earth Enterprise",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Swiffy",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Gesture Search",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Hands Free",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Compare",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Showtimes",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "MyTracks",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Wildfire by Google",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Questions and Answers",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "SMS Search",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Insights for Search",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Listen",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Website Optimizer",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Gears",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Cloud IoT Core",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Tables",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Sky",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "VPN by Google One",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Earth View",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Album Archive",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Code Competitions",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Now Launcher",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Surveys",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Assistant Snapshot",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Cameos on Google",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Bookmarks",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Poly",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Go Links",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google App Maker",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Station",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Hire by Google",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Fiber TV",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Pinyin",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Jump",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Correlate",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Native Client",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "City Tours",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Domains",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Toolbar for Firefox",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Earth Plugin",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Pixel Pass",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Duo",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Universal Analytics",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stadia",
+    "b": "Google Station",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Picasa",
+    "b": "Google Podcasts",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Picasa",
+    "b": "Google Spaces",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Picasa",
+    "b": "Cameos on Google",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Wave",
+    "b": "Google TV",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Wave",
+    "b": "Google Video",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Glass",
+    "b": "Google Answers",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Glass",
+    "b": "Google Labs",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Glass",
+    "b": "SMS Search",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Glass",
+    "b": "Gears",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Glass",
+    "b": "Google Go Links",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Glass",
+    "b": "Google Pixel Pass",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Talk",
+    "b": "Google Allo",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Talk",
+    "b": "Google TV",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Talk",
+    "b": "Google Pack",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Talk",
+    "b": "Google Catalogs",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Talk",
+    "b": "MyTracks",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Talk",
+    "b": "Google Tables",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Hangouts",
+    "b": "Google Helpouts",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Allo",
+    "b": "Google Catalogs",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Allo",
+    "b": "Google Hello",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Nexus",
+    "b": "Nexus Q",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Nexus",
+    "b": "Google Answers",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Answers",
+    "b": "Google Questions and Answers",
+    "score": 1.86,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Answers",
+    "b": "Gears",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Health",
+    "b": "Google Helpouts",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Health",
+    "b": "Google Hello",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code",
+    "b": "Google Video",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code",
+    "b": "Google Code Search",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Code",
+    "b": "Google Compare",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code",
+    "b": "Google Code Competitions",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Optimize",
+    "b": "Google Notifier",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Optimize",
+    "b": "Google Showtimes",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Optimize",
+    "b": "Google Website Optimizer",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Chromecast",
+    "b": "Google Chrome Frame",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jamboard",
+    "b": "Google Cardboard",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Clips",
+    "b": "Google Labs",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Clips",
+    "b": "Google Listen",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Clips",
+    "b": "Google Go Links",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Search Appliance",
+    "b": "Google Code Search",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Search Appliance",
+    "b": "Google Blog Search",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Search Appliance",
+    "b": "Google Gesture Search",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Search Appliance",
+    "b": "Google Insights for Search",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Search Appliance",
+    "b": "Google Pinyin",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Search Appliance",
+    "b": "Google Domains",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google TV",
+    "b": "Fiber TV",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Video",
+    "b": "Google Desktop",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Video",
+    "b": "Google Video Marketplace",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Video",
+    "b": "Hire by Google",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Video",
+    "b": "Google Duo",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Knol",
+    "b": "Poly",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Squared",
+    "b": "Google Surveys",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Desktop",
+    "b": "Google Deskbar",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Sidewiki",
+    "b": "Google SearchWiki",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Pack",
+    "b": "Google Spaces",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Pack",
+    "b": "Google Map Maker",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Pack",
+    "b": "MyTracks",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Pack",
+    "b": "Google App Maker",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Lively",
+    "b": "Google Listen",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Fusion Tables",
+    "b": "Google Tables",
+    "score": 1.78,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Helpouts",
+    "b": "Google Hotpot",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Helpouts",
+    "b": "Google Hello",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Flu Trends",
+    "b": "Google Currents",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Currents",
+    "b": "Google Correlate",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Spaces",
+    "b": "SMS Search",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Spaces",
+    "b": "Google Tables",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Offers",
+    "b": "Google Notifier",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Offers",
+    "b": "Gears",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code Search",
+    "b": "Google Blog Search",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code Search",
+    "b": "Google SearchWiki",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code Search",
+    "b": "Google Deskbar",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code Search",
+    "b": "Google Gesture Search",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code Search",
+    "b": "Google Insights for Search",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Code Search",
+    "b": "Google Code Competitions",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Blog Search",
+    "b": "Google SearchWiki",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Blog Search",
+    "b": "Google Gesture Search",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Blog Search",
+    "b": "Google Insights for Search",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Labs",
+    "b": "Gears",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Labs",
+    "b": "Google Tables",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Real Estate",
+    "b": "Google Correlate",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Catalogs",
+    "b": "Google Tables",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Catalogs",
+    "b": "Cameos on Google",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Hello",
+    "b": "Hire by Google",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Deskbar",
+    "b": "Gears",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Building Maker",
+    "b": "Google Map Maker",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Building Maker",
+    "b": "Google App Maker",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Map Maker",
+    "b": "Google App Maker",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Earth Enterprise",
+    "b": "Google Earth View",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Earth Enterprise",
+    "b": "Google Earth Plugin",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Swiffy",
+    "b": "Google Sky",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Gesture Search",
+    "b": "Google Insights for Search",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Showtimes",
+    "b": "SMS Search",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wildfire by Google",
+    "b": "Hire by Google",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMS Search",
+    "b": "Google Sky",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Tables",
+    "b": "Cameos on Google",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Earth View",
+    "b": "Google Earth Plugin",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Go Links",
+    "b": "Google Domains",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "killed-by-google": [
+   "Google"
+  ]
+ }
+}

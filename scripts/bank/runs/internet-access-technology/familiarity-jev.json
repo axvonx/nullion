@@ -1,0 +1,282 @@
+{
+ "dial-up": {
+  "score": 5.06,
+  "confidence": 0.45
+ },
+ "DSL": {
+  "score": 5.03,
+  "confidence": 0.48
+ },
+ "fibre": {
+  "score": 5.19,
+  "confidence": 0.55
+ },
+ "satellite": {
+  "score": 4.55,
+  "confidence": 0.48
+ },
+ "5G": {
+  "score": 4.89,
+  "confidence": 0.51
+ },
+ "cable": {
+  "score": 5.43,
+  "confidence": 0.64
+ },
+ "ADSL": {
+  "score": 4.16,
+  "confidence": 0.42
+ },
+ "Wi-Fi": {
+  "score": 6.35,
+  "confidence": 0.69
+ },
+ "4G": {
+  "score": 4.85,
+  "confidence": 0.38
+ },
+ "Ethernet": {
+  "score": 5.06,
+  "confidence": 0.46
+ },
+ "3G": {
+  "score": 4.54,
+  "confidence": 0.45
+ },
+ "WiMAX": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "2G": {
+  "score": 3.21,
+  "confidence": 0.24
+ },
+ "ISDN": {
+  "score": 2.2,
+  "confidence": 0.56
+ },
+ "VDSL": {
+  "score": 2.35,
+  "confidence": 0.6
+ },
+ "DOCSIS": {
+  "score": 2.12,
+  "confidence": 0.48
+ },
+ "FTTH": {
+  "score": 3.36,
+  "confidence": 0.54
+ },
+ "Starlink": {
+  "score": 4.32,
+  "confidence": 0.5
+ },
+ "fixed wireless": {
+  "score": 2.23,
+  "confidence": 0.64
+ },
+ "PON": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "GPON": {
+  "score": 1.53,
+  "confidence": 0.62
+ },
+ "FTTx": {
+  "score": 3.03,
+  "confidence": 0.6
+ },
+ "UMTS": {
+  "score": 2.03,
+  "confidence": 0.45
+ },
+ "broadband over power lines": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "Leased line": {
+  "score": 2.77,
+  "confidence": 0.64
+ },
+ "G.fast": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "HSPA": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "FTTC": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "Metro Ethernet": {
+  "score": 1.78,
+  "confidence": 0.55
+ },
+ "HFC": {
+  "score": 2.13,
+  "confidence": 0.62
+ },
+ "FTTB": {
+  "score": 1.92,
+  "confidence": 0.49
+ },
+ "SDSL": {
+  "score": 2.06,
+  "confidence": 0.62
+ },
+ "EV-DO": {
+  "score": 1.63,
+  "confidence": 0.57
+ },
+ "WiBro": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "VSAT": {
+  "score": 1.9,
+  "confidence": 0.52
+ },
+ "Amazon Leo": {
+  "score": 1.66,
+  "confidence": 0.55
+ },
+ "Ethernet in the first mile": {
+  "score": 1.01,
+  "confidence": 0.64
+ },
+ "Wireless local loop": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "HDSL": {
+  "score": 1.22,
+  "confidence": 0.68
+ },
+ "RADSL": {
+  "score": 1.86,
+  "confidence": 0.5
+ },
+ "SHDSL": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "IDSL": {
+  "score": 1.82,
+  "confidence": 0.49
+ },
+ "MSDSL": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "Uni-DSL": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "1-Meg Modem": {
+  "score": 2.23,
+  "confidence": 0.21
+ },
+ "Long Reach Ethernet": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "CDPD": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Ricochet": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Project Loon": {
+  "score": 1.73,
+  "confidence": 0.58
+ },
+ "FTTN": {
+  "score": 1.86,
+  "confidence": 0.52
+ },
+ "FTTLA": {
+  "score": 0.88,
+  "confidence": 0.59
+ },
+ "FTTO": {
+  "score": 1.38,
+  "confidence": 0.62
+ },
+ "FTTE": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "RFoG": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "10G-EPON": {
+  "score": 0.92,
+  "confidence": 0.67
+ },
+ "10G-PON": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "NG-PON2": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "HiperMAN": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "IEEE 802.20": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "white space internet": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "Teledesic": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "Guowang": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "Qianfan": {
+  "score": 0.76,
+  "confidence": 0.65
+ },
+ "BGAN": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "G.lite": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "EPoC": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "BPON": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "EPON": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "READSL2": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Switched 56": {
+  "score": 0.44,
+  "confidence": 0.8
+ }
+}

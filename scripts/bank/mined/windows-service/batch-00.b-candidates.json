@@ -1,0 +1,409 @@
+{
+ "windows-service": [
+  {
+   "name": "Windows Audio",
+   "aliases": [
+    "audiosrv"
+   ],
+   "judge": "leak",
+   "evidence": "audiosrv (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Computer Browser",
+   "aliases": [
+    "Browser service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Browser service (Wikipedia Category:Windows services (article titles))"
+  },
+  {
+   "name": "DCOM Server Process Launcher",
+   "aliases": [
+    "dcomlaunch"
+   ],
+   "judge": "race",
+   "evidence": "dcomlaunch (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "DHCP Client",
+   "aliases": [
+    "dhcpcsvc"
+   ],
+   "judge": "leak",
+   "evidence": "dhcpcsvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "DNS Client",
+   "aliases": [
+    "dnsrslvr",
+    "Dnscache"
+   ],
+   "judge": "leak",
+   "evidence": "dnsrslvr (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Event Log",
+   "aliases": [
+    "eventlog",
+    "Windows Event Log"
+   ],
+   "judge": "off-by-one",
+   "evidence": "eventlog (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Netlogon",
+   "aliases": [
+    "netlogon"
+   ],
+   "judge": "leak",
+   "evidence": "netlogon (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Remote Procedure Call (RPC)",
+   "aliases": [
+    "rpcss",
+    "RpcSs"
+   ],
+   "judge": "off-by-one",
+   "evidence": "rpcss (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Task Scheduler",
+   "aliases": [
+    "schedsvc",
+    "Windows Task Scheduler",
+    "Schedule"
+   ],
+   "judge": "npe",
+   "evidence": "schedsvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Secondary Logon",
+   "aliases": [
+    "seclogon"
+   ],
+   "judge": "race",
+   "evidence": "seclogon (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Server",
+   "aliases": [
+    "srvsvc",
+    "LanmanServer"
+   ],
+   "judge": "leak",
+   "evidence": "srvsvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Telnet",
+   "aliases": [
+    "telnetd",
+    "TlntSvr"
+   ],
+   "judge": "race",
+   "evidence": "telnetd (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Plug and Play",
+   "aliases": [
+    "umpnpmgr",
+    "PlugPlay"
+   ],
+   "judge": "leak",
+   "evidence": "umpnpmgr (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Windows Time",
+   "aliases": [
+    "w32time",
+    "W32Time"
+   ],
+   "judge": "off-by-one",
+   "evidence": "w32time (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Workstation",
+   "aliases": [
+    "wkssvc",
+    "LanmanWorkstation"
+   ],
+   "judge": "leak",
+   "evidence": "wkssvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "WLAN AutoConfig",
+   "aliases": [
+    "wlansvc",
+    "WlanSvc"
+   ],
+   "judge": "race",
+   "evidence": "wlansvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Windows Management Instrumentation",
+   "aliases": [
+    "wmisvc",
+    "WMI",
+    "Winmgmt"
+   ],
+   "judge": "leak",
+   "evidence": "wmisvc (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Windows Update",
+   "aliases": [
+    "wuauserv"
+   ],
+   "judge": "off-by-one",
+   "evidence": "wuauserv (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Simple TCP/IP Services",
+   "aliases": [
+    "tcpsvcs",
+    "SimpleTCP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tcpsvcs (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "Shell Hardware Detection",
+   "aliases": [
+    "shsvcs",
+    "ShellHWDetection"
+   ],
+   "judge": "race",
+   "evidence": "shsvcs (reactos/reactos/base/services (dir names))"
+  },
+  {
+   "name": "BITS",
+   "aliases": [
+    "Background Intelligent Transfer Service"
+   ],
+   "judge": "npe",
+   "evidence": "Background Intelligent Transfer Service (Wikipedia Category:Windows services (article titles))"
+  },
+  {
+   "name": "Multimedia Class Scheduler Service",
+   "aliases": [
+    "MMCSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multimedia Class Scheduler Service (Wikipedia Category:Windows services (article titles))"
+  },
+  {
+   "name": "Messenger",
+   "aliases": [
+    "Windows Messenger service",
+    "Microsoft Messenger service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Messenger service (Wikipedia Category:Windows services (article titles))"
+  },
+  {
+   "name": "Wireless Zero Configuration",
+   "aliases": [
+    "WZCSVC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wireless Zero Configuration (Wikipedia Category:Windows services (article titles))"
+  },
+  {
+   "name": "Volume Shadow Copy",
+   "aliases": [
+    "Shadow Copy",
+    "VSS"
+   ],
+   "judge": "leak",
+   "evidence": "Shadow Copy (Wikipedia Category:Windows services (article titles))"
+  },
+  {
+   "name": "Application Layer Gateway Service",
+   "aliases": [
+    "Application-level gateway",
+    "ALG"
+   ],
+   "judge": "race",
+   "evidence": "Application-level gateway (Wikipedia Category:Windows services (article titles))"
+  },
+  {
+   "name": "Windows Error Reporting Service",
+   "aliases": [
+    "Windows Error Reporting",
+    "WerSvc"
+   ],
+   "judge": "race",
+   "evidence": "Windows Error Reporting (Wikipedia Category:Windows services (article titles))"
+  },
+  {
+   "name": "Indexing Service",
+   "aliases": [
+    "CiSvc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Indexing Service (Wikipedia Category:Windows communication and services (article titles))"
+  },
+  {
+   "name": "Internet Connection Sharing",
+   "aliases": [
+    "ICS",
+    "SharedAccess"
+   ],
+   "judge": "leak",
+   "evidence": "Internet Connection Sharing (Wikipedia Category:Windows communication and services (article titles))"
+  },
+  {
+   "name": "Link-Layer Topology Discovery Mapper",
+   "aliases": [
+    "Link Layer Topology Discovery",
+    "LLTDSVC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Link Layer Topology Discovery (Wikipedia Category:Windows communication and services (article titles))"
+  },
+  {
+   "name": "SSDP Discovery",
+   "aliases": [
+    "Simple Service Discovery Protocol",
+    "SSDPSRV"
+   ],
+   "judge": "race",
+   "evidence": "Simple Service Discovery Protocol (Wikipedia Category:Windows communication and services (article titles))"
+  },
+  {
+   "name": "Remote Desktop Services",
+   "aliases": [
+    "TermService"
+   ],
+   "judge": "leak",
+   "evidence": "Remote Desktop Services (Wikipedia Category:Windows communication and services (article titles))"
+  },
+  {
+   "name": "Windows Search",
+   "aliases": [
+    "WSearch"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Search (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Firewall",
+   "aliases": [
+    "Windows Defender Firewall",
+    "mpssvc"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Firewall (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Installer",
+   "aliases": [
+    "msiserver"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Installer (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Remote Management",
+   "aliases": [
+    "WinRM"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Remote Management (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "File Replication Service",
+   "aliases": [
+    "NtFrs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "File Replication Service (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Encrypting File System",
+   "aliases": [
+    "EFS"
+   ],
+   "judge": "race",
+   "evidence": "Encrypting File System (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Microsoft Distributed Transaction Coordinator",
+   "aliases": [
+    "MSDTC"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Distributed Transaction Coordinator (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Image Acquisition",
+   "aliases": [
+    "stisvc"
+   ],
+   "judge": "race",
+   "evidence": "Windows Image Acquisition (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Windows Push Notifications Service",
+   "aliases": [
+    "Windows Push Notification Service",
+    "WpnService"
+   ],
+   "judge": "race",
+   "evidence": "Windows Push Notification Service (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Logical Disk Manager",
+   "aliases": [
+    "dmserver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Logical Disk Manager (Wikipedia Category:Windows components (article titles))"
+  },
+  {
+   "name": "Virtual Disk",
+   "aliases": [
+    "Virtual Disk Service",
+    "vds"
+   ],
+   "judge": "race",
+   "evidence": "2  virtual disk service (src/win32 (head nouns: Service, Services, Manager))"
+  },
+  {
+   "name": "Windows Connection Manager",
+   "aliases": [
+    "Wcmsvc"
+   ],
+   "judge": "race",
+   "evidence": "2  windows connection manager (src/win32 (head nouns: Service, Services, Manager))"
+  },
+  {
+   "name": "Network List Service",
+   "aliases": [
+    "Network List Manager",
+    "netprofm"
+   ],
+   "judge": "race",
+   "evidence": "2  network list manager (src/win32 (head nouns: Service, Services, Manager))"
+  },
+  {
+   "name": "Microsoft Defender Antivirus Service",
+   "aliases": [
+    "Windows Defender",
+    "WinDefend"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Messenger",
+  "Indexing Service",
+  "Telnet"
+ ],
+ "bitflip_candidates": [
+  "Multimedia Class Scheduler Service",
+  "Link-Layer Topology Discovery Mapper",
+  "Application Layer Gateway Service"
+ ]
+}

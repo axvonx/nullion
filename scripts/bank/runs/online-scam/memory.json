@@ -1,0 +1,720 @@
+{
+ "subkinds": [
+  {
+   "name": "phishing and its variants",
+   "answers": [
+    {
+     "name": "phishing",
+     "aliases": [
+      "phish",
+      "phishing scam",
+      "phishing email"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "spear phishing",
+     "aliases": [
+      "spearphishing",
+      "spear-phishing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "smishing",
+     "aliases": [
+      "sms phishing",
+      "text message phishing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "vishing",
+     "aliases": [
+      "voice phishing",
+      "phone phishing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "whaling",
+     "aliases": [
+      "whale phishing",
+      "whaling attack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "quishing",
+     "aliases": [
+      "qr phishing",
+      "qr code phishing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pharming",
+     "aliases": [
+      "dns pharming"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "clone phishing",
+     "aliases": [
+      "email cloning phishing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "angler phishing",
+     "aliases": [
+      "social media phishing",
+      "angler scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "callback phishing",
+     "aliases": [
+      "tOAD",
+      "telephone-oriented attack delivery",
+      "phone callback scam"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Phishing",
+     "why": "phishing variants and related terms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Social engineering (security)",
+     "why": "social engineering scam types"
+    }
+   ]
+  },
+  {
+   "name": "advance-fee fraud",
+   "answers": [
+    {
+     "name": "419 scam",
+     "aliases": [
+      "nigerian prince",
+      "nigerian scam",
+      "419 email scam",
+      "advance-fee fraud",
+      "advance fee scam",
+      "nigerian prince scam"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "lottery scam",
+     "aliases": [
+      "fake lottery scam",
+      "lottery fraud",
+      "sweepstakes scam"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "inheritance scam",
+     "aliases": [
+      "fake inheritance scam",
+      "inheritance fraud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fake loan scam",
+     "aliases": [
+      "loan scam",
+      "advance fee loan scam",
+      "loan fraud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Spanish prisoner",
+     "aliases": [
+      "spanish prisoner scam",
+      "spanish prisoner trick"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "black money scam",
+     "aliases": [
+      "wash-wash scam",
+      "black dollar scam"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Advance-fee fraud",
+     "why": "advance-fee scam types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Confidence tricks",
+     "why": "named confidence tricks"
+    }
+   ]
+  },
+  {
+   "name": "relationship and trust cons",
+   "answers": [
+    {
+     "name": "romance scam",
+     "aliases": [
+      "dating scam",
+      "online dating scam",
+      "love scam",
+      "sweetheart scam"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "catfishing",
+     "aliases": [
+      "catfish",
+      "catfish scam"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pig butchering",
+     "aliases": [
+      "pig butchering scam",
+      "sha zhu pan",
+      "romance baiting"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "grandparent scam",
+     "aliases": [
+      "emergency scam",
+      "family emergency scam",
+      "grandma scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sextortion",
+     "aliases": [
+      "sextortion scam",
+      "webcam blackmail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "military romance scam",
+     "aliases": [
+      "soldier romance scam",
+      "fake soldier scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "virtual kidnapping scam",
+     "aliases": [
+      "virtual kidnapping",
+      "fake kidnapping scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hi Mum scam",
+     "aliases": [
+      "hi mum",
+      "hi dad scam",
+      "whatsapp family scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wrong number scam",
+     "aliases": [
+      "wrong number text scam",
+      "wrong number text"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Confidence tricks",
+     "why": "trust cons"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptocurrency scams",
+     "why": "pig butchering and crypto relationship cons"
+    }
+   ]
+  },
+  {
+   "name": "impersonation and support scams",
+   "answers": [
+    {
+     "name": "tech support scam",
+     "aliases": [
+      "technical support scam",
+      "microsoft support scam",
+      "fake tech support"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "government impersonation scam",
+     "aliases": [
+      "government impersonator scam",
+      "government scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CEO fraud",
+     "aliases": [
+      "ceo scam",
+      "executive impersonation",
+      "boss scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "business email compromise",
+     "aliases": [
+      "BEC",
+      "bec scam",
+      "email account compromise"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bank impersonation scam",
+     "aliases": [
+      "bank scam",
+      "bank fraud call",
+      "fake bank call"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IRS scam",
+     "aliases": [
+      "tax scam",
+      "irs impersonation scam",
+      "tax office scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "package delivery scam",
+     "aliases": [
+      "parcel scam",
+      "delivery scam",
+      "fake delivery text",
+      "courier scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pretexting",
+     "aliases": [
+      "pretext scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vendor email compromise",
+     "aliases": [
+      "VEC",
+      "supplier email compromise"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "safe account scam",
+     "aliases": [
+      "safe account fraud",
+      "fake safe account scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "authorised push payment fraud",
+     "aliases": [
+      "APP fraud",
+      "authorized push payment fraud",
+      "push payment scam"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Social engineering (security)",
+     "why": "impersonation techniques"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet fraud",
+     "why": "online fraud types"
+    }
+   ]
+  },
+  {
+   "name": "account and identity takeover",
+   "answers": [
+    {
+     "name": "identity theft",
+     "aliases": [
+      "id theft",
+      "identity fraud"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SIM swapping",
+     "aliases": [
+      "sim swap",
+      "sim swap scam",
+      "sim hijacking",
+      "sim jacking"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "account takeover scam",
+     "aliases": [
+      "account takeover",
+      "account takeover fraud",
+      "ATO fraud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "port-out scam",
+     "aliases": [
+      "port out fraud",
+      "number porting fraud",
+      "mobile number porting scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "synthetic identity fraud",
+     "aliases": [
+      "synthetic identity theft",
+      "synthetic id fraud"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Identity theft",
+     "why": "identity theft types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet fraud",
+     "why": "account fraud types"
+    }
+   ]
+  },
+  {
+   "name": "fake offers and giveaways",
+   "answers": [
+    {
+     "name": "fake job scam",
+     "aliases": [
+      "job scam",
+      "fake job offer",
+      "employment scam",
+      "job offer scam"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "online shopping scam",
+     "aliases": [
+      "fake online store",
+      "shopping scam"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fake giveaway",
+     "aliases": [
+      "giveaway scam",
+      "fake prize giveaway",
+      "social media giveaway scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fake shop scam",
+     "aliases": [
+      "fake store scam",
+      "fake website shop",
+      "fake webshop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fake invoice scam",
+     "aliases": [
+      "invoice scam",
+      "fake bill scam",
+      "false invoice scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "task scam",
+     "aliases": [
+      "job task scam",
+      "online task scam",
+      "review scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mystery shopper scam",
+     "aliases": [
+      "secret shopper scam",
+      "mystery shopping scam"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet fraud",
+     "why": "fake offer scam types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Types of fraud",
+     "why": "general fraud types"
+    }
+   ]
+  },
+  {
+   "name": "investment and crypto cons",
+   "answers": [
+    {
+     "name": "Ponzi scheme",
+     "aliases": [
+      "ponzi",
+      "ponzi scam"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pyramid scheme",
+     "aliases": [
+      "pyramid scam",
+      "pyramid selling"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pump and dump",
+     "aliases": [
+      "pump-and-dump",
+      "pump and dump scheme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rug pull",
+     "aliases": [
+      "rugpull",
+      "rug pull scam",
+      "crypto rug pull"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "crypto giveaway scam",
+     "aliases": [
+      "crypto giveaway",
+      "bitcoin giveaway scam",
+      "double your bitcoin scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "affinity fraud",
+     "aliases": [
+      "affinity scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "boiler room scam",
+     "aliases": [
+      "boiler room fraud",
+      "boiler room"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "binary options scam",
+     "aliases": [
+      "binary options fraud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "address poisoning",
+     "aliases": [
+      "address poisoning scam",
+      "crypto address poisoning"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "exit scam",
+     "aliases": [
+      "crypto exit scam"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cryptocurrency scams",
+     "why": "crypto scam types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ponzi schemes",
+     "why": "Ponzi schemes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Pyramid schemes",
+     "why": "pyramid schemes"
+    }
+   ]
+  },
+  {
+   "name": "marketplace and payment fraud",
+   "answers": [
+    {
+     "name": "overpayment scam",
+     "aliases": [
+      "overpayment fraud",
+      "fake check scam",
+      "fake cheque scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "escrow scam",
+     "aliases": [
+      "fake escrow scam",
+      "escrow fraud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "non-delivery scam",
+     "aliases": [
+      "non delivery scam",
+      "non-delivery fraud",
+      "failure to deliver scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fake charity scam",
+     "aliases": [
+      "charity scam",
+      "charity fraud",
+      "fake donation scam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "card-not-present fraud",
+     "aliases": [
+      "CNP fraud",
+      "card not present fraud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rental scam",
+     "aliases": [
+      "fake rental listing",
+      "rental listing scam",
+      "apartment rental scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "gift card scam",
+     "aliases": [
+      "gift card fraud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "chargeback fraud",
+     "aliases": [
+      "friendly fraud",
+      "chargeback scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "reshipping scam",
+     "aliases": [
+      "reshipper scam",
+      "package reshipping scam"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "crowdfunding scam",
+     "aliases": [
+      "crowdfunding fraud",
+      "fake fundraiser scam"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet fraud",
+     "why": "marketplace fraud types"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Types of fraud",
+     "why": "payment fraud types"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

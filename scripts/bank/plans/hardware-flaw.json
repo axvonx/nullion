@@ -1,0 +1,80 @@
+{
+ "heads": [
+  "erratum",
+  "errata",
+  "bug",
+  "flaw",
+  "bumpgate",
+  "gate"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/illumos-gate",
+  "src/llvm",
+  "src/linux-admin-guide",
+  "src/mame"
+ ],
+ "wiki": [
+  "Category:Hardware bugs"
+ ],
+ "wikilist": [
+  "Xbox 360 technical problems"
+ ],
+ "context": [
+  "erratum",
+  "errata",
+  "hardware bug",
+  "silicon",
+  "defect",
+  "recall"
+ ],
+ "covers": {
+  "CPU and chip errata": [
+   "Category:Hardware bugs",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/illumos-gate",
+   "src/llvm",
+   "src/linux-admin-guide"
+  ],
+  "Solder, packaging and thermal failures": [
+   "Category:Hardware bugs",
+   "Xbox 360 technical problems",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Battery and power faults": [
+   "Category:Hardware bugs",
+   "kernel",
+   "src/linux",
+   "src/xnu"
+  ],
+  "Mechanical and structural flaws": [
+   "Category:Hardware bugs",
+   "Xbox 360 technical problems",
+   "kernel",
+   "src/linux",
+   "src/mame"
+  ],
+  "Radio and antenna design flaws": [
+   "Category:Hardware bugs",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "Memory and storage cell flaws": [
+   "Category:Hardware bugs",
+   "kernel",
+   "src/linux",
+   "src/freebsd",
+   "src/illumos-gate",
+   "src/linux-admin-guide"
+  ]
+ }
+}

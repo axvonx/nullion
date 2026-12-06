@@ -1,0 +1,189 @@
+[
+ {
+  "name": "DefaultBinder",
+  "a": {
+   "name": "DefaultBinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultBinder (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "LoaderOptimizationAttribute",
+  "a": {
+   "name": "LoaderOptimizationAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LoaderOptimizationAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TaskAsyncEnumerableExtensions",
+  "a": {
+   "name": "TaskAsyncEnumerableExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TaskAsyncEnumerableExtensions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SpanLineEnumerator",
+  "a": {
+   "name": "SpanLineEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpanLineEnumerator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SpanRuneEnumerator",
+  "a": {
+   "name": "SpanRuneEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpanRuneEnumerator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "StringRuneEnumerator",
+  "a": {
+   "name": "StringRuneEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StringRuneEnumerator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PosixSignalContext",
+  "a": {
+   "name": "PosixSignalContext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PosixSignalContext (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ComImportAttribute",
+  "a": {
+   "name": "ComImportAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComImportAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DefaultParameterValueAttribute",
+  "a": {
+   "name": "DefaultParameterValueAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultParameterValueAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DispIdAttribute",
+  "a": {
+   "name": "DispIdAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DispIdAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HttpRequestOptionsKey",
+  "a": {
+   "name": "HttpRequestOptionsKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HttpRequestOptionsKey (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SocketInformation",
+  "a": {
+   "name": "SocketInformation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketInformation (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SocketReceiveFromResult",
+  "a": {
+   "name": "SocketReceiveFromResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketReceiveFromResult (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SocketReceiveMessageFromResult",
+  "a": {
+   "name": "SocketReceiveMessageFromResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketReceiveMessageFromResult (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UdpReceiveResult",
+  "a": {
+   "name": "UdpReceiveResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UdpReceiveResult (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "StringNormalizationExtensions",
+  "a": null,
+  "b": {
+   "name": "StringNormalizationExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StringNormalizationExtensions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TupleExtensions",
+  "a": null,
+  "b": {
+   "name": "TupleExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TupleExtensions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

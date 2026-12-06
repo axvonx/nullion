@@ -1,0 +1,122 @@
+{
+ "isp": [
+  {
+   "name": "Airtel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dialog has acquired Airtel on 27 June 2024. (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  {
+   "name": "Etisalat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hutch has acquired Etisalat on 30 November 2018. (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  {
+   "name": "Virgin Mobile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Virgin Mobile (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "Dialog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dialog discontinued its 3G service on 15 November 2023. (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  {
+   "name": "Hutch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hutch has acquired Etisalat on 30 November 2018. (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  {
+   "name": "Smile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Smile (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "Warid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Warid (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "Contact Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Contact Mobile (using One NZ) (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  {
+   "name": "Rocket Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocket Mobile (using One NZ) (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  {
+   "name": "Kiwi Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kiwi Mobile (using 2degrees) (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  {
+   "name": "Mighty Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mighty Mobile (using One NZ) (Wikipedia page: List of mobile network operators of the Asia Pacific region (list entries))"
+  },
+  {
+   "name": "BBcom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BBcom (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "YooMee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YooMee (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "Friendi Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Friendi Mobile (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "Renna Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Renna Mobile (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "Rwandatel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rwandatel (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "Comium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Comium (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  },
+  {
+   "name": "GreenN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GreenN (Wikipedia page: List of mobile network operators of the Middle East and Africa (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Virgin Mobile",
+  "Airtel",
+  "Etisalat"
+ ],
+ "bitflip_candidates": [
+  "Comium",
+  "Rwandatel",
+  "Kiwi Mobile"
+ ]
+}

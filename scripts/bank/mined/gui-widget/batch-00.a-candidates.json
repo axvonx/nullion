@@ -1,0 +1,851 @@
+{
+ "gui-widget": [
+  {
+   "name": "button",
+   "aliases": [
+    "push button",
+    "command button"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Button (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "checkbox",
+   "aliases": [
+    "check box",
+    "tick box"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Checkbox (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "radio button",
+   "aliases": [
+    "option button"
+   ],
+   "judge": "npe",
+   "evidence": "Radio button (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "slider",
+   "aliases": [
+    "trackbar"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Slider (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "range slider",
+   "aliases": [
+    "dual slider"
+   ],
+   "judge": "race",
+   "evidence": "range_slider (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "scroll bar",
+   "aliases": [
+    "scrollbar"
+   ],
+   "judge": "off-by-one",
+   "evidence": "darkScrollbar (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "menu",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Menu (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "menu bar",
+   "aliases": [
+    "menubar"
+   ],
+   "judge": "npe",
+   "evidence": "Menubar (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "context menu",
+   "aliases": [
+    "popup menu",
+    "pop-up menu",
+    "right-click menu",
+    "shortcut menu"
+   ],
+   "judge": "npe",
+   "evidence": "popup_menu (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "pie menu",
+   "aliases": [
+    "radial menu"
+   ],
+   "judge": "race",
+   "evidence": "Pie menu (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "drop-down list",
+   "aliases": [
+    "dropdown",
+    "drop down list",
+    "drop-down menu",
+    "dropdown menu"
+   ],
+   "judge": "npe",
+   "evidence": "dropdown (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "combo box",
+   "aliases": [
+    "combobox"
+   ],
+   "judge": "leak",
+   "evidence": "ComboboxPopover (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "list box",
+   "aliases": [
+    "listbox"
+   ],
+   "judge": "leak",
+   "evidence": "List box (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "tree view",
+   "aliases": [
+    "treeview",
+    "tree control",
+    "outline view"
+   ],
+   "judge": "leak",
+   "evidence": "Tree view (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "progress bar",
+   "aliases": [
+    "progress indicator"
+   ],
+   "judge": "npe",
+   "evidence": "progress_indicator (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "spinner",
+   "aliases": [
+    "spin box",
+    "spinbox"
+   ],
+   "judge": "leak",
+   "evidence": "Spinner (computing) (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "throbber",
+   "aliases": [
+    "activity indicator",
+    "busy indicator",
+    "loading spinner"
+   ],
+   "judge": "race",
+   "evidence": "activity_indicator (flutter/flutter/packages/flutter/lib/src/cupertino (file names))"
+  },
+  {
+   "name": "toolbar",
+   "aliases": [
+    "tool bar"
+   ],
+   "judge": "leak",
+   "evidence": "Toolbar (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "status bar",
+   "aliases": [
+    "statusbar"
+   ],
+   "judge": "leak",
+   "evidence": "Status bar (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "tab",
+   "aliases": [
+    "tab control",
+    "tab bar",
+    "tabbed pane"
+   ],
+   "judge": "npe",
+   "evidence": "Tab (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "dialog",
+   "aliases": [
+    "dialog box",
+    "modal window",
+    "modal dialog"
+   ],
+   "judge": "npe",
+   "evidence": "Dialog (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "tooltip",
+   "aliases": [
+    "screen tip",
+    "screentip"
+   ],
+   "judge": "leak",
+   "evidence": "Tooltip (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "toast",
+   "aliases": [
+    "toast notification"
+   ],
+   "judge": "race",
+   "evidence": "notification (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "snackbar",
+   "aliases": [
+    "snack bar"
+   ],
+   "judge": "race",
+   "evidence": "Snackbar (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "popover",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Popover (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "accordion",
+   "aliases": [
+    "expansion panel",
+    "collapsible panel",
+    "expansion tile"
+   ],
+   "judge": "race",
+   "evidence": "Accordion (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "breadcrumb",
+   "aliases": [
+    "breadcrumbs",
+    "breadcrumb navigation"
+   ],
+   "judge": "race",
+   "evidence": "Breadcrumbs (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "date picker",
+   "aliases": [
+    "datepicker",
+    "calendar picker"
+   ],
+   "judge": "leak",
+   "evidence": "date-picker (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "time picker",
+   "aliases": [
+    "timepicker"
+   ],
+   "judge": "leak",
+   "evidence": "time-picker (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "color picker",
+   "aliases": [
+    "colour picker",
+    "colorpicker"
+   ],
+   "judge": "leak",
+   "evidence": "color-picker (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "ribbon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ribbon (user interface) (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "hamburger menu",
+   "aliases": [
+    "hamburger button"
+   ],
+   "judge": "leak",
+   "evidence": "Hamburger button (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "split button",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Split button – control combining a button (typically invoking some default action) and a drop-down list with related, secondary actions (Wikipedia page: Graphical control element (list entries))"
+  },
+  {
+   "name": "toggle switch",
+   "aliases": [
+    "toggle"
+   ],
+   "judge": "npe",
+   "evidence": "ToggleButton (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "toggle button",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ToggleButton (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "floating action button",
+   "aliases": [
+    "fab"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fab (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "text field",
+   "aliases": [
+    "text box",
+    "textbox",
+    "edit field",
+    "input field",
+    "text input"
+   ],
+   "judge": "npe",
+   "evidence": "TextField (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "text area",
+   "aliases": [
+    "textarea",
+    "multiline text field"
+   ],
+   "judge": "leak",
+   "evidence": "TextareaAutosize (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "password field",
+   "aliases": [
+    "password input"
+   ],
+   "judge": "leak",
+   "evidence": "PasswordInput (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "search box",
+   "aliases": [
+    "search field",
+    "search bar"
+   ],
+   "judge": "leak",
+   "evidence": "search_field (flutter/flutter/packages/flutter/lib/src/cupertino (file names))"
+  },
+  {
+   "name": "masked input",
+   "aliases": [
+    "mask input"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MaskInput (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "pin input",
+   "aliases": [
+    "pin field"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PinInput (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "file chooser",
+   "aliases": [
+    "file picker",
+    "file dialog",
+    "open dialog"
+   ],
+   "judge": "leak",
+   "evidence": "File dialog (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "rating",
+   "aliases": [
+    "star rating"
+   ],
+   "judge": "race",
+   "evidence": "Rating (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "segmented control",
+   "aliases": [
+    "segmented button"
+   ],
+   "judge": "race",
+   "evidence": "SegmentedControl (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "stepper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MobileStepper (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "chip",
+   "aliases": [
+    "pill"
+   ],
+   "judge": "race",
+   "evidence": "Chip (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "badge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Badge (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "avatar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Avatar (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "card",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Card (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "carousel",
+   "aliases": [
+    "image carousel"
+   ],
+   "judge": "leak",
+   "evidence": "carousel (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "bottom sheet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bottom_sheet (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "side sheet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sheet (flutter/flutter/packages/flutter/lib/src/cupertino (file names))"
+  },
+  {
+   "name": "navigation drawer",
+   "aliases": [
+    "drawer",
+    "slide-out menu"
+   ],
+   "judge": "race",
+   "evidence": "Drawer (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "navigation rail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "navigation_rail (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "bottom navigation",
+   "aliases": [
+    "bottom navigation bar",
+    "bottom tab bar"
+   ],
+   "judge": "race",
+   "evidence": "BottomNavigation (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "app bar",
+   "aliases": [
+    "top app bar",
+    "action bar"
+   ],
+   "judge": "race",
+   "evidence": "AppBar (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "speed dial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpeedDial (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "split pane",
+   "aliases": [
+    "splitter",
+    "paned window",
+    "split view"
+   ],
+   "judge": "heisenbug",
+   "evidence": "splitter (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "knob",
+   "aliases": [
+    "rotary knob",
+    "dial"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SpeedDial (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "data grid",
+   "aliases": [
+    "grid view",
+    "datagrid"
+   ],
+   "judge": "leak",
+   "evidence": "Grid view (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "table",
+   "aliases": [
+    "data table"
+   ],
+   "judge": "npe",
+   "evidence": "Table (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "list",
+   "aliases": [
+    "list view"
+   ],
+   "judge": "npe",
+   "evidence": "ImageList (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "label",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FormControlLabel (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "hyperlink",
+   "aliases": [
+    "link"
+   ],
+   "judge": "npe",
+   "evidence": "Link (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "icon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Icon (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "infobar",
+   "aliases": [
+    "info bar"
+   ],
+   "judge": "race",
+   "evidence": "Infobar (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "banner",
+   "aliases": [
+    "notification banner",
+    "alert banner"
+   ],
+   "judge": "leak",
+   "evidence": "banner (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "skeleton screen",
+   "aliases": [
+    "skeleton",
+    "skeleton loader"
+   ],
+   "judge": "race",
+   "evidence": "Skeleton (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "command palette",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Command palette (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "menu extra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Menu extra (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "disclosure triangle",
+   "aliases": [
+    "disclosure widget"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Disclosure widget (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "cycle button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cycle button (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "adjustment handle",
+   "aliases": [
+    "grab handle",
+    "resize handle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Adjustment handle (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "transfer list",
+   "aliases": [
+    "dual list box"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Box (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "cascader",
+   "aliases": [
+    "cascading select"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cascader (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "popconfirm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "popconfirm (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "marquee",
+   "aliases": [
+    "ticker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marquee (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "color swatch",
+   "aliases": [
+    "colour swatch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ColorSwatch (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "compare slider",
+   "aliases": [
+    "before after slider"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CompareSlider (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "magnifier",
+   "aliases": [
+    "loupe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "magnifier (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "refresh indicator",
+   "aliases": [
+    "pull to refresh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "refresh_indicator (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "group box",
+   "aliases": [
+    "fieldset",
+    "groupbox"
+   ],
+   "judge": "race",
+   "evidence": "Fieldset (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "cover flow",
+   "aliases": [
+    "coverflow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cover Flow (Wikipedia Category:Graphical user interface elements (article titles))"
+  },
+  {
+   "name": "taskbar",
+   "aliases": [
+    "task bar"
+   ],
+   "judge": "leak",
+   "evidence": "Taskbar (Wikipedia Category:Graphical user interface elements (article titles))"
+  },
+  {
+   "name": "title bar",
+   "aliases": [
+    "caption bar",
+    "titlebar"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "heads-up display",
+   "aliases": [
+    "hud"
+   ],
+   "judge": "leak",
+   "evidence": "HUD (video games) (Wikipedia Category:Graphical user interface elements (article titles))"
+  },
+  {
+   "name": "health bar",
+   "aliases": [
+    "life bar"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "minimap",
+   "aliases": [
+    "mini map"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "navigation bar",
+   "aliases": [
+    "navbar",
+    "nav bar"
+   ],
+   "judge": "leak",
+   "evidence": "bottom_navigation_bar (flutter/flutter/packages/flutter/lib/src/material (file names))"
+  },
+  {
+   "name": "pagination",
+   "aliases": [
+    "pager"
+   ],
+   "judge": "leak",
+   "evidence": "Pagination (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "timeline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "timeline (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "overflow menu",
+   "aliases": [
+    "kebab menu",
+    "three dots menu"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "action sheet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "wheel picker",
+   "aliases": [
+    "picker wheel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "picker (flutter/flutter/packages/flutter/lib/src/cupertino (file names))"
+  },
+  {
+   "name": "chart",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "gauge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "calendar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "calendar (ant-design/ant-design/components (dir names))"
+  },
+  {
+   "name": "rich text editor",
+   "aliases": [
+    "wysiwyg editor"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "tag input",
+   "aliases": [
+    "tags input",
+    "token field"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TagsInput (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "sidebar",
+   "aliases": [
+    "side panel"
+   ],
+   "judge": "leak",
+   "evidence": "Sidebar (computing) (Wikipedia Category:Graphical control elements (article titles))"
+  },
+  {
+   "name": "divider",
+   "aliases": [
+    "separator"
+   ],
+   "judge": "race",
+   "evidence": "Divider (mui/material-ui/packages/mui-material/src (dir names))"
+  },
+  {
+   "name": "number input",
+   "aliases": [
+    "numeric input",
+    "numeric field"
+   ],
+   "judge": "race",
+   "evidence": "NumberInput (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "color wheel",
+   "aliases": [
+    "colour wheel"
+   ],
+   "judge": "race",
+   "evidence": "ColorWheel (mantinedev/mantine/packages/@mantine/core/src/components (dir names))"
+  },
+  {
+   "name": "list builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "List builder (Wikipedia Category:Graphical control elements (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "throbber",
+  "pie menu",
+  "ribbon"
+ ],
+ "bitflip_candidates": [
+  "menu extra",
+  "cover flow",
+  "cascader"
+ ]
+}

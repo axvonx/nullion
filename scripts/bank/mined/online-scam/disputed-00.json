@@ -1,0 +1,109 @@
+[
+ {
+  "name": "cheque fraud",
+  "a": {
+   "name": "cheque fraud",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cheque fraud (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tarmac scam",
+  "a": {
+   "name": "tarmac scam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tarmac scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Secret Sister",
+  "a": {
+   "name": "Secret Sister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Secret Sister (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "microcap stock fraud",
+  "a": null,
+  "b": {
+   "name": "microcap stock fraud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microcap stock fraud (Wikipedia Category:Spamming (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reloading scam",
+  "a": null,
+  "b": {
+   "name": "reloading scam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Reloading scam (Wikipedia Category:Confidence tricks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "carding",
+  "a": null,
+  "b": {
+   "name": "carding",
+   "aliases": [
+    "carding fraud"
+   ],
+   "judge": "race",
+   "evidence": "Carding (fraud) (Wikipedia Category:Identity theft (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "psychic scam",
+  "a": {
+   "name": "psychic scam",
+   "aliases": [
+    "fortune-telling fraud"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fortune-telling fraud (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bank login scam",
+  "a": null,
+  "b": {
+   "name": "Bank login scam",
+   "aliases": [
+    "bank impersonation scam"
+   ],
+   "judge": "npe",
+   "evidence": "Bank login scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fake casting agent scam",
+  "a": null,
+  "b": {
+   "name": "Fake casting agent scam",
+   "aliases": [
+    "casting call scam"
+   ],
+   "judge": "race",
+   "evidence": "Fake casting agent scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,102 @@
+{
+ "crypto/aes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt API registry; a real std package."
+ },
+ "go/printer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; a niche go/* package, so a deep tier fits."
+ },
+ "encoding/csv": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; a moderately known package."
+ },
+ "testing/slogtest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.21 and go1.22 API files; obscure."
+ },
+ "image/jpeg": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; a specialist-level package."
+ },
+ "encoding/asn1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; the scope spec gives it as a heisenbug example."
+ },
+ "runtime/coverage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A real std package since Go 1.20; seen in the runtime dir names. Obscure."
+ },
+ "unicode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; a real top-level package."
+ },
+ "time": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real package, but the scope spec puts time at npe, not off-by-one."
+ },
+ "hash/crc32": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; moderately known."
+ },
+ "debug/dwarf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; obscure."
+ },
+ "crypto": {
+  "member": true,
+  "tier_ok": true,
+  "why": "crypto is itself an importable std package (listed in go1.txt)."
+ },
+ "crypto/cipher": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; fairly well known."
+ },
+ "crypto/elliptic": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; a specialist package."
+ },
+ "unsafe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A std package named in the scope spec; widely known."
+ },
+ "runtime/race": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A real std package, used by the -race build; obscure. The evidence only quotes the runtime dir filter, so this rests on my own knowledge."
+ },
+ "hash/crc64": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; obscure."
+ },
+ "cmp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.21 API file; a real std package."
+ },
+ "net/http": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; the scope spec puts it at npe."
+ },
+ "sort": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in go1.txt; the scope spec puts it at npe."
+ }
+}

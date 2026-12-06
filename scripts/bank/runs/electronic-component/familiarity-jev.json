@@ -1,0 +1,970 @@
+{
+ "transistor": {
+  "score": 4.61,
+  "confidence": 0.49
+ },
+ "switch": {
+  "score": 2.97,
+  "confidence": 0.35
+ },
+ "transformer": {
+  "score": 2.06,
+  "confidence": 0.38
+ },
+ "resistor": {
+  "score": 3.98,
+  "confidence": 0.31
+ },
+ "capacitor": {
+  "score": 3.55,
+  "confidence": 0.19
+ },
+ "diode": {
+  "score": 3.1,
+  "confidence": 0.4
+ },
+ "LED": {
+  "score": 4.18,
+  "confidence": 0.43
+ },
+ "relay": {
+  "score": 2.29,
+  "confidence": 0.57
+ },
+ "fuse": {
+  "score": 2.36,
+  "confidence": 0.57
+ },
+ "solenoid": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "rectifier": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "cathode-ray tube": {
+  "score": 2.5,
+  "confidence": 0.5
+ },
+ "buzzer": {
+  "score": 2.61,
+  "confidence": 0.55
+ },
+ "push-button": {
+  "score": 2.73,
+  "confidence": 0.48
+ },
+ "circuit breaker": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "speaker": {
+  "score": 2.88,
+  "confidence": 0.43
+ },
+ "battery": {
+  "score": 2.83,
+  "confidence": 0.43
+ },
+ "inductor": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "potentiometer": {
+  "score": 1.78,
+  "confidence": 0.59
+ },
+ "thermistor": {
+  "score": 1.43,
+  "confidence": 0.73
+ },
+ "varistor": {
+  "score": 0.8,
+  "confidence": 0.76
+ },
+ "photoresistor": {
+  "score": 1.64,
+  "confidence": 0.66
+ },
+ "electrolytic capacitor": {
+  "score": 2.03,
+  "confidence": 0.58
+ },
+ "ceramic capacitor": {
+  "score": 1.99,
+  "confidence": 0.6
+ },
+ "tantalum capacitor": {
+  "score": 1.29,
+  "confidence": 0.68
+ },
+ "supercapacitor": {
+  "score": 1.63,
+  "confidence": 0.65
+ },
+ "Zener diode": {
+  "score": 2.1,
+  "confidence": 0.57
+ },
+ "photodiode": {
+  "score": 1.38,
+  "confidence": 0.73
+ },
+ "laser diode": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "tunnel diode": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "OLED": {
+  "score": 2.86,
+  "confidence": 0.44
+ },
+ "MOSFET": {
+  "score": 2.4,
+  "confidence": 0.55
+ },
+ "IGBT": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "FinFET": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "pentode": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "neon lamp": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "rotary switch": {
+  "score": 1.6,
+  "confidence": 0.67
+ },
+ "DIP switch": {
+  "score": 2.29,
+  "confidence": 0.6
+ },
+ "crystal oscillator": {
+  "score": 2.68,
+  "confidence": 0.53
+ },
+ "microphone": {
+  "score": 2.42,
+  "confidence": 0.46
+ },
+ "Hall-effect sensor": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "photodetector": {
+  "score": 1.26,
+  "confidence": 0.77
+ },
+ "solar cell": {
+  "score": 1.81,
+  "confidence": 0.58
+ },
+ "op amp": {
+  "score": 2.25,
+  "confidence": 0.58
+ },
+ "voltage regulator": {
+  "score": 2.66,
+  "confidence": 0.54
+ },
+ "comparator": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "optocoupler": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "thermocouple": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "knife switch": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "strain gauge": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Field-effect transistor": {
+  "score": 2.12,
+  "confidence": 0.59
+ },
+ "Darlington transistor": {
+  "score": 1.0,
+  "confidence": 0.73
+ },
+ "Thin-film transistor": {
+  "score": 1.25,
+  "confidence": 0.73
+ },
+ "Solid-state relay": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "limit switch": {
+  "score": 1.33,
+  "confidence": 0.7
+ },
+ "rotary encoder": {
+  "score": 1.66,
+  "confidence": 0.63
+ },
+ "rheostat": {
+  "score": 1.07,
+  "confidence": 0.8
+ },
+ "touch switch": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "key switch": {
+  "score": 2.13,
+  "confidence": 0.4
+ },
+ "electrical ballast": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "latching switch": {
+  "score": 1.26,
+  "confidence": 0.63
+ },
+ "rocker switch": {
+  "score": 1.7,
+  "confidence": 0.58
+ },
+ "force-sensing resistor": {
+  "score": 1.11,
+  "confidence": 0.8
+ },
+ "digital potentiometer": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "trimmer": {
+  "score": 1.35,
+  "confidence": 0.74
+ },
+ "resettable fuse": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "variable capacitor": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "film capacitor": {
+  "score": 1.03,
+  "confidence": 0.75
+ },
+ "polymer capacitor": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "motor capacitor": {
+  "score": 0.84,
+  "confidence": 0.72
+ },
+ "Leyden jar": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "choke": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "autotransformer": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "current transformer": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "flyback transformer": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "isolation transformer": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "balun": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "ignition coil": {
+  "score": 0.66,
+  "confidence": 0.76
+ },
+ "voice coil": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "induction coil": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Schottky diode": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "avalanche photodiode": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "varactor": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "TVS diode": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "PIN diode": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "avalanche diode": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "resonant tunneling diode": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "single-photon avalanche diode": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "BJT": {
+  "score": 1.94,
+  "confidence": 0.47
+ },
+ "JFET": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "phototransistor": {
+  "score": 1.29,
+  "confidence": 0.75
+ },
+ "thyristor": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "triac": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "memristor": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "vacuum tube": {
+  "score": 2.0,
+  "confidence": 0.48
+ },
+ "triode": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "tetrode": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "klystron": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "traveling-wave tube": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "photomultiplier tube": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "reed switch": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "mercury switch": {
+  "score": 1.1,
+  "confidence": 0.81
+ },
+ "float switch": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "membrane switch": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "thermal cutoff": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "ceramic resonator": {
+  "score": 1.29,
+  "confidence": 0.69
+ },
+ "thermopile": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "resistance thermometer": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "555 timer": {
+  "score": 1.96,
+  "confidence": 0.62
+ },
+ "ferrite bead": {
+  "score": 1.46,
+  "confidence": 0.69
+ },
+ "Unijunction transistor": {
+  "score": 0.73,
+  "confidence": 0.71
+ },
+ "Point-contact transistor": {
+  "score": 0.74,
+  "confidence": 0.71
+ },
+ "MESFET": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "ISFET": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "Single-electron transistor": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Diode bridge": {
+  "score": 1.97,
+  "confidence": 0.62
+ },
+ "Crookes tube": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "spark gap": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "reed relay": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "contactor": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "load cell": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "carbon microphone": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ribbon microphone": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "low-dropout regulator": {
+  "score": 1.3,
+  "confidence": 0.68
+ },
+ "shunt resistor": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "flyback diode": {
+  "score": 1.57,
+  "confidence": 0.62
+ },
+ "trimmer capacitor": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "voltage transformer": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "electric bell": {
+  "score": 0.96,
+  "confidence": 0.82
+ },
+ "ambient light sensor": {
+  "score": 1.77,
+  "confidence": 0.6
+ },
+ "analogue switch": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "piezoelectric sensor": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "passive infrared sensor": {
+  "score": 1.58,
+  "confidence": 0.66
+ },
+ "operational transconductance amplifier": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "humistor": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "liquid rheostat": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "voltage-controlled resistor": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "silver mica capacitor": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "niobium capacitor": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "vacuum variable capacitor": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Rogowski coil": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "linear variable differential transformer": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "saturable reactor": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "loading coil": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Gunn diode": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "IMPATT diode": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "BARITT diode": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "backward diode": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "step recovery diode": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Shockley diode": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "constant-current diode": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "superluminescent diode": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "selenium rectifier": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "crystal detector": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "diac": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "stabistor": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "static induction transistor": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "static induction thyristor": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "quadrac": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "memistor": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "solaristor": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "beam tetrode": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "pentagrid converter": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "compactron": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "nuvistor": {
+  "score": 0.42,
+  "confidence": 0.79
+ },
+ "acorn tube": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "magnetron": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "gyrotron": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "twystron": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "thyratron": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Nixie tube": {
+  "score": 1.3,
+  "confidence": 0.76
+ },
+ "voltage-regulator tube": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "phototube": {
+  "score": 0.62,
+  "confidence": 0.74
+ },
+ "inductive output tube": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Selectron tube": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "mercury-arc valve": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "additron tube": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "beam deflection tube": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "double diode triode": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "protective relay": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "microbolometer": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Golay cell": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "silicon photomultiplier": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "stepping switch": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "telegraph sounder": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "vacuum interrupter": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "cryotron": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Trisil": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "Geometric diode": {
+  "score": 0.27,
+  "confidence": 0.89
+ },
+ "Programmable unijunction transistor": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Alloy-junction transistor": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "Grown-junction transistor": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Diffused junction transistor": {
+  "score": 0.77,
+  "confidence": 0.61
+ },
+ "Drift-field transistor": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Surface-barrier transistor": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "Heterojunction bipolar transistor": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "High-electron-mobility transistor": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Avalanche transistor": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Spacistor": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Tetrode transistor": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "LDMOS": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "VMOS": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Gate turn-off thyristor": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "MOS-controlled thyristor": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "Integrated gate-commutated thyristor": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "Emitter turn off thyristor": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Ignitron": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Magnetic amplifier": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Vibrator": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "nonode": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "Dekatron": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "trigatron": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "backward-wave oscillator": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "magic eye tube": {
+  "score": 0.68,
+  "confidence": 0.75
+ },
+ "Geissler tube": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "mercury relay": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Buchholz relay": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "chemiresistor": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "bolometer": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "pellistor": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "barretter": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "coherer": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "rotary variable differential transformer": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "resolver": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "string potentiometer": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "force-sensing capacitor": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "photoflash capacitor": {
+  "score": 1.19,
+  "confidence": 0.72
+ },
+ "photoreflector": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "motorized potentiometer": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "trigger transformer": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "monoscope": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "Barkhausen–Kurz tube": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "centrifugal switch": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "cam switch": {
+  "score": 0.86,
+  "confidence": 0.59
+ },
+ "piezo switch": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "floating-gate MOSFET": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "Schottky transistor": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "chemical field-effect transistor": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "resistive opto-isolator": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "inertial switch": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "safety relay": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "ultrasonic transducer": {
+  "score": 1.04,
+  "confidence": 0.77
+ }
+}

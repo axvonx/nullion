@@ -1,0 +1,140 @@
+[
+ {
+  "name": "Mac App Store",
+  "a": {
+   "name": "Mac App Store",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Humble Store",
+  "a": {
+   "name": "Humble Store",
+   "aliases": [
+    "Humble Bundle Store"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EA App",
+  "a": {
+   "name": "EA App",
+   "aliases": [
+    "EA Desktop"
+   ],
+   "judge": "leak",
+   "evidence": "EA App (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snap Store",
+  "a": {
+   "name": "Snap Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flathub",
+  "a": {
+   "name": "Flathub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "N-Gage",
+  "a": {
+   "name": "N-Gage",
+   "aliases": [
+    "N-Gage (service)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "N-Gage (service) (Wikipedia Category:Mobile software distribution platforms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pokki",
+  "a": {
+   "name": "Pokki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pokki (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GameLine",
+  "a": {
+   "name": "GameLine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GameLine (Wikipedia Category:Online-only retailers of video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GameTap",
+  "a": {
+   "name": "GameTap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Palm App Catalog",
+  "a": {
+   "name": "Palm App Catalog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mobile9",
+  "a": {
+   "name": "Mobile9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robot App Store",
+  "a": null,
+  "b": {
+   "name": "Robot App Store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robot App Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

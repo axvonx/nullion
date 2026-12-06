@@ -1,0 +1,2225 @@
+{
+ "cpp-stdlib-name": [
+  {
+   "name": "string",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "map",
+   "aliases": [
+    "associative array"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sort",
+   "aliases": [
+    "ranges::sort"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "list",
+   "aliases": [
+    "List (abstract data type)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "set",
+   "aliases": [
+    "Set (abstract data type)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "array",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pair",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tuple",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "optional",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "thread",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mutex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "function",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "queue",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "stack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "deque",
+   "aliases": [
+    "Double-ended queue"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "unique_ptr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "shared_ptr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "unordered_map",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "unordered_set",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "exception",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iostream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "find",
+   "aliases": [
+    "ranges::find"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "move",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "swap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "reverse",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "min",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "max",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "copy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "transform",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "vector",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bind",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "forward",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "any",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "variant",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "atomic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "condition_variable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "future",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "string_view",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "span",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "bitset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "complex",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "regex",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iterator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "forward_list",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "multimap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "priority_queue",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "allocator",
+   "aliases": [
+    "Allocator (C++)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "auto_ptr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "hash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "reference_wrapper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "mem_fn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "invoke",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "for_each",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "count",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "count_if",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "find_if",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fill",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "unique",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "remove",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "remove_if",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "replace",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "stable_sort",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "binary_search",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "lower_bound",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "upper_bound",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "all_of",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "any_of",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "none_of",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "clamp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "shuffle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "merge",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rotate",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "distance",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "advance",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "next",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "prev",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "exchange",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "shared_mutex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "latch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "barrier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "expected",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "flat_map",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "flat_set",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mdspan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "valarray",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "initializer_list",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "format",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "print",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "source_location",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stop_token",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "text_encoding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "streambuf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "istream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ostream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "fstream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ios",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "locale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "codecvt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ratio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "allocator_traits",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "allocator_arg_t",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "allocate_at_least",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "assume_aligned",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "construct_at",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "destroy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "inout_ptr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "out_ptr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pointer_traits",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "raw_storage_iterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uses_allocator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "addressof",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "align",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "binary_function",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unary_function",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "binary_negate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unary_negate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bind_back",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bind_front",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "binder1st",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "binder2nd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "boyer_moore_searcher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "default_searcher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "function_ref",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "identity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mem_fun_ref",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "not_fn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pointer_to_binary_function",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pointer_to_unary_function",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "back_insert_iterator",
+   "aliases": [
+    "back_inserter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "front_insert_iterator",
+   "aliases": [
+    "front_inserter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "insert_iterator",
+   "aliases": [
+    "inserter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "common_iterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "counted_iterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "default_sentinel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "istream_iterator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "istreambuf_iterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ostream_iterator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ostreambuf_iterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iter_move",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iter_swap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iterator_traits",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "move_iterator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "move_sentinel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "reverse_iterator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "make_reverse_iterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "unreachable_sentinel",
+   "aliases": [
+    "unreachable"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "data",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "empty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "size",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "as_const",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "declval",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "forward_like",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "in_place",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "integer_sequence",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "piecewise_construct",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "to_underlying",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "adjacent_find",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "copy_backward",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "copy_if",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "copy_n",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "equal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "equal_range",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "fill_n",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "find_end",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "find_first_of",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "find_if_not",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "for_each_n",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "generate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "generate_n",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "includes",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "inplace_merge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "is_heap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "is_heap_until",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "is_partitioned",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "is_permutation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "is_sorted",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "is_sorted_until",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lexicographical_compare",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "lexicographical_compare_three_way",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "make_heap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "max_element",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "min_element",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "minmax",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "minmax_element",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mismatch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "move_backward",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "next_permutation",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nth_element",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "partial_sort",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "partial_sort_copy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "partition",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "partition_copy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "partition_point",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "pop_heap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "prev_permutation",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "push_heap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "remove_copy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "remove_copy_if",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "replace_copy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "replace_copy_if",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "replace_if",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "reverse_copy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rotate_copy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "sample",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "search",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "search_n",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "set_difference",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "set_intersection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "set_symmetric_difference",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "set_union",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "shift_left",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "shift_right",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sort_heap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "stable_partition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "swap_ranges",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "unique_copy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "runtime_error",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "is_sufficiently_aligned",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "projected",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "incrementable_traits",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "rel_ops",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "constant_wrapper",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "unreachable_sentinel ← unreachable"
+  ],
+  "decisions": [
+   {
+    "a": "string",
+    "b": "string_view",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "map",
+    "b": "array",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "map",
+    "b": "unordered_map",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "map",
+    "b": "flat_map",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "sort",
+    "b": "stable_sort",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "sort",
+    "b": "partial_sort",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sort",
+    "b": "partial_sort_copy",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "sort",
+    "b": "sort_heap",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "set",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "forward_list",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "initializer_list",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "list",
+    "b": "data",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "unordered_set",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "flat_set",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "data",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "set_difference",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "set_intersection",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "set_symmetric_difference",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "set",
+    "b": "set_union",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutex",
+    "b": "shared_mutex",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "function",
+    "b": "function_ref",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "queue",
+    "b": "deque",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "queue",
+    "b": "priority_queue",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unique_ptr",
+    "b": "unique",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "unordered_map",
+    "b": "unordered_set",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "find",
+    "b": "find_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "find",
+    "b": "adjacent_find",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "find",
+    "b": "find_end",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "find",
+    "b": "find_first_of",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "find",
+    "b": "find_if_not",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "move",
+    "b": "iter_move",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "move",
+    "b": "move_iterator",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "move",
+    "b": "move_sentinel",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "move",
+    "b": "move_backward",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "swap",
+    "b": "iter_swap",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "swap",
+    "b": "swap_ranges",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "reverse",
+    "b": "reverse_iterator",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "reverse",
+    "b": "make_reverse_iterator",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "reverse",
+    "b": "reverse_copy",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "min",
+    "b": "min_element",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "max",
+    "b": "max_element",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "copy_backward",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "copy_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "copy_n",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "partial_sort_copy",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "partition_copy",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "remove_copy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "remove_copy_if",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "replace_copy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "replace_copy_if",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "reverse_copy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "rotate_copy",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy",
+    "b": "unique_copy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bind",
+    "b": "bind_back",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bind",
+    "b": "bind_front",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "bind",
+    "b": "binder1st",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bind",
+    "b": "binder2nd",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "forward",
+    "b": "forward_list",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "forward",
+    "b": "forward_like",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "any",
+    "b": "any_of",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "raw_storage_iterator",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "back_insert_iterator",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "front_insert_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "insert_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "common_iterator",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "counted_iterator",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "istream_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "istreambuf_iterator",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "ostream_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "ostreambuf_iterator",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "iterator_traits",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "move_iterator",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "reverse_iterator",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "iterator",
+    "b": "make_reverse_iterator",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "forward_list",
+    "b": "forward_like",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "allocator",
+    "b": "allocator_traits",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "allocator",
+    "b": "allocator_arg_t",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "allocator",
+    "b": "uses_allocator",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "auto_ptr",
+    "b": "out_ptr",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "for_each",
+    "b": "for_each_n",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "count",
+    "b": "count_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "count",
+    "b": "counted_iterator",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "find_if",
+    "b": "find_if_not",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fill",
+    "b": "fill_n",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "unique",
+    "b": "unique_copy",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "remove",
+    "b": "remove_if",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "remove",
+    "b": "remove_copy",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "remove",
+    "b": "remove_copy_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "remove_if",
+    "b": "remove_copy_if",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "replace",
+    "b": "replace_copy",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "replace",
+    "b": "replace_copy_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "replace",
+    "b": "replace_if",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "binary_search",
+    "b": "binary_function",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary_search",
+    "b": "search",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "merge",
+    "b": "inplace_merge",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "rotate",
+    "b": "rotate_copy",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "next",
+    "b": "next_permutation",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "prev",
+    "b": "prev_permutation",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "istream",
+    "b": "istream_iterator",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "istream",
+    "b": "istreambuf_iterator",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ostream",
+    "b": "ostream_iterator",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ostream",
+    "b": "ostreambuf_iterator",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "inout_ptr",
+    "b": "out_ptr",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary_function",
+    "b": "binary_negate",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary_function",
+    "b": "pointer_to_binary_function",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unary_function",
+    "b": "unary_negate",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unary_function",
+    "b": "pointer_to_unary_function",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "binary_negate",
+    "b": "unary_negate",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "function_ref",
+    "b": "mem_fun_ref",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "pointer_to_binary_function",
+    "b": "pointer_to_unary_function",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "back_insert_iterator",
+    "b": "front_insert_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "back_insert_iterator",
+    "b": "insert_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "front_insert_iterator",
+    "b": "insert_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "insert_iterator",
+    "b": "istream_iterator",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "common_iterator",
+    "b": "counted_iterator",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "common_iterator",
+    "b": "move_iterator",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "istream_iterator",
+    "b": "istreambuf_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "istream_iterator",
+    "b": "ostream_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "istream_iterator",
+    "b": "ostreambuf_iterator",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "istreambuf_iterator",
+    "b": "ostream_iterator",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "istreambuf_iterator",
+    "b": "ostreambuf_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ostream_iterator",
+    "b": "ostreambuf_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "reverse_iterator",
+    "b": "make_reverse_iterator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "unreachable_sentinel",
+    "b": "unreachable",
+    "score": 1.3,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "in_place",
+    "b": "inplace_merge",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy_backward",
+    "b": "move_backward",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy_if",
+    "b": "remove_copy_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "copy_if",
+    "b": "replace_copy_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "equal",
+    "b": "equal_range",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "generate",
+    "b": "generate_n",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "is_heap",
+    "b": "is_heap_until",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "is_heap_until",
+    "b": "is_sorted_until",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "is_permutation",
+    "b": "next_permutation",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "is_permutation",
+    "b": "prev_permutation",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "is_sorted",
+    "b": "is_sorted_until",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "lexicographical_compare",
+    "b": "lexicographical_compare_three_way",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "max_element",
+    "b": "min_element",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "max_element",
+    "b": "minmax_element",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "min_element",
+    "b": "minmax_element",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "min_element",
+    "b": "nth_element",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "minmax",
+    "b": "minmax_element",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "next_permutation",
+    "b": "prev_permutation",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "partial_sort",
+    "b": "partial_sort_copy",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "partition",
+    "b": "partition_copy",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "partition",
+    "b": "partition_point",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "partition",
+    "b": "stable_partition",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "remove_copy",
+    "b": "remove_copy_if",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "remove_copy",
+    "b": "reverse_copy",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "remove_copy_if",
+    "b": "replace_copy_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "replace_copy",
+    "b": "replace_copy_if",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "replace_copy_if",
+    "b": "replace_if",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "search",
+    "b": "search_n",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "set_difference",
+    "b": "set_symmetric_difference",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "cpp-stdlib-name": [
+   "C++",
+   "std::",
+   "standard library"
+  ]
+ }
+}

@@ -1,0 +1,698 @@
+{
+ "subkinds": [
+  {
+   "name": "wireless LAN",
+   "answers": [
+    {
+     "name": "Wi-Fi",
+     "aliases": [
+      "WiFi",
+      "Wi Fi",
+      "802.11",
+      "IEEE 802.11",
+      "wireless LAN",
+      "WLAN",
+      "wireless internet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Wi-Fi Direct",
+     "aliases": [
+      "WiFi Direct",
+      "Wi Fi Direct",
+      "Wi-Fi P2P"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WiGig",
+     "aliases": [
+      "802.11ad",
+      "802.11ay",
+      "Wireless Gigabit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HiperLAN",
+     "aliases": [
+      "HiperLAN2",
+      "HiperLAN/2",
+      "HIPERLAN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HomeRF",
+     "aliases": [
+      "Home RF",
+      "SWAP"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wi-Fi",
+     "why": "Wi-Fi family articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:IEEE 802.11",
+     "why": "802.11 standards and amendments"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless networking standards",
+     "why": "WLAN and other wireless standards"
+    }
+   ]
+  },
+  {
+   "name": "personal-area and short-range radio",
+   "answers": [
+    {
+     "name": "Bluetooth",
+     "aliases": [
+      "Blue tooth",
+      "IEEE 802.15.1",
+      "Bluetooth Classic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Zigbee",
+     "aliases": [
+      "ZigBee",
+      "802.15.4",
+      "IEEE 802.15.4"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Z-Wave",
+     "aliases": [
+      "ZWave",
+      "Z Wave"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bluetooth Low Energy",
+     "aliases": [
+      "BLE",
+      "Bluetooth LE",
+      "Bluetooth Smart",
+      "Bluetooth 4.0 LE"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thread",
+     "aliases": [
+      "Thread protocol",
+      "Thread network",
+      "Thread Group"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UWB",
+     "aliases": [
+      "Ultra-wideband",
+      "Ultra wideband",
+      "ultrawideband"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ANT+",
+     "aliases": [
+      "ANT",
+      "ANT Plus",
+      "ANT protocol"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wireless USB",
+     "aliases": [
+      "WUSB",
+      "Certified Wireless USB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "6LoWPAN",
+     "aliases": [
+      "IPv6 over Low-Power Wireless Personal Area Networks",
+      "6lowpan"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Insteon",
+     "aliases": [
+      "INSTEON"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wibree",
+     "aliases": [
+      "Nokia Wibree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MiWi",
+     "aliases": [
+      "Microchip MiWi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IEEE 802.15.6",
+     "aliases": [
+      "802.15.6",
+      "Wireless body area network",
+      "WBAN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RF4CE",
+     "aliases": [
+      "Zigbee RF4CE",
+      "Radio Frequency for Consumer Electronics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISA100.11a",
+     "aliases": [
+      "ISA100",
+      "ISA 100.11a",
+      "ISA100 Wireless"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ONE-NET",
+     "aliases": [
+      "OneNet",
+      "ONE NET"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Personal area networks",
+     "why": "PAN technologies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bluetooth",
+     "why": "Bluetooth family articles"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/net/ieee802154",
+     "why": "802.15.4 and related stack in the kernel tree"
+    }
+   ]
+  },
+  {
+   "name": "proximity and tagging",
+   "answers": [
+    {
+     "name": "NFC",
+     "aliases": [
+      "Near-field communication",
+      "Near field communication",
+      "near field"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RFID",
+     "aliases": [
+      "Radio-frequency identification",
+      "Radio frequency identification",
+      "RF ID"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FeliCa",
+     "aliases": [
+      "Felica",
+      "Sony FeliCa"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EPC Gen2",
+     "aliases": [
+      "EPC Class 1 Gen 2",
+      "EPCglobal Gen2",
+      "UHF Gen2",
+      "ISO 18000-63"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISO 14443",
+     "aliases": [
+      "ISO/IEC 14443",
+      "Proximity card standard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TransferJet",
+     "aliases": [
+      "Transfer Jet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ISO 15693",
+     "aliases": [
+      "ISO/IEC 15693",
+      "Vicinity card standard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISO 18000",
+     "aliases": [
+      "ISO/IEC 18000",
+      "ISO 18000 RFID"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Near-field communication",
+     "why": "NFC standards and related articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Radio-frequency identification",
+     "why": "RFID technologies and standards"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/drivers/nfc",
+     "why": "NFC driver directories in the kernel tree"
+    }
+   ]
+  },
+  {
+   "name": "low-power wide-area",
+   "answers": [
+    {
+     "name": "LoRa",
+     "aliases": [
+      "Long Range",
+      "LoRa modulation",
+      "Semtech LoRa"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LoRaWAN",
+     "aliases": [
+      "Lora WAN",
+      "LoRa WAN"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sigfox",
+     "aliases": [
+      "SigFox",
+      "Sig Fox"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wi-SUN",
+     "aliases": [
+      "Wi SUN",
+      "WiSUN",
+      "Wireless Smart Utility Network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Weightless",
+     "aliases": [
+      "Weightless-N",
+      "Weightless-P",
+      "Weightless SIG"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DASH7",
+     "aliases": [
+      "Dash7",
+      "DASH7 Alliance Protocol",
+      "D7A"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ingenu RPMA",
+     "aliases": [
+      "RPMA",
+      "Random Phase Multiple Access",
+      "Ingenu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Telensa",
+     "aliases": [
+      "Telensa PLANet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NB-Fi",
+     "aliases": [
+      "NB Fi",
+      "Narrowband Fidelity",
+      "WAVIoT NB-Fi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mioty",
+     "aliases": [
+      "Mioty",
+      "TS-UNB",
+      "Telegram Splitting Multiple Access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Symphony Link",
+     "aliases": [
+      "Link Labs Symphony Link"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IQRF",
+     "aliases": [
+      "IQRF wireless"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wireless M-Bus",
+     "aliases": [
+      "wM-Bus",
+      "Wireless Meter-Bus",
+      "EN 13757-4"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Low-power_wide-area_network",
+     "why": "LPWAN overview listing technologies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless sensor network",
+     "why": "sensor and LPWA network technologies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mesh networking",
+     "why": "mesh-capable low-power standards"
+    }
+   ]
+  },
+  {
+   "name": "optical and infrared",
+   "answers": [
+    {
+     "name": "IrDA",
+     "aliases": [
+      "Infrared Data Association",
+      "Infrared",
+      "IR",
+      "infra red",
+      "infrared port"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Li-Fi",
+     "aliases": [
+      "LiFi",
+      "Li Fi",
+      "Light Fidelity"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Free-space optical communication",
+     "aliases": [
+      "FSO",
+      "free space optics",
+      "optical wireless communication",
+      "Free-space optics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Visible light communication",
+     "aliases": [
+      "VLC",
+      "IEEE 802.15.7",
+      "802.15.7"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Optical camera communication",
+     "aliases": [
+      "OCC",
+      "Camera communication"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Optical communications",
+     "why": "optical communication technologies"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Li-Fi",
+     "why": "Li-Fi and VLC standards overview"
+    }
+   ]
+  },
+  {
+   "name": "wireless power",
+   "answers": [
+    {
+     "name": "Qi",
+     "aliases": [
+      "Qi wireless charging",
+      "Qi charging",
+      "wireless charging",
+      "inductive charging",
+      "Qi2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AirFuel",
+     "aliases": [
+      "AirFuel Alliance",
+      "AirFuel Resonant",
+      "AirFuel Inductive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rezence",
+     "aliases": [
+      "A4WP",
+      "Alliance for Wireless Power"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PMA",
+     "aliases": [
+      "Power Matters Alliance",
+      "Powermat",
+      "PMA wireless charging"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ki Cordless Kitchen",
+     "aliases": [
+      "Ki standard",
+      "Ki wireless power",
+      "Cordless Kitchen"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless energy transfer",
+     "why": "wireless power standards and technology"
+    }
+   ]
+  },
+  {
+   "name": "other wireless data links",
+   "answers": [
+    {
+     "name": "WiMAX",
+     "aliases": [
+      "Wi-MAX",
+      "802.16",
+      "IEEE 802.16",
+      "Worldwide Interoperability for Microwave Access"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DECT",
+     "aliases": [
+      "Digital Enhanced Cordless Telecommunications",
+      "DECT phone",
+      "cordless phone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wireless HART",
+     "aliases": [
+      "WirelessHART",
+      "Wireless HART protocol",
+      "IEC 62591"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EnOcean",
+     "aliases": [
+      "Enocean",
+      "EnOcean Alliance",
+      "ISO/IEC 14543-3-10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microwave point-to-point link",
+     "aliases": [
+      "microwave link",
+      "point-to-point microwave",
+      "microwave relay",
+      "microwave backhaul"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WirelessHD",
+     "aliases": [
+      "Wireless HD",
+      "UltraGig"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WHDI",
+     "aliases": [
+      "Wireless Home Digital Interface"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HIPERMAN",
+     "aliases": [
+      "HiperMAN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IEEE 802.20",
+     "aliases": [
+      "802.20",
+      "MBWA",
+      "Mobile Broadband Wireless Access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DECT ULE",
+     "aliases": [
+      "DECT Ultra Low Energy",
+      "Ultra Low Energy DECT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CT2",
+     "aliases": [
+      "Cordless Telephone 2",
+      "CT-2",
+      "Telepoint"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KNX RF",
+     "aliases": [
+      "KNX Radio Frequency",
+      "KNX wireless"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless networking standards",
+     "why": "wireless data link standards"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Home automation",
+     "why": "home and industrial wireless protocols"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless communication systems",
+     "why": "wireless systems including WiMAX and DECT"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

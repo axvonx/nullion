@@ -1,0 +1,14 @@
+{
+ "womm_candidates": [
+  "strtok",
+  "memmove",
+  "setvbuf",
+  "atexit"
+ ],
+ "bitflip_candidates": [
+  "memset_explicit",
+  "totalordermag",
+  "strxfrm",
+  "nexttoward"
+ ]
+}

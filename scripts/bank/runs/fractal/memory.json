@@ -1,0 +1,655 @@
+{
+ "subkinds": [
+  {
+   "name": "escape-time sets",
+   "answers": [
+    {
+     "name": "Mandelbrot set",
+     "aliases": [
+      "Mandelbrot",
+      "the Mandelbrot set"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Julia set",
+     "aliases": [
+      "Julia",
+      "Julia fractal"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Burning Ship",
+     "aliases": [
+      "Burning Ship fractal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Newton fractal",
+     "aliases": [
+      "Newton's fractal",
+      "Newton basin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tricorn",
+     "aliases": [
+      "Mandelbar",
+      "Mandelbar set",
+      "Tricorn fractal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Multibrot set",
+     "aliases": [
+      "Multibrot",
+      "Multibrot fractal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nova fractal",
+     "aliases": [
+      "Nova",
+      "Nova set"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Phoenix fractal",
+     "aliases": [
+      "Phoenix",
+      "Phoenix set"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lambda fractal",
+     "aliases": [
+      "Lambda set",
+      "Lambda Mandelbrot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magnet fractal",
+     "aliases": [
+      "Magnetic fractal",
+      "Magnet set"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Complex dynamics",
+     "why": "Mandelbrot/Julia family and variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fractals",
+     "why": "general fractal members"
+    }
+   ]
+  },
+  {
+   "name": "classical self-similar curves",
+   "answers": [
+    {
+     "name": "Koch snowflake",
+     "aliases": [
+      "Koch curve",
+      "Koch star",
+      "Koch island"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dragon curve",
+     "aliases": [
+      "Heighway dragon",
+      "Harter-Heighway dragon",
+      "Jurassic Park fractal",
+      "Heighway dragon curve"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lévy C curve",
+     "aliases": [
+      "Levy C curve",
+      "Lévy curve",
+      "Levy curve",
+      "C curve"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gosper curve",
+     "aliases": [
+      "Flowsnake",
+      "Peano-Gosper curve",
+      "Peano–Gosper curve"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cesàro curve",
+     "aliases": [
+      "Cesaro curve",
+      "Cesàro fractal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Minkowski sausage",
+     "aliases": [
+      "Minkowski curve"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Minkowski island",
+     "aliases": [
+      "Minkowski snowflake"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Terdragon",
+     "aliases": [
+      "Terdragon curve",
+      "Ter-dragon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "McWorter's pentigree",
+     "aliases": [
+      "Pentigree",
+      "McWorter pentigree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sierpiński arrowhead curve",
+     "aliases": [
+      "Sierpinski arrowhead",
+      "Sierpinski arrowhead curve",
+      "Arrowhead curve"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gosper island",
+     "aliases": [
+      "Gosper snowflake"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rauzy fractal",
+     "aliases": [
+      "Rauzy set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blancmange curve",
+     "aliases": [
+      "Takagi curve",
+      "Takagi-Landsberg curve",
+      "Blancmange function"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fractal curves",
+     "why": "curve fractals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_fractals_by_Hausdorff_dimension",
+     "why": "enumerates named fractals with dimensions"
+    }
+   ]
+  },
+  {
+   "name": "space-filling curves",
+   "answers": [
+    {
+     "name": "Hilbert curve",
+     "aliases": [
+      "Hilbert space-filling curve",
+      "Hilbert fractal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Peano curve",
+     "aliases": [
+      "Peano space-filling curve"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Moore curve",
+     "aliases": [
+      "Moore's curve"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sierpiński curve",
+     "aliases": [
+      "Sierpinski curve",
+      "Sierpinski space-filling curve"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lebesgue curve",
+     "aliases": [
+      "Lebesgue space-filling curve"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Space-filling curves",
+     "why": "space-filling curve members"
+    }
+   ]
+  },
+  {
+   "name": "Cantor-type and removal sets",
+   "answers": [
+    {
+     "name": "Sierpiński triangle",
+     "aliases": [
+      "Sierpinski triangle",
+      "Sierpiński gasket",
+      "Sierpinski gasket",
+      "Sierpinski sieve"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cantor set",
+     "aliases": [
+      "Cantor ternary set",
+      "Cantor middle thirds set"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sierpiński carpet",
+     "aliases": [
+      "Sierpinski carpet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Menger sponge",
+     "aliases": [
+      "Menger cube",
+      "Menger-Sierpinski sponge"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Apollonian gasket",
+     "aliases": [
+      "Apollonian circle packing",
+      "Apollonian packing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Vicsek fractal",
+     "aliases": [
+      "Vicsek snowflake",
+      "Box fractal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cantor dust",
+     "aliases": [
+      "Cantor square"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "H-tree",
+     "aliases": [
+      "H tree",
+      "H-tree fractal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Smith-Volterra-Cantor set",
+     "aliases": [
+      "Smith–Volterra–Cantor set",
+      "Fat Cantor set",
+      "SVC set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "T-square",
+     "aliases": [
+      "T-square fractal"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fractals",
+     "why": "Cantor/Sierpiński type members"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_fractals_by_Hausdorff_dimension",
+     "why": "lists removal-type fractals"
+    }
+   ]
+  },
+  {
+   "name": "iterated function system attractors",
+   "answers": [
+    {
+     "name": "Barnsley fern",
+     "aliases": [
+      "Barnsley's fern",
+      "Fractal fern"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pythagoras tree",
+     "aliases": [
+      "Pythagorean tree"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fractal flame",
+     "aliases": [
+      "Flame fractal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fractal canopy",
+     "aliases": [
+      "Fractal tree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lévy dragon",
+     "aliases": [
+      "Levy dragon"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Iterated function systems",
+     "why": "IFS fractals"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fractals",
+     "why": "general fractal members"
+    }
+   ]
+  },
+  {
+   "name": "3D and higher-dimensional fractals",
+   "answers": [
+    {
+     "name": "Mandelbulb",
+     "aliases": [
+      "Mandelbulb fractal",
+      "3D Mandelbrot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mandelbox",
+     "aliases": [
+      "Mandelbox fractal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sierpiński tetrahedron",
+     "aliases": [
+      "Sierpinski tetrahedron",
+      "Tetrix",
+      "Sierpinski pyramid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jerusalem cube",
+     "aliases": [
+      "Jerusalem cube fractal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quaternion Julia set",
+     "aliases": [
+      "Quaternion Julia",
+      "Quaternionic Julia set"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Koch surface",
+     "aliases": [
+      "3D Koch snowflake"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mosely snowflake",
+     "aliases": [
+      "Moseley snowflake",
+      "Mosely fractal"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fractals",
+     "why": "includes 3D fractals"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_fractals_by_Hausdorff_dimension",
+     "why": "lists 3D fractals with dimensions"
+    }
+   ]
+  },
+  {
+   "name": "strange attractors",
+   "answers": [
+    {
+     "name": "Lorenz attractor",
+     "aliases": [
+      "Lorenz system",
+      "Lorenz butterfly",
+      "Lorenz"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rössler attractor",
+     "aliases": [
+      "Rossler attractor",
+      "Rössler system"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hénon attractor",
+     "aliases": [
+      "Henon attractor",
+      "Hénon map",
+      "Henon map"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clifford attractor",
+     "aliases": [
+      "Clifford attractors"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ikeda attractor",
+     "aliases": [
+      "Ikeda map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Duffing attractor",
+     "aliases": [
+      "Duffing map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "De Jong attractor",
+     "aliases": [
+      "Peter de Jong attractor",
+      "de Jong map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thomas attractor",
+     "aliases": [
+      "Thomas cyclically symmetric attractor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aizawa attractor",
+     "aliases": [
+      "Aizawa system"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chen attractor",
+     "aliases": [
+      "Chen system",
+      "Chen-Ueta attractor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chua's attractor",
+     "aliases": [
+      "Chua attractor",
+      "Chua circuit attractor",
+      "Double scroll attractor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chaotic maps",
+     "why": "chaotic maps with attractors"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_chaotic_maps",
+     "why": "enumerates chaotic maps and systems"
+    }
+   ]
+  },
+  {
+   "name": "random and natural-model fractals",
+   "answers": [
+    {
+     "name": "Brownian tree",
+     "aliases": [
+      "Brownian trees"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Diffusion-limited aggregation",
+     "aliases": [
+      "DLA",
+      "Diffusion limited aggregation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lichtenberg figure",
+     "aliases": [
+      "Lichtenberg figures",
+      "Lichtenberg pattern"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Brownian motion trail",
+     "aliases": [
+      "Brownian motion path",
+      "Brownian path"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fractal percolation",
+     "aliases": [
+      "Mandelbrot percolation"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wiener process",
+     "why": "Brownian motion related items"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fractals",
+     "why": "general fractal members"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

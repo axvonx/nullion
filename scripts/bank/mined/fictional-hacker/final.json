@@ -1,0 +1,279 @@
+{
+ "fictional-hacker": [
+  {
+   "name": "Neo",
+   "aliases": [
+    "Thomas Anderson",
+    "Neo (The Matrix)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lisbeth Salander",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Aiden Pearce",
+   "aliases": [
+    "The Fox"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Felicity Smoak",
+   "aliases": [
+    "Felicity Smoak (Arrowverse)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Trinity",
+   "aliases": [
+    "Trinity (The Matrix)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Willow Rosenberg",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sombra",
+   "aliases": [
+    "Sombra (Overwatch)",
+    "Olivia Colomar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Barbara Gordon",
+   "aliases": [
+    "Oracle"
+   ],
+   "judge": "leak",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Chloe O'Brian",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Motoko Kusanagi",
+   "aliases": [
+    "Major Kusanagi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ed",
+   "aliases": [
+    "Ed (Cowboy Bebop)",
+    "Radical Edward"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marcus Holloway",
+   "aliases": [
+    "Retr0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Lone Gunmen",
+   "aliases": [
+    "Frohike",
+    "Byers",
+    "Langly"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Luther Stickell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Timothy McGee",
+   "aliases": [
+    "Tim McGee",
+    "McGee"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Futaba Sakura",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chloe Sullivan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Claudia Donovan",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Damian Spinelli",
+   "aliases": [
+    "The Jackal"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marshall Flinkman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rachel Gibson",
+   "aliases": [
+    "Rachel Gibson (Alias)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raoul Silva",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toshiko Sato",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silver Wolf",
+   "aliases": [
+    "Silver Wolf (Honkai: Star Rail)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zari Tomaz",
+   "aliases": [
+    "Zari Tarazi",
+    "Zari Tomaz and Zari Tarazi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Natalya Simonova",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Calculator",
+   "aliases": [
+    "Noah Kuttler",
+    "Calculator (character)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Savant",
+   "aliases": [
+    "Savant (DC Comics)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microchip",
+   "aliases": [
+    "Microchip (comics)",
+    "David Linus Lieberman"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chuck Bartowski",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Daisy Johnson",
+   "aliases": [
+    "Skye"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Walter O'Brien",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alyx Vance",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Stephen J. Bartowski",
+   "aliases": [
+    "Orion"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Malcolm Wynn-Jones",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Quinn Perkins",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Kevin Fisher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Jenny Calendar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Harper Row",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Esther Drummond",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Mel Bush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Ed",
+    "b": "Esther Drummond",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

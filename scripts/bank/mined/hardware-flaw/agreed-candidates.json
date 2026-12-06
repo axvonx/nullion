@@ -1,0 +1,44 @@
+{
+ "hardware-flaw": [
+  {
+   "name": "CMD640 bug",
+   "aliases": [
+    "CMD640"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cyrix coma bug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pentium F00F bug",
+   "aliases": [
+    "F00F bug"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pentium FDIV bug",
+   "aliases": [
+    "FDIV bug"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rowhammer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Red Ring of Death",
+   "aliases": [
+    "Xbox 360 overheating",
+    "E74 error",
+    "General Hardware Failure"
+   ],
+   "judge": "off-by-one"
+  }
+ ]
+}

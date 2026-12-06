@@ -1,0 +1,935 @@
+## source: mui/material-ui/packages/mui-material/src (dir names)
+Accordion
+AccordionActions
+AccordionDetails
+AccordionSummary
+Alert
+AlertTitle
+AppBar
+Autocomplete
+Avatar
+AvatarGroup
+Backdrop
+Badge
+BottomNavigation
+BottomNavigationAction
+Box
+Breadcrumbs
+Button
+ButtonBase
+ButtonGroup
+Card
+CardActionArea
+CardActions
+CardContent
+CardHeader
+CardMedia
+Checkbox
+Chip
+CircularProgress
+ClickAwayListener
+Collapse
+Container
+DefaultPropsProvider
+Dialog
+DialogActions
+DialogContent
+DialogContentText
+DialogTitle
+Divider
+Drawer
+Fab
+Fade
+FilledInput
+FormControl
+FormControlLabel
+FormGroup
+FormHelperText
+FormLabel
+Grid
+Grow
+Icon
+IconButton
+ImageList
+ImageListItem
+ImageListItemBar
+Input
+InputAdornment
+InputBase
+InputLabel
+LinearProgress
+Link
+List
+ListItem
+ListItemAvatar
+ListItemButton
+ListItemIcon
+ListItemSecondaryAction
+ListItemText
+ListSubheader
+Menu
+MenuItem
+MenuList
+MobileStepper
+Modal
+NativeSelect
+OutlinedInput
+OverridableComponent
+Pagination
+PaginationItem
+Paper
+PigmentContainer
+PigmentGrid
+PigmentStack
+Popover
+Popper
+Radio
+RadioGroup
+Rating
+Select
+Skeleton
+Slide
+Slider
+Snackbar
+SnackbarContent
+SpeedDial
+SpeedDialAction
+SpeedDialIcon
+Stack
+Step
+StepButton
+StepConnector
+StepContent
+StepIcon
+StepLabel
+Stepper
+SvgIcon
+SwipeableDrawer
+Switch
+Tab
+TabScrollButton
+Table
+TableBody
+TableCell
+TableContainer
+TableFooter
+TableHead
+TablePagination
+TablePaginationActions
+TableRow
+TableSortLabel
+Tabs
+TextField
+TextareaAutosize
+ToggleButton
+ToggleButtonGroup
+Toolbar
+Tooltip
+Typography
+Zoom
+darkScrollbar
+generateUtilityClass
+generateUtilityClasses
+themeCssVarsAugmentation
+themeDensityAugmentation
+types
+useAutocomplete
+useLazyRipple
+useMediaQuery
+usePagination
+useScrollTrigger
+version
+## source: ant-design/ant-design/components (dir names)
+alert
+auto-complete
+avatar
+back-top
+badge
+border-beam
+breadcrumb
+button
+calendar
+card
+carousel
+cascader
+checkbox
+collapse
+color-picker
+date-picker
+descriptions
+drawer
+dropdown
+empty
+float-button
+form
+icon
+image
+input
+input-number
+list
+listy
+masonry
+mentions
+menu
+message
+modal
+notification
+overview
+pagination
+popconfirm
+popover
+progress
+qrcode
+radio
+rate
+result
+segmented
+select
+skeleton
+slider
+spin
+splitter
+statistic
+steps
+switch
+table
+tabs
+tag
+time-picker
+timeline
+tooltip
+transfer
+tree
+tree-select
+typography
+upload
+## source: mantinedev/mantine/packages/@mantine/core/src/components (dir names)
+Accordion
+ActionBar
+ActionIcon
+Affix
+Alert
+Anchor
+AngleSlider
+AspectRatio
+Autocomplete
+Avatar
+BackgroundImage
+Badge
+Blockquote
+Breadcrumbs
+Burger
+Button
+Card
+Cascader
+Checkbox
+Chip
+CloseButton
+Code
+ColorInput
+ColorPicker
+ColorSwatch
+ColorWheel
+ComboboxPopover
+CompareSlider
+CopyButton
+DataList
+Dialog
+Divider
+DownloadTrigger
+Drawer
+EmptyState
+Fieldset
+FileButton
+FileInput
+Highlight
+HoverCard
+Image
+Indicator
+InputBase
+JsonInput
+Kbd
+List
+Loader
+LoadingOverlay
+Mark
+Marquee
+MaskInput
+Mentions
+Menu
+Menubar
+Modal
+ModalBase
+MultiSelect
+NativeSelect
+NavLink
+Notification
+NumberFormatter
+NumberInput
+OverflowList
+Pagination
+PasswordInput
+Persona
+PhoneInput
+Pill
+PillsInput
+PinInput
+Progress
+QRCode
+Radio
+Rating
+RingProgress
+RollingNumber
+Scroller
+SegmentedControl
+Select
+SemiCircleProgress
+Skeleton
+Slider
+Splitter
+Spoiler
+Stat
+Stepper
+Switch
+Table
+TableOfContents
+Tabs
+TagsInput
+Text
+TextInput
+Textarea
+ThemeIcon
+Tilt
+Timeline
+Title
+Toggle
+Toolbar
+Tooltip
+Tour
+Tree
+TreeSelect
+Typography
+VisuallyHidden
+## source: material-components/material-components-android/lib/java/com/google/android/material (dir names)
+animation
+appbar
+badge
+behavior
+bottomappbar
+bottomnavigation
+bottomsheet
+button
+canvas
+card
+carousel
+checkbox
+chip
+circularreveal
+color
+datepicker
+dialog
+divider
+dockedtoolbar
+drawable
+elevation
+expandable
+floatingactionbutton
+floatingtoolbar
+focus
+imageview
+internal
+listitem
+lists
+loadingindicator
+materialswitch
+math
+menu
+motion
+navigation
+navigationrail
+overflow
+progressindicator
+radiobutton
+resources
+ripple
+search
+shadow
+shape
+sidesheet
+slider
+snackbar
+stateful
+switchmaterial
+tabs
+textfield
+textview
+theme
+timepicker
+tooltip
+transformation
+transition
+typography
+## source: flutter/flutter/packages/flutter/lib/src/material (file names)
+about
+action_buttons
+action_chip
+animated_icons
+app
+app_bar
+arc
+autocomplete
+back_button
+badge
+banner
+bottom_app_bar
+bottom_navigation_bar
+bottom_sheet
+button
+button_bar
+button_style
+button_style_button
+calendar_date_picker
+card
+carousel
+checkbox
+checkbox_list_tile
+chip
+choice_chip
+circle_avatar
+color_scheme
+curves
+data_table
+data_table_source
+date
+date_picker
+dialog
+divider
+drawer
+drawer_header
+dropdown
+dropdown_menu
+dropdown_menu_form_field
+elevated_button
+expand_icon
+expansion_panel
+expansion_tile
+filled_button
+filter_chip
+flexible_space_bar
+floating_action_button
+floating_action_button_location
+grid_tile
+grid_tile_bar
+icon_button
+icons
+input_border
+input_chip
+input_date_picker_form_field
+input_decorator
+list_tile
+magnifier
+material
+material_button
+material_state_mixin
+menu_anchor
+menu_style
+mergeable_material
+motion
+navigation_bar
+navigation_drawer
+navigation_rail
+no_splash
+outlined_button
+page
+paginated_data_table
+popup_menu
+predictive_back_page_transitions_builder
+progress_indicator
+radio
+radio_list_tile
+range_slider
+range_slider_parts
+refresh_indicator
+reorderable_list
+scrollbar
+search
+search_anchor
+segmented_button
+selectable_text
+selection_area
+shadows
+slider
+slider_parts
+slider_value_indicator_shape
+snack_bar
+spell_check_suggestions_toolbar
+spell_check_suggestions_toolbar_layout_delegate
+stepper
+switch
+switch_list_tile
+tab_controller
+tab_indicator
+tabs
+text_button
+text_field
+text_form_field
+time
+time_picker
+toggle_buttons
+tooltip
+tooltip_visibility
+user_accounts_drawer_header
+## source: flutter/flutter/packages/flutter/lib/src/cupertino (file names)
+activity_indicator
+app
+bottom_tab_bar
+button
+checkbox
+context_menu
+context_menu_action
+cupertino_focus_halo
+date_picker
+dialog
+expansion_tile
+form_row
+form_section
+interface_level
+list_section
+list_tile
+magnifier
+menu_anchor
+nav_bar
+page_scaffold
+picker
+radio
+refresh
+route
+scrollbar
+search_field
+segmented_control
+sheet
+slider
+sliding_segmented_control
+spell_check_suggestions_toolbar
+switch
+tab_scaffold
+tab_view
+text_field
+text_form_field_row
+## source: Wikipedia Category:Graphical control elements (article titles)
+Accordion (GUI)
+Address bar
+Adjustment handle
+Alert dialog box
+Breadcrumb navigation
+Button (computing)
+Checkbox
+Chip (GUI)
+Client-side decoration
+Combo box
+Command palette
+Context menu
+Cycle button
+Date picker
+Dialog box
+Disclosure widget
+Drop-down list
+Edit menu
+File dialog
+File menu
+Form (programming)
+Frame (GUI)
+Graphical user interface builder
+Graphical widget
+Grid view
+Hamburger button
+Hyperlink
+Infobar
+Inspector window
+Label (control)
+List box
+List builder
+Menu (computing)
+Menu bar
+Menu extra
+Mouseover
+Navigation bar
+Palette window
+Panel (computer software)
+Pie menu
+Pop-up notification
+Popover (GUI)
+Progress bar
+Radio button
+Ribbon (user interface)
+Scrollbar
+Search box
+Sidebar (computing)
+Slider (computing)
+Software widget
+Spinner (computing)
+Splash screen
+Status bar
+Tab (interface)
+Text box
+Throbber
+Toggle switch (widget)
+Toolbar
+Tree view
+Window (computing)
+Workspace
+## source: Wikipedia Category:Graphical user interface elements (article titles)
+ASuite
+Accordion (GUI)
+Address bar
+Addressable cursor
+Adjustment handle
+Alert dialog box
+Alfred (software)
+Appetizer (software)
+Apple Icon Image format
+Avant Window Navigator
+Black screen of death
+Blue screen of death
+Bluecurve
+Bomb (icon)
+Breadcrumb navigation
+Butler (software)
+Button (computing)
+Canvas (GUI)
+Checkbox
+Chip (GUI)
+Classic Shell
+Client-side decoration
+Combo box
+Command palette
+Confirmation dialog
+Context menu
+Cover Flow
+Cursor (user interface)
+Cycle button
+Date picker
+Dialog box
+Digital badge
+Disclosure widget
+Dock (macOS)
+DragThing
+Drop-down list
+Dwm
+Edit menu
+Emoji
+Favicon
+File dialog
+File menu
+Flag icons for languages
+Form (programming)
+Frame (GUI)
+GNOME Do
+Gnome-Pie
+Graphical user interface builder
+Graphical widget
+Grid view
+Guru Meditation
+HUD (video games)
+Hamburger button
+Hoverbox
+Hyperlink
+ICO (file format)
+Icon (computing)
+Icon bar
+Icon design
+Iconfinder
+Identicon
+Infinite scrolling
+Infobar
+Inspector window
+Integration tree
+KXDocker
+Katapult
+Kernel panic
+Kicker (KDE)
+Label (control)
+LaunchBar
+Launchy
+Linux kernel oops
+Liquid Glass
+List box
+List builder
+LiteStep
+Loading screen
+Lock screen
+Look and feel
+MagicWB
+Marching ants
+Menu (computing)
+Menu bar
+Menu extra
+Microsoft Launcher
+Modal window
+Mode (user interface)
+Mouseover
+Mozilla Open Badges
+Navigation bar
+NewIcons
+Nuvola
+Palette window
+Paned window (computing)
+Panel (computer software)
+Pie menu
+Pop-up notification
+Popover (GUI)
+PortableApps.com
+Progress bar
+Progress indicator
+Quicksilver (software)
+Radio button
+Raycast (software)
+Ribbon (user interface)
+RocketDock
+Scrollbar
+Search box
+Share icon
+Shelf (computing)
+Sidebar (computing)
+Slider (computing)
+SliderDock
+Soft key
+Software widget
+Spinner (computing)
+Splash screen
+Stacks (Mac OS)
+Start menu
+Status bar
+Synapse (software)
+System crash screen
+Tab (interface)
+Taskbar
+Text box
+Throbber
+Toggle switch (widget)
+Toolbar
+Tooltip
+Tree view
+Wallpaper (computing)
+Web badge
+Wii system software
+WinPenPack
+Window (computing)
+Workspace
+XWindows Dock
+## source: Wikipedia page: Graphical control element (list entries)
+History
+Usage
+List of common generic widgets
+Selection and display of collections
+Button – control which can be clicked upon to perform an action. An equivalent to a push-button as found on mechanical or electronic instruments.
+Toggle switch - Functionally similar to a check box. Can be toggled on and off, but unlike check boxes, this typically has an immediate effect.
+Toggle Button - Functionally similar to a check box, works as a switch, though appears as a button. Can be toggled on and off.
+Split button – control combining a button (typically invoking some default action) and a drop-down list with related, secondary actions
+Cycle button - a button that cycles its content through two or more values, thus enabling selection of one from a group of items.
+List box – a graphical control element that allows the user to select one or more items from a list contained within a static, multiple line text box.
+Spinner – value input control which has small up and down buttons to step through a range of values
+Drop-down list – A list of items from which to select. The list normally only displays items when a special button or indicator is clicked.
+Menu – control with multiple actions which can be clicked upon to choose a selection to activate
+Context menu – a type of menu whose contents depend on the context or state in effect when the menu is invoked
+Pie menu – a circular context menu where selection depends on direction
+Menu bar – a graphical control element which contains drop down menus
+Toolbar – a graphical control element on which on-screen buttons, icons, menus, or other input or output elements are placed
+Ribbon – a hybrid of menu and toolbar, displaying a large collection of commands in a visual layout through a tabbed interface.
+Icon – a quickly comprehensible symbol of a software tool, function, or a data file.
+Tree view – a graphical control element that presents a hierarchical view of information
+Grid view or datagrid – a spreadsheet-like tabular view of data that allows numbers or text to be entered in rows and columns.
+Navigation
+Link – Text with some kind of indicator (usually underlining and/or color) that indicates that clicking it will take one to another screen or page.
+Tab – a graphical control element that allows multiple documents or panels to be contained within a single window
+Text/value input
+Text box – (edit field) - a graphical control element intended to enable the user to input text
+Output
+Label – text used to describe another widget
+Tooltip – informational window which appears when the mouse hovers over another control
+Balloon help
+Status bar – a graphical control element which poses an information area typically found at the window's bottom
+Infobar – a graphical control element used by many programs to display non-critical information to a user
+Container
+Window – a graphical control element consisting of a visual area containing some of the graphical user interface elements of the program it belongs to
+Collapsible panel – a panel that can compactly store content which is hidden or revealed by clicking the tab of the widget.
+Side sheets or surfaces containing supplementary content that may be anchored to, pulled out from, or pushed away beyond the left or right edge of the screen.
+Accordion – a vertically stacked list of items, such as labels or thumbnails where each item can be "expanded" to reveal the associated content
+Modal window – a graphical control element subordinate to an application's main window which creates a mode where the main window can not be used.
+Dialog box – a small window that communicates information to the user and prompts for a response
+Inspector window – a type of dialog window that shows a list of the current attributes of a selected object and allows these parameters to be changed on the fly
+Frame – a type of box within which a collection of graphical control elements can be grouped as a way to show relationships visually
+Canvas – generic drawing element for representing graphical information
+Cover Flow – an animated, three-dimensional element to visually flipping through snapshots of documents, website bookmarks, album artwork, or photographs.
+Bubble Flow – an animated, two-dimensional element that allows users to browse and interact the entire tree view of a discussion thread.
+Carousel (computing) – a graphical widget used to display visual cards in a way that's quick for users to browse, both on websites and on mobile apps
+## source: Wikipedia page: Widget (GUI) (list entries)
+History
+Usage
+List of common generic widgets
+Selection and display of collections
+Button – control which can be clicked upon to perform an action. An equivalent to a push-button as found on mechanical or electronic instruments.
+Toggle switch - Functionally similar to a check box. Can be toggled on and off, but unlike check boxes, this typically has an immediate effect.
+Toggle Button - Functionally similar to a check box, works as a switch, though appears as a button. Can be toggled on and off.
+Split button – control combining a button (typically invoking some default action) and a drop-down list with related, secondary actions
+Cycle button - a button that cycles its content through two or more values, thus enabling selection of one from a group of items.
+List box – a graphical control element that allows the user to select one or more items from a list contained within a static, multiple line text box.
+Spinner – value input control which has small up and down buttons to step through a range of values
+Drop-down list – A list of items from which to select. The list normally only displays items when a special button or indicator is clicked.
+Menu – control with multiple actions which can be clicked upon to choose a selection to activate
+Context menu – a type of menu whose contents depend on the context or state in effect when the menu is invoked
+Pie menu – a circular context menu where selection depends on direction
+Menu bar – a graphical control element which contains drop down menus
+Toolbar – a graphical control element on which on-screen buttons, icons, menus, or other input or output elements are placed
+Ribbon – a hybrid of menu and toolbar, displaying a large collection of commands in a visual layout through a tabbed interface.
+Icon – a quickly comprehensible symbol of a software tool, function, or a data file.
+Tree view – a graphical control element that presents a hierarchical view of information
+Grid view or datagrid – a spreadsheet-like tabular view of data that allows numbers or text to be entered in rows and columns.
+Navigation
+Link – Text with some kind of indicator (usually underlining and/or color) that indicates that clicking it will take one to another screen or page.
+Tab – a graphical control element that allows multiple documents or panels to be contained within a single window
+Text/value input
+Text box – (edit field) - a graphical control element intended to enable the user to input text
+Output
+Label – text used to describe another widget
+Tooltip – informational window which appears when the mouse hovers over another control
+Balloon help
+Status bar – a graphical control element which poses an information area typically found at the window's bottom
+Infobar – a graphical control element used by many programs to display non-critical information to a user
+Container
+Window – a graphical control element consisting of a visual area containing some of the graphical user interface elements of the program it belongs to
+Collapsible panel – a panel that can compactly store content which is hidden or revealed by clicking the tab of the widget.
+Side sheets or surfaces containing supplementary content that may be anchored to, pulled out from, or pushed away beyond the left or right edge of the screen.
+Accordion – a vertically stacked list of items, such as labels or thumbnails where each item can be "expanded" to reveal the associated content
+Modal window – a graphical control element subordinate to an application's main window which creates a mode where the main window can not be used.
+Dialog box – a small window that communicates information to the user and prompts for a response
+Inspector window – a type of dialog window that shows a list of the current attributes of a selected object and allows these parameters to be changed on the fly
+Frame – a type of box within which a collection of graphical control elements can be grouped as a way to show relationships visually
+Canvas – generic drawing element for representing graphical information
+Cover Flow – an animated, three-dimensional element to visually flipping through snapshots of documents, website bookmarks, album artwork, or photographs.
+Bubble Flow – an animated, two-dimensional element that allows users to browse and interact the entire tree view of a discussion thread.
+Carousel (computing) – a graphical widget used to display visual cards in a way that's quick for users to browse, both on websites and on mobile apps
+## source: kernel (head nouns: button, checkbox, check box, slider, scrollbar, scroll bar, combo box, combobox, list box, listbox, tree view, treeview, progress bar, tooltip, toolbar, status bar, statusbar, menu bar, menubar, spin box, spinbox, text box, textbox, text field, tab control, tab bar, dialog box, snackbar, popover, accordion, breadcrumb, date picker, color picker, context menu, popup menu, pie menu, drop-down list, split pane, splitter, knob)
+    11  power button
+     7  print_button
+     7  right button
+     6  sysctl knob
+     6  left button
+     5  center dialog box
+     5  middle button
+     4  V4L2_CTRL_FLAG_SLIDER
+     4  termination button
+     4  debugging knob
+     4  reset button
+     4  configuration knob
+     4  control knob
+     4  mouse button
+     3  dialog_textbox
+     3  display dialog box
+     3  return button
+     3  sysfs knob
+     3  extra button
+     3  both button
+     2  last button
+     2  set button
+     2  JS_EVENT_BUTTON
+     2  V4L2_CTRL_TYPE_BUTTON
+     2  down button
+     2  keys button
+     2  KEY_WPS_BUTTON
+     2  sleep button
+     2  QPushButton
+     2  searchButton
+     2  QSplitter
+     2  through button
+     2  selected button
+     2  unsigned long knob
+     2  long knob
+     2  debug knob
+     2  external button
+     2  interesting knob
+     2  include button
+     2  trigger button
+     2  report button
+     2  additional button
+     2  press button
+     2  touch button
+     2  fire button
+     2  means button
+     2  simple power button
+## source: src/win32 (head nouns: button, checkbox, check box, slider, scrollbar, scroll bar, combo box, combobox, list box, listbox, tree view, treeview, progress bar, tooltip, toolbar, status bar, statusbar, menu bar, menubar, spin box, spinbox, text box, textbox, text field, tab control, tab bar, dialog box, snackbar, popover, accordion, breadcrumb, date picker, color picker, context menu, popup menu, pie menu, drop-down list, split pane, splitter, knob)
+## source: src/vim (head nouns: button, checkbox, check box, slider, scrollbar, scroll bar, combo box, combobox, list box, listbox, tree view, treeview, progress bar, tooltip, toolbar, status bar, statusbar, menu bar, menubar, spin box, spinbox, text box, textbox, text field, tab control, tab bar, dialog box, snackbar, popover, accordion, breadcrumb, date picker, color picker, context menu, popup menu, pie menu, drop-down list, split pane, splitter, knob)
+    28  mouse button
+    15  right mouse button
+    10  left mouse button
+     9  middle mouse button
+     9  horizontal scrollbar
+     6  vertical scrollbar
+     6  close button
+     5  window toolbar
+     5  right scrollbar
+     5  menu toolbar
+     5  menu tooltip
+     4  showing popup menu
+     4  bottom scrollbar
+     4  left scrollbar
+     4  middle button
+     4  left button
+     4  default button
+     4  completion popup menu
+     4  remove popup menu
+     4  dragging scrollbar
+     4  toolbar button
+     3  drawing popup menu
+     3  gui scrollbar
+     3  removing scrollbar
+     3  gui toolbar
+     2  default toolbar
+     2  amenu toolbar
+     2  defining tooltip
+     2  over button
+     2  right button
+     2  extra button
+     2  toolbar popup menu
+     2  show tooltip
+     2  separate popup menu
+     2  horizontal scroll bar
+     2  add toolbar
+     2  creating popup menu
+     2  pmenusel popup menu
+     2  pmenuthumb popup menu
+     2  pmenusbar popup menu
+     2  pmenu popup menu
+     2  one-column scrollbar
+     2  ok button
+     2  whether popup menu
+     2  items scrollbar
+     2  drag scrollbar
+     2  adding toolbar
+     2  moving scrollbar
+     2  redrawing scrollbar
+     2  gtk toolbar
+     2  vertical button
+     2  include toolbar
+     2  normal menu bar
+     2  removing menubar
+     2  added tooltip
+     2  set tooltip
+     2  define toolbar
+     2  update scrollbar
+     2  up popup menu
+     2  menu scrollbar
+     2  select button
+     2  adding scrollbar
+     2  paste toolbar
+     2  redrawing popup menu
+     2  removing popup menu
+     2  line popup menu
+     2  show close button
+     2  properties dialog box
+     2  popup window scrollbar
+     2  window scrollbar
+     2  show scrollbar
+     2  crash popup menu
+     2  popup scrollbar
+     2  want toolbar

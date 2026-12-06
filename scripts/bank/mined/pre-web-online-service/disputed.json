@@ -1,0 +1,68 @@
+[
+ {
+  "name": "The WELL",
+  "a": {
+   "name": "The WELL",
+   "aliases": [
+    "Whole Earth 'Lectronic Link"
+   ],
+   "judge": "leak",
+   "evidence": "The WELL (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "National Capital FreeNet",
+  "a": {
+   "name": "National Capital FreeNet",
+   "aliases": [
+    "Ottawa Freenet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "National Capital FreeNet (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dialog",
+  "a": null,
+  "b": {
+   "name": "Dialog",
+   "aliases": [
+    "ProQuest Dialog",
+    "DIALOG"
+   ],
+   "judge": "race",
+   "evidence": "ProQuest Dialog (Wikipedia Category:Pre–World Wide Web online services (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NASCOM",
+  "a": null,
+  "b": {
+   "name": "NASCOM",
+   "aliases": [
+    "NASA Communications Network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NASCOM (Wikipedia Category:Wide area networks (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rede Nacional de Ensino e Pesquisa",
+  "a": {
+   "name": "Rede Nacional de Ensino e Pesquisa",
+   "aliases": [
+    "RNP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rede Nacional de Ensino e Pesquisa (Wikipedia Category:National research and education networks (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

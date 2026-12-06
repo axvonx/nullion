@@ -1,0 +1,102 @@
+{
+ "Nokia N95": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released March 2007, before the cutoff; the scope lists it as npe. Wikipedia article and category lines confirm it."
+ },
+ "Nokia N73": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released 2006. Fairly well known, so Memory leak is plausible."
+ },
+ "LG VX8100": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CDMA phone from 2005 (Wikipedia category 'introduced in 2005'). Obscure, so Heisenbug fits."
+ },
+ "Nokia 7360": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Introduced in 2005. Obscure model, so Heisenbug fits."
+ },
+ "Treo 700p": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released in 2006, a Palm Treo variant. Specialist-level knowledge, so Race condition fits."
+ },
+ "Nokia 6030": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Introduced in 2005. Obscure model, so Heisenbug fits."
+ },
+ "Motorola Razr V3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The 2004 RAZR is one of the scope's off-by-one examples. Aliases are variants of the same line."
+ },
+ "Sony Ericsson Z800i": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Clamshell introduced in 2005. Niche, so Race condition fits."
+ },
+ "Nokia 7610": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released 2004, a known camera phone. Niche, so Race condition is plausible."
+ },
+ "Sony Ericsson K700": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released 2004. Known mainly to enthusiasts, so Race condition fits."
+ },
+ "Treo 750": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released late 2006 (Windows Mobile Treo). Specialist-level knowledge, so Race condition fits."
+ },
+ "Nokia N93": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released 2006. Niche N-series model, so Race condition fits."
+ },
+ "Nokia E61": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Released 2006, so it counts. A popular QWERTY E-series phone, but less known than the N95, so Race condition is likelier than Memory leak."
+ },
+ "Nokia 7260": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released 2004. Obscure fashion phone, so Heisenbug fits."
+ },
+ "Nokia 6103": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released 2006. Obscure model, so Heisenbug fits."
+ },
+ "Sony Ericsson K550": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Released 2006. Niche, so Race condition fits."
+ },
+ "Sony Ericsson W300i": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Walkman phone released 2006. Niche, so Race condition fits."
+ },
+ "Sony Ericsson P900": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Smartphone released 2003, a predecessor of the P910 (race in the scope). Race condition fits."
+ },
+ "Motorola Rokr E1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The 2005 iTunes phone. Moderately known, so Memory leak fits."
+ },
+ "Sony Ericsson P990": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Smartphone released 2006. Specialist-level knowledge, like the P910, so Race condition fits."
+ }
+}

@@ -1,0 +1,1156 @@
+{
+ "ibm-computer": [
+  {
+   "name": "IBM 701",
+   "aliases": [
+    "Defense Calculator",
+    "701"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IBM 701: Electronic Data Processing Machine; 1952. Known as the Defense Calculator while in development. (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 702",
+   "aliases": [
+    "702"
+   ],
+   "judge": "race",
+   "evidence": "IBM 702: Electronic Data Processing Machine; 1953 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 704",
+   "aliases": [
+    "704"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 737: IBM 701/IBM 704/IBM 709 Magnetic Core Storage Unit (4096—36-bit words) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 705",
+   "aliases": [
+    "705"
+   ],
+   "judge": "race",
+   "evidence": "IBM 705: Data Processing System; 1954 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 709",
+   "aliases": [
+    "709"
+   ],
+   "judge": "race",
+   "evidence": "IBM 737: IBM 701/IBM 704/IBM 709 Magnetic Core Storage Unit (4096—36-bit words) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 650",
+   "aliases": [
+    "650"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 650: Magnetic Drum Data Processing Machine; 1954 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 305 RAMAC",
+   "aliases": [
+    "IBM 305",
+    "RAMAC",
+    "305 RAMAC"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 305: RAMAC: Random Access Method of Accounting and Control; 1956 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 610",
+   "aliases": [
+    "610",
+    "Automatic Decimal Point Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 610: Automatic Decimal Point Computer; 1957 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 604",
+   "aliases": [
+    "604",
+    "IBM 604 Electronic Calculating Punch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 604: Electronic Calculating Punch; 1948 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 605",
+   "aliases": [
+    "605"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 605: Electronic Calculator; 1949 (version of 604) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM CPC",
+   "aliases": [
+    "Card Programmed Electronic Calculator",
+    "Card Programmed Calculator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM CPC: Card Programmed Electronic Calculator; 1949 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM CPC-II",
+   "aliases": [
+    "CPC-II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM CPC-II: Card Programmed Electronic Calculator; 1949 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 607",
+   "aliases": [
+    "607"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 607: Electronic Calculator; 1953 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 608",
+   "aliases": [
+    "608"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 608: Transistorized Electronic Calculator; 1957 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 609",
+   "aliases": [
+    "609"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 609: Calculator; (transistorized) 1960 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 628",
+   "aliases": [
+    "628"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 628: Magnetic Core Calculator (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 632",
+   "aliases": [
+    "632",
+    "IBM 633",
+    "633"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 632: Accounting Machine (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1401",
+   "aliases": [
+    "1401"
+   ],
+   "judge": "npe",
+   "evidence": "IBM 1400 series: 1240, 1401, 1410, 1420, 1440, 1450, 1460, 7010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1410",
+   "aliases": [
+    "1410"
+   ],
+   "judge": "race",
+   "evidence": "IBM 1400 series: 1240, 1401, 1410, 1420, 1440, 1450, 1460, 7010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1420",
+   "aliases": [
+    "1420"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1400 series: 1240, 1401, 1410, 1420, 1440, 1450, 1460, 7010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1440",
+   "aliases": [
+    "1440"
+   ],
+   "judge": "race",
+   "evidence": "IBM 1400 series: 1240, 1401, 1410, 1420, 1440, 1450, 1460, 7010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1450",
+   "aliases": [
+    "1450"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1400 series: 1240, 1401, 1410, 1420, 1440, 1450, 1460, 7010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1460",
+   "aliases": [
+    "1460"
+   ],
+   "judge": "race",
+   "evidence": "IBM 1400 series: 1240, 1401, 1410, 1420, 1440, 1450, 1460, 7010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1240",
+   "aliases": [
+    "1240"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1400 series: 1240, 1401, 1410, 1420, 1440, 1450, 1460, 7010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7010",
+   "aliases": [
+    "7010"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1400 series: 1240, 1401, 1410, 1420, 1440, 1450, 1460, 7010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1620",
+   "aliases": [
+    "1620"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 1443: IBM 1440/IBM 1620 II Printer, flying type bar (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7030 Stretch",
+   "aliases": [
+    "IBM 7030",
+    "Stretch",
+    "7030"
+   ],
+   "judge": "race",
+   "evidence": "IBM 786: Stretch (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7070",
+   "aliases": [
+    "7070"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7631: IBM 1410/7010, IBM 7070/7074, 7080—File Control (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7072",
+   "aliases": [
+    "7072"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7070 series: 7070, 7072, 7074 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7074",
+   "aliases": [
+    "7074"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7631: IBM 1410/7010, IBM 7070/7074, 7080—File Control (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7080",
+   "aliases": [
+    "7080"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7631: IBM 1410/7010, IBM 7070/7074, 7080—File Control (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7040",
+   "aliases": [
+    "7040"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7090 series: 7040, 7044, 7090, 7094, 7094 II (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7044",
+   "aliases": [
+    "7044"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7090 series: 7040, 7044, 7090, 7094, 7094 II (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7090",
+   "aliases": [
+    "7090"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 7090 series: 7040, 7044, 7090, 7094, 7094 II (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7094",
+   "aliases": [
+    "7094"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 7090 series: 7040, 7044, 7090, 7094, 7094 II (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7094 II",
+   "aliases": [
+    "7094 II",
+    "7094-II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7090 series: 7040, 7044, 7090, 7094, 7094 II (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1130",
+   "aliases": [
+    "1130"
+   ],
+   "judge": "race",
+   "evidence": "IBM 1442: IBM 1440, IBM 1130, and IBM System/360 Card reader/punch (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360",
+   "aliases": [
+    "IBM System/360",
+    "S/360",
+    "IBM 360",
+    "360"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IBM 1442: IBM 1440, IBM 1130, and IBM System/360 Card reader/punch (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 20",
+   "aliases": [
+    "IBM 2020"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2020: System/360 Model 20 Central Processing Unit; almost a 360: 1966 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 22",
+   "aliases": [
+    "IBM 2022"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2022: System/360 Model 22 Central Processing Unit; small range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 25",
+   "aliases": [
+    "IBM 2025"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2025: System/360 Model 25 Central Processing Unit; small range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 30",
+   "aliases": [
+    "IBM 2030"
+   ],
+   "judge": "race",
+   "evidence": "IBM 2030: System/360 Model 30 Central Processing Unit; small range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 40",
+   "aliases": [
+    "IBM 2040"
+   ],
+   "judge": "race",
+   "evidence": "IBM 2040: System/360 Model 40 Central Processing Unit; small range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 44",
+   "aliases": [
+    "IBM 2044"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2044: System/360 Model 44 Central Processing Unit; scientific 360; business with special feature (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 50",
+   "aliases": [
+    "IBM 2050"
+   ],
+   "judge": "race",
+   "evidence": "IBM 2050: System/360 Model 50 Central Processing Unit; mid range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 65",
+   "aliases": [
+    "IBM 2065"
+   ],
+   "judge": "race",
+   "evidence": "IBM 2065: System/360 Model 65 Central Processing Unit; mid range 360: used by NASA in Apollo project (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 67",
+   "aliases": [
+    "IBM 2067"
+   ],
+   "judge": "race",
+   "evidence": "IBM 2067: System/360 Model 67 Central Processing Unit; mid range 360; multi-processor with virtual memory (DAT) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 75",
+   "aliases": [
+    "IBM 2075"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2075: System/360 Model 75 Central Processing Unit; high range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 85",
+   "aliases": [
+    "IBM 2085"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2085: System/360 Model 85 Central Processing Unit; high range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 91",
+   "aliases": [
+    "IBM 2091"
+   ],
+   "judge": "race",
+   "evidence": "IBM 2091: System/360 Model 91 Central Processing Unit; high range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 95",
+   "aliases": [
+    "IBM 2095"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2095: System/360 Model 95 Central Processing Unit; high range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/360 Model 195",
+   "aliases": [
+    "IBM 2195"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2195: System/360 Model 195 Central Processing Unit; high range 360 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370",
+   "aliases": [
+    "IBM System/370",
+    "S/370",
+    "IBM 370"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 370: IBM 305 Printer (not to be confused with the much later System/370 computers) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 115",
+   "aliases": [
+    "IBM 3115"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3115: System/370 Model 115 Central Processing Unit; small range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 125",
+   "aliases": [
+    "IBM 3125"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3125: System/370 Model 125 Central Processing Unit; small range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 135",
+   "aliases": [
+    "IBM 3135"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3135: System/370 Model 135 Central Processing Unit; small range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 138",
+   "aliases": [
+    "IBM 3138"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3138: System/370 Model 138 Central Processing Unit; small range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 145",
+   "aliases": [
+    "IBM 3145"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3145: System/370 Model 145 Central Processing Unit; small range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 148",
+   "aliases": [
+    "IBM 3148"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3148: System/370 Model 148 Central Processing Unit; small range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 155",
+   "aliases": [
+    "IBM 3155"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3155: System/370 Model 155 Central Processing Unit; mid range; without virtual memory [DAT] unless upgraded to 155-II (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 158",
+   "aliases": [
+    "IBM 3158"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3158: System/370 Model 158 Central Processing Unit; mid range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 165",
+   "aliases": [
+    "IBM 3165"
+   ],
+   "judge": "race",
+   "evidence": "IBM 3165: System/370 Model 165 Central Processing Unit; mid range; without virtual memory [DAT] unless upgraded to 165-II (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 168",
+   "aliases": [
+    "IBM 3168"
+   ],
+   "judge": "race",
+   "evidence": "IBM 3168: System/370 Model 168 Central Processing Unit; high range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/370 Model 195",
+   "aliases": [
+    "IBM 3195"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3195: System/370 Model 195 Central Processing Unit; high range; without virtual memory [DAT] (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 3081",
+   "aliases": [
+    "3081"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3081: System/370-compatible dual-processor mainframe; high range; models: D, G, G2, GX, K (1981), K2, KX (2 = enhanced version); 1980 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 3083",
+   "aliases": [
+    "3083"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3083: System/370-compatible mainframe, single processor 3081; high range; models: B (1982), B2, BX, CX, E (1982), E2, EX, J (1982), J2, JX (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 3033",
+   "aliases": [
+    "3033"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3037: Power and Coolant Distribution Unit (3033 processor complex) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 3090",
+   "aliases": [
+    "3090"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 3370: FBA drive (used to store microcode and config info for the 3090. Connected through 3092); native DASD for 4331, 4361 (70 MB—1979). (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 4300",
+   "aliases": [
+    "4300",
+    "IBM 4300 series"
+   ],
+   "judge": "race",
+   "evidence": "IBM 4300: series of System/370-compatible mainframe models; 1979 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 4321",
+   "aliases": [
+    "4321"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 4321: System/370-compatible mainframe; low range; successor of 4331 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 4331",
+   "aliases": [
+    "4331"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 4321: System/370-compatible mainframe; low range; successor of 4331 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 4341",
+   "aliases": [
+    "4341"
+   ],
+   "judge": "race",
+   "evidence": "IBM 4341: System/370-compatible mainframe; mid range; 1979 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 4361",
+   "aliases": [
+    "4361"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 4361: System/370-compatible mainframe; low range; 1983 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 4381",
+   "aliases": [
+    "4381"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 4381: System/370-compatible mainframe; mid range; 1983 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 3790",
+   "aliases": [
+    "3790"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3790: distributed computer; announced 1975 (followed by the IBM 8100) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 5100",
+   "aliases": [
+    "5100",
+    "SCAMP"
+   ],
+   "judge": "race",
+   "evidence": "IBM 5100: portable computer; evolution of the 1973 SCAMP (Special Computer APL Machine Portable) prototype; 1975 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 5110",
+   "aliases": [
+    "5110"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5110: portable computer; models 1, 2 & 3 featured a QIC tape drive, and then floppy disk drives; 1978 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 5120",
+   "aliases": [
+    "5120"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5120: portable computer; featured two built-in 8-inch 1.2 MB floppy disk drives; 1980 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 5520",
+   "aliases": [
+    "5520",
+    "IBM 5520 Administrative System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5520: Administrative System; 1979 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/3",
+   "aliases": [
+    "IBM System/3",
+    "S/3",
+    "IBM 5410"
+   ],
+   "judge": "race",
+   "evidence": "IBM 5471: Printer-Keyboard for System/3 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/32",
+   "aliases": [
+    "IBM System/32",
+    "IBM 5320"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5320: System/32, low-end business computer; 1975 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/34",
+   "aliases": [
+    "IBM System/34",
+    "IBM 5340"
+   ],
+   "judge": "race",
+   "evidence": "IBM 5340: System/34, System unit, successor of System/32, but had also a second System/3 processor; 1977 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/36",
+   "aliases": [
+    "IBM System/36",
+    "IBM 5360"
+   ],
+   "judge": "race",
+   "evidence": "IBM 5360: System/36 System Unit (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/38",
+   "aliases": [
+    "IBM System/38",
+    "IBM 5381"
+   ],
+   "judge": "race",
+   "evidence": "IBM 5381: System/38 System Unit; 1978 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/23 Datamaster",
+   "aliases": [
+    "IBM System/23",
+    "Datamaster",
+    "IBM Datamaster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/23: Datamaster, based on the Intel 8085 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/88",
+   "aliases": [
+    "IBM System/88"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 4575: System/88 processor; 1986 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Series/1",
+   "aliases": [
+    "Series/1"
+   ],
+   "judge": "race",
+   "evidence": "IBM Series/1: brand name for process control computers; 1976 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 8100",
+   "aliases": [
+    "8100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3790: distributed computer; announced 1975 (followed by the IBM 8100) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 9370",
+   "aliases": [
+    "9370"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 9370: series of System/370 mainframe models; partly replaced IBM 8100; low range; 1986 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "AS/400",
+   "aliases": [
+    "IBM AS/400",
+    "Application System/400",
+    "IBM 9406"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Application System/400: brand name for computers, successor of System/38; 1988 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "iSeries",
+   "aliases": [
+    "IBM iSeries",
+    "System i",
+    "IBM System i"
+   ],
+   "judge": "leak",
+   "evidence": "IBM AS/400: Later iSeries and System i, merged into IBM Power Systems in 2008; 1988 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System/390",
+   "aliases": [
+    "IBM System/390",
+    "S/390"
+   ],
+   "judge": "leak",
+   "evidence": "IBM ES/9000 family of System/390 mainframes; 1990 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "ES/9000",
+   "aliases": [
+    "IBM ES/9000"
+   ],
+   "judge": "race",
+   "evidence": "IBM ES/9000 family of System/390 mainframes; 1990 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 9672",
+   "aliases": [
+    "9672"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 9672: largest mainframes from System/390 line; 1994 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "Multiprise",
+   "aliases": [
+    "IBM Multiprise",
+    "Multiprise 2000",
+    "Multiprise 3000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2003: a very small mainframe with System/390 architecture; 1990s, also known as Multiprise 2000 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "zSeries",
+   "aliases": [
+    "IBM zSeries",
+    "z900",
+    "z990",
+    "z800",
+    "z890"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 2064: zSeries z900; note number collision with earlier System/360-64; 2000 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System z",
+   "aliases": [
+    "IBM System z",
+    "System z9",
+    "System z10",
+    "z9 EC",
+    "z10 EC",
+    "z10 BC"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 2094: System z9 Enterprise Class (z9 EC); initially known as z9-109; 2005 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "zEnterprise",
+   "aliases": [
+    "z196",
+    "z114",
+    "zEC12",
+    "zBC12"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 2817: zEnterprise 196 (z196); successor to z10 EC; 2010 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM z13",
+   "aliases": [
+    "z13",
+    "IBM z Systems z13"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 2964: IBM z Systems z13 (z13); successor to zEC12; 2015 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PC",
+   "aliases": [
+    "IBM Personal Computer",
+    "IBM 5150",
+    "5150"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IBM Personal Computer: Superseded the IBM Portable Computer. (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PC XT",
+   "aliases": [
+    "IBM Personal Computer XT",
+    "IBM 5160",
+    "XT"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 5160: IBM Personal Computer XT—1983 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PC XT/286",
+   "aliases": [
+    "IBM 5162",
+    "XT/286"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5162: IBM Personal Computer XT/286 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PC AT",
+   "aliases": [
+    "IBM Personal Computer/AT",
+    "IBM 5170",
+    "PC/AT"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 5170: IBM Personal Computer/AT—1984 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Portable Personal Computer",
+   "aliases": [
+    "IBM Portable",
+    "IBM 5155",
+    "IBM Portable PC"
+   ],
+   "judge": "race",
+   "evidence": "IBM Personal Computer: Superseded the IBM Portable Computer. (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PCjr",
+   "aliases": [
+    "PCjr",
+    "IBM 4860",
+    "PC Junior"
+   ],
+   "judge": "npe",
+   "evidence": "IBM 4860: IBM PCjr—1984 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 3270 PC",
+   "aliases": [
+    "IBM 5271",
+    "3270 PC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5271: IBM 3270 PC—1983 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PC Convertible",
+   "aliases": [
+    "IBM Convertible",
+    "IBM 5140"
+   ],
+   "judge": "race",
+   "evidence": "IBM 5140: IBM Convertible—1986 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM JX",
+   "aliases": [
+    "IBM 5510",
+    "IBM 5511"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5510: IBM JX (for Japan, Australia and New Zealand) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 5550",
+   "aliases": [
+    "5550",
+    "Multistation 5550"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5550: Personal Computer Series for Japan, South Korea, Taiwan and China (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "PS/2",
+   "aliases": [
+    "IBM PS/2",
+    "Personal System/2"
+   ],
+   "judge": "npe",
+   "evidence": "IBM PS/2: range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "PS/1",
+   "aliases": [
+    "IBM PS/1",
+    "Personal System/1"
+   ],
+   "judge": "race",
+   "evidence": "IBM PS/1: range, later succeeded by IBM Aptiva (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Aptiva",
+   "aliases": [
+    "Aptiva"
+   ],
+   "judge": "leak",
+   "evidence": "IBM PS/1: range, later succeeded by IBM Aptiva (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PS/ValuePoint",
+   "aliases": [
+    "PS/ValuePoint",
+    "ValuePoint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/ValuePoint: range (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM RT PC",
+   "aliases": [
+    "RT PC",
+    "IBM RT",
+    "IBM 6150"
+   ],
+   "judge": "race",
+   "evidence": "IBM RT PC: series; ROMP-based; 1986 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PCradio",
+   "aliases": [
+    "PCradio",
+    "IBM 9075"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 9075: PCradio, a battery-powered personal computer; 1991 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM System 9000",
+   "aliases": [
+    "System 9000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System 9000: lab data controller, based on Motorola 68000 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PC Series",
+   "aliases": [
+    "IBM PC 300",
+    "IBM PC 700",
+    "PC300GL",
+    "PC300PL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PC Series: PC300 and 700 range including 300GL and 300PL (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM NetVista",
+   "aliases": [
+    "NetVista"
+   ],
+   "judge": "race",
+   "evidence": "IBM NetVista: Corporate PCs (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM ThinkCentre",
+   "aliases": [
+    "ThinkCentre"
+   ],
+   "judge": "leak",
+   "evidence": "IBM ThinkCentre: PC range now made under license by Lenovo Group (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "ThinkPad",
+   "aliases": [
+    "IBM ThinkPad"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IBM ThinkPad: Notebooks now made under license by Lenovo Group (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM IntelliStation",
+   "aliases": [
+    "IntelliStation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM IntelliStation Workstations: Pro based on Intel PC processors, and POWER based on PowerPC processors (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "RS/6000",
+   "aliases": [
+    "IBM RS/6000",
+    "RS6000"
+   ],
+   "judge": "npe",
+   "evidence": "IBM System p: First RS/6000, then pSeries, then p5 and now System p5, merged into IBM Power Systems in 2008; 1990 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "pSeries",
+   "aliases": [
+    "IBM pSeries",
+    "System p",
+    "IBM System p"
+   ],
+   "judge": "leak",
+   "evidence": "IBM System p: First RS/6000, then pSeries, then p5 and now System p5, merged into IBM Power Systems in 2008; 1990 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "Power Systems",
+   "aliases": [
+    "IBM Power Systems"
+   ],
+   "judge": "leak",
+   "evidence": "IBM AS/400: Later iSeries and System i, merged into IBM Power Systems in 2008; 1988 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "System x",
+   "aliases": [
+    "IBM System x",
+    "xSeries",
+    "IBM xSeries"
+   ],
+   "judge": "leak",
+   "evidence": "IBM System x: Originally PC Server, then Netfinity, then xSeries and now System x (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Netfinity",
+   "aliases": [
+    "Netfinity",
+    "PC Server"
+   ],
+   "judge": "race",
+   "evidence": "IBM System x: Originally PC Server, then Netfinity, then xSeries and now System x (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM BladeCenter",
+   "aliases": [
+    "BladeCenter"
+   ],
+   "judge": "leak",
+   "evidence": "IBM BladeCenter: IBM's Blade server architecture (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM OpenPower",
+   "aliases": [
+    "OpenPower"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM OpenPower: POWER5 based hardware for running Linux. (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM PureSystems",
+   "aliases": [
+    "PureSystems",
+    "PureFlex"
+   ],
+   "judge": "race",
+   "evidence": "IBM PureSystems: Converged system (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM System Cluster 1350",
+   "aliases": [
+    "Cluster 1350"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System Cluster 1350 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM eServer",
+   "aliases": [
+    "eServer"
+   ],
+   "judge": "race",
+   "evidence": "IBM eServer 32x: AMD processor-based server products (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "Blue Gene",
+   "aliases": [
+    "IBM Blue Gene"
+   ],
+   "judge": "leak",
+   "evidence": "IBM Blue Gene: 2000 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Kittyhawk",
+   "aliases": [
+    "Kittyhawk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Kittyhawk: 2008 White paper issued. (Wikipedia page: List of IBM products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "IBM 7030 Stretch",
+  "IBM 5100",
+  "IBM 1130"
+ ],
+ "bitflip_candidates": [
+  "IBM 610",
+  "IBM CPC",
+  "IBM Kittyhawk"
+ ]
+}

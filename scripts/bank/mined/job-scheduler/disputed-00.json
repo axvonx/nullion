@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Xgrid",
+  "a": null,
+  "b": {
+   "name": "Xgrid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xgrid (Wikipedia Category:Job scheduling (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JES",
+  "a": null,
+  "b": {
+   "name": "JES",
+   "aliases": [
+    "MVS Job Entry Subsystems",
+    "JES2",
+    "JES3"
+   ],
+   "judge": "race",
+   "evidence": "MVS Job Entry Subsystems (Wikipedia Category:Job scheduling (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Grid MP",
+  "a": null,
+  "b": {
+   "name": "Grid MP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grid MP (Wikipedia Category:Job scheduling (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Supervisor Monitoring Scheduler",
+  "a": null,
+  "b": {
+   "name": "Supervisor Monitoring Scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Supervisor Monitoring Scheduler (Wikipedia Category:Job scheduling (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PTC Scheduler",
+  "a": null,
+  "b": {
+   "name": "PTC Scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PTC Scheduler (Wikipedia Category:Job scheduling (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM Spectrum Symphony",
+  "a": null,
+  "b": {
+   "name": "IBM Spectrum Symphony",
+   "aliases": [
+    "Symphony (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Symphony (software) (Wikipedia Category:Grid computing (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "name": "ESMTP",
+  "aliases": [
+   "Extended SMTP",
+   "Extended Simple Mail Transfer Protocol"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "URIBL",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "QWK",
+  "aliases": [
+   "QWK (file format)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Challenge–response spam filtering",
+  "aliases": [
+   "challenge-response"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Author Domain Signing Practices",
+  "aliases": [
+   "ADSP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Callback verification",
+  "aliases": [
+   "sender address verification"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Forward-confirmed reverse DNS",
+  "aliases": [
+   "FCrDNS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SMTP",
+  "aliases": [
+   "Simple Mail Transfer Protocol",
+   "RFC 821",
+   "RFC 5321"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "T.37",
+  "aliases": [
+   "ITU-T T.37"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RFC 5322",
+  "aliases": [
+   "RFC 2822",
+   "Internet Message Format"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Message Submission (RFC 6409)",
+  "aliases": [
+   "Message Submission"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Application Configuration Access Protocol",
+  "aliases": [
+   "ACAP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Uuencoding",
+  "aliases": [
+   "UUencode"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "BIMI",
+  "aliases": [
+   "Brand Indicators for Message Identification"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Push-IMAP",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Address munging",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sender Rewriting Scheme",
+  "aliases": [
+   "SRS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mail Transfer Protocol (MTP)",
+  "aliases": [
+   "Mail Transfer Protocol"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cost-based anti-spam systems",
+  "aliases": [
+   "Penny Black (research project)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ARC",
+  "aliases": [
+   "Authenticated Received Chain"
+  ],
+  "tier": "Memory leak"
+ }
+]

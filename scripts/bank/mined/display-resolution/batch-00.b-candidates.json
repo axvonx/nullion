@@ -1,0 +1,443 @@
+{
+ "display-resolution": [
+  {
+   "name": "1080p",
+   "aliases": [
+    "Full HD",
+    "FHD",
+    "1920x1080p"
+   ],
+   "judge": "off-by-one",
+   "evidence": "1080p (Wikipedia Category:Video formats (article titles))"
+  },
+  {
+   "name": "720p",
+   "aliases": [
+    "HD",
+    "HD Ready",
+    "High-definition television"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ultra HD Blu-ray (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "4K",
+   "aliases": [
+    "UHD",
+    "4K UHD",
+    "Ultra HD",
+    "2160p",
+    "Ultra-high-definition television"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ultra HD Blu-ray (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "VGA",
+   "aliases": [
+    "Video Graphics Array"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Extended Video Graphics Array (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "SVGA",
+   "aliases": [
+    "Super VGA",
+    "Super Video Graphics Array"
+   ],
+   "judge": "npe",
+   "evidence": "Super VGA (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "XGA",
+   "aliases": [
+    "Extended Graphics Array"
+   ],
+   "judge": "npe",
+   "evidence": "Extended Graphics Array (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "1440p",
+   "aliases": [
+    "QHD",
+    "WQHD",
+    "Quad HD",
+    "QuadHD"
+   ],
+   "judge": "npe",
+   "evidence": "1440p (Wikipedia Category:Video formats (article titles))"
+  },
+  {
+   "name": "8K",
+   "aliases": [
+    "8K UHD",
+    "4320p"
+   ],
+   "judge": "leak",
+   "evidence": "8K (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "SXGA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WXGA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WUXGA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "WUXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "CGA",
+   "aliases": [
+    "Color Graphics Adapter"
+   ],
+   "judge": "leak",
+   "evidence": "Color Graphics Adapter (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "1080i",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "1080i (Wikipedia Category:Video formats (article titles))"
+  },
+  {
+   "name": "480p",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "480p (Wikipedia Category:Video formats (article titles))"
+  },
+  {
+   "name": "480i",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "480i (Wikipedia Category:Video formats (article titles))"
+  },
+  {
+   "name": "576i",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "576i (Wikipedia Category:Video formats (article titles))"
+  },
+  {
+   "name": "576p",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "576p (Wikipedia Category:Video formats (article titles))"
+  },
+  {
+   "name": "EGA",
+   "aliases": [
+    "Enhanced Graphics Adapter"
+   ],
+   "judge": "race",
+   "evidence": "Enhanced Graphics Adapter (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "Hercules",
+   "aliases": [
+    "Hercules Graphics Card"
+   ],
+   "judge": "race",
+   "evidence": "Hercules Graphics Card (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "UXGA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "QXGA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "QVGA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "5K",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "5K (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "DCI 4K",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "(DCI 4K) (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "DCI 2K",
+   "aliases": [
+    "2K"
+   ],
+   "judge": "race",
+   "evidence": "(DCI 2K) (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "qHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qHD (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "HD+",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ultra HD Blu-ray (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "WSXGA+",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WSXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "SXGA+",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "XGA+",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Extended Graphics Array (XGA and derivatives) (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WXGA+",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WVGA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "16K",
+   "aliases": [
+    "16K resolution"
+   ],
+   "judge": "race",
+   "evidence": "16K resolution (Wikipedia Category:Television terminology (article titles))"
+  },
+  {
+   "name": "QHD+",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qHD (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "UWQHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "(UWQHD) (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "UWFHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "(UWFHD) (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "3K",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "(3K) (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WSXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WSXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WQXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WQXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WQXGA+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WQXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "QSXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QSXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WQSXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WQSXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "QSXGA+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QSXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "QUXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QUXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WQUXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WQUXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "QWXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QWXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "FWXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FWXGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "TXGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TXGA (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "EVGA",
+   "aliases": [
+    "Extended Video Graphics Array"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extended Video Graphics Array (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "MCGA",
+   "aliases": [
+    "Multi-Color Graphics Array"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multi-Color Graphics Array (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "IBM 8514/A",
+   "aliases": [
+    "8514/A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 8514/A (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "Tandy Graphics Adapter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tandy Graphics Adapter (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "Plantronics Colorplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plantronics Colorplus (Wikipedia Category:Computer display standards (article titles))"
+  },
+  {
+   "name": "QQVGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QQVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "HQVGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HQVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WQVGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WQVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "HVGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "FWVGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FWVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "WSVGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WSVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "DVGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "QuadVGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuadVGA (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "DFHD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "(DFHD) (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "DQHD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "(DQHD) (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  {
+   "name": "DUHD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "(DUHD) (Wikipedia page: Graphics display resolution (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Hercules",
+  "WUXGA",
+  "QHD+"
+ ],
+ "bitflip_candidates": [
+  "IBM 8514/A",
+  "Plantronics Colorplus",
+  "WQUXGA"
+ ]
+}

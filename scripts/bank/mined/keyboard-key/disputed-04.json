@@ -1,0 +1,288 @@
+[
+ {
+  "name": "P",
+  "a": null,
+  "b": {
+   "name": "P",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "P (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Q",
+  "a": null,
+  "b": {
+   "name": "Q",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Q (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "R",
+  "a": null,
+  "b": {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "R (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "S",
+  "a": null,
+  "b": {
+   "name": "S",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "FN_S (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "T",
+  "a": null,
+  "b": {
+   "name": "T",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "T (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "U",
+  "a": null,
+  "b": {
+   "name": "U",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "U (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "V",
+  "a": null,
+  "b": {
+   "name": "V",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "V (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "W",
+  "a": null,
+  "b": {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "W (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "X",
+  "a": null,
+  "b": {
+   "name": "X",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "X (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Y",
+  "a": null,
+  "b": {
+   "name": "Y",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Y (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Z",
+  "a": null,
+  "b": {
+   "name": "Z",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Z (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "0",
+  "a": null,
+  "b": {
+   "name": "0",
+   "aliases": [
+    "Zero"
+   ],
+   "judge": "npe",
+   "evidence": "0 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "1",
+  "a": null,
+  "b": {
+   "name": "1",
+   "aliases": [
+    "One"
+   ],
+   "judge": "npe",
+   "evidence": "1 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "2",
+  "a": null,
+  "b": {
+   "name": "2",
+   "aliases": [
+    "Two"
+   ],
+   "judge": "npe",
+   "evidence": "2 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "3",
+  "a": null,
+  "b": {
+   "name": "3",
+   "aliases": [
+    "Three"
+   ],
+   "judge": "npe",
+   "evidence": "3 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "4",
+  "a": null,
+  "b": {
+   "name": "4",
+   "aliases": [
+    "Four"
+   ],
+   "judge": "npe",
+   "evidence": "4 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "5",
+  "a": null,
+  "b": {
+   "name": "5",
+   "aliases": [
+    "Five"
+   ],
+   "judge": "npe",
+   "evidence": "5 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "6",
+  "a": null,
+  "b": {
+   "name": "6",
+   "aliases": [
+    "Six"
+   ],
+   "judge": "npe",
+   "evidence": "6 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "7",
+  "a": null,
+  "b": {
+   "name": "7",
+   "aliases": [
+    "Seven"
+   ],
+   "judge": "npe",
+   "evidence": "7 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "8",
+  "a": null,
+  "b": {
+   "name": "8",
+   "aliases": [
+    "Eight"
+   ],
+   "judge": "npe",
+   "evidence": "8 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "9",
+  "a": null,
+  "b": {
+   "name": "9",
+   "aliases": [
+    "Nine"
+   ],
+   "judge": "npe",
+   "evidence": "9 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Function key",
+  "a": null,
+  "b": {
+   "name": "Function key",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "6  function key (kernel (head nouns: key))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Copy",
+  "a": null,
+  "b": {
+   "name": "Copy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4  copy key (kernel (head nouns: key))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Program function key",
+  "a": null,
+  "b": {
+   "name": "Program function key",
+   "aliases": [
+    "PF key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  PF_KEY (kernel (head nouns: key))"
+  },
+  "batch": "batch-04.txt"
+ }
+]

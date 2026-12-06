@@ -1,0 +1,109 @@
+[
+ {
+  "name": "BitLocker Drive Encryption Service",
+  "a": {
+   "name": "BitLocker Drive Encryption Service",
+   "aliases": [
+    "BitLocker",
+    "BDESVC"
+   ],
+   "judge": "race",
+   "evidence": "BitLocker (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System Event Notification Service",
+  "a": {
+   "name": "System Event Notification Service",
+   "aliases": [
+    "SENS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "2  event notification service (src/win32 (head nouns: Service, Services, Manager))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenSSH Authentication Agent",
+  "a": {
+   "name": "OpenSSH Authentication Agent",
+   "aliases": [
+    "ssh-agent"
+   ],
+   "judge": "race",
+   "evidence": "Ssh-agent (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TPM Base Services",
+  "a": {
+   "name": "TPM Base Services",
+   "aliases": [
+    "TBS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Remote Access Connection Manager",
+  "a": {
+   "name": "Remote Access Connection Manager",
+   "aliases": [
+    "RasMan"
+   ],
+   "judge": "race",
+   "evidence": "2  connection manager (src/win32 (head nouns: Service, Services, Manager))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Group Policy Client",
+  "a": {
+   "name": "Group Policy Client",
+   "aliases": [
+    "gpsvc"
+   ],
+   "judge": "race",
+   "evidence": "Group Policy (Wikipedia Category:Windows components (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Telnet",
+  "a": null,
+  "b": {
+   "name": "Telnet",
+   "aliases": [
+    "telnetd",
+    "TlntSvr"
+   ],
+   "judge": "race",
+   "evidence": "telnetd (reactos/reactos/base/services (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shell Hardware Detection",
+  "a": null,
+  "b": {
+   "name": "Shell Hardware Detection",
+   "aliases": [
+    "shsvcs",
+    "ShellHWDetection"
+   ],
+   "judge": "race",
+   "evidence": "shsvcs (reactos/reactos/base/services (dir names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

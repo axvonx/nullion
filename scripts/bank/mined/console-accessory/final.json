@@ -1,0 +1,216 @@
+{
+ "console-accessory": [
+  {
+   "name": "RedOctane X-Plorer Controller",
+   "aliases": [
+    "X-Plorer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dreamcast light gun",
+   "aliases": [
+    "Dreamcast light guns"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WingMan Warrior",
+   "aliases": [
+    "Logitech WingMan Warrior",
+    "warrior"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ThrustMaster DirectConnect",
+   "aliases": [
+    "TMDC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genius Flight 2000",
+   "aliases": [
+    "Flight2000",
+    "gf2k"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subor Keyboard",
+   "aliases": [
+    "suborkey"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joybooster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gran Turismo official steering wheel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motion controller",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PlayStation controller",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Doctor V64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Direct-drive sim racing wheel",
+   "aliases": [
+    "Direct-drive wheel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Toys-to-life",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Panther XL",
+   "aliases": [
+    "Madcatz Panther XL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gravis Stinger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spaceball",
+   "aliases": [
+    "Spaceball 4000 FLX"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Creative Blaster GamePad Cobra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InterAct HammerHead",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oculus Rift S",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "VFX1 Headgear",
+   "aliases": [
+    "VFX1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Gamepad",
+    "b": "Creative Blaster GamePad Cobra",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nintendo 64 controller",
+    "b": "Motion controller",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nintendo Switch Pro Controller",
+    "b": "Motion controller",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Light gun",
+    "b": "Dreamcast light gun",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Oculus Rift",
+    "b": "Oculus Rift S",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sim racing wheel",
+    "b": "Gran Turismo official steering wheel",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sim racing wheel",
+    "b": "Direct-drive sim racing wheel",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Xploder",
+    "b": "RedOctane X-Plorer Controller",
+    "score": 1.9,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sinden Light Gun",
+    "b": "Dreamcast light gun",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Motion controller",
+    "b": "PlayStation controller",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "console-accessory": [
+   "game controller",
+   "gamepad",
+   "joystick",
+   "console",
+   "video game"
+  ]
+ }
+}

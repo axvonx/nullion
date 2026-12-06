@@ -1,0 +1,102 @@
+{
+ "dns": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dns is in nodejs.org/api index and lib; race-level specialist tier plausible, leak acceptable (networking people)."
+ },
+ "_http_client": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy _http_* module in lib listing; scope allows legacy underscore modules like _stream_*; deep tier fits."
+ },
+ "inspector": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented in api index and lib; scope lists it under diagnostics; race tier fits."
+ },
+ "child_process": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core module in api index; scope example for npe."
+ },
+ "buffer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core module in api index; scope example lists buffer as leak, but npe is plausible since widely known; one-off tolerance."
+ },
+ "events": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core module; scope example puts events at off-by-one (first named), npe too low."
+ },
+ "querystring": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core module in api index; npe plausible, maybe leak, acceptable."
+ },
+ "worker_threads": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core module in api index; scope example leak."
+ },
+ "sqlite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "node:sqlite is in api index; scope example heisenbug."
+ },
+ "zlib": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core module; scope example leak."
+ },
+ "assert": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core module; assert is widely known (used in every test), npe fits better than leak."
+ },
+ "sea": {
+  "member": true,
+  "tier_ok": true,
+  "why": "node:sea is node:-only module named in scope; deep tier fits."
+ },
+ "module": {
+  "member": true,
+  "tier_ok": true,
+  "why": "node:module is a documented core module (lib/module listed); leak/race level fine."
+ },
+ "_http_agent": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy _http_* module in lib listing; deep tier fits."
+ },
+ "timers": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core module in api index; leak plausible."
+ },
+ "wasi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "node:wasi is a documented core module; specialist tier fits heisenbug."
+ },
+ "http2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core module in api index; leak plausible."
+ },
+ "domain": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Deprecated core module named in scope; heisenbug example."
+ },
+ "net": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core module; scope example puts net at leak, npe too common-tier."
+ },
+ "dgram": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core module in api index; race tier plausible for UDP specialists."
+ }
+}

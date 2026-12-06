@@ -1,0 +1,3414 @@
+{
+ "windows-bug-check": [
+  {
+   "name": "APC_INDEX_MISMATCH",
+   "aliases": [
+    "0x1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1--apc-index-mismatch (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DEVICE_QUEUE_NOT_BUSY",
+   "aliases": [
+    "0x2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x2--device-queue-not-busy (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_AFFINITY_SET",
+   "aliases": [
+    "0x3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x3--invalid-affinity-set (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_DATA_ACCESS_TRAP",
+   "aliases": [
+    "0x4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x4--invalid-data-access-trap (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_PROCESS_ATTACH_ATTEMPT",
+   "aliases": [
+    "0x5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x5--invalid-process-attach-attempt (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_PROCESS_DETACH_ATTEMPT",
+   "aliases": [
+    "0x6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x6--invalid-process-detach-attempt (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_SOFTWARE_INTERRUPT",
+   "aliases": [
+    "0x7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x7--invalid-software-interrupt (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IRQL_NOT_DISPATCH_LEVEL",
+   "aliases": [
+    "0x8"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x8--irql-not-dispatch-level (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IRQL_NOT_GREATER_OR_EQUAL",
+   "aliases": [
+    "0x9"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x9--irql-not-greater-or-equal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IRQL_NOT_LESS_OR_EQUAL",
+   "aliases": [
+    "0xA"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bug-check-0xa--irql-not-less-or-equal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NO_EXCEPTION_HANDLING_SUPPORT",
+   "aliases": [
+    "0xB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xb--no-exception-handling-support (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MAXIMUM_WAIT_OBJECTS_EXCEEDED",
+   "aliases": [
+    "0xC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xc--maximum-wait-objects-exceeded (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MUTEX_LEVEL_NUMBER_VIOLATION",
+   "aliases": [
+    "0xD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd--mutex-level-number-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NO_USER_MODE_CONTEXT",
+   "aliases": [
+    "0xE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe--no-user-mode-context (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SPIN_LOCK_ALREADY_OWNED",
+   "aliases": [
+    "0xF"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xf--spin-lock-already-owned (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SPIN_LOCK_NOT_OWNED",
+   "aliases": [
+    "0x10"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x10--spin-lock-not-owned (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "THREAD_NOT_MUTEX_OWNER",
+   "aliases": [
+    "0x11"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x11--thread-not-mutex-owner (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TRAP_CAUSE_UNKNOWN",
+   "aliases": [
+    "0x12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x12--trap-cause-unknown (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "EMPTY_THREAD_REAPER_LIST",
+   "aliases": [
+    "0x13"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x13--empty-thread-reaper-list (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CREATE_DELETE_LOCK_NOT_LOCKED",
+   "aliases": [
+    "0x14"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x14--create-delete-lock-not-locked (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "LAST_CHANCE_CALLED_FROM_KMODE",
+   "aliases": [
+    "0x15"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x15--last-chance-called-from-kmode (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CID_HANDLE_CREATION",
+   "aliases": [
+    "0x16"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x16--cid-handle-creation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CID_HANDLE_DELETION",
+   "aliases": [
+    "0x17"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x17--cid-handle-deletion (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "REFERENCE_BY_POINTER",
+   "aliases": [
+    "0x18"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x18--reference-by-pointer (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BAD_POOL_HEADER",
+   "aliases": [
+    "0x19"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x19--bad-pool-header (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MEMORY_MANAGEMENT",
+   "aliases": [
+    "0x1A"
+   ],
+   "judge": "npe",
+   "evidence": "bug-check-0x10e---video-memory-management-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PFN_SHARE_COUNT",
+   "aliases": [
+    "0x1B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1b--pfn-share-count (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PFN_REFERENCE_COUNT",
+   "aliases": [
+    "0x1C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1c--pfn-reference-count (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NO_SPIN_LOCK_AVAILABLE",
+   "aliases": [
+    "0x1D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d--no-spin-lock-available (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KMODE_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x1E"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x1e--kmode-exception-not-handled (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SHARED_RESOURCE_CONV_ERROR",
+   "aliases": [
+    "0x1F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1f--shared-resource-conv-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_APC_PENDING_DURING_EXIT",
+   "aliases": [
+    "0x20"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x20--kernel-apc-pending-during-exit (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "QUOTA_UNDERFLOW",
+   "aliases": [
+    "0x21"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x21--quota-underflow (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FILE_SYSTEM",
+   "aliases": [
+    "0x22"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x103---mup-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FAT_FILE_SYSTEM",
+   "aliases": [
+    "0x23"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x23--fat-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NTFS_FILE_SYSTEM",
+   "aliases": [
+    "0x24"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x24--ntfs-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NPFS_FILE_SYSTEM",
+   "aliases": [
+    "0x25"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x25--npfs-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CDFS_FILE_SYSTEM",
+   "aliases": [
+    "0x26"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x26--cdfs-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "RDR_FILE_SYSTEM",
+   "aliases": [
+    "0x27"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x27--rdr-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CORRUPT_ACCESS_TOKEN",
+   "aliases": [
+    "0x28"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x28--corrupt-access-token (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SECURITY_SYSTEM",
+   "aliases": [
+    "0x29"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x29--security-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INCONSISTENT_IRP",
+   "aliases": [
+    "0x2A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x2a--inconsistent-irp (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PANIC_STACK_SWITCH",
+   "aliases": [
+    "0x2B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x2b--panic-stack-switch (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PORT_DRIVER_INTERNAL",
+   "aliases": [
+    "0x2C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x2c--port-driver-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SCSI_DISK_DRIVER_INTERNAL",
+   "aliases": [
+    "0x2D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x2d--scsi-disk-driver-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DATA_BUS_ERROR",
+   "aliases": [
+    "0x2E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x2e--data-bus-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INSTRUCTION_BUS_ERROR",
+   "aliases": [
+    "0x2F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x2f--instruction-bus-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SET_OF_INVALID_CONTEXT",
+   "aliases": [
+    "0x30"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x30--set-of-invalid-context (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PHASE0_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x31"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x31--phase0-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PHASE1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x32--phase1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNEXPECTED_INITIALIZATION_CALL",
+   "aliases": [
+    "0x33"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x33--unexpected-initialization-call (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CACHE_MANAGER",
+   "aliases": [
+    "0x34"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x34--cache-manager (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NO_MORE_IRP_STACK_LOCATIONS",
+   "aliases": [
+    "0x35"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x35--no-more-irp-stack-locations (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DEVICE_REFERENCE_COUNT_NOT_ZERO",
+   "aliases": [
+    "0x36"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x36--device-reference-count-not-zero (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FLOPPY_INTERNAL_ERROR",
+   "aliases": [
+    "0x37"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x37--floppy-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SERIAL_DRIVER_INTERNAL",
+   "aliases": [
+    "0x38"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x38--serial-driver-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYSTEM_EXIT_OWNED_MUTEX",
+   "aliases": [
+    "0x39"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x39--system-exit-owned-mutex (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYSTEM_UNWIND_PREVIOUS_USER",
+   "aliases": [
+    "0x3A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x3a--system-unwind-previous-user (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYSTEM_SERVICE_EXCEPTION",
+   "aliases": [
+    "0x3B"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bug-check-0x3b--system-service-exception (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INTERRUPT_UNWIND_ATTEMPTED",
+   "aliases": [
+    "0x3C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x3c--interrupt-unwind-attempted (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INTERRUPT_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x3D"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x3d--interrupt-exception-not-handled (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MULTIPROCESSOR_CONFIGURATION_NOT_SUPPORTED",
+   "aliases": [
+    "0x3E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x3e--multiprocessor-configuration-not-supported (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NO_MORE_SYSTEM_PTES",
+   "aliases": [
+    "0x3F"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x3f--no-more-system-ptes (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TARGET_MDL_TOO_SMALL",
+   "aliases": [
+    "0x40"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x40--target-mdl-too-small (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MUST_SUCCEED_POOL_EMPTY",
+   "aliases": [
+    "0x41"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x41--must-succeed-pool-empty (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ATDISK_DRIVER_INTERNAL",
+   "aliases": [
+    "0x42"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x42--atdisk-driver-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NO_SUCH_PARTITION",
+   "aliases": [
+    "0x43"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x43--no-such-partition (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MULTIPLE_IRP_COMPLETE_REQUESTS",
+   "aliases": [
+    "0x44"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x44--multiple-irp-complete-requests (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INSUFFICIENT_SYSTEM_MAP_REGS",
+   "aliases": [
+    "0x45"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x45--insufficient-system-map-regs (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DEREF_UNKNOWN_LOGON_SESSION",
+   "aliases": [
+    "0x46"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x46--deref-unknown-logon-session (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "REF_UNKNOWN_LOGON_SESSION",
+   "aliases": [
+    "0x47"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x47--ref-unknown-logon-session (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CANCEL_STATE_IN_COMPLETED_IRP",
+   "aliases": [
+    "0x48"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x48--cancel-state-in-completed-irp (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PAGE_FAULT_WITH_INTERRUPTS_OFF",
+   "aliases": [
+    "0x49"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x49--page-fault-with-interrupts-off (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IRQL_GT_ZERO_AT_SYSTEM_SERVICE",
+   "aliases": [
+    "0x4A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x4a--irql-gt-zero-at-system-service (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "STREAMS_INTERNAL_ERROR",
+   "aliases": [
+    "0x4B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x4b--streams-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FATAL_UNHANDLED_HARD_ERROR",
+   "aliases": [
+    "0x4C"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x4c--fatal-unhandled-hard-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NO_PAGES_AVAILABLE",
+   "aliases": [
+    "0x4D"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x4d--no-pages-available (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PFN_LIST_CORRUPT",
+   "aliases": [
+    "0x4E"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x4e--pfn-list-corrupt (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NDIS_INTERNAL_ERROR",
+   "aliases": [
+    "0x4F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x4f--ndis-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PAGE_FAULT_IN_NONPAGED_AREA",
+   "aliases": [
+    "0x50"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bug-check-0x50--page-fault-in-nonpaged-area (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "REGISTRY_ERROR",
+   "aliases": [
+    "0x51"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x51--registry-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MAILSLOT_FILE_SYSTEM",
+   "aliases": [
+    "0x52"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x52--mailslot-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NO_BOOT_DEVICE",
+   "aliases": [
+    "0x53"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x53--no-boot-device (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "LM_SERVER_INTERNAL_ERROR",
+   "aliases": [
+    "0x54"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x54--lm-server-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DATA_COHERENCY_EXCEPTION",
+   "aliases": [
+    "0x55"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x55--data-coherency-exception (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INSTRUCTION_COHERENCY_EXCEPTION",
+   "aliases": [
+    "0x56"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x56--instruction-coherency-exception (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "XNS_INTERNAL_ERROR",
+   "aliases": [
+    "0x57"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x57--xns-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FTDISK_INTERNAL_ERROR",
+   "aliases": [
+    "0x58"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x58--ftdisk-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PINBALL_FILE_SYSTEM",
+   "aliases": [
+    "0x59"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x59--pinball-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CRITICAL_SERVICE_FAILED",
+   "aliases": [
+    "0x5A"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x5a--critical-service-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SET_ENV_VAR_FAILED",
+   "aliases": [
+    "0x5B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x5b--set-env-var-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HAL_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x5C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x5c--hal-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNSUPPORTED_PROCESSOR",
+   "aliases": [
+    "0x5D"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x5d--unsupported-processor (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "OBJECT_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x5E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x5e--object-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SECURITY_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x5F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x5f--security-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PROCESS_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x60"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x60--process-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HAL1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x61"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x61--hal1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "OBJECT1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x62"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x62--object1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SECURITY1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x63"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x63--security1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYMBOLIC_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x64"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x64--symbolic-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MEMORY1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x65"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x65--memory1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CACHE_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x66"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x66--cache-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CONFIG_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x67"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x67--config-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FILE_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x68"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x68--file-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IO1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x69"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x69--io1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "LPC_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x6a--lpc-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PROCESS1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x6b--process1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "REFMON_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x6c--refmon-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SESSION1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x6d--session1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SESSION2_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x6e--session2-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SESSION3_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x6f--session3-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SESSION4_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x70"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x70--session4-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SESSION5_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x71"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x71--session5-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ASSIGN_DRIVE_LETTERS_FAILED",
+   "aliases": [
+    "0x72"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x72--assign-drive-letters-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CONFIG_LIST_FAILED",
+   "aliases": [
+    "0x73"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x73--config-list-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BAD_SYSTEM_CONFIG_INFO",
+   "aliases": [
+    "0x74"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x74--bad-system-config-info (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CANNOT_WRITE_CONFIGURATION",
+   "aliases": [
+    "0x75"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x75--cannot-write-configuration (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PROCESS_HAS_LOCKED_PAGES",
+   "aliases": [
+    "0x76"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x76--process-has-locked-pages (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_STACK_INPAGE_ERROR",
+   "aliases": [
+    "0x77"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x77--kernel-stack-inpage-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PHASE0_EXCEPTION",
+   "aliases": [
+    "0x78"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x78--phase0-exception (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MISMATCHED_HAL",
+   "aliases": [
+    "0x79"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x79--mismatched-hal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_DATA_INPAGE_ERROR",
+   "aliases": [
+    "0x7A"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x7a--kernel-data-inpage-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INACCESSIBLE_BOOT_DEVICE",
+   "aliases": [
+    "0x7B"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bug-check-0x7b--inaccessible-boot-device (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BUGCODE_NDIS_DRIVER",
+   "aliases": [
+    "0x7C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x15e-bugcode-ndis-driver-live-dump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INSTALL_MORE_MEMORY",
+   "aliases": [
+    "0x7D"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x7d--install-more-memory (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x7E"
+   ],
+   "judge": "npe",
+   "evidence": "bug-check-0x1000007e--system-thread-exception-not-handled-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNEXPECTED_KERNEL_MODE_TRAP",
+   "aliases": [
+    "0x7F"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x1000007f--unexpected-kernel-mode-trap-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NMI_HARDWARE_FAILURE",
+   "aliases": [
+    "0x80"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x80--nmi-hardware-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SPIN_LOCK_INIT_FAILURE",
+   "aliases": [
+    "0x81"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x81--spin-lock-init-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DFS_FILE_SYSTEM",
+   "aliases": [
+    "0x82"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x82--dfs-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SETUP_FAILURE",
+   "aliases": [
+    "0x85"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x85--setup-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MBR_CHECKSUM_MISMATCH",
+   "aliases": [
+    "0x8B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x8b--mbr-checksum-mismatch (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x8E"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x1000008e--kernel-mode-exception-not-handled-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PP0_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x8F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x8f--pp0-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PP1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x90"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x90--pp1-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UP_DRIVER_ON_MP_SYSTEM",
+   "aliases": [
+    "0x92"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x92--up-driver-on-mp-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_KERNEL_HANDLE",
+   "aliases": [
+    "0x93"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x93--invalid-kernel-handle (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_STACK_LOCKED_AT_EXIT",
+   "aliases": [
+    "0x94"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x94--kernel-stack-locked-at-exit (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_WORK_QUEUE_ITEM",
+   "aliases": [
+    "0x96"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x96--invalid-work-queue-item (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BOUND_IMAGE_UNSUPPORTED",
+   "aliases": [
+    "0x97"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x97--bound-image-unsupported (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "END_OF_NT_EVALUATION_PERIOD",
+   "aliases": [
+    "0x98"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x98--end-of-nt-evaluation-period (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_REGION_OR_SEGMENT",
+   "aliases": [
+    "0x99"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x99--invalid-region-or-segment (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYSTEM_LICENSE_VIOLATION",
+   "aliases": [
+    "0x9A"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x9a--system-license-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UDFS_FILE_SYSTEM",
+   "aliases": [
+    "0x9B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x9b--udfs-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MACHINE_CHECK_EXCEPTION",
+   "aliases": [
+    "0x9C"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x9c--machine-check-exception (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "USER_MODE_HEALTH_MONITOR",
+   "aliases": [
+    "0x9E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1c9--user-mode-health-monitor-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_POWER_STATE_FAILURE",
+   "aliases": [
+    "0x9F"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x9f--driver-power-state-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INTERNAL_POWER_ERROR",
+   "aliases": [
+    "0xA0"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xa0--internal-power-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PCI_BUS_DRIVER_INTERNAL",
+   "aliases": [
+    "0xA1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xa1--pci-bus-driver-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MEMORY_IMAGE_CORRUPT",
+   "aliases": [
+    "0xA2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xa2--memory-image-corrupt (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ACPI_DRIVER_INTERNAL",
+   "aliases": [
+    "0xA3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xa3--acpi-driver-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CNSS_FILE_SYSTEM_FILTER",
+   "aliases": [
+    "0xA4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xa4--cnss-file-system-filter (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ACPI_BIOS_ERROR",
+   "aliases": [
+    "0xA5"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xa5--acpi-bios-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BAD_EXHANDLE",
+   "aliases": [
+    "0xA7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xa7--bad-exhandle (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SESSION_HAS_VALID_POOL_ON_EXIT",
+   "aliases": [
+    "0xAB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xab--session-has-valid-pool-on-exit (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HAL_MEMORY_ALLOCATION",
+   "aliases": [
+    "0xAC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xac--hal-memory-allocation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_DRIVER_DEBUG_REPORT_REQUEST",
+   "aliases": [
+    "0xAD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xad--video-driver-debug-report-request (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BGI_DETECTED_VIOLATION",
+   "aliases": [
+    "0xB1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xb1--bgi-detected-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_DRIVER_INIT_FAILURE",
+   "aliases": [
+    "0xB4"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xb4--video-driver-init-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ATTEMPTED_SWITCH_FROM_DPC",
+   "aliases": [
+    "0xB8"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xb8--attempted-switch-from-dpc (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CHIPSET_DETECTED_ERROR",
+   "aliases": [
+    "0xB9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xb9--chipset-detected-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SESSION_HAS_VALID_VIEWS_ON_EXIT",
+   "aliases": [
+    "0xBA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xba--session-has-valid-views-on-exit (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NETWORK_BOOT_INITIALIZATION_FAILED",
+   "aliases": [
+    "0xBB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xbb--network-boot-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NETWORK_BOOT_DUPLICATE_ADDRESS",
+   "aliases": [
+    "0xBC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xbc--network-boot-duplicate-address (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_HIBERNATED_STATE",
+   "aliases": [
+    "0xBD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xbd--invalid-hibernated-state (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ATTEMPTED_WRITE_TO_READONLY_MEMORY",
+   "aliases": [
+    "0xBE"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0xbe--attempted-write-to-readonly-memory (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MUTEX_ALREADY_OWNED",
+   "aliases": [
+    "0xBF"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xbf--mutex-already-owned (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BC_BLUETOOTH_VERIFIER_FAULT",
+   "aliases": [
+    "0xBFE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xbfe--bc-bluetooth-verifier-fault (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BC_BTHMINI_VERIFIER_FAULT",
+   "aliases": [
+    "0xBFF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xbff--bc-bthmini-verifier-fault (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "STATUS_CANNOT_LOAD_REGISTRY_FILE",
+   "aliases": [
+    "0xC0000218"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xc0000218--status-cannot-load-registry-file (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WINLOGON_FATAL_ERROR",
+   "aliases": [
+    "0xC000021A"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xc000021a--winlogin-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "STATUS_IMAGE_CHECKSUM_MISMATCH",
+   "aliases": [
+    "0xC0000221"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xc0000221--status-image-checksum-mismatch (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SPECIAL_POOL_DETECTED_MEMORY_CORRUPTION",
+   "aliases": [
+    "0xC1"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xc1--special-pool-detected-memory-corruption (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BAD_POOL_CALLER",
+   "aliases": [
+    "0xC2"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0xc2--bad-pool-caller (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_VERIFIER_DETECTED_VIOLATION",
+   "aliases": [
+    "0xC4"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x1c4--driver-verifier-detected-violation-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_CORRUPTED_EXPOOL",
+   "aliases": [
+    "0xC5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xc5--driver-corrupted-expool (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_CAUGHT_MODIFYING_FREED_POOL",
+   "aliases": [
+    "0xC6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xc6--driver-caught-modifying-freed-pool (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TIMER_OR_DPC_INVALID",
+   "aliases": [
+    "0xC7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xc7--timer-or-dpc-invalid (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IRQL_UNEXPECTED_VALUE",
+   "aliases": [
+    "0xC8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xc8--irql-unexpected-value (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_VERIFIER_IOMANAGER_VIOLATION",
+   "aliases": [
+    "0xC9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xc9--driver-verifier-iomanager-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PNP_DETECTED_FATAL_ERROR",
+   "aliases": [
+    "0xCA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xca--pnp-detected-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_LEFT_LOCKED_PAGES_IN_PROCESS",
+   "aliases": [
+    "0xCB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xcb--driver-left-locked-pages-in-process (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PAGE_FAULT_IN_FREED_SPECIAL_POOL",
+   "aliases": [
+    "0xCC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xcc--page-fault-in-freed-special-pool (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PAGE_FAULT_BEYOND_END_OF_ALLOCATION",
+   "aliases": [
+    "0xCD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xcd--page-fault-beyond-end-of-allocation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATIONS",
+   "aliases": [
+    "0xCE"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xce--driver-unloaded-without-cancelling-pending-operations (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TERMINAL_SERVER_DRIVER_MADE_INCORRECT_MEMORY_REFERENCE",
+   "aliases": [
+    "0xCF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xcf--terminal-server-driver-made-incorrect-memory-reference (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_CORRUPTED_MMPOOL",
+   "aliases": [
+    "0xD0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd0--driver-corrupted-mmpool (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_IRQL_NOT_LESS_OR_EQUAL",
+   "aliases": [
+    "0xD1"
+   ],
+   "judge": "npe",
+   "evidence": "bug-check-0xd1--driver-irql-not-less-or-equal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BUGCODE_ID_DRIVER",
+   "aliases": [
+    "0xD2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd2--bugcode-id-driver (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_PORTION_MUST_BE_NONPAGED",
+   "aliases": [
+    "0xD3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd3--driver-portion-must-be-nonpaged (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYSTEM_SCAN_AT_RAISED_IRQL_CAUGHT_IMPROPER_DRIVER_UNLOAD",
+   "aliases": [
+    "0xD4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd4--system-scan-at-raised-irql-caught-improper-driver-unlo (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_PAGE_FAULT_IN_FREED_SPECIAL_POOL",
+   "aliases": [
+    "0xD5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd5--driver-page-fault-in-freed-special-pool (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_PAGE_FAULT_BEYOND_END_OF_ALLOCATION",
+   "aliases": [
+    "0xD6"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xd6--driver-page-fault-beyond-end-of-allocation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_UNMAPPING_INVALID_VIEW",
+   "aliases": [
+    "0xD7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd7--driver-unmapping-invalid-view (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_USED_EXCESSIVE_PTES",
+   "aliases": [
+    "0xD8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd8--driver-used-excessive-ptes (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "LOCKED_PAGES_TRACKER_CORRUPTION",
+   "aliases": [
+    "0xD9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xd9--locked-pages-tracker-corruption (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYSTEM_PTE_MISUSE",
+   "aliases": [
+    "0xDA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xda--system-pte-misuse (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_CORRUPTED_SYSPTES",
+   "aliases": [
+    "0xDB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xdb--driver-corrupted-sysptes (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_INVALID_STACK_ACCESS",
+   "aliases": [
+    "0xDC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xdc--driver-invalid-stack-access (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "POOL_CORRUPTION_IN_FILE_AREA",
+   "aliases": [
+    "0xDE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xde--pool-corruption-in-file-area (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MANUALLY_INITIATED_CRASH1",
+   "aliases": [
+    "0xDEADDEAD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xdeaddead--manually-initiated-crash1 (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IMPERSONATING_WORKER_THREAD",
+   "aliases": [
+    "0xDF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xdf--impersonating-worker-thread (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ACPI_BIOS_FATAL_ERROR",
+   "aliases": [
+    "0xE0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe0--acpi-bios-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_AT_BAD_IRQL",
+   "aliases": [
+    "0xE1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe1--worker-thread-returned-at-bad-irql (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MANUALLY_INITIATED_CRASH",
+   "aliases": [
+    "0xE2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe2--manually-initiated-crash (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "RESOURCE_NOT_OWNED",
+   "aliases": [
+    "0xE3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe3--resource-not-owned (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_INVALID",
+   "aliases": [
+    "0xE4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe4--worker-invalid (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_VERIFIER_DMA_VIOLATION",
+   "aliases": [
+    "0xE6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe6--driver-verifier-dma-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_FLOATING_POINT_STATE",
+   "aliases": [
+    "0xE7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe7--invalid-floating-point-state (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_CANCEL_OF_FILE_OPEN",
+   "aliases": [
+    "0xE8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe8--invalid-cancel-of-file-open (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ACTIVE_EX_WORKER_THREAD_TERMINATION",
+   "aliases": [
+    "0xE9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xe9--active-ex-worker-thread-termination (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "THREAD_STUCK_IN_DEVICE_DRIVER",
+   "aliases": [
+    "0xEA"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x100000ea--thread-stuck-in-device-driver-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DIRTY_MAPPED_PAGES_CONGESTION",
+   "aliases": [
+    "0xEB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xeb--dirty-mapped-pages-congestion (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SESSION_HAS_VALID_SPECIAL_POOL_ON_EXIT",
+   "aliases": [
+    "0xEC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xec--session-has-valid-special-pool-on-exit (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNMOUNTABLE_BOOT_VOLUME",
+   "aliases": [
+    "0xED"
+   ],
+   "judge": "npe",
+   "evidence": "bug-check-0xed--unmountable-boot-volume (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CRITICAL_PROCESS_DIED",
+   "aliases": [
+    "0xEF"
+   ],
+   "judge": "off-by-one",
+   "evidence": "bug-check-0xef--critical-process-died (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "STORAGE_MINIPORT_ERROR",
+   "aliases": [
+    "0xF0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xf0--storage-miniport-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SCSI_VERIFIER_DETECTED_VIOLATION",
+   "aliases": [
+    "0xF1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xf1--scsi-verifier-detected-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HARDWARE_INTERRUPT_STORM",
+   "aliases": [
+    "0xF2"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xf2--hardware-interrupt-storm (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DISORDERLY_SHUTDOWN",
+   "aliases": [
+    "0xF3"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xf3--disorderly-shutdown (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CRITICAL_OBJECT_TERMINATION",
+   "aliases": [
+    "0xF4"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0xf4--critical-object-termination (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FLTMGR_FILE_SYSTEM",
+   "aliases": [
+    "0xF5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xf5--fltmgr-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PCI_VERIFIER_DETECTED_VIOLATION",
+   "aliases": [
+    "0xF6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xf6--pci-verifier-detected-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_OVERRAN_STACK_BUFFER",
+   "aliases": [
+    "0xF7"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xf7--driver-overran-stack-buffer (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "RAMDISK_BOOT_INITIALIZATION_FAILED",
+   "aliases": [
+    "0xF8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xf8--ramdisk-boot-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_RETURNED_STATUS_REPARSE_FOR_VOLUME_OPEN",
+   "aliases": [
+    "0xF9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xf9--driver-returned-status-reparse-for-volume-open (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HTTP_DRIVER_CORRUPTED",
+   "aliases": [
+    "0xFA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xfa---http-driver-corrupted (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ATTEMPTED_EXECUTE_OF_NOEXECUTE_MEMORY",
+   "aliases": [
+    "0xFC"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xfc---attempted-execute-of-noexecute-memory (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DIRTY_NOWRITE_PAGES_CONGESTION",
+   "aliases": [
+    "0xFD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xfd---dirty-nowrite-pages-congestion (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BUGCODE_USB_DRIVER",
+   "aliases": [
+    "0xFE"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0xfe--bugcode-usb-driver (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "RESERVE_QUEUE_OVERFLOW",
+   "aliases": [
+    "0xFF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0xff---reserve-queue-overflow (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "LOADER_BLOCK_MISMATCH",
+   "aliases": [
+    "0x100"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x100---loader-block-mismatch (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLOCK_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x101"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x101---clock-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DPC_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x102"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x102--dpc-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MUP_FILE_SYSTEM",
+   "aliases": [
+    "0x103"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x103---mup-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "AGP_INVALID_ACCESS",
+   "aliases": [
+    "0x104"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x104---agp-invalid-access (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "AGP_GART_CORRUPTION",
+   "aliases": [
+    "0x105"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x105---agp-gart-corruption (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "AGP_ILLEGALLY_REPROGRAMMED",
+   "aliases": [
+    "0x106"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x106---agp-illegally-reprogrammed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "THIRD_PARTY_FILE_SYSTEM_FAILURE",
+   "aliases": [
+    "0x108"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x108--third-party-file-system-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CRITICAL_STRUCTURE_CORRUPTION",
+   "aliases": [
+    "0x109"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x109---critical-structure-corruption (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "APP_TAGGING_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x10A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x10a---app-tagging-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FSRTL_EXTRA_CREATE_PARAMETER_VIOLATION",
+   "aliases": [
+    "0x10C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x10c---fsrtl-extra-create-parameter-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WDF_VIOLATION",
+   "aliases": [
+    "0x10D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x10d---wdf-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_MEMORY_MANAGEMENT_INTERNAL",
+   "aliases": [
+    "0x10E"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x10e---video-memory-management-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "RESOURCE_MANAGER_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x10F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x10f---resource-manager-exception-not-handled (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "RECURSIVE_NMI",
+   "aliases": [
+    "0x111"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x111---recursive-nmi (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MSRPC_STATE_VIOLATION",
+   "aliases": [
+    "0x112"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x112---msrpc-state-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_DXGKRNL_FATAL_ERROR",
+   "aliases": [
+    "0x113"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x113---video-dxgkrnl-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_SHADOW_DRIVER_FATAL_ERROR",
+   "aliases": [
+    "0x114"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x114---video-shadow-driver-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "AGP_INTERNAL",
+   "aliases": [
+    "0x115"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x115---agp-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_TDR_FAILURE",
+   "aliases": [
+    "0x116"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x116---video-tdr-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_TDR_TIMEOUT_DETECTED",
+   "aliases": [
+    "0x117"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x117---video-tdr-timeout-detected (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_SCHEDULER_INTERNAL_ERROR",
+   "aliases": [
+    "0x119"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x119---video-scheduler-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "EM_INITIALIZATION_FAILURE",
+   "aliases": [
+    "0x11A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x11a---em-initialization-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_RETURNED_HOLDING_CANCEL_LOCK",
+   "aliases": [
+    "0x11B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x11b---driver-returned-holding-cancel-lock (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ATTEMPTED_WRITE_TO_CM_PROTECTED_STORAGE",
+   "aliases": [
+    "0x11C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x11c--attempted-write-to-cm-protected-storage (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "EVENT_TRACING_FATAL_ERROR",
+   "aliases": [
+    "0x11D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x11d---event-tracing-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TOO_MANY_RECURSIVE_FAULTS",
+   "aliases": [
+    "0x11E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x11e--too-many-recursive-faults (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_DRIVER_HANDLE",
+   "aliases": [
+    "0x11F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x11f--invalid-driver-handle (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BITLOCKER_FATAL_ERROR",
+   "aliases": [
+    "0x120"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x120--bitlocker-fatal-error- (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_VIOLATION",
+   "aliases": [
+    "0x121"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x121---driver-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WHEA_INTERNAL_ERROR",
+   "aliases": [
+    "0x122"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x122---whea-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CRYPTO_SELF_TEST_FAILURE",
+   "aliases": [
+    "0x123"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x123--crypto-self-test-failure- (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WHEA_UNCORRECTABLE_ERROR",
+   "aliases": [
+    "0x124"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x124---whea-uncorrectable-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NMR_INVALID_STATE",
+   "aliases": [
+    "0x125"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x125--nmr-invalid-state (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "NETIO_INVALID_POOL_CALLER",
+   "aliases": [
+    "0x126"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x126--netio-invalid-pool-caller (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PAGE_NOT_ZERO",
+   "aliases": [
+    "0x127"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x127---page-not-zero (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WITH_BAD_IO_PRIORITY",
+   "aliases": [
+    "0x128"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x128--worker-thread-returned-with-bad-io-priority (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WITH_BAD_PAGING_IO_PRIORITY",
+   "aliases": [
+    "0x129"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x129--worker-thread-returned-with-bad-paging-io-priority (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MUI_NO_VALID_SYSTEM_LANGUAGE",
+   "aliases": [
+    "0x12A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x12a--mui-no-valid-system-language (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FAULTY_HARDWARE_CORRUPTED_PAGE",
+   "aliases": [
+    "0x12B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x12b---faulty-hardware-corrupted-page (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "EXFAT_FILE_SYSTEM",
+   "aliases": [
+    "0x12C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x12c---exfat-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VOLSNAP_OVERLAPPED_TABLE_ACCESS",
+   "aliases": [
+    "0x12D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x12d--volsnap-overlapped-table-access (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_MDL_RANGE",
+   "aliases": [
+    "0x12E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x12e--invalid-mdl-range (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VHD_BOOT_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x12F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x12f--vhd-boot-initialization-failed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DYNAMIC_ADD_PROCESSOR_MISMATCH",
+   "aliases": [
+    "0x130"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x130--dynamic-add-processor-mismatch (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_EXTENDED_PROCESSOR_STATE",
+   "aliases": [
+    "0x131"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x131--invalid-extended-processor-state (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "RESOURCE_OWNER_POINTER_INVALID",
+   "aliases": [
+    "0x132"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x132--resource-owner-pointer-invalid (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DPC_WATCHDOG_VIOLATION",
+   "aliases": [
+    "0x133"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x133-dpc-watchdog-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVE_EXTENDER",
+   "aliases": [
+    "0x134"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x134--drive-extender (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "REGISTRY_FILTER_DRIVER_EXCEPTION",
+   "aliases": [
+    "0x135"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x135--registry-filter-driver-exception (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VHD_BOOT_HOST_VOLUME_NOT_ENOUGH_SPACE",
+   "aliases": [
+    "0x136"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x136--vhd-boot-host-volume-not-enough-space (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WIN32K_HANDLE_MANAGER",
+   "aliases": [
+    "0x137"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x137--win32k-handle-manager (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "GPIO_CONTROLLER_DRIVER_ERROR",
+   "aliases": [
+    "0x138"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x138-gpio-controller-driver-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_SECURITY_CHECK_FAILURE",
+   "aliases": [
+    "0x139"
+   ],
+   "judge": "npe",
+   "evidence": "bug-check-0x139--kernel-security-check-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_MODE_HEAP_CORRUPTION",
+   "aliases": [
+    "0x13A"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x13a--kernel-mode-heap-corruption (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PASSIVE_INTERRUPT_ERROR",
+   "aliases": [
+    "0x13B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x13b--passive-interrupt-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_IO_BOOST_STATE",
+   "aliases": [
+    "0x13C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x13c--invalid-io-boost-state (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CRITICAL_INITIALIZATION_FAILURE",
+   "aliases": [
+    "0x13D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x13d--critical-initialization-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "STORAGE_DEVICE_ABNORMALITY_DETECTED",
+   "aliases": [
+    "0x140"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x140--storage-device-abnormality-detected (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_ENGINE_TIMEOUT_DETECTED",
+   "aliases": [
+    "0x141"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x141---video-engine-timeout-detected (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_TDR_APPLICATION_BLOCKED",
+   "aliases": [
+    "0x142"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x142--video-tdr-application-blocked (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PROCESSOR_DRIVER_INTERNAL",
+   "aliases": [
+    "0x143"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x143--processor-driver-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BUGCODE_USB3_DRIVER",
+   "aliases": [
+    "0x144"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x144--bugcode-usb3-driver (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SECURE_BOOT_VIOLATION",
+   "aliases": [
+    "0x145"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x145--secure-boot-violation- (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ABNORMAL_RESET_DETECTED",
+   "aliases": [
+    "0x147"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x147--abnormal-reset-detected (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "REFS_FILE_SYSTEM",
+   "aliases": [
+    "0x149"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x149--refs-file-system (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_WMI_INTERNAL",
+   "aliases": [
+    "0x14A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x14a--kernel-wmi-internal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SOC_SUBSYSTEM_FAILURE",
+   "aliases": [
+    "0x14B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x14b--soc-subsystem-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FATAL_ABNORMAL_RESET_ERROR",
+   "aliases": [
+    "0x14C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x14c--fatal-abnormal-reset-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "EXCEPTION_SCOPE_INVALID",
+   "aliases": [
+    "0x14D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x14d--exception-scope-invalid (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SOC_CRITICAL_DEVICE_REMOVED",
+   "aliases": [
+    "0x14E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x14e--soc-critical-device-removed (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PDC_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x14F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x14f--pdc-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TCPIP_AOAC_NIC_ACTIVE_REFERENCE_LEAK",
+   "aliases": [
+    "0x150"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x150--tcpip-aoac-nic-active-reference-leak (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNSUPPORTED_INSTRUCTION_MODE",
+   "aliases": [
+    "0x151"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x151--unsupported-instruction-mode (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_PUSH_LOCK_FLAGS",
+   "aliases": [
+    "0x152"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x152--invalid-push-lock-flags (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_LOCK_ENTRY_LEAKED_ON_THREAD_TERMINATION",
+   "aliases": [
+    "0x153"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x153--kernel-lock-entry-leaked-on-thread-termination (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNEXPECTED_STORE_EXCEPTION",
+   "aliases": [
+    "0x154"
+   ],
+   "judge": "leak",
+   "evidence": "bug-check-0x154--unexpected-store-exception (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "OS_DATA_TAMPERING",
+   "aliases": [
+    "0x155"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x155--os-data-tampering (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WINSOCK_DETECTED_HUNG_CLOSESOCKET_LIVEDUMP",
+   "aliases": [
+    "0x156"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x156--winsock-detected-hung-closesocket-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_THREAD_PRIORITY_FLOOR_VIOLATION",
+   "aliases": [
+    "0x157"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x157--kernel-thread-priority-floor-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ILLEGAL_IOMMU_PAGE_FAULT",
+   "aliases": [
+    "0x158"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x158--illegal-iommu-page-fault (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HAL_ILLEGAL_IOMMU_PAGE_FAULT",
+   "aliases": [
+    "0x159"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x159--hal-illegal-iommu-page-fault (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SDBUS_INTERNAL_ERROR",
+   "aliases": [
+    "0x15A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x15a--sdbus-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WITH_SYSTEM_PAGE_PRIORITY_ACTIVE",
+   "aliases": [
+    "0x15B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x15b--worker-thread-returned-with-system-page-priority-active (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PDC_WATCHDOG_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x15C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x15c--pdc-watchdog-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SOC_SUBSYSTEM_FAILURE_LIVEDUMP",
+   "aliases": [
+    "0x15D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x15d-soc-subsystem-failure-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BUGCODE_NDIS_DRIVER_LIVE_DUMP",
+   "aliases": [
+    "0x15E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x15e-bugcode-ndis-driver-live-dump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CONNECTED_STANDBY_WATCHDOG_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x15F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x15f--connected-standby-watchdog-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WIN32K_ATOMIC_CHECK_FAILURE",
+   "aliases": [
+    "0x160"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x160--win32k-atomic-check-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "LIVE_SYSTEM_DUMP",
+   "aliases": [
+    "0x161"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x161--live-system-dump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_AUTO_BOOST_INVALID_LOCK_RELEASE",
+   "aliases": [
+    "0x162"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x162--kernel-auto-boost-invalid-lock-release (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_THREAD_TEST_CONDITION",
+   "aliases": [
+    "0x163"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x163--worker-thread-test-condition (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WIN32K_CRITICAL_FAILURE",
+   "aliases": [
+    "0x164"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x164--win32k-critical-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSV_STATUS_IO_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x165"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x165--cluster-csv-staus-io-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_RESOURCE_CALL_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x166"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x166--cluster-resource-call-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSV_SNAPSHOT_DEVICE_INFO_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x167"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x167--cluster-csv-snapshot-device-info-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSV_STATE_TRANSITION_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x168"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x168--cluster-csv-state-transition-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSV_VOLUME_ARRIVAL_LIVEDUMP",
+   "aliases": [
+    "0x169"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x169--cluster-csv-volume-arival-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSV_VOLUME_REMOVAL_LIVEDUMP",
+   "aliases": [
+    "0x16A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x16a--cluster-csv-volume-removal-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSV_CLUSTER_WATCHDOG_LIVEDUMP",
+   "aliases": [
+    "0x16B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x16b--cluster-csv-cluster-watchdog-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_RUNDOWN_PROTECTION_FLAGS",
+   "aliases": [
+    "0x16C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x16c--invalid-rundown-protection-flags (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_SLOT_ALLOCATOR_FLAGS",
+   "aliases": [
+    "0x16D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x16d--invalid-slot-allocator-flags (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ERESOURCE_INVALID_RELEASE",
+   "aliases": [
+    "0x16E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x16e--eresource-invalid-release (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP",
+   "aliases": [
+    "0x16F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x16f--cluster-csv-state-transistion-interval-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSV_CLUSSVC_DISCONNECT_WATCHDOG",
+   "aliases": [
+    "0x170"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x170--cluster-csv-clussvc-disconnect-watchdog (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CRYPTO_LIBRARY_INTERNAL_ERROR",
+   "aliases": [
+    "0x171"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x171--crypto-library-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "COREMSGCALL_INTERNAL_ERROR",
+   "aliases": [
+    "0x173"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x173--coremsgcall-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "COREMSG_INTERNAL_ERROR",
+   "aliases": [
+    "0x174"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x174--coremsg-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PREVIOUS_FATAL_ABNORMAL_RESET_ERROR",
+   "aliases": [
+    "0x175"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x175--previous-fatal-abnormal-reset-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ELAM_DRIVER_DETECTED_FATAL_ERROR",
+   "aliases": [
+    "0x178"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x178--elam-driver-detected-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CLUSPORT_STATUS_IO_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x179"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x179--cluster-clusport-status-io-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PROFILER_CONFIGURATION_ILLEGAL",
+   "aliases": [
+    "0x17B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x17b--profiler-configuration-illegal (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PDC_LOCK_WATCHDOG_LIVEDUMP",
+   "aliases": [
+    "0x17C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x17c--pdc-lock-watchdog-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNEXPECTED_REVOCATION_LIVEDUMP",
+   "aliases": [
+    "0x17D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x17d-unexpected-revocation-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MICROCODE_REVISION_MISMATCH",
+   "aliases": [
+    "0x17E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x17e--microcode-revision-mismatch (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_DWMINIT_TIMEOUT_FALLBACK_BDD",
+   "aliases": [
+    "0x187"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x187--video-dwminit-timeout-fallback-bdd (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_CSVFS_LIVEDUMP",
+   "aliases": [
+    "0x188"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x188--cluster-csvfs-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BAD_OBJECT_HEADER",
+   "aliases": [
+    "0x189"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x189--bad-object-header (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SECURE_KERNEL_ERROR",
+   "aliases": [
+    "0x18B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x18b--secure-kernel-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HYPERGUARD_VIOLATION",
+   "aliases": [
+    "0x18C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x18c--hyperguard-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SECURE_FAULT_UNHANDLED",
+   "aliases": [
+    "0x18D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x18d--secure-fault-unhandled (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_PARTITION_REFERENCE_VIOLATION",
+   "aliases": [
+    "0x18E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x18e--kernel-partition-reference-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WIN32K_CRITICAL_FAILURE_LIVEDUMP",
+   "aliases": [
+    "0x190"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x190--win32k-critical-failure-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PF_DETECTED_CORRUPTION",
+   "aliases": [
+    "0x191"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x191--pf-detected-corruption (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_AUTO_BOOST_LOCK_ACQUISITION_WITH_RAISED_IRQL",
+   "aliases": [
+    "0x192"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x192--kernel-auto-boost-lock-acquisition-with-raised-irql (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_DXGKRNL_LIVEDUMP",
+   "aliases": [
+    "0x193"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x193--video-dxgkrnl-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SMB_SERVER_LIVEDUMP",
+   "aliases": [
+    "0x195"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x195--smb-server-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "LOADER_ROLLBACK_DETECTED",
+   "aliases": [
+    "0x196"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x196--loader-rollback-detected (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WIN32K_SECURITY_FAILURE",
+   "aliases": [
+    "0x197"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x197--win32k-security-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UFX_LIVEDUMP",
+   "aliases": [
+    "0x198"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x198--ufx-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_STORAGE_SLOT_IN_USE",
+   "aliases": [
+    "0x199"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x199--kernel-storage-slot-in-use (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WHILE_ATTACHED_TO_SILO",
+   "aliases": [
+    "0x19A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x19a--worker-thread-returned-while-attached-to-silo (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TTM_FATAL_ERROR",
+   "aliases": [
+    "0x19B"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x19b--ttm-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WIN32K_POWER_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x19C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x19c--win32k-power-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CLUSTER_SVHDX_LIVEDUMP",
+   "aliases": [
+    "0x19D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x19d--cluster-svhdx-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TTM_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1A0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a0--ttm-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WIN32K_CALLOUT_WATCHDOG_LIVEDUMP",
+   "aliases": [
+    "0x1A1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a1--win32k-callout-watchdog-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WIN32K_CALLOUT_WATCHDOG_BUGCHECK",
+   "aliases": [
+    "0x1A2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a2--win32k-callout-watchdog-bugcheck (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "CALL_HAS_NOT_RETURNED_WATCHDOG_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x1A3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a3--call-has-not-returned-watchdog-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIPS_SW_HW_DIVERGENCE_LIVEDUMP",
+   "aliases": [
+    "0x1A4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a4--drips-sw-hw-divergence-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "USB_DRIPS_BLOCKER_SURPRISE_REMOVAL_LIVEDUMP",
+   "aliases": [
+    "0x1A5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a5--usb-drips-blocker-surprise-removal-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BLUETOOTH_ERROR_RECOVERY_LIVEDUMP",
+   "aliases": [
+    "0x1A6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a6--bluetooth-error-recovery-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SMB_REDIRECTOR_LIVEDUMP",
+   "aliases": [
+    "0x1A7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1A7--smb-redirector-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_DXGKRNL_BLACK_SCREEN_LIVEDUMP",
+   "aliases": [
+    "0x1A8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a8--video-dxgkrnl-black-screen-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DIRECTED_FX_TRANSITION_LIVEDUMP",
+   "aliases": [
+    "0x1A9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1a9--directed-fx-transition-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "EXCEPTION_ON_INVALID_STACK",
+   "aliases": [
+    "0x1AA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1aa-exception-on-invalid-stack (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNWIND_ON_INVALID_STACK",
+   "aliases": [
+    "0x1AB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1ab-unwind-on-invalid-stack (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_MINIPORT_FAILED_LIVEDUMP",
+   "aliases": [
+    "0x1B0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1b0--video-miniport-failed-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_MINIPORT_BLACK_SCREEN_LIVEDUMP",
+   "aliases": [
+    "0x1B8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1b8--video-miniport-black-screen-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_VERIFIER_DETECTED_VIOLATION_LIVEDUMP",
+   "aliases": [
+    "0x1C4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1c4--driver-verifier-detected-violation-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IO_THREADPOOL_DEADLOCK_LIVEDUMP",
+   "aliases": [
+    "0x1C5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1c5--io-threadpool-deadlock-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "FAST_ERESOURCE_PRECONDITION_VIOLATION",
+   "aliases": [
+    "0x1C6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1c6--fast-eresource-precondition-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "STORE_DATA_STRUCTURE_CORRUPTION",
+   "aliases": [
+    "0x1C7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1c7--store-data-structure-corruption (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MANUALLY_INITIATED_POWER_BUTTON_HOLD",
+   "aliases": [
+    "0x1C8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1c8--manually-initiated-power-button-hold (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "USER_MODE_HEALTH_MONITOR_LIVEDUMP",
+   "aliases": [
+    "0x1C9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1c9--user-mode-health-monitor-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYNTHETIC_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1CA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1ca--synthetic-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_SILO_DETACH",
+   "aliases": [
+    "0x1CB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1cb--invalid-silo-detach (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "EXRESOURCE_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x1CC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1cc--exresource-timeout-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_CALLBACK_STACK_ADDRESS",
+   "aliases": [
+    "0x1CD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1cd--invalid-callback-stack-address (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "INVALID_KERNEL_STACK_ADDRESS",
+   "aliases": [
+    "0x1CE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1ce--invalid-kernel-stack-address (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HARDWARE_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1CF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1cf--hardware-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ACPI_FIRMWARE_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1D0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d0--acpi-firmware-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "TELEMETRY_ASSERTS_LIVEDUMP",
+   "aliases": [
+    "0x1D1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d1--telemetry-asserts-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_THREAD_INVALID_STATE",
+   "aliases": [
+    "0x1D2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d2--worker-thread-invalid-state (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WFP_INVALID_OPERATION",
+   "aliases": [
+    "0x1D3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d3--wfp-invalid-operation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UCMUCSI_LIVEDUMP",
+   "aliases": [
+    "0x1D4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d4--ucmusci-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DRIVER_PNP_WATCHDOG",
+   "aliases": [
+    "0x1D5"
+   ],
+   "judge": "race",
+   "evidence": "bug-check-0x1d5--driver-pnp-watchdog (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WITH_NON_DEFAULT_WORKLOAD_CLASS",
+   "aliases": [
+    "0x1D6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d6--worker-thread-returned-with-non-default-workload-class (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "EFS_FATAL_ERROR",
+   "aliases": [
+    "0x1D7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d7--efs-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UCMUCSI_FAILURE",
+   "aliases": [
+    "0x1D8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d8--ucmucsi-failure (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HAL_IOMMU_INTERNAL_ERROR",
+   "aliases": [
+    "0x1D9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1d9--hal-iommu-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HAL_BLOCKED_PROCESSOR_INTERNAL_ERROR",
+   "aliases": [
+    "0x1DA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1da--hal-blocked-processor-internal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "IPI_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1DB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1db--ipi-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DMA_COMMON_BUFFER_VECTOR_ERROR",
+   "aliases": [
+    "0x1DC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1dc--dma-common-buffer-vector-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BUGCODE_MBBADAPTER_DRIVER",
+   "aliases": [
+    "0x1DD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1dd--bugcode-mbbadapter-driver (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "BUGCODE_WIFIADAPTER_DRIVER",
+   "aliases": [
+    "0x1DE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1de--bugcode-wifiadapter-driver (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "PROCESSOR_START_TIMEOUT",
+   "aliases": [
+    "0x1DF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1df--processor-start-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DEVICE_DIAGNOSTIC_LOG_LIVEDUMP",
+   "aliases": [
+    "0x1E1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1e1--device-diagnostic-log-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "VIDEO_DXGKRNL_SYSMM_FATAL_ERROR",
+   "aliases": [
+    "0x1E4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1e4--video-dxgkrnl-sysmm-fatal-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "ILLEGAL_ATS_INITIALIZATION",
+   "aliases": [
+    "0x1E9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1e9--illegal-ats-initialization (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SECURE_PCI_CONFIG_SPACE_ACCESS_VIOLATION",
+   "aliases": [
+    "0x1EA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1ea--secure-pci-config-space-access-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "DAM_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1EB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1eb--dam-watchdog-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HANDLE_ERROR_ON_CRITICAL_THREAD",
+   "aliases": [
+    "0x1ED"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1ed--handle-error-on-critical-thread (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KASAN_ENLIGHTENMENT_VIOLATION",
+   "aliases": [
+    "0x1F1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1f1--kasan-enlightement-violation (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KASAN_ILLEGAL_ACCESS",
+   "aliases": [
+    "0x1F2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1f2--kasan-illegal-access (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "APPLICATION_HANG_KERNEL_LIVEDUMP",
+   "aliases": [
+    "0x1F5"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1f5--application-hang-kernel-livedump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "HYPERVISOR_ERROR",
+   "aliases": [
+    "0x20001"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x20001--hypervisor-error (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "MANUALLY_INITIATED_BLACKSCREEN_HOTKEY_LIVE_DUMP",
+   "aliases": [
+    "0x21C8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x21c8--manually-initiated-blackscreen-hotkey-live-dump (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "XBOX_ERACTRL_CS_TIMEOUT",
+   "aliases": [
+    "0x356"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x356--xbox-eractrl-cs-timeout (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED_M",
+   "aliases": [
+    "0x1000007E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1000007e--system-thread-exception-not-handled-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "UNEXPECTED_KERNEL_MODE_TRAP_M",
+   "aliases": [
+    "0x1000007F"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1000007f--unexpected-kernel-mode-trap-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED_M",
+   "aliases": [
+    "0x1000008E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x1000008e--kernel-mode-exception-not-handled-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "THREAD_STUCK_IN_DEVICE_DRIVER_M",
+   "aliases": [
+    "0x100000EA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x100000ea--thread-stuck-in-device-driver-m (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  },
+  {
+   "name": "THREAD_TERMINATE_HELD_MUTEX",
+   "aliases": [
+    "0x4000008A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bug-check-0x4000008a--thread-terminate-held-mutex (MicrosoftDocs/windows-driver-docs/windows-driver-docs-pr/debugger (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "MANUALLY_INITIATED_CRASH",
+  "CLOCK_WATCHDOG_TIMEOUT",
+  "DRIVER_POWER_STATE_FAILURE"
+ ],
+ "bitflip_candidates": [
+  "END_OF_NT_EVALUATION_PERIOD",
+  "XBOX_ERACTRL_CS_TIMEOUT",
+  "MANUALLY_INITIATED_BLACKSCREEN_HOTKEY_LIVE_DUMP"
+ ]
+}

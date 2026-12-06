@@ -1,0 +1,174 @@
+[
+ {
+  "name": "Oreo",
+  "aliases": [
+   "Android Oreo",
+   "Android 8.0",
+   "Android 8.1",
+   "Android 8"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Red Velvet Cake",
+  "aliases": [
+   "Android Red Velvet Cake"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nougat",
+  "aliases": [
+   "Android Nougat",
+   "Android 7.0",
+   "Android 7.1"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Lollipop",
+  "aliases": [
+   "Android Lollipop",
+   "Android 5.0",
+   "Android 5.1"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Upside Down Cake",
+  "aliases": [
+   "Android 14",
+   "Android Upside Down Cake",
+   "Android 14.0",
+   "Android U"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Eclair",
+  "aliases": [
+   "Android Eclair",
+   "Android 2.0",
+   "Android 2.1"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tiramisu",
+  "aliases": [
+   "Android 13",
+   "Android Tiramisu"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Froyo",
+  "aliases": [
+   "Android Froyo",
+   "Android 2.2"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Honeycomb",
+  "aliases": [
+   "Android Honeycomb",
+   "Android 3.0",
+   "Android 3.1",
+   "Android 3.2"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Snow Cone v2",
+  "aliases": [
+   "Android 12L",
+   "12L"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Quince Tart",
+  "aliases": [
+   "Android 10",
+   "Android Quince Tart"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ice Cream Sandwich",
+  "aliases": [
+   "Android Ice Cream Sandwich",
+   "ICS",
+   "Android 4.0"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Gingerbread",
+  "aliases": [
+   "Android Gingerbread",
+   "Android 2.3"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Cinnamon Bun",
+  "aliases": [
+   "Android 17",
+   "Android Cinnamon Bun"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Snow Cone",
+  "aliases": [
+   "Android 12",
+   "Android Snow Cone",
+   "Android 12.0",
+   "Android S"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "KitKat",
+  "aliases": [
+   "Android KitKat",
+   "Android 4.4"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Marshmallow",
+  "aliases": [
+   "Android Marshmallow",
+   "Android 6.0"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Donut",
+  "aliases": [
+   "Android Donut",
+   "Android 1.6"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Vanilla Ice Cream",
+  "aliases": [
+   "Android Vanilla Ice Cream"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pie",
+  "aliases": [
+   "Android Pie",
+   "Android 9",
+   "Android 9 Pie",
+   "Android P"
+  ],
+  "tier": "Off-by-one"
+ }
+]

@@ -1,0 +1,41 @@
+{
+ "web-api": [
+  {
+   "name": "Web SQL Database",
+   "aliases": [
+    "WebSQL",
+    "Web SQL"
+   ],
+   "judge": "race",
+   "why": "Deprecated browser database API"
+  },
+  {
+   "name": "WebVTT",
+   "aliases": [
+    "WebVTT API",
+    "VTTCue"
+   ],
+   "judge": "race",
+   "why": "MDN Web API with VTTCue"
+  },
+  {
+   "name": "Cache manifest in HTML5",
+   "aliases": [
+    "Application Cache",
+    "AppCache",
+    "ApplicationCache"
+   ],
+   "judge": "heisenbug",
+   "why": "Deprecated applicationCache browser API"
+  },
+  {
+   "name": "Web Messaging",
+   "aliases": [
+    "Cross-document messaging"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "postMessage; no MDN API name"
+  }
+ ]
+}

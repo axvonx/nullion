@@ -1,0 +1,73 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py python-builtin` exited 1: n()\n    ~~~~^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 381, in main\n    sections.append((f\"{spec['tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 309, in extract\n    raise RuntimeError(f\"extract file {f} does not exist (add the repo to sparse, or fix the path)\")\nRuntimeError: extract file /Users/axvon/nullion-corpora/src/cpython-builtins-docs/Doc/library/functions.rst does not exist (add the repo to sparse, or fix the path)",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "python/cpython",
+    "dir": "cpython-builtins-docs",
+    "paths": [
+     "Doc/library"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/cpython-builtins-docs",
+    "file": "Doc/library/functions.rst",
+    "regex": "^\\.\\. (?:function|class|decorator):: ([A-Za-z_][A-Za-z_0-9]*)"
+   },
+   {
+    "tree": "src/cpython-builtins-docs",
+    "file": "Doc/library/stdtypes.rst",
+    "regex": "^\\.\\. class:: ([A-Za-z_][A-Za-z_0-9]*)"
+   },
+   {
+    "tree": "src/cpython-builtins-docs",
+    "file": "Doc/library/constants.rst",
+    "regex": "^\\.\\. data:: ([A-Za-z_][A-Za-z_0-9]*)"
+   },
+   {
+    "tree": "src/cpython-builtins-docs",
+    "file": "Doc/library/exceptions.rst",
+    "regex": "^\\.\\. exception:: ([A-Za-z_][A-Za-z_0-9]*)"
+   }
+  ],
+  "heads": [
+   "Error",
+   "Warning",
+   "Exception"
+  ],
+  "trees": [
+   "src/cpython"
+  ],
+  "wiki": [
+   "Category:Data types"
+  ],
+  "context": [
+   "Python",
+   "built-in",
+   "builtin"
+  ],
+  "covers": {
+   "functions": [
+    "src/cpython-builtins-docs/Doc/library/functions.rst"
+   ],
+   "types": [
+    "src/cpython-builtins-docs/Doc/library/functions.rst",
+    "src/cpython-builtins-docs/Doc/library/stdtypes.rst",
+    "Category:Data types"
+   ],
+   "constants": [
+    "src/cpython-builtins-docs/Doc/library/constants.rst"
+   ],
+   "exceptions": [
+    "src/cpython-builtins-docs/Doc/library/exceptions.rst",
+    "src/cpython"
+   ],
+   "warnings": [
+    "src/cpython-builtins-docs/Doc/library/exceptions.rst",
+    "src/cpython"
+   ]
+  }
+ }
+}

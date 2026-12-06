@@ -1,0 +1,587 @@
+[
+ {
+  "name": "Mandelbrot set",
+  "aliases": [
+   "Mandelbrot",
+   "the Mandelbrot set"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "common"
+ },
+ {
+  "name": "Julia set",
+  "aliases": [
+   "Julia",
+   "Julia fractal"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "common"
+ },
+ {
+  "name": "Burning Ship",
+  "aliases": [
+   "Burning Ship fractal"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "common"
+ },
+ {
+  "name": "Newton fractal",
+  "aliases": [
+   "Newton's fractal",
+   "Newton basin"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "common"
+ },
+ {
+  "name": "Tricorn",
+  "aliases": [
+   "Mandelbar",
+   "Mandelbar set",
+   "Tricorn fractal"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "common"
+ },
+ {
+  "name": "Multibrot set",
+  "aliases": [
+   "Multibrot",
+   "Multibrot fractal"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "mid"
+ },
+ {
+  "name": "Nova fractal",
+  "aliases": [
+   "Nova",
+   "Nova set"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "mid"
+ },
+ {
+  "name": "Phoenix fractal",
+  "aliases": [
+   "Phoenix",
+   "Phoenix set"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "mid"
+ },
+ {
+  "name": "Lambda fractal",
+  "aliases": [
+   "Lambda set",
+   "Lambda Mandelbrot"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "deep"
+ },
+ {
+  "name": "Magnet fractal",
+  "aliases": [
+   "Magnetic fractal",
+   "Magnet set"
+  ],
+  "sub_kind": "escape-time sets",
+  "depth": "deep"
+ },
+ {
+  "name": "Koch snowflake",
+  "aliases": [
+   "Koch curve",
+   "Koch star",
+   "Koch island"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "common"
+ },
+ {
+  "name": "Dragon curve",
+  "aliases": [
+   "Heighway dragon",
+   "Harter-Heighway dragon",
+   "Jurassic Park fractal",
+   "Heighway dragon curve"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "common"
+ },
+ {
+  "name": "Lévy C curve",
+  "aliases": [
+   "Levy C curve",
+   "Lévy curve",
+   "Levy curve",
+   "C curve"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Gosper curve",
+  "aliases": [
+   "Flowsnake",
+   "Peano-Gosper curve",
+   "Peano–Gosper curve"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Cesàro curve",
+  "aliases": [
+   "Cesaro curve",
+   "Cesàro fractal"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Minkowski sausage",
+  "aliases": [
+   "Minkowski curve"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Minkowski island",
+  "aliases": [
+   "Minkowski snowflake"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Terdragon",
+  "aliases": [
+   "Terdragon curve",
+   "Ter-dragon"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "deep"
+ },
+ {
+  "name": "McWorter's pentigree",
+  "aliases": [
+   "Pentigree",
+   "McWorter pentigree"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Sierpiński arrowhead curve",
+  "aliases": [
+   "Sierpinski arrowhead",
+   "Sierpinski arrowhead curve",
+   "Arrowhead curve"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Gosper island",
+  "aliases": [
+   "Gosper snowflake"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Rauzy fractal",
+  "aliases": [
+   "Rauzy set"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Blancmange curve",
+  "aliases": [
+   "Takagi curve",
+   "Takagi-Landsberg curve",
+   "Blancmange function"
+  ],
+  "sub_kind": "classical self-similar curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Hilbert curve",
+  "aliases": [
+   "Hilbert space-filling curve",
+   "Hilbert fractal"
+  ],
+  "sub_kind": "space-filling curves",
+  "depth": "common"
+ },
+ {
+  "name": "Peano curve",
+  "aliases": [
+   "Peano space-filling curve"
+  ],
+  "sub_kind": "space-filling curves",
+  "depth": "common"
+ },
+ {
+  "name": "Moore curve",
+  "aliases": [
+   "Moore's curve"
+  ],
+  "sub_kind": "space-filling curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Sierpiński curve",
+  "aliases": [
+   "Sierpinski curve",
+   "Sierpinski space-filling curve"
+  ],
+  "sub_kind": "space-filling curves",
+  "depth": "mid"
+ },
+ {
+  "name": "Lebesgue curve",
+  "aliases": [
+   "Lebesgue space-filling curve"
+  ],
+  "sub_kind": "space-filling curves",
+  "depth": "deep"
+ },
+ {
+  "name": "Sierpiński triangle",
+  "aliases": [
+   "Sierpinski triangle",
+   "Sierpiński gasket",
+   "Sierpinski gasket",
+   "Sierpinski sieve"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "common"
+ },
+ {
+  "name": "Cantor set",
+  "aliases": [
+   "Cantor ternary set",
+   "Cantor middle thirds set"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "common"
+ },
+ {
+  "name": "Sierpiński carpet",
+  "aliases": [
+   "Sierpinski carpet"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "common"
+ },
+ {
+  "name": "Menger sponge",
+  "aliases": [
+   "Menger cube",
+   "Menger-Sierpinski sponge"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "common"
+ },
+ {
+  "name": "Apollonian gasket",
+  "aliases": [
+   "Apollonian circle packing",
+   "Apollonian packing"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "common"
+ },
+ {
+  "name": "Vicsek fractal",
+  "aliases": [
+   "Vicsek snowflake",
+   "Box fractal"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "common"
+ },
+ {
+  "name": "Cantor dust",
+  "aliases": [
+   "Cantor square"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "mid"
+ },
+ {
+  "name": "H-tree",
+  "aliases": [
+   "H tree",
+   "H-tree fractal"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "mid"
+ },
+ {
+  "name": "Smith-Volterra-Cantor set",
+  "aliases": [
+   "Smith–Volterra–Cantor set",
+   "Fat Cantor set",
+   "SVC set"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "deep"
+ },
+ {
+  "name": "T-square",
+  "aliases": [
+   "T-square fractal"
+  ],
+  "sub_kind": "Cantor-type and removal sets",
+  "depth": "deep"
+ },
+ {
+  "name": "Barnsley fern",
+  "aliases": [
+   "Barnsley's fern",
+   "Fractal fern"
+  ],
+  "sub_kind": "iterated function system attractors",
+  "depth": "common"
+ },
+ {
+  "name": "Pythagoras tree",
+  "aliases": [
+   "Pythagorean tree"
+  ],
+  "sub_kind": "iterated function system attractors",
+  "depth": "common"
+ },
+ {
+  "name": "Fractal flame",
+  "aliases": [
+   "Flame fractal"
+  ],
+  "sub_kind": "iterated function system attractors",
+  "depth": "mid"
+ },
+ {
+  "name": "Fractal canopy",
+  "aliases": [
+   "Fractal tree"
+  ],
+  "sub_kind": "iterated function system attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "Lévy dragon",
+  "aliases": [
+   "Levy dragon"
+  ],
+  "sub_kind": "iterated function system attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "Mandelbulb",
+  "aliases": [
+   "Mandelbulb fractal",
+   "3D Mandelbrot"
+  ],
+  "sub_kind": "3D and higher-dimensional fractals",
+  "depth": "common"
+ },
+ {
+  "name": "Mandelbox",
+  "aliases": [
+   "Mandelbox fractal"
+  ],
+  "sub_kind": "3D and higher-dimensional fractals",
+  "depth": "common"
+ },
+ {
+  "name": "Sierpiński tetrahedron",
+  "aliases": [
+   "Sierpinski tetrahedron",
+   "Tetrix",
+   "Sierpinski pyramid"
+  ],
+  "sub_kind": "3D and higher-dimensional fractals",
+  "depth": "common"
+ },
+ {
+  "name": "Jerusalem cube",
+  "aliases": [
+   "Jerusalem cube fractal"
+  ],
+  "sub_kind": "3D and higher-dimensional fractals",
+  "depth": "mid"
+ },
+ {
+  "name": "Quaternion Julia set",
+  "aliases": [
+   "Quaternion Julia",
+   "Quaternionic Julia set"
+  ],
+  "sub_kind": "3D and higher-dimensional fractals",
+  "depth": "mid"
+ },
+ {
+  "name": "Koch surface",
+  "aliases": [
+   "3D Koch snowflake"
+  ],
+  "sub_kind": "3D and higher-dimensional fractals",
+  "depth": "deep"
+ },
+ {
+  "name": "Mosely snowflake",
+  "aliases": [
+   "Moseley snowflake",
+   "Mosely fractal"
+  ],
+  "sub_kind": "3D and higher-dimensional fractals",
+  "depth": "deep"
+ },
+ {
+  "name": "Lorenz attractor",
+  "aliases": [
+   "Lorenz system",
+   "Lorenz butterfly",
+   "Lorenz"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "common"
+ },
+ {
+  "name": "Rössler attractor",
+  "aliases": [
+   "Rossler attractor",
+   "Rössler system"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "common"
+ },
+ {
+  "name": "Hénon attractor",
+  "aliases": [
+   "Henon attractor",
+   "Hénon map",
+   "Henon map"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "mid"
+ },
+ {
+  "name": "Clifford attractor",
+  "aliases": [
+   "Clifford attractors"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "mid"
+ },
+ {
+  "name": "Ikeda attractor",
+  "aliases": [
+   "Ikeda map"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "Duffing attractor",
+  "aliases": [
+   "Duffing map"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "De Jong attractor",
+  "aliases": [
+   "Peter de Jong attractor",
+   "de Jong map"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "Thomas attractor",
+  "aliases": [
+   "Thomas cyclically symmetric attractor"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "Aizawa attractor",
+  "aliases": [
+   "Aizawa system"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "Chen attractor",
+  "aliases": [
+   "Chen system",
+   "Chen-Ueta attractor"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "Chua's attractor",
+  "aliases": [
+   "Chua attractor",
+   "Chua circuit attractor",
+   "Double scroll attractor"
+  ],
+  "sub_kind": "strange attractors",
+  "depth": "deep"
+ },
+ {
+  "name": "Brownian tree",
+  "aliases": [
+   "Brownian trees"
+  ],
+  "sub_kind": "random and natural-model fractals",
+  "depth": "mid"
+ },
+ {
+  "name": "Diffusion-limited aggregation",
+  "aliases": [
+   "DLA",
+   "Diffusion limited aggregation"
+  ],
+  "sub_kind": "random and natural-model fractals",
+  "depth": "mid"
+ },
+ {
+  "name": "Lichtenberg figure",
+  "aliases": [
+   "Lichtenberg figures",
+   "Lichtenberg pattern"
+  ],
+  "sub_kind": "random and natural-model fractals",
+  "depth": "mid"
+ },
+ {
+  "name": "Brownian motion trail",
+  "aliases": [
+   "Brownian motion path",
+   "Brownian path"
+  ],
+  "sub_kind": "random and natural-model fractals",
+  "depth": "deep"
+ },
+ {
+  "name": "Fractal percolation",
+  "aliases": [
+   "Mandelbrot percolation"
+  ],
+  "sub_kind": "random and natural-model fractals",
+  "depth": "deep"
+ }
+]

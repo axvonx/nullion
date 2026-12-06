@@ -1,0 +1,587 @@
+{
+ "internet-meme": [
+  {
+   "name": "Rickroll",
+   "aliases": [
+    "Rickrolling",
+    "rick roll"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Rickrolling (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Doge",
+   "aliases": [
+    "Doge (meme)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Doge (meme) (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Nyan Cat",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Nyan Cat (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Keyboard Cat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Keyboard Cat (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Grumpy Cat",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Grumpy Cat (Wikipedia Category:Internet memes about cats (article titles))"
+  },
+  {
+   "name": "Success Kid",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Success Kid (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Bad Luck Brian",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bad Luck Brian (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Scumbag Steve",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Scumbag Steve (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Overly Attached Girlfriend",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Overly Attached Girlfriend (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Disaster Girl",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Disaster Girl (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Trollface",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Trollface (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Pepe the Frog",
+   "aliases": [
+    "Pepe"
+   ],
+   "judge": "npe",
+   "evidence": "Pepe the Frog (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Wojak",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wojak (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Doomer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Doomer (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "NPC",
+   "aliases": [
+    "NPC (meme)"
+   ],
+   "judge": "leak",
+   "evidence": "NPC (meme) (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Slender Man",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Slender Man (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Jeff the Killer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jeff the Killer (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Herobrine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Herobrine (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Leeroy Jenkins",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Leeroy Jenkins (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Gangnam Style",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gangnam Style (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Ice Bucket Challenge",
+   "aliases": [
+    "ice bucket challenge"
+   ],
+   "judge": "race",
+   "evidence": "Ice Bucket Challenge (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Planking",
+   "aliases": [
+    "Planking (fad)"
+   ],
+   "judge": "leak",
+   "evidence": "Planking (fad) (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Mannequin Challenge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mannequin Challenge (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Bottle flipping",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bottle flipping (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Cinnamon challenge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cinnamon challenge (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Charlie Bit My Finger",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Charlie Bit My Finger (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Chocolate Rain",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chocolate Rain (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Chuck Testa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chuck Testa (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Dat Boi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dat Boi (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Dancing Hot Dog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dancing Hot Dog (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Dramatic Chipmunk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dramatic Chipmunk (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Bongo Cat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bongo Cat (Wikipedia Category:Internet memes about cats (article titles))"
+  },
+  {
+   "name": "Popcat",
+   "aliases": [
+    "Pop Cat"
+   ],
+   "judge": "leak",
+   "evidence": "Popcat (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Longcat",
+   "aliases": [
+    "Long Cat"
+   ],
+   "judge": "race",
+   "evidence": "Longcat (Wikipedia Category:Internet memes about cats (article titles))"
+  },
+  {
+   "name": "Lolcat",
+   "aliases": [
+    "lolcats"
+   ],
+   "judge": "leak",
+   "evidence": "Lolcat (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Cheems",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cheems (Wikipedia Category:Internet memes about dogs (article titles))"
+  },
+  {
+   "name": "Chill Guy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chill Guy (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Woman yelling at a cat",
+   "aliases": [
+    "Woman Yelling at Cat"
+   ],
+   "judge": "npe",
+   "evidence": "Woman yelling at a cat (Wikipedia Category:Internet memes about cats (article titles))"
+  },
+  {
+   "name": "Zoom Cat Lawyer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zoom Cat Lawyer (Wikipedia Category:Internet memes about cats (article titles))"
+  },
+  {
+   "name": "Skibidi Toilet",
+   "aliases": [
+    "skibidi toilet"
+   ],
+   "judge": "race",
+   "evidence": "Skibidi Toilet (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Three Wolf Moon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Three Wolf Moon (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "The Most Interesting Man in the World",
+   "aliases": [
+    "Most Interesting Man in the World"
+   ],
+   "judge": "leak",
+   "evidence": "The Most Interesting Man in the World (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Pants on the Ground",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pants on the Ground (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Nek minnit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nek minnit (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "It's Over 9000!",
+   "aliases": [
+    "It's over 9000",
+    "over 9000"
+   ],
+   "judge": "leak",
+   "evidence": "It's Over 9000! (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "They're Taking the Hobbits to Isengard",
+   "aliases": [
+    "Taking the Hobbits to Isengard"
+   ],
+   "judge": "race",
+   "evidence": "They're Taking the Hobbits to Isengard (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "It's dangerous to go alone!",
+   "aliases": [
+    "It's dangerous to go alone",
+    "take this"
+   ],
+   "judge": "leak",
+   "evidence": "It's dangerous to go alone! (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Press F to pay respects",
+   "aliases": [
+    "Press F"
+   ],
+   "judge": "leak",
+   "evidence": "Press F to pay respects (Wikipedia Category:Video game memes (article titles))"
+  },
+  {
+   "name": "The cake is a lie",
+   "aliases": [
+    "the cake is a lie"
+   ],
+   "judge": "leak",
+   "evidence": "The cake is a lie (Wikipedia Category:Video game memes (article titles))"
+  },
+  {
+   "name": "All your base are belong to us",
+   "aliases": [
+    "all your base"
+   ],
+   "judge": "leak",
+   "evidence": "All your base are belong to us (Wikipedia Category:Video game memes (article titles))"
+  },
+  {
+   "name": "Arrow in the knee",
+   "aliases": [
+    "I took an arrow in the knee"
+   ],
+   "judge": "leak",
+   "evidence": "Arrow in the knee (Wikipedia Category:Video game memes (article titles))"
+  },
+  {
+   "name": "Our princess is in another castle!",
+   "aliases": [
+    "Our princess is in another castle",
+    "Thank you Mario"
+   ],
+   "judge": "leak",
+   "evidence": "Our princess is in another castle! (Wikipedia Category:Video game memes (article titles))"
+  },
+  {
+   "name": "It runs Doom",
+   "aliases": [
+    "Can it run Doom"
+   ],
+   "judge": "race",
+   "evidence": "It runs Doom (Wikipedia Category:Video game memes (article titles))"
+  },
+  {
+   "name": "Nuclear Gandhi",
+   "aliases": [
+    "Nuclear Gandhi"
+   ],
+   "judge": "race",
+   "evidence": "Nuclear Gandhi (Wikipedia Category:Video game memes (article titles))"
+  },
+  {
+   "name": "Roblox oof",
+   "aliases": [
+    "oof"
+   ],
+   "judge": "leak",
+   "evidence": "Roblox oof (Wikipedia Category:Video game memes (article titles))"
+  },
+  {
+   "name": "Let's Go Brandon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Let's Go Brandon (Wikipedia Category:Political Internet memes (article titles))"
+  },
+  {
+   "name": "Rule 34",
+   "aliases": [
+    "Rule34"
+   ],
+   "judge": "leak",
+   "evidence": "Rule 34 (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "First World problem",
+   "aliases": [
+    "First World problems"
+   ],
+   "judge": "leak",
+   "evidence": "First World problem (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Rage comic",
+   "aliases": [
+    "Rage comics"
+   ],
+   "judge": "leak",
+   "evidence": "Rage comic (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "The Backrooms",
+   "aliases": [
+    "Backrooms"
+   ],
+   "judge": "leak",
+   "evidence": "The Backrooms (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Loab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loab (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Joseph Ducreux",
+   "aliases": [
+    "Archaic Rap"
+   ],
+   "judge": "race",
+   "evidence": "Joseph Ducreux (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Bongcloud Attack",
+   "aliases": [
+    "Bongcloud"
+   ],
+   "judge": "race",
+   "evidence": "Bongcloud Attack (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Zalgo text",
+   "aliases": [
+    "Zalgo"
+   ],
+   "judge": "race",
+   "evidence": "Zalgo text (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Man's Not Hot",
+   "aliases": [
+    "Mans Not Hot"
+   ],
+   "judge": "race",
+   "evidence": "Man's Not Hot (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Stoned Fox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stoned Fox (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Burger King foot lettuce",
+   "aliases": [
+    "foot lettuce"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Burger King foot lettuce (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Grass Mud Horse",
+   "aliases": [
+    "Cao Ni Ma"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Grass Mud Horse (Wikipedia Category:Political Internet memes (article titles))"
+  },
+  {
+   "name": "Russian warship, go fuck yourself",
+   "aliases": [
+    "Russian warship go fuck yourself"
+   ],
+   "judge": "race",
+   "evidence": "Russian warship, go fuck yourself (Wikipedia Category:Political Internet memes (article titles))"
+  },
+  {
+   "name": "Wide Putin Walking",
+   "aliases": [
+    "Wide Putin"
+   ],
+   "judge": "race",
+   "evidence": "Wide Putin Walking (Wikipedia Category:Political Internet memes (article titles))"
+  },
+  {
+   "name": "Charlie Charlie challenge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Charlie Charlie challenge (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Twitch Plays Pokémon",
+   "aliases": [
+    "Twitch Plays Pokemon"
+   ],
+   "judge": "leak",
+   "evidence": "Twitch Plays Pokémon (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Scary Maze Game",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scary Maze Game (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "The Subservient Chicken",
+   "aliases": [
+    "Subservient Chicken"
+   ],
+   "judge": "race",
+   "evidence": "The Subservient Chicken (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Meme Man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Meme Man (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Crungus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crungus (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "No Nut November",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "No Nut November (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Polandball",
+   "aliases": [
+    "Countryballs"
+   ],
+   "judge": "race",
+   "evidence": "Polandball (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "I Can Has Cheezburger?",
+   "aliases": [
+    "I Can Has Cheezburger",
+    "can has cheezburger"
+   ],
+   "judge": "leak",
+   "evidence": "I Can Has Cheezburger? (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Neknominate",
+   "aliases": [
+    "NekNominate"
+   ],
+   "judge": "race",
+   "evidence": "Neknominate (Wikipedia Category:Internet memes (article titles))"
+  },
+  {
+   "name": "Dubidubidu",
+   "aliases": [
+    "Chmonya"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chmonya (Wikipedia Category:Internet memes about cats (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Trollface",
+  "Charlie Bit My Finger",
+  "Three Wolf Moon"
+ ],
+ "bitflip_candidates": [
+  "Bongcloud Attack",
+  "Burger King foot lettuce",
+  "Zalgo text"
+ ]
+}

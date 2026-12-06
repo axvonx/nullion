@@ -1,0 +1,102 @@
+{
+ "transistor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core family named in scope; Wikipedia article; off-by-one fits. 'trancitor' is a typo alias, harmless."
+ },
+ "tunnel diode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Diode subtype in Wikipedia Category:Diodes; leak is plausible."
+ },
+ "rotary switch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Switch subtype listed in Electrical components category; leak plausible."
+ },
+ "voltage-regulator tube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gas-discharge tube type in Electrical components category; deep tier fits."
+ },
+ "niobium capacitor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Capacitor subtype with Wikipedia article; heisenbug fits."
+ },
+ "rheostat": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named variable resistor in scope's resistor family; leak plausible."
+ },
+ "IGBT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed transistor subtype; Wikipedia article; leak fits."
+ },
+ "Crookes tube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Early vacuum tube with article in Vacuum tubes category; race plausible."
+ },
+ "MOSFET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope names MOSFET as an example at leak tier."
+ },
+ "thermistor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example at leak tier; Wikipedia article."
+ },
+ "film capacitor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Capacitor subtype with article; race plausible."
+ },
+ "beam deflection tube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Vacuum tube type in Wikipedia category; obscure so heisenbug fits."
+ },
+ "floating-gate MOSFET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Transistor subtype with article in Transistor types; deep tier fits."
+ },
+ "ribbon microphone": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microphone subtype; microphone is in scope; race plausible."
+ },
+ "Avalanche transistor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Transistor subtype with Wikipedia article; heisenbug fits."
+ },
+ "motorized potentiometer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Potentiometer variant with article in Resistive components; deep tier fits."
+ },
+ "double diode triode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named vacuum tube type with article; heisenbug fits."
+ },
+ "magic eye tube": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Vacuum tube display type with article; heisenbug fits."
+ },
+ "mercury switch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Switch subtype with article; race plausible. 'tilt switch' is an alias."
+ },
+ "static induction thyristor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Thyristor subtype with article in Electrical components; heisenbug fits."
+ }
+}

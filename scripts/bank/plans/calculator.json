@@ -1,0 +1,90 @@
+{
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/ti",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/casio",
+   "type": "file"
+  },
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/sharp",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Calculators",
+  "Category:HP calculators",
+  "Category:Casio calculators",
+  "Category:Graphing calculators",
+  "Category:Programmable calculators",
+  "Category:HP programmable calculators",
+  "Category:Sharp programmable calculators",
+  "Category:Casio programmable calculators",
+  "Category:Texas Instruments programmable calculators",
+  "Category:Mechanical calculators",
+  "Category:Mechanical calculator companies"
+ ],
+ "wikilist": [
+  "Comparison of Texas Instruments graphing calculators",
+  "List of Hewlett-Packard products"
+ ],
+ "context": [
+  "calculator",
+  "slide rule"
+ ],
+ "covers": {
+  "pocket and desktop electronic calculators": [
+   "Category:Calculators",
+   "Category:HP calculators",
+   "Category:Casio calculators",
+   "List of Hewlett-Packard products",
+   "mamedev/mame/src/mame/casio"
+  ],
+  "scientific calculators": [
+   "Category:Calculators",
+   "Category:HP calculators",
+   "Category:Casio calculators",
+   "mamedev/mame/src/mame/ti",
+   "mamedev/mame/src/mame/sharp"
+  ],
+  "graphing calculators": [
+   "Category:Graphing calculators",
+   "Comparison of Texas Instruments graphing calculators",
+   "Category:Texas Instruments programmable calculators",
+   "mamedev/mame/src/mame/ti",
+   "mamedev/mame/src/mame/casio"
+  ],
+  "programmable calculators": [
+   "Category:Programmable calculators",
+   "Category:HP programmable calculators",
+   "Category:Sharp programmable calculators",
+   "Category:Casio programmable calculators",
+   "Category:Texas Instruments programmable calculators",
+   "mamedev/mame/src/mame/sharp"
+  ],
+  "financial and business calculators": [
+   "Category:HP calculators",
+   "Category:Calculators",
+   "List of Hewlett-Packard products"
+  ],
+  "printing and adding machines": [
+   "Category:Calculators",
+   "Category:Mechanical calculators",
+   "Category:Mechanical calculator companies"
+  ],
+  "mechanical calculators": [
+   "Category:Mechanical calculators",
+   "Category:Mechanical calculator companies"
+  ],
+  "slide rules and analog calculating aids": [
+   "Category:Calculators",
+   "Category:Mechanical calculators",
+   "Category:Mechanical calculator companies"
+  ]
+ }
+}

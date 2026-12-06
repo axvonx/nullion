@@ -1,0 +1,82 @@
+{
+ "heads": [
+  "Kit",
+  "Foundation",
+  "Framework"
+ ],
+ "trees": [
+  "src/xnu",
+  "src/llvm",
+  "src/openjdk",
+  "src/cpython",
+  "src/vim",
+  "src/rust"
+ ],
+ "wiki": [
+  "Category:Apple Inc. developed frameworks",
+  "Category:MacOS APIs",
+  "Category:Multimedia frameworks",
+  "Category:IOS",
+  "Category:MacOS",
+  "Category:IOS-based software made by Apple Inc.",
+  "Category:Gesture recognition"
+ ],
+ "context": [
+  "Apple",
+  "macOS",
+  "iOS",
+  "Cocoa",
+  "Xcode"
+ ],
+ "covers": {
+  "UI frameworks": [
+   "Category:IOS",
+   "Category:Apple Inc. developed frameworks",
+   "Category:Gesture recognition",
+   "Category:MacOS APIs",
+   "src/xnu",
+   "src/llvm"
+  ],
+  "Umbrella and foundation frameworks": [
+   "Category:MacOS APIs",
+   "Category:Apple Inc. developed frameworks",
+   "src/xnu",
+   "src/openjdk",
+   "src/cpython"
+  ],
+  "Graphics, games and media": [
+   "Category:MacOS APIs",
+   "Category:Multimedia frameworks",
+   "Category:Apple Inc. developed frameworks",
+   "src/xnu",
+   "src/openjdk"
+  ],
+  "Machine learning and vision": [
+   "Category:Apple Inc. developed frameworks",
+   "Category:IOS-based software made by Apple Inc.",
+   "Category:IOS",
+   "src/llvm"
+  ],
+  "System, concurrency and hardware": [
+   "Category:MacOS",
+   "Category:IOS",
+   "Category:MacOS APIs",
+   "src/xnu",
+   "src/llvm",
+   "src/rust"
+  ],
+  "Networking and services": [
+   "Category:IOS-based software made by Apple Inc.",
+   "Category:Apple Inc. developed frameworks",
+   "Category:IOS",
+   "src/xnu"
+  ],
+  "Security and privacy": [
+   "Category:MacOS APIs",
+   "Category:IOS",
+   "Category:MacOS",
+   "src/xnu",
+   "src/cpython"
+  ]
+ }
+}

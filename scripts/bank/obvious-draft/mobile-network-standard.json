@@ -1,0 +1,109 @@
+[
+ {
+  "name": "3G",
+  "aliases": [
+   "third generation",
+   "3rd generation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "4G",
+  "aliases": [
+   "fourth generation",
+   "4th generation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "5G",
+  "aliases": [
+   "fifth generation",
+   "5th generation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "2G",
+  "aliases": [
+   "second generation",
+   "2nd generation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "1G",
+  "aliases": [
+   "first generation",
+   "1st generation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "6G",
+  "aliases": [
+   "sixth generation",
+   "6th generation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AMPS",
+  "aliases": [
+   "Advanced Mobile Phone System",
+   "Advanced Mobile Phone Service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GSM",
+  "aliases": [
+   "Global System for Mobile Communications",
+   "Global System for Mobile",
+   "Groupe Spécial Mobile"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CDMA",
+  "aliases": [
+   "Code Division Multiple Access",
+   "Code-Division Multiple Access"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GPRS",
+  "aliases": [
+   "General Packet Radio Service",
+   "General Packet Radio System"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EDGE",
+  "aliases": [
+   "EGPRS",
+   "Enhanced Data rates for GSM Evolution",
+   "Enhanced GPRS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UMTS",
+  "aliases": [
+   "Universal Mobile Telecommunications System",
+   "Universal Mobile Telecommunication System"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LTE",
+  "aliases": [
+   "Long Term Evolution",
+   "Long-Term Evolution",
+   "E-UTRA"
+  ],
+  "tier": "off-by-one"
+ }
+]

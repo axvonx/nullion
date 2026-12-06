@@ -1,0 +1,105 @@
+{
+ "listings": [
+  {
+   "repo": "aws/aws-sdk-go-v2",
+   "path": "service",
+   "type": "dir"
+  },
+  {
+   "repo": "aws/aws-sdk-js-v3",
+   "path": "clients",
+   "type": "dir"
+  },
+  {
+   "repo": "boto/botocore",
+   "path": "botocore/data",
+   "type": "dir"
+  },
+  {
+   "repo": "aws/aws-cdk",
+   "path": "packages/aws-cdk-lib",
+   "type": "dir"
+  }
+ ],
+ "wiki": [
+  "Category:Amazon Web Services",
+  "Category:Cloud databases",
+  "Category:Cloud storage",
+  "Category:Cloud infrastructure"
+ ],
+ "context": [
+  "AWS",
+  "Amazon"
+ ],
+ "covers": {
+  "compute and containers": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib",
+   "Category:Amazon Web Services",
+   "Category:Cloud infrastructure"
+  ],
+  "storage": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib",
+   "Category:Amazon Web Services",
+   "Category:Cloud storage"
+  ],
+  "databases": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib",
+   "Category:Cloud databases",
+   "Category:Amazon Web Services"
+  ],
+  "networking and content delivery": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib",
+   "Category:Amazon Web Services"
+  ],
+  "security, identity and compliance": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib"
+  ],
+  "analytics and integration": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib"
+  ],
+  "machine learning and AI": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib",
+   "Category:Amazon Web Services",
+   "Category:Cloud infrastructure"
+  ],
+  "developer and management tools": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib"
+  ],
+  "end-user, IoT and specialty services": [
+   "aws/aws-sdk-go-v2/service",
+   "aws/aws-sdk-js-v3/clients",
+   "boto/botocore/botocore/data",
+   "aws/aws-cdk/packages/aws-cdk-lib",
+   "Category:Amazon Web Services"
+  ],
+  "retired services": [
+   "boto/botocore/botocore/data",
+   "aws/aws-sdk-go-v2/service",
+   "Category:Amazon Web Services"
+  ]
+ }
+}

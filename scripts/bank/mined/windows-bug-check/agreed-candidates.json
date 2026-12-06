@@ -1,0 +1,3367 @@
+{
+ "windows-bug-check": [
+  {
+   "name": "APC_INDEX_MISMATCH",
+   "aliases": [
+    "0x1",
+    "0x00000001"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEVICE_QUEUE_NOT_BUSY",
+   "aliases": [
+    "0x2",
+    "0x00000002"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_AFFINITY_SET",
+   "aliases": [
+    "0x3",
+    "0x00000003"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_DATA_ACCESS_TRAP",
+   "aliases": [
+    "0x4",
+    "0x00000004"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_PROCESS_ATTACH_ATTEMPT",
+   "aliases": [
+    "0x5",
+    "0x00000005"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_PROCESS_DETACH_ATTEMPT",
+   "aliases": [
+    "0x6",
+    "0x00000006"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_SOFTWARE_INTERRUPT",
+   "aliases": [
+    "0x7",
+    "0x00000007"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IRQL_NOT_DISPATCH_LEVEL",
+   "aliases": [
+    "0x8",
+    "0x00000008"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IRQL_NOT_GREATER_OR_EQUAL",
+   "aliases": [
+    "0x9",
+    "0x00000009"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IRQL_NOT_LESS_OR_EQUAL",
+   "aliases": [
+    "0xA",
+    "0x0000000A"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NO_EXCEPTION_HANDLING_SUPPORT",
+   "aliases": [
+    "0xB",
+    "0x0000000B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MAXIMUM_WAIT_OBJECTS_EXCEEDED",
+   "aliases": [
+    "0xC",
+    "0x0000000C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MUTEX_LEVEL_NUMBER_VIOLATION",
+   "aliases": [
+    "0xD",
+    "0x0000000D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NO_USER_MODE_CONTEXT",
+   "aliases": [
+    "0xE",
+    "0x0000000E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPIN_LOCK_ALREADY_OWNED",
+   "aliases": [
+    "0xF",
+    "0x0000000F"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SPIN_LOCK_NOT_OWNED",
+   "aliases": [
+    "0x10",
+    "0x00000010"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "THREAD_NOT_MUTEX_OWNER",
+   "aliases": [
+    "0x11",
+    "0x00000011"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRAP_CAUSE_UNKNOWN",
+   "aliases": [
+    "0x12",
+    "0x00000012"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EMPTY_THREAD_REAPER_LIST",
+   "aliases": [
+    "0x13",
+    "0x00000013"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CREATE_DELETE_LOCK_NOT_LOCKED",
+   "aliases": [
+    "0x14",
+    "0x00000014"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LAST_CHANCE_CALLED_FROM_KMODE",
+   "aliases": [
+    "0x15",
+    "0x00000015"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CID_HANDLE_CREATION",
+   "aliases": [
+    "0x16",
+    "0x00000016"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CID_HANDLE_DELETION",
+   "aliases": [
+    "0x17",
+    "0x00000017"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REFERENCE_BY_POINTER",
+   "aliases": [
+    "0x18",
+    "0x00000018"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BAD_POOL_HEADER",
+   "aliases": [
+    "0x19",
+    "0x00000019"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MEMORY_MANAGEMENT",
+   "aliases": [
+    "0x1A",
+    "0x0000001A"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PFN_SHARE_COUNT",
+   "aliases": [
+    "0x1B",
+    "0x0000001B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PFN_REFERENCE_COUNT",
+   "aliases": [
+    "0x1C",
+    "0x0000001C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NO_SPIN_LOCK_AVAILABLE",
+   "aliases": [
+    "0x1D",
+    "0x0000001D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KMODE_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x1E",
+    "0x0000001E"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SHARED_RESOURCE_CONV_ERROR",
+   "aliases": [
+    "0x1F",
+    "0x0000001F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_APC_PENDING_DURING_EXIT",
+   "aliases": [
+    "0x20",
+    "0x00000020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QUOTA_UNDERFLOW",
+   "aliases": [
+    "0x21",
+    "0x00000021"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FILE_SYSTEM",
+   "aliases": [
+    "0x22",
+    "0x00000022"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAT_FILE_SYSTEM",
+   "aliases": [
+    "0x23",
+    "0x00000023"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NTFS_FILE_SYSTEM",
+   "aliases": [
+    "0x24",
+    "0x00000024"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NPFS_FILE_SYSTEM",
+   "aliases": [
+    "0x25",
+    "0x00000025"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDFS_FILE_SYSTEM",
+   "aliases": [
+    "0x26",
+    "0x00000026"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RDR_FILE_SYSTEM",
+   "aliases": [
+    "0x27",
+    "0x00000027"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CORRUPT_ACCESS_TOKEN",
+   "aliases": [
+    "0x28",
+    "0x00000028"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECURITY_SYSTEM",
+   "aliases": [
+    "0x29",
+    "0x00000029"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INCONSISTENT_IRP",
+   "aliases": [
+    "0x2A",
+    "0x0000002A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PANIC_STACK_SWITCH",
+   "aliases": [
+    "0x2B",
+    "0x0000002B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PORT_DRIVER_INTERNAL",
+   "aliases": [
+    "0x2C",
+    "0x0000002C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCSI_DISK_DRIVER_INTERNAL",
+   "aliases": [
+    "0x2D",
+    "0x0000002D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DATA_BUS_ERROR",
+   "aliases": [
+    "0x2E",
+    "0x0000002E"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "INSTRUCTION_BUS_ERROR",
+   "aliases": [
+    "0x2F",
+    "0x0000002F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SET_OF_INVALID_CONTEXT",
+   "aliases": [
+    "0x30",
+    "0x00000030"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHASE0_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x31",
+    "0x00000031"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHASE1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x32",
+    "0x00000032"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UNEXPECTED_INITIALIZATION_CALL",
+   "aliases": [
+    "0x33",
+    "0x00000033"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CACHE_MANAGER",
+   "aliases": [
+    "0x34",
+    "0x00000034"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NO_MORE_IRP_STACK_LOCATIONS",
+   "aliases": [
+    "0x35",
+    "0x00000035"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DEVICE_REFERENCE_COUNT_NOT_ZERO",
+   "aliases": [
+    "0x36",
+    "0x00000036"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLOPPY_INTERNAL_ERROR",
+   "aliases": [
+    "0x37",
+    "0x00000037"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SERIAL_DRIVER_INTERNAL",
+   "aliases": [
+    "0x38",
+    "0x00000038"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSTEM_EXIT_OWNED_MUTEX",
+   "aliases": [
+    "0x39",
+    "0x00000039"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSTEM_UNWIND_PREVIOUS_USER",
+   "aliases": [
+    "0x3A",
+    "0x0000003A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSTEM_SERVICE_EXCEPTION",
+   "aliases": [
+    "0x3B",
+    "0x0000003B"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "INTERRUPT_UNWIND_ATTEMPTED",
+   "aliases": [
+    "0x3C",
+    "0x0000003C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INTERRUPT_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x3D",
+    "0x0000003D"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MULTIPROCESSOR_CONFIGURATION_NOT_SUPPORTED",
+   "aliases": [
+    "0x3E",
+    "0x0000003E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NO_MORE_SYSTEM_PTES",
+   "aliases": [
+    "0x3F",
+    "0x0000003F"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TARGET_MDL_TOO_SMALL",
+   "aliases": [
+    "0x40",
+    "0x00000040"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MUST_SUCCEED_POOL_EMPTY",
+   "aliases": [
+    "0x41",
+    "0x00000041"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATDISK_DRIVER_INTERNAL",
+   "aliases": [
+    "0x42",
+    "0x00000042"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NO_SUCH_PARTITION",
+   "aliases": [
+    "0x43",
+    "0x00000043"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MULTIPLE_IRP_COMPLETE_REQUESTS",
+   "aliases": [
+    "0x44",
+    "0x00000044"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "INSUFFICIENT_SYSTEM_MAP_REGS",
+   "aliases": [
+    "0x45",
+    "0x00000045"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEREF_UNKNOWN_LOGON_SESSION",
+   "aliases": [
+    "0x46",
+    "0x00000046"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REF_UNKNOWN_LOGON_SESSION",
+   "aliases": [
+    "0x47",
+    "0x00000047"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CANCEL_STATE_IN_COMPLETED_IRP",
+   "aliases": [
+    "0x48",
+    "0x00000048"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAGE_FAULT_WITH_INTERRUPTS_OFF",
+   "aliases": [
+    "0x49",
+    "0x00000049"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IRQL_GT_ZERO_AT_SYSTEM_SERVICE",
+   "aliases": [
+    "0x4A",
+    "0x0000004A"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "STREAMS_INTERNAL_ERROR",
+   "aliases": [
+    "0x4B",
+    "0x0000004B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FATAL_UNHANDLED_HARD_ERROR",
+   "aliases": [
+    "0x4C",
+    "0x0000004C"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NO_PAGES_AVAILABLE",
+   "aliases": [
+    "0x4D",
+    "0x0000004D"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PFN_LIST_CORRUPT",
+   "aliases": [
+    "0x4E",
+    "0x0000004E"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NDIS_INTERNAL_ERROR",
+   "aliases": [
+    "0x4F",
+    "0x0000004F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAGE_FAULT_IN_NONPAGED_AREA",
+   "aliases": [
+    "0x50",
+    "0x00000050"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "REGISTRY_ERROR",
+   "aliases": [
+    "0x51",
+    "0x00000051"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MAILSLOT_FILE_SYSTEM",
+   "aliases": [
+    "0x52",
+    "0x00000052"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NO_BOOT_DEVICE",
+   "aliases": [
+    "0x53",
+    "0x00000053"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LM_SERVER_INTERNAL_ERROR",
+   "aliases": [
+    "0x54",
+    "0x00000054"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DATA_COHERENCY_EXCEPTION",
+   "aliases": [
+    "0x55",
+    "0x00000055"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INSTRUCTION_COHERENCY_EXCEPTION",
+   "aliases": [
+    "0x56",
+    "0x00000056"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XNS_INTERNAL_ERROR",
+   "aliases": [
+    "0x57",
+    "0x00000057"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FTDISK_INTERNAL_ERROR",
+   "aliases": [
+    "0x58",
+    "0x00000058"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PINBALL_FILE_SYSTEM",
+   "aliases": [
+    "0x59",
+    "0x00000059"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRITICAL_SERVICE_FAILED",
+   "aliases": [
+    "0x5A",
+    "0x0000005A"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SET_ENV_VAR_FAILED",
+   "aliases": [
+    "0x5B",
+    "0x0000005B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAL_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x5C",
+    "0x0000005C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNSUPPORTED_PROCESSOR",
+   "aliases": [
+    "0x5D",
+    "0x0000005D"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OBJECT_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x5E",
+    "0x0000005E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECURITY_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x5F",
+    "0x0000005F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PROCESS_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x60",
+    "0x00000060"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAL1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x61",
+    "0x00000061"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OBJECT1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x62",
+    "0x00000062"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECURITY1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x63",
+    "0x00000063"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYMBOLIC_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x64",
+    "0x00000064"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MEMORY1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x65",
+    "0x00000065"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CACHE_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x66",
+    "0x00000066"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CONFIG_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x67",
+    "0x00000067"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FILE_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x68",
+    "0x00000068"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IO1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x69",
+    "0x00000069"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LPC_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6A",
+    "0x0000006A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PROCESS1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6B",
+    "0x0000006B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REFMON_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6C",
+    "0x0000006C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6D",
+    "0x0000006D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION2_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6E",
+    "0x0000006E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION3_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x6F",
+    "0x0000006F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION4_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x70",
+    "0x00000070"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION5_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x71",
+    "0x00000071"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASSIGN_DRIVE_LETTERS_FAILED",
+   "aliases": [
+    "0x72",
+    "0x00000072"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CONFIG_LIST_FAILED",
+   "aliases": [
+    "0x73",
+    "0x00000073"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BAD_SYSTEM_CONFIG_INFO",
+   "aliases": [
+    "0x74",
+    "0x00000074"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CANNOT_WRITE_CONFIGURATION",
+   "aliases": [
+    "0x75",
+    "0x00000075"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PROCESS_HAS_LOCKED_PAGES",
+   "aliases": [
+    "0x76",
+    "0x00000076"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_STACK_INPAGE_ERROR",
+   "aliases": [
+    "0x77",
+    "0x00000077"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PHASE0_EXCEPTION",
+   "aliases": [
+    "0x78",
+    "0x00000078"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MISMATCHED_HAL",
+   "aliases": [
+    "0x79",
+    "0x00000079"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KERNEL_DATA_INPAGE_ERROR",
+   "aliases": [
+    "0x7A",
+    "0x0000007A"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "INACCESSIBLE_BOOT_DEVICE",
+   "aliases": [
+    "0x7B",
+    "0x0000007B"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "BUGCODE_NDIS_DRIVER",
+   "aliases": [
+    "0x7C",
+    "0x0000007C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INSTALL_MORE_MEMORY",
+   "aliases": [
+    "0x7D",
+    "0x0000007D"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x7E",
+    "0x0000007E",
+    "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED_M",
+    "0x1000007E"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "UNEXPECTED_KERNEL_MODE_TRAP",
+   "aliases": [
+    "0x7F",
+    "0x0000007F",
+    "UNEXPECTED_KERNEL_MODE_TRAP_M",
+    "0x1000007F"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NMI_HARDWARE_FAILURE",
+   "aliases": [
+    "0x80",
+    "0x00000080"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SPIN_LOCK_INIT_FAILURE",
+   "aliases": [
+    "0x81",
+    "0x00000081"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DFS_FILE_SYSTEM",
+   "aliases": [
+    "0x82",
+    "0x00000082"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SETUP_FAILURE",
+   "aliases": [
+    "0x85",
+    "0x00000085"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MBR_CHECKSUM_MISMATCH",
+   "aliases": [
+    "0x8B",
+    "0x0000008B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x8E",
+    "0x0000008E",
+    "KERNEL_MODE_EXCEPTION_NOT_HANDLED_M",
+    "0x1000008E"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PP0_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x8F",
+    "0x0000008F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PP1_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x90",
+    "0x00000090"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UP_DRIVER_ON_MP_SYSTEM",
+   "aliases": [
+    "0x92",
+    "0x00000092"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_KERNEL_HANDLE",
+   "aliases": [
+    "0x93",
+    "0x00000093"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_STACK_LOCKED_AT_EXIT",
+   "aliases": [
+    "0x94",
+    "0x00000094"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_WORK_QUEUE_ITEM",
+   "aliases": [
+    "0x96",
+    "0x00000096"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BOUND_IMAGE_UNSUPPORTED",
+   "aliases": [
+    "0x97",
+    "0x00000097"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "END_OF_NT_EVALUATION_PERIOD",
+   "aliases": [
+    "0x98",
+    "0x00000098"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "INVALID_REGION_OR_SEGMENT",
+   "aliases": [
+    "0x99",
+    "0x00000099"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSTEM_LICENSE_VIOLATION",
+   "aliases": [
+    "0x9A",
+    "0x0000009A"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UDFS_FILE_SYSTEM",
+   "aliases": [
+    "0x9B",
+    "0x0000009B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MACHINE_CHECK_EXCEPTION",
+   "aliases": [
+    "0x9C",
+    "0x0000009C"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "USER_MODE_HEALTH_MONITOR",
+   "aliases": [
+    "0x9E",
+    "0x0000009E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_POWER_STATE_FAILURE",
+   "aliases": [
+    "0x9F",
+    "0x0000009F"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "INTERNAL_POWER_ERROR",
+   "aliases": [
+    "0xA0",
+    "0x000000A0"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCI_BUS_DRIVER_INTERNAL",
+   "aliases": [
+    "0xA1",
+    "0x000000A1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MEMORY_IMAGE_CORRUPT",
+   "aliases": [
+    "0xA2",
+    "0x000000A2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACPI_DRIVER_INTERNAL",
+   "aliases": [
+    "0xA3",
+    "0x000000A3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CNSS_FILE_SYSTEM_FILTER",
+   "aliases": [
+    "0xA4",
+    "0x000000A4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACPI_BIOS_ERROR",
+   "aliases": [
+    "0xA5",
+    "0x000000A5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BAD_EXHANDLE",
+   "aliases": [
+    "0xA7",
+    "0x000000A7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION_HAS_VALID_POOL_ON_EXIT",
+   "aliases": [
+    "0xAB",
+    "0x000000AB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAL_MEMORY_ALLOCATION",
+   "aliases": [
+    "0xAC",
+    "0x000000AC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_DRIVER_DEBUG_REPORT_REQUEST",
+   "aliases": [
+    "0xAD",
+    "0x000000AD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BGI_DETECTED_VIOLATION",
+   "aliases": [
+    "0xB1",
+    "0x000000B1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_DRIVER_INIT_FAILURE",
+   "aliases": [
+    "0xB4",
+    "0x000000B4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ATTEMPTED_SWITCH_FROM_DPC",
+   "aliases": [
+    "0xB8",
+    "0x000000B8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CHIPSET_DETECTED_ERROR",
+   "aliases": [
+    "0xB9",
+    "0x000000B9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION_HAS_VALID_VIEWS_ON_EXIT",
+   "aliases": [
+    "0xBA",
+    "0x000000BA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NETWORK_BOOT_INITIALIZATION_FAILED",
+   "aliases": [
+    "0xBB",
+    "0x000000BB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NETWORK_BOOT_DUPLICATE_ADDRESS",
+   "aliases": [
+    "0xBC",
+    "0x000000BC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_HIBERNATED_STATE",
+   "aliases": [
+    "0xBD",
+    "0x000000BD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATTEMPTED_WRITE_TO_READONLY_MEMORY",
+   "aliases": [
+    "0xBE",
+    "0x000000BE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MUTEX_ALREADY_OWNED",
+   "aliases": [
+    "0xBF",
+    "0x000000BF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BC_BLUETOOTH_VERIFIER_FAULT",
+   "aliases": [
+    "0xBFE",
+    "0x00000BFE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BC_BTHMINI_VERIFIER_FAULT",
+   "aliases": [
+    "0xBFF",
+    "0x00000BFF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STATUS_CANNOT_LOAD_REGISTRY_FILE",
+   "aliases": [
+    "0xC0000218"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WINLOGON_FATAL_ERROR",
+   "aliases": [
+    "0xC000021A"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "STATUS_IMAGE_CHECKSUM_MISMATCH",
+   "aliases": [
+    "0xC0000221"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPECIAL_POOL_DETECTED_MEMORY_CORRUPTION",
+   "aliases": [
+    "0xC1",
+    "0x000000C1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BAD_POOL_CALLER",
+   "aliases": [
+    "0xC2",
+    "0x000000C2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DRIVER_VERIFIER_DETECTED_VIOLATION",
+   "aliases": [
+    "0xC4",
+    "0x000000C4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DRIVER_CORRUPTED_EXPOOL",
+   "aliases": [
+    "0xC5",
+    "0x000000C5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_CAUGHT_MODIFYING_FREED_POOL",
+   "aliases": [
+    "0xC6",
+    "0x000000C6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TIMER_OR_DPC_INVALID",
+   "aliases": [
+    "0xC7",
+    "0x000000C7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IRQL_UNEXPECTED_VALUE",
+   "aliases": [
+    "0xC8",
+    "0x000000C8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_VERIFIER_IOMANAGER_VIOLATION",
+   "aliases": [
+    "0xC9",
+    "0x000000C9"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PNP_DETECTED_FATAL_ERROR",
+   "aliases": [
+    "0xCA",
+    "0x000000CA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_LEFT_LOCKED_PAGES_IN_PROCESS",
+   "aliases": [
+    "0xCB",
+    "0x000000CB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAGE_FAULT_IN_FREED_SPECIAL_POOL",
+   "aliases": [
+    "0xCC",
+    "0x000000CC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAGE_FAULT_BEYOND_END_OF_ALLOCATION",
+   "aliases": [
+    "0xCD",
+    "0x000000CD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATIONS",
+   "aliases": [
+    "0xCE",
+    "0x000000CE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TERMINAL_SERVER_DRIVER_MADE_INCORRECT_MEMORY_REFERENCE",
+   "aliases": [
+    "0xCF",
+    "0x000000CF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_CORRUPTED_MMPOOL",
+   "aliases": [
+    "0xD0",
+    "0x000000D0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_IRQL_NOT_LESS_OR_EQUAL",
+   "aliases": [
+    "0xD1",
+    "0x000000D1"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BUGCODE_ID_DRIVER",
+   "aliases": [
+    "0xD2",
+    "0x000000D2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_PORTION_MUST_BE_NONPAGED",
+   "aliases": [
+    "0xD3",
+    "0x000000D3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSTEM_SCAN_AT_RAISED_IRQL_CAUGHT_IMPROPER_DRIVER_UNLOAD",
+   "aliases": [
+    "0xD4",
+    "0x000000D4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_PAGE_FAULT_IN_FREED_SPECIAL_POOL",
+   "aliases": [
+    "0xD5",
+    "0x000000D5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_PAGE_FAULT_BEYOND_END_OF_ALLOCATION",
+   "aliases": [
+    "0xD6",
+    "0x000000D6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DRIVER_UNMAPPING_INVALID_VIEW",
+   "aliases": [
+    "0xD7",
+    "0x000000D7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_USED_EXCESSIVE_PTES",
+   "aliases": [
+    "0xD8",
+    "0x000000D8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOCKED_PAGES_TRACKER_CORRUPTION",
+   "aliases": [
+    "0xD9",
+    "0x000000D9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSTEM_PTE_MISUSE",
+   "aliases": [
+    "0xDA",
+    "0x000000DA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_CORRUPTED_SYSPTES",
+   "aliases": [
+    "0xDB",
+    "0x000000DB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_INVALID_STACK_ACCESS",
+   "aliases": [
+    "0xDC",
+    "0x000000DC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POOL_CORRUPTION_IN_FILE_AREA",
+   "aliases": [
+    "0xDE",
+    "0x000000DE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MANUALLY_INITIATED_CRASH1",
+   "aliases": [
+    "0xDEADDEAD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMPERSONATING_WORKER_THREAD",
+   "aliases": [
+    "0xDF",
+    "0x000000DF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACPI_BIOS_FATAL_ERROR",
+   "aliases": [
+    "0xE0",
+    "0x000000E0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_AT_BAD_IRQL",
+   "aliases": [
+    "0xE1",
+    "0x000000E1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MANUALLY_INITIATED_CRASH",
+   "aliases": [
+    "0xE2",
+    "0x000000E2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RESOURCE_NOT_OWNED",
+   "aliases": [
+    "0xE3",
+    "0x000000E3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WORKER_INVALID",
+   "aliases": [
+    "0xE4",
+    "0x000000E4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_VERIFIER_DMA_VIOLATION",
+   "aliases": [
+    "0xE6",
+    "0x000000E6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_FLOATING_POINT_STATE",
+   "aliases": [
+    "0xE7",
+    "0x000000E7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_CANCEL_OF_FILE_OPEN",
+   "aliases": [
+    "0xE8",
+    "0x000000E8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACTIVE_EX_WORKER_THREAD_TERMINATION",
+   "aliases": [
+    "0xE9",
+    "0x000000E9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "THREAD_STUCK_IN_DEVICE_DRIVER",
+   "aliases": [
+    "0xEA",
+    "0x000000EA",
+    "THREAD_STUCK_IN_DEVICE_DRIVER_M",
+    "0x100000EA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DIRTY_MAPPED_PAGES_CONGESTION",
+   "aliases": [
+    "0xEB",
+    "0x000000EB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SESSION_HAS_VALID_SPECIAL_POOL_ON_EXIT",
+   "aliases": [
+    "0xEC",
+    "0x000000EC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNMOUNTABLE_BOOT_VOLUME",
+   "aliases": [
+    "0xED",
+    "0x000000ED"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CRITICAL_PROCESS_DIED",
+   "aliases": [
+    "0xEF",
+    "0x000000EF"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "STORAGE_MINIPORT_ERROR",
+   "aliases": [
+    "0xF0",
+    "0x000000F0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCSI_VERIFIER_DETECTED_VIOLATION",
+   "aliases": [
+    "0xF1",
+    "0x000000F1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HARDWARE_INTERRUPT_STORM",
+   "aliases": [
+    "0xF2",
+    "0x000000F2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DISORDERLY_SHUTDOWN",
+   "aliases": [
+    "0xF3",
+    "0x000000F3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CRITICAL_OBJECT_TERMINATION",
+   "aliases": [
+    "0xF4",
+    "0x000000F4"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FLTMGR_FILE_SYSTEM",
+   "aliases": [
+    "0xF5",
+    "0x000000F5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PCI_VERIFIER_DETECTED_VIOLATION",
+   "aliases": [
+    "0xF6",
+    "0x000000F6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_OVERRAN_STACK_BUFFER",
+   "aliases": [
+    "0xF7",
+    "0x000000F7"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RAMDISK_BOOT_INITIALIZATION_FAILED",
+   "aliases": [
+    "0xF8",
+    "0x000000F8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_RETURNED_STATUS_REPARSE_FOR_VOLUME_OPEN",
+   "aliases": [
+    "0xF9",
+    "0x000000F9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTTP_DRIVER_CORRUPTED",
+   "aliases": [
+    "0xFA",
+    "0x000000FA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATTEMPTED_EXECUTE_OF_NOEXECUTE_MEMORY",
+   "aliases": [
+    "0xFC",
+    "0x000000FC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DIRTY_NOWRITE_PAGES_CONGESTION",
+   "aliases": [
+    "0xFD",
+    "0x000000FD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BUGCODE_USB_DRIVER",
+   "aliases": [
+    "0xFE",
+    "0x000000FE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RESERVE_QUEUE_OVERFLOW",
+   "aliases": [
+    "0xFF",
+    "0x000000FF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOADER_BLOCK_MISMATCH",
+   "aliases": [
+    "0x100",
+    "0x00000100"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLOCK_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x101",
+    "0x00000101"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DPC_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x102",
+    "0x00000102"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MUP_FILE_SYSTEM",
+   "aliases": [
+    "0x103",
+    "0x00000103"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AGP_INVALID_ACCESS",
+   "aliases": [
+    "0x104",
+    "0x00000104"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AGP_GART_CORRUPTION",
+   "aliases": [
+    "0x105",
+    "0x00000105"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AGP_ILLEGALLY_REPROGRAMMED",
+   "aliases": [
+    "0x106",
+    "0x00000106"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "THIRD_PARTY_FILE_SYSTEM_FAILURE",
+   "aliases": [
+    "0x108",
+    "0x00000108"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRITICAL_STRUCTURE_CORRUPTION",
+   "aliases": [
+    "0x109",
+    "0x00000109"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APP_TAGGING_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x10A",
+    "0x0000010A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FSRTL_EXTRA_CREATE_PARAMETER_VIOLATION",
+   "aliases": [
+    "0x10C",
+    "0x0000010C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WDF_VIOLATION",
+   "aliases": [
+    "0x10D",
+    "0x0000010D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_MEMORY_MANAGEMENT_INTERNAL",
+   "aliases": [
+    "0x10E",
+    "0x0000010E"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RESOURCE_MANAGER_EXCEPTION_NOT_HANDLED",
+   "aliases": [
+    "0x10F",
+    "0x0000010F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RECURSIVE_NMI",
+   "aliases": [
+    "0x111",
+    "0x00000111"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSRPC_STATE_VIOLATION",
+   "aliases": [
+    "0x112",
+    "0x00000112"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_DXGKRNL_FATAL_ERROR",
+   "aliases": [
+    "0x113",
+    "0x00000113"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VIDEO_SHADOW_DRIVER_FATAL_ERROR",
+   "aliases": [
+    "0x114",
+    "0x00000114"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AGP_INTERNAL",
+   "aliases": [
+    "0x115",
+    "0x00000115"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_TDR_FAILURE",
+   "aliases": [
+    "0x116",
+    "0x00000116"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "VIDEO_TDR_TIMEOUT_DETECTED",
+   "aliases": [
+    "0x117",
+    "0x00000117"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VIDEO_SCHEDULER_INTERNAL_ERROR",
+   "aliases": [
+    "0x119",
+    "0x00000119"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EM_INITIALIZATION_FAILURE",
+   "aliases": [
+    "0x11A",
+    "0x0000011A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_RETURNED_HOLDING_CANCEL_LOCK",
+   "aliases": [
+    "0x11B",
+    "0x0000011B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATTEMPTED_WRITE_TO_CM_PROTECTED_STORAGE",
+   "aliases": [
+    "0x11C",
+    "0x0000011C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EVENT_TRACING_FATAL_ERROR",
+   "aliases": [
+    "0x11D",
+    "0x0000011D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TOO_MANY_RECURSIVE_FAULTS",
+   "aliases": [
+    "0x11E",
+    "0x0000011E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_DRIVER_HANDLE",
+   "aliases": [
+    "0x11F",
+    "0x0000011F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BITLOCKER_FATAL_ERROR",
+   "aliases": [
+    "0x120",
+    "0x00000120"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_VIOLATION",
+   "aliases": [
+    "0x121",
+    "0x00000121"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WHEA_INTERNAL_ERROR",
+   "aliases": [
+    "0x122",
+    "0x00000122"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CRYPTO_SELF_TEST_FAILURE",
+   "aliases": [
+    "0x123",
+    "0x00000123"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WHEA_UNCORRECTABLE_ERROR",
+   "aliases": [
+    "0x124",
+    "0x00000124"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NMR_INVALID_STATE",
+   "aliases": [
+    "0x125",
+    "0x00000125"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NETIO_INVALID_POOL_CALLER",
+   "aliases": [
+    "0x126",
+    "0x00000126"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAGE_NOT_ZERO",
+   "aliases": [
+    "0x127",
+    "0x00000127"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WITH_BAD_IO_PRIORITY",
+   "aliases": [
+    "0x128",
+    "0x00000128"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WITH_BAD_PAGING_IO_PRIORITY",
+   "aliases": [
+    "0x129",
+    "0x00000129"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MUI_NO_VALID_SYSTEM_LANGUAGE",
+   "aliases": [
+    "0x12A",
+    "0x0000012A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAULTY_HARDWARE_CORRUPTED_PAGE",
+   "aliases": [
+    "0x12B",
+    "0x0000012B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXFAT_FILE_SYSTEM",
+   "aliases": [
+    "0x12C",
+    "0x0000012C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VOLSNAP_OVERLAPPED_TABLE_ACCESS",
+   "aliases": [
+    "0x12D",
+    "0x0000012D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_MDL_RANGE",
+   "aliases": [
+    "0x12E",
+    "0x0000012E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VHD_BOOT_INITIALIZATION_FAILED",
+   "aliases": [
+    "0x12F",
+    "0x0000012F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DYNAMIC_ADD_PROCESSOR_MISMATCH",
+   "aliases": [
+    "0x130",
+    "0x00000130"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_EXTENDED_PROCESSOR_STATE",
+   "aliases": [
+    "0x131",
+    "0x00000131"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RESOURCE_OWNER_POINTER_INVALID",
+   "aliases": [
+    "0x132",
+    "0x00000132"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DPC_WATCHDOG_VIOLATION",
+   "aliases": [
+    "0x133",
+    "0x00000133"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DRIVE_EXTENDER",
+   "aliases": [
+    "0x134",
+    "0x00000134"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REGISTRY_FILTER_DRIVER_EXCEPTION",
+   "aliases": [
+    "0x135",
+    "0x00000135"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VHD_BOOT_HOST_VOLUME_NOT_ENOUGH_SPACE",
+   "aliases": [
+    "0x136",
+    "0x00000136"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN32K_HANDLE_MANAGER",
+   "aliases": [
+    "0x137",
+    "0x00000137"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GPIO_CONTROLLER_DRIVER_ERROR",
+   "aliases": [
+    "0x138",
+    "0x00000138"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_SECURITY_CHECK_FAILURE",
+   "aliases": [
+    "0x139",
+    "0x00000139"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "KERNEL_MODE_HEAP_CORRUPTION",
+   "aliases": [
+    "0x13A",
+    "0x0000013A"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PASSIVE_INTERRUPT_ERROR",
+   "aliases": [
+    "0x13B",
+    "0x0000013B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_IO_BOOST_STATE",
+   "aliases": [
+    "0x13C",
+    "0x0000013C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRITICAL_INITIALIZATION_FAILURE",
+   "aliases": [
+    "0x13D",
+    "0x0000013D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STORAGE_DEVICE_ABNORMALITY_DETECTED",
+   "aliases": [
+    "0x140",
+    "0x00000140"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_ENGINE_TIMEOUT_DETECTED",
+   "aliases": [
+    "0x141",
+    "0x00000141"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VIDEO_TDR_APPLICATION_BLOCKED",
+   "aliases": [
+    "0x142",
+    "0x00000142"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PROCESSOR_DRIVER_INTERNAL",
+   "aliases": [
+    "0x143",
+    "0x00000143"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BUGCODE_USB3_DRIVER",
+   "aliases": [
+    "0x144",
+    "0x00000144"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECURE_BOOT_VIOLATION",
+   "aliases": [
+    "0x145",
+    "0x00000145"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ABNORMAL_RESET_DETECTED",
+   "aliases": [
+    "0x147",
+    "0x00000147"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REFS_FILE_SYSTEM",
+   "aliases": [
+    "0x149",
+    "0x00000149"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_WMI_INTERNAL",
+   "aliases": [
+    "0x14A",
+    "0x0000014A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOC_SUBSYSTEM_FAILURE",
+   "aliases": [
+    "0x14B",
+    "0x0000014B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FATAL_ABNORMAL_RESET_ERROR",
+   "aliases": [
+    "0x14C",
+    "0x0000014C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXCEPTION_SCOPE_INVALID",
+   "aliases": [
+    "0x14D",
+    "0x0000014D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOC_CRITICAL_DEVICE_REMOVED",
+   "aliases": [
+    "0x14E",
+    "0x0000014E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PDC_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x14F",
+    "0x0000014F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TCPIP_AOAC_NIC_ACTIVE_REFERENCE_LEAK",
+   "aliases": [
+    "0x150",
+    "0x00000150"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNSUPPORTED_INSTRUCTION_MODE",
+   "aliases": [
+    "0x151",
+    "0x00000151"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_PUSH_LOCK_FLAGS",
+   "aliases": [
+    "0x152",
+    "0x00000152"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_LOCK_ENTRY_LEAKED_ON_THREAD_TERMINATION",
+   "aliases": [
+    "0x153",
+    "0x00000153"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNEXPECTED_STORE_EXCEPTION",
+   "aliases": [
+    "0x154",
+    "0x00000154"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OS_DATA_TAMPERING",
+   "aliases": [
+    "0x155",
+    "0x00000155"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WINSOCK_DETECTED_HUNG_CLOSESOCKET_LIVEDUMP",
+   "aliases": [
+    "0x156",
+    "0x00000156"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_THREAD_PRIORITY_FLOOR_VIOLATION",
+   "aliases": [
+    "0x157",
+    "0x00000157"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ILLEGAL_IOMMU_PAGE_FAULT",
+   "aliases": [
+    "0x158",
+    "0x00000158"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAL_ILLEGAL_IOMMU_PAGE_FAULT",
+   "aliases": [
+    "0x159",
+    "0x00000159"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SDBUS_INTERNAL_ERROR",
+   "aliases": [
+    "0x15A",
+    "0x0000015A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WITH_SYSTEM_PAGE_PRIORITY_ACTIVE",
+   "aliases": [
+    "0x15B",
+    "0x0000015B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PDC_WATCHDOG_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x15C",
+    "0x0000015C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOC_SUBSYSTEM_FAILURE_LIVEDUMP",
+   "aliases": [
+    "0x15D",
+    "0x0000015D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BUGCODE_NDIS_DRIVER_LIVE_DUMP",
+   "aliases": [
+    "0x15E",
+    "0x0000015E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CONNECTED_STANDBY_WATCHDOG_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x15F",
+    "0x0000015F"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN32K_ATOMIC_CHECK_FAILURE",
+   "aliases": [
+    "0x160",
+    "0x00000160"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LIVE_SYSTEM_DUMP",
+   "aliases": [
+    "0x161",
+    "0x00000161"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_AUTO_BOOST_INVALID_LOCK_RELEASE",
+   "aliases": [
+    "0x162",
+    "0x00000162"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WORKER_THREAD_TEST_CONDITION",
+   "aliases": [
+    "0x163",
+    "0x00000163"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN32K_CRITICAL_FAILURE",
+   "aliases": [
+    "0x164",
+    "0x00000164"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CSV_STATUS_IO_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x165",
+    "0x00000165"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_RESOURCE_CALL_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x166",
+    "0x00000166"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CSV_SNAPSHOT_DEVICE_INFO_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x167",
+    "0x00000167"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CSV_STATE_TRANSITION_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x168",
+    "0x00000168"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CSV_VOLUME_ARRIVAL_LIVEDUMP",
+   "aliases": [
+    "0x169",
+    "0x00000169"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CSV_VOLUME_REMOVAL_LIVEDUMP",
+   "aliases": [
+    "0x16A",
+    "0x0000016A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CSV_CLUSTER_WATCHDOG_LIVEDUMP",
+   "aliases": [
+    "0x16B",
+    "0x0000016B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_RUNDOWN_PROTECTION_FLAGS",
+   "aliases": [
+    "0x16C",
+    "0x0000016C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_SLOT_ALLOCATOR_FLAGS",
+   "aliases": [
+    "0x16D",
+    "0x0000016D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ERESOURCE_INVALID_RELEASE",
+   "aliases": [
+    "0x16E",
+    "0x0000016E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CSV_CLUSSVC_DISCONNECT_WATCHDOG",
+   "aliases": [
+    "0x170",
+    "0x00000170"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRYPTO_LIBRARY_INTERNAL_ERROR",
+   "aliases": [
+    "0x171",
+    "0x00000171"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COREMSGCALL_INTERNAL_ERROR",
+   "aliases": [
+    "0x173",
+    "0x00000173"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COREMSG_INTERNAL_ERROR",
+   "aliases": [
+    "0x174",
+    "0x00000174"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PREVIOUS_FATAL_ABNORMAL_RESET_ERROR",
+   "aliases": [
+    "0x175",
+    "0x00000175"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELAM_DRIVER_DETECTED_FATAL_ERROR",
+   "aliases": [
+    "0x178",
+    "0x00000178"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CLUSPORT_STATUS_IO_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x179",
+    "0x00000179"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PROFILER_CONFIGURATION_ILLEGAL",
+   "aliases": [
+    "0x17B",
+    "0x0000017B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PDC_LOCK_WATCHDOG_LIVEDUMP",
+   "aliases": [
+    "0x17C",
+    "0x0000017C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNEXPECTED_REVOCATION_LIVEDUMP",
+   "aliases": [
+    "0x17D",
+    "0x0000017D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MICROCODE_REVISION_MISMATCH",
+   "aliases": [
+    "0x17E",
+    "0x0000017E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_DWMINIT_TIMEOUT_FALLBACK_BDD",
+   "aliases": [
+    "0x187",
+    "0x00000187"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_CSVFS_LIVEDUMP",
+   "aliases": [
+    "0x188",
+    "0x00000188"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BAD_OBJECT_HEADER",
+   "aliases": [
+    "0x189",
+    "0x00000189"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECURE_KERNEL_ERROR",
+   "aliases": [
+    "0x18B",
+    "0x0000018B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HYPERGUARD_VIOLATION",
+   "aliases": [
+    "0x18C",
+    "0x0000018C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECURE_FAULT_UNHANDLED",
+   "aliases": [
+    "0x18D",
+    "0x0000018D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_PARTITION_REFERENCE_VIOLATION",
+   "aliases": [
+    "0x18E",
+    "0x0000018E"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN32K_CRITICAL_FAILURE_LIVEDUMP",
+   "aliases": [
+    "0x190",
+    "0x00000190"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PF_DETECTED_CORRUPTION",
+   "aliases": [
+    "0x191",
+    "0x00000191"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_AUTO_BOOST_LOCK_ACQUISITION_WITH_RAISED_IRQL",
+   "aliases": [
+    "0x192",
+    "0x00000192"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_DXGKRNL_LIVEDUMP",
+   "aliases": [
+    "0x193",
+    "0x00000193"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMB_SERVER_LIVEDUMP",
+   "aliases": [
+    "0x195",
+    "0x00000195"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOADER_ROLLBACK_DETECTED",
+   "aliases": [
+    "0x196",
+    "0x00000196"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN32K_SECURITY_FAILURE",
+   "aliases": [
+    "0x197",
+    "0x00000197"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UFX_LIVEDUMP",
+   "aliases": [
+    "0x198",
+    "0x00000198"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KERNEL_STORAGE_SLOT_IN_USE",
+   "aliases": [
+    "0x199",
+    "0x00000199"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WHILE_ATTACHED_TO_SILO",
+   "aliases": [
+    "0x19A",
+    "0x0000019A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TTM_FATAL_ERROR",
+   "aliases": [
+    "0x19B",
+    "0x0000019B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN32K_POWER_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x19C",
+    "0x0000019C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLUSTER_SVHDX_LIVEDUMP",
+   "aliases": [
+    "0x19D",
+    "0x0000019D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TTM_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1A0",
+    "0x000001A0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN32K_CALLOUT_WATCHDOG_LIVEDUMP",
+   "aliases": [
+    "0x1A1",
+    "0x000001A1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN32K_CALLOUT_WATCHDOG_BUGCHECK",
+   "aliases": [
+    "0x1A2",
+    "0x000001A2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CALL_HAS_NOT_RETURNED_WATCHDOG_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x1A3",
+    "0x000001A3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIPS_SW_HW_DIVERGENCE_LIVEDUMP",
+   "aliases": [
+    "0x1A4",
+    "0x000001A4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USB_DRIPS_BLOCKER_SURPRISE_REMOVAL_LIVEDUMP",
+   "aliases": [
+    "0x1A5",
+    "0x000001A5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BLUETOOTH_ERROR_RECOVERY_LIVEDUMP",
+   "aliases": [
+    "0x1A6",
+    "0x000001A6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMB_REDIRECTOR_LIVEDUMP",
+   "aliases": [
+    "0x1A7",
+    "0x000001A7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_DXGKRNL_BLACK_SCREEN_LIVEDUMP",
+   "aliases": [
+    "0x1A8",
+    "0x000001A8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIRECTED_FX_TRANSITION_LIVEDUMP",
+   "aliases": [
+    "0x1A9",
+    "0x000001A9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXCEPTION_ON_INVALID_STACK",
+   "aliases": [
+    "0x1AA",
+    "0x000001AA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNWIND_ON_INVALID_STACK",
+   "aliases": [
+    "0x1AB",
+    "0x000001AB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_MINIPORT_FAILED_LIVEDUMP",
+   "aliases": [
+    "0x1B0",
+    "0x000001B0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_MINIPORT_BLACK_SCREEN_LIVEDUMP",
+   "aliases": [
+    "0x1B8",
+    "0x000001B8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_VERIFIER_DETECTED_VIOLATION_LIVEDUMP",
+   "aliases": [
+    "0x1C4",
+    "0x000001C4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IO_THREADPOOL_DEADLOCK_LIVEDUMP",
+   "aliases": [
+    "0x1C5",
+    "0x000001C5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FAST_ERESOURCE_PRECONDITION_VIOLATION",
+   "aliases": [
+    "0x1C6",
+    "0x000001C6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STORE_DATA_STRUCTURE_CORRUPTION",
+   "aliases": [
+    "0x1C7",
+    "0x000001C7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MANUALLY_INITIATED_POWER_BUTTON_HOLD",
+   "aliases": [
+    "0x1C8",
+    "0x000001C8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USER_MODE_HEALTH_MONITOR_LIVEDUMP",
+   "aliases": [
+    "0x1C9",
+    "0x000001C9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYNTHETIC_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1CA",
+    "0x000001CA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_SILO_DETACH",
+   "aliases": [
+    "0x1CB",
+    "0x000001CB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXRESOURCE_TIMEOUT_LIVEDUMP",
+   "aliases": [
+    "0x1CC",
+    "0x000001CC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_CALLBACK_STACK_ADDRESS",
+   "aliases": [
+    "0x1CD",
+    "0x000001CD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INVALID_KERNEL_STACK_ADDRESS",
+   "aliases": [
+    "0x1CE",
+    "0x000001CE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HARDWARE_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1CF",
+    "0x000001CF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACPI_FIRMWARE_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1D0",
+    "0x000001D0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TELEMETRY_ASSERTS_LIVEDUMP",
+   "aliases": [
+    "0x1D1",
+    "0x000001D1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WORKER_THREAD_INVALID_STATE",
+   "aliases": [
+    "0x1D2",
+    "0x000001D2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WFP_INVALID_OPERATION",
+   "aliases": [
+    "0x1D3",
+    "0x000001D3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UCMUCSI_LIVEDUMP",
+   "aliases": [
+    "0x1D4",
+    "0x000001D4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRIVER_PNP_WATCHDOG",
+   "aliases": [
+    "0x1D5",
+    "0x000001D5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WORKER_THREAD_RETURNED_WITH_NON_DEFAULT_WORKLOAD_CLASS",
+   "aliases": [
+    "0x1D6",
+    "0x000001D6"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EFS_FATAL_ERROR",
+   "aliases": [
+    "0x1D7",
+    "0x000001D7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UCMUCSI_FAILURE",
+   "aliases": [
+    "0x1D8",
+    "0x000001D8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAL_IOMMU_INTERNAL_ERROR",
+   "aliases": [
+    "0x1D9",
+    "0x000001D9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAL_BLOCKED_PROCESSOR_INTERNAL_ERROR",
+   "aliases": [
+    "0x1DA",
+    "0x000001DA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IPI_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1DB",
+    "0x000001DB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DMA_COMMON_BUFFER_VECTOR_ERROR",
+   "aliases": [
+    "0x1DC",
+    "0x000001DC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BUGCODE_MBBADAPTER_DRIVER",
+   "aliases": [
+    "0x1DD",
+    "0x000001DD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BUGCODE_WIFIADAPTER_DRIVER",
+   "aliases": [
+    "0x1DE",
+    "0x000001DE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PROCESSOR_START_TIMEOUT",
+   "aliases": [
+    "0x1DF",
+    "0x000001DF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEVICE_DIAGNOSTIC_LOG_LIVEDUMP",
+   "aliases": [
+    "0x1E1",
+    "0x000001E1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VIDEO_DXGKRNL_SYSMM_FATAL_ERROR",
+   "aliases": [
+    "0x1E4",
+    "0x000001E4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ILLEGAL_ATS_INITIALIZATION",
+   "aliases": [
+    "0x1E9",
+    "0x000001E9"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SECURE_PCI_CONFIG_SPACE_ACCESS_VIOLATION",
+   "aliases": [
+    "0x1EA",
+    "0x000001EA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DAM_WATCHDOG_TIMEOUT",
+   "aliases": [
+    "0x1EB",
+    "0x000001EB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HANDLE_ERROR_ON_CRITICAL_THREAD",
+   "aliases": [
+    "0x1ED",
+    "0x000001ED"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KASAN_ENLIGHTENMENT_VIOLATION",
+   "aliases": [
+    "0x1F1",
+    "0x000001F1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KASAN_ILLEGAL_ACCESS",
+   "aliases": [
+    "0x1F2",
+    "0x000001F2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APPLICATION_HANG_KERNEL_LIVEDUMP",
+   "aliases": [
+    "0x1F5",
+    "0x000001F5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HYPERVISOR_ERROR",
+   "aliases": [
+    "0x20001",
+    "0x00020001"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MANUALLY_INITIATED_BLACKSCREEN_HOTKEY_LIVE_DUMP",
+   "aliases": [
+    "0x21C8",
+    "0x000021C8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XBOX_ERACTRL_CS_TIMEOUT",
+   "aliases": [
+    "0x356",
+    "0x00000356"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "THREAD_TERMINATE_HELD_MUTEX",
+   "aliases": [
+    "0x4000008A"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

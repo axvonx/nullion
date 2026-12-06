@@ -1,0 +1,101 @@
+[
+ {
+  "name": "Pharmazentralnummer",
+  "a": {
+   "name": "Pharmazentralnummer",
+   "aliases": [
+    "PZN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pharmazentralnummer (woo-j/OkapiBarcode/src/main/java/uk/org/okapibarcode/backend (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BC412",
+  "a": null,
+  "b": {
+   "name": "BC412",
+   "aliases": [
+    "bc412",
+    "IBM BC412"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bc412 (zint/zint/backend (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PANet",
+  "a": null,
+  "b": {
+   "name": "PANet",
+   "aliases": [
+    "Postal Alpha Numeric Encoding Technique"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Postal Alpha Numeric Encoding Technique (Wikipedia Category:Barcodes (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SnapTag",
+  "a": null,
+  "b": {
+   "name": "SnapTag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SnapTag (Wikipedia Category:Barcodes (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MicroPDF417",
+  "a": {
+   "name": "MicroPDF417",
+   "aliases": [
+    "Micro PDF417"
+   ],
+   "judge": "race",
+   "evidence": "MicroPDF417 (Wikipedia Category:Encodings (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DX film edge barcode",
+  "a": {
+   "name": "DX film edge barcode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DX film edge barcode (Wikipedia page: Barcode (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nintendo e-Reader dot code",
+  "a": {
+   "name": "Nintendo e-Reader dot code",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nintendo e-Reader dot code (Wikipedia page: Barcode (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Boxing barcode",
+  "a": null,
+  "b": {
+   "name": "Boxing barcode",
+   "aliases": [
+    "Boxing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Boxing barcode (Wikipedia Category:Encodings (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

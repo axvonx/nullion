@@ -1,0 +1,488 @@
+[
+ {
+  "name": "GPT-5.3-Codex",
+  "a": {
+   "name": "GPT-5.3-Codex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT-5.3-Codex (Wikipedia Category:Generative pre-trained transformers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Midjourney",
+  "a": {
+   "name": "Midjourney",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Midjourney (Wikipedia Category:Generative AI (article titles))"
+  },
+  "b": {
+   "name": "Midjourney",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Midjourney (Wikipedia Category:Generative AI (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Recraft",
+  "a": {
+   "name": "Recraft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Recraft (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cube 3D",
+  "a": {
+   "name": "Cube 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cube 3D (Wikipedia Category:Generative AI (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Riffusion Segment Anything",
+  "a": {
+   "name": "Riffusion Segment Anything",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Neural Machine Translation",
+  "a": {
+   "name": "Google Neural Machine Translation",
+   "aliases": [
+    "GNMT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google Neural Machine Translation (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gemini Robotics",
+  "a": {
+   "name": "Gemini Robotics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gemini Robotics (Wikipedia Category:Large language models (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Claude Mythos",
+  "a": {
+   "name": "Claude Mythos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Claude Mythos (Wikipedia Category:Large language models (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenClaw",
+  "a": {
+   "name": "OpenClaw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenClaw (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Muse Spark",
+  "a": {
+   "name": "Muse Spark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Muse Spark (Wikipedia Category:Large language models (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM watsonx",
+  "a": {
+   "name": "IBM watsonx",
+   "aliases": [
+    "Watsonx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Watsonx (Wikipedia Category:2023 in artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Viv",
+  "a": {
+   "name": "Viv",
+   "aliases": [
+    "Viv (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Viv (software) (Wikipedia Category:Natural language processing software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sparrow",
+  "a": null,
+  "b": {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (chatbot)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sparrow (chatbot) (Wikipedia Category:Large language models (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Xiaomi MiMo",
+  "a": null,
+  "b": {
+   "name": "Xiaomi MiMo",
+   "aliases": [
+    "MiMo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xiaomi MiMo (Wikipedia Category:Large language models (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apertus",
+  "a": null,
+  "b": {
+   "name": "Apertus",
+   "aliases": [
+    "Apertus (LLM)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apertus (LLM) (Wikipedia Category:Large language models (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amália",
+  "a": null,
+  "b": {
+   "name": "Amália",
+   "aliases": [
+    "Amália (LLM)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amália (LLM) (Wikipedia Category:Large language models (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alice AI",
+  "a": null,
+  "b": {
+   "name": "Alice AI",
+   "aliases": [
+    "Alice AI (AI model family)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Alice AI (AI model family) (Wikipedia Category:Large language models (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Velvet AI",
+  "a": null,
+  "b": {
+   "name": "Velvet AI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Velvet AI (Wikipedia Category:Large language models (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DeepArt",
+  "a": null,
+  "b": {
+   "name": "DeepArt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DeepArt (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "U-Net",
+  "a": null,
+  "b": {
+   "name": "U-Net",
+   "aliases": [
+    "UNet"
+   ],
+   "judge": "race",
+   "evidence": "U-Net (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Artbreeder",
+  "a": null,
+  "b": {
+   "name": "Artbreeder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Artbreeder (Wikipedia Category:Deep learning software applications (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wombo",
+  "a": null,
+  "b": {
+   "name": "Wombo",
+   "aliases": [
+    "Dream by Wombo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wombo (Wikipedia Category:Generative AI (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Libratus",
+  "a": null,
+  "b": {
+   "name": "Libratus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Midjourney",
+  "a": {
+   "name": "Midjourney",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Midjourney (Wikipedia Category:AI art (article titles))"
+  },
+  "b": {
+   "name": "Midjourney",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Midjourney (Wikipedia Category:AI art (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kling AI",
+  "a": {
+   "name": "Kling AI",
+   "aliases": [
+    "Kling"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kling AI (Wikipedia Category:AI art (article titles))"
+  },
+  "b": {
+   "name": "Kling AI",
+   "aliases": [
+    "Kling"
+   ],
+   "judge": "leak",
+   "evidence": "Kling AI (Wikipedia Category:AI art (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Nemotron",
+  "a": {
+   "name": "Nemotron",
+   "aliases": [
+    "Nemotron-4"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nemotron-4 (Wikipedia page: List of large language models (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Granite",
+  "a": {
+   "name": "Granite",
+   "aliases": [
+    "Granite 13b",
+    "IBM Granite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Granite 13b (Wikipedia page: List of large language models (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GPT-OSS",
+  "a": {
+   "name": "GPT-OSS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GPT-OSS (Wikipedia page: List of large language models (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Llama 2",
+  "a": null,
+  "b": {
+   "name": "Llama 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Llama 2 (Wikipedia page: List of large language models (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DeepSeek-R1",
+  "a": null,
+  "b": {
+   "name": "DeepSeek-R1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DeepSeek-R1 (Wikipedia page: List of large language models (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DeepSeek-V3",
+  "a": null,
+  "b": {
+   "name": "DeepSeek-V3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DeepSeek-V3 (Wikipedia page: List of large language models (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Claude 2",
+  "a": null,
+  "b": {
+   "name": "Claude 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Claude 2 (Wikipedia page: List of large language models (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Claude 3",
+  "a": null,
+  "b": {
+   "name": "Claude 3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Claude 3 (Wikipedia page: List of large language models (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "GPT Image",
+  "a": null,
+  "b": {
+   "name": "GPT Image",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GPT Image (Wikipedia Category:AI art (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Chameleon",
+  "a": null,
+  "b": {
+   "name": "Chameleon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chameleon (Wikipedia page: List of large language models (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "YouChat",
+  "a": null,
+  "b": {
+   "name": "YouChat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "YouChat (Wikipedia page: List of chatbots (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cerebras-GPT",
+  "a": null,
+  "b": {
+   "name": "Cerebras-GPT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cerebras-GPT (Wikipedia page: List of large language models (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PanGu-Σ",
+  "a": null,
+  "b": {
+   "name": "PanGu-Σ",
+   "aliases": [
+    "PanGu-Sigma"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PanGu-Σ (Wikipedia page: List of large language models (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Xiaowei",
+  "a": null,
+  "b": {
+   "name": "Xiaowei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xiaowei (Wikipedia page: List of chatbots (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Chai",
+  "a": null,
+  "b": {
+   "name": "Chai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chai (Wikipedia page: List of chatbots (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

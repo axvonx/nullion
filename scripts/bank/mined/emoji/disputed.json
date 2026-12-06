@@ -1,0 +1,1144 @@
+[
+ {
+  "name": "smiling face with heart-eyes",
+  "a": {
+   "name": "smiling face with heart-eyes",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wireless",
+  "a": {
+   "name": "wireless",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pink heart",
+  "a": {
+   "name": "pink heart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "khanda",
+  "a": {
+   "name": "khanda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Khanda (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "moose",
+  "a": {
+   "name": "moose",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moose (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wing",
+  "a": {
+   "name": "wing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mosquito",
+  "a": {
+   "name": "mosquito",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Mosquito (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": {
+   "name": "mosquito",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mosquito (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "beetle",
+  "a": {
+   "name": "beetle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Beetle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": {
+   "name": "beetle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beetle (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "robot",
+  "a": {
+   "name": "robot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dinosaur",
+  "a": {
+   "name": "dinosaur",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dinosaur emojis (Wikipedia Category:Emoji (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mouth",
+  "a": {
+   "name": "mouth",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face with diagonal mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": {
+   "name": "mouth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Face with diagonal mouth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nose",
+  "a": {
+   "name": "nose",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Face with steam from nose (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": {
+   "name": "nose",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Face with steam from nose (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "recycling symbol",
+  "a": {
+   "name": "recycling symbol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "trident emblem",
+  "a": {
+   "name": "trident emblem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sparkles",
+  "a": {
+   "name": "sparkles",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sparkles emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "rocket",
+  "a": {
+   "name": "rocket",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "brown mushroom",
+  "a": {
+   "name": "brown mushroom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Brown mushroom (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": {
+   "name": "brown mushroom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brown mushroom (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "calendar",
+  "a": {
+   "name": "calendar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Calendar (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": {
+   "name": "calendar",
+   "aliases": [
+    "spiral calendar"
+   ],
+   "judge": "race",
+   "evidence": "Calendar (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "child",
+  "a": {
+   "name": "child",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Child (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": {
+   "name": "child",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Child (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese acceptable button",
+  "a": {
+   "name": "japanese acceptable button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese acceptable button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese application button",
+  "a": {
+   "name": "japanese application button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese application button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese bargain button",
+  "a": {
+   "name": "japanese bargain button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese bargain button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese congratulations button",
+  "a": {
+   "name": "japanese congratulations button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese congratulations button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese discount button",
+  "a": {
+   "name": "japanese discount button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese discount button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese free of charge button",
+  "a": {
+   "name": "japanese free of charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese free of charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese here button",
+  "a": {
+   "name": "japanese here button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese here button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese monthly amount button",
+  "a": {
+   "name": "japanese monthly amount button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese monthly amount button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese no vacancy button",
+  "a": {
+   "name": "japanese no vacancy button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese no vacancy button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese not free of charge button",
+  "a": {
+   "name": "japanese not free of charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese not free of charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese open for business button",
+  "a": {
+   "name": "japanese open for business button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese open for business button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese passing grade button",
+  "a": {
+   "name": "japanese passing grade button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese passing grade button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese prohibited button",
+  "a": {
+   "name": "japanese prohibited button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese prohibited button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese reserved button",
+  "a": {
+   "name": "japanese reserved button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese reserved button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese secret button",
+  "a": {
+   "name": "japanese secret button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese secret button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese service charge button",
+  "a": {
+   "name": "japanese service charge button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese service charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "japanese vacancy button",
+  "a": {
+   "name": "japanese vacancy button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese vacancy button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "lobster",
+  "a": {
+   "name": "lobster",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lobster (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dove of peace",
+  "a": {
+   "name": "dove of peace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hyacinth",
+  "a": {
+   "name": "hyacinth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hyacinth (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hamsa",
+  "a": {
+   "name": "hamsa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hamsa (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "a button blood type",
+  "a": {
+   "name": "a button blood type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ab button blood type",
+  "a": {
+   "name": "ab button blood type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ab button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "b button blood type",
+  "a": {
+   "name": "b button blood type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "B button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "o button blood type",
+  "a": {
+   "name": "o button blood type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "O button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "regional indicator symbol",
+  "a": {
+   "name": "regional indicator symbol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "A button (blood type)",
+  "a": null,
+  "b": {
+   "name": "A button (blood type)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AB button (blood type)",
+  "a": null,
+  "b": {
+   "name": "AB button (blood type)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ab button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "B button (blood type)",
+  "a": null,
+  "b": {
+   "name": "B button (blood type)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "B button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "backhand index pointing down",
+  "a": null,
+  "b": {
+   "name": "backhand index pointing down",
+   "aliases": [
+    "point down"
+   ],
+   "judge": "leak",
+   "evidence": "Backhand index pointing down (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "backhand index pointing left",
+  "a": null,
+  "b": {
+   "name": "backhand index pointing left",
+   "aliases": [
+    "point left"
+   ],
+   "judge": "leak",
+   "evidence": "Backhand index pointing left (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "backhand index pointing right",
+  "a": null,
+  "b": {
+   "name": "backhand index pointing right",
+   "aliases": [
+    "point right"
+   ],
+   "judge": "leak",
+   "evidence": "Backhand index pointing right (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "backhand index pointing up",
+  "a": null,
+  "b": {
+   "name": "backhand index pointing up",
+   "aliases": [
+    "point up 2"
+   ],
+   "judge": "leak",
+   "evidence": "Backhand index pointing up (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cow face",
+  "a": null,
+  "b": {
+   "name": "cow face",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Cow face (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eight o'clock",
+  "a": null,
+  "b": {
+   "name": "eight o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eight-thirty",
+  "a": null,
+  "b": {
+   "name": "eight-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eight-thirty (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eleven o'clock",
+  "a": null,
+  "b": {
+   "name": "eleven o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "eleven-thirty",
+  "a": null,
+  "b": {
+   "name": "eleven-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eleven-thirty (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "five o'clock",
+  "a": null,
+  "b": {
+   "name": "five o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "five-thirty",
+  "a": null,
+  "b": {
+   "name": "five-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Five-thirty (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "four o'clock",
+  "a": null,
+  "b": {
+   "name": "four o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "four-thirty",
+  "a": null,
+  "b": {
+   "name": "four-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Four-thirty (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"acceptable\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"acceptable\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese acceptable button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"application\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"application\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese application button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"bargain\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"bargain\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese bargain button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"congratulations\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"congratulations\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese congratulations button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"discount\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"discount\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese discount button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"free of charge\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"free of charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese free of charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"here\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"here\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese here button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"monthly amount\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"monthly amount\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese monthly amount button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"no vacancy\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"no vacancy\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese no vacancy button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"not free of charge\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"not free of charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese not free of charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"open for business\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"open for business\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese open for business button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"passing grade\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"passing grade\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese passing grade button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"prohibited\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"prohibited\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese prohibited button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"reserved\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"reserved\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese reserved button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"secret\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"secret\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese secret button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"service charge\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"service charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese service charge button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Japanese \"vacancy\" button",
+  "a": null,
+  "b": {
+   "name": "Japanese \"vacancy\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Japanese vacancy button (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nine o'clock",
+  "a": null,
+  "b": {
+   "name": "nine o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "nine-thirty",
+  "a": null,
+  "b": {
+   "name": "nine-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nine-thirty (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "O button (blood type)",
+  "a": null,
+  "b": {
+   "name": "O button (blood type)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "O button blood type (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "one o'clock",
+  "a": null,
+  "b": {
+   "name": "one o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "one-thirty",
+  "a": null,
+  "b": {
+   "name": "one-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "One-thirty (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person beard",
+  "a": null,
+  "b": {
+   "name": "person beard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person beard (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person biking",
+  "a": null,
+  "b": {
+   "name": "person biking",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person biking (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person blonde hair",
+  "a": null,
+  "b": {
+   "name": "person blonde hair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person blonde hair (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person bouncing ball",
+  "a": null,
+  "b": {
+   "name": "person bouncing ball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person bouncing ball (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person bowing",
+  "a": null,
+  "b": {
+   "name": "person bowing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Person bowing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person cartwheeling",
+  "a": null,
+  "b": {
+   "name": "person cartwheeling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person cartwheeling (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person climbing",
+  "a": null,
+  "b": {
+   "name": "person climbing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person climbing (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person curly hair",
+  "a": null,
+  "b": {
+   "name": "person curly hair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person curly hair (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person deaf",
+  "a": null,
+  "b": {
+   "name": "person deaf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person deaf (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person elf",
+  "a": null,
+  "b": {
+   "name": "person elf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person elf (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person facepalming",
+  "a": null,
+  "b": {
+   "name": "person facepalming",
+   "aliases": [
+    "facepalm"
+   ],
+   "judge": "leak",
+   "evidence": "Person facepalming (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person fairy",
+  "a": null,
+  "b": {
+   "name": "person fairy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person fairy (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person feeding baby",
+  "a": null,
+  "b": {
+   "name": "person feeding baby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Person feeding baby (microsoft/fluentui-emoji/assets (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "water pistol",
+  "a": null,
+  "b": {
+   "name": "water pistol",
+   "aliases": [
+    "pistol"
+   ],
+   "judge": "leak",
+   "evidence": "Pistol emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "person in suit levitating",
+  "a": null,
+  "b": {
+   "name": "person in suit levitating",
+   "aliases": [
+    "man in business suit levitating"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Man in Business Suit Levitating emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "woman with headscarf",
+  "a": null,
+  "b": {
+   "name": "woman with headscarf",
+   "aliases": [
+    "person with headscarf"
+   ],
+   "judge": "race",
+   "evidence": "Person with Headscarf emoji (Wikipedia Category:Emoji (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,103 @@
+[
+ {
+  "name": "Word",
+  "aliases": [
+   "Microsoft Word",
+   "MS Word"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Excel",
+  "aliases": [
+   "Microsoft Excel",
+   "MS Excel"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PowerPoint",
+  "aliases": [
+   "Microsoft PowerPoint",
+   "MS PowerPoint",
+   "Power Point"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Outlook",
+  "aliases": [
+   "Microsoft Outlook",
+   "MS Outlook"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Access",
+  "aliases": [
+   "Microsoft Access",
+   "MS Access"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "OneNote",
+  "aliases": [
+   "Microsoft OneNote",
+   "One Note",
+   "MS OneNote"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Publisher",
+  "aliases": [
+   "Microsoft Publisher",
+   "MS Publisher"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "FrontPage",
+  "aliases": [
+   "Microsoft FrontPage",
+   "MS FrontPage",
+   "Front Page"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Skype for Business",
+  "aliases": [
+   "Lync",
+   "Microsoft Lync",
+   "Office Communicator",
+   "Skype Business"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Visio",
+  "aliases": [
+   "Microsoft Visio",
+   "MS Visio"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Project",
+  "aliases": [
+   "Microsoft Project",
+   "MS Project"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Teams",
+  "aliases": [
+   "Microsoft Teams",
+   "MS Teams"
+  ],
+  "tier": "npe"
+ }
+]

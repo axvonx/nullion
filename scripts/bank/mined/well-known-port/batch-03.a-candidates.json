@@ -1,0 +1,1536 @@
+{
+ "well-known-port": [
+  {
+   "name": "7",
+   "aliases": [
+    "Echo Protocol"
+   ],
+   "judge": "race",
+   "evidence": "echo - 7 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "20",
+   "aliases": [
+    "ftp-data",
+    "FTP data"
+   ],
+   "judge": "leak",
+   "evidence": "ftp-data - 20 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "21",
+   "aliases": [
+    "ftp",
+    "FTP"
+   ],
+   "judge": "npe",
+   "evidence": "ftp - 21 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "33",
+   "aliases": [
+    "dsp",
+    "Display Support Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dsp - 33 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "graphics - 41 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "51",
+   "aliases": [
+    "la-maint"
+   ],
+   "judge": "heisenbug",
+   "evidence": "la-maint - 51 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "55",
+   "aliases": [
+    "isi-gl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "isi-gl - 55 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "70",
+   "aliases": [
+    "gopher",
+    "Gopher"
+   ],
+   "judge": "race",
+   "evidence": "gopher - 70 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "79",
+   "aliases": [
+    "finger",
+    "Finger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "finger - 2003 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "80",
+   "aliases": [
+    "http",
+    "HTTP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "gss-http - 488 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "81",
+   "aliases": [
+    "hosts2-ns"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hosts2-ns - 81 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "88",
+   "aliases": [
+    "kerberos-sec",
+    "Kerberos"
+   ],
+   "judge": "race",
+   "evidence": "kerberos - 750 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "98",
+   "aliases": [
+    "linuxconf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "linuxconf - 98 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "101",
+   "aliases": [
+    "hostname",
+    "NIC Host Name Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hostname - 101 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "102",
+   "aliases": [
+    "iso-tsap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-tsap - 102 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "103",
+   "aliases": [
+    "gppitnp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gppitnp - 103 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "113",
+   "aliases": [
+    "ident",
+    "auth"
+   ],
+   "judge": "race",
+   "evidence": "ias-auth - 2139 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "121",
+   "aliases": [
+    "erpc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "erpc - 121 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "125",
+   "aliases": [
+    "locus-map"
+   ],
+   "judge": "heisenbug",
+   "evidence": "locus-map - 125 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "127",
+   "aliases": [
+    "locus-con"
+   ],
+   "judge": "heisenbug",
+   "evidence": "locus-con - 127 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "128",
+   "aliases": [
+    "gss-xlicen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gss-xlicen - 128 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "134",
+   "aliases": [
+    "ingres-net"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ingres-net - 134 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "140",
+   "aliases": [
+    "emfis-data"
+   ],
+   "judge": "heisenbug",
+   "evidence": "emfis-data - 140 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "141",
+   "aliases": [
+    "emfis-cntl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "emfis-cntl - 141 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "146",
+   "aliases": [
+    "iso-tp0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-tp0 - 146 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "147",
+   "aliases": [
+    "iso-ip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-ip - 147 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "151",
+   "aliases": [
+    "hems"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hems - 151 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "157",
+   "aliases": [
+    "knet-cmp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "knet-cmp - 157 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "176",
+   "aliases": [
+    "genrad-mux"
+   ],
+   "judge": "heisenbug",
+   "evidence": "genrad-mux - 176 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "186",
+   "aliases": [
+    "kis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kis - 186 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "190",
+   "aliases": [
+    "gacp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gacp - 190 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "194",
+   "aliases": [
+    "irc",
+    "Internet Relay Chat"
+   ],
+   "judge": "race",
+   "evidence": "irc - 194 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "213",
+   "aliases": [
+    "ipx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipx - 213 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "220",
+   "aliases": [
+    "imap3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imap3 - 220 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "221",
+   "aliases": [
+    "fln-spx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fln-spx - 221 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "245",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "link - 245 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "246",
+   "aliases": [
+    "dsp3270"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dsp3270 - 246 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "256",
+   "aliases": [
+    "fw1-secureremote"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fw1-secureremote - 256 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "257",
+   "aliases": [
+    "fw1-mc-fwmodule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fw1-mc-fwmodule - 257 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "258",
+   "aliases": [
+    "fw1-mc-gui"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fw1-mc-gui - 258 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "259",
+   "aliases": [
+    "esro-gen",
+    "firewall1-rdp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "esro-gen - 259 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "263",
+   "aliases": [
+    "hdap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hdap - 263 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "264",
+   "aliases": [
+    "fw1-or-bgmp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fw1-or-bgmp - 264 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "270",
+   "aliases": [
+    "gist"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gist - 270 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "280",
+   "aliases": [
+    "http-mgmt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "http-mgmt - 280 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "286",
+   "aliases": [
+    "fxp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fxp - 2849 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "287",
+   "aliases": [
+    "k-block"
+   ],
+   "judge": "heisenbug",
+   "evidence": "k-block - 287 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "309",
+   "aliases": [
+    "entrusttime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "entrusttime - 309 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "315",
+   "aliases": [
+    "dpsi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dpsi - 315 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "352",
+   "aliases": [
+    "dtag-ste-sb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dtag-ste-sb - 352 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "365",
+   "aliases": [
+    "dtk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dtk - 365 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "375",
+   "aliases": [
+    "hassle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hassle - 375 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "378",
+   "aliases": [
+    "dsETOS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dsETOS - 378 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "379",
+   "aliases": [
+    "is99c"
+   ],
+   "judge": "heisenbug",
+   "evidence": "is99c - 379 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "380",
+   "aliases": [
+    "is99s"
+   ],
+   "judge": "heisenbug",
+   "evidence": "is99s - 380 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "381",
+   "aliases": [
+    "hp-collector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-collector - 381 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "382",
+   "aliases": [
+    "hp-managed-node"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-managed-node - 382 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "383",
+   "aliases": [
+    "hp-alarm-mgr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-alarm-mgr - 383 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "385",
+   "aliases": [
+    "ibm-app"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm-app - 385 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "394",
+   "aliases": [
+    "embl-ndt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "embl-ndt - 394 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "398",
+   "aliases": [
+    "kryptolan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kryptolan - 398 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "399",
+   "aliases": [
+    "iso-tsap-c2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-tsap-c2 - 399 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "389",
+   "aliases": [
+    "ldap",
+    "LDAP"
+   ],
+   "judge": "leak",
+   "evidence": "globalcatLDAP - 3268 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "402",
+   "aliases": [
+    "genie"
+   ],
+   "judge": "heisenbug",
+   "evidence": "genie - 402 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "406",
+   "aliases": [
+    "imsp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imsp - 406 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "414",
+   "aliases": [
+    "infoseek"
+   ],
+   "judge": "heisenbug",
+   "evidence": "infoseek - 414 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "418",
+   "aliases": [
+    "hyper-g"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hyper-g - 418 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "425",
+   "aliases": [
+    "icad-el"
+   ],
+   "judge": "heisenbug",
+   "evidence": "icad-el - 425 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "432",
+   "aliases": [
+    "iasd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iasd - 432 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "438",
+   "aliases": [
+    "dsfgw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dsfgw - 438 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "443",
+   "aliases": [
+    "https",
+    "HTTPS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "https - 443 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "143",
+   "aliases": [
+    "imap",
+    "IMAP"
+   ],
+   "judge": "npe",
+   "evidence": "imap - 143 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "464",
+   "aliases": [
+    "kpasswd5",
+    "kpasswd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kpasswd - 761 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "472",
+   "aliases": [
+    "ljk-login"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ljk-login - 472 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "473",
+   "aliases": [
+    "hybrid-pop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hybrid-pop - 473 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "479",
+   "aliases": [
+    "iafserver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iafserver - 479 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "480",
+   "aliases": [
+    "iafdbase",
+    "loadsrv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iafdbase - 480 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "481",
+   "aliases": [
+    "dvs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dvs - 481 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "484",
+   "aliases": [
+    "integra-sme"
+   ],
+   "judge": "heisenbug",
+   "evidence": "integra-sme - 484 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "488",
+   "aliases": [
+    "gss-http"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gss-http - 488 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "491",
+   "aliases": [
+    "go-login"
+   ],
+   "judge": "heisenbug",
+   "evidence": "go-login - 491 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "495",
+   "aliases": [
+    "intecourier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "intecourier - 495 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "499",
+   "aliases": [
+    "iso-ill"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iso-ill - 499 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "500",
+   "aliases": [
+    "isakmp",
+    "IKE"
+   ],
+   "judge": "race",
+   "evidence": "isakmp - 500 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "503",
+   "aliases": [
+    "intrinsa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "intrinsa - 503 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "510",
+   "aliases": [
+    "fcp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fcp - 510 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "512",
+   "aliases": [
+    "exec",
+    "rexec"
+   ],
+   "judge": "race",
+   "evidence": "exec - 512 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "513",
+   "aliases": [
+    "rlogin"
+   ],
+   "judge": "race",
+   "evidence": "login - 513 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "520",
+   "aliases": [
+    "RIP",
+    "efs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "efs - 520 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "523",
+   "aliases": [
+    "ibm-db2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm-db2 - 523 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "529",
+   "aliases": [
+    "irc-serv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "irc - 529 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "535",
+   "aliases": [
+    "iiop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iiop - 535 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "538",
+   "aliases": [
+    "gdomap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gdomap - 538 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "543",
+   "aliases": [
+    "klogin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "klogin - 543 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "544",
+   "aliases": [
+    "kshell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kshell - 544 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "545",
+   "aliases": [
+    "ekshell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ekshell - 2106 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "549",
+   "aliases": [
+    "idfp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "idfp - 549 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "555",
+   "aliases": [
+    "dsf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dsf - 555 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "574",
+   "aliases": [
+    "ftp-agent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ftp-agent - 574 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "576",
+   "aliases": [
+    "ipcd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipcd - 576 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "578",
+   "aliases": [
+    "ipdd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipdd - 578 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "584",
+   "aliases": [
+    "keyserver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "keyserver - 584 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "585",
+   "aliases": [
+    "imap4-ssl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "imap4-ssl - 585 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "589",
+   "aliases": [
+    "eyelink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "eyelink - 589 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "591",
+   "aliases": [
+    "http-alt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "http-alt - 591 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "592",
+   "aliases": [
+    "eudora-set"
+   ],
+   "judge": "heisenbug",
+   "evidence": "eudora-set - 592 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "593",
+   "aliases": [
+    "http-rpc-epmap",
+    "RPC over HTTP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "http-rpc-epmap - 593 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "600",
+   "aliases": [
+    "ipcserver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipcserver - 600 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "603",
+   "aliases": [
+    "idxp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "idxp - 603 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "612",
+   "aliases": [
+    "hmmp-ind"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hmmp-ind - 612 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "613",
+   "aliases": [
+    "hmmp-op"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hmmp-op - 613 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "621",
+   "aliases": [
+    "escp-ip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "escp-ip - 621 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "631",
+   "aliases": [
+    "ipp",
+    "Internet Printing Protocol"
+   ],
+   "judge": "race",
+   "evidence": "ipp - 631 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "634",
+   "aliases": [
+    "ginad"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ginad - 634 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "636",
+   "aliases": [
+    "ldaps",
+    "ldapssl"
+   ],
+   "judge": "leak",
+   "evidence": "ldaps - 636 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "637",
+   "aliases": [
+    "lanserver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lanserver - 637 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "640",
+   "aliases": [
+    "entrust-sps"
+   ],
+   "judge": "heisenbug",
+   "evidence": "entrust-sps - 640 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "642",
+   "aliases": [
+    "esro-emsdp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "esro-emsdp - 642 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "644",
+   "aliases": [
+    "dwr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dwr - 644 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "646",
+   "aliases": [
+    "ldp",
+    "Label Distribution Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ldp - 646 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "651",
+   "aliases": [
+    "ieee-mms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ieee-mms - 651 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "652",
+   "aliases": [
+    "hello-port"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hello-port - 652 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "661",
+   "aliases": [
+    "hap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hap - 661 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "678",
+   "aliases": [
+    "ggf-ncp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ggf-ncp - 678 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "680",
+   "aliases": [
+    "entrust-aaas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "entrust-aaas - 680 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "681",
+   "aliases": [
+    "entrust-aams"
+   ],
+   "judge": "heisenbug",
+   "evidence": "entrust-aams - 681 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "692",
+   "aliases": [
+    "hyperwave-isp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hyperwave-isp - 692 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "694",
+   "aliases": [
+    "ha-cluster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ha-cluster - 694 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "695",
+   "aliases": [
+    "ieee-mms-ssl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ieee-mms-ssl - 695 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "700",
+   "aliases": [
+    "epp",
+    "Extensible Provisioning Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "epp - 3044 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "701",
+   "aliases": [
+    "lmp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lmp - 701 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "702",
+   "aliases": [
+    "iris-beep"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iris-beep - 702 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "704",
+   "aliases": [
+    "elcsd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "elcsd - 704 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "709",
+   "aliases": [
+    "entrustmanager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "entrustmanager - 709 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "710",
+   "aliases": [
+    "entrust-ash"
+   ],
+   "judge": "heisenbug",
+   "evidence": "entrust-ash - 710 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "713",
+   "aliases": [
+    "iris-xpc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iris-xpc - 713 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "714",
+   "aliases": [
+    "iris-xpcs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iris-xpcs - 714 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "715",
+   "aliases": [
+    "iris-lwz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iris-lwz - 715 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "744",
+   "aliases": [
+    "flexlm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "flexlm - 744 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "747",
+   "aliases": [
+    "fujitsu-dev"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fujitsu-dev - 747 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "749",
+   "aliases": [
+    "kerberos-adm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kerberos-adm - 749 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "750",
+   "aliases": [
+    "kerberos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kerberos - 750 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "751",
+   "aliases": [
+    "kadmin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kadmin - 751 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "754",
+   "aliases": [
+    "krb_prop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "krb_prop - 754 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "760",
+   "aliases": [
+    "krbupdate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "krbupdate - 760 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "761",
+   "aliases": [
+    "kpasswd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kpasswd - 761 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "775",
+   "aliases": [
+    "entomb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "entomb - 775 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "781",
+   "aliases": [
+    "hp-collector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-collector - 381 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "782",
+   "aliases": [
+    "hp-managed-node"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hp-managed-node - 382 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "810",
+   "aliases": [
+    "fcp-udp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fcp-udp - 810 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "828",
+   "aliases": [
+    "itm-mcell-s"
+   ],
+   "judge": "heisenbug",
+   "evidence": "itm-mcell-s - 828 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "848",
+   "aliases": [
+    "gdoi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gdoi - 848 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "860",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iscsi - 860 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "886",
+   "aliases": [
+    "iclcnet-locate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iclcnet-locate - 886 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "887",
+   "aliases": [
+    "iclcnet_svinfo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iclcnet_svinfo - 887 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "910",
+   "aliases": [
+    "kink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kink - 910 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "989",
+   "aliases": [
+    "ftps-data"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ftps-data - 989 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "990",
+   "aliases": [
+    "ftps",
+    "FTPS"
+   ],
+   "judge": "race",
+   "evidence": "ftps - 990 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "993",
+   "aliases": [
+    "imaps",
+    "IMAPS"
+   ],
+   "judge": "race",
+   "evidence": "imaps - 993 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "994",
+   "aliases": [
+    "ircs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ircs - 994 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "999",
+   "aliases": [
+    "garcon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "garcon - 999 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1021",
+   "aliases": [
+    "exp1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exp1 - 1021 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1022",
+   "aliases": [
+    "exp2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exp2 - 1022 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1414",
+   "aliases": [
+    "ibm-mqseries",
+    "IBM MQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ibm-mqseries - 1414 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1701",
+   "aliases": [
+    "l2f",
+    "L2TP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "l2f - 1701 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1719",
+   "aliases": [
+    "h323gatestat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "h323gatestat - 1719 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1720",
+   "aliases": [
+    "h323q931",
+    "H.323"
+   ],
+   "judge": "heisenbug",
+   "evidence": "h323hostcall - 1720 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "2379",
+   "aliases": [
+    "etcd-client",
+    "etcd"
+   ],
+   "judge": "race",
+   "evidence": "etcd-client - 2379 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "2380",
+   "aliases": [
+    "etcd-server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "etcd-server - 2380 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "2404",
+   "aliases": [
+    "iec-104"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iec-104 - 2404 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3050",
+   "aliases": [
+    "gds_db",
+    "Firebird"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gds_db - 3050 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3260",
+   "aliases": [
+    "iscsi",
+    "iSCSI"
+   ],
+   "judge": "race",
+   "evidence": "iscsi - 3260 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3268",
+   "aliases": [
+    "globalcatLDAP",
+    "Global Catalog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "globalcatLDAP - 3268 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3269",
+   "aliases": [
+    "globalcatLDAPssl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "globalcatLDAPssl - 3269 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "4369",
+   "aliases": [
+    "epmd",
+    "Erlang Port Mapper"
+   ],
+   "judge": "heisenbug",
+   "evidence": "epmd - 4369 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "4569",
+   "aliases": [
+    "iax",
+    "IAX2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iax - 4569 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "4739",
+   "aliases": [
+    "ipfix",
+    "IPFIX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ipfix - 4739 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5355",
+   "aliases": [
+    "llmnr",
+    "LLMNR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "llmnr - 5355 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "6667",
+   "aliases": [
+    "ircu"
+   ],
+   "judge": "race",
+   "evidence": "irc - 6667 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "6697",
+   "aliases": [
+    "ircs-u",
+    "IRC over TLS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ircs-u - 6697 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "8000",
+   "aliases": [
+    "http-alt"
+   ],
+   "judge": "race",
+   "evidence": "http-alt - 591 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "8008",
+   "aliases": [
+    "http-alt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "http - 8008 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "8080",
+   "aliases": [
+    "http-proxy",
+    "HTTP alternate"
+   ],
+   "judge": "npe",
+   "evidence": "http-alt - 8080 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "8443",
+   "aliases": [
+    "https-alt"
+   ],
+   "judge": "leak",
+   "evidence": "https-alt - 8443 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "9100",
+   "aliases": [
+    "jetdirect",
+    "hp-pdl-datastr"
+   ],
+   "judge": "race",
+   "evidence": "hp-pdl-datastr - 9100 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "9418",
+   "aliases": [
+    "git"
+   ],
+   "judge": "race",
+   "evidence": "git - 9418 (src/nmap/nmap-services (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "79",
+  "70",
+  "113"
+ ],
+ "bitflip_candidates": [
+  "1021",
+  "98",
+  "4369"
+ ]
+}

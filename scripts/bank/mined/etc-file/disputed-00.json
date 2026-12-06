@@ -1,0 +1,123 @@
+[
+ {
+  "name": "minfree",
+  "a": {
+   "name": "minfree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "minfree (openbsd/src/etc (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ntpd.conf",
+  "a": {
+   "name": "ntpd.conf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ntpd (openbsd/src/etc (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "named.conf",
+  "a": {
+   "name": "named.conf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "named (NetBSD/src/etc (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "man.conf",
+  "a": {
+   "name": "man.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "man (NetBSD/src/etc (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "login.conf",
+  "a": {
+   "name": "login.conf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "login (NetBSD/src/etc (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mailer.conf",
+  "a": {
+   "name": "mailer.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mailer (openbsd/src/etc (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "wscons.conf",
+  "a": {
+   "name": "wscons.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wscons (NetBSD/src/etc (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "auto_master",
+  "a": null,
+  "b": {
+   "name": "auto_master",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "auto_master (NetBSD/src/etc (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "shrc",
+  "a": null,
+  "b": {
+   "name": "shrc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shrc (NetBSD/src/etc (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "root",
+  "a": null,
+  "b": {
+   "name": "root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "root (NetBSD/src/etc (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "unbound",
+  "a": null,
+  "b": {
+   "name": "unbound",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unbound (openbsd/src/etc (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

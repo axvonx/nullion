@@ -1,0 +1,102 @@
+{
+ "WebHID API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN hid dir; specialist device API, race fits. Alias 'HID' is 3 chars, fine."
+ },
+ "Network Information API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN network_information_api dir; niche, race plausible."
+ },
+ "URL Pattern API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN/BCD URLPattern; specialist, race fits."
+ },
+ "Device Orientation Events": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN device_orientation_events dir; moderately known (mobile), leak plausible."
+ },
+ "View Transition API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN view transitions interfaces present; newer, specialists, race fits."
+ },
+ "WebVTT API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN WebVTT API with TextTrack/TextTrackCue interfaces; obscure, heisenbug acceptable."
+ },
+ "WebCodecs API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN audiodata/audiodecoder dirs; specialist media API, race fits."
+ },
+ "Prompt API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN prompt_api dir and languagemodel; experimental, very obscure."
+ },
+ "Custom Elements API": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real (CustomElementRegistry), but a web components piece known mostly to front-end specialists; leak fits better than npe."
+ },
+ "User-Agent Client Hints API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN NavigatorUAData; obscure, heisenbug fits."
+ },
+ "File System API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN file_system_api; listed in scope storage sub-kind; leak plausible."
+ },
+ "Media Capture and Streams API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope; MDN inputdeviceinfo; getUserMedia widely used among web devs, leak fits."
+ },
+ "Barcode Detection API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN barcode_detection_api dir; niche, race fits."
+ },
+ "SVG API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN svg_api dir; SVG DOM interfaces; leak plausible."
+ },
+ "Insertable Streams for MediaStreamTrack API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN dir exists; very obscure, heisenbug fits."
+ },
+ "Protected Audience API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN/BCD ProtectedAudience; Privacy Sandbox, deep obscurity."
+ },
+ "Compute Pressure API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN compute_pressure_api; scope lists it as heisenbug."
+ },
+ "CSS Custom Highlight API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN css_custom_highlight_api dir; obscure, heisenbug fits."
+ },
+ "Intersection Observer API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "MDN intersection_observer_api; scope example for leak."
+ },
+ "Web Neural Network API": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BCD MLContext/MLGraph; experimental, very obscure."
+ }
+}

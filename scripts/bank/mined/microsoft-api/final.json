@@ -1,0 +1,1652 @@
+{
+ "microsoft-api": [
+  {
+   "name": ".NET",
+   "aliases": [
+    "dotnet",
+    ".NET Core"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": ".NET Framework",
+   "aliases": [
+    ".NET Framework version history",
+    "Framework Class Library",
+    "FCL"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ".NET Remoting",
+   "aliases": [
+    "Remoting"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": ".NET Micro Framework",
+   "aliases": [
+    "NETMF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ".NET Gadgeteer",
+   "aliases": [
+    "Gadgeteer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": ".NET My Services",
+   "aliases": [
+    "HailStorm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ADO.NET",
+   "aliases": [
+    "WCF Data Services",
+    "ADO.NET Data Services"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ASP.NET",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ASP.NET Core",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ASP.NET MVC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ASP.NET Web Forms",
+   "aliases": [
+    "Web Forms"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ASP.NET Razor",
+   "aliases": [
+    "Razor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ASP.NET AJAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASP.NET Dynamic Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Active Template Library",
+   "aliases": [
+    "ATL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ActiveMovie",
+   "aliases": [
+    "DirectShow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ActiveX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ActiveX Data Objects",
+   "aliases": [
+    "ADO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Address Windowing Extensions",
+   "aliases": [
+    "AWE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft CryptoAPI",
+   "aliases": [
+    "CryptoAPI",
+    "CAPI",
+    "CAPICOM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COM Structured Storage",
+   "aliases": [
+    "Structured Storage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Collaboration Data Objects",
+   "aliases": [
+    "CDO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Common Log File System",
+   "aliases": [
+    "CLFS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Component Object Model",
+   "aliases": [
+    "COM"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "D3DX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Protection API",
+   "aliases": [
+    "DPAPI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Direct2D",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Direct3D",
+   "aliases": [
+    "D3D"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DirectCompute",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DirectDraw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DirectInput",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DirectMusic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirectPlay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DirectSound",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DirectWrite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DirectX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DirectX Graphics Infrastructure",
+   "aliases": [
+    "DXGI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirectX Raytracing",
+   "aliases": [
+    "DXR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DirectX Video Acceleration",
+   "aliases": [
+    "DXVA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Managed DirectX",
+   "aliases": [
+    "MDX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XAudio2",
+   "aliases": [
+    "XAudio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XInput",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-platform Audio Creation Tool",
+   "aliases": [
+    "XACT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fahrenheit",
+   "aliases": [
+    "Fahrenheit graphics API"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Dynamic Data Exchange",
+   "aliases": [
+    "DDE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dynamic Language Runtime",
+   "aliases": [
+    "DLR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entity Framework",
+   "aliases": [
+    "EF Core"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Extensible Application Markup Language",
+   "aliases": [
+    "XAML"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Extensible Storage Engine",
+   "aliases": [
+    "ESE",
+    "Jet Blue"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Graphics Device Interface",
+   "aliases": [
+    "GDI",
+    "GDI+"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Internet Server Application Programming Interface",
+   "aliases": [
+    "ISAPI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jet Data Access Objects",
+   "aliases": [
+    "DAO",
+    "Data Access Objects"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kernel-Mode Driver Framework",
+   "aliases": [
+    "KMDF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "User-Mode Driver Framework",
+   "aliases": [
+    "UMDF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Driver Frameworks",
+   "aliases": [
+    "WDF",
+    "Windows Driver Foundation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Driver Model",
+   "aliases": [
+    "WDM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Display Driver Model",
+   "aliases": [
+    "WDDM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Network Driver Interface Specification",
+   "aliases": [
+    "NDIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VxD",
+   "aliases": [
+    "Virtual device driver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Layered Service Provider",
+   "aliases": [
+    "LSP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MAPI",
+   "aliases": [
+    "Messaging Application Programming Interface"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSXML",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Media Control Interface",
+   "aliases": [
+    "MCI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Media Foundation",
+   "aliases": [
+    "Microsoft Media Foundation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Active Accessibility",
+   "aliases": [
+    "MSAA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft UI Automation",
+   "aliases": [
+    "UI Automation",
+    "UIA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Data Access Components",
+   "aliases": [
+    "MDAC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Enterprise Library",
+   "aliases": [
+    "Enterprise Library"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Foundation Class Library",
+   "aliases": [
+    "MFC"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft RPC",
+   "aliases": [
+    "MS-RPC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Silverlight",
+   "aliases": [
+    "Silverlight"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Speech API",
+   "aliases": [
+    "SAPI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Sync Framework",
+   "aliases": [
+    "Sync Framework"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Transaction Server",
+   "aliases": [
+    "MTS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft XNA",
+   "aliases": [
+    "XNA",
+    "XNA Game Studio"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Managed Extensibility Framework",
+   "aliases": [
+    "MEF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Language Integrated Query",
+   "aliases": [
+    "LINQ"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OLE Automation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Object Linking and Embedding",
+   "aliases": [
+    "OLE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OLE DB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open Database Connectivity",
+   "aliases": [
+    "ODBC"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Telephony Application Programming Interface",
+   "aliases": [
+    "TAPI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Security Support Provider Interface",
+   "aliases": [
+    "SSPI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SignalR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Universal Windows Platform",
+   "aliases": [
+    "UWP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Runtime",
+   "aliases": [
+    "WinRT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "C++/WinRT",
+   "aliases": [
+    "CppWinRT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Communication Foundation",
+   "aliases": [
+    "WCF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Presentation Foundation",
+   "aliases": [
+    "WPF"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Windows Forms",
+   "aliases": [
+    "WinForms"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Workflow Foundation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Identity Foundation",
+   "aliases": [
+    "WIF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Template Library",
+   "aliases": [
+    "WTL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows UI Library",
+   "aliases": [
+    "WinUI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Management Instrumentation",
+   "aliases": [
+    "WMI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Image Acquisition",
+   "aliases": [
+    "WIA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Imaging Component",
+   "aliases": [
+    "WIC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Win32",
+   "aliases": [
+    "WinAPI",
+    "Windows API",
+    "Win32 API"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WinG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WinJS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Winsock",
+   "aliases": [
+    "Windows Sockets"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Native API",
+   "aliases": [
+    "NT Native API"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Text Object Model",
+   "aliases": [
+    "TOM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Web Services Enhancements",
+   "aliases": [
+    "WSE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Platform Invocation Services",
+   "aliases": [
+    "P/Invoke",
+    "PInvoke"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "COM Interop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClickOnce",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Common Language Runtime",
+   "aliases": [
+    "CLR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Parallel Extensions",
+   "aliases": [
+    "Task Parallel Library",
+    "TPL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Biometric Framework",
+   "aliases": [
+    "WBF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Text Services Framework",
+   "aliases": [
+    "TSF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Ribbon Framework",
+   "aliases": [
+    "Ribbon Framework"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Core Audio",
+   "aliases": [
+    "WASAPI",
+    "Core Audio API",
+    "Core Audio APIs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Image Mastering API",
+   "aliases": [
+    "IMAPI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Power Management Framework",
+   "aliases": [
+    "PoFx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orleans",
+   "aliases": [
+    "Project Orleans"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ML.NET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blazor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCOM",
+   "aliases": [
+    "Distributed COM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DirectX Media",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "I/O completion port",
+   "aliases": [
+    "IOCP",
+    "Input/output completion port"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Overlapped I/O",
+   "aliases": [
+    "Overlapped IO"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Microsoft Detours",
+   "aliases": [
+    "Detours"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Win32s",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sensor API",
+   "aliases": [
+    "Windows Sensor API"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTTP Server API",
+   "aliases": [
+    "http.sys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Process Status API",
+   "aliases": [
+    "PSAPI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compression API",
+   "aliases": [
+    "Windows Compression API"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Information Bridge Framework",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Infer.NET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Roslyn",
+   "aliases": [
+    ".NET Compiler Platform"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Common Language Infrastructure",
+   "aliases": [
+    "CLI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IFilter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows App SDK",
+   "aliases": [
+    "Project Reunion"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SQL CLR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Network Diagnostics Framework",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "ADO.NET ← WCF Data Services",
+   "Microsoft CryptoAPI ← CAPICOM"
+  ],
+  "decisions": [
+   {
+    "a": ".NET",
+    "b": ".NET Framework",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": ".NET Remoting",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": ".NET Micro Framework",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": ".NET Gadgeteer",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": ".NET My Services",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ADO.NET",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ASP.NET",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ASP.NET Core",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ASP.NET MVC",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ASP.NET Web Forms",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ASP.NET Razor",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ASP.NET AJAX",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ASP.NET Dynamic Data",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "Entity Framework",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "WCF Data Services",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "ML.NET",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "Infer.NET",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET",
+    "b": "Roslyn",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET Framework",
+    "b": ".NET Micro Framework",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": ".NET Framework",
+    "b": "Entity Framework",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET Framework",
+    "b": "Microsoft Sync Framework",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": ".NET Micro Framework",
+    "b": "Entity Framework",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ADO.NET",
+    "b": "ActiveX Data Objects",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ADO.NET",
+    "b": "WCF Data Services",
+    "score": 1.03,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "ASP.NET",
+    "b": "ASP.NET Core",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ASP.NET",
+    "b": "ASP.NET MVC",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ASP.NET",
+    "b": "ASP.NET Web Forms",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ASP.NET",
+    "b": "ASP.NET Razor",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ASP.NET",
+    "b": "ASP.NET AJAX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ASP.NET",
+    "b": "ASP.NET Dynamic Data",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ASP.NET Core",
+    "b": "ASP.NET MVC",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ASP.NET Core",
+    "b": "ASP.NET Razor",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ASP.NET Core",
+    "b": "ASP.NET AJAX",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ASP.NET MVC",
+    "b": "ASP.NET Razor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ASP.NET MVC",
+    "b": "ASP.NET AJAX",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ASP.NET Web Forms",
+    "b": "Windows Forms",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ASP.NET Razor",
+    "b": "ASP.NET AJAX",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Active Template Library",
+    "b": "Windows Template Library",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ActiveMovie",
+    "b": "DirectSound",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ActiveX",
+    "b": "ActiveX Data Objects",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ActiveX Data Objects",
+    "b": "Collaboration Data Objects",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ActiveX Data Objects",
+    "b": "Jet Data Access Objects",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ActiveX Data Objects",
+    "b": "WCF Data Services",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CAPICOM",
+    "b": "Microsoft CryptoAPI",
+    "score": 1.04,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "COM Structured Storage",
+    "b": "Component Object Model",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collaboration Data Objects",
+    "b": "Jet Data Access Objects",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Component Object Model",
+    "b": "Windows Imaging Component",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Component Object Model",
+    "b": "COM Interop",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Component Object Model",
+    "b": "DCOM",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Component Object Model",
+    "b": "Compression API",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Data Protection API",
+    "b": "Process Status API",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Direct2D",
+    "b": "DirectDraw",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Direct2D",
+    "b": "DirectX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Direct3D",
+    "b": "DirectDraw",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Direct3D",
+    "b": "DirectX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DirectCompute",
+    "b": "DirectInput",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DirectX",
+    "b": "DirectX Graphics Infrastructure",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DirectX",
+    "b": "DirectX Raytracing",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DirectX",
+    "b": "DirectX Video Acceleration",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DirectX",
+    "b": "Managed DirectX",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DirectX",
+    "b": "DirectX Media",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fahrenheit",
+    "b": "Microsoft Speech API",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Internet Server Application Programming Interface",
+    "b": "MAPI",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Internet Server Application Programming Interface",
+    "b": "Telephony Application Programming Interface",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kernel-Mode Driver Framework",
+    "b": "User-Mode Driver Framework",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Driver Frameworks",
+    "b": "Windows Driver Model",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Driver Frameworks",
+    "b": "Windows Display Driver Model",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Driver Frameworks",
+    "b": "Windows Communication Foundation",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Driver Frameworks",
+    "b": "Windows Presentation Foundation",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Driver Frameworks",
+    "b": "Windows Workflow Foundation",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Driver Frameworks",
+    "b": "Windows Identity Foundation",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Driver Frameworks",
+    "b": "Windows Biometric Framework",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Driver Frameworks",
+    "b": "Windows Ribbon Framework",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Driver Model",
+    "b": "Windows Display Driver Model",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MAPI",
+    "b": "Telephony Application Programming Interface",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Media Foundation",
+    "b": "Microsoft UI Automation",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft UI Automation",
+    "b": "OLE Automation",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft RPC",
+    "b": "Microsoft XNA",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Speech API",
+    "b": "Microsoft CryptoAPI",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Speech API",
+    "b": "Win32",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Speech API",
+    "b": "Core Audio",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Speech API",
+    "b": "Process Status API",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OLE Automation",
+    "b": "Object Linking and Embedding",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Object Linking and Embedding",
+    "b": "OLE DB",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Runtime",
+    "b": "C++/WinRT",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Communication Foundation",
+    "b": "WCF Data Services",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Communication Foundation",
+    "b": "Windows Presentation Foundation",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Communication Foundation",
+    "b": "Windows Workflow Foundation",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Communication Foundation",
+    "b": "Windows Identity Foundation",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Presentation Foundation",
+    "b": "Windows Workflow Foundation",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Presentation Foundation",
+    "b": "Windows Identity Foundation",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Workflow Foundation",
+    "b": "Windows Identity Foundation",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Template Library",
+    "b": "Windows UI Library",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Win32",
+    "b": "Windows Native API",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Win32",
+    "b": "Win32s",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Win32",
+    "b": "Sensor API",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Win32",
+    "b": "Compression API",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Win32",
+    "b": "Windows App SDK",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Native API",
+    "b": "Sensor API",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Native API",
+    "b": "Compression API",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Common Language Runtime",
+    "b": "SQL CLR",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windows Biometric Framework",
+    "b": "Windows Ribbon Framework",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sensor API",
+    "b": "Compression API",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "microsoft-api": [
+   "Microsoft",
+   "Windows",
+   ".NET",
+   "DirectX",
+   "Win32"
+  ]
+ }
+}

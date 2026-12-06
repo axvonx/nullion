@@ -1,0 +1,48 @@
+{
+ "bitflip": {
+  "name": "pentadecathlon",
+  "why": "oddity: It is a period-15 oscillator that evolves from a single row of ten live cells."
+ },
+ "womm": [],
+ "womm_none": "No candidate is a show-off pick: the common ones (glider, blinker, pulsar) are sincere answers, and the rest are just small patterns with no in-joke or insider reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "heavyweight spaceship",
+    "why": "oddity: The heavyweight spaceship is the largest of the standard c/2 orthogonal spaceships that can fly alone, because longer 'overweight' versions break apart unless smaller spaceships escort them."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A specific named period-15 oscillator in Conway's Life (B3/S23) with its own LifeWiki article.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The pentadecathlon is a period-15 oscillator that grows by itself from a single straight row of ten live cells, and it was named by Conway for that period of fifteen.",
+   "why": "Strongest case against: it is the third or fourth oscillator in most Life tutorials and appears in Golly's starter set, so enthusiasts do type it, and a ten-cell row is a quirk rather than a big story. Ordinary players still reach for glider, blinker, block or Gosper gun first, and the reveal of a 15-phase oscillator from a plain row of ten cells lands well, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "pentadecathlon",
+    "member": true,
+    "member_why": "A named oscillator in Conway's Life with its own LifeWiki article.",
+    "kind": "oddity",
+    "famous_for": "It is a period-15 oscillator that evolves from a single row of ten live cells.",
+    "why": "Typed far less often than glider, blinker, block or pulsar, and its long name is not one casual players remember."
+   },
+   {
+    "name": "heavyweight spaceship",
+    "member": true,
+    "member_why": "A named c/2 orthogonal spaceship in Conway's Life with its own LifeWiki article.",
+    "kind": "oddity",
+    "famous_for": "The heavyweight spaceship is the largest of the standard c/2 orthogonal spaceships that can fly alone, because longer 'overweight' versions break apart unless smaller spaceships escort them.",
+    "why": "Players who name spaceships say glider or LWSS; the heavyweight variant is rarely typed."
+   }
+  ],
+  "recommended": "pentadecathlon",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

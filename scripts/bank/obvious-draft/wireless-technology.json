@@ -1,0 +1,180 @@
+[
+ {
+  "name": "Wi-Fi",
+  "aliases": [
+   "WiFi",
+   "Wi Fi",
+   "802.11",
+   "IEEE 802.11",
+   "wireless LAN",
+   "WLAN",
+   "wireless internet"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Wi-Fi Direct",
+  "aliases": [
+   "WiFi Direct",
+   "Wi Fi Direct",
+   "Wi-Fi P2P"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bluetooth",
+  "aliases": [
+   "Blue tooth",
+   "IEEE 802.15.1",
+   "Bluetooth Classic"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zigbee",
+  "aliases": [
+   "ZigBee",
+   "802.15.4",
+   "IEEE 802.15.4"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Z-Wave",
+  "aliases": [
+   "ZWave",
+   "Z Wave"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bluetooth Low Energy",
+  "aliases": [
+   "BLE",
+   "Bluetooth LE",
+   "Bluetooth Smart",
+   "Bluetooth 4.0 LE"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "Thread protocol",
+   "Thread network",
+   "Thread Group"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UWB",
+  "aliases": [
+   "Ultra-wideband",
+   "Ultra wideband",
+   "ultrawideband"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ANT+",
+  "aliases": [
+   "ANT",
+   "ANT Plus",
+   "ANT protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NFC",
+  "aliases": [
+   "Near-field communication",
+   "Near field communication",
+   "near field"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RFID",
+  "aliases": [
+   "Radio-frequency identification",
+   "Radio frequency identification",
+   "RF ID"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LoRa",
+  "aliases": [
+   "Long Range",
+   "LoRa modulation",
+   "Semtech LoRa"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LoRaWAN",
+  "aliases": [
+   "Lora WAN",
+   "LoRa WAN"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sigfox",
+  "aliases": [
+   "SigFox",
+   "Sig Fox"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IrDA",
+  "aliases": [
+   "Infrared Data Association",
+   "Infrared",
+   "IR",
+   "infra red",
+   "infrared port"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Li-Fi",
+  "aliases": [
+   "LiFi",
+   "Li Fi",
+   "Light Fidelity"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Qi",
+  "aliases": [
+   "Qi wireless charging",
+   "Qi charging",
+   "wireless charging",
+   "inductive charging",
+   "Qi2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WiMAX",
+  "aliases": [
+   "Wi-MAX",
+   "802.16",
+   "IEEE 802.16",
+   "Worldwide Interoperability for Microwave Access"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DECT",
+  "aliases": [
+   "Digital Enhanced Cordless Telecommunications",
+   "DECT phone",
+   "cordless phone"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,78 @@
+{
+ "3d-modeling-software": [
+  {
+   "name": "Shade 3D",
+   "aliases": [
+    "Shade"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "E-on Vue",
+   "aliases": [
+    "Vue"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CityEngine",
+   "aliases": [
+    "Esri CityEngine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenFX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tinkercad",
+   "aliases": [
+    "Autodesk Tinkercad"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Xfrog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpeedTree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Curvy 3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SANDDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "solidThinking Evolve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ },
+ "_context": {
+  "3d-modeling-software": [
+   "3D",
+   "modeling",
+   "animation",
+   "sculpting"
+  ]
+ }
+}

@@ -1,0 +1,104 @@
+[
+ {
+  "name": "bcscale",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "fgetcsv",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "session_reset",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "imagefontwidth",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "extract",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "dns_get_record",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "imagexbm",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "glob",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "array_first",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "set_file_buffer",
+  "aliases": [
+   "stream_set_write_buffer"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ucwords",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "iconv_get_encoding",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "array_walk",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "checkdate",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "imagecopymerge",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "gmp_prob_prime",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "curl_setopt",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "imageaffinematrixget",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "stream_set_chunk_size",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "gmp_gcd",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

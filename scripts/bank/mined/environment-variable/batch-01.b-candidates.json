@@ -1,0 +1,32 @@
+{
+ "environment-variable": [
+  {
+   "name": "INSTALL_MOD_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "5  INSTALL_MOD_PATH (kernel (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  {
+   "name": "INSTALL_HDR_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4  INSTALL_HDR_PATH (kernel (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  },
+  {
+   "name": "INSTALL_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "7  INSTALL_PATH (kernel (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT))"
+  }
+ ],
+ "womm_candidates": [
+  "INSTALL_PATH",
+  "INSTALL_MOD_PATH",
+  "INSTALL_HDR_PATH"
+ ],
+ "bitflip_candidates": [
+  "INSTALL_HDR_PATH",
+  "INSTALL_MOD_PATH",
+  "INSTALL_PATH"
+ ]
+}

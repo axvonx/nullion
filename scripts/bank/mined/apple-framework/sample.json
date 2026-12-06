@@ -1,0 +1,117 @@
+[
+ {
+  "name": "WeatherKit",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HomeKit",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Core Text",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Core Image",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Metal",
+  "aliases": [
+   "Metal API",
+   "Metal (API)"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ColorSync",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Security",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Grand Central Dispatch",
+  "aliases": [
+   "GCD",
+   "libdispatch"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Inter-App Audio",
+  "aliases": [
+   "IAA"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cocoa",
+  "aliases": [
+   "Cocoa API",
+   "Cocoa (API)",
+   "cocoa touch",
+   "cocoa framework"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HealthKit",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Core Data",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "SwiftUI",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CloudKit",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Apple Type Services for Unicode Imaging",
+  "aliases": [
+   "ATSUI"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Core Foundation",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "WebKit",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Core Audio",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Quick Look",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AVFoundation",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ }
+]

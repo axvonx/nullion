@@ -1,0 +1,255 @@
+{
+ "vim-command": [
+  {
+   "name": "dd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "delete line"
+  },
+  {
+   "name": "yy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "yank line"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "npe",
+   "why": "put before cursor"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "npe",
+   "why": "delete char before cursor"
+  },
+  {
+   "name": "s",
+   "aliases": [],
+   "judge": "npe",
+   "why": "substitute character"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Replace mode"
+  },
+  {
+   "name": "gU",
+   "aliases": [],
+   "judge": "race",
+   "why": "uppercase operator"
+  },
+  {
+   "name": "gq",
+   "aliases": [],
+   "judge": "leak",
+   "why": "format text operator"
+  },
+  {
+   "name": "gQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "enter Ex mode"
+  },
+  {
+   "name": "gI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "insert at column 1"
+  },
+  {
+   "name": "gP",
+   "aliases": [],
+   "judge": "race",
+   "why": "put before, cursor after"
+  },
+  {
+   "name": "gF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "edit file at line number"
+  },
+  {
+   "name": "gD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "goto global definition"
+  },
+  {
+   "name": "gN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "search backward, select match"
+  },
+  {
+   "name": "gM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "middle of text line"
+  },
+  {
+   "name": "gj",
+   "aliases": [],
+   "judge": "race",
+   "why": "down screen line"
+  },
+  {
+   "name": "gE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "backward to end of WORD"
+  },
+  {
+   "name": "gR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Virtual Replace mode"
+  },
+  {
+   "name": "gH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Select line mode"
+  },
+  {
+   "name": "gV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "avoid reselecting Visual area"
+  },
+  {
+   "name": "gT",
+   "aliases": [
+    ":tabprevious",
+    ":tabp",
+    ":tabN",
+    ":tabNext"
+   ],
+   "judge": "race",
+   "why": "previous tab page"
+  },
+  {
+   "name": "g-",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "go to older text state"
+  },
+  {
+   "name": "g+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "go to newer text state"
+  },
+  {
+   "name": "g<",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "show last command output"
+  },
+  {
+   "name": "CTRL-W R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "rotate windows upwards"
+  },
+  {
+   "name": "CTRL-W H",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window far left"
+  },
+  {
+   "name": "CTRL-W J",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to bottom"
+  },
+  {
+   "name": "CTRL-W K",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to top"
+  },
+  {
+   "name": "CTRL-W L",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window far right"
+  },
+  {
+   "name": "CTRL-W T",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to new tab"
+  },
+  {
+   "name": "CTRL-W -",
+   "aliases": [],
+   "judge": "race",
+   "why": "decrease window height"
+  },
+  {
+   "name": "CTRL-W F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "split, edit file under cursor"
+  },
+  {
+   "name": "CTRL-W P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "go to preview window"
+  },
+  {
+   "name": "CTRL-W }",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "show tag in preview window"
+  },
+  {
+   "name": "CTRL-W g f",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "edit file under cursor in tab"
+  },
+  {
+   "name": "j",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "move down"
+  },
+  {
+   "name": "k",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "move up"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "race",
+   "why": "keyword lookup"
+  },
+  {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "why": "forward WORD motion"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "why": "backward WORD motion"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "why": "end of WORD motion"
+  }
+ ]
+}

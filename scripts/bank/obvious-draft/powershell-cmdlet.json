@@ -1,0 +1,241 @@
+[
+ {
+  "name": "Get-ChildItem",
+  "aliases": [
+   "gci",
+   "ls",
+   "dir",
+   "childitem"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Get-Content",
+  "aliases": [
+   "cat",
+   "type"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Set-Location",
+  "aliases": [
+   "chdir"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Copy-Item",
+  "aliases": [
+   "copy",
+   "cpi"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Remove-Item",
+  "aliases": [
+   "del",
+   "erase",
+   "rmdir"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Get-Item",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "New-Item",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Test-Path",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Where-Object",
+  "aliases": [
+   "where"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ForEach-Object",
+  "aliases": [
+   "foreach"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Select-Object",
+  "aliases": [
+   "select"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sort-Object",
+  "aliases": [
+   "sort"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Measure-Object",
+  "aliases": [
+   "measure"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Group-Object",
+  "aliases": [
+   "group"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Write-Host",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Out-File",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Format-Table",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ConvertTo-Json",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Export-Csv",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Write-Output",
+  "aliases": [
+   "echo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Get-Process",
+  "aliases": [
+   "gps",
+   "ps"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Stop-Process",
+  "aliases": [
+   "kill",
+   "spps"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Get-Service",
+  "aliases": [
+   "gsv"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Start-Process",
+  "aliases": [
+   "saps",
+   "start"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Restart-Computer",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Get-Date",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Invoke-WebRequest",
+  "aliases": [
+   "iwr"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Invoke-RestMethod",
+  "aliases": [
+   "irm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Test-NetConnection",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Enter-PSSession",
+  "aliases": [
+   "etsn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Invoke-Command",
+  "aliases": [
+   "icm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Get-AppxPackage",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Get-Command",
+  "aliases": [
+   "gcm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Get-Help",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Get-Member",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Import-Module",
+  "aliases": [
+   "ipmo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Set-ExecutionPolicy",
+  "aliases": [],
+  "tier": "npe"
+ }
+]

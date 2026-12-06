@@ -1,0 +1,889 @@
+{
+ "subkinds": [
+  {
+   "name": "general marketplaces",
+   "answers": [
+    {
+     "name": "Amazon",
+     "aliases": [
+      "Amazon.com",
+      "Amazon marketplace"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "eBay",
+     "aliases": [
+      "ebay.com",
+      "e-bay"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Etsy",
+     "aliases": [
+      "etsy.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AliExpress",
+     "aliases": [
+      "Ali Express",
+      "aliexpress.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Temu",
+     "aliases": [
+      "temu.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Facebook Marketplace",
+     "aliases": [
+      "FB Marketplace",
+      "Meta Marketplace"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wish",
+     "aliases": [
+      "wish.com",
+      "ContextLogic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TikTok Shop",
+     "aliases": [
+      "TikTokShop",
+      "TikTok marketplace"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mercari",
+     "aliases": [
+      "mercari.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Poshmark",
+     "aliases": [
+      "Posh mark",
+      "poshmark.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Depop",
+     "aliases": [
+      "depop.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Discogs",
+     "aliases": [
+      "discogs.com",
+      "Discogs marketplace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bonanza",
+     "aliases": [
+      "bonanza.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zazzle",
+     "aliases": [
+      "zazzle.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reverb",
+     "aliases": [
+      "reverb.com",
+      "Reverb.com"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online marketplaces of the United States",
+     "path": "",
+     "why": "US general marketplaces"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers of the United States",
+     "path": "",
+     "why": "US online-only retailers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online marketplaces",
+     "path": "",
+     "why": "worldwide marketplaces"
+    }
+   ]
+  },
+  {
+   "name": "regional giants",
+   "answers": [
+    {
+     "name": "Rakuten",
+     "aliases": [
+      "Rakuten Ichiba",
+      "rakuten.co.jp"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Flipkart",
+     "aliases": [
+      "flipkart.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Taobao",
+     "aliases": [
+      "taobao.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JD.com",
+     "aliases": [
+      "JD",
+      "Jingdong",
+      "Jing Dong"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mercado Libre",
+     "aliases": [
+      "MercadoLibre",
+      "Mercado Livre"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Coupang",
+     "aliases": [
+      "coupang.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zalando",
+     "aliases": [
+      "zalando.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shopee",
+     "aliases": [
+      "shopee.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tmall",
+     "aliases": [
+      "Tianmao",
+      "tmall.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lazada",
+     "aliases": [
+      "lazada.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tokopedia",
+     "aliases": [
+      "tokopedia.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Allegro",
+     "aliases": [
+      "allegro.pl"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers of China",
+     "path": "",
+     "why": "Chinese e-commerce giants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers of India",
+     "path": "",
+     "why": "Indian e-commerce sites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers of the United Kingdom",
+     "path": "",
+     "why": "UK online retailers"
+    }
+   ]
+  },
+  {
+   "name": "big-chain storefronts",
+   "answers": [
+    {
+     "name": "Walmart",
+     "aliases": [
+      "Walmart.com",
+      "Wal-Mart"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Target",
+     "aliases": [
+      "Target.com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Best Buy",
+     "aliases": [
+      "BestBuy",
+      "bestbuy.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Costco",
+     "aliases": [
+      "Costco.com",
+      "Costco Wholesale"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IKEA",
+     "aliases": [
+      "ikea.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Home Depot",
+     "aliases": [
+      "The Home Depot",
+      "homedepot.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lowe's",
+     "aliases": [
+      "Lowes",
+      "lowes.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Macy's",
+     "aliases": [
+      "Macys",
+      "macys.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tesco",
+     "aliases": [
+      "tesco.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Argos",
+     "aliases": [
+      "argos.co.uk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Menards",
+     "aliases": [
+      "menards.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "John Lewis",
+     "aliases": [
+      "johnlewis.com",
+      "John Lewis and Partners"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Superstores in the United States",
+     "path": "",
+     "why": "big US chains"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Department stores of the United States",
+     "path": "",
+     "why": "department store chains"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discount stores of the United States",
+     "path": "",
+     "why": "discount chains"
+    }
+   ]
+  },
+  {
+   "name": "specialty and tech retailers",
+   "answers": [
+    {
+     "name": "Newegg",
+     "aliases": [
+      "newegg.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chewy",
+     "aliases": [
+      "chewy.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wayfair",
+     "aliases": [
+      "wayfair.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shein",
+     "aliases": [
+      "shein.com",
+      "SheIn"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zappos",
+     "aliases": [
+      "zappos.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Digi-Key",
+     "aliases": [
+      "DigiKey",
+      "Digikey Electronics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mouser",
+     "aliases": [
+      "Mouser Electronics",
+      "mouser.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "B&H",
+     "aliases": [
+      "B&H Photo",
+      "B and H",
+      "B&H Photo Video"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ASOS",
+     "aliases": [
+      "asos.com",
+      "As Seen On Screen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adafruit",
+     "aliases": [
+      "Adafruit Industries",
+      "adafruit.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SparkFun",
+     "aliases": [
+      "Sparkfun Electronics",
+      "sparkfun.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "McMaster-Carr",
+     "aliases": [
+      "McMaster Carr",
+      "McMaster"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Grainger",
+     "aliases": [
+      "W.W. Grainger",
+      "grainger.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Farnell",
+     "aliases": [
+      "element14",
+      "Newark element14"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Consumer electronics retailers of the United States",
+     "path": "",
+     "why": "tech retailers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Toy retailers of the United States",
+     "path": "",
+     "why": "specialty toy shops"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers of the United States",
+     "path": "",
+     "why": "online-only specialty shops"
+    }
+   ]
+  },
+  {
+   "name": "classifieds and peer-to-peer listings",
+   "answers": [
+    {
+     "name": "Craigslist",
+     "aliases": [
+      "craigslist.org",
+      "Craig's List"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gumtree",
+     "aliases": [
+      "gumtree.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OLX",
+     "aliases": [
+      "olx.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kijiji",
+     "aliases": [
+      "kijiji.ca"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vinted",
+     "aliases": [
+      "vinted.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OfferUp",
+     "aliases": [
+      "Offer Up",
+      "offerup.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Leboncoin",
+     "aliases": [
+      "Le Bon Coin",
+      "leboncoin.fr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Marktplaats",
+     "aliases": [
+      "marktplaats.nl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trade Me",
+     "aliases": [
+      "TradeMe",
+      "trademe.co.nz"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classified advertising websites",
+     "path": "",
+     "why": "classifieds sites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online marketplaces",
+     "path": "",
+     "why": "peer-to-peer marketplaces"
+    }
+   ]
+  },
+  {
+   "name": "B2B and wholesale marketplaces",
+   "answers": [
+    {
+     "name": "Alibaba",
+     "aliases": [
+      "Alibaba.com",
+      "Alibaba Group"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IndiaMART",
+     "aliases": [
+      "India Mart",
+      "indiamart.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DHgate",
+     "aliases": [
+      "DH Gate",
+      "dhgate.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Global Sources",
+     "aliases": [
+      "globalsources.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Made-in-China",
+     "aliases": [
+      "Made in China",
+      "made-in-china.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "1688",
+     "aliases": [
+      "1688.com",
+      "Alibaba 1688"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online marketplaces",
+     "path": "",
+     "why": "includes B2B marketplaces"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online retailers of China",
+     "path": "",
+     "why": "Chinese wholesale sites"
+    }
+   ]
+  },
+  {
+   "name": "first-party digital storefronts",
+   "answers": [
+    {
+     "name": "Steam",
+     "aliases": [
+      "Steam Store",
+      "Valve Steam",
+      "steampowered.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Play",
+     "aliases": [
+      "Google Play Store",
+      "Play Store",
+      "Android Market"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "App Store",
+     "aliases": [
+      "Apple App Store",
+      "iOS App Store"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Epic Games Store",
+     "aliases": [
+      "Epic Store",
+      "EGS",
+      "Epic Games"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GOG",
+     "aliases": [
+      "GOG.com",
+      "Good Old Games"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Store",
+     "aliases": [
+      "Windows Store",
+      "Microsoft Windows Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "itch.io",
+     "aliases": [
+      "itch",
+      "itchio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Humble Bundle",
+     "aliases": [
+      "Humble Store",
+      "Humble"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PlayStation Store",
+     "aliases": [
+      "PSN Store",
+      "PS Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nintendo eShop",
+     "aliases": [
+      "eShop",
+      "Nintendo Switch Online Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Origin",
+     "aliases": [
+      "EA Origin",
+      "Origin Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Desura",
+     "aliases": [
+      "desura.com"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software distribution platforms",
+     "path": "",
+     "why": "digital storefronts"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game distribution platforms",
+     "path": "",
+     "why": "game stores"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile software distribution platforms",
+     "path": "",
+     "why": "app stores"
+    }
+   ]
+  },
+  {
+   "name": "defunct online shops",
+   "answers": [
+    {
+     "name": "Pets.com",
+     "aliases": [
+      "Pets dot com",
+      "Sock Puppet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Webvan",
+     "aliases": [
+      "Web van",
+      "webvan.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "eToys",
+     "aliases": [
+      "eToys.com",
+      "e-Toys"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boo.com",
+     "aliases": [
+      "Boo",
+      "boo dot com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kozmo.com",
+     "aliases": [
+      "Kozmo",
+      "Kozmo dot com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jet.com",
+     "aliases": [
+      "Jet",
+      "jet dot com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Egghead.com",
+     "aliases": [
+      "Egghead",
+      "Egghead Software"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Value America",
+     "aliases": [
+      "ValueAmerica",
+      "valueamerica.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cyberian Outpost",
+     "aliases": [
+      "Outpost.com",
+      "cyberianoutpost.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Garden.com",
+     "aliases": [
+      "Garden dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fogdog",
+     "aliases": [
+      "Fogdog Sports",
+      "fogdog.com"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Dot-com bubble",
+     "path": "",
+     "why": "dot-com era companies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct websites",
+     "path": "",
+     "why": "closed sites"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

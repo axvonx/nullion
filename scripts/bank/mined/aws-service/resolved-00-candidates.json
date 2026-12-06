@@ -1,0 +1,292 @@
+{
+ "aws-service": [
+  {
+   "name": "Access Analyzer",
+   "aliases": [
+    "IAM Access Analyzer"
+   ],
+   "judge": "race",
+   "why": "AWS IAM feature-brand service"
+  },
+  {
+   "name": "AppConfig",
+   "aliases": [
+    "AWS AppConfig"
+   ],
+   "judge": "race",
+   "why": "AWS-branded config service"
+  },
+  {
+   "name": "AppFlow",
+   "aliases": [
+    "Amazon AppFlow"
+   ],
+   "judge": "race",
+   "why": "AWS integration service"
+  },
+  {
+   "name": "Application Auto Scaling",
+   "aliases": [
+    "applicationautoscaling"
+   ],
+   "judge": "race",
+   "why": "Separate AWS scaling service"
+  },
+  {
+   "name": "Auto Scaling",
+   "aliases": [
+    "EC2 Auto Scaling",
+    "Amazon EC2 Auto Scaling",
+    "AWS Auto Scaling"
+   ],
+   "judge": "leak",
+   "why": "Named AWS service; merged duplicate"
+  },
+  {
+   "name": "Security Token Service",
+   "aliases": [
+    "STS",
+    "AWS STS"
+   ],
+   "judge": "leak",
+   "why": "AWS-branded identity service"
+  },
+  {
+   "name": "AppFabric",
+   "aliases": [
+    "AWS AppFabric"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS SaaS integration service"
+  },
+  {
+   "name": "Application Discovery Service",
+   "aliases": [
+    "AWS Application Discovery Service"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS migration service"
+  },
+  {
+   "name": "Application Insights",
+   "aliases": [
+    "CloudWatch Application Insights"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly CloudWatch feature"
+  },
+  {
+   "name": "Application Signals",
+   "aliases": [
+    "CloudWatch Application Signals"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Likely CloudWatch feature"
+  },
+  {
+   "name": "Application Cost Profiler",
+   "aliases": [
+    "AWS Application Cost Profiler"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS-branded cost service"
+  },
+  {
+   "name": "B2B Data Interchange",
+   "aliases": [
+    "AWS B2B Data Interchange"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS-branded EDI service"
+  },
+  {
+   "name": "Billing Conductor",
+   "aliases": [
+    "AWS Billing Conductor"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS-branded billing service"
+  },
+  {
+   "name": "Chatbot",
+   "aliases": [
+    "AWS Chatbot"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS Chatbot service"
+  },
+  {
+   "name": "CodeStar",
+   "aliases": [
+    "AWS CodeStar"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired AWS developer service"
+  },
+  {
+   "name": "Comprehend Medical",
+   "aliases": [
+    "Amazon Comprehend Medical"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS-branded ML service"
+  },
+  {
+   "name": "DataBrew",
+   "aliases": [
+    "Glue DataBrew",
+    "AWS Glue DataBrew"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS data prep service"
+  },
+  {
+   "name": "Fraud Detector",
+   "aliases": [
+    "Amazon Fraud Detector"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS-branded ML service"
+  },
+  {
+   "name": "Import/Export",
+   "aliases": [
+    "AWS Import/Export"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired AWS service"
+  },
+  {
+   "name": "Internet Monitor",
+   "aliases": [
+    "CloudWatch Internet Monitor"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS monitoring service"
+  },
+  {
+   "name": "Kinesis Data Analytics",
+   "aliases": [
+    "Amazon Kinesis Data Analytics"
+   ],
+   "judge": "race",
+   "why": "AWS analytics service"
+  },
+  {
+   "name": "Launch Wizard",
+   "aliases": [
+    "AWS Launch Wizard"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS-branded deployment service"
+  },
+  {
+   "name": "HealthImaging",
+   "aliases": [
+    "AWS HealthImaging"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS-branded health service"
+  },
+  {
+   "name": "Q Business",
+   "aliases": [
+    "Amazon Q Business"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS-branded AI assistant"
+  },
+  {
+   "name": "Signer",
+   "aliases": [
+    "AWS Signer"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS code signing service"
+  },
+  {
+   "name": "Verified Permissions",
+   "aliases": [
+    "Amazon Verified Permissions"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS authorization service"
+  },
+  {
+   "name": "Voice ID",
+   "aliases": [
+    "Amazon Connect Voice ID"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS voice authentication service"
+  },
+  {
+   "name": "Fargate",
+   "aliases": [
+    "AWS Fargate"
+   ],
+   "judge": "leak",
+   "why": "Listed container service"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [
+    "Amazon Aurora"
+   ],
+   "judge": "npe",
+   "why": "Well-known AWS database"
+  },
+  {
+   "name": "Artifact",
+   "aliases": [
+    "AWS Artifact"
+   ],
+   "judge": "race",
+   "why": "AWS compliance service"
+  },
+  {
+   "name": "Elastic Transcoder",
+   "aliases": [
+    "Amazon Elastic Transcoder"
+   ],
+   "judge": "heisenbug",
+   "why": "Retired AWS media service"
+  },
+  {
+   "name": "QLDB",
+   "aliases": [
+    "Amazon QLDB",
+    "Quantum Ledger Database"
+   ],
+   "judge": "heisenbug",
+   "why": "Listed AWS database"
+  },
+  {
+   "name": "Snowmobile",
+   "aliases": [
+    "AWS Snowmobile"
+   ],
+   "judge": "heisenbug",
+   "why": "Hardware-backed AWS service"
+  },
+  {
+   "name": "Nova Act",
+   "aliases": [
+    "Amazon Nova Act"
+   ],
+   "judge": "heisenbug",
+   "why": "AWS agent service"
+  },
+  {
+   "name": "DynamoDB Accelerator",
+   "aliases": [
+    "Amazon DynamoDB Accelerator",
+    "DAX"
+   ],
+   "judge": "race",
+   "why": "AWS-branded cache service"
+  }
+ ]
+}

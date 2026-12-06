@@ -1,0 +1,118 @@
+[
+ {
+  "name": "Apple 5.25 Drive",
+  "a": {
+   "name": "Apple 5.25 Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple 5.25 Drive (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple PC 5.25 Drive",
+  "a": {
+   "name": "Apple PC 5.25 Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple PC 5.25\" Drive (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Macintosh External Disk Drive",
+  "a": {
+   "name": "Macintosh External Disk Drive",
+   "aliases": [
+    "Macintosh 800K External Drive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Macintosh External Disk Drive (400K) (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Macintosh Numeric Keypad",
+  "a": {
+   "name": "Macintosh Numeric Keypad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Macintosh Numeric Keypad (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Keyboard",
+  "a": {
+   "name": "Apple Keyboard",
+   "aliases": [
+    "Apple Keyboard with Numeric Keypad"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Keyboard with Numeric Keypad (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xserve",
+  "a": null,
+  "b": {
+   "name": "Xserve",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Xserve Cluster Node (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Xserve RAID",
+  "a": null,
+  "b": {
+   "name": "Xserve RAID",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xserve RAID (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple Modem 1200",
+  "a": null,
+  "b": {
+   "name": "Apple Modem 1200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Modem 1200, 1984 (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Polishing Cloth",
+  "a": null,
+  "b": {
+   "name": "Polishing Cloth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polishing Cloth (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Apple HomeView",
+  "a": null,
+  "b": {
+   "name": "Apple HomeView",
+   "aliases": [
+    "HomeView"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple HomeView (Wikipedia page: Timeline of Apple Inc. products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

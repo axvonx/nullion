@@ -1,0 +1,279 @@
+[
+ {
+  "name": "Space Cadet Pinball",
+  "a": null,
+  "b": {
+   "name": "Space Cadet Pinball",
+   "aliases": [
+    "Full Tilt! Pinball",
+    "3D Pinball for Windows"
+   ],
+   "judge": "race",
+   "evidence": "Full Tilt! Pinball (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mahjong Titans",
+  "a": null,
+  "b": {
+   "name": "Mahjong Titans",
+   "aliases": [
+    "Microsoft Mahjong"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Mahjong (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyperbowl Plus! Edition",
+  "a": null,
+  "b": {
+   "name": "Hyperbowl Plus! Edition",
+   "aliases": [
+    "Hyperbowl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hyperbowl Plus! Edition (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HTML Help",
+  "a": null,
+  "b": {
+   "name": "HTML Help",
+   "aliases": [
+    "hh.exe",
+    "Microsoft Compiled HTML Help"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Compiled HTML Help (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Briefcase",
+  "a": null,
+  "b": {
+   "name": "Briefcase",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Briefcase (Microsoft Windows) (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Direct Cable Connection",
+  "a": null,
+  "b": {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Direct cable connection (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HyperTerminal",
+  "a": null,
+  "b": {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Phone Dialer",
+  "a": null,
+  "b": {
+   "name": "Phone Dialer",
+   "aliases": [
+    "dialer.exe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Backup and Restore",
+  "a": null,
+  "b": {
+   "name": "Backup and Restore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Backup and Restore (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System Restore",
+  "a": null,
+  "b": {
+   "name": "System Restore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "System Restore (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Recovery Console",
+  "a": null,
+  "b": {
+   "name": "Recovery Console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Recovery Console (Wikipedia Category:Windows components (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mshta",
+  "a": null,
+  "b": {
+   "name": "Mshta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mshta (reactos/reactos/base/applications (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Net",
+  "a": {
+   "name": "Net",
+   "aliases": [
+    "Net (command)"
+   ],
+   "judge": "race",
+   "evidence": "Net (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Route",
+  "a": {
+   "name": "Route",
+   "aliases": [
+    "Route (command)"
+   ],
+   "judge": "race",
+   "evidence": "Route (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Finger",
+  "a": {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Finger (protocol) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Comp",
+  "a": {
+   "name": "Comp",
+   "aliases": [
+    "File Compare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Comp (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Convert",
+  "a": {
+   "name": "Convert",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Convert (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Find",
+  "a": {
+   "name": "Find",
+   "aliases": [
+    "Find (Windows)"
+   ],
+   "judge": "race",
+   "evidence": "Find (Windows) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ftype",
+  "a": {
+   "name": "Ftype",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ftype (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tree",
+  "a": {
+   "name": "Tree",
+   "aliases": [
+    "Tree (command)"
+   ],
+   "judge": "race",
+   "evidence": "Tree (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenSSH",
+  "a": {
+   "name": "OpenSSH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenSSH (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Windows Backup",
+  "a": {
+   "name": "Windows Backup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MSN Messenger",
+  "a": null,
+  "b": {
+   "name": "MSN Messenger",
+   "aliases": [
+    "Windows Messenger"
+   ],
+   "judge": "race",
+   "evidence": "MSN Messenger (Wikipedia Category:Windows Live (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "name": "Stockfish",
+  "aliases": [
+   "stockfish chess",
+   "sf"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Komodo",
+  "aliases": [
+   "komodo chess"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Fritz",
+  "aliases": [
+   "fritz chess",
+   "fritz engine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Rybka",
+  "aliases": [
+   "rybka chess"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Houdini",
+  "aliases": [
+   "houdini chess"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Crafty",
+  "aliases": [
+   "crafty chess"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GNU Chess",
+  "aliases": [
+   "gnuchess",
+   "gnu-chess"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fruit",
+  "aliases": [
+   "fruit chess",
+   "fruit 2.1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Shredder",
+  "aliases": [
+   "shredder chess"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hiarcs",
+  "aliases": [
+   "hiarcs chess"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Junior",
+  "aliases": [
+   "deep junior",
+   "junior chess"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Leela Chess Zero",
+  "aliases": [
+   "lc0",
+   "leela",
+   "lczero"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AlphaZero",
+  "aliases": [
+   "alpha zero",
+   "deepmind alphazero"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sargon",
+  "aliases": [
+   "sargon chess"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Deep Blue",
+  "aliases": [
+   "ibm deep blue",
+   "deepblue"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Deep Thought",
+  "aliases": [
+   "deepthought"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Belle",
+  "aliases": [
+   "belle chess",
+   "ken thompson belle"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Deep Fritz",
+  "aliases": [
+   "deepfritz"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TSCP",
+  "aliases": [
+   "tom kerrigan's simple chess program",
+   "simple chess program"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,1115 @@
+## source: ip7z/7zip/CPP/7zip/Archive (dir names)
+Chm
+Common
+Icons
+Iso
+Nsis
+Udf
+## source: libarchive/libarchive/libarchive (file names)
+archive_read_support_format_7zip
+archive_read_support_format_all
+archive_read_support_format_ar
+archive_read_support_format_by_code
+archive_read_support_format_cab
+archive_read_support_format_cpio
+archive_read_support_format_empty
+archive_read_support_format_iso9660
+archive_read_support_format_lha
+archive_read_support_format_mtree
+archive_read_support_format_rar
+archive_read_support_format_rar5
+archive_read_support_format_raw
+archive_read_support_format_tar
+archive_read_support_format_warc
+archive_read_support_format_xar
+archive_read_support_format_zip
+## source: Repology freebsd category archivers (package names)
+archivers/7-zip
+archivers/9e
+archivers/R-cran-brotli
+archivers/R-cran-zip
+archivers/advancecomp
+archivers/amigadepacker
+archivers/ancient
+archivers/apache-commons-compress
+archivers/appscript
+archivers/arc
+archivers/archmerge
+archivers/arj
+archivers/ark
+archivers/arqiver
+archivers/atool
+archivers/bicom
+archivers/brotli
+archivers/bzip
+archivers/bzip2
+archivers/bzip3
+archivers/c-blosc
+archivers/c-blosc2
+archivers/cabextract
+archivers/ccmix
+archivers/cmdpack
+archivers/dact
+archivers/deb2targz
+archivers/deco
+archivers/deutex
+archivers/dpkg
+archivers/draco
+archivers/dzip
+archivers/engrampa
+archivers/extract-xiso
+archivers/fastjar
+archivers/file-roller
+archivers/gcab
+archivers/gcpio
+archivers/gnome-autoar
+archivers/grzip
+archivers/gtar
+archivers/gzip
+archivers/gzip-hpp
+archivers/gzrecover
+archivers/ha
+archivers/hlextract
+archivers/innoextract
+archivers/javatar
+archivers/kf5-karchive
+archivers/kf6-karchive
+archivers/kzip
+archivers/laszip
+archivers/lazperf
+archivers/lbrate
+archivers/lbzip2
+archivers/lcab
+archivers/lha
+archivers/lha-ac
+archivers/lhasa
+archivers/lib1541img
+archivers/libarc
+archivers/libarchive
+archivers/libarchive-qt
+archivers/libcabinet
+archivers/libdeflate
+archivers/libdynamite
+archivers/liblz4
+archivers/liblzxcomp
+archivers/libmspack
+archivers/libpar2
+archivers/libszip
+archivers/libunrar
+archivers/libzip
+archivers/libzippp
+archivers/linux-c7-lz4
+archivers/linux-rl9-lz4
+archivers/lizard
+archivers/lrzip
+archivers/lua-lzlib
+archivers/lua-zlib
+archivers/lxqt-archiver
+archivers/lz4json
+archivers/lzfse
+archivers/lzip
+archivers/lziprecover
+archivers/lzlib
+archivers/lzma
+archivers/lzo2
+archivers/lzop
+archivers/lzsa
+archivers/makeself
+archivers/mar
+archivers/maxcso
+archivers/minizip
+archivers/minizip-ng
+archivers/mscompress
+archivers/mtf
+archivers/nevada-toolset
+archivers/nfpm
+archivers/nomarch
+archivers/nwreckdum
+archivers/ocaml-bz2
+archivers/ocaml-zip
+archivers/openzl
+archivers/opkg-openwrt
+archivers/ouch
+archivers/p5-Archive-Any
+archivers/p5-Archive-Any-Lite
+archivers/p5-Archive-Any-Plugin-Rar
+archivers/p5-Archive-Extract
+archivers/p5-Archive-Extract-Libarchive
+archivers/p5-Archive-Libarchive
+archivers/p5-Archive-Peek
+archivers/p5-Archive-Rar
+archivers/p5-Archive-SimpleExtractor
+archivers/p5-Archive-Tar
+archivers/p5-Archive-Tar-Wrapper
+archivers/p5-Archive-Zip
+archivers/p5-Archive-Zip-SimpleZip
+archivers/p5-Compress-Bzip2
+archivers/p5-Compress-LZ4
+archivers/p5-Compress-LZF
+archivers/p5-Compress-LZO
+archivers/p5-Compress-LZW
+archivers/p5-Compress-Raw-Bzip2
+archivers/p5-Compress-Raw-Lzma
+archivers/p5-Compress-Raw-Zlib
+archivers/p5-Compress-Snappy
+archivers/p5-Compress-Zstd
+archivers/p5-Gzip-Faster
+archivers/p5-IO-Compress
+archivers/p5-IO-Compress-Brotli
+archivers/p5-IO-Compress-Lzf
+archivers/p5-IO-Compress-Lzma
+archivers/p5-IO-Compress-Lzop
+archivers/p5-IO-Zlib
+archivers/p5-Mac-Macbinary
+archivers/p5-POE-Filter-Bzip2
+archivers/p5-POE-Filter-LZF
+archivers/p5-POE-Filter-LZO
+archivers/p5-POE-Filter-LZW
+archivers/p5-POE-Filter-Zlib
+archivers/p5-PerlIO-gzip
+archivers/p5-PerlIO-via-Bzip2
+archivers/packddir
+archivers/par
+archivers/par2cmdline
+archivers/par2cmdline-turbo
+archivers/parchive
+archivers/pbzip2
+archivers/pear-File_Archive
+archivers/pear-Horde_Compress
+archivers/pear-Horde_Compress_Fast
+archivers/pear-Horde_Pack
+archivers/pear-PHP_Archive
+archivers/peazip
+archivers/pecl-lzf
+archivers/pecl-rar
+archivers/pecl-zstd
+archivers/php-brotli
+archivers/php-bzip3
+archivers/php-horde_lz4
+archivers/php-lz4
+archivers/php-snappy
+archivers/php-zstd
+archivers/php82-bz2
+archivers/php82-phar
+archivers/php82-zip
+archivers/php82-zlib
+archivers/php83-bz2
+archivers/php83-phar
+archivers/php83-zip
+archivers/php83-zlib
+archivers/php84-bz2
+archivers/php84-phar
+archivers/php84-zip
+archivers/php84-zlib
+archivers/php85-bz2
+archivers/php85-phar
+archivers/php85-zip
+archivers/php85-zlib
+archivers/php86-bz2
+archivers/php86-phar
+archivers/php86-zip
+archivers/php86-zlib
+archivers/pigz
+archivers/pixz
+archivers/plakar
+archivers/plzip
+archivers/ppmd
+archivers/ppunpack
+archivers/py-acefile
+archivers/py-arpy
+archivers/py-bitshuffle
+archivers/py-blosc
+archivers/py-blosc2
+archivers/py-borgbackup
+archivers/py-brotli
+archivers/py-brotlicffi
+archivers/py-bup
+archivers/py-bz2file
+archivers/py-comicapi
+archivers/py-compressed-rtf
+archivers/py-cramjam
+archivers/py-extractcode
+archivers/py-inflate64
+archivers/py-laszip
+archivers/py-libarchive-c
+archivers/py-lz4
+archivers/py-lzma
+archivers/py-lzstring
+archivers/py-multivolumefile
+archivers/py-patool
+archivers/py-py7zr
+archivers/py-pybcj
+archivers/py-pycdlib
+archivers/py-pyminizip
+archivers/py-pyppmd
+archivers/py-python-lhafile
+archivers/py-python-lzo
+archivers/py-python-rpm-packaging
+archivers/py-pyunpack
+archivers/py-pyzstd
+archivers/py-rarfile
+archivers/py-rcssmin
+archivers/py-rjsmin
+archivers/py-sozipfile
+archivers/py-unrardll
+archivers/py-warctools
+archivers/py-xopen
+archivers/py-zipstream-ng
+archivers/py-zlib-ng
+archivers/py-zopfli
+archivers/py-zstandard
+archivers/py-zstd
+archivers/qpress
+archivers/quazip
+archivers/rar
+archivers/rar-i386
+archivers/rpm2cpio
+archivers/rpm4
+archivers/rubygem-archive-zip
+archivers/rubygem-bzip2-ffi
+archivers/rubygem-bzip2-ruby
+archivers/rubygem-fpm
+archivers/rubygem-libarchive
+archivers/rubygem-minitar
+archivers/rubygem-minitar-cli
+archivers/rubygem-minitar0
+archivers/rubygem-ruby-xz
+archivers/rubygem-rubyzip
+archivers/rubygem-rubyzip-gitlab
+archivers/rubygem-rubyzip13
+archivers/rubygem-rubyzip2
+archivers/rubygem-snappy
+archivers/rvm
+archivers/rzip
+archivers/sectar
+archivers/sharutils
+archivers/smpq
+archivers/snappy
+archivers/snappy-java
+archivers/snzip
+archivers/squsq
+archivers/star
+archivers/stormlib
+archivers/streamvbyte
+archivers/stuffit
+archivers/szip
+archivers/tar-stream-chunker
+archivers/tardy
+archivers/tartest
+archivers/thunar-archive-plugin
+archivers/torrentzip
+archivers/ucl
+archivers/unace
+archivers/unadf
+archivers/unalz
+archivers/unarchiver
+archivers/unarj
+archivers/unarr
+archivers/undms
+archivers/unfoo
+archivers/unhare
+archivers/unlzx
+archivers/unmakeself
+archivers/unmass
+archivers/unpackerr
+archivers/unrar
+archivers/unrar-iconv
+archivers/unrpa
+archivers/unshield
+archivers/unzip
+archivers/unzoo
+archivers/upx
+archivers/urbackup-client
+archivers/urbackup-server
+archivers/v1541commander
+archivers/vbz-compression
+archivers/xarchive
+archivers/xarchiver
+archivers/xdms
+archivers/xmill
+archivers/zchunk
+archivers/zim-tools
+archivers/zip
+archivers/zipper
+archivers/zlib-ng
+archivers/zoo
+archivers/zopfli
+archivers/zpaqfranz
+archivers/zstd
+archivers/zstr
+archivers/zutils
+## source: Repology liguros_develop category app-arch (package names)
+app-arch/7zip
+app-arch/advancecomp
+app-arch/alien
+app-arch/arc
+app-arch/arj
+app-arch/arqiver
+app-arch/asar
+app-arch/atool
+app-arch/brotli
+app-arch/brzip
+app-arch/bsdsfv
+app-arch/bzip2
+app-arch/bzip3
+app-arch/cabextract
+app-arch/cfv
+app-arch/cksfv
+app-arch/clzip
+app-arch/cpio
+app-arch/createrepo_c
+app-arch/csnappy
+app-arch/deb2targz
+app-arch/dpkg
+app-arch/drpm
+app-arch/dtrx
+app-arch/duff
+app-arch/dump
+app-arch/engrampa
+app-arch/file-roller
+app-arch/funzix
+app-arch/fuse-archive
+app-arch/gcab
+app-arch/gnome-autoar
+app-arch/gtk-splitter
+app-arch/gxz
+app-arch/gzip
+app-arch/hardlink
+app-arch/innoextract
+app-arch/lbzip2
+app-arch/lcab
+app-arch/lha
+app-arch/libarchive
+app-arch/libarchive-qt
+app-arch/libdeflate
+app-arch/libpar2
+app-arch/libzim
+app-arch/lrzip
+app-arch/lrzip-next
+app-arch/lunzip
+app-arch/lxqt-archiver
+app-arch/lz4
+app-arch/lz5
+app-arch/lzip
+app-arch/lziprecover
+app-arch/lzlib
+app-arch/lzma
+app-arch/lzop
+app-arch/makeself
+app-arch/microtar
+app-arch/mscompress
+app-arch/mt-st
+app-arch/ncompress
+app-arch/nix-compress
+app-arch/ouch
+app-arch/pack
+app-arch/par2cmdline
+app-arch/par2cmdline-turbo
+app-arch/patool
+app-arch/pax
+app-arch/pbzip2
+app-arch/pdlzip
+app-arch/pdv
+app-arch/pet2tgz
+app-arch/pigz
+app-arch/pixz
+app-arch/plzip
+app-arch/pure-sfv
+app-arch/pxz
+app-arch/qpress
+app-arch/rar
+app-arch/rpm
+app-arch/rpm2targz
+app-arch/rzip
+app-arch/sasquatch
+app-arch/sharutils
+app-arch/snappy
+app-arch/stenc
+app-arch/stormlib
+app-arch/stuffit
+app-arch/tapeutils
+app-arch/tar
+app-arch/tardelta
+app-arch/tarlz
+app-arch/tarsync
+app-arch/torrentzip
+app-arch/unadf
+app-arch/unalz
+app-arch/unar
+app-arch/unp
+app-arch/unrar
+app-arch/unrpa
+app-arch/unshield
+app-arch/unzip
+app-arch/upx
+app-arch/upx-bin
+app-arch/vimball
+app-arch/wimlib
+app-arch/xar
+app-arch/xarchiver
+app-arch/xdms
+app-arch/xz-utils
+app-arch/zarchive
+app-arch/zchunk
+app-arch/zip
+app-arch/zoo
+app-arch/zopfli
+app-arch/zpaq
+app-arch/zpaq-extras
+app-arch/zstd
+## source: Repology openmamba category Applications/Archiving (package names)
+borg
+bzip2
+cabextract
+davfs2
+dump
+encfs
+gzip
+lrzip
+lz4
+lzfse
+lzip
+lzop
+minizip
+minizip2
+ncompress
+p7zip
+pigz
+quazip
+rsnapshot
+snappy
+unar
+unzip
+upx
+xz
+zchunk
+zstd
+## source: Repology cygwin category Archive (package names)
+afio
+ark
+ark5-part
+atool
+brotli
+bsdcat
+bsdcpio
+bsdunzip
+bzip2
+cabextract
+file-roller
+hdf4
+hdf5
+libarchive-devel
+libarchive13
+libbz2-devel
+libbz2_1
+libdeflate-tools
+liblrzip-devel
+liblrzip0
+libzip-tools
+libzzip-devel
+libzzip0.13
+lrzip
+lz4
+lzip
+lziprecover
+lzop
+nautilus-file-roller
+ncompress
+p7zip
+par2
+pbzip2
+pigz
+rsnapshot
+tnef
+unzip
+xarchiver
+xz
+zstd
+zziplib
+## source: Repology os4depot category utility/archive (package names)
+7-zip_with_ui.zip
+7zdec.lha
+aarni.lha
+afa-viewer.lha
+afsex.lha
+amiarc.lha
+amiarc_ell.lha
+amiarc_ita.lha
+amicrypt_lite.lha
+amicryptpro.lha
+arcedit.lha
+avalanche.lha
+avalanche_deu.lha
+avalanche_es.lha
+avalanche_ita.lha
+backitallup.lha
+borpak.lha
+bzip2.lha
+bzip2_jb.lha
+compress.lha
+cranu.lha
+cranu_deu.lha
+cranu_ell.lha
+deark.lha
+doarc.lha
+extract-xiso.lha
+hunpack.lha
+kgb_arch.lha
+lha_4u4a.lha
+lharchiver.lha
+lhx.lha
+lzip.lha
+muiunarc.lha
+nomarch.lha
+nspark.lha
+p7zip.lha
+ppunpack.lha
+qdirgzip.lha
+rarcrack.lha
+readdisk.lha
+rnoarchive.lha
+tcr.lha
+tnef.lha
+uboot_mkimage.lha
+unrar-bin.lha
+unrar-src.lha
+unrar.lha
+unrar_ml.lha
+unshar.lha
+unshield.lha
+untarmeup.lha
+unxwb.lha
+unzip-src.lha
+unzip.lha
+unzip_ai.lha
+viftool.zip
+xad_7z.lha
+xad_ecm.lha
+xad_libarchive.lha
+xad_rar.lha
+xad_xz.lha
+xdms.lha
+xpk_user.lha
+xpkdenc.lha
+xpkl2xz.lha
+xpklz40.lha
+xpklzma.lha
+xpksqsh.lha
+zhxpk.lha
+zip-bin.lha
+zip-src.lha
+zunzip.lha
+## source: Repology t2 category extra/archive (package names)
+cabextract
+duplicity
+gcab
+libarc
+libarchive
+libmspack
+libtar
+libzip
+lua-zlib
+msitools
+par2cmdline
+rpm-sequoia
+t2sz
+unshield
+zipper
+## source: Wikipedia Category:Archive formats (article titles)
+.ipa
+ACE (compressed file format)
+ARC (file format)
+Amiga Disk File
+Apk (file format)
+App (file format)
+Apple Disk Image
+AppleSingle and AppleDouble formats
+Ar (Unix)
+Archive file
+Autopackage
+B1 (file format)
+BagIt
+BinHex
+Blorb
+Boot image
+Bzip2
+Cabinet (file format)
+Deb (file format)
+Direct Access Archive
+Disk Masher System
+Disk image
+EAR (file format)
+Gzip
+HAR (file format)
+IMG (file format)
+IPSW
+JAR (file format)
+KIWI (openSUSE)
+LBR (file format)
+LHA (file format)
+Listaller
+MHTML
+MacBinary
+Media Descriptor File
+Optical disc image
+PDF/A
+PHAR (file format)
+PKPASS
+Pack200
+Parchive
+Partclone
+Partimage
+Partition-Saving
+Qcow
+RAR (file format)
+RPM Package Manager
+SQ (program)
+Self-mounting image
+Shar (file format)
+Snappy (compression)
+Sparse image
+Study Archive
+Tar (computing)
+Terse
+VHD (file format)
+VMDK
+Virtual disk and virtual drive
+WAR (file format)
+WARC (file format)
+Web Archive (file format)
+XAP (file format)
+XPInstall
+Xar (archiver)
+ZIM (file format)
+ZIP (file format)
+Zoo (file format)
+## source: Wikipedia Category:File archivers (article titles)
+Apache Subversion
+Ar (Unix)
+Ark (software)
+Backup-file Format
+BetterZip
+Bzip2
+Compress (software)
+Concurrent Versions System
+Disk Utility
+Dump (Unix)
+Express Zip
+File Roller
+File archiver
+Filzip
+Gzip
+IArchiver
+LHA (file format)
+Libarchive
+Pack (software)
+Pax (command)
+PeaZip
+PowerArchiver
+Shar (file format)
+Source Code Control System
+StuffIt Expander
+TUGZip
+Tar (computing)
+The Unarchiver
+Unrar
+WinRAR
+WinZip
+XAD (software)
+XZ Utils
+Xarchiver
+ZipGenius
+ZipIt
+## source: Wikipedia Category:Data compression software (article titles)
+Apache Subversion
+Ar (Unix)
+Ark (software)
+Audiograbber
+BCJ (algorithm)
+Backup-file Format
+BetterZip
+Bzip2
+CompactGUI
+Compress (software)
+Concurrent Versions System
+Dar (disk archiver)
+Disk Utility
+Double Tools for DoubleSpace
+Dump (Unix)
+Executable compression
+Express Zip
+File Roller
+Filzip
+Gzip
+IArchiver
+LHA (file format)
+LZ4 (compression algorithm)
+LZRW
+Lempel–Ziv–Oberhumer
+Libarchive
+Liblzg
+Libzip
+Lzip
+PAQ
+PNGOUT
+Pack (software)
+Pack200
+Pax (command)
+PeaZip
+Pngcrush
+Rawzor
+Rzip
+SQ (program)
+Shar (file format)
+Snappy (compression)
+Source Code Control System
+StuffIt Expander
+Tar (computing)
+The Unarchiver
+UPX
+Unrar
+V-NOVA
+WMA Convert
+WinZip
+XAD (software)
+XZ Utils
+Xarchiver
+ZipIt
+Zipeg
+Zlib
+Zstd
+## source: Wikipedia Category:Windows compression software (article titles)
+CompactGUI
+Express Zip
+Filzip
+Libzip
+PeaZip
+PowerArchiver
+StuffIt Expander
+TUGZip
+WinRAR
+WinZip
+ZipGenius
+Zipeg
+## source: Wikipedia Category:Unix archivers and compression-related utilities (article titles)
+Apache Subversion
+Ar (Unix)
+Backup-file Format
+Bzip2
+Compress (software)
+Concurrent Versions System
+Dump (Unix)
+Gzip
+Pack (software)
+Pax (command)
+Shar (file format)
+Source Code Control System
+Tar (computing)
+XZ Utils
+## source: Wikipedia Category:Classic Mac OS-only software (article titles)
+3 in Three
+A-10 Attack!
+Amazing Animation
+AmoebArena
+Apple Dylan
+Apple HD SC Setup
+Ares (video game)
+Avara
+BeamWars
+Beethoven's Ninth Symphony CD-ROM
+Bomber (video game)
+Bumbler Bee-Luxe
+Butler SQL
+Cap'n Magneto
+Caper in the Castro
+Citadel of the Dead
+Citadel: Adventure of the Crystal Keep
+Claris Emailer
+Claris Organizer
+Claris Resolve
+Color Dark Castle
+Conflict Catcher
+CricketDraw
+CricketGraph
+Crystal Crazy
+Curse of Dragor
+Cyberdog
+DOCMaker
+Data Access Language
+Data Access Manager
+Disinfectant (software)
+Disk Copy
+Disk First Aid
+Enchanted Scepters
+Escape Velocity (video game)
+Escape Velocity Override
+F/A-18 Hornet 2.0
+Ferazel's Wand
+FreeMIDI
+FreePPP
+FullPaint
+FullWrite Professional
+Gridz
+Hellcats over the Pacific
+Homer (software)
+JPEGView
+Jam Session (software)
+Jasik Debugger
+Jewelbox (video game)
+Kaleidoscope (software)
+Legends of the Lost Realm
+LightningPaint
+Lotus Jazz
+Lunar Rescue (1988 video game)
+M4 (video game)
+MODE32
+MORE (application)
+MS BASIC for Macintosh
+Mac 68k emulator
+Mac Pro Football
+MacAmp
+MacApp
+MacBASIC
+MacDraw
+MacHTTP
+MacPaint
+MacPerspective
+MacPlaymate
+MacProject
+MacTerminal
+MacWWW
+MacWeb
+MacWrite
+Macintosh Programmer's Workshop
+MacsBug
+Make Millions
+Mars Rising
+Microsoft Flight Simulator (1986 video game)
+Microsoft Office 2001
+Microsoft Office 98 Macintosh Edition
+MindWrite
+Minotaur: The Labyrinths of Crete
+MultiFinder
+Nato.0+55+3d
+NetPresenz
+Nightfall (video game)
+Open Music System
+Operation: Desert Storm (video game)
+OrbQuest: The Search For Seven Wards
+PC Exchange
+Pararena
+Pathways into Darkness
+Pax Imperia
+PegLeg (video game)
+PixelPaint
+PlainTalk
+Power Pete
+Prime Target
+QUED/M
+Radical Castle
+Rae Assist
+Ray's Maze
+Red Ryder (software)
+ResEdit
+Robot Battle (Macintosh game)
+Scarab of Ra
+Second Sight (software)
+Sensory Overload (video game)
+ShadowWraith
+SimpleText
+Sky Shadow
+SoundApp
+SoundEdit
+SoundJam MP
+Spacestation Pheta
+StrataVision 3D
+Strategic Conquest
+SuperPaint (Macintosh)
+System Picker
+System's Twilight
+THINK C
+TaskMaker
+Taste (software)
+TeachText
+TextEdit (API)
+The Dungeon Revealed
+Trapeze (spreadsheet program)
+Troubled Souls
+Trust & Betrayal: The Legacy of Siboot
+U-boat (video game)
+UUTool
+WaterRace
+World Builder
+XTND
+## source: Wikipedia page: Comparison of archive formats (list entries)
+Archive formats by purpose
+Archiving only
+File extension(s)
+.a, .ar
+.iso
+.sbx
+Compression only
+.br
+.bz2
+.F, .?XF
+.genozip
+.gz
+.lz
+.lz4
+.lzma
+.lzo
+.rz
+.sfark
+.sz
+.?Q?, .SQ, .QQQ
+.?Z?
+.xz
+.z
+.zst
+.??_
+Archiving and compression
+.s7z
+.aar
+.afa
+.apk
+.arc, .ark
+.arc, .cdx
+.b6z
+.ba
+.bh
+.car
+.cfs
+.dd
+.dgc
+.dmg
+.gca
+.hki
+.ice
+.lzh, .lha
+.partimg
+.paq6, .paq7, .paq8 and variants
+.pim
+.qda
+.sda
+.sen
+.tar.gz, .tgz, .tar.Z, .tar.bz2, .tbz2, .tar.lz, .tlz, .tar.xz, .txz, .tar.zst
+.uc .uc0 .uc2 .ucn .ur2 .ue2
+.uca
+.yz1
+.zip, .zipx
+.zz
+Data recovery
+.ecc
+.ecsbx
+.fec
+.par .par2
+.rev
+Comparison
+Containers and compression
+Format
+Archive (ar)
+Shell Archive (shar and makeself)
+Tape Archive (tar)
+Extended TAR format (pax)
+BagIt
+AFA
+Compact File Set
+Disk Archive (DAR)
+LHA (also LZH)
+ISO image
+WinMount format
+Macintosh Disk Image
+Partition Image (PartImage)
+PAQ Family (Several formats)
+PIM
+Quadruple D
+StuffIt (also SIT)
+StuffIt X (also SITx)
+Windows Image
+Software packaging and distribution
+Debian package (deb)
+Macintosh Installer
+RPM Package Manager (RPM)
+Slackware Package
+Windows Installer (also MSI)
+MSIX
+Java Archive (JAR)
+Google Chrome extension package
+Pacman
+Features
+Archive format
+dump
+ISO 9660 (CD-ROM)
+rpm
+## source: Wikipedia page: Comparison of file archivers (list entries)
+General information
+File archivers
+Archive Manager (File Roller)
+Archive Utility
+Ark
+BetterZip
+Commander One
+Compressed Folders
+Disk ARchiver
+Expander
+Filzip
+iArchiver
+Info-ZIP (Wzip)
+PeaZip
+PowerArchiver
+The Unarchiver
+Terse
+TUGZip
+WinRAR
+WinZip
+XAD (XADMaster.library)
+Xarchiver
+ZipGenius
+Operating system support
+ALZip for Mac
+Archive Manager
+bsdtar/libarchive
+Star
+WinRAR and RAR
+XAD
+Windows
+Archiver features
+Data compression
+Archive format support
+Reading
+Writing
+Uncommon archive format support
+## source: kernel (head nouns: archive, archives, tarball)
+17  list archive
+13  mailing list archive
+4  search archive
+3  EXFAT_ATTR_ARCHIVE
+3  FILE_ATTRIBUTE_ARCHIVE
+3  compressed cpio archive
+3  uncompressed cpio archive
+2  ATTR_ARCHIVE
+2  compressed tarball
+2  bz2 compressed tarball
+2  source tarball
+2  check archive
+2  find archive
+2  kernel archive
+2  org archive
+2  lore archive
+## source: src/cpython (head nouns: archive, archives, tarball)
+3  existing archive
+3  never extract archive
+3  extract archive
+3  creating archive
+3  create archive
+2  writing archive
+2  into archive
+2  compressed archive
+2  within archive
+2  zip-format archive
+2  where archive
+2  tar-format archive
+2  resulting archive
+2  FILE_ATTRIBUTE_ARCHIVE
+## source: src/freebsd (head nouns: archive, archives, tarball)
+## source: src/illumos-gate (head nouns: archive, archives, tarball)

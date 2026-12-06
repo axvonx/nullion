@@ -1,0 +1,225 @@
+{
+ "internet-acronym": [
+  {
+   "name": "LOL",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RTFM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TL;DR",
+   "aliases": [
+    "tldr"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NSFW",
+   "aliases": [
+    "Not safe for work"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "YOLO",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IANAL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HTH",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HAND",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AFAICR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AFAIU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AIUI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ATFQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BBIAB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BTDT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BTDTGTTS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMIIW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CWOT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIAF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GBTW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBTL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IDTS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ITYM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IYDMMA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JFTR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LYLAB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LYLAS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LYSM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ROFLOL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TTYS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TYVM",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TBQH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TTBOMK",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YOYOW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "ZOMG",
+   "aliases": [
+    "ZOMFG"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ASL",
+   "aliases": [
+    "A/S/L"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ALOL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFBSK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ACAB",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "BTDT",
+    "b": "BTDTGTTS",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LYLAB",
+    "b": "LYLAS",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ }
+}

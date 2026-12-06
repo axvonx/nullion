@@ -1,0 +1,4885 @@
+{
+ "arm-instruction": [
+  {
+   "name": "MOV",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ADD",
+   "aliases": [
+    "ADDS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LDR",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "B",
+   "aliases": [
+    "BEQ",
+    "BNE",
+    "BGT",
+    "BLT",
+    "BGE",
+    "BLE"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "CMP",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SUB",
+   "aliases": [
+    "SUBS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "STR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PUSH",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "POP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NOP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RET",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MUL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AND",
+   "aliases": [
+    "ANDS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ORR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EOR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BIC",
+   "aliases": [
+    "BICS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LSL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LSR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ASR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ROR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CBZ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CBNZ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ADR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ADRP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CSEL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BLX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BLR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LDRB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "STRB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LDRH",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "STRH",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MVN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TST",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SVC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LDM",
+   "aliases": [
+    "LDMDA",
+    "LDMDB",
+    "LDMIB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "STM",
+   "aliases": [
+    "STMDA",
+    "STMDB",
+    "STMIB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SDIV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UDIV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MLA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RSB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ADC",
+   "aliases": [
+    "ADCS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SBC",
+   "aliases": [
+    "SBCS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "NEG",
+   "aliases": [
+    "NEGS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SXTB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UXTB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FADD",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FSUB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FMUL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FDIV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FMOV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FSQRT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MOVZ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MOVK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MOVN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MOVT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MOVW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "STP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TEQ",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CMN",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BKPT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WFI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WFE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SEV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SEVL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YIELD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MRS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MSR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DMB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DSB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VMOV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VLDR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VSTR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VMRS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VMSR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ABS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ADDHN",
+   "aliases": [
+    "ADDHN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ADDP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ADDV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AESD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AESE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AESIMC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AESMC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BFI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BFC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BFM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BFXIL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BIF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BIT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BRK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BSL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BXJ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "CCMN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CCMP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CINC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CINV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLREX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CLS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CLZ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CMEQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMGT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMHI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMHS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMLE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMLT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMTST",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CNEG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CNT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRC32B",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRC32H",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRC32W",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRC32X",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRC32CB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRC32CH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRC32CW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CRC32CX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSET",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CSETM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CSINC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CSINV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CSNEG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DBG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCPS1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCPS2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCPS3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRPS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DUP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ERET",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EXT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EXTR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FABD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FABS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FACGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FACGT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FADDP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCCMP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCCMPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCMEQ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCMGE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCMGT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCMLE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCMLT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCMP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FCMPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCSEL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FCVTAS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTAU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTL",
+   "aliases": [
+    "FCVTL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTMS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTMU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTN",
+   "aliases": [
+    "FCVTN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTNS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTNU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTPS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTPU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTXN",
+   "aliases": [
+    "FCVTXN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FCVTZS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FCVTZU",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FMADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMAX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FMAXNM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMAXNMP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMAXNMV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMAXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMAXV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMIN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FMINNM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMINNMP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMINNMV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMINP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMINV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMLA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMLS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMSUB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FMULX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FNEG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FNMADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FNMSUB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FNMUL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRECPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRECPS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRECPX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRINTA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRINTI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRINTM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRINTN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRINTP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRINTX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRINTZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRSQRTE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FRSQRTS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HINT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HLT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HVC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "INS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LD1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LD1R",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LD2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LD2R",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LD3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LD3R",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LD4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LD4R",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDAR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDARB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDARH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDAXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDAXR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDAXRB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDAXRH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDNP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDPSW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDRSB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDRSH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDRSW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDTR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDTRB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDTRH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDTRSB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDTRSH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDTRSW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDUR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDURB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDURH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDURSB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDURSH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDURSW",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDXR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDXRB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDXRH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LSLV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LSRV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASRV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RORV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MADD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MLS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MNEG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MOVI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSUB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MVNI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NGC",
+   "aliases": [
+    "NGCS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NOT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ORN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMUL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMULL",
+   "aliases": [
+    "PMULL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PRFM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PRFUM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RADDHN",
+   "aliases": [
+    "RADDHN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RBIT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REV16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REV32",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REV64",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSHRN",
+   "aliases": [
+    "RSHRN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSUBHN",
+   "aliases": [
+    "RSUBHN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SABA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SABAL",
+   "aliases": [
+    "SABAL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SABD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SABDL",
+   "aliases": [
+    "SABDL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SADALP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SADDL",
+   "aliases": [
+    "SADDL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SADDLP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SADDLV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SADDW",
+   "aliases": [
+    "SADDW2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SBFIZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SBFM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SBFX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCVTF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SHA1C",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA1H",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA1M",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA1P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA1SU0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA1SU1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA256H",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA256H2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA256SU0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA256SU1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHLL",
+   "aliases": [
+    "SHLL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHRN",
+   "aliases": [
+    "SHRN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHSUB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SLI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMADDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMAXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMAXV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMC",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SMIN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMINP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMINV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMLAL",
+   "aliases": [
+    "SMLAL2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SMLSL",
+   "aliases": [
+    "SMLSL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMNEGL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMOV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMSUBL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMULH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SMULL",
+   "aliases": [
+    "SMULL2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SQABS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQDMLAL",
+   "aliases": [
+    "SQDMLAL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQDMLSL",
+   "aliases": [
+    "SQDMLSL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQDMULH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQDMULL",
+   "aliases": [
+    "SQDMULL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQNEG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQRDMULH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQRSHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQRSHRN",
+   "aliases": [
+    "SQRSHRN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQRSHRUN",
+   "aliases": [
+    "SQRSHRUN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQSHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQSHLU",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQSHRN",
+   "aliases": [
+    "SQSHRN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQSHRUN",
+   "aliases": [
+    "SQSHRUN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQSUB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQXTN",
+   "aliases": [
+    "SQXTN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SQXTUN",
+   "aliases": [
+    "SQXTUN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRHADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRSHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRSHR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRSRA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSHLL",
+   "aliases": [
+    "SSHLL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSHR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSRA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSUBL",
+   "aliases": [
+    "SSUBL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSUBW",
+   "aliases": [
+    "SSUBW2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ST1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ST2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ST3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ST4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STLR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STLRB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STLRH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STLXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STLXR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STLXRB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STLXRH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STNP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STTR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STTRB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STTRH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STUR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STURB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STURH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STXR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STXRB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STXRH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SUBHN",
+   "aliases": [
+    "SUBHN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SUQADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SXTH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SXTL",
+   "aliases": [
+    "SXTL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SXTW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SYS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SYSL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TBL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TBNZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TBX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TBZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TLBI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRN1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRN2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UABA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UABAL",
+   "aliases": [
+    "UABAL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UABD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UABDL",
+   "aliases": [
+    "UABDL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UADALP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UADDL",
+   "aliases": [
+    "UADDL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UADDLP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UADDLV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UADDW",
+   "aliases": [
+    "UADDW2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UBFIZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UBFM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UBFX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UCVTF",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UHADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UHSUB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMADDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMAXP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMAXV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMIN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMINP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMINV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMLAL",
+   "aliases": [
+    "UMLAL2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UMLSL",
+   "aliases": [
+    "UMLSL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMNEGL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMOV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMSUBL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMULH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UMULL",
+   "aliases": [
+    "UMULL2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UQADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQRSHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQRSHRN",
+   "aliases": [
+    "UQRSHRN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQSHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQSHRN",
+   "aliases": [
+    "UQSHRN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQSUB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQXTN",
+   "aliases": [
+    "UQXTN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URECPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URHADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URSHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URSHR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URSQRTE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URSRA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USHL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USHLL",
+   "aliases": [
+    "USHLL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USHR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USQADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USRA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USUBL",
+   "aliases": [
+    "USUBL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USUBW",
+   "aliases": [
+    "USUBW2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UXTH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UXTL",
+   "aliases": [
+    "UXTL2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UZP1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UZP2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XTN",
+   "aliases": [
+    "XTN2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZIP1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZIP2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDRBT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDRD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDREX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LDREXB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDREXD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDREXH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDRHT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDRSBT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDRSHT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LDRT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PKHBT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PKHTB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PLI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QADD16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QADD8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QASX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QDADD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QDSUB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QSAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QSUB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QSUB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QSUB8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REVSH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RRX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RSC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SADD16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SADD8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SASX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SEL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SETEND",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHADD16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHADD8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHASX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHSAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHSUB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHSUB8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMLABB",
+   "aliases": [
+    "SMLABT",
+    "SMLATB",
+    "SMLATT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMLAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMLALBB",
+   "aliases": [
+    "SMLALBT",
+    "SMLALTB",
+    "SMLALTT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMLALD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMLAWB",
+   "aliases": [
+    "SMLAWT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMLSD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMLSLD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMMLA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMMLS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMMUL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMUAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMULBB",
+   "aliases": [
+    "SMULBT",
+    "SMULTB",
+    "SMULTT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMULWB",
+   "aliases": [
+    "SMULWT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMUSD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSAT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSAT16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSUB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SSUB8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STRBT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STRD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STREX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STREXB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STREXD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STREXH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STRHT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STRT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SWP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SXTAB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SXTAB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SXTAH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SXTB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UADD16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UADD8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UASX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UHADD16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UHADD8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UHASX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UHSAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UHSUB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UHSUB8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UMAAL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQADD16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQADD8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQASX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQSAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQSUB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UQSUB8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USAD8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USADA8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USAT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USAT16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USUB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USUB8",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UXTAB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UXTAB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UXTAH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UXTB16",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "LDRB",
+    "b": "LDRBT",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STRB",
+    "b": "STRBT",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDRH",
+    "b": "LDRHT",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STRH",
+    "b": "STRHT",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SXTB",
+    "b": "SXTB16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UXTB",
+    "b": "UXTB16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FADD",
+    "b": "FADDP",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMUL",
+    "b": "FMULX",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32B",
+    "b": "CRC32H",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32B",
+    "b": "CRC32W",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32B",
+    "b": "CRC32X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32B",
+    "b": "CRC32CB",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32B",
+    "b": "CRC32CH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32B",
+    "b": "CRC32CW",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32B",
+    "b": "CRC32CX",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32H",
+    "b": "CRC32W",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32H",
+    "b": "CRC32X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32H",
+    "b": "CRC32CB",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32H",
+    "b": "CRC32CH",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32H",
+    "b": "CRC32CW",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32H",
+    "b": "CRC32CX",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32W",
+    "b": "CRC32X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32W",
+    "b": "CRC32CB",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32W",
+    "b": "CRC32CH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32W",
+    "b": "CRC32CW",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32W",
+    "b": "CRC32CX",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32X",
+    "b": "CRC32CB",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32X",
+    "b": "CRC32CH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32X",
+    "b": "CRC32CW",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32X",
+    "b": "CRC32CX",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32CB",
+    "b": "CRC32CH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32CB",
+    "b": "CRC32CW",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32CB",
+    "b": "CRC32CX",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32CH",
+    "b": "CRC32CW",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CRC32CH",
+    "b": "CRC32CX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "CRC32CW",
+    "b": "CRC32CX",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CSET",
+    "b": "CSETM",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CSINC",
+    "b": "CSINV",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FACGE",
+    "b": "FACGT",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCCMP",
+    "b": "FCCMPE",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCMGE",
+    "b": "FCMGT",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCMLE",
+    "b": "FCMLT",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCMP",
+    "b": "FCMPE",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTAS",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTAU",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTMS",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTMU",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTN",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTNS",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTNU",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTPS",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTPU",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTXN",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTZS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVT",
+    "b": "FCVTZU",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVTAS",
+    "b": "FCVTAU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTAS",
+    "b": "FCVTMS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTAS",
+    "b": "FCVTNS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTAS",
+    "b": "FCVTPS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTAS",
+    "b": "FCVTZS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTAU",
+    "b": "FCVTMU",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTAU",
+    "b": "FCVTNU",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTAU",
+    "b": "FCVTPU",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTAU",
+    "b": "FCVTZU",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTL",
+    "b": "FCVTN",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTL",
+    "b": "FCVTXN",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVTMS",
+    "b": "FCVTMU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTMS",
+    "b": "FCVTNS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTMS",
+    "b": "FCVTPS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTMS",
+    "b": "FCVTZS",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTMU",
+    "b": "FCVTNU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTMU",
+    "b": "FCVTPU",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTMU",
+    "b": "FCVTZU",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTN",
+    "b": "FCVTNS",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVTN",
+    "b": "FCVTNU",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVTN",
+    "b": "FCVTXN",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FCVTNS",
+    "b": "FCVTNU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTNS",
+    "b": "FCVTPS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTNS",
+    "b": "FCVTXN",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTNS",
+    "b": "FCVTZS",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTNU",
+    "b": "FCVTPU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTNU",
+    "b": "FCVTXN",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTNU",
+    "b": "FCVTZU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTPS",
+    "b": "FCVTPU",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTPS",
+    "b": "FCVTZS",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTPU",
+    "b": "FCVTZU",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FCVTZS",
+    "b": "FCVTZU",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMAX",
+    "b": "FMAXNM",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMAX",
+    "b": "FMAXNMP",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMAX",
+    "b": "FMAXNMV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMAX",
+    "b": "FMAXP",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMAX",
+    "b": "FMAXV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMAXNM",
+    "b": "FMAXNMP",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMAXNM",
+    "b": "FMAXNMV",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMAXNMP",
+    "b": "FMAXNMV",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMAXNMP",
+    "b": "FMAXP",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMAXNMV",
+    "b": "FMAXV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMAXP",
+    "b": "FMAXV",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMIN",
+    "b": "FMINNM",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMIN",
+    "b": "FMINNMP",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMIN",
+    "b": "FMINNMV",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FMIN",
+    "b": "FMINP",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMIN",
+    "b": "FMINV",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMINNM",
+    "b": "FMINNMP",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMINNM",
+    "b": "FMINNMV",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMINNMP",
+    "b": "FMINNMV",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMINNMP",
+    "b": "FMINP",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMINNMV",
+    "b": "FMINV",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FMINP",
+    "b": "FMINV",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRECPE",
+    "b": "FRECPS",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FRECPE",
+    "b": "FRECPX",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FRECPS",
+    "b": "FRECPX",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FRINTA",
+    "b": "FRINTI",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FRINTA",
+    "b": "FRINTM",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTA",
+    "b": "FRINTN",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTA",
+    "b": "FRINTP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTA",
+    "b": "FRINTX",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FRINTA",
+    "b": "FRINTZ",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTI",
+    "b": "FRINTM",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTI",
+    "b": "FRINTN",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTI",
+    "b": "FRINTP",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTI",
+    "b": "FRINTX",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FRINTI",
+    "b": "FRINTZ",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTM",
+    "b": "FRINTN",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTM",
+    "b": "FRINTP",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTM",
+    "b": "FRINTX",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTM",
+    "b": "FRINTZ",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTN",
+    "b": "FRINTP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTN",
+    "b": "FRINTX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FRINTN",
+    "b": "FRINTZ",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTP",
+    "b": "FRINTX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FRINTP",
+    "b": "FRINTZ",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRINTX",
+    "b": "FRINTZ",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FRSQRTE",
+    "b": "FRSQRTS",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDAR",
+    "b": "LDARB",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDAR",
+    "b": "LDARH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDARB",
+    "b": "LDARH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDAXP",
+    "b": "LDAXR",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDAXR",
+    "b": "LDAXRB",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDAXR",
+    "b": "LDAXRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDAXRB",
+    "b": "LDAXRH",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDRSB",
+    "b": "LDRSH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDRSB",
+    "b": "LDRSW",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDRSB",
+    "b": "LDRSBT",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDRSH",
+    "b": "LDRSW",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDRSH",
+    "b": "LDRSHT",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDTR",
+    "b": "LDTRB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDTR",
+    "b": "LDTRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDTR",
+    "b": "LDTRSB",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDTR",
+    "b": "LDTRSH",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDTR",
+    "b": "LDTRSW",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDTRB",
+    "b": "LDTRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDTRB",
+    "b": "LDTRSB",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDTRH",
+    "b": "LDTRSH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDTRSB",
+    "b": "LDTRSH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDTRSB",
+    "b": "LDTRSW",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDTRSH",
+    "b": "LDTRSW",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDUR",
+    "b": "LDURB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDUR",
+    "b": "LDURH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDUR",
+    "b": "LDURSB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDUR",
+    "b": "LDURSH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDUR",
+    "b": "LDURSW",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDURB",
+    "b": "LDURH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDURB",
+    "b": "LDURSB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDURH",
+    "b": "LDURSH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDURSB",
+    "b": "LDURSH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDURSB",
+    "b": "LDURSW",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDURSH",
+    "b": "LDURSW",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDXR",
+    "b": "LDXRB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDXR",
+    "b": "LDXRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDXRB",
+    "b": "LDXRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PMUL",
+    "b": "PMULL",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SABA",
+    "b": "SABAL",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SABD",
+    "b": "SABDL",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SADDL",
+    "b": "SADDLP",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SADDL",
+    "b": "SADDLV",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SADDL",
+    "b": "SADDW",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SADDL",
+    "b": "SADD8",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SADDLP",
+    "b": "SADDLV",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SADDW",
+    "b": "SADD8",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA1C",
+    "b": "SHA1H",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHA1C",
+    "b": "SHA1M",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHA1C",
+    "b": "SHA1P",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHA1H",
+    "b": "SHA1M",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHA1H",
+    "b": "SHA1P",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHA1M",
+    "b": "SHA1P",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHA256H",
+    "b": "SHA256H2",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHA256H",
+    "b": "SHA256SU0",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHA256H",
+    "b": "SHA256SU1",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SHADD",
+    "b": "SHADD16",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHADD",
+    "b": "SHADD8",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHSUB",
+    "b": "SHSUB16",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHSUB",
+    "b": "SHSUB8",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SMAX",
+    "b": "SMAXP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMAX",
+    "b": "SMAXV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMAXP",
+    "b": "SMAXV",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMIN",
+    "b": "SMINP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMIN",
+    "b": "SMINV",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMINP",
+    "b": "SMINV",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMLAL",
+    "b": "SMLAD",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMLAL",
+    "b": "SMLALBB",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMLAL",
+    "b": "SMLALD",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SMLSL",
+    "b": "SMLSD",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SMLSL",
+    "b": "SMLSLD",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SMULH",
+    "b": "SMULL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQDMLAL",
+    "b": "SQDMLSL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQDMLAL",
+    "b": "SQDMULL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SQDMLSL",
+    "b": "SQDMULL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQDMULH",
+    "b": "SQDMULL",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SQRSHL",
+    "b": "SQRSHRN",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQRSHRN",
+    "b": "SQRSHRUN",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SQSHL",
+    "b": "SQSHLU",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SQSHLU",
+    "b": "SQSHRUN",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SQSHRN",
+    "b": "SQSHRUN",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SQXTN",
+    "b": "SQXTUN",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SRSHL",
+    "b": "SRSHR",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SSHL",
+    "b": "SSHLL",
+    "score": 1.17,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SSUBL",
+    "b": "SSUBW",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SSUBL",
+    "b": "SSUB8",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SSUBW",
+    "b": "SSUB8",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STLR",
+    "b": "STLRB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STLR",
+    "b": "STLRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STLRB",
+    "b": "STLRH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STLXP",
+    "b": "STLXR",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STLXR",
+    "b": "STLXRB",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STLXR",
+    "b": "STLXRH",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STLXRB",
+    "b": "STLXRH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STTR",
+    "b": "STTRB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STTR",
+    "b": "STTRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STTRB",
+    "b": "STTRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STUR",
+    "b": "STURB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STUR",
+    "b": "STURH",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STURB",
+    "b": "STURH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STXR",
+    "b": "STXRB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STXR",
+    "b": "STXRH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STXRB",
+    "b": "STXRH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UABA",
+    "b": "UABAL",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UABD",
+    "b": "UABDL",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UADDL",
+    "b": "UADDLP",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UADDL",
+    "b": "UADDLV",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UADDL",
+    "b": "UADDW",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UADDL",
+    "b": "UADD8",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UADDLP",
+    "b": "UADDLV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UADDW",
+    "b": "UADD8",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UHADD",
+    "b": "UHADD16",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UHADD",
+    "b": "UHADD8",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UHSUB",
+    "b": "UHSUB16",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UHSUB",
+    "b": "UHSUB8",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UMAX",
+    "b": "UMAXP",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UMAX",
+    "b": "UMAXV",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UMAXP",
+    "b": "UMAXV",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UMIN",
+    "b": "UMINP",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UMIN",
+    "b": "UMINV",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UMINP",
+    "b": "UMINV",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UMULH",
+    "b": "UMULL",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UQADD",
+    "b": "UQADD16",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UQADD",
+    "b": "UQADD8",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UQRSHL",
+    "b": "UQRSHRN",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UQSUB",
+    "b": "UQSUB16",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UQSUB",
+    "b": "UQSUB8",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "URSHL",
+    "b": "URSHR",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USHL",
+    "b": "USHLL",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "USUBL",
+    "b": "USUBW",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "USUBL",
+    "b": "USUB8",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USUBW",
+    "b": "USUB8",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDREX",
+    "b": "LDREXB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDREX",
+    "b": "LDREXD",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDREX",
+    "b": "LDREXH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDREXB",
+    "b": "LDREXD",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDREXB",
+    "b": "LDREXH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LDREXD",
+    "b": "LDREXH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDRSBT",
+    "b": "LDRSHT",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QADD",
+    "b": "QADD16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QADD",
+    "b": "QADD8",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QSUB",
+    "b": "QSUB16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "QSUB",
+    "b": "QSUB8",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMLABB",
+    "b": "SMLALBB",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMLABB",
+    "b": "SMLAWB",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMLAD",
+    "b": "SMLALD",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SMLALBB",
+    "b": "SMLALD",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMLALBB",
+    "b": "SMLAWB",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMLSD",
+    "b": "SMLSLD",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMMLA",
+    "b": "SMMLS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMULBB",
+    "b": "SMULWB",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SSAT",
+    "b": "SSAT16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STREX",
+    "b": "STREXB",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STREX",
+    "b": "STREXD",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STREX",
+    "b": "STREXH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STREXB",
+    "b": "STREXD",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "STREXB",
+    "b": "STREXH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "STREXD",
+    "b": "STREXH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SXTAB",
+    "b": "SXTAB16",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SXTAB",
+    "b": "SXTAH",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "USAD8",
+    "b": "USADA8",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "USAT",
+    "b": "USAT16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UXTAB",
+    "b": "UXTAB16",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UXTAB",
+    "b": "UXTAH",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "arm-instruction": [
+   "ARM",
+   "AArch64",
+   "Thumb",
+   "assembly",
+   "instruction"
+  ]
+ }
+}

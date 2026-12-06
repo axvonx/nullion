@@ -1,0 +1,698 @@
+{
+ "pda": [
+  {
+   "name": "PalmPilot",
+   "aliases": [
+    "Palm Pilot",
+    "PalmPilot Professional",
+    "Pilot 1000",
+    "Pilot 5000"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PalmPilot (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm III",
+   "aliases": [
+    "Palm IIIc",
+    "Palm IIIe",
+    "Palm IIIx",
+    "Palm IIIxe"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Palm III (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm V",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Palm V (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm VII",
+   "aliases": [
+    "Palm VIIx"
+   ],
+   "judge": "leak",
+   "evidence": "Palm VII (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm m100",
+   "aliases": [
+    "Palm m100 series"
+   ],
+   "judge": "leak",
+   "evidence": "Palm m100 series (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm m500",
+   "aliases": [
+    "Palm m500 series"
+   ],
+   "judge": "leak",
+   "evidence": "Palm m500 series (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm i705",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Palm i705 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm Tungsten",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Palm Tungsten (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm TX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Palm TX (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm LifeDrive",
+   "aliases": [
+    "LifeDrive"
+   ],
+   "judge": "leak",
+   "evidence": "LifeDrive (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm Zire",
+   "aliases": [
+    "Zire Handheld",
+    "Zire 31",
+    "Zire 72"
+   ],
+   "judge": "leak",
+   "evidence": "Zire 31 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Palm Treo",
+   "aliases": [
+    "Treo 90",
+    "Treo 180",
+    "Treo 600",
+    "Treo 650",
+    "Treo 680",
+    "Treo 700p",
+    "Treo 700w",
+    "Treo 700wx",
+    "Treo 750",
+    "Treo 755p"
+   ],
+   "judge": "leak",
+   "evidence": "Treo 180 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Apple Newton",
+   "aliases": [
+    "MessagePad",
+    "Newton MessagePad"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple Newton (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Atari Portfolio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Atari Portfolio (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "HP 200LX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP 200LX (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "HP 95LX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP 95LX (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "HP 300LX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP 300LX (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "HP 620LX",
+   "aliases": [
+    "HP 660LX"
+   ],
+   "judge": "race",
+   "evidence": "HP 620LX (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "HP Jornada",
+   "aliases": [
+    "HP Jornada 560 series"
+   ],
+   "judge": "npe",
+   "evidence": "HP Jornada (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "iPAQ",
+   "aliases": [
+    "HP iPAQ",
+    "Compaq iPAQ"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IPAQ (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Fujitsu Siemens Pocket LOOX",
+   "aliases": [
+    "Pocket LOOX"
+   ],
+   "judge": "race",
+   "evidence": "Pocket LOOX (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Casio Cassiopeia",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Casio Cassiopeia (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Casio BE-300",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Casio BE-300 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Dell Axim",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dell Axim (Wikipedia Category:Windows Mobile Classic devices (article titles))"
+  },
+  {
+   "name": "Sony Clié",
+   "aliases": [
+    "CLIÉ",
+    "Sony CLIÉ NX Series",
+    "Sony CLIÉ NR Series",
+    "Sony CLIÉ TJ Series",
+    "Sony CLIÉ UX Series",
+    "Sony CLIÉ PEG-N760C",
+    "Sony CLIÉ PEG-NZ90",
+    "Sony CLIÉ PEG-SJ22",
+    "Sony CLIÉ PEG-SJ33",
+    "Sony CLIÉ PEG-SL10",
+    "Sony CLIÉ PEG-TG50",
+    "Sony CLIÉ PEG-TH55",
+    "Sony CLIÉ PEG-VZ90"
+   ],
+   "judge": "leak",
+   "evidence": "CLIÉ (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Handspring Visor",
+   "aliases": [
+    "Visor"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Psion Organiser",
+   "aliases": [
+    "Psion Organizer"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Psion Organiser (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Psion Series 3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Psion Series 3 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Psion Series 5",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Psion Series 5 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Psion Series 7",
+   "aliases": [
+    "Psion netBook"
+   ],
+   "judge": "race",
+   "evidence": "Psion Series 7 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Psion Revo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Psion Revo (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Psion Siena",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Psion Siena (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Psion Teklogix Workabout",
+   "aliases": [
+    "Workabout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sharp Zaurus",
+   "aliases": [
+    "Zaurus"
+   ],
+   "judge": "npe",
+   "evidence": "OpenZaurus (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Sharp Wizard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sharp Wizard (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Sharp PC-1500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sharp Pocket Viewer",
+   "aliases": [
+    "Pocket Viewer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pocket Viewer (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "EO Personal Communicator",
+   "aliases": [
+    "EO 440",
+    "EO 880"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EO Personal Communicator (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Motorola Envoy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motorola Envoy (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Motorola Marco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motorola Marco (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Motorola Zoomer",
+   "aliases": [
+    "Zoomer"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Amstrad PenPad",
+   "aliases": [
+    "PenPad"
+   ],
+   "judge": "race",
+   "evidence": "PenPad (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Sony Magic Link",
+   "aliases": [
+    "Magic Link"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magic Link (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "IBM Simon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IBM Simon (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "IBM WorkPad",
+   "aliases": [
+    "IBM WorkPad Z50"
+   ],
+   "judge": "race",
+   "evidence": "IBM WorkPad (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "IBM PalmTop PC 110",
+   "aliases": [
+    "IBM Palm Top PC 110"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Palm Top PC 110 (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "Philips Nino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Philips Nino (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Philips Velo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Philips Velo (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Vadem Clio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vadem Clio (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Compaq C series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compaq C series (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Agenda VR3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Agenda VR3 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Texas Instruments Avigo",
+   "aliases": [
+    "Avigo 10"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avigo 10 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Franklin eBookMan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Franklin eBookMan (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Garmin iQue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Garmin iQue (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "HandEra",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HandEra (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Itsy Pocket Computer",
+   "aliases": [
+    "Itsy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Itsy Pocket Computer (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "REX 5000",
+   "aliases": [
+    "REX 6000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "REX 5000 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Ruputer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ruputer (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Tapwave Zodiac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tapwave Zodiac (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Yopy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yopy (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Fossil Wrist PDA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fossil Wrist PDA (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Cybiko",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cybiko (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Ben NanoNote",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ben NanoNote (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Archos PMA400",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Archos PMA400 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Osaris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Osaris (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Gemini PDA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gemini PDA (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Zeos Pocket PC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zeos Pocket PC (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "Poqet PC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Poqet PC (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "Canon X-07",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Canon X-07 (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "Casio PB-1000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio PB-1000 (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "Tandy Pocket Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tandy Pocket Computer (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "Husky",
+   "aliases": [
+    "Husky (computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Husky (computer) (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "OpenPandora",
+   "aliases": [
+    "Pandora (computer)"
+   ],
+   "judge": "race",
+   "evidence": "Pandora (computer) (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "uConsole",
+   "aliases": [
+    "UConsole",
+    "ClockworkPi uConsole"
+   ],
+   "judge": "race",
+   "evidence": "UConsole (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  {
+   "name": "Toshiba Libretto",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Toshiba Dynapocket",
+   "aliases": [
+    "Toshiba Dynapocket IS02"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Toshiba Dynapocket IS02 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "NEC MobilePro",
+   "aliases": [
+    "MobilePro"
+   ],
+   "judge": "race",
+   "evidence": "MobilePro (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Mio P550",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mio P550 (Wikipedia Category:Windows Mobile Classic devices (article titles))"
+  },
+  {
+   "name": "Asus P535",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asus P535 (Wikipedia Category:Windows Mobile Classic devices (article titles))"
+  },
+  {
+   "name": "Acer n series",
+   "aliases": [
+    "Acer N series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Acer N series (Wikipedia Category:Windows Mobile Classic devices (article titles))"
+  },
+  {
+   "name": "Acer Tempo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acer Tempo (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "O2 XDA",
+   "aliases": [
+    "O2 Xda",
+    "XDA",
+    "XDA Flame"
+   ],
+   "judge": "leak",
+   "evidence": "O2 Xda (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  {
+   "name": "HTC Universal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HTC Universal (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  {
+   "name": "HTC Wizard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HTC Wizard (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  {
+   "name": "HTC Magician",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HTC Magician (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  {
+   "name": "HTC Blue Angel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Blue Angel (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "HTC TyTN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HTC TyTN (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  {
+   "name": "HTC Prophet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Prophet (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  {
+   "name": "HTC Apache",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTC Apache (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  {
+   "name": "Ericsson R380",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ericsson R380 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Nokia Communicator",
+   "aliases": [
+    "Nokia 9210 Communicator",
+    "Nokia 9300",
+    "Nokia 9500 Communicator"
+   ],
+   "judge": "leak",
+   "evidence": "Nokia 9210 Communicator (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Sony Ericsson P800",
+   "aliases": [
+    "Sony Ericsson P900",
+    "Sony Ericsson P910"
+   ],
+   "judge": "race",
+   "evidence": "Sony Ericsson P800 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "Samsung SPH-i300",
+   "aliases": [
+    "Samsung SPH-i500"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Samsung SPH-i300 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  {
+   "name": "T-Mobile Sidekick",
+   "aliases": [
+    "Danger Hiptop",
+    "Hiptop",
+    "Sidekick"
+   ],
+   "judge": "leak",
+   "evidence": "T-Mobile Sidekick (Wikipedia Category:Personal digital assistants (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Atari Portfolio",
+  "Psion Series 5",
+  "HP 200LX"
+ ],
+ "bitflip_candidates": [
+  "EO Personal Communicator",
+  "Itsy Pocket Computer",
+  "Vadem Clio"
+ ]
+}

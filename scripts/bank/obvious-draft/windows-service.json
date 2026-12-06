@@ -1,0 +1,164 @@
+[
+ {
+  "name": "Remote Procedure Call (RPC)",
+  "aliases": [
+   "RPC",
+   "RpcSs",
+   "Remote Procedure Call"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Task Scheduler",
+  "aliases": [
+   "Schedule",
+   "Scheduler",
+   "Task Scheduler service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Management Instrumentation",
+  "aliases": [
+   "WMI",
+   "Winmgmt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Event Log",
+  "aliases": [
+   "Windows Event Log",
+   "eventlog"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Plug and Play",
+  "aliases": [
+   "PnP",
+   "PlugPlay"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DHCP Client",
+  "aliases": [
+   "Dhcp",
+   "DHCP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DNS Client",
+  "aliases": [
+   "Dnscache",
+   "DNS Cache"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Firewall",
+  "aliases": [
+   "Windows Defender Firewall",
+   "mpssvc",
+   "Firewall"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Remote Registry",
+  "aliases": [
+   "RemoteRegistry"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "World Wide Web Publishing Service",
+  "aliases": [
+   "W3SVC",
+   "IIS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Remote Desktop Services",
+  "aliases": [
+   "TermService",
+   "Terminal Services",
+   "RDP service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cryptographic Services",
+  "aliases": [
+   "CryptSvc",
+   "Crypto Services"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Defender",
+  "aliases": [
+   "Microsoft Defender Antivirus Service",
+   "WinDefend",
+   "Defender"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Print Spooler",
+  "aliases": [
+   "Spooler",
+   "Printer Spooler"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows Update",
+  "aliases": [
+   "wuauserv",
+   "Automatic Updates"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BITS",
+  "aliases": [
+   "Background Intelligent Transfer Service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Time",
+  "aliases": [
+   "W32Time",
+   "Windows Time Service"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SysMain",
+  "aliases": [
+   "Superfetch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Search",
+  "aliases": [
+   "WSearch",
+   "Windows Search service"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Audio",
+  "aliases": [
+   "Audiosrv",
+   "Audio service"
+  ],
+  "tier": "npe"
+ }
+]

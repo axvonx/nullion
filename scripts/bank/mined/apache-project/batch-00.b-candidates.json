@@ -1,0 +1,869 @@
+{
+ "apache-project": [
+  {
+   "name": "HTTP Server",
+   "aliases": [
+    "httpd",
+    "Apache web server",
+    "Apache HTTP Server"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apache HTTP Server (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Tomcat",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apache Tomcat (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Kafka",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apache Kafka (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Spark",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apache Spark (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Hadoop",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apache Hadoop (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Maven",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Maven (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Cassandra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Cassandra (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Lucene",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Lucene (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Solr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Solr (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Subversion",
+   "aliases": [
+    "SVN"
+   ],
+   "judge": "npe",
+   "evidence": "Apache Subversion (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Ant",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Ant (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "OpenOffice",
+   "aliases": [
+    "OpenOffice.org"
+   ],
+   "judge": "npe",
+   "evidence": "Apache OpenOffice (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Groovy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Groovy (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "NetBeans",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NetBeans (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Log4j",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Log4j (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Cordova",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apache Cordova (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Airflow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Airflow (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Flink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Flink (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Camel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Camel (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "ActiveMQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache ActiveMQ (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Struts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Struts (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "HBase",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache HBase (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Beam",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Beam (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Storm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Storm (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "ZooKeeper",
+   "aliases": [
+    "Zookeeper",
+    "Zoo Keeper"
+   ],
+   "judge": "leak",
+   "evidence": "Apache ZooKeeper (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Thrift",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Thrift (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Avro",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Avro (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Parquet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Parquet (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Superset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Superset (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Velocity (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Wicket",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Wicket (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Ignite",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Ignite (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Tika",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Tika (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "JMeter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache JMeter (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "CouchDB",
+   "aliases": [
+    "Couch DB"
+   ],
+   "judge": "leak",
+   "evidence": "Apache CouchDB (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Commons",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Commons (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Derby",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Derby (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Mesos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Mesos (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Pig",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Pig (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Hive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Hive (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "CloudStack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache CloudStack (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "SpamAssassin",
+   "aliases": [
+    "Spam Assassin"
+   ],
+   "judge": "leak",
+   "evidence": "Apache SpamAssassin (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Geronimo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Geronimo (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Ivy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Ivy (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Xerces",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Xerces (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Xalan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Xalan (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Axis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Axis (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Jena",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Jena (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "NiFi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache NiFi (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Mahout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Mahout (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Nutch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache Nutch (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "POI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apache POI (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Arrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Arrow (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Druid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Druid (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Impala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Impala (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Calcite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Calcite (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "CXF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache CXF (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Felix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Felix (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Jackrabbit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Jackrabbit (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "James",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache James (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Kudu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Kudu (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Oozie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Oozie (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Phoenix (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Pinot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Pinot (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Qpid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Qpid (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "RocketMQ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache RocketMQ (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Sling",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Sling (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Shiro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Shiro (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "TomEE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache TomEE (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Traffic Server",
+   "aliases": [
+    "ATS"
+   ],
+   "judge": "race",
+   "evidence": "Apache Traffic Server (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Iceberg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Iceberg (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "MXNet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache MXNet (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Accumulo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Accumulo (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Aries",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Aries (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Brooklyn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Brooklyn (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Cayenne (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Directory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Directory (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Drill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Drill (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "FreeMarker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FreeMarker (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Giraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Giraph (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Helix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Helix (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "MINA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache MINA (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "OpenNLP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache OpenNLP (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "PDFBox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache PDFBox (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Roller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Roller (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Tapestry (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Batik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Batik (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Portable Runtime",
+   "aliases": [
+    "APR"
+   ],
+   "judge": "race",
+   "evidence": "Apache Portable Runtime (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Sqoop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sqoop (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "UIMA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UIMA (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Axis2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Axis2 (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Kylin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Kylin (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Samza",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Samza (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Flex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Flex (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Guacamole",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache Guacamole (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "OFBiz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache OFBiz (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "MyFaces",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache MyFaces (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache OpenJPA (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "XMLBeans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache XMLBeans (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "ORC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache ORC (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "CarbonData",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache CarbonData (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "ODE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache ODE (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "OpenEJB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Apache OpenEJB (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "mod_perl",
+   "aliases": [
+    "Mod perl"
+   ],
+   "judge": "race",
+   "evidence": "Mod perl (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "IoTDB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache IoTDB (Wikipedia Category:Distributed data stores (article titles))"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Harmony (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Cocoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Cocoon (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Beehive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Beehive (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Continuum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Continuum (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Empire-db",
+   "aliases": [
+    "Empire db"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Empire-db (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Jelly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Jelly (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "OJB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache OJB (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Shale",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Shale (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Stanbol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Stanbol (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Taverna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Taverna (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "cTAKES",
+   "aliases": [
+    "CTAKES"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache cTAKES (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Marmotta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Marmotta (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Hama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Hama (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "OODT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache OODT (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Mynewt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Mynewt (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Celix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Celix (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Fortress (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "OpenMeetings",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache OpenMeetings (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Pivot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Pivot (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Click",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClickHouse (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Bean Scripting Framework",
+   "aliases": [
+    "BSF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bean Scripting Framework (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Jakarta",
+   "aliases": [
+    "Jakarta Project"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jakarta Project (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "mod_python",
+   "aliases": [
+    "Mod python"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mod python (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "SINGA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache SINGA (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Sedona",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Sedona (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "SystemDS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache SystemDS (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Apex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Apex (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Airavata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Airavata (Wikipedia Category:Apache Software Foundation projects (article titles))"
+  },
+  {
+   "name": "Allura",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache Allura (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "OpenWebBeans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apache OpenWebBeans (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "iBATIS",
+   "aliases": [
+    "IBATIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache iBATIS (Wikipedia Category:Apache Software Foundation (article titles))"
+  },
+  {
+   "name": "Directory LDAP API",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Pig",
+  "Cocoon",
+  "Mesos"
+ ],
+ "bitflip_candidates": [
+  "Guacamole",
+  "Jelly",
+  "Beehive"
+ ]
+}

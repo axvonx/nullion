@@ -1,0 +1,465 @@
+{
+ "pre-iphone-phone": [
+  {
+   "name": "DynaTAC 8000 Series",
+   "aliases": [
+    "DynaTAC 8000X",
+    "DynaTAC 8000"
+   ],
+   "judge": "leak",
+   "evidence": "DynaTAC 8000 Series (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "DynaTAC 6000XL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DynaTAC 6000XL (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola Ultra Classic",
+   "aliases": [
+    "Ultra Classic",
+    "Ultra Classic II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ultra Classic (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola MicroTAC Elite",
+   "aliases": [
+    "MicroTAC Elite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroTAC Elite (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola MicroTAC Lite",
+   "aliases": [
+    "MicroTAC Lite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroTAC Lite (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola MicroTAC II",
+   "aliases": [
+    "MicroTAC II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroTAC II (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola Bag Phone",
+   "aliases": [
+    "Bag phone",
+    "Motorola Bag Phone"
+   ],
+   "judge": "leak",
+   "evidence": "\"Bag phone\" (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola Tough Talker",
+   "aliases": [
+    "Tough Talker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4500X/4800X/5000X (Europe), Tough Talker (North America) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola Timeport",
+   "aliases": [
+    "Timeport",
+    "L7089"
+   ],
+   "judge": "race",
+   "evidence": "Timeport series (1999-2003) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola A760",
+   "aliases": [
+    "A760"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A760 – Developed and introduced in China (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola A768",
+   "aliases": [
+    "A768",
+    "A768i"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A768 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola A780",
+   "aliases": [
+    "A780"
+   ],
+   "judge": "race",
+   "evidence": "A780 – With quad-band and GPS, available in Europe (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola A920",
+   "aliases": [
+    "A920"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A920 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola A1000",
+   "aliases": [
+    "A1000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A1000 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola A1200",
+   "aliases": [
+    "A1200",
+    "MING"
+   ],
+   "judge": "race",
+   "evidence": "A1200 (MING) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola Accompli 008",
+   "aliases": [
+    "A008",
+    "Accompli 008"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A008 (Accompli 008) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola Accompli 388",
+   "aliases": [
+    "A388",
+    "Accompli 388"
+   ],
+   "judge": "heisenbug",
+   "evidence": "A388 (Accompli 388) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V3688",
+   "aliases": [
+    "V3688"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V3688 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V50",
+   "aliases": [
+    "V50"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V50 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V60",
+   "aliases": [
+    "V60"
+   ],
+   "judge": "race",
+   "evidence": "V60 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V66",
+   "aliases": [
+    "V66"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V66 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V70",
+   "aliases": [
+    "V70"
+   ],
+   "judge": "race",
+   "evidence": "V70 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V220",
+   "aliases": [
+    "V220"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V220 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V300",
+   "aliases": [
+    "V300"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V300 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V400",
+   "aliases": [
+    "V400"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V400 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V500",
+   "aliases": [
+    "V500"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V500 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V600",
+   "aliases": [
+    "V600"
+   ],
+   "judge": "race",
+   "evidence": "V600 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola V635",
+   "aliases": [
+    "V635"
+   ],
+   "judge": "heisenbug",
+   "evidence": "V635 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola Q",
+   "aliases": [
+    "Moto Q",
+    "Motorola Q9"
+   ],
+   "judge": "leak",
+   "evidence": "Motorola (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola MPx",
+   "aliases": [
+    "MPx220",
+    "MPx300"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MPx220 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola E680",
+   "aliases": [
+    "E680",
+    "E680i"
+   ],
+   "judge": "race",
+   "evidence": "E680 Linux-based (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola E770",
+   "aliases": [
+    "E770"
+   ],
+   "judge": "heisenbug",
+   "evidence": "E770 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola E398",
+   "aliases": [
+    "E398"
+   ],
+   "judge": "race",
+   "evidence": "E398 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola E1000",
+   "aliases": [
+    "E1000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "E1000 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola E550",
+   "aliases": [
+    "E550"
+   ],
+   "judge": "heisenbug",
+   "evidence": "E550 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola T720",
+   "aliases": [
+    "T720"
+   ],
+   "judge": "race",
+   "evidence": "T720 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola C650",
+   "aliases": [
+    "C650"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C650 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola C139",
+   "aliases": [
+    "C139"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C139 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola i730",
+   "aliases": [
+    "i730"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i730 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola i95cl",
+   "aliases": [
+    "i95cl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i95cl (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola i1000plus",
+   "aliases": [
+    "i1000plus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "i1000plus (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola RAZR V3",
+   "aliases": [
+    "RAZR V3"
+   ],
+   "judge": "npe",
+   "evidence": "RAZR V3 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola RAZR V3i",
+   "aliases": [
+    "RAZR V3i",
+    "V3i"
+   ],
+   "judge": "race",
+   "evidence": "RAZR V3i (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola RAZR V3x",
+   "aliases": [
+    "RAZR V3x",
+    "V3x"
+   ],
+   "judge": "race",
+   "evidence": "RAZR V3x (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola RAZR V3xx",
+   "aliases": [
+    "RAZR V3xx",
+    "V3xx"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RAZR V3xx (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola KRZR K1",
+   "aliases": [
+    "KRZR",
+    "KRZR K1"
+   ],
+   "judge": "leak",
+   "evidence": "KRZR K1 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola PEBL U6",
+   "aliases": [
+    "PEBL",
+    "PEBL U6"
+   ],
+   "judge": "leak",
+   "evidence": "PEBL U6 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola FONE F3",
+   "aliases": [
+    "FONE F3",
+    "F3"
+   ],
+   "judge": "race",
+   "evidence": "FONE F3 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola HINT QA30",
+   "aliases": [
+    "HINT",
+    "QA30"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HINT (QA30) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola SLVR L6",
+   "aliases": [
+    "SLVR L6",
+    "SLVR",
+    "SLVR L6i"
+   ],
+   "judge": "leak",
+   "evidence": "SLVR L2 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola SLVR L7",
+   "aliases": [
+    "SLVR L7",
+    "SLVR L7e"
+   ],
+   "judge": "leak",
+   "evidence": "SLVR L7 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola SLVR L2",
+   "aliases": [
+    "SLVR L2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SLVR L2 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola RIZR Z3",
+   "aliases": [
+    "RIZR Z3",
+    "RIZR"
+   ],
+   "judge": "race",
+   "evidence": "RIZR Z3 (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola ROKR E1",
+   "aliases": [
+    "ROKR E1",
+    "ROKR"
+   ],
+   "judge": "leak",
+   "evidence": "ROKR Z6 (Linux based - LiMo R1) (Wikipedia page: List of Motorola products (list entries))"
+  },
+  {
+   "name": "Motorola ROKR E2",
+   "aliases": [
+    "ROKR E2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ROKR E2 (Linux based - Qt + OpenEZX) (Wikipedia page: List of Motorola products (list entries))"
+  }
+ ]
+}

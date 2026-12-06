@@ -1,0 +1,4885 @@
+{
+ "dos-game": [
+  {
+   "name": "Doom",
+   "aliases": [
+    "Doom (1993 video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Doom II",
+   "aliases": [
+    "Doom 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Final Doom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [
+    "Wolf3D"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Tetris Classic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SimCity",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SimCity 2000",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Civilization",
+   "aliases": [
+    "Sid Meier's Civilization"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zork",
+   "aliases": [
+    "Zork I",
+    "Zork Zero",
+    "Return to Zork",
+    "Zork Nemesis"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Alley Cat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Commander Keen",
+   "aliases": [
+    "Commander Keen in Invasion of the Vorticons",
+    "Commander Keen in Goodbye, Galaxy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Duke Nukem",
+   "aliases": [
+    "Duke Nukem (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Duke Nukem II",
+   "aliases": [
+    "Duke Nukem 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Duke Nukem 3D",
+   "aliases": [
+    "Duke 3D"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake (video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gorillas",
+   "aliases": [
+    "QBasic Gorillas",
+    "gorilla.bas"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nibbles",
+   "aliases": [
+    "QBasic Nibbles"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pac-Man",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "King's Quest",
+   "aliases": [
+    "King's Quest I",
+    "King's Quest II",
+    "King's Quest IV",
+    "King's Quest V",
+    "King's Quest VI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Quest",
+   "aliases": [
+    "Space Quest I",
+    "Space Quest II",
+    "Space Quest III",
+    "Space Quest IV",
+    "Space Quest V",
+    "Space Quest 6"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Police Quest",
+   "aliases": [
+    "Police Quest: In Pursuit of the Death Angel",
+    "Police Quest II: The Vengeance",
+    "Police Quest III: The Kindred",
+    "Police Quest: Open Season"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quest for Glory",
+   "aliases": [
+    "Quest for Glory: So You Want to Be a Hero",
+    "Quest for Glory II: Trial by Fire",
+    "Quest for Glory III: Wages of War",
+    "Quest for Glory: Shadows of Darkness"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Leisure Suit Larry",
+   "aliases": [
+    "Leisure Suit Larry: Love for Sail!"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ultima",
+   "aliases": [
+    "Ultima I: The First Age of Darkness",
+    "Ultima II: The Revenge of the Enchantress",
+    "Ultima III: Exodus",
+    "Ultima IV: Quest of the Avatar",
+    "Ultima V: Warriors of Destiny",
+    "Ultima VI: The False Prophet",
+    "Ultima VII: The Black Gate",
+    "Ultima VII Part Two: Serpent Isle",
+    "Ultima VIII: Pagan"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ultima Underworld",
+   "aliases": [
+    "Ultima Underworld: The Stygian Abyss",
+    "Ultima Underworld II: Labyrinth of Worlds"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wizardry",
+   "aliases": [
+    "Wizardry VI: Bane of the Cosmic Forge",
+    "Wizardry VII: Crusaders of the Dark Savant"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Might and Magic",
+   "aliases": [
+    "Might and Magic Book One: The Secret of the Inner Sanctum",
+    "Might and Magic II: Gates to Another World",
+    "Might and Magic III: Isles of Terra",
+    "Might and Magic IV: Clouds of Xeen",
+    "Might and Magic V: Darkside of Xeen"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Eye of the Beholder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-COM: UFO Defense",
+   "aliases": [
+    "UFO: Enemy Unknown",
+    "X-COM",
+    "XCOM",
+    "UFO Enemy Unknown"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-COM: Terror from the Deep",
+   "aliases": [
+    "Terror from the Deep"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-COM: Apocalypse",
+   "aliases": [
+    "Apocalypse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dune II",
+   "aliases": [
+    "Dune 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jill of the Jungle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZZT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rogue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Number Munchers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mortal Kombat",
+   "aliases": [
+    "Mortal Kombat (1992 video game)",
+    "Mortal Kombat II",
+    "Mortal Kombat 3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Alone in the Dark",
+   "aliases": [
+    "Alone in the Dark (1992 video game)",
+    "Alone in the Dark 2",
+    "Alone in the Dark 3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "System Shock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Heretic",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hexen: Beyond Heretic",
+   "aliases": [
+    "Hexen"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Descent",
+   "aliases": [
+    "Descent II"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rise of the Triad",
+   "aliases": [
+    "ROTT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blood",
+   "aliases": [
+    "Blood (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shadow Warrior",
+   "aliases": [
+    "Shadow Warrior (1997 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Redneck Rampage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Star Wars: Dark Forces",
+   "aliases": [
+    "Dark Forces"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Star Wars: X-Wing",
+   "aliases": [
+    "X-Wing"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Star Wars: TIE Fighter",
+   "aliases": [
+    "TIE Fighter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Star Wars: Rebel Assault",
+   "aliases": [
+    "Rebel Assault",
+    "Star Wars: Rebel Assault II: The Hidden Empire"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wing Commander",
+   "aliases": [
+    "Wing Commander (video game)",
+    "Wing Commander II: Vengeance of the Kilrathi",
+    "Wing Commander III: Heart of the Tiger",
+    "Wing Commander IV: The Price of Freedom"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wing Commander: Privateer",
+   "aliases": [
+    "Privateer",
+    "Privateer 2: The Darkening"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wing Commander: Armada",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strike Commander",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blake Stone: Aliens of Gold",
+   "aliases": [
+    "Blake Stone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blake Stone: Planet Strike",
+   "aliases": [
+    "Planet Strike"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Catacomb 3-D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Catacomb Abyss",
+   "aliases": [
+    "The Catacomb Abyss"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hovertank One",
+   "aliases": [
+    "Hovertank 3D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dangerous Dave",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cosmo's Cosmic Adventure",
+   "aliases": [
+    "Cosmo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Crystal Caves",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bio Menace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monster Bash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Secret Agent",
+   "aliases": [
+    "Secret Agent (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math Rescue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Word Rescue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kroz",
+   "aliases": [
+    "Caverns of Kroz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raptor: Call of the Shadows",
+   "aliases": [
+    "Raptor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tyrian",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wacky Wheels",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Epic Pinball",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xargon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scorched Earth",
+   "aliases": [
+    "Scorched Earth (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SkyRoads",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jazz Jackrabbit",
+   "aliases": [
+    "Jazz Jackrabbit (1994 video game)",
+    "Jazz Jackrabbit 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "One Must Fall: 2097",
+   "aliases": [
+    "OMF 2097",
+    "One Must Fall 2097",
+    "One Must Fall"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stargunner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Terminal Velocity",
+   "aliases": [
+    "Terminal Velocity (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ken's Labyrinth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kiloblaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electro Man",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "God of Thunder",
+   "aliases": [
+    "God of Thunder (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hugo's House of Horrors",
+   "aliases": [
+    "Hugo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Captain Comic",
+   "aliases": [
+    "The Adventures of Captain Comic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chex Quest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dr. Sbaitso",
+   "aliases": [
+    "Doctor Sbaitso"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rescue Rover",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paganitzu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pharaoh's Tomb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mystic Towers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alien Carnage",
+   "aliases": [
+    "Halloween Harry"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Major Stryker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monuments of Mars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arctic Adventure",
+   "aliases": [
+    "Arctic Adventure (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boppin'",
+   "aliases": [
+    "Boppin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Death Rally",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Abuse",
+   "aliases": [
+    "Abuse (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Castle of the Winds",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stars!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Space Empires",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Master of Orion",
+   "aliases": [
+    "MOO"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Master of Magic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sid Meier's Colonization",
+   "aliases": [
+    "Colonization"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [
+    "Pirates!"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sid Meier's Covert Action",
+   "aliases": [
+    "Covert Action"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Populous",
+   "aliases": [
+    "Populous (video game)",
+    "Populous II: Trials of the Olympian Gods"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Theme Park",
+   "aliases": [
+    "Theme Park (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Theme Hospital",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The Settlers II",
+   "aliases": [
+    "Settlers II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Syndicate",
+   "aliases": [
+    "Syndicate (1993 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Syndicate Wars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magic Carpet",
+   "aliases": [
+    "Magic Carpet (video game)",
+    "Magic Carpet 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cannon Fodder",
+   "aliases": [
+    "Cannon Fodder (video game)",
+    "Cannon Fodder 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Worms",
+   "aliases": [
+    "Worms (1995 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Incredible Machine",
+   "aliases": [
+    "The Incredible Machine (1993 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sensible World of Soccer",
+   "aliases": [
+    "SWOS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Earthworm Jim",
+   "aliases": [
+    "Earthworm Jim (video game)",
+    "Earthworm Jim 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rayman",
+   "aliases": [
+    "Rayman (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tomb Raider",
+   "aliases": [
+    "Tomb Raider (1996 video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Carmageddon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Screamer",
+   "aliases": [
+    "Screamer (1995 video game)",
+    "Screamer 2",
+    "Screamer Rally"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pinball Dreams",
+   "aliases": [
+    "Pinball Fantasies"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alien Breed",
+   "aliases": [
+    "Alien Breed (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Little Big Adventure",
+   "aliases": [
+    "Relentless: Twinsen's Adventure",
+    "LBA",
+    "Little Big Adventure 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gobliiins",
+   "aliases": [
+    "Gobliins"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beneath a Steel Sky",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Broken Sword: The Shadow of the Templars",
+   "aliases": [
+    "Broken Sword"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Simon the Sorcerer",
+   "aliases": [
+    "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lure of the Temptress",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gabriel Knight: Sins of the Fathers",
+   "aliases": [
+    "Gabriel Knight"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Beast Within: A Gabriel Knight Mystery",
+   "aliases": [
+    "The Beast Within"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phantasmagoria",
+   "aliases": [
+    "Phantasmagoria: A Puzzle of Flesh"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Beyond Zork",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Softporn Adventure",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Akalabeth: World of Doom",
+   "aliases": [
+    "Akalabeth"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "The Bard's Tale (1985 video game)",
+    "The Bard's Tale II: The Destiny Knight",
+    "The Bard's Tale III: Thief of Fate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Betrayal at Krondor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Darklands",
+   "aliases": [
+    "Darklands (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon Wars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lands of Lore: The Throne of Chaos",
+   "aliases": [
+    "Lands of Lore",
+    "Lands of Lore: Guardians of Destiny"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Elder Scrolls: Arena",
+   "aliases": [
+    "Arena",
+    "Elder Scrolls Arena"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Elder Scrolls II: Daggerfall",
+   "aliases": [
+    "Daggerfall"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "An Elder Scrolls Legend: Battlespire",
+   "aliases": [
+    "Battlespire"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Elder Scrolls Adventures: Redguard",
+   "aliases": [
+    "Redguard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Champions of Krynn",
+   "aliases": [
+    "Death Knights of Krynn",
+    "The Dark Queen of Krynn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dark Sun: Shattered Lands",
+   "aliases": [
+    "Shattered Lands",
+    "Dark Sun: Wake of the Ravager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Al-Qadim: The Genie's Curse",
+   "aliases": [
+    "Al-Qadim"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buck Rogers: Matrix Cubed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realms of Arkania: Blade of Destiny",
+   "aliases": [
+    "Realms of Arkania",
+    "Realms of Arkania: Star Trail",
+    "Realms of Arkania: Shadows over Riva"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ravenloft: Strahd's Possession",
+   "aliases": [
+    "Strahd's Possession",
+    "Ravenloft: Stone Prophet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starflight",
+   "aliases": [
+    "Starflight 2: Trade Routes of the Cloud Nebula"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Star Control",
+   "aliases": [
+    "Star Control II",
+    "Star Control 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Star Trek: 25th Anniversary",
+   "aliases": [
+    "Star Trek: 25th Anniversary (computer game)",
+    "Star Trek: Judgment Rites"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jagged Alliance",
+   "aliases": [
+    "Jagged Alliance (video game)",
+    "Jagged Alliance: Deadly Games"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fantasy General",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heroes of Might and Magic: A Strategic Quest",
+   "aliases": [
+    "Heroes of Might and Magic",
+    "Heroes of Might and Magic II"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Warcraft: Orcs & Humans",
+   "aliases": [
+    "Warcraft",
+    "Warcraft: Orcs and Humans"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lords of the Realm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Battle Chess",
+   "aliases": [
+    "Battle Chess 4000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Defender of the Crown",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rocket Ranger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red Baron",
+   "aliases": [
+    "Red Baron (1990 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silent Service",
+   "aliases": [
+    "Silent Service (video game)",
+    "Silent Service II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Falcon 3.0",
+   "aliases": [
+    "Falcon 3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Flight Simulator",
+   "aliases": [
+    "Microsoft Flight Simulator 3.0"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "F-117A Nighthawk Stealth Fighter 2.0",
+   "aliases": [
+    "F-117A Nighthawk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aces of the Pacific",
+   "aliases": [
+    "Aces of the Deep"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Test Drive III: The Passion",
+   "aliases": [
+    "Test Drive III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grand Prix 2",
+   "aliases": [
+    "Formula One Grand Prix 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IndyCar Racing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fatal Racing",
+   "aliases": [
+    "Whiplash"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MegaRace",
+   "aliases": [
+    "MegaRace 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Under a Killing Moon",
+   "aliases": [
+    "The Pandora Directive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Last Express",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Adventures of Willy Beamish",
+   "aliases": [
+    "Willy Beamish"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "I Have No Mouth, and I Must Scream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rex Nebular and the Cosmic Gender Bender",
+   "aliases": [
+    "Rex Nebular"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dragon Lore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyberia",
+   "aliases": [
+    "Cyberia (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadow of the Comet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Prisoner of Ice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Torin's Passage",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stonekeep",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crusader: No Remorse",
+   "aliases": [
+    "Crusader: No Regret"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ishar: Legend of the Fortress",
+   "aliases": [
+    "Ishar",
+    "Ishar 2: Messengers of Doom",
+    "Ishar 3: The Seven Gates of Infinity"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realms of the Haunting",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Corridor 7: Alien Invasion",
+   "aliases": [
+    "Corridor 7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ShadowCaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Witchaven",
+   "aliases": [
+    "Witchaven II: Blood Vengeance"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "William Shatner's TekWar",
+   "aliases": [
+    "TekWar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rise of the Robots",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spycraft: The Great Game",
+   "aliases": [
+    "Spycraft"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BioForge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mean Streets",
+   "aliases": [
+    "Mean Streets (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Martian Memorandum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superfrog",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prehistorik",
+   "aliases": [
+    "Prehistorik 1",
+    "Prehistorik 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Albion",
+   "aliases": [
+    "Albion (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BattleTech: The Crescent Hawk's Revenge",
+   "aliases": [
+    "The Crescent Hawk's Revenge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metaltech: Earthsiege",
+   "aliases": [
+    "Earthsiege"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neverwinter Nights",
+   "aliases": [
+    "Neverwinter Nights (1991 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Spellcasting 101: Sorcerers Get All the Girls",
+   "aliases": [
+    "Spellcasting 101",
+    "Spellcasting 201: The Sorcerer's Appliance",
+    "Spellcasting 301: Spring Break"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ecstatica",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commander Blood",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Lost Files of Sherlock Holmes: The Case of the Rose Tattoo",
+   "aliases": [
+    "The Lost Files of Sherlock Holmes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spellcross",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Steel Panthers",
+   "aliases": [
+    "Steel Panthers (video game)",
+    "Steel Panthers II: Modern Battles"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commander Keen",
+   "aliases": [
+    "Commander Keen in Invasion of the Vorticons",
+    "Commander Keen in Goodbye, Galaxy",
+    "Commander Keen in Aliens Ate My Babysitter",
+    "Commander Keen in Keen Dreams",
+    "Keen Dreams",
+    "Commander Keen (video game)",
+    "Keen"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Duke Nukem",
+   "aliases": [
+    "Duke Nukem (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Duke Nukem II",
+   "aliases": [
+    "Duke Nukem 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jazz Jackrabbit",
+   "aliases": [
+    "Jazz Jackrabbit (1994 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jill of the Jungle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rayman",
+   "aliases": [
+    "Rayman (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Earthworm Jim",
+   "aliases": [
+    "Earthworm Jim (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Lost Vikings",
+   "aliases": [
+    "Lost Vikings"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bio Menace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alien Rampage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cosmo's Cosmic Adventure",
+   "aliases": [
+    "Cosmo's Cosmic Adventures"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Monster Bash",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realms of Chaos",
+   "aliases": [
+    "Realms of Chaos (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ruff 'n' Tumble",
+   "aliases": [
+    "Ruff and Tumble"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pitfall: The Mayan Adventure",
+   "aliases": [
+    "Pitfall The Mayan Adventure"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Doom",
+   "aliases": [
+    "Doom (1993 video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Doom II",
+   "aliases": [
+    "Doom II: Hell on Earth"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Final Doom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Duke Nukem 3D",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Heretic",
+   "aliases": [
+    "Heretic (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hexen: Beyond Heretic",
+   "aliases": [
+    "Hexen"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Descent",
+   "aliases": [
+    "Descent (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Descent II",
+   "aliases": [
+    "Descent 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blood",
+   "aliases": [
+    "Blood (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shadow Warrior",
+   "aliases": [
+    "Shadow Warrior (1997 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rise of the Triad",
+   "aliases": [
+    "Rise of the Triad: Dark War",
+    "ROTT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Redneck Rampage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Redneck Rampage Rides Again",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars: Dark Forces",
+   "aliases": [
+    "Dark Forces"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Blake Stone: Aliens of Gold",
+   "aliases": [
+    "Blake Stone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blake Stone: Planet Strike",
+   "aliases": [
+    "Planet Strike"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Catacomb 3-D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Catacomb Abyss",
+   "aliases": [
+    "The Catacomb Abyss"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hovertank One",
+   "aliases": [
+    "Hovertank 3D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strife",
+   "aliases": [
+    "Strife (1996 video game)",
+    "Strife: Quest for the Sigil"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Witchaven",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Witchaven II: Blood Vengeance",
+   "aliases": [
+    "Witchaven II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerSlave",
+   "aliases": [
+    "Exhumed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ken's Labyrinth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Corridor 7: Alien Invasion",
+   "aliases": [
+    "Corridor 7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberMage: Darklight Awakening",
+   "aliases": [
+    "CyberMage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chasm: The Rift",
+   "aliases": [
+    "Chasm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chex Quest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nitemare 3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realms of the Haunting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magic Carpet",
+   "aliases": [
+    "Magic Carpet (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Magic Carpet 2",
+   "aliases": [
+    "Magic Carpet 2: The Netherworlds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System Shock",
+   "aliases": [
+    "System Shock (series)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Hulk",
+   "aliases": [
+    "Space Hulk (1993 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Terminator 2029",
+   "aliases": [
+    "The Terminator 2029"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Terminator: Future Shock",
+   "aliases": [
+    "Terminator: Future Shock",
+    "Future Shock"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Terminator: Rampage",
+   "aliases": [
+    "Terminator: Rampage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "William Shatner's TekWar",
+   "aliases": [
+    "TekWar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alien Trilogy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Carrier Command",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Midwinter",
+   "aliases": [
+    "Midwinter (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stellar 7",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Total Eclipse",
+   "aliases": [
+    "Total Eclipse (1988 video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Platoon",
+   "aliases": [
+    "Platoon (1988 video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dark Side",
+   "aliases": [
+    "Dark Side (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eradicator",
+   "aliases": [
+    "Eradicator (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "I.M. Meen",
+   "aliases": [
+    "IM Meen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tunnel B1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Operation Body Count",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quarantine",
+   "aliases": [
+    "Quarantine (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quarantine II: Road Warrior",
+   "aliases": [
+    "Quarantine II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Terra Nova: Strike Force Centauri",
+   "aliases": [
+    "Terra Nova"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Doom",
+   "aliases": [
+    "Doom (1993 video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Doom II",
+   "aliases": [
+    "Doom 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Final Doom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [
+    "Prince of Persia (1989 video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SimCity",
+   "aliases": [
+    "SimCity (1989 video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Duke Nukem 3D",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Descent",
+   "aliases": [
+    "Descent (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Descent II",
+   "aliases": [
+    "Descent 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elite",
+   "aliases": [
+    "Elite (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [
+    "Lemmings (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "The Oregon Trail (1985 video game)",
+    "The Oregon Trail (1971 video game)",
+    "Oregon Trail"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Heretic",
+   "aliases": [
+    "Heretic (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hexen: Beyond Heretic",
+   "aliases": [
+    "Hexen"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gorillas",
+   "aliases": [
+    "Gorillas (video game)",
+    "GORILLA.BAS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nibbles",
+   "aliases": [
+    "Nibbles (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DONKEY.BAS",
+   "aliases": [
+    "Donkey"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZZT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kroz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kiloblaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snipes",
+   "aliases": [
+    "Snipes (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commander Keen in Keen Dreams",
+   "aliases": [
+    "Keen Dreams"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blake Stone: Aliens of Gold",
+   "aliases": [
+    "Blake Stone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blake Stone: Planet Strike",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Catacomb 3-D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Catacomb Abyss",
+   "aliases": [
+    "The Catacomb Abyss"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Catacomb",
+   "aliases": [
+    "Catacomb (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hovertank One",
+   "aliases": [
+    "Hovertank 3D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blood",
+   "aliases": [
+    "Blood (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rise of the Triad",
+   "aliases": [
+    "ROTT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shadow Warrior",
+   "aliases": [
+    "Shadow Warrior (1997 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Redneck Rampage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Redneck Rampage Rides Again",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Wars: Dark Forces",
+   "aliases": [
+    "Dark Forces"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Strife",
+   "aliases": [
+    "Strife (1996 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PowerSlave",
+   "aliases": [
+    "Exhumed"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ShadowCaster",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Witchaven",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Witchaven II: Blood Vengeance",
+   "aliases": [
+    "Witchaven II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "William Shatner's TekWar",
+   "aliases": [
+    "TekWar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chex Quest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Corridor 7: Alien Invasion",
+   "aliases": [
+    "Corridor 7"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CyClones",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberMage: Darklight Awakening",
+   "aliases": [
+    "CyberMage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cytadela",
+   "aliases": [
+    "Cytadela (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alien Trilogy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "An Elder Scrolls Legend: Battlespire",
+   "aliases": [
+    "Battlespire"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Elder Scrolls II: Daggerfall",
+   "aliases": [
+    "Daggerfall"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Elder Scrolls Adventures: Redguard",
+   "aliases": [
+    "Redguard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bloodwings: Pumpkinhead's Revenge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Breathless",
+   "aliases": [
+    "Breathless (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Day of the Viper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Depth Dwellers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eradicator",
+   "aliases": [
+    "Eradicator (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hands of Necromancy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "I.M. Meen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "In Pursuit of Greed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ken's Labyrinth",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Magic Carpet",
+   "aliases": [
+    "Magic Carpet (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Magic Carpet 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Necrodome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nitemare 3D",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Operation Body Count",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PO'ed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prime Target",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Quarantine",
+   "aliases": [
+    "Quarantine (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radix: Beyond the Void",
+   "aliases": [
+    "Radix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realms of the Haunting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Space Hulk",
+   "aliases": [
+    "Space Hulk (1993 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Space Hulk: Vengeance of the Blood Angels",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Terminator 2029",
+   "aliases": [
+    "Terminator 2029"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Terminator: Future Shock",
+   "aliases": [
+    "Future Shock",
+    "Terminator: Future Shock"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Terminator: Rampage",
+   "aliases": [
+    "Terminator: Rampage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Abuse",
+   "aliases": [
+    "Abuse (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Balance of Power",
+   "aliases": [
+    "Balance of Power (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buzz Aldrin's Race Into Space",
+   "aliases": [
+    "Race Into Space"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Adventure",
+    "Colossal Cave"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Days of Thunder",
+   "aliases": [
+    "Days of Thunder (1990 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digger",
+   "aliases": [
+    "Digger (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Double Dragon II: The Revenge",
+   "aliases": [
+    "Double Dragon II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Home Alone 2: Lost in New York",
+   "aliases": [
+    "Home Alone 2: Lost in New York (video game)",
+    "Home Alone 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inherit the Earth",
+   "aliases": [
+    "Inherit the Earth: Quest for the Orb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ironseed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Little Big Adventure",
+   "aliases": [
+    "Relentless: Twinsen's Adventure"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Little Big Adventure 2",
+   "aliases": [
+    "Twinsen's Odyssey"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Space Ace",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Star Control II",
+   "aliases": [
+    "Star Control 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System Shock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Trust & Betrayal: The Legacy of Siboot",
+   "aliases": [
+    "Legacy of Siboot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tyrian",
+   "aliases": [
+    "Tyrian (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xargon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Buck Rogers: Countdown to Doomsday",
+   "aliases": [
+    "Countdown to Doomsday"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Buck Rogers: Matrix Cubed",
+   "aliases": [
+    "Matrix Cubed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bloodwych",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Captive",
+   "aliases": [
+    "Captive (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Champions of Krynn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Death Knights of Krynn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Dark Queen of Krynn",
+   "aliases": [
+    "Dark Queen of Krynn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Curse of the Azure Bonds",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon Wars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dungeon Master",
+   "aliases": [
+    "Dungeon Master (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chaos Strikes Back",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dungeon Master II: The Legend of Skullkeep",
+   "aliases": [
+    "Dungeon Master II",
+    "Skullkeep"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eye of the Beholder",
+   "aliases": [
+    "Eye of the Beholder (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eye of the Beholder II: The Legend of Darkmoon",
+   "aliases": [
+    "Eye of the Beholder II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eye of the Beholder III: Assault on Myth Drannor",
+   "aliases": [
+    "Eye of the Beholder III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Forgotten Realms: Unlimited Adventures",
+   "aliases": [
+    "Unlimited Adventures"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gateway to the Savage Frontier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Treasures of the Savage Frontier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lands of Lore: The Throne of Chaos",
+   "aliases": [
+    "Lands of Lore"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Might and Magic",
+   "aliases": [
+    "Might and Magic Book One: The Secret of the Inner Sanctum",
+    "Might and Magic I"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Might and Magic II: Gates to Another World",
+   "aliases": [
+    "Might and Magic II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Might and Magic III: Isles of Terra",
+   "aliases": [
+    "Might and Magic III"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Might and Magic IV: Clouds of Xeen",
+   "aliases": [
+    "Clouds of Xeen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Might and Magic V: Darkside of Xeen",
+   "aliases": [
+    "Darkside of Xeen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pool of Radiance",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pools of Darkness",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Secret of the Silver Blades",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realms of Arkania: Blade of Destiny",
+   "aliases": [
+    "Blade of Destiny"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realms of Arkania: Star Trail",
+   "aliases": [
+    "Star Trail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Realms of Arkania: Shadows over Riva",
+   "aliases": [
+    "Shadows over Riva"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spelljammer: Pirates of Realmspace",
+   "aliases": [
+    "Spelljammer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stonekeep",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "The Bard's Tale (1985 video game)",
+    "Bard's Tale"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Bard's Tale II: The Destiny Knight",
+   "aliases": [
+    "The Bard's Tale II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Bard's Tale III: Thief of Fate",
+   "aliases": [
+    "The Bard's Tale III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizardry",
+   "aliases": [
+    "Wizardry: Proving Grounds of the Mad Overlord",
+    "Wizardry (video game series)",
+    "Wizardry I"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wizardry II: The Knight of Diamonds",
+   "aliases": [
+    "Wizardry II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizardry III: Legacy of Llylgamyn",
+   "aliases": [
+    "Wizardry III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizardry IV: The Return of Werdna",
+   "aliases": [
+    "Wizardry IV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizardry V: Heart of the Maelstrom",
+   "aliases": [
+    "Wizardry V"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizardry VI: Bane of the Cosmic Forge",
+   "aliases": [
+    "Wizardry VI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wizardry VII: Crusaders of the Dark Savant",
+   "aliases": [
+    "Wizardry VII"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Abandoned Places: A Time for Heroes",
+   "aliases": [
+    "Abandoned Places"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A Mind Forever Voyaging",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alter Ego",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Balance of Power",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ballyhoo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Battle Chess",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BattleTech: The Crescent Hawk's Inception",
+   "aliases": [
+    "The Crescent Hawk's Inception",
+    "Crescent Hawk's Inception"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Castle Wolfenstein",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Beyond Zork",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blockout",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Border Zone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boulder Dash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bubble Bobble",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bureaucracy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "California Games",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Captain Blood",
+   "aliases": [
+    "Captain Blood (1988 video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Catacomb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Champions of Krynn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chessmaster 2000",
+   "aliases": [
+    "Chessmaster",
+    "The Fidelity Chessmaster 2100"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chuck Yeager's Advanced Flight Trainer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Curse of the Azure Bonds",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cutthroats",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dangerous Dave",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Defender of the Crown",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Déjà Vu",
+   "aliases": [
+    "Deja Vu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dragon Wars",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dungeon Master",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Earl Weaver Baseball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elite",
+   "aliases": [
+    "Elite (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Enchanter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F-15 Strike Eagle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gold Rush!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gorillas",
+   "aliases": [
+    "Gorilla.bas"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nibbles",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DONKEY.BAS",
+   "aliases": [
+    "Donkey"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HardBall!",
+   "aliases": [
+    "HardBall"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Hitchhiker's Guide to the Galaxy",
+   "aliases": [
+    "Hitchhiker's Guide to the Galaxy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hollywood Hijinx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Impossible Mission",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Infidel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John Madden Football",
+   "aliases": [
+    "Madden"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Karateka",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "King's Bounty",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "King's Quest",
+   "aliases": [
+    "King's Quest I",
+    "King's Quest II",
+    "King's Quest III",
+    "King's Quest IV"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Leader Board",
+   "aliases": [
+    "World Class Leader Board"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Leather Goddesses of Phobos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Leisure Suit Larry in the Land of the Lounge Lizards",
+   "aliases": [
+    "Leisure Suit Larry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lode Runner",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The Lurking Horror",
+   "aliases": [
+    "Lurking Horror"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Maniac Mansion",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Manhunter: New York",
+   "aliases": [
+    "Manhunter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mean 18",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math Blaster!",
+   "aliases": [
+    "Math Blaster"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Math Rabbit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mavis Beacon Teaches Typing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Reader Rabbit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Might and Magic Book One: The Secret of the Inner Sanctum",
+   "aliases": [
+    "Might and Magic",
+    "Might and Magic II: Gates to Another World"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mixed-Up Mother Goose",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moonmist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Number Munchers",
+   "aliases": [
+    "Munchers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Word Munchers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neuromancer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pipe Mania",
+   "aliases": [
+    "Pipe Dream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Planetfall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Police Quest: In Pursuit of the Death Angel",
+   "aliases": [
+    "Police Quest"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pool of Radiance",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [
+    "Pirates!"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rocket Ranger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seastalker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sorcerer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spellbreaker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starcross",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stationfall",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Suspended",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trinity",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wishbringer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Plundered Hearts",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zork",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Zork Zero",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shadowgate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shanghai",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Silent Service",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Space Quest I",
+   "aliases": [
+    "Space Quest",
+    "Space Quest II"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Rogue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Summer Games",
+   "aliases": [
+    "Summer Games II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Winter Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Skate or Die!",
+   "aliases": [
+    "Skate or Die"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Temple of Apshai",
+   "aliases": [
+    "Temple of Apshai Trilogy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Test Drive",
+   "aliases": [
+    "Test Drive (1987 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Duel: Test Drive II",
+   "aliases": [
+    "Test Drive II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Tetris (Spectrum HoloByte)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "Bard's Tale",
+    "The Bard's Tale (1985 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Bard's Tale II: The Destiny Knight",
+   "aliases": [
+    "The Bard's Tale II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Bard's Tale III: Thief of Fate",
+   "aliases": [
+    "The Bard's Tale III"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Guild of Thieves",
+   "aliases": [
+    "Guild of Thieves"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Pawn",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jinxter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Magic Candle",
+   "aliases": [
+    "Magic Candle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ultima I: The First Age of Darkness",
+   "aliases": [
+    "Ultima I",
+    "Ultima",
+    "Ultima II",
+    "Ultima III: Exodus",
+    "Ultima IV: Quest of the Avatar",
+    "Ultima V: Warriors of Destiny"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wasteland",
+   "aliases": [
+    "Wasteland (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wizardry: Proving Grounds of the Mad Overlord",
+   "aliases": [
+    "Wizardry",
+    "Wizardry II: The Knight of Diamonds",
+    "Wizardry III: Legacy of Llylgamyn",
+    "Wizardry IV: The Return of Werdna",
+    "Wizardry V: Heart of the Maelstrom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Where in the World Is Carmen Sandiego?",
+   "aliases": [
+    "Carmen Sandiego",
+    "Where in the U.S.A. Is Carmen Sandiego?",
+    "Where in Europe Is Carmen Sandiego?",
+    "Where in Time Is Carmen Sandiego?"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Wings of Fury",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thexder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Silpheed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Who Framed Roger Rabbit",
+   "aliases": [
+    "Who Framed Roger Rabbit (1988 video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Times of Lore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windwalker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nobunaga's Ambition",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RoboCop",
+   "aliases": [
+    "RoboCop (1988 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Moebius: The Orb of Celestial Harmony",
+   "aliases": [
+    "Moebius"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Immortal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stellar 7",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Doom",
+   "aliases": [
+    "Doom (franchise)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Wolfenstein 3D",
+   "aliases": [
+    "Wolfenstein"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Quake",
+   "aliases": [
+    "Quake (series)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Duke Nukem 3D",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fallout",
+   "aliases": [
+    "Fallout (franchise)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zork",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Rogue",
+   "aliases": [
+    "Rogue (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gorillas",
+   "aliases": [
+    "Gorillas (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nibbles",
+   "aliases": [
+    "Nibbles (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Donkey",
+   "aliases": [
+    "DONKEY.BAS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Flight Simulator",
+   "aliases": [
+    "Flight Simulator",
+    "Microsoft Flight Simulator (1982 video game)",
+    "Microsoft Flight Simulator (1986 video game)",
+    "Microsoft Flight Simulator 2.0",
+    "Microsoft Flight Simulator 3.0",
+    "Microsoft Flight Simulator 4.0",
+    "Microsoft Flight Simulator 5.0"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Pipe Mania",
+   "aliases": [
+    "Pipe Dream"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [
+    "Pirates!"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Links: The Challenge of Golf",
+   "aliases": [
+    "Links",
+    "Links (series)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "Bard's Tale"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wasteland",
+   "aliases": [
+    "Wasteland (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jordan vs. Bird: One on One",
+   "aliases": [
+    "One on One",
+    "Jordan vs Bird"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Who Framed Roger Rabbit",
+   "aliases": [
+    "Who Framed Roger Rabbit (1989 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MechWarrior",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Planetfall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Deadline",
+   "aliases": [
+    "Deadline (1982 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Enchanter",
+   "aliases": [
+    "Enchanter (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sorcerer",
+   "aliases": [
+    "Sorcerer (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Hitchhiker's Guide to the Galaxy",
+   "aliases": [
+    "Hitchhiker's Guide to the Galaxy",
+    "The Hitchhiker's Guide to the Galaxy (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Telengard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SimCity",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rogue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ms. Pac-Man",
+   "aliases": [
+    "Ms Pac-Man"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lode Runner",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gauntlet II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Double Dragon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Double Dragon II: The Revenge",
+   "aliases": [
+    "Double Dragon II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Double Dragon 3: The Rosetta Stone",
+   "aliases": [
+    "Double Dragon 3",
+    "Double Dragon III"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RoboCop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RoboCop 3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bubble Bobble",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paperboy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Marble Madness",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Karateka",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Klax",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pipe Mania",
+   "aliases": [
+    "Pipe Dream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Welltris",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "R-Type",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Out Run",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Turbo OutRun",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Altered Beast",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Airborne Ranger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Barbarian",
+   "aliases": [
+    "Barbarian: The Ultimate Warrior"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Barbarian II: The Dungeon of Drax",
+   "aliases": [
+    "Barbarian II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Batman: The Caped Crusader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Batman",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bionic Commando",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boulder Dash",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Budokan: The Martial Spirit",
+   "aliases": [
+    "Budokan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "California Games",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Captain Blood",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carrier Command",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Castle Master",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chessmaster 2000",
+   "aliases": [
+    "Chessmaster"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chuck Yeager's Advanced Flight Trainer",
+   "aliases": [
+    "Chuck Yeager's Air Combat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Days of Thunder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Defender of the Crown",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dragon's Lair",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dragons of Flame",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Advanced Dungeons & Dragons: Heroes of the Lance",
+   "aliases": [
+    "Heroes of the Lance"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Driller",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "F-15 Strike Eagle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "F-16 Combat Pilot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ghostbusters",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gunship",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HardBall!",
+   "aliases": [
+    "Hardball",
+    "HardBall"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hard Drivin'",
+   "aliases": [
+    "Hard Drivin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HeroQuest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Impossible Mission",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Impossible Mission II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Indiana Jones and the Last Crusade: The Action Game",
+   "aliases": [
+    "Indiana Jones and the Last Crusade"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Iron Lord",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kick Off",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Leader Board",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Class Leader Board",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MicroProse Soccer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MiG-29: Soviet Fighter",
+   "aliases": [
+    "MiG-29"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Michael Jackson's Moonwalker",
+   "aliases": [
+    "Moonwalker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pit-Fighter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Project Stealth Fighter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rick Dangerous",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rick Dangerous 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silent Service",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Skate or Die!",
+   "aliases": [
+    "Skate or Die"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Space Crusade",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Control",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stunt Car Racer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Summer Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Summer Games II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Winter Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super Off Road",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "Bard's Tale"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Duel: Test Drive II",
+   "aliases": [
+    "Test Drive II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Hunt for Red October",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Times of Lore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Top Gun",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wasteland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Operation Wolf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "North & South",
+   "aliases": [
+    "North and South"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Simpsons: Bart vs. the Space Mutants",
+   "aliases": [
+    "Bart vs. the Space Mutants"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Guild of Thieves",
+   "aliases": [
+    "Guild of Thieves"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Pawn",
+   "aliases": [
+    "The Pawn (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jinxter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adventureland",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mindshadow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3D Construction Kit",
+   "aliases": [
+    "Virtual Reality Studio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airborne Ranger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Altered Beast",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Archon: The Light and the Dark",
+   "aliases": [
+    "Archon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ballyhoo",
+   "aliases": [
+    "Ballyhoo (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "B.A.T.",
+   "aliases": [
+    "Bureau of Astral Troubleshooters",
+    "BAT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barbarian",
+   "aliases": [
+    "Barbarian (1987 video game)",
+    "Barbarian: The Ultimate Warrior"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Barbarian II: The Dungeon of Drax",
+   "aliases": [
+    "Barbarian II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Batman: The Caped Crusader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Best of the Best: Championship Karate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bloodwych",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boulder Dash",
+   "aliases": [
+    "Boulder Dash (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Boulder Dash Construction Kit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bubble Bobble",
+   "aliases": [
+    "Bubble Bobble (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bubble Ghost",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Captain Blood",
+   "aliases": [
+    "Captain Blood (1988 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "California Games",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Carrier Command",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Castle Master",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chase H.Q.",
+   "aliases": [
+    "Chase HQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chessmaster 2000",
+   "aliases": [
+    "Chessmaster",
+    "The Chessmaster 2000"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chip's Challenge",
+   "aliases": [
+    "Chips Challenge"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chuck Yeager's Advanced Flight Trainer",
+   "aliases": [
+    "Chuck Yeager's Air Combat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cutthroats",
+   "aliases": [
+    "Cutthroats (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deadline",
+   "aliases": [
+    "Deadline (1982 video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Defender of the Crown",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Double Dragon",
+   "aliases": [
+    "Double Dragon (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Double Dragon II: The Revenge",
+   "aliases": [
+    "Double Dragon II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Double Dragon 3: The Rosetta Stone",
+   "aliases": [
+    "Double Dragon 3",
+    "Double Dragon III"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon's Lair",
+   "aliases": [
+    "Dragon's Lair (1983 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dragons of Flame",
+   "aliases": [
+    "Dragons of Flame (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Advanced Dungeons & Dragons: Heroes of the Lance",
+   "aliases": [
+    "Heroes of the Lance"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Driller",
+   "aliases": [
+    "Driller (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elite",
+   "aliases": [
+    "Elite (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Enchanter",
+   "aliases": [
+    "Enchanter (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "F-15 Strike Eagle",
+   "aliases": [
+    "F-15 Strike Eagle (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "F-16 Combat Pilot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fighter Bomber",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [
+    "Gauntlet (1985 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gauntlet II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [
+    "Golden Axe (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gunship",
+   "aliases": [
+    "Gunship (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hacker",
+   "aliases": [
+    "Hacker (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hacker II: The Doomsday Papers",
+   "aliases": [
+    "Hacker II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hard Drivin'",
+   "aliases": [
+    "Hard Drivin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HeroQuest",
+   "aliases": [
+    "HeroQuest (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hollywood Hijinx",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Impossible Mission",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Impossible Mission II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indiana Jones and the Last Crusade: The Action Game",
+   "aliases": [
+    "Indiana Jones and the Last Crusade"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Infidel",
+   "aliases": [
+    "Infidel (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Iron Lord",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jack Nicklaus' Greatest 18 Holes of Major Championship Golf",
+   "aliases": [
+    "Jack Nicklaus Greatest 18 Holes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jinxter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Karateka",
+   "aliases": [
+    "Karateka (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kick Off",
+   "aliases": [
+    "Kick Off (series)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Klax",
+   "aliases": [
+    "Klax (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Leader Board",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Class Leader Board",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leather Goddesses of Phobos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [
+    "Lemmings (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lode Runner",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MiG-29: Soviet Fighter",
+   "aliases": [
+    "MiG-29 Soviet Fighter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mindshadow",
+   "aliases": [
+    "Mindshadow (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monopoly",
+   "aliases": [
+    "Monopoly (1984 video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Moonmist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mortville Manor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "North & South",
+   "aliases": [
+    "North and South"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Operation Wolf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Out Run",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paperboy",
+   "aliases": [
+    "Paperboy (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pipe Mania",
+   "aliases": [
+    "Pipe Dream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Planetfall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Platoon",
+   "aliases": [
+    "Platoon (1988 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Prehistorik",
+   "aliases": [
+    "Prehistorik (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Prehistorik 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [
+    "Prince of Persia (1989 video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sid Meier's Pirates!",
+   "aliases": [
+    "Pirates!",
+    "Pirates"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "R-Type",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rampage",
+   "aliases": [
+    "Rampage (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rick Dangerous",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rick Dangerous 2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RoboCop",
+   "aliases": [
+    "RoboCop (1988 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rogue",
+   "aliases": [
+    "Rogue (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seastalker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shanghai",
+   "aliases": [
+    "Shanghai (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silent Service",
+   "aliases": [
+    "Silent Service (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SimCity",
+   "aliases": [
+    "SimCity (1989 video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Skate or Die!",
+   "aliases": [
+    "Skate or Die"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Space Crusade",
+   "aliases": [
+    "Space Crusade (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spellbreaker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sorcerer",
+   "aliases": [
+    "Sorcerer (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Control",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Starcross",
+   "aliases": [
+    "Starcross (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stationfall",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [
+    "Street Fighter 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Stunt Car Racer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Suspect",
+   "aliases": [
+    "Suspect (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Suspended",
+   "aliases": [
+    "Suspended (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super Off Road",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Summer Games II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Winter Games",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Games",
+   "aliases": [
+    "World Games (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Temple of Apshai",
+   "aliases": [
+    "Temple of Apshai Trilogy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Duel: Test Drive II",
+   "aliases": [
+    "Test Drive II",
+    "Test Drive II: The Duel"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tetris",
+   "aliases": [
+    "Tetris (Spectrum HoloByte)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "The Ancient Art of War",
+   "aliases": [
+    "Ancient Art of War"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "Bard's Tale",
+    "The Bard's Tale (1985 video game)",
+    "Tales of the Unknown"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Guild of Thieves",
+   "aliases": [
+    "Guild of Thieves"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Hitchhiker's Guide to the Galaxy",
+   "aliases": [
+    "Hitchhiker's Guide to the Galaxy",
+    "The Hitchhiker's Guide to the Galaxy (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Lurking Horror",
+   "aliases": [
+    "Lurking Horror"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Pawn",
+   "aliases": [
+    "Pawn",
+    "The Pawn (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Simpsons: Bart vs. the Space Mutants",
+   "aliases": [
+    "Bart vs. the Space Mutants"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Times of Lore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Top Gun",
+   "aliases": [
+    "Top Gun (1986 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Total Eclipse",
+   "aliases": [
+    "Total Eclipse (1988 video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wasteland",
+   "aliases": [
+    "Wasteland (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Welltris",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Where in the World Is Carmen Sandiego?",
+   "aliases": [
+    "Carmen Sandiego",
+    "Where in the World Is Carmen Sandiego? (1985 video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Wings of Fury",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wishbringer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zork",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

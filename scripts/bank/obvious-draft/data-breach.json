@@ -1,0 +1,265 @@
+[
+ {
+  "name": "Equifax",
+  "aliases": [
+   "Equifax breach",
+   "Equifax 2017"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Yahoo",
+  "aliases": [
+   "Yahoo breach",
+   "Yahoo 2013",
+   "Yahoo 2014"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Target",
+  "aliases": [
+   "Target breach",
+   "Target 2013"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Marriott",
+  "aliases": [
+   "Marriott Starwood",
+   "Starwood breach",
+   "Marriott breach"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Capital One",
+  "aliases": [
+   "Capital One breach",
+   "Capital One S3 exposure"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Home Depot",
+  "aliases": [
+   "Home Depot breach",
+   "Home Depot 2014"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "T-Mobile",
+  "aliases": [
+   "T-Mobile breach",
+   "T-Mobile 2021",
+   "TMobile"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Adobe",
+  "aliases": [
+   "Adobe breach",
+   "Adobe 2013"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Uber",
+  "aliases": [
+   "Uber breach",
+   "Uber 2016"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "eBay",
+  "aliases": [
+   "eBay breach",
+   "eBay 2014"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OPM",
+  "aliases": [
+   "Office of Personnel Management",
+   "OPM breach",
+   "OPM hack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Ashley Madison",
+  "aliases": [
+   "Ashley Madison breach",
+   "Ashley Madison hack",
+   "Impact Team"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LinkedIn",
+  "aliases": [
+   "LinkedIn breach",
+   "LinkedIn 2012",
+   "LinkedIn leak"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Facebook",
+  "aliases": [
+   "Facebook breach",
+   "Facebook 2019",
+   "Facebook 2021",
+   "Facebook scrape",
+   "Facebook leak"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MySpace",
+  "aliases": [
+   "Myspace breach",
+   "MySpace 2008",
+   "MySpace leak"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dropbox",
+  "aliases": [
+   "Dropbox breach",
+   "Dropbox 2012"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MOVEit",
+  "aliases": [
+   "MOVEit Transfer",
+   "MOVEit breach",
+   "MOVEit hack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SolarWinds",
+  "aliases": [
+   "Sunburst",
+   "SolarWinds hack",
+   "SolarWinds breach"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Okta",
+  "aliases": [
+   "Okta breach",
+   "Okta support system breach",
+   "Okta hack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LastPass",
+  "aliases": [
+   "LastPass breach",
+   "LastPass 2022",
+   "LastPass hack"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Collection #1",
+  "aliases": [
+   "Collection 1",
+   "Collection One",
+   "Collection #1 dump"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RockYou2021",
+  "aliases": [
+   "RockYou 2021",
+   "rockyou2021.txt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Panama Papers",
+  "aliases": [
+   "Mossack Fonseca leak",
+   "Mossack Fonseca",
+   "Panama leak"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Snowden NSA leaks",
+  "aliases": [
+   "Snowden leaks",
+   "Edward Snowden",
+   "NSA leaks",
+   "Snowden documents"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cambridge Analytica",
+  "aliases": [
+   "Cambridge Analytica scandal",
+   "Facebook Cambridge Analytica"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sony Pictures hack",
+  "aliases": [
+   "Sony Pictures breach",
+   "Sony Pictures leak",
+   "Sony hack 2014"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Anthem",
+  "aliases": [
+   "Anthem breach",
+   "Anthem hack",
+   "Anthem 2015"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Change Healthcare",
+  "aliases": [
+   "Change Healthcare breach",
+   "Change Healthcare hack",
+   "UnitedHealth breach"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "23andMe",
+  "aliases": [
+   "23andMe breach",
+   "23andMe leak",
+   "23 and Me"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JPMorgan Chase",
+  "aliases": [
+   "JPMorgan breach",
+   "JPMorgan hack",
+   "Chase breach"
+  ],
+  "tier": "npe"
+ }
+]

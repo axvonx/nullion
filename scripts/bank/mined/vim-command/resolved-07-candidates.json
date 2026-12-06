@@ -1,0 +1,282 @@
+{
+ "vim-command": [
+  {
+   "name": ":delc",
+   "aliases": [
+    ":delcommand"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":echom",
+   "aliases": [
+    ":echomsg"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":echoe",
+   "aliases": [
+    ":echoerr"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":echon",
+   "aliases": [],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":cN",
+   "aliases": [
+    ":cNext"
+   ],
+   "judge": "heisenbug",
+   "why": "quickfix Ex command"
+  },
+  {
+   "name": ":sbn",
+   "aliases": [
+    ":sbnext"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":sbp",
+   "aliases": [
+    ":sbprevious",
+    ":sbN",
+    ":sbNext"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":sbf",
+   "aliases": [
+    ":sbfirst",
+    ":sbr",
+    ":sbrewind"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":sbl",
+   "aliases": [
+    ":sblast"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":sbm",
+   "aliases": [
+    ":sbmodified"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":N",
+   "aliases": [
+    ":Next"
+   ],
+   "judge": "heisenbug",
+   "why": "arglist Ex command"
+  },
+  {
+   "name": ":sa",
+   "aliases": [
+    ":sargument"
+   ],
+   "judge": "heisenbug",
+   "why": "arglist Ex command"
+  },
+  {
+   "name": ":sal",
+   "aliases": [
+    ":sall"
+   ],
+   "judge": "heisenbug",
+   "why": "arglist Ex command"
+  },
+  {
+   "name": ":rew",
+   "aliases": [
+    ":rewind"
+   ],
+   "judge": "heisenbug",
+   "why": "arglist Ex command"
+  },
+  {
+   "name": ":sf",
+   "aliases": [
+    ":sfind"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":fin",
+   "aliases": [
+    ":find"
+   ],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":unh",
+   "aliases": [
+    ":unhide"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ped",
+   "aliases": [
+    ":pedit"
+   ],
+   "judge": "heisenbug",
+   "why": "preview window Ex command"
+  },
+  {
+   "name": ":pc",
+   "aliases": [
+    ":pclose"
+   ],
+   "judge": "heisenbug",
+   "why": "preview window Ex command"
+  },
+  {
+   "name": ":tabn",
+   "aliases": [
+    ":tabnext"
+   ],
+   "judge": "race",
+   "why": "tab page Ex command"
+  },
+  {
+   "name": ":tab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "documented command modifier"
+  },
+  {
+   "name": ":3match",
+   "aliases": [
+    ":3mat"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "numbered :match form, unsure"
+  },
+  {
+   "name": ":sm",
+   "aliases": [
+    ":smagic"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":sno",
+   "aliases": [
+    ":snomagic"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":nos",
+   "aliases": [
+    ":noswapfile"
+   ],
+   "judge": "heisenbug",
+   "why": "documented command modifier"
+  },
+  {
+   "name": ":chd",
+   "aliases": [
+    ":chdir"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":gv",
+   "aliases": [
+    ":gvim"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ol",
+   "aliases": [
+    ":oldfiles"
+   ],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":cm",
+   "aliases": [
+    ":cmap"
+   ],
+   "judge": "heisenbug",
+   "why": "built-in mapping Ex command"
+  },
+  {
+   "name": ":te",
+   "aliases": [
+    ":tearoff"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "GUI-only menu command"
+  },
+  {
+   "name": ":ip",
+   "aliases": [
+    ":iput"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "location list Ex command"
+  },
+  {
+   "name": ":const",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":catch",
+   "aliases": [
+    ":cat"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":finally",
+   "aliases": [
+    ":fina"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  }
+ ]
+}

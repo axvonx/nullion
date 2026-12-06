@@ -1,0 +1,798 @@
+{
+ "Google Home": {
+  "score": 5.54,
+  "confidence": 0.7
+ },
+ "Philips Hue": {
+  "score": 4.05,
+  "confidence": 0.45
+ },
+ "Apple HomeKit": {
+  "score": 3.73,
+  "confidence": 0.45
+ },
+ "Ring": {
+  "score": 4.69,
+  "confidence": 0.6
+ },
+ "Amazon Alexa": {
+  "score": 5.96,
+  "confidence": 0.78
+ },
+ "Home Assistant": {
+  "score": 3.49,
+  "confidence": 0.51
+ },
+ "Matter": {
+  "score": 2.68,
+  "confidence": 0.62
+ },
+ "Ecobee": {
+  "score": 2.87,
+  "confidence": 0.52
+ },
+ "IFTTT": {
+  "score": 3.67,
+  "confidence": 0.44
+ },
+ "Blink": {
+  "score": 2.68,
+  "confidence": 0.55
+ },
+ "SmartThings": {
+  "score": 3.35,
+  "confidence": 0.62
+ },
+ "Z-Wave": {
+  "score": 2.19,
+  "confidence": 0.63
+ },
+ "Zigbee": {
+  "score": 2.52,
+  "confidence": 0.64
+ },
+ "Sonos": {
+  "score": 2.99,
+  "confidence": 0.42
+ },
+ "Roomba": {
+  "score": 3.61,
+  "confidence": 0.14
+ },
+ "Samsung Bixby": {
+  "score": 2.29,
+  "confidence": 0.6
+ },
+ "LIFX": {
+  "score": 2.22,
+  "confidence": 0.66
+ },
+ "Nanoleaf": {
+  "score": 2.08,
+  "confidence": 0.72
+ },
+ "August": {
+  "score": 2.38,
+  "confidence": 0.62
+ },
+ "Canary": {
+  "score": 2.14,
+  "confidence": 0.67
+ },
+ "Cync": {
+  "score": 0.91,
+  "confidence": 0.82
+ },
+ "Logitech Harmony": {
+  "score": 2.13,
+  "confidence": 0.6
+ },
+ "Hive": {
+  "score": 1.51,
+  "confidence": 0.72
+ },
+ "Honeywell Home": {
+  "score": 1.85,
+  "confidence": 0.56
+ },
+ "KNX": {
+  "score": 0.92,
+  "confidence": 0.67
+ },
+ "Lutron": {
+  "score": 2.08,
+  "confidence": 0.65
+ },
+ "myQ": {
+  "score": 1.55,
+  "confidence": 0.69
+ },
+ "Netatmo": {
+  "score": 1.39,
+  "confidence": 0.74
+ },
+ "Eufy": {
+  "score": 2.06,
+  "confidence": 0.7
+ },
+ "TP-Link Kasa": {
+  "score": 2.52,
+  "confidence": 0.57
+ },
+ "IKEA Tradfri": {
+  "score": 1.96,
+  "confidence": 0.66
+ },
+ "Wemo": {
+  "score": 2.24,
+  "confidence": 0.7
+ },
+ "Wyze": {
+  "score": 3.23,
+  "confidence": 0.54
+ },
+ "Tasmota": {
+  "score": 1.7,
+  "confidence": 0.55
+ },
+ "Tuya": {
+  "score": 2.18,
+  "confidence": 0.64
+ },
+ "Shelly": {
+  "score": 1.78,
+  "confidence": 0.57
+ },
+ "X10": {
+  "score": 1.24,
+  "confidence": 0.65
+ },
+ "Tado": {
+  "score": 1.67,
+  "confidence": 0.64
+ },
+ "WLED": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "Govee": {
+  "score": 1.53,
+  "confidence": 0.72
+ },
+ "Sonoff": {
+  "score": 2.05,
+  "confidence": 0.66
+ },
+ "Yeelight": {
+  "score": 2.07,
+  "confidence": 0.66
+ },
+ "Mi Home": {
+  "score": 2.17,
+  "confidence": 0.64
+ },
+ "Aqara": {
+  "score": 1.79,
+  "confidence": 0.58
+ },
+ "Wiz": {
+  "score": 1.1,
+  "confidence": 0.8
+ },
+ "Zigbee2MQTT": {
+  "score": 1.96,
+  "confidence": 0.6
+ },
+ "Mycroft": {
+  "score": 1.36,
+  "confidence": 0.64
+ },
+ "Roborock": {
+  "score": 1.98,
+  "confidence": 0.7
+ },
+ "Thread": {
+  "score": 2.07,
+  "confidence": 0.61
+ },
+ "openHAB": {
+  "score": 1.97,
+  "confidence": 0.62
+ },
+ "Homebridge": {
+  "score": 2.2,
+  "confidence": 0.62
+ },
+ "Schlage": {
+  "score": 2.08,
+  "confidence": 0.68
+ },
+ "SwitchBot": {
+  "score": 1.72,
+  "confidence": 0.62
+ },
+ "Arlo": {
+  "score": 2.53,
+  "confidence": 0.58
+ },
+ "SimpliSafe": {
+  "score": 2.4,
+  "confidence": 0.63
+ },
+ "Vivint": {
+  "score": 1.59,
+  "confidence": 0.7
+ },
+ "Sengled": {
+  "score": 1.32,
+  "confidence": 0.75
+ },
+ "Kwikset": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "Yale": {
+  "score": 2.17,
+  "confidence": 0.68
+ },
+ "ESPHome": {
+  "score": 1.93,
+  "confidence": 0.6
+ },
+ "Insteon": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "Control4": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "Abode": {
+  "score": 1.45,
+  "confidence": 0.72
+ },
+ "Bond": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Bosch Smart Home": {
+  "score": 0.97,
+  "confidence": 0.79
+ },
+ "Broadlink": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "deCONZ": {
+  "score": 1.5,
+  "confidence": 0.63
+ },
+ "Devolo Home Control": {
+  "score": 0.78,
+  "confidence": 0.78
+ },
+ "DoorBird": {
+  "score": 1.24,
+  "confidence": 0.8
+ },
+ "EnOcean": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Fibaro": {
+  "score": 1.28,
+  "confidence": 0.74
+ },
+ "Homematic": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "Homee": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "Hunter Douglas PowerView": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "MySensors": {
+  "score": 1.42,
+  "confidence": 0.63
+ },
+ "Nexia": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "Niko Home Control": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Nuki": {
+  "score": 1.6,
+  "confidence": 0.68
+ },
+ "Heatmiser": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Universal Devices ISY": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "Lightwave RF": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "LimitlessLED": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "Hydrawise": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "HomeSeer": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "Loxone": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "Somfy": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "Meross": {
+  "score": 1.17,
+  "confidence": 0.8
+ },
+ "Sensibo": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Plugwise": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "Zipato": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Velux Active": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "C-Bus": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Ajax Systems": {
+  "score": 1.31,
+  "confidence": 0.61
+ },
+ "Valetudo": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "Neato": {
+  "score": 1.51,
+  "confidence": 0.71
+ },
+ "Ecovacs": {
+  "score": 1.75,
+  "confidence": 0.68
+ },
+ "free@home": {
+  "score": 0.87,
+  "confidence": 0.67
+ },
+ "UPB": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Quirky": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "Iris": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ "Wink": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "Hubitat": {
+  "score": 1.76,
+  "confidence": 0.59
+ },
+ "Crestron": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "Domoticz": {
+  "score": 1.66,
+  "confidence": 0.54
+ },
+ "Twinkly": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Alarm.com": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "Skybell": {
+  "score": 1.59,
+  "confidence": 0.7
+ },
+ "Eve Systems": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "Homey": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "AllJoyn": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "ESP Easy": {
+  "score": 1.08,
+  "confidence": 0.7
+ },
+ "Vera": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "Rachio": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "Myfox": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "LinuxMCE": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "OpenTherm": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "Samsung Galaxy Home": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Tmall Genie": {
+  "score": 1.63,
+  "confidence": 0.67
+ },
+ "Home Connect": {
+  "score": 1.01,
+  "confidence": 0.81
+ },
+ "LG ThinQ": {
+  "score": 1.61,
+  "confidence": 0.68
+ },
+ "Leviton Decora Smart": {
+  "score": 1.3,
+  "confidence": 0.72
+ },
+ "EZVIZ": {
+  "score": 1.23,
+  "confidence": 0.78
+ },
+ "Flic": {
+  "score": 1.4,
+  "confidence": 0.68
+ },
+ "Moen Flo": {
+  "score": 0.97,
+  "confidence": 0.8
+ },
+ "NuHeat": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Innr": {
+  "score": 1.01,
+  "confidence": 0.75
+ },
+ "Sinope": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ "Venstar": {
+  "score": 0.87,
+  "confidence": 0.73
+ },
+ "Sensi": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "OpenSprinkler": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "Gardena Smart System": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "Orbit B-hyve": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Verisure": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ "Toon": {
+  "score": 0.7,
+  "confidence": 0.7
+ },
+ "HomeWizard": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "Konnected": {
+  "score": 0.75,
+  "confidence": 0.71
+ },
+ "myStrom": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "Nature Remo": {
+  "score": 1.15,
+  "confidence": 0.73
+ },
+ "Nobø Hub": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "OpenGarage": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "Dynalite": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "igloohome": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "LCN": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Livisi": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Loqed": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Crownstone": {
+  "score": 0.76,
+  "confidence": 0.73
+ },
+ "Genius Hub": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "LiteJet": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Elk M1": {
+  "score": 0.91,
+  "confidence": 0.67
+ },
+ "iNELS": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "IHC Control": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Garadget": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "Brunt": {
+  "score": 0.29,
+  "confidence": 0.84
+ },
+ "Homie": {
+  "score": 1.13,
+  "confidence": 0.6
+ },
+ "Digitalstrom": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Souliss": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Velbus": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Adorne": {
+  "score": 0.75,
+  "confidence": 0.71
+ },
+ "Ninja Blocks": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "Nikobus": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "Securifi Almond": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Lagotek": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "HomeRF": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Rhasspy": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "Qivicon": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "LonWorks": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "OpenWebNet": {
+  "score": 0.67,
+  "confidence": 0.65
+ },
+ "xPL Protocol": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "One-Net": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Bluetooth Mesh": {
+  "score": 1.51,
+  "confidence": 0.61
+ },
+ "Twine": {
+  "score": 1.19,
+  "confidence": 0.44
+ },
+ "Butler in a Box": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "HomeOS": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "European Home Systems Protocol": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "XAP Home Automation protocol": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "EEBUS": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Very Simple Control Protocol": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Invoke": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "DingDong": {
+  "score": 1.49,
+  "confidence": 0.49
+ },
+ "Intesis": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "MELCloud": {
+  "score": 0.99,
+  "confidence": 0.73
+ },
+ "BleBox": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "Chacon DIO": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "Comelit": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "Egardia": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Tedee": {
+  "score": 0.93,
+  "confidence": 0.8
+ },
+ "Danalock": {
+  "score": 0.99,
+  "confidence": 0.79
+ },
+ "Drayton Wiser": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Warmup": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Yandex Alice": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "Tellstick": {
+  "score": 0.93,
+  "confidence": 0.73
+ },
+ "pilight": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "Rademacher HomePilot": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Elro Connects": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Orvibo": {
+  "score": 0.89,
+  "confidence": 0.73
+ },
+ "Aladdin Connect": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "Deako": {
+  "score": 1.3,
+  "confidence": 0.54
+ },
+ "AlertMe": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "Staples Connect": {
+  "score": 0.39,
+  "confidence": 0.82
+ }
+}

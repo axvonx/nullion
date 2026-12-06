@@ -1,0 +1,177 @@
+{
+ "software-easter-egg": [
+  {
+   "name": "Emacs M-x tetris",
+   "aliases": [
+    "Emacs tetris",
+    "tetris"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Emacs M-x doctor",
+   "aliases": [
+    "Emacs doctor",
+    "doctor"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "Diablo II cow level",
+   "aliases": [
+    "Cow level",
+    "Secret Cow Level",
+    "Diablo II secret cow level"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "The Book of Mozilla",
+   "aliases": [
+    "about:mozilla",
+    "Book of Mozilla",
+    "Firefox about:mozilla"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Chrome Dino",
+   "aliases": [
+    "Dinosaur Game",
+    "Chrome dinosaur game",
+    "T-Rex game",
+    "Chrome T-Rex runner"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Konami Code",
+   "aliases": [
+    "Konami Code Easter egg"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Android Honeycomb Tron bumblebee",
+   "aliases": [
+    "Honeycomb bumblebee Easter egg",
+    "Android Honeycomb Easter egg",
+    "Honeycomb bumblebee"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Android version Easter egg",
+   "aliases": [
+    "Android Easter egg"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Android Oreo Easter egg",
+   "aliases": [
+    "Android Oreo cookie",
+    "Oreo Easter egg",
+    "Android Oreo cookie Easter egg",
+    "Android 8.1 Oreo Easter egg"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Emacs dunnet",
+   "aliases": [
+    "dunnet",
+    "Emacs M-x dunnet"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Emacs M-x zone",
+   "aliases": [
+    "Emacs zone",
+    "zone"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Emacs M-x tetris",
+    "b": "Emacs M-x doctor",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Emacs M-x tetris",
+    "b": "Emacs dunnet",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Emacs M-x tetris",
+    "b": "Emacs M-x zone",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Emacs M-x doctor",
+    "b": "Emacs dunnet",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Emacs M-x doctor",
+    "b": "Emacs M-x zone",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Android Honeycomb Tron bumblebee",
+    "b": "Android version Easter egg",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Android Honeycomb Tron bumblebee",
+    "b": "Android Oreo Easter egg",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Android version Easter egg",
+    "b": "Android Oreo Easter egg",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Emacs dunnet",
+    "b": "Emacs M-x zone",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "software-easter-egg": [
+   "Easter egg",
+   "easter egg",
+   "hidden"
+  ]
+ }
+}

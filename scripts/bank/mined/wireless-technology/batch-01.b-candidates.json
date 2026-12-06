@@ -1,0 +1,446 @@
+{
+ "wireless-technology": [
+  {
+   "name": "Wi-Fi",
+   "aliases": [
+    "WiFi",
+    "Wi Fi",
+    "IEEE 802.11",
+    "802.11",
+    "Wireless LAN",
+    "WLAN"
+   ],
+   "judge": "off-by-one",
+   "evidence": "802.11 frame types (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Bluetooth",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bluetooth (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Bluetooth Low Energy",
+   "aliases": [
+    "BLE",
+    "Bluetooth LE"
+   ],
+   "judge": "leak",
+   "evidence": "Bluetooth Low Energy (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [
+    "IEEE 802.15.4",
+    "802.15.4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IEEE 802.15.4 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [
+    "ZWave"
+   ],
+   "judge": "npe",
+   "evidence": "Z-Wave (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "LoRa",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "LoRa (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "LoRaWAN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LoRaWAN (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Sigfox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sigfox (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Thread",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thread (network protocol) (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Ultra-wideband",
+   "aliases": [
+    "UWB"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IrDA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IrDA (Wikipedia Category:Personal area networks (article titles))"
+  },
+  {
+   "name": "Li-Fi",
+   "aliases": [
+    "LiFi"
+   ],
+   "judge": "leak",
+   "evidence": "Li-Fi (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Free-space optical communication",
+   "aliases": [
+    "FSO",
+    "Optical wireless communications"
+   ],
+   "judge": "race",
+   "evidence": "Free-space optical communication (Wikipedia Category:Wireless communication systems (article titles))"
+  },
+  {
+   "name": "WiGig",
+   "aliases": [
+    "IEEE 802.11ad",
+    "802.11ad"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.11ad (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "HiperLAN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HiperLAN (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "HiperMAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HiperMAN (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "WiMAX",
+   "aliases": [
+    "IEEE 802.16",
+    "802.16",
+    "WiBro"
+   ],
+   "judge": "race",
+   "evidence": "IEEE 802.16 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Wireless USB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wireless USB (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "WirelessHART",
+   "aliases": [
+    "Wireless HART"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WirelessHART (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "ISA100.11a",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISA100.11a (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EnOcean (Wikipedia Category:Personal area networks (article titles))"
+  },
+  {
+   "name": "DECT",
+   "aliases": [
+    "IP-DECT",
+    "DECT-2020",
+    "DECT Ultra Low Energy",
+    "DECT ULE"
+   ],
+   "judge": "leak",
+   "evidence": "IP-DECT (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "CT2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CT2 (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  {
+   "name": "CT1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CT1 (Wikipedia Category:Wireless communication systems (article titles))"
+  },
+  {
+   "name": "CorDECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CorDECT (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  {
+   "name": "ANT+",
+   "aliases": [
+    "ANT"
+   ],
+   "judge": "race",
+   "evidence": "ANT (network) (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "DASH7",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DASH7 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "6LoWPAN",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "6LoWPAN (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "MiWi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MiWi (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Insteon (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "HomeRF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeRF (Wikipedia Category:Home automation (article titles))"
+  },
+  {
+   "name": "WirelessHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WirelessHD (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Wireless Home Digital Interface",
+   "aliases": [
+    "WHDI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wireless Home Digital Interface (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "IQRF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IQRF (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Mioty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mioty (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "NB-Fi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NB-Fi (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "NearLink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NearLink (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "ALOHAnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ALOHAnet (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "AX.25",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AX.25 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Packet radio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Packet Radio Van (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Automatic Packet Reporting System",
+   "aliases": [
+    "APRS"
+   ],
+   "judge": "race",
+   "evidence": "APRS Calling (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "D-STAR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "D-STAR (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Digital mobile radio",
+   "aliases": [
+    "DMR"
+   ],
+   "judge": "race",
+   "evidence": "Digital mobile radio (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  {
+   "name": "TETRA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TETRA (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  {
+   "name": "NXDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NXDN (Wikipedia Category:Wireless networking standards (article titles))"
+  },
+  {
+   "name": "M17",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M17 (amateur radio) (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "PACTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PACTOR (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "AMTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMTOR (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "CLOVER2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLOVER2000 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "FT8",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FT8 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Hellschreiber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hellschreiber (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Radioteletype",
+   "aliases": [
+    "RTTY"
+   ],
+   "judge": "race",
+   "evidence": "Radioteletype (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Automatic link establishment",
+   "aliases": [
+    "ALE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Automatic link establishment (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Dedicated short-range communications",
+   "aliases": [
+    "DSRC",
+    "IEEE 802.11p",
+    "CALM M5"
+   ],
+   "judge": "race",
+   "evidence": "Dedicated short-range communications (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Ambient backscatter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ambient backscatter (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "IEEE 802.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.22 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "IEEE 802.20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.20 (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Gi-Fi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gi-Fi (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "WaveLAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WaveLAN (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Local multipoint distribution service",
+   "aliases": [
+    "LMDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Local multipoint distribution service (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "Microwave transmission",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microwave transmission (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "One-Net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "One-Net (Wikipedia Category:Wireless networking (article titles))"
+  },
+  {
+   "name": "OCARI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OCARI (Wikipedia Category:Wireless networking (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "IrDA",
+  "Z-Wave",
+  "LoRa"
+ ],
+ "bitflip_candidates": [
+  "Hellschreiber",
+  "ALOHAnet",
+  "HomeRF"
+ ]
+}

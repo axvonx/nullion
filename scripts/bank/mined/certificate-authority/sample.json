@@ -1,0 +1,158 @@
+[
+ {
+  "name": "GoDaddy",
+  "aliases": [
+   "Starfield Technologies",
+   "GoDaddy.com",
+   "Go Daddy Secure Certificate Authority"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "StartCom",
+  "aliases": [
+   "StartSSL"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "GlobalSign",
+  "aliases": [
+   "GlobalSign nv-sa"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Let's Encrypt",
+  "aliases": [
+   "ISRG",
+   "Internet Security Research Group",
+   "ISRG Root X1"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Equifax",
+  "aliases": [
+   "Equifax Secure CA",
+   "Equifax Secure"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GeoTrust",
+  "aliases": [
+   "GeoTrust Global CA"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Certum",
+  "aliases": [
+   "Asseco Data Systems"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Amazon Trust Services",
+  "aliases": [
+   "AWS Certificate Manager",
+   "Amazon"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Verisign",
+  "aliases": [
+   "VeriSign Inc",
+   "Verisign Class 3"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Symantec",
+  "aliases": [
+   "Norton SSL"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DigiNotar",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PKIoverheid",
+  "aliases": [
+   "PKIO"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Network Solutions",
+  "aliases": [
+   "Web.com"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Entrust",
+  "aliases": [
+   "Entrust Datacard",
+   "Entrust Inc"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "eMudhra",
+  "aliases": [
+   "emSign"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DigiCert",
+  "aliases": [
+   "Digicert Inc",
+   "DigiCert Global Root"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Google Trust Services",
+  "aliases": [
+   "Google",
+   "GTS",
+   "Google CA",
+   "Google Trust Services LLC"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Thawte",
+  "aliases": [
+   "Thawte Consulting",
+   "thawte Primary Root CA"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Sectigo",
+  "aliases": [
+   "Comodo",
+   "Comodo CA",
+   "Sectigo Limited",
+   "Sectigo RSA",
+   "Comodo Group",
+   "Comodo SSL"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "WoSign",
+  "aliases": [
+   "WoTrus"
+  ],
+  "tier": "Memory leak"
+ }
+]

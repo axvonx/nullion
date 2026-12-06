@@ -1,0 +1,85 @@
+{
+ "cloud-storage": [
+  {
+   "name": "SpiderOak",
+   "aliases": [],
+   "judge": "race",
+   "why": "Encrypted hosted sync storage"
+  },
+  {
+   "name": "MobileMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple's defunct iDisk sync service"
+  },
+  {
+   "name": "Norton Zone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Norton cloud storage"
+  },
+  {
+   "name": "Gladinet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cloud drive mounting and sync software"
+  },
+  {
+   "name": "MediaFire",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Account storage, but file-sharing host"
+  },
+  {
+   "name": "Synology Drive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Self-hosted sync software"
+  },
+  {
+   "name": "Jottacloud",
+   "aliases": [],
+   "judge": "race",
+   "why": "Hosted consumer cloud storage"
+  },
+  {
+   "name": "Icedrive",
+   "aliases": [],
+   "judge": "race",
+   "why": "Hosted consumer cloud storage"
+  },
+  {
+   "name": "Ente Photos",
+   "aliases": [],
+   "judge": "race",
+   "why": "Encrypted photo storage and sync"
+  },
+  {
+   "name": "Diino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct Swedish cloud storage"
+  },
+  {
+   "name": "Stingle Photos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Encrypted photo sync app"
+  },
+  {
+   "name": "MiMedia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hosted cloud media storage"
+  },
+  {
+   "name": "Internxt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Privacy-focused hosted cloud storage"
+  }
+ ]
+}

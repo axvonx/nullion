@@ -1,0 +1,892 @@
+{
+ "subkinds": [
+  {
+   "name": "gamepads and standard controllers",
+   "answers": [
+    {
+     "name": "Xbox controller",
+     "aliases": [
+      "Xbox gamepad",
+      "Xbox 360 controller",
+      "Xbox One controller",
+      "Xbox Wireless Controller"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DualShock",
+     "aliases": [
+      "DualShock 4",
+      "DualShock 2",
+      "PS4 controller",
+      "PlayStation controller",
+      "PS controller"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Joy-Con",
+     "aliases": [
+      "Joy Con",
+      "JoyCon",
+      "Joycons",
+      "Switch Joy-Con"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DualSense",
+     "aliases": [
+      "PS5 controller",
+      "DualSense controller",
+      "PlayStation 5 controller"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Joystick",
+     "aliases": [
+      "joy stick",
+      "arcade joystick"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pro Controller",
+     "aliases": [
+      "Switch Pro Controller",
+      "Nintendo Switch Pro Controller"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GameCube controller",
+     "aliases": [
+      "GC controller",
+      "Nintendo GameCube controller"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nintendo 64 controller",
+     "aliases": [
+      "N64 controller",
+      "N64 pad",
+      "three-pronged controller"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xbox Elite Controller",
+     "aliases": [
+      "Elite Controller",
+      "Xbox Elite Wireless Controller",
+      "Elite Series 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atari CX40",
+     "aliases": [
+      "CX40 joystick",
+      "Atari 2600 joystick",
+      "Atari joystick",
+      "CX-40"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NES Advantage",
+     "aliases": [
+      "NES Advantage joystick",
+      "NES arcade stick"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xbox Adaptive Controller",
+     "aliases": [
+      "Adaptive Controller",
+      "XAC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WaveBird",
+     "aliases": [
+      "Wave Bird",
+      "GameCube WaveBird",
+      "WaveBird Wireless Controller"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Saturn 3D Control Pad",
+     "aliases": [
+      "3D Control Pad",
+      "Saturn analog controller",
+      "NiGHTS controller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari Jaguar ProController",
+     "aliases": [
+      "Jaguar ProController",
+      "Jaguar controller",
+      "Atari Jaguar controller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CD-i Gamepad",
+     "aliases": [
+      "Philips CD-i controller",
+      "CD-i controller",
+      "CD-i remote"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intellivision controller",
+     "aliases": [
+      "Intellivision disc controller",
+      "Intellivision hand controller",
+      "Mattel Intellivision controller"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Game controllers",
+     "why": "general game controller articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Joysticks",
+     "why": "joysticks and joystick-style pads"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/hid",
+     "why": "HID drivers named for pads (hid-sony, hid-nintendo, hid-playstation)"
+    }
+   ]
+  },
+  {
+   "name": "motion and gun controllers",
+   "answers": [
+    {
+     "name": "Wii Remote",
+     "aliases": [
+      "Wiimote",
+      "Wii controller",
+      "Wii Remote Plus"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Zapper",
+     "aliases": [
+      "NES Zapper",
+      "Nintendo Zapper",
+      "NES Light Gun",
+      "Wii Zapper"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PlayStation Move",
+     "aliases": [
+      "PS Move",
+      "Move controller",
+      "PlayStation Move Motion Controller"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nunchuk",
+     "aliases": [
+      "Wii Nunchuk",
+      "Wii Nunchuck",
+      "Nunchuck"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Super Scope",
+     "aliases": [
+      "SNES Super Scope",
+      "Nintendo Scope",
+      "Super Scope 6"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Light Phaser",
+     "aliases": [
+      "Sega Light Phaser",
+      "Master System Light Phaser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wii MotionPlus",
+     "aliases": [
+      "MotionPlus",
+      "Motion Plus",
+      "Wii Motion Plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sega Menacer",
+     "aliases": [
+      "Menacer",
+      "Genesis Menacer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GunCon",
+     "aliases": [
+      "Guncon",
+      "G-Con 45",
+      "Namco GunCon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Konami Justifier",
+     "aliases": [
+      "Justifier",
+      "Lethal Enforcers gun"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PlayStation Aim Controller",
+     "aliases": [
+      "Aim Controller",
+      "PS4 Aim Controller",
+      "PSVR Aim"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sega Activator",
+     "aliases": [
+      "Activator",
+      "Genesis Activator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "U-Force",
+     "aliases": [
+      "Nintendo U-Force",
+      "Brøderbund U-Force",
+      "UForce"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/bus/nes_ctrl",
+     "why": "NES controller port devices incl. Zapper, Power Pad"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/bus/snes_ctrl",
+     "why": "SNES port devices incl. Super Scope, mouse"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Light guns",
+     "why": "light gun articles"
+    }
+   ]
+  },
+  {
+   "name": "body and camera sensors",
+   "answers": [
+    {
+     "name": "Kinect",
+     "aliases": [
+      "Xbox Kinect",
+      "Kinect sensor",
+      "Xbox 360 Kinect",
+      "Project Natal"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "EyeToy",
+     "aliases": [
+      "Eye Toy",
+      "PS2 EyeToy",
+      "PlayStation EyeToy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Balance Board",
+     "aliases": [
+      "Wii Balance Board",
+      "Wii Fit Balance Board",
+      "Wii Fit board"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Power Glove",
+     "aliases": [
+      "Nintendo Power Glove",
+      "NES Power Glove",
+      "Mattel Power Glove"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Power Pad",
+     "aliases": [
+      "Family Trainer mat",
+      "Family Fun Fitness",
+      "Nintendo Power Pad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ring-Con",
+     "aliases": [
+      "Ring Con",
+      "Ring Fit Ring-Con",
+      "Ring Fit Adventure ring"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PlayStation Eye",
+     "aliases": [
+      "PS Eye",
+      "PS3 Eye",
+      "PlayStation 3 Eye camera"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wii Vitality Sensor",
+     "aliases": [
+      "Vitality Sensor",
+      "Nintendo Vitality Sensor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari Mindlink",
+     "aliases": [
+      "Mindlink",
+      "Atari Mind Link"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Motion controllers",
+     "why": "motion and sensor devices"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wii accessories",
+     "why": "Wii sensors and add-ons"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Xbox 360 accessories",
+     "why": "Kinect and related"
+    }
+   ]
+  },
+  {
+   "name": "specialty and genre controllers",
+   "answers": [
+    {
+     "name": "Guitar Hero guitar",
+     "aliases": [
+      "guitar controller",
+      "Guitar Hero controller",
+      "Rock Band guitar",
+      "plastic guitar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dance pad",
+     "aliases": [
+      "dance mat",
+      "DDR pad",
+      "Dance Dance Revolution pad",
+      "dance platform"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Steering wheel",
+     "aliases": [
+      "racing wheel",
+      "wheel controller",
+      "driving wheel",
+      "force feedback wheel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atari paddle",
+     "aliases": [
+      "paddle controller",
+      "Atari paddles",
+      "Pong paddle",
+      "paddle"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arcade stick",
+     "aliases": [
+      "fight stick",
+      "fightstick",
+      "arcade fightstick"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rock Band drum kit",
+     "aliases": [
+      "drum controller",
+      "Rock Band drums",
+      "Guitar Hero drums"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Taiko drum controller",
+     "aliases": [
+      "Taiko no Tatsujin drum",
+      "TaTaCon",
+      "Taiko drum",
+      "Taiko Drum Master drum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Donkey Konga bongos",
+     "aliases": [
+      "DK Bongos",
+      "DK bongo controller",
+      "bongo controller"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nintendo Mouse",
+     "aliases": [
+      "SNES Mouse",
+      "Super NES Mouse",
+      "Mario Paint mouse"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Namco NeGcon",
+     "aliases": [
+      "NeGcon",
+      "Namco twist controller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari Driving Controller",
+     "aliases": [
+      "Atari driving paddle",
+      "Atari 2600 driving controller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thrustmaster HOTAS Warthog",
+     "aliases": [
+      "HOTAS Warthog",
+      "Warthog HOTAS",
+      "Warthog joystick"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samba de Amigo maracas",
+     "aliases": [
+      "maracas controller",
+      "Dreamcast maracas",
+      "Samba maracas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dreamcast Fishing Controller",
+     "aliases": [
+      "Sega Bass Fishing rod",
+      "Bass Fishing controller",
+      "fishing rod controller"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/bus/vcs_ctrl",
+     "why": "Atari 2600 port devices: paddles, driving, keypad"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "drivers/input/joystick",
+     "why": "joystick, wheel and pad drivers by device name"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Game controllers",
+     "why": "includes wheels, guitars, drums"
+    }
+   ]
+  },
+  {
+   "name": "add-on and memory accessories",
+   "answers": [
+    {
+     "name": "Rumble Pak",
+     "aliases": [
+      "Rumble Pack",
+      "N64 Rumble Pak",
+      "Nintendo 64 Rumble Pak"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Memory Card",
+     "aliases": [
+      "memory card",
+      "PlayStation Memory Card",
+      "PS1 memory card",
+      "GameCube memory card"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Controller Pak",
+     "aliases": [
+      "N64 Controller Pak",
+      "Nintendo 64 Controller Pak",
+      "Memory Pak"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VMU",
+     "aliases": [
+      "Visual Memory Unit",
+      "Dreamcast VMU",
+      "Visual Memory System"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Transfer Pak",
+     "aliases": [
+      "N64 Transfer Pak",
+      "Nintendo 64 Transfer Pak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Expansion Pak",
+     "aliases": [
+      "N64 Expansion Pak",
+      "Nintendo 64 Expansion Pak",
+      "RAM Expansion Pak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Game Boy Printer",
+     "aliases": [
+      "Pocket Printer",
+      "Game Boy thermal printer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xbox Memory Unit",
+     "aliases": [
+      "Xbox 360 Memory Unit",
+      "Xbox memory card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NES Four Score",
+     "aliases": [
+      "Four Score",
+      "Nintendo Four Score"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dreamcast Jump Pack",
+     "aliases": [
+      "Jump Pack",
+      "Dreamcast Vibration Pack",
+      "Purupuru Pack"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Nintendo 64 accessories",
+     "why": "Paks and add-ons"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Game Boy accessories",
+     "why": "Game Boy add-ons"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game accessories",
+     "why": "broad accessory category"
+    }
+   ]
+  },
+  {
+   "name": "cheat and utility devices",
+   "answers": [
+    {
+     "name": "Game Genie",
+     "aliases": [
+      "Galoob Game Genie",
+      "NES Game Genie",
+      "Game Genie cheat cartridge"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GameShark",
+     "aliases": [
+      "Game Shark",
+      "Gameshark",
+      "Mad Catz GameShark"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Action Replay",
+     "aliases": [
+      "Pro Action Replay",
+      "Datel Action Replay",
+      "Action Replay cartridge"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CodeBreaker",
+     "aliases": [
+      "Code Breaker",
+      "Pelican CodeBreaker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xploder",
+     "aliases": [
+      "X-Ploder",
+      "Xploder cheat cartridge",
+      "Blaze Xploder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Action Replay DS",
+     "aliases": [
+      "Datel Action Replay DS",
+      "Action Replay DSi"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game accessories",
+     "why": "lists cheat cartridges among accessories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Game_Genie",
+     "why": "article covering the Game Genie and related cheat devices"
+    }
+   ]
+  },
+  {
+   "name": "audio and communication accessories",
+   "answers": [
+    {
+     "name": "Xbox Live headset",
+     "aliases": [
+      "Xbox headset",
+      "Xbox 360 headset",
+      "Xbox chat headset"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wii Speak",
+     "aliases": [
+      "Wii Speak Channel",
+      "Wii Speak microphone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nintendo Headset",
+     "aliases": [
+      "Wii headset",
+      "Nintendo Wii headset",
+      "Wii Bluetooth headset"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nintendo 64 Voice Recognition Unit",
+     "aliases": [
+      "VRU",
+      "N64 VRU",
+      "Voice Recognition Unit",
+      "Hey You Pikachu microphone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dreamcast Microphone",
+     "aliases": [
+      "Dreamcast mic",
+      "Seaman microphone",
+      "Sega Dreamcast Microphone"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Xbox 360 accessories",
+     "why": "includes headsets and chat accessories"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wii accessories",
+     "why": "includes Wii Speak and headsets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game accessories",
+     "why": "broad category incl. headsets"
+    }
+   ]
+  },
+  {
+   "name": "toy and robot peripherals",
+   "answers": [
+    {
+     "name": "R.O.B.",
+     "aliases": [
+      "ROB",
+      "Robotic Operating Buddy",
+      "Family Computer Robot",
+      "NES Robot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "amiibo",
+     "aliases": [
+      "Amiibo",
+      "Nintendo amiibo",
+      "amiibo figures"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Skylanders Portal of Power",
+     "aliases": [
+      "Portal of Power",
+      "Skylanders portal",
+      "Skylanders Traptanium Portal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LEGO Dimensions Toy Pad",
+     "aliases": [
+      "Toy Pad",
+      "LEGO Toy Pad",
+      "Lego Dimensions portal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pokéwalker",
+     "aliases": [
+      "Pokewalker",
+      "Pokemon Pokewalker",
+      "HeartGold Pokewalker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nintendo Labo Toy-Con",
+     "aliases": [
+      "Toy-Con",
+      "Labo",
+      "Labo Toy Con",
+      "Nintendo Labo"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Toys-to-life",
+     "why": "overview naming toys-to-life portals and lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game accessories",
+     "why": "broad category incl. toy peripherals"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "name": "PAGE_FAULT_IN_NONPAGED_AREA",
+  "aliases": [
+   "0x00000050",
+   "0x50"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MEMORY_MANAGEMENT",
+  "aliases": [
+   "0x0000001A",
+   "0x1A"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KERNEL_DATA_INPAGE_ERROR",
+  "aliases": [
+   "0x0000007A",
+   "0x7A"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BAD_POOL_HEADER",
+  "aliases": [
+   "0x00000019",
+   "0x19"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BAD_POOL_CALLER",
+  "aliases": [
+   "0x000000C2",
+   "0xC2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KERNEL_STACK_INPAGE_ERROR",
+  "aliases": [
+   "0x00000077",
+   "0x77"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PFN_LIST_CORRUPT",
+  "aliases": [
+   "0x0000004E",
+   "0x4E"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IRQL_NOT_LESS_OR_EQUAL",
+  "aliases": [
+   "0x0000000A",
+   "0xA"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DRIVER_IRQL_NOT_LESS_OR_EQUAL",
+  "aliases": [
+   "0x000000D1",
+   "0xD1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DRIVER_POWER_STATE_FAILURE",
+  "aliases": [
+   "0x0000009F",
+   "0x9F"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DRIVER_VERIFIER_DETECTED_VIOLATION",
+  "aliases": [
+   "0x000000C4",
+   "0xC4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VIDEO_TDR_FAILURE",
+  "aliases": [
+   "0x00000116",
+   "0x116"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SYSTEM_SERVICE_EXCEPTION",
+  "aliases": [
+   "0x0000003B",
+   "0x3B"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DPC_WATCHDOG_VIOLATION",
+  "aliases": [
+   "0x00000133",
+   "0x133"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CLOCK_WATCHDOG_TIMEOUT",
+  "aliases": [
+   "0x00000101",
+   "0x101"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VIDEO_TDR_TIMEOUT_DETECTED",
+  "aliases": [
+   "0x00000117",
+   "0x117"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CRITICAL_PROCESS_DIED",
+  "aliases": [
+   "0x000000EF",
+   "0xEF"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "KMODE_EXCEPTION_NOT_HANDLED",
+  "aliases": [
+   "0x0000001E",
+   "0x1E"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED",
+  "aliases": [
+   "0x0000007E",
+   "0x7E"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KERNEL_SECURITY_CHECK_FAILURE",
+  "aliases": [
+   "0x00000139",
+   "0x139"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CRITICAL_SERVICE_FAILED",
+  "aliases": [
+   "0x0000005A",
+   "0x5A"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UNEXPECTED_STORE_EXCEPTION",
+  "aliases": [
+   "0x00000154",
+   "0x154"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED",
+  "aliases": [
+   "0x0000008E",
+   "0x8E"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CRITICAL_STRUCTURE_CORRUPTION",
+  "aliases": [
+   "0x00000109",
+   "0x109"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "INACCESSIBLE_BOOT_DEVICE",
+  "aliases": [
+   "0x0000007B",
+   "0x7B"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "UNMOUNTABLE_BOOT_VOLUME",
+  "aliases": [
+   "0x000000ED",
+   "0xED"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NTFS_FILE_SYSTEM",
+  "aliases": [
+   "0x00000024",
+   "0x24"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WHEA_UNCORRECTABLE_ERROR",
+  "aliases": [
+   "0x00000124",
+   "0x124"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MACHINE_CHECK_EXCEPTION",
+  "aliases": [
+   "0x0000009C",
+   "0x9C"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UNEXPECTED_KERNEL_MODE_TRAP",
+  "aliases": [
+   "0x0000007F",
+   "0x7F"
+  ],
+  "tier": "npe"
+ }
+]

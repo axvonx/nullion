@@ -1,0 +1,102 @@
+{
+ "Uni-DSL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article and DSL category source lines; obscure DSL variant, heisenbug fits."
+ },
+ "FTTLA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source lines in Internet access and Fiber to the premises categories; obscure FTTx variant."
+ },
+ "Wireless local loop": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real fixed wireless last-mile access technology (Wikipedia article), but obscure; heisenbug more plausible than race."
+ },
+ "MSDSL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Source lines in DSL category; obscure DSL variant."
+ },
+ "FTTC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope spec as FTTx variant, example race tier; aliases fiber to the cabinet/curb are same."
+ },
+ "G.fast": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DSL variant listed in scope, example race tier."
+ },
+ "dial-up": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example and off-by-one; Wikipedia article on dial-up internet access."
+ },
+ "RFoG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Radio frequency over glass is a real fibre access technology per source lines; obscure."
+ },
+ "Amazon Leo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Satellite internet constellation (formerly Kuiper), a named access service like Starlink; race tier fits."
+ },
+ "2G": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cellular 2G/GPRS listed in scope; 2G is a source line. Aliases GPRS/EDGE fine as the same family; npe plausible."
+ },
+ "Wi-Fi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicitly In and an npe example; aliases WLAN are same."
+ },
+ "3G": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid cellular access, but the scope lists 3G as leak and also npe example for 4G/5G; 3G is well known, leak is the spec's own example so tier is questionable though acceptable."
+ },
+ "FTTH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example leak tier; FTTP aliases are same answer."
+ },
+ "EPON": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ethernet passive optical network is a named PON fibre access technology (10G-EPON source lines); heisenbug fits."
+ },
+ "1-Meg Modem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real DSL-type service per Wikipedia article and sources; obscure."
+ },
+ "fixed wireless": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Valid and in scope, but the spec lists fixed wireless as race example, not leak."
+ },
+ "broadband over power lines": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real access technology (Wikipedia article), but fairly obscure; race is more plausible than leak."
+ },
+ "HSPA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cellular family in scope, spec example race."
+ },
+ "Leased line": {
+  "member": false,
+  "tier_ok": false,
+  "why": "A dedicated circuit/service type, not a last-mile internet access technology named in scope; sourced from Telephony category not access."
+ },
+ "NG-PON2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named PON fibre access standard per source lines; heisenbug fits."
+ }
+}

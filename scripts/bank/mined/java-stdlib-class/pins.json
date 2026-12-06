@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "StringBufferInputStream",
+  "why": "cautionary: It was deprecated in JDK 1.1 because it truncates each char to its low 8 bits instead of encoding it, and it was never removed from the JDK."
+ },
+ "womm": [],
+ "womm_none": "Nothing passes all three tests: Hashtable and Phaser are known but sincerely typed by many, and the rest are obscure or mid-depth rather than a known in-joke.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Spring",
+    "why": "oddity: The standard library has its own class named Spring, javax.swing.Spring, a layout constraint for SpringLayout that is unrelated to the Spring Framework."
+   },
+   {
+    "name": "LineNumberInputStream",
+    "why": "cautionary: It was deprecated in JDK 1.1 because it wrongly assumes bytes represent characters, and LineNumberReader replaced it, but it still ships in the JDK."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Hashtable",
+    "kind": "joke",
+    "why": "Its lowercase 't' (not HashTable) is the classic Java naming inconsistency people tease, but it is also a textbook answer many would type sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "java.io.StringBufferInputStream is a public class in the Java SE API docs. It is not a Throwable, jdk.internal or sun.* type.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "It was deprecated in JDK 1.1 (1997) because it does not convert characters to bytes correctly: it keeps only the low 8 bits of each char. It is still in the JDK almost three decades later.",
+   "why": "Strongest case against: it is a dead, deprecated I/O class that nobody uses, and its story could be called a footnote. But players never type it, and a knowledgeable player recognises the 'broken since 1.1, never removed' lesson in Java's backward-compatibility culture. It is a member, rare and storied, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "StringBufferInputStream",
+    "member": true,
+    "member_why": "Public class in java.io in the Java SE API.",
+    "kind": "cautionary",
+    "famous_for": "It was deprecated in JDK 1.1 because it truncates each char to its low 8 bits instead of encoding it, and it was never removed from the JDK.",
+    "why": "Hardly anyone types a deprecated byte stream named after StringBuffer. Everyone reaches for StringReader or ByteArrayInputStream."
+   },
+   {
+    "name": "Spring",
+    "member": true,
+    "member_why": "javax.swing.Spring is a public class in the Java SE API, used by SpringLayout.",
+    "kind": "oddity",
+    "famous_for": "The standard library has its own class named Spring, javax.swing.Spring, a layout constraint for SpringLayout that is unrelated to the Spring Framework.",
+    "why": "Players think of Spring as a third-party framework and never expect Swing to have a class with that name."
+   },
+   {
+    "name": "LineNumberInputStream",
+    "member": true,
+    "member_why": "Public class in java.io in the Java SE API.",
+    "kind": "cautionary",
+    "famous_for": "It was deprecated in JDK 1.1 because it wrongly assumes bytes represent characters, and LineNumberReader replaced it, but it still ships in the JDK.",
+    "why": "It is an obscure, deprecated stream class that players almost never name. Its story duplicates the current pick's, so it ranks below it."
+   }
+  ],
+  "recommended": "StringBufferInputStream",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

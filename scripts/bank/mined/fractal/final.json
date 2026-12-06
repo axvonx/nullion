@@ -1,0 +1,104 @@
+{
+ "fractal": [
+  {
+   "name": "Mitchell-Green gravity set",
+   "aliases": [
+    "Gravity set"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sakarya chaotic attractor",
+   "aliases": [
+    "Sakarya attractor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sprott-Linz attractor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lakes of Wada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Genesio-Tesi chaotic attractor",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Aizawa attractor",
+    "b": "Sakarya chaotic attractor",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chen attractor",
+    "b": "Sakarya chaotic attractor",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chen attractor",
+    "b": "Genesio-Tesi chaotic attractor",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ikeda attractor",
+    "b": "Sakarya chaotic attractor",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ikeda attractor",
+    "b": "Genesio-Tesi chaotic attractor",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Halvorsen attractor",
+    "b": "Sakarya chaotic attractor",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Burke-Shaw attractor",
+    "b": "Sakarya chaotic attractor",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rikitake attractor",
+    "b": "Sakarya chaotic attractor",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "fractal": [
+   "fractal",
+   "attractor",
+   "Mandelbrot",
+   "Cantor"
+  ]
+ }
+}

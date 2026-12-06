@@ -1,0 +1,67 @@
+{
+ "bitflip": {
+  "name": "Maze War",
+  "why": "first: Maze War (1973-74, NASA Ames) is widely credited as the first first-person shooter and one of the first networked multiplayer video games."
+ },
+ "womm": [],
+ "womm_none": "Every famous early title (Pong, Spacewar!, Zork, Tennis for Two) is a sincere textbook answer, and no pre-1980 game has a joke or shibboleth reputation that players use to show off.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Space Travel",
+    "why": "first: Ken Thompson wrote Space Travel in 1969, and porting it to a spare PDP-7 at Bell Labs led directly to the work that became Unix."
+   },
+   {
+    "name": "Galaxy Game",
+    "why": "first: Galaxy Game, installed by Bill Pitts and Hugh Tuck at Stanford's Tresidder Union in September 1971, was the first coin-operated video game, beating Computer Space by about two months."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Hunt the Wumpus",
+    "kind": "insider",
+    "why": "Gregory Yob's 1973 cave-hunting text game is an insider nod to early BASIC games, but many tech-literate players would type it sincerely, so it barely passes."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A video game: a networked first-person maze shooter first played at NASA Ames on Imlac PDS-1 hardware in 1973-74, well before 1980.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Maze War, written by Steve Colley, Greg Thompson and Howard Palmer at NASA Ames in 1973-74, is widely credited as the first first-person shooter and one of the first networked multiplayer video games.",
+   "why": "Strongest case against: FPS-history buffs know it as the 'first FPS' answer, and it is a lab game, not a clearly released title. But it was played and demonstrated before 1980, so it is a member. Ordinary players reach for Pong, Spacewar! or Space Invaders and almost never type Maze War. Its story is a clear, checkable first, so it is not merely obscure."
+  },
+  "contenders": [
+   {
+    "name": "Maze War",
+    "member": true,
+    "member_why": "A pre-1980 lab and networked video game (Imlac PDS-1, NASA Ames, 1973-74).",
+    "kind": "first",
+    "famous_for": "Maze War (1973-74, NASA Ames) is widely credited as the first first-person shooter and one of the first networked multiplayer video games.",
+    "why": "Almost nobody types it; players default to arcade and console hits. Retro-FPS fans know it, but the general tech-literate player does not."
+   },
+   {
+    "name": "Space Travel",
+    "member": true,
+    "member_why": "A video game: Ken Thompson's 1969 solar-system flight simulator for Multics/GECOS, later ported to the PDP-7.",
+    "kind": "first",
+    "famous_for": "Ken Thompson wrote Space Travel in 1969, and porting it to a spare PDP-7 at Bell Labs led directly to the work that became Unix.",
+    "why": "Players think of Thompson as the creator of Unix, not of a game, so it is almost never typed. For a computing audience the reveal lands hard."
+   },
+   {
+    "name": "Galaxy Game",
+    "member": true,
+    "member_why": "A coin-operated video game: a Spacewar! derivative on a PDP-11, installed at Stanford in 1971.",
+    "kind": "first",
+    "famous_for": "Galaxy Game, installed by Bill Pitts and Hugh Tuck at Stanford's Tresidder Union in September 1971, was the first coin-operated video game, beating Computer Space by about two months.",
+    "why": "Computer Space gets the 'first arcade game' credit in most accounts, so this earlier machine is rarely typed."
+   }
+  ],
+  "recommended": "Maze War",
+  "tricky": true,
+  "tricky_why": "Maze War passes and is the confirmed pick. Space Travel's story (the game whose PDP-7 port led to Unix) is arguably a stronger computing-trivia reveal and is equally rare. The owner should decide whether to keep Maze War or switch to Space Travel."
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,489 @@
+[
+ {
+  "name": "Where in the World Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in the World Is Carmen Sandiego?",
+   "aliases": [
+    "Carmen Sandiego"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mortal Kombat II",
+  "a": {
+   "name": "Mortal Kombat II",
+   "aliases": [
+    "Mortal Kombat 2"
+   ],
+   "judge": "leak",
+   "evidence": "Mortal Kombat II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mortal Kombat 3",
+  "a": {
+   "name": "Mortal Kombat 3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mortal Kombat 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alone in the Dark 2",
+  "a": {
+   "name": "Alone in the Dark 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alone in the Dark 2 (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alone in the Dark 3",
+  "a": {
+   "name": "Alone in the Dark 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alone in the Dark 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Descent II",
+  "a": {
+   "name": "Descent II",
+   "aliases": [
+    "Descent 2"
+   ],
+   "judge": "race",
+   "evidence": "Descent II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Wars: Rebel Assault II: The Hidden Empire",
+  "a": {
+   "name": "Star Wars: Rebel Assault II: The Hidden Empire",
+   "aliases": [
+    "Rebel Assault II"
+   ],
+   "judge": "race",
+   "evidence": "Star Wars: Rebel Assault II: The Hidden Empire (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jazz Jackrabbit 2",
+  "a": {
+   "name": "Jazz Jackrabbit 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jazz Jackrabbit 2 (Wikipedia Category:Shareware games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Duke Nukem 3D: Atomic Edition",
+  "a": {
+   "name": "Duke Nukem 3D: Atomic Edition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Uplink",
+  "a": {
+   "name": "Uplink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uplink (video game) (Wikipedia Category:Shareware games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zone 66",
+  "a": {
+   "name": "Zone 66",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zone 66 (Wikipedia Category:Shareware games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maelstrom",
+  "a": {
+   "name": "Maelstrom",
+   "aliases": [
+    "Maelstrom (1992 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maelstrom (1992 video game) (Wikipedia Category:Shareware games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hugo",
+  "a": {
+   "name": "Hugo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Civilization II",
+  "a": {
+   "name": "Civilization II",
+   "aliases": [
+    "Civilization 2"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Populous II: Trials of the Olympian Gods",
+  "a": {
+   "name": "Populous II: Trials of the Olympian Gods",
+   "aliases": [
+    "Populous II"
+   ],
+   "judge": "race",
+   "evidence": "Populous II: Trials of the Olympian Gods (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Magic Carpet 2",
+  "a": {
+   "name": "Magic Carpet 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magic Carpet 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Earthworm Jim 2",
+  "a": {
+   "name": "Earthworm Jim 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Earthworm Jim 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Screamer 2",
+  "a": {
+   "name": "Screamer 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Screamer 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pinball Fantasies",
+  "a": {
+   "name": "Pinball Fantasies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pinball Fantasies (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Little Big Adventure 2",
+  "a": {
+   "name": "Little Big Adventure 2",
+   "aliases": [
+    "Twinsen's Odyssey"
+   ],
+   "judge": "race",
+   "evidence": "Little Big Adventure 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe",
+  "a": {
+   "name": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe",
+   "aliases": [
+    "Simon the Sorcerer II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Return to Zork",
+  "a": {
+   "name": "Return to Zork",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Return to Zork (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zork Zero",
+  "a": {
+   "name": "Zork Zero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zork Zero (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zork Nemesis",
+  "a": {
+   "name": "Zork Nemesis",
+   "aliases": [
+    "Nemesis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zork Nemesis (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lands of Lore: Guardians of Destiny",
+  "a": {
+   "name": "Lands of Lore: Guardians of Destiny",
+   "aliases": [
+    "Lands of Lore 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lands of Lore: Guardians of Destiny (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Death Knights of Krynn",
+  "a": {
+   "name": "Death Knights of Krynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Death Knights of Krynn (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Dark Queen of Krynn",
+  "a": {
+   "name": "The Dark Queen of Krynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Dark Queen of Krynn (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dark Sun: Wake of the Ravager",
+  "a": {
+   "name": "Dark Sun: Wake of the Ravager",
+   "aliases": [
+    "Wake of the Ravager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dark Sun: Wake of the Ravager (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Realms of Arkania: Star Trail",
+  "a": {
+   "name": "Realms of Arkania: Star Trail",
+   "aliases": [
+    "Star Trail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realms of Arkania: Star Trail (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Realms of Arkania: Shadows over Riva",
+  "a": {
+   "name": "Realms of Arkania: Shadows over Riva",
+   "aliases": [
+    "Shadows over Riva"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realms of Arkania: Shadows over Riva (Wikipedia Category:DOS/4GW games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ravenloft: Stone Prophet",
+  "a": {
+   "name": "Ravenloft: Stone Prophet",
+   "aliases": [
+    "Stone Prophet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ravenloft: Stone Prophet (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Starflight 2: Trade Routes of the Cloud Nebula",
+  "a": {
+   "name": "Starflight 2: Trade Routes of the Cloud Nebula",
+   "aliases": [
+    "Starflight II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Starflight 2: Trade Routes of the Cloud Nebula (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Control II",
+  "a": {
+   "name": "Star Control II",
+   "aliases": [
+    "Star Control 2",
+    "The Ur-Quan Masters"
+   ],
+   "judge": "leak",
+   "evidence": "Star Control II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Control 3",
+  "a": {
+   "name": "Star Control 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Star Control 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Trek: Judgment Rites",
+  "a": {
+   "name": "Star Trek: Judgment Rites",
+   "aliases": [
+    "Judgment Rites"
+   ],
+   "judge": "race",
+   "evidence": "Star Trek: Judgment Rites (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jagged Alliance: Deadly Games",
+  "a": {
+   "name": "Jagged Alliance: Deadly Games",
+   "aliases": [
+    "Deadly Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jagged Alliance: Deadly Games (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Heroes of Might and Magic II",
+  "a": {
+   "name": "Heroes of Might and Magic II",
+   "aliases": [
+    "Heroes of Might and Magic II: The Succession Wars"
+   ],
+   "judge": "race",
+   "evidence": "Heroes of Might and Magic II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Afterlife",
+  "a": {
+   "name": "Afterlife",
+   "aliases": [
+    "Afterlife (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Afterlife (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Capitalism",
+  "a": {
+   "name": "Capitalism",
+   "aliases": [
+    "Capitalism (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Capitalism (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Castles",
+  "a": {
+   "name": "Castles",
+   "aliases": [
+    "Castles (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Castles (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

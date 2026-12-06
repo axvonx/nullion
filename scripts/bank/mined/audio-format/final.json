@@ -1,0 +1,2409 @@
+{
+ "audio-format": [
+  {
+   "name": "AIFF",
+   "aliases": [
+    "Audio Interchange File Format"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ALAC",
+   "aliases": [
+    "Apple Lossless",
+    "Apple Lossless Audio Codec"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "G.711",
+   "aliases": [
+    "G711",
+    "mu-law",
+    "A-law PCM",
+    "μ-law PCM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "A-law",
+   "aliases": [
+    "G.711 A-law",
+    "A-law algorithm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AU",
+   "aliases": [
+    "Sun AU",
+    "SND",
+    "Au file format",
+    "Sun Audio"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "AVR",
+   "aliases": [
+    "Audio Visual Research",
+    "Audio Visual Research format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CAF",
+   "aliases": [
+    "Core Audio Format"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DWVW",
+   "aliases": [
+    "Delta Word Variable Width",
+    "Delta Word Variable Word"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [
+    "Free Lossless Audio Codec"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "G.726",
+   "aliases": [
+    "g72x",
+    "G.721",
+    "g726",
+    "G.723"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GSM-FR",
+   "aliases": [
+    "gsm610",
+    "GSM 06.10",
+    "GSM Full Rate",
+    "GSM",
+    "Full Rate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HTK",
+   "aliases": [
+    "HTK audio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMA ADPCM",
+   "aliases": [
+    "DVI ADPCM",
+    "ADPCM",
+    "Adaptive differential pulse-code modulation",
+    "Microsoft ADPCM",
+    "Adaptive Differential PCM"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OKI ADPCM",
+   "aliases": [
+    "vox_adpcm",
+    "ima_oki_adpcm",
+    "Dialogic ADPCM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IRCAM",
+   "aliases": [
+    "IRCAM SoundFile",
+    "IRCAM SF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPC2000",
+   "aliases": [
+    "mpc2k",
+    "Akai MPC2000 sample"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MP3",
+   "aliases": [
+    "MPEG-1 Audio Layer III",
+    "MPEG Layer 3",
+    "libmp3lame",
+    "libshine",
+    "mpeg_l3_encode",
+    "L3enc",
+    "MPEG Audio Layer 3",
+    "MPEG-2 Audio Layer III",
+    "MPEG-2.5 Audio Layer III",
+    "MPEG Audio Layer III"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MS ADPCM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NIST SPHERE",
+   "aliases": [
+    "nist",
+    "SPHERE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NMS ADPCM",
+   "aliases": [
+    "Nokia ADPCM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ogg",
+   "aliases": [
+    "Ogg Vorbis container",
+    "Ogg container",
+    "Ogg Vorbis",
+    "Vorbis",
+    "libvorbis"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Opus",
+   "aliases": [
+    "ogg_opus",
+    "libopus",
+    "Opus (audio format)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Speex",
+   "aliases": [
+    "ogg_speex",
+    "libspeex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PCM",
+   "aliases": [
+    "raw PCM",
+    "Linear PCM",
+    "raw",
+    "Pulse-code modulation",
+    "LPCM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PAF",
+   "aliases": [
+    "Ensoniq PARIS",
+    "EPAF",
+    "Ensoniq PARIS Audio Format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PVF",
+   "aliases": [
+    "Portable Voice Format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RF64",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "REX2",
+   "aliases": [
+    "rx2",
+    "ReCycle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sound Designer II",
+   "aliases": [
+    "sd2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIDI Sample Dump Standard",
+   "aliases": [
+    "sds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "8SVX",
+   "aliases": [
+    "svx",
+    "IFF 8SVX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TX16W",
+   "aliases": [
+    "txw",
+    "Yamaha TX16W"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "µ-law",
+   "aliases": [
+    "ulaw",
+    "G.711 µ-law",
+    "Mu-law algorithm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VOC",
+   "aliases": [
+    "Creative Voice File"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "W64",
+   "aliases": [
+    "Sony Wave64",
+    "Wave64"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WAV",
+   "aliases": [
+    "WAVE",
+    "RIFF WAVE",
+    "wavlike",
+    "Waveform Audio File Format"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WVE",
+   "aliases": [
+    "Psion WVE",
+    "Psion Series 3 sound"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XI",
+   "aliases": [
+    "Extended Instrument",
+    "FastTracker 2 instrument"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AAC",
+   "aliases": [
+    "Advanced Audio Coding",
+    "libfdk-aac",
+    "ADTS",
+    "LATM",
+    "LOAS",
+    "FAAC",
+    "Fraunhofer FDK AAC",
+    "MPEG-4 Part 3",
+    "Nero AAC Codec",
+    "AAC-LC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AC-3",
+   "aliases": [
+    "Dolby Digital",
+    "A/52",
+    "A52",
+    "ATSC A/52"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ADX",
+   "aliases": [
+    "CRI ADX",
+    "ADX (file format)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AHX",
+   "aliases": [
+    "CRI AHX",
+    "HVL",
+    "HivelyTracker module",
+    "HivelyTracker"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMR",
+   "aliases": [
+    "AMR-NB",
+    "Adaptive Multi-Rate",
+    "Adaptive Multi-Rate audio codec"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AMR-WB",
+   "aliases": [
+    "G.722.2",
+    "libvo-amrwbenc",
+    "Adaptive Multi-Rate Wideband",
+    "AMR-WB (G.722.2)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE",
+    "apedec",
+    "Monkeys Audio"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "aptX",
+   "aliases": [
+    "libfreeaptx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ATRAC",
+   "aliases": [
+    "atrac1",
+    "atrac3",
+    "Adaptive Transform Acoustic Coding",
+    "ATRAC3plus",
+    "ATRAC3+",
+    "AEA",
+    "Sony Dynamic Digital Sound",
+    "SDDS",
+    "ATRAC9"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bink Audio",
+   "aliases": [
+    "Bink",
+    "binka"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bonk",
+   "aliases": [
+    "Bonk audio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DTS",
+   "aliases": [
+    "dca",
+    "DTS Coherent Acoustics",
+    "DTS, Inc."
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DFPWM",
+   "aliases": [
+    "dfpwmdec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSD",
+   "aliases": [
+    "Direct Stream Digital",
+    "DSF",
+    "dsddec",
+    "DSD Stream File"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DSS SP",
+   "aliases": [
+    "Digital Speech Standard",
+    "DSS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dolby E",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E-AC-3",
+   "aliases": [
+    "Dolby Digital Plus",
+    "Enhanced AC-3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EVRC",
+   "aliases": [
+    "Enhanced Variable Rate Codec",
+    "EVRC-B",
+    "Enhanced Variable Rate Codec B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G.722",
+   "aliases": [
+    "g722"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "G.723.1",
+   "aliases": [
+    "g723_1",
+    "G723.1"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "G.728",
+   "aliases": [
+    "g728"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "G.729",
+   "aliases": [
+    "g729",
+    "G.729.1",
+    "G729.1",
+    "G.729D",
+    "G.729E"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HCA",
+   "aliases": [
+    "CRI HCA",
+    "High Compression Audio",
+    "hcadec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HCOM",
+   "aliases": [
+    "Macintosh HCOM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iLBC",
+   "aliases": [
+    "Internet Low Bitrate Codec",
+    "libilbc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMC",
+   "aliases": [
+    "Intel Music Coder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Interplay ACM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LC3",
+   "aliases": [
+    "liblc3",
+    "Low Complexity Communication Codec",
+    "LC3 (codec)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Codec2",
+   "aliases": [
+    "libcodec2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MACE",
+   "aliases": [
+    "Macintosh Audio Compression and Expansion"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MLP",
+   "aliases": [
+    "Meridian Lossless Packing",
+    "TrueHD",
+    "Dolby TrueHD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TwinVQ",
+   "aliases": [
+    "metasound",
+    "VQF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MP2",
+   "aliases": [
+    "MPEG-1 Audio Layer II",
+    "twolame",
+    "MPEG Layer 2",
+    "libtwolame",
+    "Layer II",
+    "MPEG Audio Layer 2",
+    "TooLAME",
+    "MPEG-2 Audio Layer II",
+    "MPEG Audio Layer II"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AC-4",
+   "aliases": [
+    "Dolby AC-4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "APAC",
+   "aliases": [
+    "Marian's A-pac"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DTS-HD",
+   "aliases": [
+    "DTS-HD Master Audio",
+    "DTS-HD MA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IAMF",
+   "aliases": [
+    "Immersive Audio Model and Formats",
+    "Eclipsa Audio",
+    "Eclipsa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMAF",
+   "aliases": [
+    "MMF",
+    "Synthetic music Mobile Application Format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Musepack",
+   "aliases": [
+    "MPC",
+    "MPEGplus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OMA",
+   "aliases": [
+    "OpenMG Audio",
+    "Sony OpenMG",
+    "OpenMG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OSQ",
+   "aliases": [
+    "Original Sound Quality",
+    "OptimFROG",
+    "OFR"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "QCELP",
+   "aliases": [
+    "QCP",
+    "Qualcomm code-excited linear prediction"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QOA",
+   "aliases": [
+    "Quite OK Audio"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "SBC",
+   "aliases": [
+    "Subband Codec",
+    "SBC (codec)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Shorten",
+   "aliases": [
+    "SHN",
+    "Shorten (codec)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TAK",
+   "aliases": [
+    "Tom's lossless Audio Kompressor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TTA",
+   "aliases": [
+    "True Audio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WavPack",
+   "aliases": [
+    "WavPack Lossy",
+    "WavPack Lossless"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "xWMA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASF",
+   "aliases": [
+    "Advanced Systems Format"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RIFF",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BRSTM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MIDI",
+   "aliases": [
+    "SMF",
+    "Standard MIDI File",
+    "MIDI 2.0"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WMA",
+   "aliases": [
+    "Windows Media Audio",
+    "Windows Media Audio Standard",
+    "Windows Media Audio v1",
+    "Windows Media Audio v2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MOD",
+   "aliases": [
+    "ProTracker module",
+    "Amiga module",
+    "MOD (file format)",
+    "Module file"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LDAC",
+   "aliases": [
+    "LDAC (codec)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "G.722.1",
+   "aliases": [
+    "Siren 7",
+    "Siren 14",
+    "Siren",
+    "Siren (codec)",
+    "G722.1",
+    "G.722.1C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G.718",
+   "aliases": [
+    "G718",
+    "G.718B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G.719",
+   "aliases": [
+    "G719"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GSM-HR",
+   "aliases": [
+    "GSM Half Rate",
+    "Half Rate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GSM-EFR",
+   "aliases": [
+    "Enhanced full rate",
+    "GSM Enhanced Full Rate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CVSD",
+   "aliases": [
+    "Continuously variable slope delta modulation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XM",
+   "aliases": [
+    "FastTracker 2 module",
+    "Extended Module",
+    "FastTracker 2 Extended Module"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "S3M",
+   "aliases": [
+    "ScreamTracker 3 module"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Impulse Tracker",
+   "aliases": [
+    "Impulse Tracker module",
+    "IT module"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SID",
+   "aliases": [
+    "Commodore 64 SID",
+    "PSID",
+    "RSID",
+    "SID music"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NSF",
+   "aliases": [
+    "NES Sound Format"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GBS",
+   "aliases": [
+    "Game Boy Sound"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VGM",
+   "aliases": [
+    "Video Game Music",
+    "Video Game Music format",
+    "VGM (file format)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SPC",
+   "aliases": [
+    "SPC700",
+    "SNES SPC",
+    "SPC700 sound format"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mp3PRO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MP3HD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPEG Surround",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USAC",
+   "aliases": [
+    "Unified Speech and Audio Coding",
+    "xHE-AAC",
+    "MPEG-D"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPEG-4 ALS",
+   "aliases": [
+    "Audio Lossless Coding",
+    "ALS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HE-AAC",
+   "aliases": [
+    "High-Efficiency Advanced Audio Coding",
+    "AAC+",
+    "aacPlus",
+    "HE-AAC v1",
+    "High-Efficiency AAC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AAC-LD",
+   "aliases": [
+    "Low Delay AAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LHDC",
+   "aliases": [
+    "LHDC (codec)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lyra",
+   "aliases": [
+    "Lyra (codec)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CELT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SILK",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iSAC",
+   "aliases": [
+    "Internet Speech Audio Codec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "4GV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EVS",
+   "aliases": [
+    "Enhanced Voice Services"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SMV",
+   "aliases": [
+    "Selectable Mode Vocoder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VMR-WB",
+   "aliases": [
+    "Variable-Rate Multimode Wideband"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACT",
+   "aliases": [
+    "ACT (audio format)",
+    "ACT voice recorder format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Truespeech",
+   "aliases": [
+    "DSP Group TrueSpeech"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RealAudio",
+   "aliases": [
+    "Cook Codec",
+    "RealAudio Cook"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Perceptual Audio Coder",
+   "aliases": [
+    "PAC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LTAC",
+   "aliases": [
+    "Lossless Transform Audio Compression"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LPAC",
+   "aliases": [
+    "Lossless predictive audio compression"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ogg Squish",
+   "aliases": [
+    "Squish"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nellymoser Asao",
+   "aliases": [
+    "Asao (codec)",
+    "Asao",
+    "Nellymoser"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IS-641",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MELP",
+   "aliases": [
+    "Mixed-excitation linear prediction"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HVXC",
+   "aliases": [
+    "Harmonic Vector Excitation Coding"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HILN",
+   "aliases": [
+    "Harmonic and Individual Lines and Noise"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Satin",
+   "aliases": [
+    "Satin (codec)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Broadcast Wave Format",
+   "aliases": [
+    "BWF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SoundFont",
+   "aliases": [
+    "SF2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Downloadable Sounds",
+   "aliases": [
+    "DLS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMR-WB+",
+   "aliases": [
+    "Extended Adaptive Multi-Rate – Wideband"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HDC",
+   "aliases": [
+    "High-Definition Coding"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MP3 Surround",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPEG-1 Audio Layer I",
+   "aliases": [
+    "MP1",
+    "MPEG Audio Layer I"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MQA",
+   "aliases": [
+    "Master Quality Authenticated"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NICAM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Portable Sound Format",
+   "aliases": [
+    "PSF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAP",
+   "aliases": [
+    "SAP (file format)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SVOPC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ULD",
+   "aliases": [
+    "Ultra Low Delay Audio Coder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XMF",
+   "aliases": [
+    "Extensible Music Format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPEG-4 SLS",
+   "aliases": [
+    "SLS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AMBE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E-aptX",
+   "aliases": [
+    "Enhanced aptX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATRAC Advanced Lossless",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BroadVoice",
+   "aliases": [
+    "BV16",
+    "BV32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Encodec",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G.711.0",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G.711.1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G.727",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LA",
+   "aliases": [
+    "Lossless Audio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "L2HC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPEG-H 3D Audio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sac",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SNAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TSAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WMA Pro",
+   "aliases": [
+    "Windows Media Audio Pro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WMA Lossless",
+   "aliases": [
+    "Windows Media Audio Lossless"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WMA Voice",
+   "aliases": [
+    "Windows Media Audio Voice"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RealAudio Lossless",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QDesign Music",
+   "aliases": [
+    "QDesign Music 1",
+    "QDesign Music 2",
+    "QDesign Music 1 and 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DST",
+   "aliases": [
+    "Direct Stream Transfer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FastAudio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "BMV audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "DSICIN audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Audible AA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Audible AAX",
+   "aliases": [
+    "AAX"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "RKAU",
+   "aliases": [
+    "RKA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WavArc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FSB",
+   "aliases": [
+    "FMOD Sample Bank"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Matroska audio",
+   "aliases": [
+    "MKA",
+    "Matroska"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CD-ROM XA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VAG",
+   "aliases": [
+    "PlayStation VAG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WSD",
+   "aliases": [
+    "Wideband Single-bit Data"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "DRA",
+   "aliases": [
+    "Digital Rise Audio",
+    "Dynamic Resolution Adaptation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MBE",
+   "aliases": [
+    "Multi-Band Excitation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FS-1016",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MusicDNA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "LPCNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "DXD",
+   "aliases": [
+    "Digital eXtreme Definition"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "General MIDI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MPEG Multichannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "HD-AAC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Siren 22",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DV Audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "WebM",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "MP4",
+   "aliases": [
+    "M4A",
+    "MPEG-4 Part 14"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SWF ADPCM",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "PAF ← EPAF"
+  ],
+  "decisions": [
+   {
+    "a": "ALAC",
+    "b": "FLAC",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ALAC",
+    "b": "AAC",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ALAC",
+    "b": "LDAC",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ALAC",
+    "b": "HE-AAC",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ALAC",
+    "b": "LTAC",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ALAC",
+    "b": "LPAC",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ALAC",
+    "b": "LA",
+    "score": 1.75,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ALAC",
+    "b": "WMA Lossless",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.711",
+    "b": "A-law",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "G.711",
+    "b": "µ-law",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "G.711",
+    "b": "G.711.0",
+    "score": 1.67,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "G.711",
+    "b": "G.711.1",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A-law",
+    "b": "µ-law",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A-law",
+    "b": "G.711.0",
+    "score": 1.55,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "A-law",
+    "b": "G.711.1",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A-law",
+    "b": "LA",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AU",
+    "b": "ADX",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CAF",
+    "b": "Opus",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CAF",
+    "b": "ACT",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FLAC",
+    "b": "LDAC",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FLAC",
+    "b": "LTAC",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FLAC",
+    "b": "LPAC",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FLAC",
+    "b": "LA",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.726",
+    "b": "G.723.1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.726",
+    "b": "G.722.1",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GSM-FR",
+    "b": "GSM-HR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GSM-FR",
+    "b": "GSM-EFR",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IMA ADPCM",
+    "b": "OKI ADPCM",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IMA ADPCM",
+    "b": "MS ADPCM",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IMA ADPCM",
+    "b": "NMS ADPCM",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IMA ADPCM",
+    "b": "PCM",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IMA ADPCM",
+    "b": "SWF ADPCM",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OKI ADPCM",
+    "b": "NMS ADPCM",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MP3",
+    "b": "MP3 Surround",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MP3",
+    "b": "MPEG-1 Audio Layer I",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MS ADPCM",
+    "b": "NMS ADPCM",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MS ADPCM",
+    "b": "SWF ADPCM",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NMS ADPCM",
+    "b": "SWF ADPCM",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ogg",
+    "b": "Opus",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ogg",
+    "b": "Speex",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ogg",
+    "b": "Ogg Squish",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Opus",
+    "b": "ACT",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PAF",
+    "b": "EPAF",
+    "score": 1.92,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "PVF",
+    "b": "Portable Sound Format",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIDI Sample Dump Standard",
+    "b": "MIDI",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "µ-law",
+    "b": "G.711.0",
+    "score": 1.54,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "µ-law",
+    "b": "G.711.1",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "W64",
+    "b": "WAV",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WAV",
+    "b": "RIFF",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WAV",
+    "b": "Broadcast Wave Format",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "XI",
+    "b": "XM",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAC",
+    "b": "ATRAC",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAC",
+    "b": "USAC",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAC",
+    "b": "MPEG-4 ALS",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAC",
+    "b": "HE-AAC",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AAC",
+    "b": "AAC-LD",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AAC",
+    "b": "LA",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AAC",
+    "b": "HD-AAC",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AC-3",
+    "b": "ATRAC",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AC-3",
+    "b": "E-AC-3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ADX",
+    "b": "AHX",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AHX",
+    "b": "MOD",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AHX",
+    "b": "Impulse Tracker",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AMR",
+    "b": "AMR-WB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AMR",
+    "b": "AMR-WB+",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AMR-WB",
+    "b": "G.722",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AMR-WB",
+    "b": "G.722.1",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AMR-WB",
+    "b": "VMR-WB",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AMR-WB",
+    "b": "AMR-WB+",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AMR-WB",
+    "b": "LA",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monkey's Audio",
+    "b": "Bonk",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "aptX",
+    "b": "E-aptX",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ATRAC",
+    "b": "NSF",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATRAC",
+    "b": "HE-AAC",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ATRAC",
+    "b": "ATRAC Advanced Lossless",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bink Audio",
+    "b": "Bonk",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DTS",
+    "b": "DTS-HD",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSD",
+    "b": "DST",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "E-AC-3",
+    "b": "E-aptX",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.722",
+    "b": "G.723.1",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.722",
+    "b": "G.722.1",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "G.723.1",
+    "b": "G.728",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.723.1",
+    "b": "G.729",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.723.1",
+    "b": "G.727",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.729",
+    "b": "G.722.1",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.729",
+    "b": "G.711.1",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iLBC",
+    "b": "LC3",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LC3",
+    "b": "SBC",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LC3",
+    "b": "LDAC",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LC3",
+    "b": "LHDC",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MP2",
+    "b": "MPEG-1 Audio Layer I",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "APAC",
+    "b": "Perceptual Audio Coder",
+    "score": 1.48,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Musepack",
+    "b": "MPEG-4 ALS",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Musepack",
+    "b": "MPEG-4 SLS",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TAK",
+    "b": "LA",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WavPack",
+    "b": "WMA Lossless",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIDI",
+    "b": "General MIDI",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WMA",
+    "b": "WMA Pro",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WMA",
+    "b": "WMA Lossless",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WMA",
+    "b": "WMA Voice",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MOD",
+    "b": "XM",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MOD",
+    "b": "S3M",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MOD",
+    "b": "Impulse Tracker",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDAC",
+    "b": "LHDC",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LDAC",
+    "b": "Lyra",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "G.722.1",
+    "b": "Siren 22",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XM",
+    "b": "XMF",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S3M",
+    "b": "Impulse Tracker",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NSF",
+    "b": "SPC",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MPEG Surround",
+    "b": "MP3 Surround",
+    "score": 1.29,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "USAC",
+    "b": "HE-AAC",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "USAC",
+    "b": "iSAC",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MPEG-4 ALS",
+    "b": "MPEG-4 SLS",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MPEG-4 ALS",
+    "b": "LA",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MPEG-4 ALS",
+    "b": "MP4",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HE-AAC",
+    "b": "AAC-LD",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HE-AAC",
+    "b": "HD-AAC",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "VMR-WB",
+    "b": "AMR-WB+",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RealAudio",
+    "b": "RealAudio Lossless",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Perceptual Audio Coder",
+    "b": "LPAC",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LTAC",
+    "b": "LPAC",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LTAC",
+    "b": "LA",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LPAC",
+    "b": "LA",
+    "score": 1.8,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LA",
+    "b": "WMA Lossless",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WMA Pro",
+    "b": "WMA Lossless",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WMA Pro",
+    "b": "WMA Voice",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WMA Lossless",
+    "b": "WMA Voice",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BMV audio",
+    "b": "DV Audio",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Audible AA",
+    "b": "Audible AAX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "audio-format": [
+   "audio",
+   "codec",
+   "sound",
+   "music"
+  ]
+ }
+}

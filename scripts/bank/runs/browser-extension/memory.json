@@ -1,0 +1,618 @@
+{
+ "subkinds": [
+  {
+   "name": "content blockers and privacy",
+   "answers": [
+    {
+     "name": "uBlock Origin",
+     "aliases": [
+      "ublock",
+      "uBO",
+      "ublock orgin"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AdBlock",
+     "aliases": [
+      "adblock",
+      "ad block"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Adblock Plus",
+     "aliases": [
+      "ABP",
+      "adblockplus",
+      "adblock+"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Ghostery",
+     "aliases": [
+      "ghostery tracker blocker"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HTTPS Everywhere",
+     "aliases": [
+      "https-everywhere",
+      "EFF HTTPS Everywhere"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NoScript",
+     "aliases": [
+      "no script",
+      "noscript security suite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Privacy Badger",
+     "aliases": [
+      "privacybadger",
+      "EFF Privacy Badger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Decentraleyes",
+     "aliases": [
+      "decentral eyes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "uMatrix",
+     "aliases": [
+      "umatrix",
+      "u matrix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cookie AutoDelete",
+     "aliases": [
+      "cookie auto delete",
+      "autodelete"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ClearURLs",
+     "aliases": [
+      "clear urls"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Disconnect",
+     "aliases": [
+      "disconnect.me"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lightbeam",
+     "aliases": [
+      "mozilla lightbeam",
+      "collusion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FoxyProxy",
+     "aliases": [
+      "foxy proxy"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Ad blocking software",
+     "why": "ad and tracker blockers incl. extensions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet privacy software",
+     "why": "privacy extensions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free Firefox WebExtensions",
+     "why": "many blockers listed"
+    }
+   ]
+  },
+  {
+   "name": "userscript and style managers",
+   "answers": [
+    {
+     "name": "Tampermonkey",
+     "aliases": [
+      "tamper monkey"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Greasemonkey",
+     "aliases": [
+      "grease monkey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Violentmonkey",
+     "aliases": [
+      "violent monkey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stylus",
+     "aliases": [
+      "stylus userstyles"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stylebot",
+     "aliases": [
+      "style bot"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free Firefox WebExtensions",
+     "why": "includes userscript managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Google Chrome extensions",
+     "why": "Chrome extensions incl. Tampermonkey"
+    }
+   ]
+  },
+  {
+   "name": "appearance and reading helpers",
+   "answers": [
+    {
+     "name": "Honey",
+     "aliases": [
+      "honey coupons",
+      "joinhoney"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dark Reader",
+     "aliases": [
+      "darkreader",
+      "dark mode reader"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pocket",
+     "aliases": [
+      "getpocket",
+      "read it later"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mercury Reader",
+     "aliases": [
+      "mercury"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ColorZilla",
+     "aliases": [
+      "color zilla"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Imagus",
+     "aliases": [
+      "imagus hover zoom"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Google Chrome extensions",
+     "why": "Chrome extensions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Nonfree Firefox WebExtensions",
+     "why": "proprietary add-ons"
+    }
+   ]
+  },
+  {
+   "name": "writing and productivity tools",
+   "answers": [
+    {
+     "name": "Grammarly",
+     "aliases": [
+      "grammerly",
+      "grammarly for chrome"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Evernote Web Clipper",
+     "aliases": [
+      "evernote clipper",
+      "evernote"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Momentum",
+     "aliases": [
+      "momentum dashboard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LanguageTool",
+     "aliases": [
+      "language tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OneTab",
+     "aliases": [
+      "one tab"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Grammar checkers",
+     "why": "Grammarly, LanguageTool"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Google Chrome extensions",
+     "why": "productivity extensions"
+    }
+   ]
+  },
+  {
+   "name": "video and site enhancers",
+   "answers": [
+    {
+     "name": "SponsorBlock",
+     "aliases": [
+      "sponsor block"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Return YouTube Dislike",
+     "aliases": [
+      "youtube dislike",
+      "RYD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Enhancer for YouTube",
+     "aliases": [
+      "youtube enhancer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Steam Inventory Helper",
+     "aliases": [
+      "SIH",
+      "steam helper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BetterTTV",
+     "aliases": [
+      "better ttv",
+      "BTTV"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Video DownloadHelper",
+     "aliases": [
+      "video download helper",
+      "downloadhelper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DownThemAll!",
+     "aliases": [
+      "downthemall",
+      "down them all"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Refined GitHub",
+     "aliases": [
+      "refined-github"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Google Chrome extensions",
+     "why": "site enhancers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free Firefox WebExtensions",
+     "why": "video and site add-ons"
+    }
+   ]
+  },
+  {
+   "name": "developer tools",
+   "answers": [
+    {
+     "name": "React Developer Tools",
+     "aliases": [
+      "react devtools",
+      "react dev tools"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Firebug",
+     "aliases": [
+      "fire bug"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wappalyzer",
+     "aliases": [
+      "wappalizer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Redux DevTools",
+     "aliases": [
+      "redux dev tools",
+      "redux devtools extension"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Web Developer",
+     "aliases": [
+      "web developer toolbar",
+      "webdeveloper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vue.js devtools",
+     "aliases": [
+      "vue devtools",
+      "vue dev tools"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EditThisCookie",
+     "aliases": [
+      "edit this cookie"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Octotree",
+     "aliases": [
+      "octo tree"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Google Chrome extensions",
+     "why": "devtools extensions"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free Firefox WebExtensions",
+     "why": "developer add-ons"
+    }
+   ]
+  },
+  {
+   "name": "password and security tools",
+   "answers": [
+    {
+     "name": "LastPass",
+     "aliases": [
+      "last pass"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bitwarden",
+     "aliases": [
+      "bit warden"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "1Password",
+     "aliases": [
+      "one password",
+      "onepassword"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dashlane",
+     "aliases": [
+      "dash lane"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KeePassXC-Browser",
+     "aliases": [
+      "keepassxc",
+      "keepassxc browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NordPass",
+     "aliases": [
+      "nord pass"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RoboForm",
+     "aliases": [
+      "robo form"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Keeper",
+     "aliases": [
+      "keeper security",
+      "keeper password manager"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Password managers",
+     "why": "password manager products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_password_managers",
+     "why": "table of password managers with browser extension column"
+    }
+   ]
+  },
+  {
+   "name": "tab and session managers",
+   "answers": [
+    {
+     "name": "Vimium",
+     "aliases": [
+      "vimium chrome"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tree Style Tab",
+     "aliases": [
+      "treestyletab",
+      "tst"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Session Buddy",
+     "aliases": [
+      "sessionbuddy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "The Great Suspender",
+     "aliases": [
+      "great suspender",
+      "greatsuspender"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Auto Tab Discard",
+     "aliases": [
+      "tab discard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tab Session Manager",
+     "aliases": [
+      "tab session"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vimperator",
+     "aliases": [
+      "vimperator firefox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Surfingkeys",
+     "aliases": [
+      "surfing keys"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tab Mix Plus",
+     "aliases": [
+      "tabmix plus",
+      "tab mix"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free Firefox WebExtensions",
+     "why": "tab managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet Explorer add-ons",
+     "why": "historical add-ons"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

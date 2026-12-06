@@ -1,0 +1,967 @@
+{
+ "keyboard-key": [
+  {
+   "name": "Enter",
+   "aliases": [
+    "Return"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ENTER (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Escape",
+   "aliases": [
+    "Esc"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ESC (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Tab",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TAB (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Space bar",
+   "aliases": [
+    "Space",
+    "Spacebar"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SPACE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Shift",
+   "aliases": [
+    "Left Shift",
+    "Right Shift"
+   ],
+   "judge": "off-by-one",
+   "evidence": "FN_RIGHT_SHIFT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Backspace",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BACKSPACE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Delete",
+   "aliases": [
+    "Del"
+   ],
+   "judge": "npe",
+   "evidence": "DELETE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Ctrl",
+   "aliases": [
+    "Control",
+    "Left Ctrl",
+    "Right Ctrl"
+   ],
+   "judge": "npe",
+   "evidence": "LEFT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Alt",
+   "aliases": [
+    "Left Alt"
+   ],
+   "judge": "npe",
+   "evidence": "LEFT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Caps Lock",
+   "aliases": [
+    "Capslock"
+   ],
+   "judge": "npe",
+   "evidence": "CAPSLOCK (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Up arrow",
+   "aliases": [
+    "Up"
+   ],
+   "judge": "npe",
+   "evidence": "CAMERA_UP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Down arrow",
+   "aliases": [
+    "Down"
+   ],
+   "judge": "npe",
+   "evidence": "CAMERA_DOWN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Left arrow",
+   "aliases": [
+    "Left"
+   ],
+   "judge": "npe",
+   "evidence": "CAMERA_LEFT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Right arrow",
+   "aliases": [
+    "Right"
+   ],
+   "judge": "npe",
+   "evidence": "CAMERA_RIGHT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Meta",
+   "aliases": [
+    "Windows key",
+    "Super",
+    "Win key"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Fn",
+   "aliases": [
+    "Function key"
+   ],
+   "judge": "leak",
+   "evidence": "FN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Option",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OPTION (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Num Lock",
+   "aliases": [
+    "Numlock"
+   ],
+   "judge": "leak",
+   "evidence": "NUMLOCK (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Print Screen",
+   "aliases": [
+    "PrtSc",
+    "Print Scr"
+   ],
+   "judge": "leak",
+   "evidence": "PRINT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Home",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HOME (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "End",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "END (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Page Up",
+   "aliases": [
+    "PgUp"
+   ],
+   "judge": "leak",
+   "evidence": "UP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Page Down",
+   "aliases": [
+    "PgDn"
+   ],
+   "judge": "leak",
+   "evidence": "DOWN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "AltGr",
+   "aliases": [
+    "Right Alt",
+    "Alt Graph"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Scroll Lock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Pause/Break",
+   "aliases": [
+    "Pause",
+    "Break"
+   ],
+   "judge": "race",
+   "evidence": "BREAK (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Menu",
+   "aliases": [
+    "Context menu",
+    "Application key"
+   ],
+   "judge": "race",
+   "evidence": "BRIGHTNESS_MENU (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Insert",
+   "aliases": [
+    "Ins"
+   ],
+   "judge": "race",
+   "evidence": "CONTEXTUAL_INSERT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Compose",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "COMPOSE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Help",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HELP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Clear",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CLEAR (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "SysRq",
+   "aliases": [
+    "System Request"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SYSRQ (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Hyper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Linefeed",
+   "aliases": [
+    "Line feed"
+   ],
+   "judge": "race",
+   "evidence": "LINEFEED (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Alt Erase",
+   "aliases": [
+    "Alternate Erase"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "F1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F1 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F2",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F2 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F3 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F4 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F5",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F5 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F6",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F6 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F7 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F8",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F8 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F9",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F9 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F10",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F10 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F11",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F11 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F12",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "F12 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F13",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "F13 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F14",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "F14 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F15",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "F15 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F16",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "F16 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F17",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "F17 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F18",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "F18 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F19",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "F19 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F20 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F21",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F21 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F22 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F23",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F23 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "F24",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F24 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Enter",
+   "aliases": [
+    "KPENTER"
+   ],
+   "judge": "leak",
+   "evidence": "KPENTER (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Plus",
+   "aliases": [
+    "KPPLUS"
+   ],
+   "judge": "leak",
+   "evidence": "KPPLUS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Minus",
+   "aliases": [
+    "KPMINUS"
+   ],
+   "judge": "leak",
+   "evidence": "KPMINUS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Asterisk",
+   "aliases": [
+    "KPASTERISK",
+    "Keypad Multiply"
+   ],
+   "judge": "leak",
+   "evidence": "KPASTERISK (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Slash",
+   "aliases": [
+    "KPSLASH",
+    "Keypad Divide"
+   ],
+   "judge": "leak",
+   "evidence": "KPSLASH (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Decimal",
+   "aliases": [
+    "KPDOT",
+    "Keypad Period"
+   ],
+   "judge": "leak",
+   "evidence": "KPDOT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Comma",
+   "aliases": [
+    "KPCOMMA"
+   ],
+   "judge": "race",
+   "evidence": "KPCOMMA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Equals",
+   "aliases": [
+    "KPEQUAL"
+   ],
+   "judge": "race",
+   "evidence": "KPEQUAL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Plus/Minus",
+   "aliases": [
+    "KPPLUSMINUS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPPLUSMINUS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad JP Comma",
+   "aliases": [
+    "KPJPCOMMA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPJPCOMMA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Left Paren",
+   "aliases": [
+    "KPLEFTPAREN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPLEFTPAREN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Keypad Right Paren",
+   "aliases": [
+    "KPRIGHTPAREN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KPRIGHTPAREN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Volume Up",
+   "aliases": [
+    "VOLUMEUP"
+   ],
+   "judge": "npe",
+   "evidence": "VOLUMEUP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Volume Down",
+   "aliases": [
+    "VOLUMEDOWN"
+   ],
+   "judge": "npe",
+   "evidence": "VOLUMEDOWN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Mute",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "MUTE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Play/Pause",
+   "aliases": [
+    "PLAYPAUSE"
+   ],
+   "judge": "leak",
+   "evidence": "PLAYPAUSE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Next Track",
+   "aliases": [
+    "NEXTSONG",
+    "Next Song"
+   ],
+   "judge": "leak",
+   "evidence": "NEXTSONG (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Previous Track",
+   "aliases": [
+    "PREVIOUSSONG",
+    "Previous Song"
+   ],
+   "judge": "leak",
+   "evidence": "PREVIOUSSONG (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Stop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MACRO_RECORD_STOP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Eject",
+   "aliases": [
+    "EJECTCD"
+   ],
+   "judge": "leak",
+   "evidence": "EJECTCD (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Calculator",
+   "aliases": [
+    "CALC"
+   ],
+   "judge": "leak",
+   "evidence": "CALC (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Sleep",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SLEEP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Power",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "POWER (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Wake Up",
+   "aliases": [
+    "WAKEUP"
+   ],
+   "judge": "race",
+   "evidence": "WAKEUP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Brightness Up",
+   "aliases": [
+    "BRIGHTNESSUP"
+   ],
+   "judge": "leak",
+   "evidence": "BRIGHTNESSUP (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Brightness Down",
+   "aliases": [
+    "BRIGHTNESSDOWN"
+   ],
+   "judge": "leak",
+   "evidence": "BRIGHTNESSDOWN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Mic Mute",
+   "aliases": [
+    "MICMUTE"
+   ],
+   "judge": "race",
+   "evidence": "MICMUTE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Browser Back",
+   "aliases": [
+    "Back"
+   ],
+   "judge": "leak",
+   "evidence": "BACK (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Browser Forward",
+   "aliases": [
+    "Forward"
+   ],
+   "judge": "leak",
+   "evidence": "FORWARD (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Browser Refresh",
+   "aliases": [
+    "Refresh"
+   ],
+   "judge": "leak",
+   "evidence": "REFRESH (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Browser Home",
+   "aliases": [
+    "HOMEPAGE"
+   ],
+   "judge": "leak",
+   "evidence": "HOMEPAGE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Browser Search",
+   "aliases": [
+    "Search"
+   ],
+   "judge": "leak",
+   "evidence": "SEARCH (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Browser Favorites",
+   "aliases": [
+    "Favorites",
+    "Bookmarks"
+   ],
+   "judge": "race",
+   "evidence": "BOOKMARKS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Mail",
+   "aliases": [
+    "Launch Mail"
+   ],
+   "judge": "race",
+   "evidence": "MAIL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Rewind",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REWIND (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Fast Forward",
+   "aliases": [
+    "FASTFORWARD"
+   ],
+   "judge": "race",
+   "evidence": "FASTFORWARD (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Record",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MACRO_RECORD_START (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Henkan",
+   "aliases": [
+    "Convert"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HENKAN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Muhenkan",
+   "aliases": [
+    "Non-convert"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MUHENKAN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Hangul",
+   "aliases": [
+    "HANGEUL",
+    "HANGUEL"
+   ],
+   "judge": "race",
+   "evidence": "HANGEUL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Hanja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HANJA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Katakana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KATAKANA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Hiragana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HIRAGANA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Katakana/Hiragana",
+   "aliases": [
+    "KATAKANAHIRAGANA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KATAKANAHIRAGANA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Zenkaku/Hankaku",
+   "aliases": [
+    "ZENKAKUHANKAKU"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ZENKAKUHANKAKU (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Yen",
+   "aliases": [
+    "Yen key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "YEN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Ro",
+   "aliases": [
+    "Ro key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RO (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Again",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AGAIN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Props",
+   "aliases": [
+    "Properties"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PROPS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Undo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UNDO (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Front",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRONT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Copy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "COPY (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Paste",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PASTE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Cut",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CUT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Open",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OPEN (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Find",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FIND (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Redo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REDO (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Select",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SELECT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Cancel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CANCEL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Grave",
+   "aliases": [
+    "Backtick",
+    "Backquote",
+    "Tilde key"
+   ],
+   "judge": "leak",
+   "evidence": "GRAVE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Backslash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BACKSLASH (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Semicolon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SEMICOLON (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Apostrophe",
+   "aliases": [
+    "Quote"
+   ],
+   "judge": "leak",
+   "evidence": "APOSTROPHE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Comma",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "COMMA (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Period",
+   "aliases": [
+    "Dot"
+   ],
+   "judge": "leak",
+   "evidence": "DOT (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Slash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SLASH (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Minus",
+   "aliases": [
+    "Hyphen"
+   ],
+   "judge": "leak",
+   "evidence": "MINUS (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Equal",
+   "aliases": [
+    "Equals"
+   ],
+   "judge": "leak",
+   "evidence": "EQUAL (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Left bracket",
+   "aliases": [
+    "LEFTBRACE",
+    "Left brace"
+   ],
+   "judge": "leak",
+   "evidence": "LEFTBRACE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Right bracket",
+   "aliases": [
+    "RIGHTBRACE",
+    "Right brace"
+   ],
+   "judge": "leak",
+   "evidence": "RIGHTBRACE (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "102nd key",
+   "aliases": [
+    "102ND"
+   ],
+   "judge": "heisenbug",
+   "evidence": "102ND (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  },
+  {
+   "name": "Macro key",
+   "aliases": [
+    "MACRO1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MACRO1 (src/linux/include/uapi/linux/input-event-codes.h (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "SysRq",
+  "Scroll Lock",
+  "Pause/Break"
+ ],
+ "bitflip_candidates": [
+  "Alt Erase",
+  "Zenkaku/Hankaku",
+  "Front"
+ ]
+}

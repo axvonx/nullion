@@ -1,0 +1,60 @@
+{
+ "well-known-ip-address": [
+  {
+   "name": "100.64.0.0/10",
+   "aliases": [
+    "100.64.0.0"
+   ],
+   "judge": "heisenbug",
+   "why": "CGNAT shared space, listed in scope"
+  },
+  {
+   "name": "::ffff:0:0/96",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IPv4-mapped IPv6 special-purpose block"
+  },
+  {
+   "name": "224.0.0.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Multicast block base; unsure of block"
+  },
+  {
+   "name": "224.0.0.107",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "PTP peer delay multicast, obscure"
+  },
+  {
+   "name": "224.0.1.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SLP multicast assignment, obscure"
+  },
+  {
+   "name": "224.0.1.35",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SLP directory agent multicast, obscure"
+  },
+  {
+   "name": "224.0.1.39",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cisco RP-Announce multicast"
+  },
+  {
+   "name": "239.255.255.253",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SLPv2 site-local multicast, obscure"
+  }
+ ]
+}

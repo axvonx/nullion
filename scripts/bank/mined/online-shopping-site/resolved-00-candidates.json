@@ -1,0 +1,264 @@
+{
+ "online-shopping-site": [
+  {
+   "name": "Groupon",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Deals marketplace, sells goods too"
+  },
+  {
+   "name": "Shutterfly",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Online photo products retailer"
+  },
+  {
+   "name": "Nordstrom Rack",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Chain with notable online store"
+  },
+  {
+   "name": "J.Crew",
+   "aliases": [
+    "J Crew"
+   ],
+   "judge": "leak",
+   "why": "Chain with notable online store"
+  },
+  {
+   "name": "Bass Pro Shops",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Chain with notable online store"
+  },
+  {
+   "name": "System76",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Computer maker selling direct online"
+  },
+  {
+   "name": "Framework",
+   "aliases": [
+    "Framework Computer"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Laptop maker selling direct online"
+  },
+  {
+   "name": "TeePublic",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online t-shirt marketplace"
+  },
+  {
+   "name": "Thrive Market",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online grocery retailer"
+  },
+  {
+   "name": "Garden.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct dot-com garden shop"
+  },
+  {
+   "name": "Boo.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct dot-com fashion shop"
+  },
+  {
+   "name": "NetMarket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early online shopping site"
+  },
+  {
+   "name": "ZipZoomfly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online electronics retailer"
+  },
+  {
+   "name": "Fancy.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online curated marketplace"
+  },
+  {
+   "name": "Wanelo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Shopping app and marketplace"
+  },
+  {
+   "name": "Bodybuilding.com",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online supplements retailer"
+  },
+  {
+   "name": "Montgomery Ward",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Catalog retailer, online store"
+  },
+  {
+   "name": "Circuit City",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Defunct chain, notable online store"
+  },
+  {
+   "name": "CompUSA",
+   "aliases": [],
+   "judge": "race",
+   "why": "Chain with online store"
+  },
+  {
+   "name": "Fry's Electronics",
+   "aliases": [
+    "Fry's"
+   ],
+   "judge": "race",
+   "why": "Chain with online store"
+  },
+  {
+   "name": "ProFlowers",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online flower retailer"
+  },
+  {
+   "name": "Whatnot",
+   "aliases": [],
+   "judge": "race",
+   "why": "Live shopping marketplace"
+  },
+  {
+   "name": "Blue Nile",
+   "aliases": [
+    "Blue Nile Inc."
+   ],
+   "judge": "race",
+   "why": "Online jewelry retailer"
+  },
+  {
+   "name": "Drizly",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online alcohol marketplace"
+  },
+  {
+   "name": "Gopuff",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Delivery app, online store"
+  },
+  {
+   "name": "Future Shop",
+   "aliases": [],
+   "judge": "race",
+   "why": "Electronics chain with online store"
+  },
+  {
+   "name": "UBid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online auction shopping marketplace"
+  },
+  {
+   "name": "QuiBids",
+   "aliases": [
+    "QuiBids.com"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Penny auction selling goods"
+  },
+  {
+   "name": "DealDash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Penny auction selling goods"
+  },
+  {
+   "name": "GunBroker.com",
+   "aliases": [
+    "GunBroker"
+   ],
+   "judge": "race",
+   "why": "Online marketplace for firearms"
+  },
+  {
+   "name": "Vroom",
+   "aliases": [
+    "Vroom, Inc."
+   ],
+   "judge": "race",
+   "why": "Online used-car retailer"
+  },
+  {
+   "name": "Teachers Pay Teachers",
+   "aliases": [],
+   "judge": "race",
+   "why": "Marketplace for teaching resources"
+  },
+  {
+   "name": "Creative Market",
+   "aliases": [],
+   "judge": "race",
+   "why": "Marketplace for design assets"
+  },
+  {
+   "name": "Brandless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online retailer of goods"
+  },
+  {
+   "name": "Eyebuydirect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online eyeglasses retailer"
+  },
+  {
+   "name": "Dermstore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online skincare retailer"
+  },
+  {
+   "name": "Lillian Vernon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Catalog and online retailer"
+  },
+  {
+   "name": "Entertainment Earth",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online collectibles retailer"
+  },
+  {
+   "name": "Funagain Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Online board game retailer"
+  },
+  {
+   "name": "eBags.com",
+   "aliases": [],
+   "judge": "race",
+   "why": "Online bags retailer"
+  }
+ ]
+}

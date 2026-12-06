@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Ramalinga Raju",
+  "why": "cautionary: He confessed in January 2009 to faking over $1 billion of cash on Satyam's books, India's largest corporate fraud, dubbed 'India's Enron'."
+ },
+ "womm": [],
+ "womm_none": "People categories get none: naming a founder or CEO shows knowledge, not a clever move, and even Peter Norton or John McAfee are sincere answers for a tech-literate player.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Adam Osborne",
+    "why": "cautionary: His Osborne 1 (1981) was the first commercially successful portable computer, and his company went bankrupt in 1983 after he announced successor models too early, giving the term 'Osborne effect'."
+   },
+   {
+    "name": "Darl McBride",
+    "why": "other: As SCO's CEO he led the 2003 lawsuit against IBM claiming Linux contained stolen Unix code; SCO lost the key ruling that Novell owned the Unix copyrights and filed for bankruptcy in 2007."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Founder and chairman of Satyam Computer Services, an Indian IT services and software company, so he is a tech company founder and falls under the non-US sub-kind. The strongest case against membership is that IT outsourcing is not a 'tech company', but the scope covers software firms worldwide.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "In a January 2009 letter he confessed to inflating Satyam's accounts with over Rs 7,000 crore (more than $1 billion) of fictitious cash, India's largest corporate fraud, widely called 'India's Enron', and he was convicted in 2015.",
+   "why": "The strongest case for 'not rare' is that he is well known in India. Few players anywhere would reach for him over Narayana Murthy or Azim Premji, so he stays rare. The scandal is a real, retold story, not mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Ramalinga Raju",
+    "member": true,
+    "member_why": "Founder and chairman of Satyam Computer Services, an IT services and software company.",
+    "kind": "cautionary",
+    "famous_for": "He confessed in January 2009 to faking over $1 billion of cash on Satyam's books, India's largest corporate fraud, dubbed 'India's Enron'.",
+    "why": "Players almost never type him; the Indian IT founders people know are Murthy and Premji."
+   },
+   {
+    "name": "Adam Osborne",
+    "member": true,
+    "member_why": "Founder of Osborne Computer Corporation, a hardware computer maker.",
+    "kind": "cautionary",
+    "famous_for": "His Osborne 1 (1981) was the first commercially successful portable computer, and his company went bankrupt in 1983 after he announced successor models too early, giving the term 'Osborne effect'.",
+    "why": "The Osborne effect is famous but its namesake's name is rarely typed as a founder answer."
+   },
+   {
+    "name": "Darl McBride",
+    "member": true,
+    "member_why": "CEO of SCO Group, a Unix software company.",
+    "kind": "other",
+    "famous_for": "As SCO's CEO he led the 2003 lawsuit against IBM claiming Linux contained stolen Unix code; SCO lost the key ruling that Novell owned the Unix copyrights and filed for bankruptcy in 2007.",
+    "why": "A hired CEO of a small firm, remembered for the lawsuit rather than by name, so almost nobody types him."
+   }
+  ],
+  "recommended": "Ramalinga Raju",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

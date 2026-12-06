@@ -1,0 +1,44 @@
+{
+ "chess-engine": [
+  {
+   "name": "Chesmac",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chess (Dietrich Prinz)",
+   "aliases": [
+    "Prinz's program",
+    "Dietrich Prinz's chess program"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sargon",
+   "aliases": [
+    "Sargon II",
+    "Sargon V"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chessmaster",
+   "aliases": [
+    "Chessmaster 2000",
+    "Chessmaster 3000",
+    "Chessmaster 4000",
+    "Chessmaster 5000",
+    "Chessmaster 6000",
+    "Chessmaster 7000",
+    "Chessmaster 8000",
+    "Chessmaster 9000",
+    "Chessmaster 10th Edition",
+    "Fidelity Chessmaster 2100",
+    "The Chessmaster",
+    "Chessmaster 4000 Turbo",
+    "The Fidelity Chessmaster 2100"
+   ],
+   "judge": "leak"
+  }
+ ]
+}

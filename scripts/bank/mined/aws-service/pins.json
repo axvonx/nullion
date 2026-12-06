@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Snowmobile",
+  "why": "oddity: AWS Snowmobile was a 45-foot truck-hauled shipping container that carried up to 100 PB of data to AWS, unveiled by driving the truck onstage at re:Invent 2016."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: the famous ones (Braket, Cloud9, Snowball, SimpleDB) are sincere answers for a tech-literate player or only mid-depth, and none is a known in-joke or shibboleth.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Mechanical Turk",
+    "why": "first: Amazon Mechanical Turk launched in November 2005, before S3, and is named after the 18th-century chess automaton that secretly hid a human player, which Bezos echoed by calling it 'artificial artificial intelligence'."
+   },
+   {
+    "name": "Import/Export",
+    "why": "oddity: AWS Import/Export, launched in 2009, let customers mail physical hard drives to Amazon to load data into S3, an official sneakernet that preceded Snowball."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Mechanical Turk",
+    "kind": "insider",
+    "why": "Named after the 1770 fake chess automaton and sold as 'artificial artificial intelligence', so clever players like to type it, but many tech-literate players would give it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A hardware-backed data-transfer service AWS sold under its own brand; the scope's In list names Snowmobile explicitly.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "AWS Snowmobile was a 45-foot shipping container on a semi-trailer truck that moved up to 100 PB of data, and at re:Invent 2016 Andy Jassy had one driven onto the stage.",
+   "why": "Strongest case against it: it is a variant within the Snow family, and AWS-savvy players remember the truck stunt. But ordinary players reach for S3, EC2 and Lambda, and even Snow answers go to Snowball first. It is rare, and the reveal (\"a literal truck\") lands as a great one."
+  },
+  "contenders": [
+   {
+    "name": "Snowmobile",
+    "member": true,
+    "member_why": "AWS-branded hardware-backed data-transfer service, explicitly in scope.",
+    "kind": "oddity",
+    "famous_for": "AWS Snowmobile was a 45-foot truck-hauled shipping container that carried up to 100 PB of data to AWS, unveiled by driving the truck onstage at re:Invent 2016.",
+    "why": "Players type Snowball if they think of the Snow family at all; the truck itself is almost never typed."
+   },
+   {
+    "name": "Mechanical Turk",
+    "member": true,
+    "member_why": "Amazon Mechanical Turk is an AWS-offered crowdsourcing marketplace service.",
+    "kind": "first",
+    "famous_for": "Amazon Mechanical Turk launched in November 2005, before S3, and is named after the 18th-century chess automaton that secretly hid a human player, which Bezos echoed by calling it 'artificial artificial intelligence'.",
+    "why": "It is famous as a crowdsourcing site, but few players think of it as an AWS service, so it is rarely typed in this category."
+   },
+   {
+    "name": "Import/Export",
+    "member": true,
+    "member_why": "AWS Import/Export was a named AWS data-transfer service, now retired.",
+    "kind": "oddity",
+    "famous_for": "AWS Import/Export, launched in 2009, let customers mail physical hard drives to Amazon to load data into S3, an official sneakernet that preceded Snowball.",
+    "why": "It is retired and overshadowed by Snowball, so almost nobody remembers or types it."
+   }
+  ],
+  "recommended": "Snowmobile",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

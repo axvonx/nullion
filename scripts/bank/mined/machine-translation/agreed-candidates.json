@@ -1,0 +1,231 @@
+{
+ "machine-translation": [
+  {
+   "name": "Google Translate",
+   "aliases": [
+    "Google Translator"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DeepL Translator",
+   "aliases": [
+    "DeepL"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Babel Fish",
+   "aliases": [
+    "Babel Fish (website)",
+    "AltaVista Babel Fish"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SYSTRAN",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Translator",
+   "aliases": [
+    "Bing Translator",
+    "Bing Microsoft Translator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apertium",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Naver Papago",
+   "aliases": [
+    "Papago"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Reverso",
+   "aliases": [
+    "Reverso (language tools)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Yandex Translate",
+   "aliases": [
+    "Yandex.Translate",
+    "Yandex Translator"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Translate (Apple)",
+   "aliases": [
+    "Apple Translate"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Moses",
+   "aliases": [
+    "Moses (machine translation)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Neural Machine Translation",
+   "aliases": [
+    "GNMT"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "METEO System",
+   "aliases": [
+    "METEO",
+    "TAUM-METEO",
+    "TAUM system"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Baidu Fanyi",
+   "aliases": [
+    "Baidu Translate"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PROMT",
+   "aliases": [
+    "PROMT Translator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Babylon",
+   "aliases": [
+    "Babylon (software)",
+    "Babylon Translator"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phraselator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Project Bergamot",
+   "aliases": [
+    "Bergamot",
+    "Firefox Translations"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NiuTrans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenLogos",
+   "aliases": [
+    "Logos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Georgetown–IBM experiment",
+   "aliases": [
+    "Georgetown-IBM experiment",
+    "Georgetown IBM experiment"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eurotra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "METAL MT",
+   "aliases": [
+    "METAL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AN/GSQ-16 Automatic Language Translator",
+   "aliases": [
+    "AN/GSQ-16"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ETAP-3",
+   "aliases": [
+    "ETAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Verbmobil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anusaaraka",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adi Vaani",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GramTrans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moses for Mere Mortals",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caitra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Weidner Multi-Lingual Word Processing System",
+   "aliases": [
+    "Weidner"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MedSLT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Distributed Language Translation",
+   "aliases": [
+    "DLT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internettolken",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

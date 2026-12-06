@@ -1,0 +1,708 @@
+{
+ "online-shopping-site": [
+  {
+   "name": "Walmart",
+   "aliases": [
+    "Walmart.com",
+    "Wal-Mart"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2019 El Paso Walmart shooting (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "eBay",
+   "aliases": [
+    "EBay"
+   ],
+   "judge": "off-by-one",
+   "evidence": "EBay (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Target",
+   "aliases": [
+    "Target Corporation",
+    "Target.com"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2023 Target Pride Month merchandise backlash (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Costco",
+   "aliases": [
+    "Costco.com"
+   ],
+   "judge": "npe",
+   "evidence": "Costco (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "IKEA",
+   "aliases": [
+    "IKEA.com"
+   ],
+   "judge": "npe",
+   "evidence": "IKEA (Wikipedia Category:Supermarkets of the United States (article titles))"
+  },
+  {
+   "name": "Kmart",
+   "aliases": [
+    "Kmart.com"
+   ],
+   "judge": "npe",
+   "evidence": "Kmart (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Macy's",
+   "aliases": [
+    "Macys.com"
+   ],
+   "judge": "npe",
+   "evidence": "Macy's (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Kohl's",
+   "aliases": [
+    "Kohls.com"
+   ],
+   "judge": "npe",
+   "evidence": "Kohl's (Wikipedia Category:Supermarkets of the United States (article titles))"
+  },
+  {
+   "name": "Flipkart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flipkart (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Craigslist",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "24 Hours on Craigslist (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Gumtree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gumtree (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "OLX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OLX (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Vinted",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Vinted (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Google Play",
+   "aliases": [
+    "Google Play Store"
+   ],
+   "judge": "npe",
+   "evidence": "Google Play (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "App Store",
+   "aliases": [
+    "App Store (Apple)",
+    "Apple App Store"
+   ],
+   "judge": "npe",
+   "evidence": "App Store (Apple) (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Microsoft Store",
+   "aliases": [
+    "Windows Store"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Store (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "PlayStation Store",
+   "aliases": [
+    "PSN Store"
+   ],
+   "judge": "leak",
+   "evidence": "PlayStation Store (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Sam's Club",
+   "aliases": [
+    "Sams Club"
+   ],
+   "judge": "leak",
+   "evidence": "Sam's Club (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "TJ Maxx",
+   "aliases": [
+    "TJMaxx",
+    "T.J. Maxx"
+   ],
+   "judge": "leak",
+   "evidence": "TJ Maxx (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Big Lots",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Big Lots (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Toys \"R\" Us",
+   "aliases": [
+    "Toys R Us"
+   ],
+   "judge": "leak",
+   "evidence": "Toys \"R\" Us (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Leboncoin",
+   "aliases": [
+    "Le Bon Coin"
+   ],
+   "judge": "leak",
+   "evidence": "Leboncoin (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Kleinanzeigen",
+   "aliases": [
+    "eBay Kleinanzeigen"
+   ],
+   "judge": "leak",
+   "evidence": "Kleinanzeigen (company) (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Avito",
+   "aliases": [
+    "Avito.ru"
+   ],
+   "judge": "leak",
+   "evidence": "Avito.ru (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Jet.com",
+   "aliases": [
+    "Jet"
+   ],
+   "judge": "leak",
+   "evidence": "Jet.com (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "ThinkGeek",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ThinkGeek (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Amazon Appstore",
+   "aliases": [
+    "Amazon App Store"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon Appstore (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "FAO Schwarz",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FAO Schwarz (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "ModCloth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ModCloth (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Moosejaw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moosejaw (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Bonobos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bonobos (apparel) (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Hayneedle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hayneedle (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shoes.com (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Vitacost",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vitacost (Wikipedia Category:Supermarkets of the United States (article titles))"
+  },
+  {
+   "name": "BJ's Wholesale Club",
+   "aliases": [
+    "BJs"
+   ],
+   "judge": "race",
+   "evidence": "BJ's Wholesale Club (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Nordstrom Rack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nordstrom Rack (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "Entertainment Earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Entertainment Earth (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "KB Toys",
+   "aliases": [
+    "KBtoys.com"
+   ],
+   "judge": "race",
+   "evidence": "KB Toys (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Oriental Trading Company",
+   "aliases": [
+    "Oriental Trading"
+   ],
+   "judge": "race",
+   "evidence": "Oriental Trading Company (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Build-A-Bear Workshop",
+   "aliases": [
+    "Build-A-Bear"
+   ],
+   "judge": "race",
+   "evidence": "Build-A-Bear Workshop (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Kidrobot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kidrobot (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Lakeshore Learning Materials",
+   "aliases": [
+    "Lakeshore Learning"
+   ],
+   "judge": "race",
+   "evidence": "Lakeshore Learning Materials (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "BrickLink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BrickLink (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Bring a Trailer",
+   "aliases": [
+    "BaT"
+   ],
+   "judge": "race",
+   "evidence": "Bring a Trailer (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "CGTrader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CGTrader (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "TCGplayer",
+   "aliases": [
+    "TCG Player"
+   ],
+   "judge": "race",
+   "evidence": "TCGplayer (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Veepee",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Veepee (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Linio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Linio (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Momo.com",
+   "aliases": [
+    "momo"
+   ],
+   "judge": "race",
+   "evidence": "Momo.com (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Pinkoi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pinkoi (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Poizon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Poizon (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Sahibinden.com",
+   "aliases": [
+    "Sahibinden"
+   ],
+   "judge": "race",
+   "evidence": "Sahibinden.com (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Njuškalo",
+   "aliases": [
+    "Njuskalo"
+   ],
+   "judge": "race",
+   "evidence": "Njuškalo (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "KupujemProdajem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KupujemProdajem (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Bikroy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bikroy (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Ikman.lk",
+   "aliases": [
+    "Ikman"
+   ],
+   "judge": "race",
+   "evidence": "Ikman.lk (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Preloved",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Preloved (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Allbiz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Allbiz (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "iBazar",
+   "aliases": [
+    "IBazar"
+   ],
+   "judge": "race",
+   "evidence": "IBazar (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Divar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Divar (website) (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Listia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Listia (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Carsome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carsome (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Kavak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kavak (company) (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Instashop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Instashop (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Galaxy Store",
+   "aliases": [
+    "Samsung Galaxy Store"
+   ],
+   "judge": "race",
+   "evidence": "Galaxy Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Huawei AppGallery",
+   "aliases": [
+    "AppGallery"
+   ],
+   "judge": "race",
+   "evidence": "Huawei AppGallery (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Aptoide",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Aptoide (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Cafe Bazaar",
+   "aliases": [
+    "Bazaar"
+   ],
+   "judge": "race",
+   "evidence": "OpenBazaar (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Itch.io",
+   "aliases": [
+    "itch"
+   ],
+   "judge": "race",
+   "evidence": "Itch.io (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "IndieGala",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IndieGala (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Chrome Web Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chrome Web Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Meta Horizon Store",
+   "aliases": [
+    "Oculus Store"
+   ],
+   "judge": "race",
+   "evidence": "Meta Horizon Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Xbox Games Store",
+   "aliases": [
+    "Xbox Store"
+   ],
+   "judge": "race",
+   "evidence": "Xbox Games Store (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "BlackBerry World",
+   "aliases": [
+    "BlackBerry App World"
+   ],
+   "judge": "race",
+   "evidence": "BlackBerry World (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "RuStore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RuStore (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "TapTap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TapTap (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "GetJar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GetJar (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Cydia",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cydia (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Disney Store",
+   "aliases": [
+    "shopDisney"
+   ],
+   "judge": "race",
+   "evidence": "Disney Store (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Books-A-Million",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Books-A-Million (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "Egghead Software",
+   "aliases": [
+    "Egghead.com",
+    "Egghead"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Egghead Software (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "Cyberian Outpost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberian Outpost (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "CDNow",
+   "aliases": [
+    "CDNOW"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CDNow (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "Pets.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pets.com (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "Webvan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webvan (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "Boo.com",
+   "aliases": [
+    "Boo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Boo.com (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "Kozmo.com",
+   "aliases": [
+    "Kozmo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kozmo.com (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "eToys",
+   "aliases": [
+    "EToys.com",
+    "eToys.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EToys.com (Wikipedia Category:Toy retailers of the United States (article titles))"
+  },
+  {
+   "name": "Urbanfetch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Urbanfetch (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "Chemdex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chemdex (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "VerticalNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VerticalNet (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "DrinkExchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DrinkExchange (Wikipedia Category:Dot-com bubble (article titles))"
+  },
+  {
+   "name": "Yihaodian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yihaodian (Wikipedia Category:Discount stores of the United States (article titles))"
+  },
+  {
+   "name": "OpenBazaar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenBazaar (Wikipedia Category:Classified advertising websites (article titles))"
+  },
+  {
+   "name": "Impulse",
+   "aliases": [
+    "Impulse (software)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Impulse (software) (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Windows Marketplace",
+   "aliases": [
+    "Windows Marketplace for Mobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Marketplace (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Intel AppUp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Intel AppUp (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Handango",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Handango (Wikipedia Category:Software distribution platforms (article titles))"
+  },
+  {
+   "name": "Wristcheck",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wristcheck (Wikipedia Category:Classified advertising websites (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Pets.com",
+  "Webvan",
+  "Boo.com"
+ ],
+ "bitflip_candidates": [
+  "Yihaodian",
+  "Urbanfetch",
+  "OpenBazaar"
+ ]
+}

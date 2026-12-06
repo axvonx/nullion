@@ -1,0 +1,658 @@
+{
+ "context": {
+  "score": 4.87,
+  "confidence": 0.54
+ },
+ "errors": {
+  "score": 4.91,
+  "confidence": 0.34
+ },
+ "fmt": {
+  "score": 6.02,
+  "confidence": 0.69
+ },
+ "testing": {
+  "score": 4.93,
+  "confidence": 0.45
+ },
+ "time": {
+  "score": 5.39,
+  "confidence": 0.56
+ },
+ "bytes": {
+  "score": 4.44,
+  "confidence": 0.45
+ },
+ "crypto": {
+  "score": 3.99,
+  "confidence": 0.4
+ },
+ "embed": {
+  "score": 2.53,
+  "confidence": 0.42
+ },
+ "flag": {
+  "score": 4.04,
+  "confidence": 0.39
+ },
+ "hash": {
+  "score": 3.69,
+  "confidence": 0.0
+ },
+ "html": {
+  "score": 3.3,
+  "confidence": 0.28
+ },
+ "io": {
+  "score": 5.27,
+  "confidence": 0.55
+ },
+ "log": {
+  "score": 5.39,
+  "confidence": 0.54
+ },
+ "math": {
+  "score": 5.46,
+  "confidence": 0.58
+ },
+ "net": {
+  "score": 4.94,
+  "confidence": 0.64
+ },
+ "os": {
+  "score": 5.56,
+  "confidence": 0.64
+ },
+ "reflect": {
+  "score": 3.63,
+  "confidence": 0.4
+ },
+ "runtime": {
+  "score": 2.86,
+  "confidence": 0.48
+ },
+ "slices": {
+  "score": 1.57,
+  "confidence": 0.43
+ },
+ "sort": {
+  "score": 5.17,
+  "confidence": 0.63
+ },
+ "strconv": {
+  "score": 4.13,
+  "confidence": 0.44
+ },
+ "strings": {
+  "score": 5.61,
+  "confidence": 0.6
+ },
+ "sync": {
+  "score": 4.2,
+  "confidence": 0.47
+ },
+ "crypto/cipher": {
+  "score": 3.05,
+  "confidence": 0.53
+ },
+ "net/http": {
+  "score": 5.65,
+  "confidence": 0.72
+ },
+ "math/rand": {
+  "score": 4.43,
+  "confidence": 0.52
+ },
+ "unsafe": {
+  "score": 2.8,
+  "confidence": 0.51
+ },
+ "bufio": {
+  "score": 4.2,
+  "confidence": 0.49
+ },
+ "cmp": {
+  "score": 2.31,
+  "confidence": 0.3
+ },
+ "encoding": {
+  "score": 3.49,
+  "confidence": 0.19
+ },
+ "image": {
+  "score": 3.35,
+  "confidence": 0.29
+ },
+ "maps": {
+  "score": 1.92,
+  "confidence": 0.31
+ },
+ "mime": {
+  "score": 2.1,
+  "confidence": 0.43
+ },
+ "path": {
+  "score": 4.22,
+  "confidence": 0.45
+ },
+ "regexp": {
+  "score": 4.24,
+  "confidence": 0.5
+ },
+ "structs": {
+  "score": 1.46,
+  "confidence": 0.54
+ },
+ "syscall": {
+  "score": 2.68,
+  "confidence": 0.62
+ },
+ "unicode": {
+  "score": 3.91,
+  "confidence": 0.34
+ },
+ "encoding/csv": {
+  "score": 3.45,
+  "confidence": 0.26
+ },
+ "encoding/hex": {
+  "score": 2.73,
+  "confidence": 0.53
+ },
+ "encoding/json": {
+  "score": 5.19,
+  "confidence": 0.62
+ },
+ "encoding/xml": {
+  "score": 3.67,
+  "confidence": 0.29
+ },
+ "crypto/aes": {
+  "score": 2.8,
+  "confidence": 0.5
+ },
+ "crypto/hmac": {
+  "score": 2.71,
+  "confidence": 0.52
+ },
+ "crypto/md5": {
+  "score": 3.79,
+  "confidence": 0.31
+ },
+ "crypto/rand": {
+  "score": 3.11,
+  "confidence": 0.38
+ },
+ "crypto/rsa": {
+  "score": 3.2,
+  "confidence": 0.54
+ },
+ "crypto/sha1": {
+  "score": 3.73,
+  "confidence": 0.31
+ },
+ "crypto/sha512": {
+  "score": 2.95,
+  "confidence": 0.42
+ },
+ "crypto/tls": {
+  "score": 4.34,
+  "confidence": 0.54
+ },
+ "crypto/x509": {
+  "score": 3.03,
+  "confidence": 0.6
+ },
+ "net/url": {
+  "score": 4.56,
+  "confidence": 0.55
+ },
+ "archive/tar": {
+  "score": 2.87,
+  "confidence": 0.64
+ },
+ "archive/zip": {
+  "score": 3.63,
+  "confidence": 0.27
+ },
+ "compress/gzip": {
+  "score": 3.76,
+  "confidence": 0.34
+ },
+ "compress/zlib": {
+  "score": 3.09,
+  "confidence": 0.6
+ },
+ "container/heap": {
+  "score": 2.45,
+  "confidence": 0.61
+ },
+ "container/list": {
+  "score": 2.27,
+  "confidence": 0.62
+ },
+ "database/sql": {
+  "score": 4.06,
+  "confidence": 0.46
+ },
+ "hash/crc32": {
+  "score": 2.83,
+  "confidence": 0.58
+ },
+ "html/template": {
+  "score": 3.4,
+  "confidence": 0.27
+ },
+ "image/color": {
+  "score": 2.47,
+  "confidence": 0.57
+ },
+ "image/png": {
+  "score": 3.49,
+  "confidence": 0.19
+ },
+ "io/fs": {
+  "score": 2.91,
+  "confidence": 0.54
+ },
+ "io/ioutil": {
+  "score": 4.25,
+  "confidence": 0.38
+ },
+ "log/slog": {
+  "score": 3.04,
+  "confidence": 0.35
+ },
+ "log/syslog": {
+  "score": 2.3,
+  "confidence": 0.32
+ },
+ "math/big": {
+  "score": 2.16,
+  "confidence": 0.62
+ },
+ "os/exec": {
+  "score": 3.43,
+  "confidence": 0.54
+ },
+ "os/signal": {
+  "score": 2.5,
+  "confidence": 0.57
+ },
+ "path/filepath": {
+  "score": 4.37,
+  "confidence": 0.5
+ },
+ "text/template": {
+  "score": 3.21,
+  "confidence": 0.36
+ },
+ "unicode/utf8": {
+  "score": 3.65,
+  "confidence": 0.24
+ },
+ "expvar": {
+  "score": 2.17,
+  "confidence": 0.54
+ },
+ "iter": {
+  "score": 2.08,
+  "confidence": 0.0
+ },
+ "plugin": {
+  "score": 1.83,
+  "confidence": 0.48
+ },
+ "unique": {
+  "score": 1.48,
+  "confidence": 0.28
+ },
+ "weak": {
+  "score": 1.41,
+  "confidence": 0.29
+ },
+ "encoding/base32": {
+  "score": 1.88,
+  "confidence": 0.54
+ },
+ "encoding/base64": {
+  "score": 3.77,
+  "confidence": 0.33
+ },
+ "encoding/binary": {
+  "score": 2.53,
+  "confidence": 0.58
+ },
+ "encoding/gob": {
+  "score": 2.13,
+  "confidence": 0.66
+ },
+ "encoding/pem": {
+  "score": 2.53,
+  "confidence": 0.58
+ },
+ "go/ast": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "go/build": {
+  "score": 2.9,
+  "confidence": 0.35
+ },
+ "go/format": {
+  "score": 2.91,
+  "confidence": 0.26
+ },
+ "go/parser": {
+  "score": 1.65,
+  "confidence": 0.62
+ },
+ "go/token": {
+  "score": 1.37,
+  "confidence": 0.65
+ },
+ "go/types": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "crypto/des": {
+  "score": 1.69,
+  "confidence": 0.58
+ },
+ "crypto/dsa": {
+  "score": 1.87,
+  "confidence": 0.53
+ },
+ "crypto/ecdh": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "crypto/ecdsa": {
+  "score": 2.53,
+  "confidence": 0.57
+ },
+ "crypto/ed25519": {
+  "score": 2.49,
+  "confidence": 0.6
+ },
+ "crypto/elliptic": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "crypto/rc4": {
+  "score": 1.92,
+  "confidence": 0.5
+ },
+ "crypto/sha256": {
+  "score": 3.71,
+  "confidence": 0.29
+ },
+ "crypto/sha3": {
+  "score": 2.23,
+  "confidence": 0.59
+ },
+ "crypto/subtle": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "net/mail": {
+  "score": 2.53,
+  "confidence": 0.52
+ },
+ "net/netip": {
+  "score": 1.91,
+  "confidence": 0.48
+ },
+ "net/rpc": {
+  "score": 2.38,
+  "confidence": 0.56
+ },
+ "net/smtp": {
+  "score": 2.93,
+  "confidence": 0.47
+ },
+ "net/textproto": {
+  "score": 1.06,
+  "confidence": 0.75
+ },
+ "net/http/httptest": {
+  "score": 2.61,
+  "confidence": 0.51
+ },
+ "net/http/httputil": {
+  "score": 2.49,
+  "confidence": 0.55
+ },
+ "net/http/pprof": {
+  "score": 2.04,
+  "confidence": 0.63
+ },
+ "runtime/debug": {
+  "score": 1.38,
+  "confidence": 0.68
+ },
+ "runtime/pprof": {
+  "score": 2.58,
+  "confidence": 0.58
+ },
+ "compress/bzip2": {
+  "score": 2.01,
+  "confidence": 0.64
+ },
+ "compress/flate": {
+  "score": 2.93,
+  "confidence": 0.45
+ },
+ "database/sql/driver": {
+  "score": 2.16,
+  "confidence": 0.64
+ },
+ "debug/elf": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "hash/fnv": {
+  "score": 2.05,
+  "confidence": 0.64
+ },
+ "hash/maphash": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "image/gif": {
+  "score": 3.06,
+  "confidence": 0.38
+ },
+ "image/jpeg": {
+  "score": 3.75,
+  "confidence": 0.28
+ },
+ "math/cmplx": {
+  "score": 1.6,
+  "confidence": 0.65
+ },
+ "math/rand/v2": {
+  "score": 2.07,
+  "confidence": 0.42
+ },
+ "mime/multipart": {
+  "score": 2.38,
+  "confidence": 0.63
+ },
+ "os/user": {
+  "score": 2.3,
+  "confidence": 0.59
+ },
+ "sync/atomic": {
+  "score": 3.19,
+  "confidence": 0.58
+ },
+ "testing/quick": {
+  "score": 1.03,
+  "confidence": 0.62
+ },
+ "testing/synctest": {
+  "score": 1.23,
+  "confidence": 0.4
+ },
+ "text/scanner": {
+  "score": 3.38,
+  "confidence": 0.28
+ },
+ "text/tabwriter": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "unicode/utf16": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "encoding/ascii85": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "encoding/asn1": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "go/build/constraint": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "go/constant": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "go/doc": {
+  "score": 2.04,
+  "confidence": 0.55
+ },
+ "go/importer": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "go/printer": {
+  "score": 1.39,
+  "confidence": 0.71
+ },
+ "go/scanner": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "go/version": {
+  "score": 1.46,
+  "confidence": 0.46
+ },
+ "crypto/fips140": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "crypto/hkdf": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "crypto/hpke": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "crypto/mlkem": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "crypto/pbkdf2": {
+  "score": 1.79,
+  "confidence": 0.57
+ },
+ "crypto/x509/pkix": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "net/http/cgi": {
+  "score": 1.0,
+  "confidence": 0.7
+ },
+ "net/http/fcgi": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "net/rpc/jsonrpc": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "runtime/cgo": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "runtime/coverage": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ "runtime/metrics": {
+  "score": 1.09,
+  "confidence": 0.62
+ },
+ "runtime/race": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "runtime/trace": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "container/ring": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "debug/dwarf": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ "debug/gosym": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "debug/macho": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "debug/pe": {
+  "score": 1.25,
+  "confidence": 0.68
+ },
+ "hash/adler32": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "hash/crc64": {
+  "score": 2.19,
+  "confidence": 0.62
+ },
+ "image/draw": {
+  "score": 1.77,
+  "confidence": 0.6
+ },
+ "index/suffixarray": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "regexp/syntax": {
+  "score": 1.08,
+  "confidence": 0.6
+ },
+ "testing/fstest": {
+  "score": 1.28,
+  "confidence": 0.34
+ },
+ "testing/iotest": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "testing/slogtest": {
+  "score": 0.79,
+  "confidence": 0.58
+ },
+ "text/template/parse": {
+  "score": 1.22,
+  "confidence": 0.63
+ }
+}

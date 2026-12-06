@@ -1,0 +1,1807 @@
+{
+ "windows-command": [
+  {
+   "name": "dir",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dir (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cd",
+   "aliases": [
+    "chdir"
+   ],
+   "judge": "off-by-one",
+   "evidence": "cd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cls",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "cls (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "echo",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "echo (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "copy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "bootcfg-copy (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "del",
+   "aliases": [
+    "erase"
+   ],
+   "judge": "npe",
+   "evidence": "del (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "md",
+   "aliases": [
+    "mkdir"
+   ],
+   "judge": "npe",
+   "evidence": "ftp-mkdir (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rd",
+   "aliases": [
+    "rmdir"
+   ],
+   "judge": "npe",
+   "evidence": "ftp-rmdir (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ren",
+   "aliases": [
+    "rename"
+   ],
+   "judge": "npe",
+   "evidence": "ftp-rename (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "move",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "move (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "type",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ftp-type (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ping",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ping (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ipconfig",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ipconfig (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tasklist",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tasklist (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "xcopy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "xcopy (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "attrib",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "attrib (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "format",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "format (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "help",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "bitsadmin-cache-and-help (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ver",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ver (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "date",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "date (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "time (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "auditpol-set (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cmd",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "exit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "exit (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pause",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "manage-bde-pause (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "color",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "color (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "title",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "title (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tree",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tree (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "shutdown",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "shutdown (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tracert",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tracert (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "goto",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "goto (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "for",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "for (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "if",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "if (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "call",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "call (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rem",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rem (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "start",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "logman-start-stop (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "path",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "path (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prompt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ftp-prompt_1 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sort",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sort (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "more",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "more (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "find",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "find (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mode (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "vol",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "vol (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "label",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "label (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "fc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "comp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "comp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chkdsk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "chkdsk (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "robocopy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "robocopy (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "netstat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "netstat (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "taskkill",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "taskkill (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "findstr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "findstr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "systeminfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "systeminfo (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nslookup",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "nslookup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "net",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net-print (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "hostname",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hostname (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "whoami",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "whoami (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "gpupdate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gpupdate (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskpart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "diskpart (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "defrag",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "defrag (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sfc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sfc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "subst",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "subst (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "doskey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "doskey (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "telnet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "telnet (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ftp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ftp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "arp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "arp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "route",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "route_ws2008 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "netsh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "netsh (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "schtasks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "schtasks (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "reg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "reg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "assoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "assoc (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ftype",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ftype (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mklink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mklink (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pushd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pushd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "popd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "popd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "setlocal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "setlocal (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "endlocal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "endlocal (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "shift",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "shift (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "choice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "choice (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "timeout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bootcfg-timeout (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "clip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "clip (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "where",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "where (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chcp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "chcp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cipher",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cipher (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "convert",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "convert (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "compact",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "compact (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "expand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "expand (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskcopy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "diskcopy (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskcomp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "diskcomp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "print",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "net-print (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "replace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "replace (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "recover",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "recover (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "verify",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "netdom-verify (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "break",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "break (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "edit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "edit (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "edlin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Edlin (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "debug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bootcfg-debug (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "deltree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DELTREE (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "fdisk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fdisk (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "scandisk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microsoft ScanDisk (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "mem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "winsat-mem (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "undelete",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UNDELETE (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "unformat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UNFORMAT (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "sys",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SYS (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "command.com",
+   "aliases": [
+    "command"
+   ],
+   "judge": "leak",
+   "evidence": "nslookup-exit-command (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wmic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "wmic (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "runas",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Runas (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "cacls",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cacls (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "icacls",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "icacls (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bcdedit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bcdedit (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "gpresult",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gpresult (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "certutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "certutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "driverquery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "driverquery (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "getmac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "getmac (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nbtstat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nbtstat (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "msiexec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "msiexec (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "regsvr32",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "regsvr32 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rundll32",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rundll32 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "forfiles",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "forfiles (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "waitfor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "waitfor (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "setx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "setx (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wevtutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wevtutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "eventcreate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "eventcreate (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "vssadmin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vssadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wbadmin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wbadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dism",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "bitsadmin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bitsadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cmdkey",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cmdkey (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "klist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "klist (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "quser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "quser (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "qwinsta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qwinsta (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "logoff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "logoff (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "msg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "msg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "query",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bootcfg-query (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "openfiles",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "openfiles (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "manage-bde",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "manage-bde (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pnputil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pnputil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "secedit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "secedit (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "auditpol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "auditpol (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mountvol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mountvol (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chkntfs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "chkntfs (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bcdboot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bcdboot (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "makecab",
+   "aliases": [
+    "diantz"
+   ],
+   "judge": "race",
+   "evidence": "diantz (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "typeperf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "typeperf (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "logman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "logman (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tzutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tzutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "at",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "at (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "append",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "append (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "assign",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "assign (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "share",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Share (command) (Wikipedia Category:External DOS commands (article titles))"
+  },
+  {
+   "name": "graphics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GRAPHICS (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "graftabl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "graftabl (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "backup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "auditpol-backup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "restore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "auditpol-restore (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "msbackup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MSBACKUP (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "keyb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KEYB (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "loadhigh",
+   "aliases": [
+    "lh"
+   ],
+   "judge": "race",
+   "evidence": "LOADHIGH and LH (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "memmaker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MEMMAKER (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "smartdrv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SMARTDRV (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "emm386",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EMM386 (Wikipedia Category:External DOS commands (article titles))"
+  },
+  {
+   "name": "msav",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MSAV (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "vsafe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VSAFE (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "msd",
+   "aliases": [
+    "microsoft diagnostics"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Diagnostics (Wikipedia Category:External DOS commands (article titles))"
+  },
+  {
+   "name": "drvspace",
+   "aliases": [
+    "dblspace",
+    "drivespace"
+   ],
+   "judge": "race",
+   "evidence": "DriveSpace (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "pathping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pathping (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "fsutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fsutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "takeown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "takeown (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "finger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "finger (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "adprep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "adprep (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "atmadm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "atmadm (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "autochk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "autochk (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "autoconv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "autoconv (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "autofmt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "autofmt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bdehdcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bdehdcfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "bootcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bootcfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "certreq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "certreq_1 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "change",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "change (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chglogon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chglogon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chgport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chgport (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "chgusr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chgusr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "cleanmgr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "cmstp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cmstp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dcdiag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dcdiag (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dcgpofix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dcgpofix (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dcpromo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dcpromo (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dfsdiag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dfsdiag (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dfsrmig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dfsrmig (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dfsutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dfsutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskperf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "diskperf (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskraid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "diskraid (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "diskshadow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "diskshadow (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dispdiag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dispdiag (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dnscmd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dnscmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dtrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dtrace (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "evntcmd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "evntcmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "extract",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "extract (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "flattemp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "flattemp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "fondue",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fondue (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "freedisk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "freedisk (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "fveupdate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fveupdate (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "gpfixup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gpfixup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ipxroute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ipxroute (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "irftp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "irftp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "jetpack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jetpack (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ksetup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ksetup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ktmutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ktmutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ktpass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ktpass (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "lodctr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lodctr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "unlodctr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unlodctr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "lpq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lpq (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "lpr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lpr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "macfile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "macfile (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mapadmin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mapadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mofcomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mofcomp (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "mqbkup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mqbkup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "netcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netcfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "netdom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "netdom (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nfsadmin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nfsadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nfsshare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nfsshare (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "nfsstat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nfsstat (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ntbackup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ntbackup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ntcmdprompt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ntcmdprompt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "ntfrsutl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ntfrsutl (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pagefileconfig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pagefileconfig (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pbadmin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pbadmin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pentnt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pentnt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pktmon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pktmon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pnpunattend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pnpunattend (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prncnfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prncnfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prndrvr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prndrvr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prnjobs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prnjobs (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prnmngr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prnmngr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prnport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prnport (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "prnqctl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prnqctl (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pubprn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pubprn (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pushprinterconnections",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pushprinterconnections (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "pwlauncher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pwlauncher (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "qappsrv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "qappsrv (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "qprocess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "qprocess (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rdpsign",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rdpsign (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "refsutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "refsutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "regini",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "regini (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "relog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "relog (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "repair-bde",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "repair-bde (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rexec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rexec (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "risetup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "risetup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rpcinfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rpcinfo (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rpcping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rpcping (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rsh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rsh (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "rwinsta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rwinsta (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "scwcmd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "scwcmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "serverceipoptin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "serverceipoptin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "servermanagercmd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "servermanagercmd (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "serverweroptin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "serverweroptin (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "setspn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "setspn (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "shadow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shadow (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "showmount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "showmount (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sxstrace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sxstrace (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "sysocmgr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sysocmgr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tapicfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tapicfg (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tcmsetup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tcmsetup (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tftp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tftp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tlntadmn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tlntadmn (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tpmtool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tpmtool (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tpmvscmgr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tpmvscmgr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tracerpt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tracerpt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tscon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tscon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tsdiscon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tsdiscon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tsecimp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tsecimp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tskill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tskill (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "tsprof",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tsprof (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "verifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "verifier (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wdsutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wdsutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "wecutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wecutil (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "winnt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "winnt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "winnt32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "winnt32 (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "winrs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "winrs (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "winsat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "winsat-mem (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "dbgprint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dbgprint (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  {
+   "name": "ctty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CTTY (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "exe2bin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exe2bin (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "fastopen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FASTOPEN (Wikipedia Category:External DOS commands (article titles))"
+  },
+  {
+   "name": "fasthelp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FASTHELP (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "fakemous",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FAKEMOUS (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "interlnk",
+   "aliases": [
+    "intersvr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "INTERSVR and INTERLNK (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "loadfix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LOADFIX (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "mirror",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "create-volume-mirror (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  {
+   "name": "mscdex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSCDEX (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "msherc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSHERC (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "nlsfunc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NLSFUNC (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "printfix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRINTFIX (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "setver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SETVER (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "truename",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRUENAME (Wikipedia page: List of DOS commands (list entries))"
+  },
+  {
+   "name": "dpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dpath (Wikipedia Category:Windows commands (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "deltree",
+  "edlin",
+  "wmic"
+ ],
+ "bitflip_candidates": [
+  "pentnt",
+  "fakemous",
+  "jetpack"
+ ]
+}

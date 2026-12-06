@@ -1,0 +1,629 @@
+{
+ "subkinds": [
+  {
+   "name": "on-demand subscription services",
+   "answers": [
+    {
+     "name": "Spotify",
+     "aliases": [
+      "Spotify Premium",
+      "Spotify Free"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Apple Music",
+     "aliases": [
+      "iTunes Music",
+      "Apple Music Sing"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "YouTube Music",
+     "aliases": [
+      "YT Music",
+      "YouTube Premium Music"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Amazon Music",
+     "aliases": [
+      "Amazon Music Unlimited",
+      "Amazon Prime Music",
+      "Prime Music",
+      "Amazon Music HD"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Tidal",
+     "aliases": [
+      "TIDAL HiFi",
+      "Tidal Masters"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Deezer",
+     "aliases": [
+      "Deezer Premium",
+      "Deezer HiFi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Napster",
+     "aliases": [
+      "Napster Music",
+      "Napster Unlimited"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rhapsody",
+     "aliases": [
+      "Rhapsody Music",
+      "Rhapsody Unlimited"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Resso",
+     "aliases": [
+      "Resso Music"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rara",
+     "aliases": [
+      "Rara.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mflow",
+     "aliases": [
+      "Mflow Music"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Muve Music",
+     "aliases": [
+      "Cricket Muve",
+      "Muve"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Juke",
+     "aliases": [
+      "Juke Music",
+      "Best Buy Juke"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Simfy",
+     "aliases": [
+      "Simfy Africa",
+      "Simfy Music"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WiMP",
+     "aliases": [
+      "WiMP Music",
+      "Wimp Hifi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony Music Unlimited",
+     "aliases": [
+      "Music Unlimited",
+      "Qriocity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ruckus",
+     "aliases": [
+      "Ruckus Network",
+      "Ruckus Music"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Music streaming services",
+     "why": "main category of streaming services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_on-demand_streaming_music_services",
+     "why": "comparison table of on-demand services"
+    }
+   ]
+  },
+  {
+   "name": "personalised radio-style streaming",
+   "answers": [
+    {
+     "name": "Pandora",
+     "aliases": [
+      "Pandora Radio",
+      "Pandora Music",
+      "Pandora Premium"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "iHeartRadio",
+     "aliases": [
+      "iHeart Radio",
+      "iHeart",
+      "iHeartRadio app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Last.fm",
+     "aliases": [
+      "LastFM",
+      "Last fm",
+      "Audioscrobbler"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Slacker Radio",
+     "aliases": [
+      "Slacker",
+      "Slacker Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Songza",
+     "aliases": [
+      "Songza Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "8tracks",
+     "aliases": [
+      "8tracks radio",
+      "eight tracks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iTunes Radio",
+     "aliases": [
+      "Apple iTunes Radio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jango",
+     "aliases": [
+      "Jango Radio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LAUNCHcast",
+     "aliases": [
+      "Launchcast Radio",
+      "Yahoo Launchcast"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Musicovery",
+     "aliases": [
+      "Musicovery interactive webradio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stingray Music",
+     "aliases": [
+      "Stingray",
+      "Stingray Digital Music"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mix Radio",
+     "aliases": [
+      "Nokia Mix Radio",
+      "Nokia Music",
+      "Nokia MixRadio"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "defunct and early services",
+   "answers": [
+    {
+     "name": "Grooveshark",
+     "aliases": [
+      "Grooveshark Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rdio",
+     "aliases": [
+      "Rdio Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Play Music",
+     "aliases": [
+      "Play Music",
+      "GPM",
+      "Google Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Turntable.fm",
+     "aliases": [
+      "Turntable",
+      "Turntable fm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zune Pass",
+     "aliases": [
+      "Zune Music Pass",
+      "Zune Music Pass subscription",
+      "Zune Marketplace"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Beats Music",
+     "aliases": [
+      "Beats by Dre Music",
+      "Beats Music app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Groove Music",
+     "aliases": [
+      "Groove Music Pass",
+      "Microsoft Groove"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mog",
+     "aliases": [
+      "MOG Music",
+      "MOG.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xbox Music",
+     "aliases": [
+      "Xbox Music Pass",
+      "Xbox Music service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Imeem",
+     "aliases": [
+      "imeem music"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Myspace Music",
+     "aliases": [
+      "Myspace",
+      "MySpace Music"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lala",
+     "aliases": [
+      "Lala.com",
+      "Lala Music"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xiami Music",
+     "aliases": [
+      "Xiami",
+      "Alibaba Xiami"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "regional services",
+   "answers": [
+    {
+     "name": "NetEase Cloud Music",
+     "aliases": [
+      "NetEase Music",
+      "Wangyiyun",
+      "163 Music",
+      "NetEase Cloud"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KKBOX",
+     "aliases": [
+      "KK Box",
+      "KKBox Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Anghami",
+     "aliases": [
+      "Anghami Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JioSaavn",
+     "aliases": [
+      "Saavn",
+      "Jio Saavn",
+      "JioSaavn Pro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "QQ Music",
+     "aliases": [
+      "Tencent QQ Music",
+      "QQMusic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kugou",
+     "aliases": [
+      "KuGou Music",
+      "Kugou Music"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gaana",
+     "aliases": [
+      "Gaana Music",
+      "Gaana.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Melon",
+     "aliases": [
+      "Melon Music",
+      "Melon Korea"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yandex Music",
+     "aliases": [
+      "Yandex.Music",
+      "Yandex Muzyka"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Boomplay",
+     "aliases": [
+      "Boomplay Music"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wynk Music",
+     "aliases": [
+      "Wynk",
+      "Airtel Wynk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Joox",
+     "aliases": [
+      "JOOX Music",
+      "Joox Tencent"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kuwo",
+     "aliases": [
+      "Kuwo Music",
+      "Kuwo Cloud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hungama",
+     "aliases": [
+      "Hungama Music",
+      "Hungama Digital"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bugs",
+     "aliases": [
+      "Bugs Music",
+      "Bugs Korea"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Genie Music",
+     "aliases": [
+      "Genie",
+      "Genie Korea"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zvuk",
+     "aliases": [
+      "Sber Zvuk",
+      "Zvooq",
+      "SberZvuk"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "artist and upload platforms",
+   "answers": [
+    {
+     "name": "SoundCloud",
+     "aliases": [
+      "Sound Cloud",
+      "SoundCloud Go"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bandcamp",
+     "aliases": [
+      "Band camp",
+      "Bandcamp Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Audiomack",
+     "aliases": [
+      "Audio mack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mixcloud",
+     "aliases": [
+      "Mix cloud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jamendo",
+     "aliases": [
+      "Jamendo Music"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Audius",
+     "aliases": [
+      "Audius Music",
+      "Audius protocol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ReverbNation",
+     "aliases": [
+      "Reverb Nation"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "hi-res and classical specialists",
+   "answers": [
+    {
+     "name": "Qobuz",
+     "aliases": [
+      "Qobuz Studio",
+      "Qobuz Sublime"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Idagio",
+     "aliases": [
+      "IDAGIO Classical"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Music Classical",
+     "aliases": [
+      "Apple Classical"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Primephonic",
+     "aliases": [
+      "Prime Phonic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Naxos Music Library",
+     "aliases": [
+      "Naxos Music",
+      "Naxos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Presto Music",
+     "aliases": [
+      "Presto Classical",
+      "Presto"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nugs.net",
+     "aliases": [
+      "Nugs",
+      "nugs.net music"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

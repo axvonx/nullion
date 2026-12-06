@@ -1,0 +1,804 @@
+[
+ {
+  "name": "iPhone",
+  "aliases": [
+   "apple iphone",
+   "i phone"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "common"
+ },
+ {
+  "name": "iPad",
+  "aliases": [
+   "apple ipad",
+   "i pad"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "common"
+ },
+ {
+  "name": "iPad mini",
+  "aliases": [
+   "ipad mini"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "common"
+ },
+ {
+  "name": "iPad Pro",
+  "aliases": [
+   "ipad pro"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "common"
+ },
+ {
+  "name": "iPad Air",
+  "aliases": [
+   "ipad air"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "common"
+ },
+ {
+  "name": "iPhone SE",
+  "aliases": [
+   "iphone special edition"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "mid"
+ },
+ {
+  "name": "iPhone Air",
+  "aliases": [
+   "iphone air"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "mid"
+ },
+ {
+  "name": "iPhone 3G",
+  "aliases": [
+   "iphone3g"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "deep"
+ },
+ {
+  "name": "iPhone 5c",
+  "aliases": [
+   "iphone 5c"
+  ],
+  "sub_kind": "phones and tablets",
+  "depth": "deep"
+ },
+ {
+  "name": "iPod",
+  "aliases": [
+   "apple ipod",
+   "i pod"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "common"
+ },
+ {
+  "name": "AirPods",
+  "aliases": [
+   "air pods",
+   "apple airpods"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "common"
+ },
+ {
+  "name": "HomePod",
+  "aliases": [
+   "home pod",
+   "apple homepod"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "common"
+ },
+ {
+  "name": "iPod nano",
+  "aliases": [
+   "ipod nano",
+   "nano"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "common"
+ },
+ {
+  "name": "iPod shuffle",
+  "aliases": [
+   "ipod shuffle",
+   "shuffle"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "common"
+ },
+ {
+  "name": "iPod touch",
+  "aliases": [
+   "ipod touch"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "common"
+ },
+ {
+  "name": "iPod classic",
+  "aliases": [
+   "ipod classic",
+   "click wheel ipod"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "common"
+ },
+ {
+  "name": "AirPods Pro",
+  "aliases": [
+   "airpods pro"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "common"
+ },
+ {
+  "name": "iPod mini",
+  "aliases": [
+   "ipod mini"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "iPod Hi-Fi",
+  "aliases": [
+   "ipod hifi",
+   "ipod hi fi"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "iPod Photo",
+  "aliases": [
+   "ipod photo",
+   "ipod color"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "iPod U2 Special Edition",
+  "aliases": [
+   "ipod u2",
+   "u2 ipod"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "AppleDesign Powered Speakers",
+  "aliases": [
+   "apple design powered speakers",
+   "apple powered speakers"
+  ],
+  "sub_kind": "music players and audio hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Watch",
+  "aliases": [
+   "applewatch",
+   "apple smartwatch"
+  ],
+  "sub_kind": "wearables",
+  "depth": "common"
+ },
+ {
+  "name": "AirPods Max",
+  "aliases": [
+   "airpods max",
+   "apple headphones"
+  ],
+  "sub_kind": "wearables",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Watch Ultra",
+  "aliases": [
+   "watch ultra"
+  ],
+  "sub_kind": "wearables",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Watch SE",
+  "aliases": [
+   "watch se"
+  ],
+  "sub_kind": "wearables",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Watch Series",
+  "aliases": [
+   "apple watch series 9",
+   "apple watch series 10"
+  ],
+  "sub_kind": "wearables",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Watch Hermès",
+  "aliases": [
+   "apple watch hermes",
+   "hermes watch"
+  ],
+  "sub_kind": "wearables",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Watch Edition",
+  "aliases": [
+   "watch edition",
+   "gold apple watch"
+  ],
+  "sub_kind": "wearables",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple TV",
+  "aliases": [
+   "appletv",
+   "apple tv box",
+   "apple tv hd"
+  ],
+  "sub_kind": "home and living-room devices",
+  "depth": "common"
+ },
+ {
+  "name": "HomePod mini",
+  "aliases": [
+   "homepod mini",
+   "home pod mini"
+  ],
+  "sub_kind": "home and living-room devices",
+  "depth": "common"
+ },
+ {
+  "name": "Apple TV 4K",
+  "aliases": [
+   "appletv 4k"
+  ],
+  "sub_kind": "home and living-room devices",
+  "depth": "mid"
+ },
+ {
+  "name": "Siri Remote",
+  "aliases": [
+   "apple tv remote",
+   "apple tv siri remote"
+  ],
+  "sub_kind": "home and living-room devices",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Interactive Television Box",
+  "aliases": [
+   "apple itv box",
+   "interactive television box"
+  ],
+  "sub_kind": "home and living-room devices",
+  "depth": "deep"
+ },
+ {
+  "name": "Vision Pro",
+  "aliases": [
+   "apple vision pro",
+   "visionpro",
+   "apple headset"
+  ],
+  "sub_kind": "spatial computing",
+  "depth": "common"
+ },
+ {
+  "name": "Apple II",
+  "aliases": [
+   "apple 2",
+   "apple ii",
+   "apple ][",
+   "apple two"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "common"
+ },
+ {
+  "name": "Apple I",
+  "aliases": [
+   "apple 1",
+   "apple one"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "common"
+ },
+ {
+  "name": "Lisa",
+  "aliases": [
+   "apple lisa"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "common"
+ },
+ {
+  "name": "Apple III",
+  "aliases": [
+   "apple 3",
+   "apple iii"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple IIe",
+  "aliases": [
+   "apple 2e",
+   "apple iie"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple IIc",
+  "aliases": [
+   "apple 2c",
+   "apple iic"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple IIGS",
+  "aliases": [
+   "apple 2gs",
+   "apple iigs"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple II Plus",
+  "aliases": [
+   "apple ii+",
+   "apple 2 plus"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple III Plus",
+  "aliases": [
+   "apple iii+",
+   "apple 3 plus"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple IIc Plus",
+  "aliases": [
+   "apple iic+",
+   "apple 2c plus"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Network Server",
+  "aliases": [
+   "apple ans",
+   "network server"
+  ],
+  "sub_kind": "historic non-Macintosh computers",
+  "depth": "deep"
+ },
+ {
+  "name": "Newton",
+  "aliases": [
+   "newton messagepad",
+   "messagepad",
+   "apple newton"
+  ],
+  "sub_kind": "discontinued and failed hardware",
+  "depth": "common"
+ },
+ {
+  "name": "Pippin",
+  "aliases": [
+   "apple pippin",
+   "bandai pippin",
+   "pippin atmark",
+   "apple pippin atmark"
+  ],
+  "sub_kind": "discontinued and failed hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "QuickTake",
+  "aliases": [
+   "apple quicktake",
+   "quick take"
+  ],
+  "sub_kind": "discontinued and failed hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "Power Cube",
+  "aliases": [
+   "apple power cube",
+   "powercube"
+  ],
+  "sub_kind": "discontinued and failed hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "eMate 300",
+  "aliases": [
+   "emate",
+   "apple emate"
+  ],
+  "sub_kind": "discontinued and failed hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple OneScan",
+  "aliases": [
+   "onescan",
+   "apple scanner"
+  ],
+  "sub_kind": "discontinued and failed hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Newton MessagePad 2000",
+  "aliases": [
+   "messagepad 2000",
+   "mp2000"
+  ],
+  "sub_kind": "discontinued and failed hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Pencil",
+  "aliases": [
+   "applepencil",
+   "apple stylus"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "common"
+ },
+ {
+  "name": "AirTag",
+  "aliases": [
+   "air tag",
+   "apple airtag"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "common"
+ },
+ {
+  "name": "Magic Mouse",
+  "aliases": [
+   "apple magic mouse"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "common"
+ },
+ {
+  "name": "Magic Keyboard",
+  "aliases": [
+   "apple magic keyboard"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "common"
+ },
+ {
+  "name": "Magic Trackpad",
+  "aliases": [
+   "apple trackpad",
+   "magic track pad"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "common"
+ },
+ {
+  "name": "MagSafe charger",
+  "aliases": [
+   "magsafe",
+   "mag safe charger"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "common"
+ },
+ {
+  "name": "Smart Keyboard",
+  "aliases": [
+   "ipad smart keyboard",
+   "smart keyboard folio"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Remote",
+  "aliases": [
+   "apple infrared remote",
+   "white apple remote"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple USB Mouse",
+  "aliases": [
+   "hockey puck mouse",
+   "puck mouse"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Pro Mouse",
+  "aliases": [
+   "pro mouse"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Extended Keyboard",
+  "aliases": [
+   "extended keyboard",
+   "apple extended keyboard ii"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Adjustable Keyboard",
+  "aliases": [
+   "adjustable keyboard"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Desktop Bus Mouse",
+  "aliases": [
+   "adb mouse",
+   "apple adb mouse"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Battery Charger",
+  "aliases": [
+   "apple aa battery charger"
+  ],
+  "sub_kind": "accessories and peripherals",
+  "depth": "deep"
+ },
+ {
+  "name": "LaserWriter",
+  "aliases": [
+   "laser writer",
+   "apple laserwriter"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "common"
+ },
+ {
+  "name": "ImageWriter",
+  "aliases": [
+   "image writer",
+   "apple imagewriter"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "StyleWriter",
+  "aliases": [
+   "style writer",
+   "apple stylewriter"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Disk II",
+  "aliases": [
+   "disk ii",
+   "disk 2",
+   "apple disk 2"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "ProFile",
+  "aliases": [
+   "apple profile",
+   "apple profile hard disk"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Hard Disk 20",
+  "aliases": [
+   "hd20",
+   "hard disk 20"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Personal LaserWriter",
+  "aliases": [
+   "personal laserwriter"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Color Printer",
+  "aliases": [
+   "color printer"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Dot Matrix Printer",
+  "aliases": [
+   "dot matrix printer"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "AppleCD 300",
+  "aliases": [
+   "apple cd 300",
+   "applecd300"
+  ],
+  "sub_kind": "printers and storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Studio Display",
+  "aliases": [
+   "apple studio display"
+  ],
+  "sub_kind": "displays",
+  "depth": "common"
+ },
+ {
+  "name": "Pro Display XDR",
+  "aliases": [
+   "pro display",
+   "apple xdr display"
+  ],
+  "sub_kind": "displays",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Cinema Display",
+  "aliases": [
+   "cinema display",
+   "apple cinema hd display"
+  ],
+  "sub_kind": "displays",
+  "depth": "common"
+ },
+ {
+  "name": "Thunderbolt Display",
+  "aliases": [
+   "apple thunderbolt display"
+  ],
+  "sub_kind": "displays",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple LED Cinema Display",
+  "aliases": [
+   "led cinema display"
+  ],
+  "sub_kind": "displays",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Monitor II",
+  "aliases": [
+   "monitor ii",
+   "apple monitor 2"
+  ],
+  "sub_kind": "displays",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Monitor III",
+  "aliases": [
+   "monitor iii",
+   "apple monitor 3"
+  ],
+  "sub_kind": "displays",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple AudioVision 14",
+  "aliases": [
+   "audiovision 14",
+   "audiovision display"
+  ],
+  "sub_kind": "displays",
+  "depth": "deep"
+ },
+ {
+  "name": "AirPort Extreme",
+  "aliases": [
+   "airport extreme",
+   "apple airport extreme"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "AirPort Time Capsule",
+  "aliases": [
+   "time capsule",
+   "apple time capsule"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "AirPort Express",
+  "aliases": [
+   "airport express",
+   "apple airport express"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "AirPort Base Station",
+  "aliases": [
+   "airport base station",
+   "airport"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "AirPort Card",
+  "aliases": [
+   "airport card",
+   "apple airport card"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "AppleTalk PC Card",
+  "aliases": [
+   "appletalk card",
+   "apple talk pc card"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,194 @@
+{
+ "listings": [
+  {
+   "repo": "mui/material-ui",
+   "path": "packages/mui-material/src",
+   "type": "dir",
+   "exclude": "^(styles|utils|internal|locale|transitions|colors|className|zero-styled|GlobalStyles|CssBaseline|ScopedCssBaseline|StyledEngineProvider|ThemeProvider|InitColorSchemeScript|NoSsr|Portal|Unstable_.*)$"
+  },
+  {
+   "repo": "ant-design/ant-design",
+   "path": "components",
+   "type": "dir",
+   "exclude": "^(_util|style|locale|theme|version|config-provider|app|watermark|tour|qr-code|__tests__|col|row|flex|grid|layout|space|divider|affix|anchor)$"
+  },
+  {
+   "repo": "mantinedev/mantine",
+   "path": "packages/@mantine/core/src/components",
+   "type": "dir",
+   "exclude": "^(Box|Portal|Transition|Input|Combobox|Popover|MantineProvider|FocusTrap|Collapse|ScrollArea|UnstyledButton|Floating.*|Overlay|Paper|Stack|Group|Flex|Grid|SimpleGrid|Container|Center|Space|AppShell)$"
+  },
+  {
+   "repo": "material-components/material-components-android",
+   "path": "lib/java/com/google/android/material",
+   "type": "dir"
+  },
+  {
+   "repo": "flutter/flutter",
+   "path": "packages/flutter/lib/src/material",
+   "type": "file",
+   "exclude": "(_theme|_data|_localizations|debug|constants|colors|typography|theme|material_state|ink_.*|elevation_overlay|scaffold|text_selection.*)$"
+  },
+  {
+   "repo": "flutter/flutter",
+   "path": "packages/flutter/lib/src/cupertino",
+   "type": "file",
+   "exclude": "(_theme|_data|_localizations|debug|constants|colors|theme|icons|thumb_painter|text_selection.*|localizations)$"
+  }
+ ],
+ "wiki": [
+  "Category:Graphical control elements",
+  "Category:Graphical user interface elements"
+ ],
+ "wikilist": [
+  "Graphical control element",
+  "Widget (GUI)"
+ ],
+ "heads": [
+  "button",
+  "checkbox",
+  "check box",
+  "slider",
+  "scrollbar",
+  "scroll bar",
+  "combo box",
+  "combobox",
+  "list box",
+  "listbox",
+  "tree view",
+  "treeview",
+  "progress bar",
+  "tooltip",
+  "toolbar",
+  "status bar",
+  "statusbar",
+  "menu bar",
+  "menubar",
+  "spin box",
+  "spinbox",
+  "text box",
+  "textbox",
+  "text field",
+  "tab control",
+  "tab bar",
+  "dialog box",
+  "snackbar",
+  "popover",
+  "accordion",
+  "breadcrumb",
+  "date picker",
+  "color picker",
+  "context menu",
+  "popup menu",
+  "pie menu",
+  "drop-down list",
+  "split pane",
+  "splitter",
+  "knob"
+ ],
+ "trees": [
+  "kernel",
+  "src/win32",
+  "src/vim"
+ ],
+ "context": [
+  "widget",
+  "GUI",
+  "UI",
+  "control",
+  "user interface"
+ ],
+ "covers": {
+  "buttons and toggles": [
+   "Category:Graphical control elements",
+   "Category:Graphical user interface elements",
+   "Graphical control element",
+   "mui/material-ui/packages/mui-material/src",
+   "ant-design/ant-design/components",
+   "mantinedev/mantine/packages/@mantine/core/src/components",
+   "flutter/flutter/packages/flutter/lib/src/material",
+   "flutter/flutter/packages/flutter/lib/src/cupertino",
+   "material-components/material-components-android/lib/java/com/google/android/material",
+   "src/win32"
+  ],
+  "text input": [
+   "Category:Graphical control elements",
+   "Graphical control element",
+   "mui/material-ui/packages/mui-material/src",
+   "ant-design/ant-design/components",
+   "mantinedev/mantine/packages/@mantine/core/src/components",
+   "flutter/flutter/packages/flutter/lib/src/material",
+   "flutter/flutter/packages/flutter/lib/src/cupertino",
+   "material-components/material-components-android/lib/java/com/google/android/material",
+   "src/win32"
+  ],
+  "selection and lists": [
+   "Category:Graphical control elements",
+   "Graphical control element",
+   "mui/material-ui/packages/mui-material/src",
+   "ant-design/ant-design/components",
+   "mantinedev/mantine/packages/@mantine/core/src/components",
+   "flutter/flutter/packages/flutter/lib/src/material",
+   "flutter/flutter/packages/flutter/lib/src/cupertino",
+   "material-components/material-components-android/lib/java/com/google/android/material",
+   "src/win32"
+  ],
+  "range and value controls": [
+   "Category:Graphical control elements",
+   "Graphical control element",
+   "mui/material-ui/packages/mui-material/src",
+   "ant-design/ant-design/components",
+   "mantinedev/mantine/packages/@mantine/core/src/components",
+   "flutter/flutter/packages/flutter/lib/src/material",
+   "flutter/flutter/packages/flutter/lib/src/cupertino",
+   "material-components/material-components-android/lib/java/com/google/android/material",
+   "src/win32"
+  ],
+  "menus": [
+   "Category:Graphical control elements",
+   "Category:Graphical user interface elements",
+   "Graphical control element",
+   "mui/material-ui/packages/mui-material/src",
+   "ant-design/ant-design/components",
+   "mantinedev/mantine/packages/@mantine/core/src/components",
+   "flutter/flutter/packages/flutter/lib/src/material",
+   "flutter/flutter/packages/flutter/lib/src/cupertino",
+   "src/win32",
+   "src/vim"
+  ],
+  "containers and navigation": [
+   "Category:Graphical control elements",
+   "Category:Graphical user interface elements",
+   "Graphical control element",
+   "mui/material-ui/packages/mui-material/src",
+   "ant-design/ant-design/components",
+   "mantinedev/mantine/packages/@mantine/core/src/components",
+   "flutter/flutter/packages/flutter/lib/src/material",
+   "flutter/flutter/packages/flutter/lib/src/cupertino",
+   "material-components/material-components-android/lib/java/com/google/android/material",
+   "src/win32"
+  ],
+  "data display": [
+   "Category:Graphical user interface elements",
+   "Graphical control element",
+   "mui/material-ui/packages/mui-material/src",
+   "ant-design/ant-design/components",
+   "mantinedev/mantine/packages/@mantine/core/src/components",
+   "flutter/flutter/packages/flutter/lib/src/material",
+   "flutter/flutter/packages/flutter/lib/src/cupertino",
+   "material-components/material-components-android/lib/java/com/google/android/material",
+   "src/win32"
+  ],
+  "windows and transient messages": [
+   "Category:Graphical user interface elements",
+   "Graphical control element",
+   "mui/material-ui/packages/mui-material/src",
+   "ant-design/ant-design/components",
+   "mantinedev/mantine/packages/@mantine/core/src/components",
+   "flutter/flutter/packages/flutter/lib/src/material",
+   "flutter/flutter/packages/flutter/lib/src/cupertino",
+   "material-components/material-components-android/lib/java/com/google/android/material",
+   "src/win32"
+  ]
+ }
+}

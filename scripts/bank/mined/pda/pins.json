@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "IBM Simon",
+  "why": "first: The IBM Simon, sold by BellSouth in 1994, is widely cited as the first smartphone because it combined a cellphone with PDA software on a stylus touchscreen."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: Apple Newton, PalmPilot, iPAQ and Psion are sincere answers any tech-literate player would type, and the deeper cuts such as Atari Portfolio or HP 200LX have no joke or shibboleth reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Atari Portfolio",
+    "why": "other: In Terminator 2 (1991), John Connor uses an Atari Portfolio to crack an ATM's PIN, and the Portfolio is often cited as the first IBM PC-compatible palmtop."
+   },
+   {
+    "name": "Fossil Wrist PDA",
+    "why": "oddity: Fossil's Wrist PDA ran full Palm OS on a wristwatch, with a tiny stylus tucked into the strap."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named 1994 handheld PDA-phone hybrid with calendar, address book, notes and a stylus touchscreen. It predates the 2007 smartphone era, and the scope's In list admits pre-2007 PDA-phone hybrids. The strongest objection is that it is a phone, not a PDA, but the scope rules that out.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "The IBM Simon Personal Communicator, sold by BellSouth in 1994, is widely cited as the first smartphone because it combined a mobile phone with PDA apps on a touchscreen.",
+   "why": "It is famous as a 'first smartphone' trivia fact, but players naming PDAs reach for Palm, Newton, iPAQ or Psion, and almost never think of a phone-branded IBM device."
+  },
+  "contenders": [
+   {
+    "name": "IBM Simon",
+    "member": true,
+    "member_why": "A pre-2007 PDA-phone hybrid handheld, admitted by the scope's In rule.",
+    "kind": "first",
+    "famous_for": "The IBM Simon, sold by BellSouth in 1994, is widely cited as the first smartphone because it combined a cellphone with PDA software on a stylus touchscreen.",
+    "why": "It is filed in people's heads as a phone, so it rarely surfaces for a PDA prompt."
+   },
+   {
+    "name": "Atari Portfolio",
+    "member": true,
+    "member_why": "A 1989 DOS palmtop computer with a keyboard, a named handheld device.",
+    "kind": "other",
+    "famous_for": "In Terminator 2 (1991), John Connor uses an Atari Portfolio to crack an ATM's PIN, and the Portfolio is often cited as the first IBM PC-compatible palmtop.",
+    "why": "Atari is remembered for consoles, not palmtops, so few players type it, though it is more recognisable than Simon."
+   },
+   {
+    "name": "Fossil Wrist PDA",
+    "member": true,
+    "member_why": "A named Palm OS PDA product, packaged as a wristwatch with a stylus.",
+    "kind": "oddity",
+    "famous_for": "Fossil's Wrist PDA ran full Palm OS on a wristwatch, with a tiny stylus tucked into the strap.",
+    "why": "It is an obscure, short-lived novelty that almost nobody remembers unprompted."
+   }
+  ],
+  "recommended": "IBM Simon",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,70 @@
+{
+ "bitflip": {
+  "name": "Coffee",
+  "why": "oddity: In the Linux kernel's input headers, KEY_SCREENLOCK is defined as KEY_COFFEE, so the screen-lock key's canonical name is Coffee."
+ },
+ "womm": [
+  {
+   "name": "Hyper",
+   "kind": "insider",
+   "why": "Emacs users and Lisp-machine and space-cadet keyboard veterans type it to show they know the modifier beyond Ctrl/Alt/Super, and it carries a nameable lineage of MIT and Symbolics keyboards.",
+   "sceptic": "Strongest case against: it's obscure, and ordinary tech-literate players would type Ctrl, Alt or Shift, not Hyper, so it isn't a sincere answer; its reputation holds, though: the Hyper key of the Symbolics/MIT Space-cadet keyboards, with Emacs's H- prefix and the 'Hyper/Super/Meta' modifier lore that Emacs and Lisp veterans bring up to signal depth."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "F-Lock",
+    "why": "cautionary: Microsoft added an F Lock key to its Office and Natural keyboards in the early 2000s; with it off, F1-F12 sent Office commands such as Undo and Reply, and on many models it reset to off at every reboot, which drew widespread user complaints."
+   },
+   {
+    "name": "Gold",
+    "why": "other: On DEC VT100-family terminals, the EDT editor used the PF1 keypad key as the 'Gold' prefix key, which gave each keypad key a second function."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Scroll Lock",
+    "kind": "joke",
+    "why": "Players name it as the running joke of the useless key nobody knows the use of, but many would also type it sincerely, so it nearly fails the second test."
+   },
+   {
+    "name": "Compose",
+    "kind": "insider",
+    "why": "Linux and Unix users type it as the deep cut for entering accented characters via sequences, a reputation from Sun and X11 keyboards, though it is arguably a sincere answer for some."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Linux's input-event-codes.h defines KEY_COFFEE (code 152) and makes KEY_SCREENLOCK an alias of it, so the kernel's official screen-lock key is literally named Coffee, and X11 has a matching XF86Coffee keysym.",
+   "why": "Case against: it is only a logical name in Linux and X11 tables, so it could read as an obscure constant, and few physical keycaps say Coffee. But the spec admits OS key-table names, no player reaches for it, and the lock-the-screen-while-you-fetch-coffee naming is a real, checkable oddity that knowledgeable players enjoy on reveal."
+  },
+  "contenders": [
+   {
+    "name": "Coffee",
+    "kind": "oddity",
+    "famous_for": "In the Linux kernel's input headers, KEY_SCREENLOCK is defined as KEY_COFFEE, so the screen-lock key's canonical name is Coffee.",
+    "why": "It exists only in OS key tables, and almost no player knows it."
+   },
+   {
+    "name": "F-Lock",
+    "kind": "cautionary",
+    "famous_for": "Microsoft added an F Lock key to its Office and Natural keyboards in the early 2000s; with it off, F1-F12 sent Office commands such as Undo and Reply, and on many models it reset to off at every reboot, which drew widespread user complaints.",
+    "why": "It was a short-lived vendor key that players remember only once it is named."
+   },
+   {
+    "name": "Gold",
+    "kind": "other",
+    "famous_for": "On DEC VT100-family terminals, the EDT editor used the PF1 keypad key as the 'Gold' prefix key, which gave each keypad key a second function.",
+    "why": "It is a DEC/VMS-era name that is unknown to most modern players."
+   }
+  ],
+  "recommended": "Coffee",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,44 @@
+{
+ "cpp-stdlib-name": [
+  {
+   "name": "runtime_error",
+   "aliases": [
+    "runtime error"
+   ],
+   "judge": "npe",
+   "why": "real std exception class"
+  },
+  {
+   "name": "is_sufficiently_aligned",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "C++26 std function template"
+  },
+  {
+   "name": "projected",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "std::projected, evidence only make_projected"
+  },
+  {
+   "name": "incrementable_traits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "C++20 std class template"
+  },
+  {
+   "name": "rel_ops",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "deprecated namespace, not class"
+  },
+  {
+   "name": "constant_wrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "C++26 std class template"
+  }
+ ]
+}

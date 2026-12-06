@@ -1,0 +1,22 @@
+{
+ "streaming-device": [
+  {
+   "name": "Xiaomi Mi Box",
+   "aliases": [
+    "Mi Box",
+    "Mi Box S"
+   ],
+   "judge": "leak",
+   "why": "Named in scope as In"
+  },
+  {
+   "name": "Tanix TX9 Pro",
+   "aliases": [
+    "TX9 Pro"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Branded Android box; Android TV unclear"
+  }
+ ]
+}

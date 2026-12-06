@@ -1,0 +1,646 @@
+{
+ "email-standard": [
+  {
+   "name": "SMTP",
+   "aliases": [
+    "Simple Mail Transfer Protocol"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IMAP",
+   "aliases": [
+    "Internet Message Access Protocol"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "POP3",
+   "aliases": [
+    "Post Office Protocol",
+    "POP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SPF",
+   "aliases": [
+    "Sender Policy Framework"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DKIM",
+   "aliases": [
+    "DomainKeys Identified Mail"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DMARC",
+   "aliases": [
+    "Domain-based Message Authentication, Reporting and Conformance"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MIME",
+   "aliases": [
+    "Multipurpose Internet Mail Extensions"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "S/MIME",
+   "aliases": [
+    "Secure/Multipurpose Internet Mail Extensions"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Greylisting",
+   "aliases": [
+    "Greylisting (email)",
+    "graylisting"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenPGP",
+   "aliases": [
+    "PGP",
+    "Pretty Good Privacy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DNSBL",
+   "aliases": [
+    "Domain Name System blocklist",
+    "DNS blacklist",
+    "RBL",
+    "DNS blocklist",
+    "real-time blackhole list"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ARC",
+   "aliases": [
+    "Authenticated Received Chain"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sender ID",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SMTP Authentication",
+   "aliases": [
+    "SMTP AUTH"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SMTPS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BIMI",
+   "aliases": [
+    "Brand Indicators for Message Identification"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hashcash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DANE",
+   "aliases": [
+    "DNS-based Authentication of Named Entities"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JMAP",
+   "aliases": [
+    "JSON Meta Application Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Exchange ActiveSync",
+   "aliases": [
+    "EAS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MAPI",
+   "aliases": [
+    "Messaging Application Programming Interface"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sieve",
+   "aliases": [
+    "Sieve (mail filtering language)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Maildir",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mbox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Quoted-printable",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sender Rewriting Scheme",
+   "aliases": [
+    "SRS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CRAM-MD5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Abuse Reporting Format",
+   "aliases": [
+    "ARF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Feedback loop",
+   "aliases": [
+    "Feedback loop (email)",
+    "email feedback loop",
+    "FBL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nolisting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Challenge–response spam filtering",
+   "aliases": [
+    "challenge-response"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Variable envelope return path",
+   "aliases": [
+    "VERP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Uuencoding",
+   "aliases": [
+    "UUencode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X.400",
+   "aliases": [
+    "Message Handling System",
+    "Message Oriented Text Interchange Systems",
+    "MOTIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Local Mail Transfer Protocol",
+   "aliases": [
+    "LMTP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Author Domain Signing Practices",
+   "aliases": [
+    "ADSP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bounce Address Tag Validation",
+   "aliases": [
+    "BATV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vouch by Reference",
+   "aliases": [
+    "VBR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Certified Server Validation",
+   "aliases": [
+    "CSV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Callback verification",
+   "aliases": [
+    "sender address verification"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Forward-confirmed reverse DNS",
+   "aliases": [
+    "FCrDNS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Distributed Checksum Clearinghouse",
+   "aliases": [
+    "DCC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chung Kwei",
+   "aliases": [
+    "Chung Kwei (algorithm)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sparse binary polynomial hashing",
+   "aliases": [
+    "SBPH"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Markovian discrimination",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cost-based anti-spam systems",
+   "aliases": [
+    "Penny Black (research project)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "POP before SMTP",
+   "aliases": [
+    "SMTP after POP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "On-Demand Mail Relay",
+   "aliases": [
+    "ODMR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMSP",
+   "aliases": [
+    "Interactive Mail Support Protocol",
+    "Internet Message Support Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Application Configuration Access Protocol",
+   "aliases": [
+    "ACAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lemonade Profile",
+   "aliases": [
+    "Lemonade"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Push-IMAP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Mail Access Protocol",
+   "aliases": [
+    "SMAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Minger Email Address Verification Protocol",
+   "aliases": [
+    "Minger"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VPIM",
+   "aliases": [
+    "Voice Profile for Internet Messaging"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trusted Email Open Standard",
+   "aliases": [
+    "TEOS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transport Neutral Encapsulation Format",
+   "aliases": [
+    "TNEF",
+    "winmail.dat"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "MIME Object Security Services",
+   "aliases": [
+    "MOSS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Signed and Encrypted Email Over The Internet",
+   "aliases": [
+    "SEEMail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Privacy-Enhanced Mail",
+   "aliases": [
+    "PEM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mixmaster anonymous remailer",
+   "aliases": [
+    "Mixmaster"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mixminion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MHTML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "T.37",
+   "aliases": [
+    "ITU-T T.37"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IMAP IDLE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nilsimsa",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Address munging",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Enriched text",
+   "aliases": [
+    "text/enriched"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MMDF",
+   "aliases": [
+    "Multichannel Memorandum Distribution Facility"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Mail-11",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Mail 2000",
+   "aliases": [
+    "IM2000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QWK",
+   "aliases": [
+    "QWK (file format)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aeronautical Message Handling System",
+   "aliases": [
+    "AMHS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Military Message Handling System",
+   "aliases": [
+    "MMHS"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "SMTP",
+    "b": "SMTP Authentication",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SMTP",
+    "b": "SMTPS",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SMTP",
+    "b": "Local Mail Transfer Protocol",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMTP",
+    "b": "POP before SMTP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMTP",
+    "b": "Simple Mail Access Protocol",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IMAP",
+    "b": "IMSP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IMAP",
+    "b": "Push-IMAP",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "IMAP",
+    "b": "Simple Mail Access Protocol",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IMAP",
+    "b": "IMAP IDLE",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "POP3",
+    "b": "POP before SMTP",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIME",
+    "b": "S/MIME",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "MIME",
+    "b": "MIME Object Security Services",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MIME",
+    "b": "Internet Mail 2000",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "S/MIME",
+    "b": "Internet Mail 2000",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMAP",
+    "b": "MAPI",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X.400",
+    "b": "Aeronautical Message Handling System",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X.400",
+    "b": "Military Message Handling System",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aeronautical Message Handling System",
+    "b": "Military Message Handling System",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "email-standard": [
+   "email",
+   "e-mail",
+   "mail",
+   "spam"
+  ]
+ }
+}

@@ -1,0 +1,133 @@
+[
+ {
+  "name": "0G",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GSM",
+  "aliases": [
+   "Global System for Mobile Communications",
+   "Global System for Mobile",
+   "Groupe Spécial Mobile"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "LTE",
+  "aliases": [
+   "LTE (telecommunication)",
+   "E-UTRA",
+   "Long-Term Evolution"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "C-Netz",
+  "aliases": [
+   "C-Netz 450",
+   "C450"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MulteFire",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CDMA",
+  "aliases": [
+   "Code Division Multiple Access"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "GSM-R",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Autoradiopuhelin",
+  "aliases": [
+   "ARP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HSPA+",
+  "aliases": [
+   "Evolved High Speed Packet Access"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "W-CDMA",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LTE-Advanced",
+  "aliases": [
+   "LTE-A"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "2.5G",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PHS",
+  "aliases": [
+   "Personal Handy-phone System"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MTD",
+  "aliases": [
+   "MTD (mobile network)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "iDEN",
+  "aliases": [
+   "Integrated Digital Enhanced Network"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Radiocom 2000",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CDPD",
+  "aliases": [
+   "Cellular digital packet data"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TD-LTE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "4G",
+  "aliases": [
+   "IMT Advanced",
+   "fourth generation",
+   "4th generation"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "CDMA2000 1x",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

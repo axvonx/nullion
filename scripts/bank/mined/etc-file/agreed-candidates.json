@@ -1,0 +1,259 @@
+{
+ "etc-file": [
+  {
+   "name": "passwd",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "hosts",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "fstab",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "group",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "resolv.conf",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "mtab",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "motd",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "shells",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "profile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "protocols",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "services",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "crontab",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nsswitch.conf",
+   "aliases": [
+    "nsswitch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "aliases",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ttys",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "rc.d",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "pam.d",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "skel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ssh",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "rpc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "moduli",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gettytab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ftpusers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "disktab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bootptab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "printcap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "remote",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "phones",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netconfig",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "changelist",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "netstart",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "daily",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "weekly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "monthly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "newsyslog.conf",
+   "aliases": [
+    "newsyslog"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "syslog.conf",
+   "aliases": [
+    "syslog"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "inetd.conf",
+   "aliases": [
+    "inetd"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "sysctl.conf",
+   "aliases": [
+    "sysctl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "pf.conf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "namedb",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mtree",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "defaults",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "security",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "powerd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iscsi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bluetooth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ftpchroot",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

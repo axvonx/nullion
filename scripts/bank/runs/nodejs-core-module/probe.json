@@ -1,0 +1,517 @@
+[
+ {
+  "name": "fs",
+  "aliases": [
+   "node:fs",
+   "file system",
+   "fs/promises"
+  ],
+  "sub_kind": "I/O and filesystem",
+  "depth": "common"
+ },
+ {
+  "name": "path",
+  "aliases": [
+   "node:path",
+   "path/posix",
+   "path/win32"
+  ],
+  "sub_kind": "I/O and filesystem",
+  "depth": "common"
+ },
+ {
+  "name": "os",
+  "aliases": [
+   "node:os"
+  ],
+  "sub_kind": "I/O and filesystem",
+  "depth": "common"
+ },
+ {
+  "name": "stream",
+  "aliases": [
+   "node:stream",
+   "streams",
+   "stream/web",
+   "stream/promises"
+  ],
+  "sub_kind": "I/O and filesystem",
+  "depth": "common"
+ },
+ {
+  "name": "buffer",
+  "aliases": [
+   "node:buffer",
+   "buffers"
+  ],
+  "sub_kind": "I/O and filesystem",
+  "depth": "common"
+ },
+ {
+  "name": "zlib",
+  "aliases": [
+   "node:zlib"
+  ],
+  "sub_kind": "I/O and filesystem",
+  "depth": "common"
+ },
+ {
+  "name": "readline",
+  "aliases": [
+   "node:readline",
+   "readline/promises"
+  ],
+  "sub_kind": "I/O and filesystem",
+  "depth": "mid"
+ },
+ {
+  "name": "tty",
+  "aliases": [
+   "node:tty"
+  ],
+  "sub_kind": "I/O and filesystem",
+  "depth": "mid"
+ },
+ {
+  "name": "http",
+  "aliases": [
+   "node:http"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "https",
+  "aliases": [
+   "node:https"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "net",
+  "aliases": [
+   "node:net"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "dns",
+  "aliases": [
+   "node:dns",
+   "dns/promises"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "tls",
+  "aliases": [
+   "node:tls"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "dgram",
+  "aliases": [
+   "node:dgram",
+   "udp"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "http2",
+  "aliases": [
+   "node:http2"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "child_process",
+  "aliases": [
+   "node:child_process",
+   "child process"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "worker_threads",
+  "aliases": [
+   "node:worker_threads",
+   "worker threads"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "process",
+  "aliases": [
+   "node:process"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "common"
+ },
+ {
+  "name": "cluster",
+  "aliases": [
+   "node:cluster"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "mid"
+ },
+ {
+  "name": "vm",
+  "aliases": [
+   "node:vm"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "mid"
+ },
+ {
+  "name": "wasi",
+  "aliases": [
+   "node:wasi"
+  ],
+  "sub_kind": "processes and threads",
+  "depth": "deep"
+ },
+ {
+  "name": "crypto",
+  "aliases": [
+   "node:crypto",
+   "cryptography"
+  ],
+  "sub_kind": "security and encoding",
+  "depth": "common"
+ },
+ {
+  "name": "url",
+  "aliases": [
+   "node:url"
+  ],
+  "sub_kind": "security and encoding",
+  "depth": "common"
+ },
+ {
+  "name": "querystring",
+  "aliases": [
+   "node:querystring",
+   "query string"
+  ],
+  "sub_kind": "security and encoding",
+  "depth": "mid"
+ },
+ {
+  "name": "string_decoder",
+  "aliases": [
+   "node:string_decoder",
+   "string decoder"
+  ],
+  "sub_kind": "security and encoding",
+  "depth": "mid"
+ },
+ {
+  "name": "events",
+  "aliases": [
+   "node:events"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "common"
+ },
+ {
+  "name": "util",
+  "aliases": [
+   "node:util",
+   "util/types"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "common"
+ },
+ {
+  "name": "assert",
+  "aliases": [
+   "node:assert",
+   "assert/strict"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "common"
+ },
+ {
+  "name": "console",
+  "aliases": [
+   "node:console"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "common"
+ },
+ {
+  "name": "timers",
+  "aliases": [
+   "node:timers",
+   "timers/promises"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "mid"
+ },
+ {
+  "name": "perf_hooks",
+  "aliases": [
+   "node:perf_hooks",
+   "performance hooks"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "mid"
+ },
+ {
+  "name": "async_hooks",
+  "aliases": [
+   "node:async_hooks",
+   "async hooks"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "mid"
+ },
+ {
+  "name": "v8",
+  "aliases": [
+   "node:v8"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "mid"
+ },
+ {
+  "name": "repl",
+  "aliases": [
+   "node:repl"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "mid"
+ },
+ {
+  "name": "module",
+  "aliases": [
+   "node:module"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "mid"
+ },
+ {
+  "name": "diagnostics_channel",
+  "aliases": [
+   "node:diagnostics_channel",
+   "diagnostics channel"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "deep"
+ },
+ {
+  "name": "inspector",
+  "aliases": [
+   "node:inspector",
+   "inspector/promises"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "deep"
+ },
+ {
+  "name": "trace_events",
+  "aliases": [
+   "node:trace_events",
+   "trace events"
+  ],
+  "sub_kind": "utilities and diagnostics",
+  "depth": "deep"
+ },
+ {
+  "name": "node:test",
+  "aliases": [
+   "test",
+   "node test",
+   "test runner"
+  ],
+  "sub_kind": "node:-only modules",
+  "depth": "mid"
+ },
+ {
+  "name": "node:sqlite",
+  "aliases": [
+   "sqlite",
+   "node sqlite"
+  ],
+  "sub_kind": "node:-only modules",
+  "depth": "mid"
+ },
+ {
+  "name": "node:sea",
+  "aliases": [
+   "sea",
+   "single executable applications"
+  ],
+  "sub_kind": "node:-only modules",
+  "depth": "deep"
+ },
+ {
+  "name": "punycode",
+  "aliases": [
+   "node:punycode"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "mid"
+ },
+ {
+  "name": "sys",
+  "aliases": [
+   "node:sys"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "mid"
+ },
+ {
+  "name": "domain",
+  "aliases": [
+   "node:domain",
+   "domains"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "mid"
+ },
+ {
+  "name": "constants",
+  "aliases": [
+   "node:constants"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_stream_readable",
+  "aliases": [
+   "node:_stream_readable",
+   "stream_readable"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_stream_writable",
+  "aliases": [
+   "node:_stream_writable",
+   "stream_writable"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_stream_duplex",
+  "aliases": [
+   "node:_stream_duplex",
+   "stream_duplex"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_stream_transform",
+  "aliases": [
+   "node:_stream_transform",
+   "stream_transform"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_stream_passthrough",
+  "aliases": [
+   "node:_stream_passthrough",
+   "stream_passthrough"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_stream_wrap",
+  "aliases": [
+   "node:_stream_wrap",
+   "stream_wrap"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_tls_common",
+  "aliases": [
+   "node:_tls_common",
+   "tls_common"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_tls_wrap",
+  "aliases": [
+   "node:_tls_wrap",
+   "tls_wrap"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_http_agent",
+  "aliases": [
+   "node:_http_agent",
+   "http_agent"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_http_client",
+  "aliases": [
+   "node:_http_client",
+   "http_client"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_http_common",
+  "aliases": [
+   "node:_http_common",
+   "http_common"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_http_incoming",
+  "aliases": [
+   "node:_http_incoming",
+   "http_incoming"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_http_outgoing",
+  "aliases": [
+   "node:_http_outgoing",
+   "http_outgoing"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ },
+ {
+  "name": "_http_server",
+  "aliases": [
+   "node:_http_server",
+   "http_server"
+  ],
+  "sub_kind": "deprecated or legacy modules",
+  "depth": "deep"
+ }
+]

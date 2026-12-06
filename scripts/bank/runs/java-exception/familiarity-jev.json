@@ -1,0 +1,738 @@
+{
+ "ArrayIndexOutOfBoundsException": {
+  "score": 5.14,
+  "confidence": 0.5
+ },
+ "IndexOutOfBoundsException": {
+  "score": 5.05,
+  "confidence": 0.55
+ },
+ "NegativeArraySizeException": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "StringIndexOutOfBoundsException": {
+  "score": 4.19,
+  "confidence": 0.4
+ },
+ "ArithmeticException": {
+  "score": 4.98,
+  "confidence": 0.55
+ },
+ "ClassCastException": {
+  "score": 4.19,
+  "confidence": 0.46
+ },
+ "ClassNotFoundException": {
+  "score": 4.03,
+  "confidence": 0.4
+ },
+ "Error": {
+  "score": 2.8,
+  "confidence": 0.31
+ },
+ "Exception": {
+  "score": 4.41,
+  "confidence": 0.09
+ },
+ "IllegalArgumentException": {
+  "score": 4.55,
+  "confidence": 0.5
+ },
+ "IllegalStateException": {
+  "score": 4.07,
+  "confidence": 0.39
+ },
+ "NumberFormatException": {
+  "score": 4.28,
+  "confidence": 0.48
+ },
+ "RuntimeException": {
+  "score": 4.19,
+  "confidence": 0.32
+ },
+ "Throwable": {
+  "score": 2.14,
+  "confidence": 0.37
+ },
+ "UnsupportedOperationException": {
+  "score": 3.24,
+  "confidence": 0.3
+ },
+ "NoSuchElementException": {
+  "score": 3.53,
+  "confidence": 0.21
+ },
+ "NullPointerException": {
+  "score": 6.08,
+  "confidence": 0.75
+ },
+ "DateTimeParseException": {
+  "score": 2.14,
+  "confidence": 0.62
+ },
+ "ArrayStoreException": {
+  "score": 1.78,
+  "confidence": 0.58
+ },
+ "AssertionError": {
+  "score": 2.49,
+  "confidence": 0.52
+ },
+ "CloneNotSupportedException": {
+  "score": 1.49,
+  "confidence": 0.71
+ },
+ "ExceptionInInitializerError": {
+  "score": 1.57,
+  "confidence": 0.66
+ },
+ "IllegalAccessException": {
+  "score": 2.28,
+  "confidence": 0.56
+ },
+ "InstantiationException": {
+  "score": 1.83,
+  "confidence": 0.56
+ },
+ "NoSuchMethodException": {
+  "score": 3.74,
+  "confidence": 0.29
+ },
+ "OutOfMemoryError": {
+  "score": 5.37,
+  "confidence": 0.62
+ },
+ "SecurityException": {
+  "score": 3.03,
+  "confidence": 0.42
+ },
+ "StackOverflowError": {
+  "score": 5.39,
+  "confidence": 0.64
+ },
+ "UnsatisfiedLinkError": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "EmptyStackException": {
+  "score": 2.03,
+  "confidence": 0.62
+ },
+ "InputMismatchException": {
+  "score": 2.33,
+  "confidence": 0.6
+ },
+ "MissingResourceException": {
+  "score": 1.61,
+  "confidence": 0.65
+ },
+ "EOFException": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "FileNotFoundException": {
+  "score": 4.95,
+  "confidence": 0.57
+ },
+ "IOException": {
+  "score": 5.5,
+  "confidence": 0.68
+ },
+ "NotSerializableException": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "UncheckedIOException": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "UnsupportedEncodingException": {
+  "score": 3.16,
+  "confidence": 0.32
+ },
+ "ConnectException": {
+  "score": 2.24,
+  "confidence": 0.62
+ },
+ "MalformedURLException": {
+  "score": 2.85,
+  "confidence": 0.45
+ },
+ "SocketException": {
+  "score": 2.89,
+  "confidence": 0.5
+ },
+ "SocketTimeoutException": {
+  "score": 2.68,
+  "confidence": 0.53
+ },
+ "URISyntaxException": {
+  "score": 2.05,
+  "confidence": 0.6
+ },
+ "UnknownHostException": {
+  "score": 3.37,
+  "confidence": 0.28
+ },
+ "NoSuchAlgorithmException": {
+  "score": 1.87,
+  "confidence": 0.53
+ },
+ "InvocationTargetException": {
+  "score": 1.48,
+  "confidence": 0.69
+ },
+ "SSLException": {
+  "score": 2.51,
+  "confidence": 0.57
+ },
+ "SSLHandshakeException": {
+  "score": 2.06,
+  "confidence": 0.66
+ },
+ "SQLException": {
+  "score": 3.67,
+  "confidence": 0.27
+ },
+ "ZipException": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "PatternSyntaxException": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "DateTimeException": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "IllegalThreadStateException": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "InternalError": {
+  "score": 1.89,
+  "confidence": 0.51
+ },
+ "InterruptedException": {
+  "score": 3.4,
+  "confidence": 0.26
+ },
+ "LinkageError": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "MatchException": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "NoSuchFieldException": {
+  "score": 2.2,
+  "confidence": 0.62
+ },
+ "NoSuchMethodError": {
+  "score": 3.01,
+  "confidence": 0.39
+ },
+ "ReflectiveOperationException": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "UnsupportedClassVersionError": {
+  "score": 2.02,
+  "confidence": 0.62
+ },
+ "VirtualMachineError": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "ConcurrentModificationException": {
+  "score": 3.75,
+  "confidence": 0.28
+ },
+ "IllegalFormatConversionException": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "IllegalFormatException": {
+  "score": 1.65,
+  "confidence": 0.6
+ },
+ "MissingFormatArgumentException": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "UnknownFormatConversionException": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "BrokenBarrierException": {
+  "score": 1.16,
+  "confidence": 0.71
+ },
+ "CancellationException": {
+  "score": 1.42,
+  "confidence": 0.56
+ },
+ "CompletionException": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "ExecutionException": {
+  "score": 1.74,
+  "confidence": 0.59
+ },
+ "RejectedExecutionException": {
+  "score": 1.66,
+  "confidence": 0.61
+ },
+ "TimeoutException": {
+  "score": 3.64,
+  "confidence": 0.22
+ },
+ "IOError": {
+  "score": 2.06,
+  "confidence": 0.38
+ },
+ "InterruptedIOException": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "InvalidClassException": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "InvalidObjectException": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "ObjectStreamException": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "StreamCorruptedException": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "AccessDeniedException": {
+  "score": 2.28,
+  "confidence": 0.54
+ },
+ "DirectoryNotEmptyException": {
+  "score": 1.74,
+  "confidence": 0.59
+ },
+ "FileAlreadyExistsException": {
+  "score": 1.96,
+  "confidence": 0.6
+ },
+ "FileSystemException": {
+  "score": 1.16,
+  "confidence": 0.6
+ },
+ "InvalidPathException": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "NoSuchFileException": {
+  "score": 2.91,
+  "confidence": 0.44
+ },
+ "BindException": {
+  "score": 1.9,
+  "confidence": 0.53
+ },
+ "NoRouteToHostException": {
+  "score": 2.55,
+  "confidence": 0.53
+ },
+ "ProtocolException": {
+  "score": 1.47,
+  "confidence": 0.55
+ },
+ "AccessControlException": {
+  "score": 2.39,
+  "confidence": 0.56
+ },
+ "GeneralSecurityException": {
+  "score": 1.51,
+  "confidence": 0.63
+ },
+ "InvalidAlgorithmParameterException": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "InvalidKeyException": {
+  "score": 1.29,
+  "confidence": 0.6
+ },
+ "KeyException": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "KeyManagementException": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "KeyStoreException": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "NoSuchProviderException": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "SignatureException": {
+  "score": 1.39,
+  "confidence": 0.65
+ },
+ "InaccessibleObjectException": {
+  "score": 0.93,
+  "confidence": 0.78
+ },
+ "UndeclaredThrowableException": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "SSLPeerUnverifiedException": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "SSLProtocolException": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "BatchUpdateException": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "SQLFeatureNotSupportedException": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "SQLIntegrityConstraintViolationException": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "SQLSyntaxErrorException": {
+  "score": 1.57,
+  "confidence": 0.58
+ },
+ "SQLTimeoutException": {
+  "score": 1.79,
+  "confidence": 0.55
+ },
+ "AbstractMethodError": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "BootstrapMethodError": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "ClassCircularityError": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "ClassFormatError": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "EnumConstantNotPresentException": {
+  "score": 0.99,
+  "confidence": 0.79
+ },
+ "IllegalAccessError": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "IllegalCallerException": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "IllegalMonitorStateException": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "IncompatibleClassChangeError": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "InstantiationError": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "LayerInstantiationException": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "NoClassDefFoundError": {
+  "score": 3.16,
+  "confidence": 0.34
+ },
+ "NoSuchFieldError": {
+  "score": 1.75,
+  "confidence": 0.6
+ },
+ "TypeNotPresentException": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "UnknownError": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "VerifyError": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "WrongThreadException": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "DuplicateFormatFlagsException": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "FormatFlagsConversionMismatchException": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "FormatterClosedException": {
+  "score": 0.78,
+  "confidence": 0.77
+ },
+ "IllegalFormatArgumentIndexException": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "IllegalFormatCodePointException": {
+  "score": 0.66,
+  "confidence": 0.74
+ },
+ "IllegalFormatFlagsException": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "IllegalFormatPrecisionException": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "IllegalFormatWidthException": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "IllformedLocaleException": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "InvalidPropertiesFormatException": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "MissingFormatWidthException": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "TooManyListenersException": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "UnknownFormatFlagsException": {
+  "score": 0.79,
+  "confidence": 0.77
+ },
+ "StructureViolationException": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "CharConversionException": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "NotActiveException": {
+  "score": 0.85,
+  "confidence": 0.56
+ },
+ "OptionalDataException": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "SyncFailedException": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "UTFDataFormatException": {
+  "score": 0.82,
+  "confidence": 0.75
+ },
+ "WriteAbortedException": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "AtomicMoveNotSupportedException": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ClosedDirectoryStreamException": {
+  "score": 0.96,
+  "confidence": 0.76
+ },
+ "ClosedFileSystemException": {
+  "score": 1.27,
+  "confidence": 0.69
+ },
+ "ClosedWatchServiceException": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "DirectoryIteratorException": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "FileSystemAlreadyExistsException": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "FileSystemLoopException": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "FileSystemNotFoundException": {
+  "score": 1.39,
+  "confidence": 0.59
+ },
+ "NotDirectoryException": {
+  "score": 1.07,
+  "confidence": 0.69
+ },
+ "NotLinkException": {
+  "score": 0.76,
+  "confidence": 0.65
+ },
+ "ProviderMismatchException": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "ProviderNotFoundException": {
+  "score": 1.35,
+  "confidence": 0.65
+ },
+ "ReadOnlyFileSystemException": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "HttpRetryException": {
+  "score": 1.14,
+  "confidence": 0.61
+ },
+ "PortUnreachableException": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "UnknownServiceException": {
+  "score": 1.2,
+  "confidence": 0.6
+ },
+ "DigestException": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "InvalidParameterException": {
+  "score": 1.56,
+  "confidence": 0.57
+ },
+ "PrivilegedActionException": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "ProviderException": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "UnrecoverableEntryException": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "UnrecoverableKeyException": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "GenericSignatureFormatError": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "MalformedParameterizedTypeException": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "MalformedParametersException": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "SSLKeyException": {
+  "score": 1.65,
+  "confidence": 0.59
+ },
+ "SQLClientInfoException": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "SQLDataException": {
+  "score": 1.71,
+  "confidence": 0.6
+ },
+ "SQLInvalidAuthorizationSpecException": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "SQLNonTransientConnectionException": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "SQLNonTransientException": {
+  "score": 1.05,
+  "confidence": 0.73
+ },
+ "SQLRecoverableException": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "SQLTransactionRollbackException": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "SQLTransientConnectionException": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "SQLTransientException": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "DataFormatException": {
+  "score": 1.51,
+  "confidence": 0.67
+ },
+ "ServiceConfigurationError": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "UnsupportedCharsetException": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "IllegalCharsetNameException": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "JarException": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "ReadOnlyBufferException": {
+  "score": 0.92,
+  "confidence": 0.76
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "smart-home": [
+  {
+   "name": "Verisure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Connected home alarm brand"
+  },
+  {
+   "name": "Universal Devices ISY",
+   "aliases": [
+    "ISY994",
+    "ISY"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation controller line"
+  },
+  {
+   "name": "LCN",
+   "aliases": [
+    "Local Control Network"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation bus system"
+  },
+  {
+   "name": "LiteJet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Home lighting control system"
+  },
+  {
+   "name": "EEBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart home energy protocol"
+  },
+  {
+   "name": "European Home Systems Protocol",
+   "aliases": [
+    "EHS"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical home automation standard"
+  },
+  {
+   "name": "XAP Home Automation protocol",
+   "aliases": [
+    "xAP"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation protocol"
+  },
+  {
+   "name": "Butler in a Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure home automation product"
+  },
+  {
+   "name": "Muzzley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Smart home app platform, unsure"
+  },
+  {
+   "name": "AlertMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct UK smart home platform"
+  },
+  {
+   "name": "Twine",
+   "aliases": [
+    "Twine device"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Connected sensor, home use unclear"
+  },
+  {
+   "name": "Telldus",
+   "aliases": [
+    "TellStick",
+    "Tellduslive"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation gateway brand"
+  },
+  {
+   "name": "Aeotec",
+   "aliases": [],
+   "judge": "race",
+   "why": "Z-Wave smart home maker"
+  },
+  {
+   "name": "Yale",
+   "aliases": [
+    "Yale Smart Alarm",
+    "Yale Access"
+   ],
+   "judge": "leak",
+   "why": "Smart lock brand"
+  },
+  {
+   "name": "Honeywell Home",
+   "aliases": [
+    "Honeywell",
+    "Lyric",
+    "Honeywell Lyric",
+    "Honeywell T87"
+   ],
+   "judge": "leak",
+   "why": "Smart thermostat brand"
+  },
+  {
+   "name": "Venstar",
+   "aliases": [],
+   "judge": "race",
+   "why": "Networked thermostat brand"
+  },
+  {
+   "name": "Toon",
+   "aliases": [
+    "Eneco Toon"
+   ],
+   "judge": "race",
+   "why": "Smart thermostat platform"
+  },
+  {
+   "name": "OpenTherm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Heating protocol, borderline home automation"
+  },
+  {
+   "name": "Revolv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct smart home hub"
+  },
+  {
+   "name": "Staples Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct smart home hub"
+  },
+  {
+   "name": "Bluetooth Mesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named home automation standard"
+  },
+  {
+   "name": "Dynalite",
+   "aliases": [
+    "DyNet"
+   ],
+   "judge": "heisenbug",
+   "why": "Lighting control automation system"
+  },
+  {
+   "name": "BatiBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Building bus, home scope unsure"
+  },
+  {
+   "name": "iSocket",
+   "aliases": [
+    "ISocket"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Smart plug, obscure"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft (software)"
+   ],
+   "judge": "leak",
+   "why": "Open-source voice assistant"
+  },
+  {
+   "name": "Amazon Sidewalk",
+   "aliases": [
+    "Sidewalk"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Device mesh network, borderline"
+  },
+  {
+   "name": "AllJoyn",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "General IoT framework, borderline"
+  },
+  {
+   "name": "HomeLink Wireless Control System",
+   "aliases": [
+    "HomeLink"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Car garage remote, borderline"
+  }
+ ]
+}

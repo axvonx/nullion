@@ -1,0 +1,55 @@
+{
+ "sparse": [
+  {
+   "repo": "python/cpython",
+   "dir": "cpython-builtins-rst",
+   "paths": [
+    "Doc/library"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/cpython-builtins-rst",
+   "file": "Doc/library/functions.rst",
+   "regex": "^\\.\\. (?:function|class|decorator):: ([A-Za-z_][A-Za-z_0-9]*)"
+  },
+  {
+   "tree": "src/cpython-builtins-rst",
+   "file": "Doc/library/stdtypes.rst",
+   "regex": "^\\.\\. class:: ([A-Za-z_][A-Za-z_0-9]*)"
+  },
+  {
+   "tree": "src/cpython-builtins-rst",
+   "file": "Doc/library/constants.rst",
+   "regex": "^\\.\\. data:: ([A-Za-z_][A-Za-z_0-9]*)"
+  },
+  {
+   "tree": "src/cpython-builtins-rst",
+   "file": "Doc/library/exceptions.rst",
+   "regex": "^\\.\\. exception:: ([A-Za-z_][A-Za-z_0-9]*)"
+  }
+ ],
+ "wiki": [
+  "Category:Data types"
+ ],
+ "covers": {
+  "functions": [
+   "src/cpython-builtins-rst/Doc/library/functions.rst"
+  ],
+  "types": [
+   "src/cpython-builtins-rst/Doc/library/functions.rst",
+   "src/cpython-builtins-rst/Doc/library/stdtypes.rst",
+   "Category:Data types"
+  ],
+  "constants": [
+   "src/cpython-builtins-rst/Doc/library/constants.rst"
+  ],
+  "exceptions": [
+   "src/cpython-builtins-rst/Doc/library/exceptions.rst"
+  ],
+  "warnings": [
+   "src/cpython-builtins-rst/Doc/library/exceptions.rst"
+  ]
+ }
+}

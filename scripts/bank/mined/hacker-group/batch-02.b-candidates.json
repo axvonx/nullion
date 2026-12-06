@@ -1,0 +1,915 @@
+{
+ "hacker-group": [
+  {
+   "name": "Cozy Bear",
+   "aliases": [
+    "APT29",
+    "Midnight Blizzard",
+    "The Dukes",
+    "Nobelium"
+   ],
+   "judge": "npe",
+   "evidence": "Cozy Bear (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "Fancy Bear",
+   "aliases": [
+    "APT28",
+    "Sofacy",
+    "Sednit",
+    "Strontium",
+    "Forest Blizzard"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Fancy Bear (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "FIN7",
+   "aliases": [
+    "Carbon Spider"
+   ],
+   "judge": "race",
+   "evidence": "FIN7 (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "Berserk Bear",
+   "aliases": [
+    "Dragonfly",
+    "Energetic Bear"
+   ],
+   "judge": "race",
+   "evidence": "Berserk Bear (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "Gamaredon",
+   "aliases": [
+    "Primitive Bear"
+   ],
+   "judge": "race",
+   "evidence": "Gamaredon (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "GoldenJackal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GoldenJackal (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "Sandworm",
+   "aliases": [
+    "APT44",
+    "Unit 74455",
+    "Voodoo Bear"
+   ],
+   "judge": "npe",
+   "evidence": "Sandworm (hacker group) (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "Turla",
+   "aliases": [
+    "Venomous Bear",
+    "Waterbug",
+    "Snake"
+   ],
+   "judge": "leak",
+   "evidence": "Turla (malware) (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "Wizard Spider",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wizard Spider (Wikipedia Category:Russian advanced persistent threat groups (article titles))"
+  },
+  {
+   "name": "DCLeaks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DCLeaks (Wikipedia Category:Organizations associated with Russian interference in the 2016 United States elections (article titles))"
+  },
+  {
+   "name": "Cyber Partisans",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyber Partisans (Wikipedia Category:Organizations of the Russo-Ukrainian war (article titles))"
+  },
+  {
+   "name": "CyberBerkut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CyberBerkut (Wikipedia Category:Organizations of the Russo-Ukrainian war (article titles))"
+  },
+  {
+   "name": "Killnet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Killnet (Wikipedia Category:Organizations of the Russo-Ukrainian war (article titles))"
+  },
+  {
+   "name": "Carbanak",
+   "aliases": [
+    "Anunak"
+   ],
+   "judge": "race",
+   "evidence": "Carbanak (Wikipedia Category:Cyberattacks on banking industry (article titles))"
+  },
+  {
+   "name": "Infraud Organization",
+   "aliases": [
+    "Infraud"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Infraud Organization (Wikipedia Category:Cyberattacks on banking industry (article titles))"
+  },
+  {
+   "name": "ShadowCrew",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ShadowCrew (Wikipedia Category:Cyberattacks on banking industry (article titles))"
+  },
+  {
+   "name": "Anonymous",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Anonymous, originating in 2003, Anonymous was created as a group for people who fought for the right to privacy. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Bangladesh Black Hat Hackers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bangladesh Black Hat Hackers, founded in 2012. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Chaos Computer Club",
+   "aliases": [
+    "CCC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Chaos Computer Club (CCC), founded in 1981, it is Europe's largest association of hackers with 7,700 registered members. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Conti",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Conti, one of the most prolific ransomware groups of 2021, according to the FBI. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Crime Boys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crime Boys, a Brazilian hacker group that performed website defacements in Governmental websites in protest against Fernando Henrique Cardoso government. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Croatian Revolution Hackers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Croatian Revolution Hackers, a now-defunct group of Croatian hackers credited with one of the largest attacks to have occurred in the Balkans. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Cult of the Dead Cow",
+   "aliases": [
+    "cDc",
+    "cDc Communications"
+   ],
+   "judge": "leak",
+   "evidence": "Cult of the Dead Cow, also known as cDc or cDc Communications, is a computer hacker and DIY media organization founded in 1984 in Lubbock, Texas. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Cyber Jihad Movement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyber Jihad Movement, an Islamist cyberterrorist hacker organisation allegiant to Al-Qaeda. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "DarkSide",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DarkSide, a cybercriminal hacking group, believed to be based in Eastern Europe, that targets victims using ransomware and extortion. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Derp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Derp, a hacker group that attacked several game sites in late 2013. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Equation Group",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Equation Group, suspected to be the offensive operations wing of the U.S. National Security Agency. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Genocide2600",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genocide2600, a group that gained notoriety for combating child pornography. Disbanded in 2009. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Ghost Squad Hackers",
+   "aliases": [
+    "GSH"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ghost Squad Hackers, or by the abbreviation \"GSH\" is a politically motivated hacking team established in 2015. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Ghostwriter",
+   "aliases": [
+    "UNC1151"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ghostwriter, believed to be based in Belarus and affiliated with the Armed Forces of Belarus. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Global kOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Global kOS was a grey hat (leaning black hat) computer hacker group active from 1996 through 2000. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Goatse Security",
+   "aliases": [
+    "GoatSec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Goatse Security (GoatSec) is a loose-knit, nine-person grey hat hacker group that specializes in uncovering security flaws. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Hackweiser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hackweiser is an underground hacking group and hacking magazine founded in 1999. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Hafnium",
+   "aliases": [
+    "Silk Typhoon"
+   ],
+   "judge": "race",
+   "evidence": "Hafnium Possibly with Chinese associations, responsible for the 2021 Microsoft Exchange Server data breach. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Handala",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Handala is a hacktivist group linked to the Iranian Ministry of Intelligence that targets Israeli and American interests. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Hive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hive was a notorious ransomware as a service (RaaS) criminal organization that targeted mainly public institutions. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Insanity Zine Corp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Insanity Zine Corp., active during the beginning of the 2000s in Brazil, it is known for their website defacements. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Iranian Cyber Army",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iranian Cyber Army unofficially confirmed to be connected to government. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Islamic State Hacking Division",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Islamic State Hacking Division, a Jihadist hacking group associated with the Islamic State. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "IT Army of Ukraine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IT Army of Ukraine is a volunteer cyberwarfare organisation created amidst the 2022 Russian invasion of Ukraine. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "L0pht",
+   "aliases": [
+    "L0pht Heavy Industries"
+   ],
+   "judge": "leak",
+   "evidence": "L0pht, was a hacker collective active between 1992 and 2000 and located in the Boston, Massachusetts area. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Legion of Doom",
+   "aliases": [
+    "LOD"
+   ],
+   "judge": "npe",
+   "evidence": "Legion of Doom; LOD was a hacker group active in the early 80s and mid-90s. Had noted rivalry with Masters of Deception (MOD). (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Legion Hacktivist Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Legion Hacktivist Group, a hacking group that hijacked the Indian Yahoo server and hacked online news portals of India. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Lizard Squad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lizard Squad, known for their claims of distributed denial-of-service (DDoS) attacks primarily to disrupt gaming-related services. Currently broken up. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Lords of Dharmaraja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lords of Dharmaraja, an India based security hacking group which threatened in 2012 to release the source code of Symantec's product Norton Antivirus. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "LulzSec",
+   "aliases": [
+    "Lulz Security"
+   ],
+   "judge": "off-by-one",
+   "evidence": "LulzSec, a group of hackers originating and disbanding in 2011 that claimed to hack \"for the lulz\". (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "milw0rm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "milw0rm is a group of \"hacktivists\" best known for penetrating the computers of the Bhabha Atomic Research Centre (BARC) in Mumbai. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "NCPH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NCPH is a Chinese hacker group based out of Zigong in Sichuan Province. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Noname057(16)",
+   "aliases": [
+    "NoName057"
+   ],
+   "judge": "race",
+   "evidence": "Noname057(16) a Russian speaking hacker group, attacks aligned with Russia's invasion in Ukraine (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "OurMine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OurMine, a hacker group of unknown origin that has compromised various websites and Twitter accounts as a way of advertising their \"professional services\". (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "PampaLeaks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PampaLeaks, an Argentine hacker group active since at least December 2024, known for hacking and stealing data from governmental organs, specially from Uruguay. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "P.H.I.R.M.",
+   "aliases": [
+    "PHIRM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "P.H.I.R.M., an early hacking group that was founded in the early 1980s. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Phone Losers of America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phone Losers of America, an internet prank call community founded in 1994 as a phone phreaking and hacking group. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Piratas Unidos Argentinos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Piratas Unidos Argentinos, the first hacking group from Argentina and one of the firsts from Latin America. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Play",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Play, a ransomware extortion group, experts believe them to be from Russia. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Prime Suspectz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prime Suspectz, a Brazilian hacker group active in the 2000s known for their website defacements, specially against Microsoft. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Powerful Greek Army",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Powerful Greek Army, is a Greek group of black-hat computer hackers founded in 2016. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Rhysida",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rhysida group behind the 2023 British Library cyberattack and the Insomniac games dump using ransomware-as-a-service. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Scattered Lapsus$ Hunters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scattered Lapsus$ Hunters, a group active since around August 2025, apparently composed of members from Scattered Spider, Lapsus$ and ShinyHunters. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Scattered Spider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scattered Lapsus$ Hunters, a group active since around August 2025, apparently composed of members from Scattered Spider, Lapsus$ and ShinyHunters. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Lapsus$",
+   "aliases": [
+    "Lapsus"
+   ],
+   "judge": "leak",
+   "evidence": "Scattered Lapsus$ Hunters, a group active since around August 2025, apparently composed of members from Scattered Spider, Lapsus$ and ShinyHunters. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "ShinyHunters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scattered Lapsus$ Hunters, a group active since around August 2025, apparently composed of members from Scattered Spider, Lapsus$ and ShinyHunters. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "TeaMp0isoN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TeaMp0isoN is a group of black-hat computer hackers established in mid-2009. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Telecomix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Telecomix, a hacktivist group mainly known for circumventing internet censorship during multiple political events. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "TeslaTeam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TeslaTeam is a group of black-hat computer hackers from Serbia established in 2010. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "TESO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TESO was a hacker group originating in Austria that was active primarily from 1998 to 2004 (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "The Unknowns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Unknowns is a group of white-hat hackers that exploited many high-profiled websites and became very active in 2012 when the group was founded and disbanded. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Vice Society",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vice Society, a Russian-speaking hacker group known for attacks on healthcare and education organizations (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "Xbox Underground",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xbox Underground, an international group responsible for hacking game developers, including Microsoft. (Wikipedia page: List of hacker groups (list entries))"
+  },
+  {
+   "name": "APT1",
+   "aliases": [
+    "PLA Unit 61398",
+    "Unit 61398",
+    "Comment Crew"
+   ],
+   "judge": "npe",
+   "evidence": "PLA Unit 61398 (also known as APT1) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT2",
+   "aliases": [
+    "PLA Unit 61486",
+    "Unit 61486"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PLA Unit 61486 (also known as APT2) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT3",
+   "aliases": [
+    "Buckeye"
+   ],
+   "judge": "race",
+   "evidence": "Buckeye (also known as APT3) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT10",
+   "aliases": [
+    "Red Apollo",
+    "menuPass",
+    "Stone Panda"
+   ],
+   "judge": "race",
+   "evidence": "Red Apollo (also known as APT10) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT12",
+   "aliases": [
+    "Numbered Panda"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Numbered Panda (also known as APT12) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT15",
+   "aliases": [
+    "Vixen Panda",
+    "Ke3chang"
+   ],
+   "judge": "heisenbug",
+   "evidence": "APT15 (also known as Vixen Panda or Ke3chang) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT17",
+   "aliases": [
+    "DeputyDog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DeputyDog (also known as APT17) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT18",
+   "aliases": [
+    "Dynamite Panda",
+    "Scandium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamite Panda or Scandium (also known as APT18, a unit of the People's Liberation Army Navy) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT19",
+   "aliases": [
+    "Codoso Team"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Codoso Team (also known as APT19) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT20",
+   "aliases": [
+    "Wocao"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wocao (also known as APT20) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT22",
+   "aliases": [
+    "Suckfly"
+   ],
+   "judge": "heisenbug",
+   "evidence": "APT22 (aka Suckfly) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT26",
+   "aliases": [
+    "Turbine Panda"
+   ],
+   "judge": "heisenbug",
+   "evidence": "APT26 (aka Turbine Panda) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT27",
+   "aliases": [
+    "Emissary Panda"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "APT30",
+   "aliases": [
+    "Naikon",
+    "PLA Unit 78020"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PLA Unit 78020 (also known as APT30 and Naikon) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT31",
+   "aliases": [
+    "Zirconium",
+    "Violet Typhoon"
+   ],
+   "judge": "race",
+   "evidence": "Zirconium (also known as APT31, Violet Typhoon, or the Wuhan Xiaoruizhi Science and Technology Company) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT40",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "APT40 (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT41",
+   "aliases": [
+    "Double Dragon",
+    "Winnti Group",
+    "Barium",
+    "Axiom"
+   ],
+   "judge": "race",
+   "evidence": "Double Dragon (also known as APT41, Winnti Group, Barium, or Axiom) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "LightBasin",
+   "aliases": [
+    "UNC1945"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LightBasin (Also known as UNC1945) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Tropic Trooper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tropic Trooper (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Volt Typhoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Volt Typhoon (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Flax Typhoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flax Typhoon (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Charcoal Typhoon",
+   "aliases": [
+    "Chromium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Charcoal Typhoon (also known as CHROMIUM) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Salmon Typhoon",
+   "aliases": [
+    "Sodium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Salmon Typhoon (also known as SODIUM) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Salt Typhoon",
+   "aliases": [
+    "GhostEmperor",
+    "FamousSparrow"
+   ],
+   "judge": "race",
+   "evidence": "Salt Typhoon (also known as GhostEmperor or FamousSparrow) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Liminal Panda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liminal Panda (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "MirrorFace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MirrorFace (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Mustang Panda",
+   "aliases": [
+    "UNC6384"
+   ],
+   "judge": "race",
+   "evidence": "Mustang Panda (also known as UNC6384) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "UNC3886",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNC3886 (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Phantom Taurus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phantom Taurus (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "UNC2814",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UNC2814 (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Animal Farm",
+   "aliases": [
+    "SNOWGLOBE",
+    "ATK8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Animal Farm (aka SNOWGLOBE, ATK8). Attributed first by Canadian Intelligence and later Kaspersky (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Gorgon Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gorgon Group (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Transparent Tribe",
+   "aliases": [
+    "APT36"
+   ],
+   "judge": "race",
+   "evidence": "Transparent Tribe (also known as APT36) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "SideCopy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SideCopy (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Charming Kitten",
+   "aliases": [
+    "APT35"
+   ],
+   "judge": "leak",
+   "evidence": "Charming Kitten (also known as APT35) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Elfin Team",
+   "aliases": [
+    "APT33"
+   ],
+   "judge": "race",
+   "evidence": "Elfin Team (also known as APT33) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Helix Kitten",
+   "aliases": [
+    "APT34",
+    "OilRig"
+   ],
+   "judge": "race",
+   "evidence": "Helix Kitten (also known as APT34) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Pioneer Kitten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pioneer Kitten (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Remix Kitten",
+   "aliases": [
+    "APT39",
+    "ITG07",
+    "Chafer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Remix Kitten (also known as APT39, ITG07, or Chafer) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "MuddyWater",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MuddyWater (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Kimsuky",
+   "aliases": [
+    "APT43"
+   ],
+   "judge": "race",
+   "evidence": "Kimsuky (also known as APT43) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Lazarus Group",
+   "aliases": [
+    "APT38"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Lazarus Group (also known as APT38) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Ricochet Chollima",
+   "aliases": [
+    "APT37"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ricochet Chollima (also known as APT37) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "StrongPity",
+   "aliases": [
+    "APT-C-41",
+    "Promethium"
+   ],
+   "judge": "heisenbug",
+   "evidence": "StrongPity (also known as APT-C-41 or PROMETHIUM) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Sea Turtle",
+   "aliases": [
+    "Marbled Dust",
+    "Teal Kurma",
+    "Silicon",
+    "Cosmic Wolf",
+    "UNC1326"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sea Turtle (also known as Marbled Dust, Teal Kurma, SILICON, Cosmic Wolf, or UNC1326) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Evaluation Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evaluation Group (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "SandCat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SandCat, associated with the State Security Service according to Kaspersky (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "OceanLotus",
+   "aliases": [
+    "APT32"
+   ],
+   "judge": "race",
+   "evidence": "OceanLotus (also known as APT32) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "APT-C-35",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APT-C-35 (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Bahamut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bahamut (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Confucius",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Confucius (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Hangover Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hangover Group (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "ModifiedElephant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ModifiedElephant (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Patchwork",
+   "aliases": [
+    "Dark Samurai"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Patchwork (Dark Samurai) (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "SideWinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SideWinder (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Scybers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scybers (Wikipedia page: Advanced persistent threat (list entries))"
+  },
+  {
+   "name": "Urpage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Urpage (Wikipedia page: Advanced persistent threat (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Cult of the Dead Cow",
+  "L0pht",
+  "Equation Group"
+ ],
+ "bitflip_candidates": [
+  "Goatse Security",
+  "Phone Losers of America",
+  "Piratas Unidos Argentinos"
+ ]
+}

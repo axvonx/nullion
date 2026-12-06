@@ -1,0 +1,62 @@
+{
+ "soviet-computer": [
+  {
+   "name": "BESM-6",
+   "aliases": [],
+   "judge": "npe",
+   "why": "BESM series model"
+  },
+  {
+   "name": "HRS-100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Origin unclear, unverified Bloc machine"
+  },
+  {
+   "name": "M-20",
+   "aliases": [
+    "M series",
+    "M series (computer)"
+   ],
+   "judge": "race",
+   "why": "Soviet mainframe, listed series"
+  },
+  {
+   "name": "MIR-2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Soviet MIR series model"
+  },
+  {
+   "name": "MIR-3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Soviet MIR series model"
+  },
+  {
+   "name": "SM-1420",
+   "aliases": [],
+   "judge": "race",
+   "why": "SM EVM series model"
+  },
+  {
+   "name": "Setun-70",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Setun ternary successor"
+  },
+  {
+   "name": "MAŤO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Czechoslovak home computer"
+  },
+  {
+   "name": "Interak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Czechoslovak microcomputer"
+  }
+ ]
+}

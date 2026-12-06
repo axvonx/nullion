@@ -1,0 +1,165 @@
+[
+ {
+  "name": "Cloud Map",
+  "aliases": [
+   "servicediscovery",
+   "AWS Cloud Map"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IoT Core",
+  "aliases": [
+   "iot",
+   "AWS IoT Core",
+   "AWS IoT"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "AWS HealthImaging",
+  "aliases": [
+   "HealthImaging"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Clean Rooms",
+  "aliases": [
+   "AWS Clean Rooms"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Macie",
+  "aliases": [
+   "macie2",
+   "Amazon Macie",
+   "AWS Macie"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RDS",
+  "aliases": [
+   "Relational Database Service",
+   "Amazon RDS",
+   "AWS RDS",
+   "Amazon Relational Database Service"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Nova Act",
+  "aliases": [
+   "Amazon Nova Act"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lookout for Equipment",
+  "aliases": [
+   "lookoutequipment",
+   "Amazon Lookout for Equipment"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Amazon VPC",
+  "aliases": [
+   "VPC",
+   "Amazon Virtual Private Cloud",
+   "Virtual Private Cloud"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Image Builder",
+  "aliases": [
+   "EC2 Image Builder",
+   "AWS Image Builder"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DataBrew",
+  "aliases": [
+   "Glue DataBrew",
+   "AWS Glue DataBrew"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Amazon Q Business",
+  "aliases": [
+   "Q Business"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SES",
+  "aliases": [
+   "Simple Email Service",
+   "sesv2",
+   "Amazon SES",
+   "AWS SES",
+   "Amazon Simple Email Service"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CodeArtifact",
+  "aliases": [
+   "AWS CodeArtifact"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Device Farm",
+  "aliases": [
+   "AWS Device Farm"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AWS Panorama",
+  "aliases": [
+   "Panorama"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Athena",
+  "aliases": [
+   "Amazon Athena",
+   "AWS Athena"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Location Service",
+  "aliases": [
+   "Amazon Location",
+   "Amazon Location Service"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ECS",
+  "aliases": [
+   "Elastic Container Service",
+   "Amazon ECS",
+   "AWS ECS",
+   "Amazon Elastic Container Service"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CodeBuild",
+  "aliases": [
+   "AWS CodeBuild",
+   "Amazon CodeBuild"
+  ],
+  "tier": "Memory leak"
+ }
+]

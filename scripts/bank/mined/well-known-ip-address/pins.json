@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "3ffe::/16",
+  "why": "first: It was the prefix of the 6bone, the first global IPv6 testbed, which was decommissioned on 6 June 2006 under RFC 3701."
+ },
+ "womm": [],
+ "womm_none": "No candidate is typed on purpose with a nameable reputation as the in-joke: 127.0.0.0/8, 0.0.0.0, 1.1.1.1 and 2001:db8::/32 are sincere answers for any tech-literate player, and 100.64.0.0/10 and 224.0.0.251 are known as plain facts rather than as a shibboleth.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "100::/64",
+    "why": "oddity: The IPv6 discard-only (blackhole) prefix is defined in RFC 6666."
+   },
+   {
+    "name": "fec0::/10",
+    "why": "cautionary: IPv6 site-local addresses were deprecated by RFC 3879 in 2004 because of ambiguity and scope-boundary problems, and unique local addresses (fc00::/7) replaced them."
+   }
+  ],
+  "womm": [
+   {
+    "name": "127.0.0.0/8",
+    "kind": "insider",
+    "why": "Showing off that all 16 million addresses in the block loop back, not just 127.0.0.1, but a tech-literate player might still type it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An RFC-defined IPv6 block written in CIDR form, assigned by RFC 2471 to the 6bone testbed. It had a fixed, published use, though it is now historic and was returned to IANA.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "3ffe::/16 was the address space of the 6bone, the first worldwide IPv6 testbed network; RFC 3701 phased it out, and the prefix was withdrawn on 6 June 2006.",
+   "why": "Strongest case against: it is no longer an active special-purpose block, so it may count as a dead allocation rather than a well-known address, and its story is about a network rather than the address itself. Even so, the prefix had a published reserved role and is the 6bone's identifying prefix. Almost no player types it, but IPv6 veterans recognise it at once."
+  },
+  "contenders": [
+   {
+    "name": "3ffe::/16",
+    "member": true,
+    "member_why": "RFC-reserved IPv6 block (6bone testbed allocation, RFC 2471).",
+    "kind": "first",
+    "famous_for": "It was the prefix of the 6bone, the first global IPv6 testbed, which was decommissioned on 6 June 2006 under RFC 3701.",
+    "why": "It is a historic prefix that players reaching for loopback, private ranges or DNS resolvers never think of."
+   },
+   {
+    "name": "100::/64",
+    "member": true,
+    "member_why": "IANA special-purpose IPv6 block, the discard-only prefix.",
+    "kind": "oddity",
+    "famous_for": "The IPv6 discard-only (blackhole) prefix is defined in RFC 6666.",
+    "why": "Only operators who do remote-triggered blackhole routing know it, so almost nobody types it."
+   },
+   {
+    "name": "fec0::/10",
+    "member": true,
+    "member_why": "Formerly reserved IPv6 block for site-local unicast addresses.",
+    "kind": "cautionary",
+    "famous_for": "IPv6 site-local addresses were deprecated by RFC 3879 in 2004 because of ambiguity and scope-boundary problems, and unique local addresses (fc00::/7) replaced them.",
+    "why": "Players who know IPv6 type fe80::/10 or fc00::/7, not the abandoned site-local prefix."
+   }
+  ],
+  "recommended": "3ffe::/16",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

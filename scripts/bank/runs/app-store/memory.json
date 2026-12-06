@@ -1,0 +1,669 @@
+{
+ "subkinds": [
+  {
+   "name": "mobile OS stores",
+   "answers": [
+    {
+     "name": "App Store",
+     "aliases": [
+      "Apple App Store",
+      "iOS App Store",
+      "iPhone App Store"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Play",
+     "aliases": [
+      "Google Play Store",
+      "Play Store",
+      "Android Market",
+      "Google Play Market"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Amazon Appstore",
+     "aliases": [
+      "Amazon App Store",
+      "Amazon Apps",
+      "Amazon Appstore for Android"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Samsung Galaxy Store",
+     "aliases": [
+      "Galaxy Store",
+      "Galaxy Apps",
+      "Samsung Store"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Huawei AppGallery",
+     "aliases": [
+      "AppGallery",
+      "App Gallery",
+      "Huawei App Gallery"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Phone Store",
+     "aliases": [
+      "Windows Phone Marketplace",
+      "Windows Store for Phone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlackBerry World",
+     "aliases": [
+      "BlackBerry App World",
+      "App World",
+      "BlackBerry AppWorld"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ovi Store",
+     "aliases": [
+      "Nokia Store",
+      "Nokia Ovi Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung Apps",
+     "aliases": [
+      "Samsung Apps Store",
+      "Samsung Application Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tizen Store",
+     "aliases": [
+      "Tizen App Store",
+      "Tizen Apps"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mozilla Marketplace",
+     "aliases": [
+      "Firefox Marketplace",
+      "Firefox OS Marketplace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jolla Store",
+     "aliases": [
+      "Sailfish Store",
+      "Sailfish OS Store",
+      "Jolla Harbour"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenStore",
+     "aliases": [
+      "Open Store",
+      "Ubuntu Touch OpenStore",
+      "UBports OpenStore"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LG SmartWorld",
+     "aliases": [
+      "LG Smart World",
+      "LG World"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OPPO App Market",
+     "aliases": [
+      "OPPO Software Store",
+      "OPPO App Store",
+      "HeyTap App Market"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vivo App Store",
+     "aliases": [
+      "vivo V-Appstore",
+      "V-Appstore",
+      "Vivo Store"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile software distribution platforms",
+     "why": "mobile store articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms",
+     "why": "list of mobile app stores"
+    }
+   ]
+  },
+  {
+   "name": "third-party and alternative mobile stores",
+   "answers": [
+    {
+     "name": "F-Droid",
+     "aliases": [
+      "FDroid",
+      "F Droid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cydia",
+     "aliases": [
+      "Cydia Store",
+      "Cydia Impactor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Aptoide",
+     "aliases": [
+      "Aptoide Store",
+      "Aptoide App Store"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xiaomi GetApps",
+     "aliases": [
+      "GetApps",
+      "Mi GetApps",
+      "Mi App Store",
+      "Xiaomi App Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GetJar",
+     "aliases": [
+      "Get Jar",
+      "GetJar Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mobile9",
+     "aliases": [
+      "Mobile 9",
+      "Mobile9 Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Handango",
+     "aliases": [
+      "Handango Store",
+      "Handango InStep"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SlideME",
+     "aliases": [
+      "Slide ME",
+      "SlideME Marketplace",
+      "SlideMe Market"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cafe Bazaar",
+     "aliases": [
+      "Cafebazaar",
+      "Bazaar",
+      "Café Bazaar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Myket",
+     "aliases": [
+      "Myket Store",
+      "Myket App Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tencent MyApp",
+     "aliases": [
+      "MyApp",
+      "Yingyongbao",
+      "Tencent App Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wandoujia",
+     "aliases": [
+      "Wandoujia App Store",
+      "Wandou Jia"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile software distribution platforms",
+     "why": "includes alternative mobile stores"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software distribution platforms",
+     "why": "broader store articles"
+    }
+   ]
+  },
+  {
+   "name": "PC game stores",
+   "answers": [
+    {
+     "name": "Steam",
+     "aliases": [
+      "Steam Store",
+      "Valve Steam",
+      "Steam Deck store",
+      "Steam Deck Steam store"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Epic Games Store",
+     "aliases": [
+      "Epic Store",
+      "EGS",
+      "Epic Games"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GOG",
+     "aliases": [
+      "GOG.com",
+      "Good Old Games",
+      "GOG Galaxy store"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "itch.io",
+     "aliases": [
+      "itch",
+      "itchio",
+      "itch io"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Humble Store",
+     "aliases": [
+      "Humble Bundle Store",
+      "Humble Bundle",
+      "Humble Games Store"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Origin",
+     "aliases": [
+      "EA Origin",
+      "Origin Store",
+      "EA Origin Store"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Battle.net",
+     "aliases": [
+      "Battlenet",
+      "Battle.net shop",
+      "Blizzard Battle.net"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Green Man Gaming",
+     "aliases": [
+      "GMG",
+      "GreenManGaming"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ubisoft Store",
+     "aliases": [
+      "Ubisoft Connect store",
+      "Uplay Shop",
+      "Ubisoft Connect",
+      "Uplay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fanatical",
+     "aliases": [
+      "Bundle Stars Fanatical",
+      "Fanatical Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GamersGate",
+     "aliases": [
+      "Gamers Gate",
+      "GamersGate Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Meta Quest Store",
+     "aliases": [
+      "Oculus Store",
+      "Quest Store",
+      "Oculus Quest Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gamesplanet",
+     "aliases": [
+      "Games Planet",
+      "Gamesplanet Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IndieGameStand",
+     "aliases": [
+      "Indie Game Stand",
+      "IGS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bundle Stars",
+     "aliases": [
+      "BundleStars",
+      "Bundle Stars Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Game Jolt",
+     "aliases": [
+      "GameJolt",
+      "Game Jolt Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Big Fish Games",
+     "aliases": [
+      "Big Fish",
+      "BigFish",
+      "Big Fish Games Store"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online-only retailers of video games",
+     "why": "PC game store articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software distribution platforms",
+     "why": "includes Steam and similar"
+    }
+   ]
+  },
+  {
+   "name": "console and handheld stores",
+   "answers": [
+    {
+     "name": "PlayStation Store",
+     "aliases": [
+      "PSN Store",
+      "PS Store",
+      "PlayStation Network Store",
+      "PlayStation Network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nintendo eShop",
+     "aliases": [
+      "eShop",
+      "Nintendo Switch eShop",
+      "Nintendo Store",
+      "e-shop"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xbox Games Store",
+     "aliases": [
+      "Xbox Store",
+      "Xbox Marketplace",
+      "Xbox Live Marketplace",
+      "Xbox Games Marketplace"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xbox Live Arcade",
+     "aliases": [
+      "XBLA",
+      "Xbox Arcade",
+      "Xbox 360 Marketplace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DSi Shop",
+     "aliases": [
+      "Nintendo DSi Shop",
+      "DSiWare Shop",
+      "DSi Shop Channel",
+      "Nintendo DSi Shop Channel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PlayStation Mobile",
+     "aliases": [
+      "PlayStation Suite",
+      "PS Mobile",
+      "PlayStation Mobile Store"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software distribution platforms",
+     "why": "includes console storefront articles"
+    }
+   ]
+  },
+  {
+   "name": "desktop OS app stores",
+   "answers": [
+    {
+     "name": "Microsoft Store",
+     "aliases": [
+      "Windows Store",
+      "MS Store",
+      "Microsoft App Store"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mac App Store",
+     "aliases": [
+      "MAS",
+      "macOS App Store",
+      "Apple Mac App Store"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snap Store",
+     "aliases": [
+      "Snapcraft Store",
+      "Snapcraft",
+      "Ubuntu Snap Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Flathub",
+     "aliases": [
+      "Flat Hub",
+      "Flathub.org"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Setapp",
+     "aliases": [
+      "Set App",
+      "Setapp Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel AppUp",
+     "aliases": [
+      "Intel AppUp Center",
+      "AppUp",
+      "Intel App Up"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Software distribution platforms",
+     "why": "desktop store articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://flathub.org/apps",
+     "why": "Flathub app listing"
+    }
+   ]
+  },
+  {
+   "name": "closed or legacy stores",
+   "answers": [
+    {
+     "name": "Wii Shop Channel",
+     "aliases": [
+      "Wii Shop",
+      "Wii Store",
+      "Wii Shop Channel Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Desura",
+     "aliases": [
+      "Desura Store",
+      "Desura Digital Distribution"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GameTap",
+     "aliases": [
+      "Game Tap",
+      "GameTap Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Palm App Catalog",
+     "aliases": [
+      "HP App Catalog",
+      "webOS App Catalog",
+      "Palm Software Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Marketplace for Mobile",
+     "aliases": [
+      "Windows Mobile Marketplace",
+      "Windows Marketplace Mobile"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Games for Windows Marketplace",
+     "aliases": [
+      "Games for Windows Live Marketplace",
+      "GFWL Marketplace",
+      "Games for Windows Live"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Direct2Drive",
+     "aliases": [
+      "Direct 2 Drive",
+      "D2D",
+      "Direct2Drive Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Impulse",
+     "aliases": [
+      "Stardock Impulse",
+      "Impulse Driven",
+      "Impulse Reactor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online-only retailers of video games",
+     "why": "includes defunct game stores"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Software distribution platforms",
+     "why": "includes defunct stores"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

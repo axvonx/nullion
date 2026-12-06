@@ -1,0 +1,543 @@
+{
+ "audio-format": [
+  {
+   "name": "AAC",
+   "aliases": [
+    "ADTS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "rtpenc_aac (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Audible AA",
+   "aliases": [
+    "aa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Audible AAX",
+   "aliases": [
+    "AAX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AC-3",
+   "aliases": [
+    "Dolby Digital",
+    "ac3"
+   ],
+   "judge": "leak",
+   "evidence": "ac3_channel_layout_tab (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "AC-4",
+   "aliases": [
+    "Dolby AC-4",
+    "ac4"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Interplay ACM",
+   "aliases": [
+    "ACM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "acm (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "ACT",
+   "aliases": [
+    "ACT voice recorder format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "act (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "ADX",
+   "aliases": [
+    "CRI ADX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "ATRAC",
+   "aliases": [
+    "AEA"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AIFF",
+   "aliases": [
+    "Audio Interchange File Format"
+   ],
+   "judge": "npe",
+   "evidence": "aiff (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "AMR",
+   "aliases": [
+    "Adaptive Multi-Rate"
+   ],
+   "judge": "leak",
+   "evidence": "amr (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "APAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "apac (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Monkey's Audio",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "race",
+   "evidence": "ape (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "aptX",
+   "aliases": [
+    "apt-X"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AU",
+   "aliases": [
+    "Sun AU",
+    "SND"
+   ],
+   "judge": "leak",
+   "evidence": "au (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "CAF",
+   "aliases": [
+    "Core Audio Format"
+   ],
+   "judge": "race",
+   "evidence": "caf (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Codec2",
+   "aliases": [
+    "Codec 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "codec2 (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "DFPWM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "DSF",
+   "aliases": [
+    "DSD Stream File"
+   ],
+   "judge": "race",
+   "evidence": "file (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Digital Speech Standard",
+   "aliases": [
+    "DSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dss (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "DTS",
+   "aliases": [
+    "DCA"
+   ],
+   "judge": "leak",
+   "evidence": "dca_sample_rate_tab (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "DTS-HD",
+   "aliases": [
+    "DTS-HD Master Audio"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "FLAC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "flac_picture (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "G.722",
+   "aliases": [
+    "g722"
+   ],
+   "judge": "race",
+   "evidence": "g722 (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "G.723.1",
+   "aliases": [
+    "g723_1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "g723_1 (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "G.726",
+   "aliases": [
+    "g726"
+   ],
+   "judge": "heisenbug",
+   "evidence": "g726 (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "G.728",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "G.729",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "GSM",
+   "aliases": [
+    "GSM-FR",
+    "GSM Full Rate"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "HCA",
+   "aliases": [
+    "CRI HCA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hca (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "HCOM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hcom (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "IAMF",
+   "aliases": [
+    "Immersive Audio Model and Formats"
+   ],
+   "judge": "heisenbug",
+   "evidence": "iamf (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "iLBC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ilbc (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "IRCAM",
+   "aliases": [
+    "IRCAM sound file"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ircam (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "LC3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lc3 (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "MLP",
+   "aliases": [
+    "Meridian Lossless Packing",
+    "TrueHD"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "SMAF",
+   "aliases": [
+    "MMF",
+    "Synthetic music Mobile Application Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mmf (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Musepack",
+   "aliases": [
+    "MPC"
+   ],
+   "judge": "leak",
+   "evidence": "mpc (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "MP3",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "NIST SPHERE",
+   "aliases": [
+    "SPHERE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "OMA",
+   "aliases": [
+    "OpenMG Audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "oma (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "OSQ",
+   "aliases": [
+    "Original Sound Quality"
+   ],
+   "judge": "heisenbug",
+   "evidence": "osq (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "PCM",
+   "aliases": [
+    "raw PCM"
+   ],
+   "judge": "npe",
+   "evidence": "pcm (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "QCELP",
+   "aliases": [
+    "QCP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qcp (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "QOA",
+   "aliases": [
+    "Quite OK Audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "RKAU",
+   "aliases": [
+    "RKA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rka (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "RealAudio",
+   "aliases": [
+    "RA"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "SBC",
+   "aliases": [
+    "Subband Codec"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "MIDI Sample Dump Standard",
+   "aliases": [
+    "SDS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dump (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Shorten",
+   "aliases": [
+    "SHN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "TAK",
+   "aliases": [
+    "Tom's lossless Audio Kompressor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "TTA",
+   "aliases": [
+    "True Audio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tta (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "VOC",
+   "aliases": [
+    "Creative Voice File"
+   ],
+   "judge": "heisenbug",
+   "evidence": "voc (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "TwinVQ",
+   "aliases": [
+    "VQF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vqf (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Wave64",
+   "aliases": [
+    "W64"
+   ],
+   "judge": "heisenbug",
+   "evidence": "w64 (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "WavArc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wavarc (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "WAV",
+   "aliases": [
+    "WAVE",
+    "RIFF WAVE"
+   ],
+   "judge": "off-by-one",
+   "evidence": "riff (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "WavPack",
+   "aliases": [
+    "WV"
+   ],
+   "judge": "race",
+   "evidence": "wv (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "xWMA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xwma (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Opus",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "opus_frame_duration_tab (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "ASF",
+   "aliases": [
+    "Advanced Systems Format"
+   ],
+   "judge": "leak",
+   "evidence": "argo_asf (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "RIFF",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "riff (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Bonk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bonk (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "Bink Audio",
+   "aliases": [
+    "binka"
+   ],
+   "judge": "heisenbug",
+   "evidence": "binka (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "FSB",
+   "aliases": [
+    "FMOD Sample Bank"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsb (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "BRSTM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "brstm (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "PVF",
+   "aliases": [
+    "Portable Voice Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "format (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "AVR",
+   "aliases": [
+    "Audio Visual Research format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "avr (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  {
+   "name": "EPAF",
+   "aliases": [
+    "Ensoniq PARIS Audio Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "format (FFmpeg/FFmpeg/libavformat (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "ATRAC",
+  "Musepack",
+  "Monkey's Audio"
+ ],
+ "bitflip_candidates": [
+  "HCA",
+  "DFPWM",
+  "QOA"
+ ]
+}

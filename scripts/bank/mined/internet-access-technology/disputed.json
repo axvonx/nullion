@@ -1,0 +1,239 @@
+[
+ {
+  "name": "GPRS",
+  "a": {
+   "name": "GPRS",
+   "aliases": [
+    "general packet radio service"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "6G",
+  "a": {
+   "name": "6G",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "6G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FTTP",
+  "a": {
+   "name": "FTTP",
+   "aliases": [
+    "fiber to the premises",
+    "fibre to the premises"
+   ],
+   "judge": "race",
+   "evidence": "Fiber to the premises in the United States (Wikipedia Category:Fiber to the premises (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ADSL2+",
+  "a": {
+   "name": "ADSL2+",
+   "aliases": [
+    "ADSL2 plus",
+    "G.992.5"
+   ],
+   "judge": "race",
+   "evidence": "G.992.5 (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ADSL2",
+  "a": {
+   "name": "ADSL2",
+   "aliases": [
+    "G.992.3"
+   ],
+   "judge": "race",
+   "evidence": "G.992.3 (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HDSL2",
+  "a": {
+   "name": "HDSL2",
+   "aliases": [
+    "high-bit-rate digital subscriber line 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-bit-rate digital subscriber line 2 (Wikipedia Category:Digital subscriber line (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EPON",
+  "a": {
+   "name": "EPON",
+   "aliases": [
+    "Ethernet passive optical network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "long-range Wi-Fi",
+  "a": {
+   "name": "long-range Wi-Fi",
+   "aliases": [
+    "long range wifi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Long-range Wi-Fi (Wikipedia Category:Internet access (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FRIACO",
+  "a": null,
+  "b": {
+   "name": "FRIACO",
+   "aliases": [
+    "free reduced internet access call origination"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FRIACO (Wikipedia Category:Internet access (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "O3b",
+  "a": null,
+  "b": {
+   "name": "O3b",
+   "aliases": [
+    "O3b Networks",
+    "O3b mPOWER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "O3b Networks (Wikipedia Category:Internet access (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "i-mode",
+  "a": null,
+  "b": {
+   "name": "i-mode",
+   "aliases": [
+    "imode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "I-mode (Wikipedia Category:Internet access (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FS-VDSL",
+  "a": {
+   "name": "FS-VDSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FS-VDSL (Wikipedia Category:Telephony (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Naked DSL",
+  "a": {
+   "name": "Naked DSL",
+   "aliases": [
+    "Dry loop",
+    "Dry-loop DSL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dry loop (Wikipedia Category:Telephony (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PHS",
+  "a": null,
+  "b": {
+   "name": "PHS",
+   "aliases": [
+    "Personal Handy-phone System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Personal Handy-phone System (Wikipedia Category:Telephony (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "READSL2",
+  "a": null,
+  "b": {
+   "name": "READSL2",
+   "aliases": [
+    "Reach Extended ADSL2",
+    "G.992.3 Annex L"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.992.3 Annex L (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "G.lite",
+  "a": null,
+  "b": {
+   "name": "G.lite",
+   "aliases": [
+    "G.992.2",
+    "G.992.4",
+    "splitterless ADSL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.992.2 (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "V.92",
+  "a": null,
+  "b": {
+   "name": "V.92",
+   "aliases": [
+    "ITU-T V.92"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ITU-T V.92 (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Switched 56",
+  "a": null,
+  "b": {
+   "name": "Switched 56",
+   "aliases": [
+    "Switch56"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Switch56 (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

@@ -1,0 +1,294 @@
+[
+ {
+  "name": "MRUnit",
+  "a": {
+   "name": "MRUnit",
+   "aliases": [
+    "Apache MRUnit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MRUnit: Java library that helps developers unit test Apache Hadoop map reduce jobs (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ODE",
+  "a": {
+   "name": "ODE",
+   "aliases": [
+    "Apache ODE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ODE: Apache ODE is a WS-BPEL implementation that supports web services orchestration using flexible process definitions. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OJB",
+  "a": {
+   "name": "OJB",
+   "aliases": [
+    "ObJectRelationalBridge",
+    "Apache OJB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ObJectRelationalBridge (OJB): Object/Relational mapping tool that allowed transparent persistence for Java Objects against relational databases (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Oltu",
+  "a": {
+   "name": "Oltu",
+   "aliases": [
+    "Apache Oltu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oltu - Parent: OAuth protocol implementation in Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Onami",
+  "a": {
+   "name": "Onami",
+   "aliases": [
+    "Apache Onami"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Onami: project focused on the development and maintenance of a set of Google Guice extensions not provided out of the box by the library itself (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OODT",
+  "a": {
+   "name": "OODT",
+   "aliases": [
+    "Apache OODT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OODT: Object Oriented Data Technology, a data management framework for capturing and sharing data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ORO",
+  "a": {
+   "name": "ORO",
+   "aliases": [
+    "Apache ORO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ORO: Regular Expression engine supporting various dialects (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Polygene",
+  "a": {
+   "name": "Polygene",
+   "aliases": [
+    "Apache Polygene"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Polygene: community based effort exploring Composite Oriented Programming for domain centric application development (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "REEF",
+  "a": {
+   "name": "REEF",
+   "aliases": [
+    "Apache REEF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "REEF: A scale-out computing fabric that eases the development of Big Data applications on top of resource managers such as Apache YARN and Mesos (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Regexp",
+  "a": {
+   "name": "Regexp",
+   "aliases": [
+    "Apache Regexp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Regexp: Regular Expression engine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "River",
+  "a": {
+   "name": "River",
+   "aliases": [
+    "Apache River"
+   ],
+   "judge": "heisenbug",
+   "evidence": "River: provides a standards-compliant JINI service (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sentry",
+  "a": {
+   "name": "Sentry",
+   "aliases": [
+    "Apache Sentry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sentry: Fine grained authorization to data and metadata in Apache Hadoop (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Stratos",
+  "a": {
+   "name": "Stratos",
+   "aliases": [
+    "Apache Stratos"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stratos: Platform-as-a-Service (PaaS) framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tajo",
+  "a": {
+   "name": "Tajo",
+   "aliases": [
+    "Apache Tajo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tajo: relational data warehousing system. It using the hadoop file system as distributed storage. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tiles",
+  "a": {
+   "name": "Tiles",
+   "aliases": [
+    "Apache Tiles"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tiles: templating framework built to simplify the development of web application user interfaces. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Trafodion",
+  "a": {
+   "name": "Trafodion",
+   "aliases": [
+    "Apache Trafodion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Trafodion: Webscale SQL-on-Hadoop solution enabling transactional or operational workloads on Apache Hadoop (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Twill",
+  "a": {
+   "name": "Twill",
+   "aliases": [
+    "Apache Twill"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Twill: Use Apache Hadoop YARN's distributed capabilities with a programming model that is similar to running threads (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VXQuery",
+  "a": {
+   "name": "VXQuery",
+   "aliases": [
+    "Apache VXQuery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VXQuery: Apache VXQuery implements a parallel XML Query processor. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WS Muse",
+  "a": {
+   "name": "WS Muse",
+   "aliases": [
+    "Apache Muse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "WS Muse: implementation of the WS-ResourceFramework (WSRF), WS-BaseNotification (WSN), and WS-DistributedManagement (WSDM) specifications (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Log4net",
+  "a": null,
+  "b": {
+   "name": "Log4net",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Log4net: provides logging services for .NET. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Log4cxx",
+  "a": null,
+  "b": {
+   "name": "Log4cxx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Log4cxx: provides logging services for C++. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Rivet",
+  "a": null,
+  "b": {
+   "name": "Rivet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rivet: Server-side Tcl programming system combining ease of use and power (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Websh",
+  "a": null,
+  "b": {
+   "name": "Websh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Websh: Websh is a rapid development environment for building powerful, fast, and reliable web applications in Tcl (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

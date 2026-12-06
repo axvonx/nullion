@@ -1,0 +1,148 @@
+[
+ {
+  "name": "Amiibo",
+  "aliases": [
+   "Nintendo amiibo",
+   "amiibo figures"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Super Game Boy",
+  "aliases": [
+   "SGB"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "WaveBird Wireless Controller",
+  "aliases": [
+   "WaveBird"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Nintendo e-Reader",
+  "aliases": [
+   "e-Reader"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Power Pad",
+  "aliases": [
+   "Family Trainer Mat",
+   "fcmat"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Paddle",
+  "aliases": [
+   "paddles",
+   "Atari paddle",
+   "Paddle (game controller)",
+   "Atari paddles",
+   "paddle controller",
+   "Pong paddle"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "GunCon",
+  "aliases": [
+   "G-Con"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Twin Tap",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GameShark",
+  "aliases": [
+   "Mad Catz GameShark"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Atari XG-1 light gun",
+  "aliases": [
+   "XG-1"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Game Boy Camera",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Peacekeeper Revolver",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Xbox controller",
+  "aliases": [
+   "Xbox Wireless Controller",
+   "xpad",
+   "Xbox 360 controller",
+   "Xbox gamepad",
+   "Xbox One controller"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Wii U GamePad",
+  "aliases": [
+   "Wii U controller"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Nintendo Switch Pro Controller",
+  "aliases": [
+   "Pro Controller",
+   "Switch Pro Controller"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Nintendo 64 controller",
+  "aliases": [
+   "N64 controller",
+   "N64 pad",
+   "three-pronged controller"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Famicom 3D System",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wii Remote",
+  "aliases": [
+   "Wiimote",
+   "Wii controller",
+   "Wii Remote Plus"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Play-Yan",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Transfer Pak",
+  "aliases": [
+   "N64 Transfer Pak"
+  ],
+  "tier": "Race condition"
+ }
+]

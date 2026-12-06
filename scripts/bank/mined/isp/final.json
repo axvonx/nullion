@@ -1,0 +1,2441 @@
+{
+ "isp": [
+  {
+   "name": "Virgin Media",
+   "aliases": [
+    "Virgin Media Business"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TalkTalk",
+   "aliases": [
+    "TalkTalk Group",
+    "TalkTalk Business"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sky UK",
+   "aliases": [
+    "Sky Broadband"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Qwest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bharti Airtel",
+   "aliases": [
+    "Airtel India",
+    "Airtel Africa",
+    "Airtel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EE",
+   "aliases": [
+    "EE (telecommunications)",
+    "EE WiFi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Swisscom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cable One",
+   "aliases": [
+    "Sparklight"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mediacom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Midco",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wide Open West",
+   "aliases": [
+    "WOW"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RCN Corporation",
+   "aliases": [
+    "RCN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Embarq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Speakeasy",
+   "aliases": [
+    "Speakeasy (ISP)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Clearwire",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StarBand",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boost Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "US Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mint Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ultra Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ting Mobile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FreedomPop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WorldCom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Verio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UUNET",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Netcom",
+   "aliases": [
+    "Netcom (United States)",
+    "Netcom On-Line"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "@Home Network",
+   "aliases": [
+    "Excite@Home"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MediaOne",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Adelphia Communications Corporation",
+   "aliases": [
+    "Adelphia",
+    "Adelphia Communications"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Covad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NorthPoint Communications",
+   "aliases": [
+    "NorthPoint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rhythms NetConnections",
+   "aliases": [
+    "Rhythms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delphi",
+   "aliases": [
+    "Delphi (online service)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PeoplePC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OmniSky",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panix",
+   "aliases": [
+    "Panix (ISP)"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "The World",
+   "aliases": [
+    "The World (Internet service provider)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XMission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telerama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Texas.net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CERFnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ClarkNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erol's",
+   "aliases": [
+    "Erols Internet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freei",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpryNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SNET America",
+   "aliases": [
+    "SNET Information Services"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etheric Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Towerstream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Starry Internet",
+   "aliases": [
+    "Starry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stealth Communications",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tachus Fiber Internet",
+   "aliases": [
+    "Tachus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EPB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TDS Telecom",
+   "aliases": [
+    "TDS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hargray",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Grande Communications",
+   "aliases": [
+    "Grande"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wave Broadband",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comporium",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BendBroadband",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Altafiber",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brightspeed",
+   "aliases": [
+    "Brightspeed of Missouri"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Consolidated Communications",
+   "aliases": [
+    "Fidium Fiber",
+    "Fidium"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FairPoint Communications",
+   "aliases": [
+    "FairPoint"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hawaiian Telcom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gogo Inflight Internet",
+   "aliases": [
+    "Gogo Business Aviation",
+    "Gogo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Claro",
+   "aliases": [
+    "Claro (telecommunications company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eastlink",
+   "aliases": [
+    "Eastlink (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Leo",
+   "aliases": [
+    "Project Kuiper"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Qiniq",
+   "aliases": [
+    "Qiniq (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bigblu Broadband",
+   "aliases": [
+    "Bigblu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kacific Broadband Satellites",
+   "aliases": [
+    "Kacific"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boingo Wireless",
+   "aliases": [
+    "Boingo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wayport",
+   "aliases": [
+    "Wayport, Inc."
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MetroFi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Cloud",
+   "aliases": [
+    "The Cloud (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yota",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Andrews & Arnold",
+   "aliases": [
+    "A&A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Be Un Limited",
+   "aliases": [
+    "Be Internet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Easynet",
+   "aliases": [
+    "Easynet Connect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eclipse Internet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entanet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hyperoptic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KCOM Group",
+   "aliases": [
+    "KCOM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LineOne",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NTL",
+   "aliases": [
+    "NTL Incorporated"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pipex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Planet Online",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Poptel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telewest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UK Online",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virgin.net",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vorboss",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WightFibre",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zetnet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netvigator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chello",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World Online",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ireland On-Line",
+   "aliases": [
+    "IOL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BowieNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Ya.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Invitel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyta",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telecom Egypt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sahara Net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Internet Solutions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vianet Communications",
+   "aliases": [
+    "Vianet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorldLink Communications",
+   "aliases": [
+    "WorldLink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VTR",
+   "aliases": [
+    "VTR (telecom company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ooredoo",
+   "aliases": [
+    "Ooredoo Maldives"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Smart Axiata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cellcard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BSNL",
+   "aliases": [
+    "BSNL Broadband",
+    "BSNL Mobile",
+    "Bharat Sanchar Nigam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MTNL",
+   "aliases": [
+    "Mahanagar Telephone Nigam Limited"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vodafone Idea",
+   "aliases": [
+    "Vodafone India",
+    "Idea Cellular"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aircel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hathway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atria Convergence Technologies",
+   "aliases": [
+    "ACT Fibernet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DishnetDSL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Excitel Broadband",
+   "aliases": [
+    "Excitel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Siti Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tikona Infinet Limited",
+   "aliases": [
+    "Tikona",
+    "Tikona Infinet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reliance Communications",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virgin Mobile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Smile",
+   "aliases": [
+    "Smile Communications"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Warid",
+   "aliases": [
+    "Warid Telecom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Contact Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rocket Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kiwi Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mighty Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BBcom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YooMee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Friendi Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Renna Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rwandatel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comium",
+   "aliases": [
+    "Comium Group"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GreenN",
+   "aliases": [
+    "GreenNet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Comcast",
+   "aliases": [
+    "Xfinity",
+    "Comcast Hometown Network"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AT&T",
+   "aliases": [
+    "AT&T Corporation",
+    "AT&T Broadband"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Verizon",
+   "aliases": [
+    "Verizon Fios",
+    "Verizon High Speed Internet",
+    "Verizon Business"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Spectrum",
+   "aliases": [
+    "Charter Communications"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AOL",
+   "aliases": [
+    "AOL Broadband"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EarthLink",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BT",
+   "aliases": [
+    "BT Broadband",
+    "BT Group"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "T-Mobile",
+   "aliases": [
+    "T-Mobile US"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CenturyLink",
+   "aliases": [
+    "Lumen Technologies"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Fiber",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Starlink",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NetZero",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Frontier Communications",
+   "aliases": [
+    "Frontier Fiber"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Optimum",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dish Network",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Prodigy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CompuServe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Juno",
+   "aliases": [
+    "Juno Online Services"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Demon Internet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HughesNet",
+   "aliases": [
+    "Hughes Network Systems"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Orange",
+   "aliases": [
+    "Orange UK"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Plusnet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Windstream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sonic",
+   "aliases": [
+    "Sonic (ISP)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Helio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MCI Communications",
+   "aliases": [
+    "MCI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GTE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NYNEX",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "PSINet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tele-Communications Inc.",
+   "aliases": [
+    "TCI"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Deltacom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PAETEC",
+   "aliases": [
+    "PAETEC Holding Corp."
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "One Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Merit Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "WiscNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Brand X Internet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ATMNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aeneas Internet and Telephone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apex Global Internet Services",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boston CitiNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InterCon Systems Corporation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Stargate Industries",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Pipeline",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SF Net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Southwestern Bell Internet Services",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NaviSoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Dreamscape Online",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WorldWide Access",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joi Internet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IAsiaWorks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "IBAHN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Loop Internet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fibernet Corp.",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "CloseCall America",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Emery Telcom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GWI.net",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skyriver",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Travel Wifi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Karma",
+   "aliases": [
+    "Karma (telecom company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Click! Network",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImOn Communications",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Armstrong Group of Companies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ace Communication Group",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Greenlight Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Viasat",
+   "aliases": [
+    "Viasat (American company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SkyDSL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tooway",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solstar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Connexion by Boeing",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MobileStar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xohm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fon Wireless",
+   "aliases": [
+    "Fon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Personal Telco",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "BigAir",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AirTalk Wireless",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Goodspeed",
+   "aliases": [
+    "Goodspeed (internet provider)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZAP Sherbrooke",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Orbitel",
+   "aliases": [
+    "Orbitel (Bulgarian company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digitel Wireless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Vertel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Business-Broadband",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Claranet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Colt Technology Services",
+   "aliases": [
+    "Colt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Freeserve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NDO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "One.Tel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Smallworld Cable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Phone Co-op",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timico",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trunk Networks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Unipalm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Utility Warehouse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-Stream Network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "XLN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zen Internet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CIX",
+   "aliases": [
+    "CIX (website)",
+    "Compulink Information eXchange"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TWICS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vicnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "XLINK",
+   "aliases": [
+    "XLINK (Internet service provider)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wilhelm.tel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telecel Ghana",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Loxley Pacific",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Speedy",
+   "aliases": [
+    "Speedy (Telkom)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Robi",
+   "aliases": [
+    "Robi (company)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Celtel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sure",
+   "aliases": [
+    "Sure (mobile network operator)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DEN Networks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tata Teleservices",
+   "aliases": [
+    "Tata Docomo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tata Communications",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Telenor India",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MTS India",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Videocon Telecom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wifi Dabba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kerala Fiber Optic Network",
+   "aliases": [
+    "KFON"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CityFibre",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Etisalat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dialog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hutch",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "GreenN ← GreenNet"
+  ],
+  "decisions": [
+   {
+    "a": "Sky UK",
+    "b": "BSNL",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sky UK",
+    "b": "AT&T",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sky UK",
+    "b": "AOL",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sky UK",
+    "b": "BT",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bharti Airtel",
+    "b": "Andrews & Arnold",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mediacom",
+    "b": "MediaOne",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RCN Corporation",
+    "b": "AT&T",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Boost Mobile",
+    "b": "BSNL",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Boost Mobile",
+    "b": "T-Mobile",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "US Mobile",
+    "b": "BSNL",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "US Mobile",
+    "b": "T-Mobile",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mint Mobile",
+    "b": "Ting Mobile",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mint Mobile",
+    "b": "Mighty Mobile",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mint Mobile",
+    "b": "T-Mobile",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ultra Mobile",
+    "b": "T-Mobile",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ting Mobile",
+    "b": "T-Mobile",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Verio",
+    "b": "Verizon",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "@Home Network",
+    "b": "Merit Network",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "Stealth Communications",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "Grande Communications",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "FairPoint Communications",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "Vianet Communications",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "WorldLink Communications",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "Reliance Communications",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "MCI Communications",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "One Communications",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "ImOn Communications",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Adelphia Communications Corporation",
+    "b": "Tata Communications",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NorthPoint Communications",
+    "b": "FairPoint Communications",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "NorthPoint Communications",
+    "b": "WorldLink Communications",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NorthPoint Communications",
+    "b": "Tata Communications",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The World",
+    "b": "World Online",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "The World",
+    "b": "XLINK",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ClarkNet",
+    "b": "Claranet",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erol's",
+    "b": "Be Un Limited",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erol's",
+    "b": "Eclipse Internet",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erol's",
+    "b": "Demon Internet",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erol's",
+    "b": "Joi Internet",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Erol's",
+    "b": "Zen Internet",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stealth Communications",
+    "b": "Smile",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stealth Communications",
+    "b": "Spectrum",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stealth Communications",
+    "b": "Tele-Communications Inc.",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stealth Communications",
+    "b": "One Communications",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stealth Communications",
+    "b": "Tata Communications",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "Vianet Communications",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "Reliance Communications",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "Smile",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "Spectrum",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "Frontier Communications",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "MCI Communications",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "One Communications",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "ImOn Communications",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Grande Communications",
+    "b": "Tata Communications",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wave Broadband",
+    "b": "AT&T",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wave Broadband",
+    "b": "AOL",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wave Broadband",
+    "b": "BT",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Consolidated Communications",
+    "b": "Reliance Communications",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Consolidated Communications",
+    "b": "Smile",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Consolidated Communications",
+    "b": "Spectrum",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Consolidated Communications",
+    "b": "Frontier Communications",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Consolidated Communications",
+    "b": "One Communications",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FairPoint Communications",
+    "b": "Vianet Communications",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FairPoint Communications",
+    "b": "Spectrum",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FairPoint Communications",
+    "b": "Frontier Communications",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FairPoint Communications",
+    "b": "MCI Communications",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FairPoint Communications",
+    "b": "One Communications",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FairPoint Communications",
+    "b": "ImOn Communications",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FairPoint Communications",
+    "b": "Tata Communications",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bigblu Broadband",
+    "b": "BSNL",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bigblu Broadband",
+    "b": "BT",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Boingo Wireless",
+    "b": "Fon Wireless",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Be Un Limited",
+    "b": "Demon Internet",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Be Un Limited",
+    "b": "Brand X Internet",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Be Un Limited",
+    "b": "Joi Internet",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Be Un Limited",
+    "b": "Zen Internet",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KCOM Group",
+    "b": "Comium",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "World Online",
+    "b": "WorldLink Communications",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vianet Communications",
+    "b": "Reliance Communications",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vianet Communications",
+    "b": "Smile",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vianet Communications",
+    "b": "Spectrum",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vianet Communications",
+    "b": "Frontier Communications",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vianet Communications",
+    "b": "MCI Communications",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vianet Communications",
+    "b": "One Communications",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vianet Communications",
+    "b": "ImOn Communications",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vianet Communications",
+    "b": "Tata Communications",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WorldLink Communications",
+    "b": "Reliance Communications",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WorldLink Communications",
+    "b": "MCI Communications",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WorldLink Communications",
+    "b": "One Communications",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WorldLink Communications",
+    "b": "ImOn Communications",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VTR",
+    "b": "Karma",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSNL",
+    "b": "AOL",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSNL",
+    "b": "BT",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BSNL",
+    "b": "Business-Broadband",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reliance Communications",
+    "b": "Smile",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reliance Communications",
+    "b": "MCI Communications",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reliance Communications",
+    "b": "Tele-Communications Inc.",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reliance Communications",
+    "b": "One Communications",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reliance Communications",
+    "b": "ImOn Communications",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Reliance Communications",
+    "b": "Tata Communications",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smile",
+    "b": "Spectrum",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smile",
+    "b": "Frontier Communications",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smile",
+    "b": "MCI Communications",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smile",
+    "b": "Tele-Communications Inc.",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smile",
+    "b": "One Communications",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smile",
+    "b": "ImOn Communications",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Smile",
+    "b": "Tata Communications",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Contact Mobile",
+    "b": "T-Mobile",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rocket Mobile",
+    "b": "T-Mobile",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Friendi Mobile",
+    "b": "Renna Mobile",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GreenN",
+    "b": "GreenNet",
+    "score": 1.77,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "AT&T",
+    "b": "AOL",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AT&T",
+    "b": "BT",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spectrum",
+    "b": "Frontier Communications",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spectrum",
+    "b": "MCI Communications",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spectrum",
+    "b": "Tele-Communications Inc.",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spectrum",
+    "b": "One Communications",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spectrum",
+    "b": "Tata Communications",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AOL",
+    "b": "BT",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frontier Communications",
+    "b": "MCI Communications",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frontier Communications",
+    "b": "One Communications",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frontier Communications",
+    "b": "ImOn Communications",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Frontier Communications",
+    "b": "Tata Communications",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Demon Internet",
+    "b": "Joi Internet",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Demon Internet",
+    "b": "Zen Internet",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCI Communications",
+    "b": "One Communications",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCI Communications",
+    "b": "ImOn Communications",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MCI Communications",
+    "b": "Tata Communications",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tele-Communications Inc.",
+    "b": "One Communications",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tele-Communications Inc.",
+    "b": "Tata Communications",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "One Communications",
+    "b": "ImOn Communications",
+    "score": 1.5,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "One Communications",
+    "b": "Tata Communications",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Joi Internet",
+    "b": "Loop Internet",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ImOn Communications",
+    "b": "Tata Communications",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Trunk Networks",
+    "b": "DEN Networks",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "isp": [
+   "internet service provider",
+   "ISP",
+   "internet access",
+   "broadband"
+  ]
+ }
+}

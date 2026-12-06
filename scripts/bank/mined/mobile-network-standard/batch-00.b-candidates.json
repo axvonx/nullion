@@ -1,0 +1,298 @@
+{
+ "mobile-network-standard": [
+  {
+   "name": "1G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "1G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "2G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "3G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "3G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "4G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "4G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "5G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "5G Broadcast (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "6G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "6G (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "5G NR",
+   "aliases": [
+    "New Radio"
+   ],
+   "judge": "leak",
+   "evidence": "5G NR (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "LTE",
+   "aliases": [
+    "Long-Term Evolution"
+   ],
+   "judge": "off-by-one",
+   "evidence": "LTE (telecommunication) (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "LTE-Advanced",
+   "aliases": [
+    "LTE Advanced"
+   ],
+   "judge": "leak",
+   "evidence": "LTE Advanced (Wikipedia Category:LTE (telecommunication) (article titles))"
+  },
+  {
+   "name": "LTE-M",
+   "aliases": [
+    "LTE-MTC"
+   ],
+   "judge": "race",
+   "evidence": "LTE-M (Wikipedia Category:LTE (telecommunication) (article titles))"
+  },
+  {
+   "name": "NB-IoT",
+   "aliases": [
+    "Narrowband IoT"
+   ],
+   "judge": "race",
+   "evidence": "Narrowband IoT (Wikipedia Category:LTE (telecommunication) (article titles))"
+  },
+  {
+   "name": "MulteFire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MulteFire (Wikipedia Category:LTE (telecommunication) (article titles))"
+  },
+  {
+   "name": "UMTS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UMTS (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "GPRS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GPRS (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "HSPA",
+   "aliases": [
+    "High Speed Packet Access"
+   ],
+   "judge": "leak",
+   "evidence": "Evolved High Speed Packet Access (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "HSPA+",
+   "aliases": [
+    "Evolved High Speed Packet Access"
+   ],
+   "judge": "race",
+   "evidence": "Evolved High Speed Packet Access (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "CDMA2000",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CDMA2000 (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "cdmaOne",
+   "aliases": [
+    "IS-95"
+   ],
+   "judge": "race",
+   "evidence": "CdmaOne (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "EV-DO",
+   "aliases": [
+    "Evolution-Data Optimized"
+   ],
+   "judge": "race",
+   "evidence": "Evolution-Data Optimized (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "AMPS",
+   "aliases": [
+    "Advanced Mobile Phone System"
+   ],
+   "judge": "leak",
+   "evidence": "Advanced Mobile Phone System (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "NMT",
+   "aliases": [
+    "Nordic Mobile Telephone"
+   ],
+   "judge": "race",
+   "evidence": "Nordic Mobile Telephone (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "TACS",
+   "aliases": [
+    "Total Access Communication System"
+   ],
+   "judge": "race",
+   "evidence": "Total Access Communication System (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "C-Netz",
+   "aliases": [
+    "C-Netz"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C-Netz (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "B-Netz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "B-Netz (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "Radiocom 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radiocom 2000 (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "PDC",
+   "aliases": [
+    "Personal Digital Cellular"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Personal Digital Cellular (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "PHS",
+   "aliases": [
+    "Personal Handy-phone System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Personal Handy-phone System (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "CDPD",
+   "aliases": [
+    "Cellular digital packet data"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cellular digital packet data (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "GSM-R",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GSM-R (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "IMT-2000",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IMT-2000 (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "IMT-2020",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IMT-2020 (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "IMT-Advanced",
+   "aliases": [
+    "IMT Advanced"
+   ],
+   "judge": "race",
+   "evidence": "IMT Advanced (Wikipedia Category:Mobile telecommunications standards (article titles))"
+  },
+  {
+   "name": "IEEE 802.20",
+   "aliases": [
+    "MBWA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IEEE 802.20 (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "Autoradiopuhelin",
+   "aliases": [
+    "ARP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Autoradiopuhelin (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "MTD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MTD (mobile network) (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "OLT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OLT (mobile network) (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "Hicap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hicap (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "Altai",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Altai (mobile telephone system) (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "AMR radiotelephone network",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AMR radiotelephone network (Czechoslovakia) (Wikipedia Category:Mobile telecommunications (article titles))"
+  },
+  {
+   "name": "iDEN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "TD-SCDMA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "NMT",
+  "PDC",
+  "EV-DO"
+ ],
+ "bitflip_candidates": [
+  "Autoradiopuhelin",
+  "Radiocom 2000",
+  "Altai"
+ ]
+}

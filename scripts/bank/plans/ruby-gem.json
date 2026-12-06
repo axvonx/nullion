@@ -1,0 +1,110 @@
+{
+ "repology": [
+  {
+   "repo": "liguros_develop",
+   "category": "dev-ruby"
+  },
+  {
+   "repo": "nix_unstable",
+   "category": "rubyPackages"
+  },
+  {
+   "repo": "macports",
+   "category": "ruby"
+  },
+  {
+   "repo": "altsisyphus",
+   "category": "Development/Ruby"
+  },
+  {
+   "repo": "ubuntu_27_04",
+   "category": "universe/ruby"
+  },
+  {
+   "repo": "opensuse_leap_15_5",
+   "category": "Development/Languages/Ruby"
+  }
+ ],
+ "wiki": [
+  "Category:Web frameworks",
+  "Category:Ruby (programming language)"
+ ],
+ "context": [
+  "Ruby",
+  "gem",
+  "RubyGems"
+ ],
+ "covers": {
+  "frameworks and umbrella gems": [
+   "Category:Web frameworks",
+   "Category:Ruby (programming language)",
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby"
+  ],
+  "Rails component gems": [
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby",
+   "repology:ubuntu_27_04/universe/ruby"
+  ],
+  "web servers and middleware": [
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby",
+   "repology:ubuntu_27_04/universe/ruby"
+  ],
+  "testing and quality": [
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby",
+   "repology:ubuntu_27_04/universe/ruby"
+  ],
+  "data and parsing": [
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby",
+   "repology:opensuse_leap_15_5/Development/Languages/Ruby"
+  ],
+  "database and storage": [
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby",
+   "repology:ubuntu_27_04/universe/ruby"
+  ],
+  "auth and security": [
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby",
+   "repology:ubuntu_27_04/universe/ruby"
+  ],
+  "background jobs and infrastructure": [
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby",
+   "repology:opensuse_leap_15_5/Development/Languages/Ruby"
+  ],
+  "build, packaging and dev tooling": [
+   "Category:Ruby (programming language)",
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby"
+  ],
+  "app-style gems": [
+   "repology:liguros_develop/dev-ruby",
+   "repology:nix_unstable/rubyPackages",
+   "repology:macports/ruby",
+   "repology:altsisyphus/Development/Ruby",
+   "repology:opensuse_leap_15_5/Development/Languages/Ruby"
+  ]
+ }
+}

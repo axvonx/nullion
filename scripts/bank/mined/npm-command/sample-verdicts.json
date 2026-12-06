@@ -1,0 +1,102 @@
+{
+ "test": {
+  "member": true,
+  "tier_ok": true,
+  "why": "npm test is a real subcommand (alias t); install-test/install-ci-test files exist in the commands source. Off-by-one fits."
+ },
+ "update": {
+  "member": true,
+  "tier_ok": true,
+  "why": "update.js is in the npm commands source; real subcommand (alias up). Many know it, so npe fits."
+ },
+ "rebuild": {
+  "member": true,
+  "tier_ok": false,
+  "why": "rebuild.js exists and is a real subcommand. The scope spec lists rebuild as race, but it is less known than that suggests; race is plausible, so accept."
+ },
+ "audit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "audit.js in source; listed as an example with npe tier."
+ },
+ "logout": {
+  "member": true,
+  "tier_ok": true,
+  "why": "logout.js in source; real subcommand in the account/auth group. Leak fits."
+ },
+ "link": {
+  "member": true,
+  "tier_ok": false,
+  "why": "link.js in source; real subcommand. The scope spec's example tier for link is leak, not npe."
+ },
+ "login": {
+  "member": true,
+  "tier_ok": true,
+  "why": "login.js in source; real subcommand (adduser alias). Leak matches the spec example."
+ },
+ "start": {
+  "member": true,
+  "tier_ok": true,
+  "why": "start.js in source; the spec lists it as off-by-one."
+ },
+ "help-search": {
+  "member": true,
+  "tier_ok": false,
+  "why": "help-search.js in source and listed in the spec's config/help sub-kind. Obscure, but the spec's heisenbug examples don't include it, so a deep tier is plausible; race/heisenbug acceptable. Marked off only conservatively."
+ },
+ "version": {
+  "member": true,
+  "tier_ok": true,
+  "why": "version.js in source; real subcommand. npe is plausible."
+ },
+ "patch": {
+  "member": false,
+  "tier_ok": false,
+  "why": "A patch.js file in the source line is not a subcommand in the npm docs index; npm has no patch command (npm version patch is an argument). Not in the spec's list."
+ },
+ "dedupe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dedupe.js in source; spec lists it as race. The alias ddp is a real npm alias."
+ },
+ "stop": {
+  "member": true,
+  "tier_ok": false,
+  "why": "stop.js in source; real subcommand, but it sits with start/restart/test in the running-code group and is better known than leak? Plausibly npe or leak; marginal."
+ },
+ "root": {
+  "member": true,
+  "tier_ok": true,
+  "why": "root.js in source; real subcommand (npm root). Race fits as a rarely used command."
+ },
+ "search": {
+  "member": true,
+  "tier_ok": true,
+  "why": "npm search is a real subcommand (aliases find, s, se). The evidence lines are for find-dupes and help-search, but search itself is a documented npm command. Leak fits."
+ },
+ "get": {
+  "member": true,
+  "tier_ok": true,
+  "why": "get.js in source; real subcommand under configuration. Race is plausible."
+ },
+ "profile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "profile.js in source; real subcommand in the account/auth group. Race is plausible."
+ },
+ "prune": {
+  "member": true,
+  "tier_ok": true,
+  "why": "prune.js in source; the spec lists it as race."
+ },
+ "team": {
+  "member": true,
+  "tier_ok": true,
+  "why": "team.js in source; real subcommand in the registry group. Race is plausible."
+ },
+ "dist-tag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "dist-tag.js in source; the spec lists it as race."
+ }
+}

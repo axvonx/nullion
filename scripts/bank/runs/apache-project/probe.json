@@ -1,0 +1,1248 @@
+[
+ {
+  "name": "Apache HTTP Server",
+  "aliases": [
+   "httpd",
+   "Apache web server",
+   "Apache HTTPD",
+   "Apache HTTP"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Tomcat",
+  "aliases": [
+   "Apache Tomcat",
+   "Catalina"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "common"
+ },
+ {
+  "name": "TomEE",
+  "aliases": [
+   "Apache TomEE",
+   "Tom EE"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Geronimo",
+  "aliases": [
+   "Apache Geronimo"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Felix",
+  "aliases": [
+   "Apache Felix"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Karaf",
+  "aliases": [
+   "Apache Karaf"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Traffic Server",
+  "aliases": [
+   "Apache Traffic Server",
+   "ATS",
+   "TrafficServer"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Sling",
+  "aliases": [
+   "Apache Sling"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Aries",
+  "aliases": [
+   "Apache Aries"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Jackrabbit",
+  "aliases": [
+   "Apache Jackrabbit"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "OFBiz",
+  "aliases": [
+   "Apache OFBiz",
+   "Open For Business"
+  ],
+  "sub_kind": "web servers and Java platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Hadoop",
+  "aliases": [
+   "Apache Hadoop"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "common"
+ },
+ {
+  "name": "Spark",
+  "aliases": [
+   "Apache Spark"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "common"
+ },
+ {
+  "name": "Flink",
+  "aliases": [
+   "Apache Flink"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "common"
+ },
+ {
+  "name": "Hive",
+  "aliases": [
+   "Apache Hive"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "common"
+ },
+ {
+  "name": "Pig",
+  "aliases": [
+   "Apache Pig"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "common"
+ },
+ {
+  "name": "Beam",
+  "aliases": [
+   "Apache Beam"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "common"
+ },
+ {
+  "name": "Storm",
+  "aliases": [
+   "Apache Storm"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "common"
+ },
+ {
+  "name": "Arrow",
+  "aliases": [
+   "Apache Arrow"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "common"
+ },
+ {
+  "name": "Druid",
+  "aliases": [
+   "Apache Druid"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Impala",
+  "aliases": [
+   "Apache Impala"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Parquet",
+  "aliases": [
+   "Apache Parquet"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Avro",
+  "aliases": [
+   "Apache Avro"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Zeppelin",
+  "aliases": [
+   "Apache Zeppelin"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Drill",
+  "aliases": [
+   "Apache Drill"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Iceberg",
+  "aliases": [
+   "Apache Iceberg"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Hudi",
+  "aliases": [
+   "Apache Hudi"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Mahout",
+  "aliases": [
+   "Apache Mahout"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Kudu",
+  "aliases": [
+   "Apache Kudu"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "mid"
+ },
+ {
+  "name": "Tez",
+  "aliases": [
+   "Apache Tez"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "deep"
+ },
+ {
+  "name": "Sqoop",
+  "aliases": [
+   "Apache Sqoop"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "deep"
+ },
+ {
+  "name": "Samza",
+  "aliases": [
+   "Apache Samza"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "deep"
+ },
+ {
+  "name": "Calcite",
+  "aliases": [
+   "Apache Calcite"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "deep"
+ },
+ {
+  "name": "Gobblin",
+  "aliases": [
+   "Apache Gobblin"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "deep"
+ },
+ {
+  "name": "Flume",
+  "aliases": [
+   "Apache Flume"
+  ],
+  "sub_kind": "big data and processing",
+  "depth": "deep"
+ },
+ {
+  "name": "Kafka",
+  "aliases": [
+   "Apache Kafka"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "common"
+ },
+ {
+  "name": "ActiveMQ",
+  "aliases": [
+   "Apache ActiveMQ",
+   "Active MQ"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "common"
+ },
+ {
+  "name": "Camel",
+  "aliases": [
+   "Apache Camel"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "common"
+ },
+ {
+  "name": "NiFi",
+  "aliases": [
+   "Apache NiFi",
+   "Nifi"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "common"
+ },
+ {
+  "name": "Pulsar",
+  "aliases": [
+   "Apache Pulsar"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "mid"
+ },
+ {
+  "name": "RocketMQ",
+  "aliases": [
+   "Apache RocketMQ",
+   "Rocket MQ"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "mid"
+ },
+ {
+  "name": "Qpid",
+  "aliases": [
+   "Apache Qpid"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "mid"
+ },
+ {
+  "name": "Artemis",
+  "aliases": [
+   "Apache ActiveMQ Artemis",
+   "ActiveMQ Artemis"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "mid"
+ },
+ {
+  "name": "ServiceMix",
+  "aliases": [
+   "Apache ServiceMix",
+   "Service Mix"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "deep"
+ },
+ {
+  "name": "Synapse",
+  "aliases": [
+   "Apache Synapse"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "deep"
+ },
+ {
+  "name": "BookKeeper",
+  "aliases": [
+   "Apache BookKeeper",
+   "Book Keeper"
+  ],
+  "sub_kind": "messaging and streaming",
+  "depth": "deep"
+ },
+ {
+  "name": "Cassandra",
+  "aliases": [
+   "Apache Cassandra"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "common"
+ },
+ {
+  "name": "CouchDB",
+  "aliases": [
+   "Apache CouchDB",
+   "Couch DB"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "common"
+ },
+ {
+  "name": "HBase",
+  "aliases": [
+   "Apache HBase",
+   "H Base"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "common"
+ },
+ {
+  "name": "Lucene",
+  "aliases": [
+   "Apache Lucene"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "common"
+ },
+ {
+  "name": "Solr",
+  "aliases": [
+   "Apache Solr"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "common"
+ },
+ {
+  "name": "Ignite",
+  "aliases": [
+   "Apache Ignite"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "mid"
+ },
+ {
+  "name": "Doris",
+  "aliases": [
+   "Apache Doris"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "mid"
+ },
+ {
+  "name": "Derby",
+  "aliases": [
+   "Apache Derby",
+   "Java DB"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "mid"
+ },
+ {
+  "name": "Nutch",
+  "aliases": [
+   "Apache Nutch"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "mid"
+ },
+ {
+  "name": "Tika",
+  "aliases": [
+   "Apache Tika"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "mid"
+ },
+ {
+  "name": "Pinot",
+  "aliases": [
+   "Apache Pinot"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "mid"
+ },
+ {
+  "name": "Accumulo",
+  "aliases": [
+   "Apache Accumulo"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "deep"
+ },
+ {
+  "name": "Geode",
+  "aliases": [
+   "Apache Geode"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "deep"
+ },
+ {
+  "name": "Phoenix",
+  "aliases": [
+   "Apache Phoenix"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "deep"
+ },
+ {
+  "name": "Cayenne",
+  "aliases": [
+   "Apache Cayenne"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "deep"
+ },
+ {
+  "name": "TinkerPop",
+  "aliases": [
+   "Apache TinkerPop",
+   "Tinker Pop"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "deep"
+ },
+ {
+  "name": "IoTDB",
+  "aliases": [
+   "Apache IoTDB",
+   "Iot DB"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "deep"
+ },
+ {
+  "name": "HugeGraph",
+  "aliases": [
+   "Apache HugeGraph",
+   "Huge Graph"
+  ],
+  "sub_kind": "databases and search",
+  "depth": "deep"
+ },
+ {
+  "name": "Maven",
+  "aliases": [
+   "Apache Maven"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Ant",
+  "aliases": [
+   "Apache Ant"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Groovy",
+  "aliases": [
+   "Apache Groovy"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Subversion",
+  "aliases": [
+   "Apache Subversion",
+   "SVN"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "NetBeans",
+  "aliases": [
+   "Apache NetBeans",
+   "Net Beans"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "JMeter",
+  "aliases": [
+   "Apache JMeter",
+   "J Meter"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Cordova",
+  "aliases": [
+   "Apache Cordova",
+   "PhoneGap"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "common"
+ },
+ {
+  "name": "Ivy",
+  "aliases": [
+   "Apache Ivy"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Jena",
+  "aliases": [
+   "Apache Jena"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Thrift",
+  "aliases": [
+   "Apache Thrift"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Yetus",
+  "aliases": [
+   "Apache Yetus"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Rat",
+  "aliases": [
+   "Apache Rat",
+   "Apache RAT",
+   "Release Audit Tool"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Buildr",
+  "aliases": [
+   "Apache Buildr"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Gump",
+  "aliases": [
+   "Apache Gump"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Continuum",
+  "aliases": [
+   "Apache Continuum"
+  ],
+  "sub_kind": "build, CI and developer tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Struts",
+  "aliases": [
+   "Apache Struts"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Log4j",
+  "aliases": [
+   "Apache Log4j",
+   "Log4j 2",
+   "Log4j2"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Commons",
+  "aliases": [
+   "Apache Commons",
+   "Jakarta Commons"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "POI",
+  "aliases": [
+   "Apache POI"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Wicket",
+  "aliases": [
+   "Apache Wicket"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Velocity",
+  "aliases": [
+   "Apache Velocity"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Cocoon",
+  "aliases": [
+   "Apache Cocoon"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Axis",
+  "aliases": [
+   "Apache Axis",
+   "Axis2",
+   "Apache Axis2"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "CXF",
+  "aliases": [
+   "Apache CXF"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Shiro",
+  "aliases": [
+   "Apache Shiro"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "FreeMarker",
+  "aliases": [
+   "Apache FreeMarker",
+   "Free Marker"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "PDFBox",
+  "aliases": [
+   "Apache PDFBox",
+   "PDF Box"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "MyFaces",
+  "aliases": [
+   "Apache MyFaces",
+   "My Faces"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Tapestry",
+  "aliases": [
+   "Apache Tapestry"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Xerces",
+  "aliases": [
+   "Apache Xerces",
+   "Xerces-J"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Batik",
+  "aliases": [
+   "Apache Batik"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "FOP",
+  "aliases": [
+   "Apache FOP",
+   "Formatting Objects Processor"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Santuario",
+  "aliases": [
+   "Apache Santuario"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Johnzon",
+  "aliases": [
+   "Apache Johnzon"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "MINA",
+  "aliases": [
+   "Apache MINA",
+   "Mina"
+  ],
+  "sub_kind": "web frameworks and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "ZooKeeper",
+  "aliases": [
+   "Apache ZooKeeper",
+   "Zookeeper",
+   "Zoo Keeper"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "common"
+ },
+ {
+  "name": "Airflow",
+  "aliases": [
+   "Apache Airflow"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "common"
+ },
+ {
+  "name": "Superset",
+  "aliases": [
+   "Apache Superset"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "common"
+ },
+ {
+  "name": "Mesos",
+  "aliases": [
+   "Apache Mesos"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "CloudStack",
+  "aliases": [
+   "Apache CloudStack",
+   "Cloud Stack"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "Ambari",
+  "aliases": [
+   "Apache Ambari"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "MXNet",
+  "aliases": [
+   "Apache MXNet",
+   "MX Net"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "NuttX",
+  "aliases": [
+   "Apache NuttX",
+   "Nutt X"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenWhisk",
+  "aliases": [
+   "Apache OpenWhisk",
+   "Open Whisk"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "Libcloud",
+  "aliases": [
+   "Apache Libcloud",
+   "Lib Cloud"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "Ranger",
+  "aliases": [
+   "Apache Ranger"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "SkyWalking",
+  "aliases": [
+   "Apache SkyWalking",
+   "Sky Walking"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "APISIX",
+  "aliases": [
+   "Apache APISIX"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "Dubbo",
+  "aliases": [
+   "Apache Dubbo"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "mid"
+ },
+ {
+  "name": "TVM",
+  "aliases": [
+   "Apache TVM"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "deep"
+ },
+ {
+  "name": "SINGA",
+  "aliases": [
+   "Apache SINGA",
+   "Singa"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "deep"
+ },
+ {
+  "name": "Mynewt",
+  "aliases": [
+   "Apache Mynewt"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "deep"
+ },
+ {
+  "name": "Ozone",
+  "aliases": [
+   "Apache Ozone"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "deep"
+ },
+ {
+  "name": "Helix",
+  "aliases": [
+   "Apache Helix"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "deep"
+ },
+ {
+  "name": "YuniKorn",
+  "aliases": [
+   "Apache YuniKorn",
+   "Yunikorn"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "deep"
+ },
+ {
+  "name": "Knox",
+  "aliases": [
+   "Apache Knox"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "deep"
+ },
+ {
+  "name": "Atlas",
+  "aliases": [
+   "Apache Atlas"
+  ],
+  "sub_kind": "cloud, infrastructure and ML",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenOffice",
+  "aliases": [
+   "Apache OpenOffice",
+   "Open Office",
+   "OpenOffice.org",
+   "AOO"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "common"
+ },
+ {
+  "name": "SpamAssassin",
+  "aliases": [
+   "Apache SpamAssassin",
+   "Spam Assassin"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "common"
+ },
+ {
+  "name": "Guacamole",
+  "aliases": [
+   "Apache Guacamole"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "mid"
+ },
+ {
+  "name": "Fineract",
+  "aliases": [
+   "Apache Fineract"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "mid"
+ },
+ {
+  "name": "James",
+  "aliases": [
+   "Apache James",
+   "Java Apache Mail Enterprise Server"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenMeetings",
+  "aliases": [
+   "Apache OpenMeetings",
+   "Open Meetings"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "deep"
+ },
+ {
+  "name": "Roller",
+  "aliases": [
+   "Apache Roller"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "deep"
+ },
+ {
+  "name": "Allura",
+  "aliases": [
+   "Apache Allura"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "deep"
+ },
+ {
+  "name": "Syncope",
+  "aliases": [
+   "Apache Syncope"
+  ],
+  "sub_kind": "end-user and office software",
+  "depth": "deep"
+ },
+ {
+  "name": "Wave",
+  "aliases": [
+   "Apache Wave",
+   "Google Wave"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Harmony",
+  "aliases": [
+   "Apache Harmony"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "mid"
+ },
+ {
+  "name": "Shindig",
+  "aliases": [
+   "Apache Shindig"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Aurora",
+  "aliases": [
+   "Apache Aurora"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Chukwa",
+  "aliases": [
+   "Apache Chukwa"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Falcon",
+  "aliases": [
+   "Apache Falcon"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Tajo",
+  "aliases": [
+   "Apache Tajo"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Apex",
+  "aliases": [
+   "Apache Apex"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Sentry",
+  "aliases": [
+   "Apache Sentry"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Slider",
+  "aliases": [
+   "Apache Slider"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Whirr",
+  "aliases": [
+   "Apache Whirr"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Stratos",
+  "aliases": [
+   "Apache Stratos"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Abdera",
+  "aliases": [
+   "Apache Abdera"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Excalibur",
+  "aliases": [
+   "Apache Excalibur"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Droids",
+  "aliases": [
+   "Apache Droids"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Hama",
+  "aliases": [
+   "Apache Hama"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Blur",
+  "aliases": [
+   "Apache Blur"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Twill",
+  "aliases": [
+   "Apache Twill"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ },
+ {
+  "name": "Beehive",
+  "aliases": [
+   "Apache Beehive"
+  ],
+  "sub_kind": "retired Attic projects",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,466 @@
+{
+ "subkinds": [
+  {
+   "name": "Public dessert-named releases",
+   "answers": [
+    {
+     "name": "Oreo",
+     "aliases": [
+      "Android Oreo",
+      "Android 8"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pie",
+     "aliases": [
+      "Android Pie",
+      "Android P"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "KitKat",
+     "aliases": [
+      "Kit Kat",
+      "Android KitKat",
+      "Android Kit Kat"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Lollipop",
+     "aliases": [
+      "Android Lollipop"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Marshmallow",
+     "aliases": [
+      "Android Marshmallow"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nougat",
+     "aliases": [
+      "Android Nougat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jelly Bean",
+     "aliases": [
+      "JellyBean",
+      "Android Jelly Bean"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gingerbread",
+     "aliases": [
+      "Android Gingerbread"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Honeycomb",
+     "aliases": [
+      "Android Honeycomb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Froyo",
+     "aliases": [
+      "Frozen Yogurt",
+      "Android Froyo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ice Cream Sandwich",
+     "aliases": [
+      "ICS",
+      "IceCreamSandwich",
+      "Android Ice Cream Sandwich"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cupcake",
+     "aliases": [
+      "Android Cupcake"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Donut",
+     "aliases": [
+      "Doughnut",
+      "Android Donut"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eclair",
+     "aliases": [
+      "Éclair",
+      "Android Eclair"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Android (operating system) versions",
+     "why": "Wikipedia category of Android release articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "why": "table of all releases with dessert names"
+    }
+   ]
+  },
+  {
+   "name": "Internal dessert codenames",
+   "answers": [
+    {
+     "name": "Tiramisu",
+     "aliases": [
+      "Android Tiramisu"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snow Cone",
+     "aliases": [
+      "Snowcone",
+      "Android Snow Cone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Upside Down Cake",
+     "aliases": [
+      "Upside-Down Cake",
+      "Android Upside Down Cake"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vanilla Ice Cream",
+     "aliases": [
+      "Android Vanilla Ice Cream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Baklava",
+     "aliases": [
+      "Android Baklava"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Red Velvet Cake",
+     "aliases": [
+      "Red Velvet",
+      "Android Red Velvet Cake"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quince Tart",
+     "aliases": [
+      "Android Quince Tart"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Petit Four",
+     "aliases": [
+      "Petit Fours",
+      "Android Petit Four"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cinnamon Bun",
+     "aliases": [
+      "Android Cinnamon Bun"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "why": "AOSP page listing codenames, versions and API levels"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "why": "lists internal codenames for number-only releases"
+    }
+   ]
+  },
+  {
+   "name": "Named variants",
+   "answers": [
+    {
+     "name": "Snow Cone v2",
+     "aliases": [
+      "Snow Cone V2",
+      "Android 12L",
+      "12L",
+      "Android 12.1"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_12",
+     "why": "covers Android 12L as a distinct release"
+    }
+   ]
+  },
+  {
+   "name": "Version numbers as aliases",
+   "answers": [
+    {
+     "name": "Android 12",
+     "aliases": [
+      "Android 12.0",
+      "Android S"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Android 14",
+     "aliases": [
+      "Android 14.0",
+      "Android U"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Android 13",
+     "aliases": [
+      "Android 13.0",
+      "Android T"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Android 11",
+     "aliases": [
+      "Android 11.0",
+      "Android R"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Android 10",
+     "aliases": [
+      "Android 10.0",
+      "Android Q"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Android 9",
+     "aliases": [
+      "Android 9.0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Android 15",
+     "aliases": [
+      "Android 15.0",
+      "Android V"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Android 16",
+     "aliases": [
+      "Android 16.0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Android 4.4",
+     "aliases": [
+      "Android 4.4 KitKat",
+      "Android 4.4.4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Android 8.1",
+     "aliases": [
+      "Android 8.1 Oreo",
+      "Android Oreo 8.1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Android 17",
+     "aliases": [
+      "Android 17.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 8.0",
+     "aliases": [
+      "Android 8.0 Oreo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 7.1",
+     "aliases": [
+      "Android 7.1 Nougat",
+      "Android 7.1.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 7.0",
+     "aliases": [
+      "Android 7.0 Nougat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 6.0",
+     "aliases": [
+      "Android 6.0 Marshmallow"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 5.1",
+     "aliases": [
+      "Android 5.1 Lollipop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 5.0",
+     "aliases": [
+      "Android 5.0 Lollipop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 4.3",
+     "aliases": [
+      "Android 4.3 Jelly Bean"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 4.2",
+     "aliases": [
+      "Android 4.2 Jelly Bean"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 4.1",
+     "aliases": [
+      "Android 4.1 Jelly Bean"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 4.0",
+     "aliases": [
+      "Android 4.0 Ice Cream Sandwich"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 3.1",
+     "aliases": [
+      "Android 3.1 Honeycomb"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 3.0",
+     "aliases": [
+      "Android 3.0 Honeycomb"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 2.3",
+     "aliases": [
+      "Android 2.3 Gingerbread",
+      "Android 2.3.7"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 2.2",
+     "aliases": [
+      "Android 2.2 Froyo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 2.1",
+     "aliases": [
+      "Android 2.1 Eclair"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 1.6",
+     "aliases": [
+      "Android 1.6 Donut"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 1.5",
+     "aliases": [
+      "Android 1.5 Cupcake"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Android 1.1",
+     "aliases": [
+      "Android 1.1 Petit Four"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://source.android.com/docs/setup/reference/build-numbers",
+     "why": "maps version numbers to codenames and API levels"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Android (operating system) versions",
+     "why": "release articles titled by version number"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "name": "Fuzzy Flakes",
+  "a": null,
+  "b": {
+   "name": "Fuzzy Flakes",
+   "aliases": [
+    "fuzzyflakes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fuzzyflakes (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XSpirograph",
+  "a": null,
+  "b": {
+   "name": "XSpirograph",
+   "aliases": [
+    "xspirograph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xspirograph (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "XFlame",
+  "a": null,
+  "b": {
+   "name": "XFlame",
+   "aliases": [
+    "xflame"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xflame (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apollonian",
+  "a": null,
+  "b": {
+   "name": "Apollonian",
+   "aliases": [
+    "apollonian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "apollonian (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

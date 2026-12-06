@@ -1,0 +1,1013 @@
+{
+ "subkinds": [
+  {
+   "name": "General and representation headers",
+   "answers": [
+    {
+     "name": "Content-Type",
+     "aliases": [
+      "content type"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Date",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Content-Length",
+     "aliases": [
+      "content length"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Content-Encoding",
+     "aliases": [
+      "content encoding"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Content-Disposition",
+     "aliases": [
+      "content disposition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Content-Language",
+     "aliases": [
+      "content language"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Via",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Transfer-Encoding",
+     "aliases": [
+      "transfer encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Content-Location",
+     "aliases": [
+      "content location"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trailer",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Content-Digest",
+     "aliases": [
+      "content digest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Repr-Digest",
+     "aliases": [
+      "repr digest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digest",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "DAV",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Depth",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Destination",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Overwrite",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages, one per header"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hypertext Transfer Protocol headers",
+     "path": "",
+     "why": "Wikipedia header category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/http-fields.xhtml",
+     "path": "",
+     "why": "IANA HTTP field name registry"
+    }
+   ]
+  },
+  {
+   "name": "Request context headers",
+   "answers": [
+    {
+     "name": "Host",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Accept",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "User-Agent",
+     "aliases": [
+      "user agent",
+      "UA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Referer",
+     "aliases": [
+      "referrer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Origin",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Accept-Language",
+     "aliases": [
+      "accept language"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Accept-Encoding",
+     "aliases": [
+      "accept encoding"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Accept-Charset",
+     "aliases": [
+      "accept charset"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DNT",
+     "aliases": [
+      "do not track"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "From",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Save-Data",
+     "aliases": [
+      "save data"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sec-CH-UA",
+     "aliases": [
+      "sec ch ua"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Priority",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Sec-GPC",
+     "aliases": [
+      "global privacy control"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Device-Memory",
+     "aliases": [
+      "device memory"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_HTTP_header_fields",
+     "path": "",
+     "why": "Wikipedia request field table"
+    }
+   ]
+  },
+  {
+   "name": "Authentication and cookies",
+   "answers": [
+    {
+     "name": "Authorization",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Cookie",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Set-Cookie",
+     "aliases": [
+      "set cookie"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WWW-Authenticate",
+     "aliases": [
+      "www authenticate"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Proxy-Authorization",
+     "aliases": [
+      "proxy authorization"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Proxy-Authenticate",
+     "aliases": [
+      "proxy authenticate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Authentication-Info",
+     "aliases": [
+      "authentication info"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Proxy-Authentication-Info",
+     "aliases": [
+      "proxy authentication info"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Set-Cookie2",
+     "aliases": [
+      "set cookie2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cookie2",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Clear-Site-Data",
+     "aliases": [
+      "clear site data"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DPoP",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hypertext Transfer Protocol headers",
+     "path": "",
+     "why": "Wikipedia header category"
+    }
+   ]
+  },
+  {
+   "name": "Caching and conditionals",
+   "answers": [
+    {
+     "name": "Cache-Control",
+     "aliases": [
+      "cache control"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ETag",
+     "aliases": [
+      "entity tag",
+      "e-tag"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Expires",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Last-Modified",
+     "aliases": [
+      "last modified"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "If-None-Match",
+     "aliases": [
+      "if none match"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "If-Modified-Since",
+     "aliases": [
+      "if modified since"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Vary",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Age",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Pragma",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "If-Match",
+     "aliases": [
+      "if match"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "If-Unmodified-Since",
+     "aliases": [
+      "if unmodified since"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Warning",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Cache-Status",
+     "aliases": [
+      "cache status"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CDN-Cache-Control",
+     "aliases": [
+      "cdn cache control"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Surrogate-Control",
+     "aliases": [
+      "surrogate control"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vary-Cookie",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/http-fields.xhtml",
+     "path": "",
+     "why": "IANA HTTP field name registry"
+    }
+   ]
+  },
+  {
+   "name": "Redirects and responses",
+   "answers": [
+    {
+     "name": "Location",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Server",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Allow",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Retry-After",
+     "aliases": [
+      "retry after"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Link",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Server-Timing",
+     "aliases": [
+      "server timing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Refresh",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SourceMap",
+     "aliases": [
+      "source map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Accept-Patch",
+     "aliases": [
+      "accept patch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Accept-Post",
+     "aliases": [
+      "accept post"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Timing-Allow-Origin",
+     "aliases": [
+      "timing allow origin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Content-Security-Policy-Report-Only",
+     "aliases": [
+      "csp report only"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Last-Event-ID",
+     "aliases": [
+      "last event id"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hypertext Transfer Protocol headers",
+     "path": "",
+     "why": "Wikipedia header category"
+    }
+   ]
+  },
+  {
+   "name": "CORS and fetch metadata",
+   "answers": [
+    {
+     "name": "Access-Control-Allow-Origin",
+     "aliases": [
+      "cors header",
+      "access control allow origin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Access-Control-Allow-Methods",
+     "aliases": [
+      "access control allow methods"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Access-Control-Allow-Headers",
+     "aliases": [
+      "access control allow headers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Access-Control-Allow-Credentials",
+     "aliases": [
+      "access control allow credentials"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sec-Fetch-Site",
+     "aliases": [
+      "sec fetch site"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Access-Control-Max-Age",
+     "aliases": [
+      "access control max age"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Access-Control-Expose-Headers",
+     "aliases": [
+      "access control expose headers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Access-Control-Request-Method",
+     "aliases": [
+      "access control request method"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Access-Control-Request-Headers",
+     "aliases": [
+      "access control request headers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sec-Fetch-Mode",
+     "aliases": [
+      "sec fetch mode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sec-Fetch-Dest",
+     "aliases": [
+      "sec fetch dest"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sec-Fetch-User",
+     "aliases": [
+      "sec fetch user"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Access-Control-Allow-Private-Network",
+     "aliases": [
+      "access control allow private network"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/http-fields.xhtml",
+     "path": "",
+     "why": "IANA HTTP field name registry"
+    }
+   ]
+  },
+  {
+   "name": "Security policy headers",
+   "answers": [
+    {
+     "name": "Content-Security-Policy",
+     "aliases": [
+      "CSP",
+      "content security policy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Strict-Transport-Security",
+     "aliases": [
+      "HSTS",
+      "strict transport security"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "X-Frame-Options",
+     "aliases": [
+      "x frame options"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "X-Content-Type-Options",
+     "aliases": [
+      "x content type options"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Permissions-Policy",
+     "aliases": [
+      "permissions policy",
+      "feature-policy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Referrer-Policy",
+     "aliases": [
+      "referrer policy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "X-XSS-Protection",
+     "aliases": [
+      "x xss protection"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cross-Origin-Opener-Policy",
+     "aliases": [
+      "COOP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cross-Origin-Embedder-Policy",
+     "aliases": [
+      "COEP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cross-Origin-Resource-Policy",
+     "aliases": [
+      "CORP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Public-Key-Pins",
+     "aliases": [
+      "HPKP",
+      "public key pins"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Expect-CT",
+     "aliases": [
+      "expect ct"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NEL",
+     "aliases": [
+      "network error logging"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Report-To",
+     "aliases": [
+      "report to"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "X-DNS-Prefetch-Control",
+     "aliases": [
+      "x dns prefetch control"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "X-Permitted-Cross-Domain-Policies",
+     "aliases": [
+      "x permitted cross domain policies"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hypertext Transfer Protocol headers",
+     "path": "",
+     "why": "Wikipedia header category"
+    }
+   ]
+  },
+  {
+   "name": "Proxy and forwarding headers",
+   "answers": [
+    {
+     "name": "X-Forwarded-For",
+     "aliases": [
+      "XFF",
+      "x forwarded for"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Forwarded",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "X-Forwarded-Proto",
+     "aliases": [
+      "x forwarded proto"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "X-Forwarded-Host",
+     "aliases": [
+      "x forwarded host"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Max-Forwards",
+     "aliases": [
+      "max forwards"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Via",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Proxy-Status",
+     "aliases": [
+      "proxy status"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Proxy-Authenticate",
+     "aliases": [
+      "proxy authenticate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Proxy-Authorization",
+     "aliases": [
+      "proxy authorization"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_HTTP_header_fields",
+     "path": "",
+     "why": "Wikipedia field tables"
+    }
+   ]
+  },
+  {
+   "name": "Connection, range and protocol negotiation",
+   "answers": [
+    {
+     "name": "Connection",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Keep-Alive",
+     "aliases": [
+      "keep alive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Range",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Content-Range",
+     "aliases": [
+      "content range"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Accept-Ranges",
+     "aliases": [
+      "accept ranges"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Upgrade",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Expect",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Upgrade-Insecure-Requests",
+     "aliases": [
+      "upgrade insecure requests"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "If-Range",
+     "aliases": [
+      "if range"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alt-Svc",
+     "aliases": [
+      "alt svc",
+      "alternative services"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TE",
+     "aliases": [
+      "transfer-encoding request"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Early-Data",
+     "aliases": [
+      "early data"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTTP2-Settings",
+     "aliases": [
+      "http2 settings"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sec-WebSocket-Key",
+     "aliases": [
+      "sec websocket key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sec-WebSocket-Accept",
+     "aliases": [
+      "sec websocket accept"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Accept-CH",
+     "aliases": [
+      "accept ch",
+      "client hints"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/http/reference/headers",
+     "why": "MDN header pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.iana.org/assignments/http-fields/http-fields.xhtml",
+     "path": "",
+     "why": "IANA HTTP field name registry"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

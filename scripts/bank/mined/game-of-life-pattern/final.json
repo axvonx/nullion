@@ -1,0 +1,116 @@
+{
+ "game-of-life-pattern": [
+  {
+   "name": "block",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "beehive",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "loaf",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "boat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tub",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "blinker",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "toad",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "beacon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pulsar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pentadecathlon",
+   "aliases": [],
+   "judge": "leak",
+   "pin": "bitflip"
+  },
+  {
+   "name": "glider",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "lightweight spaceship",
+   "aliases": [
+    "LWSS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "middleweight spaceship",
+   "aliases": [
+    "MWSS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "heavyweight spaceship",
+   "aliases": [
+    "HWSS"
+   ],
+   "judge": "leak"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "lightweight spaceship",
+    "b": "middleweight spaceship",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "lightweight spaceship",
+    "b": "heavyweight spaceship",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "middleweight spaceship",
+    "b": "heavyweight spaceship",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "game-of-life-pattern": [
+   "Game of Life",
+   "Conway's Life",
+   "Conway",
+   "cellular automaton"
+  ]
+ }
+}

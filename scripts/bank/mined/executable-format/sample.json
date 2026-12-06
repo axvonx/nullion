@@ -1,0 +1,163 @@
+[
+ {
+  "name": ".dex",
+  "aliases": [
+   "Dalvik Executable",
+   "dex"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PIF",
+  "aliases": [
+   "Program information file"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PE",
+  "aliases": [
+   "Portable Executable",
+   "PE32",
+   "PE32+",
+   ".exe",
+   ".dll",
+   "exe file",
+   "executable file",
+   "dynamic link library"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "VMS image",
+  "aliases": [
+   "OpenVMS image"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NE",
+  "aliases": [
+   "New Executable"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "a.out",
+  "aliases": [
+   "assembler output",
+   ".out"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "FlexOS 286",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ELF",
+  "aliases": [
+   "Executable and Linkable Format",
+   "elf binary",
+   ".so",
+   "shared object",
+   "shared library",
+   "so file"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "OS/360 Object File Format",
+  "aliases": [
+   "OS/360",
+   "OS/360 load module"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hunk",
+  "aliases": [
+   "Amiga Hunk"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GEMDOS PRG",
+  "aliases": [
+   "Atari TOS PRG",
+   "TOS PRG"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NetWare Loadable Module",
+  "aliases": [
+   "NLM"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SOM",
+  "aliases": [
+   "HP SOM"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "bFLT",
+  "aliases": [
+   "FLAT",
+   "flat binary",
+   "binary flat format"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MZ",
+  "aliases": [
+   "DOS MZ executable",
+   "MZ (DOS)",
+   "DOS EXE"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "XCOFF",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mach-O",
+  "aliases": [
+   ".dylib",
+   "Mach object",
+   "Mach-O binary"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "WebAssembly",
+  "aliases": [
+   ".wasm",
+   "wasm",
+   "WebAssembly binary"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Universal binary",
+  "aliases": [
+   "universal binaries",
+   "Universal Mach-O",
+   "universal executable",
+   "Apple universal binary"
+  ],
+  "tier": "Memory leak"
+ }
+]

@@ -1,0 +1,300 @@
+[
+ {
+  "name": "edlin",
+  "a": {
+   "name": "edlin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Edlin (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": {
+   "name": "edlin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edlin (Wikipedia Category:Windows commands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "deltree",
+  "a": {
+   "name": "deltree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DELTREE (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": {
+   "name": "deltree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DELTREE (Wikipedia Category:Windows commands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "command.com",
+  "a": {
+   "name": "command.com",
+   "aliases": [
+    "command"
+   ],
+   "judge": "leak",
+   "evidence": "nslookup-exit-command (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "at",
+  "a": {
+   "name": "at",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "at (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "adprep",
+  "a": {
+   "name": "adprep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "adprep (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chglogon",
+  "a": {
+   "name": "chglogon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chglogon (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chgport",
+  "a": {
+   "name": "chgport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chgport (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "chgusr",
+  "a": {
+   "name": "chgusr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "chgusr (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cleanmgr",
+  "a": {
+   "name": "cleanmgr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "irftp",
+  "a": {
+   "name": "irftp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "irftp (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "jetpack",
+  "a": {
+   "name": "jetpack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jetpack (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ntcmdprompt",
+  "a": {
+   "name": "ntcmdprompt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ntcmdprompt (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "repair-bde",
+  "a": {
+   "name": "repair-bde",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "repair-bde (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "shadow",
+  "a": {
+   "name": "shadow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "shadow (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dbgprint",
+  "a": {
+   "name": "dbgprint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dbgprint (reactos/reactos/base/applications/cmdutils (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dpath",
+  "a": {
+   "name": "dpath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dpath (Wikipedia Category:Windows commands (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "diantz",
+  "a": null,
+  "b": {
+   "name": "diantz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "diantz (MicrosoftDocs/windowsserverdocs/WindowsServerDocs/administration/windows-commands (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "kill",
+  "a": null,
+  "b": {
+   "name": "kill",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kill (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "sleep",
+  "a": null,
+  "b": {
+   "name": "sleep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sleep (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "tee",
+  "a": null,
+  "b": {
+   "name": "tee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tee (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "uptime",
+  "a": null,
+  "b": {
+   "name": "uptime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uptime (Wikipedia Category:Windows commands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dblspace",
+  "a": null,
+  "b": {
+   "name": "dblspace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DBLSPACE (Wikipedia page: List of DOS commands (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "intersvr",
+  "a": null,
+  "b": {
+   "name": "intersvr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INTERSVR and INTERLNK (Wikipedia page: List of DOS commands (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "power",
+  "a": null,
+  "b": {
+   "name": "power",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PowerShell (Wikipedia Category:Windows commands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dosshell",
+  "a": null,
+  "b": {
+   "name": "dosshell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dosksize",
+  "a": null,
+  "b": {
+   "name": "dosksize",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

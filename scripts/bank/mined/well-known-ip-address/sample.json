@@ -1,0 +1,122 @@
+[
+ {
+  "name": "208.67.220.220",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "224.0.0.9",
+  "aliases": [
+   "RIPv2 multicast"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "100.64.0.0/10",
+  "aliases": [
+   "100.64.0.0"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "224.0.0.253",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "2606:4700:4700::1111",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "224.0.0.102",
+  "aliases": [
+   "HSRPv2 multicast"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "172.16.0.0/12",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "224.0.1.39",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "224.0.1.22",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "2620:fe::fe",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "3fff::/20",
+  "aliases": [
+   "3fff::"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "224.0.0.2",
+  "aliases": [
+   "all routers multicast"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ff00::/8",
+  "aliases": [
+   "ff00::"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "224.0.1.1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "224.0.0.251",
+  "aliases": [
+   "mDNS multicast"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "224.0.0.252",
+  "aliases": [
+   "LLMNR multicast"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "224.0.1.35",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "224.0.1.40",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "192.168.1.1",
+  "aliases": [
+   "192.168.001.001"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "1.1.1.1",
+  "aliases": [
+   "1.1.1.1 cloudflare dns"
+  ],
+  "tier": "Off-by-one"
+ }
+]

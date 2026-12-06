@@ -1,0 +1,5798 @@
+{
+ "php-function": [
+  {
+   "name": "addcslashes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "addcslashes (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "addslashes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "addslashes (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "bin2hex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bin2hex (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "chop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "chop (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "chr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "chr (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "chunk_split",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "chunk-split (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "convert_cyr_string",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "convert-cyr-string (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "convert_uudecode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "convert-uudecode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "convert_uuencode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "convert-uuencode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "count_chars",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "count-chars (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "crc32",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "crc32 (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "crypt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "crypt (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "explode",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "explode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "fprintf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fprintf (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "get_html_translation_table",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-html-translation-table (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "hebrev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hebrev (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "hebrevc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hebrevc (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "hex2bin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hex2bin (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "html_entity_decode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "html-entity-decode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "htmlentities",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "htmlentities (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "htmlspecialchars",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "htmlspecialchars (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "htmlspecialchars_decode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "htmlspecialchars-decode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "implode",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "implode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "join",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "join (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "lcfirst",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lcfirst (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "levenshtein",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "levenshtein (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "localeconv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "localeconv (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "ltrim",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ltrim (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "md5",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "md5 (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "md5_file",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "md5-file (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "metaphone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "metaphone (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "money_format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "money-format (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "nl_langinfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nl-langinfo (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "nl2br",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "nl2br (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "number_format",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "number-format (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "ord",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ord (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "parse_str",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "parse-str (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "printf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "printf (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "quoted_printable_decode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "quoted-printable-decode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "quoted_printable_encode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "quoted-printable-encode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "quotemeta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "quotemeta (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "rtrim",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rtrim (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "setlocale",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "setlocale (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "sha1",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sha1 (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "sha1_file",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sha1-file (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "similar_text",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "similar-text (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "soundex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "soundex (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "sprintf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sprintf (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "sscanf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sscanf (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_contains",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "str-contains (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_decrement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "str-decrement (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_ends_with",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "str-ends-with (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_getcsv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "str-getcsv (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_increment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "str-increment (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_ireplace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "str-ireplace (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_pad",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "str-pad (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_repeat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "str-repeat (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_replace",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "str-replace (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_rot13",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "str-rot13 (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_shuffle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "str-shuffle (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_split",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "str-split (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_starts_with",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "str-starts-with (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "str_word_count",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "str-word-count (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strcasecmp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strcasecmp (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strchr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strchr (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strcmp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strcmp (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strcoll",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strcoll (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strcspn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strcspn (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strip_tags",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strip-tags (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "stripcslashes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stripcslashes (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "stripos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "stripos (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "stripslashes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "stripslashes (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "stristr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "stristr (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strlen",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "strlen (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strnatcasecmp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strnatcasecmp (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strnatcmp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strnatcmp (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strncasecmp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strncasecmp (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strncmp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strncmp (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strpbrk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strpbrk (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strpos",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "strpos (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strrchr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strrchr (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strrev",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strrev (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strripos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strripos (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strrpos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strrpos (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strspn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strspn (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strstr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strstr (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strtok",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strtok (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strtolower",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strtolower (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strtoupper",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strtoupper (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "strtr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strtr (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "substr",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "substr (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "substr_compare",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "substr-compare (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "substr_count",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "substr-count (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "substr_replace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "substr-replace (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "trim",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "trim (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "ucfirst",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ucfirst (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "ucwords",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ucwords (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "utf8_decode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "utf8-decode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "utf8_encode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "utf8-encode (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "vfprintf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vfprintf (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "vprintf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vprintf (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "vsprintf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vsprintf (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "wordwrap",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "wordwrap (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "array_all",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-all (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_any",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-any (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_change_key_case",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-change-key-case (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_chunk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-chunk (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_column",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-column (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_combine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-combine (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_count_values",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-count-values (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_diff",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-diff (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_diff_assoc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-diff-assoc (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_diff_key",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-diff-key (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_diff_uassoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "array-diff-uassoc (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_diff_ukey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "array-diff-ukey (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_fill",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-fill (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_fill_keys",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-fill-keys (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_filter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-filter (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_find",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-find (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_find_key",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-find-key (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_first",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-first (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_flip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-flip (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_intersect",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-intersect (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_intersect_assoc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-intersect-assoc (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_intersect_key",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-intersect-key (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_intersect_uassoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "array-intersect-uassoc (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_intersect_ukey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "array-intersect-ukey (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_is_list",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-is-list (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_key_exists",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-key-exists (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_key_first",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-key-first (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_key_last",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-key-last (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_keys",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-keys (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_last",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-last (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_map",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-map (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_merge",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-merge (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_merge_recursive",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-merge-recursive (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_multisort",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-multisort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_pad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-pad (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_pop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-pop (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_product",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-product (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_push",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-push (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_rand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-rand (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_reduce",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-reduce (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_replace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-replace (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_replace_recursive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-replace-recursive (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_reverse",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-reverse (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_search",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-search (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_shift",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-shift (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_slice",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-slice (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_splice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-splice (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_sum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-sum (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_udiff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-udiff (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_udiff_assoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "array-udiff-assoc (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_udiff_uassoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "array-udiff-uassoc (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_uintersect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-uintersect (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_uintersect_assoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "array-uintersect-assoc (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_uintersect_uassoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "array-uintersect-uassoc (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_unique",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-unique (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_unshift",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-unshift (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_values",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array-values (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_walk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-walk (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "array_walk_recursive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-walk-recursive (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "arsort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "arsort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "asort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "asort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "compact",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "compact (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "count",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "count-chars (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "current",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "current (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "each",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "each (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "end",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "end (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "extract",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "extract (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "in_array",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "in-array (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "key",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "array-change-key-case (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "key_exists",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "array-key-exists (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "krsort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "krsort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "ksort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ksort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "natcasesort",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "natcasesort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "natsort",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "natsort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "next",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "next (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "pos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pos (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "prev",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "prev (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "range",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "range (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "reset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "reset (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "rsort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rsort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "shuffle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "str-shuffle (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "sizeof",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sizeof (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "sort",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "sort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "uasort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "uasort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "uksort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "uksort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "usort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "usort (php/doc-en/reference/array/functions (file names))"
+  },
+  {
+   "name": "abs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "abs (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "acos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "acos (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "acosh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "acosh (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "asin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "asin (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "asinh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "asinh (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "atan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "atan (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "atan2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "atan2 (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "atanh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "atanh (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "base_convert",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "base-convert (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "bindec",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bindec (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "ceil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ceil (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "clamp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "clamp (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "cos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cos (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "cosh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cosh (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "decbin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "decbin (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "dechex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dechex (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "decoct",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "decoct (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "deg2rad",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "deg2rad (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "exp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "exp (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "expm1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "expm1 (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "fdiv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fdiv (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "floor",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "floor (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "fmod",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fmod (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "fpow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fpow (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "hexdec",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hexdec (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "hypot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "hypot (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "intdiv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "intdiv (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "is_finite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-finite (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "is_infinite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-infinite (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "is_nan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-nan (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "log",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "log (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "log10",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "log10 (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "log1p",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "log1p (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "max",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "max (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "min",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "min (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "octdec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "octdec (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "pi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pi (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "pow",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "pow (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "rad2deg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rad2deg (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "round",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "round (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "sin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sin (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "sinh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sinh (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "sqrt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sqrt (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "tan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tan (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "tanh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tanh (php/doc-en/reference/math/functions (file names))"
+  },
+  {
+   "name": "basename",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "basename (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "chgrp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "chgrp (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "chmod",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "chmod (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "chown",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "chown (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "clearstatcache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "clearstatcache (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "copy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "copy (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "dirname",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dirname (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "disk_free_space",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "disk-free-space (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "disk_total_space",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "disk-total-space (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "diskfreespace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "diskfreespace (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fclose",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fclose (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fdatasync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fdatasync (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "feof",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "feof (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fflush",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fflush (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fgetc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fgetc (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fgetcsv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fgetcsv (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fgets",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fgets (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fgetss",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fgetss (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "file",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "md5-file (php/doc-en/reference/strings/functions (file names))"
+  },
+  {
+   "name": "file_exists",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "file-exists (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "file_get_contents",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "file-get-contents (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "file_put_contents",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "file-put-contents (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fileatime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fileatime (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "filectime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "filectime (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "filegroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "filegroup (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fileinode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fileinode (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "filemtime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "filemtime (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fileowner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fileowner (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fileperms",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fileperms (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "filesize",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "filesize (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "filetype",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "filetype (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "flock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "flock (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fnmatch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fnmatch (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fopen",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fopen (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fpassthru",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fpassthru (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fputcsv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fputcsv (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fputs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fputs (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fread",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fread (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fscanf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fscanf (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fseek",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fseek (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fstat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fstat (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fsync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fsync (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "ftell",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ftell (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "ftruncate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ftruncate (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "fwrite",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fwrite (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "glob",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "glob (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "is_dir",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "is-dir (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "is_executable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-executable (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "is_file",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "is-file (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "is_link",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-link (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "is_readable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-readable (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "is_uploaded_file",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-uploaded-file (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "is_writable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-writable (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "is_writeable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-writeable (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "lchgrp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lchgrp (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "lchown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lchown (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "link",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-link (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "linkinfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "linkinfo (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "lstat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lstat (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "mkdir",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mkdir (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "move_uploaded_file",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "move-uploaded-file (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "parse_ini_file",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "parse-ini-file (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "parse_ini_string",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "parse-ini-string (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "pathinfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pathinfo (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "pclose",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pclose (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "popen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "popen (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "readfile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "readfile (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "readlink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "readlink (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "realpath",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "realpath (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "realpath_cache_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "realpath-cache-get (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "realpath_cache_size",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "realpath-cache-size (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "rename",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rename (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "rewind",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rewind (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "rmdir",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rmdir (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "set_file_buffer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "set-file-buffer (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "stat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "stat (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "symlink",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "symlink (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "tempnam",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tempnam (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "tmpfile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tmpfile (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "touch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "touch (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "umask",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "umask (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "unlink",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unlink (php/doc-en/reference/filesystem/functions (file names))"
+  },
+  {
+   "name": "checkdate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "checkdate (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "date (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_add",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-add (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_create",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "date-create (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_create_from_format",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-create-from-format (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_create_immutable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-create-immutable (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_create_immutable_from_format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-create-immutable-from-format (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_date_set",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-date-set (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_default_timezone_get",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "date-default-timezone-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_default_timezone_set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "date-default-timezone-set (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_diff",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "date-diff (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_format",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "date-format (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_get_last_errors",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-get-last-errors (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_interval_create_from_date_string",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-interval-create-from-date-string (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_interval_format",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-interval-format (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_isodate_set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-isodate-set (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_modify",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-modify (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_offset_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-offset-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_parse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-parse (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_parse_from_format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-parse-from-format (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_sub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-sub (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_sun_info",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-sun-info (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_sunrise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-sunrise (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_sunset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-sunset (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_time_set",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-time-set (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_timestamp_get",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-timestamp-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_timestamp_set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "date-timestamp-set (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_timezone_get",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-timezone-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "date_timezone_set",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "date-timezone-set (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "getdate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "getdate (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "gettimeofday",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gettimeofday (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "gmdate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gmdate (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "gmmktime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmmktime (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "gmstrftime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmstrftime (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "idate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "idate (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "localtime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "localtime (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "microtime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "microtime (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "mktime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mktime (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "strftime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strftime (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "strptime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "strptime (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "strtotime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strtotime (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "date-time-set (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_abbreviations_list",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timezone-abbreviations-list (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_identifiers_list",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "timezone-identifiers-list (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_location_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timezone-location-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_name_from_abbr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timezone-name-from-abbr (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_name_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timezone-name-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_offset_get",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "timezone-offset-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_open",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "timezone-open (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_transitions_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timezone-transitions-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "timezone_version_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timezone-version-get (php/doc-en/reference/datetime/functions (file names))"
+  },
+  {
+   "name": "boolval",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "boolval (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "debug_zval_dump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "debug-zval-dump (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "doubleval",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "doubleval (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "floatval",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "floatval (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "get_debug_type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-debug-type (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "get_defined_vars",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-defined-vars (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "get_resource_id",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-resource-id (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "get_resource_type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-resource-type (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "gettype",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gettype (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "intval",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "intval (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_array",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "is-array (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_bool",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-bool (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_callable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-callable (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_countable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-countable (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_double",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-double (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_float",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-float (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_int",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "is-int (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_integer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-integer (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_iterable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-iterable (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_long",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-long (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_null",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "is-null (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_numeric",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "is-numeric (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_object",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-object (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_real",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "is-real (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_resource",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "is-resource (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_scalar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-scalar (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "is_string",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "is-string (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "print_r",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "print-r (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "serialize",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "serialize (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "settype",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "settype (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "strval",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strval (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "unserialize",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unserialize (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "var_dump",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "var-dump (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "var_export",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "var-export (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "call_user_func",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "call-user-func (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "call_user_func_array",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "call-user-func-array (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "create_function",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "create-function (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "forward_static_call",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "forward-static-call (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "forward_static_call_array",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "forward-static-call-array (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "func_get_arg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "func-get-arg (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "func_get_args",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "func-get-args (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "func_num_args",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "func-num-args (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "function_exists",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "function-exists (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "get_defined_functions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-defined-functions (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "register_shutdown_function",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "register-shutdown-function (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "register_tick_function",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "register-tick-function (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "unregister_tick_function",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unregister-tick-function (php/doc-en/reference/funchand/functions (file names))"
+  },
+  {
+   "name": "mb_check_encoding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-check-encoding (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_chr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-chr (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_convert_case",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-convert-case (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_convert_encoding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-convert-encoding (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_convert_kana",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-convert-kana (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_convert_variables",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-convert-variables (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_decode_mimeheader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-decode-mimeheader (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_decode_numericentity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-decode-numericentity (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_detect_encoding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-detect-encoding (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_detect_order",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-detect-order (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_encode_mimeheader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-encode-mimeheader (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_encode_numericentity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-encode-numericentity (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_encoding_aliases",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-encoding-aliases (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_match",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-match (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_replace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-replace (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_replace_callback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-replace-callback (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-search (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_search_getpos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-search-getpos (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_search_getregs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-search-getregs (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_search_init",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-search-init (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_search_pos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-search-pos (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_search_regs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-search-regs (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ereg_search_setpos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-ereg-search-setpos (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_eregi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-eregi (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_eregi_replace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-eregi-replace (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_get_info",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-get-info (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_http_input",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-http-input (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_http_output",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-http-output (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_internal_encoding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-internal-encoding (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_language",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-language (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_lcfirst",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-lcfirst (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_list_encodings",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-list-encodings (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ltrim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-ltrim (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ord",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-ord (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_output_handler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-output-handler (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_parse_str",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-parse-str (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_preferred_mime_name",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-preferred-mime-name (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_regex_encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-regex-encoding (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_regex_set_options",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-regex-set-options (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_rtrim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-rtrim (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_scrub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-scrub (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_send_mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-send-mail (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_split",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-split (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_str_pad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-str-pad (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_str_split",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-str-split (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strcut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-strcut (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strimwidth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-strimwidth (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_stripos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-stripos (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_stristr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-stristr (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strlen",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mb-strlen (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strpos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-strpos (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strrchr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-strrchr (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strrichr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-strrichr (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strripos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-strripos (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strrpos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-strrpos (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strstr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-strstr (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strtolower",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-strtolower (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strtoupper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-strtoupper (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_strwidth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-strwidth (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_substitute_character",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mb-substitute-character (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_substr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "mb-substr (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_substr_count",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-substr-count (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_trim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-trim (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "mb_ucfirst",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mb-ucfirst (php/doc-en/reference/mbstring/functions (file names))"
+  },
+  {
+   "name": "preg_filter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "preg-filter (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_grep",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "preg-grep (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_last_error",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "preg-last-error (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_last_error_msg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "preg-last-error-msg (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_match",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "preg-match (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_match_all",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "preg-match-all (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_quote",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "preg-quote (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_replace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "preg-replace (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_replace_callback",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "preg-replace-callback (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_replace_callback_array",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "preg-replace-callback-array (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "preg_split",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "preg-split (php/doc-en/reference/pcre/functions (file names))"
+  },
+  {
+   "name": "curl_close",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "curl-close (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_copy_handle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-copy-handle (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_errno",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-errno (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_error",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "curl-error (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_escape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-escape (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_exec",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "curl-exec (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_getinfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "curl-getinfo (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_init",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "curl-init (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_add_handle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-multi-add-handle (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_close",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-multi-close (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_errno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-multi-errno (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_exec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-multi-exec (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_get_handles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-multi-get-handles (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_getcontent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-multi-getcontent (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_info_read",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-multi-info-read (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_init",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-multi-init (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_remove_handle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-multi-remove-handle (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_select",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-multi-select (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_setopt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-multi-setopt (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_multi_strerror",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-multi-strerror (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_pause",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-pause (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_reset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-reset (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_setopt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "curl-setopt (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_setopt_array",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "curl-setopt-array (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_share_close",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-share-close (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_share_errno",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-share-errno (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_share_init",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-share-init (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_share_init_persistent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-share-init-persistent (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_share_setopt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-share-setopt (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_share_strerror",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-share-strerror (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_strerror",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-strerror (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_unescape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-unescape (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_upkeep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "curl-upkeep (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "curl_version",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "curl-version (php/doc-en/reference/curl/functions (file names))"
+  },
+  {
+   "name": "gd_info",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gd-info (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "getimagesize",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "getimagesize (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "getimagesizefromstring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "getimagesizefromstring (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "image_type_to_extension",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "image-type-to-extension (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "image_type_to_mime_type",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "image-type-to-mime-type (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "image2wbmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "image2wbmp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageaffine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageaffine (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageaffinematrixconcat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageaffinematrixconcat (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageaffinematrixget",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageaffinematrixget (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagealphablending",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagealphablending (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageantialias",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imageantialias (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagearc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagearc (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageavif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageavif (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagebmp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagebmp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagechar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagechar (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecharup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecharup (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorallocate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagecolorallocate (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorallocatealpha",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecolorallocatealpha (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecolorat (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorclosest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecolorclosest (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorclosestalpha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolorclosestalpha (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorclosesthwb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolorclosesthwb (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolordeallocate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecolordeallocate (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorexact",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolorexact (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorexactalpha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolorexactalpha (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolormatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolormatch (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorresolve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolorresolve (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorresolvealpha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolorresolvealpha (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolorset (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorsforindex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecolorsforindex (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolorstotal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecolorstotal (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecolortransparent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecolortransparent (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageconvolution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageconvolution (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecopy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecopy (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecopymerge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecopymerge (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecopymergegray",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecopymergegray (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecopyresampled",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagecopyresampled (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecopyresized",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecopyresized (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagecreate (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromavif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecreatefromavif (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefrombmp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecreatefrombmp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromgd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecreatefromgd (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromgd2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecreatefromgd2 (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromgd2part",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecreatefromgd2part (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromgif",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagecreatefromgif (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromjpeg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagecreatefromjpeg (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefrompng",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagecreatefrompng (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromstring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecreatefromstring (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromtga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecreatefromtga (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromwbmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecreatefromwbmp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromwebp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecreatefromwebp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromxbm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecreatefromxbm (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatefromxpm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecreatefromxpm (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecreatetruecolor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagecreatetruecolor (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecrop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagecrop (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagecropauto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagecropauto (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagedashedline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagedashedline (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagedestroy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagedestroy (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageellipse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imageellipse (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagefill (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefilledarc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagefilledarc (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefilledellipse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagefilledellipse (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefilledpolygon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagefilledpolygon (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefilledrectangle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagefilledrectangle (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefilltoborder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagefilltoborder (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefilter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagefilter (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageflip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imageflip (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefontheight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagefontheight (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefontwidth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagefontwidth (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageftbbox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageftbbox (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagefttext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagefttext (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagegammacorrect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagegammacorrect (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagegd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagegd (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagegd2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagegd2 (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagegetclip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagegetclip (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagegetinterpolation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagegetinterpolation (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagegif",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagegif (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagegrabscreen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagegrabscreen (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagegrabwindow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagegrabwindow (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageinterlace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageinterlace (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageistruecolor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageistruecolor (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagejpeg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagejpeg (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagelayereffect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagelayereffect (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imageline (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageloadfont",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageloadfont (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageopenpolygon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageopenpolygon (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagepalettecopy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagepalettecopy (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagepalettetotruecolor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagepalettetotruecolor (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagepng",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "imagepng (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagepolygon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagepolygon (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagerectangle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagerectangle (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imageresolution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imageresolution (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagerotate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagerotate (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesavealpha",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagesavealpha (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagescale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagescale (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesetbrush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagesetbrush (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesetclip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagesetclip (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesetinterpolation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagesetinterpolation (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesetpixel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagesetpixel (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesetstyle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagesetstyle (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesetthickness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagesetthickness (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesettile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagesettile (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagestring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagestring (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagestringup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagestringup (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagesx (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagesy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagesy (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagetruecolortopalette",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagetruecolortopalette (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagettfbbox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagettfbbox (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagettftext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagettftext (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagetypes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagetypes (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagewbmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagewbmp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagewebp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "imagewebp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "imagexbm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "imagexbm (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "iptcembed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iptcembed (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "iptcparse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iptcparse (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "jpeg2wbmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jpeg2wbmp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "png2wbmp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "png2wbmp (php/doc-en/reference/image/functions (file names))"
+  },
+  {
+   "name": "ctype_alnum",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ctype-alnum (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_alpha",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ctype-alpha (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_cntrl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ctype-cntrl (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_digit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ctype-digit (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_graph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ctype-graph (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_lower",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ctype-lower (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_print",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ctype-print (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_punct",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ctype-punct (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_space",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ctype-space (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_upper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ctype-upper (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "ctype_xdigit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ctype-xdigit (php/doc-en/reference/ctype/functions (file names))"
+  },
+  {
+   "name": "base64_decode",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "base64-decode (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "base64_encode",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "base64-encode (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "get_headers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-headers (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "get_meta_tags",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-meta-tags (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "http_build_query",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "http-build-query (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "parse_url",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "parse-url (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "rawurldecode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rawurldecode (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "rawurlencode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rawurlencode (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "urldecode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "urldecode (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "urlencode",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "urlencode (php/doc-en/reference/url/functions (file names))"
+  },
+  {
+   "name": "bcadd",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bcadd (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcceil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcceil (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bccomp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bccomp (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcdiv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bcdiv (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcdivmod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcdivmod (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcfloor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcfloor (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcmod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bcmod (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcmul",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bcmul (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcpow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bcpow (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcpowmod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bcpowmod (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bcround (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcscale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bcscale (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcsqrt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bcsqrt (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "bcsub",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bcsub (php/doc-en/reference/bc/functions (file names))"
+  },
+  {
+   "name": "gmp_abs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-abs (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_add",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-add (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_and",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-and (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_binomial",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-binomial (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_clrbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-clrbit (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_cmp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-cmp (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-com (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_div",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-div (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_div_q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-div-q (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_div_qr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-div-qr (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_div_r",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-div-r (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_divexact",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-divexact (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_export",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-export (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_fact",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-fact (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_gcd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-gcd (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_gcdext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-gcdext (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_hamdist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-hamdist (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_import",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-import (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_init",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-init (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_intval",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-intval (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_invert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-invert (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_jacobi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-jacobi (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_kronecker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-kronecker (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_lcm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-lcm (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_legendre",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-legendre (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_mod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-mod (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_mul",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-mul (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_neg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-neg (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_nextprime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-nextprime (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_or",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-or (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_perfect_power",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-perfect-power (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_perfect_square",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-perfect-square (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_popcount",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-popcount (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_pow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-pow (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_powm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-powm (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_prob_prime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-prob-prime (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_random",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-random (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_random_bits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-random-bits (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_random_range",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-random-range (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_random_seed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-random-seed (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_root",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-root (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_rootrem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-rootrem (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_scan0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-scan0 (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_scan1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-scan1 (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_setbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-setbit (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_sign",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-sign (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_sqrt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-sqrt (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_sqrtrem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-sqrtrem (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_strval",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-strval (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_sub",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gmp-sub (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_testbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-testbit (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "gmp_xor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gmp-xor (php/doc-en/reference/gmp/functions (file names))"
+  },
+  {
+   "name": "checkdnsrr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "checkdnsrr (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "closelog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "closelog (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "dns_check_record",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dns-check-record (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "dns_get_mx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dns-get-mx (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "dns_get_record",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dns-get-record (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "fsockopen",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fsockopen (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "gethostbyaddr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gethostbyaddr (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "gethostbyname",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gethostbyname (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "gethostbynamel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gethostbynamel (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "gethostname",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gethostname (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "getmxrr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getmxrr (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "getprotobyname",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getprotobyname (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "getprotobynumber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getprotobynumber (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "getservbyname",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getservbyname (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "getservbyport",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getservbyport (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "header",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "header (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "header_register_callback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "header-register-callback (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "header_remove",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "header-remove (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "headers_list",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "headers-list (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "headers_sent",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "headers-sent (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "http_clear_last_response_headers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "http-clear-last-response-headers (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "http_get_last_response_headers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "http-get-last-response-headers (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "http_response_code",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "http-response-code (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "inet_ntop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "inet-ntop (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "inet_pton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "inet-pton (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "ip2long",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ip2long (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "long2ip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "long2ip (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "net_get_interfaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "net-get-interfaces (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "openlog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "openlog (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "pfsockopen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pfsockopen (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "request_parse_body",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "request-parse-body (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "setcookie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "setcookie (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "setrawcookie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "setrawcookie (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "socket_get_status",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "socket-get-status (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "socket_set_blocking",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "socket-set-blocking (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "socket_set_timeout",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "socket-set-timeout (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "syslog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "syslog (php/doc-en/reference/network/functions (file names))"
+  },
+  {
+   "name": "connection_aborted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "connection-aborted (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "connection_status",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "connection-status (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "constant",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "constant (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "define",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "define (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "defined",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "get-defined-vars (php/doc-en/reference/var/functions (file names))"
+  },
+  {
+   "name": "get_browser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-browser (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "highlight_file",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "highlight-file (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "highlight_string",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "highlight-string (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "hrtime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "hrtime (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "ignore_user_abort",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ignore-user-abort (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "pack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pack (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "php_strip_whitespace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "php-strip-whitespace (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sapi_windows_cp_conv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sapi-windows-cp-conv (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sapi_windows_cp_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sapi-windows-cp-get (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sapi_windows_cp_is_utf8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sapi-windows-cp-is-utf8 (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sapi_windows_cp_set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sapi-windows-cp-set (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sapi_windows_generate_ctrl_event",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sapi-windows-generate-ctrl-event (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sapi_windows_set_ctrl_handler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sapi-windows-set-ctrl-handler (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sapi_windows_vt100_support",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sapi-windows-vt100-support (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "show_source",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "show-source (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sleep",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sleep (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "sys_getloadavg",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sys-getloadavg (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "time_nanosleep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "time-nanosleep (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "time_sleep_until",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "time-sleep-until (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "uniqid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "uniqid (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "unpack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unpack (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "usleep",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "usleep (php/doc-en/reference/misc/functions (file names))"
+  },
+  {
+   "name": "assert",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "assert (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "assert_options",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "assert-options (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "cli_get_process_title",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cli-get-process-title (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "cli_set_process_title",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cli-set-process-title (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "dl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dl (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "extension_loaded",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "extension-loaded (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "gc_collect_cycles",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gc-collect-cycles (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "gc_disable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gc-disable (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "gc_enable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gc-enable (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "gc_enabled",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gc-enabled (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "gc_mem_caches",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gc-mem-caches (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "gc_status",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gc-status (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_cfg_var",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-cfg-var (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_current_user",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-current-user (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_defined_constants",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-defined-constants (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_extension_funcs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-extension-funcs (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_include_path",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-include-path (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_included_files",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-included-files (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_loaded_extensions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-loaded-extensions (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_magic_quotes_gpc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-magic-quotes-gpc (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_magic_quotes_runtime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-magic-quotes-runtime (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_required_files",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-required-files (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "get_resources",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-resources (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "getenv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "getenv (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "getlastmod",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getlastmod (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "getmygid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getmygid (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "getmyinode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getmyinode (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "getmypid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "getmypid (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "getmyuid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "getmyuid (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "getopt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "getopt (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "getrusage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "getrusage (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "ini_alter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ini-alter (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "ini_get",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ini-get (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "ini_get_all",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ini-get-all (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "ini_parse_quantity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ini-parse-quantity (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "ini_restore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ini-restore (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "ini_set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ini-set (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "memory_get_peak_usage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory-get-peak-usage (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "memory_get_usage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory-get-usage (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "memory_reset_peak_usage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory-reset-peak-usage (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "php_ini_loaded_file",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "php-ini-loaded-file (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "php_ini_scanned_files",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "php-ini-scanned-files (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "php_sapi_name",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "php-sapi-name (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "php_uname",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "php-uname (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "phpcredits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "phpcredits (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "phpinfo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "phpinfo (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "phpversion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "phpversion (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "putenv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "putenv (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "restore_include_path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "restore-include-path (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "set_include_path",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "set-include-path (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "set_time_limit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "set-time-limit (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "sys_get_temp_dir",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "sys-get-temp-dir (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "version_compare",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "version-compare (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "zend_thread_id",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zend-thread-id (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "zend_version",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zend-version (php/doc-en/reference/info/functions (file names))"
+  },
+  {
+   "name": "flush",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "flush (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_clean",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ob-clean (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_end_clean",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ob-end-clean (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_end_flush",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ob-end-flush (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_flush",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ob-flush (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_get_clean",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ob-get-clean (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_get_contents",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ob-get-contents (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_get_flush",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ob-get-flush (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_get_length",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ob-get-length (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_get_level",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ob-get-level (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_get_status",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ob-get-status (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_implicit_flush",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ob-implicit-flush (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_list_handlers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ob-list-handlers (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "ob_start",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ob-start (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "output_add_rewrite_var",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "output-add-rewrite-var (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "output_reset_rewrite_vars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "output-reset-rewrite-vars (php/doc-en/reference/outcontrol/functions (file names))"
+  },
+  {
+   "name": "session_abort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-abort (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_cache_expire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-cache-expire (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_cache_limiter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-cache-limiter (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_commit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-commit (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_create_id",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-create-id (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_decode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-decode (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_destroy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "session-destroy (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_encode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-encode (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_gc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-gc (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_get_cookie_params",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-get-cookie-params (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_id",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "session-id (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_module_name",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-module-name (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_name",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-name (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_regenerate_id",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "session-regenerate-id (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_register_shutdown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-register-shutdown (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_reset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "session-reset (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_save_path",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-save-path (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_set_cookie_params",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-set-cookie-params (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_set_save_handler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-set-save-handler (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_start",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "session-start (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_status",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-status (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_unset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-unset (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "session_write_close",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "session-write-close (php/doc-en/reference/session/functions (file names))"
+  },
+  {
+   "name": "stream_bucket_append",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-bucket-append (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_bucket_make_writeable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-bucket-make-writeable (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_bucket_new",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-bucket-new (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_bucket_prepend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-bucket-prepend (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_clear_errors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-clear-errors (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_context_create",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "stream-context-create (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_context_get_default",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-context-get-default (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_context_get_options",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-context-get-options (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_context_get_params",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-context-get-params (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_context_set_default",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-context-set-default (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_context_set_option",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-context-set-option (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_context_set_options",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-context-set-options (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_context_set_params",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-context-set-params (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_copy_to_stream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-copy-to-stream (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_filter_append",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-filter-append (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_filter_prepend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-filter-prepend (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_filter_register",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-filter-register (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_filter_remove",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-filter-remove (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_get_contents",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "stream-get-contents (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_get_filters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-get-filters (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_get_line",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-get-line (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_get_meta_data",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-get-meta-data (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_get_transports",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-get-transports (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_get_wrappers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-get-wrappers (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_is_local",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-is-local (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_isatty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-isatty (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_last_errors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-last-errors (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_register_wrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-register-wrapper (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_resolve_include_path",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-resolve-include-path (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_select",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-select (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_set_blocking",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-set-blocking (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_set_chunk_size",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-set-chunk-size (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_set_read_buffer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-set-read-buffer (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_set_timeout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-set-timeout (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_set_write_buffer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-set-write-buffer (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_accept",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-socket-accept (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_client",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-socket-client (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_enable_crypto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-socket-enable-crypto (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_get_name",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-socket-get-name (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_pair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-socket-pair (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_recvfrom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-socket-recvfrom (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_sendto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-socket-sendto (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-socket-server (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_socket_shutdown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-socket-shutdown (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_supports_lock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-supports-lock (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_wrapper_register",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stream-wrapper-register (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_wrapper_restore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-wrapper-restore (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "stream_wrapper_unregister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "stream-wrapper-unregister (php/doc-en/reference/stream/functions (file names))"
+  },
+  {
+   "name": "class_alias",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "class-alias (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "class_exists",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "class-exists (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "enum_exists",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "enum-exists (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_called_class",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-called-class (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_class",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "get-class (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_class_methods",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-class-methods (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_class_vars",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-class-vars (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_declared_classes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-declared-classes (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_declared_interfaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-declared-interfaces (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_declared_traits",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-declared-traits (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_mangled_object_vars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "get-mangled-object-vars (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_object_vars",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "get-object-vars (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "get_parent_class",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "get-parent-class (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "interface_exists",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "interface-exists (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "is_a",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-a (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "is_subclass_of",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is-subclass-of (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "method_exists",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "method-exists (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "property_exists",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "property-exists (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "trait_exists",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trait-exists (php/doc-en/reference/classobj/functions (file names))"
+  },
+  {
+   "name": "iconv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iconv (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_get_encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iconv-get-encoding (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_mime_decode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iconv-mime-decode (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_mime_decode_headers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iconv-mime-decode-headers (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_mime_encode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iconv-mime-encode (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_set_encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iconv-set-encoding (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_strlen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iconv-strlen (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_strpos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iconv-strpos (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_strrpos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iconv-strrpos (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "iconv_substr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iconv-substr (php/doc-en/reference/iconv/functions (file names))"
+  },
+  {
+   "name": "ob_iconv_handler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ob-iconv-handler (php/doc-en/reference/iconv/functions (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "levenshtein",
+  "str_rot13",
+  "similar_text"
+ ],
+ "bitflip_candidates": [
+  "hebrev",
+  "convert_cyr_string",
+  "imagecolorclosesthwb"
+ ]
+}

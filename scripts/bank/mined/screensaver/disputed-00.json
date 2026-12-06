@@ -1,0 +1,528 @@
+[
+ {
+  "name": "XMatrix",
+  "a": {
+   "name": "XMatrix",
+   "aliases": [
+    "xmatrix"
+   ],
+   "judge": "race",
+   "evidence": "xmatrix (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": {
+   "name": "Digital rain",
+   "aliases": [
+    "Matrix Rain",
+    "xmatrix"
+   ],
+   "judge": "npe",
+   "evidence": "xmatrix (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Euphoria",
+  "a": {
+   "name": "Euphoria",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spotlight",
+  "a": {
+   "name": "Spotlight",
+   "aliases": [
+    "spotlight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "spotlight (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apple2",
+  "a": {
+   "name": "Apple2",
+   "aliases": [
+    "apple2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "apple2 (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Flag",
+  "a": {
+   "name": "Flag",
+   "aliases": [
+    "flag"
+   ],
+   "judge": "heisenbug",
+   "evidence": "flag (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gears",
+  "a": {
+   "name": "Gears",
+   "aliases": [
+    "gears"
+   ],
+   "judge": "race",
+   "evidence": "gears (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GLSlideshow",
+  "a": {
+   "name": "GLSlideshow",
+   "aliases": [
+    "glslideshow"
+   ],
+   "judge": "race",
+   "evidence": "glslideshow (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gleidescope",
+  "a": {
+   "name": "Gleidescope",
+   "aliases": [
+    "gleidescope"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gleidescope (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hyperball",
+  "a": {
+   "name": "Hyperball",
+   "aliases": [
+    "hyperball"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hyperball (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hypertorus",
+  "a": {
+   "name": "Hypertorus",
+   "aliases": [
+    "hypertorus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hypertorus (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kumppa",
+  "a": {
+   "name": "Kumppa",
+   "aliases": [
+    "kumppa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kumppa (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lavalite",
+  "a": {
+   "name": "Lavalite",
+   "aliases": [
+    "lavalite"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lavalite (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lisa",
+  "a": {
+   "name": "Lisa",
+   "aliases": [
+    "lisa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "lisa (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sierpinski",
+  "a": {
+   "name": "Sierpinski",
+   "aliases": [
+    "sierpinski"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sierpinski (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sonar",
+  "a": {
+   "name": "Sonar",
+   "aliases": [
+    "sonar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sonar (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Splitflap",
+  "a": {
+   "name": "Splitflap",
+   "aliases": [
+    "splitflap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "splitflap (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stonerview",
+  "a": {
+   "name": "Stonerview",
+   "aliases": [
+    "stonerview"
+   ],
+   "judge": "heisenbug",
+   "evidence": "stonerview (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Truchet",
+  "a": {
+   "name": "Truchet",
+   "aliases": [
+    "truchet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "truchet (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Headroom",
+  "a": {
+   "name": "Headroom",
+   "aliases": [
+    "headroom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "headroom (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nakagin",
+  "a": {
+   "name": "Nakagin",
+   "aliases": [
+    "nakagin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nakagin (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dumpster Fire",
+  "a": {
+   "name": "Dumpster Fire",
+   "aliases": [
+    "dumpsterfire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dumpsterfire (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Synthwave City",
+  "a": {
+   "name": "Synthwave City",
+   "aliases": [
+    "synthwavecity"
+   ],
+   "judge": "heisenbug",
+   "evidence": "synthwavecity (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Voronoi",
+  "a": {
+   "name": "Voronoi",
+   "aliases": [
+    "voronoi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "voronoi (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Coral",
+  "a": {
+   "name": "Coral",
+   "aliases": [
+    "coral"
+   ],
+   "judge": "heisenbug",
+   "evidence": "coral (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Acuario",
+  "a": {
+   "name": "Acuario",
+   "aliases": [
+    "acuario"
+   ],
+   "judge": "heisenbug",
+   "evidence": "acuario.lha (Repology os4depot category graphics/screenblanker (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fairies",
+  "a": {
+   "name": "Fairies",
+   "aliases": [
+    "fairies"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fairies.lha (Repology os4depot category graphics/screenblanker (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hadas",
+  "a": {
+   "name": "Hadas",
+   "aliases": [
+    "hadas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hadas.lha (Repology os4depot category graphics/screenblanker (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bubble3D",
+  "a": null,
+  "b": {
+   "name": "Bubble3D",
+   "aliases": [
+    "bubble3d"
+   ],
+   "judge": "race",
+   "evidence": "bubble3d (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GLSchool",
+  "a": null,
+  "b": {
+   "name": "GLSchool",
+   "aliases": [
+    "glschool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "glschool (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GLHanoi",
+  "a": null,
+  "b": {
+   "name": "GLHanoi",
+   "aliases": [
+    "glhanoi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "glhanoi (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hopalong",
+  "a": null,
+  "b": {
+   "name": "Hopalong",
+   "aliases": [
+    "hopalong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hopalong (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spiral",
+  "a": null,
+  "b": {
+   "name": "Spiral",
+   "aliases": [
+    "spiral"
+   ],
+   "judge": "race",
+   "evidence": "spiral (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Blaster",
+  "a": null,
+  "b": {
+   "name": "Blaster",
+   "aliases": [
+    "blaster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "blaster (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Munch",
+  "a": null,
+  "b": {
+   "name": "Munch",
+   "aliases": [
+    "munch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "munch (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Klein",
+  "a": null,
+  "b": {
+   "name": "Klein",
+   "aliases": [
+    "klein"
+   ],
+   "judge": "heisenbug",
+   "evidence": "klein (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Endgame",
+  "a": null,
+  "b": {
+   "name": "Endgame",
+   "aliases": [
+    "endgame"
+   ],
+   "judge": "heisenbug",
+   "evidence": "endgame (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dymaxion Map",
+  "a": null,
+  "b": {
+   "name": "Dymaxion Map",
+   "aliases": [
+    "dymaxionmap"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dymaxionmap (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bouncing Cow",
+  "a": null,
+  "b": {
+   "name": "Bouncing Cow",
+   "aliases": [
+    "bouncingcow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bouncingcow (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Braid",
+  "a": null,
+  "b": {
+   "name": "Braid",
+   "aliases": [
+    "braid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "braid (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Decay Screen",
+  "a": null,
+  "b": {
+   "name": "Decay Screen",
+   "aliases": [
+    "decayscreen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "decayscreen (Zygo/xscreensaver/hacks/config (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

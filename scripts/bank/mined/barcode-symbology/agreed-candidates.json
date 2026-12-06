@@ -1,0 +1,708 @@
+{
+ "barcode-symbology": [
+  {
+   "name": "UPC",
+   "aliases": [
+    "Universal Product Code",
+    "UPC-A",
+    "UPC-E",
+    "upcean",
+    "UPCA",
+    "UPCE"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EAN-13",
+   "aliases": [
+    "EAN",
+    "International Article Number",
+    "EAN-8",
+    "EAN-2",
+    "EAN-5",
+    "JAN",
+    "EAN13Reader",
+    "EAN8"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "QR Code",
+   "aliases": [
+    "Micro QR",
+    "MicroQrCode",
+    "rMQR",
+    "Rectangular Micro QR Code",
+    "SPARQCode"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Code 128",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Code 39",
+   "aliases": [
+    "Code 3 of 9",
+    "Code3Of9",
+    "Code 39 Extended",
+    "LOGMARS",
+    "Code39Reader",
+    "Code3Of9Extended",
+    "Extended Code 39",
+    "Logmars"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Data Matrix",
+   "aliases": [
+    "dmatrix"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PDF417",
+   "aliases": [
+    "MicroPDF417"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "POSTNET",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Aztec Code",
+   "aliases": [
+    "Aztec",
+    "Aztec Rune",
+    "AztecRune"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Interleaved 2 of 5",
+   "aliases": [
+    "ITF",
+    "ITF-6",
+    "ITF-14",
+    "2of5inter",
+    "ITFReader",
+    "Code 25 Interleaved"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MaxiCode",
+   "aliases": [
+    "UPS Code"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Codabar",
+   "aliases": [
+    "NW-7",
+    "CodaBarReader",
+    "Code 2 of 7"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Intelligent Mail barcode",
+   "aliases": [
+    "imail",
+    "USPS OneCode",
+    "UspsOneCode",
+    "OneCode",
+    "IMb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GS1 DataBar",
+   "aliases": [
+    "RSS",
+    "Reduced Space Symbology",
+    "DataBar14",
+    "DataBar Limited",
+    "DataBar Expanded",
+    "GS1 DataBar Coupon",
+    "DataBarLimited",
+    "DataBarExpanded",
+    "RSS-14"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Code 93",
+   "aliases": [
+    "Code93Reader"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "RM4SCC",
+   "aliases": [
+    "Royal Mail 4-State",
+    "RoyalMail4State",
+    "Royal Mail 4-State Customer Code",
+    "CBC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSI Plessey",
+   "aliases": [
+    "MSI Barcode",
+    "Modified Plessey",
+    "MSI"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Plessey",
+   "aliases": [
+    "Plessey Code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Han Xin Code",
+   "aliases": [
+    "hanxin",
+    "Han Xin",
+    "Chinese Sensible Code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pharmacode",
+   "aliases": [
+    "Pharmacode2Track",
+    "Pharmacode Two-Track",
+    "Pharmacode One-Track"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Code 11",
+   "aliases": [
+    "USD-8"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Industrial 2 of 5",
+   "aliases": [
+    "Standard 2 of 5",
+    "Code 2 of 5",
+    "Two-out-of-five code",
+    "2of5",
+    "Code2Of5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Matrix 2 of 5",
+   "aliases": [
+    "Code 2 of 5 Matrix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Code 32",
+   "aliases": [
+    "Italian Pharmacode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GS1 Composite",
+   "aliases": [
+    "Composite",
+    "Composite Code",
+    "CC-A",
+    "CC-B",
+    "CC-C"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PLANET",
+   "aliases": [
+    "Postal Alpha Numeric Encoding Technique",
+    "PLANET Code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Australia Post 4-state",
+   "aliases": [
+    "AustraliaPost",
+    "auspost",
+    "Australia Post barcode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Japan Post",
+   "aliases": [
+    "Japan Post 4-State"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Royal Mail Mailmark",
+   "aliases": [
+    "Mailmark"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Codablock F",
+   "aliases": [
+    "Codablock",
+    "codablock"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code 16K",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code 49",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code One",
+   "aliases": [
+    "code1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DotCode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JAB Code",
+   "aliases": [
+    "Just Another Barcode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Grid Matrix",
+   "aliases": [
+    "gridmtx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KIX",
+   "aliases": [
+    "KixCode",
+    "Klant index",
+    "Klant Index",
+    "Dutch KIX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Korea Post barcode",
+   "aliases": [
+    "KoreaPost",
+    "Korea Post"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telepen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ultracode",
+   "aliases": [
+    "Ultra",
+    "ultra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Channel Code",
+   "aliases": [
+    "channel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DX film edge barcode",
+   "aliases": [
+    "dxfilmedge",
+    "DX Film Edge",
+    "DX edge code"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cauzin Softstrip",
+   "aliases": [
+    "Softstrip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataGlyph",
+   "aliases": [
+    "Glyphs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "High Capacity Color Barcode",
+   "aliases": [
+    "HCCB",
+    "Microsoft Tag"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Patch Code",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Semacode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ShotCode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberCode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PostBar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Facing Identification Mark",
+   "aliases": [
+    "FIM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UPC",
+   "aliases": [
+    "Universal Product Code",
+    "UPC-A",
+    "UPC-E"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "EAN-13",
+   "aliases": [
+    "EAN-8",
+    "EAN-2",
+    "EAN-5",
+    "EAN",
+    "International Article Number",
+    "JAN"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "QR Code",
+   "aliases": [
+    "Micro QR code",
+    "Rectangular Micro QR Code",
+    "rMQR Code",
+    "SPARQCode",
+    "Micro QR",
+    "rMQR"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Code 128",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Code 39",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Data Matrix",
+   "aliases": [
+    "Semacode"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PDF417",
+   "aliases": [
+    "MicroPDF417",
+    "Micro PDF417"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "POSTNET",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Aztec Code",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Interleaved 2 of 5",
+   "aliases": [
+    "ITF",
+    "ITF-14",
+    "ITF-6",
+    "Code 25 Interleaved"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MaxiCode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Codabar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Intelligent Mail barcode",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GS1 DataBar",
+   "aliases": [
+    "RSS",
+    "Reduced Space Symbology",
+    "GS1 DataBar Coupon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Code 93",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RM4SCC",
+   "aliases": [
+    "Royal Mail 4-State Customer Code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MSI Plessey",
+   "aliases": [
+    "MSI Barcode",
+    "MSI",
+    "Modified Plessey"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Plessey",
+   "aliases": [
+    "Plessey Code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Han Xin Code",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pharmacode",
+   "aliases": [
+    "Laetus code"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Code 11",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PLANET",
+   "aliases": [
+    "Postal Alpha Numeric Encoding Technique"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Telepen",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Industrial 2 of 5",
+   "aliases": [
+    "Code 25",
+    "Code 25 Non-interleaved 2 of 5",
+    "Standard 2 of 5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Australia Post barcode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Japan Post barcode",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Patch Code",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "High Capacity Color Barcode",
+   "aliases": [
+    "HCCB"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matrix 2 of 5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IATA 2 of 5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Logic 2 of 5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code 32",
+   "aliases": [
+    "Farmacode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Codablock F",
+   "aliases": [
+    "Codablock"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code 16K",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code 49",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Code One",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DotCode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JAB Code",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KIX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PostBar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Royal Mail Mailmark",
+   "aliases": [
+    "RM Mailmark C",
+    "RM Mailmark L"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Facing Identification Mark",
+   "aliases": [
+    "FIM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KarTrak ACI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cauzin Softstrip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberCode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataGlyphs",
+   "aliases": [
+    "DataGlyph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ShotCode",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

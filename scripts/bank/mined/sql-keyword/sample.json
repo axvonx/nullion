@@ -1,0 +1,115 @@
+[
+ {
+  "name": "OFF",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "FOREIGN KEY",
+  "aliases": [
+   "foreign"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LOGGED",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HAVING",
+  "aliases": [
+   "Having (SQL)",
+   "having clause"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PARTITION BY",
+  "aliases": [
+   "partition"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DEPENDS ON",
+  "aliases": [
+   "depends"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DICTIONARY",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EXTENSION",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PLAN",
+  "aliases": [
+   "PLANS"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ATTRIBUTE",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PREPARED",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LOCAL",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ACCESS",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "VARIADIC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PROCEDURE",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "NOT",
+  "aliases": [
+   "not operator"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "OMIT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ASC",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ABSENT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ASSIGNMENT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

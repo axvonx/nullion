@@ -1,0 +1,102 @@
+{
+ "Greasemonkey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed example, Wikipedia category line; leak tier matches spec."
+ },
+ "Dark Reader": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example (npe); real, widely used extension."
+ },
+ "AdNauseam": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Firefox/Chrome extension with Wikipedia article; well over 100k users; race (specialist) plausible."
+ },
+ "Firebug": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real, well-known Firefox extension, in spec; spec lists it as heisenbug, and npe is too easy for it."
+ },
+ "Adblock Plus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example off-by-one; Wikipedia article."
+ },
+ "Flashblock": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Firefox/Chrome extension that blocks Flash content; it is an extension, not the plugin itself. Leak is plausible for a historical extension."
+ },
+ "Tab Mix Plus": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real, long-standing Firefox extension with a large user base; heisenbug (deep internals only) is too deep, race fits better."
+ },
+ "Tampermonkey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example npe; Wikipedia article."
+ },
+ "AdBlock": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example off-by-one; distinct from Adblock Plus."
+ },
+ "Ghostery": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example npe; Wikipedia article."
+ },
+ "iMacros": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real browser automation extension with millions of users; Wikipedia article; race plausible."
+ },
+ "ColorZilla": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real, popular color picker extension with Wikipedia article; leak plausible."
+ },
+ "Trust Wallet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Has a Chrome extension listed in the Wikipedia Chrome extensions category; crypto wallet extension, race plausible."
+ },
+ "AdGuard": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real ad blocker extension with Wikipedia article; npe plausible."
+ },
+ "IE Tab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real, popular Chrome/Firefox extension that renders pages with the IE engine; race plausible."
+ },
+ "HTTPS Everywhere": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec-listed extension; leak plausible."
+ },
+ "VidIQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Chrome extension (vidIQ Vision) with millions of users; specialist knowledge, race fits."
+ },
+ "Privacy Badger": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists it as a leak example; Wikipedia article."
+ },
+ "Mailvelope": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real OpenPGP email encryption extension with Wikipedia article; race plausible."
+ },
+ "Evernote Web Clipper": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec-listed extension (writing and productivity); well known, npe is acceptable."
+ }
+}

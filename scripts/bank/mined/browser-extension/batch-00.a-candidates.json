@@ -1,0 +1,426 @@
+{
+ "browser-extension": [
+  {
+   "name": "uBlock Origin",
+   "aliases": [
+    "uBO",
+    "ublock"
+   ],
+   "judge": "off-by-one",
+   "evidence": "UBlock Origin (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "AdBlock",
+   "aliases": [
+    "Ad Block",
+    "adblock"
+   ],
+   "judge": "off-by-one",
+   "evidence": "AdBlock (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Adblock Plus",
+   "aliases": [
+    "ABP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Adblock Plus (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Grammarly",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Grammarly (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Honey",
+   "aliases": [
+    "PayPal Honey"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PayPal Honey (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "1Password",
+   "aliases": [
+    "onepassword"
+   ],
+   "judge": "npe",
+   "evidence": "1Password (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "AdGuard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AdGuard (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Bitwarden",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bitwarden (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Dashlane",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dashlane (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Ghostery",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Ghostery (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "LastPass",
+   "aliases": [
+    "Last Pass"
+   ],
+   "judge": "npe",
+   "evidence": "LastPass (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Tampermonkey",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tampermonkey (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "LanguageTool",
+   "aliases": [
+    "Language Tool"
+   ],
+   "judge": "npe",
+   "evidence": "LanguageTool (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "NoScript",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NoScript (Wikipedia Category:Free Firefox WebExtensions (article titles))"
+  },
+  {
+   "name": "Greasemonkey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Greasemonkey (Wikipedia Category:Free Firefox WebExtensions (article titles))"
+  },
+  {
+   "name": "Privacy Badger",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Privacy Badger (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "HTTPS Everywhere",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HTTPS Everywhere (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Pocket",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pocket (service) (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Web of Trust",
+   "aliases": [
+    "WOT"
+   ],
+   "judge": "leak",
+   "evidence": "WOT Services (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Flashblock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flashblock (Wikipedia Category:Online advertising (article titles))"
+  },
+  {
+   "name": "Google Toolbar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Toolbar (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "AdNauseam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AdNauseam (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Bypass Paywalls Clean",
+   "aliases": [
+    "Bypass Paywalls"
+   ],
+   "judge": "race",
+   "evidence": "Bypass Paywalls Clean (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Decentraleyes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Decentraleyes (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "DownThemAll!",
+   "aliases": [
+    "DownThemAll"
+   ],
+   "judge": "race",
+   "evidence": "DownThemAll! (Wikipedia Category:Free Firefox WebExtensions (article titles))"
+  },
+  {
+   "name": "iMacros",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IMacros (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Mailvelope",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mailvelope (Wikipedia Category:Free Firefox WebExtensions (article titles))"
+  },
+  {
+   "name": "PrintFriendly",
+   "aliases": [
+    "Print Friendly"
+   ],
+   "judge": "race",
+   "evidence": "PrintFriendly (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Proton Pass",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Proton Pass (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Stylus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stylus (browser extension) (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Stylish",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stylish (software) (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "TunnelBear",
+   "aliases": [
+    "Tunnel Bear"
+   ],
+   "judge": "race",
+   "evidence": "TunnelBear (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Video DownloadHelper",
+   "aliases": [
+    "DownloadHelper",
+    "Video Download Helper"
+   ],
+   "judge": "race",
+   "evidence": "Video Download Helper (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "ColorZilla",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ColorZilla (Wikipedia Category:Nonfree Firefox WebExtensions (article titles))"
+  },
+  {
+   "name": "NewsGuard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NewsGuard (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Disconnect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disconnect (software) (Wikipedia Category:Free Firefox WebExtensions (article titles))"
+  },
+  {
+   "name": "VidIQ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VidIQ (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Microsoft Editor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Editor (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Language Reactor",
+   "aliases": [
+    "Language Learning with Netflix"
+   ],
+   "judge": "race",
+   "evidence": "Language Reactor (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Trust Wallet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trust Wallet (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Wipr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wipr (Wikipedia Category:Ad blocking software (article titles))"
+  },
+  {
+   "name": "Capital One Shopping",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Capital One Shopping (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "FireFTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FireFTP (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "FoxyTunes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FoxyTunes (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "IE Tab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IE Tab (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Tab Mix Plus",
+   "aliases": [
+    "TMP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tab Mix Plus (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Pentadactyl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pentadactyl (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Xmarks Sync",
+   "aliases": [
+    "Xmarks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Xmarks Sync (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Copyfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Copyfish (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "GNU LibreJS",
+   "aliases": [
+    "LibreJS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GNU LibreJS (Wikipedia Category:Free Firefox WebExtensions (article titles))"
+  },
+  {
+   "name": "Terms of Service; Didn't Read",
+   "aliases": [
+    "ToS;DR",
+    "TOSDR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terms of Service; Didn't Read (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "VisBug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VisBug (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Lightbeam",
+   "aliases": [
+    "Collusion"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lightbeam (software) (Wikipedia Category:Internet privacy software (article titles))"
+  },
+  {
+   "name": "Project Naptha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Project Naptha (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Social Blade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Social Blade (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "BeeLine Reader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BeeLine Reader (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Streamus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Streamus (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Cooliris",
+   "aliases": [
+    "PicLens"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cooliris (plugin) (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Yahoo Axis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Axis (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Google Sidewiki",
+   "aliases": [
+    "Sidewiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google Sidewiki (Wikipedia Category:Browser extensions (article titles))"
+  },
+  {
+   "name": "Mozilla Archive Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mozilla Archive Format (Wikipedia Category:Browser extensions (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "NoScript",
+  "Greasemonkey",
+  "Privacy Badger"
+ ],
+ "bitflip_candidates": [
+  "Pentadactyl",
+  "FoxyTunes",
+  "Project Naptha"
+ ]
+}

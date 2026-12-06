@@ -1,0 +1,396 @@
+{
+ "antivirus": [
+  {
+   "name": "360 Total Security",
+   "aliases": [
+    "Qihoo 360"
+   ],
+   "judge": "leak",
+   "evidence": "360 Total Security (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "AOL Active Virus Shield",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AOL Active Virus Shield (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "AVG AntiVirus",
+   "aliases": [
+    "AVG"
+   ],
+   "judge": "npe",
+   "evidence": "AVG AntiVirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Avast Antivirus",
+   "aliases": [
+    "Avast",
+    "Avast One"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Avast Antivirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Avira",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Avira (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Bitdefender",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bitdefender (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "ClamAV",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ClamAV (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "ClamTk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ClamTk (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "ClamWin Free Antivirus",
+   "aliases": [
+    "ClamWin"
+   ],
+   "judge": "race",
+   "evidence": "ClamWin Free Antivirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Comodo Internet Security",
+   "aliases": [
+    "Comodo"
+   ],
+   "judge": "leak",
+   "evidence": "Comodo Internet Security (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Disinfectant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disinfectant (software) (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Dr Solomon's Antivirus",
+   "aliases": [
+    "Dr Solomon's"
+   ],
+   "judge": "race",
+   "evidence": "Dr Solomon's Antivirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Dr.Web",
+   "aliases": [
+    "Doctor Web"
+   ],
+   "judge": "leak",
+   "evidence": "Dr.Web (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "DriveSentry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DriveSentry (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "ESET NOD32",
+   "aliases": [
+    "ESET",
+    "NOD32"
+   ],
+   "judge": "npe",
+   "evidence": "ESET NOD32 (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "eSafe",
+   "aliases": [
+    "ESafe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ESafe (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "F-Secure",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "F-Secure (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "F-PROT",
+   "aliases": [
+    "FRISK Software International"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "G Data CyberDefense",
+   "aliases": [
+    "G Data"
+   ],
+   "judge": "leak",
+   "evidence": "G Data CyberDefense (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Ad-Aware",
+   "aliases": [
+    "Lavasoft"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IObit Malware Fighter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IObit Malware Fighter (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Immunet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Immunet (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Intego",
+   "aliases": [
+    "VirusBarrier"
+   ],
+   "judge": "race",
+   "evidence": "Intego (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Kaspersky Anti-Virus",
+   "aliases": [
+    "Kaspersky",
+    "Kaspersky Internet Security",
+    "Kaspersky Lab"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Kaspersky Anti-Virus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "MSAV",
+   "aliases": [
+    "Microsoft Anti-Virus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSAV (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Malwarebytes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Malwarebytes (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "McAfee",
+   "aliases": [
+    "McAfee Antivirus",
+    "McAfee VirusScan"
+   ],
+   "judge": "off-by-one",
+   "evidence": "McAfee (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Microsoft Defender Antivirus",
+   "aliases": [
+    "Windows Defender",
+    "Microsoft Defender"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Defender Antivirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Microsoft Security Essentials",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microsoft Security Essentials (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Mks vir",
+   "aliases": [
+    "mks_vir"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mks vir (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "NANO Antivirus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NANO Antivirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Norton AntiVirus",
+   "aliases": [
+    "Norton",
+    "Norton 360",
+    "Norton Internet Security",
+    "Norton Security",
+    "Symantec"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Norton (software) (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Norton Power Eraser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Norton Power Eraser (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Panda Cloud Antivirus",
+   "aliases": [
+    "Panda",
+    "Panda Security"
+   ],
+   "judge": "leak",
+   "evidence": "Panda Cloud Antivirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Prevx",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prevx (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Quick Heal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Quick Heal (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Sophos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sophos (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Surfshark Antivirus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Surfshark Antivirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Symantec Endpoint Protection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Symantec Endpoint Protection (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "ThunderByte Antivirus",
+   "aliases": [
+    "Thunderbyte",
+    "TBAV"
+   ],
+   "judge": "race",
+   "evidence": "ThunderByte Antivirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Trend Micro Internet Security",
+   "aliases": [
+    "Trend Micro"
+   ],
+   "judge": "leak",
+   "evidence": "Trend Micro Internet Security (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Vba32 AntiVirus",
+   "aliases": [
+    "VBA32"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vba32 AntiVirus (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "VirusBuster",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VirusBuster (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Webroot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Webroot (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Windows Live OneCare",
+   "aliases": [
+    "OneCare"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Live OneCare (Wikipedia Category:Antivirus software (article titles))"
+  },
+  {
+   "name": "Microsoft Safety Scanner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Microsoft Safety Scanner (Wikipedia Category:Windows-only freeware (article titles))"
+  },
+  {
+   "name": "Malicious Software Removal Tool",
+   "aliases": [
+    "MSRT"
+   ],
+   "judge": "race",
+   "evidence": "Malicious Software Removal Tool (Wikipedia Category:Spyware removal (article titles))"
+  },
+  {
+   "name": "SUPERAntiSpyware",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SUPERAntiSpyware (Wikipedia Category:Windows security software (article titles))"
+  },
+  {
+   "name": "Spybot – Search & Destroy",
+   "aliases": [
+    "Spybot"
+   ],
+   "judge": "leak",
+   "evidence": "Spybot – Search & Destroy (Wikipedia Category:Windows security software (article titles))"
+  },
+  {
+   "name": "CounterSpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CounterSpy (security software) (Wikipedia Category:Windows security software (article titles))"
+  },
+  {
+   "name": "CA Anti-Spyware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CA Anti-Spyware (Wikipedia Category:Spyware removal (article titles))"
+  },
+  {
+   "name": "SpySubtract",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpySubtract (Wikipedia Category:Spyware removal (article titles))"
+  },
+  {
+   "name": "MacScan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MacScan (Wikipedia Category:MacOS security software (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Dr Solomon's Antivirus",
+  "ThunderByte Antivirus",
+  "Quick Heal"
+ ],
+ "bitflip_candidates": [
+  "Disinfectant",
+  "MSAV",
+  "Mks vir"
+ ]
+}

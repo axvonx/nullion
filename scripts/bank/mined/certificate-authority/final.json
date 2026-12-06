@@ -1,0 +1,157 @@
+{
+ "certificate-authority": [
+  {
+   "name": "DigiCert",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DigiNotar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eMudhra",
+   "aliases": [
+    "emSign"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entrust",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Equifax",
+   "aliases": [
+    "Equifax Secure CA",
+    "Equifax Secure"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoTrust",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GlobalSign",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GoDaddy",
+   "aliases": [
+    "Starfield Technologies"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IdenTrust",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Let's Encrypt",
+   "aliases": [
+    "ISRG",
+    "Internet Security Research Group"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Network Solutions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PKIoverheid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartCom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Thawte",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Verisign",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Symantec",
+   "aliases": [
+    "Norton SSL"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sectigo",
+   "aliases": [
+    "Comodo",
+    "Comodo CA"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Trust Services",
+   "aliases": [
+    "Google"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon Trust Services",
+   "aliases": [
+    "AWS Certificate Manager",
+    "Amazon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TrustCor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "WoSign",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Certum",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Google Trust Services",
+    "b": "Amazon Trust Services",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "certificate-authority": [
+   "certificate authority",
+   "root certificate",
+   "TLS",
+   "SSL",
+   "CA"
+  ]
+ }
+}

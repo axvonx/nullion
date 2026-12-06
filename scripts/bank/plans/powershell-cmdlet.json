@@ -1,0 +1,107 @@
+{
+ "listings": [
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/5.1/Microsoft.PowerShell.Management",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  },
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/5.1/Microsoft.PowerShell.Utility",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  },
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/5.1/Microsoft.PowerShell.Core",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  },
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/5.1/Microsoft.PowerShell.Security",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  },
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/5.1/Microsoft.WSMan.Management",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  },
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/5.1/Microsoft.PowerShell.LocalAccounts",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  },
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/7.4/Microsoft.PowerShell.Management",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  },
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/7.4/Microsoft.PowerShell.Utility",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  },
+  {
+   "repo": "MicrosoftDocs/PowerShell-Docs",
+   "path": "reference/7.4/Microsoft.PowerShell.Core",
+   "type": "file",
+   "exclude": "^(Microsoft\\..*|About.*)$"
+  }
+ ],
+ "heads": [
+  "cmdlet"
+ ],
+ "trees": [
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/microsoft-terminal"
+ ],
+ "context": [
+  "PowerShell",
+  "cmdlet"
+ ],
+ "covers": {
+  "core cmdlets": [
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management",
+   "MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Management"
+  ],
+  "pipeline and object cmdlets": [
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core",
+   "MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Core",
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility"
+  ],
+  "output and formatting cmdlets": [
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility",
+   "MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility"
+  ],
+  "process, service and system cmdlets": [
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Management",
+   "MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Management",
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts"
+  ],
+  "web, network and remoting cmdlets": [
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility",
+   "MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Utility",
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core",
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.WSMan.Management"
+  ],
+  "in-box Windows module cmdlets": [
+   "src/win32",
+   "src/windows-driver-docs",
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Security",
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.LocalAccounts"
+  ],
+  "session, help and discovery cmdlets": [
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Core",
+   "MicrosoftDocs/PowerShell-Docs/reference/7.4/Microsoft.PowerShell.Core",
+   "MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility"
+  ]
+ }
+}

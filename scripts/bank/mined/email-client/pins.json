@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "PostPet",
+  "why": "oddity: In PostPet (1997), an animated pet such as Momo the pink teddy bear walked off-screen to deliver each email you sent."
+ },
+ "womm": [],
+ "womm_none": "Candidates such as elm, mutt, Pine and Claws Mail are well known to tech-literate players who type them sincerely, and none has a distinct in-joke reputation as the clever answer.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Oddpost",
+    "why": "first: Oddpost (launched 2002) was a pioneering Ajax-style webmail with a desktop-like interface; Yahoo bought it in 2004 and it became the basis of the new Yahoo Mail."
+   },
+   {
+    "name": "Lavabit",
+    "why": "cautionary: Lavabit, Edward Snowden's email provider, was shut down by founder Ladar Levison in August 2013 rather than surrender its SSL keys to the US government."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Gnus",
+    "kind": "insider",
+    "why": "Emacs users bring up this mail and news reader, whose name was a joke on 'Gnus Not Usenet', but plenty of tech-literate players know it, so it may be too sincere an answer."
+   },
+   {
+    "name": "mutt",
+    "kind": "insider",
+    "why": "Known for its slogan 'All mail clients suck. This one just sucks less.', but many tech-literate players type it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A desktop email client: a Japanese mail program from Sony's So-net that reads and sends the user's own mail.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "PostPet (So-net, 1997, designed by artist Kazuhiko Hachiya) had an animated pet, most famously Momo the pink teddy bear, carry your outgoing email to the recipient's PostPet and visit their pet.",
+   "why": "Strongest case against: it is a mascot-driven toy rather than a serious client, and it is well known in Japan. But it is a real mail client, outside Japan almost no player would type it, and the pet-courier oddity is memorable once revealed."
+  },
+  "contenders": [
+   {
+    "name": "PostPet",
+    "member": true,
+    "member_why": "Desktop email client from So-net (Sony Communication Network).",
+    "kind": "oddity",
+    "famous_for": "In PostPet (1997), an animated pet such as Momo the pink teddy bear walked off-screen to deliver each email you sent.",
+    "why": "It was a Japan-centric 1990s product that Western players essentially never name."
+   },
+   {
+    "name": "Oddpost",
+    "member": true,
+    "member_why": "Webmail client service (browser-based mail interface).",
+    "kind": "first",
+    "famous_for": "Oddpost (launched 2002) was a pioneering Ajax-style webmail with a desktop-like interface; Yahoo bought it in 2004 and it became the basis of the new Yahoo Mail.",
+    "why": "It was a short-lived paid startup that was absorbed into Yahoo, so few players remember its name."
+   },
+   {
+    "name": "Lavabit",
+    "member": true,
+    "member_why": "Hosted encrypted email service.",
+    "kind": "cautionary",
+    "famous_for": "Lavabit, Edward Snowden's email provider, was shut down by founder Ladar Levison in August 2013 rather than surrender its SSL keys to the US government.",
+    "why": "The Snowden story is known, but the service name itself is rarely recalled as an email answer."
+   }
+  ],
+  "recommended": "PostPet",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

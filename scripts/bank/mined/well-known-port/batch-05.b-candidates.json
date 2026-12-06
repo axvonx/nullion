@@ -1,0 +1,486 @@
+{
+ "well-known-port": [
+  {
+   "name": "22",
+   "aliases": [
+    "ssh"
+   ],
+   "judge": "off-by-one",
+   "evidence": "sdo-ssh - 3897 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "23",
+   "aliases": [
+    "telnet"
+   ],
+   "judge": "npe",
+   "evidence": "scpi-telnet - 5024 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "25",
+   "aliases": [
+    "smtp"
+   ],
+   "judge": "off-by-one",
+   "evidence": "smtp - 25 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "37",
+   "aliases": [
+    "time"
+   ],
+   "judge": "heisenbug",
+   "evidence": "time - 37 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "69",
+   "aliases": [
+    "tftp"
+   ],
+   "judge": "race",
+   "evidence": "subntbcst_tftp - 247 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "111",
+   "aliases": [
+    "rpcbind",
+    "sunrpc",
+    "portmapper"
+   ],
+   "judge": "leak",
+   "evidence": "rpcbind - 111 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "161",
+   "aliases": [
+    "snmp"
+   ],
+   "judge": "leak",
+   "evidence": "snmp - 161 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "162",
+   "aliases": [
+    "snmptrap",
+    "snmp trap"
+   ],
+   "judge": "leak",
+   "evidence": "snmptrap - 162 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "514",
+   "aliases": [
+    "syslog",
+    "shell",
+    "rsh"
+   ],
+   "judge": "leak",
+   "evidence": "rsh-spx - 222 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "465",
+   "aliases": [
+    "smtps"
+   ],
+   "judge": "race",
+   "evidence": "smtps - 465 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "587",
+   "aliases": [
+    "submission",
+    "smtp submission"
+   ],
+   "judge": "race",
+   "evidence": "submission - 587 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "873",
+   "aliases": [
+    "rsync"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rsync - 873 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "6379",
+   "aliases": [
+    "redis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "redis - 6379 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "554",
+   "aliases": [
+    "rtsp"
+   ],
+   "judge": "race",
+   "evidence": "rtsp - 554 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5060",
+   "aliases": [
+    "sip"
+   ],
+   "judge": "race",
+   "evidence": "sip - 5060 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5061",
+   "aliases": [
+    "sip-tls",
+    "sips"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sip-tls - 5061 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3128",
+   "aliases": [
+    "squid-http",
+    "squid"
+   ],
+   "judge": "race",
+   "evidence": "squid-htcp - 4827 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1080",
+   "aliases": [
+    "socks"
+   ],
+   "judge": "race",
+   "evidence": "socks - 1080 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5900",
+   "aliases": [
+    "rfb",
+    "vnc"
+   ],
+   "judge": "race",
+   "evidence": "rfb - 5900 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3478",
+   "aliases": [
+    "stun"
+   ],
+   "judge": "race",
+   "evidence": "stun - 3478 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5349",
+   "aliases": [
+    "stuns",
+    "stun tls"
+   ],
+   "judge": "heisenbug",
+   "evidence": "stuns - 5349 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "992",
+   "aliases": [
+    "telnets",
+    "telnet over tls"
+   ],
+   "judge": "heisenbug",
+   "evidence": "telnets - 992 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "520",
+   "aliases": [
+    "route",
+    "rip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "route - 520 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "521",
+   "aliases": [
+    "ripng"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ripng - 521 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "517",
+   "aliases": [
+    "talk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "talk - 517 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "525",
+   "aliases": [
+    "timed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "timed - 525 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "11",
+   "aliases": [
+    "systat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "systat - 11 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1",
+   "aliases": [
+    "tcpmux"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rsf-1 - 1195 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5",
+   "aliases": [
+    "rje"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rje - 5 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "49",
+   "aliases": [
+    "tacacs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tacacs - 49 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "95",
+   "aliases": [
+    "supdup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "supdup - 95 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "107",
+   "aliases": [
+    "rtelnet",
+    "remote telnet service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rtelnet - 107 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "115",
+   "aliases": [
+    "sftp",
+    "simple file transfer protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sftp - 115 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "39",
+   "aliases": [
+    "rlp",
+    "resource location protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rlp - 39 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "427",
+   "aliases": [
+    "svrloc",
+    "slp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "slp - 1605 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "444",
+   "aliases": [
+    "snpp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "snpp - 444 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "469",
+   "aliases": [
+    "rcp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rcp - 469 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "563",
+   "aliases": [
+    "snews",
+    "nntps"
+   ],
+   "judge": "heisenbug",
+   "evidence": "snews - 563 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "604",
+   "aliases": [
+    "tunnel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rsvp_tunnel - 363 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "614",
+   "aliases": [
+    "sshell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sshell - 614 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "411",
+   "aliases": [
+    "rmt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rmt - 411 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "6514",
+   "aliases": [
+    "syslog-tls"
+   ],
+   "judge": "heisenbug",
+   "evidence": "syslog-tls - 6514 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3690",
+   "aliases": [
+    "svn",
+    "subversion"
+   ],
+   "judge": "race",
+   "evidence": "svn - 3690 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1099",
+   "aliases": [
+    "rmiregistry",
+    "java rmi registry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rmiregistry - 1099 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "953",
+   "aliases": [
+    "rndc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rndc - 953 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "8883",
+   "aliases": [
+    "secure-mqtt",
+    "mqtts"
+   ],
+   "judge": "race",
+   "evidence": "secure-mqtt - 8883 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3301",
+   "aliases": [
+    "tarantool"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tarantool - 3301 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1935",
+   "aliases": [
+    "rtmp"
+   ],
+   "judge": "race",
+   "evidence": "rtmp - 1935 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "4321",
+   "aliases": [
+    "rwhois"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rwhois - 4321 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "4500",
+   "aliases": [
+    "sae-urn",
+    "ipsec nat-t"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sae-urn - 4500 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "323",
+   "aliases": [
+    "rpki-rtr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rpki-rtr - 323 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "4190",
+   "aliases": [
+    "sieve",
+    "managesieve"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sieve - 4190 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "2377",
+   "aliases": [
+    "swarm",
+    "docker swarm"
+   ],
+   "judge": "race",
+   "evidence": "swarm - 2377 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "6343",
+   "aliases": [
+    "sflow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sflow - 6343 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "9050",
+   "aliases": [
+    "tor-socks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tor-socks - 9050 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "862",
+   "aliases": [
+    "twamp-control",
+    "twamp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "twamp-control - 862 (src/nmap/nmap-services (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "1",
+  "11",
+  "5"
+ ],
+ "bitflip_candidates": [
+  "95",
+  "604",
+  "39"
+ ]
+}

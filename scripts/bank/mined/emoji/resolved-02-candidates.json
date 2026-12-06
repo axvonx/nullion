@@ -1,0 +1,133 @@
+{
+ "emoji": [
+  {
+   "name": "O button (blood type)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji, evidence line"
+  },
+  {
+   "name": "one o'clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real emoji, no evidence line"
+  },
+  {
+   "name": "one-thirty",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR clock emoji"
+  },
+  {
+   "name": "person beard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real emoji, person: beard"
+  },
+  {
+   "name": "person biking",
+   "aliases": [],
+   "judge": "race",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person blonde hair",
+   "aliases": [
+    "person blond hair"
+   ],
+   "judge": "heisenbug",
+   "why": "real emoji, CLDR spells blond"
+  },
+  {
+   "name": "person bouncing ball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person bowing",
+   "aliases": [],
+   "judge": "race",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person cartwheeling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person climbing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person curly hair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real listed ZWJ emoji"
+  },
+  {
+   "name": "person deaf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person elf",
+   "aliases": [
+    "elf"
+   ],
+   "judge": "heisenbug",
+   "why": "real emoji, CLDR name elf"
+  },
+  {
+   "name": "person facepalming",
+   "aliases": [
+    "facepalm"
+   ],
+   "judge": "leak",
+   "why": "real CLDR emoji"
+  },
+  {
+   "name": "person fairy",
+   "aliases": [
+    "fairy"
+   ],
+   "judge": "heisenbug",
+   "why": "real emoji, CLDR name fairy"
+  },
+  {
+   "name": "person feeding baby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real Emoji 15 emoji"
+  },
+  {
+   "name": "water pistol",
+   "aliases": [
+    "pistol"
+   ],
+   "judge": "leak",
+   "why": "real emoji, CLDR water pistol"
+  },
+  {
+   "name": "person in suit levitating",
+   "aliases": [
+    "man in business suit levitating"
+   ],
+   "judge": "heisenbug",
+   "why": "real emoji, old name alias"
+  },
+  {
+   "name": "woman with headscarf",
+   "aliases": [
+    "person with headscarf"
+   ],
+   "judge": "race",
+   "why": "real CLDR emoji"
+  }
+ ]
+}

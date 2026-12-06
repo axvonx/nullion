@@ -1,0 +1,171 @@
+[
+ {
+  "name": "install",
+  "aliases": [
+   "npm install",
+   "npm i",
+   "add",
+   "isntall"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ci",
+  "aliases": [
+   "clean-install",
+   "install-clean",
+   "npm ci"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "uninstall",
+  "aliases": [
+   "remove",
+   "unlink",
+   "npm uninstall",
+   "npm rm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "update",
+  "aliases": [
+   "upgrade",
+   "npm update",
+   "npm up"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "run",
+  "aliases": [
+   "run-script",
+   "run script",
+   "npm run",
+   "npm run-script"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "start",
+  "aliases": [
+   "npm start"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "test",
+  "aliases": [
+   "tst",
+   "npm test"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "stop",
+  "aliases": [
+   "npm stop"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "restart",
+  "aliases": [
+   "npm restart"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "init",
+  "aliases": [
+   "create",
+   "innit",
+   "npm init"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "version",
+  "aliases": [
+   "npm version"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "publish",
+  "aliases": [
+   "npm publish"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "login",
+  "aliases": [
+   "adduser",
+   "add-user",
+   "signin",
+   "sign-in",
+   "npm login"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "logout",
+  "aliases": [
+   "npm logout"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "whoami",
+  "aliases": [
+   "npm whoami"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "list",
+  "aliases": [
+   "npm list",
+   "npm ls"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "outdated",
+  "aliases": [
+   "npm outdated"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "search",
+  "aliases": [
+   "find",
+   "npm search"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "audit",
+  "aliases": [
+   "npm audit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "config",
+  "aliases": [
+   "npm config"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "help",
+  "aliases": [
+   "npm help"
+  ],
+  "tier": "npe"
+ }
+]

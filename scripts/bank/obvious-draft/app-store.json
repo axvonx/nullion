@@ -1,0 +1,174 @@
+[
+ {
+  "name": "App Store",
+  "aliases": [
+   "Apple App Store",
+   "iOS App Store",
+   "iPhone App Store"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Google Play",
+  "aliases": [
+   "Google Play Store",
+   "Play Store",
+   "Android Market",
+   "Google Play Market"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Amazon Appstore",
+  "aliases": [
+   "Amazon App Store",
+   "Amazon Apps",
+   "Amazon Appstore for Android"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Samsung Galaxy Store",
+  "aliases": [
+   "Galaxy Store",
+   "Galaxy Apps",
+   "Samsung Store"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Huawei AppGallery",
+  "aliases": [
+   "AppGallery",
+   "App Gallery",
+   "Huawei App Gallery"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "F-Droid",
+  "aliases": [
+   "FDroid",
+   "F Droid"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cydia",
+  "aliases": [
+   "Cydia Store",
+   "Cydia Impactor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Aptoide",
+  "aliases": [
+   "Aptoide Store",
+   "Aptoide App Store"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Steam",
+  "aliases": [
+   "Steam Store",
+   "Valve Steam",
+   "Steam Deck store",
+   "Steam Deck Steam store"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Epic Games Store",
+  "aliases": [
+   "Epic Store",
+   "EGS",
+   "Epic Games"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GOG",
+  "aliases": [
+   "GOG.com",
+   "Good Old Games",
+   "GOG Galaxy store"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "itch.io",
+  "aliases": [
+   "itch",
+   "itchio",
+   "itch io"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Humble Store",
+  "aliases": [
+   "Humble Bundle Store",
+   "Humble Bundle",
+   "Humble Games Store"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Origin",
+  "aliases": [
+   "EA Origin",
+   "Origin Store",
+   "EA Origin Store"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Battle.net",
+  "aliases": [
+   "Battlenet",
+   "Battle.net shop",
+   "Blizzard Battle.net"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PlayStation Store",
+  "aliases": [
+   "PSN Store",
+   "PS Store",
+   "PlayStation Network Store",
+   "PlayStation Network"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nintendo eShop",
+  "aliases": [
+   "eShop",
+   "Nintendo Switch eShop",
+   "Nintendo Store",
+   "e-shop"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Microsoft Store",
+  "aliases": [
+   "Windows Store",
+   "MS Store",
+   "Microsoft App Store"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Mac App Store",
+  "aliases": [
+   "MAS",
+   "macOS App Store",
+   "Apple Mac App Store"
+  ],
+  "tier": "npe"
+ }
+]

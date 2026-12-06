@@ -1,0 +1,678 @@
+{
+ "subkinds": [
+  {
+   "name": "web apps and information services",
+   "answers": [
+    {
+     "name": "Google Reader",
+     "aliases": [
+      "Reader",
+      "Google RSS reader"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "iGoogle",
+     "aliases": [
+      "Google personalized homepage",
+      "i google"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Inbox",
+     "aliases": [
+      "Inbox by Gmail",
+      "Inbox"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Code",
+     "aliases": [
+      "Google Code Project Hosting",
+      "code.google.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Fusion Tables",
+     "aliases": [
+      "Fusion Tables"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Checkout",
+     "aliases": [
+      "Checkout"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Flu Trends",
+     "aliases": [
+      "Flu Trends"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Health",
+     "aliases": [
+      "Health"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Cloud Print",
+     "aliases": [
+      "Cloud Print"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Notebook",
+     "aliases": [
+      "Notebook"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Answers",
+     "aliases": [
+      "Answers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Knol",
+     "aliases": [
+      "Google Knol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Squared",
+     "aliases": [
+      "Squared"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Currents",
+     "aliases": [
+      "Currents"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Bookmarks",
+     "aliases": [
+      "Bookmarks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Map Maker",
+     "aliases": [
+      "Map Maker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Base",
+     "aliases": [
+      "Base"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Code Search",
+     "aliases": [
+      "Code Search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Moderator",
+     "aliases": [
+      "Moderator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Panoramio",
+     "aliases": [
+      "Panoramio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google PowerMeter",
+     "aliases": [
+      "PowerMeter",
+      "Power Meter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Sets",
+     "aliases": [
+      "Sets"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Directory",
+     "aliases": [
+      "Directory"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Correlate",
+     "aliases": [
+      "Correlate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Image Labeler",
+     "aliases": [
+      "Image Labeler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Fast Flip",
+     "aliases": [
+      "Fast Flip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Dictionary",
+     "aliases": [
+      "Dictionary"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Translator Toolkit",
+     "aliases": [
+      "Translator Toolkit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Offers",
+     "aliases": [
+      "Offers"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://killedbygoogle.com/",
+     "why": "full list of discontinued Google products"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google services",
+     "why": "Wikipedia category of shut-down Google services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Google_products",
+     "why": "lists discontinued products section"
+    }
+   ]
+  },
+  {
+   "name": "social and communication services",
+   "answers": [
+    {
+     "name": "Google+",
+     "aliases": [
+      "Google Plus",
+      "Google+ social network"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Orkut",
+     "aliases": [
+      "Google Orkut"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Jaiku",
+     "aliases": [
+      "Google Jaiku"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Buzz",
+     "aliases": [
+      "Buzz"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Wave",
+     "aliases": [
+      "Wave"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Talk",
+     "aliases": [
+      "Gtalk",
+      "Google Chat old",
+      "GChat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Hangouts",
+     "aliases": [
+      "Hangouts",
+      "Google Hangout"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Allo",
+     "aliases": [
+      "Allo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Latitude",
+     "aliases": [
+      "Latitude"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dodgeball",
+     "aliases": [
+      "Google Dodgeball"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Friend Connect",
+     "aliases": [
+      "Friend Connect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Spaces",
+     "aliases": [
+      "Spaces"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Schemer",
+     "aliases": [
+      "Schemer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Hotpot",
+     "aliases": [
+      "Hotpot"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct social networking services",
+     "why": "defunct social services, filter to Google"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Google instant messaging software",
+     "why": "Google messaging products incl. Talk, Allo"
+    },
+    {
+     "kind": "url",
+     "ref": "https://killedbygoogle.com/",
+     "why": "full list of discontinued Google products"
+    }
+   ]
+  },
+  {
+   "name": "desktop and mobile software",
+   "answers": [
+    {
+     "name": "Picasa",
+     "aliases": [
+      "Google Picasa"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Desktop",
+     "aliases": [
+      "Google Desktop Search"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Goggles",
+     "aliases": [
+      "Goggles"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Trips",
+     "aliases": [
+      "Trips"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Toolbar for Firefox",
+     "aliases": [
+      "Google Toolbar",
+      "Firefox Google Toolbar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Pack",
+     "aliases": [
+      "Pack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Datally",
+     "aliases": [
+      "Datally"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google services",
+     "why": "includes discontinued Google software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://killedbygoogle.com/",
+     "why": "full list of discontinued Google products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Google_products",
+     "why": "lists discontinued software"
+    }
+   ]
+  },
+  {
+   "name": "gaming and streaming platforms",
+   "answers": [
+    {
+     "name": "Stadia",
+     "aliases": [
+      "Google Stadia"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Play Music",
+     "aliases": [
+      "Play Music",
+      "Google Music"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Podcasts",
+     "aliases": [
+      "Podcasts"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "YouTube Gaming",
+     "aliases": [
+      "Youtube Gaming app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Spotlight Stories",
+     "aliases": [
+      "Spotlight Stories"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google services",
+     "why": "includes Stadia, Play Music, Podcasts"
+    },
+    {
+     "kind": "url",
+     "ref": "https://killedbygoogle.com/",
+     "why": "full list of discontinued Google products"
+    }
+   ]
+  },
+  {
+   "name": "hardware lines",
+   "answers": [
+    {
+     "name": "Google Glass",
+     "aliases": [
+      "Glass",
+      "Project Glass",
+      "Glass Explorer Edition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Nexus",
+     "aliases": [
+      "Nexus",
+      "Nexus phones",
+      "Nexus tablets",
+      "Nexus series"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Chromecast",
+     "aliases": [
+      "Google Chromecast"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Cardboard",
+     "aliases": [
+      "Cardboard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Jamboard",
+     "aliases": [
+      "Jamboard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nexus Q",
+     "aliases": [
+      "Google Nexus Q"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Daydream View",
+     "aliases": [
+      "Google Daydream",
+      "Daydream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Clips",
+     "aliases": [
+      "Clips camera"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Project Tango",
+     "aliases": [
+      "Google Tango",
+      "Tango"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nexus Player",
+     "aliases": [
+      "Google Nexus Player"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Search Appliance",
+     "aliases": [
+      "Google Mini",
+      "GSA"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Google hardware",
+     "why": "Google hardware products, filter to discontinued"
+    },
+    {
+     "kind": "url",
+     "ref": "https://killedbygoogle.com/",
+     "why": "full list of discontinued Google products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Google_products",
+     "why": "hardware section lists discontinued lines"
+    }
+   ]
+  },
+  {
+   "name": "browser and web-platform services",
+   "answers": [
+    {
+     "name": "Google Video",
+     "aliases": [
+      "Google Video service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Google Gears",
+     "aliases": [
+      "Gears"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sidewiki",
+     "aliases": [
+      "Google Sidewiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Lively",
+     "aliases": [
+      "Lively"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Page Creator",
+     "aliases": [
+      "Page Creator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Web Accelerator",
+     "aliases": [
+      "Web Accelerator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Chrome Frame",
+     "aliases": [
+      "Chrome Frame"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Browser Sync",
+     "aliases": [
+      "Browser Sync"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Swiffy",
+     "aliases": [
+      "Swiffy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PageSpeed Service",
+     "aliases": [
+      "Google PageSpeed Service"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Discontinued Google services",
+     "why": "includes web-platform and browser services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://killedbygoogle.com/",
+     "why": "full list of discontinued Google products"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

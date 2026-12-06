@@ -1,0 +1,48 @@
+[
+ {
+  "name": "Tetris Online",
+  "a": {
+   "name": "Tetris Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tetris Online (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Tri-Crescendo",
+  "a": {
+   "name": "Tri-Crescendo",
+   "aliases": [
+    "tri-Crescendo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tri-Crescendo (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Wicked Workshop",
+  "a": {
+   "name": "Wicked Workshop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wicked Workshop (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Team Ico",
+  "a": null,
+  "b": {
+   "name": "Team Ico",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Team Ico (Wikipedia page: List of video game developers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

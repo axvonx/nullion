@@ -1,0 +1,49 @@
+{
+ "bitflip": {
+  "name": "Vastaamo",
+  "why": "cautionary: The attacker who stole Vastaamo's psychotherapy records extorted the patients themselves in 2020, demanding bitcoin to keep their therapy notes private, and leaked records on Tor."
+ },
+ "womm": [],
+ "womm_none": "the sceptic dropped every proposed pick (below)",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Sarah Palin email hack",
+    "why": "cautionary: In 2008 student David Kernell took over Sarah Palin's Yahoo Mail account by resetting its password, answering the security questions with her birthdate, ZIP code and where she met her husband, all found through public searches, and was convicted in 2010."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "After the 2018 theft of Finnish psychotherapy provider Vastaamo's patient records, the attacker emailed tens of thousands of patients in 2020 demanding bitcoin to keep their therapy notes private; Aleksanteri Kivimäki was sentenced in 2024 to six years and three months.",
+   "why": "Strongest case against: security-literate players know it from the Kivimäki trial and Wired coverage, and it is often cited as the textbook case of extortion of individual victims. Still, ordinary players reach for Equifax, Yahoo or Target and almost never type a Finnish clinic, while the revealed story of therapy notes held hostage lands immediately."
+  },
+  "contenders": [
+   {
+    "name": "Vastaamo",
+    "kind": "cautionary",
+    "famous_for": "The attacker who stole Vastaamo's psychotherapy records extorted the patients themselves in 2020, demanding bitcoin to keep their therapy notes private, and leaked records on Tor.",
+    "why": "It is a Finnish incident that few players outside the security field recall, yet it is widely retold once named."
+   },
+   {
+    "name": "Sarah Palin email hack",
+    "kind": "cautionary",
+    "famous_for": "In 2008 student David Kernell took over Sarah Palin's Yahoo Mail account by resetting its password, answering the security questions with her birthdate, ZIP code and where she met her husband, all found through public searches, and was convicted in 2010.",
+    "why": "Players think of corporate breaches, not one politician's webmail. It is a classic lesson against security questions."
+   }
+  ],
+  "recommended": "Vastaamo",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "RockYou",
+   "kind": "insider",
+   "why": "Security insiders cite the 2009 plaintext-password breach because its leaked list became rockyou.txt, the standard cracking wordlist shipped with Kali.",
+   "sceptic": "Strongest case against: RockYou is among the most-cited breaches in tech news and security courses, so a tech-literate player would type it sincerely, and while rockyou.txt is a famous wordlist, citing it is a standard textbook answer rather than a joke or in-joke, so the case holds and it is dropped."
+  }
+ ]
+}

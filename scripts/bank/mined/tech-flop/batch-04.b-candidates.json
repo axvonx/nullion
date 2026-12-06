@@ -1,0 +1,151 @@
+{
+ "tech-flop": [
+  {
+   "name": "Google Glass",
+   "aliases": [
+    "Glass"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google Glass (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Zune",
+   "aliases": [
+    "Microsoft Zune"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Zune (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "DIVX",
+   "aliases": [
+    "Digital Video Express"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DIVX (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Apple Pippin",
+   "aliases": [
+    "Pippin",
+    "Bandai Pippin"
+   ],
+   "judge": "race",
+   "evidence": "Apple Pippin (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "HD DVD",
+   "aliases": [
+    "High Definition DVD"
+   ],
+   "judge": "leak",
+   "evidence": "HD DVD (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "MiniDisc",
+   "aliases": [
+    "Mini Disc",
+    "Sony MiniDisc"
+   ],
+   "judge": "race",
+   "evidence": "MiniDisc (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Apple Interactive Television Box",
+   "aliases": [
+    "AITV",
+    "Apple Interactive TV Box"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apple Interactive Television Box (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [
+    "Google Nexus Q"
+   ],
+   "judge": "race",
+   "evidence": "Nexus Q (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Rabbit r1",
+   "aliases": [
+    "Rabbit R1",
+    "r1"
+   ],
+   "judge": "leak",
+   "evidence": "Rabbit r1 (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [
+    "Philips CD-i",
+    "Compact Disc Interactive"
+   ],
+   "judge": "race",
+   "evidence": "CD-i (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "DualDisc",
+   "aliases": [
+    "Dual Disc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DualDisc (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Super Audio CD",
+   "aliases": [
+    "SACD"
+   ],
+   "judge": "race",
+   "evidence": "Super Audio CD (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "DVD-Audio",
+   "aliases": [
+    "DVD Audio",
+    "DVD-A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DVD-Audio (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [
+    "Flexplay disc",
+    "EZ-D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flexplay (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "VideoNow",
+   "aliases": [
+    "Video Now",
+    "Hasbro VideoNow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VideoNow (Wikipedia Category:Consumer electronics (article titles))"
+  },
+  {
+   "name": "EnTourage eDGe",
+   "aliases": [
+    "EnTourage Edge",
+    "eDGe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EnTourage eDGe (Wikipedia Category:Consumer electronics (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Apple Pippin",
+  "Nexus Q",
+  "CD-i"
+ ],
+ "bitflip_candidates": [
+  "Flexplay",
+  "EnTourage eDGe",
+  "Apple Interactive Television Box"
+ ]
+}

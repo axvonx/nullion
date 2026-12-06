@@ -1,0 +1,1827 @@
+{
+ "email-client": [
+  {
+   "name": "Thunderbird",
+   "aliases": [
+    "Mozilla Thunderbird",
+    "thunderbird-bin"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "aerc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alpine",
+   "aliases": [
+    "Alpine (email client)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Claws Mail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Evolution",
+   "aliases": [
+    "GNOME Evolution"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Geary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mutt",
+   "aliases": [
+    "Mutt (email client)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NeoMutt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MH",
+   "aliases": [
+    "nmh",
+    "MH Message Handling System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "exmh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Roundcube",
+   "aliases": [
+    "roundcubemail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Grommunio Web",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mailx",
+   "aliases": [
+    "s-nail",
+    "Mail (Unix)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "alot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Balsa",
+   "aliases": [
+    "Balsa (email client)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Betterbird",
+   "aliases": [
+    "betterbird-bin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailspring",
+   "aliases": [
+    "mailspring-bin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Proton Mail",
+   "aliases": [
+    "proton-mail-bin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tuta Mail",
+   "aliases": [
+    "Tutanota",
+    "Tuta",
+    "tutanota-desktop-bin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BlitzMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FairEmail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "K-9 Mail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guerrilla Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Infomaniak Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ltt.rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimpleMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sylpheed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "YAM",
+   "aliases": [
+    "Yet Another Mailer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AOL Mail",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Acompli",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airmail",
+   "aliases": [
+    "Airmail (email client)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Mail",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Becky!",
+   "aliases": [
+    "Becky! Internet Mail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bloomba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Canary Mail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Claris Emailer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Columbia MM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Courier",
+   "aliases": [
+    "Courier (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eM Client",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EPrompter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "elm",
+   "aliases": [
+    "Elm (email client)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eudora",
+   "aliases": [
+    "Eudora (email client)",
+    "Eudora OSE"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Fastmail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Forté Agent",
+   "aliases": [
+    "Forte Agent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foxmail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GMX Mail",
+   "aliases": [
+    "GMX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GNUMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gmail",
+   "aliases": [
+    "Google Mail"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Gnus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GroupWise",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GyazMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotus Notes",
+   "aliases": [
+    "HCL Notes",
+    "IBM Notes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hey",
+   "aliases": [
+    "Hey (email service)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hiri",
+   "aliases": [
+    "Hiri (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hushmail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Inbox by Gmail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IMP",
+   "aliases": [
+    "Internet Messaging Program"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kontact",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zimbra",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lavabit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mail.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mail2web",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailfence",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mailo",
+   "aliases": [
+    "Mailo (webmail service)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Posteo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yandex Mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mahogany",
+   "aliases": [
+    "Mahogany (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailbird",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mailbox",
+   "aliases": [
+    "Mailbox (application)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MailTime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailpile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mailplane",
+   "aliases": [
+    "Mailplane (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Entourage",
+   "aliases": [
+    "Entourage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Modest",
+   "aliases": [
+    "Modest (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mozilla Mail & Newsgroups",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netscape Messenger",
+   "aliases": [
+    "Netscape Mail & Newsgroups",
+    "Netscape Mail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mulberry",
+   "aliases": [
+    "Mulberry (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MyMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mynigma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nylas Mail",
+   "aliases": [
+    "Nylas N1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oddpost",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Outlook Express",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Outlook.com",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pegasus Mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PocketMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pocomail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polymail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PostPet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Postbox",
+   "aliases": [
+    "Postbox (email client)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Simeon",
+   "aliases": [
+    "Simeon (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (email client)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Spike",
+   "aliases": [
+    "Spike (application)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SquirrelMail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Superhuman",
+   "aliases": [
+    "Superhuman (email client)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Trojitá",
+   "aliases": [
+    "Trojita"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turnpike",
+   "aliases": [
+    "Turnpike (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Bat!",
+   "aliases": [
+    "The Bat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tor Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TouchMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Live Mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Messaging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yahoo Mail",
+   "aliases": [
+    "Yahoo! Mail"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Outlook",
+   "aliases": [
+    "Microsoft Outlook",
+    "Outlook for Windows"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RocketMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pine",
+   "aliases": [
+    "Pine (email client)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "meli",
+   "aliases": [
+    "meli-with-debug-tracing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alto Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Insight",
+   "aliases": [
+    "Insight (email client)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Windows Mail",
+   "aliases": [
+    "Mail (Windows)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Outlook on the web",
+   "aliases": [
+    "Outlook Web App",
+    "Outlook Web Access",
+    "OWA"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hotmail",
+   "aliases": [
+    "MSN Hotmail"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SIGAINT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kolab Now",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Titan Mail",
+   "aliases": [
+    "Titan (email)"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Alpine",
+    "b": "mutt",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Balsa",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Airmail",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Courier",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "elm",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Eudora",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Hiri",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Mahogany",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Modest",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Mulberry",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Postbox",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Simeon",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Sparrow",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Superhuman",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Pine",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Alpine",
+    "b": "Insight",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Claws Mail",
+    "b": "Nylas Mail",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Balsa",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Airmail",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Courier",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "elm",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Eudora",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Hiri",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Mahogany",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Modest",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Mulberry",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Postbox",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Simeon",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Sparrow",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Superhuman",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Pine",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mutt",
+    "b": "Insight",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MH",
+    "b": "Hotmail",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mailx",
+    "b": "Gmail",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mailx",
+    "b": "Mailo",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mailx",
+    "b": "Mailbox",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Airmail",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Courier",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "elm",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Eudora",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Hiri",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Mahogany",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Modest",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Mulberry",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Postbox",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Simeon",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Sparrow",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Superhuman",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Pine",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Balsa",
+    "b": "Insight",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tuta Mail",
+    "b": "Titan Mail",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AOL Mail",
+    "b": "Apple Mail",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AOL Mail",
+    "b": "Yahoo Mail",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AOL Mail",
+    "b": "Alto Mail",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Courier",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "elm",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Eudora",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Hiri",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Mahogany",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Modest",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Mulberry",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Postbox",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Simeon",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Sparrow",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Superhuman",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Pine",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airmail",
+    "b": "Insight",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "elm",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Eudora",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Hiri",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Mahogany",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Modest",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Mulberry",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Postbox",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Simeon",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Sparrow",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Superhuman",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Pine",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Courier",
+    "b": "Insight",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Eudora",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Hiri",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Mahogany",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Modest",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Mulberry",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Postbox",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Simeon",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Sparrow",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Superhuman",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Pine",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "elm",
+    "b": "Insight",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Hiri",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Mahogany",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Modest",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Mulberry",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Postbox",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Simeon",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Sparrow",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Superhuman",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Pine",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eudora",
+    "b": "Insight",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GMX Mail",
+    "b": "Gmail",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gmail",
+    "b": "Inbox by Gmail",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Mahogany",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Modest",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Mulberry",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Postbox",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Simeon",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Sparrow",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Superhuman",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Pine",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hiri",
+    "b": "Insight",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mail.com",
+    "b": "Mailo",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mailo",
+    "b": "Mailbox",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Posteo",
+    "b": "PostPet",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Posteo",
+    "b": "Postbox",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahogany",
+    "b": "Modest",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahogany",
+    "b": "Mulberry",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahogany",
+    "b": "Postbox",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahogany",
+    "b": "Simeon",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahogany",
+    "b": "Sparrow",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahogany",
+    "b": "Superhuman",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahogany",
+    "b": "Pine",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahogany",
+    "b": "Insight",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MailTime",
+    "b": "Mailpile",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mailpile",
+    "b": "Mailplane",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Modest",
+    "b": "Mulberry",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Modest",
+    "b": "Postbox",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Modest",
+    "b": "Simeon",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Modest",
+    "b": "Sparrow",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Modest",
+    "b": "Superhuman",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Modest",
+    "b": "Pine",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Modest",
+    "b": "Insight",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mozilla Mail & Newsgroups",
+    "b": "Netscape Messenger",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mulberry",
+    "b": "Postbox",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mulberry",
+    "b": "Simeon",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mulberry",
+    "b": "Sparrow",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mulberry",
+    "b": "Superhuman",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mulberry",
+    "b": "Pine",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mulberry",
+    "b": "Insight",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlook Express",
+    "b": "Outlook",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlook.com",
+    "b": "Outlook",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Postbox",
+    "b": "Simeon",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Postbox",
+    "b": "Sparrow",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Postbox",
+    "b": "Superhuman",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Postbox",
+    "b": "Pine",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Postbox",
+    "b": "Insight",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Simeon",
+    "b": "Sparrow",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Simeon",
+    "b": "Superhuman",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Simeon",
+    "b": "Pine",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Simeon",
+    "b": "Insight",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sparrow",
+    "b": "Superhuman",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sparrow",
+    "b": "Pine",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sparrow",
+    "b": "Insight",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Superhuman",
+    "b": "Pine",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Superhuman",
+    "b": "Insight",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tor Mail",
+    "b": "Alto Mail",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windows Live Mail",
+    "b": "Windows Mail",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Outlook",
+    "b": "Outlook on the web",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pine",
+    "b": "Insight",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "email-client": [
+   "email",
+   "e-mail",
+   "mail client",
+   "webmail",
+   "mail reader"
+  ]
+ }
+}

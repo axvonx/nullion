@@ -1,0 +1,102 @@
+{
+ "DataGlyph": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Xerox DataGlyph is a named 2D glyph symbology; Wikipedia Barcodes category lists it. Obscure, race fits."
+ },
+ "GS1 Composite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope spec as stacked/composite code; zint and Okapi have composite. Specialist tier fits."
+ },
+ "Royal Mail Mailmark": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named postal 2D barcode (RM Mailmark C/L); zint mailmark. Specialist tier fits."
+ },
+ "Industrial 2 of 5": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real symbology with Wikipedia article, but obscure variant of 2 of 5; race is more plausible than leak (Interleaved 2 of 5 is npe, this is rarer)."
+ },
+ "Cauzin Softstrip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historic named 2D strip symbology in Wikipedia Barcodes category; very obscure, heisenbug fits."
+ },
+ "Matrix 2 of 5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named linear symbology with Wikipedia article in Barcodes category; specialist tier fits."
+ },
+ "Plessey": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Plessey code is a named linear symbology (zint plessey); MSI Plessey is race in spec, so race fits."
+ },
+ "Code 49": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named stacked symbology listed in scope spec as heisenbug example."
+ },
+ "Grid Matrix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 2D matrix symbology (Chinese standard) in zint and Okapi; deep-specialist tier fits."
+ },
+ "JAB Code": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 2D color code in scope spec's matrix list; Wikipedia article exists. Race fits."
+ },
+ "Data Matrix": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example at npe tier; widely known 2D code."
+ },
+ "Korea Post barcode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Korea Post is a named postal symbology in Okapi (KoreaPost); postal codes in scope; very obscure."
+ },
+ "POSTNET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example at npe tier."
+ },
+ "Pharmazentralnummer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PZN is a named German pharma Code 39-based symbology implemented in Okapi/zint; obscure so heisenbug fits. Borderline as identifier but implemented as a symbol."
+ },
+ "Intelligent Mail barcode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example at leak tier; USPS postal 4-state code."
+ },
+ "Code 39": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real symbology but spec lists Code 39 as off-by-one; tier given as Off-by-one is ok, however aliases like Code39Reader are reader class names. Tier itself matches spec, so ok."
+ },
+ "PDF417": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example at npe tier."
+ },
+ "Code 32": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Italian pharmacode (Farmacode) is a named symbology listed on Wikipedia Barcode page; specialist tier fits."
+ },
+ "Han Xin Code": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 2D code in scope spec at race tier."
+ },
+ "DotCode": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec example at heisenbug tier."
+ }
+}

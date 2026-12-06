@@ -1,0 +1,102 @@
+{
+ "ResponseCache": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public abstract class java.net.ResponseCache, in source listing; obscure, heisenbug fits."
+ },
+ "Authenticator": {
+  "member": true,
+  "tier_ok": false,
+  "why": "java.net.Authenticator is real in source; moderately known, race condition too deep-ish? Reasonable but leak/npe more plausible than race."
+ },
+ "SelectableChannel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.nio.channels.SelectableChannel, in source; NIO specialists, race fits."
+ },
+ "SubmissionPublisher": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.util.concurrent.SubmissionPublisher in source; rarely known, heisenbug fits."
+ },
+ "SortedSet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.util.SortedSet interface in source; fairly well known collections interface, leak tier plausible."
+ },
+ "SignatureSpi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.security.SignatureSpi public abstract class in source; provider-implementer only, heisenbug fits."
+ },
+ "RenderingHints": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.awt.RenderingHints in source; Java2D specialists, race plausible."
+ },
+ "Font": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.awt.Font is a public class in source; commonly known GUI class, leak plausible."
+ },
+ "Runtime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.lang.Runtime in source; well known, npe tier fits. Alias Runtime.getRuntime is a method, ignored."
+ },
+ "URIParameter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.security.URIParameter public class in source; very obscure, heisenbug fits."
+ },
+ "FileFilter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.io.FileFilter functional interface in source; moderately known, leak fits."
+ },
+ "LinearGradientPaint": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.awt.LinearGradientPaint public class in source; obscure, heisenbug plausible."
+ },
+ "Appendable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.lang.Appendable interface in source; middling familiarity, leak fits."
+ },
+ "Button": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.awt.Button is a public AWT class in source; known legacy GUI class, leak plausible."
+ },
+ "JSlider": {
+  "member": true,
+  "tier_ok": true,
+  "why": "javax.swing.JSlider in source; known Swing component, leak plausible."
+ },
+ "Serializable": {
+  "member": true,
+  "tier_ok": false,
+  "why": "java.io.Serializable interface in source; very widely known, should be npe tier rather than leak."
+ },
+ "AsynchronousByteChannel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.nio.channels.AsynchronousByteChannel interface in source; obscure, heisenbug fits."
+ },
+ "TextComponent": {
+  "member": true,
+  "tier_ok": true,
+  "why": "java.awt.TextComponent public class in source; legacy AWT, race tier plausible."
+ },
+ "JLayer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "javax.swing.JLayer public class in source; rarely known, heisenbug fits."
+ },
+ "JCheckBoxMenuItem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "javax.swing.JCheckBoxMenuItem in source; Swing specialists, race plausible."
+ }
+}

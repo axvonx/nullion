@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Fahrenheit",
+  "why": "cautionary: Fahrenheit was the 1997 Microsoft–SGI effort to unify Direct3D and OpenGL into one graphics architecture, and it collapsed without ever shipping."
+ },
+ "womm": [],
+ "womm_none": "Silverlight, XNA and ADO are sincere answers an ordinary tech-literate player would type, and DirectPlay is only a mid-depth legacy answer with no in-joke reputation, so none pass the three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "WinG",
+    "why": "first: WinG, released in 1994, was Microsoft's first attempt to make Windows viable for fast action games, and it was the direct precursor of DirectX."
+   },
+   {
+    "name": "Win32s",
+    "why": "oddity: Win32s let 32-bit Win32 programs run on 16-bit Windows 3.1 by thunking their calls down to the 16-bit system."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A Microsoft graphics API and framework, co-developed with SGI. Retired items count. The strongest case against membership is that it never shipped, so few developers ever built against it, but it was announced and partly delivered to developers as a Microsoft API.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Fahrenheit was a joint Microsoft–SGI project announced in December 1997 to unify Direct3D and OpenGL under a common graphics API and scene graph, and it was abandoned around 1999 without shipping.",
+   "why": "It was cancelled before release and is overshadowed by Direct3D and OpenGL. Almost no player would type it, but anyone who knows the API wars recognises the failed truce."
+  },
+  "contenders": [
+   {
+    "name": "Fahrenheit",
+    "member": true,
+    "member_why": "A Microsoft (joint with SGI) graphics API and framework, retired before release.",
+    "kind": "cautionary",
+    "famous_for": "Fahrenheit was the 1997 Microsoft–SGI effort to unify Direct3D and OpenGL into one graphics architecture, and it collapsed without ever shipping.",
+    "why": "It never shipped and is remembered only by graphics historians, so it is almost never typed."
+   },
+   {
+    "name": "WinG",
+    "member": true,
+    "member_why": "A retired Windows graphics API for fast bitmap blitting on Windows 3.1.",
+    "kind": "first",
+    "famous_for": "WinG, released in 1994, was Microsoft's first attempt to make Windows viable for fast action games, and it was the direct precursor of DirectX.",
+    "why": "It was short-lived and superseded within about a year by DirectX, which players type instead."
+   },
+   {
+    "name": "Win32s",
+    "member": true,
+    "member_why": "A Windows platform API: a subset of Win32 that ran on 16-bit Windows 3.1.",
+    "kind": "oddity",
+    "famous_for": "Win32s let 32-bit Win32 programs run on 16-bit Windows 3.1 by thunking their calls down to the 16-bit system.",
+    "why": "Players type Win32; the 3.1 bridge subset is rarely remembered."
+   }
+  ],
+  "recommended": "Fahrenheit",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

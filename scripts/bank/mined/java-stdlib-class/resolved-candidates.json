@@ -1,0 +1,57 @@
+{
+ "java-stdlib-class": [
+  {
+   "name": "LazyConstant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preview java.lang API; unsure listed"
+  },
+  {
+   "name": "ListFormat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public java.text class"
+  },
+  {
+   "name": "BinaryEncodable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preview java.security interface"
+  },
+  {
+   "name": "PEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preview java.security record"
+  },
+  {
+   "name": "PEMDecoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preview java.security class"
+  },
+  {
+   "name": "PEMEncoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Preview java.security class"
+  },
+  {
+   "name": "ScrollPaneAdjustable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public java.awt class"
+  },
+  {
+   "name": "InternalFrameFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public javax.swing abstract class"
+  }
+ ]
+}

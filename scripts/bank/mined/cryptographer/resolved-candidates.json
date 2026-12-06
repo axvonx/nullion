@@ -1,0 +1,206 @@
+{
+ "cryptographer": [
+  {
+   "name": "Donald Davies",
+   "aliases": [],
+   "judge": "race",
+   "why": "DES analysis, Davies-Meyer hash"
+  },
+  {
+   "name": "Alan Turing",
+   "aliases": [
+    "Turing"
+   ],
+   "judge": "off-by-one",
+   "why": "Enigma codebreaker"
+  },
+  {
+   "name": "Alastair Denniston",
+   "aliases": [],
+   "judge": "race",
+   "why": "Led GC&CS codebreaking"
+  },
+  {
+   "name": "Robert Morris (cryptographer)",
+   "aliases": [
+    "Robert Morris",
+    "Robert Morris Sr."
+   ],
+   "judge": "heisenbug",
+   "why": "NSA cryptographer, Unix crypt"
+  },
+  {
+   "name": "Henri Braquenié",
+   "aliases": [
+    "Henri Braquenie"
+   ],
+   "judge": "heisenbug",
+   "why": "French cryptanalyst, Enigma work"
+  },
+  {
+   "name": "Maksymilian Ciężki",
+   "aliases": [
+    "Maksymilian Ciezki"
+   ],
+   "judge": "heisenbug",
+   "why": "Polish Cipher Bureau Enigma breaker"
+  },
+  {
+   "name": "Ludomir Danilewicz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built Enigma replicas, Cipher Bureau"
+  },
+  {
+   "name": "Jean Argles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bletchley codebreaker"
+  },
+  {
+   "name": "David Shulman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cryptanalyst, cryptography bibliographer"
+  },
+  {
+   "name": "Richard Leibler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "NSA cryptanalyst, mainly known elsewhere"
+  },
+  {
+   "name": "Helen Nibouar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear notability as codebreaker"
+  },
+  {
+   "name": "John Somers (courtier)",
+   "aliases": [
+    "John Somers"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Courtier listed as cryptographer"
+  },
+  {
+   "name": "Jérôme Pasquier",
+   "aliases": [
+    "Jerome Pasquier"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, unclear cipher work"
+  },
+  {
+   "name": "Leonard Hooper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "GCHQ director, signals intelligence"
+  },
+  {
+   "name": "Margaret Crosby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Friedman-era US codebreaker"
+  },
+  {
+   "name": "Melvin Currie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure cryptanalyst"
+  },
+  {
+   "name": "Michael Wood (cryptographer)",
+   "aliases": [
+    "Michael Wood"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure cryptographer"
+  },
+  {
+   "name": "Danny Dolev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Dolev-Yao model, protocol security"
+  },
+  {
+   "name": "Giovanni Fontana (engineer)",
+   "aliases": [
+    "Giovanni Fontana"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wrote encrypted books"
+  },
+  {
+   "name": "Alec Naylor Dakin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Bletchley Hut 4 codebreaker"
+  },
+  {
+   "name": "Frank W. Lewis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Worked with Friedman, puzzle master"
+  },
+  {
+   "name": "Consuelo Milner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Naval lab cryptographer"
+  },
+  {
+   "name": "Betty Webb (code breaker)",
+   "aliases": [
+    "Betty Webb"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Bletchley codebreaker, minor role"
+  },
+  {
+   "name": "Karl Stein",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "OKW cipher dept, mathematician"
+  },
+  {
+   "name": "Gottfried Köthe",
+   "aliases": [
+    "Gottfried Kothe"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "OKW cryptanalyst, mathematician"
+  },
+  {
+   "name": "Wolfgang Franz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "OKW mathematician, cryptanalysis unclear"
+  },
+  {
+   "name": "Georg Aumann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "OKW mathematician, cryptanalysis unclear"
+  }
+ ]
+}

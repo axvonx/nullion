@@ -1,0 +1,80 @@
+{
+ "office-program": [
+  {
+   "name": "To Do",
+   "aliases": [
+    "Microsoft To Do"
+   ],
+   "judge": "leak",
+   "why": "Microsoft 365 app"
+  },
+  {
+   "name": "Stream",
+   "aliases": [
+    "Microsoft Stream"
+   ],
+   "judge": "race",
+   "why": "Microsoft 365 app"
+  },
+  {
+   "name": "Whiteboard",
+   "aliases": [
+    "Microsoft Whiteboard"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "M365 membership unclear"
+  },
+  {
+   "name": "Bookings",
+   "aliases": [
+    "Microsoft Bookings"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "M365 business app, unsure"
+  },
+  {
+   "name": "Viva Engage",
+   "aliases": [
+    "Yammer"
+   ],
+   "judge": "race",
+   "why": "Microsoft 365 app, renamed Yammer"
+  },
+  {
+   "name": "Kaizala",
+   "aliases": [
+    "Microsoft Kaizala"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Retired; bundling uncertain"
+  },
+  {
+   "name": "Microsoft Query",
+   "aliases": [
+    "MS Query"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Excel companion tool, unsure"
+  },
+  {
+   "name": "Lists",
+   "aliases": [
+    "Microsoft Lists"
+   ],
+   "judge": "race",
+   "why": "Microsoft 365 app"
+  },
+  {
+   "name": "Loop",
+   "aliases": [
+    "Microsoft Loop"
+   ],
+   "judge": "race",
+   "why": "Named in scope"
+  }
+ ]
+}

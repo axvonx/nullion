@@ -1,0 +1,245 @@
+[
+ {
+  "name": "Zmanda",
+  "a": {
+   "name": "Zmanda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zmanda (Wikipedia Category:Backup software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mydumper",
+  "a": {
+   "name": "Mydumper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UDPCast",
+  "a": {
+   "name": "UDPCast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UDPCast (Wikipedia Category:Backup software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SuperDuper!",
+  "a": {
+   "name": "SuperDuper!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "pg_basebackup",
+  "a": {
+   "name": "pg_basebackup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "mysqldump",
+  "a": {
+   "name": "mysqldump",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Casync",
+  "a": {
+   "name": "Casync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casync (Wikipedia Category:Backup software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InMage",
+  "a": {
+   "name": "InMage",
+   "aliases": [
+    "InMage DR-Scout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InMage (Wikipedia Category:Backup software (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "cpdup",
+  "a": {
+   "name": "cpdup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/cpdup (Repology liguros_develop category app-backup (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "btar",
+  "a": {
+   "name": "btar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "btar (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dds2tar",
+  "a": {
+   "name": "dds2tar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dds2tar (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "star",
+  "a": {
+   "name": "star",
+   "aliases": [
+    "star/gtar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "star (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tonido Backup",
+  "a": {
+   "name": "Tonido Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tonido Backup (Wikipedia page: List of backup software (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "dd",
+  "a": null,
+  "b": {
+   "name": "dd",
+   "aliases": [
+    "Dd (Unix)"
+   ],
+   "judge": "npe",
+   "evidence": "Dd (Unix) (Wikipedia Category:Disk cloning (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Windows Backup",
+  "a": null,
+  "b": {
+   "name": "Windows Backup",
+   "aliases": [
+    "Windows Backup (2023)"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Backup (2023) (Wikipedia Category:Backup software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "btrfs-backup",
+  "a": null,
+  "b": {
+   "name": "btrfs-backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/btrfs-backup (Repology liguros_develop category app-backup (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SnapRAID",
+  "a": null,
+  "b": {
+   "name": "SnapRAID",
+   "aliases": [
+    "snapraid"
+   ],
+   "judge": "race",
+   "evidence": "snapraid (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "consul-backinator",
+  "a": null,
+  "b": {
+   "name": "consul-backinator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/consul-backinator (Repology liguros_develop category app-backup (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "zpaq",
+  "a": null,
+  "b": {
+   "name": "zpaq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "zpaq (Wikipedia page: Comparison of backup software (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dmailer Backup",
+  "a": null,
+  "b": {
+   "name": "Dmailer Backup",
+   "aliases": [
+    "Dmailer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dmailer (Wikipedia Category:Backup software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Symantec Online Backup",
+  "a": null,
+  "b": {
+   "name": "Symantec Online Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Symantec Online Backup (Wikipedia Category:Backup software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

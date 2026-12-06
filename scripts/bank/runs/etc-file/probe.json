@@ -1,0 +1,938 @@
+[
+ {
+  "name": "passwd",
+  "aliases": [
+   "/etc/passwd",
+   "etc passwd"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "common"
+ },
+ {
+  "name": "shadow",
+  "aliases": [
+   "/etc/shadow",
+   "etc shadow"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "common"
+ },
+ {
+  "name": "group",
+  "aliases": [
+   "/etc/group"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "common"
+ },
+ {
+  "name": "sudoers",
+  "aliases": [
+   "/etc/sudoers"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "common"
+ },
+ {
+  "name": "shells",
+  "aliases": [
+   "/etc/shells"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "common"
+ },
+ {
+  "name": "gshadow",
+  "aliases": [
+   "/etc/gshadow"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "mid"
+ },
+ {
+  "name": "login.defs",
+  "aliases": [
+   "/etc/login.defs",
+   "logindefs"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "mid"
+ },
+ {
+  "name": "securetty",
+  "aliases": [
+   "/etc/securetty"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "deep"
+ },
+ {
+  "name": "master.passwd",
+  "aliases": [
+   "/etc/master.passwd",
+   "masterpasswd"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "deep"
+ },
+ {
+  "name": "subuid",
+  "aliases": [
+   "/etc/subuid"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "deep"
+ },
+ {
+  "name": "subgid",
+  "aliases": [
+   "/etc/subgid"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "deep"
+ },
+ {
+  "name": "login.access",
+  "aliases": [
+   "/etc/login.access"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "deep"
+ },
+ {
+  "name": "doas.conf",
+  "aliases": [
+   "/etc/doas.conf",
+   "doas"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "deep"
+ },
+ {
+  "name": "login.conf",
+  "aliases": [
+   "/etc/login.conf"
+  ],
+  "sub_kind": "account and auth databases",
+  "depth": "deep"
+ },
+ {
+  "name": "hosts",
+  "aliases": [
+   "/etc/hosts",
+   "hosts file"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "common"
+ },
+ {
+  "name": "resolv.conf",
+  "aliases": [
+   "/etc/resolv.conf",
+   "resolv",
+   "resolvconf"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "common"
+ },
+ {
+  "name": "hostname",
+  "aliases": [
+   "/etc/hostname"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "common"
+ },
+ {
+  "name": "nsswitch.conf",
+  "aliases": [
+   "/etc/nsswitch.conf",
+   "nsswitch"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "common"
+ },
+ {
+  "name": "services",
+  "aliases": [
+   "/etc/services"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "protocols",
+  "aliases": [
+   "/etc/protocols"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "hosts.allow",
+  "aliases": [
+   "/etc/hosts.allow"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "hosts.deny",
+  "aliases": [
+   "/etc/hosts.deny"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "mid"
+ },
+ {
+  "name": "networks",
+  "aliases": [
+   "/etc/networks"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "ethers",
+  "aliases": [
+   "/etc/ethers"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "host.conf",
+  "aliases": [
+   "/etc/host.conf"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "netgroup",
+  "aliases": [
+   "/etc/netgroup"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "rpc",
+  "aliases": [
+   "/etc/rpc"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "hosts.equiv",
+  "aliases": [
+   "/etc/hosts.equiv"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "mygate",
+  "aliases": [
+   "/etc/mygate"
+  ],
+  "sub_kind": "host and network lookup",
+  "depth": "deep"
+ },
+ {
+  "name": "fstab",
+  "aliases": [
+   "/etc/fstab",
+   "file system table"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "common"
+ },
+ {
+  "name": "mtab",
+  "aliases": [
+   "/etc/mtab"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "crypttab",
+  "aliases": [
+   "/etc/crypttab"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "inittab",
+  "aliases": [
+   "/etc/inittab"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "rc.local",
+  "aliases": [
+   "/etc/rc.local",
+   "rclocal"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "ld.so.conf",
+  "aliases": [
+   "/etc/ld.so.conf",
+   "ldsoconf"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "modules",
+  "aliases": [
+   "/etc/modules"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "sysctl.conf",
+  "aliases": [
+   "/etc/sysctl.conf",
+   "sysctl"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "rc.conf",
+  "aliases": [
+   "/etc/rc.conf"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "mid"
+ },
+ {
+  "name": "vfstab",
+  "aliases": [
+   "/etc/vfstab"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "mke2fs.conf",
+  "aliases": [
+   "/etc/mke2fs.conf"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "ttys",
+  "aliases": [
+   "/etc/ttys"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "filesystems",
+  "aliases": [
+   "/etc/filesystems"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "ld.so.cache",
+  "aliases": [
+   "/etc/ld.so.cache"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "mnttab",
+  "aliases": [
+   "/etc/mnttab"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "rc.subr",
+  "aliases": [
+   "/etc/rc.subr"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "modprobe.d",
+  "aliases": [
+   "/etc/modprobe.d"
+  ],
+  "sub_kind": "filesystem and boot",
+  "depth": "deep"
+ },
+ {
+  "name": "os-release",
+  "aliases": [
+   "/etc/os-release",
+   "osrelease"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "common"
+ },
+ {
+  "name": "motd",
+  "aliases": [
+   "/etc/motd",
+   "message of the day"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "common"
+ },
+ {
+  "name": "issue",
+  "aliases": [
+   "/etc/issue"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "common"
+ },
+ {
+  "name": "localtime",
+  "aliases": [
+   "/etc/localtime"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "common"
+ },
+ {
+  "name": "machine-id",
+  "aliases": [
+   "/etc/machine-id",
+   "machineid"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "mid"
+ },
+ {
+  "name": "timezone",
+  "aliases": [
+   "/etc/timezone"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "mid"
+ },
+ {
+  "name": "locale.conf",
+  "aliases": [
+   "/etc/locale.conf"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "mid"
+ },
+ {
+  "name": "environment",
+  "aliases": [
+   "/etc/environment"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "mid"
+ },
+ {
+  "name": "lsb-release",
+  "aliases": [
+   "/etc/lsb-release",
+   "lsbrelease"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "deep"
+ },
+ {
+  "name": "issue.net",
+  "aliases": [
+   "/etc/issue.net"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "deep"
+ },
+ {
+  "name": "vconsole.conf",
+  "aliases": [
+   "/etc/vconsole.conf"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "deep"
+ },
+ {
+  "name": "adjtime",
+  "aliases": [
+   "/etc/adjtime"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "deep"
+ },
+ {
+  "name": "locale.gen",
+  "aliases": [
+   "/etc/locale.gen"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "deep"
+ },
+ {
+  "name": "papersize",
+  "aliases": [
+   "/etc/papersize"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "deep"
+ },
+ {
+  "name": "debian_version",
+  "aliases": [
+   "/etc/debian_version",
+   "debian version"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "deep"
+ },
+ {
+  "name": "redhat-release",
+  "aliases": [
+   "/etc/redhat-release",
+   "redhat release"
+  ],
+  "sub_kind": "system identity and locale",
+  "depth": "deep"
+ },
+ {
+  "name": "profile",
+  "aliases": [
+   "/etc/profile"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "common"
+ },
+ {
+  "name": "bashrc",
+  "aliases": [
+   "/etc/bashrc"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "common"
+ },
+ {
+  "name": "bash.bashrc",
+  "aliases": [
+   "/etc/bash.bashrc"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "mid"
+ },
+ {
+  "name": "inputrc",
+  "aliases": [
+   "/etc/inputrc"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "mid"
+ },
+ {
+  "name": "zshrc",
+  "aliases": [
+   "/etc/zshrc"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "mid"
+ },
+ {
+  "name": "zshenv",
+  "aliases": [
+   "/etc/zshenv"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "zprofile",
+  "aliases": [
+   "/etc/zprofile"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "csh.login",
+  "aliases": [
+   "/etc/csh.login"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "csh.cshrc",
+  "aliases": [
+   "/etc/csh.cshrc"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "bash_completion",
+  "aliases": [
+   "/etc/bash_completion"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "gettytab",
+  "aliases": [
+   "/etc/gettytab"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "dircolors",
+  "aliases": [
+   "/etc/dircolors"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "manpath.config",
+  "aliases": [
+   "/etc/manpath.config"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "bash.bash_logout",
+  "aliases": [
+   "/etc/bash.bash_logout"
+  ],
+  "sub_kind": "shell and login settings",
+  "depth": "deep"
+ },
+ {
+  "name": "crontab",
+  "aliases": [
+   "/etc/crontab"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "common"
+ },
+ {
+  "name": "anacrontab",
+  "aliases": [
+   "/etc/anacrontab"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "mid"
+ },
+ {
+  "name": "rsyslog.conf",
+  "aliases": [
+   "/etc/rsyslog.conf",
+   "rsyslog"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "mid"
+ },
+ {
+  "name": "syslog.conf",
+  "aliases": [
+   "/etc/syslog.conf"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "mid"
+ },
+ {
+  "name": "logrotate.conf",
+  "aliases": [
+   "/etc/logrotate.conf",
+   "logrotate"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "mid"
+ },
+ {
+  "name": "periodic.conf",
+  "aliases": [
+   "/etc/periodic.conf"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "mid"
+ },
+ {
+  "name": "newsyslog.conf",
+  "aliases": [
+   "/etc/newsyslog.conf"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "deep"
+ },
+ {
+  "name": "cron.allow",
+  "aliases": [
+   "/etc/cron.allow"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "deep"
+ },
+ {
+  "name": "cron.deny",
+  "aliases": [
+   "/etc/cron.deny"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "deep"
+ },
+ {
+  "name": "at.deny",
+  "aliases": [
+   "/etc/at.deny"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "deep"
+ },
+ {
+  "name": "at.allow",
+  "aliases": [
+   "/etc/at.allow"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "deep"
+ },
+ {
+  "name": "logrotate.d",
+  "aliases": [
+   "/etc/logrotate.d"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "deep"
+ },
+ {
+  "name": "rsyslog.d",
+  "aliases": [
+   "/etc/rsyslog.d"
+  ],
+  "sub_kind": "scheduling and logging config",
+  "depth": "deep"
+ },
+ {
+  "name": "ssh",
+  "aliases": [
+   "/etc/ssh",
+   "openssh"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "common"
+ },
+ {
+  "name": "init.d",
+  "aliases": [
+   "/etc/init.d",
+   "initd"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "common"
+ },
+ {
+  "name": "systemd",
+  "aliases": [
+   "/etc/systemd"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "cron.d",
+  "aliases": [
+   "/etc/cron.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "pam.d",
+  "aliases": [
+   "/etc/pam.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "sudoers.d",
+  "aliases": [
+   "/etc/sudoers.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "skel",
+  "aliases": [
+   "/etc/skel"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "profile.d",
+  "aliases": [
+   "/etc/profile.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "default",
+  "aliases": [
+   "/etc/default"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "security",
+  "aliases": [
+   "/etc/security"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "rc.d",
+  "aliases": [
+   "/etc/rc.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "cron.daily",
+  "aliases": [
+   "/etc/cron.daily"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "mid"
+ },
+ {
+  "name": "udev",
+  "aliases": [
+   "/etc/udev"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "selinux",
+  "aliases": [
+   "/etc/selinux"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "apparmor.d",
+  "aliases": [
+   "/etc/apparmor.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "tmpfiles.d",
+  "aliases": [
+   "/etc/tmpfiles.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "ld.so.conf.d",
+  "aliases": [
+   "/etc/ld.so.conf.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "polkit-1",
+  "aliases": [
+   "/etc/polkit-1",
+   "polkit"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "binfmt.d",
+  "aliases": [
+   "/etc/binfmt.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "crypto-policies",
+  "aliases": [
+   "/etc/crypto-policies"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "cron.hourly",
+  "aliases": [
+   "/etc/cron.hourly"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "cron.weekly",
+  "aliases": [
+   "/etc/cron.weekly"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "cron.monthly",
+  "aliases": [
+   "/etc/cron.monthly"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "sysctl.d",
+  "aliases": [
+   "/etc/sysctl.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ },
+ {
+  "name": "modules-load.d",
+  "aliases": [
+   "/etc/modules-load.d"
+  ],
+  "sub_kind": "top-level config directories",
+  "depth": "deep"
+ }
+]

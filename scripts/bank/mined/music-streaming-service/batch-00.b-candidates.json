@@ -1,0 +1,552 @@
+{
+ "music-streaming-service": [
+  {
+   "name": "Spotify",
+   "aliases": [
+    "Spotify Kids"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Spotify (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Apple Music",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apple Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Pandora",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Pandora (service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "YouTube Music",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "YouTube Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Amazon Music",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Amazon Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Tidal",
+   "aliases": [
+    "WiMP"
+   ],
+   "judge": "npe",
+   "evidence": "Tidal (service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Deezer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Deezer (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "SoundCloud",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SoundCloud (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Napster",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Napster (pay service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Qobuz",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Qobuz (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "iHeartRadio",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IHeartRadio (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Bandcamp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Bandcamp (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Rdio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rdio (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Grooveshark",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Grooveshark (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Rhapsody",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rhapsody (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Slacker Radio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Slacker Radio (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "KKBOX",
+   "aliases": [
+    "KKBox"
+   ],
+   "judge": "leak",
+   "evidence": "KKBox (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Google Play Music",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Play Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [
+    "Xbox Music",
+    "Xbox Music Pass",
+    "Groove Music Pass"
+   ],
+   "judge": "leak",
+   "evidence": "Groove Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Last.fm",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Last.fm (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Anghami",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Anghami (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Audiomack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Audiomack (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Gaana",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gaana (music streaming service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "JioSaavn",
+   "aliases": [
+    "Saavn"
+   ],
+   "judge": "race",
+   "evidence": "JioSaavn (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "NetEase Cloud Music",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetEase Cloud Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "QQ Music",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QQ Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Yandex Music",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yandex Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Melon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Melon (online music service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Joox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Joox (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Line Music",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Line Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Mixcloud",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mixcloud (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Jango",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jango (website) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Turntable.fm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Songza",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Songza (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "LiveOne",
+   "aliases": [
+    "LiveXLive"
+   ],
+   "judge": "race",
+   "evidence": "LiveOne (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Raaga",
+   "aliases": [
+    "Raaga.com"
+   ],
+   "judge": "race",
+   "evidence": "Raaga.com (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Nintendo Music",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nintendo Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Beats Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beats Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Boomplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boomplay (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Primephonic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Primephonic (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "IDAGIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IDAGIO (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "MOG",
+   "aliases": [
+    "Mog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MOG (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Zune Pass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zune Pass (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "iTunes Radio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iTunes Radio (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "24Six",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "24Six (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Aftown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aftown (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "AliMusic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AliMusic (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Baidu Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baidu Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Bugs!",
+   "aliases": [
+    "Bugs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bugs! (streaming service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Claro Música",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Claro Música (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "GYROstream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GYROstream (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "GhostTunes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GhostTunes (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Guvera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guvera (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "KT Genie Music",
+   "aliases": [
+    "Genie Music"
+   ],
+   "judge": "heisenbug",
+   "evidence": "KT Genie Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "KakaoMusic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KakaoMusic (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "KuGou",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KuGou (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Milk Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Milk Music (streaming service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Mixcrate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mixcrate (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Moov",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moov (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Murfie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Murfie (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Naver Vibe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Naver Vibe (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Patari",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Patari (service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "PeopleSound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PeopleSound (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Pulselocker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pulselocker (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Rara",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rara (service) (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "RockMyRun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RockMyRun (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Simfy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simfy (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "SoundClick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoundClick (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Style Jukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Style Jukebox (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Sua Música",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sua Música (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "TikTok Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TikTok Music (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Wowloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wowloud (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Zedwap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zedwap (Wikipedia Category:Music streaming services (article titles))"
+  },
+  {
+   "name": "Baboom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Baboom (Wikipedia Category:Online music database clients (article titles))"
+  },
+  {
+   "name": "Electric Jukebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Electric Jukebox (Wikipedia Category:Online music database clients (article titles))"
+  },
+  {
+   "name": "ROXi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ROXi (Wikipedia Category:Digital audio distributors (article titles))"
+  },
+  {
+   "name": "Stingray Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stingray Music (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Blinkbox Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blinkbox Music (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "MixRadio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MixRadio (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Music Unlimited",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Music Unlimited (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Musicovery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Musicovery (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Ubuntu One Music",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ubuntu One Music (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Mflow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mflow (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Thumbplay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thumbplay (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "thesixtyone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "thesixtyone (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  },
+  {
+   "name": "Yahoo! Music Unlimited",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahoo! Music Unlimited (Wikipedia page: Comparison of on-demand streaming music services (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Grooveshark",
+  "Rdio",
+  "Zune Pass"
+ ],
+ "bitflip_candidates": [
+  "Murfie",
+  "Thumbplay",
+  "thesixtyone"
+ ]
+}

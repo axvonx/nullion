@@ -1,0 +1,362 @@
+{
+ "POP3": {
+  "score": 3.28,
+  "confidence": 0.12
+ },
+ "MIME": {
+  "score": 3.31,
+  "confidence": 0.18
+ },
+ "SMTP": {
+  "score": 4.49,
+  "confidence": 0.5
+ },
+ "IMAP": {
+  "score": 3.09,
+  "confidence": 0.24
+ },
+ "SPF": {
+  "score": 3.79,
+  "confidence": 0.63
+ },
+ "DKIM": {
+  "score": 3.31,
+  "confidence": 0.68
+ },
+ "DMARC": {
+  "score": 3.24,
+  "confidence": 0.68
+ },
+ "S/MIME": {
+  "score": 2.4,
+  "confidence": 0.54
+ },
+ "Greylisting": {
+  "score": 2.94,
+  "confidence": 0.72
+ },
+ "SMTPS": {
+  "score": 2.88,
+  "confidence": 0.49
+ },
+ "ESMTP": {
+  "score": 3.16,
+  "confidence": 0.55
+ },
+ "RFC 5322": {
+  "score": 2.52,
+  "confidence": 0.48
+ },
+ "RFC 822": {
+  "score": 2.63,
+  "confidence": 0.45
+ },
+ "STARTTLS": {
+  "score": 2.75,
+  "confidence": 0.6
+ },
+ "Bayesian filtering": {
+  "score": 4.11,
+  "confidence": 0.49
+ },
+ "OpenPGP": {
+  "score": 3.67,
+  "confidence": 0.21
+ },
+ "DNSBL": {
+  "score": 3.27,
+  "confidence": 0.69
+ },
+ "ARC": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "Sender ID": {
+  "score": 1.58,
+  "confidence": 0.65
+ },
+ "SMTP Authentication": {
+  "score": 3.23,
+  "confidence": 0.66
+ },
+ "Sieve": {
+  "score": 1.96,
+  "confidence": 0.5
+ },
+ "mbox": {
+  "score": 2.17,
+  "confidence": 0.36
+ },
+ "Challenge–response spam filtering": {
+  "score": 2.34,
+  "confidence": 0.62
+ },
+ "BIMI": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ "Hashcash": {
+  "score": 2.02,
+  "confidence": 0.63
+ },
+ "DANE": {
+  "score": 1.43,
+  "confidence": 0.69
+ },
+ "JMAP": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "Exchange ActiveSync": {
+  "score": 0.84,
+  "confidence": 0.67
+ },
+ "MAPI": {
+  "score": 1.51,
+  "confidence": 0.58
+ },
+ "Maildir": {
+  "score": 1.77,
+  "confidence": 0.5
+ },
+ "Quoted-printable": {
+  "score": 2.03,
+  "confidence": 0.42
+ },
+ "Sender Rewriting Scheme": {
+  "score": 1.39,
+  "confidence": 0.68
+ },
+ "CRAM-MD5": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "Abuse Reporting Format": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "Feedback loop": {
+  "score": 1.95,
+  "confidence": 0.49
+ },
+ "Nolisting": {
+  "score": 1.02,
+  "confidence": 0.69
+ },
+ "Variable envelope return path": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "Uuencoding": {
+  "score": 1.57,
+  "confidence": 0.52
+ },
+ "Callback verification": {
+  "score": 1.95,
+  "confidence": 0.45
+ },
+ "Forward-confirmed reverse DNS": {
+  "score": 1.89,
+  "confidence": 0.51
+ },
+ "Privacy-Enhanced Mail": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "IMAP IDLE": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "Address munging": {
+  "score": 2.22,
+  "confidence": 0.53
+ },
+ "Message Submission (RFC 6409)": {
+  "score": 1.55,
+  "confidence": 0.6
+ },
+ "Delivery Status Notification": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "Message Disposition Notification": {
+  "score": 1.34,
+  "confidence": 0.63
+ },
+ "DomainKeys": {
+  "score": 2.72,
+  "confidence": 0.66
+ },
+ "MTA-STS": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "Tarpitting": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "Spam trap": {
+  "score": 3.11,
+  "confidence": 0.62
+ },
+ "X.400": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "Local Mail Transfer Protocol": {
+  "score": 1.32,
+  "confidence": 0.68
+ },
+ "Author Domain Signing Practices": {
+  "score": 1.3,
+  "confidence": 0.68
+ },
+ "Bounce Address Tag Validation": {
+  "score": 1.31,
+  "confidence": 0.65
+ },
+ "Vouch by Reference": {
+  "score": 0.86,
+  "confidence": 0.69
+ },
+ "Certified Server Validation": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Distributed Checksum Clearinghouse": {
+  "score": 1.59,
+  "confidence": 0.59
+ },
+ "Chung Kwei": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Sparse binary polynomial hashing": {
+  "score": 0.1,
+  "confidence": 0.98
+ },
+ "Markovian discrimination": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "Cost-based anti-spam systems": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "POP before SMTP": {
+  "score": 2.22,
+  "confidence": 0.52
+ },
+ "On-Demand Mail Relay": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "IMSP": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Application Configuration Access Protocol": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "Lemonade Profile": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Push-IMAP": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Simple Mail Access Protocol": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "Minger Email Address Verification Protocol": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "VPIM": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Trusted Email Open Standard": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "MIME Object Security Services": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "Signed and Encrypted Email Over The Internet": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Mixmaster anonymous remailer": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "Mixminion": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "T.37": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ "Nilsimsa": {
+  "score": 1.31,
+  "confidence": 0.69
+ },
+ "Enriched text": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Mail-11": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "Internet Mail 2000": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "QWK": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Aeronautical Message Handling System": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "Military Message Handling System": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "MHTML": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "MMDF": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "SMTPUTF8": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "ETRN": {
+  "score": 0.8,
+  "confidence": 0.61
+ },
+ "Email Address Internationalization (EAI)": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "Mail Transfer Protocol (MTP)": {
+  "score": 1.36,
+  "confidence": 0.34
+ },
+ "URIBL": {
+  "score": 1.87,
+  "confidence": 0.64
+ }
+}

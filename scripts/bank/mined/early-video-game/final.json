@@ -1,0 +1,968 @@
+{
+ "early-video-game": [
+  {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Adventure",
+    "Colossal Cave",
+    "ADVENT",
+    "open-adventure"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Spacewar!",
+   "aliases": [
+    "Spacewar",
+    "pyspacewar",
+    "Space Combat"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Space Travel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bertie the Brain",
+   "aliases": [
+    "Bertie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tennis for Two",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OXO",
+   "aliases": [
+    "Noughts and Crosses"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hunt the Wumpus",
+   "aliases": [
+    "Wumpus",
+    "wump"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Star Trek",
+   "aliases": [
+    "trek",
+    "Star Trek 1971",
+    "Star Trek (1971)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Oregon Trail",
+   "aliases": [
+    "Oregon Trail"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zork",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lunar Lander",
+   "aliases": [
+    "lander",
+    "Lunar",
+    "moonlander"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Maze War",
+   "aliases": [
+    "Maze"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Empire",
+   "aliases": [
+    "vms-empire"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Avatar",
+   "aliases": [
+    "Avatar (PLATO)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spasim",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chase",
+   "aliases": [
+    "Surround"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bouncing Ball",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Darwin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Decwar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "dnd",
+   "aliases": [
+    "Dungeons and Dragons (PLATO)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dungeon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAUNT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hamurabi",
+   "aliases": [
+    "Hammurabi",
+    "The Sumer Game"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Sumerian Game",
+   "aliases": [
+    "Sumerian Game"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lemonade Stand",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MUD1",
+   "aliases": [
+    "MUD",
+    "Multi-User Dungeon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marienbad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mission Thunderbolt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mugwump",
+   "aliases": [
+    "Hunt the Mugwump"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tanktics",
+   "aliases": [
+    "Tanktics: Computer Game of Armored Combat on the Eastern Front"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trek73",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Cottage",
+   "aliases": [
+    "Cottage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airfight",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Galaxy Game",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oubliette",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panther",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pedit5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moria",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cathode-ray tube amusement device",
+   "aliases": [
+    "CRT amusement device"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pong",
+   "aliases": [
+    "Arcade Pong"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Space Invaders",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Asteroids",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Computer Space",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Breakout",
+   "aliases": [
+    "Breakaway IV"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Galaxian",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gran Trak 10",
+   "aliases": [
+    "Trak 10"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Race",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Night Driver",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gun Fight",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Santa Paravia en Fiumaccio",
+   "aliases": [
+    "Santa Paravia"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Trader",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dukedom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anti-Aircraft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crash 'N Score",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Destruction Derby",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Doctor Pong",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gotcha",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hi-way",
+   "aliases": [
+    "Highway"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indy 4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indy 800",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jet Fighter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monaco GP",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Outlaw",
+   "aliases": [
+    "Gunslinger"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pursuit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qwak!",
+   "aliases": [
+    "Qwak"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rebound",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Steeplechase",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stunt Cycle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Canyon Bomber",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fire Truck",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Football (Atari)",
+   "aliases": [
+    "Atari Football",
+    "Football"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "LeMans",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sky Diver",
+   "aliases": [
+    "Dare Diver"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sprint 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Starship 1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super Bug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tank",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Touch Me",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tournament Table",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Triple Hunt",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dominos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Avalanche",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super Breakout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Shark Jaws",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gee Bee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blockade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bomb Bee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cutie Q",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "280 ZZZAP",
+   "aliases": [
+    "Zzzap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boot Hill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Depthcharge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Galaxy Wars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lunar Rescue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Space Invaders Part II",
+   "aliases": [
+    "Space Invaders Part 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Speed Race",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frogs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Head On",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heavyweight Champ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Heiankyo Alien",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Air-Sea Battle",
+   "aliases": [
+    "Target Fun"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Codebreaker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Ship",
+   "aliases": [
+    "Outer Space"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slot Racers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Video Chess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Video Pinball",
+   "aliases": [
+    "Arcade Pinball"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Human Cannonball",
+   "aliases": [
+    "Cannon Man"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hunt & Score",
+   "aliases": [
+    "Hunt and Score",
+    "Memory Match",
+    "A Game of Concentration"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Indy 500",
+   "aliases": [
+    "Race"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Maze Craze",
+   "aliases": [
+    "Maze Mania"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Miniature Golf",
+   "aliases": [
+    "Arcade Golf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Street Racer",
+   "aliases": [
+    "Speedway II"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brain Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Star Raiders",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Star Fire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FreeCell",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Star Traders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Blast Off",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Basketball",
+   "aliases": [
+    "Atari Basketball",
+    "Basketball (Atari)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Quiz Show",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deep Scan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blackjack",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Bowling",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Home Run",
+   "aliases": [
+    "Home Run Baseball"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Slot Machine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Math Gran Prix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Basic Math",
+   "aliases": [
+    "Fun with Numbers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backgammon",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Flag Capture",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hangman",
+   "aliases": [
+    "Spelling"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Superman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sea Wolf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Video Olympics",
+   "aliases": [
+    "Pong Sports"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3-D Tic-Tac-Toe",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Space Travel",
+    "b": "Space Race",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hunt the Wumpus",
+    "b": "Mugwump",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Star Trek",
+    "b": "Trek73",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Star Trek",
+    "b": "Star Trader",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Star Trek",
+    "b": "Star Fire",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lunar Lander",
+    "b": "Lunar Rescue",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maze War",
+    "b": "Maze Craze",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "dnd",
+    "b": "Dungeon",
+    "score": 1.35,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dungeon",
+    "b": "MUD1",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hamurabi",
+    "b": "The Sumerian Game",
+    "score": 1.92,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tanktics",
+    "b": "Tank",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Doctor Pong",
+    "score": 1.23,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Video Olympics",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Space Invaders",
+    "b": "Space Invaders Part II",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Computer Space",
+    "b": "Star Ship",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Super Breakout",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Space Race",
+    "b": "Speed Race",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Space Race",
+    "b": "Indy 500",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Star Trader",
+    "b": "Star Raiders",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Star Trader",
+    "b": "Star Traders",
+    "score": 1.31,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Starship 1",
+    "b": "Star Ship",
+    "score": 1.53,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Speed Race",
+    "b": "Indy 500",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Star Raiders",
+    "b": "Star Traders",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "early-video-game": [
+   "video game",
+   "arcade",
+   "game"
+  ]
+ }
+}

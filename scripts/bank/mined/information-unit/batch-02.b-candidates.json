@@ -1,0 +1,61 @@
+{
+ "information-unit": [
+  {
+   "name": "bit",
+   "aliases": [
+    "b"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  xor bit (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "byte",
+   "aliases": [
+    "B"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  x0 byte (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "nibble",
+   "aliases": [
+    "nybble",
+    "half byte"
+   ],
+   "judge": "npe",
+   "evidence": "2  value nibble (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "word",
+   "aliases": [
+    "machine word"
+   ],
+   "judge": "npe",
+   "evidence": "2  STATUS_WORD (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "octet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  total octet (src/linux (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "dword",
+   "aliases": [
+    "double word"
+   ],
+   "judge": "leak",
+   "evidence": "2  second double word (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  }
+ ],
+ "womm_candidates": [
+  "nibble",
+  "octet",
+  "word"
+ ],
+ "bitflip_candidates": [
+  "dword",
+  "octet",
+  "nibble"
+ ]
+}

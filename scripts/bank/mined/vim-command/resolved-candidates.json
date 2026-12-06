@@ -1,0 +1,2471 @@
+{
+ "vim-command": [
+  {
+   "name": "dd",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "delete line"
+  },
+  {
+   "name": "yy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "yank line"
+  },
+  {
+   "name": "P",
+   "aliases": [],
+   "judge": "npe",
+   "why": "put before cursor"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "npe",
+   "why": "delete char before cursor"
+  },
+  {
+   "name": "s",
+   "aliases": [],
+   "judge": "npe",
+   "why": "substitute character"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Replace mode"
+  },
+  {
+   "name": "gU",
+   "aliases": [],
+   "judge": "race",
+   "why": "uppercase operator"
+  },
+  {
+   "name": "gq",
+   "aliases": [],
+   "judge": "leak",
+   "why": "format text operator"
+  },
+  {
+   "name": "gQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "enter Ex mode"
+  },
+  {
+   "name": "gI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "insert at column 1"
+  },
+  {
+   "name": "gP",
+   "aliases": [],
+   "judge": "race",
+   "why": "put before, cursor after"
+  },
+  {
+   "name": "gF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "edit file at line number"
+  },
+  {
+   "name": "gD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "goto global definition"
+  },
+  {
+   "name": "gN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "search backward, select match"
+  },
+  {
+   "name": "gM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "middle of text line"
+  },
+  {
+   "name": "gj",
+   "aliases": [],
+   "judge": "race",
+   "why": "down screen line"
+  },
+  {
+   "name": "gE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "backward to end of WORD"
+  },
+  {
+   "name": "gR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Virtual Replace mode"
+  },
+  {
+   "name": "gH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Select line mode"
+  },
+  {
+   "name": "gV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "avoid reselecting Visual area"
+  },
+  {
+   "name": "gT",
+   "aliases": [
+    ":tabprevious",
+    ":tabp",
+    ":tabN",
+    ":tabNext"
+   ],
+   "judge": "race",
+   "why": "previous tab page"
+  },
+  {
+   "name": "g-",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "go to older text state"
+  },
+  {
+   "name": "g+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "go to newer text state"
+  },
+  {
+   "name": "g<",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "show last command output"
+  },
+  {
+   "name": "CTRL-W R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "rotate windows upwards"
+  },
+  {
+   "name": "CTRL-W H",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window far left"
+  },
+  {
+   "name": "CTRL-W J",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to bottom"
+  },
+  {
+   "name": "CTRL-W K",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to top"
+  },
+  {
+   "name": "CTRL-W L",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window far right"
+  },
+  {
+   "name": "CTRL-W T",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to new tab"
+  },
+  {
+   "name": "CTRL-W -",
+   "aliases": [],
+   "judge": "race",
+   "why": "decrease window height"
+  },
+  {
+   "name": "CTRL-W F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "split, edit file under cursor"
+  },
+  {
+   "name": "CTRL-W P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "go to preview window"
+  },
+  {
+   "name": "CTRL-W }",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "show tag in preview window"
+  },
+  {
+   "name": "CTRL-W g f",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "edit file under cursor in tab"
+  },
+  {
+   "name": "j",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "move down"
+  },
+  {
+   "name": "k",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "move up"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "race",
+   "why": "keyword lookup"
+  },
+  {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "why": "forward WORD motion"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "why": "backward WORD motion"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "why": "end of WORD motion"
+  },
+  {
+   "name": "-",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real motion; no batch line"
+  },
+  {
+   "name": "H",
+   "aliases": [],
+   "judge": "npe",
+   "why": "screen-top motion"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "npe",
+   "why": "screen-bottom motion"
+  },
+  {
+   "name": "G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "go to line motion"
+  },
+  {
+   "name": "gg",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "go to first line"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "npe",
+   "why": "backward find-char motion"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "npe",
+   "why": "backward till-char motion"
+  },
+  {
+   "name": "[P",
+   "aliases": [
+    "]P"
+   ],
+   "judge": "heisenbug",
+   "why": "put with indent"
+  },
+  {
+   "name": "[I",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "list keyword matches"
+  },
+  {
+   "name": "[D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "list macro definitions"
+  },
+  {
+   "name": "aW",
+   "aliases": [],
+   "judge": "leak",
+   "why": "WORD text object"
+  },
+  {
+   "name": "iW",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner WORD text object"
+  },
+  {
+   "name": "i(",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner parens text object"
+  },
+  {
+   "name": "i{",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner braces text object"
+  },
+  {
+   "name": "i[",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner brackets text object"
+  },
+  {
+   "name": "i<",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner angle text object"
+  },
+  {
+   "name": "it",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner tag text object"
+  },
+  {
+   "name": "i\"",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner double-quote object"
+  },
+  {
+   "name": "i'",
+   "aliases": [],
+   "judge": "leak",
+   "why": "inner single-quote object"
+  },
+  {
+   "name": "i`",
+   "aliases": [],
+   "judge": "race",
+   "why": "inner backtick object"
+  },
+  {
+   "name": "m",
+   "aliases": [],
+   "judge": "npe",
+   "why": "set mark"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "npe",
+   "why": "linewise Visual mode"
+  },
+  {
+   "name": "O",
+   "aliases": [],
+   "judge": "npe",
+   "why": "open line above"
+  },
+  {
+   "name": "I",
+   "aliases": [],
+   "judge": "npe",
+   "why": "insert at line start"
+  },
+  {
+   "name": "A",
+   "aliases": [],
+   "judge": "npe",
+   "why": "append at line end"
+  },
+  {
+   "name": "N",
+   "aliases": [],
+   "judge": "npe",
+   "why": "previous search match"
+  },
+  {
+   "name": "K",
+   "aliases": [],
+   "judge": "race",
+   "why": "keyword lookup"
+  },
+  {
+   "name": "U",
+   "aliases": [],
+   "judge": "race",
+   "why": "undo line changes"
+  },
+  {
+   "name": "=",
+   "aliases": [],
+   "judge": "leak",
+   "why": "indent operator"
+  },
+  {
+   "name": "Y",
+   "aliases": [],
+   "judge": "npe",
+   "why": "yank line"
+  },
+  {
+   "name": "c",
+   "aliases": [],
+   "judge": "npe",
+   "why": "change operator"
+  },
+  {
+   "name": "d",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "delete operator"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "race",
+   "why": "enter Ex mode"
+  },
+  {
+   "name": "zf",
+   "aliases": [],
+   "judge": "leak",
+   "why": "create fold operator"
+  },
+  {
+   "name": "zF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "fold N lines"
+  },
+  {
+   "name": "zO",
+   "aliases": [],
+   "judge": "race",
+   "why": "open folds recursively"
+  },
+  {
+   "name": "zC",
+   "aliases": [],
+   "judge": "race",
+   "why": "close folds recursively"
+  },
+  {
+   "name": "zA",
+   "aliases": [],
+   "judge": "race",
+   "why": "toggle folds recursively"
+  },
+  {
+   "name": "zr",
+   "aliases": [],
+   "judge": "race",
+   "why": "reduce folding"
+  },
+  {
+   "name": "zm",
+   "aliases": [],
+   "judge": "race",
+   "why": "more folding"
+  },
+  {
+   "name": "zD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented fold command"
+  },
+  {
+   "name": "zN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented fold command"
+  },
+  {
+   "name": "zX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented fold command"
+  },
+  {
+   "name": "z+",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real command; evidence line mismatched"
+  },
+  {
+   "name": "z^",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real command; evidence line mismatched"
+  },
+  {
+   "name": "zH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented scroll command"
+  },
+  {
+   "name": "zL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented scroll command"
+  },
+  {
+   "name": "zG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented spell command"
+  },
+  {
+   "name": "zW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented spell command"
+  },
+  {
+   "name": "zP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented paste command"
+  },
+  {
+   "name": "zy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented yank command"
+  },
+  {
+   "name": ":wq",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Classic write-quit Ex command"
+  },
+  {
+   "name": ":s",
+   "aliases": [
+    ":substitute"
+   ],
+   "judge": "npe",
+   "why": "Substitute Ex command"
+  },
+  {
+   "name": ":g",
+   "aliases": [
+    ":global"
+   ],
+   "judge": "npe",
+   "why": "Global Ex command"
+  },
+  {
+   "name": ":sball",
+   "aliases": [
+    ":sba"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":sNext",
+   "aliases": [
+    ":sprevious"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":cgetfile",
+   "aliases": [
+    ":cg"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":caddfile",
+   "aliases": [
+    ":caddf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":caddexpr",
+   "aliases": [
+    ":cadde"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":caddbuffer",
+   "aliases": [
+    ":cad"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cgetbuffer",
+   "aliases": [
+    ":cgetb"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cgetexpr",
+   "aliases": [
+    ":cgete"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cabove",
+   "aliases": [
+    ":cabo"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cbelow",
+   "aliases": [
+    ":cbel"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cafter",
+   "aliases": [
+    ":caf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cbefore",
+   "aliases": [
+    ":cbe"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":cbottom",
+   "aliases": [
+    ":cbo"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented quickfix command"
+  },
+  {
+   "name": ":llist",
+   "aliases": [
+    ":lli"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lfirst",
+   "aliases": [
+    ":lfir",
+    ":lrewind",
+    ":lr"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":llast",
+   "aliases": [
+    ":lla"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lmake",
+   "aliases": [
+    ":lmak"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lgrepadd",
+   "aliases": [
+    ":lgrepa"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lvimgrepadd",
+   "aliases": [
+    ":lvimgrepa"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lolder",
+   "aliases": [
+    ":lol"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":lnewer",
+   "aliases": [
+    ":lnew"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":laddexpr",
+   "aliases": [
+    ":lad"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":laddbuffer",
+   "aliases": [
+    ":laddb"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented location-list command"
+  },
+  {
+   "name": ":laddfile",
+   "aliases": [
+    ":laddf"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lbuffer",
+   "aliases": [
+    ":lb"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lexpr",
+   "aliases": [
+    ":lex"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lfile",
+   "aliases": [
+    ":lf"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lgetfile",
+   "aliases": [
+    ":lg"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lgetbuffer",
+   "aliases": [
+    ":lgetb"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lgetexpr",
+   "aliases": [
+    ":lgete"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":labove",
+   "aliases": [
+    ":lab"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lafter",
+   "aliases": [
+    ":laf"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lbefore",
+   "aliases": [
+    ":lbe"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lbelow",
+   "aliases": [
+    ":lbel"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":lbottom",
+   "aliases": [
+    ":lbo"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":grepadd",
+   "aliases": [
+    ":grepa"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":vimgrepadd",
+   "aliases": [
+    ":vimgrepa"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ptnext",
+   "aliases": [
+    ":ptn"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ptfirst",
+   "aliases": [
+    ":ptf",
+    ":ptrewind",
+    ":ptr"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ptlast",
+   "aliases": [
+    ":ptl"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ptselect",
+   "aliases": [
+    ":pts"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":stjump",
+   "aliases": [
+    ":stj"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":stselect",
+   "aliases": [
+    ":sts"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":spellrare",
+   "aliases": [
+    ":spellra"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":Print",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":packloadall",
+   "aliases": [
+    ":packl"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":debuggreedy",
+   "aliases": [
+    ":debugg"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":try",
+   "aliases": [],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":catch",
+   "aliases": [],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":finally",
+   "aliases": [
+    ":fina"
+   ],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":break",
+   "aliases": [
+    ":brea"
+   ],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":continue",
+   "aliases": [
+    ":con"
+   ],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":const",
+   "aliases": [
+    ":cons"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":delfunction",
+   "aliases": [
+    ":delf"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":defer",
+   "aliases": [
+    ":defe"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":luado",
+   "aliases": [
+    ":luad"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":luafile",
+   "aliases": [
+    ":luaf"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":perldo",
+   "aliases": [
+    ":perld"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":py3do",
+   "aliases": [
+    ":py3d"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":py3file",
+   "aliases": [
+    ":py3f"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":pydo",
+   "aliases": [
+    ":pyd"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":pyfile",
+   "aliases": [
+    ":pyf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":pythonx",
+   "aliases": [
+    ":pyx"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":pyxdo",
+   "aliases": [
+    ":pyxd"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":pyxfile",
+   "aliases": [
+    ":pyxf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":rubydo",
+   "aliases": [
+    ":rubyd"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Ruby"
+  },
+  {
+   "name": ":rubyfile",
+   "aliases": [
+    ":rubyf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Ruby"
+  },
+  {
+   "name": ":tcldo",
+   "aliases": [
+    ":tcld"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Tcl"
+  },
+  {
+   "name": ":tclfile",
+   "aliases": [
+    ":tclf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Tcl"
+  },
+  {
+   "name": ":mzfile",
+   "aliases": [
+    ":mzf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, MzScheme"
+  },
+  {
+   "name": ":class",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim9 Ex command"
+  },
+  {
+   "name": ":enum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim9 Ex command"
+  },
+  {
+   "name": ":interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim9 Ex command"
+  },
+  {
+   "name": ":import",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim9 Ex command"
+  },
+  {
+   "name": ":legacy",
+   "aliases": [
+    ":leg"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":nbkey",
+   "aliases": [
+    ":nb"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Netbeans Ex command"
+  },
+  {
+   "name": ":nbstart",
+   "aliases": [
+    ":nbs"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Netbeans Ex command"
+  },
+  {
+   "name": ":nbclose",
+   "aliases": [
+    ":nbc"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Netbeans Ex command"
+  },
+  {
+   "name": ":simalt",
+   "aliases": [
+    ":sim"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Windows GUI"
+  },
+  {
+   "name": ":clipreset",
+   "aliases": [
+    ":clip"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":behave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":wlrestore",
+   "aliases": [
+    ":wl"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":xrestore",
+   "aliases": [
+    ":xr"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":fixdel",
+   "aliases": [
+    ":fix"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":loadkeymap",
+   "aliases": [
+    ":loadk"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":compiler",
+   "aliases": [
+    ":comp"
+   ],
+   "judge": "race",
+   "why": "Bundled runtime Ex command"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Normal-mode delete before cursor"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Normal-mode substitute line"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Normal-mode Replace mode"
+  },
+  {
+   "name": "U",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Normal-mode undo line"
+  },
+  {
+   "name": "gP",
+   "aliases": [],
+   "judge": "race",
+   "why": "Normal-mode put before, cursor after"
+  },
+  {
+   "name": "I",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Normal-mode insert at line start"
+  },
+  {
+   "name": "A",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Normal-mode append at line end"
+  },
+  {
+   "name": "O",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Normal-mode open line above"
+  },
+  {
+   "name": "gI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Normal-mode insert at column 1"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Linewise Visual mode"
+  },
+  {
+   "name": "gN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Search backward, select match"
+  },
+  {
+   "name": "gH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Select mode, linewise"
+  },
+  {
+   "name": "gV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Avoid reselecting Visual area"
+  },
+  {
+   "name": "gr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "virtual replace normal command"
+  },
+  {
+   "name": "gF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "edit file under cursor at line"
+  },
+  {
+   "name": "gD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "goto global declaration"
+  },
+  {
+   "name": "z<CR>",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scroll line to top"
+  },
+  {
+   "name": "z-",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scroll line to bottom"
+  },
+  {
+   "name": "zH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scroll half screen left"
+  },
+  {
+   "name": "zL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scroll half screen right"
+  },
+  {
+   "name": "zA",
+   "aliases": [],
+   "judge": "race",
+   "why": "toggle fold recursively"
+  },
+  {
+   "name": "zO",
+   "aliases": [],
+   "judge": "race",
+   "why": "open folds recursively"
+  },
+  {
+   "name": "zC",
+   "aliases": [],
+   "judge": "race",
+   "why": "close folds recursively"
+  },
+  {
+   "name": "zD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "delete folds recursively"
+  },
+  {
+   "name": "zE",
+   "aliases": [],
+   "judge": "race",
+   "why": "eliminate all folds"
+  },
+  {
+   "name": "zM",
+   "aliases": [],
+   "judge": "race",
+   "why": "close all folds"
+  },
+  {
+   "name": "zR",
+   "aliases": [],
+   "judge": "race",
+   "why": "open all folds"
+  },
+  {
+   "name": "zN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "enable folding"
+  },
+  {
+   "name": "zX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "re-apply foldlevel"
+  },
+  {
+   "name": "zG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mark word spelled good"
+  },
+  {
+   "name": "zW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mark word spelled wrong"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "race",
+   "why": "enter Ex mode"
+  },
+  {
+   "name": "d",
+   "aliases": [],
+   "judge": "npe",
+   "why": "delete operator"
+  },
+  {
+   "name": "c",
+   "aliases": [],
+   "judge": "npe",
+   "why": "change operator"
+  },
+  {
+   "name": "==",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "real; no evidence line"
+  },
+  {
+   "name": "gq",
+   "aliases": [],
+   "judge": "leak",
+   "why": "format operator"
+  },
+  {
+   "name": "gU",
+   "aliases": [],
+   "judge": "race",
+   "why": "uppercase operator"
+  },
+  {
+   "name": "zf",
+   "aliases": [],
+   "judge": "leak",
+   "why": "create fold operator"
+  },
+  {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "why": "WORD forward motion"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "why": "WORD backward motion"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "why": "WORD end motion"
+  },
+  {
+   "name": "gE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "WORD end backward motion"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "leak",
+   "why": "find char backward"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "leak",
+   "why": "till char backward"
+  },
+  {
+   "name": "gM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "middle of text line"
+  },
+  {
+   "name": "j",
+   "aliases": [],
+   "judge": "npe",
+   "why": "down motion"
+  },
+  {
+   "name": "k",
+   "aliases": [],
+   "judge": "npe",
+   "why": "up motion"
+  },
+  {
+   "name": "gj",
+   "aliases": [],
+   "judge": "race",
+   "why": "down screen line"
+  },
+  {
+   "name": "-",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real motion; no evidence line"
+  },
+  {
+   "name": "G",
+   "aliases": [],
+   "judge": "npe",
+   "why": "goto last line"
+  },
+  {
+   "name": "H",
+   "aliases": [],
+   "judge": "leak",
+   "why": "top of window motion"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bottom of window motion"
+  },
+  {
+   "name": "}",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "real motion; no evidence line"
+  },
+  {
+   "name": "[I",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real command; evidence line mismatched"
+  },
+  {
+   "name": "[D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real command; evidence line mismatched"
+  },
+  {
+   "name": "N",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "search backward; evidence mismatched"
+  },
+  {
+   "name": "m",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "set mark; evidence mismatched"
+  },
+  {
+   "name": "iW",
+   "aliases": [],
+   "judge": "leak",
+   "why": "WORD text object"
+  },
+  {
+   "name": "aW",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "WORD text object; evidence mismatched"
+  },
+  {
+   "name": "CTRL-W s",
+   "aliases": [
+    "CTRL-W CTRL-S"
+   ],
+   "judge": "leak",
+   "why": "split window"
+  },
+  {
+   "name": "CTRL-W v",
+   "aliases": [
+    "CTRL-W CTRL-V"
+   ],
+   "judge": "leak",
+   "why": "vertical split"
+  },
+  {
+   "name": "CTRL-W W",
+   "aliases": [],
+   "judge": "race",
+   "why": "previous window"
+  },
+  {
+   "name": "CTRL-W c",
+   "aliases": [],
+   "judge": "race",
+   "why": "close window"
+  },
+  {
+   "name": "CTRL-W o",
+   "aliases": [
+    "CTRL-W CTRL-O"
+   ],
+   "judge": "race",
+   "why": "only this window"
+  },
+  {
+   "name": "CTRL-W H",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window far left"
+  },
+  {
+   "name": "CTRL-W J",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to bottom"
+  },
+  {
+   "name": "CTRL-W K",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to top"
+  },
+  {
+   "name": "CTRL-W L",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window far right"
+  },
+  {
+   "name": "CTRL-W T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "window to new tab"
+  },
+  {
+   "name": "CTRL-W R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "rotate windows upwards"
+  },
+  {
+   "name": "CTRL-W _",
+   "aliases": [
+    "CTRL-W CTRL-_"
+   ],
+   "judge": "race",
+   "why": "maximize window height"
+  },
+  {
+   "name": "CTRL-W F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "split, edit file with line"
+  },
+  {
+   "name": "CTRL-W P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "go to preview window"
+  },
+  {
+   "name": "CTRL-W S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "split window"
+  },
+  {
+   "name": "CTRL-W N",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "new empty window"
+  },
+  {
+   "name": "CTRL-W gt",
+   "aliases": [
+    "CTRL-W g t"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence only shows g T"
+  },
+  {
+   "name": "CTRL-W gT",
+   "aliases": [
+    "CTRL-W g T"
+   ],
+   "judge": "heisenbug",
+   "why": "previous tab page"
+  },
+  {
+   "name": "gT",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "previous tab; evidence mismatched"
+  },
+  {
+   "name": ":j",
+   "aliases": [
+    ":join"
+   ],
+   "judge": "race",
+   "why": "Ex join"
+  },
+  {
+   "name": ":k",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ex mark; evidence mismatched"
+  },
+  {
+   "name": ":u",
+   "aliases": [
+    ":undo"
+   ],
+   "judge": "race",
+   "why": "Ex undo"
+  },
+  {
+   "name": ":red",
+   "aliases": [
+    ":redo"
+   ],
+   "judge": "race",
+   "why": "Ex redo"
+  },
+  {
+   "name": ":delc",
+   "aliases": [
+    ":delcommand"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":echom",
+   "aliases": [
+    ":echomsg"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":echoe",
+   "aliases": [
+    ":echoerr"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":echon",
+   "aliases": [],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":cN",
+   "aliases": [
+    ":cNext"
+   ],
+   "judge": "heisenbug",
+   "why": "quickfix Ex command"
+  },
+  {
+   "name": ":sbn",
+   "aliases": [
+    ":sbnext"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":sbp",
+   "aliases": [
+    ":sbprevious",
+    ":sbN",
+    ":sbNext"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":sbf",
+   "aliases": [
+    ":sbfirst",
+    ":sbr",
+    ":sbrewind"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":sbl",
+   "aliases": [
+    ":sblast"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":sbm",
+   "aliases": [
+    ":sbmodified"
+   ],
+   "judge": "heisenbug",
+   "why": "split buffer Ex command"
+  },
+  {
+   "name": ":N",
+   "aliases": [
+    ":Next"
+   ],
+   "judge": "heisenbug",
+   "why": "arglist Ex command"
+  },
+  {
+   "name": ":sa",
+   "aliases": [
+    ":sargument"
+   ],
+   "judge": "heisenbug",
+   "why": "arglist Ex command"
+  },
+  {
+   "name": ":sal",
+   "aliases": [
+    ":sall"
+   ],
+   "judge": "heisenbug",
+   "why": "arglist Ex command"
+  },
+  {
+   "name": ":rew",
+   "aliases": [
+    ":rewind"
+   ],
+   "judge": "heisenbug",
+   "why": "arglist Ex command"
+  },
+  {
+   "name": ":sf",
+   "aliases": [
+    ":sfind"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":fin",
+   "aliases": [
+    ":find"
+   ],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":unh",
+   "aliases": [
+    ":unhide"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ped",
+   "aliases": [
+    ":pedit"
+   ],
+   "judge": "heisenbug",
+   "why": "preview window Ex command"
+  },
+  {
+   "name": ":pc",
+   "aliases": [
+    ":pclose"
+   ],
+   "judge": "heisenbug",
+   "why": "preview window Ex command"
+  },
+  {
+   "name": ":tabn",
+   "aliases": [
+    ":tabnext"
+   ],
+   "judge": "race",
+   "why": "tab page Ex command"
+  },
+  {
+   "name": ":tab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "documented command modifier"
+  },
+  {
+   "name": ":3match",
+   "aliases": [
+    ":3mat"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "numbered :match form, unsure"
+  },
+  {
+   "name": ":sm",
+   "aliases": [
+    ":smagic"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":sno",
+   "aliases": [
+    ":snomagic"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":nos",
+   "aliases": [
+    ":noswapfile"
+   ],
+   "judge": "heisenbug",
+   "why": "documented command modifier"
+  },
+  {
+   "name": ":chd",
+   "aliases": [
+    ":chdir"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":gv",
+   "aliases": [
+    ":gvim"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ol",
+   "aliases": [
+    ":oldfiles"
+   ],
+   "judge": "race",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":cm",
+   "aliases": [
+    ":cmap"
+   ],
+   "judge": "heisenbug",
+   "why": "built-in mapping Ex command"
+  },
+  {
+   "name": ":te",
+   "aliases": [
+    ":tearoff"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "GUI-only menu command"
+  },
+  {
+   "name": ":ip",
+   "aliases": [
+    ":iput"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":ll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "location list Ex command"
+  },
+  {
+   "name": ":const",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":catch",
+   "aliases": [
+    ":cat"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":finally",
+   "aliases": [
+    ":fina"
+   ],
+   "judge": "heisenbug",
+   "why": "documented Ex command"
+  },
+  {
+   "name": ":uniq",
+   "aliases": [
+    ":uni"
+   ],
+   "judge": "heisenbug",
+   "why": "Ex command, documented"
+  },
+  {
+   "name": ":iput",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ex command, documented"
+  },
+  {
+   "name": ":z",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ex command, documented"
+  },
+  {
+   "name": ":CompilerSet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled runtime Ex command"
+  },
+  {
+   "name": ":amenu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in menu Ex command"
+  },
+  {
+   "name": ":tmenu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in menu Ex command"
+  },
+  {
+   "name": ":menutranslate",
+   "aliases": [
+    ":menut"
+   ],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":leftabove",
+   "aliases": [
+    ":lefta"
+   ],
+   "judge": "heisenbug",
+   "why": "Window modifier Ex command"
+  },
+  {
+   "name": ":rightbelow",
+   "aliases": [
+    ":rightb"
+   ],
+   "judge": "heisenbug",
+   "why": "Window modifier Ex command"
+  },
+  {
+   "name": ":DiffOrig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Example-vimrc user command, documented"
+  },
+  {
+   "name": ":stop",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Real command; evidence line mismatched"
+  },
+  {
+   "name": ":all",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Window Ex command"
+  },
+  {
+   "name": ":sall",
+   "aliases": [
+    ":sal"
+   ],
+   "judge": "heisenbug",
+   "why": "Window Ex command"
+  },
+  {
+   "name": ":python3",
+   "aliases": [
+    ":py3"
+   ],
+   "judge": "race",
+   "why": "Interface Ex command"
+  },
+  {
+   "name": ":pydo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Python interface Ex command"
+  },
+  {
+   "name": ":pyfile",
+   "aliases": [
+    ":pyf"
+   ],
+   "judge": "heisenbug",
+   "why": "Python interface Ex command"
+  },
+  {
+   "name": ":perldo",
+   "aliases": [
+    ":perld"
+   ],
+   "judge": "heisenbug",
+   "why": "Perl interface Ex command"
+  },
+  {
+   "name": ":rubydo",
+   "aliases": [
+    ":rubyd"
+   ],
+   "judge": "heisenbug",
+   "why": "Ruby interface Ex command"
+  },
+  {
+   "name": ":luado",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lua interface Ex command"
+  },
+  {
+   "name": ":luafile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Lua interface Ex command"
+  },
+  {
+   "name": ":intro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":smile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in easter-egg command"
+  },
+  {
+   "name": ":behave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":gui",
+   "aliases": [],
+   "judge": "race",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":gvim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":xrestore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in Ex command"
+  },
+  {
+   "name": ":nbstart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NetBeans Ex command"
+  },
+  {
+   "name": ":nbclose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NetBeans Ex command"
+  },
+  {
+   "name": ":nbkey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NetBeans Ex command"
+  },
+  {
+   "name": ":promptfind",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "GUI dialog Ex command"
+  },
+  {
+   "name": ":promptrepl",
+   "aliases": [
+    ":promptr"
+   ],
+   "judge": "heisenbug",
+   "why": "GUI dialog Ex command"
+  },
+  {
+   "name": ":Hexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled netrw command"
+  },
+  {
+   "name": ":Vexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled netrw command"
+  },
+  {
+   "name": ":Sexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled netrw command"
+  },
+  {
+   "name": ":Texplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Rexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Pexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Nexplore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Nread",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Nwrite",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Nsource",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "netrw documented command"
+  },
+  {
+   "name": ":Tutor",
+   "aliases": [],
+   "judge": "race",
+   "why": "bundled runtime, documented"
+  },
+  {
+   "name": ":Termdebug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled debugger plugin, documented"
+  },
+  {
+   "name": ":DoMatchParen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled matchparen, documented"
+  },
+  {
+   "name": ":NoMatchParen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled matchparen, documented"
+  },
+  {
+   "name": ":MkVimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled vimball, documented"
+  },
+  {
+   "name": ":UseVimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled vimball, documented"
+  },
+  {
+   "name": ":RmVimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled vimball, documented"
+  },
+  {
+   "name": ":VimballList",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled vimball, documented"
+  },
+  {
+   "name": ":Vimuntar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "bundled tar helper, documented"
+  },
+  {
+   "name": ":HelpToc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "bundled package, newer, unsure"
+  },
+  {
+   "name": ":Launch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "newer bundled command, unsure"
+  },
+  {
+   "name": ":balt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":bmodified",
+   "aliases": [
+    ":bm"
+   ],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":first",
+   "aliases": [
+    ":fir"
+   ],
+   "judge": "race",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":last",
+   "aliases": [],
+   "judge": "race",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":wnext",
+   "aliases": [
+    ":wn"
+   ],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":trewind",
+   "aliases": [
+    ":tr"
+   ],
+   "judge": "heisenbug",
+   "why": "core tag command"
+  },
+  {
+   "name": ":ptrewind",
+   "aliases": [
+    ":ptr"
+   ],
+   "judge": "heisenbug",
+   "why": "core tag command"
+  },
+  {
+   "name": ":clipreset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  },
+  {
+   "name": ":disassemble",
+   "aliases": [
+    ":disa"
+   ],
+   "judge": "heisenbug",
+   "why": "core Vim9 Ex command"
+  },
+  {
+   "name": ":Next",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "core Ex command"
+  }
+ ]
+}

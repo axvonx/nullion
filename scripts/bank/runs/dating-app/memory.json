@@ -1,0 +1,666 @@
+{
+ "subkinds": [
+  {
+   "name": "swipe and mainstream apps",
+   "answers": [
+    {
+     "name": "Tinder",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bumble",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Hinge",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Badoo",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Happn",
+     "aliases": [
+      "happn"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Coffee Meets Bagel",
+     "aliases": [
+      "CMB",
+      "Coffee Meets Bagel app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The League",
+     "aliases": [
+      "League"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Raya",
+     "aliases": [
+      "Raya app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Facebook Dating",
+     "aliases": [
+      "FB Dating"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hily",
+     "aliases": [
+      "Hily app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Thursday",
+     "aliases": [
+      "Thursday app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Inner Circle",
+     "aliases": [
+      "The Inner Circle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Once",
+     "aliases": [
+      "Once dating"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Clover",
+     "aliases": [
+      "Clover dating"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hater",
+     "aliases": [
+      "Hater app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LOVOO",
+     "aliases": [
+      "Lovoo"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating applications",
+     "why": "main category of dating apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating services of the United States",
+     "why": "US services incl. mainstream apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "why": "comparison table of services"
+    }
+   ]
+  },
+  {
+   "name": "website-era matchmakers",
+   "answers": [
+    {
+     "name": "Match.com",
+     "aliases": [
+      "Match",
+      "Match dot com"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "OkCupid",
+     "aliases": [
+      "OKC",
+      "OK Cupid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "eHarmony",
+     "aliases": [
+      "E-Harmony",
+      "Harmony"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Plenty of Fish",
+     "aliases": [
+      "POF",
+      "PlentyOfFish"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zoosk",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Chemistry.com",
+     "aliases": [
+      "Chemistry"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "OurTime",
+     "aliases": [
+      "Our Time",
+      "Ourtime.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SilverSingles",
+     "aliases": [
+      "Silver Singles"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Date.com",
+     "aliases": [
+      "Date dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Meetic",
+     "aliases": [
+      "Meetic.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Parship",
+     "aliases": [
+      "Parship.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ElitePartner",
+     "aliases": [
+      "Elite Partner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tastebuds",
+     "aliases": [
+      "Tastebuds.fm"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating services of the United States",
+     "why": "US website-era services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "why": "comparison table of services"
+    }
+   ]
+  },
+  {
+   "name": "LGBTQ+ and identity-focused apps",
+   "answers": [
+    {
+     "name": "Grindr",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Feeld",
+     "aliases": [
+      "3nder"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Her",
+     "aliases": [
+      "HER",
+      "HER app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scruff",
+     "aliases": [
+      "SCRUFF"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jack'd",
+     "aliases": [
+      "Jackd",
+      "Jack'd app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Taimi",
+     "aliases": [
+      "Taimi app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hornet",
+     "aliases": [
+      "Hornet app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blued",
+     "aliases": [
+      "Blued app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Manhunt",
+     "aliases": [
+      "Manhunt.net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adam4Adam",
+     "aliases": [
+      "A4A",
+      "Adam 4 Adam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Growlr",
+     "aliases": [
+      "Growlr app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lex",
+     "aliases": [
+      "Lex app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wapa",
+     "aliases": [
+      "Wapa app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chispa",
+     "aliases": [
+      "Chispa app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlackPeopleMeet",
+     "aliases": [
+      "Black People Meet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ online dating services",
+     "why": "LGBTQ dating services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:LGBTQ social networking services",
+     "why": "includes LGBTQ dating apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Geosocial networking",
+     "why": "location-based hookup apps"
+    }
+   ]
+  },
+  {
+   "name": "faith and community services",
+   "answers": [
+    {
+     "name": "Christian Mingle",
+     "aliases": [
+      "ChristianMingle"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JDate",
+     "aliases": [
+      "J-Date",
+      "Jewish Date"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Muzz",
+     "aliases": [
+      "Muzmatch",
+      "Muzz app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Salams",
+     "aliases": [
+      "Salams app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Farmers Only",
+     "aliases": [
+      "FarmersOnly"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Catholic Match",
+     "aliases": [
+      "CatholicMatch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Muslima",
+     "aliases": [
+      "Muslima.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "JSwipe",
+     "aliases": [
+      "J Swipe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Minder",
+     "aliases": [
+      "Minder app"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating services for specific interests",
+     "why": "niche and faith-based dating services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "why": "comparison table of services"
+    }
+   ]
+  },
+  {
+   "name": "regional services",
+   "answers": [
+    {
+     "name": "Tantan",
+     "aliases": [
+      "Tantan app"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Momo",
+     "aliases": [
+      "Momo app",
+      "Momo Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Paktor",
+     "aliases": [
+      "Paktor app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Aisle",
+     "aliases": [
+      "Aisle app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TrulyMadly",
+     "aliases": [
+      "Truly Madly"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dil Mil",
+     "aliases": [
+      "DilMil",
+      "Dil Mil app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zhenai",
+     "aliases": [
+      "Zhenai.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jiayuan",
+     "aliases": [
+      "Jiayuan.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Luxy",
+     "aliases": [
+      "Luxy app"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating applications",
+     "why": "includes regional apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile social software",
+     "why": "regional mobile social apps"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "why": "comparison table of services"
+    }
+   ]
+  },
+  {
+   "name": "affair and casual-relationship sites",
+   "answers": [
+    {
+     "name": "Ashley Madison",
+     "aliases": [
+      "AshleyMadison"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AdultFriendFinder",
+     "aliases": [
+      "Adult Friend Finder",
+      "AFF"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fling",
+     "aliases": [
+      "Fling.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pure",
+     "aliases": [
+      "Pure app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Seeking",
+     "aliases": [
+      "SeekingArrangement",
+      "Seeking Arrangement"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Down",
+     "aliases": [
+      "Bang With Friends",
+      "Down app"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating applications",
+     "why": "includes casual dating apps"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating services of the United States",
+     "why": "includes affair sites"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "why": "comparison table of services"
+    }
+   ]
+  },
+  {
+   "name": "defunct and historical services",
+   "answers": [
+    {
+     "name": "Lavalife",
+     "aliases": [
+      "Lava Life"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Operation Match",
+     "aliases": [
+      "Compatibility Research"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yahoo Personals",
+     "aliases": [
+      "Yahoo! Personals"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Matchmaker.com",
+     "aliases": [
+      "Matchmaker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kiss.com",
+     "aliases": [
+      "Kiss dot com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "American Singles",
+     "aliases": [
+      "AmericanSingles"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_online_dating_services",
+     "why": "table includes defunct services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Online dating services of the United States",
+     "why": "includes defunct US services"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

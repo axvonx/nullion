@@ -1,0 +1,818 @@
+[
+ {
+  "name": "IBM 3790",
+  "a": {
+   "name": "IBM 3790",
+   "aliases": [
+    "3790"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3790 (Wikipedia Category:IBM computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 700/7000 series",
+  "a": {
+   "name": "IBM 700/7000 series",
+   "aliases": [
+    "IBM 7000 series"
+   ],
+   "judge": "race",
+   "evidence": "IBM 700/7000 series (Wikipedia Category:IBM computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM Leapfrog",
+  "a": {
+   "name": "IBM Leapfrog",
+   "aliases": [
+    "Leapfrog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Leapfrog (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/2 Model 50",
+  "a": {
+   "name": "IBM PS/2 Model 50",
+   "aliases": [
+    "PS/2 Model 50"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model 50 (Wikipedia Category:X86 IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/2 Model 55 SX",
+  "a": {
+   "name": "IBM PS/2 Model 55 SX",
+   "aliases": [
+    "PS/2 Model 55 SX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model 55 SX (Wikipedia Category:X86 IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/2 Model 60",
+  "a": {
+   "name": "IBM PS/2 Model 60",
+   "aliases": [
+    "PS/2 Model 60"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model 60 (Wikipedia Category:X86 IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/2 Model 70",
+  "a": {
+   "name": "IBM PS/2 Model 70",
+   "aliases": [
+    "PS/2 Model 70"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model 70 (Wikipedia Category:X86 IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/2 Model CL57 SX",
+  "a": {
+   "name": "IBM PS/2 Model CL57 SX",
+   "aliases": [
+    "PS/2 Model CL57 SX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model CL57 SX (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/2 Model L40 SX",
+  "a": {
+   "name": "IBM PS/2 Model L40 SX",
+   "aliases": [
+    "PS/2 Model L40 SX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Model L40 SX (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/2 E",
+  "a": {
+   "name": "IBM PS/2 E",
+   "aliases": [
+    "PS/2 E"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 E (Wikipedia Category:X86 IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/2 Note",
+  "a": {
+   "name": "IBM PS/2 Note",
+   "aliases": [
+    "PS/note",
+    "PS/2 Note and PS/note"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/2 Note and PS/note (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM PS/55 Note",
+  "a": {
+   "name": "IBM PS/55 Note",
+   "aliases": [
+    "PS/55 Note"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM PS/55 Note (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 220",
+  "a": {
+   "name": "ThinkPad 220",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 220 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 240",
+  "a": {
+   "name": "ThinkPad 240",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 240 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 300",
+  "a": {
+   "name": "ThinkPad 300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 300 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 310",
+  "a": {
+   "name": "ThinkPad 310",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 310 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 350",
+  "a": {
+   "name": "ThinkPad 350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 350 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 360",
+  "a": {
+   "name": "ThinkPad 360",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 360 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 365",
+  "a": {
+   "name": "ThinkPad 365",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 365 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 380",
+  "a": {
+   "name": "ThinkPad 380",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 380 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 500",
+  "a": {
+   "name": "ThinkPad 500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 500 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 570",
+  "a": {
+   "name": "ThinkPad 570",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 570 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 755",
+  "a": {
+   "name": "ThinkPad 755",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 755 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad 760",
+  "a": {
+   "name": "ThinkPad 760",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad 760 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad G series",
+  "a": {
+   "name": "ThinkPad G series",
+   "aliases": [
+    "ThinkPad G"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad G series (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad T20 series",
+  "a": {
+   "name": "ThinkPad T20 series",
+   "aliases": [
+    "ThinkPad T20"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad T20 series (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad T30",
+  "a": {
+   "name": "ThinkPad T30",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThinkPad T30 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad T40",
+  "a": {
+   "name": "ThinkPad T40",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThinkPad T40 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad T41",
+  "a": {
+   "name": "ThinkPad T41",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad T41 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad T42",
+  "a": {
+   "name": "ThinkPad T42",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThinkPad T42 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ThinkPad T43",
+  "a": {
+   "name": "ThinkPad T43",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThinkPad T43 (Wikipedia Category:IBM personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1401",
+  "a": null,
+  "b": {
+   "name": "IBM 1401",
+   "aliases": [
+    "1401"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 7094",
+  "a": null,
+  "b": {
+   "name": "IBM 7094",
+   "aliases": [
+    "7094"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 704 Data Processing System",
+  "a": null,
+  "b": {
+   "name": "IBM 704 Data Processing System",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1410",
+  "a": null,
+  "b": {
+   "name": "IBM 1410",
+   "aliases": [
+    "1410"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 7010",
+  "a": null,
+  "b": {
+   "name": "IBM 7010",
+   "aliases": [
+    "7010"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 1710",
+  "a": null,
+  "b": {
+   "name": "IBM 1710",
+   "aliases": [
+    "IBM 1710 Control System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1710 (Wikipedia Category:IBM computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM System/370 Model 158",
+  "a": null,
+  "b": {
+   "name": "IBM System/370 Model 158",
+   "aliases": [
+    "370/158"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM System/370-XA",
+  "a": null,
+  "b": {
+   "name": "IBM System/370-XA",
+   "aliases": [
+    "370-XA",
+    "System/370-XA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/370-XA (Wikipedia Category:IBM System/360 mainframe line (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM Deep Thunder",
+  "a": null,
+  "b": {
+   "name": "IBM Deep Thunder",
+   "aliases": [
+    "Deep Thunder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Deep Thunder (Wikipedia Category:IBM computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QCDOC",
+  "a": null,
+  "b": {
+   "name": "QCDOC",
+   "aliases": [
+    "QCD On a Chip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QCDOC (Wikipedia Category:IBM supercomputers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cyclops64",
+  "a": null,
+  "b": {
+   "name": "Cyclops64",
+   "aliases": [
+    "IBM Cyclops64"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cyclops64 (Wikipedia Category:IBM computer hardware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IBM 602",
+  "a": {
+   "name": "IBM 602",
+   "aliases": [
+    "602 Calculating Punch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 602: Calculating Punch; 1946 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM Pluggable Sequence Relay Calculator",
+  "a": {
+   "name": "IBM Pluggable Sequence Relay Calculator",
+   "aliases": [
+    "IBM Relay Calculator",
+    "Aberdeen Machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Relay Calculator: aka The IBM Pluggable Sequence Relay Calculator (Aberdeen Machine) (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM 3741",
+  "a": {
+   "name": "IBM 3741",
+   "aliases": [
+    "3741 data station"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3741: data station; 1973 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM 5280",
+  "a": {
+   "name": "IBM 5280",
+   "aliases": [
+    "5280",
+    "Distributed Data System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5280: Distributed Data System; 1980 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "System z10",
+  "a": {
+   "name": "System z10",
+   "aliases": [
+    "IBM System z10",
+    "z10 EC",
+    "z10 BC"
+   ],
+   "judge": "race",
+   "evidence": "IBM 2097: System z10 Enterprise Class (z10 EC); successor to z9 EC; 2008 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "zEnterprise 114",
+  "a": {
+   "name": "zEnterprise 114",
+   "aliases": [
+    "z114"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2818: zEnterprise 114 (z114); successor to z10 BC; 2011 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "zEnterprise EC12",
+  "a": {
+   "name": "zEnterprise EC12",
+   "aliases": [
+    "zEC12"
+   ],
+   "judge": "race",
+   "evidence": "IBM 2827: zEnterprise EC12 (zEC12); successor to z196; 2012 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "zEnterprise BC12",
+  "a": {
+   "name": "zEnterprise BC12",
+   "aliases": [
+    "zBC12"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 2828: zEnterprise BC12 (zBC12); successor to z114; 2013 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM z14",
+  "a": {
+   "name": "IBM z14",
+   "aliases": [
+    "z14"
+   ],
+   "judge": "race",
+   "evidence": "IBM z14 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM z15",
+  "a": {
+   "name": "IBM z15",
+   "aliases": [
+    "z15"
+   ],
+   "judge": "race",
+   "evidence": "IBM z15 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "System z",
+  "a": {
+   "name": "System z",
+   "aliases": [
+    "IBM System z"
+   ],
+   "judge": "leak",
+   "evidence": "System z: brand name for mainframes with z/Architecture; rename of zSeries; 2006 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM eServer 32x",
+  "a": {
+   "name": "IBM eServer 32x",
+   "aliases": [
+    "eServer 325",
+    "eServer 326"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM eServer 32x: AMD processor-based server products (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM CPC-II",
+  "a": null,
+  "b": {
+   "name": "IBM CPC-II",
+   "aliases": [
+    "CPC-II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM CPC-II: Card Programmed Electronic Calculator; 1949 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM 632",
+  "a": null,
+  "b": {
+   "name": "IBM 632",
+   "aliases": [
+    "632",
+    "IBM 633",
+    "633"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 632: Accounting Machine (Wikipedia page: List of IBM products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM 3033",
+  "a": null,
+  "b": {
+   "name": "IBM 3033",
+   "aliases": [
+    "3033"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 3037: Power and Coolant Distribution Unit (3033 processor complex) (Wikipedia page: List of IBM products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM 3090",
+  "a": null,
+  "b": {
+   "name": "IBM 3090",
+   "aliases": [
+    "3090"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 3370: FBA drive (used to store microcode and config info for the 3090. Connected through 3092); native DASD for 4331, 4361 (70 MB—1979). (Wikipedia page: List of IBM products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RS/6000",
+  "a": null,
+  "b": {
+   "name": "RS/6000",
+   "aliases": [
+    "IBM RS/6000",
+    "RS6000"
+   ],
+   "judge": "npe",
+   "evidence": "IBM System p: First RS/6000, then pSeries, then p5 and now System p5, merged into IBM Power Systems in 2008; 1990 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM Netfinity",
+  "a": null,
+  "b": {
+   "name": "IBM Netfinity",
+   "aliases": [
+    "Netfinity",
+    "PC Server"
+   ],
+   "judge": "race",
+   "evidence": "IBM System x: Originally PC Server, then Netfinity, then xSeries and now System x (Wikipedia page: List of IBM products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM eServer",
+  "a": null,
+  "b": {
+   "name": "IBM eServer",
+   "aliases": [
+    "eServer"
+   ],
+   "judge": "race",
+   "evidence": "IBM eServer 32x: AMD processor-based server products (Wikipedia page: List of IBM products (list entries))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IBM 7532",
+  "a": {
+   "name": "IBM 7532",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM 7532: Industrial computer; 1985 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "IBM 7552",
+  "a": {
+   "name": "IBM 7552",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM 7552: Industrial computer; 1986 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "IBM 9003",
+  "a": {
+   "name": "IBM 9003",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IBM 9003: Industrial computer; 1985 (Wikipedia page: List of IBM products (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "IBM SurePOS",
+  "a": null,
+  "b": {
+   "name": "IBM SurePOS",
+   "aliases": [
+    "SurePOS 500",
+    "SurePOS 300",
+    "SurePOS 700"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM SurePOS 300: Cost effective PC Based Retail System (Wikipedia page: List of IBM products (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

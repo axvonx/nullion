@@ -1,0 +1,89 @@
+{
+ "certificate-authority": [
+  {
+   "name": "DigiCert",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DigiNotar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eMudhra",
+   "aliases": [
+    "emSign"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Entrust",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Equifax",
+   "aliases": [
+    "Equifax Secure CA",
+    "Equifax Secure"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoTrust",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GlobalSign",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GoDaddy",
+   "aliases": [
+    "Starfield Technologies"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IdenTrust",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Let's Encrypt",
+   "aliases": [
+    "ISRG",
+    "Internet Security Research Group"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Network Solutions",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PKIoverheid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StartCom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Thawte",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Verisign",
+   "aliases": [],
+   "judge": "npe"
+  }
+ ]
+}

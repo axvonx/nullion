@@ -1,0 +1,1103 @@
+{
+ "electronic-component": [
+  {
+   "name": "resistor",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bleeder resistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "capacitor",
+   "aliases": [
+    "condenser"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Aluminum electrolytic capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "diode",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Diode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "transistor",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Fin field-effect transistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "light-emitting diode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "LED lamp (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "inductor",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Inductor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Protective relay (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "switch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Banyan switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "transformer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Amorphous metal transformer (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "fuse",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Resettable fuse (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "potentiometer",
+   "aliases": [
+    "variable resistor"
+   ],
+   "judge": "leak",
+   "evidence": "Digital potentiometer (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "thermistor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thermistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "varistor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Varistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "photoresistor",
+   "aliases": [
+    "LDR",
+    "photocell",
+    "light-dependent resistor"
+   ],
+   "judge": "race",
+   "evidence": "Photoresistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "bleeder resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bleeder resistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "pull-up resistor",
+   "aliases": [
+    "pull-down resistor"
+   ],
+   "judge": "leak",
+   "evidence": "Pull-up resistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "force-sensing resistor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Force-sensing resistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "digital potentiometer",
+   "aliases": [
+    "digipot"
+   ],
+   "judge": "race",
+   "evidence": "Digital potentiometer (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "trimmer",
+   "aliases": [
+    "trimpot",
+    "trimmer potentiometer"
+   ],
+   "judge": "race",
+   "evidence": "Trimmer (electronics) (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "humistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Humistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "resettable fuse",
+   "aliases": [
+    "polyfuse",
+    "PPTC"
+   ],
+   "judge": "race",
+   "evidence": "Polyfuse (PROM) (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "liquid rheostat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liquid rheostat (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "voltage-controlled resistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voltage-controlled resistor (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "electrolytic capacitor",
+   "aliases": [
+    "aluminum electrolytic capacitor"
+   ],
+   "judge": "leak",
+   "evidence": "Aluminum electrolytic capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "ceramic capacitor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ceramic capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "tantalum capacitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tantalum capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "supercapacitor",
+   "aliases": [
+    "ultracapacitor"
+   ],
+   "judge": "leak",
+   "evidence": "Structural composite supercapacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "variable capacitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vacuum variable capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "film capacitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Film capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "polymer capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Polymer capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "silver mica capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silver mica capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "niobium capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Niobium capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "motor capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motor capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "photoflash capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Photoflash capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "vacuum variable capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vacuum variable capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "Leyden jar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Leyden jar (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "decoupling capacitor",
+   "aliases": [
+    "bypass capacitor"
+   ],
+   "judge": "race",
+   "evidence": "Decoupling capacitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "choke",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Choke (electronics) (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "autotransformer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Autotransformer (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "current transformer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Current transformer (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "flyback transformer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flyback transformer (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "isolation transformer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Isolation transformer (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "balun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Balun (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "Tesla coil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Singing Tesla coil (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "Rogowski coil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rogowski coil (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "ignition coil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ignition coil (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "voice coil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Voice coil (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "solenoid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Solenoid (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "linear variable differential transformer",
+   "aliases": [
+    "LVDT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Linear variable differential transformer (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "saturable reactor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Saturable reactor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "loading coil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Loading coil (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "induction coil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Induction coil (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "Schottky diode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Schottky diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "Zener diode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zener diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "photodiode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Avalanche photodiode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "avalanche photodiode",
+   "aliases": [
+    "APD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avalanche photodiode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "varactor",
+   "aliases": [
+    "varicap",
+    "varicap diode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Varicap (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "laser diode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Laser diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "TVS diode",
+   "aliases": [
+    "transient-voltage-suppression diode"
+   ],
+   "judge": "race",
+   "evidence": "Transient-voltage-suppression diode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "PIN diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PIN diode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "tunnel diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tunnel diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "Gunn diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gunn diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "IMPATT diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IMPATT diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "BARITT diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BARITT diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "backward diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Backward diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "step recovery diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Step recovery diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "Shockley diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shockley diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "avalanche diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Single-photon avalanche diode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "flyback diode",
+   "aliases": [
+    "freewheeling diode"
+   ],
+   "judge": "race",
+   "evidence": "Flyback diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "constant-current diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Constant-current diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "resonant tunneling diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resonant tunneling diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "superluminescent diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Superluminescent diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "rectifier",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Metal rectifier (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "selenium rectifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Selenium rectifier (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "crystal detector",
+   "aliases": [
+    "cat's whisker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Crystal detector (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "single-photon avalanche diode",
+   "aliases": [
+    "SPAD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Single-photon avalanche diode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "diac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIAC (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "stabistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stabistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "OLED",
+   "aliases": [
+    "organic light-emitting diode"
+   ],
+   "judge": "leak",
+   "evidence": "Flexible organic light-emitting diode (Wikipedia Category:Diodes (article titles))"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "BJT",
+   "aliases": [
+    "bipolar junction transistor"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "JFET",
+   "aliases": [
+    "junction field-effect transistor"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "IGBT",
+   "aliases": [
+    "insulated-gate bipolar transistor"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "phototransistor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "thyristor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MOS composite static induction thyristor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "SCR",
+   "aliases": [
+    "silicon controlled rectifier"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "triac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "FinFET",
+   "aliases": [
+    "fin field-effect transistor"
+   ],
+   "judge": "race",
+   "evidence": "Fin field-effect transistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "static induction transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Static induction transistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "static induction thyristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOS composite static induction thyristor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "quadrac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadrac (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "memristor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Memristor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "memistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Memistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "trancitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trancitor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "solaristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Solaristor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "vacuum tube",
+   "aliases": [
+    "thermionic valve",
+    "valve"
+   ],
+   "judge": "race",
+   "evidence": "807 (vacuum tube) (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "triode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "955 acorn triode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "tetrode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beam tetrode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "pentode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pentode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "beam tetrode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beam tetrode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "pentagrid converter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pentagrid converter (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "compactron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compactron (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "nuvistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nuvistor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "acorn tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acorn tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "klystron",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Klystron (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "magnetron",
+   "aliases": [
+    "cavity magnetron"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cavity magnetron (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "gyrotron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gyrotron (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "traveling-wave tube",
+   "aliases": [
+    "TWT"
+   ],
+   "judge": "race",
+   "evidence": "Traveling-wave tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "twystron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Twystron (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "krytron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krytron (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "thyratron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "voltage-regulator tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voltage-regulator tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "photomultiplier tube",
+   "aliases": [
+    "PMT"
+   ],
+   "judge": "race",
+   "evidence": "Photomultiplier tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "phototube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phototube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "inductive output tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inductive output tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "cathode-ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Selectron tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Selectron tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "Williams tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Williams tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "Audion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Audion (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "neon lamp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neon lamp (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "mercury-arc valve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mercury-arc valve (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "additron tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Additron tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "beam deflection tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beam deflection tube (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "double diode triode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Double diode triode (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "protective relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Protective relay (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "reed switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reed switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "buzzer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Buzzer (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "rotary switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rotary switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DIP switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "push-button",
+   "aliases": [
+    "pushbutton"
+   ],
+   "judge": "npe",
+   "evidence": "Push-button (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "mercury switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mercury switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "float switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Float switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "membrane switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Membrane switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "thermostat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thermostat (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "circuit breaker",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Circuit breaker (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "thermal cutoff",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thermal cutoff (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "crystal oscillator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crystal oscillator (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "ceramic resonator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ceramic resonator (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "speaker",
+   "aliases": [
+    "loudspeaker"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "microphone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "thermopile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thermopile (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "resistance thermometer",
+   "aliases": [
+    "RTD"
+   ],
+   "judge": "race",
+   "evidence": "Resistance thermometer (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "Hall-effect sensor",
+   "aliases": [
+    "Hall sensor"
+   ],
+   "judge": "race",
+   "evidence": "Hall-effect sensor (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "microbolometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microbolometer (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "Golay cell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Golay cell (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "photodetector",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Photodetector (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "silicon photomultiplier",
+   "aliases": [
+    "SiPM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silicon photomultiplier (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "solar cell",
+   "aliases": [
+    "photovoltaic cell"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "battery",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "op amp",
+   "aliases": [
+    "operational amplifier"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "555 timer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "voltage regulator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "comparator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "optocoupler",
+   "aliases": [
+    "opto-isolator",
+    "optoisolator"
+   ],
+   "judge": "race",
+   "evidence": "Resistive opto-isolator (Wikipedia Category:Resistive components (article titles))"
+  },
+  {
+   "name": "thermocouple",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "quartz crystal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "ferrite bead",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "synchro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Synchro (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "resolver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resolver (electrical) (Wikipedia Category:Electromagnetic components (article titles))"
+  },
+  {
+   "name": "stepping switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stepping switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "knife switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Knife switch (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "telegraph sounder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telegraph sounder (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "thermophone",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thermophone (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "vacuum interrupter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vacuum interrupter (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "cryotron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cryotron (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "Fleming valve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fleming valve (Wikipedia Category:Electrical components (article titles))"
+  },
+  {
+   "name": "strain gauge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Nixie tube",
+  "memristor",
+  "varactor"
+ ],
+ "bitflip_candidates": [
+  "krytron",
+  "nuvistor",
+  "Selectron tube"
+ ]
+}

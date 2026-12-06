@@ -1,0 +1,225 @@
+{
+ "gui-toolkit": [
+  {
+   "name": "GTK",
+   "aliases": [
+    "Gtkmm",
+    "GTK+",
+    "Gtk"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GTK (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "Qt",
+   "aliases": [
+    "Qt (software)",
+    "PyQt",
+    "PySide",
+    "QtJambi",
+    "Qt Quick"
+   ],
+   "judge": "off-by-one",
+   "evidence": "PyQt (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "wxWidgets",
+   "aliases": [
+    "WxWidgets",
+    "WxPython",
+    "WxHaskell",
+    "WxPHP",
+    "WxBasic"
+   ],
+   "judge": "off-by-one",
+   "evidence": "WxBasic (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "FLTK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FLTK (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "Fyne",
+   "aliases": [
+    "Fyne (software)"
+   ],
+   "judge": "race",
+   "evidence": "Fyne (software) (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "IUP",
+   "aliases": [
+    "IUP (software)"
+   ],
+   "judge": "race",
+   "evidence": "IUP (software) (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "CEGUI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CEGUI (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "Microwindows",
+   "aliases": [
+    "Nano-X"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microwindows (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "LessTif",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LessTif (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "SWT",
+   "aliases": [
+    "Standard Widget Toolkit"
+   ],
+   "judge": "race",
+   "evidence": "Standard Widget Toolkit (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "Tk",
+   "aliases": [
+    "Tk (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Tk (software) (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "WinForms",
+   "aliases": [
+    "Windows Forms"
+   ],
+   "judge": "leak",
+   "evidence": "Windows Forms (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "WPF",
+   "aliases": [
+    "Windows Presentation Foundation"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Presentation Foundation (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "MFC",
+   "aliases": [
+    "Microsoft Foundation Class Library"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Foundation Class Library (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "WTL",
+   "aliases": [
+    "Windows Template Library"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Windows Template Library (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "WinUI",
+   "aliases": [
+    "Windows UI Library"
+   ],
+   "judge": "leak",
+   "evidence": "Windows UI Library (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "Win32",
+   "aliases": [
+    "Windows API"
+   ],
+   "judge": "npe",
+   "evidence": "Win32 Thread Information Block (Wikipedia Category:Microsoft application programming interfaces (article titles))"
+  },
+  {
+   "name": "AppKit",
+   "aliases": [
+    "Cocoa"
+   ],
+   "judge": "npe",
+   "evidence": "AppKit (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "OpenStep",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenStep (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "JavaFX",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JavaFX (Wikipedia Category:Java (programming language) libraries (article titles))"
+  },
+  {
+   "name": "Ultimate++",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ultimate++ (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "GEM",
+   "aliases": [
+    "GEM (desktop environment)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GEM (desktop environment) (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "GEOS",
+   "aliases": [
+    "GEOS (16-bit operating system)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GEOS (16-bit operating system) (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "Lazarus LCL",
+   "aliases": [
+    "Lazarus",
+    "Lazarus (software)"
+   ],
+   "judge": "race",
+   "evidence": "Lazarus (software) (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "XForms",
+   "aliases": [
+    "XForms (toolkit)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XForms (toolkit) (Wikipedia Category:Application programming interfaces (article titles))"
+  },
+  {
+   "name": "Internet Foundation Classes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Internet Foundation Classes (Wikipedia Category:Java (programming language) libraries (article titles))"
+  },
+  {
+   "name": "JUCE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JUCE (Wikipedia Category:Application programming interfaces (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "FLTK",
+  "Tk",
+  "SWT"
+ ],
+ "bitflip_candidates": [
+  "GEOS",
+  "XForms",
+  "Internet Foundation Classes"
+ ]
+}

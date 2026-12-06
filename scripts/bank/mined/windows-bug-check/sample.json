@@ -1,0 +1,164 @@
+[
+ {
+  "name": "APC_INDEX_MISMATCH",
+  "aliases": [
+   "0x1",
+   "0x00000001"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DISORDERLY_SHUTDOWN",
+  "aliases": [
+   "0xF3",
+   "0x000000F3"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PCI_VERIFIER_DETECTED_VIOLATION",
+  "aliases": [
+   "0xF6",
+   "0x000000F6"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MUP_FILE_SYSTEM",
+  "aliases": [
+   "0x103",
+   "0x00000103"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WIN32K_POWER_WATCHDOG_TIMEOUT",
+  "aliases": [
+   "0x19C",
+   "0x0000019C"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PHASE0_EXCEPTION",
+  "aliases": [
+   "0x78",
+   "0x00000078"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SYSTEM_EXIT_OWNED_MUTEX",
+  "aliases": [
+   "0x39",
+   "0x00000039"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KERNEL_STACK_LOCKED_AT_EXIT",
+  "aliases": [
+   "0x94",
+   "0x00000094"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DIRTY_NOWRITE_PAGES_CONGESTION",
+  "aliases": [
+   "0xFD",
+   "0x000000FD"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SET_OF_INVALID_CONTEXT",
+  "aliases": [
+   "0x30",
+   "0x00000030"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RESOURCE_MANAGER_EXCEPTION_NOT_HANDLED",
+  "aliases": [
+   "0x10F",
+   "0x0000010F"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KERNEL_STACK_INPAGE_ERROR",
+  "aliases": [
+   "0x77",
+   "0x00000077"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "BAD_OBJECT_HEADER",
+  "aliases": [
+   "0x189",
+   "0x00000189"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TOO_MANY_RECURSIVE_FAULTS",
+  "aliases": [
+   "0x11E",
+   "0x0000011E"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FILE_INITIALIZATION_FAILED",
+  "aliases": [
+   "0x68",
+   "0x00000068"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "UNEXPECTED_KERNEL_MODE_TRAP",
+  "aliases": [
+   "0x7F",
+   "0x0000007F",
+   "UNEXPECTED_KERNEL_MODE_TRAP_M",
+   "0x1000007F"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RECURSIVE_NMI",
+  "aliases": [
+   "0x111",
+   "0x00000111"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WHEA_UNCORRECTABLE_ERROR",
+  "aliases": [
+   "0x124",
+   "0x00000124"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DRIVER_VERIFIER_DMA_VIOLATION",
+  "aliases": [
+   "0xE6",
+   "0x000000E6"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PHASE0_INITIALIZATION_FAILED",
+  "aliases": [
+   "0x31",
+   "0x00000031"
+  ],
+  "tier": "Heisenbug"
+ }
+]

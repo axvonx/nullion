@@ -1,0 +1,73 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py 6502-instruction` exited 1:    main()\n    ~~~~^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 381, in main\n    sections.append((f\"{spec['tree']}/{spec['file']} (registry lines)\", extract(spec), BATCH))\n                                                                        ~~~~~~~^^^^^^\n  File \"/Users/axvon/nullion/scripts/harvest.py\", line 309, in extract\n    raise RuntimeError(f\"extract file {f} does not exist (add the repo to sparse, or fix the path)\")\nRuntimeError: extract file /Users/axvon/nullion-corpora/src/mame-6502/src/devices/cpu/m6502/m6502.lst does not exist (add the repo to sparse, or fix the path)",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "mamedev/mame",
+    "dir": "mame-6502",
+    "paths": [
+     "src/devices/cpu/m6502"
+    ]
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/mame-6502",
+    "file": "src/devices/cpu/m6502/m6502.lst",
+    "regex": "^([a-z]{3})_[a-z]{2,3}\\b"
+   },
+   {
+    "tree": "src/mame-6502",
+    "file": "src/devices/cpu/m6502/m65c02.lst",
+    "regex": "^([a-z]{3})_[a-z]{2,3}\\b"
+   }
+  ],
+  "wikilist": [
+   "MOS Technology 6502"
+  ],
+  "context": [
+   "6502",
+   "65C02",
+   "assembly",
+   "opcode"
+  ],
+  "covers": {
+   "load and store": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ],
+   "register transfers and stack": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ],
+   "arithmetic and logic": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ],
+   "shifts and rotates": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ],
+   "jumps, calls and returns": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ],
+   "branches": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ],
+   "flag and misc": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ],
+   "undocumented NMOS": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ],
+   "65C02 additions": [
+    "src/mame-6502",
+    "MOS Technology 6502"
+   ]
+  }
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "macos-version": [
+  {
+   "name": "Mac OS X Public Beta",
+   "aliases": [
+    "Public Beta",
+    "Kodiak"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS X Public Beta (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Mac OS X 10.0",
+   "aliases": [
+    "Cheetah",
+    "10.0",
+    "OS X Cheetah"
+   ],
+   "judge": "race",
+   "evidence": "Mac OS X 10.0 (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Mac OS X 10.1",
+   "aliases": [
+    "Puma",
+    "10.1",
+    "OS X Puma"
+   ],
+   "judge": "leak",
+   "evidence": "Mac OS X 10.1 (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Jaguar",
+   "aliases": [
+    "Mac OS X Jaguar",
+    "Mac OS X 10.2",
+    "10.2"
+   ],
+   "judge": "leak",
+   "evidence": "Mac OS X Jaguar (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Panther",
+   "aliases": [
+    "Mac OS X Panther",
+    "Mac OS X 10.3",
+    "10.3"
+   ],
+   "judge": "leak",
+   "evidence": "Mac OS X Panther (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Tiger",
+   "aliases": [
+    "Mac OS X Tiger",
+    "Mac OS X 10.4",
+    "10.4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mac OS X Tiger (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Leopard",
+   "aliases": [
+    "Mac OS X Leopard",
+    "Mac OS X 10.5",
+    "10.5"
+   ],
+   "judge": "npe",
+   "evidence": "Mac OS X Leopard (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Snow Leopard",
+   "aliases": [
+    "Mac OS X Snow Leopard",
+    "Mac OS X 10.6",
+    "10.6"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mac OS X Snow Leopard (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Lion",
+   "aliases": [
+    "OS X Lion",
+    "Mac OS X Lion",
+    "Mac OS X 10.7",
+    "10.7"
+   ],
+   "judge": "npe",
+   "evidence": "OS X Lion (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Mountain Lion",
+   "aliases": [
+    "OS X Mountain Lion",
+    "OS X 10.8",
+    "10.8"
+   ],
+   "judge": "race",
+   "evidence": "OS X Mountain Lion (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Mavericks",
+   "aliases": [
+    "OS X Mavericks",
+    "OS X 10.9",
+    "10.9"
+   ],
+   "judge": "race",
+   "evidence": "OS X Mavericks (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Yosemite",
+   "aliases": [
+    "OS X Yosemite",
+    "OS X 10.10",
+    "10.10"
+   ],
+   "judge": "leak",
+   "evidence": "OS X Yosemite (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "El Capitan",
+   "aliases": [
+    "OS X El Capitan",
+    "OS X 10.11",
+    "10.11"
+   ],
+   "judge": "leak",
+   "evidence": "OS X El Capitan (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Sierra",
+   "aliases": [
+    "macOS Sierra",
+    "macOS 10.12",
+    "10.12"
+   ],
+   "judge": "leak",
+   "evidence": "MacOS High Sierra (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "High Sierra",
+   "aliases": [
+    "macOS High Sierra",
+    "macOS 10.13",
+    "10.13"
+   ],
+   "judge": "leak",
+   "evidence": "MacOS High Sierra (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Mojave",
+   "aliases": [
+    "macOS Mojave",
+    "macOS 10.14",
+    "10.14"
+   ],
+   "judge": "npe",
+   "evidence": "MacOS Mojave (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Catalina",
+   "aliases": [
+    "macOS Catalina",
+    "macOS 10.15",
+    "10.15"
+   ],
+   "judge": "off-by-one",
+   "evidence": "MacOS Catalina (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Big Sur",
+   "aliases": [
+    "macOS Big Sur",
+    "macOS 11"
+   ],
+   "judge": "npe",
+   "evidence": "MacOS Big Sur (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Monterey",
+   "aliases": [
+    "macOS Monterey",
+    "macOS 12"
+   ],
+   "judge": "npe",
+   "evidence": "MacOS Monterey (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Ventura",
+   "aliases": [
+    "macOS Ventura",
+    "macOS 13"
+   ],
+   "judge": "leak",
+   "evidence": "MacOS Ventura (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Sonoma",
+   "aliases": [
+    "macOS Sonoma",
+    "macOS 14"
+   ],
+   "judge": "npe",
+   "evidence": "MacOS Sonoma (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Sequoia",
+   "aliases": [
+    "macOS Sequoia",
+    "macOS 15"
+   ],
+   "judge": "race",
+   "evidence": "MacOS Sequoia (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Tahoe",
+   "aliases": [
+    "macOS Tahoe",
+    "macOS 26"
+   ],
+   "judge": "race",
+   "evidence": "MacOS Tahoe (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "Golden Gate",
+   "aliases": [
+    "macOS Golden Gate",
+    "macOS 27"
+   ],
+   "judge": "race",
+   "evidence": "MacOS Golden Gate (Wikipedia Category:MacOS versions (article titles))"
+  },
+  {
+   "name": "System 1",
+   "aliases": [
+    "System Software 1.0"
+   ],
+   "judge": "heisenbug",
+   "evidence": "System 1 (Wikipedia Category:Classic Mac OS (article titles))"
+  },
+  {
+   "name": "System 6",
+   "aliases": [
+    "System Software 6"
+   ],
+   "judge": "race",
+   "evidence": "System 6 (Wikipedia Category:Classic Mac OS (article titles))"
+  },
+  {
+   "name": "System 7",
+   "aliases": [
+    "System Software 7",
+    "Mac OS 7"
+   ],
+   "judge": "off-by-one",
+   "evidence": "System 7 (Wikipedia Category:Classic Mac OS (article titles))"
+  },
+  {
+   "name": "Mac OS 8",
+   "aliases": [
+    "Mac OS 8.0"
+   ],
+   "judge": "npe",
+   "evidence": "Mac OS 8 (Wikipedia Category:Classic Mac OS (article titles))"
+  },
+  {
+   "name": "Mac OS 9",
+   "aliases": [
+    "Mac OS 9.0"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mac OS 9 (Wikipedia Category:Classic Mac OS (article titles))"
+  },
+  {
+   "name": "Mac OS X Server 1.0",
+   "aliases": [
+    "Mac OS X Server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mac OS X Server (Wikipedia Category:MacOS Server (article titles))"
+  },
+  {
+   "name": "Rhapsody",
+   "aliases": [
+    "Rhapsody (operating system)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rhapsody (operating system) (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Copland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Gershwin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Copland",
+  "Rhapsody",
+  "Mac OS X 10.0"
+ ],
+ "bitflip_candidates": [
+  "Mac OS X Public Beta",
+  "Gershwin",
+  "Mac OS X Server 1.0"
+ ]
+}

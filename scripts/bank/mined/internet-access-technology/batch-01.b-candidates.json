@@ -1,0 +1,212 @@
+{
+ "internet-access-technology": [
+  {
+   "name": "DSL",
+   "aliases": [
+    "Digital subscriber line"
+   ],
+   "judge": "off-by-one",
+   "evidence": "DSL Rings (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "ADSL",
+   "aliases": [
+    "G.992.1",
+    "G.dmt"
+   ],
+   "judge": "npe",
+   "evidence": "ADSL (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "ISDN",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ISDN (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "VDSL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FS-VDSL (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "G.fast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "G.fast (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "HDSL",
+   "aliases": [
+    "High-bit-rate digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-bit-rate digital subscriber line (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "HDSL2",
+   "aliases": [
+    "High-bit-rate digital subscriber line 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-bit-rate digital subscriber line 2 (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "SDSL",
+   "aliases": [
+    "Symmetric digital subscriber line"
+   ],
+   "judge": "race",
+   "evidence": "Multi-rate symmetric digital subscriber line (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "RADSL",
+   "aliases": [
+    "Rate-Adaptive Digital Subscriber Line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rate-Adaptive Digital Subscriber Line (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "MSDSL",
+   "aliases": [
+    "Multi-rate symmetric digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multi-rate symmetric digital subscriber line (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "SHDSL",
+   "aliases": [
+    "Single-pair high-speed digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Single-pair high-speed digital subscriber line (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "IDSL",
+   "aliases": [
+    "ISDN digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISDN digital subscriber line (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "Uni-DSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uni-DSL (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "ADSL2",
+   "aliases": [
+    "G.992.3"
+   ],
+   "judge": "race",
+   "evidence": "G.992.3 (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "ADSL2+",
+   "aliases": [
+    "G.992.5"
+   ],
+   "judge": "race",
+   "evidence": "G.992.5 (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "ADSL Lite",
+   "aliases": [
+    "G.lite",
+    "G.992.2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.992.2 (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "FTTx",
+   "aliases": [
+    "Fiber to the x"
+   ],
+   "judge": "leak",
+   "evidence": "Fiber to the x (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "FTTLA",
+   "aliases": [
+    "Fiber to the last amplifier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "FTTE",
+   "aliases": [
+    "Fiber to the telecom enclosure"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fiber to the telecom enclosure (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "Ethernet in the First Mile",
+   "aliases": [
+    "EFM"
+   ],
+   "judge": "race",
+   "evidence": "Ethernet in the first mile (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "Long Reach Ethernet",
+   "aliases": [
+    "LRE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Long Reach Ethernet (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "CorDECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CorDECT (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "Wireless local loop",
+   "aliases": [
+    "WLL"
+   ],
+   "judge": "race",
+   "evidence": "Wireless local loop (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "EPoC",
+   "aliases": [
+    "EPON Protocol over Coax"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EPON Protocol over Coax (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "Leased line",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Leased line (Wikipedia Category:Telephony (article titles))"
+  },
+  {
+   "name": "PHS",
+   "aliases": [
+    "Personal Handy-phone System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Personal Handy-phone System (Wikipedia Category:Telephony (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Leased line",
+  "ISDN",
+  "G.fast"
+ ],
+ "bitflip_candidates": [
+  "CorDECT",
+  "FTTLA",
+  "Uni-DSL"
+ ]
+}

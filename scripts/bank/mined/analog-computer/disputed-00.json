@@ -1,0 +1,283 @@
+[
+ {
+  "name": "Calculus ratiocinator",
+  "a": {
+   "name": "Calculus ratiocinator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Calculus ratiocinator (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Voskhod Globus IMP",
+  "a": {
+   "name": "Voskhod Globus IMP",
+   "aliases": [
+    "Globus navigation instrument"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Torres Quevedo's analogue calculating machines",
+  "a": {
+   "name": "Torres Quevedo's analogue calculating machines",
+   "aliases": [
+    "Torres Quevedo fusee sans fin machines"
+   ],
+   "judge": "heisenbug",
+   "evidence": "S (Wikipedia page: Slide rule (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Matchbox Educable Noughts and Crosses Engine",
+  "a": {
+   "name": "Matchbox Educable Noughts and Crosses Engine",
+   "aliases": [
+    "MENACE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Matchbox Educable Noughts and Crosses Engine (Wikipedia Category:Mechanical computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dr. Nim",
+  "a": {
+   "name": "Dr. Nim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dr. Nim (Wikipedia Category:Mechanical computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Turing Tumble",
+  "a": {
+   "name": "Turing Tumble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turing Tumble (Wikipedia Category:Mechanical computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "A. W. Faber Model 366",
+  "a": {
+   "name": "A. W. Faber Model 366",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A. W. Faber Model 366 (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hurter and Driffield's actinograph",
+  "a": {
+   "name": "Hurter and Driffield's actinograph",
+   "aliases": [
+    "actinograph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hurter and Driffield's actinograph (Wikipedia page: Slide rule (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Beevers–Lipson strip",
+  "a": {
+   "name": "Beevers–Lipson strip",
+   "aliases": [
+    "Beevers-Lipson strips"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beevers–Lipson strip (Wikipedia Category:Mathematical tools (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marquois scales",
+  "a": {
+   "name": "Marquois scales",
+   "aliases": [
+    "Marquois parallel scales"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marquois scales (Wikipedia Category:Mathematical tools (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Heathkit EC-1",
+  "a": {
+   "name": "Heathkit EC-1",
+   "aliases": [
+    "EC-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EAI PACE",
+  "a": {
+   "name": "EAI PACE",
+   "aliases": [
+    "PACE analog computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Beevers–Lipson strips",
+  "a": null,
+  "b": {
+   "name": "Beevers–Lipson strips",
+   "aliases": [
+    "Beevers-Lipson strip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beevers–Lipson strip (Wikipedia Category:Mathematical tools (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wiberg difference engine",
+  "a": null,
+  "b": {
+   "name": "Wiberg difference engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Difference engine (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Torres y Quevedo's analogue calculating machines",
+  "a": null,
+  "b": {
+   "name": "Torres y Quevedo's analogue calculating machines",
+   "aliases": [
+    "Torres Quevedo fusee sans fin machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leonardo Torres y Quevedo's Analogue Calculating Machines based on \"fusee sans fin\" (Wikipedia page: Analog computer (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mariner's astrolabe",
+  "a": null,
+  "b": {
+   "name": "Mariner's astrolabe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mariner's astrolabe (Wikipedia Category:Astronomical instruments (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Armillary sphere",
+  "a": null,
+  "b": {
+   "name": "Armillary sphere",
+   "aliases": [
+    "Astrarium"
+   ],
+   "judge": "race",
+   "evidence": "Armillary sphere (Wikipedia Category:Astronomical instruments (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mallock machine",
+  "a": null,
+  "b": {
+   "name": "Mallock machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mallock machine (Wikipedia Category:Analog computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ishiguro Storm Surge Computer",
+  "a": null,
+  "b": {
+   "name": "Ishiguro Storm Surge Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ishiguro Storm Surge Computer (Wikipedia Category:Analog computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Deltar",
+  "a": null,
+  "b": {
+   "name": "Deltar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deltar (Wikipedia Category:Analog computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Network analyzer (AC power)",
+  "a": null,
+  "b": {
+   "name": "Network analyzer (AC power)",
+   "aliases": [
+    "AC network analyzer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Network analyzer (AC power) (Wikipedia Category:Analog computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mischgerät",
+  "a": null,
+  "b": {
+   "name": "Mischgerät",
+   "aliases": [
+    "V-2 guidance computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mischgerät (V-2 guidance computer) (Wikipedia page: Analog computer (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Globus IMP",
+  "a": null,
+  "b": {
+   "name": "Globus IMP",
+   "aliases": [
+    "Voskhod Spacecraft Globus IMP navigation instrument"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Voskhod Spacecraft \"Globus\" IMP navigation instrument (Wikipedia Category:Mechanical computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

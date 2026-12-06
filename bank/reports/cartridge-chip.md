@@ -1,0 +1,150 @@
+# Scoring report
+
+Corpora: kernel, dblp, arxiv. score = Σ weight × min(1, log1p(count)/log1p(reference)) / Σ weight, reference = count ranked 3 in the category; weights {'kernel': 0.5, 'dblp': 1.0, 'arxiv': 1.0}; cut-offs [('off-by-one', 0.88), ('npe', 0.56), ('leak', 0.32), ('race', 0.22)].
+
+Counts only rows that also mention: cartridge, mapper, NES, Famicom, Game Boy, SNES, Super Nintendo, Mega Drive, Genesis.
+
+## cartridge-chip
+
+38 candidates; 36 with no evidence.
+
+| answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
+|---|---|---|---|---|---|---|---|---|
+| Super FX ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| SA-1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| S-DD1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| SPC7110 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| OBC-1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DSP-1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| DSP-2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DSP-3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| DSP-4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Cx4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| ST010 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ST018 | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
+| AxROM ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| CNROM ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| MMC1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| MMC2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| MMC3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
+| MMC4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| MMC5 | 0 | 0 | 0 | 0.00 | womm | pin | leak | — |
+| MMC6 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| NROM ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| UxROM ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| GxROM ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| CPROM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| VRC1 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| VRC2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| VRC3 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| VRC4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| VRC5 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| VRC6 ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| VRC7 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Bandai FCG ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Namco 109 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Namco 163 ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Sunsoft FME-7 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sunsoft 4 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Sunsoft 5B ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| GTROM ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
+
+Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
+
+In the bank file but not scored: none
+
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
+
+## Pipeline report
+
+Generated 2026-12-06 09:48 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+
+Needs a human look:
+- scripts/bank/plans/cartridge-chip.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (ST018; MMC5): the owner confirms or swaps them (reasons and contenders in the report)
+- scripts/bank/obvious-draft/cartridge-chip.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 40, pass B kept 38 of 970 harvested lines |
+| obvious coverage | PASS | 11/11 obvious answers accepted |
+| head recall | PASS | head 7/8 well-known probe answers playable (88%, bar 80% for claude-sonnet-5-5); all depths 37/57 (65%); 0 Inbox-only, 20 added to the Inbox; misses: BNROM, Taito TC0190, Taito X1-005, Bandai LZ93D50, Irem G-101, Irem H-3001, Camerica BF9093, MBC5, MBC2, MBC7, HuC-1, HuC-3 ... (design/recall/cartridge-chip-probe.md) |
+| link coverage | WARN | 1/40 answers have an article (1 found now) (2%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | PASS | 40 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 5 | 5 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 6 | 6 |
+| Memory leak | 5 | 5 |
+| Race condition | 13 | 13 |
+| Heisenbug | 9 | 9 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 20.
+
+Source gaps (report only, adopting a source is the owner's call): 20 listed answers the bank lacks; 10 proposed sources exist (design/source-audit/cartridge-chip.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: ST018**: oddity: A 32-bit ARM processor inside a SNES cartridge, used only in Hayazashi Nidan Morita Shogi 2 to compute shogi moves.
+- **Works on my machine: MMC5** (insider): NES fans bring it up as the legendary 'most powerful NES mapper' (extra sound channels, ExRAM, split screen, used in Castlevania III), a deep cut over the obvious MMC3.
+
+Contenders:
+
+- Bit Flip: MMC2: oddity: MMC2 was used only in Punch-Out!! (including Mike Tyson's Punch-Out!!), where tile-triggered CHR latches switch graphics mid-frame to draw the oversized boxers.
+- Bit Flip: VRC7: oddity: VRC7 contains a cut-down Yamaha OPLL FM synthesizer, and Lagrange Point is the only game that uses its FM audio.
+- Works on my machine: SPC7110: Epson's decompression and data-ROM chip, known to emulation folk for its long wait for a full dump and emulation, but only specialists would type it to show off.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## cartridge-chip
+_Name a cartridge enhancement chip or mapper_
+
+Works on my machine:
+- [ ] MMC5
+- [ ] SPC7110
+- [ ] Cx4
+- [ ] S-DD1
+- [ ] other: 
+
+Bit Flip:
+- [ ] ST018
+- [ ] GTROM
+- [ ] VRC3
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 47 |
+| harvest | done | 1 |
+| filter | done | 23 |
+| compare | done | 0 |
+| escalate | done | 5 |
+| merge | done | 32 |
+| aliases | done | 7 |
+| recall | done | 62 |
+| links | done | 0 |
+| precision | done | 8 |
+| search | done | 2 |
+| report | running |  |

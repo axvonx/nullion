@@ -1,0 +1,97 @@
+[
+ {
+  "name": "System 7",
+  "aliases": [
+   "Mac OS 7",
+   "System Seven",
+   "System 7.0"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Mac OS 9",
+  "aliases": [
+   "Mac OS 9.0",
+   "OS 9",
+   "Mac OS Nine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Mac OS 8",
+  "aliases": [
+   "Mac OS 8.0",
+   "OS 8",
+   "Mac OS Eight"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Snow Leopard",
+  "aliases": [
+   "Mac OS X Snow Leopard",
+   "OS X Snow Leopard",
+   "Mac OS X 10.6"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Tiger",
+  "aliases": [
+   "Mac OS X Tiger",
+   "OS X Tiger",
+   "Mac OS X 10.4"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Leopard",
+  "aliases": [
+   "Mac OS X Leopard",
+   "OS X Leopard",
+   "Mac OS X 10.5"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lion",
+  "aliases": [
+   "Mac OS X Lion",
+   "OS X Lion",
+   "OS X 10.7"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Catalina",
+  "aliases": [
+   "macOS Catalina",
+   "macOS 10.15"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Mojave",
+  "aliases": [
+   "macOS Mojave",
+   "macOS 10.14"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Big Sur",
+  "aliases": [
+   "macOS Big Sur",
+   "macOS 11"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sonoma",
+  "aliases": [
+   "macOS Sonoma",
+   "macOS 14"
+  ],
+  "tier": "npe"
+ }
+]

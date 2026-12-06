@@ -1,0 +1,914 @@
+{
+ "tech-business-person": [
+  {
+   "name": "Bill Gates",
+   "aliases": [
+    "William Gates"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Bill Gates (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Steve Jobs",
+   "aliases": [
+    "Jobs"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Steve Jobs (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Mark Zuckerberg",
+   "aliases": [
+    "Zuckerberg"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Mark Zuckerberg (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Jeff Bezos",
+   "aliases": [
+    "Bezos"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Jeff Bezos (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Sam Altman",
+   "aliases": [
+    "Altman"
+   ],
+   "judge": "npe",
+   "evidence": "Sam Altman (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Larry Page",
+   "aliases": [
+    "Page"
+   ],
+   "judge": "npe",
+   "evidence": "Larry Page (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Sergey Brin",
+   "aliases": [
+    "Brin"
+   ],
+   "judge": "npe",
+   "evidence": "Sergey Brin (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Sundar Pichai",
+   "aliases": [
+    "Pichai"
+   ],
+   "judge": "npe",
+   "evidence": "Sundar Pichai (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Paul Allen",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Paul Allen (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Steve Ballmer",
+   "aliases": [
+    "Ballmer"
+   ],
+   "judge": "race",
+   "evidence": "Steve Ballmer (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Andy Jassy",
+   "aliases": [
+    "Jassy"
+   ],
+   "judge": "npe",
+   "evidence": "Andy Jassy (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Eric Schmidt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Eric Schmidt (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Jensen Huang",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jensen Huang (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Larry Ellison",
+   "aliases": [
+    "Ellison"
+   ],
+   "judge": "leak",
+   "evidence": "Larry Ellison (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Gordon Moore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gordon Moore (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Marc Benioff",
+   "aliases": [
+    "Benioff"
+   ],
+   "judge": "leak",
+   "evidence": "Marc Benioff (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Reed Hastings",
+   "aliases": [
+    "Hastings"
+   ],
+   "judge": "leak",
+   "evidence": "Reed Hastings (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Brian Chesky",
+   "aliases": [
+    "Chesky"
+   ],
+   "judge": "leak",
+   "evidence": "Brian Chesky (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Jerry Yang",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jerry Yang (Wikipedia Category:Business duos (article titles))"
+  },
+  {
+   "name": "David Filo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "David Filo (Wikipedia Category:Business duos (article titles))"
+  },
+  {
+   "name": "Marissa Mayer",
+   "aliases": [
+    "Mayer"
+   ],
+   "judge": "leak",
+   "evidence": "Marissa Mayer (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Susan Wojcicki",
+   "aliases": [
+    "Wojcicki"
+   ],
+   "judge": "leak",
+   "evidence": "Susan Wojcicki (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Chad Hurley",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chad Hurley (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Steve Chen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Steve Chen (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Jawed Karim",
+   "aliases": [
+    "Karim"
+   ],
+   "judge": "race",
+   "evidence": "Jawed Karim (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Pierre Omidyar",
+   "aliases": [
+    "Omidyar"
+   ],
+   "judge": "leak",
+   "evidence": "Pierre Omidyar (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Robin Li",
+   "aliases": [
+    "Li Yanhong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robin Li (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Bill Joy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bill Joy (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Vinod Khosla",
+   "aliases": [
+    "Khosla"
+   ],
+   "judge": "race",
+   "evidence": "Vinod Khosla (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Leonard Bosack",
+   "aliases": [
+    "Bosack"
+   ],
+   "judge": "race",
+   "evidence": "Leonard Bosack (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Sandy Lerner",
+   "aliases": [
+    "Lerner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sandy Lerner (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "John Morgridge",
+   "aliases": [
+    "Morgridge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Morgridge (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Mitchell Baker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mitchell Baker (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Dustin Moskovitz",
+   "aliases": [
+    "Moskovitz"
+   ],
+   "judge": "leak",
+   "evidence": "Dustin Moskovitz (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Steve Case",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Steve Case (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Scott Cook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scott Cook (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Irwin M. Jacobs",
+   "aliases": [
+    "Irwin Jacobs"
+   ],
+   "judge": "race",
+   "evidence": "Irwin M. Jacobs (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Henry Samueli",
+   "aliases": [
+    "Samueli"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Henry Samueli (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Mark Cuban",
+   "aliases": [
+    "Cuban"
+   ],
+   "judge": "npe",
+   "evidence": "Mark Cuban (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Brian Acton",
+   "aliases": [
+    "Acton"
+   ],
+   "judge": "race",
+   "evidence": "Brian Acton (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Brian Armstrong",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brian Armstrong (businessman) (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Joe Gebbia",
+   "aliases": [
+    "Gebbia"
+   ],
+   "judge": "race",
+   "evidence": "Joe Gebbia (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Nathan Blecharczyk",
+   "aliases": [
+    "Blecharczyk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nathan Blecharczyk (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Aneel Bhusri",
+   "aliases": [
+    "Bhusri"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aneel Bhusri (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Bob Parsons",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bob Parsons (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Reid Hoffman",
+   "aliases": [
+    "Hoffman"
+   ],
+   "judge": "leak",
+   "evidence": "Reid Hoffman (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Eric Lefkofsky",
+   "aliases": [
+    "Lefkofsky"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eric Lefkofsky (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Dave Goldberg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dave Goldberg (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Judith Faulkner",
+   "aliases": [
+    "Faulkner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Judith Faulkner (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "John Sall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Sall (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Jack Dangermond",
+   "aliases": [
+    "Dangermond"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jack Dangermond (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Lore Harp McGovern",
+   "aliases": [
+    "Lore Harp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lore Harp McGovern (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Beny Alagem",
+   "aliases": [
+    "Alagem"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beny Alagem (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Romesh Wadhwani",
+   "aliases": [
+    "Wadhwani"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Romesh Wadhwani (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Ryan Graves",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ryan Graves (businessman) (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Freddie Figgers",
+   "aliases": [
+    "Figgers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Freddie Figgers (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Greg Gianforte",
+   "aliases": [
+    "Gianforte"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Greg Gianforte (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Aron Ain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aron Ain (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Todd Wagner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Todd Wagner (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Barry Diller",
+   "aliases": [
+    "Diller"
+   ],
+   "judge": "race",
+   "evidence": "Barry Diller (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  {
+   "name": "Gary Burrell",
+   "aliases": [
+    "Burrell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gary Burrell (Wikipedia Category:Business duos (article titles))"
+  },
+  {
+   "name": "Min Kao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Min Kao (Wikipedia Category:Business duos (article titles))"
+  },
+  {
+   "name": "David Bohnett",
+   "aliases": [
+    "Bohnett"
+   ],
+   "judge": "heisenbug",
+   "evidence": "David Bohnett (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Mohamed M. Atalla",
+   "aliases": [
+    "Mohamed Atalla",
+    "John Atalla"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mohamed M. Atalla (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Judith Estrin",
+   "aliases": [
+    "Estrin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Deborah Estrin (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Ping Fu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ping Fu (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Samir Arora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Samir Arora (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Bismarck Lepe",
+   "aliases": [
+    "Lepe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bismarck Lepe (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Denis Yarats",
+   "aliases": [
+    "Yarats"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Denis Yarats (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "David Steward",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David Steward (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Andy Rubin",
+   "aliases": [
+    "Rubin"
+   ],
+   "judge": "leak",
+   "evidence": "Andy Rubin (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Rich Miner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rich Miner (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Aidan Gomez",
+   "aliases": [
+    "Gomez"
+   ],
+   "judge": "race",
+   "evidence": "Aidan Gomez (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Nick Frosst",
+   "aliases": [
+    "Frosst"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nick Frosst (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Ashish Vaswani",
+   "aliases": [
+    "Vaswani"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ashish Vaswani (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Noam Shazeer",
+   "aliases": [
+    "Shazeer"
+   ],
+   "judge": "race",
+   "evidence": "Noam Shazeer (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Daniel De Freitas",
+   "aliases": [
+    "De Freitas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Daniel De Freitas (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Llion Jones",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Llion Jones (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Ilya Sutskever",
+   "aliases": [
+    "Sutskever"
+   ],
+   "judge": "leak",
+   "evidence": "Ilya Sutskever (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Mustafa Suleyman",
+   "aliases": [
+    "Suleyman"
+   ],
+   "judge": "leak",
+   "evidence": "Mustafa Suleyman (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Bret Taylor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bret Taylor (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Brad Fitzpatrick",
+   "aliases": [
+    "Fitzpatrick"
+   ],
+   "judge": "race",
+   "evidence": "Brad Fitzpatrick (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Chris Lattner",
+   "aliases": [
+    "Lattner"
+   ],
+   "judge": "race",
+   "evidence": "Chris Lattner (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Diane Greene",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diane Greene (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Dick Costolo",
+   "aliases": [
+    "Costolo"
+   ],
+   "judge": "race",
+   "evidence": "Dick Costolo (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "George Hotz",
+   "aliases": [
+    "Hotz",
+    "geohot"
+   ],
+   "judge": "leak",
+   "evidence": "George Hotz (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Guillaume Verdon",
+   "aliases": [
+    "Verdon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Guillaume Verdon (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Kevin Systrom",
+   "aliases": [
+    "Systrom"
+   ],
+   "judge": "leak",
+   "evidence": "Kevin Systrom (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Louis Monier",
+   "aliases": [
+    "Monier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Louis Monier (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Orkut Büyükkökten",
+   "aliases": [
+    "Orkut Buyukkokten",
+    "Buyukkokten"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Orkut Büyükkökten (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Paul Otellini",
+   "aliases": [
+    "Otellini"
+   ],
+   "judge": "race",
+   "evidence": "Paul Otellini (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Sebastian Thrun",
+   "aliases": [
+    "Thrun"
+   ],
+   "judge": "race",
+   "evidence": "Sebastian Thrun (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Thomas Kurian",
+   "aliases": [
+    "Kurian"
+   ],
+   "judge": "race",
+   "evidence": "Thomas Kurian (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Tim Armstrong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tim Armstrong (executive) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Tony Fadell",
+   "aliases": [
+    "Fadell"
+   ],
+   "judge": "leak",
+   "evidence": "Tony Fadell (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Nikesh Arora",
+   "aliases": [
+    "Arora"
+   ],
+   "judge": "race",
+   "evidence": "Samir Arora (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  {
+   "name": "Dennis Woodside",
+   "aliases": [
+    "Woodside"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dennis Woodside (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Amr Awadallah",
+   "aliases": [
+    "Awadallah"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amr Awadallah (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Ray Kurzweil",
+   "aliases": [
+    "Kurzweil"
+   ],
+   "judge": "leak",
+   "evidence": "Ray Kurzweil (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Andrew Ng",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Andrew Ng (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Anna Patterson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anna Patterson (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "John Hanke",
+   "aliases": [
+    "Hanke"
+   ],
+   "judge": "race",
+   "evidence": "John Hanke (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Salar Kamangar",
+   "aliases": [
+    "Kamangar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Salar Kamangar (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Scott Hassan",
+   "aliases": [
+    "Hassan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Scott Hassan (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Joe Kraus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joe Kraus (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Chris Urmson",
+   "aliases": [
+    "Urmson"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chris Urmson (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Anthony Levandowski",
+   "aliases": [
+    "Levandowski"
+   ],
+   "judge": "race",
+   "evidence": "Anthony Levandowski (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "John Krafcik",
+   "aliases": [
+    "Krafcik"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Krafcik (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Astro Teller",
+   "aliases": [
+    "Teller"
+   ],
+   "judge": "race",
+   "evidence": "Astro Teller (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Sridhar Ramaswamy",
+   "aliases": [
+    "Ramaswamy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sridhar Ramaswamy (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Bill Ready",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bill Ready (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Jess Lee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jess Lee (businesswoman) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Clara Shih",
+   "aliases": [
+    "Shih"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Clara Shih (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Mike Cassidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mike Cassidy (entrepreneur) (Wikipedia Category:Google employees (article titles))"
+  },
+  {
+   "name": "Cliff Kushler",
+   "aliases": [
+    "Kushler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cliff Kushler (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Emmett Shear",
+   "aliases": [
+    "Shear"
+   ],
+   "judge": "race",
+   "evidence": "Emmett Shear (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Naveen Jain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Naveen Jain (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Oren Etzioni",
+   "aliases": [
+    "Etzioni"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Oren Etzioni (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Peter Norton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Peter Norton (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Ralph Osterhout",
+   "aliases": [
+    "Osterhout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ralph Osterhout (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  },
+  {
+   "name": "Stina Ehrensvärd",
+   "aliases": [
+    "Stina Ehrensvard",
+    "Ehrensvärd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stina Ehrensvärd (Wikipedia Category:Businesspeople from Seattle (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Paul Allen",
+  "Jerry Yang",
+  "Dustin Moskovitz"
+ ],
+ "bitflip_candidates": [
+  "Stina Ehrensvärd",
+  "Mohamed M. Atalla",
+  "Lore Harp McGovern"
+ ]
+}

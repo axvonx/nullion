@@ -1,0 +1,132 @@
+{
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/apple",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "iPhone",
+  "iPad",
+  "iPod",
+  "AirPods",
+  "AirPort",
+  "HomePod",
+  "Apple Watch",
+  "Apple TV",
+  "Newton",
+  "LaserWriter",
+  "ImageWriter",
+  "Magic Mouse"
+ ],
+ "trees": [
+  "src/xnu",
+  "src/linux",
+  "src/freebsd",
+  "kernel"
+ ],
+ "wiki": [
+  "Category:Apple Inc. hardware",
+  "Category:Discontinued Apple Inc. products",
+  "Category:IPad",
+  "Category:IPod",
+  "Category:Apple Watch",
+  "Category:Apple Inc. peripherals",
+  "Category:Apple Inc. printers",
+  "Category:Apple II peripherals",
+  "Category:Apple II family",
+  "Category:Touchscreen portable media players",
+  "Category:Tablet computers",
+  "Category:Digital audio players",
+  "Category:Smartwatches",
+  "Category:Spatial computing",
+  "Category:Liquid crystal displays"
+ ],
+ "wikilist": [
+  "List of iPhone models",
+  "Timeline of Apple Inc. products"
+ ],
+ "context": [
+  "Apple"
+ ],
+ "covers": {
+  "phones and tablets": [
+   "Category:IPad",
+   "Category:Tablet computers",
+   "Category:Apple Inc. hardware",
+   "List of iPhone models",
+   "Timeline of Apple Inc. products",
+   "src/xnu",
+   "src/linux"
+  ],
+  "music players and audio hardware": [
+   "Category:IPod",
+   "Category:Digital audio players",
+   "Category:Touchscreen portable media players",
+   "Category:Apple Inc. hardware",
+   "Timeline of Apple Inc. products",
+   "src/xnu",
+   "src/linux"
+  ],
+  "wearables": [
+   "Category:Apple Watch",
+   "Category:Smartwatches",
+   "Category:Apple Inc. hardware",
+   "Timeline of Apple Inc. products",
+   "src/xnu"
+  ],
+  "home and living-room devices": [
+   "Category:Apple Inc. hardware",
+   "Category:Apple Inc. peripherals",
+   "Timeline of Apple Inc. products",
+   "src/xnu",
+   "src/linux"
+  ],
+  "spatial computing": [
+   "Category:Spatial computing",
+   "Category:Apple Inc. hardware",
+   "Timeline of Apple Inc. products",
+   "src/xnu"
+  ],
+  "historic non-Macintosh computers": [
+   "Category:Apple II family",
+   "Category:Discontinued Apple Inc. products",
+   "mamedev/mame/src/mame/apple",
+   "Timeline of Apple Inc. products"
+  ],
+  "discontinued and failed hardware": [
+   "Category:Discontinued Apple Inc. products",
+   "Category:Apple Inc. hardware",
+   "mamedev/mame/src/mame/apple",
+   "Timeline of Apple Inc. products"
+  ],
+  "accessories and peripherals": [
+   "Category:Apple Inc. peripherals",
+   "Category:Apple Inc. hardware",
+   "Timeline of Apple Inc. products",
+   "src/xnu",
+   "src/linux"
+  ],
+  "printers and storage": [
+   "Category:Apple Inc. printers",
+   "Category:Apple II peripherals",
+   "Category:Apple II family",
+   "Category:Discontinued Apple Inc. products",
+   "Timeline of Apple Inc. products"
+  ],
+  "displays": [
+   "Category:Apple Inc. peripherals",
+   "Category:Liquid crystal displays",
+   "Timeline of Apple Inc. products",
+   "src/xnu"
+  ],
+  "networking": [
+   "Category:Apple Inc. peripherals",
+   "Timeline of Apple Inc. products",
+   "src/xnu",
+   "src/linux",
+   "src/freebsd"
+  ]
+ }
+}

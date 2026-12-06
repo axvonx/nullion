@@ -1,0 +1,1400 @@
+{
+ "ruby-gem": [
+  {
+   "name": "rails",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dev-ruby/autoprefixer-rails (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dev-ruby/rake (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "bundler",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dev-ruby/bundler (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rspec",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "dev-ruby/async-rspec (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "nokogiri",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-ruby/nokogiri (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "puma",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "puma (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "rack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-ruby/faraday-rack (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "activerecord",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-ruby/activerecord (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "sinatra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-ruby/sinatra (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rubocop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rubocop (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "minitest",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-ruby/minitest (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "json",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-ruby/faraday_middleware-multi_json (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "pry",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-ruby/pry (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "jekyll",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "jekyll (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "capybara",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/capybara (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "thor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/thor (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "pg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/pg (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mysql2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/mysql2 (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "sqlite3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/sqlite3 (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "redis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/redis (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "sequel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/sequel (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "jwt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/jwt (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "omniauth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/omniauth (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "pundit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/pundit (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "faker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/faker (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "faraday",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/faraday (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "httparty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/httparty (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rest-client",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/rest-client (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "simplecov",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/simplecov (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "webmock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/webmock (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "vcr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/vcr (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mocha",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/mocha (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "byebug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/byebug (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "capistrano",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/capistrano (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "selenium-webdriver",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/selenium-webdriver (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "cocoapods",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "cocoapods (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "activesupport",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dev-ruby/activesupport (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "actionpack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/actionpack (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "actionmailer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/actionmailer (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "activejob",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/activejob (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "activemodel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/activemodel (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "activestorage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/activestorage (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "actioncable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/actioncable (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "actionmailbox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/actionmailbox (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "actiontext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/actiontext (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "actionview",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/actionview (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "railties",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/railties (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rack-test",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/rack-test (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rack-protection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rack-protection (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rack-session",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rack-session (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rackup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rackup (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rspec-core",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/rspec-core (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rspec-expectations",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/rspec-expectations (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rspec-mocks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/rspec-mocks (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rspec-support",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rspec-support (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rspec-rails",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/rspec-rails (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "shoulda-matchers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/shoulda-matchers (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "i18n",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/gettext_i18n_rails (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "addressable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/addressable (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "concurrent-ruby",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/concurrent-ruby (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "connection_pool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/connection_pool (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "tzinfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/tzinfo (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "zeitwerk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/zeitwerk (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "globalid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/globalid (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "builder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/builder (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mail",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/mail (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mime-types",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/mime-types (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mime-types-data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/mime-types-data (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mini_mime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/mini_mime (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "marcel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/marcel (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mini_portile2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/mini_portile2 (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "multi_json",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/faraday_middleware-multi_json (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "loofah",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/loofah (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rails-html-sanitizer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rails-html-sanitizer (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rails-dom-testing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rails-dom-testing (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "crass",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/crass (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "racc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/racc (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rainbow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rainbow (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/rdoc (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "yard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/yard (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "parser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/actionpack-xml_parser (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "ast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/ast (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rubocop-ast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubocop-ast (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "rubocop-performance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubocop-performance (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "standard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "standard (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "ruby-progressbar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/ruby-progressbar (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rubyzip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rubyzip (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "ffi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/ffi (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "eventmachine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/eventmachine (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "nio4r",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/nio4r (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "websocket-driver",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/websocket-driver (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "websocket-extensions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/websocket-extensions (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "excon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/excon (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "typhoeus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "typhoeus (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "ethon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/ethon (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "net-ssh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/net-ssh (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "net-scp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/net-scp (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "net-sftp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/net-sftp (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "net-http",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/faraday-net_http (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "net-imap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/net-imap (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "net-smtp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/net-smtp (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "net-pop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/net-pop (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "net-protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/net-protocol (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "netrc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/netrc (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "public_suffix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/public_suffix (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "domain_name",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/domain_name (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "http-cookie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/http-cookie (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "multipart-post",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/multipart-post (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "faraday-net_http",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/faraday-net_http (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mustermann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/mustermann (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "tilt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/tilt (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "temple",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/temple (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "haml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/haml (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "erubi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/erubi (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "liquid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/liquid (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "kramdown",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/kramdown (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "redcarpet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/redcarpet (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rouge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rouge (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "coderay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/coderay (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "sass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dev-ruby/sass (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "sassc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/sassc (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "uglifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/uglifier (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "execjs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/execjs (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "sprockets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/sprockets (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "sprockets-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/sprockets-rails (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "jbuilder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/jbuilder (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "listen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/listen (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rb-inotify",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/rb-inotify (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rb-fsevent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-fsevent (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "method_source",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/method_source (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "diff-lcs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/diff-lcs (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "docile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/docile (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "simplecov-html",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/simplecov-html (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "simplecov_json_formatter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/simplecov_json_formatter (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "hashie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/hashie (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "highline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/highline (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "optimist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/optimist (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "slop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/slop (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "parallel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/parallel (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "pastel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/pastel (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "tty-color",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/tty-color (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "tty-prompt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/tty-prompt (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "terminal-table",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/terminal-table (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "unicode-display_width",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/unicode-display_width (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "regexp_parser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/regexp_parser (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "reline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/reline (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "irb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/irb (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "debug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/debug (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rbs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rbs (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "prism",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/prism (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "psych",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/psych (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "rexml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/rexml (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "csv",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/csv (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "bigdecimal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/bigdecimal (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "date",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/date (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/set (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "base64",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/base64 (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "benchmark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/benchmark (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "drb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/drb (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "erb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/erb (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "io-console",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/io-console (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "logger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/logger (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "matrix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/matrix (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mutex_m",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/mutex_m (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "observer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/observer (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "ostruct",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/ostruct (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "pp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/pp (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "prettyprint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/prettyprint (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "prime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/prime (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "securerandom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/securerandom (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "singleton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/singleton (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "stringio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/stringio (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "strscan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/strscan (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "timeout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/timeout (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "tsort",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/tsort (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "uri",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/uri (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/webrick (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "ruby2_keywords",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/ruby2_keywords (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "forwardable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/forwardable (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "msgpack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/msgpack (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "bindata",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/bindata (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "jmespath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/jmespath (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "json_pure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "json_pure (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "json-schema",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/json-schema (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "useragent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/useragent (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "launchy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/launchy (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "childprocess",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/childprocess (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "xpath",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/xpath (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "octokit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/octokit (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "sawyer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/sawyer (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "xcodeproj",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "xcodeproj (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "claide",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "claide (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "cocoapods-core",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cocoapods-core (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "molinillo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "molinillo (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "nanaimo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nanaimo (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "colored2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/colored2 (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "colorator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/colorator (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "mercenary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/mercenary (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "pathutil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pathutil (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "safe_yaml",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "safe_yaml (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "jekyll-feed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jekyll-feed (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "jekyll-seo-tag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "jekyll-seo-tag (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "jekyll-sass-converter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jekyll-sass-converter (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "jekyll-watch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "jekyll-watch (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "awesome_print",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "awesome_print (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "dotenv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dotenv (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "timecop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/timecop (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "database_cleaner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/database_cleaner (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "dalli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/dalli (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "bunny",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/bunny (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "bootsnap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/bootsnap (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "pry-byebug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/pry-byebug (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "ruby-lsp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/ruby-lsp (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "solargraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "solargraph (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "redis-client",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "redis-client (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "request_store",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/request_store (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "curb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/curb (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "hitimes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/hitimes (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "thrift",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "thrift (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "grpc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/grpc (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "google-protobuf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/google-protobuf (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "aws-sigv4",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/aws-sigv4 (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "aws-eventstream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/aws-eventstream (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "aws-partitions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/aws-partitions (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "dry-core",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/dry-core (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "dry-inflector",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/dry-inflector (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "dry-logic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dev-ruby/dry-logic (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "dry-types",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/dry-types (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "dry-struct",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "dev-ruby/dry-struct (Repology liguros_develop category dev-ruby (package names))"
+  },
+  {
+   "name": "hpricot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hpricot (Repology nix_unstable category rubyPackages (package names))"
+  },
+  {
+   "name": "camping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "camping (Repology nix_unstable category rubyPackages (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "pry",
+  "thor",
+  "sinatra"
+ ],
+ "bitflip_candidates": [
+  "hpricot",
+  "camping",
+  "crass"
+ ]
+}

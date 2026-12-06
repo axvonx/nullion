@@ -1,0 +1,102 @@
+{
+ "BitConverter": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Public static BCL class in System, in scope. Tier 'leak' is too common-ish; it is a niche utility, more npe/race level than leak."
+ },
+ "Timeout": {
+  "member": true,
+  "tier_ok": false,
+  "why": "System.Threading.Timeout is a public static class in the BCL. Only holds Infinite constants; fairly obscure, so leak tier is too common (race/heisenbug)."
+ },
+ "SocketInformation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public struct in System.Net.Sockets (source line); obscure, heisenbug fits."
+ },
+ "GeneratedRegexAttribute": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Public BCL attribute class in System.Text.RegularExpressions, in scope. Known to fairly few; heisenbug/leak more plausible than race, but borderline. Alias GeneratedRegex is just the attribute shorthand."
+ },
+ "ImmutableQueue": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public static class in System.Collections.Immutable (source line); specialist-level, race fits. ImmutableQueue_1 is a file-name alias."
+ },
+ "SafeBuffer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public abstract class in System.Runtime.InteropServices (source line); deep internals, heisenbug fits."
+ },
+ "Encoding": {
+  "member": true,
+  "tier_ok": false,
+  "why": "System.Text.Encoding is a public abstract class and named in the sub-kinds. Very commonly known; npe is plausible, but it is an example in text sub-kinds, so tier is fine-ish; judged slightly too low-common? Keep as plausible is arguable, but leak/npe boundary: marked not ok since many devs know it."
+ },
+ "TextReader": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public abstract class in System.IO (source line); known to many devs, leak-level plausible."
+ },
+ "Span": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Span is a named example struct in the Accepts line; examples list it at race tier."
+ },
+ "CollectionsMarshal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public static class in System.Runtime.InteropServices (source line); deep internals, heisenbug fits."
+ },
+ "Lock": {
+  "member": true,
+  "tier_ok": false,
+  "why": "System.Threading.Lock is a public class in .NET 9+ (source line). Newer and fairly specialist, so npe is too common; race/leak fits better."
+ },
+ "EventArgs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public class in System (source line); widely known base type, leak is plausible."
+ },
+ "String": {
+  "member": true,
+  "tier_ok": false,
+  "why": "System.String is a core BCL class; the examples list String as off-by-one (named first by nearly everyone), so npe is too deep."
+ },
+ "OptionalAttribute": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public attribute class in System.Runtime.InteropServices (source line); obscure, heisenbug fits."
+ },
+ "ValueMatch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public ref struct in System.Text.RegularExpressions (source line); obscure, heisenbug fits. Struct counts as in scope."
+ },
+ "Thread": {
+  "member": true,
+  "tier_ok": false,
+  "why": "System.Threading.Thread is a public BCL class; the examples list Thread at leak tier, so npe is too common."
+ },
+ "HashSet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public generic class in System.Collections.Generic (source line); HashSet<T> is the same type. A sub-kind example; npe fits."
+ },
+ "StreamWriter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public class in System.IO (source line); widely known, npe plausible."
+ },
+ "MarshalAsAttribute": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public sealed attribute class in System.Runtime.InteropServices (source line); specialist interop knowledge, race fits. MarshalAs is attribute shorthand."
+ },
+ "NativeOverlapped": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public struct in System.Threading (source line); very deep internals, heisenbug fits."
+ }
+}

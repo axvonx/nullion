@@ -1,0 +1,674 @@
+{
+ "subkinds": [
+  {
+   "name": "linear retail and product codes",
+   "answers": [
+    {
+     "name": "UPC",
+     "aliases": [
+      "UPC-A",
+      "Universal Product Code",
+      "UPC A"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "EAN-13",
+     "aliases": [
+      "EAN",
+      "EAN13",
+      "European Article Number",
+      "Bookland",
+      "ISBN barcode"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "EAN-8",
+     "aliases": [
+      "EAN8",
+      "EAN 8"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UPC-E",
+     "aliases": [
+      "UPC E",
+      "UPCE"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JAN",
+     "aliases": [
+      "Japanese Article Number",
+      "JAN code"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EAN-5",
+     "aliases": [
+      "EAN5",
+      "UPC 5-digit supplement",
+      "five-digit add-on"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EAN-2",
+     "aliases": [
+      "EAN2",
+      "two-digit add-on",
+      "UPC 2-digit supplement"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Barcodes",
+     "why": "top-level barcode category incl. retail codes"
+    },
+    {
+     "kind": "github",
+     "ref": "zxing/zxing",
+     "path": "core/src/main/java/com/google/zxing/oned",
+     "why": "one reader per linear symbology"
+    }
+   ]
+  },
+  {
+   "name": "linear industrial and general-purpose codes",
+   "answers": [
+    {
+     "name": "Code 128",
+     "aliases": [
+      "Code128",
+      "Code 128A",
+      "Code 128B",
+      "Code 128C",
+      "GS1-128"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Code 39",
+     "aliases": [
+      "Code39",
+      "Code 3 of 9",
+      "Code 3/9",
+      "Extended Code 39",
+      "LOGMARS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Interleaved 2 of 5",
+     "aliases": [
+      "ITF",
+      "ITF-14",
+      "I2of5",
+      "Interleaved 2/5",
+      "Interleaved Two of Five"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Codabar",
+     "aliases": [
+      "Code 2 of 7",
+      "NW-7",
+      "Ames Code",
+      "USD-4"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Code 93",
+     "aliases": [
+      "Code93"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MSI Plessey",
+     "aliases": [
+      "MSI",
+      "Modified Plessey",
+      "Plessey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Code 11",
+     "aliases": [
+      "Code11",
+      "USD-8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pharmacode",
+     "aliases": [
+      "Pharma Code",
+      "Laetus Pharmacode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Telepen",
+     "aliases": [
+      "Telepen Alpha",
+      "Telepen Numeric"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Standard 2 of 5",
+     "aliases": [
+      "Code 25",
+      "Code 2 of 5",
+      "Two of Five"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Industrial 2 of 5",
+     "aliases": [
+      "Industrial Two of Five"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Matrix 2 of 5",
+     "aliases": [
+      "Matrix Two of Five"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IATA 2 of 5",
+     "aliases": [
+      "IATA Two of Five",
+      "Airline 2 of 5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Code 32",
+     "aliases": [
+      "Italian Pharmacode",
+      "Code 32 Italian"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Channel Code",
+     "aliases": [
+      "ANSI/AIM BC12"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BC412",
+     "aliases": [
+      "BC-412",
+      "IBM BC412"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trioptic Code",
+     "aliases": [
+      "Trioptic Code 39",
+      "Trioptic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pharmazentralnummer",
+     "aliases": [
+      "PZN",
+      "PZN-8",
+      "PZN7"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Barcodes",
+     "why": "barcode articles incl. industrial linear codes"
+    },
+    {
+     "kind": "github",
+     "ref": "woo-j/OkapiBarcode",
+     "path": "src/main/java/uk/org/okapibarcode/backend",
+     "why": "one class per symbology"
+    },
+    {
+     "kind": "github",
+     "ref": "zint/zint",
+     "path": "backend",
+     "why": "one source file per symbology"
+    }
+   ]
+  },
+  {
+   "name": "stacked and composite codes",
+   "answers": [
+    {
+     "name": "PDF417",
+     "aliases": [
+      "PDF 417",
+      "Portable Data File 417",
+      "Compact PDF417"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MicroPDF417",
+     "aliases": [
+      "Micro PDF417",
+      "Micro PDF 417"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Codablock F",
+     "aliases": [
+      "Codablock",
+      "Codablock-F",
+      "Codablock A"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Code 16K",
+     "aliases": [
+      "Code16K",
+      "Code 16k"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Code 49",
+     "aliases": [
+      "Code49"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GS1 Composite",
+     "aliases": [
+      "Composite Symbology",
+      "GS1 Composite Code",
+      "CC-A",
+      "CC-B",
+      "CC-C"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SuperCode",
+     "aliases": [
+      "Super Code"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Barcodes",
+     "why": "includes stacked symbologies"
+    },
+    {
+     "kind": "github",
+     "ref": "zint/zint",
+     "path": "backend",
+     "why": "files for pdf417, codablock, code16k, code49, composite"
+    }
+   ]
+  },
+  {
+   "name": "matrix (2D) codes",
+   "answers": [
+    {
+     "name": "QR Code",
+     "aliases": [
+      "QR",
+      "Quick Response code",
+      "Micro QR",
+      "rMQR",
+      "QR Model 2",
+      "QR Model 1",
+      "SPARQCode",
+      "QR-code"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Data Matrix",
+     "aliases": [
+      "DataMatrix",
+      "ECC200",
+      "Data Matrix code"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Aztec Code",
+     "aliases": [
+      "Aztec",
+      "Aztec barcode",
+      "Aztec Runes",
+      "Aztec Rune"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MaxiCode",
+     "aliases": [
+      "Maxi Code",
+      "UPS code",
+      "UPS MaxiCode"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Han Xin Code",
+     "aliases": [
+      "Han Xin",
+      "Chinese Sensible Code",
+      "Hanxin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Code One",
+     "aliases": [
+      "CodeOne",
+      "Code 1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DotCode",
+     "aliases": [
+      "Dot Code"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JAB Code",
+     "aliases": [
+      "Just Another Barcode",
+      "JABCode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ultracode",
+     "aliases": [
+      "Ultra Code",
+      "Ultracode barcode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Grid Matrix",
+     "aliases": [
+      "GridMatrix",
+      "Grid Matrix Code"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VeriCode",
+     "aliases": [
+      "Vericode",
+      "Veritec VeriCode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intacta Code",
+     "aliases": [
+      "Intacta.Code",
+      "Intacta"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DX Film Edge Barcode",
+     "aliases": [
+      "DX edge code",
+      "DX film edge",
+      "Film edge barcode"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Barcodes",
+     "why": "includes matrix barcode articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Matrix barcodes",
+     "why": "2D matrix code articles"
+    },
+    {
+     "kind": "github",
+     "ref": "zint/zint",
+     "path": "backend",
+     "why": "files for qr, dmatrix, aztec, maxicode, hanxin, dotcode"
+    }
+   ]
+  },
+  {
+   "name": "postal codes",
+   "answers": [
+    {
+     "name": "POSTNET",
+     "aliases": [
+      "Postnet",
+      "Postal Numeric Encoding Technique",
+      "USPS POSTNET"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Intelligent Mail barcode",
+     "aliases": [
+      "IMb",
+      "USPS Intelligent Mail",
+      "OneCode",
+      "USPS4CB",
+      "4-State Customer Barcode"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PLANET",
+     "aliases": [
+      "Planet Code",
+      "Postal Alpha Numeric Encoding Technique",
+      "USPS PLANET"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RM4SCC",
+     "aliases": [
+      "Royal Mail 4-State",
+      "Royal Mail 4 State Customer Code",
+      "Royal Mail barcode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Australia Post barcode",
+     "aliases": [
+      "Australia Post 4-state",
+      "Australia Post 4 State",
+      "AusPost barcode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Japan Post barcode",
+     "aliases": [
+      "Japan Post 4-state",
+      "Japan Post customer barcode",
+      "Japan Post"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KIX",
+     "aliases": [
+      "KIX code",
+      "Klant IndeX",
+      "Dutch KIX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mailmark",
+     "aliases": [
+      "Royal Mail Mailmark",
+      "Mailmark barcode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Korea Post barcode",
+     "aliases": [
+      "Korean Post barcode",
+      "Korea Post"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Deutsche Post Leitcode",
+     "aliases": [
+      "Leitcode",
+      "German Post Leitcode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Deutsche Post Identcode",
+     "aliases": [
+      "Identcode",
+      "German Post Identcode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Facing Identification Mark",
+     "aliases": [
+      "FIM",
+      "FIM barcode",
+      "USPS FIM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PostBar",
+     "aliases": [
+      "Canada Post PostBar",
+      "Canada Post barcode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CPC Binary",
+     "aliases": [
+      "CPC Binary Barcode"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Barcodes",
+     "why": "includes postal barcode articles"
+    },
+    {
+     "kind": "github",
+     "ref": "zint/zint",
+     "path": "backend",
+     "why": "files for postnet, planet, auspost, kix, mailmark, japanpost, korea post"
+    }
+   ]
+  },
+  {
+   "name": "GS1 DataBar family",
+   "answers": [
+    {
+     "name": "GS1 DataBar",
+     "aliases": [
+      "DataBar",
+      "RSS-14",
+      "Reduced Space Symbology",
+      "GS1 DataBar Omnidirectional",
+      "DataBar Omnidirectional"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GS1 DataBar Expanded",
+     "aliases": [
+      "DataBar Expanded",
+      "RSS Expanded",
+      "RSS-Expanded",
+      "DataBar Expanded Stacked"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GS1 DataBar Limited",
+     "aliases": [
+      "DataBar Limited",
+      "RSS Limited",
+      "RSS-Limited"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GS1 DataBar Stacked",
+     "aliases": [
+      "DataBar Stacked",
+      "RSS-14 Stacked",
+      "DataBar Stacked Omnidirectional"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "zxing/zxing",
+     "path": "core/src/main/java/com/google/zxing/oned/rss",
+     "why": "RSS-14 and RSS Expanded decoders"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Barcodes",
+     "why": "includes GS1 DataBar article"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,216 @@
+[
+ {
+  "name": "resistor",
+  "aliases": [
+   "resistors"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "fuse",
+  "aliases": [
+   "fuses"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "potentiometer",
+  "aliases": [
+   "pot",
+   "potmeter",
+   "trimpot",
+   "trimmer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "thermistor",
+  "aliases": [
+   "NTC",
+   "PTC thermistor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "photoresistor",
+  "aliases": [
+   "LDR",
+   "light dependent resistor",
+   "light-dependent resistor",
+   "photocell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "capacitor",
+  "aliases": [
+   "capacitors",
+   "condenser"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "electrolytic capacitor",
+  "aliases": [
+   "electrolytic",
+   "electrolytic cap",
+   "e-cap"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ceramic capacitor",
+  "aliases": [
+   "ceramic cap",
+   "MLCC"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "inductor",
+  "aliases": [
+   "inductors"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "transformer",
+  "aliases": [
+   "transformers"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "coil",
+  "aliases": [
+   "coils"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "diode",
+  "aliases": [
+   "diodes",
+   "rectifier"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LED",
+  "aliases": [
+   "light emitting diode",
+   "light-emitting diode"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zener diode",
+  "aliases": [
+   "zener"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Schottky diode",
+  "aliases": [
+   "schottky",
+   "Schottky barrier diode"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "transistor",
+  "aliases": [
+   "transistors"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "MOSFET",
+  "aliases": [
+   "metal oxide semiconductor field effect transistor",
+   "mosfet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BJT",
+  "aliases": [
+   "bipolar junction transistor",
+   "bipolar transistor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "switch",
+  "aliases": [
+   "switches",
+   "toggle switch"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "relay",
+  "aliases": [
+   "relays"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "speaker",
+  "aliases": [
+   "loudspeaker",
+   "speakers"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "microphone",
+  "aliases": [
+   "mic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "buzzer",
+  "aliases": [
+   "piezo buzzer",
+   "beeper"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "push button",
+  "aliases": [
+   "pushbutton",
+   "push-button"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "battery",
+  "aliases": [
+   "batteries",
+   "cell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "solar cell",
+  "aliases": [
+   "photovoltaic cell",
+   "solar panel cell",
+   "PV cell"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "op amp",
+  "aliases": [
+   "operational amplifier",
+   "opamp",
+   "op-amp"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,151 @@
+{
+ "tech-flop": [
+  {
+   "name": "Google Stadia",
+   "aliases": [
+    "Stadia"
+   ],
+   "judge": "leak",
+   "evidence": "Stadia Controller – game controller for Stadia. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nexus Q (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [
+    "Wave"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google Wave – online communication and collaborative real-time editor tool that bridge email and chat. Support ended on April 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Allo",
+   "aliases": [
+    "Allo"
+   ],
+   "judge": "leak",
+   "evidence": "Google Allo – Google's instant messaging app. Discontinued on March 12. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Daydream View",
+   "aliases": [
+    "Daydream",
+    "Daydream View"
+   ],
+   "judge": "race",
+   "evidence": "Daydream View (first generation) (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Helpouts",
+   "aliases": [
+    "Helpouts"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google Helpouts – Hangout-based live video chat with experts. Discontinued on April 20. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Lively",
+   "aliases": [
+    "Lively"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google Lively – 3D animated chat. Discontinued December 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Knol",
+   "aliases": [
+    "Google Knol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Knol – write authoritative articles related to various topics. Discontinued October 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Orkut – social networking website. Discontinued on September 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Clips",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Clips – a miniature clip-on camera device. Pulled from Google Store on October 15, 2019. Discontinued on December 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google OnHub",
+   "aliases": [
+    "OnHub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google OnHub – stopped receiving support on December 19. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google TV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chromecast – Discontinued on August 6 and replaced by Google TV Streamer. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Video",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Video Player – view videos from Google Video. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Nest Secure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nest Secure – Pulled from Google Store in October 2020. Shut down on April 8. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Pixel Slate",
+   "aliases": [
+    "Google Pixel Slate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pixel Slate (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Offers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Offers – service offering discounts and coupons. Shut down on March 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Spaces",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Spaces – group discussions and messaging. Discontinued on April 17. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google PowerMeter",
+   "aliases": [
+    "PowerMeter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google PowerMeter – view building energy consumption. Discontinued on September 16. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Sidewiki",
+   "aliases": [
+    "Sidewiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google Sidewiki – browser sidebar and service that allowed contributing and reading helpful information alongside any web page. Discontinued in December. (Wikipedia page: List of Google products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Google Wave",
+  "Google Allo",
+  "Orkut"
+ ],
+ "bitflip_candidates": [
+  "Knol",
+  "Google Lively",
+  "Google Helpouts"
+ ]
+}

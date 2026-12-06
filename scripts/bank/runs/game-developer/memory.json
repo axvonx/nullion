@@ -1,0 +1,729 @@
+{
+ "subkinds": [
+  {
+   "name": "programmers and engine authors",
+   "answers": [
+    {
+     "name": "John Carmack",
+     "aliases": [
+      "Carmack",
+      "John D. Carmack"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Markus Persson",
+     "aliases": [
+      "Notch",
+      "Markus Notch Persson"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Yuji Naka",
+     "aliases": [
+      "Naka Yuji",
+      "Yuji Nakka"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "John Romero",
+     "aliases": [
+      "Romero"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tim Sweeney",
+     "aliases": [
+      "Timothy Sweeney"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Richard Garriott",
+     "aliases": [
+      "Lord British",
+      "Richard Allen Garriott"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Steve Russell",
+     "aliases": [
+      "Stephen Russell",
+      "Slug Russell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Michael Abrash",
+     "aliases": [
+      "Mike Abrash",
+      "Abrash"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rebecca Heineman",
+     "aliases": [
+      "Burger Becky",
+      "Becky Heineman",
+      "Bill Heineman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dona Bailey",
+     "aliases": [
+      "Donna Bailey"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chris Sawyer",
+     "aliases": [
+      "Christopher Sawyer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "David Braben",
+     "aliases": [
+      "Braben",
+      "Dave Braben"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dave Theurer",
+     "aliases": [
+      "David Theurer",
+      "Theurer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ed Logg",
+     "aliases": [
+      "Edward Logg",
+      "Logg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Andrew Braybrook",
+     "aliases": [
+      "Braybrook",
+      "Andy Braybrook"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nasir Gebelli",
+     "aliases": [
+      "Gebelli"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game programmers",
+     "why": "direct list of game programmers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American video game programmers",
+     "why": "large national subset"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:British video game programmers",
+     "why": "early UK bedroom coders"
+    }
+   ]
+  },
+  {
+   "name": "game designers",
+   "answers": [
+    {
+     "name": "Shigeru Miyamoto",
+     "aliases": [
+      "Miyamoto",
+      "Shiggy",
+      "Miyamoto Shigeru"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sid Meier",
+     "aliases": [
+      "Sidney Meier",
+      "Meier"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Will Wright",
+     "aliases": [
+      "William Wright"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Roberta Williams",
+     "aliases": [
+      "Roberta Heuer Williams"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ron Gilbert",
+     "aliases": [
+      "Ronald Gilbert"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tim Schafer",
+     "aliases": [
+      "Timothy Schafer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Toru Iwatani",
+     "aliases": [
+      "Tohru Iwatani",
+      "Iwatani"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hironobu Sakaguchi",
+     "aliases": [
+      "Sakaguchi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Masahiro Sakurai",
+     "aliases": [
+      "Sakurai"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Peter Molyneux",
+     "aliases": [
+      "Molyneux"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Alexey Pajitnov",
+     "aliases": [
+      "Alexei Pajitnov",
+      "Pajitnov",
+      "Alexey Pazhitnov"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ken Levine",
+     "aliases": [
+      "Kenneth Levine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gunpei Yokoi",
+     "aliases": [
+      "Yokoi",
+      "Gumpei Yokoi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Warren Spector",
+     "aliases": [
+      "Spector"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yu Suzuki",
+     "aliases": [
+      "Suzuki Yu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Takashi Tezuka",
+     "aliases": [
+      "Tezuka"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tim Cain",
+     "aliases": [
+      "Timothy Cain"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dani Bunten Berry",
+     "aliases": [
+      "Dan Bunten",
+      "Danielle Bunten Berry",
+      "Danielle Bunten"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brian Moriarty",
+     "aliases": [
+      "Moriarty"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dave Lebling",
+     "aliases": [
+      "David Lebling",
+      "Lebling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Greg Costikyan",
+     "aliases": [
+      "Gregory Costikyan",
+      "Costikyan"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game designers",
+     "why": "direct list of game designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Japanese video game designers",
+     "why": "Japanese designers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American video game designers",
+     "why": "American designers"
+    }
+   ]
+  },
+  {
+   "name": "directors credited on a specific game",
+   "answers": [
+    {
+     "name": "Hideo Kojima",
+     "aliases": [
+      "Kojima",
+      "Kojima Hideo"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Hidetaka Miyazaki",
+     "aliases": [
+      "Miyazaki",
+      "Miyazaki Hidetaka"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fumito Ueda",
+     "aliases": [
+      "Ueda",
+      "Ueda Fumito"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Todd Howard",
+     "aliases": [
+      "Howard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Neil Druckmann",
+     "aliases": [
+      "Druckmann"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cory Barlog",
+     "aliases": [
+      "Corey Barlog",
+      "Barlog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shinji Mikami",
+     "aliases": [
+      "Mikami"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Eiji Aonuma",
+     "aliases": [
+      "Aonuma"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Keiichiro Toyama",
+     "aliases": [
+      "Keiichiro Toyama",
+      "Toyama"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yoshio Sakamoto",
+     "aliases": [
+      "Sakamoto Yoshio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bruce Straley",
+     "aliases": [
+      "Straley"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tomonobu Itagaki",
+     "aliases": [
+      "Itagaki"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game directors",
+     "why": "direct list of game directors"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Academy of Interactive Arts & Sciences Hall of Fame inductees",
+     "why": "many notable directors"
+    }
+   ]
+  },
+  {
+   "name": "solo and indie creators",
+   "answers": [
+    {
+     "name": "Toby Fox",
+     "aliases": [
+      "Tobyfox"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Eric Barone",
+     "aliases": [
+      "ConcernedApe",
+      "Concerned Ape"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jonathan Blow",
+     "aliases": [
+      "Jon Blow"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scott Cawthon",
+     "aliases": [
+      "Cawthon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lucas Pope",
+     "aliases": [
+      "Papers Please creator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jenova Chen",
+     "aliases": [
+      "Chen Jenova"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Edmund McMillen",
+     "aliases": [
+      "McMillen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jason Rohrer",
+     "aliases": [
+      "Rohrer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Davey Wreden",
+     "aliases": [
+      "Wreden"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zach Gage",
+     "aliases": [
+      "Gage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jeff Vogel",
+     "aliases": [
+      "Spiderweb Jeff"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Indie game developers",
+     "why": "indie and solo developers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game designers",
+     "why": "covers many indie designers"
+    }
+   ]
+  },
+  {
+   "name": "early pioneers with credited games",
+   "answers": [
+    {
+     "name": "Nolan Bushnell",
+     "aliases": [
+      "Bushnell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ralph Baer",
+     "aliases": [
+      "Baer",
+      "Rudolf Baer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "William Higinbotham",
+     "aliases": [
+      "Willy Higinbotham",
+      "Higinbotham"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Allan Alcorn",
+     "aliases": [
+      "Al Alcorn",
+      "Alcorn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Will Crowther",
+     "aliases": [
+      "William Crowther",
+      "Crowther"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ted Dabney",
+     "aliases": [
+      "Samuel Dabney",
+      "Dabney"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alexander S. Douglas",
+     "aliases": [
+      "A. S. Douglas",
+      "Sandy Douglas",
+      "Alexander Douglas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Martin Graetz",
+     "aliases": [
+      "J. Martin Graetz",
+      "Graetz"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Don Woods",
+     "aliases": [
+      "Donald Woods"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gregory Yob",
+     "aliases": [
+      "Greg Yob",
+      "Yob"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Don Daglow",
+     "aliases": [
+      "Donald Daglow",
+      "Daglow"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Early history of video games",
+     "why": "early era pages and pioneers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Game Developers Conference Lifetime Achievement Award recipients",
+     "why": "honoured pioneers"
+    }
+   ]
+  },
+  {
+   "name": "aliases and handles",
+   "answers": [
+    {
+     "name": "CliffyB",
+     "aliases": [
+      "Cliff Bleszinski",
+      "Cliff B"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LocalThunk",
+     "aliases": [
+      "Local Thunk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Suda51",
+     "aliases": [
+      "Goichi Suda",
+      "Suda Goichi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZUN",
+     "aliases": [
+      "Junya Ota",
+      "Jun'ya Ota"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Orteil",
+     "aliases": [
+      "Julien Thiennot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jeb",
+     "aliases": [
+      "Jens Bergensten"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pixel",
+     "aliases": [
+      "Daisuke Amaya",
+      "Amaya Daisuke"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hakita",
+     "aliases": [
+      "Arsi Patala",
+      "Arsi Hakita Patala"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dinnerbone",
+     "aliases": [
+      "Nathan Adams"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cactus",
+     "aliases": [
+      "Jonatan Soderstrom",
+      "Jonatan Söderström"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Indie game developers",
+     "why": "many handle-known indie creators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Video game designers",
+     "why": "pages list alternate names and handles"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

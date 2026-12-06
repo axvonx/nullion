@@ -1,0 +1,656 @@
+{
+ "dating-app": [
+  {
+   "name": "Tinder",
+   "aliases": [
+    "Tinder (app)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tinder (app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Bumble",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Bumble (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Hinge",
+   "aliases": [
+    "Hinge (app)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Hinge (app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Match.com",
+   "aliases": [
+    "Match"
+   ],
+   "judge": "off-by-one",
+   "evidence": "MillionaireMatch (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Grindr",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Grindr (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "OkCupid",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "OkCupid (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "eHarmony",
+   "aliases": [
+    "EHarmony"
+   ],
+   "judge": "npe",
+   "evidence": "EHarmony (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Plenty of Fish",
+   "aliases": [
+    "POF"
+   ],
+   "judge": "npe",
+   "evidence": "Plenty of Fish (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Zoosk",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zoosk (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Badoo",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Badoo (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  {
+   "name": "Coffee Meets Bagel",
+   "aliases": [
+    "CMB"
+   ],
+   "judge": "leak",
+   "evidence": "Coffee Meets Bagel (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Happn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Happn (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Feeld",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Feeld (Wikipedia Category:Online dating services for specific interests (article titles))"
+  },
+  {
+   "name": "The League",
+   "aliases": [
+    "The League (app)"
+   ],
+   "judge": "leak",
+   "evidence": "The League (app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Adult FriendFinder",
+   "aliases": [
+    "AdultFriendFinder"
+   ],
+   "judge": "leak",
+   "evidence": "Adult FriendFinder (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Facebook Dating",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Facebook Dating (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Christian Mingle",
+   "aliases": [
+    "ChristianMingle"
+   ],
+   "judge": "race",
+   "evidence": "Christian Mingle (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "JDate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JDate (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Chemistry.com",
+   "aliases": [
+    "Chemistry"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chemistry.com (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Operation Match",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Operation Match (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Paktor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paktor (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  {
+   "name": "Her",
+   "aliases": [
+    "Her (dating app)",
+    "HER"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Her (dating app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Raya",
+   "aliases": [
+    "Raya (app)"
+   ],
+   "judge": "leak",
+   "evidence": "Raya (app) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Hily",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hily (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Hornet",
+   "aliases": [
+    "Hornet (app)"
+   ],
+   "judge": "leak",
+   "evidence": "Hornet (app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Scruff",
+   "aliases": [
+    "Scruff (app)"
+   ],
+   "judge": "leak",
+   "evidence": "Scruff (app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Jack'd",
+   "aliases": [
+    "Jackd"
+   ],
+   "judge": "race",
+   "evidence": "Jack'd (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Taimi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Taimi (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Muzz",
+   "aliases": [
+    "Muzz (dating app)"
+   ],
+   "judge": "race",
+   "evidence": "Muzz (dating app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Gaydar",
+   "aliases": [
+    "Gaydar (website)",
+    "GuySpy"
+   ],
+   "judge": "race",
+   "evidence": "Gaydar (website) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Adam4Adam",
+   "aliases": [
+    "Adam 4 Adam"
+   ],
+   "judge": "race",
+   "evidence": "Adam4Adam (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Manhunt",
+   "aliases": [
+    "Manhunt (social network)"
+   ],
+   "judge": "race",
+   "evidence": "Manhunt (social network) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Gay.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gay.com (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Blued",
+   "aliases": [
+    "Blued (app)"
+   ],
+   "judge": "race",
+   "evidence": "Blued (app) (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Sniffies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sniffies (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Meetic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Meetic (Wikipedia Category:People Incorporated (article titles))"
+  },
+  {
+   "name": "Seeking.com",
+   "aliases": [
+    "Seeking",
+    "Seeking Arrangement"
+   ],
+   "judge": "race",
+   "evidence": "Seeking.com (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Down",
+   "aliases": [
+    "DOWN (app)"
+   ],
+   "judge": "race",
+   "evidence": "DOWN (app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Clover",
+   "aliases": [
+    "Clover (mobile app)"
+   ],
+   "judge": "race",
+   "evidence": "Clover (mobile app) (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  {
+   "name": "Blendr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blendr (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  {
+   "name": "Bristlr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bristlr (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  {
+   "name": "Twoo",
+   "aliases": [
+    "Twoo.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Twoo.com (Wikipedia Category:People Incorporated (article titles))"
+  },
+  {
+   "name": "SpeedDate.com",
+   "aliases": [
+    "SpeedDate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SpeedDate.com (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Perfectmatch.com",
+   "aliases": [
+    "PerfectMatch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Perfectmatch.com (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "JSwipe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JSwipe (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "MillionaireMatch",
+   "aliases": [
+    "Millionaire Match"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MillionaireMatch (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Sugarbook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sugarbook (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "WhiteDate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WhiteDate (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Once",
+   "aliases": [
+    "Once (dating platform)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Once (dating platform) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "SALT",
+   "aliases": [
+    "SALT (dating app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SALT (dating app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Breeze",
+   "aliases": [
+    "Breeze (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Breeze (app) (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Chyrpe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chyrpe (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Duolicious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Duolicious (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "FirstDate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FirstDate (Wikipedia Category:Online dating applications (article titles))"
+  },
+  {
+   "name": "Cheekd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cheekd (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "DateMySchool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DateMySchool (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Find Your FaceMate",
+   "aliases": [
+    "FaceMate"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Find Your FaceMate (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "FlipMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FlipMe (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Hint",
+   "aliases": [
+    "Hint (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hint (app) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "JWed.com",
+   "aliases": [
+    "JWed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JWed.com (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Lifeknot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lifeknot (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Lox Club",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lox Club (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "MPWH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPWH (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Maple Match",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Maple Match (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Radiate",
+   "aliases": [
+    "Radiate (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Radiate (app) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Righter",
+   "aliases": [
+    "Righter (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Righter (app) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "S'More",
+   "aliases": [
+    "S'More (dating app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "S'More (dating app) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "SawYouAtSinai",
+   "aliases": [
+    "Saw You at Sinai"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SawYouAtSinai (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "SettleForLove",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SettleForLove (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Shabbat.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shabbat.com (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "SingldOut",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SingldOut (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Tastebuds.fm",
+   "aliases": [
+    "Tastebuds"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tastebuds.fm (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "The Right Stuff",
+   "aliases": [
+    "The Right Stuff (app)",
+    "The Right Stuff (dating web site)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Right Stuff (app) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "True",
+   "aliases": [
+    "True (dating service)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "True (dating service) (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Wyldfire",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wyldfire (Wikipedia Category:Online dating services of the United States (article titles))"
+  },
+  {
+   "name": "Atraf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atraf (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Dbna",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dbna (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Fitlads",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fitlads (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Gays.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gays.com (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Lex",
+   "aliases": [
+    "Lex (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lex (app) (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Manjam",
+   "aliases": [
+    "Manjam.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Manjam.com (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "OUTeverywhere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OUTeverywhere (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Recon",
+   "aliases": [
+    "Recon (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Recon (app) (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Romeo",
+   "aliases": [
+    "Romeo (social network)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Romeo (social network) (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "Squirt.org",
+   "aliases": [
+    "Squirt"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Squirt.org (Wikipedia Category:LGBTQ online dating services (article titles))"
+  },
+  {
+   "name": "3FUN",
+   "aliases": [
+    "3Fun"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3FUN (Wikipedia Category:Online dating services for specific interests (article titles))"
+  },
+  {
+   "name": "SingleMuslim.com",
+   "aliases": [
+    "SingleMuslim"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SingleMuslim.com (Wikipedia Category:Online dating services for specific interests (article titles))"
+  },
+  {
+   "name": "Huggle",
+   "aliases": [
+    "Huggle (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Huggle (app) (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  {
+   "name": "Spoonr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spoonr (Wikipedia Category:Geosocial networking (article titles))"
+  },
+  {
+   "name": "Pure",
+   "aliases": [
+    "Pure (app)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pure (app) (Wikipedia Category:Mobile social software (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Raya",
+  "Sniffies",
+  "Meetic"
+ ],
+ "bitflip_candidates": [
+  "SawYouAtSinai",
+  "Tastebuds.fm",
+  "Lox Club"
+ ]
+}

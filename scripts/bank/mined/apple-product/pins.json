@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Polishing Cloth",
+  "why": "oddity: Apple's $19 Polishing Cloth (2021) became a meme, sold out for weeks, and came with an official device-compatibility list."
+ },
+ "womm": [],
+ "womm_none": "Nothing here passes all three tests: Newton, Lisa and iPod Hi-Fi are sincere answers for tech-literate players, and Pippin is a known failure that many players would type sincerely rather than as a signal.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "iPod Socks",
+    "why": "oddity: In 2004 Apple sold iPod Socks, a $29 pack of six brightly coloured knitted socks used as iPod cases, announced on stage by Steve Jobs."
+   },
+   {
+    "name": "Pippin",
+    "why": "cautionary: The Apple Pippin, sold by Bandai from 1996, is reported to have sold only about 42,000 units and is often listed among the worst consoles ever made."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Pippin",
+    "kind": "insider",
+    "why": "Apple's failed Bandai game console is a known deep cut, but many Apple fans would type it sincerely, so it probably fails the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An Apple-made, Apple-branded accessory sold as a standalone product, which the scope explicitly includes under accessories and peripherals.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Apple launched a $19 microfibre Polishing Cloth in October 2021; it was widely mocked, quickly backordered for weeks, and shipped with an official list of compatible devices.",
+   "why": "Strongest case against membership: it is a cloth, not electronic hardware, so a strict reader might call it merchandise. The scope covers Apple accessories without requiring electronics, so it is a member. It is not merely obscure, because the price meme is retold widely. Players naming Apple products almost never think of a cleaning cloth, so it is rare."
+  },
+  "contenders": [
+   {
+    "name": "Polishing Cloth",
+    "member": true,
+    "member_why": "Apple-branded accessory sold as its own product.",
+    "kind": "oddity",
+    "famous_for": "Apple's $19 Polishing Cloth (2021) became a meme, sold out for weeks, and came with an official device-compatibility list.",
+    "why": "Nobody reaches for a cleaning cloth when asked for an Apple product, yet tech-literate players recognise the meme at once."
+   },
+   {
+    "name": "iPod Socks",
+    "member": true,
+    "member_why": "Apple-made iPod accessory (protective cases) sold under Apple's own name.",
+    "kind": "oddity",
+    "famous_for": "In 2004 Apple sold iPod Socks, a $29 pack of six brightly coloured knitted socks used as iPod cases, announced on stage by Steve Jobs.",
+    "why": "A forgotten accessory that players rarely recall, but it is charmingly odd once revealed."
+   },
+   {
+    "name": "Pippin",
+    "member": true,
+    "member_why": "Apple-designed game console and multimedia platform, discontinued hardware that the scope names explicitly.",
+    "kind": "cautionary",
+    "famous_for": "The Apple Pippin, sold by Bandai from 1996, is reported to have sold only about 42,000 units and is often listed among the worst consoles ever made.",
+    "why": "Few players know Apple ever made a game console, though retro-hardware fans do know it, so it is slightly less rare."
+   }
+  ],
+  "recommended": "Polishing Cloth",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,63 @@
+{
+ "bitflip": {
+  "name": "ThreadDeath",
+  "why": "cautionary: It was the Error injected into a thread by Thread.stop(). That method was deprecated in Java 1.2 because unwinding a thread at an arbitrary point can leave locked objects in a damaged state, and since JDK 20 it throws UnsupportedOperationException."
+ },
+ "womm": [],
+ "womm_none": "No Java exception is known as the in-joke answer: the common ones (NullPointerException, StackOverflowError) are sincere answers, and the rest are only obscure with no nameable reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "UnknownError",
+    "why": "oddity: Its official Javadoc describes it as thrown 'when an unknown but serious exception has occurred in the Java Virtual Machine', so the JDK ships an error whose whole meaning is 'we don't know'."
+   },
+   {
+    "name": "ClassCircularityError",
+    "why": "oddity: The JVM throws it when it detects a circularity in the superclass hierarchy of a class being loaded, for example a class that ends up as its own superclass through separately compiled class files."
+   }
+  ],
+  "womm": [
+   {
+    "name": "ArrayStoreException",
+    "kind": "insider",
+    "why": "Showing off Java's covariant-array hole, but it is a textbook item that many tech-literate players would type sincerely."
+   },
+   {
+    "name": "IllegalMonitorStateException",
+    "kind": "insider",
+    "why": "A concurrency deep cut people mention to show they know wait/notify, but it has no real in-joke reputation."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "ThreadDeath is the Error that the deprecated Thread.stop() threw into a running thread. Its Javadoc says it extends Error rather than Exception so that ordinary catch (Exception) blocks do not swallow it. Thread.stop() was deprecated as inherently unsafe in Java 1.2 and made to throw UnsupportedOperationException in JDK 20.",
+   "why": "Case against: it is just a deprecated legacy class, and Java veterans who remember Thread.stop() might type it. In practice almost no player reaches for it, since it does not even end in Exception or Error. Once revealed, the Thread.stop() saga is a classic lesson that Java developers retell, so it is rare and has a story."
+  },
+  "contenders": [
+   {
+    "name": "ThreadDeath",
+    "kind": "cautionary",
+    "famous_for": "It was the Error injected into a thread by Thread.stop(). That method was deprecated in Java 1.2 because unwinding a thread at an arbitrary point can leave locked objects in a damaged state, and since JDK 20 it throws UnsupportedOperationException.",
+    "why": "It is a deprecated, oddly named class that modern code never meets. Players don't type it, but experienced Java developers recognise it at once."
+   },
+   {
+    "name": "UnknownError",
+    "kind": "oddity",
+    "famous_for": "Its official Javadoc describes it as thrown 'when an unknown but serious exception has occurred in the Java Virtual Machine', so the JDK ships an error whose whole meaning is 'we don't know'.",
+    "why": "Almost nobody has seen it thrown, and its comic self-description is a good reveal moment."
+   },
+   {
+    "name": "ClassCircularityError",
+    "kind": "oddity",
+    "famous_for": "The JVM throws it when it detects a circularity in the superclass hierarchy of a class being loaded, for example a class that ends up as its own superclass through separately compiled class files.",
+    "why": "It can only happen with mismatched compiled classes, so players essentially never encounter or type it."
+   }
+  ],
+  "recommended": "ThreadDeath",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

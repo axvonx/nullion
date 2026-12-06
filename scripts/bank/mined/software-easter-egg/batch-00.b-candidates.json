@@ -1,0 +1,123 @@
+{
+ "software-easter-egg": [
+  {
+   "name": "Chrome Dino",
+   "aliases": [
+    "Dinosaur Game",
+    "Chrome dinosaur game",
+    "T-Rex game",
+    "Chrome T-Rex runner"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Dinosaur Game (Wikipedia Category:Easter egg (media) (article titles))"
+  },
+  {
+   "name": "Konami Code",
+   "aliases": [
+    "Konami Code Easter egg"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Konami Code (Wikipedia Category:Easter egg (media) (article titles))"
+  },
+  {
+   "name": "Android version Easter egg",
+   "aliases": [
+    "Android Easter egg"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Easter egg (Wikipedia Category:Easter egg (article titles))"
+  },
+  {
+   "name": "Emacs M-x tetris",
+   "aliases": [
+    "Emacs tetris",
+    "tetris"
+   ],
+   "judge": "npe",
+   "evidence": "tetris (emacs-mirror/emacs/lisp/play (file names))"
+  },
+  {
+   "name": "Emacs M-x doctor",
+   "aliases": [
+    "Emacs doctor",
+    "doctor"
+   ],
+   "judge": "leak",
+   "evidence": "doctor (emacs-mirror/emacs/lisp/play (file names))"
+  },
+  {
+   "name": "Diablo II secret cow level",
+   "aliases": [
+    "Cow level",
+    "Secret Cow Level"
+   ],
+   "judge": "leak",
+   "evidence": "Cow level (Wikipedia Category:Easter egg (media) (article titles))"
+  },
+  {
+   "name": "Emacs dunnet",
+   "aliases": [
+    "dunnet",
+    "Emacs M-x dunnet"
+   ],
+   "judge": "race",
+   "evidence": "dunnet (emacs-mirror/emacs/lisp/play (file names))"
+  },
+  {
+   "name": "Emacs M-x zone",
+   "aliases": [
+    "Emacs zone",
+    "zone"
+   ],
+   "judge": "race",
+   "evidence": "zone (emacs-mirror/emacs/lisp/play (file names))"
+  },
+  {
+   "name": "Emacs M-x spook",
+   "aliases": [
+    "Emacs spook",
+    "spook"
+   ],
+   "judge": "race",
+   "evidence": "spook (emacs-mirror/emacs/lisp/play (file names))"
+  },
+  {
+   "name": "The Book of Mozilla",
+   "aliases": [
+    "Book of Mozilla",
+    "about:mozilla",
+    "Firefox about:mozilla"
+   ],
+   "judge": "race",
+   "evidence": "The Book of Mozilla (Wikipedia Category:Easter egg (media) (article titles))"
+  },
+  {
+   "name": "Android Honeycomb Tron bumblebee",
+   "aliases": [
+    "Android Honeycomb Easter egg",
+    "Honeycomb bumblebee"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Easter egg (Wikipedia Category:Easter egg (article titles))"
+  },
+  {
+   "name": "Android Oreo Easter egg",
+   "aliases": [
+    "Android Oreo cookie Easter egg",
+    "Android 8.1 Oreo Easter egg"
+   ],
+   "judge": "race",
+   "evidence": "Easter egg (Wikipedia Category:Easter egg (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Konami Code",
+  "Emacs M-x doctor",
+  "Diablo II secret cow level"
+ ],
+ "bitflip_candidates": [
+  "Emacs M-x zone",
+  "Emacs M-x spook",
+  "Android Honeycomb Tron bumblebee"
+ ]
+}

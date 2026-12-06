@@ -1,0 +1,66 @@
+{
+ "listings": [
+  {
+   "repo": "Freeyourgadget/Gadgetbridge",
+   "path": "app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices",
+   "type": "dir",
+   "exclude": "^(generic|common|util|utils|base|test)$"
+  }
+ ],
+ "wiki": [
+  "Category:Smartwatches",
+  "Category:Activity trackers",
+  "Category:Wear OS devices",
+  "Category:Wearable devices",
+  "Category:Watch brands"
+ ],
+ "wikilist": [
+  "Smartwatch",
+  "Activity tracker"
+ ],
+ "context": [
+  "smartwatch",
+  "fitness tracker",
+  "wearable",
+  "smart ring",
+  "wristwatch"
+ ],
+ "covers": {
+  "smartwatch lines": [
+   "Category:Smartwatches",
+   "Category:Wear OS devices",
+   "Category:Wearable devices",
+   "Smartwatch",
+   "Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices"
+  ],
+  "fitness tracker and band lines": [
+   "Category:Activity trackers",
+   "Category:Wearable devices",
+   "Activity tracker",
+   "Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices"
+  ],
+  "sports and outdoor watch brands": [
+   "Category:Watch brands",
+   "Category:Smartwatches",
+   "Category:Wearable devices",
+   "Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices"
+  ],
+  "smart rings": [
+   "Category:Activity trackers",
+   "Category:Wearable devices",
+   "Activity tracker",
+   "Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices"
+  ],
+  "wrist computers and databank watches": [
+   "Category:Watch brands",
+   "Category:Wearable devices",
+   "Smartwatch",
+   "Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices"
+  ],
+  "open-hardware and hobbyist watches": [
+   "Category:Smartwatches",
+   "Category:Wearable devices",
+   "Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices"
+  ]
+ }
+}

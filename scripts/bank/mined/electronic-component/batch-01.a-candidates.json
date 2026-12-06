@@ -1,0 +1,436 @@
+{
+ "electronic-component": [
+  {
+   "name": "LED",
+   "aliases": [
+    "Light-emitting diode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Crystal LED (Wikipedia Category:Light-emitting diodes (article titles))"
+  },
+  {
+   "name": "Transistor",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Alloy-junction transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Bipolar junction transistor",
+   "aliases": [
+    "BJT"
+   ],
+   "judge": "leak",
+   "evidence": "Bipolar junction transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "Power MOSFET"
+   ],
+   "judge": "leak",
+   "evidence": "Floating-gate MOSFET (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "JFET",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JFET (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Field-effect transistor",
+   "aliases": [
+    "FET"
+   ],
+   "judge": "leak",
+   "evidence": "Bio-FET (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Zener diode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zener diode (Wikipedia Category:Voltage stability (article titles))"
+  },
+  {
+   "name": "Voltage regulator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Voltage regulator (Wikipedia Category:Voltage stability (article titles))"
+  },
+  {
+   "name": "Transformer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "High-voltage transformer fire barriers (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Thyristor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MOS-controlled thyristor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Silicon controlled rectifier",
+   "aliases": [
+    "SCR"
+   ],
+   "judge": "race",
+   "evidence": "Silicon controlled rectifier (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "TRIAC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TRIAC (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "DIAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIAC (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Insulated-gate bipolar transistor",
+   "aliases": [
+    "IGBT"
+   ],
+   "judge": "race",
+   "evidence": "Insulated-gate bipolar transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Darlington transistor",
+   "aliases": [
+    "Darlington pair"
+   ],
+   "judge": "race",
+   "evidence": "Darlington transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Avalanche diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Avalanche diode (Wikipedia Category:Voltage stability (article titles))"
+  },
+  {
+   "name": "Transient-voltage-suppression diode",
+   "aliases": [
+    "TVS diode"
+   ],
+   "judge": "race",
+   "evidence": "Transient-voltage-suppression diode (Wikipedia Category:Voltage stability (article titles))"
+  },
+  {
+   "name": "Trisil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trisil (Wikipedia Category:Voltage stability (article titles))"
+  },
+  {
+   "name": "PIN diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PIN diode (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Shockley diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shockley diode (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Geometric diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geometric diode (Wikipedia Category:MOSFETs (article titles))"
+  },
+  {
+   "name": "Hole accumulation diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hole accumulation diode (Wikipedia Category:MOSFETs (article titles))"
+  },
+  {
+   "name": "Unijunction transistor",
+   "aliases": [
+    "UJT"
+   ],
+   "judge": "race",
+   "evidence": "Programmable unijunction transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Programmable unijunction transistor",
+   "aliases": [
+    "PUT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Programmable unijunction transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Point-contact transistor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Point-contact transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Alloy-junction transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alloy-junction transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Grown-junction transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grown-junction transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Diffused junction transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diffused junction transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Drift-field transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Drift-field transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Surface-barrier transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surface-barrier transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Heterojunction bipolar transistor",
+   "aliases": [
+    "HBT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Heterojunction bipolar transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "High-electron-mobility transistor",
+   "aliases": [
+    "HEMT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-electron-mobility transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "MESFET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MESFET (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "ISFET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ISFET (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Thin-film transistor",
+   "aliases": [
+    "TFT"
+   ],
+   "judge": "race",
+   "evidence": "Oxide thin-film transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Single-electron transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Single-electron transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Avalanche transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Avalanche transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Spacistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spacistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Tetrode transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tetrode transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Fin field-effect transistor",
+   "aliases": [
+    "FinFET"
+   ],
+   "judge": "race",
+   "evidence": "Fin field-effect transistor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "LDMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDMOS (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "VMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VMOS (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Static induction transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Static induction transistor (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Static induction thyristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOS composite static induction thyristor (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Gate turn-off thyristor",
+   "aliases": [
+    "GTO thyristor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gate turn-off thyristor (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "MOS-controlled thyristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOS-controlled thyristor (Wikipedia Category:Transistor types (article titles))"
+  },
+  {
+   "name": "Integrated gate-commutated thyristor",
+   "aliases": [
+    "IGCT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Integrated gate-commutated thyristor (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Emitter turn off thyristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Emitter turn off thyristor (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Quadrac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadrac (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Solid-state relay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Solid-state relay (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Opto-isolator",
+   "aliases": [
+    "Optocoupler"
+   ],
+   "judge": "race",
+   "evidence": "Opto-isolator (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Analogue switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Analogue switch (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Thyratron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thyratron (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Ignitron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ignitron (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Mercury-arc valve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mercury-arc valve (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Selectron tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Selectron tube (Wikipedia Category:MOSFETs (article titles))"
+  },
+  {
+   "name": "Selenium rectifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Selenium rectifier (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Metal rectifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metal rectifier (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Rectifier",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Silicon controlled rectifier (Wikipedia Category:Solid state switches (article titles))"
+  },
+  {
+   "name": "Diode bridge",
+   "aliases": [
+    "Bridge rectifier"
+   ],
+   "judge": "race",
+   "evidence": "Diode bridge (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Isolation transformer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Isolation transformer (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Magnetic amplifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magnetic amplifier (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Vibrator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vibrator (electronic) (Wikipedia Category:Power electronics (article titles))"
+  },
+  {
+   "name": "Electrical ballast",
+   "aliases": [
+    "Ballast"
+   ],
+   "judge": "race",
+   "evidence": "Electrical ballast (Wikipedia Category:Power electronics (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Thyratron",
+  "Mercury-arc valve",
+  "Darlington transistor"
+ ],
+ "bitflip_candidates": [
+  "Selectron tube",
+  "Spacistor",
+  "Magnetic amplifier"
+ ]
+}

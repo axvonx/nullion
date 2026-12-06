@@ -1,0 +1,741 @@
+{
+ "subkinds": [
+  {
+   "name": "calculating aids",
+   "answers": [
+    {
+     "name": "abacus",
+     "aliases": [
+      "counting frame"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "slide rule",
+     "aliases": [
+      "slipstick",
+      "slide ruler"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Napier's bones",
+     "aliases": [
+      "Napier's rods",
+      "Napier bones",
+      "napiers bones"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "soroban",
+     "aliases": [
+      "Japanese abacus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "suanpan",
+     "aliases": [
+      "Chinese abacus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "nomogram",
+     "aliases": [
+      "nomograph",
+      "alignment chart"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gunter's scale",
+     "aliases": [
+      "Gunter's rule",
+      "Gunter scale"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Genaille-Lucas rulers",
+     "aliases": [
+      "Genaille's rods",
+      "Genaille rods",
+      "Genaille-Lucas rods"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "circular slide rule",
+     "aliases": [
+      "round slide rule"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sector",
+     "aliases": [
+      "proportional compass",
+      "Galileo's compass",
+      "military compass"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "counting rods",
+     "aliases": [
+      "rod numerals",
+      "counting rod"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "schoty",
+     "aliases": [
+      "Russian abacus",
+      "stschoty"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thacher calculating instrument",
+     "aliases": [
+      "Thacher's calculator",
+      "Thacher cylindrical slide rule"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fuller calculator",
+     "aliases": [
+      "Fuller's spiral slide rule",
+      "Fuller cylindrical slide rule"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cylindrical slide rule",
+     "aliases": [
+      "cylinder slide rule"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Abacus",
+     "why": "abacus variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Slide rules",
+     "why": "slide rule types and makers"
+    }
+   ]
+  },
+  {
+   "name": "stepped and geared mechanical calculators",
+   "answers": [
+    {
+     "name": "Pascaline",
+     "aliases": [
+      "Pascal's calculator",
+      "Pascals calculator",
+      "arithmetic machine"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Curta",
+     "aliases": [
+      "Curta calculator",
+      "Curta pepper grinder"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Leibniz Stepped Reckoner",
+     "aliases": [
+      "Stepped Reckoner",
+      "Leibniz wheel",
+      "Leibniz calculator",
+      "Leibniz's calculator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "arithmometer",
+     "aliases": [
+      "Thomas arithmometer",
+      "Thomas de Colmar arithmometer",
+      "Arithmomètre"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Schickard's calculator",
+     "aliases": [
+      "calculating clock",
+      "Schickard calculating clock",
+      "Rechenuhr"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Comptometer",
+     "aliases": [
+      "Felt Comptometer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Millionaire calculator",
+     "aliases": [
+      "Millionaire",
+      "Steiger Millionaire"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Odhner arithmometer",
+     "aliases": [
+      "Odhner calculator",
+      "Odhner",
+      "Odhner wheel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Brunsviga",
+     "aliases": [
+      "Brunsviga calculator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Marchant calculator",
+     "aliases": [
+      "Marchant",
+      "Marchant Figurematic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Friden calculator",
+     "aliases": [
+      "Friden",
+      "Friden STW"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Monroe calculator",
+     "aliases": [
+      "Monroe",
+      "Monroe Calculating Machine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Addiator",
+     "aliases": [
+      "Addiators",
+      "stylus adder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dalton adding machine",
+     "aliases": [
+      "Dalton calculator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Burkhardt arithmometer",
+     "aliases": [
+      "Burkhardt calculator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thomas Fowler's ternary calculating machine",
+     "aliases": [
+      "Fowler's calculating machine",
+      "Fowler ternary calculator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mechanical calculators",
+     "why": "main category of mechanical calculators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mechanical computers",
+     "why": "related mechanical machines"
+    }
+   ]
+  },
+  {
+   "name": "Babbage's engines and other programmable mechanical designs",
+   "answers": [
+    {
+     "name": "Difference Engine",
+     "aliases": [
+      "Babbage's Difference Engine",
+      "Difference Engine No. 1",
+      "Difference Engine No. 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Analytical Engine",
+     "aliases": [
+      "Babbage's Analytical Engine",
+      "Analytic Engine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Difference Engine No. 2",
+     "aliases": [
+      "Difference Engine 2",
+      "Babbage Difference Engine 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Scheutz difference engine",
+     "aliases": [
+      "Scheutz engine",
+      "Scheutz calculating engine",
+      "Scheutz Difference Engine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wiberg difference engine",
+     "aliases": [
+      "Wiberg's difference engine",
+      "Martin Wiberg's machine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Grant's difference engine",
+     "aliases": [
+      "George Grant's difference engine",
+      "Grant difference engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ludgate's analytical machine",
+     "aliases": [
+      "Ludgate analytical machine",
+      "Percy Ludgate's machine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Babbage's Difference Engine No. 1 demonstration piece",
+     "aliases": [
+      "Babbage demonstration piece",
+      "Difference Engine fragment"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Charles Babbage",
+     "why": "Babbage's machines and related articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mechanical computers",
+     "why": "programmable mechanical designs"
+    }
+   ]
+  },
+  {
+   "name": "astronomical and calendrical analog devices",
+   "answers": [
+    {
+     "name": "Antikythera mechanism",
+     "aliases": [
+      "Antikythera device",
+      "Antikythera",
+      "Antikythera machine"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "astrolabe",
+     "aliases": [
+      "planispheric astrolabe",
+      "mariner's astrolabe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "orrery",
+     "aliases": [
+      "planetarium mechanism",
+      "mechanical orrery"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "equatorium",
+     "aliases": [
+      "equatoria"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Astrarium",
+     "aliases": [
+      "Astrarium of Giovanni de Dondi",
+      "Dondi's astrarium",
+      "Dondi astrarium"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Prague Orloj",
+     "aliases": [
+      "Prague astronomical clock",
+      "Orloj"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "torquetum",
+     "aliases": [
+      "turquet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Eisinga Planetarium",
+     "aliases": [
+      "Eise Eisinga planetarium",
+      "Franeker planetarium"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Su Song's astronomical clock tower",
+     "aliases": [
+      "Su Song clock tower",
+      "Cosmic Engine",
+      "Xinyixiangfayao clock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mariner's astrolabe",
+     "aliases": [
+      "sea astrolabe",
+      "nautical astrolabe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Strasbourg astronomical clock",
+     "aliases": [
+      "Strasbourg Cathedral astronomical clock"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Astronomical instruments",
+     "why": "astronomical devices"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Analog computers",
+     "why": "includes Antikythera and similar"
+    }
+   ]
+  },
+  {
+   "name": "mechanical analog computers",
+   "answers": [
+    {
+     "name": "differential analyser",
+     "aliases": [
+      "differential analyzer",
+      "Bush differential analyzer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "planimeter",
+     "aliases": [
+      "polar planimeter",
+      "planometer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kelvin's tide-predicting machine",
+     "aliases": [
+      "tide-predicting machine",
+      "tide predictor",
+      "Kelvin tide predicting machine",
+      "tide predicting machine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Torpedo Data Computer",
+     "aliases": [
+      "TDC",
+      "submarine torpedo data computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ford Rangekeeper",
+     "aliases": [
+      "Rangekeeper",
+      "Ford Mark 1 Rangekeeper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "harmonic analyser",
+     "aliases": [
+      "harmonic analyzer",
+      "Henrici harmonic analyzer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rockefeller Differential Analyzer",
+     "aliases": [
+      "Rockefeller differential analyser",
+      "Bush Rockefeller analyzer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mark 1A Fire Control Computer",
+     "aliases": [
+      "Mark 1A computer",
+      "Mk 1A fire control computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dumaresq",
+     "aliases": [
+      "Dumaresq Mark VI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Admiralty Fire Control Table",
+     "aliases": [
+      "AFCT",
+      "Admiralty fire-control table"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kerrison Predictor",
+     "aliases": [
+      "Predictor No. 3",
+      "Kerrison anti-aircraft predictor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Michelson-Stratton harmonic analyzer",
+     "aliases": [
+      "Michelson Stratton harmonic analyser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "disk-ball-cylinder integrator",
+     "aliases": [
+      "ball-and-disk integrator",
+      "Thomson ball-and-disk integrator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Meccano differential analyser",
+     "aliases": [
+      "Hartree differential analyser",
+      "Hartree Meccano analyser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "product integraph",
+     "aliases": [
+      "Bush product integraph",
+      "integraph"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mark 6 Fire Control Computer",
+     "aliases": [
+      "Mk 6 computer",
+      "Mark 8 Rangekeeper"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Analog computers",
+     "why": "analog computer articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Mechanical computers",
+     "why": "mechanical analog machines"
+    }
+   ]
+  },
+  {
+   "name": "bombsights and fire-control aids",
+   "answers": [
+    {
+     "name": "Norden bombsight",
+     "aliases": [
+      "Norden Mark XV",
+      "Norden sight",
+      "Norden bomb sight"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sperry bombsight",
+     "aliases": [
+      "Sperry S-1",
+      "Sperry bomb sight"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mark XIV bomb sight",
+     "aliases": [
+      "Mk XIV bombsight",
+      "Mark 14 bombsight"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Course Setting Bomb Sight",
+     "aliases": [
+      "CSBS",
+      "Wimperis bombsight"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stabilised Automatic Bomb Sight",
+     "aliases": [
+      "SABS",
+      "Stabilized Automatic Bombsight"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lotfernrohr 7",
+     "aliases": [
+      "Lotfe 7",
+      "Lotfe 7D"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bombsights",
+     "why": "bombsight articles"
+    }
+   ]
+  },
+  {
+   "name": "hydraulic and economic analog models",
+   "answers": [
+    {
+     "name": "MONIAC",
+     "aliases": [
+      "Phillips Machine",
+      "Phillips hydraulic computer",
+      "Phillips curve machine",
+      "Moniac computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "water integrator",
+     "aliases": [
+      "Lukyanov hydraulic integrator",
+      "hydraulic integrator",
+      "Lukyanov integrator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Analog computers",
+     "why": "includes MONIAC and water integrator"
+    }
+   ]
+  },
+  {
+   "name": "electronic analog computers",
+   "answers": [
+    {
+     "name": "Heathkit EC-1",
+     "aliases": [
+      "EC-1",
+      "Heath EC-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EAI PACE",
+     "aliases": [
+      "PACE analog computer",
+      "Electronic Associates PACE",
+      "EAI PACE 231R"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Analog computers",
+     "why": "analog computer articles incl. electronic"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

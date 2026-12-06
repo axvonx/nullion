@@ -1,0 +1,448 @@
+{
+ "web-api": [
+  {
+   "name": "Web Speech API",
+   "aliases": [
+    "SpeechRecognition",
+    "SpeechSynthesis",
+    "SpeechGrammar"
+   ],
+   "judge": "leak",
+   "evidence": "SpeechGrammar (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Web MIDI API",
+   "aliases": [
+    "MIDIInputMap",
+    "MIDIOutputMap",
+    "MIDIMessageEvent"
+   ],
+   "judge": "race",
+   "evidence": "MIDIInputMap (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "WebUSB API",
+   "aliases": [
+    "Web USB",
+    "USBConfiguration",
+    "USBEndpoint",
+    "USBInterface"
+   ],
+   "judge": "race",
+   "evidence": "USBConfiguration (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Web Bluetooth API",
+   "aliases": [
+    "Web Bluetooth",
+    "BluetoothUUID",
+    "BluetoothRemoteGATTService"
+   ],
+   "judge": "race",
+   "evidence": "BluetoothRemoteGATTService (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "WebHID API",
+   "aliases": [
+    "WebHID",
+    "HIDConnectionEvent",
+    "HIDInputReportEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HIDConnectionEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "WebGPU API",
+   "aliases": [
+    "WebGPU",
+    "GPUAdapterInfo",
+    "GPUCommandEncoder",
+    "GPUShaderModule"
+   ],
+   "judge": "leak",
+   "evidence": "GPUAdapterInfo (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Web Audio API",
+   "aliases": [
+    "AudioWorkletNode",
+    "AudioListener",
+    "PannerNode",
+    "BiquadFilterNode",
+    "AudioBufferSourceNode"
+   ],
+   "judge": "leak",
+   "evidence": "AudioBufferSourceNode (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Presentation API",
+   "aliases": [
+    "PresentationAvailability",
+    "PresentationReceiver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PresentationAvailability (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "CSS Typed Object Model API",
+   "aliases": [
+    "CSS Typed OM",
+    "CSSKeywordValue",
+    "CSSNumericValue",
+    "CSSTransformValue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CSSKeywordValue (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "CSS Object Model",
+   "aliases": [
+    "CSSOM",
+    "CSSRuleList",
+    "StyleSheet",
+    "CSSStyleRule"
+   ],
+   "judge": "race",
+   "evidence": "CSSRuleList (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Navigation API",
+   "aliases": [
+    "NavigationActivation",
+    "NavigationTransition"
+   ],
+   "judge": "race",
+   "evidence": "NavigationActivation (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Trusted Types API",
+   "aliases": [
+    "TrustedScript",
+    "TrustedScriptURL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TrustedScript (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Reporting API",
+   "aliases": [
+    "ReportBody",
+    "DeprecationReportBody",
+    "InterventionReportBody"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CSPViolationReportBody (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Streams API",
+   "aliases": [
+    "ReadableStreamDefaultController",
+    "ReadableByteStreamController",
+    "ByteLengthQueuingStrategy",
+    "ReadableStreamBYOBRequest"
+   ],
+   "judge": "race",
+   "evidence": "ByteLengthQueuingStrategy (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "WebCodecs API",
+   "aliases": [
+    "WebCodecs",
+    "EncodedAudioChunk",
+    "ImageTrack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EncodedAudioChunk (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Web Neural Network API",
+   "aliases": [
+    "WebNN",
+    "MLGraph",
+    "MLOperand"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MLGraph (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Scroll-driven Animations",
+   "aliases": [
+    "ScrollTimeline",
+    "ViewTimeline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ScrollTimeline (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Picture-in-Picture API",
+   "aliases": [
+    "PictureInPictureEvent",
+    "DocumentPictureInPictureEvent"
+   ],
+   "judge": "race",
+   "evidence": "DocumentPictureInPictureEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Contact Picker API",
+   "aliases": [
+    "ContactAddress"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ContactAddress (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Content Index API",
+   "aliases": [
+    "ContentIndexEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ContentIndexEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Periodic Background Sync API",
+   "aliases": [
+    "PeriodicSyncEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PeriodicSyncEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Background Fetch API",
+   "aliases": [
+    "BackgroundFetchEvent",
+    "BackgroundFetchUpdateUIEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "BackgroundFetchEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Encrypted Media Extensions API",
+   "aliases": [
+    "EME",
+    "MediaKeySystemAccess",
+    "MediaKeyStatusMap",
+    "MediaKeyMessageEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MediaKeyMessageEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Media Source Extensions API",
+   "aliases": [
+    "MSE",
+    "ManagedMediaSource",
+    "SourceBufferList"
+   ],
+   "judge": "race",
+   "evidence": "ManagedMediaSource (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Shared Storage API",
+   "aliases": [
+    "SharedStorageWorkletGlobalScope"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SharedStorageWorkletGlobalScope (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Touch Events",
+   "aliases": [
+    "Touch",
+    "TouchList"
+   ],
+   "judge": "leak",
+   "evidence": "Touch (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "View Transition API",
+   "aliases": [
+    "PageSwapEvent",
+    "PageRevealEvent",
+    "ViewTransitionTypeSet"
+   ],
+   "judge": "race",
+   "evidence": "PageRevealEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Performance API",
+   "aliases": [
+    "PerformanceNavigation",
+    "PerformanceObserverEntryList",
+    "EventCounts"
+   ],
+   "judge": "leak",
+   "evidence": "EventCounts (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "WebXR Device API",
+   "aliases": [
+    "WebXR",
+    "webxr-hit-test",
+    "webxr-hand-input"
+   ],
+   "judge": "race",
+   "evidence": "webxr-depth-sensing (w3c/webref/ed/idl (file names))"
+  },
+  {
+   "name": "SVG API",
+   "aliases": [
+    "SVGAnimatedLength",
+    "SVGGraphicsElement",
+    "SVGGeometryElement"
+   ],
+   "judge": "race",
+   "evidence": "SVGAnimatedLength (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Private State Token API",
+   "aliases": [
+    "Trust Token API"
+   ],
+   "judge": "heisenbug",
+   "evidence": "trust-token-api (w3c/webref/ed/idl (file names))"
+  },
+  {
+   "name": "Federated Credential Management API",
+   "aliases": [
+    "FedCM",
+    "IdentityCredentialError"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IdentityCredentialError (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Storage Access API",
+   "aliases": [
+    "StorageAccessHandle"
+   ],
+   "judge": "race",
+   "evidence": "StorageAccessHandle (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Web Authentication API",
+   "aliases": [
+    "WebAuthn",
+    "AuthenticatorResponse"
+   ],
+   "judge": "leak",
+   "evidence": "AuthenticatorResponse (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Credential Management API",
+   "aliases": [
+    "Credential"
+   ],
+   "judge": "race",
+   "evidence": "Credential (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Payment Request API",
+   "aliases": [
+    "PaymentAddress",
+    "MerchantValidationEvent",
+    "PaymentMethodChangeEvent"
+   ],
+   "judge": "race",
+   "evidence": "MerchantValidationEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Web NFC API",
+   "aliases": [
+    "Web NFC",
+    "NDEFReadingEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NDEFReadingEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Sensor APIs",
+   "aliases": [
+    "Generic Sensor API",
+    "SensorErrorEvent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SensorErrorEvent (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Shape Detection API",
+   "aliases": [
+    "text-detection-api"
+   ],
+   "judge": "heisenbug",
+   "evidence": "text-detection-api (w3c/webref/ed/idl (file names))"
+  },
+  {
+   "name": "File and Directory Entries API",
+   "aliases": [
+    "DirectoryEntrySync",
+    "FileSystemDirectoryReader",
+    "FileEntrySync"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DirectoryEntrySync (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Fenced Frame API",
+   "aliases": [
+    "Fence"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fence (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "WebVTT API",
+   "aliases": [
+    "VTTRegion",
+    "DataCue",
+    "TextTrackCue"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DataCue (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "WebVR API",
+   "aliases": [
+    "VRDisplayEvent",
+    "HMDVRDevice",
+    "VRFrameData"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HMDVRDevice (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Media Capture from DOM Elements API",
+   "aliases": [
+    "CanvasCaptureMediaStreamTrack"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CanvasCaptureMediaStreamTrack (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Media Capture and Streams API",
+   "aliases": [
+    "InputDeviceInfo",
+    "OverconstrainedError",
+    "MediaStreamTrackEvent"
+   ],
+   "judge": "leak",
+   "evidence": "InputDeviceInfo (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "WebRTC API",
+   "aliases": [
+    "RTCStatsReport",
+    "RTCDTMFSender",
+    "RTCRtpReceiver",
+    "RTCSctpTransport"
+   ],
+   "judge": "leak",
+   "evidence": "RTCDTMFSender (mdn/browser-compat-data/api (file names))"
+  },
+  {
+   "name": "Web MIDI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  }
+ ]
+}

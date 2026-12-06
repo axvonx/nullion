@@ -1,0 +1,263 @@
+[
+ {
+  "name": "Sony Clié PEG-SL10",
+  "a": {
+   "name": "Sony Clié PEG-SL10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-SL10 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-TG50",
+  "a": {
+   "name": "Sony Clié PEG-TG50",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-TG50 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-TH55",
+  "a": {
+   "name": "Sony Clié PEG-TH55",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-TH55 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Clié PEG-VZ90",
+  "a": {
+   "name": "Sony Clié PEG-VZ90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony CLIÉ PEG-VZ90 (Wikipedia Category:Palm OS devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Trium Mondo",
+  "a": {
+   "name": "Trium Mondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trium Mondo (Wikipedia Category:Windows Mobile Professional devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP-71B",
+  "a": {
+   "name": "HP-71B",
+   "aliases": [
+    "HP 71B"
+   ],
+   "judge": "race",
+   "evidence": "HP-71B (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP-75",
+  "a": {
+   "name": "HP-75",
+   "aliases": [
+    "HP 75C"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HP-75 (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI-74",
+  "a": {
+   "name": "TI-74",
+   "aliases": [
+    "TI-74 BASICALC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TI-74 (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ockel Sirius B",
+  "a": {
+   "name": "Ockel Sirius B",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ockel Sirius B (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vulcan FlipStart",
+  "a": {
+   "name": "Vulcan FlipStart",
+   "aliases": [
+    "FlipStart"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vulcan FlipStart (Wikipedia Category:Handheld personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Handspring Visor",
+  "a": null,
+  "b": {
+   "name": "Handspring Visor",
+   "aliases": [
+    "Visor"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Psion Teklogix Workabout",
+  "a": null,
+  "b": {
+   "name": "Psion Teklogix Workabout",
+   "aliases": [
+    "Workabout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sharp PC-1500",
+  "a": null,
+  "b": {
+   "name": "Sharp PC-1500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Motorola Zoomer",
+  "a": null,
+  "b": {
+   "name": "Motorola Zoomer",
+   "aliases": [
+    "Zoomer"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ruputer",
+  "a": null,
+  "b": {
+   "name": "Ruputer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ruputer (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Toshiba Libretto",
+  "a": null,
+  "b": {
+   "name": "Toshiba Libretto",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Toshiba Dynapocket",
+  "a": null,
+  "b": {
+   "name": "Toshiba Dynapocket",
+   "aliases": [
+    "Toshiba Dynapocket IS02"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Toshiba Dynapocket IS02 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mio P550",
+  "a": null,
+  "b": {
+   "name": "Mio P550",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mio P550 (Wikipedia Category:Windows Mobile Classic devices (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Asus P535",
+  "a": null,
+  "b": {
+   "name": "Asus P535",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Asus P535 (Wikipedia Category:Windows Mobile Classic devices (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Acer Tempo",
+  "a": null,
+  "b": {
+   "name": "Acer Tempo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acer Tempo (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ericsson R380",
+  "a": null,
+  "b": {
+   "name": "Ericsson R380",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ericsson R380 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sony Ericsson P800",
+  "a": null,
+  "b": {
+   "name": "Sony Ericsson P800",
+   "aliases": [
+    "Sony Ericsson P900",
+    "Sony Ericsson P910"
+   ],
+   "judge": "race",
+   "evidence": "Sony Ericsson P800 (Wikipedia Category:Personal digital assistants (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

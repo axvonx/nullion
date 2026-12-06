@@ -1,0 +1,2013 @@
+{
+ "semiconductor-company": [
+  {
+   "name": "Intel",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AMD",
+   "aliases": [
+    "Advanced Micro Devices"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NVIDIA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Qualcomm",
+   "aliases": [
+    "qcom"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TSMC",
+   "aliases": [
+    "Taiwan Semiconductor Manufacturing Company"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Texas Instruments",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Micron",
+   "aliases": [
+    "Micron Technology"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Broadcom",
+   "aliases": [
+    "Broadcom Corporation",
+    "Broadcom Inc.",
+    "Avago"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Samsung",
+   "aliases": [
+    "Samsung Electronics"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Infineon",
+   "aliases": [
+    "Infineon Technologies"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Arm",
+   "aliases": [
+    "Arm Holdings"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NXP",
+   "aliases": [
+    "NXP Semiconductors",
+    "Freescale",
+    "Freescale Semiconductor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Renesas",
+   "aliases": [
+    "Renesas Electronics"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "STMicroelectronics",
+   "aliases": [
+    "STMicro"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MediaTek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Analog Devices",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Marvell",
+   "aliases": [
+    "Marvell Technology"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "SK hynix",
+   "aliases": [
+    "Hynix"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Microchip",
+   "aliases": [
+    "Microchip Technology"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GlobalFoundries",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Xilinx",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Altera",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Toshiba",
+   "aliases": [
+    "Toshiba Electronic Devices & Storage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sony",
+   "aliases": [
+    "Sony Semiconductor Solutions"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Skyworks",
+   "aliases": [
+    "Skyworks Solutions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silicon Labs",
+   "aliases": [
+    "Silicon Laboratories"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wolfspeed",
+   "aliases": [
+    "Cree"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ON Semiconductor",
+   "aliases": [
+    "onsemi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qorvo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Realtek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lattice Semiconductor",
+   "aliases": [
+    "Lattice"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cirrus Logic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Semtech",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rambus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UMC",
+   "aliases": [
+    "United Microelectronics Corporation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SMIC",
+   "aliases": [
+    "Semiconductor Manufacturing International Corporation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kioxia",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Winbond",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vishay",
+   "aliases": [
+    "Vishay Intertechnology"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Diodes Incorporated",
+   "aliases": [
+    "Diodes Inc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rohm",
+   "aliases": [
+    "ROHM Semiconductor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Synaptics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tower Semiconductor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amlogic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rockchip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MaxLinear",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SiFive",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cerebras",
+   "aliases": [
+    "Cerebras Systems"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Graphcore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nordic Semiconductor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nexperia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AMS-Osram",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HiSilicon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unisoc",
+   "aliases": [
+    "sprd",
+    "Spreadtrum"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nanya",
+   "aliases": [
+    "Nanya Technology"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Espressif Systems",
+   "aliases": [
+    "Espressif"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nuvoton",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macronix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allwinner",
+   "aliases": [
+    "Allwinner Technology"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Socionext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aspeed",
+   "aliases": [
+    "ASPEED Technology"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Airoha",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Actions Technology",
+   "aliases": [
+    "Actions Semiconductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sophgo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SigmaStar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sunplus",
+   "aliases": [
+    "Sunplus Technology"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ingenic Semiconductor",
+   "aliases": [
+    "Ingenic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telechips",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Holtek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Himax",
+   "aliases": [
+    "Himax Technologies"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phison",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VIA Technologies",
+   "aliases": [
+    "VIA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Silicon Integrated Systems",
+   "aliases": [
+    "SiS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASIX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ASMedia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vimicro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Achronix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Astera Labs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ampere Computing",
+   "aliases": [
+    "Ampere"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hygon",
+   "aliases": [
+    "Hygon Information Technology"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zhaoxin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alchip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Global Unichip",
+   "aliases": [
+    "Global Unichip Corporation",
+    "GUC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Powerchip",
+   "aliases": [
+    "Powerchip Semiconductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vanguard International Semiconductor",
+   "aliases": [
+    "VIS",
+    "Vanguard International Semiconductor Corporation"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nexchip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rapidus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ChangXin Memory Technologies",
+   "aliases": [
+    "CXMT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yangtze Memory Technologies",
+   "aliases": [
+    "YMTC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-Fab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DB HiTek",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hua Hong Semiconductor",
+   "aliases": [
+    "Hua Hong"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elmos Semiconductor",
+   "aliases": [
+    "Elmos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SiTime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Epistar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Biren Technology",
+   "aliases": [
+    "Biren"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rebellions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Groq",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blaize",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Axiado",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Morse Micro",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pragmatic Semiconductor",
+   "aliases": [
+    "Pragmatic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silicon Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silanna",
+   "aliases": [
+    "Silanna Semiconductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Semikron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silex Microsystems",
+   "aliases": [
+    "Silex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "United Monolithic Semiconductors",
+   "aliases": [
+    "UMS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polar Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mikron",
+   "aliases": [
+    "Mikron Group"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Angstrem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Micran",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panjit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dynex Semiconductor",
+   "aliases": [
+    "Dynex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EM Microelectronic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cixtech",
+   "aliases": [
+    "cix"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Imagination Technologies",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OmniVision",
+   "aliases": [
+    "OmniVision Technologies"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "THine Electronics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MCube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PEZY Computing",
+   "aliases": [
+    "PEZY"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Chelsio Communications",
+   "aliases": [
+    "Chelsio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Greenliant Systems",
+   "aliases": [
+    "Greenliant"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "C-Media",
+   "aliases": [
+    "C-Media Electronics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SJ Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "CEITEC",
+   "aliases": [
+    "Centro Nacional de Tecnologia Eletrônica Avançada"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Silterra",
+   "aliases": [
+    "Silterra Malaysia"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Episil",
+   "aliases": [
+    "Episil Semiconductor",
+    "Episil Technologies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lite-On Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIN Semiconductors",
+   "aliases": [
+    "Win Semiconductor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Visera Technologies",
+   "aliases": [
+    "Visera"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "GTA Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shanghai Belling",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CR Micro",
+   "aliases": [
+    "China Resources Microelectronics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sanan Optoelectronics",
+   "aliases": [
+    "Sanan IC",
+    "San'an Optoelectronics"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Taiwan Semiconductor Company Limited",
+   "aliases": [
+    "Taiwan Semiconductor Co"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "TSMC",
+    "b": "ON Semiconductor",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TSMC",
+    "b": "SMIC",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TSMC",
+    "b": "Taiwan Semiconductor Company Limited",
+    "score": 1.94,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Micron",
+    "b": "Microchip",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Micron",
+    "b": "Actions Technology",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Micron",
+    "b": "Biren Technology",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Micron",
+    "b": "Micran",
+    "score": 1.74,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samsung",
+    "b": "Renesas",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Infineon",
+    "b": "Imagination Technologies",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Infineon",
+    "b": "OmniVision",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "ON Semiconductor",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Rohm",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Nordic Semiconductor",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Actions Technology",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Ingenic Semiconductor",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Hua Hong Semiconductor",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Elmos Semiconductor",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Silanna",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Polar Semiconductor",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Dynex Semiconductor",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "SJ Semiconductor",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Episil",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "Lite-On Semiconductor",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "WIN Semiconductors",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NXP",
+    "b": "GTA Semiconductor",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Renesas",
+    "b": "THine Electronics",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marvell",
+    "b": "Biren Technology",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sony",
+    "b": "ON Semiconductor",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Silicon Labs",
+    "b": "Silicon Box",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Lattice Semiconductor",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "SMIC",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Rohm",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Tower Semiconductor",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Nordic Semiconductor",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Actions Technology",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Ingenic Semiconductor",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Powerchip",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Vanguard International Semiconductor",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Hua Hong Semiconductor",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Elmos Semiconductor",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Pragmatic Semiconductor",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Silanna",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Polar Semiconductor",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Dynex Semiconductor",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "SJ Semiconductor",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Episil",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ON Semiconductor",
+    "b": "Taiwan Semiconductor Company Limited",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "Tower Semiconductor",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "Nordic Semiconductor",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "Actions Technology",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "Ingenic Semiconductor",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "Pragmatic Semiconductor",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "Silanna",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "Polar Semiconductor",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lattice Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SMIC",
+    "b": "Vanguard International Semiconductor",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Tower Semiconductor",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Nordic Semiconductor",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Actions Technology",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Powerchip",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Hua Hong Semiconductor",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Elmos Semiconductor",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Pragmatic Semiconductor",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Polar Semiconductor",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "SJ Semiconductor",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "Lite-On Semiconductor",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "WIN Semiconductors",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rohm",
+    "b": "GTA Semiconductor",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Nordic Semiconductor",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Actions Technology",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Powerchip",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Elmos Semiconductor",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Polar Semiconductor",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Dynex Semiconductor",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "SJ Semiconductor",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Episil",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tower Semiconductor",
+    "b": "Taiwan Semiconductor Company Limited",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nordic Semiconductor",
+    "b": "Ingenic Semiconductor",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nordic Semiconductor",
+    "b": "Powerchip",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nordic Semiconductor",
+    "b": "Elmos Semiconductor",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nordic Semiconductor",
+    "b": "Pragmatic Semiconductor",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nordic Semiconductor",
+    "b": "Polar Semiconductor",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nordic Semiconductor",
+    "b": "Dynex Semiconductor",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nordic Semiconductor",
+    "b": "SJ Semiconductor",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nordic Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "Hua Hong Semiconductor",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "Elmos Semiconductor",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "Biren Technology",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "Pragmatic Semiconductor",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "Silanna",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "SJ Semiconductor",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "Episil",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "Lite-On Semiconductor",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "WIN Semiconductors",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "GTA Semiconductor",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Actions Technology",
+    "b": "Taiwan Semiconductor Company Limited",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingenic Semiconductor",
+    "b": "Hua Hong Semiconductor",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingenic Semiconductor",
+    "b": "Pragmatic Semiconductor",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingenic Semiconductor",
+    "b": "Silanna",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingenic Semiconductor",
+    "b": "Dynex Semiconductor",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingenic Semiconductor",
+    "b": "Episil",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingenic Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingenic Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ingenic Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Himax",
+    "b": "VIA Technologies",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Himax",
+    "b": "Imagination Technologies",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Himax",
+    "b": "Visera Technologies",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VIA Technologies",
+    "b": "OmniVision",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VIA Technologies",
+    "b": "Episil",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VIA Technologies",
+    "b": "Visera Technologies",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ampere Computing",
+    "b": "PEZY Computing",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Powerchip",
+    "b": "Polar Semiconductor",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Powerchip",
+    "b": "WIN Semiconductors",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ChangXin Memory Technologies",
+    "b": "Yangtze Memory Technologies",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hua Hong Semiconductor",
+    "b": "Silanna",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hua Hong Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hua Hong Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hua Hong Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmos Semiconductor",
+    "b": "Polar Semiconductor",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmos Semiconductor",
+    "b": "Dynex Semiconductor",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmos Semiconductor",
+    "b": "SJ Semiconductor",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmos Semiconductor",
+    "b": "Episil",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmos Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmos Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elmos Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pragmatic Semiconductor",
+    "b": "Polar Semiconductor",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Silanna",
+    "b": "Polar Semiconductor",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Silanna",
+    "b": "SJ Semiconductor",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Silanna",
+    "b": "Episil",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Silanna",
+    "b": "Lite-On Semiconductor",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Silanna",
+    "b": "WIN Semiconductors",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Silanna",
+    "b": "GTA Semiconductor",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Silanna",
+    "b": "Taiwan Semiconductor Company Limited",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Polar Semiconductor",
+    "b": "SJ Semiconductor",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Polar Semiconductor",
+    "b": "Episil",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Polar Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Polar Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Polar Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dynex Semiconductor",
+    "b": "SJ Semiconductor",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dynex Semiconductor",
+    "b": "Episil",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dynex Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dynex Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dynex Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Imagination Technologies",
+    "b": "OmniVision",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OmniVision",
+    "b": "Episil",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OmniVision",
+    "b": "Visera Technologies",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SJ Semiconductor",
+    "b": "Episil",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SJ Semiconductor",
+    "b": "Lite-On Semiconductor",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SJ Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SJ Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Episil",
+    "b": "WIN Semiconductors",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Episil",
+    "b": "Visera Technologies",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lite-On Semiconductor",
+    "b": "WIN Semiconductors",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lite-On Semiconductor",
+    "b": "GTA Semiconductor",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lite-On Semiconductor",
+    "b": "Taiwan Semiconductor Company Limited",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WIN Semiconductors",
+    "b": "GTA Semiconductor",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WIN Semiconductors",
+    "b": "Taiwan Semiconductor Company Limited",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GTA Semiconductor",
+    "b": "Taiwan Semiconductor Company Limited",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "semiconductor-company": [
+   "semiconductor",
+   "chip",
+   "integrated circuit",
+   "foundry",
+   "fabless"
+  ]
+ }
+}

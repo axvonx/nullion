@@ -1,0 +1,1064 @@
+{
+ "java-exception": [
+  {
+   "name": "AbstractMethodError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AbstractMethodError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ArithmeticException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ArithmeticException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ArrayIndexOutOfBoundsException",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ArrayIndexOutOfBoundsException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ArrayStoreException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArrayStoreException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "AssertionError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AssertionError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "BootstrapMethodError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BootstrapMethodError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ClassCastException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ClassCastException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ClassCircularityError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClassCircularityError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ClassFormatError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClassFormatError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ClassNotFoundException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ClassNotFoundException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "CloneNotSupportedException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CloneNotSupportedException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "EnumConstantNotPresentException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EnumConstantNotPresentException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Error",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AbstractMethodError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Exception",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ArithmeticException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ExceptionInInitializerError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ExceptionInInitializerError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IdentityException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IdentityException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IllegalAccessError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllegalAccessError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IllegalAccessException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IllegalAccessException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IllegalArgumentException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IllegalArgumentException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IllegalCallerException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllegalCallerException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IllegalMonitorStateException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllegalMonitorStateException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IllegalStateException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IllegalStateException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IllegalThreadStateException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IllegalThreadStateException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IncompatibleClassChangeError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IncompatibleClassChangeError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "IndexOutOfBoundsException",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ArrayIndexOutOfBoundsException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "InstantiationError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InstantiationError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "InstantiationException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "InstantiationException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "InternalError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InternalError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "InterruptedException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InterruptedException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "LayerInstantiationException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LayerInstantiationException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "LinkageError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LinkageError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "MatchException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MatchException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "NegativeArraySizeException",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "NegativeArraySizeException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "NoClassDefFoundError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NoClassDefFoundError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "NoSuchFieldError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NoSuchFieldError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "NoSuchFieldException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NoSuchFieldException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "NoSuchMethodError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NoSuchMethodError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "NoSuchMethodException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NoSuchMethodException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "NumberFormatException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NumberFormatException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "OutOfMemoryError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OutOfMemoryError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ReflectiveOperationException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ReflectiveOperationException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "RuntimeException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "RuntimeException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "SecurityException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SecurityException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StackOverflowError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StackOverflowError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "StringIndexOutOfBoundsException",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "StringIndexOutOfBoundsException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ThreadDeath",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ThreadDeath (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "Throwable",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Throwable (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "TypeNotPresentException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TypeNotPresentException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "UnknownError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnknownError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "UnsatisfiedLinkError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UnsatisfiedLinkError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "UnsupportedClassVersionError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UnsupportedClassVersionError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "UnsupportedOperationException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UnsupportedOperationException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "VerifyError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VerifyError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "VirtualMachineError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VirtualMachineError (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "WrongThreadException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WrongThreadException (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  {
+   "name": "ConcurrentModificationException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ConcurrentModificationException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "DuplicateFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DuplicateFormatFlagsException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "EmptyStackException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EmptyStackException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "FormatFlagsConversionMismatchException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FormatFlagsConversionMismatchException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "FormatterClosedException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FormatterClosedException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IllegalFormatArgumentIndexException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllegalFormatArgumentIndexException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IllegalFormatCodePointException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllegalFormatCodePointException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IllegalFormatConversionException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IllegalFormatConversionException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IllegalFormatException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IllegalFormatException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IllegalFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllegalFormatFlagsException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IllegalFormatPrecisionException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllegalFormatPrecisionException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IllegalFormatWidthException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllegalFormatWidthException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "IllformedLocaleException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IllformedLocaleException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "InputMismatchException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "InputMismatchException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "InvalidPropertiesFormatException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InvalidPropertiesFormatException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "MissingFormatArgumentException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MissingFormatArgumentException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "MissingFormatWidthException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MissingFormatWidthException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "MissingResourceException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MissingResourceException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "NoSuchElementException",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NoSuchElementException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "TooManyListenersException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TooManyListenersException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "UnknownFormatConversionException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UnknownFormatConversionException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "UnknownFormatFlagsException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnknownFormatFlagsException (openjdk/jdk/src/java.base/share/classes/java/util (file names))"
+  },
+  {
+   "name": "BrokenBarrierException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BrokenBarrierException (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CancellationException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CancellationException (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CompletionException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompletionException (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "ExecutionException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ExecutionException (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "RejectedExecutionException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RejectedExecutionException (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "StructureViolationException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StructureViolationException (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "TimeoutException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TimeoutException (openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names))"
+  },
+  {
+   "name": "CharConversionException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CharConversionException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "EOFException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EOFException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "FileNotFoundException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FileNotFoundException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "IOError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IOError (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "IOException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IOException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "InterruptedIOException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InterruptedIOException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "InvalidClassException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InvalidClassException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "InvalidObjectException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InvalidObjectException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "NotActiveException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NotActiveException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "NotSerializableException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NotSerializableException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "ObjectStreamException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ObjectStreamException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "OptionalDataException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OptionalDataException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "StreamCorruptedException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StreamCorruptedException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "SyncFailedException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SyncFailedException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "UTFDataFormatException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UTFDataFormatException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "UncheckedIOException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UncheckedIOException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "UnsupportedEncodingException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UnsupportedEncodingException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "WriteAbortedException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WriteAbortedException (openjdk/jdk/src/java.base/share/classes/java/io (file names))"
+  },
+  {
+   "name": "AccessDeniedException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AccessDeniedException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "AtomicMoveNotSupportedException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AtomicMoveNotSupportedException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "ClosedDirectoryStreamException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClosedDirectoryStreamException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "ClosedFileSystemException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClosedFileSystemException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "ClosedWatchServiceException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ClosedWatchServiceException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "DirectoryIteratorException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DirectoryIteratorException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "DirectoryNotEmptyException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DirectoryNotEmptyException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileAlreadyExistsException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileAlreadyExistsException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileSystemAlreadyExistsException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FileSystemAlreadyExistsException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileSystemException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ClosedFileSystemException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileSystemLoopException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FileSystemLoopException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "FileSystemNotFoundException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FileSystemNotFoundException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "InvalidPathException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InvalidPathException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "NoSuchFileException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NoSuchFileException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "NotDirectoryException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NotDirectoryException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "NotLinkException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NotLinkException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "ProviderMismatchException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProviderMismatchException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "ProviderNotFoundException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProviderNotFoundException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "ReadOnlyFileSystemException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ReadOnlyFileSystemException (openjdk/jdk/src/java.base/share/classes/java/nio/file (file names))"
+  },
+  {
+   "name": "BindException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BindException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "ConnectException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConnectException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "HttpRetryException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HttpRetryException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "MalformedURLException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MalformedURLException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "NoRouteToHostException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NoRouteToHostException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "PortUnreachableException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PortUnreachableException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "ProtocolException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ProtocolException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "SocketException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SocketException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "SocketTimeoutException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SocketTimeoutException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "URISyntaxException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "URISyntaxException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "UnknownHostException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UnknownHostException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "UnknownServiceException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnknownServiceException (openjdk/jdk/src/java.base/share/classes/java/net (file names))"
+  },
+  {
+   "name": "AccessControlException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AccessControlException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "DigestException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DigestException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "GeneralSecurityException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GeneralSecurityException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "InvalidAlgorithmParameterException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InvalidAlgorithmParameterException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "InvalidKeyException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InvalidKeyException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "InvalidParameterException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InvalidParameterException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InvalidKeyException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyManagementException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeyManagementException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "KeyStoreException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KeyStoreException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "NoSuchAlgorithmException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NoSuchAlgorithmException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "NoSuchProviderException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NoSuchProviderException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "PrivilegedActionException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PrivilegedActionException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "ProviderException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NoSuchProviderException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "SignatureException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SignatureException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "UnrecoverableEntryException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnrecoverableEntryException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "UnrecoverableKeyException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnrecoverableKeyException (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  {
+   "name": "GenericSignatureFormatError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GenericSignatureFormatError (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "InaccessibleObjectException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "InaccessibleObjectException (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "InvocationTargetException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "InvocationTargetException (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "MalformedParameterizedTypeException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MalformedParameterizedTypeException (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "MalformedParametersException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MalformedParametersException (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "UndeclaredThrowableException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UndeclaredThrowableException (openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names))"
+  },
+  {
+   "name": "SSLException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SSLException (openjdk/jdk/src/java.base/share/classes/javax/net/ssl (file names))"
+  },
+  {
+   "name": "SSLHandshakeException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SSLHandshakeException (openjdk/jdk/src/java.base/share/classes/javax/net/ssl (file names))"
+  },
+  {
+   "name": "SSLKeyException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSLKeyException (openjdk/jdk/src/java.base/share/classes/javax/net/ssl (file names))"
+  },
+  {
+   "name": "SSLPeerUnverifiedException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SSLPeerUnverifiedException (openjdk/jdk/src/java.base/share/classes/javax/net/ssl (file names))"
+  },
+  {
+   "name": "SSLProtocolException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SSLProtocolException (openjdk/jdk/src/java.base/share/classes/javax/net/ssl (file names))"
+  },
+  {
+   "name": "BatchUpdateException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BatchUpdateException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLClientInfoException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLClientInfoException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLDataException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLDataException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SQLException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLFeatureNotSupportedException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQLFeatureNotSupportedException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLIntegrityConstraintViolationException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQLIntegrityConstraintViolationException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLInvalidAuthorizationSpecException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLInvalidAuthorizationSpecException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLNonTransientConnectionException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLNonTransientConnectionException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLNonTransientException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLNonTransientException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLRecoverableException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLRecoverableException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLSyntaxErrorException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQLSyntaxErrorException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLTimeoutException",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SQLTimeoutException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLTransactionRollbackException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLTransactionRollbackException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLTransientConnectionException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLTransientConnectionException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  },
+  {
+   "name": "SQLTransientException",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQLTransientException (openjdk/jdk/src/java.sql/share/classes/java/sql (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "ThreadDeath",
+  "VerifyError",
+  "IllegalMonitorStateException"
+ ],
+ "bitflip_candidates": [
+  "TooManyListenersException",
+  "UnknownError",
+  "ClassCircularityError"
+ ]
+}

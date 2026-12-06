@@ -1,0 +1,619 @@
+[
+ {
+  "name": "Safari",
+  "aliases": [
+   "Apple Safari"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "Mail",
+  "aliases": [
+   "Apple Mail",
+   "Mail.app"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "Notes",
+  "aliases": [
+   "Apple Notes"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "Calculator",
+  "aliases": [
+   "Calc",
+   "Calculator.app"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "Preview",
+  "aliases": [
+   "Preview.app"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "TextEdit",
+  "aliases": [
+   "Text Edit"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "Maps",
+  "aliases": [
+   "Apple Maps"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "Reminders",
+  "aliases": [
+   "Apple Reminders"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "Screenshot",
+  "aliases": [
+   "Screenshot app"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "Podcasts",
+  "aliases": [
+   "Apple Podcasts"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "common"
+ },
+ {
+  "name": "FaceTime",
+  "aliases": [
+   "Face Time"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Chess",
+  "aliases": [
+   "Apple Chess"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Stickies",
+  "aliases": [
+   "Sticky Notes",
+   "Stickies app"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Dictionary",
+  "aliases": [
+   "Apple Dictionary"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Font Book",
+  "aliases": [
+   "FontBook"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Automator",
+  "aliases": [
+   "Automator.app"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Time Machine",
+  "aliases": [
+   "TimeMachine"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Dashboard",
+  "aliases": [
+   "Dashboard widgets"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Front Row",
+  "aliases": [
+   "FrontRow"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Grab",
+  "aliases": [
+   "Grab.app"
+  ],
+  "sub_kind": "Everyday macOS apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Terminal",
+  "aliases": [
+   "Terminal.app"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "common"
+ },
+ {
+  "name": "Activity Monitor",
+  "aliases": [
+   "Activity Monitor.app"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Disk Utility",
+  "aliases": [
+   "Disk Utility.app"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Console",
+  "aliases": [
+   "Console.app"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Keychain Access",
+  "aliases": [
+   "Keychain"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Digital Color Meter",
+  "aliases": [
+   "Color Meter"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Grapher",
+  "aliases": [
+   "Grapher.app"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Script Editor",
+  "aliases": [
+   "AppleScript Editor"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Boot Camp Assistant",
+  "aliases": [
+   "Boot Camp",
+   "BootCamp"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "mid"
+ },
+ {
+  "name": "System Information",
+  "aliases": [
+   "System Profiler",
+   "Apple System Profiler"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "ColorSync Utility",
+  "aliases": [
+   "ColorSync"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Bluetooth File Exchange",
+  "aliases": [
+   "Bluetooth Exchange"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Audio MIDI Setup",
+  "aliases": [
+   "MIDI Setup"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Migration Assistant",
+  "aliases": [
+   "Setup Assistant Migration"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "VoiceOver Utility",
+  "aliases": [
+   "VoiceOver"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "AirPort Utility",
+  "aliases": [
+   "AirPort"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Directory Utility",
+  "aliases": [
+   "Directory Access"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Archive Utility",
+  "aliases": [
+   "BOMArchiveHelper"
+  ],
+  "sub_kind": "Utilities-folder apps",
+  "depth": "deep"
+ },
+ {
+  "name": "Finder",
+  "aliases": [
+   "Mac Finder",
+   "Finder.app"
+  ],
+  "sub_kind": "The Finder",
+  "depth": "common"
+ },
+ {
+  "name": "MultiFinder",
+  "aliases": [
+   "Multi Finder"
+  ],
+  "sub_kind": "The Finder",
+  "depth": "deep"
+ },
+ {
+  "name": "MacPaint",
+  "aliases": [
+   "Mac Paint"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "MacWrite",
+  "aliases": [
+   "Mac Write"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "HyperCard",
+  "aliases": [
+   "Hyper Card"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "SimpleText",
+  "aliases": [
+   "Simple Text"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Key Caps",
+  "aliases": [
+   "KeyCaps"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Scrapbook",
+  "aliases": [
+   "Scrap Book"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Puzzle",
+  "aliases": [
+   "Sliding Puzzle"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Chooser",
+  "aliases": [
+   "The Chooser"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Note Pad",
+  "aliases": [
+   "Notepad",
+   "NotePad"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Alarm Clock",
+  "aliases": [
+   "Alarm Clock desk accessory"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "TeachText",
+  "aliases": [
+   "Teach Text"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Sherlock",
+  "aliases": [
+   "Sherlock search"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "mid"
+ },
+ {
+  "name": "Disk First Aid",
+  "aliases": [
+   "First Aid"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Graphing Calculator",
+  "aliases": [
+   "Pacific Graphing Calculator"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Cyberdog",
+  "aliases": [
+   "Cyber Dog"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple CD Audio Player",
+  "aliases": [
+   "CD Audio Player",
+   "AppleCD Audio Player"
+  ],
+  "sub_kind": "Classic Mac OS apps and desk accessories",
+  "depth": "deep"
+ },
+ {
+  "name": "GarageBand",
+  "aliases": [
+   "Garage Band"
+  ],
+  "sub_kind": "iLife and bundled creative apps",
+  "depth": "common"
+ },
+ {
+  "name": "iMovie",
+  "aliases": [
+   "i Movie"
+  ],
+  "sub_kind": "iLife and bundled creative apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Photo Booth",
+  "aliases": [
+   "PhotoBooth"
+  ],
+  "sub_kind": "iLife and bundled creative apps",
+  "depth": "mid"
+ },
+ {
+  "name": "iDVD",
+  "aliases": [
+   "i DVD"
+  ],
+  "sub_kind": "iLife and bundled creative apps",
+  "depth": "mid"
+ },
+ {
+  "name": "iWeb",
+  "aliases": [
+   "i Web"
+  ],
+  "sub_kind": "iLife and bundled creative apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Keynote",
+  "aliases": [
+   "Apple Keynote"
+  ],
+  "sub_kind": "iWork and other preinstalled Apple suites",
+  "depth": "common"
+ },
+ {
+  "name": "Pages",
+  "aliases": [
+   "Apple Pages"
+  ],
+  "sub_kind": "iWork and other preinstalled Apple suites",
+  "depth": "common"
+ },
+ {
+  "name": "Numbers",
+  "aliases": [
+   "Apple Numbers"
+  ],
+  "sub_kind": "iWork and other preinstalled Apple suites",
+  "depth": "common"
+ },
+ {
+  "name": "QuickTime Player",
+  "aliases": [
+   "QuickTime",
+   "Quick Time"
+  ],
+  "sub_kind": "iWork and other preinstalled Apple suites",
+  "depth": "common"
+ },
+ {
+  "name": "Image Capture",
+  "aliases": [
+   "ImageCapture"
+  ],
+  "sub_kind": "iWork and other preinstalled Apple suites",
+  "depth": "mid"
+ },
+ {
+  "name": "DVD Player",
+  "aliases": [
+   "Apple DVD Player"
+  ],
+  "sub_kind": "iWork and other preinstalled Apple suites",
+  "depth": "mid"
+ },
+ {
+  "name": "AppleWorks",
+  "aliases": [
+   "ClarisWorks",
+   "Apple Works"
+  ],
+  "sub_kind": "iWork and other preinstalled Apple suites",
+  "depth": "mid"
+ },
+ {
+  "name": "iSync",
+  "aliases": [
+   "i Sync"
+  ],
+  "sub_kind": "iWork and other preinstalled Apple suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Music",
+  "aliases": [
+   "iTunes",
+   "Apple Music"
+  ],
+  "sub_kind": "Renamed or successor apps",
+  "depth": "common"
+ },
+ {
+  "name": "Photos",
+  "aliases": [
+   "iPhoto",
+   "Apple Photos"
+  ],
+  "sub_kind": "Renamed or successor apps",
+  "depth": "common"
+ },
+ {
+  "name": "Messages",
+  "aliases": [
+   "iChat",
+   "AIM iChat",
+   "Apple Messages"
+  ],
+  "sub_kind": "Renamed or successor apps",
+  "depth": "mid"
+ },
+ {
+  "name": "Contacts",
+  "aliases": [
+   "Address Book",
+   "AddressBook"
+  ],
+  "sub_kind": "Renamed or successor apps",
+  "depth": "common"
+ },
+ {
+  "name": "Calendar",
+  "aliases": [
+   "iCal",
+   "Apple Calendar"
+  ],
+  "sub_kind": "Renamed or successor apps",
+  "depth": "common"
+ },
+ {
+  "name": "Books",
+  "aliases": [
+   "iBooks",
+   "Apple Books"
+  ],
+  "sub_kind": "Renamed or successor apps",
+  "depth": "common"
+ }
+]

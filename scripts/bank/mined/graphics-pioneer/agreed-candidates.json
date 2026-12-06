@@ -1,0 +1,1048 @@
+{
+ "graphics-pioneer": [
+  {
+   "name": "Edwin Catmull",
+   "aliases": [
+    "Ed Catmull",
+    "Catmull"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ivan Sutherland",
+   "aliases": [
+    "Sutherland"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jim Blinn",
+   "aliases": [
+    "James Blinn",
+    "Blinn"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pierre Bézier",
+   "aliases": [
+    "Pierre Bezier",
+    "Bezier",
+    "Bézier"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ken Perlin",
+   "aliases": [
+    "Perlin"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bui Tuong Phong",
+   "aliases": [
+    "Phong"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Henri Gouraud",
+   "aliases": [
+    "Gouraud"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "J. Turner Whitted",
+   "aliases": [
+    "Turner Whitted",
+    "Whitted"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "James H. Clark",
+   "aliases": [
+    "Jim Clark",
+    "James Clark"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Jim Kajiya",
+   "aliases": [
+    "James Kajiya",
+    "Kajiya"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Alvy Ray Smith",
+   "aliases": [
+    "Alvy Smith"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Loren Carpenter",
+   "aliases": [
+    "Carpenter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [
+    "Patrick Hanrahan",
+    "Hanrahan"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [
+    "Warnock"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Martin Newell",
+   "aliases": [
+    "Newell"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Charles Csuri",
+   "aliases": [
+    "Csuri"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "David C. Evans",
+   "aliases": [
+    "Dave Evans"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "John Whitney",
+   "aliases": [
+    "John Whitney Sr."
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Marc Hannah",
+   "aliases": [
+    "Hannah"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mark Kilgard",
+   "aliases": [
+    "Kilgard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Andrew Glassner",
+   "aliases": [
+    "Glassner"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Andries van Dam",
+   "aliases": [
+    "Andy van Dam",
+    "van Dam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Eric Haines",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Henrik Wann Jensen",
+   "aliases": [
+    "Henrik Jensen"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Henry Fuchs",
+   "aliases": [
+    "Fuchs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "James D. Foley",
+   "aliases": [
+    "James Foley",
+    "Jim Foley"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "John Knoll",
+   "aliases": [
+    "Knoll"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thomas Knoll",
+   "aliases": [
+    "Tom Knoll"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jos Stam",
+   "aliases": [
+    "Stam"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Karl Sims",
+   "aliases": [
+    "Sims"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kurt Akeley",
+   "aliases": [
+    "Akeley"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lance Williams",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Marc Levoy",
+   "aliases": [
+    "Levoy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Matt Pharr",
+   "aliases": [
+    "Pharr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Paul Debevec",
+   "aliases": [
+    "Debevec"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Peter Shirley",
+   "aliases": [
+    "Shirley"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Robert L. Cook",
+   "aliases": [
+    "Rob Cook",
+    "Robert Cook"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ronald Fedkiw",
+   "aliases": [
+    "Ron Fedkiw",
+    "Fedkiw"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tom Duff",
+   "aliases": [
+    "Thomas Duff",
+    "Duff"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Donald P. Greenberg",
+   "aliases": [
+    "Don Greenberg",
+    "Donald Greenberg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "A. Michael Noll",
+   "aliases": [
+    "Michael Noll",
+    "Noll"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Curtis Priem",
+   "aliases": [
+    "Priem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Frederic Parke",
+   "aliases": [
+    "Fred Parke",
+    "Parke"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ken Knowlton",
+   "aliases": [
+    "Kenneth Knowlton",
+    "Knowlton"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Patrick Baudelaire",
+   "aliases": [
+    "Baudelaire"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Richard Shoup",
+   "aliases": [
+    "Dick Shoup",
+    "Shoup"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Russell Kirsch",
+   "aliases": [
+    "Kirsch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "William Fetter",
+   "aliases": [
+    "Fetter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alain Fournier",
+   "aliases": [
+    "Fournier"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amy Ashurst Gooch",
+   "aliases": [
+    "Amy Gooch",
+    "Gooch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Anthony Apodaca",
+   "aliases": [
+    "Tony Apodaca",
+    "Apodaca"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bill Kovacs",
+   "aliases": [
+    "William Kovacs",
+    "Kovacs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bob Sproull",
+   "aliases": [
+    "Robert Sproull",
+    "Sproull"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brian A. Barsky",
+   "aliases": [
+    "Brian Barsky",
+    "Barsky"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Carlo H. Séquin",
+   "aliases": [
+    "Carlo Sequin",
+    "Carlo Séquin",
+    "Séquin",
+    "Sequin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daniel J. Sandin",
+   "aliases": [
+    "Dan Sandin",
+    "Sandin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Daniel Thalmann",
+   "aliases": [
+    "Thalmann"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nadia Magnenat Thalmann",
+   "aliases": [
+    "Nadia Thalmann",
+    "Magnenat-Thalmann",
+    "Magnenat Thalmann"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Demetri Terzopoulos",
+   "aliases": [
+    "Terzopoulos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Duncan Brinsmead",
+   "aliases": [
+    "Brinsmead"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eric Lengyel",
+   "aliases": [
+    "Lengyel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Franklin C. Crow",
+   "aliases": [
+    "Frank Crow",
+    "Franklin Crow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Greg Turk",
+   "aliases": [
+    "Gregory Turk",
+    "Turk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Herbert W. Franke",
+   "aliases": [
+    "Herbert Franke"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Holly Rushmeier",
+   "aliases": [
+    "Rushmeier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hanspeter Pfister",
+   "aliases": [
+    "Pfister"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "James F. O'Brien",
+   "aliases": [
+    "James O'Brien",
+    "Jim O'Brien"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jane Wilhelms",
+   "aliases": [
+    "Wilhelms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jessica Hodgins",
+   "aliases": [
+    "Hodgins"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jim Kent",
+   "aliases": [
+    "James Kent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John F. Hughes",
+   "aliases": [
+    "John Hughes",
+    "Spike Hughes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John Lansdown",
+   "aliases": [
+    "Lansdown"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "John Poulton",
+   "aliases": [
+    "Poulton"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Julie Dorsey",
+   "aliases": [
+    "Dorsey"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kavita Bala",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Markus Gross",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Michael Deering",
+   "aliases": [
+    "Deering"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Michael F. Cohen",
+   "aliases": [
+    "Michael Cohen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Michael Kass",
+   "aliases": [
+    "Kass"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nelson Max",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nicole Stenger",
+   "aliases": [
+    "Stenger"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paul Haeberli",
+   "aliases": [
+    "Haeberli"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Przemysław Prusinkiewicz",
+   "aliases": [
+    "Przemyslaw Prusinkiewicz",
+    "Prusinkiewicz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Randi J. Rost",
+   "aliases": [
+    "Randi Rost"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ruth A. Weiss",
+   "aliases": [
+    "Ruth Weiss"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Steve Wilhite",
+   "aliases": [
+    "Stephen Wilhite",
+    "Wilhite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Steven Anson Coons",
+   "aliases": [
+    "Steven Coons",
+    "Coons"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Steven K. Feiner",
+   "aliases": [
+    "Steven Feiner",
+    "Steve Feiner",
+    "Feiner"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thomas A. DeFanti",
+   "aliases": [
+    "Tom DeFanti",
+    "Thomas DeFanti",
+    "DeFanti"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thomas Sederberg",
+   "aliases": [
+    "Tom Sederberg",
+    "Sederberg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tom Porter",
+   "aliases": [
+    "Thomas Porter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tomoyuki Nishita",
+   "aliases": [
+    "Nishita"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tom Hudson",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Andrew Witkin",
+   "aliases": [
+    "Andy Witkin",
+    "Witkin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scott Draves",
+   "aliases": [
+    "Draves"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Edwin Catmull",
+   "aliases": [
+    "Ed Catmull",
+    "Catmull"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ivan Sutherland",
+   "aliases": [
+    "Sutherland"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [
+    "Warnock"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Charles Geschke",
+   "aliases": [
+    "Chuck Geschke",
+    "Geschke"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Andries van Dam",
+   "aliases": [
+    "Andy van Dam",
+    "van Dam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "James D. Foley",
+   "aliases": [
+    "Jim Foley",
+    "Foley"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [
+    "Hanrahan"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Loren Carpenter",
+   "aliases": [
+    "Carpenter"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Robert L. Cook",
+   "aliases": [
+    "Rob Cook",
+    "Robert Cook"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Henry Fuchs",
+   "aliases": [
+    "Fuchs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kurt Akeley",
+   "aliases": [
+    "Akeley"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Donald P. Greenberg",
+   "aliases": [
+    "Don Greenberg",
+    "Greenberg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marc Levoy",
+   "aliases": [
+    "Levoy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Michael F. Cohen",
+   "aliases": [
+    "Michael Cohen"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Michael Kass",
+   "aliases": [
+    "Kass"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Demetri Terzopoulos",
+   "aliases": [
+    "Terzopoulos"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jessica Hodgins",
+   "aliases": [
+    "Hodgins"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Holly Rushmeier",
+   "aliases": [
+    "Rushmeier"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hanspeter Pfister",
+   "aliases": [
+    "Pfister"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Markus Gross",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arie E. Kaufman",
+   "aliases": [
+    "Arie Kaufman",
+    "Kaufman"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ming C. Lin",
+   "aliases": [
+    "Ming Lin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dinesh Manocha",
+   "aliases": [
+    "Manocha"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wolfgang Heidrich",
+   "aliases": [
+    "Heidrich"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kavita Bala",
+   "aliases": [
+    "Bala"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marc Alexa",
+   "aliases": [
+    "Alexa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Olga Sorkine-Hornung",
+   "aliases": [
+    "Olga Sorkine",
+    "Sorkine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Peter Schröder",
+   "aliases": [
+    "Peter Schroder",
+    "Schröder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thomas A. DeFanti",
+   "aliases": [
+    "Tom DeFanti",
+    "DeFanti"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alla Sheffer",
+   "aliases": [
+    "Sheffer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ed Catmull",
+   "aliases": [
+    "Edwin Catmull"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ivan Sutherland",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jim Blinn",
+   "aliases": [
+    "James Blinn"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jim Clark",
+   "aliases": [
+    "James H. Clark"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Turner Whitted",
+   "aliases": [
+    "J. Turner Whitted"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Douglas Engelbart",
+   "aliases": [
+    "Doug Engelbart"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Alvy Ray Smith",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Andries van Dam",
+   "aliases": [
+    "Andy van Dam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "James D. Foley",
+   "aliases": [
+    "Jim Foley"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Larry Roberts",
+   "aliases": [
+    "Larry Roberts (computer scientist)",
+    "Lawrence Roberts"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Henry Fuchs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kurt Akeley",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rob Cook",
+   "aliases": [
+    "Robert L. Cook",
+    "Robert Cook"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Donald P. Greenberg",
+   "aliases": [
+    "Don Greenberg",
+    "Donald Greenberg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Danny Cohen",
+   "aliases": [
+    "Danny Cohen (computer scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bob Sproull",
+   "aliases": [
+    "Robert Sproull"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "David Kirk",
+   "aliases": [
+    "David Kirk (scientist)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Carl de Boor",
+   "aliases": [
+    "Carl R. de Boor"
+   ],
+   "judge": "race"
+  }
+ ]
+}

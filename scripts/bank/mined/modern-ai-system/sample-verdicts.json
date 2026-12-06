@@ -1,0 +1,102 @@
+{
+ "AlphaChip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Google DeepMind chip-design RL system (2020+), has Wikipedia article; obscure."
+ },
+ "YandexGPT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named LLM family in list of LLMs; specialist-level."
+ },
+ "Wombo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wombo/Dream by Wombo AI art app, article in Generative AI category; obscure."
+ },
+ "FaceNet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2015 face recognition deep learning model with article; specialist."
+ },
+ "SqueezeNet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2016 compact CNN with article; deep-ish obscure."
+ },
+ "OpenAssistant": {
+  "member": true,
+  "tier_ok": true,
+  "why": "LAION open-source chat assistant, listed in LLM list; specialist."
+ },
+ "U-Net": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2015 published deep learning model with article, like AlexNet/ResNet; specialist."
+ },
+ "Microsoft Copilot": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Spec lists Copilot as npe; Null pointer exception tier is the npe tier name, but alias Copilot is a common answer, fits npe. Marked ok per spec example."
+ },
+ "Chinchilla": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DeepMind LLM (2022) with article; specialist."
+ },
+ "GPT-5.5": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Has article, but a minor version far less known than GPT-4/5; heisenbug/leak more plausible than race."
+ },
+ "Google Now": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2012 virtual assistant with article; fits spec; specialist-ish."
+ },
+ "BloombergGPT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "2023 finance LLM in LLM list; deep tier fits."
+ },
+ "Evi": {
+  "member": false,
+  "why": "Source is a disambiguation page only; no confirmed article for the assistant, unsure it qualifies.",
+  "tier_ok": true
+ },
+ "Flux": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Flux text-to-image model has article, but npe is too easy; leak or race fits better. Aliases FLUX.1 are variants."
+ },
+ "Jais": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Arabic LLM with article; specialist."
+ },
+ "DBRX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Databricks LLM 2024 with article; specialist."
+ },
+ "Pixtral": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mistral multimodal model in LLM list; obscure."
+ },
+ "BLOOM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "BigScience LLM 2022 with article; specialist."
+ },
+ "AlphaStar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DeepMind StarCraft II system with article; spec game-playing; obscure."
+ },
+ "GPT-3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Explicit In example with article; well known, npe fits."
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "game-of-life-pattern": [
+  {
+   "name": "block",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Block (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "beehive",
+   "aliases": [
+    "bee-hive"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Bee- hive (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "loaf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Loaf (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "boat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Boat (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "tub",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tub (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "blinker",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Blinker (period 2) (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "toad",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Toad (period 2) (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "beacon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Beacon (period 2) (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "pulsar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pulsar (period 3) (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "pentadecathlon",
+   "aliases": [
+    "penta-decathlon"
+   ],
+   "judge": "leak",
+   "evidence": "Penta- decathlon (period 15) (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "glider",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Glider (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "lightweight spaceship",
+   "aliases": [
+    "LWSS",
+    "light-weight spaceship"
+   ],
+   "judge": "npe",
+   "evidence": "Light- weight spaceship (LWSS) (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "middleweight spaceship",
+   "aliases": [
+    "MWSS",
+    "middle-weight spaceship"
+   ],
+   "judge": "leak",
+   "evidence": "Middle- weight spaceship (MWSS) (Wikipedia page: Conway's Game of Life (list entries))"
+  },
+  {
+   "name": "heavyweight spaceship",
+   "aliases": [
+    "HWSS",
+    "heavy-weight spaceship"
+   ],
+   "judge": "leak",
+   "evidence": "Heavy- weight spaceship (HWSS) (Wikipedia page: Conway's Game of Life (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "pentadecathlon",
+  "middleweight spaceship",
+  "pulsar"
+ ],
+ "bitflip_candidates": [
+  "tub",
+  "heavyweight spaceship",
+  "beacon"
+ ]
+}

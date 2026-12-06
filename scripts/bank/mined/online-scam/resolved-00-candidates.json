@@ -1,0 +1,62 @@
+{
+ "online-scam": [
+  {
+   "name": "cheque fraud",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Fake cheque scams run online"
+  },
+  {
+   "name": "Secret Sister",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Social media gift-exchange scam"
+  },
+  {
+   "name": "microcap stock fraud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Spam-promoted stock fraud, borderline"
+  },
+  {
+   "name": "reloading scam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Phone prepaid-card payment con"
+  },
+  {
+   "name": "carding",
+   "aliases": [
+    "carding fraud"
+   ],
+   "judge": "race",
+   "why": "Stolen card fraud, online"
+  },
+  {
+   "name": "psychic scam",
+   "aliases": [
+    "fortune-telling fraud"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Often in person, some online"
+  },
+  {
+   "name": "Bank login scam",
+   "aliases": [
+    "bank impersonation scam"
+   ],
+   "judge": "leak",
+   "why": "Bank impersonation, listed sub-kind"
+  },
+  {
+   "name": "Fake casting agent scam",
+   "aliases": [
+    "casting call scam"
+   ],
+   "judge": "heisenbug",
+   "why": "Fake job offer variant"
+  }
+ ]
+}

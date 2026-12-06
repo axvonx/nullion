@@ -1,0 +1,815 @@
+{
+ "wireless-technology": [
+  {
+   "name": "Bluetooth",
+   "aliases": [
+    "Bluetooth Classic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bluetooth Low Energy",
+   "aliases": [
+    "BLE",
+    "Bluetooth LE",
+    "Bluetooth Smart"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wi-Fi",
+   "aliases": [
+    "802.11",
+    "IEEE 802.11",
+    "Wireless LAN",
+    "WLAN",
+    "Wi-Fi 7"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "WiGig",
+   "aliases": [
+    "IEEE 802.11ad",
+    "Wireless Gigabit Alliance",
+    "IEEE 802.11ay",
+    "802.11ad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DECT",
+   "aliases": [
+    "DECT-2020",
+    "IP-DECT",
+    "CorDECT",
+    "DECT Ultra Low Energy",
+    "DECT ULE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LoRa",
+   "aliases": [
+    "Long Range radio",
+    "Long Range"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LoRaWAN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sigfox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Li-Fi",
+   "aliases": [
+    "IEEE 802.11bb",
+    "Li-Fi Consortium"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Qi",
+   "aliases": [
+    "Qi (standard)",
+    "Inductive charging",
+    "Qi wireless charging"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Rezence",
+   "aliases": [
+    "A4WP",
+    "Rezence (wireless charging standard)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zigbee",
+   "aliases": [
+    "802.15.4",
+    "IEEE 802.15.4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Z-Wave",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Thread",
+   "aliases": [
+    "Thread (network protocol)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Weightless",
+   "aliases": [
+    "Weightless (wireless communications)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WirelessHART",
+   "aliases": [
+    "WiHART"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NFC",
+   "aliases": [
+    "Near-field communication"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RFID",
+   "aliases": [
+    "Radio-frequency identification"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Free-space optical communication",
+   "aliases": [
+    "Free-space optics",
+    "FSO",
+    "Optical wireless communications",
+    "Optical wireless"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WaveLAN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HiperMAN",
+   "aliases": [
+    "HiperLAN",
+    "HiperLAN2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WiSA",
+   "aliases": [
+    "Wireless Speaker and Audio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Power Matters Alliance",
+   "aliases": [
+    "PMA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SAE J2954",
+   "aliases": [
+    "J2954"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NearLink",
+   "aliases": [
+    "SparkLink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mioty",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NB-Fi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IQRF",
+   "aliases": [
+    "IQRF mesh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dedicated short-range communications",
+   "aliases": [
+    "DSRC",
+    "IEEE 802.11p",
+    "CALM M5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gi-Fi",
+   "aliases": [
+    "GigaFi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ultra-wideband",
+   "aliases": [
+    "UWB",
+    "C-UWB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Near-field magnetic induction communication",
+   "aliases": [
+    "NFMI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Local multipoint distribution service",
+   "aliases": [
+    "LMDS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IrDA",
+   "aliases": [
+    "Infrared Data Association",
+    "IrMC"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "WiMAX",
+   "aliases": [
+    "IEEE 802.16",
+    "802.16",
+    "WiBro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ANT+",
+   "aliases": [
+    "ANT",
+    "ANT (network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wireless USB",
+   "aliases": [
+    "WUSB",
+    "Certified Wireless USB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "EnOcean",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "6LoWPAN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ISA100.11a",
+   "aliases": [
+    "ISA100 Wireless"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DASH7",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MiWi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ONE-NET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Insteon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WirelessHD",
+   "aliases": [
+    "WiHD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HomeRF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CT2",
+   "aliases": [
+    "Cordless Telephone 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ALOHAnet",
+   "aliases": [
+    "ALOHA"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "AX.25",
+   "aliases": [
+    "AX25"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ambient backscatter",
+   "aliases": [
+    "Backscatter communication"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TSMP",
+   "aliases": [
+    "Time Synchronized Mesh Protocol"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "MIFARE",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "CT1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ReFLEX",
+   "aliases": [
+    "Reflex paging"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "WREL",
+   "aliases": [
+    "Wireless Resonant Energy Link",
+    "WREL (technology)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "RC-5",
+   "aliases": [
+    "Philips RC-5"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Microwave transmission",
+   "aliases": [
+    "Microwave link",
+    "Microwave point-to-point link"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Meteor burst communications",
+   "aliases": [
+    "Meteor scatter communication"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Tropospheric scatter",
+   "aliases": [
+    "Troposcatter"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Wi-Fi Direct",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FeliCa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wi-SUN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AirFuel",
+   "aliases": [
+    "AirFuel Resonant"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wireless Home Digital Interface",
+   "aliases": [
+    "WHDI"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "D-STAR",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Digital mobile radio",
+   "aliases": [
+    "DMR"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "TETRA",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "NXDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "M17",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PACTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "FT8",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Radioteletype",
+   "aliases": [
+    "RTTY"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "IEEE 802.22",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEEE 802.20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "OCARI",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Bluetooth",
+    "b": "Bluetooth Low Energy",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "WiGig",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "Li-Fi",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "Zigbee",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "WirelessHART",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "Dedicated short-range communications",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "Gi-Fi",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "WiMAX",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "WirelessHD",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "Wi-Fi Direct",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "IEEE 802.22",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "IEEE 802.20",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WiGig",
+    "b": "Li-Fi",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WiGig",
+    "b": "Zigbee",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WiGig",
+    "b": "Dedicated short-range communications",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WiGig",
+    "b": "WiMAX",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WiGig",
+    "b": "IEEE 802.22",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WiGig",
+    "b": "IEEE 802.20",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DECT",
+    "b": "CT2",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LoRa",
+    "b": "LoRaWAN",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Li-Fi",
+    "b": "Zigbee",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Li-Fi",
+    "b": "Dedicated short-range communications",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Li-Fi",
+    "b": "Gi-Fi",
+    "score": 1.21,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Li-Fi",
+    "b": "WiMAX",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Li-Fi",
+    "b": "IEEE 802.22",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Li-Fi",
+    "b": "IEEE 802.20",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zigbee",
+    "b": "Dedicated short-range communications",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zigbee",
+    "b": "WiMAX",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Weightless",
+    "b": "Free-space optical communication",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WirelessHART",
+    "b": "WirelessHD",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NFC",
+    "b": "Near-field magnetic induction communication",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dedicated short-range communications",
+    "b": "WiMAX",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dedicated short-range communications",
+    "b": "IEEE 802.22",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dedicated short-range communications",
+    "b": "IEEE 802.20",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WiMAX",
+    "b": "IEEE 802.22",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WiMAX",
+    "b": "IEEE 802.20",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wireless USB",
+    "b": "WirelessHD",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "WirelessHD",
+    "b": "Wireless Home Digital Interface",
+    "score": 1.33,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ambient backscatter",
+    "b": "Meteor burst communications",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "wireless-technology": [
+   "wireless",
+   "radio",
+   "RFID",
+   "infrared",
+   "standard"
+  ]
+ }
+}

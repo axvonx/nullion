@@ -1,0 +1,447 @@
+{
+ "wearable": [
+  {
+   "name": "Apple Watch",
+   "aliases": [
+    "Apple Watch SE",
+    "Apple Watch Ultra"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Garmin",
+   "aliases": [
+    "Garmin Instinct",
+    "vivomovehr",
+    "Garmin Forerunner",
+    "Garmin Fenix"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pebble",
+   "aliases": [
+    "Pebble (watch)",
+    "Pebble Time"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Samsung Galaxy Watch",
+   "aliases": [
+    "Galaxy Watch",
+    "Samsung Galaxy Watch Active",
+    "Samsung Galaxy Watch series",
+    "Galaxy Watch Active"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pixel Watch",
+   "aliases": [
+    "Google Pixel Watch"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Xiaomi Mi Band",
+   "aliases": [
+    "Mi Band",
+    "Xiaomi Smart Band",
+    "Mi Smart Band"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazfit",
+   "aliases": [
+    "amazfitbip",
+    "Huami"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Withings",
+   "aliases": [
+    "withingssteelhr",
+    "Nokia Steel HR"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Polar",
+   "aliases": [
+    "Polar Electro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Huawei Watch",
+   "aliases": [
+    "Huawei Band"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Oura",
+   "aliases": [
+    "Oura Health"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Suunto",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Band",
+   "aliases": [
+    "Microsoft Band 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Samsung Gear",
+   "aliases": [
+    "Samsung Gear Fit",
+    "Samsung Gear S",
+    "Samsung Gear 2",
+    "Samsung Galaxy Gear",
+    "Samsung Gear Live",
+    "Samsung Gear Sport",
+    "Galaxy Gear"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Samsung Galaxy Ring",
+   "aliases": [
+    "Galaxy Ring"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Samsung Galaxy Fit",
+   "aliases": [
+    "Samsung Galaxy Fit series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Moto 360",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Motoactv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Coros",
+   "aliases": [
+    "COROS Wearables Inc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asus ZenWatch",
+   "aliases": [
+    "ZenWatch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LG G Watch",
+   "aliases": [
+    "LG G Watch R",
+    "LG Watch Sport",
+    "LG Watch Style",
+    "LG Watch Urbane"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sony SmartWatch",
+   "aliases": [
+    "sonyswr12"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Misfit",
+   "aliases": [
+    "Misfit (company)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nike+ FuelBand",
+   "aliases": [
+    "FuelBand"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qualcomm Toq",
+   "aliases": [
+    "Toq"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fossil Gen",
+   "aliases": [
+    "qhybrid",
+    "Fossil Q"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lenovo Watch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Casio Databank",
+   "aliases": [
+    "Databank"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timex Datalink",
+   "aliases": [
+    "Datalink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PineTime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bangle.js",
+   "aliases": [
+    "banglejs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MetaWatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kreyos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Martian Watches",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Olio Model One",
+   "aliases": [
+    "Olio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Omate TrueSmart",
+   "aliases": [
+    "Omate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WIMM One",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "I'm Watch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IBM WatchPad",
+   "aliases": [
+    "WatchPad"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Fossil Wrist PDA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neptune Pine",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZYPAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ruputer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BodyMedia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Simband",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WakeMate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CMF Watch",
+   "aliases": [
+    "cmfwatchpro"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fitbit",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jawbone UP",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TicWatch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ultrahuman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wahoo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Open Smartwatch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Seiko Data 2000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Smart Personal Objects Technology",
+   "aliases": [
+    "SPOT"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Colmi",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Apple Watch",
+    "b": "Pebble",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pebble",
+    "b": "Pixel Watch",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samsung Galaxy Watch",
+    "b": "Samsung Galaxy Ring",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samsung Galaxy Watch",
+    "b": "Samsung Galaxy Fit",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samsung Gear",
+    "b": "Samsung Galaxy Fit",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samsung Galaxy Ring",
+    "b": "Samsung Galaxy Fit",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sony SmartWatch",
+    "b": "Open Smartwatch",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Casio Databank",
+    "b": "Timex Datalink",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "I'm Watch",
+    "b": "CMF Watch",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "wearable": [
+   "smartwatch",
+   "fitness tracker",
+   "wearable",
+   "smart ring",
+   "wristwatch"
+  ]
+ }
+}

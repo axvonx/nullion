@@ -1,0 +1,131 @@
+{
+ "listings": [
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/lang",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/util",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/io",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/nio/file",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/nio/channels",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/util/concurrent",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/util/stream",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/util/function",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/time",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/text",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/net",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/security",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/lang/reflect",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.desktop/share/classes/java/awt",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.desktop/share/classes/javax/swing",
+   "type": "file",
+   "exclude": "(Exception|Error)$|^package-info$|^module-info$"
+  }
+ ],
+ "covers": {
+  "java.lang basics": [
+   "openjdk/jdk/src/java.base/share/classes/java/lang"
+  ],
+  "collections and utilities": [
+   "openjdk/jdk/src/java.base/share/classes/java/util"
+  ],
+  "I/O and NIO": [
+   "openjdk/jdk/src/java.base/share/classes/java/io",
+   "openjdk/jdk/src/java.base/share/classes/java/nio/file",
+   "openjdk/jdk/src/java.base/share/classes/java/nio/channels"
+  ],
+  "concurrency": [
+   "openjdk/jdk/src/java.base/share/classes/java/util/concurrent"
+  ],
+  "streams and functional interfaces": [
+   "openjdk/jdk/src/java.base/share/classes/java/util/stream",
+   "openjdk/jdk/src/java.base/share/classes/java/util/function"
+  ],
+  "time, text and math": [
+   "openjdk/jdk/src/java.base/share/classes/java/time",
+   "openjdk/jdk/src/java.base/share/classes/java/text"
+  ],
+  "networking, security and reflection": [
+   "openjdk/jdk/src/java.base/share/classes/java/net",
+   "openjdk/jdk/src/java.base/share/classes/java/security",
+   "openjdk/jdk/src/java.base/share/classes/java/lang/reflect"
+  ],
+  "GUI, desktop and other javax types": [
+   "openjdk/jdk/src/java.desktop/share/classes/java/awt",
+   "openjdk/jdk/src/java.desktop/share/classes/javax/swing"
+  ],
+  "enums, records and annotations": [
+   "openjdk/jdk/src/java.base/share/classes/java/lang",
+   "openjdk/jdk/src/java.base/share/classes/java/util/concurrent"
+  ]
+ }
+}

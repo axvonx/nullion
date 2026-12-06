@@ -1,0 +1,1063 @@
+[
+ {
+  "name": "Remote Procedure Call (RPC)",
+  "aliases": [
+   "RPC",
+   "RpcSs",
+   "Remote Procedure Call"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "common"
+ },
+ {
+  "name": "Task Scheduler",
+  "aliases": [
+   "Schedule",
+   "Scheduler",
+   "Task Scheduler service"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Management Instrumentation",
+  "aliases": [
+   "WMI",
+   "Winmgmt"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "common"
+ },
+ {
+  "name": "Event Log",
+  "aliases": [
+   "Windows Event Log",
+   "eventlog"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "common"
+ },
+ {
+  "name": "Plug and Play",
+  "aliases": [
+   "PnP",
+   "PlugPlay"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "common"
+ },
+ {
+  "name": "DCOM Server Process Launcher",
+  "aliases": [
+   "DcomLaunch",
+   "DCOM Launcher"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "mid"
+ },
+ {
+  "name": "RPC Endpoint Mapper",
+  "aliases": [
+   "RpcEptMapper",
+   "Endpoint Mapper"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Installer",
+  "aliases": [
+   "msiserver",
+   "MSI Service"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "mid"
+ },
+ {
+  "name": "Group Policy Client",
+  "aliases": [
+   "gpsvc",
+   "GP Client"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "mid"
+ },
+ {
+  "name": "User Profile Service",
+  "aliases": [
+   "ProfSvc",
+   "Profile Service"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "mid"
+ },
+ {
+  "name": "Power",
+  "aliases": [
+   "Power service",
+   "Power Service"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "mid"
+ },
+ {
+  "name": "System Events Broker",
+  "aliases": [
+   "SystemEventsBroker"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "deep"
+ },
+ {
+  "name": "Background Tasks Infrastructure Service",
+  "aliases": [
+   "BrokerInfrastructure",
+   "BITS Infrastructure"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Management Service",
+  "aliases": [
+   "WManSvc"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "deep"
+ },
+ {
+  "name": "Application Information",
+  "aliases": [
+   "Appinfo",
+   "AppInfo service"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "mid"
+ },
+ {
+  "name": "COM+ Event System",
+  "aliases": [
+   "EventSystem",
+   "COM Plus Event System"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "deep"
+ },
+ {
+  "name": "Distributed Transaction Coordinator",
+  "aliases": [
+   "MSDTC",
+   "DTC"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Event Collector",
+  "aliases": [
+   "Wecsvc",
+   "Event Collector"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "deep"
+ },
+ {
+  "name": "Service Control Manager",
+  "aliases": [
+   "SCM"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "deep"
+ },
+ {
+  "name": "Shell Hardware Detection",
+  "aliases": [
+   "ShellHWDetection"
+  ],
+  "sub_kind": "core system and RPC",
+  "depth": "deep"
+ },
+ {
+  "name": "DHCP Client",
+  "aliases": [
+   "Dhcp",
+   "DHCP"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "DNS Client",
+  "aliases": [
+   "Dnscache",
+   "DNS Cache"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Firewall",
+  "aliases": [
+   "Windows Defender Firewall",
+   "mpssvc",
+   "Firewall"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "Remote Registry",
+  "aliases": [
+   "RemoteRegistry"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "Workstation",
+  "aliases": [
+   "LanmanWorkstation"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Server",
+  "aliases": [
+   "LanmanServer"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Network Location Awareness",
+  "aliases": [
+   "NlaSvc",
+   "NLA"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "World Wide Web Publishing Service",
+  "aliases": [
+   "W3SVC",
+   "IIS"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "Remote Desktop Services",
+  "aliases": [
+   "TermService",
+   "Terminal Services",
+   "RDP service"
+  ],
+  "sub_kind": "networking",
+  "depth": "common"
+ },
+ {
+  "name": "Messenger",
+  "aliases": [
+   "Windows Messenger service"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Routing and Remote Access",
+  "aliases": [
+   "RemoteAccess",
+   "RRAS"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Netlogon",
+  "aliases": [
+   "Net Logon"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Network Connections",
+  "aliases": [
+   "Netman"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "TCP/IP NetBIOS Helper",
+  "aliases": [
+   "lmhosts",
+   "NetBIOS Helper"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Internet Connection Sharing",
+  "aliases": [
+   "SharedAccess",
+   "ICS"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "WLAN AutoConfig",
+  "aliases": [
+   "Wlansvc",
+   "WLAN Service"
+  ],
+  "sub_kind": "networking",
+  "depth": "mid"
+ },
+ {
+  "name": "Network List Service",
+  "aliases": [
+   "netprofm"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "DHCP Server",
+  "aliases": [
+   "DHCPServer"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "DNS Server",
+  "aliases": [
+   "DNS"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "SSDP Discovery",
+  "aliases": [
+   "SSDPSRV",
+   "SSDP"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Function Discovery Resource Publication",
+  "aliases": [
+   "FDResPub"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "IP Helper",
+  "aliases": [
+   "iphlpsvc"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Computer Browser",
+  "aliases": [
+   "Browser"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "NetDDE",
+  "aliases": [
+   "Network DDE",
+   "Network Dynamic Data Exchange"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Alerter",
+  "aliases": [
+   "Alerter service"
+  ],
+  "sub_kind": "networking",
+  "depth": "deep"
+ },
+ {
+  "name": "Cryptographic Services",
+  "aliases": [
+   "CryptSvc",
+   "Crypto Services"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "common"
+ },
+ {
+  "name": "Security Accounts Manager",
+  "aliases": [
+   "SamSs",
+   "SAM"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Defender",
+  "aliases": [
+   "Microsoft Defender Antivirus Service",
+   "WinDefend",
+   "Defender"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "common"
+ },
+ {
+  "name": "Credential Manager",
+  "aliases": [
+   "VaultSvc"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "mid"
+ },
+ {
+  "name": "Security Center",
+  "aliases": [
+   "wscsvc",
+   "Windows Security Center"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Security Service",
+  "aliases": [
+   "SecurityHealthService",
+   "Security Health Service"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "mid"
+ },
+ {
+  "name": "Kerberos Key Distribution Center",
+  "aliases": [
+   "KDC"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "Active Directory Domain Services",
+  "aliases": [
+   "NTDS",
+   "AD DS"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "BitLocker Drive Encryption Service",
+  "aliases": [
+   "BDESVC",
+   "BitLocker"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "mid"
+ },
+ {
+  "name": "Smart Card",
+  "aliases": [
+   "SCardSvr"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Biometric Service",
+  "aliases": [
+   "WbioSrvc"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "Secondary Logon",
+  "aliases": [
+   "seclogon"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "mid"
+ },
+ {
+  "name": "Encrypting File System",
+  "aliases": [
+   "EFS"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Defender Antivirus Network Inspection Service",
+  "aliases": [
+   "WdNisSvc"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Defender Advanced Threat Protection Service",
+  "aliases": [
+   "Sense"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "Credential Guard",
+  "aliases": [
+   "LsaIso"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "Certificate Propagation",
+  "aliases": [
+   "CertPropSvc"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "Netlogon Secure Channel",
+  "aliases": [
+   "Secure Channel"
+  ],
+  "sub_kind": "security and identity",
+  "depth": "deep"
+ },
+ {
+  "name": "Print Spooler",
+  "aliases": [
+   "Spooler",
+   "Printer Spooler"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Update",
+  "aliases": [
+   "wuauserv",
+   "Automatic Updates"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "common"
+ },
+ {
+  "name": "BITS",
+  "aliases": [
+   "Background Intelligent Transfer Service"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Time",
+  "aliases": [
+   "W32Time",
+   "Windows Time Service"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "common"
+ },
+ {
+  "name": "SysMain",
+  "aliases": [
+   "Superfetch"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Modules Installer",
+  "aliases": [
+   "TrustedInstaller",
+   "Windows Module Installer"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "mid"
+ },
+ {
+  "name": "Update Orchestrator Service",
+  "aliases": [
+   "UsoSvc",
+   "USO"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "mid"
+ },
+ {
+  "name": "Delivery Optimization",
+  "aliases": [
+   "DoSvc"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Error Reporting Service",
+  "aliases": [
+   "WerSvc",
+   "WER"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "mid"
+ },
+ {
+  "name": "Volume Shadow Copy",
+  "aliases": [
+   "VSS"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "mid"
+ },
+ {
+  "name": "Disk Defragmenter",
+  "aliases": [
+   "Defrag"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Backup",
+  "aliases": [
+   "SDRSVC"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Diagnostic Policy Service",
+  "aliases": [
+   "DPS"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Medic Service",
+  "aliases": [
+   "WaaSMedicSvc",
+   "WaaSMedic"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Software Protection",
+  "aliases": [
+   "sppsvc"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Optimize drives",
+  "aliases": [
+   "defragsvc"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Performance Logs and Alerts",
+  "aliases": [
+   "pla"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Software Shadow Copy Provider",
+  "aliases": [
+   "swprv"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Virtual Disk",
+  "aliases": [
+   "vds"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Storage Service",
+  "aliases": [
+   "StorSvc"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Insider Service",
+  "aliases": [
+   "wisvc"
+  ],
+  "sub_kind": "update, time and maintenance",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Search",
+  "aliases": [
+   "WSearch",
+   "Windows Search service"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "common"
+ },
+ {
+  "name": "Xbox Live Auth Manager",
+  "aliases": [
+   "XblAuthManager",
+   "Xbox Live Authentication"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Bluetooth Support Service",
+  "aliases": [
+   "bthserv",
+   "Bluetooth service"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Audio",
+  "aliases": [
+   "Audiosrv",
+   "Audio service"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "common"
+ },
+ {
+  "name": "Clipboard User Service",
+  "aliases": [
+   "cbdhsvc",
+   "Clipboard service"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Xbox Live Game Save",
+  "aliases": [
+   "XblGameSave"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Xbox Accessory Management Service",
+  "aliases": [
+   "XboxGipSvc"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Audio Endpoint Builder",
+  "aliases": [
+   "AudioEndpointBuilder"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Themes",
+  "aliases": [
+   "Windows Themes"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Print Workflow",
+  "aliases": [
+   "PrintWorkflowUserSvc"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Touch Keyboard and Handwriting Panel Service",
+  "aliases": [
+   "TabletInputService",
+   "TextInputManagementService"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Push Notifications System Service",
+  "aliases": [
+   "WpnService",
+   "WNS"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Geolocation Service",
+  "aliases": [
+   "lfsvc"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Connected Devices Platform Service",
+  "aliases": [
+   "CDPSvc"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Image Acquisition",
+  "aliases": [
+   "stisvc",
+   "WIA"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Remote Desktop Configuration",
+  "aliases": [
+   "SessionEnv"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Fax",
+  "aliases": [
+   "Fax service"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Indexing Service",
+  "aliases": [
+   "CiSvc",
+   "Index Server"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Telephony",
+  "aliases": [
+   "TapiSrv",
+   "TAPI"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Superfetch",
+  "aliases": [
+   "Prefetch service"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "mid"
+ },
+ {
+  "name": "Downloaded Maps Manager",
+  "aliases": [
+   "MapsBroker"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Mobile Hotspot Service",
+  "aliases": [
+   "icssvc"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Human Interface Device Service",
+  "aliases": [
+   "hidserv",
+   "HID service"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Program Compatibility Assistant Service",
+  "aliases": [
+   "PcaSvc",
+   "PCA"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Camera Frame Server",
+  "aliases": [
+   "FrameServer"
+  ],
+  "sub_kind": "default-install client services",
+  "depth": "deep"
+ },
+ {
+  "name": "Automatic Updates",
+  "aliases": [
+   "wuauserv legacy"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "mid"
+ },
+ {
+  "name": "Remote Access Auto Connection Manager",
+  "aliases": [
+   "RasAuto"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "ClipBook",
+  "aliases": [
+   "ClipSrv"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Fast User Switching Compatibility",
+  "aliases": [
+   "FastUserSwitchingCompatibility"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Help and Support",
+  "aliases": [
+   "helpsvc"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "NT LM Security Support Provider",
+  "aliases": [
+   "NtLmSsp",
+   "NTLM SSP"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Uninterruptible Power Supply",
+  "aliases": [
+   "UPS"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Media Center Service",
+  "aliases": [
+   "ehSched",
+   "ehRecvr"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Terminal Services",
+  "aliases": [
+   "TermService legacy"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "mid"
+ },
+ {
+  "name": "Removable Storage",
+  "aliases": [
+   "NtmsSvc"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Distributed Link Tracking Client",
+  "aliases": [
+   "TrkWks"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Management Instrumentation Driver Extensions",
+  "aliases": [
+   "Wmi"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "IPsec Policy Agent",
+  "aliases": [
+   "PolicyAgent"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Smart Card Helper",
+  "aliases": [
+   "SCardDrv"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Defender Firewall/ICS",
+  "aliases": [
+   "SharedAccess legacy"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ },
+ {
+  "name": "Application Layer Gateway Service",
+  "aliases": [
+   "ALG"
+  ],
+  "sub_kind": "removed or legacy services",
+  "depth": "deep"
+ }
+]

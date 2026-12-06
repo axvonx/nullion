@@ -1,0 +1,496 @@
+[
+ {
+  "name": "Sensi",
+  "a": null,
+  "b": {
+   "name": "Sensi",
+   "aliases": [
+    "Emerson Sensi"
+   ],
+   "judge": "race",
+   "evidence": "iprak/sensi (Repology nix_unstable category home-assistant-custom-components (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Rachio",
+  "a": null,
+  "b": {
+   "name": "Rachio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.rachio (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenSprinkler",
+  "a": null,
+  "b": {
+   "name": "OpenSprinkler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.opensprinkler (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gardena Smart System",
+  "a": null,
+  "b": {
+   "name": "Gardena Smart System",
+   "aliases": [
+    "Gardena"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.gardena (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Orbit B-hyve",
+  "a": null,
+  "b": {
+   "name": "Orbit B-hyve",
+   "aliases": [
+    "B-hyve",
+    "orbitbhyve"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.orbitbhyve (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hydrawise",
+  "a": null,
+  "b": {
+   "name": "Hydrawise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.hydrawise (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Yandex Alice",
+  "a": null,
+  "b": {
+   "name": "Yandex Alice",
+   "aliases": [
+    "Yandex Station",
+    "Yandex Smart Home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AlexxIT/yandex_station (Repology nix_unstable category home-assistant-custom-components (package names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "LG ThinQ",
+  "a": null,
+  "b": {
+   "name": "LG ThinQ",
+   "aliases": [
+    "lgthinq",
+    "SmartThinQ"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.lgthinq (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Home Connect",
+  "a": null,
+  "b": {
+   "name": "Home Connect",
+   "aliases": [
+    "homeconnect"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.homeconnect (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hunter Douglas PowerView",
+  "a": null,
+  "b": {
+   "name": "Hunter Douglas PowerView",
+   "aliases": [
+    "hdpowerview",
+    "PowerView"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.bluetooth.hdpowerview (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Tellstick",
+  "a": null,
+  "b": {
+   "name": "Tellstick",
+   "aliases": [
+    "Telldus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.tellstick (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "pilight",
+  "a": null,
+  "b": {
+   "name": "pilight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.pilight (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Verisure",
+  "a": null,
+  "b": {
+   "name": "Verisure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.verisure (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "DoorBird",
+  "a": null,
+  "b": {
+   "name": "DoorBird",
+   "aliases": [
+    "dahuadoor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.dahuadoor (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Bond Home",
+  "a": null,
+  "b": {
+   "name": "Bond Home",
+   "aliases": [
+    "Bond Bridge",
+    "bondhome"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.bondhome (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Broadlink",
+  "a": null,
+  "b": {
+   "name": "Broadlink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "org.openhab.binding.broadlink (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mi-Light",
+  "a": null,
+  "b": {
+   "name": "Mi-Light",
+   "aliases": [
+    "MiLight",
+    "LimitlessLED"
+   ],
+   "judge": "race",
+   "evidence": "org.openhab.binding.milight (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HomeWizard",
+  "a": null,
+  "b": {
+   "name": "HomeWizard",
+   "aliases": [
+    "homewizard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.homewizard (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenWebNet",
+  "a": null,
+  "b": {
+   "name": "OpenWebNet",
+   "aliases": [
+    "BTicino MyHome",
+    "MyHome",
+    "openwebnet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.openwebnet (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Rademacher HomePilot",
+  "a": null,
+  "b": {
+   "name": "Rademacher HomePilot",
+   "aliases": [
+    "Rademacher",
+    "HomePilot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rademacher (Koenkk/zigbee-herdsman-converters/src/devices (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Elro Connects",
+  "a": null,
+  "b": {
+   "name": "Elro Connects",
+   "aliases": [
+    "elroconnects"
+   ],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.elroconnects (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Orvibo",
+  "a": null,
+  "b": {
+   "name": "Orvibo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "org.openhab.binding.orvibo (openhab/openhab-addons/bundles (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HomePod",
+  "a": {
+   "name": "HomePod",
+   "aliases": [
+    "Apple HomePod",
+    "Siri"
+   ],
+   "judge": "npe",
+   "evidence": "HomePod (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WiZ",
+  "a": {
+   "name": "WiZ",
+   "aliases": [
+    "Wiz Connected"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-wiz (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "WLED",
+  "a": {
+   "name": "WLED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-wled (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "DoorBird",
+  "a": {
+   "name": "DoorBird",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-doorbird (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Hunter Douglas PowerView",
+  "a": {
+   "name": "Hunter Douglas PowerView",
+   "aliases": [
+    "PowerView"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-hunterdouglas_powerview (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Velux",
+  "a": {
+   "name": "Velux",
+   "aliases": [
+    "Velux Active"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-velux (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "HomeView",
+  "a": {
+   "name": "HomeView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeView (Wikipedia Category:Smart home hubs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "HomeOS",
+  "a": {
+   "name": "HomeOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeOS (Wikipedia Category:Home automation (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "homee",
+  "a": {
+   "name": "homee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-homee (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Aladdin Connect",
+  "a": {
+   "name": "Aladdin Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-aladdin_connect (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Broadlink",
+  "a": {
+   "name": "Broadlink",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-broadlink (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Konnected",
+  "a": {
+   "name": "Konnected",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-konnected (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Awair",
+  "a": {
+   "name": "Awair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-awair (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Abode",
+  "a": {
+   "name": "Abode",
+   "aliases": [
+    "Abode Systems"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-abode (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Cync",
+  "a": {
+   "name": "Cync",
+   "aliases": [
+    "GE Cync"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-cync (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Deako",
+  "a": {
+   "name": "Deako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "homeassistant-test-deako (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "LG ThinQ",
+  "a": {
+   "name": "LG ThinQ",
+   "aliases": [
+    "ThinQ"
+   ],
+   "judge": "race",
+   "evidence": "homeassistant-test-lg_thinq (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Home Connect",
+  "a": {
+   "name": "Home Connect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "homeassistant-test-home_connect (Repology nix_stable_25_11 category home-assistant-component-tests (package names))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

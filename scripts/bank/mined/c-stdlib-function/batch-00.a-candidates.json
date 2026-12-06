@@ -1,0 +1,1772 @@
+{
+ "c-stdlib-function": [
+  {
+   "name": "clearerr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "clearerr (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fclose",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fclose (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "feof",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "feof (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "ferror",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ferror (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fflush",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fflush (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fgetc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fgetc (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fgetpos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fgetpos (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fgets",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "fgets (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fopen",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fopen (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fprintf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fprintf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fputc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fputc (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fputs",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fputs (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fread",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fread (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "freopen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "freopen (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fscanf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fscanf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fseek",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fseek (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fsetpos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "fsetpos (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "ftell",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ftell (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "fwrite",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "fwrite (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "getc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "getc (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "getchar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "getchar (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "perror",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "perror (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "printf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "printf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "putc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "putc (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "putchar",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "putchar (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "puts",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "puts (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "remove",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "remove (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "rename",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rename (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "rewind",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rewind (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "scanf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "scanf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "setbuf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "setbuf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "setvbuf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "setvbuf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "snprintf",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "snprintf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "sprintf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sprintf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "sscanf",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sscanf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "tmpfile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "tmpfile (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "tmpnam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "tmpnam (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "ungetc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ungetc (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "vfprintf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vfprintf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "vfscanf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vfscanf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "vprintf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vprintf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "vscanf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vscanf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "vsnprintf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vsnprintf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "vsprintf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "vsprintf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "vsscanf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "vsscanf (llvm/llvm-project/libc/src/stdio (file names))"
+  },
+  {
+   "name": "offsetof",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Offsetof (Wikipedia Category:C standard library (article titles))"
+  },
+  {
+   "name": "_Exit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "_Exit (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "abort",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "abort (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "abs",
+   "aliases": [
+    "labs",
+    "llabs"
+   ],
+   "judge": "npe",
+   "evidence": "abs (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "aligned_alloc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "aligned_alloc (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "at_quick_exit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "at_quick_exit (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "atexit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "__cxa_thread_atexit_impl (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "atof",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "atof (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "atoi",
+   "aliases": [
+    "atol",
+    "atoll"
+   ],
+   "judge": "npe",
+   "evidence": "atoi (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "bsearch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bsearch (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "calloc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "calloc (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "div",
+   "aliases": [
+    "ldiv",
+    "lldiv"
+   ],
+   "judge": "leak",
+   "evidence": "div (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "exit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "_Exit (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "free",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "free (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "getenv",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "getenv (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "malloc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "malloc (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "mblen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mblen (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "mbstowcs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mbstowcs (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "mbtowc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mbtowc (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "qsort",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "qsort (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "quick_exit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "at_quick_exit (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "rand",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rand (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "realloc",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "realloc (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "srand",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "srand (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "strfromd",
+   "aliases": [
+    "strfromf",
+    "strfroml"
+   ],
+   "judge": "heisenbug",
+   "evidence": "strfromd (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "strtod",
+   "aliases": [
+    "strtof",
+    "strtold"
+   ],
+   "judge": "leak",
+   "evidence": "strtod (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "strtol",
+   "aliases": [
+    "strtoll"
+   ],
+   "judge": "leak",
+   "evidence": "strtol (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "strtoul",
+   "aliases": [
+    "strtoull"
+   ],
+   "judge": "leak",
+   "evidence": "strtoul (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "system",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "system (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "wcstombs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wcstombs (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "wctomb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "wctomb (llvm/llvm-project/libc/src/stdlib (file names))"
+  },
+  {
+   "name": "memccpy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memccpy (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "memchr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memchr (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "memcmp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memcmp (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "memcpy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memcpy (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "memmove",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memmove (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "memset",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memset (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "memset_explicit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memset_explicit (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strcat",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strcat (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strchr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strchr (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strcmp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strcmp (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strcoll",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "strcoll (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strcpy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "strcpy (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strcspn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strcspn (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strerror",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strerror (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strlen",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "strlen (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strncat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strncat (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strncmp",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strncmp (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strncpy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "strncpy (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strpbrk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strpbrk (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strrchr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "strrchr (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strspn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strspn (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strstr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "strstr (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strtok",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "strtok (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strxfrm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "strxfrm (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "strnlen_s",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "strnlen_s (llvm/llvm-project/libc/src/string (file names))"
+  },
+  {
+   "name": "isalnum",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "isalnum (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "isalpha",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "isalpha (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "isblank",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "isblank (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "iscntrl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iscntrl (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "isdigit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "isdigit (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "isgraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "isgraph (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "islower",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "islower (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "isprint",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "isprint (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "ispunct",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ispunct (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "isspace",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "isspace (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "isupper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "isupper (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "isxdigit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "isxdigit (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "tolower",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tolower (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "toupper",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "toupper (llvm/llvm-project/libc/src/ctype (file names))"
+  },
+  {
+   "name": "asctime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "asctime (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "clock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "clock (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "ctime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ctime (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "difftime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "difftime (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "gmtime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gmtime (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "localtime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "localtime (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "mktime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mktime (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "strftime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "strftime (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "time",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "time (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "timespec_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timespec_get (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "timegm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timegm (llvm/llvm-project/libc/src/time (file names))"
+  },
+  {
+   "name": "call_once",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "call_once (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "cnd_broadcast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cnd_broadcast (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "cnd_destroy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cnd_destroy (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "cnd_init",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cnd_init (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "cnd_signal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cnd_signal (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "cnd_timedwait",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cnd_timedwait (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "cnd_wait",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "cnd_wait (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "mtx_destroy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mtx_destroy (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "mtx_init",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mtx_init (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "mtx_lock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mtx_lock (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "mtx_timedlock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mtx_timedlock (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "mtx_trylock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mtx_trylock (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "mtx_unlock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mtx_unlock (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "thrd_create",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "thrd_create (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "thrd_current",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "thrd_current (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "thrd_detach",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "thrd_detach (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "thrd_equal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "thrd_equal (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "thrd_exit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "thrd_exit (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "thrd_join",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "thrd_join (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "thrd_sleep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "thrd_sleep (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "thrd_yield",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "thrd_yield (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "tss_create",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tss_create (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "tss_delete",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tss_delete (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "tss_get",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tss_get (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "tss_set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tss_set (llvm/llvm-project/libc/src/threads (file names))"
+  },
+  {
+   "name": "acos",
+   "aliases": [
+    "acosf",
+    "acosl"
+   ],
+   "judge": "npe",
+   "evidence": "acos (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "acosh",
+   "aliases": [
+    "acoshf"
+   ],
+   "judge": "leak",
+   "evidence": "acosh (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "acospi",
+   "aliases": [
+    "acospif"
+   ],
+   "judge": "heisenbug",
+   "evidence": "acospif (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "asin",
+   "aliases": [
+    "asinf"
+   ],
+   "judge": "npe",
+   "evidence": "asin (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "asinh",
+   "aliases": [
+    "asinhf"
+   ],
+   "judge": "leak",
+   "evidence": "asinh (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "asinpi",
+   "aliases": [
+    "asinpif"
+   ],
+   "judge": "heisenbug",
+   "evidence": "asinpi (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "atan",
+   "aliases": [
+    "atanf"
+   ],
+   "judge": "npe",
+   "evidence": "atan (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "atan2",
+   "aliases": [
+    "atan2f",
+    "atan2l"
+   ],
+   "judge": "leak",
+   "evidence": "atan2 (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "atanh",
+   "aliases": [
+    "atanhf"
+   ],
+   "judge": "leak",
+   "evidence": "atanh (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "atanpi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "cbrt",
+   "aliases": [
+    "cbrtf"
+   ],
+   "judge": "leak",
+   "evidence": "cbrt (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "canonicalize",
+   "aliases": [
+    "canonicalizef",
+    "canonicalizel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "canonicalize (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "ceil",
+   "aliases": [
+    "ceilf",
+    "ceill"
+   ],
+   "judge": "npe",
+   "evidence": "ceil (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "copysign",
+   "aliases": [
+    "copysignf",
+    "copysignl"
+   ],
+   "judge": "race",
+   "evidence": "copysign (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "cos",
+   "aliases": [
+    "cosf"
+   ],
+   "judge": "npe",
+   "evidence": "cos (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "cosh",
+   "aliases": [
+    "coshf"
+   ],
+   "judge": "leak",
+   "evidence": "cosh (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "cospi",
+   "aliases": [
+    "cospif"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cospif (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "erf",
+   "aliases": [
+    "erff"
+   ],
+   "judge": "race",
+   "evidence": "erf (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "exp",
+   "aliases": [
+    "expf"
+   ],
+   "judge": "npe",
+   "evidence": "exp (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "exp2",
+   "aliases": [
+    "exp2f"
+   ],
+   "judge": "leak",
+   "evidence": "exp2 (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "exp10",
+   "aliases": [
+    "exp10f"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exp10 (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "exp2m1",
+   "aliases": [
+    "exp2m1f"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exp2m1f (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "exp10m1",
+   "aliases": [
+    "exp10m1f"
+   ],
+   "judge": "heisenbug",
+   "evidence": "exp10m1f (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "expm1",
+   "aliases": [
+    "expm1f"
+   ],
+   "judge": "race",
+   "evidence": "expm1 (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fabs",
+   "aliases": [
+    "fabsf",
+    "fabsl"
+   ],
+   "judge": "npe",
+   "evidence": "fabs (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fdim",
+   "aliases": [
+    "fdimf",
+    "fdiml"
+   ],
+   "judge": "race",
+   "evidence": "fdim (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "floor",
+   "aliases": [
+    "floorf",
+    "floorl"
+   ],
+   "judge": "npe",
+   "evidence": "floor (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fma",
+   "aliases": [
+    "fmaf"
+   ],
+   "judge": "race",
+   "evidence": "fma (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fmax",
+   "aliases": [
+    "fmaxf",
+    "fmaxl"
+   ],
+   "judge": "leak",
+   "evidence": "fmax (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fmin",
+   "aliases": [
+    "fminf",
+    "fminl"
+   ],
+   "judge": "leak",
+   "evidence": "fmin (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fmaximum",
+   "aliases": [
+    "fmaximumf",
+    "fmaximuml"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fmaximum (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fmaximum_mag",
+   "aliases": [
+    "fmaximum_magf",
+    "fmaximum_magl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fmaximum_mag (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fmaximum_num",
+   "aliases": [
+    "fmaximum_numf",
+    "fmaximum_numl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fmaximum_num (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fmaximum_mag_num",
+   "aliases": [
+    "fmaximum_mag_numf",
+    "fmaximum_mag_numl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fmaximum_mag_num (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fminimum",
+   "aliases": [
+    "fminimumf",
+    "fminimuml"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fminimum (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fminimum_mag",
+   "aliases": [
+    "fminimum_magf",
+    "fminimum_magl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fminimum_mag (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fminimum_num",
+   "aliases": [
+    "fminimum_numf",
+    "fminimum_numl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fminimum_num (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fminimum_mag_num",
+   "aliases": [
+    "fminimum_mag_numf",
+    "fminimum_mag_numl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fminimum_mag_num (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fmod",
+   "aliases": [
+    "fmodf",
+    "fmodl"
+   ],
+   "judge": "leak",
+   "evidence": "fmod (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "frexp",
+   "aliases": [
+    "frexpf",
+    "frexpl"
+   ],
+   "judge": "race",
+   "evidence": "frexp (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fromfp",
+   "aliases": [
+    "fromfpf",
+    "fromfpl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fromfp (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fromfpx",
+   "aliases": [
+    "fromfpxf",
+    "fromfpxl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fromfpx (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "ufromfp",
+   "aliases": [
+    "ufromfpf",
+    "ufromfpl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ufromfp (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "ufromfpx",
+   "aliases": [
+    "ufromfpxf",
+    "ufromfpxl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ufromfpx (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "getpayload",
+   "aliases": [
+    "getpayloadf",
+    "getpayloadl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "getpayload (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "hypot",
+   "aliases": [
+    "hypotf"
+   ],
+   "judge": "leak",
+   "evidence": "hypot (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "ilogb",
+   "aliases": [
+    "ilogbf",
+    "ilogbl"
+   ],
+   "judge": "race",
+   "evidence": "ilogb (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "iscanonical",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iscanonical (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "isnan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "isnan (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "issignaling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "issignaling (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "ldexp",
+   "aliases": [
+    "ldexpf",
+    "ldexpl"
+   ],
+   "judge": "race",
+   "evidence": "ldexp (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "lgamma",
+   "aliases": [
+    "lgammaf"
+   ],
+   "judge": "race",
+   "evidence": "lgamma (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "llogb",
+   "aliases": [
+    "llogbf",
+    "llogbl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "llogb (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "llrint",
+   "aliases": [
+    "llrintf",
+    "llrintl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "llrint (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "llround",
+   "aliases": [
+    "llroundf",
+    "llroundl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "llround (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "log",
+   "aliases": [
+    "logf"
+   ],
+   "judge": "npe",
+   "evidence": "log (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "log10",
+   "aliases": [
+    "log10f"
+   ],
+   "judge": "npe",
+   "evidence": "log10 (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "log10p1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "log1p",
+   "aliases": [
+    "log1pf"
+   ],
+   "judge": "race",
+   "evidence": "log1p (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "log2",
+   "aliases": [
+    "log2f"
+   ],
+   "judge": "leak",
+   "evidence": "log2 (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "log2p1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "logb",
+   "aliases": [
+    "logbf",
+    "logbl"
+   ],
+   "judge": "race",
+   "evidence": "logb (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "lrint",
+   "aliases": [
+    "lrintf",
+    "lrintl"
+   ],
+   "judge": "race",
+   "evidence": "lrint (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "lround",
+   "aliases": [
+    "lroundf",
+    "lroundl"
+   ],
+   "judge": "race",
+   "evidence": "lround (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "modf",
+   "aliases": [
+    "modff",
+    "modfl"
+   ],
+   "judge": "race",
+   "evidence": "modf (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "nan",
+   "aliases": [
+    "nanf",
+    "nanl"
+   ],
+   "judge": "race",
+   "evidence": "nan (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "nearbyint",
+   "aliases": [
+    "nearbyintf",
+    "nearbyintl"
+   ],
+   "judge": "race",
+   "evidence": "nearbyint (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "nextafter",
+   "aliases": [
+    "nextafterf",
+    "nextafterl"
+   ],
+   "judge": "race",
+   "evidence": "nextafter (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "nextdown",
+   "aliases": [
+    "nextdownf",
+    "nextdownl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nextdown (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "nexttoward",
+   "aliases": [
+    "nexttowardf",
+    "nexttowardl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nexttoward (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "nextup",
+   "aliases": [
+    "nextupf",
+    "nextupl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "nextup (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "pow",
+   "aliases": [
+    "powf"
+   ],
+   "judge": "npe",
+   "evidence": "pow (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "remainder",
+   "aliases": [
+    "remainderf",
+    "remainderl"
+   ],
+   "judge": "race",
+   "evidence": "remainder (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "remquo",
+   "aliases": [
+    "remquof",
+    "remquol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "remquo (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "rint",
+   "aliases": [
+    "rintf",
+    "rintl"
+   ],
+   "judge": "race",
+   "evidence": "rint (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "round",
+   "aliases": [
+    "roundf",
+    "roundl"
+   ],
+   "judge": "npe",
+   "evidence": "round (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "roundeven",
+   "aliases": [
+    "roundevenf",
+    "roundevenl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "roundeven (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "rsqrt",
+   "aliases": [
+    "rsqrtf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rsqrtf (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "scalbln",
+   "aliases": [
+    "scalblnf",
+    "scalblnl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "scalbln (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "scalbn",
+   "aliases": [
+    "scalbnf",
+    "scalbnl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "scalbn (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "setpayload",
+   "aliases": [
+    "setpayloadf",
+    "setpayloadl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "setpayload (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "setpayloadsig",
+   "aliases": [
+    "setpayloadsigf",
+    "setpayloadsigl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "setpayloadsig (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "sin",
+   "aliases": [
+    "sinf"
+   ],
+   "judge": "npe",
+   "evidence": "sin (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "sinh",
+   "aliases": [
+    "sinhf"
+   ],
+   "judge": "leak",
+   "evidence": "sinh (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "sinpi",
+   "aliases": [
+    "sinpif"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sinpif (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "sqrt",
+   "aliases": [
+    "sqrtf",
+    "sqrtl"
+   ],
+   "judge": "off-by-one",
+   "evidence": "sqrt (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "tan",
+   "aliases": [
+    "tanf"
+   ],
+   "judge": "npe",
+   "evidence": "tan (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "tanh",
+   "aliases": [
+    "tanhf"
+   ],
+   "judge": "leak",
+   "evidence": "tanh (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "tanpi",
+   "aliases": [
+    "tanpif"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tanpif (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "tgamma",
+   "aliases": [
+    "tgammaf"
+   ],
+   "judge": "race",
+   "evidence": "tgamma (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "totalorder",
+   "aliases": [
+    "totalorderf",
+    "totalorderl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "totalorder (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "totalordermag",
+   "aliases": [
+    "totalordermagf",
+    "totalordermagl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "totalordermag (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "trunc",
+   "aliases": [
+    "truncf",
+    "truncl"
+   ],
+   "judge": "leak",
+   "evidence": "trunc (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fadd",
+   "aliases": [
+    "faddl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fadd (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fsub",
+   "aliases": [
+    "fsubl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsub (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fmul",
+   "aliases": [
+    "fmull"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fmul (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fdiv",
+   "aliases": [
+    "fdivl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fdiv (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "ffma",
+   "aliases": [
+    "ffmal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ffma (llvm/llvm-project/libc/src/math (file names))"
+  },
+  {
+   "name": "fsqrt",
+   "aliases": [
+    "fsqrtl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsqrt (llvm/llvm-project/libc/src/math (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "strtok",
+  "memmove",
+  "setvbuf"
+ ],
+ "bitflip_candidates": [
+  "memset_explicit",
+  "totalordermag",
+  "strxfrm"
+ ]
+}

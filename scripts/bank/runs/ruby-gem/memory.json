@@ -1,0 +1,738 @@
+{
+ "subkinds": [
+  {
+   "name": "frameworks and umbrella gems",
+   "answers": [
+    {
+     "name": "rails",
+     "aliases": [
+      "ruby on rails",
+      "ror"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "sinatra",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "hanami",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "grape",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "padrino",
+     "aliases": [
+      "padrino-core"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "roda",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "cuba",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Web frameworks",
+     "why": "given plan; includes Ruby frameworks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ruby (programming language) libraries",
+     "why": "Ruby libraries and frameworks"
+    }
+   ]
+  },
+  {
+   "name": "Rails component gems",
+   "answers": [
+    {
+     "name": "activerecord",
+     "aliases": [
+      "active record"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "actionpack",
+     "aliases": [
+      "action pack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "activesupport",
+     "aliases": [
+      "active support"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "railties",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "actionmailer",
+     "aliases": [
+      "action mailer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "activejob",
+     "aliases": [
+      "active job"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "activemodel",
+     "aliases": [
+      "active model"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "actionview",
+     "aliases": [
+      "action view"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "actioncable",
+     "aliases": [
+      "action cable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "activestorage",
+     "aliases": [
+      "active storage"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rails/rails",
+     "path": "",
+     "why": "top-level dirs are the component gems"
+    }
+   ]
+  },
+  {
+   "name": "web servers and middleware",
+   "answers": [
+    {
+     "name": "puma",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "unicorn",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "thin",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "rack",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "passenger",
+     "aliases": [
+      "phusion passenger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rack-test",
+     "aliases": [
+      "rack test"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "webrick",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "falcon",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "rackup",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "testing and quality",
+   "answers": [
+    {
+     "name": "rspec",
+     "aliases": [
+      "r spec"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "minitest",
+     "aliases": [
+      "mini test"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "capybara",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "factory_bot",
+     "aliases": [
+      "factorybot",
+      "factory girl",
+      "factory_girl"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rubocop",
+     "aliases": [
+      "ruby cop"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "simplecov",
+     "aliases": [
+      "simple cov"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "webmock",
+     "aliases": [
+      "web mock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cucumber",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "vcr",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "rspec-rails",
+     "aliases": [
+      "rspec rails"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rspec-core",
+     "aliases": [
+      "rspec core"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "selenium-webdriver",
+     "aliases": [
+      "selenium"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "shoulda-matchers",
+     "aliases": [
+      "shoulda"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "database_cleaner",
+     "aliases": [
+      "database cleaner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "timecop",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "rspec/rspec",
+     "path": "",
+     "why": "monorepo with rspec sub-gem dirs"
+    }
+   ]
+  },
+  {
+   "name": "data and parsing",
+   "answers": [
+    {
+     "name": "nokogiri",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "json",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "faraday",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "httparty",
+     "aliases": [
+      "http party"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "csv",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "bigdecimal",
+     "aliases": [
+      "big decimal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mime-types",
+     "aliases": [
+      "mime types"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "oj",
+     "aliases": [
+      "optimized json"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "addressable",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "multi_json",
+     "aliases": [
+      "multijson",
+      "multi json"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "set",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "rexml",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Ruby (programming language) libraries",
+     "why": "Ruby libraries"
+    }
+   ]
+  },
+  {
+   "name": "database and storage",
+   "answers": [
+    {
+     "name": "pg",
+     "aliases": [
+      "postgres",
+      "postgresql"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mysql2",
+     "aliases": [
+      "mysql"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sqlite3",
+     "aliases": [
+      "sqlite"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "redis",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "sequel",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "mongoid",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "dalli",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "connection_pool",
+     "aliases": [
+      "connection pool"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "auth and security",
+   "answers": [
+    {
+     "name": "devise",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "bcrypt",
+     "aliases": [
+      "bcrypt-ruby"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "omniauth",
+     "aliases": [
+      "omni auth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "jwt",
+     "aliases": [
+      "ruby-jwt",
+      "json web token"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cancancan",
+     "aliases": [
+      "cancan",
+      "can can can"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pundit",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "warden",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "doorkeeper",
+     "aliases": [
+      "door keeper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "oauth2",
+     "aliases": [
+      "oauth"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "background jobs and infrastructure",
+   "answers": [
+    {
+     "name": "sidekiq",
+     "aliases": [
+      "side kiq"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "resque",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "delayed_job",
+     "aliases": [
+      "delayed job"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fluentd",
+     "aliases": [
+      "fluent d"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "aws-sdk-core",
+     "aliases": [
+      "aws sdk core",
+      "aws sdk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "aws-sdk-s3",
+     "aliases": [
+      "aws sdk s3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "capistrano",
+     "aliases": [
+      "cap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "whenever",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "good_job",
+     "aliases": [
+      "good job",
+      "goodjob"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "aws/aws-sdk-ruby",
+     "path": "gems",
+     "why": "one dir per aws-sdk gem"
+    }
+   ]
+  },
+  {
+   "name": "build, packaging and dev tooling",
+   "answers": [
+    {
+     "name": "bundler",
+     "aliases": [
+      "bundle"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "rake",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "jekyll",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "pry",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "thor",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "rdoc",
+     "aliases": [
+      "r doc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "yard",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "byebug",
+     "aliases": [
+      "bye bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bootsnap",
+     "aliases": [
+      "boot snap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "foreman",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "guard",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "spring",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "app-style gems",
+   "answers": [
+    {
+     "name": "cocoapods",
+     "aliases": [
+      "cocoa pods"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "metasploit-framework",
+     "aliases": [
+      "metasploit",
+      "msf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "chef",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "fastlane",
+     "aliases": [
+      "fast lane"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "brakeman",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "asciidoctor",
+     "aliases": [
+      "ascii doctor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kramdown",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "redcarpet",
+     "aliases": [
+      "red carpet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sass",
+     "aliases": [
+      "sassc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "github-pages",
+     "aliases": [
+      "github pages"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Ruby (programming language) libraries",
+     "why": "Ruby libraries and tools"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

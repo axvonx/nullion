@@ -1,0 +1,872 @@
+{
+ "hacker-group": [
+  {
+   "name": "Anonymous",
+   "aliases": [
+    "Anonymous (hacker group)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Anonymous (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "LulzSec",
+   "aliases": [
+    "Lulz Security"
+   ],
+   "judge": "off-by-one",
+   "evidence": "LulzSec (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Lazarus Group",
+   "aliases": [
+    "APT38",
+    "Hidden Cobra"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Lazarus Group (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Chaos Computer Club",
+   "aliases": [
+    "CCC"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Chaos Computer Club (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Cozy Bear",
+   "aliases": [
+    "APT29",
+    "Midnight Blizzard",
+    "The Dukes"
+   ],
+   "judge": "npe",
+   "evidence": "Cozy Bear (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "The 414s",
+   "aliases": [
+    "414s"
+   ],
+   "judge": "npe",
+   "evidence": "The 414s (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Legion of Doom",
+   "aliases": [
+    "LoD",
+    "Legion of Doom (hacker group)"
+   ],
+   "judge": "npe",
+   "evidence": "Legion of Doom (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "PLA Unit 61398",
+   "aliases": [
+    "APT1",
+    "Comment Crew",
+    "Unit 61398"
+   ],
+   "judge": "npe",
+   "evidence": "PLA Unit 61398 (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Syrian Electronic Army",
+   "aliases": [
+    "SEA"
+   ],
+   "judge": "npe",
+   "evidence": "Syrian Electronic Army (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Lizard Squad",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lizard Squad (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Anonymous Sudan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Anonymous Sudan (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Cult of the Dead Cow",
+   "aliases": [
+    "cDc"
+   ],
+   "judge": "leak",
+   "evidence": "Cult of the Dead Cow (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Lapsus$",
+   "aliases": [
+    "DEV-0537"
+   ],
+   "judge": "leak",
+   "evidence": "Lapsus$ (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Turla",
+   "aliases": [
+    "Venomous Bear",
+    "Snake",
+    "Turla (malware)"
+   ],
+   "judge": "leak",
+   "evidence": "Turla (malware) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Masters of Deception",
+   "aliases": [
+    "MoD"
+   ],
+   "judge": "leak",
+   "evidence": "Masters of Deception (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Killnet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Killnet (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "FIN7",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FIN7 (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Carbanak",
+   "aliases": [
+    "Anunak"
+   ],
+   "judge": "leak",
+   "evidence": "Carbanak (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "REvil",
+   "aliases": [
+    "Sodinokibi"
+   ],
+   "judge": "leak",
+   "evidence": "REvil (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "LockBit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LockBit (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "DarkSide",
+   "aliases": [
+    "DarkSide (hacker group)"
+   ],
+   "judge": "leak",
+   "evidence": "DarkSide (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Scattered Spider",
+   "aliases": [
+    "UNC3944",
+    "Octo Tempest"
+   ],
+   "judge": "leak",
+   "evidence": "Scattered Spider (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "ShinyHunters",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ShinyHunters (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "The Shadow Brokers",
+   "aliases": [
+    "Shadow Brokers"
+   ],
+   "judge": "leak",
+   "evidence": "The Shadow Brokers (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Wizard Spider",
+   "aliases": [
+    "Grim Spider"
+   ],
+   "judge": "leak",
+   "evidence": "Wizard Spider (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Conti",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Equation Group",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Fancy Bear",
+   "aliases": [
+    "APT28",
+    "Sofacy",
+    "Forest Blizzard",
+    "Strontium"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sandworm",
+   "aliases": [
+    "Voodoo Bear"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Clop",
+   "aliases": [
+    "Cl0p",
+    "Clop (hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "Clop (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "BlackCat",
+   "aliases": [
+    "ALPHV"
+   ],
+   "judge": "race",
+   "evidence": "BlackCat (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Akira",
+   "aliases": [
+    "Akira (ransomware)"
+   ],
+   "judge": "race",
+   "evidence": "Akira (ransomware) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Hive",
+   "aliases": [
+    "Hive (ransomware)"
+   ],
+   "judge": "race",
+   "evidence": "Hive (ransomware) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Vice Society",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vice Society (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "The Dark Overlord",
+   "aliases": [
+    "The Dark Overlord (hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "The Dark Overlord (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Predatory Sparrow",
+   "aliases": [
+    "Gonjeshke Darande"
+   ],
+   "judge": "race",
+   "evidence": "Predatory Sparrow (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Cyber Partisans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cyber Partisans (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "CyberBerkut",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CyberBerkut (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Noname057(16)",
+   "aliases": [
+    "NoName057"
+   ],
+   "judge": "race",
+   "evidence": "Noname057(16) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "MuddyWater",
+   "aliases": [
+    "Seedworm",
+    "MuddyWater (hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "MuddyWater (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Rocket Kitten",
+   "aliases": [
+    "Flying Kitten"
+   ],
+   "judge": "race",
+   "evidence": "Rocket Kitten (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Ricochet Chollima",
+   "aliases": [
+    "APT37",
+    "ScarCruft"
+   ],
+   "judge": "race",
+   "evidence": "Ricochet Chollima (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Ghostwriter",
+   "aliases": [
+    "Ghostwriter (hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "Ghostwriter (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Iranian Cyber Army",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Iranian Cyber Army (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Yemen Cyber Army",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yemen Cyber Army (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Honker Union",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Honker Union (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Red Hacker Alliance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Red Hacker Alliance (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "L0pht",
+   "aliases": [
+    "L0pht Heavy Industries"
+   ],
+   "judge": "race",
+   "evidence": "L0pht (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Milw0rm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Milw0rm (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Level Seven",
+   "aliases": [
+    "Level Seven (hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "Level Seven (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "UGNazi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UGNazi (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Antisec Movement",
+   "aliases": [
+    "AntiSec"
+   ],
+   "judge": "race",
+   "evidence": "Antisec Movement (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "OurMine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OurMine (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "RedHack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RedHack (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Xbox Underground",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xbox Underground (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Gay Nigger Association of America",
+   "aliases": [
+    "GNAA"
+   ],
+   "judge": "race",
+   "evidence": "Gay Nigger Association of America (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Goatse Security",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Goatse Security (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Ghost Security",
+   "aliases": [
+    "GhostSec"
+   ],
+   "judge": "race",
+   "evidence": "Ghost Security (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Ghost Squad Hackers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ghost Squad Hackers (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "NullCrew",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NullCrew (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "MalSec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MalSec (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "SiegedSec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SiegedSec (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Handala Hack Team",
+   "aliases": [
+    "Handala"
+   ],
+   "judge": "race",
+   "evidence": "Handala Hack Team (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Dark Storm Team",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dark Storm Team (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Qilin",
+   "aliases": [
+    "Agenda",
+    "Qilin (cybercrime group)"
+   ],
+   "judge": "race",
+   "evidence": "Qilin (cybercrime group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Rhysida",
+   "aliases": [
+    "Rhysida (hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "Rhysida (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "RagnarLocker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RagnarLocker (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Royal",
+   "aliases": [
+    "Royal (cyber gang)"
+   ],
+   "judge": "race",
+   "evidence": "Royal (cyber gang) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Play",
+   "aliases": [
+    "Play (hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "Play (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "The Gentlemen",
+   "aliases": [
+    "The Gentlemen (ransomware group)"
+   ],
+   "judge": "race",
+   "evidence": "The Gentlemen (ransomware group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Scattered Lapsus$ Hunters",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Scattered Lapsus$ Hunters (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "PLATINUM",
+   "aliases": [
+    "PLATINUM (cybercrime group)"
+   ],
+   "judge": "race",
+   "evidence": "PLATINUM (cybercrime group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Void Manticore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Void Manticore (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Infraud Organization",
+   "aliases": [
+    "Infraud"
+   ],
+   "judge": "race",
+   "evidence": "Infraud Organization (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Phone Losers of America",
+   "aliases": [
+    "PLA"
+   ],
+   "judge": "race",
+   "evidence": "PLA Unit 61398 (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "TESO",
+   "aliases": [
+    "TESO (Austrian hacker group)"
+   ],
+   "judge": "race",
+   "evidence": "TESO (Austrian hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "W00w00",
+   "aliases": [
+    "w00w00"
+   ],
+   "judge": "heisenbug",
+   "evidence": "W00w00 (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "P.H.I.R.M.",
+   "aliases": [
+    "PHIRM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "P.H.I.R.M. (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Phantom Access",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phantom Access (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Hacktivismo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hacktivismo (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "World of Hell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World of Hell (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Insanity Zine Corp.",
+   "aliases": [
+    "Insanity Zine Corp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Insanity Zine Corp. (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Genocide2600",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genocide2600 (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "GlobalHell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GlobalHell (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Global kOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Global kOS (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Hackweiser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hackweiser (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Hack Canada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hack Canada (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Anonymous International",
+   "aliases": [
+    "Shaltai Boltai"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Anonymous International (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "AnonCoders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AnonCoders (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Anonplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anonplus (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Bangladesh Black Hat Hackers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bangladesh Black Hat Hackers (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Crime Boys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crime Boys (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Croatian Revolution Hackers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Croatian Revolution Hackers (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Cyber Jihad Movement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyber Jihad Movement (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Deface Peru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deface Peru (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Derp",
+   "aliases": [
+    "Derp (hacker group)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Derp (hacker group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "GoldenJackal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GoldenJackal (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Guacamaya",
+   "aliases": [
+    "Guacamaya (hacktivist group)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Guacamaya (hacktivist group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Islamic State Hacking Division",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Islamic State Hacking Division (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Israeli Elite Force",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Israeli Elite Force (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Legion Hacktivist Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Legion Hacktivist Group (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Lords of Dharmaraja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lords of Dharmaraja (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "LulzRaft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LulzRaft (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "LulzSecPeru",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LulzSecPeru (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Network Crack Program Hacker Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Network Crack Program Hacker Group (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Pakbugs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pakbugs (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "PampaLeaks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PampaLeaks (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Pangu Team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pangu Team (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Powerful Greek Army",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Powerful Greek Army (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Prime Suspectz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prime Suspectz (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Sakura Samurai",
+   "aliases": [
+    "Sakura Samurai (group)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sakura Samurai (group) (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Securax",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Securax (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Stargazer Goblin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stargazer Goblin (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Tapandegan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tapandegan (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Team Xecuter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Team Xecuter (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Teamp0ison",
+   "aliases": [
+    "TeaMp0isoN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Teamp0ison (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "TeslaTeam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TeslaTeam (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "The Unknowns",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Unknowns (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "TurkHackTeam",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TurkHackTeam (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "UXu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UXu (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Ukrainian Cyber Alliance",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ukrainian Cyber Alliance (Wikipedia Category:Hacker groups (article titles))"
+  },
+  {
+   "name": "Dark Basin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dark Basin (Wikipedia Category:Hacker groups (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Syrian Electronic Army",
+  "Lizard Squad",
+  "Cult of the Dead Cow"
+ ],
+ "bitflip_candidates": [
+  "Goatse Security",
+  "Phone Losers of America",
+  "Level Seven"
+ ]
+}

@@ -1,0 +1,105 @@
+[
+ {
+  "name": "127.0.0.1",
+  "aliases": [
+   "127.000.000.001"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "::1",
+  "aliases": [
+   "0:0:0:0:0:0:0:1",
+   "::1/128",
+   "0000:0000:0000:0000:0000:0000:0000:0001"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "0.0.0.0",
+  "aliases": [
+   "0.0.0.0/32"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "10.0.0.0/8",
+  "aliases": [
+   "10.0.0.0",
+   "10.x.x.x",
+   "10.0.0.0/8 block"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "192.168.0.0/16",
+  "aliases": [
+   "192.168.0.0",
+   "192.168.x.x"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "8.8.8.8",
+  "aliases": [
+   "8.8.8.8 google dns"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "1.1.1.1",
+  "aliases": [
+   "1.1.1.1 cloudflare dns"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "8.8.4.4",
+  "aliases": [
+   "8.8.4.4 google dns"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "1.0.0.1",
+  "aliases": [
+   "1.0.0.1 cloudflare dns"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "9.9.9.9",
+  "aliases": [
+   "quad9 address"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "192.168.1.1",
+  "aliases": [
+   "192.168.001.001"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "192.168.0.1",
+  "aliases": [
+   "192.168.000.001"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "10.0.0.1",
+  "aliases": [
+   "10.000.000.001"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "255.255.255.255",
+  "aliases": [
+   "limited broadcast address"
+  ],
+  "tier": "npe"
+ }
+]

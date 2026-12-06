@@ -1,0 +1,1396 @@
+{
+ "subkinds": [
+  {
+   "name": "faces and emotion",
+   "answers": [
+    {
+     "name": "face with tears of joy",
+     "aliases": [
+      "joy",
+      ":joy:",
+      "crying laughing",
+      "laughing crying",
+      "tears of joy"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "grinning face",
+     "aliases": [
+      ":grinning:",
+      "grin"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "loudly crying face",
+     "aliases": [
+      ":sob:",
+      "sobbing",
+      "crying face"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "pile of poo",
+     "aliases": [
+      "poop",
+      ":poop:",
+      ":hankey:",
+      "shit",
+      "poo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "skull",
+     "aliases": [
+      ":skull:",
+      "skull emoji"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "smiling face with heart-eyes",
+     "aliases": [
+      ":heart_eyes:",
+      "heart eyes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "thinking face",
+     "aliases": [
+      ":thinking:",
+      "hmm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "winking face",
+     "aliases": [
+      ":wink:",
+      "wink"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "smiling face with sunglasses",
+     "aliases": [
+      ":sunglasses:",
+      "cool face",
+      "sunglasses"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "face with rolling eyes",
+     "aliases": [
+      ":roll_eyes:",
+      "eye roll"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "melting face",
+     "aliases": [
+      ":melting_face:",
+      "melting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pleading face",
+     "aliases": [
+      ":pleading_face:",
+      "puppy eyes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "saluting face",
+     "aliases": [
+      ":saluting_face:",
+      "salute"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "face holding back tears",
+     "aliases": [
+      ":holding_back_tears:",
+      "holding back tears"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shaking face",
+     "aliases": [
+      ":shaking_face:",
+      "vibrating face"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nerd face",
+     "aliases": [
+      ":nerd_face:",
+      "nerd"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "face with diagonal mouth",
+     "aliases": [
+      ":face_with_diagonal_mouth:",
+      "diagonal mouth"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "face with open eyes and hand over mouth",
+     "aliases": [
+      ":face_with_open_eyes_and_hand_over_mouth:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "face with peeking eye",
+     "aliases": [
+      ":face_with_peeking_eye:",
+      "peeking eye"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "face with bags under eyes",
+     "aliases": [
+      "bags under eyes",
+      "tired eyes face"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dotted line face",
+     "aliases": [
+      ":dotted_line_face:",
+      "invisible face"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "group Smileys & Emotion with CLDR names"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Individual emoji",
+     "why": "articles on individual emoji"
+    }
+   ]
+  },
+  {
+   "name": "people and gestures",
+   "answers": [
+    {
+     "name": "thumbs up",
+     "aliases": [
+      ":+1:",
+      ":thumbsup:",
+      "thumbsup",
+      "like"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "folded hands",
+     "aliases": [
+      ":pray:",
+      "praying hands",
+      "pray",
+      "high five"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "clapping hands",
+     "aliases": [
+      ":clap:",
+      "clap",
+      "applause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "waving hand",
+     "aliases": [
+      ":wave:",
+      "wave"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "flexed biceps",
+     "aliases": [
+      ":muscle:",
+      "muscle",
+      "biceps"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "eyes",
+     "aliases": [
+      ":eyes:",
+      "googly eyes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "handshake",
+     "aliases": [
+      ":handshake:",
+      "shake hands"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "technologist",
+     "aliases": [
+      ":technologist:",
+      "programmer emoji",
+      "coder emoji"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "heart hands",
+     "aliases": [
+      ":heart_hands:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "people hugging",
+     "aliases": [
+      ":people_hugging:",
+      "hug people"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "anatomical heart",
+     "aliases": [
+      ":anatomical_heart:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ninja",
+     "aliases": [
+      ":ninja:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "hand with index finger and thumb crossed",
+     "aliases": [
+      "finger heart",
+      "korean heart"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fingerprint",
+     "aliases": [
+      ":fingerprint:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rightwards pushing hand",
+     "aliases": [
+      "pushing hand right"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "leftwards pushing hand",
+     "aliases": [
+      "pushing hand left"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "index pointing at the viewer",
+     "aliases": [
+      "pointing at viewer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "group People & Body"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    }
+   ]
+  },
+  {
+   "name": "animals and nature",
+   "answers": [
+    {
+     "name": "fire",
+     "aliases": [
+      ":fire:",
+      "flame"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "snake",
+     "aliases": [
+      ":snake:",
+      "serpent"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "see-no-evil monkey",
+     "aliases": [
+      ":see_no_evil:",
+      "see no evil"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "unicorn",
+     "aliases": [
+      ":unicorn:",
+      "unicorn face"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "dog face",
+     "aliases": [
+      ":dog:",
+      "dog"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "cat face",
+     "aliases": [
+      ":cat:",
+      "cat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rainbow",
+     "aliases": [
+      ":rainbow:"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "cactus",
+     "aliases": [
+      ":cactus:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "octopus",
+     "aliases": [
+      ":octopus:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "butterfly",
+     "aliases": [
+      ":butterfly:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "four leaf clover",
+     "aliases": [
+      ":four_leaf_clover:",
+      "lucky clover"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "goose",
+     "aliases": [
+      ":goose:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "moose",
+     "aliases": [
+      ":moose:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "jellyfish",
+     "aliases": [
+      ":jellyfish:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wing",
+     "aliases": [
+      ":wing:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "leafless tree",
+     "aliases": [
+      "bare tree"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "orca",
+     "aliases": [
+      "killer whale"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "group Animals & Nature"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    }
+   ]
+  },
+  {
+   "name": "food and drink",
+   "answers": [
+    {
+     "name": "pizza",
+     "aliases": [
+      ":pizza:",
+      "slice of pizza"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "hamburger",
+     "aliases": [
+      ":hamburger:",
+      "burger"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "eggplant",
+     "aliases": [
+      ":eggplant:",
+      "aubergine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "banana",
+     "aliases": [
+      ":banana:"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "hot beverage",
+     "aliases": [
+      ":coffee:",
+      "coffee"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "avocado",
+     "aliases": [
+      ":avocado:"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "taco",
+     "aliases": [
+      ":taco:"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bubble tea",
+     "aliases": [
+      ":bubble_tea:",
+      "boba"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "blueberries",
+     "aliases": [
+      ":blueberries:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "olive",
+     "aliases": [
+      ":olive:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fondue",
+     "aliases": [
+      ":fondue:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flatbread",
+     "aliases": [
+      ":flatbread:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pea pod",
+     "aliases": [
+      ":pea_pod:",
+      "peas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ginger root",
+     "aliases": [
+      ":ginger_root:",
+      "ginger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "root vegetable",
+     "aliases": [
+      "root veg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "jar",
+     "aliases": [
+      ":jar:"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "group Food & Drink"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    }
+   ]
+  },
+  {
+   "name": "places, travel and activities",
+   "answers": [
+    {
+     "name": "rocket",
+     "aliases": [
+      ":rocket:"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "party popper",
+     "aliases": [
+      ":tada:",
+      "tada",
+      "party"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "soccer ball",
+     "aliases": [
+      ":soccer:",
+      "football"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "house",
+     "aliases": [
+      ":house:",
+      "home"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "trophy",
+     "aliases": [
+      ":trophy:"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "airplane",
+     "aliases": [
+      ":airplane:",
+      "plane"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "video game",
+     "aliases": [
+      ":video_game:",
+      "game controller"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "direct hit",
+     "aliases": [
+      ":dart:",
+      "bullseye",
+      "dart"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "jack-o-lantern",
+     "aliases": [
+      ":jack_o_lantern:",
+      "pumpkin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ringed planet",
+     "aliases": [
+      "saturn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "world map",
+     "aliases": [
+      ":world_map:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flying saucer",
+     "aliases": [
+      ":flying_saucer:",
+      "ufo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "playground slide",
+     "aliases": [
+      ":playground_slide:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wheel",
+     "aliases": [
+      ":wheel:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hamsa",
+     "aliases": [
+      ":hamsa:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "nazar amulet",
+     "aliases": [
+      "evil eye amulet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "groups Travel & Places and Activities"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    }
+   ]
+  },
+  {
+   "name": "objects",
+   "answers": [
+    {
+     "name": "laptop",
+     "aliases": [
+      ":computer:",
+      "laptop computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "moai",
+     "aliases": [
+      ":moyai:",
+      "moyai",
+      "easter island head"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "light bulb",
+     "aliases": [
+      ":bulb:",
+      "bulb",
+      "idea"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mobile phone",
+     "aliases": [
+      ":iphone:",
+      "smartphone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "floppy disk",
+     "aliases": [
+      ":floppy_disk:",
+      "save icon"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bomb",
+     "aliases": [
+      ":bomb:"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "keyboard",
+     "aliases": [
+      ":keyboard:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "computer mouse",
+     "aliases": [
+      ":computer_mouse:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gear",
+     "aliases": [
+      ":gear:",
+      "cog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "magnifying glass tilted left",
+     "aliases": [
+      ":mag:",
+      "magnifying glass"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wireless",
+     "aliases": [
+      "wifi symbol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "low battery",
+     "aliases": [
+      ":low_battery:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "banjo",
+     "aliases": [
+      ":banjo:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "shovel",
+     "aliases": [
+      ":shovel:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "harp",
+     "aliases": [
+      ":harp:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "hair pick",
+     "aliases": [
+      "afro comb"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "folding hand fan",
+     "aliases": [
+      "hand fan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "maracas",
+     "aliases": [
+      ":maracas:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "identification card",
+     "aliases": [
+      "id card"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "splatter",
+     "aliases": [
+      "paint splatter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "trombone",
+     "aliases": [
+      ":trombone:"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "group Objects"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    }
+   ]
+  },
+  {
+   "name": "symbols",
+   "answers": [
+    {
+     "name": "red heart",
+     "aliases": [
+      ":heart:",
+      "heart",
+      "love heart"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "check mark button",
+     "aliases": [
+      ":white_check_mark:",
+      "green check",
+      "check mark"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "warning",
+     "aliases": [
+      ":warning:",
+      "warning sign"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "cross mark",
+     "aliases": [
+      ":x:",
+      "red cross"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "hundred points",
+     "aliases": [
+      ":100:",
+      "100 emoji"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "no entry",
+     "aliases": [
+      ":no_entry:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "recycling symbol",
+     "aliases": [
+      ":recycle:",
+      "recycle"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "radioactive",
+     "aliases": [
+      ":radioactive:",
+      "radiation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "biohazard",
+     "aliases": [
+      ":biohazard:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "infinity",
+     "aliases": [
+      ":infinity:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "atom symbol",
+     "aliases": [
+      ":atom_symbol:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "peace symbol",
+     "aliases": [
+      ":peace_symbol:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "yin yang",
+     "aliases": [
+      ":yin_yang:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wavy dash",
+     "aliases": [
+      ":wavy_dash:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "curly loop",
+     "aliases": [
+      ":curly_loop:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "khanda",
+     "aliases": [
+      ":khanda:"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "trident emblem",
+     "aliases": [
+      ":trident:",
+      "trident"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "transgender symbol",
+     "aliases": [
+      ":transgender_symbol:"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "group Symbols"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    }
+   ]
+  },
+  {
+   "name": "flags",
+   "answers": [
+    {
+     "name": "flag: United States",
+     "aliases": [
+      ":us:",
+      "us flag",
+      "american flag"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "flag: France",
+     "aliases": [
+      ":fr:",
+      "french flag"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "flag: Japan",
+     "aliases": [
+      ":jp:",
+      "japanese flag"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "flag: Germany",
+     "aliases": [
+      ":de:",
+      "german flag"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "flag: United Kingdom",
+     "aliases": [
+      ":gb:",
+      "uk flag",
+      "union jack"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pirate flag",
+     "aliases": [
+      ":pirate_flag:",
+      "jolly roger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rainbow flag",
+     "aliases": [
+      ":rainbow_flag:",
+      "pride flag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "chequered flag",
+     "aliases": [
+      ":checkered_flag:",
+      "checkered flag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flag: European Union",
+     "aliases": [
+      ":eu:",
+      "eu flag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flag: United Nations",
+     "aliases": [
+      "un flag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flag: Scotland",
+     "aliases": [
+      "scottish flag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flag: Wales",
+     "aliases": [
+      "welsh flag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flag: Antarctica",
+     "aliases": [
+      "antarctica flag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "transgender flag",
+     "aliases": [
+      ":transgender_flag:"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "flag: Sark",
+     "aliases": [
+      "sark flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Åland Islands",
+     "aliases": [
+      "aland flag",
+      "aland islands flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Bouvet Island",
+     "aliases": [
+      "bouvet flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Clipperton Island",
+     "aliases": [
+      "clipperton flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Diego Garcia",
+     "aliases": [
+      "diego garcia flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Ascension Island",
+     "aliases": [
+      "ascension flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Tristan da Cunha",
+     "aliases": [
+      "tristan flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Ceuta & Melilla",
+     "aliases": [
+      "ceuta flag",
+      "melilla flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Canary Islands",
+     "aliases": [
+      "canary flag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "flag: Svalbard & Jan Mayen",
+     "aliases": [
+      "svalbard flag"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "group Flags with CLDR names"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    }
+   ]
+  },
+  {
+   "name": "keycaps",
+   "answers": [
+    {
+     "name": "keycap 1",
+     "aliases": [
+      ":one:",
+      "keycap one"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "keycap 2",
+     "aliases": [
+      ":two:",
+      "keycap two"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "keycap 3",
+     "aliases": [
+      ":three:",
+      "keycap three"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "keycap 10",
+     "aliases": [
+      ":keycap_ten:",
+      "keycap ten"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "keycap 0",
+     "aliases": [
+      ":zero:",
+      "keycap zero"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "keycap number sign",
+     "aliases": [
+      ":hash:",
+      "keycap hash",
+      "keycap pound"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "keycap asterisk",
+     "aliases": [
+      ":asterisk:",
+      "keycap star"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "keycap 8",
+     "aliases": [
+      ":eight:",
+      "keycap eight"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "keycap 9",
+     "aliases": [
+      ":nine:",
+      "keycap nine"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://unicode.org/Public/emoji/latest/emoji-test.txt",
+     "why": "Symbols group, keycap subgroup"
+    },
+    {
+     "kind": "github",
+     "ref": "github/gemoji",
+     "path": "db",
+     "why": "gemoji shortcode database"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

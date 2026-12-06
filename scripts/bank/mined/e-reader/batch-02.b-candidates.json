@@ -1,0 +1,165 @@
+{
+ "e-reader": [
+  {
+   "name": "BeBook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hanlin V3 → ED060SC8, ED060SC9, ED060SC4(LF), LB060S02-RD01, LB060S01-RD02 → BeBook : BeBook, Koobe, Astak EZ Reader, Lbook V3, Papyre 6.1 (E1/E2) (Spain) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Cybook",
+   "aliases": [
+    "Bookeen Cybook"
+   ],
+   "judge": "race",
+   "evidence": "? → 6\" → Netronix EB001, Astak Mentor EZ Reader, Cybook Gen3 (200 MHz version) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Cool-er",
+   "aliases": [
+    "Interead Cool-er"
+   ],
+   "judge": "heisenbug",
+   "evidence": "? → 6\" → Netronix EB600, Cool-er, eClicto, Elonex eBook, eSlick, Astaka Mentor EZ Reader, Cybook Gen3 (400 MHz version) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "eClicto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "? → 6\" → Netronix EB600, Cool-er, eClicto, Elonex eBook, eSlick, Astaka Mentor EZ Reader, Cybook Gen3 (400 MHz version) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "eSlick",
+   "aliases": [
+    "Foxit eSlick"
+   ],
+   "judge": "heisenbug",
+   "evidence": "? → 6\" → Netronix EB600, Cool-er, eClicto, Elonex eBook, eSlick, Astaka Mentor EZ Reader, Cybook Gen3 (400 MHz version) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Astak EZ Reader",
+   "aliases": [
+    "Astak Mentor EZ Reader",
+    "Mentor EZ Reader"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hanlin V3 → ED060SC8, ED060SC9, ED060SC4(LF), LB060S02-RD01, LB060S01-RD02 → BeBook : BeBook, Koobe, Astak EZ Reader, Lbook V3, Papyre 6.1 (E1/E2) (Spain) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Papyre",
+   "aliases": [
+    "Papyre 601"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hanlin V3 → ED060SC8, ED060SC9, ED060SC4(LF), LB060S02-RD01, LB060S01-RD02 → BeBook : BeBook, Koobe, Astak EZ Reader, Lbook V3, Papyre 6.1 (E1/E2) (Spain) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Lbook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hanlin V3 → ED060SC8, ED060SC9, ED060SC4(LF), LB060S02-RD01, LB060S01-RD02 → BeBook : BeBook, Koobe, Astak EZ Reader, Lbook V3, Papyre 6.1 (E1/E2) (Spain) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Medion OYO",
+   "aliases": [
+    "OYO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "? → 6\" → Condor eGriver touch, Medion OYO, Prestigio PER5062B, Icarus Sense, Pandigital Novel 6\" Personal eReader, Qisda QD060B00 (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Icarus",
+   "aliases": [
+    "Icarus Reader",
+    "Icarus Sense"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Icarus Reader (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Pandigital Novel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "? → 6\" → Condor eGriver touch, Medion OYO, Prestigio PER5062B, Icarus Sense, Pandigital Novel 6\" Personal eReader, Qisda QD060B00 (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Gmini MagicBook",
+   "aliases": [
+    "MagicBook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Boeye C60 → ED060SCE(LF), ED060SC7(LF) → Gmini MagicBook Z6, Digma E605, DigmaE625 (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Prestigio Nobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "? → 6\" → TrekStor eBook Reader 3.0, Prestigio Nobile PER3172B (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "eGriver",
+   "aliases": [
+    "Condor eGriver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "? → 6\" → Condor eGriver touch, Medion OYO, Prestigio PER5062B, Icarus Sense, Pandigital Novel 6\" Personal eReader, Qisda QD060B00 (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Woxter Paperlight",
+   "aliases": [
+    "Paperlight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "? → ED060SCE(LF) → Qumo Libro Basic, Woxter Paperlight 300 (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Qumo Libro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "? → ED060SCE(LF) → Qumo Libro Basic, Woxter Paperlight 300 (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "DNS Airbook",
+   "aliases": [
+    "Airbook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "? → ED060SC7(LF) → Papyre 601, Wexler E6003, Prology Latitude I-601, Ritmix RBK-600, Assistant AE-601, DNS Airbook EYT601, Texet TB-146 (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Hanlin",
+   "aliases": [
+    "Hanlin eReader",
+    "Hanvon Hanlin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hanlin V3 → ED060SC8, ED060SC9, ED060SC4(LF), LB060S02-RD01, LB060S01-RD02 → BeBook : BeBook, Koobe, Astak EZ Reader, Lbook V3, Papyre 6.1 (E1/E2) (Spain) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Boox Go",
+   "aliases": [
+    "BOOX Go Color"
+   ],
+   "judge": "race",
+   "evidence": "E Ink Kaleido: E Ink's colour e-paper display supporting up to 4096 colours, used in various e-readers such as BOOX Go Color 7 and Kobo Libra Colour (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  {
+   "name": "Elonex eBook",
+   "aliases": [
+    "Elonex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Elonex (Wikipedia page: Comparison of e-readers (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Cybook",
+  "BeBook",
+  "Cool-er"
+ ],
+ "bitflip_candidates": [
+  "Medion OYO",
+  "eSlick",
+  "Astak EZ Reader"
+ ]
+}

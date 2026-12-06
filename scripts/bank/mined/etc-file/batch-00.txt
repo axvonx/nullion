@@ -1,0 +1,836 @@
+## source: openbsd/src/etc (file names)
+changelist
+crontab
+daily
+ftpusers
+gettytab
+group
+ksh
+locate
+mailer
+master
+minfree
+moduli
+monthly
+motd
+netstart
+newsyslog
+nsd
+ntpd
+pf
+protocols
+rc
+rpc
+services
+shells
+syslog
+ttys
+unbound
+weekly
+## source: NetBSD/src/etc (file names)
+aliases
+auto_master
+bootptab
+changelist
+crontab
+csh
+daily
+disktab
+dm
+envsys
+floppytab
+ftpchroot
+ftpusers
+getramdisksize
+gettytab
+gpio
+group
+hosts
+inetd
+locate
+login
+mailer
+makespec
+man
+master
+minfree
+mkttys
+monthly
+motd
+mrouted
+named
+netconfig
+networks
+newsyslog
+nsswitch
+ntp
+passwd
+phones
+pkgpath
+printcap
+profile
+protocols
+rbootd
+rc
+remote
+rpc
+security
+services
+shells
+shrc
+sysctl
+syslog
+weekly
+wpa_supplicant
+wscons
+## source: NetBSD/src/etc (dir names)
+autofs
+bluetooth
+defaults
+etc.aarch64
+etc.acorn32
+etc.algor
+etc.alpha
+etc.amd64
+etc.amiga
+etc.amigappc
+etc.arc
+etc.atari
+etc.bebox
+etc.cats
+etc.cesfic
+etc.cobalt
+etc.dreamcast
+etc.emips
+etc.epoc32
+etc.evbarm
+etc.evbcf
+etc.evbmips
+etc.evbppc
+etc.evbsh3
+etc.ews4800mips
+etc.hb68k
+etc.hp300
+etc.hpcarm
+etc.hpcmips
+etc.hpcsh
+etc.hppa
+etc.i386
+etc.ia64
+etc.ibmnws
+etc.iyonix
+etc.landisk
+etc.luna68k
+etc.mac68k
+etc.macppc
+etc.mipsco
+etc.mmeye
+etc.mvme68k
+etc.mvmeppc
+etc.netwinder
+etc.news68k
+etc.newsmips
+etc.next68k
+etc.ofppc
+etc.or1k
+etc.playstation2
+etc.pmax
+etc.prep
+etc.riscv
+etc.rs6000
+etc.sandpoint
+etc.sbmips
+etc.sgimips
+etc.shark
+etc.sparc
+etc.sparc64
+etc.sun2
+etc.sun3
+etc.vax
+etc.virt68k
+etc.x68k
+etc.zaurus
+iscsi
+mtree
+namedb
+pam.d
+powerd
+rc.d
+root
+skel
+ssh
+unbound
+## source: Wikipedia Category:Unix user management and support-related utilities (article titles)
+Chsh
+Disk quota
+Distributed Access Control System
+Fast user switching
+Finger (protocol)
+Getent
+Lastlog
+Locale (computer software)
+Logname
+Mesg
+Passwd
+Su (Unix)
+Sudo
+Uptime
+W (Unix)
+Wall (Unix)
+Whereis
+Which (command)
+Who (Unix)
+Whoami
+Write (Unix)
+## source: Wikipedia Category:Domain Name System (article titles)
+.ac (second-level domain)
+.africa
+.amazon
+.bar
+.brave
+.co (second-level domain)
+.edu (second-level domain)
+.example
+.gc.ca
+.gdn
+.google
+.internal
+.invalid
+.irish
+.koeln
+.local
+.localhost
+.meow
+.moe
+.nagoya
+.nrw
+.nyc
+.onion
+.ovh
+.post
+.rio
+.ruhr
+.saarland
+.sch
+.sexy
+.shabaka
+.stockholm
+.sucks
+.test
+.tokyo
+.xk
+.xxx
+.рус
+1.1.1.1
+123 Reg
+ARPA Host Name Server Protocol
+AdGuard
+Afilias
+AlterNIC
+Alternative DNS root
+Amazon Route 53
+Anycast
+Aruba S.p.A.
+Associação DNS.PT
+At-Large Advisory Committee
+AusRegistry
+Auth-Code
+BIND
+Bitsquatting
+Blackhole server
+Bonjour Sleep Proxy
+British Telecommunications plc v One in a Million Ltd
+CNAME record
+CZ.NIC
+Canadian Internet Registration Authority
+China Internet Network Information Center
+Chinese Domain Name Consortium
+Cisco Network Registrar
+Cloudflare
+Coordination Center for TLD RU
+Country code second-level domain
+Country code top-level domain
+Country code top-level domains with commercial licenses
+Crappytire.com
+Cybersquatting
+DDoS attacks on Dyn
+DENIC
+DNS Belgium
+DNS Certification Authority Authorization
+DNS Long-Lived Queries
+DNS analytics
+DNS blocking
+DNS hijacking
+DNS hosting service
+DNS management software
+DNS over HTTPS
+DNS over TLS
+DNS rebinding
+DNS root zone
+DNS sinkhole
+DNS spoofing
+DNS zone
+DNS zone transfer
+DNS-based Authentication of Named Entities
+DNS.com LLC
+DNS4EU
+DNSChanger
+DNSCrypt
+DNSCurve
+Dig (command)
+Directory service
+Distributed denial-of-service attacks on root nameservers
+Djbdns
+Dnsmasq
+Domain Name Rights Coalition
+Domain Name System
+Domain Name System Security Extensions
+Domain aftermarket
+Domain drop catching
+Domain hack
+Domain hijacking
+Domain name
+Domain name auction
+Domain name drop list
+Domain name front running
+Domain name registrar
+Domain name registry
+Domain name speculation
+Domain name warehousing
+Domain parking
+Domain privacy
+Domain registration
+Domain tasting
+Domains by Proxy
+Domainz
+Donuts (company)
+Doppelganger domain
+Dot Chinese Website
+DotConnectAfrica
+DotCooperation
+DreamHost
+Drop registrar
+Dyn (company)
+Dynamic DNS
+Dynamic Delegation Discovery System
+EDNS Client Subnet
+EURid
+EasyDNS
+Emoji domain
+Enom
+Epik
+EveryDNS
+Example.com
+Extensible Provisioning Protocol
+Extension Mechanisms for DNS
+Fast flux
+Forward-confirmed reverse DNS
+Fully qualified domain name
+Fully qualified name
+G.ho.st
+GRS Domains
+Gandi
+Ganymede (software)
+Gauss Research Laboratory
+Generic top-level domain
+GeoDNS
+Geodomain
+Geographic top-level domain
+Getaddrinfo
+Global Name Registry
+Gnolia
+GoDaddy
+Goatse.cx
+Google Domains
+Google Public DNS
+Hesiod (name service)
+Host (Unix)
+HostDime
+Hosts (file)
+IAHC
+ICANN
+IDN.IDN
+IP address management
+IPv6 brokenness and DNS whitelisting
+ISP redirect page
+Identi.ca
+Identity Digital
+Institute for Research in Fundamental Sciences
+Internationalized country code top-level domain
+Internet Computer Bureau
+Internet Domain Name Index
+Internet Empowerment Resolution
+Internet Initiative Japan
+Internet Provider Security
+Internet Systems Consortium
+Ionos
+Japan Registry Services
+Jog.fm
+Knot DNS
+LOC record
+Lamparello v. Falwell
+Landrush period
+Last.fm
+Link-Local Multicast Name Resolution
+Loser.com
+MX record
+MaraDNS
+Mcast.net
+Microsoft DNS
+Move Your Domain Day
+Mullvad
+Multicast DNS
+Museum Domain Management Association
+MysqlBind
+NAPTR record
+NIC Argentina
+NIC México
+NIC handle
+NSD
+Name Service Switch
+Name server
+Name.com
+NamePros
+NameSilo
+Namecheap
+Namechk
+Namecoin
+Nameprep
+NearlyFreeSpeech
+Network Solutions
+Network domain
+Neustar
+Nic.at
+Njalla
+No-IP
+Nominet UK
+Norid
+Nslookup
+Nsupdate
+Open Root Server Network
+OpenDNS
+OpenDNSSEC
+OpenNIC
+PKNIC
+Patent and Trademark Office v. Booking.com B. V.
+People for the Ethical Treatment of Animals v. Doughney
+Planned Parenthood Federation of America, Inc. v. Bucci
+Plug.dj
+PowerDNS
+Private sub-domain registry
+Public Interest Registry
+Public Suffix List
+Public recursive name server
+Quad9
+RACE encoding
+RadioDNS
+Radix (company)
+Register.com
+Register.com v. Verio
+RegisterFly
+Registry lock
+Resolv.conf
+Resolvconf
+Response policy zone
+Reverse DNS lookup
+Reverse domain hijacking
+Reverse domain name notation
+Root name server
+Round-robin DNS
+SOA record
+SRV record
+SSHFP record
+SafeDNS
+SamoaNIC
+Saudi Network Information Center
+Search domain
+Second-level domain
+Secure64 Software
+Sedo
+Serial number arithmetic
+Sex.com
+Simple DNS Plus
+Single-letter second-level domain
+Site Finder
+Special-use domain name
+Split-horizon DNS
+Sting.com domain name dispute
+Stop Online Piracy Act
+Subdomain
+Sunrise period
+Syrian Computer Society
+THG Ingenuity Cloud Services
+TKEY record
+TSIG
+TXT record
+Team Internet
+Technical Center of Internet
+Teledotcom
+ThaiURL
+Todd Han
+Top Level Design
+Top-level domain
+Trademark Clearinghouse
+Trojan.Win32.DNSChanger
+URI record
+Unbound (DNS server)
+Uniform Domain-Name Dispute-Resolution Policy
+Uniregistry
+Universal Acceptance
+Unsponsored top-level domain
+Vanity domain
+Verisign
+WWF trademark dispute
+Wait Listing Service
+Web Proxy Auto-Discovery Protocol
+Web.com
+Web.com (1995–2007)
+Webcentral
+Webglobe
+Wildcard DNS record
+Will.i.am
+Wix.com
+YADIFA
+ZA Central Registry
+ZADNA
+Zero-configuration networking
+Zone file
+## source: Wikipedia Category:Unix file system technology (article titles)
+/dev/full
+/dev/random
+/dev/zero
+BSD disklabel
+Badblocks
+Boot folder
+Chattr
+Chmod
+Devfsd
+Device file
+Dired
+Du (Unix)
+E2fsprogs
+Everything is a file
+Far Manager
+Fdisk
+Fdupes
+File Alteration Monitor
+File System Visualizer
+File descriptor
+File-system permissions
+Filesystem Hierarchy Standard
+Filesystem in Userspace
+Freedup
+Fsck
+Fstab
+Gpart
+Group identifier
+Inode
+Inode pointer structure
+Install (Unix)
+Iostat
+Kernfs (BSD)
+Locate (Unix)
+Loop device
+Lsof
+MINIX file system
+Md5sum
+Midnight Commander
+Mkfs
+Mkstemp
+Mount (Unix)
+Mtab
+NOVA (filesystem)
+NTFS-3G
+Ncdu
+Ntfsprogs
+Null device
+Orlov block allocator
+OverlayFS
+Procfs
+Raw device
+Rmdir
+SELinux
+Setuid
+Shred (Unix)
+Soft updates
+Srm (Unix)
+Stat (system call)
+Sticky bit
+Symbolic link
+Sync (Unix)
+Systat (BSD)
+TMPDIR
+Tree (command)
+Udev
+Umask
+Unix File System
+Unix file types
+Unix filesystem
+User identifier
+WebNFS
+Write Ahead Physical Block Logging
+## source: Wikipedia Category:GNU Project software (article titles)
+3DLDF
+AUCTeX
+Adns
+Ar (Unix)
+Autoconf
+Automake
+Bash (Unix shell)
+Binary File Descriptor library
+CFEngine
+CLISP
+Cflow
+Cpio
+DAP (software)
+Data Display Debugger
+Ddrescue
+DejaGnu
+Denemo
+DotGNU
+DrGeo
+Electric (software)
+Emacs Lisp
+Enscript
+Expr
+GCompris
+GIMP
+GNAT
+GNATS
+GNOME Activity Journal
+GNOWSYS
+GNU Archimedes
+GNU Aspell
+GNU Assembler
+GNU Autotools
+GNU Bazaar
+GNU Binutils
+GNU Bison
+GNU Chess
+GNU Circuit Analysis Package
+GNU Classpath
+GNU Common Lisp
+GNU Compiler Collection
+GNU Compiler for Java
+GNU Core Utilities
+GNU Data Language
+GNU Debugger
+GNU Emacs
+GNU Fortran
+GNU FreeFont
+GNU GLOBAL
+GNU GRUB
+GNU Go
+GNU Guile
+GNU Guix
+GNU Health
+GNU Hello
+GNU Hurd
+GNU IceCat
+GNU LibreJS
+GNU Libtool
+GNU Linear Programming Kit
+GNU MPFR
+GNU Mach
+GNU Mailman
+GNU Multiple Precision Arithmetic Library
+GNU Octave
+GNU Oleo
+GNU Paint
+GNU Parted
+GNU Portable Threads
+GNU Privacy Guard
+GNU Prolog
+GNU Radio
+GNU Readline
+GNU SIP Witch
+GNU Scientific Library
+GNU Screen
+GNU Sharutils
+GNU Smalltalk
+GNU Solfege
+GNU Taler
+GNU TeXmacs
+GNU Unifont
+GNU Units
+GNU Zebra
+GNU arch
+GNU lightning
+GNU nano
+GNU parallel
+GNU social
+GNU toolchain
+GNU variants
+GNU.FREE
+GNUmed
+GNUnet
+GNUstep
+Gdbserver
+Gettext
+Gforth
+Glibc
+Gnash (software)
+GnuCOBOL
+GnuCash
+GnuTLS
+Gnulib
+Gold (linker)
+Gretl
+Groff (software)
+Gzip
+Indent (Unix)
+Jami (software)
+Kawa (Scheme implementation)
+Less (Unix)
+LibertyEiffel
+Libgcrypt
+Libiberty
+Libre.fm
+LilyPond
+Linux-libre
+Liquid War
+Locate (Unix)
+Lsh
+MCSim
+MIT/GNU Scheme
+Make (software)
+MediaGoblin
+Midnight Commander
+Mtools
+MuCommander
+Ncurses
+Nettle (cryptographic library)
+Ocrad
+OpenRocket
+PSPP
+Pexec
+PhpGroupWare
+Plotutils
+R (programming language)
+Readelf
+Recutils
+Revision Control System
+SLIB
+Sather
+Shred (Unix)
+SmartEiffel
+TRIX (operating system)
+Tar (computing)
+Texinfo
+Wget
+Window Maker
+XBoard
+XaoS
+Xnee
+## source: Wikipedia Category:Unix process- and task-management-related software (article titles)
+Anacron
+At (command)
+Chroot
+Conky (software)
+Cron
+Daemontools
+Exit (command)
+Fcron
+Fuser (Unix)
+GNU parallel
+Htop
+Init
+Kill (command)
+Killall
+Kudzu (computer daemon)
+LatencyTOP
+Launchd
+Login manager
+Monit
+Nice (Unix)
+Nmon
+OpenRC
+Pexec
+Pgrep
+Pkill
+PowerTOP
+Preload (software)
+Process Monitor
+Ps (Unix)
+Pstree
+Read (Unix)
+Runit
+Runlevel
+Service Management Facility
+Shutdown (computing)
+Sleep (command)
+Sysctl
+SystemStarter
+Systemd
+Time (Unix)
+Top (software)
+Upstart (software)
+Wait (command)
+Watch (command)
+## source: src/linux-admin-guide (head nouns: conf, passwd, hosts, fstab)
+     2  between hosts
+     2  running hosts
+## source: src/freebsd (head nouns: conf, passwd, hosts, fstab)
+## source: src/illumos-gate (head nouns: conf, passwd, hosts, fstab)
+## source: src/systemd (head nouns: conf, passwd, hosts, fstab)
+     3  systemd hosts
+     3  files systemd hosts
+     2  ReadEtcHosts
+     2  struct passwd
+     2  between hosts
+## source: kernel (head nouns: conf, passwd, hosts, fstab)
+    24  bss_conf
+    24  assert conf
+    20  chanctx_conf
+    20  ieee80211_chanctx_conf
+    13  ieee80211_bss_conf
+    12  link_conf
+    12  server_conf
+     9  share_conf
+     6  between hosts
+     6  tx_conf
+     5  ieee80211_key_conf
+     5  return conf
+     4  udp_conf
+     4  end hosts
+     3  both hosts
+     3  rx_conf
+     3  little-endian hosts
+     3  void conf
+     3  static void conf
+     3  _run_conf
+     3  multi-homed hosts
+     3  bit hosts
+     3  running hosts
+     2  ts_conf
+     2  CAKE_FLOW_HOSTS
+     2  allow hosts
+     2  IFLA_INET_CONF
+     2  IGMP_ALL_HOSTS
+     2  do_tls_setsockopt_conf
+     2  tid_conf
+     2  cfg80211_nan_conf
+     2  IFLA_INET6_CONF
+     2  ieee80211_he_op_ie_to_bss_conf
+     2  ieee80211_he_spr_ie_to_bss_conf
+     2  tx_bss_conf
+     2  ieee80211_conf
+     2  log_passwd
+     2  F_CONF
+     2  search_conf
+     2  else conf
+     2  build_conf
+     2  config assert conf
+     2  inode hosts
+     2  nlm_shutdown_hosts
+     2  peer hosts
+     2  mark hosts
+     2  big-endian hosts
+     2  expander_conf
+     2  attach hosts
+     2  suggested hosts
+     2  id hosts
+     2  different hosts
+     2  across hosts
+     2  amd hosts
+     2  intel hosts

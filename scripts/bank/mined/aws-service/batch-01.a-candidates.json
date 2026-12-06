@@ -1,0 +1,1830 @@
+{
+ "aws-service": [
+  {
+   "name": "IAM Access Analyzer",
+   "aliases": [
+    "Access Analyzer",
+    "accessanalyzer"
+   ],
+   "judge": "race",
+   "evidence": "aws-accessanalyzer (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Certificate Manager",
+   "aliases": [
+    "ACM",
+    "Amazon Certificate Manager"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AWS Private CA",
+   "aliases": [
+    "acmpca",
+    "Private Certificate Authority"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-acmpca (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon MQ",
+   "aliases": [
+    "amazonmq"
+   ],
+   "judge": "race",
+   "evidence": "aws-amazonmq (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Amplify",
+   "aliases": [
+    "Amplify",
+    "Amazon Amplify"
+   ],
+   "judge": "leak",
+   "evidence": "aws-amplify (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon API Gateway",
+   "aliases": [
+    "API Gateway",
+    "AWS API Gateway",
+    "apigateway"
+   ],
+   "judge": "npe",
+   "evidence": "aws-apigateway (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS AppConfig",
+   "aliases": [
+    "AppConfig",
+    "appconfig"
+   ],
+   "judge": "race",
+   "evidence": "aws-appconfig (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS AppFabric",
+   "aliases": [
+    "AppFabric",
+    "appfabric"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-appfabric (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon AppFlow",
+   "aliases": [
+    "AppFlow",
+    "appflow"
+   ],
+   "judge": "race",
+   "evidence": "aws-appflow (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Application Auto Scaling",
+   "aliases": [
+    "applicationautoscaling"
+   ],
+   "judge": "race",
+   "evidence": "aws-applicationautoscaling (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS App Mesh",
+   "aliases": [
+    "App Mesh",
+    "appmesh"
+   ],
+   "judge": "race",
+   "evidence": "aws-appmesh (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS App Runner",
+   "aliases": [
+    "App Runner",
+    "apprunner"
+   ],
+   "judge": "leak",
+   "evidence": "aws-apprunner (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon AppStream 2.0",
+   "aliases": [
+    "AppStream",
+    "AppStream 2.0",
+    "appstream"
+   ],
+   "judge": "race",
+   "evidence": "aws-appstream (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS AppSync",
+   "aliases": [
+    "AppSync",
+    "appsync"
+   ],
+   "judge": "race",
+   "evidence": "aws-appsync (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Managed Service for Prometheus",
+   "aliases": [
+    "Managed Prometheus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Amazon Athena",
+   "aliases": [
+    "Athena",
+    "AWS Athena"
+   ],
+   "judge": "leak",
+   "evidence": "aws-athena (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Audit Manager",
+   "aliases": [
+    "Audit Manager",
+    "auditmanager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-auditmanager (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon EC2 Auto Scaling",
+   "aliases": [
+    "EC2 Auto Scaling",
+    "AWS Auto Scaling",
+    "autoscaling"
+   ],
+   "judge": "leak",
+   "evidence": "aws-autoscaling (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS B2B Data Interchange",
+   "aliases": [
+    "b2bi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-b2bi (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Backup",
+   "aliases": [
+    "Amazon Backup"
+   ],
+   "judge": "leak",
+   "evidence": "aws-backup (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Batch",
+   "aliases": [
+    "Amazon Batch"
+   ],
+   "judge": "leak",
+   "evidence": "aws-batch (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Budgets",
+   "aliases": [
+    "Budgets"
+   ],
+   "judge": "race",
+   "evidence": "aws-budgets (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Cost Explorer",
+   "aliases": [
+    "Cost Explorer"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Amazon Bedrock",
+   "aliases": [
+    "Bedrock",
+    "AWS Bedrock"
+   ],
+   "judge": "leak",
+   "evidence": "aws-bedrock (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Bedrock AgentCore",
+   "aliases": [
+    "AgentCore",
+    "bedrockagentcore"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-bedrockagentcore (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Braket",
+   "aliases": [
+    "Braket",
+    "AWS Braket"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-braket (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Keyspaces",
+   "aliases": [
+    "Keyspaces",
+    "Amazon Keyspaces for Apache Cassandra"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AWS Chatbot",
+   "aliases": [
+    "Chatbot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-chatbot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Chime",
+   "aliases": [
+    "Chime",
+    "AWS Chime"
+   ],
+   "judge": "race",
+   "evidence": "aws-chime (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Clean Rooms",
+   "aliases": [
+    "Clean Rooms",
+    "cleanrooms"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-cleanrooms (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Cloud9",
+   "aliases": [
+    "Cloud9",
+    "Amazon Cloud9"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-cloud9 (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CloudFormation",
+   "aliases": [
+    "CloudFormation",
+    "Amazon CloudFormation"
+   ],
+   "judge": "npe",
+   "evidence": "aws-cloudformation (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon CloudFront",
+   "aliases": [
+    "CloudFront",
+    "AWS CloudFront"
+   ],
+   "judge": "npe",
+   "evidence": "aws-cloudfront (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CloudHSM",
+   "aliases": [
+    "CloudHSM"
+   ],
+   "judge": "race",
+   "evidence": "aws-cloudhsm (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CloudTrail",
+   "aliases": [
+    "CloudTrail",
+    "Amazon CloudTrail"
+   ],
+   "judge": "leak",
+   "evidence": "aws-cloudtrail (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon CloudWatch",
+   "aliases": [
+    "CloudWatch",
+    "AWS CloudWatch"
+   ],
+   "judge": "npe",
+   "evidence": "aws-cloudwatch (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CodeArtifact",
+   "aliases": [
+    "CodeArtifact"
+   ],
+   "judge": "race",
+   "evidence": "aws-codeartifact (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CodeBuild",
+   "aliases": [
+    "CodeBuild",
+    "Amazon CodeBuild"
+   ],
+   "judge": "leak",
+   "evidence": "aws-codebuild (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CodeCommit",
+   "aliases": [
+    "CodeCommit",
+    "Amazon CodeCommit"
+   ],
+   "judge": "leak",
+   "evidence": "aws-codecommit (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CodeDeploy",
+   "aliases": [
+    "CodeDeploy",
+    "Amazon CodeDeploy"
+   ],
+   "judge": "leak",
+   "evidence": "aws-codedeploy (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CodePipeline",
+   "aliases": [
+    "CodePipeline",
+    "Amazon CodePipeline"
+   ],
+   "judge": "leak",
+   "evidence": "aws-codepipeline (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS CodeStar",
+   "aliases": [
+    "CodeStar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-codestar (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon CodeGuru",
+   "aliases": [
+    "CodeGuru",
+    "CodeGuru Profiler",
+    "CodeGuru Reviewer"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Amazon Cognito",
+   "aliases": [
+    "Cognito",
+    "AWS Cognito"
+   ],
+   "judge": "leak",
+   "evidence": "aws-cognito (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Comprehend",
+   "aliases": [
+    "Comprehend",
+    "AWS Comprehend"
+   ],
+   "judge": "leak",
+   "evidence": "aws-comprehend (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Compute Optimizer",
+   "aliases": [
+    "Compute Optimizer",
+    "computeoptimizer"
+   ],
+   "judge": "race",
+   "evidence": "aws-computeoptimizer (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Config",
+   "aliases": [
+    "Amazon Config"
+   ],
+   "judge": "leak",
+   "evidence": "aws-config (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Connect",
+   "aliases": [
+    "AWS Connect"
+   ],
+   "judge": "race",
+   "evidence": "aws-connect (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Control Tower",
+   "aliases": [
+    "Control Tower",
+    "controltower"
+   ],
+   "judge": "race",
+   "evidence": "aws-controltower (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Glue DataBrew",
+   "aliases": [
+    "DataBrew",
+    "databrew"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-databrew (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Data Exchange",
+   "aliases": [
+    "Data Exchange",
+    "dataexchange"
+   ],
+   "judge": "race",
+   "evidence": "aws-dataexchange (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Data Pipeline",
+   "aliases": [
+    "Data Pipeline",
+    "datapipeline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-datapipeline (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS DataSync",
+   "aliases": [
+    "DataSync",
+    "datasync"
+   ],
+   "judge": "race",
+   "evidence": "aws-datasync (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon DataZone",
+   "aliases": [
+    "DataZone",
+    "datazone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-datazone (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon DynamoDB Accelerator",
+   "aliases": [
+    "DAX",
+    "dax"
+   ],
+   "judge": "race",
+   "evidence": "aws-dax (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Deadline Cloud",
+   "aliases": [
+    "Deadline Cloud",
+    "deadline"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-deadline (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Detective",
+   "aliases": [
+    "Detective",
+    "AWS Detective"
+   ],
+   "judge": "race",
+   "evidence": "aws-detective (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Device Farm",
+   "aliases": [
+    "Device Farm",
+    "devicefarm"
+   ],
+   "judge": "race",
+   "evidence": "aws-devicefarm (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon DevOps Guru",
+   "aliases": [
+    "DevOps Guru",
+    "devopsguru"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-devopsguru (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Direct Connect",
+   "aliases": [
+    "Direct Connect",
+    "directconnect"
+   ],
+   "judge": "race",
+   "evidence": "aws-directconnect (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Directory Service",
+   "aliases": [
+    "Directory Service",
+    "directoryservice"
+   ],
+   "judge": "race",
+   "evidence": "aws-directoryservice (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Database Migration Service",
+   "aliases": [
+    "DMS",
+    "Database Migration Service"
+   ],
+   "judge": "leak",
+   "evidence": "aws-dms (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon DocumentDB",
+   "aliases": [
+    "DocumentDB",
+    "docdb",
+    "DocumentDB with MongoDB compatibility"
+   ],
+   "judge": "leak",
+   "evidence": "aws-docdb (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Elastic Disaster Recovery",
+   "aliases": [
+    "Elastic Disaster Recovery",
+    "drs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-drs (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Aurora DSQL",
+   "aliases": [
+    "Aurora DSQL",
+    "dsql"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-dsql (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon DynamoDB",
+   "aliases": [
+    "DynamoDB",
+    "AWS DynamoDB"
+   ],
+   "judge": "off-by-one",
+   "evidence": "aws-dynamodb (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon EC2",
+   "aliases": [
+    "EC2",
+    "Amazon Elastic Compute Cloud",
+    "Elastic Compute Cloud"
+   ],
+   "judge": "off-by-one",
+   "evidence": "aws-ec2 (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Elastic Container Registry",
+   "aliases": [
+    "ECR",
+    "Elastic Container Registry"
+   ],
+   "judge": "leak",
+   "evidence": "aws-ecr (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Elastic Container Service",
+   "aliases": [
+    "ECS",
+    "Elastic Container Service"
+   ],
+   "judge": "leak",
+   "evidence": "aws-ecs (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Elastic File System",
+   "aliases": [
+    "EFS",
+    "Elastic File System"
+   ],
+   "judge": "leak",
+   "evidence": "aws-efs (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Elastic Kubernetes Service",
+   "aliases": [
+    "EKS",
+    "Elastic Kubernetes Service"
+   ],
+   "judge": "leak",
+   "evidence": "aws-eks (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon ElastiCache",
+   "aliases": [
+    "ElastiCache",
+    "AWS ElastiCache"
+   ],
+   "judge": "leak",
+   "evidence": "aws-elasticache (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Elastic Beanstalk",
+   "aliases": [
+    "Elastic Beanstalk",
+    "Beanstalk"
+   ],
+   "judge": "leak",
+   "evidence": "AWS Elastic Beanstalk (Wikipedia Category:Amazon Web Services (article titles))"
+  },
+  {
+   "name": "Elastic Load Balancing",
+   "aliases": [
+    "ELB",
+    "AWS Elastic Load Balancing"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Amazon Elasticsearch Service",
+   "aliases": [
+    "Elasticsearch Service",
+    "AWS Elasticsearch"
+   ],
+   "judge": "race",
+   "evidence": "aws-elasticsearch (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon EMR",
+   "aliases": [
+    "EMR",
+    "Elastic MapReduce",
+    "AWS EMR"
+   ],
+   "judge": "leak",
+   "evidence": "aws-emr (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon EMR Serverless",
+   "aliases": [
+    "EMR Serverless",
+    "emrserverless"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-emrserverless (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Entity Resolution",
+   "aliases": [
+    "Entity Resolution",
+    "entityresolution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-entityresolution (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon EventBridge",
+   "aliases": [
+    "EventBridge",
+    "AWS EventBridge",
+    "CloudWatch Events"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Amazon CloudWatch Evidently",
+   "aliases": [
+    "CloudWatch Evidently",
+    "Evidently"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-evidently (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon FinSpace",
+   "aliases": [
+    "FinSpace"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-finspace (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Fault Injection Service",
+   "aliases": [
+    "Fault Injection Simulator",
+    "FIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-fis (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Firewall Manager",
+   "aliases": [
+    "Firewall Manager",
+    "fms"
+   ],
+   "judge": "race",
+   "evidence": "aws-fms (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Forecast",
+   "aliases": [
+    "Forecast"
+   ],
+   "judge": "race",
+   "evidence": "aws-forecast (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Fraud Detector",
+   "aliases": [
+    "Fraud Detector",
+    "frauddetector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-frauddetector (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon FSx",
+   "aliases": [
+    "FSx",
+    "AWS FSx"
+   ],
+   "judge": "race",
+   "evidence": "aws-fsx (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon GameLift",
+   "aliases": [
+    "GameLift",
+    "AWS GameLift"
+   ],
+   "judge": "race",
+   "evidence": "aws-gamelift (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Global Accelerator",
+   "aliases": [
+    "Global Accelerator",
+    "globalaccelerator"
+   ],
+   "judge": "race",
+   "evidence": "aws-globalaccelerator (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Glue",
+   "aliases": [
+    "Glue",
+    "Amazon Glue"
+   ],
+   "judge": "race",
+   "evidence": "aws-glue (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Managed Grafana",
+   "aliases": [
+    "Managed Grafana",
+    "aws-grafana"
+   ],
+   "judge": "race",
+   "evidence": "aws-grafana (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT Greengrass",
+   "aliases": [
+    "Greengrass",
+    "greengrass"
+   ],
+   "judge": "race",
+   "evidence": "aws-greengrass (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Ground Station",
+   "aliases": [
+    "Ground Station",
+    "groundstation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-groundstation (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon GuardDuty",
+   "aliases": [
+    "GuardDuty",
+    "AWS GuardDuty"
+   ],
+   "judge": "race",
+   "evidence": "aws-guardduty (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS HealthImaging",
+   "aliases": [
+    "HealthImaging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-healthimaging (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS HealthLake",
+   "aliases": [
+    "HealthLake",
+    "Amazon HealthLake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-healthlake (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Identity and Access Management",
+   "aliases": [
+    "IAM",
+    "AWS IAM"
+   ],
+   "judge": "npe",
+   "evidence": "aws-iam (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "EC2 Image Builder",
+   "aliases": [
+    "imagebuilder",
+    "AWS Image Builder"
+   ],
+   "judge": "race",
+   "evidence": "aws-imagebuilder (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Inspector",
+   "aliases": [
+    "Inspector",
+    "AWS Inspector"
+   ],
+   "judge": "race",
+   "evidence": "aws-inspector (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon CloudWatch Internet Monitor",
+   "aliases": [
+    "Internet Monitor",
+    "internetmonitor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-internetmonitor (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT Core",
+   "aliases": [
+    "IoT Core",
+    "AWS IoT"
+   ],
+   "judge": "leak",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT Analytics",
+   "aliases": [
+    "IoT Analytics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT Events",
+   "aliases": [
+    "IoT Events"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT FleetWise",
+   "aliases": [
+    "FleetWise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT SiteWise",
+   "aliases": [
+    "SiteWise"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT TwinMaker",
+   "aliases": [
+    "TwinMaker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT Things Graph",
+   "aliases": [
+    "Things Graph"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IoT Wireless",
+   "aliases": [
+    "IoT Core for LoRaWAN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Interactive Video Service",
+   "aliases": [
+    "IVS",
+    "Amazon IVS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-ivs (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Kendra",
+   "aliases": [
+    "Kendra",
+    "AWS Kendra"
+   ],
+   "judge": "race",
+   "evidence": "aws-kendra (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Kinesis",
+   "aliases": [
+    "Kinesis",
+    "AWS Kinesis",
+    "Kinesis Data Streams"
+   ],
+   "judge": "leak",
+   "evidence": "aws-kinesis (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Kinesis Data Analytics",
+   "aliases": [
+    "Kinesis Analytics",
+    "kinesisanalytics"
+   ],
+   "judge": "race",
+   "evidence": "aws-kinesisanalytics (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Kinesis Data Firehose",
+   "aliases": [
+    "Kinesis Firehose",
+    "Firehose",
+    "Amazon Data Firehose"
+   ],
+   "judge": "race",
+   "evidence": "Amazon Kinesis (Wikipedia Category:Amazon Web Services (article titles))"
+  },
+  {
+   "name": "Amazon Kinesis Video Streams",
+   "aliases": [
+    "Kinesis Video",
+    "kinesisvideo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-kinesisvideo (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Key Management Service",
+   "aliases": [
+    "KMS",
+    "AWS KMS"
+   ],
+   "judge": "leak",
+   "evidence": "aws-kms (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Lake Formation",
+   "aliases": [
+    "Lake Formation",
+    "lakeformation"
+   ],
+   "judge": "race",
+   "evidence": "aws-lakeformation (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Lambda",
+   "aliases": [
+    "Lambda",
+    "Amazon Lambda"
+   ],
+   "judge": "off-by-one",
+   "evidence": "aws-lambda (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Lex",
+   "aliases": [
+    "Lex",
+    "AWS Lex"
+   ],
+   "judge": "race",
+   "evidence": "aws-lex (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS License Manager",
+   "aliases": [
+    "License Manager",
+    "licensemanager"
+   ],
+   "judge": "race",
+   "evidence": "aws-licensemanager (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Lightsail",
+   "aliases": [
+    "Lightsail",
+    "AWS Lightsail"
+   ],
+   "judge": "leak",
+   "evidence": "aws-lightsail (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Location Service",
+   "aliases": [
+    "Location Service"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Amazon Lookout for Equipment",
+   "aliases": [
+    "Lookout for Equipment",
+    "lookoutequipment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-lookoutequipment (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Lookout for Metrics",
+   "aliases": [
+    "Lookout for Metrics",
+    "lookoutmetrics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-lookoutmetrics (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Lookout for Vision",
+   "aliases": [
+    "Lookout for Vision",
+    "lookoutvision"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-lookoutvision (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Mainframe Modernization",
+   "aliases": [
+    "Mainframe Modernization",
+    "m2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-m2 (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Macie",
+   "aliases": [
+    "Macie",
+    "AWS Macie"
+   ],
+   "judge": "race",
+   "evidence": "aws-macie (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Managed Blockchain",
+   "aliases": [
+    "Managed Blockchain",
+    "managedblockchain"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-managedblockchain (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Elemental MediaConnect",
+   "aliases": [
+    "MediaConnect"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-mediaconnect (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Elemental MediaConvert",
+   "aliases": [
+    "MediaConvert"
+   ],
+   "judge": "race",
+   "evidence": "aws-mediaconvert (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Elemental MediaLive",
+   "aliases": [
+    "MediaLive"
+   ],
+   "judge": "race",
+   "evidence": "aws-medialive (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Elemental MediaPackage",
+   "aliases": [
+    "MediaPackage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-mediapackage (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Elemental MediaStore",
+   "aliases": [
+    "MediaStore"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-mediastore (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Elemental MediaTailor",
+   "aliases": [
+    "MediaTailor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-mediatailor (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon MemoryDB",
+   "aliases": [
+    "MemoryDB",
+    "Amazon MemoryDB for Redis"
+   ],
+   "judge": "race",
+   "evidence": "aws-memorydb (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Application Migration Service",
+   "aliases": [
+    "Application Migration Service",
+    "mgn"
+   ],
+   "judge": "race",
+   "evidence": "aws-mgn (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Managed Streaming for Apache Kafka",
+   "aliases": [
+    "MSK",
+    "Amazon MSK",
+    "Managed Streaming for Kafka"
+   ],
+   "judge": "race",
+   "evidence": "aws-msk (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Managed Workflows for Apache Airflow",
+   "aliases": [
+    "MWAA",
+    "Managed Airflow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-mwaa (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Neptune",
+   "aliases": [
+    "Neptune",
+    "AWS Neptune"
+   ],
+   "judge": "leak",
+   "evidence": "aws-neptune (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Network Firewall",
+   "aliases": [
+    "Network Firewall",
+    "networkfirewall"
+   ],
+   "judge": "race",
+   "evidence": "aws-networkfirewall (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Network Manager",
+   "aliases": [
+    "Network Manager",
+    "networkmanager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-networkmanager (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Nimble Studio",
+   "aliases": [
+    "Nimble Studio",
+    "nimblestudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-nimblestudio (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon OpenSearch Service",
+   "aliases": [
+    "OpenSearch Service",
+    "Amazon OpenSearch",
+    "opensearchservice"
+   ],
+   "judge": "leak",
+   "evidence": "aws-opensearchservice (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon OpenSearch Serverless",
+   "aliases": [
+    "OpenSearch Serverless",
+    "opensearchserverless"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-opensearchserverless (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS OpsWorks",
+   "aliases": [
+    "OpsWorks",
+    "opsworks"
+   ],
+   "judge": "race",
+   "evidence": "aws-opsworks (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Organizations",
+   "aliases": [
+    "Organizations"
+   ],
+   "judge": "leak",
+   "evidence": "aws-organizations (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Outposts",
+   "aliases": [
+    "Outposts",
+    "Amazon Outposts"
+   ],
+   "judge": "race",
+   "evidence": "aws-outposts (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Panorama",
+   "aliases": [
+    "Panorama"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-panorama (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Payment Cryptography",
+   "aliases": [
+    "Payment Cryptography",
+    "paymentcryptography"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-paymentcryptography (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Personalize",
+   "aliases": [
+    "Personalize"
+   ],
+   "judge": "race",
+   "evidence": "aws-personalize (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Pinpoint",
+   "aliases": [
+    "Pinpoint",
+    "AWS Pinpoint"
+   ],
+   "judge": "race",
+   "evidence": "aws-pinpoint (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Polly",
+   "aliases": [
+    "Polly",
+    "AWS Polly"
+   ],
+   "judge": "leak",
+   "evidence": "aws-polly (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Proton",
+   "aliases": [
+    "Proton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-proton (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Q Business",
+   "aliases": [
+    "Q Business",
+    "qbusiness"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-qbusiness (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon QLDB",
+   "aliases": [
+    "QLDB",
+    "Quantum Ledger Database",
+    "Amazon Quantum Ledger Database"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-qldb (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon QuickSight",
+   "aliases": [
+    "QuickSight",
+    "AWS QuickSight"
+   ],
+   "judge": "race",
+   "evidence": "aws-quicksight (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Resource Access Manager",
+   "aliases": [
+    "RAM",
+    "Resource Access Manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-ram (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon RDS",
+   "aliases": [
+    "RDS",
+    "Amazon Relational Database Service",
+    "Relational Database Service"
+   ],
+   "judge": "off-by-one",
+   "evidence": "aws-rds (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Aurora",
+   "aliases": [
+    "Aurora",
+    "AWS Aurora"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon Aurora (Wikipedia Category:Amazon Web Services (article titles))"
+  },
+  {
+   "name": "Amazon Redshift",
+   "aliases": [
+    "Redshift",
+    "AWS Redshift"
+   ],
+   "judge": "leak",
+   "evidence": "aws-redshift (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Redshift Serverless",
+   "aliases": [
+    "Redshift Serverless",
+    "redshiftserverless"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-redshiftserverless (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Migration Hub Refactor Spaces",
+   "aliases": [
+    "Refactor Spaces",
+    "refactorspaces"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-refactorspaces (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Rekognition",
+   "aliases": [
+    "Rekognition",
+    "AWS Rekognition"
+   ],
+   "judge": "leak",
+   "evidence": "aws-rekognition (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Resilience Hub",
+   "aliases": [
+    "Resilience Hub",
+    "resiliencehub"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-resiliencehub (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Resource Explorer",
+   "aliases": [
+    "Resource Explorer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "AWS RoboMaker",
+   "aliases": [
+    "RoboMaker",
+    "robomaker"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-robomaker (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Route 53",
+   "aliases": [
+    "Route 53",
+    "Route53",
+    "AWS Route 53"
+   ],
+   "judge": "npe",
+   "evidence": "aws-route53 (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Route 53 Application Recovery Controller",
+   "aliases": [
+    "Route 53 ARC",
+    "Route 53 Application Recovery Controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amazon Route 53 (Wikipedia Category:Amazon Web Services (article titles))"
+  },
+  {
+   "name": "Amazon S3",
+   "aliases": [
+    "S3",
+    "Amazon Simple Storage Service",
+    "Simple Storage Service",
+    "AWS S3"
+   ],
+   "judge": "off-by-one",
+   "evidence": "aws-s3 (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon S3 Glacier",
+   "aliases": [
+    "Glacier",
+    "Amazon Glacier",
+    "S3 Glacier"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon S3 Glacier (Wikipedia Category:Amazon Web Services (article titles))"
+  },
+  {
+   "name": "Amazon SageMaker",
+   "aliases": [
+    "SageMaker",
+    "AWS SageMaker"
+   ],
+   "judge": "leak",
+   "evidence": "aws-sagemaker (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon SimpleDB",
+   "aliases": [
+    "SimpleDB",
+    "sdb",
+    "AWS SimpleDB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-sdb (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Secrets Manager",
+   "aliases": [
+    "Secrets Manager",
+    "secretsmanager"
+   ],
+   "judge": "leak",
+   "evidence": "aws-secretsmanager (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Security Hub",
+   "aliases": [
+    "Security Hub",
+    "securityhub"
+   ],
+   "judge": "race",
+   "evidence": "aws-securityhub (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Security Lake",
+   "aliases": [
+    "Security Lake",
+    "securitylake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-securitylake (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Serverless Application Repository",
+   "aliases": [
+    "Serverless Application Repository",
+    "serverlessrepo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-serverlessrepo (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Service Catalog",
+   "aliases": [
+    "Service Catalog",
+    "servicecatalog"
+   ],
+   "judge": "race",
+   "evidence": "aws-servicecatalog (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Cloud Map",
+   "aliases": [
+    "Cloud Map",
+    "servicediscovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-servicediscovery (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Simple Email Service",
+   "aliases": [
+    "SES",
+    "Amazon SES",
+    "Simple Email Service"
+   ],
+   "judge": "leak",
+   "evidence": "aws-ses (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Shield",
+   "aliases": [
+    "Shield",
+    "Amazon Shield"
+   ],
+   "judge": "race",
+   "evidence": "aws-shield (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Signer",
+   "aliases": [
+    "Signer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-signer (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS SimSpace Weaver",
+   "aliases": [
+    "SimSpace Weaver",
+    "simspaceweaver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-simspaceweaver (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon SNS",
+   "aliases": [
+    "SNS",
+    "Amazon Simple Notification Service",
+    "Simple Notification Service"
+   ],
+   "judge": "npe",
+   "evidence": "aws-sns (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon SQS",
+   "aliases": [
+    "SQS",
+    "Amazon Simple Queue Service",
+    "Simple Queue Service"
+   ],
+   "judge": "npe",
+   "evidence": "aws-sqs (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Systems Manager",
+   "aliases": [
+    "Systems Manager",
+    "SSM",
+    "Amazon Systems Manager"
+   ],
+   "judge": "race",
+   "evidence": "aws-ssm (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS IAM Identity Center",
+   "aliases": [
+    "IAM Identity Center",
+    "AWS Single Sign-On",
+    "AWS SSO"
+   ],
+   "judge": "race",
+   "evidence": "aws-sso (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Step Functions",
+   "aliases": [
+    "Step Functions",
+    "stepfunctions"
+   ],
+   "judge": "race",
+   "evidence": "aws-stepfunctions (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Storage Gateway",
+   "aliases": [
+    "Storage Gateway",
+    "storagegateway"
+   ],
+   "judge": "race",
+   "evidence": "aws-storagegateway (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Textract",
+   "aliases": [
+    "Textract",
+    "AWS Textract"
+   ],
+   "judge": "race",
+   "evidence": "aws-textract (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Timestream",
+   "aliases": [
+    "Timestream",
+    "AWS Timestream"
+   ],
+   "judge": "race",
+   "evidence": "aws-timestream (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Transcribe",
+   "aliases": [
+    "Transcribe",
+    "AWS Transcribe"
+   ],
+   "judge": "leak",
+   "evidence": "aws-transcribe (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Transfer Family",
+   "aliases": [
+    "Transfer Family",
+    "AWS Transfer for SFTP"
+   ],
+   "judge": "race",
+   "evidence": "aws-transfer (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Translate",
+   "aliases": [
+    "Translate",
+    "AWS Translate"
+   ],
+   "judge": "leak",
+   "evidence": "aws-translate (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Verified Permissions",
+   "aliases": [
+    "Verified Permissions",
+    "verifiedpermissions"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-verifiedpermissions (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Connect Voice ID",
+   "aliases": [
+    "Voice ID",
+    "voiceid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-voiceid (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon VPC Lattice",
+   "aliases": [
+    "VPC Lattice",
+    "vpclattice"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-vpclattice (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon VPC",
+   "aliases": [
+    "VPC",
+    "Amazon Virtual Private Cloud",
+    "Virtual Private Cloud"
+   ],
+   "judge": "npe",
+   "evidence": "Amazon Virtual Private Cloud (Wikipedia Category:Amazon Web Services (article titles))"
+  },
+  {
+   "name": "AWS WAF",
+   "aliases": [
+    "WAF",
+    "Web Application Firewall",
+    "AWS Web Application Firewall"
+   ],
+   "judge": "leak",
+   "evidence": "aws-waf (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Well-Architected Tool",
+   "aliases": [
+    "Well-Architected Tool",
+    "wellarchitected"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-wellarchitected (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS Wickr",
+   "aliases": [
+    "Wickr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-wickr (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon Connect Wisdom",
+   "aliases": [
+    "Wisdom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-wisdom (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon WorkSpaces",
+   "aliases": [
+    "WorkSpaces",
+    "AWS WorkSpaces"
+   ],
+   "judge": "leak",
+   "evidence": "aws-workspaces (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon WorkSpaces Web",
+   "aliases": [
+    "WorkSpaces Web",
+    "WorkSpaces Secure Browser",
+    "workspacesweb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-workspacesweb (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "Amazon WorkSpaces Thin Client",
+   "aliases": [
+    "WorkSpaces Thin Client",
+    "workspacesthinclient"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-workspacesthinclient (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  {
+   "name": "AWS X-Ray",
+   "aliases": [
+    "X-Ray",
+    "XRay",
+    "xray"
+   ],
+   "judge": "race",
+   "evidence": "aws-xray (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  }
+ ],
+ "womm_candidates": [
+  "Amazon SimpleDB",
+  "Amazon Braket",
+  "AWS Cloud9"
+ ],
+ "bitflip_candidates": [
+  "AWS Ground Station",
+  "AWS SimSpace Weaver",
+  "Amazon QLDB"
+ ]
+}

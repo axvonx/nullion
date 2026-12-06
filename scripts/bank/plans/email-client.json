@@ -1,0 +1,91 @@
+{
+ "wiki": [
+  "Category:Email clients",
+  "Category:MacOS email clients",
+  "Category:Windows email clients",
+  "Category:Classic Mac OS email clients",
+  "Category:Email client software for Linux",
+  "Category:Free email software",
+  "Category:Free personal information managers",
+  "Category:Console applications",
+  "Category:Unix Internet software",
+  "Category:Free software that uses ncurses",
+  "Category:Webmail",
+  "Category:Free software webmail",
+  "Category:Windows Live",
+  "Category:Microsoft email software"
+ ],
+ "repology": [
+  {
+   "repo": "opensuse_tumbleweed",
+   "category": "Productivity/Networking/Email/Clients"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "mail-client"
+  },
+  {
+   "repo": "fdroid",
+   "category": "Email"
+  },
+  {
+   "repo": "os4depot",
+   "category": "network/email"
+  }
+ ],
+ "context": [
+  "email",
+  "e-mail",
+  "mail client",
+  "webmail",
+  "mail reader"
+ ],
+ "covers": {
+  "desktop clients": [
+   "Category:Email clients",
+   "Category:Windows email clients",
+   "Category:MacOS email clients",
+   "Category:Classic Mac OS email clients",
+   "Category:Email client software for Linux",
+   "Category:Free email software",
+   "Category:Free personal information managers",
+   "opensuse_tumbleweed/Productivity/Networking/Email/Clients",
+   "liguros_develop/mail-client",
+   "os4depot/network/email"
+  ],
+  "terminal clients": [
+   "Category:Email client software for Linux",
+   "Category:Console applications",
+   "Category:Unix Internet software",
+   "Category:Free email software",
+   "Category:Free software that uses ncurses",
+   "Category:MacOS email clients",
+   "opensuse_tumbleweed/Productivity/Networking/Email/Clients",
+   "liguros_develop/mail-client"
+  ],
+  "webmail and hosted services": [
+   "Category:Webmail",
+   "Category:Free software webmail",
+   "Category:Windows Live",
+   "Category:Microsoft email software",
+   "Category:Email clients"
+  ],
+  "mobile clients": [
+   "fdroid/Email",
+   "Category:Email clients"
+  ],
+  "groupware and suite clients": [
+   "Category:Email clients",
+   "Category:Microsoft email software",
+   "Category:Free personal information managers",
+   "Category:Windows email clients",
+   "Category:Email client software for Linux"
+  ],
+  "editor-based clients": [
+   "Category:Email client software for Linux",
+   "Category:Free email software",
+   "Category:Unix Internet software",
+   "Category:Email clients"
+  ]
+ }
+}

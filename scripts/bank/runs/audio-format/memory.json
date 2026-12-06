@@ -1,0 +1,959 @@
+{
+ "subkinds": [
+  {
+   "name": "lossy MPEG codecs",
+   "answers": [
+    {
+     "name": "MP3",
+     "aliases": [
+      "MPEG-1 Audio Layer III",
+      "MPEG Layer 3",
+      "mpeg audio layer 3"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AAC",
+     "aliases": [
+      "Advanced Audio Coding",
+      "AAC-LC",
+      "MPEG-4 AAC"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "MP2",
+     "aliases": [
+      "MPEG-1 Audio Layer II",
+      "MPEG Layer 2",
+      "MUSICAM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HE-AAC",
+     "aliases": [
+      "High-Efficiency AAC",
+      "AAC+",
+      "aacPlus",
+      "HE-AAC v2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "USAC",
+     "aliases": [
+      "Unified Speech and Audio Coding",
+      "xHE-AAC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MPEG-H 3D Audio",
+     "aliases": [
+      "MPEG-H Audio",
+      "MPEG-H"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio codecs",
+     "path": "",
+     "why": "audio codec articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_audio_coding_formats",
+     "path": "",
+     "why": "comparison table of coding formats"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec",
+     "why": "codec implementations by file name"
+    }
+   ]
+  },
+  {
+   "name": "lossy proprietary and surround codecs",
+   "answers": [
+    {
+     "name": "WMA",
+     "aliases": [
+      "Windows Media Audio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AC-3",
+     "aliases": [
+      "Dolby Digital",
+      "ATSC A/52",
+      "Dolby AC-3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DTS",
+     "aliases": [
+      "DTS Coherent Acoustics",
+      "DCA",
+      "DTS Digital Surround"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ATRAC",
+     "aliases": [
+      "Adaptive Transform Acoustic Coding",
+      "ATRAC3",
+      "MiniDisc codec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "E-AC-3",
+     "aliases": [
+      "Dolby Digital Plus",
+      "Enhanced AC-3",
+      "EAC3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AC-4",
+     "aliases": [
+      "Dolby AC-4"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio codecs",
+     "path": "",
+     "why": "audio codec articles"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec",
+     "why": "codec implementations by file name"
+    }
+   ]
+  },
+  {
+   "name": "lossy open codecs",
+   "answers": [
+    {
+     "name": "Vorbis",
+     "aliases": [
+      "Ogg Vorbis",
+      "libvorbis"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Opus",
+     "aliases": [
+      "Opus codec",
+      "libopus",
+      "RFC 6716"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Musepack",
+     "aliases": [
+      "MPC",
+      "MP+",
+      "MPEGplus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SILK",
+     "aliases": [
+      "SILK codec",
+      "Skype SILK"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CELT",
+     "aliases": [
+      "Constrained Energy Lapped Transform",
+      "CELT codec"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free audio codecs",
+     "path": "",
+     "why": "free audio codec articles"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec",
+     "why": "codec implementations by file name"
+    }
+   ]
+  },
+  {
+   "name": "mainstream lossless codecs",
+   "answers": [
+    {
+     "name": "FLAC",
+     "aliases": [
+      "Free Lossless Audio Codec"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ALAC",
+     "aliases": [
+      "Apple Lossless",
+      "Apple Lossless Audio Codec"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WavPack",
+     "aliases": [
+      "WV",
+      "wvpack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Monkey's Audio",
+     "aliases": [
+      "APE",
+      "Monkeys Audio",
+      "MAC codec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TTA",
+     "aliases": [
+      "True Audio",
+      "True Audio codec"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless audio codecs",
+     "path": "",
+     "why": "lossless codec articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_audio_coding_formats",
+     "path": "",
+     "why": "comparison table of coding formats"
+    }
+   ]
+  },
+  {
+   "name": "niche lossless codecs",
+   "answers": [
+    {
+     "name": "Shorten",
+     "aliases": [
+      "SHN",
+      "shorten codec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TrueHD",
+     "aliases": [
+      "Dolby TrueHD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MLP",
+     "aliases": [
+      "Meridian Lossless Packing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OptimFROG",
+     "aliases": [
+      "OFR",
+      "OptimFROG DualStream"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TAK",
+     "aliases": [
+      "Tom's lossless Audio Kompressor",
+      "Tom's Audio Kompressor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MPEG-4 ALS",
+     "aliases": [
+      "Audio Lossless Coding",
+      "ALS codec"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Lossless audio codecs",
+     "path": "",
+     "why": "lossless codec articles"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec",
+     "why": "codec implementations by file name"
+    }
+   ]
+  },
+  {
+   "name": "uncompressed PCM formats",
+   "answers": [
+    {
+     "name": "WAV",
+     "aliases": [
+      "WAVE",
+      "Waveform Audio File Format",
+      "RIFF WAVE"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AIFF",
+     "aliases": [
+      "Audio Interchange File Format",
+      "AIF",
+      "AIFF-C"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AU",
+     "aliases": [
+      "Sun AU",
+      "NeXT SND",
+      "Sun audio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PCM",
+     "aliases": [
+      "Pulse-code modulation",
+      "raw PCM",
+      "LPCM",
+      "linear PCM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BWF",
+     "aliases": [
+      "Broadcast Wave Format",
+      "Broadcast WAV"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "W64",
+     "aliases": [
+      "Wave64",
+      "Sony Wave64"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RF64",
+     "aliases": [
+      "RF64 WAV",
+      "EBU RF64"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio file formats",
+     "path": "",
+     "why": "audio file format articles"
+    },
+    {
+     "kind": "github",
+     "ref": "libsndfile/libsndfile",
+     "path": "src",
+     "why": "libsndfile format source files"
+    }
+   ]
+  },
+  {
+   "name": "DSD formats",
+   "answers": [
+    {
+     "name": "DSD",
+     "aliases": [
+      "Direct Stream Digital",
+      "SACD audio"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DSF",
+     "aliases": [
+      "DSD Stream File",
+      "Sony DSF"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DFF",
+     "aliases": [
+      "DSDIFF",
+      "DSD Interchange File Format"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio file formats",
+     "path": "",
+     "why": "audio file format articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Direct_Stream_Digital",
+     "path": "",
+     "why": "DSD article with file formats"
+    }
+   ]
+  },
+  {
+   "name": "common audio containers",
+   "answers": [
+    {
+     "name": "Ogg",
+     "aliases": [
+      "Ogg container",
+      "OGA",
+      "Ogg bitstream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "M4A",
+     "aliases": [
+      "MPEG-4 Audio",
+      "MP4 audio",
+      "MPEG-4 Part 14 audio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MKA",
+     "aliases": [
+      "Matroska audio",
+      "Matroska"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ASF",
+     "aliases": [
+      "Advanced Systems Format",
+      "Advanced Streaming Format"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Containers",
+     "path": "",
+     "why": "container format articles"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavformat",
+     "why": "demuxer and muxer files"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_container_formats",
+     "path": "",
+     "why": "container comparison table"
+    }
+   ]
+  },
+  {
+   "name": "other audio containers",
+   "answers": [
+    {
+     "name": "WebM",
+     "aliases": [
+      "WebM audio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CAF",
+     "aliases": [
+      "Core Audio Format",
+      "Apple CAF"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RIFF",
+     "aliases": [
+      "Resource Interchange File Format"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Containers",
+     "path": "",
+     "why": "container format articles"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavformat",
+     "why": "demuxer and muxer files"
+    }
+   ]
+  },
+  {
+   "name": "telephony codecs",
+   "answers": [
+    {
+     "name": "G.711",
+     "aliases": [
+      "G711",
+      "ITU G.711",
+      "PCMU",
+      "PCMA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AMR",
+     "aliases": [
+      "Adaptive Multi-Rate",
+      "AMR-NB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "G.729",
+     "aliases": [
+      "G729",
+      "CS-ACELP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GSM-FR",
+     "aliases": [
+      "GSM Full Rate",
+      "GSM 06.10",
+      "GSM codec"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "G.726",
+     "aliases": [
+      "G726",
+      "ITU G.726"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "G.723.1",
+     "aliases": [
+      "G723.1",
+      "G.723"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Speech codecs",
+     "path": "",
+     "why": "speech codec articles"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec",
+     "why": "codec implementations by file name"
+    }
+   ]
+  },
+  {
+   "name": "wideband and modern speech codecs",
+   "answers": [
+    {
+     "name": "Speex",
+     "aliases": [
+      "Speex codec",
+      "libspeex"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "G.722",
+     "aliases": [
+      "G722",
+      "ITU G.722"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Codec2",
+     "aliases": [
+      "Codec 2",
+      "codec2 vocoder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iLBC",
+     "aliases": [
+      "Internet Low Bitrate Codec",
+      "internet low bit rate codec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AMR-WB",
+     "aliases": [
+      "Adaptive Multi-Rate Wideband",
+      "G.722.2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EVS",
+     "aliases": [
+      "Enhanced Voice Services",
+      "EVS codec"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Speech codecs",
+     "path": "",
+     "why": "speech codec articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free audio codecs",
+     "path": "",
+     "why": "free codecs like Speex and Codec2"
+    }
+   ]
+  },
+  {
+   "name": "sequenced music formats",
+   "answers": [
+    {
+     "name": "MIDI",
+     "aliases": [
+      "Musical Instrument Digital Interface",
+      "MIDI file",
+      "Standard MIDI File"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SMF",
+     "aliases": [
+      "Standard MIDI File",
+      "SMF format"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MIDI",
+     "path": "",
+     "why": "MIDI article"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio file formats",
+     "path": "",
+     "why": "audio file format articles"
+    }
+   ]
+  },
+  {
+   "name": "tracker formats",
+   "answers": [
+    {
+     "name": "MOD",
+     "aliases": [
+      "ProTracker module",
+      "Amiga MOD",
+      "module file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SID",
+     "aliases": [
+      "SID music",
+      "Commodore 64 SID",
+      "PSID"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "S3M",
+     "aliases": [
+      "ScreamTracker 3 Module",
+      "Scream Tracker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Impulse Tracker",
+     "aliases": [
+      "IT module",
+      "Impulse Tracker module"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XM",
+     "aliases": [
+      "FastTracker 2 Extended Module",
+      "Extended Module",
+      "FastTracker"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Module_file",
+     "path": "",
+     "why": "tracker module formats"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio file formats",
+     "path": "",
+     "why": "audio file format articles"
+    }
+   ]
+  },
+  {
+   "name": "Bluetooth and wireless codecs",
+   "answers": [
+    {
+     "name": "SBC",
+     "aliases": [
+      "Subband Codec",
+      "Low Complexity Subband Coding",
+      "sub-band codec"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "aptX",
+     "aliases": [
+      "Qualcomm aptX",
+      "apt-X",
+      "aptX HD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LDAC",
+     "aliases": [
+      "Sony LDAC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LC3",
+     "aliases": [
+      "Low Complexity Communication Codec",
+      "LC3plus",
+      "LE Audio codec"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio codecs",
+     "path": "",
+     "why": "audio codec articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_audio_coding_formats",
+     "path": "",
+     "why": "comparison table of coding formats"
+    }
+   ]
+  },
+  {
+   "name": "ADPCM and companding formats",
+   "answers": [
+    {
+     "name": "ADPCM",
+     "aliases": [
+      "Adaptive Differential PCM",
+      "adaptive differential pulse-code modulation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "µ-law",
+     "aliases": [
+      "mu-law",
+      "u-law",
+      "ulaw",
+      "mulaw"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "A-law",
+     "aliases": [
+      "alaw",
+      "a-law algorithm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IMA ADPCM",
+     "aliases": [
+      "DVI ADPCM",
+      "IMA4",
+      "IMA-ADPCM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MS ADPCM",
+     "aliases": [
+      "Microsoft ADPCM"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "libsndfile/libsndfile",
+     "path": "src",
+     "why": "ADPCM and law codec sources"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavcodec",
+     "why": "adpcm and pcm codec files"
+    }
+   ]
+  },
+  {
+   "name": "legacy platform audio formats",
+   "answers": [
+    {
+     "name": "RealAudio",
+     "aliases": [
+      "Real Audio",
+      "RA",
+      "RealMedia audio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VOC",
+     "aliases": [
+      "Creative Voice File",
+      "Sound Blaster VOC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "8SVX",
+     "aliases": [
+      "IFF 8SVX",
+      "Amiga 8-bit sampled voice"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Audio file formats",
+     "path": "",
+     "why": "audio file format articles"
+    },
+    {
+     "kind": "github",
+     "ref": "libsndfile/libsndfile",
+     "path": "src",
+     "why": "libsndfile format source files"
+    },
+    {
+     "kind": "github",
+     "ref": "FFmpeg/FFmpeg",
+     "path": "libavformat",
+     "why": "demuxer and muxer files"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

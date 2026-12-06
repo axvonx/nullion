@@ -1,0 +1,282 @@
+{
+ "ibm-computer": [
+  {
+   "name": "IBM Displaywriter System",
+   "aliases": [
+    "Displaywriter",
+    "IBM Displaywriter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Displaywriter System; 1980 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Office System/6",
+   "aliases": [
+    "Office System/6"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Office System/6 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM NORC",
+   "aliases": [
+    "Naval Ordnance Research Calculator",
+    "NORC"
+   ],
+   "judge": "race",
+   "evidence": "IBM NORC: Naval Ordnance Research Calculator; 1954 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "AN/FSQ-7",
+   "aliases": [
+    "IBM AN/FSQ-7",
+    "FSQ-7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-7: computer for the Semi-Automatic Ground Environment; 1959 (IBM had the manufacturing contract.) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "AN/FSQ-8 Combat Control Central",
+   "aliases": [
+    "AN/FSQ-8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-8 Combat Control Central: variant of the AN/FSQ-7 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "AN/FSQ-31V",
+   "aliases": [
+    "IBM 4020"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-31V: US Air Force Command and Control Data Processing Element for SACCS; 1959–1960 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "AN/FSQ-32",
+   "aliases": [
+    "SAGE Solid State Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/FSQ-32: SAGE Solid State Computer (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "ASC-15 Titan II Guidance Computer",
+   "aliases": [
+    "ASC-15"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ASC-15 Titan II Guidance Computer (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "Gemini Guidance Computer",
+   "aliases": [
+    "Gemini Digital Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gemini Guidance Computer (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "Saturn Guidance Computer",
+   "aliases": [
+    "Saturn instrument unit computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Saturn Guidance Computer (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM System/4 Pi",
+   "aliases": [
+    "System/4 Pi",
+    "IBM 4 Pi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM System/4 Pi: avionics computers; military and NASA; 1967 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "Skylab Onboard Computers",
+   "aliases": [
+    "Skylab computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skylab Onboard Computers (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "Space Shuttle General Purpose Computer",
+   "aliases": [
+    "Shuttle GPC"
+   ],
+   "judge": "race",
+   "evidence": "Space Shuttle General Purpose Computer (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "AN/ASQ-155",
+   "aliases": [
+    "AN/ASQ-155 computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AN/ASQ-155 computer (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM RAD6000",
+   "aliases": [
+    "RAD6000"
+   ],
+   "judge": "race",
+   "evidence": "IBM RAD6000: Radiation-hardened single board computer, based on the IBM RISC Single Chip CPU (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7950",
+   "aliases": [
+    "IBM Harvest",
+    "Harvest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7950: Cryptanalytic computer using 7030 as CPU; 1962 (Harvest) (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 9020",
+   "aliases": [
+    "9020"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 9020: for FAA and one system for the UK CAA. (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1620",
+   "aliases": [
+    "1620"
+   ],
+   "judge": "leak",
+   "evidence": "IBM 1710: Control system based on IBM 1620; 1961 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1710",
+   "aliases": [
+    "1710"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1710: Control system based on IBM 1620; 1961 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1720",
+   "aliases": [
+    "1720"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1720: Control system based on IBM 1620; 1961 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1800",
+   "aliases": [
+    "1800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1800: Process control variant of the IBM 1130; 1964 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 1500",
+   "aliases": [
+    "IBM 1500 Instructional System"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 1500: Computer-assisted instruction system; 1966 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Series/1",
+   "aliases": [
+    "Series/1"
+   ],
+   "judge": "race",
+   "evidence": "IBM 4953: Series/1 processor model 3; 1976 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM System/7",
+   "aliases": [
+    "System/7",
+    "IBM 5010"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5010: System/7 processor; industrial control; 1970 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 5531",
+   "aliases": [
+    "IBM 5531 Industrial Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 5531: Industrial computer for plant environments; 1984 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM 7531",
+   "aliases": [
+    "IBM 7531 Industrial Computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM 7531: Industrial computer; 1985 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Relay Calculator",
+   "aliases": [
+    "Aberdeen Machine",
+    "IBM Pluggable Sequence Relay Calculator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM Relay Calculator: aka The IBM Pluggable Sequence Relay Calculator (Aberdeen Machine), 1944 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM ASCC",
+   "aliases": [
+    "Automatic Sequence Controlled Calculator",
+    "Harvard Mark I",
+    "ASCC"
+   ],
+   "judge": "race",
+   "evidence": "IBM ASCC: Automatic Sequence Controlled Calculator (aka. Harvard Mark I); 1944 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM SSEC",
+   "aliases": [
+    "Selective Sequence Electronic Calculator",
+    "SSEC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM SSEC: Selective Sequence Electronic Calculator; 1948 (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM Deep Blue",
+   "aliases": [
+    "Deep Blue"
+   ],
+   "judge": "npe",
+   "evidence": "IBM Deep Blue: Chess playing computer developed for 1997 match with Garry Kasparov (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM SurePOS",
+   "aliases": [
+    "SurePOS 500",
+    "SurePOS 300",
+    "SurePOS 700"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM SurePOS 300: Cost effective PC Based Retail System (Wikipedia page: List of IBM products (list entries))"
+  },
+  {
+   "name": "IBM TouchMobile",
+   "aliases": [
+    "TouchMobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IBM TouchMobile a hand-held computer announced in 1993 (Wikipedia page: List of IBM products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "IBM SSEC",
+  "IBM NORC",
+  "IBM ASCC"
+ ],
+ "bitflip_candidates": [
+  "AN/FSQ-32",
+  "IBM 7950",
+  "Gemini Guidance Computer"
+ ]
+}

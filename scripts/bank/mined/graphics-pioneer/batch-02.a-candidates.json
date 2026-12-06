@@ -1,0 +1,157 @@
+{
+ "graphics-pioneer": [
+  {
+   "name": "Ed Catmull",
+   "aliases": [
+    "Edwin Catmull"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Edwin Catmull (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Ivan Sutherland",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Ivan Sutherland (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Jim Blinn",
+   "aliases": [
+    "James Blinn"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Jim Blinn (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Jim Clark",
+   "aliases": [
+    "James H. Clark"
+   ],
+   "judge": "npe",
+   "evidence": "James H. Clark (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Turner Whitted",
+   "aliases": [
+    "J. Turner Whitted"
+   ],
+   "judge": "npe",
+   "evidence": "J. Turner Whitted (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Douglas Engelbart",
+   "aliases": [
+    "Doug Engelbart"
+   ],
+   "judge": "npe",
+   "evidence": "Douglas Engelbart (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Alvy Ray Smith",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Alvy Ray Smith (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Pat Hanrahan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pat Hanrahan (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "John Warnock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "John Warnock (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Andries van Dam",
+   "aliases": [
+    "Andy van Dam"
+   ],
+   "judge": "leak",
+   "evidence": "Andries van Dam (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "James D. Foley",
+   "aliases": [
+    "Jim Foley"
+   ],
+   "judge": "leak",
+   "evidence": "James D. Foley (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Larry Roberts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Larry Roberts (computer scientist) (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Henry Fuchs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Henry Fuchs (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Kurt Akeley",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kurt Akeley (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Rob Cook",
+   "aliases": [
+    "Robert L. Cook",
+    "Robert Cook"
+   ],
+   "judge": "race",
+   "evidence": "Robert L. Cook (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Donald P. Greenberg",
+   "aliases": [
+    "Don Greenberg"
+   ],
+   "judge": "race",
+   "evidence": "Donald P. Greenberg (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Danny Cohen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Danny Cohen (computer scientist) (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Bob Sproull",
+   "aliases": [
+    "Robert Sproull"
+   ],
+   "judge": "race",
+   "evidence": "Bob Sproull (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "David Kirk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "David Kirk (scientist) (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  },
+  {
+   "name": "Carl de Boor",
+   "aliases": [
+    "Carl R. de Boor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Carl R. de Boor (Wikipedia Category:Members of the United States National Academy of Engineering (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Alvy Ray Smith",
+  "John Warnock",
+  "Douglas Engelbart"
+ ],
+ "bitflip_candidates": [
+  "Carl de Boor",
+  "Danny Cohen",
+  "Bob Sproull"
+ ]
+}

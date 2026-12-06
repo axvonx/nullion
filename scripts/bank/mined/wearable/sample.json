@@ -1,0 +1,149 @@
+[
+ {
+  "name": "ZYPAD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Huawei Watch",
+  "aliases": [
+   "Huawei Band",
+   "Huawei Watch GT",
+   "Huawei Honor Band"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Olio Model One",
+  "aliases": [
+   "Olio"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kreyos",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Jawbone UP",
+  "aliases": [
+   "Jawbone Up24"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Garmin",
+  "aliases": [
+   "Garmin Instinct",
+   "vivomovehr",
+   "Garmin Forerunner",
+   "Garmin Fenix",
+   "Garmin Vivoactive",
+   "Garmin Venu"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Fitbit",
+  "aliases": [
+   "Fitbit Charge",
+   "Fitbit Versa",
+   "Fitbit Flex"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Pixel Watch",
+  "aliases": [
+   "Google Pixel Watch"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Pebble",
+  "aliases": [
+   "Pebble (watch)",
+   "Pebble Time"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Oura",
+  "aliases": [
+   "Oura Health",
+   "Oura Ring"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Sony SmartWatch",
+  "aliases": [
+   "sonyswr12"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "WIMM One",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Omate TrueSmart",
+  "aliases": [
+   "Omate"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Samsung Galaxy Ring",
+  "aliases": [
+   "Galaxy Ring",
+   "Samsung Ring"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Samsung Galaxy Fit",
+  "aliases": [
+   "Samsung Galaxy Fit series"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Martian Watches",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Timex Datalink",
+  "aliases": [
+   "Datalink"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Misfit",
+  "aliases": [
+   "Misfit (company)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Amazfit",
+  "aliases": [
+   "amazfitbip",
+   "Huami",
+   "Huami Amazfit",
+   "Zepp Amazfit"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Coros",
+  "aliases": [
+   "COROS Wearables Inc"
+  ],
+  "tier": "Race condition"
+ }
+]

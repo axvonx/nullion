@@ -1,0 +1,331 @@
+{
+ "self-hosted-app": [
+  {
+   "name": "Nextcloud",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Nextcloud (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "ownCloud",
+   "aliases": [
+    "OwnCloud"
+   ],
+   "judge": "npe",
+   "evidence": "OwnCloud (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Jellyfin",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Jellyfin (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mattermost (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Rocket.Chat",
+   "aliases": [
+    "Rocket Chat"
+   ],
+   "judge": "leak",
+   "evidence": "Rocket.Chat (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Pydio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pydio (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Seafile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Seafile (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Tahoe-LAFS",
+   "aliases": [
+    "Tahoe LAFS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tahoe-LAFS (Wikipedia Category:Cloud storage (article titles))"
+  },
+  {
+   "name": "Gitea",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Gitea (Wikipedia Category:Open-source software hosting facilities (article titles))"
+  },
+  {
+   "name": "Forgejo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Forgejo (Wikipedia Category:Open-source software hosting facilities (article titles))"
+  },
+  {
+   "name": "GitLab",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GitLab Inc. (Wikipedia Category:Open-source software hosting facilities (article titles))"
+  },
+  {
+   "name": "Gollum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gollum (software) (Wikipedia Category:Open-source software hosting facilities (article titles))"
+  },
+  {
+   "name": "Kolab",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kolab Now (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Collabora Online",
+   "aliases": [
+    "Collabora"
+   ],
+   "judge": "race",
+   "evidence": "Collabora Online (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "BigBlueButton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BigBlueButton (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Jitsi",
+   "aliases": [
+    "Jitsi Meet"
+   ],
+   "judge": "leak",
+   "evidence": "Jitsi (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Flarum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Flarum (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "FUDforum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FUDforum (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "phpBB",
+   "aliases": [
+    "PhpBB"
+   ],
+   "judge": "npe",
+   "evidence": "PhpBB (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Vanilla Forums",
+   "aliases": [
+    "Vanilla"
+   ],
+   "judge": "race",
+   "evidence": "Vanilla Forums (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "HumHub",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HumHub (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "EGroupware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EGroupware (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Group-Office",
+   "aliases": [
+    "GroupOffice"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GroupOffice (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Horde",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Horde (software) (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "SOGo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SOGo (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Zimbra",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zimbra (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Foswiki",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Foswiki (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "TWiki",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TWiki (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "Tiki Wiki",
+    "Tiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tiki Wiki CMS Groupware (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Tine 2.0",
+   "aliases": [
+    "Tine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tine 2.0 (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Kopano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kopano (software) (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Open-Xchange",
+   "aliases": [
+    "OX App Suite"
+   ],
+   "judge": "race",
+   "evidence": "Open-Xchange (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "OpenKM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenKM (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "LogicalDOC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LogicalDOC (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Mayan EDMS",
+   "aliases": [
+    "Mayan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mayan (software) (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Feng Office",
+   "aliases": [
+    "Feng Office Community Edition"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Feng Office Community Edition (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Cyn.in",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyn.in (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Citadel/UX",
+   "aliases": [
+    "Citadel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Citadel/UX (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Galene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Galene (software) (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Beehive Forum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beehive Forum (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Phorum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phorum (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Simple Groupware",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simple Groupware (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Mindquarry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mindquarry (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Kallithea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kallithea (software) (Wikipedia Category:Open-source cloud applications (article titles))"
+  },
+  {
+   "name": "Gitorious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gitorious (Wikipedia Category:Open-source software hosting facilities (article titles))"
+  },
+  {
+   "name": "OpenDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenDesk (Wikipedia Category:Free software for cloud computing (article titles))"
+  },
+  {
+   "name": "Scalix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scalix (Wikipedia Category:Groupware (article titles))"
+  },
+  {
+   "name": "Kune",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kune (software) (Wikipedia Category:Groupware (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Gitea",
+  "Seafile",
+  "Jitsi"
+ ],
+ "bitflip_candidates": [
+  "Citadel/UX",
+  "Galene",
+  "Mindquarry"
+ ]
+}

@@ -1,0 +1,968 @@
+{
+ "subkinds": [
+  {
+   "name": "desktop clients",
+   "answers": [
+    {
+     "name": "Outlook",
+     "aliases": [
+      "Microsoft Outlook",
+      "MS Outlook"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Thunderbird",
+     "aliases": [
+      "Mozilla Thunderbird"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Apple Mail",
+     "aliases": [
+      "Mail.app",
+      "macOS Mail"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Eudora",
+     "aliases": [
+      "Qualcomm Eudora",
+      "Eudora Pro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Evolution",
+     "aliases": [
+      "GNOME Evolution",
+      "Ximian Evolution"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Outlook Express",
+     "aliases": [
+      "OE"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Live Mail",
+     "aliases": [
+      "WLM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KMail",
+     "aliases": [
+      "KDE Mail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Mail",
+     "aliases": [
+      "Microsoft Windows Mail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mailbird",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Claws Mail",
+     "aliases": [
+      "Claws-Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sylpheed",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Geary",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Postbox",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "eM Client",
+     "aliases": [
+      "eMClient"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mailspring",
+     "aliases": [
+      "Nylas Mail",
+      "N1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Opera Mail",
+     "aliases": [
+      "M2",
+      "Opera M2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Entourage",
+     "aliases": [
+      "Entourage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Foxmail",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Mimestream",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "The Bat!",
+     "aliases": [
+      "The Bat",
+      "TheBat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pegasus Mail",
+     "aliases": [
+      "Pegasus",
+      "Mercury Pegasus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Becky! Internet Mail",
+     "aliases": [
+      "Becky",
+      "Becky Internet Mail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mulberry",
+     "aliases": [
+      "Mulberry Mail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Claris Emailer",
+     "aliases": [
+      "Emailer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IncrediMail",
+     "aliases": [
+      "Incredimail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Balsa",
+     "aliases": [
+      "GNOME Balsa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Icedove",
+     "aliases": [
+      "Debian Icedove"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Betterbird",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "DreamMail",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Email clients",
+     "why": "main category of email clients"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows email clients",
+     "why": "Windows desktop clients"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "why": "comparison table listing many clients"
+    }
+   ]
+  },
+  {
+   "name": "terminal clients",
+   "answers": [
+    {
+     "name": "Pine",
+     "aliases": [
+      "Program for Internet News and Email"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mutt",
+     "aliases": [
+      "Mutt"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Alpine",
+     "aliases": [
+      "Alternatively Licensed Program for Internet News and Email"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "elm",
+     "aliases": [
+      "ELM",
+      "Elm Mail System"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mailx",
+     "aliases": [
+      "BSD mail",
+      "Unix mail",
+      "bsd-mailx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NeoMutt",
+     "aliases": [
+      "neomutt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "notmuch",
+     "aliases": [
+      "Notmuch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "aerc",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "mh",
+     "aliases": [
+      "MH",
+      "Rand MH",
+      "RAND Message Handling System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "nmh",
+     "aliases": [
+      "New MH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sup",
+     "aliases": [
+      "sup-mail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Z-Mail",
+     "aliases": [
+      "Zmail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MUSH",
+     "aliases": [
+      "Mail User's Shell"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cone",
+     "aliases": [
+      "Courier Cone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Himalaya",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "meli",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Heirloom mailx",
+     "aliases": [
+      "heirloom-mailx"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "s-nail",
+     "aliases": [
+      "S-nail",
+      "nail"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix Internet software",
+     "why": "includes Unix mail readers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Email clients",
+     "why": "includes console clients"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "why": "table notes text-mode clients"
+    }
+   ]
+  },
+  {
+   "name": "webmail and hosted services",
+   "answers": [
+    {
+     "name": "Gmail",
+     "aliases": [
+      "Google Mail",
+      "Googlemail"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Yahoo Mail",
+     "aliases": [
+      "Yahoo! Mail",
+      "Ymail"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Hotmail",
+     "aliases": [
+      "MSN Hotmail",
+      "Windows Live Hotmail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Outlook.com",
+     "aliases": [
+      "Outlook Web App",
+      "OWA",
+      "Outlook on the web"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ProtonMail",
+     "aliases": [
+      "Proton Mail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AOL Mail",
+     "aliases": [
+      "AOL",
+      "AIM Mail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iCloud Mail",
+     "aliases": [
+      "iCloud",
+      "MobileMe Mail",
+      "me.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Roundcube",
+     "aliases": [
+      "Roundcube Webmail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SquirrelMail",
+     "aliases": [
+      "Squirrel Mail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fastmail",
+     "aliases": [
+      "FastMail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zoho Mail",
+     "aliases": [
+      "Zoho"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GMX Mail",
+     "aliases": [
+      "GMX",
+      "GMX.de"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mail.com",
+     "aliases": [
+      "mail.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tuta",
+     "aliases": [
+      "Tutanota",
+      "Tutamail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hushmail",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Yandex Mail",
+     "aliases": [
+      "Yandex.Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mail.ru",
+     "aliases": [
+      "Mail.Ru"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Inbox by Gmail",
+     "aliases": [
+      "Google Inbox"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hey",
+     "aliases": [
+      "HEY",
+      "hey.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rediffmail",
+     "aliases": [
+      "Rediff Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RocketMail",
+     "aliases": [
+      "Rocketmail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Horde",
+     "aliases": [
+      "Horde IMP",
+      "Horde Webmail",
+      "IMP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RainLoop",
+     "aliases": [
+      "Rainloop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SnappyMail",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Mailfence",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenWebMail",
+     "aliases": [
+      "Open WebMail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mailpile",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Lycos Mail",
+     "aliases": [
+      "Lycos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Juno",
+     "aliases": [
+      "Juno Online",
+      "Juno Email"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetZero",
+     "aliases": [
+      "Net Zero"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Excite Mail",
+     "aliases": [
+      "Excite"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Webmail",
+     "why": "webmail services and software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software webmail",
+     "why": "installable webmail software"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_webmail_providers",
+     "why": "table of webmail providers"
+    }
+   ]
+  },
+  {
+   "name": "mobile clients",
+   "answers": [
+    {
+     "name": "Gmail app",
+     "aliases": [
+      "Gmail for Android",
+      "Gmail for iOS",
+      "Gmail mobile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Spark",
+     "aliases": [
+      "Spark Mail",
+      "Readdle Spark"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "K-9 Mail",
+     "aliases": [
+      "K9 Mail",
+      "K-9",
+      "K9"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Airmail",
+     "aliases": [
+      "Airmail app"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlueMail",
+     "aliases": [
+      "Blue Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Edison Mail",
+     "aliases": [
+      "Edison"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Superhuman",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung Email",
+     "aliases": [
+      "Samsung Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FairEmail",
+     "aliases": [
+      "Fair Email"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Spike",
+     "aliases": [
+      "Spike Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Canary Mail",
+     "aliases": [
+      "Canary"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Newton Mail",
+     "aliases": [
+      "Newton",
+      "CloudMagic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sparrow",
+     "aliases": [
+      "Sparrow Mail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aqua Mail",
+     "aliases": [
+      "AquaMail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Polymail",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Dispatch",
+     "aliases": [
+      "Dispatch Mail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boxer",
+     "aliases": [
+      "Boxer Mail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nine",
+     "aliases": [
+      "Nine Mail",
+      "9Folders"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TypeApp",
+     "aliases": [
+      "Type App"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "why": "table lists mobile clients and platforms"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Email clients",
+     "why": "includes mobile apps"
+    }
+   ]
+  },
+  {
+   "name": "groupware and suite clients",
+   "answers": [
+    {
+     "name": "Lotus Notes",
+     "aliases": [
+      "IBM Notes",
+      "HCL Notes",
+      "IBM Lotus Notes",
+      "Domino Notes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GroupWise",
+     "aliases": [
+      "Novell GroupWise",
+      "Micro Focus GroupWise"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Netscape Messenger",
+     "aliases": [
+      "Netscape Mail",
+      "Netscape Communicator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zimbra Desktop",
+     "aliases": [
+      "Zimbra"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kontact",
+     "aliases": [
+      "KDE Kontact"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SeaMonkey",
+     "aliases": [
+      "SeaMonkey Mail",
+      "Mozilla Suite Mail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cc:Mail",
+     "aliases": [
+      "Lotus cc:Mail",
+      "ccMail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Exchange Client",
+     "aliases": [
+      "Exchange Client",
+      "Windows Messaging",
+      "Windows 95 Inbox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Mail",
+     "aliases": [
+      "MS Mail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BeyondMail",
+     "aliases": [
+      "Banyan BeyondMail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open-Xchange",
+     "aliases": [
+      "Open-Xchange App Suite",
+      "OX App Suite"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Citrix Podio Mail",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft email software",
+     "why": "Microsoft groupware and mail clients"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free personal information managers",
+     "why": "PIM suites with mail"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "why": "includes groupware clients"
+    }
+   ]
+  },
+  {
+   "name": "editor-based clients",
+   "answers": [
+    {
+     "name": "Gnus",
+     "aliases": [
+      "Emacs Gnus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rmail",
+     "aliases": [
+      "RMAIL",
+      "Emacs Rmail"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mu4e",
+     "aliases": [
+      "mu for emacs",
+      "mu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VM",
+     "aliases": [
+      "View Mail",
+      "Emacs VM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wanderlust",
+     "aliases": [
+      "Wanderlust Emacs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MH-E",
+     "aliases": [
+      "mh-e",
+      "MHE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mew",
+     "aliases": [
+      "Messaging in the Emacs World"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZMail",
+     "aliases": [
+      "Zmail",
+      "Symbolics Zmail"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Email clients",
+     "why": "includes Emacs-based readers like Gnus"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_email_clients",
+     "why": "table lists Emacs-based clients"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

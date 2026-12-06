@@ -1,0 +1,102 @@
+{
+ "Filen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Filen is an encrypted cloud storage service (listed in Wikipedia cloud storage comparisons). Race tier is plausible for a specialist."
+ },
+ "Samsung Cloud": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope names Samsung Cloud as In, a platform-bundled storage service. Leak tier matches the scope example."
+ },
+ "Icedrive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Icedrive is a real hosted cloud storage service with sync clients, kept from memory. Race is plausible."
+ },
+ "Ubuntu One": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Defunct Canonical file sync service, in Wikipedia Category:Cloud storage. The scope example puts it at heisenbug."
+ },
+ "Syncthing": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted sync software, named in the Accepts line and listed in Repology. The scope example puts it at npe."
+ },
+ "ownCloud": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted sync software listed in Repology and Wikipedia. The scope example puts it at leak."
+ },
+ "Internxt": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Internxt is a real privacy-focused cloud storage service, kept from memory with no source line. Heisenbug is somewhat deep but acceptable."
+ },
+ "Google Drive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Prime example of the category, in Wikipedia Category:Cloud storage. Off-by-one tier fits."
+ },
+ "Seafile": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted sync software listed in Repology and Wikipedia. The scope example puts it at leak."
+ },
+ "Egnyte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Business cloud file sharing and storage with sync, in Wikipedia Category:Cloud storage. Race tier is plausible."
+ },
+ "Yandex Disk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hosted storage named in the scope sub-kinds and listed in Wikipedia. The scope example puts it at race."
+ },
+ "CloudMe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cloud storage with sync, in Wikipedia Category:Cloud storage. Race is plausible."
+ },
+ "Humyo": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Defunct cloud storage service, in Wikipedia Category:Cloud storage. Heisenbug is plausible because it is very obscure."
+ },
+ "Amazon Drive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Consumer cloud storage with sync clients (now defunct), in Wikipedia Category:Cloud storage. Leak is plausible."
+ },
+ "Syncplicity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Business file sync and storage service, in Wikipedia Category:Cloud storage. Race is plausible."
+ },
+ "iDisk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple's defunct online storage service, in Wikipedia Category:File hosting. Heisenbug is plausible."
+ },
+ "Box": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real service and a scope npe example. Off-by-one overstates it, since the scope lists Box as npe, not a first-named answer."
+ },
+ "Google Photos": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope names Google Photos as In and as a leak example. It has a Wikipedia article."
+ },
+ "Resilio Sync": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Self-hosted P2P sync tool, named in the scope as In. Race matches the scope example."
+ },
+ "Koofr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Koofr is a real cloud storage service, with a Repology Koofr Vault entry and a Wikipedia comparison line. Race is plausible."
+ }
+}

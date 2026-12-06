@@ -1,0 +1,1027 @@
+{
+ "subkinds": [
+  {
+   "name": "data processing",
+   "answers": [
+    {
+     "name": "MOV",
+     "aliases": [
+      "MOVS",
+      "MOVZ",
+      "MOVK",
+      "MOVN"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ADD",
+     "aliases": [
+      "ADDS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SUB",
+     "aliases": [
+      "SUBS"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CMP",
+     "aliases": [
+      "compare"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AND",
+     "aliases": [
+      "ANDS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ORR",
+     "aliases": [
+      "ORRS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EOR",
+     "aliases": [
+      "EORS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MVN",
+     "aliases": [
+      "MVNS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LSL",
+     "aliases": [
+      "LSLS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LSR",
+     "aliases": [
+      "LSRS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BIC",
+     "aliases": [
+      "BICS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ASR",
+     "aliases": [
+      "ASRS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ROR",
+     "aliases": [
+      "RORS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ADC",
+     "aliases": [
+      "ADCS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SBC",
+     "aliases": [
+      "SBCS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RSB",
+     "aliases": [
+      "RSBS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TST",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "CLZ",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "REV",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "TEQ",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CMN",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ORN",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "RBIT",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "RRX",
+     "aliases": [
+      "RRXS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SXTB",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "UXTB",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm64/arm64asm",
+     "path": "tables.go",
+     "why": "A64 opstr mnemonic table"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm/armasm",
+     "path": "tables.go",
+     "why": "A32 opstr mnemonic table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.arm.com/documentation/ddi0602/latest/Base-Instructions",
+     "path": "",
+     "why": "A64 base instruction index"
+    }
+   ]
+  },
+  {
+   "name": "load and store",
+   "answers": [
+    {
+     "name": "LDR",
+     "aliases": [
+      "load register"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "STR",
+     "aliases": [
+      "store register"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LDP",
+     "aliases": [
+      "load pair"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "STP",
+     "aliases": [
+      "store pair"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LDRB",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "STRB",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "LDRH",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "LDM",
+     "aliases": [
+      "LDMIA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "STM",
+     "aliases": [
+      "STMIA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LDREX",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "STREX",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "LDXR",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "STXR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "LDUR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "LDAR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "STLR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "LDADD",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SWP",
+     "aliases": [
+      "SWPB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CAS",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "PRFM",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "LDTR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "LDAXR",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm64/arm64asm",
+     "path": "tables.go",
+     "why": "A64 mnemonic table incl. loads/stores"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm/armasm",
+     "path": "tables.go",
+     "why": "A32 mnemonic table incl. LDM/STM"
+    }
+   ]
+  },
+  {
+   "name": "branch and control flow",
+   "answers": [
+    {
+     "name": "B",
+     "aliases": [
+      "BEQ",
+      "BNE",
+      "BGT",
+      "BLT",
+      "BGE",
+      "BLE",
+      "branch"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BL",
+     "aliases": [
+      "BLEQ",
+      "branch with link"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BX",
+     "aliases": [
+      "BXEQ",
+      "branch exchange"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RET",
+     "aliases": [
+      "return"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CBZ",
+     "aliases": [
+      "compare and branch if zero"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CBNZ",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "BLX",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "BLR",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "BR",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "TBZ",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "TBNZ",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BXJ",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BTI",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BRAA",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "RETAA",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm64/arm64asm",
+     "path": "tables.go",
+     "why": "A64 branch mnemonics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.arm.com/documentation/ddi0602/latest/Base-Instructions",
+     "path": "",
+     "why": "Branch entries in A64 index"
+    }
+   ]
+  },
+  {
+   "name": "multiply and divide",
+   "answers": [
+    {
+     "name": "MUL",
+     "aliases": [
+      "MULS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MLA",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "SDIV",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "UDIV",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "UMULL",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "SMULL",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "MADD",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "MSUB",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "UMLAL",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SMLAL",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "MLS",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SMULH",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "UMULH",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "MNEG",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SMMUL",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm64/arm64asm",
+     "path": "tables.go",
+     "why": "A64 multiply/divide mnemonics"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm/armasm",
+     "path": "tables.go",
+     "why": "A32 multiply mnemonics"
+    }
+   ]
+  },
+  {
+   "name": "conditional select and compare",
+   "answers": [
+    {
+     "name": "CSEL",
+     "aliases": [
+      "conditional select"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CSET",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "IT",
+     "aliases": [
+      "if then"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CSINC",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CSINV",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CSNEG",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CCMP",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CCMN",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CINC",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CNEG",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CSETM",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm64/arm64asm",
+     "path": "tables.go",
+     "why": "A64 conditional select/compare mnemonics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://developer.arm.com/documentation/ddi0602/latest/Base-Instructions",
+     "path": "",
+     "why": "Base instruction index"
+    }
+   ]
+  },
+  {
+   "name": "address generation and bitfield",
+   "answers": [
+    {
+     "name": "ADR",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "ADRP",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "UBFX",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SBFX",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BFI",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BFC",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "UBFM",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SBFM",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BFM",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BFXIL",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "UBFIZ",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SBFIZ",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "EXTR",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm64/arm64asm",
+     "path": "tables.go",
+     "why": "A64 bitfield/address mnemonics"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm/armasm",
+     "path": "tables.go",
+     "why": "A32 bitfield mnemonics"
+    }
+   ]
+  },
+  {
+   "name": "system, barrier and hint",
+   "answers": [
+    {
+     "name": "NOP",
+     "aliases": [
+      "no operation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SVC",
+     "aliases": [
+      "SWI",
+      "supervisor call"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WFI",
+     "aliases": [
+      "wait for interrupt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WFE",
+     "aliases": [
+      "wait for event"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DMB",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "DSB",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "ISB",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "MRS",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "MSR",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "BRK",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "BKPT",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "YIELD",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "SEV",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "HVC",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SMC",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ERET",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "TLBI",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CPSID",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "CPSIE",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "UDF",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SB",
+     "aliases": [
+      "speculation barrier"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm64/arm64asm",
+     "path": "tables.go",
+     "why": "A64 system mnemonics"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm/armasm",
+     "path": "tables.go",
+     "why": "A32 system mnemonics"
+    }
+   ]
+  },
+  {
+   "name": "SIMD and floating point",
+   "answers": [
+    {
+     "name": "FADD",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "FMUL",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "FSUB",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "FDIV",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "FMOV",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "FCVT",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "FCMP",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "LD1",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "VADD",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "VLDR",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "VMOV",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "VMUL",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ST1",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "FSQRT",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "FMADD",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "FABS",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "FMLA",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SCVTF",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "DUP",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "TBL",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "VLD1",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://developer.arm.com/documentation/ddi0602/latest/SIMD-FP-Instructions",
+     "path": "",
+     "why": "A64 SIMD and FP instruction index"
+    },
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm64/arm64asm",
+     "path": "tables.go",
+     "why": "A64 SIMD/FP mnemonics"
+    }
+   ]
+  },
+  {
+   "name": "stack and architectural aliases",
+   "answers": [
+    {
+     "name": "PUSH",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "POP",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "VPUSH",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "VPOP",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "STMDB",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "NEG",
+     "aliases": [
+      "NEGS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NGC",
+     "aliases": [
+      "NGCS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/golang-arch/arm/armasm",
+     "path": "tables.go",
+     "why": "A32 mnemonics incl. PUSH/POP"
+    },
+    {
+     "kind": "github",
+     "ref": "golang/arch",
+     "path": "arm64/arm64asm",
+     "why": "Go A64 disassembler mnemonic tables"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

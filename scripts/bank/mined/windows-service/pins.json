@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Multimedia Class Scheduler Service",
+  "why": "cautionary: In Windows Vista, MMCSS throttled network throughput to about 10,000 packets per second during media playback, a bug Mark Russinovich publicly explained in 2007."
+ },
+ "womm": [],
+ "womm_none": "No candidate is a sincere answer for nobody with a nameable in-joke reputation: Messenger, Telnet and Indexing Service are obvious or textbook picks, while Netlogon and Secondary Logon are just mid-depth admin knowledge.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Messenger",
+    "why": "cautionary: Spammers abused the Messenger service to put net send pop-up ads on internet-exposed PCs, so Microsoft disabled it by default in Windows XP SP2."
+   },
+   {
+    "name": "Computer Browser",
+    "why": "oddity: Windows PCs held 'browser elections' over the network to decide which machine became the master browser that kept the list of computers on the LAN."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Messenger",
+    "kind": "joke",
+    "why": "The pop-up spam service (net send) is the famous removed service, but ordinary players who know it would type it sincerely, so it likely fails the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A Microsoft service registered with the Service Control Manager (MMCSS), shipped in default Windows installs from Vista onward.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "In Windows Vista, MMCSS throttled network traffic to about 10,000 packets per second while audio or video played, which cut gigabit throughput sharply; Mark Russinovich explained the bug in a 2007 blog post, and the NetworkThrottlingIndex registry key comes from it.",
+   "why": "Strongest case against: it is merely obscure, and its story is a performance quirk only tweakers know. But players almost never type it, and the Vista 'playing music slows your network' throttling is a real, documented story that knowledgeable players recognise once it is revealed. It is clearly a member and clearly rare."
+  },
+  "contenders": [
+   {
+    "name": "Multimedia Class Scheduler Service",
+    "member": true,
+    "member_why": "A built-in Windows service (MMCSS) listed in services.msc since Vista.",
+    "kind": "cautionary",
+    "famous_for": "In Windows Vista, MMCSS throttled network throughput to about 10,000 packets per second during media playback, a bug Mark Russinovich publicly explained in 2007.",
+    "why": "Hardly anyone names it. It is known mainly to audio producers and gamers who edit registry tweaks."
+   },
+   {
+    "name": "Messenger",
+    "member": true,
+    "member_why": "A built-in NT-family service that delivered net send messages, removed after Windows XP/Server 2003.",
+    "kind": "cautionary",
+    "famous_for": "Spammers abused the Messenger service to put net send pop-up ads on internet-exposed PCs, so Microsoft disabled it by default in Windows XP SP2.",
+    "why": "It is a removed legacy service that modern players do not think of, though older admins may remember it."
+   },
+   {
+    "name": "Computer Browser",
+    "member": true,
+    "member_why": "A built-in Windows service (Browser) that kept the Network Neighborhood list of machines, removed along with SMBv1 in Windows 10 1709.",
+    "kind": "oddity",
+    "famous_for": "Windows PCs held 'browser elections' over the network to decide which machine became the master browser that kept the list of computers on the LAN.",
+    "why": "It is a defunct service, and its name sounds like a web browser, so players rarely offer it."
+   }
+  ],
+  "recommended": "Multimedia Class Scheduler Service",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

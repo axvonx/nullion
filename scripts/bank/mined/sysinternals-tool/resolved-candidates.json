@@ -1,0 +1,19 @@
+{
+ "sysinternals-tool": [
+  {
+   "name": "ListEnt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unfamiliar; only a docs filename"
+  },
+  {
+   "name": "NotMyFault",
+   "aliases": [
+    "not my fault"
+   ],
+   "judge": "race",
+   "why": "Real Sysinternals crash tool; specialists know"
+  }
+ ]
+}

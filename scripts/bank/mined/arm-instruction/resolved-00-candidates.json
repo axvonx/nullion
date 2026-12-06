@@ -1,0 +1,70 @@
+{
+ "arm-instruction": [
+  {
+   "name": "SMLABT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 signed halfword multiply-accumulate"
+  },
+  {
+   "name": "SMLALBT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 halfword multiply-accumulate long"
+  },
+  {
+   "name": "SMLALTB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 halfword multiply-accumulate long"
+  },
+  {
+   "name": "SMLALTT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 halfword multiply-accumulate long"
+  },
+  {
+   "name": "SMLATB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 signed halfword multiply-accumulate"
+  },
+  {
+   "name": "SMLATT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 signed halfword multiply-accumulate"
+  },
+  {
+   "name": "SMLAWT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 word-by-halfword multiply-accumulate"
+  },
+  {
+   "name": "SMULBT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 signed halfword multiply"
+  },
+  {
+   "name": "SMULTB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 signed halfword multiply"
+  },
+  {
+   "name": "SMULTT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 signed halfword multiply"
+  },
+  {
+   "name": "SMULWT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "A32 word-by-halfword multiply"
+  }
+ ]
+}

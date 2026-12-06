@@ -1,0 +1,15 @@
+{
+ "womm_candidates": [
+  "container/ring",
+  "unsafe",
+  "plugin",
+  "encoding/gob",
+  "hash/fnv"
+ ],
+ "bitflip_candidates": [
+  "index/suffixarray",
+  "encoding/ascii85",
+  "text/tabwriter",
+  "hash/adler32"
+ ]
+}

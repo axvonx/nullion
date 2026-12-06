@@ -1,0 +1,136 @@
+[
+ {
+  "name": "Atari 400",
+  "a": {
+   "name": "Atari 400",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nascom 2",
+  "a": {
+   "name": "Nascom 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nascom 2 (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Q1",
+  "a": {
+   "name": "Q1",
+   "aliases": [
+    "Q1 Corp Q1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Q1 Corporation (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Digital Group",
+  "a": {
+   "name": "The Digital Group",
+   "aliases": [
+    "Digital Group"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Digital Group (Wikipedia Category:Z80-based home computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "System 68",
+  "a": {
+   "name": "System 68",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System 68 (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Intel SDK-85",
+  "a": {
+   "name": "Intel SDK-85",
+   "aliases": [
+    "SDK-85"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Intel SDK-85 (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Interact Home Computer",
+  "a": {
+   "name": "Interact Home Computer",
+   "aliases": [
+    "Interact"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Interact Home Computer (Wikipedia Category:Home computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ABC 80",
+  "a": {
+   "name": "ABC 80",
+   "aliases": [
+    "Luxor ABC 80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ABC 80 (Wikipedia Category:Z80-based home computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zenith Z-89",
+  "a": {
+   "name": "Zenith Z-89",
+   "aliases": [
+    "Heathkit H89",
+    "Z-89"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zenith Z-89 (Wikipedia Category:Personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TRS-80 Model II",
+  "a": null,
+  "b": {
+   "name": "TRS-80 Model II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TRS-80 Model II (Wikipedia Category:Home computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ohio Scientific Model 500",
+  "a": null,
+  "b": {
+   "name": "Ohio Scientific Model 500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ohio Scientific Model 500 (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

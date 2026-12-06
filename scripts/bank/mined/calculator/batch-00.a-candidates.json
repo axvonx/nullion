@@ -1,0 +1,843 @@
+{
+ "calculator": [
+  {
+   "name": "TI-74",
+   "aliases": [
+    "ti74"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ti74 (mamedev/mame/src/mame/ti (file names))"
+  },
+  {
+   "name": "TI-80",
+   "aliases": [
+    "ti80"
+   ],
+   "judge": "race",
+   "evidence": "ti80 (mamedev/mame/src/mame/ti (file names))"
+  },
+  {
+   "name": "TI-81",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TI-81 (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "TI-82",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TI-82 (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "TI-83",
+   "aliases": [
+    "TI-83 Plus",
+    "TI-83 series",
+    "TI-83 Plus Silver Edition"
+   ],
+   "judge": "npe",
+   "evidence": "TI-83 series (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "TI-84 Plus",
+   "aliases": [
+    "TI-84",
+    "TI-84 Plus series",
+    "TI-84 Plus Silver Edition",
+    "TI-84 Plus C Silver Edition"
+   ],
+   "judge": "off-by-one",
+   "evidence": "TI-84 Plus CE series (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "TI-84 Plus CE",
+   "aliases": [
+    "TI-84 Plus CE series",
+    "TI-84 Plus CE Python"
+   ],
+   "judge": "npe",
+   "evidence": "TI-84 Plus CE series (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "TI-83 Premium CE",
+   "aliases": [
+    "TI-83 Premium CE Edition Python"
+   ],
+   "judge": "race",
+   "evidence": "TI-83 Premium CE, TI-83 Premium CE Edition Python (Wikipedia page: Comparison of Texas Instruments graphing calculators (list entries))"
+  },
+  {
+   "name": "TI-84 Evo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TI-84 Evo (Wikipedia page: Comparison of Texas Instruments graphing calculators (list entries))"
+  },
+  {
+   "name": "TI-85",
+   "aliases": [
+    "ti85"
+   ],
+   "judge": "leak",
+   "evidence": "ti85 (mamedev/mame/src/mame/ti (file names))"
+  },
+  {
+   "name": "TI-86",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TI-86 (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "TI-89",
+   "aliases": [
+    "TI-89 series",
+    "TI-89 Titanium",
+    "ti89"
+   ],
+   "judge": "leak",
+   "evidence": "ti89 (mamedev/mame/src/mame/ti (file names))"
+  },
+  {
+   "name": "TI-92",
+   "aliases": [
+    "TI-92 II",
+    "TI-92 Plus",
+    "TI-92 series"
+   ],
+   "judge": "leak",
+   "evidence": "TI-92 series (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "Voyage 200",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Voyage 200 (Wikipedia page: Comparison of Texas Instruments graphing calculators (list entries))"
+  },
+  {
+   "name": "TI-Nspire",
+   "aliases": [
+    "TI-Nspire series",
+    "TI-Nspire CAS",
+    "TI-Nspire CX",
+    "TI-Nspire CX CAS"
+   ],
+   "judge": "leak",
+   "evidence": "TI-Nspire series (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "TI-73",
+   "aliases": [
+    "TI-73 series",
+    "TI-73 Explorer"
+   ],
+   "judge": "race",
+   "evidence": "TI-73 series (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "TI-55",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TI-55 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "TI-57",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TI-57 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "TI-59",
+   "aliases": [
+    "TI-58",
+    "TI-59 / TI-58"
+   ],
+   "judge": "race",
+   "evidence": "TI-59 / TI-58 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "TI-68",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TI-68 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "TI-95",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TI-95 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "HP 10s",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP 10s (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 20b",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP 20b (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 30b",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP 30b (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 30 series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP 30 series (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 33s",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP 33s (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 35s",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP 35s (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 38G",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP 38G (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 39G",
+   "aliases": [
+    "HP 39/40 series"
+   ],
+   "judge": "race",
+   "evidence": "HP 39/40 series (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-48",
+   "aliases": [
+    "HP 48 series"
+   ],
+   "judge": "leak",
+   "evidence": "HP 48 series (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-50g",
+   "aliases": [
+    "HP 49/50 series"
+   ],
+   "judge": "leak",
+   "evidence": "HP 49/50 series (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 9g",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP 9g (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP Prime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP Prime (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP Voyager",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP Voyager (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "Hewlett-Packard 9100A",
+   "aliases": [
+    "HP 9100A"
+   ],
+   "judge": "race",
+   "evidence": "Hewlett-Packard 9100A (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP 9800 series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP 9800 series (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-01",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-01 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-10B",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP-10B (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-17B",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-17B (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-18C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-18C (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-19B",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-19B (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-19C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP-19C/-29C (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-29C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "HP-20S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP-20S (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-21",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-21 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP-22 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-22S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP-22S (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-25",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-25 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-27",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP-27 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-27S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP-27S (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-28",
+   "aliases": [
+    "HP-28 series"
+   ],
+   "judge": "race",
+   "evidence": "HP-28 series (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-32S",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-32S (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-34C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-34C (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-35",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HP-35 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-41C",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP-41C (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-42S",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP-42S (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-45",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-45 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-55",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HP-55 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-65",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP-65 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-67",
+   "aliases": [
+    "HP-67/97"
+   ],
+   "judge": "race",
+   "evidence": "HP-67/97 (Wikipedia Category:HP calculators (article titles))"
+  },
+  {
+   "name": "HP-97",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "HP-12C",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "HP-12C (Wikipedia Category:HP programmable calculators (article titles))"
+  },
+  {
+   "name": "HP-15C",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP-15C (Wikipedia Category:HP programmable calculators (article titles))"
+  },
+  {
+   "name": "HP-16C",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HP-16C (Wikipedia Category:HP programmable calculators (article titles))"
+  },
+  {
+   "name": "Casio 14 series",
+   "aliases": [
+    "Casio 14-A"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Casio 14 series (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio 301",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio 301 (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio fx-9850G",
+   "aliases": [
+    "Casio 9850 series",
+    "cfx9850"
+   ],
+   "judge": "race",
+   "evidence": "cfx9850 (mamedev/mame/src/mame/casio (file names))"
+  },
+  {
+   "name": "Casio fx-9860G",
+   "aliases": [
+    "Casio 9860 series"
+   ],
+   "judge": "race",
+   "evidence": "Casio 9860 series (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio AL-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio AL-1 (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio AL-10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio AL-10 (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio Algebra FX",
+   "aliases": [
+    "Casio Algebra FX Series"
+   ],
+   "judge": "race",
+   "evidence": "Casio Algebra FX Series (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio ClassPad",
+   "aliases": [
+    "Casio ClassPad 300"
+   ],
+   "judge": "race",
+   "evidence": "Casio ClassPad 300 (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio FX-502P",
+   "aliases": [
+    "Casio FX-502P series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Casio FX-502P series (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio FX-602P",
+   "aliases": [
+    "Casio FX-602P series"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Casio FX-602P series (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio FX-603P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio FX-603P (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio FX-702P",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Casio FX-702P (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio FX-850P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio FX-850P (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio Film Card calculators",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio Film Card calculators (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio HS-4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio HS-4 (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio V.P.A.M. calculators",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio V.P.A.M. calculators (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio fx-3650P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio fx-3650P (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio fx-39",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio fx-39 (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio fx-3900Pv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio fx-3900Pv (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio fx-7000G",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Casio fx-7000G (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio fx-82",
+   "aliases": [
+    "Casio fx-82 Solar",
+    "Casio fx-82 series"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Casio fx-82 Solar (Wikipedia Category:Casio calculators (article titles))"
+  },
+  {
+   "name": "Casio Prizm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Casio Prizm (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "Sharp PC-1211",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sharp PC-1211 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "Sharp PC-1251",
+   "aliases": [
+    "pc1251"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pc1251 (mamedev/mame/src/mame/sharp (file names))"
+  },
+  {
+   "name": "Sharp PC-1350",
+   "aliases": [
+    "pc1350"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pc1350 (mamedev/mame/src/mame/sharp (file names))"
+  },
+  {
+   "name": "Sharp PC-1401",
+   "aliases": [
+    "pc1401"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pc1401 (mamedev/mame/src/mame/sharp (file names))"
+  },
+  {
+   "name": "Sharp PC-1403",
+   "aliases": [
+    "pc1403"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pc1403 (mamedev/mame/src/mame/sharp (file names))"
+  },
+  {
+   "name": "Sharp PC-1500",
+   "aliases": [
+    "pc1500"
+   ],
+   "judge": "race",
+   "evidence": "pc1500 (mamedev/mame/src/mame/sharp (file names))"
+  },
+  {
+   "name": "Sharp PC-1600",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sharp PC-1600 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "Sharp PC-E220",
+   "aliases": [
+    "pce220"
+   ],
+   "judge": "heisenbug",
+   "evidence": "pce220 (mamedev/mame/src/mame/sharp (file names))"
+  },
+  {
+   "name": "Sharp PC-E500S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sharp PC-E500S (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "Sharp EL-5120",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sharp EL-5120 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "NumWorks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NumWorks (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  {
+   "name": "Elektronika B3-21",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elektronika B3-21 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "Elektronika B3-34",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elektronika B3-34 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "Elektronika MK-52",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elektronika MK-52 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "Elektronika MK-61",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elektronika MK-61 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "Monroe Epic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monroe Epic (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "Programma 101",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Programma 101 (Wikipedia Category:Programmable calculators (article titles))"
+  },
+  {
+   "name": "A. W. Faber Model 366",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A. W. Faber Model 366 (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Arithmaurel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arithmaurel (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Arithmometer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arithmometer (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Brunsviga",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brunsviga (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Comptometer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Comptometer (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Curta",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Curta (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Bygrave slide rule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bygrave slide rule (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Coggeshall slide rule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coggeshall slide rule (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "E6-B flight computer",
+   "aliases": [
+    "E6-B"
+   ],
+   "judge": "race",
+   "evidence": "E6-B flight computer (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Fuller calculator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fuller calculator (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Genaille–Lucas rulers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genaille–Lucas rulers (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Mercedes-Euklid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mercedes-Euklid (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Napier's bones",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Napier's bones (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Odhner Arithmometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odhner Arithmometer (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Organum Mathematicum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Organum Mathematicum (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Otis King",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Otis King (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Pascaline",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pascaline (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Rectangulus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rectangulus (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Stepped reckoner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stepped reckoner (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "The Millionaire (calculator)",
+   "aliases": [
+    "Millionaire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Millionaire (calculator) (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Specula Melitensis Encyclica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Specula Melitensis Encyclica (Wikipedia Category:Calculators (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Pascaline",
+  "Napier's bones",
+  "Programma 101"
+ ],
+ "bitflip_candidates": [
+  "Specula Melitensis Encyclica",
+  "Elektronika MK-61",
+  "Organum Mathematicum"
+ ]
+}

@@ -1,0 +1,1033 @@
+{
+ "volunteer-computing": [
+  {
+   "name": "BOINC",
+   "aliases": [
+    "Berkeley Open Infrastructure for Network Computing",
+    "boinc-client"
+   ],
+   "judge": "off-by-one",
+   "evidence": "boinc-client (Repology opensuse_leap_15_5 category Productivity/Clustering/Computing (package names))"
+  },
+  {
+   "name": "SETI@home",
+   "aliases": [
+    "SETI",
+    "SETI@home beta"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SETI@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Folding@home",
+   "aliases": [
+    "Folding@Home",
+    "FAH"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Folding@home (Wikipedia Category:Distributed computing projects (article titles))"
+  },
+  {
+   "name": "GIMPS",
+   "aliases": [
+    "Great Internet Mersenne Prime Search",
+    "Prime95",
+    "PrimeNet"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Great Internet Mersenne Prime Search (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "distributed.net",
+   "aliases": [
+    "Distributed.net"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Distributed.net (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Einstein@Home",
+   "aliases": [
+    "Einstein@home"
+   ],
+   "judge": "npe",
+   "evidence": "Einstein@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Rosetta@home",
+   "aliases": [
+    "Rosetta@Home"
+   ],
+   "judge": "npe",
+   "evidence": "Rosetta@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "World Community Grid",
+   "aliases": [
+    "WCG"
+   ],
+   "judge": "npe",
+   "evidence": "World Community Grid (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Climateprediction.net",
+   "aliases": [
+    "climateprediction.net",
+    "CPDN"
+   ],
+   "judge": "npe",
+   "evidence": "Climateprediction.net (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "LHC@home",
+   "aliases": [
+    "vLHCathome"
+   ],
+   "judge": "leak",
+   "evidence": "LHC@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "MilkyWay@home",
+   "aliases": [
+    "MilkyWay@Home"
+   ],
+   "judge": "leak",
+   "evidence": "MilkyWay@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Asteroids@home",
+   "aliases": [
+    "Asteroids@Home"
+   ],
+   "judge": "leak",
+   "evidence": "Asteroids@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Electric Sheep",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Electric Sheep (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Gridcoin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gridcoin (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "PrimeGrid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PrimeGrid (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Leela Chess Zero",
+   "aliases": [
+    "Lc0"
+   ],
+   "judge": "leak",
+   "evidence": "Leela Chess Zero (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Charity Engine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Charity Engine (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "GPUGRID.net",
+   "aliases": [
+    "GPUGRID"
+   ],
+   "judge": "race",
+   "evidence": "GPUGRID.net (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "ABC@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ABC@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "AQUA@home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AQUA@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Africa@home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Africa@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Artificial Intelligence System",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Artificial Intelligence System (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Big and Ugly Rendering Project",
+   "aliases": [
+    "BURP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Big and Ugly Rendering Project (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Cosmology@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cosmology@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Docking@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Docking@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "DreamLab",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DreamLab (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "EOn",
+   "aliases": [
+    "eOn"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EOn (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Evolution@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Evolution@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "FightAIDS@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FightAIDS@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Find-a-Drug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Find-a-Drug (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Fiocruz Genome Comparison Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fiocruz Genome Comparison Project (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "FreeHAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FreeHAL (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Genome@home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Genome@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "GridRepublic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GridRepublic (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "HashClash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HashClash (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Help Conquer Cancer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Help Conquer Cancer (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Help Cure Muscular Dystrophy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Help Cure Muscular Dystrophy (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Help Defeat Cancer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Help Defeat Cancer (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Human Proteome Folding Project",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Human Proteome Folding Project (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Ibercivis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ibercivis (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Leiden Classical",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leiden Classical (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "MD5CRK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MD5CRK (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Malaria Control Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Malaria Control Project (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "MindModeling@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MindModeling@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "OProject@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OProject@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Orbit@home",
+   "aliases": [
+    "orbit@home"
+   ],
+   "judge": "race",
+   "evidence": "Orbit@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "POEM@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "POEM@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Predictor@home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Predictor@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Proteins@home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Proteins@home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "QMC@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QMC@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Quake-Catcher Network",
+   "aliases": [
+    "Quake Catcher Network"
+   ],
+   "judge": "race",
+   "evidence": "Quake-Catcher Network (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "SLinCA@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SLinCA@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Seasonal Attribution Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Seasonal Attribution Project (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Similarity Matrix of Proteins",
+   "aliases": [
+    "SIMAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Similarity Matrix of Proteins (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Spinhenge@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spinhenge@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "The Lattice Project",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Lattice Project (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "TheSkyNet",
+   "aliases": [
+    "theSkyNet"
+   ],
+   "judge": "race",
+   "evidence": "TheSkyNet (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Twin Prime Search",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Twin Prime Search (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "UFluids@Home",
+   "aliases": [
+    "uFluids@Home"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UFluids@Home (Wikipedia Category:Volunteer computing projects (article titles))"
+  },
+  {
+   "name": "Cosm",
+   "aliases": [
+    "Cosm (software)"
+   ],
+   "judge": "race",
+   "evidence": "Cosm (software) (Wikipedia Category:Volunteer computing (article titles))"
+  },
+  {
+   "name": "Grid.org",
+   "aliases": [
+    "United Devices"
+   ],
+   "judge": "race",
+   "evidence": "United Devices (Wikipedia Category:Volunteer computing (article titles))"
+  },
+  {
+   "name": "Compute Against Cancer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compute Against Cancer (Wikipedia Category:Distributed computing projects (article titles))"
+  },
+  {
+   "name": "PiHex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PiHex (Wikipedia Category:Distributed computing projects (article titles))"
+  },
+  {
+   "name": "Beacon@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beacon@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "BitBOINC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BitBOINC (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "BOID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BOID (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "BOINC Central",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BOINC Central (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "DENIS@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DENIS@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Eternity II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eternity II (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Fishnet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fishnet (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Fishtest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fishtest (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Gaia@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gaia@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Gerasim@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gerasim@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Golem@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Golem@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "iThena.Measurements",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iThena.Measurements (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "iThena.Computational",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iThena.Computational (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Kessler@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kessler@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Minecraft@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Minecraft@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Moo! Wrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Moo! Wrapper (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "NFS@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NFS@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "NumberFields@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NumberFields@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "ODLK",
+   "aliases": [
+    "ODLK1",
+    "ODLK2025"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ODLK (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "PRIVATE GFN SERVER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRIVATE GFN SERVER (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "RakeSearch",
+   "aliases": [
+    "Rake Search"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RakeSearch (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "RNA World",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RNA World (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "SheepIt Renderfarm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SheepIt Renderfarm (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "SiDock@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SiDock@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "SPACIOUS@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SPACIOUS@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "SRBase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRBase (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "The Puzzle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Puzzle (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "TN-Grid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TN-Grid (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "USPEX@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USPEX@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "WUProp@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WUProp@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "YAFU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YAFU (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Albert@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Albert@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "AlmereGrid",
+   "aliases": [
+    "AlmereGrid TestGrid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AlmereGrid (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Amicable Numbers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amicable Numbers (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "AndrOINC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AndrOINC (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "ATLAS@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ATLAS@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Background Pi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Background Pi (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Biochemical Library",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Biochemical Library (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "BOINC@TACC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BOINC@TACC (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "CAS@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CAS@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Cell Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cell Computing (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Chess960@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chess960@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Citizen Science Grid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Citizen Science Grid (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Cleanmobility.now",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cleanmobility.now (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Collatz Conjecture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Collatz Conjecture (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Comcute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Comcute (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Compute for Humanity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compute for Humanity (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Constellation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Constellation (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Correlizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Correlizer (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "DistributedDataMining",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DistributedDataMining (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "DistrRTgen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DistrRTgen (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "DNA@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DNA@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "DrugDiscovery@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DrugDiscovery@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Enigma@Home",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Enigma@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Five or Bust",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Five or Bust (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "GoofyxGrid@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GoofyxGrid@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Goldbach's Conjecture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Goldbach's Conjecture (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Graceful Tree Verification Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graceful Tree Verification Project (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Hydrogen@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hydrogen@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Ideologias@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ideologias@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "M4 Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "M4 Project (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Majestic-12",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Majestic-12 (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Magnetism@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magnetism@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Mersenne@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mersenne@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "MLC@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MLC@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "MoneyBee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MoneyBee (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Muon1 Distributed Particle Accelerator Design",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Muon1 Distributed Particle Accelerator Design (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Najmanovich Research Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Najmanovich Research Group (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "nanoHUB@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nanoHUB@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Neurona@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neurona@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "NFSNET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NFSNET (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "NNGenerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NNGenerator (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Optima@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Optima@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Pi Segment",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pi Segment (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Pirates@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pirates@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Primaboinca",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Primaboinca (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "QuChemPedIA@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QuChemPedIA@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Radioactive@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radioactive@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "RALPH@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RALPH@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Ramanujan machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ramanujan machine (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Riesel Sieve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Riesel Sieve (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Renderfarm.fi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Renderfarm.fi (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "RSA Lattice Siever",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RSA Lattice Siever (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "SAT@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SAT@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Second Computing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Second Computing (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Stop@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stop@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Sudoku@vtaiwan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sudoku@vtaiwan (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Superlink@Technion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Superlink@Technion (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Surveill@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Surveill@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Universe@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Universe@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Virtual Prairie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtual Prairie (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "VTU@home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VTU@home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "WEP-M+2 Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WEP-M+2 Project (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "Wieferich@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wieferich@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "EDGeS@Home",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EDGeS@Home (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "SZTAKI Desktop Grid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SZTAKI Desktop Grid (Wikipedia page: List of distributed computing projects (list entries))"
+  },
+  {
+   "name": "TANPAKU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TANPAKU (Wikipedia page: List of distributed computing projects (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Electric Sheep",
+  "PrimeGrid",
+  "Leela Chess Zero"
+ ],
+ "bitflip_candidates": [
+  "Moo! Wrapper",
+  "Five or Bust",
+  "Minecraft@Home"
+ ]
+}

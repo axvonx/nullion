@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Data Discman",
+  "why": "first: Sony launched the Data Discman in Japan in 1990 as a handheld player for 8 cm CD-ROM 'Electronic Book' discs, making it one of the first dedicated electronic-book readers."
+ },
+ "womm": [],
+ "womm_none": "Rocket eBook and Sony Reader are the obvious historical answers, and Cybook, SoftBook, Tolino, BeBook and Cool-er are only obscure or mid-depth names with no in-joke or shibboleth reputation, so none passes all three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "iRex iLiad",
+    "why": "first: The iLiad was released in 2006 by iRex Technologies, a Philips spin-off, and was among the first E Ink readers with a Wacom stylus for writing on the page, a forerunner of reMarkable-style notetakers."
+   },
+   {
+    "name": "Rocket eBook",
+    "why": "first: NuvoMedia released the Rocket eBook in 1998, backed by Barnes & Noble and Bertelsmann, as one of the first commercial dedicated e-book readers; Gemstar bought NuvoMedia in 2000."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A dedicated handheld player sold only to read Sony's Electronic Book discs; it was not a general computer. The case against it is that it used an LCD rather than e-paper and was used mostly for dictionaries and reference titles. The scope only says e-ink is usual, though, and admits historical dedicated readers, so it counts as an early e-book reader line.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Sony launched the Data Discman in Japan in 1990 as a handheld player for 8 cm CD-ROM 'Electronic Book' discs, making it one of the first dedicated electronic-book readers.",
+   "why": "Players reach for Kindle, Kobo, Nook or perhaps Rocket eBook; a 1990 Sony CD-ROM book player predates the e-ink era and almost nobody thinks of it."
+  },
+  "contenders": [
+   {
+    "name": "Data Discman",
+    "member": true,
+    "member_why": "A historical dedicated electronic-book reader line from Sony.",
+    "kind": "first",
+    "famous_for": "Sony launched the Data Discman in Japan in 1990 as a handheld player for 8 cm CD-ROM 'Electronic Book' discs, making it one of the first dedicated electronic-book readers.",
+    "why": "It predates the e-ink era and the familiar Rocket eBook and SoftBook generation, so players almost never type it."
+   },
+   {
+    "name": "iRex iLiad",
+    "member": true,
+    "member_why": "A dedicated e-ink reader and notetaker product line.",
+    "kind": "first",
+    "famous_for": "The iLiad was released in 2006 by iRex Technologies, a Philips spin-off, and was among the first E Ink readers with a Wacom stylus for writing on the page, a forerunner of reMarkable-style notetakers.",
+    "why": "iRex went bankrupt in 2010, and only e-reader enthusiasts remember the iLiad."
+   },
+   {
+    "name": "Rocket eBook",
+    "member": true,
+    "member_why": "A historical dedicated e-book reader line.",
+    "kind": "first",
+    "famous_for": "NuvoMedia released the Rocket eBook in 1998, backed by Barnes & Noble and Bertelsmann, as one of the first commercial dedicated e-book readers; Gemstar bought NuvoMedia in 2000.",
+    "why": "Historians of e-books know it, but it is the best-known pre-Kindle reader, so some players do type it."
+   }
+  ],
+  "recommended": "Data Discman",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

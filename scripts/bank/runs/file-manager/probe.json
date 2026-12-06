@@ -1,0 +1,659 @@
+[
+ {
+  "name": "File Explorer",
+  "aliases": [
+   "Windows Explorer",
+   "Explorer",
+   "explorer.exe",
+   "Microsoft File Explorer"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Finder",
+  "aliases": [
+   "Mac Finder",
+   "macOS Finder"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Nautilus",
+  "aliases": [
+   "GNOME Files",
+   "GNOME Nautilus",
+   "Files"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Dolphin",
+  "aliases": [
+   "KDE Dolphin"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Thunar",
+  "aliases": [
+   "Xfce Thunar"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Konqueror",
+  "aliases": [
+   "KDE Konqueror"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Nemo",
+  "aliases": [
+   "Cinnamon Nemo"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "PCManFM",
+  "aliases": [
+   "LXDE file manager"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Pantheon Files",
+  "aliases": [
+   "Marlin",
+   "elementary Files"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Caja",
+  "aliases": [
+   "MATE Caja"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "PCManFM-Qt",
+  "aliases": [
+   "LXQt file manager"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "SpaceFM",
+  "aliases": [
+   "Space FM"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Xfe",
+  "aliases": [
+   "X File Explorer",
+   "Xfe file manager"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "ROX-Filer",
+  "aliases": [
+   "ROX Filer",
+   "Rox"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Gentoo",
+  "aliases": [
+   "Gentoo file manager"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Tracker",
+  "aliases": [
+   "BeOS Tracker",
+   "Haiku Tracker"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "GWorkspace",
+  "aliases": [
+   "GNUstep Workspace",
+   "Workspace Manager"
+  ],
+  "sub_kind": "OS-bundled graphical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Total Commander",
+  "aliases": [
+   "Windows Commander",
+   "TotalCmd"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "common"
+ },
+ {
+  "name": "Midnight Commander",
+  "aliases": [
+   "mc",
+   "GNU Midnight Commander"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "common"
+ },
+ {
+  "name": "Double Commander",
+  "aliases": [
+   "DoubleCmd"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "common"
+ },
+ {
+  "name": "Krusader",
+  "aliases": [
+   "KDE Krusader"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "common"
+ },
+ {
+  "name": "Far Manager",
+  "aliases": [
+   "FAR",
+   "Far",
+   "FarManager"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "common"
+ },
+ {
+  "name": "Directory Opus",
+  "aliases": [
+   "DOpus",
+   "Dopus"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "common"
+ },
+ {
+  "name": "FreeCommander",
+  "aliases": [
+   "Free Commander"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "XYplorer",
+  "aliases": [
+   "XY plorer"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Path Finder",
+  "aliases": [
+   "PathFinder"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Explorer++",
+  "aliases": [
+   "Explorerpp",
+   "Explorer plus plus"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Q-Dir",
+  "aliases": [
+   "Quad Explorer",
+   "QDir"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "GNOME Commander",
+  "aliases": [
+   "gnome-commander"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Commander One",
+  "aliases": [
+   "CommanderOne"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "ForkLift",
+  "aliases": [
+   "Forklift"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "muCommander",
+  "aliases": [
+   "mu Commander",
+   "muCmd"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Xplorer2",
+  "aliases": [
+   "Xplorer 2",
+   "xplorer²"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Tux Commander",
+  "aliases": [
+   "TuxCommander"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "deep"
+ },
+ {
+  "name": "One Commander",
+  "aliases": [
+   "OneCommander"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Altap Salamander",
+  "aliases": [
+   "Salamander",
+   "Servant Salamander"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Unreal Commander",
+  "aliases": [
+   "UnrealCommander"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "deep"
+ },
+ {
+  "name": "emelFM2",
+  "aliases": [
+   "emelfm",
+   "EMelFM2"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sunflower",
+  "aliases": [
+   "Sunflower file manager"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Marta",
+  "aliases": [
+   "Marta file manager"
+  ],
+  "sub_kind": "Dual-pane (orthodox) managers",
+  "depth": "deep"
+ },
+ {
+  "name": "ranger",
+  "aliases": [
+   "ranger file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "common"
+ },
+ {
+  "name": "nnn",
+  "aliases": [
+   "n3 file manager",
+   "nnn file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "mid"
+ },
+ {
+  "name": "vifm",
+  "aliases": [
+   "vi file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Dired",
+  "aliases": [
+   "Emacs Dired",
+   "Directory Editor"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "mid"
+ },
+ {
+  "name": "broot",
+  "aliases": [
+   "Broot file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "mid"
+ },
+ {
+  "name": "yazi",
+  "aliases": [
+   "Yazi file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "deep"
+ },
+ {
+  "name": "lf",
+  "aliases": [
+   "list files",
+   "lf file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "deep"
+ },
+ {
+  "name": "joshuto",
+  "aliases": [
+   "Joshuto file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "deep"
+ },
+ {
+  "name": "xplr",
+  "aliases": [
+   "xplr file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "deep"
+ },
+ {
+  "name": "clifm",
+  "aliases": [
+   "CliFM",
+   "clifm file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "deep"
+ },
+ {
+  "name": "fff",
+  "aliases": [
+   "fucking fast file manager",
+   "fff file manager"
+  ],
+  "sub_kind": "Terminal and TUI managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Norton Commander",
+  "aliases": [
+   "NC",
+   "Norton Cmdr"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "DOS Shell",
+  "aliases": [
+   "MS-DOS Shell",
+   "DOSSHELL"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "common"
+ },
+ {
+  "name": "XTree",
+  "aliases": [
+   "XTree Gold",
+   "XTreeGold",
+   "Xtree Pro"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "mid"
+ },
+ {
+  "name": "PC Tools",
+  "aliases": [
+   "PCTools",
+   "Central Point PC Tools"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Volkov Commander",
+  "aliases": [
+   "VC",
+   "Volkov Cmdr"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows File Manager",
+  "aliases": [
+   "Winfile",
+   "File Manager",
+   "winfile.exe"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "DOS Navigator",
+  "aliases": [
+   "DN",
+   "Dos Navigator"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Magellan",
+  "aliases": [
+   "Quarterdeck Magellan"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "ZTree",
+  "aliases": [
+   "ZTreeWin",
+   "Ztree Win"
+  ],
+  "sub_kind": "Historical file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Files by Google",
+  "aliases": [
+   "Google Files",
+   "Files Go"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Files (iOS)",
+  "aliases": [
+   "Files app",
+   "iOS Files",
+   "iPhone Files"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "common"
+ },
+ {
+  "name": "ES File Explorer",
+  "aliases": [
+   "ES File Manager",
+   "ES Explorer"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Solid Explorer",
+  "aliases": [
+   "Solid File Explorer"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "common"
+ },
+ {
+  "name": "My Files",
+  "aliases": [
+   "Samsung My Files"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "common"
+ },
+ {
+  "name": "Astro File Manager",
+  "aliases": [
+   "ASTRO",
+   "Astro Explorer"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "common"
+ },
+ {
+  "name": "X-plore File Manager",
+  "aliases": [
+   "X-plore",
+   "Xplore"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Root Explorer",
+  "aliases": [
+   "RootExplorer"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Cx File Explorer",
+  "aliases": [
+   "CX Explorer",
+   "Cx File Manager"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Amaze File Manager",
+  "aliases": [
+   "Amaze",
+   "AmazeFileManager"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "FX File Explorer",
+  "aliases": [
+   "FX Explorer",
+   "FX File Manager"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "MiXplorer",
+  "aliases": [
+   "Mixplorer",
+   "MiX Explorer"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Material Files",
+  "aliases": [
+   "MaterialFiles"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Ghost Commander",
+  "aliases": [
+   "GhostCommander"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Fossify File Manager",
+  "aliases": [
+   "Simple File Manager",
+   "Simple Mobile Tools File Manager"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "deep"
+ },
+ {
+  "name": "OI File Manager",
+  "aliases": [
+   "OpenIntents File Manager",
+   "OIFileManager"
+  ],
+  "sub_kind": "Mobile file managers",
+  "depth": "deep"
+ }
+]

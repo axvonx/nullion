@@ -1,0 +1,55 @@
+{
+ "wiki": [
+  "Category:Early microcomputers",
+  "Category:Computer-related introductions in 1977",
+  "Category:Personal computers",
+  "Category:Home computers",
+  "Category:Z80-based home computers"
+ ],
+ "wikilist": [
+  "List of early microcomputers"
+ ],
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/apple",
+   "type": "file",
+   "exclude": "(?i)mac|lisa|iigs|newton|ipad|iphone"
+  }
+ ],
+ "context": [
+  "computer",
+  "microcomputer",
+  "kit"
+ ],
+ "covers": {
+  "hobbyist kits": [
+   "Category:Early microcomputers",
+   "Category:Computer-related introductions in 1977",
+   "List of early microcomputers"
+  ],
+  "single-board trainers": [
+   "Category:Early microcomputers",
+   "List of early microcomputers"
+  ],
+  "assembled home and personal computers": [
+   "Category:Computer-related introductions in 1977",
+   "Category:Early microcomputers",
+   "Category:Z80-based home computers",
+   "Category:Home computers",
+   "Category:Personal computers",
+   "mamedev/mame/src/mame/apple",
+   "List of early microcomputers"
+  ],
+  "business-oriented small computers sold as personal machines": [
+   "Category:Personal computers",
+   "Category:Early microcomputers",
+   "List of early microcomputers"
+  ],
+  "early pre-microprocessor hobby machine": [
+   "Category:Early microcomputers",
+   "Category:Personal computers",
+   "List of early microcomputers"
+  ]
+ }
+}

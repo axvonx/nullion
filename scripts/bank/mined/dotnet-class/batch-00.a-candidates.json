@@ -1,0 +1,1904 @@
+{
+ "dotnet-class": [
+  {
+   "name": "Activator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Activator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "AppContext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AppContext (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "AppDomain",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AppDomain (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "AppDomainSetup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AppDomainSetup (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ApplicationId",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ApplicationId (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Array",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Array (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ArraySegment",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ArraySegment (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "AssemblyLoadEventArgs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AssemblyLoadEventArgs (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Attribute",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Attribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "AttributeUsageAttribute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AttributeUsageAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "BitConverter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BitConverter (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Boolean",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Boolean (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Buffer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Buffer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Byte",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Byte (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "CLSCompliantAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLSCompliantAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Char",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Char (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "CharEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CharEnumerator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Convert",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Convert (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "DBNull",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DBNull (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "DateOnly",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DateOnly (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "DateTime",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DateTime (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "DateTimeOffset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DateTimeOffset (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Decimal",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Decimal (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "DefaultBinder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultBinder (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Delegate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Delegate (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Double",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Double (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Enum",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Enum (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Environment",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Environment (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "EventArgs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AssemblyLoadEventArgs (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "FlagsAttribute",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FlagsAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "FormattableString",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FormattableString (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "GC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GC (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "GCMemoryInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GCMemoryInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Guid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Guid (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Half",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Half (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "HashCode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HashCode (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Index",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Index (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Int128",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Int128 (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Int16",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Int16 (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Int32",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Int32 (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Int64",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Int64 (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "IntPtr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IntPtr (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Lazy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lazy (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "LoaderOptimizationAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LoaderOptimizationAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "LocalDataStoreSlot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LocalDataStoreSlot (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "MarshalByRefObject",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MarshalByRefObject (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Math",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Math (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "MathF",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MathF (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Memory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GCMemoryInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "MemoryExtensions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MemoryExtensions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "MulticastDelegate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MulticastDelegate (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "NonSerializedAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NonSerializedAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Nullable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nullable (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Object",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "MarshalByRefObject (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ObsoleteAttribute",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ObsoleteAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "OperatingSystem",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OperatingSystem (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ParamArrayAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ParamArrayAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Progress",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Progress (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Random",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Random (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Range",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Range (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ReadOnlyMemory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ReadOnlyMemory (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ReadOnlySpan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ReadOnlySpan (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ResolveEventArgs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ResolveEventArgs (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "SByte",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SByte (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "SerializableAttribute",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SerializableAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Single",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Single (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Span",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ReadOnlySpan (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "String",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "FormattableString (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "StringComparer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StringComparer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ThreadStaticAttribute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThreadStaticAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "TimeOnly",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TimeOnly (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "TimeSpan",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TimeSpan (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "TimeZone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CurrentSystemTimeZone (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "TimeZoneInfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TimeZoneInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Tuple",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tuple (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Type",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "RuntimeType (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "TypedReference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TypedReference (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "UInt128",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UInt128 (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "UInt16",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UInt16 (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "UInt32",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UInt32 (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "UInt64",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UInt64 (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "UIntPtr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UIntPtr (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ValueTuple",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ValueTuple (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Version",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Version (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Void",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Void (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "WeakReference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComAwareWeakReference (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "BinaryReader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BinaryReader (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "BinaryWriter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BinaryWriter (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "BufferedStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BufferedStream (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "Directory",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Directory (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "DirectoryInfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DirectoryInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "EnumerationOptions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EnumerationOptions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "File",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "File (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "FileInfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FileInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "FileStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FileStream (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "FileStreamOptions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FileStreamOptions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "FileSystemInfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FileSystemInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "MemoryStream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MemoryStream (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "Path",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Path (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "RandomAccess",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RandomAccess (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "Stream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BufferedStream (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "StreamReader",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "StreamReader (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "StreamWriter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "StreamWriter (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "StringReader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StringReader (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "StringWriter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StringWriter (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "TextReader",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TextReader (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "TextWriter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TextWriter (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "UnmanagedMemoryAccessor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnmanagedMemoryAccessor (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "UnmanagedMemoryStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnmanagedMemoryStream (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "Comparer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StringComparer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "CollectionExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CollectionExtensions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "Dictionary",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DebugViewDictionaryItem (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "EqualityComparer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EqualityComparer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "HashSet",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "HashSet (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "KeyValuePair",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "KeyValuePair (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "List",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ListBuilder (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "Queue",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Queue (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "ReferenceEqualityComparer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ReferenceEqualityComparer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "LinkedList",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LinkedList (dotnet/runtime/src/libraries/System.Collections/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "OrderedDictionary",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OrderedDictionary (dotnet/runtime/src/libraries/System.Collections/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "PriorityQueue",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PriorityQueue (dotnet/runtime/src/libraries/System.Collections/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "SortedDictionary",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ImmutableSortedDictionary (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "SortedList",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SortedList (dotnet/runtime/src/libraries/System.Collections/src/System/Collections/Generic (file names))"
+  },
+  {
+   "name": "SortedSet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ImmutableSortedSet (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "Stack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CompressedStack (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "ImmutableArray",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ImmutableArray (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "ImmutableDictionary",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ImmutableDictionary (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "ImmutableHashSet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ImmutableHashSet (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "ImmutableInterlocked",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImmutableInterlocked (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "ImmutableList",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ImmutableList (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "ImmutableQueue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ImmutableQueue (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "ImmutableSortedDictionary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImmutableSortedDictionary (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "ImmutableSortedSet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImmutableSortedSet (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "ImmutableStack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ImmutableStack (dotnet/runtime/src/libraries/System.Collections.Immutable/src/System/Collections/Immutable (file names))"
+  },
+  {
+   "name": "AsyncLocal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AsyncLocal (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "AutoResetEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AutoResetEvent (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "CancellationToken",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CancellationToken (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "CancellationTokenRegistration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CancellationTokenRegistration (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "CancellationTokenSource",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CancellationTokenSource (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "CompressedStack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompressedStack (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "EventWaitHandle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EventWaitHandle (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "ExecutionContext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ExecutionContext (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Interlocked",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Interlocked (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "LazyInitializer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LazyInitializer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Lock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lock (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "ManualResetEvent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ManualResetEvent (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "ManualResetEventSlim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ManualResetEventSlim (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Monitor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LowLevelMonitor (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Mutex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mutex (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Overlapped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NativeOverlapped (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "NativeOverlapped",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NativeOverlapped (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "PeriodicTimer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PeriodicTimer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "ReaderWriterLockSlim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ReaderWriterLockSlim (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Semaphore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LowLevelLifoSemaphore (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "SemaphoreSlim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SemaphoreSlim (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "SpinLock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpinLock (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "SpinWait",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpinWait (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "SynchronizationContext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SynchronizationContext (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Thread",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ThreadAttributes (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "ThreadLocal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThreadLocal (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Timeout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Timeout (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Timer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PeriodicTimer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "Volatile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Volatile (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "WaitHandle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "EventWaitHandle (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading (file names))"
+  },
+  {
+   "name": "ConcurrentExclusiveSchedulerPair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConcurrentExclusiveSchedulerPair (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  {
+   "name": "Task",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Task (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  {
+   "name": "TaskAsyncEnumerableExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TaskAsyncEnumerableExtensions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  {
+   "name": "TaskCompletionSource",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TaskCompletionSource (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  {
+   "name": "TaskExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TaskExtensions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  {
+   "name": "TaskFactory",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TaskFactory (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  {
+   "name": "TaskScheduler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TaskScheduler (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  {
+   "name": "ValueTask",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ValueTask (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Threading/Tasks (file names))"
+  },
+  {
+   "name": "ASCIIEncoding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ASCIIEncoding (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "Ascii",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASCIIEncoding (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "CompositeFormat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompositeFormat (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "Decoder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Decoder (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "DecoderFallback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DecoderFallback (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "DecoderReplacementFallback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DecoderReplacementFallback (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "Encoder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Encoder (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "EncoderFallback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EncoderFallback (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "EncoderReplacementFallback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EncoderReplacementFallback (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "Encoding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EncodingCache (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "EncodingInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EncodingInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "EncodingProvider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EncodingProvider (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "Rune",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rune (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "SpanLineEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpanLineEnumerator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "SpanRuneEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SpanRuneEnumerator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "StringBuilder",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "StringBuilder (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "StringRuneEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StringRuneEnumerator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "UTF32Encoding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UTF32Encoding (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "UTF7Encoding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UTF7Encoding (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "UTF8Encoding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UTF8Encoding (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "UnicodeEncoding",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UnicodeEncoding (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Text (file names))"
+  },
+  {
+   "name": "ArrayPool",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArrayPool (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Buffers (file names))"
+  },
+  {
+   "name": "MemoryHandle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MemoryHandle (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Buffers (file names))"
+  },
+  {
+   "name": "MemoryManager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MemoryManager (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Buffers (file names))"
+  },
+  {
+   "name": "StandardFormat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StandardFormat (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Buffers (file names))"
+  },
+  {
+   "name": "Calendar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Calendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "CharUnicodeInfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CharUnicodeInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "ChineseLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChineseLunisolarCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "CompareInfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompareInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "CultureInfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CultureInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "DateTimeFormatInfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DateTimeFormatInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "DaylightTime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DaylightTime (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "EastAsianLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EastAsianLunisolarCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "GlobalizationExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GlobalizationExtensions (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "GregorianCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GregorianCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "HebrewCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HebrewCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "HijriCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HijriCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "IdnMapping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IdnMapping (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "JapaneseCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JapaneseCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "JapaneseLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JapaneseLunisolarCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "JulianCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JulianCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "KoreanCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "KoreanCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "KoreanLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KoreanLunisolarCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "NumberFormatInfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NumberFormatInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "PersianCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PersianCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "RegionInfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RegionInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "SortKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SortKey (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "SortVersion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SortVersion (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "StringInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "StringInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "TaiwanCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TaiwanCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "TaiwanLunisolarCalendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TaiwanLunisolarCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "TextElementEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TextElementEnumerator (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "TextInfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TextInfo (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "ThaiBuddhistCalendar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThaiBuddhistCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "UmAlQuraCalendar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UmAlQuraCalendar (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Globalization (file names))"
+  },
+  {
+   "name": "ArrayWithOffset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ArrayWithOffset (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "BStrWrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BStrWrapper (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "CLong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLong (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "CULong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CULong (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "CollectionsMarshal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CollectionsMarshal (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "ComWrappers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComWrappers (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "CriticalHandle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CriticalHandle (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "CurrencyWrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CurrencyWrapper (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "DispatchWrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DispatchWrapper (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "ErrorWrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ErrorWrapper (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "GCHandle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GCHandle (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "HandleRef",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HandleRef (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "Marshal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MarshalByRefObject (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System (file names))"
+  },
+  {
+   "name": "MemoryMarshal",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MemoryMarshal (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "NFloat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NFloat (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "NativeLibrary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NativeLibrary (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "NativeMemory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NativeMemory (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "OSPlatform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OSPlatform (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "PosixSignalContext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PosixSignalContext (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "PosixSignalRegistration",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PosixSignalRegistration (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "RuntimeInformation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RuntimeInformation (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "SafeBuffer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SafeBuffer (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "SafeHandle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SafeHandle (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "UnknownWrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnknownWrapper (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "VariantWrapper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VariantWrapper (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "DllImportAttribute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DllImportAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "StructLayoutAttribute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StructLayoutAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "MarshalAsAttribute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MarshalAsAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "FieldOffsetAttribute",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FieldOffsetAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "GuidAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GuidAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "InAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "OutAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OutAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "OptionalAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OptionalAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "LibraryImportAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LibraryImportAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "UnmanagedCallersOnlyAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnmanagedCallersOnlyAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "ComVisibleAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComVisibleAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "ComImportAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ComImportAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "PreserveSigAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PreserveSigAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "DefaultParameterValueAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DefaultParameterValueAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "DispIdAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DispIdAttribute (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices (file names))"
+  },
+  {
+   "name": "ByteArrayContent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ByteArrayContent (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "DelegatingHandler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DelegatingHandler (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "FormUrlEncodedContent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FormUrlEncodedContent (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpClient",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HttpClient (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpClientHandler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HttpClientHandler (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpContent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HttpContent (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpMessageHandler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HttpMessageHandler (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpMessageInvoker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HttpMessageInvoker (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpMethod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HttpMethod (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpRequestMessage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HttpRequestMessage (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpRequestOptions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HttpRequestOptions (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpRequestOptionsKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HttpRequestOptionsKey (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "HttpResponseMessage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HttpResponseMessage (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "MessageProcessingHandler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MessageProcessingHandler (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "MultipartContent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MultipartContent (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "MultipartFormDataContent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MultipartFormDataContent (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "ReadOnlyMemoryContent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ReadOnlyMemoryContent (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "StreamContent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StreamContent (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "StringContent",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StringContent (dotnet/runtime/src/libraries/System.Net.Http/src/System/Net/Http (file names))"
+  },
+  {
+   "name": "LingerOption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LingerOption (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "MulticastOption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MulticastOption (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "NetworkStream",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NetworkStream (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "SafeSocketHandle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SafeSocketHandle (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "SendPacketsElement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SendPacketsElement (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "Socket",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SafeSocketHandle (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "SocketAsyncEventArgs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SocketAsyncEventArgs (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "SocketInformation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketInformation (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "SocketReceiveFromResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketReceiveFromResult (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "SocketReceiveMessageFromResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketReceiveMessageFromResult (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "SocketTaskExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SocketTaskExtensions (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "TcpClient",
+   "aliases": [
+    "TCPClient"
+   ],
+   "judge": "leak",
+   "evidence": "TCPClient (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "TcpListener",
+   "aliases": [
+    "TCPListener"
+   ],
+   "judge": "leak",
+   "evidence": "TCPListener (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "UdpClient",
+   "aliases": [
+    "UDPClient"
+   ],
+   "judge": "leak",
+   "evidence": "UDPClient (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "UdpReceiveResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UdpReceiveResult (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "UnixDomainSocketEndPoint",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnixDomainSocketEndPoint (dotnet/runtime/src/libraries/System.Net.Sockets/src/System/Net/Sockets (file names))"
+  },
+  {
+   "name": "Capture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Capture (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "CaptureCollection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CaptureCollection (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "GeneratedRegexAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GeneratedRegexAttribute (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "Group",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Group (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "GroupCollection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GroupCollection (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "Match",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MatchCasing (dotnet/runtime/src/libraries/System.Private.CoreLib/src/System/IO (file names))"
+  },
+  {
+   "name": "MatchCollection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MatchCollection (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "Regex",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CompiledRegexRunner (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "RegexCompilationInfo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RegexCompilationInfo (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "RegexRunner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompiledRegexRunner (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "RegexRunnerFactory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CompiledRegexRunnerFactory (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  },
+  {
+   "name": "ValueMatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ValueMatch (dotnet/runtime/src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "Lazy",
+  "Interlocked",
+  "WeakReference"
+ ],
+ "bitflip_candidates": [
+  "TypedReference",
+  "LocalDataStoreSlot",
+  "UmAlQuraCalendar"
+ ]
+}

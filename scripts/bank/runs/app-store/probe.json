@@ -1,0 +1,634 @@
+[
+ {
+  "name": "App Store",
+  "aliases": [
+   "Apple App Store",
+   "iOS App Store",
+   "iPhone App Store"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "common"
+ },
+ {
+  "name": "Google Play",
+  "aliases": [
+   "Google Play Store",
+   "Play Store",
+   "Android Market",
+   "Google Play Market"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "common"
+ },
+ {
+  "name": "Amazon Appstore",
+  "aliases": [
+   "Amazon App Store",
+   "Amazon Apps",
+   "Amazon Appstore for Android"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "common"
+ },
+ {
+  "name": "Samsung Galaxy Store",
+  "aliases": [
+   "Galaxy Store",
+   "Galaxy Apps",
+   "Samsung Store"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "common"
+ },
+ {
+  "name": "Huawei AppGallery",
+  "aliases": [
+   "AppGallery",
+   "App Gallery",
+   "Huawei App Gallery"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Phone Store",
+  "aliases": [
+   "Windows Phone Marketplace",
+   "Windows Store for Phone"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "mid"
+ },
+ {
+  "name": "BlackBerry World",
+  "aliases": [
+   "BlackBerry App World",
+   "App World",
+   "BlackBerry AppWorld"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Ovi Store",
+  "aliases": [
+   "Nokia Store",
+   "Nokia Ovi Store"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Samsung Apps",
+  "aliases": [
+   "Samsung Apps Store",
+   "Samsung Application Store"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Tizen Store",
+  "aliases": [
+   "Tizen App Store",
+   "Tizen Apps"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Mozilla Marketplace",
+  "aliases": [
+   "Firefox Marketplace",
+   "Firefox OS Marketplace"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Jolla Store",
+  "aliases": [
+   "Sailfish Store",
+   "Sailfish OS Store",
+   "Jolla Harbour"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenStore",
+  "aliases": [
+   "Open Store",
+   "Ubuntu Touch OpenStore",
+   "UBports OpenStore"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "deep"
+ },
+ {
+  "name": "LG SmartWorld",
+  "aliases": [
+   "LG Smart World",
+   "LG World"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "deep"
+ },
+ {
+  "name": "OPPO App Market",
+  "aliases": [
+   "OPPO Software Store",
+   "OPPO App Store",
+   "HeyTap App Market"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "deep"
+ },
+ {
+  "name": "vivo App Store",
+  "aliases": [
+   "vivo V-Appstore",
+   "V-Appstore",
+   "Vivo Store"
+  ],
+  "sub_kind": "mobile OS stores",
+  "depth": "deep"
+ },
+ {
+  "name": "F-Droid",
+  "aliases": [
+   "FDroid",
+   "F Droid"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "common"
+ },
+ {
+  "name": "Cydia",
+  "aliases": [
+   "Cydia Store",
+   "Cydia Impactor"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "common"
+ },
+ {
+  "name": "Aptoide",
+  "aliases": [
+   "Aptoide Store",
+   "Aptoide App Store"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "common"
+ },
+ {
+  "name": "Xiaomi GetApps",
+  "aliases": [
+   "GetApps",
+   "Mi GetApps",
+   "Mi App Store",
+   "Xiaomi App Store"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "mid"
+ },
+ {
+  "name": "GetJar",
+  "aliases": [
+   "Get Jar",
+   "GetJar Store"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Mobile9",
+  "aliases": [
+   "Mobile 9",
+   "Mobile9 Store"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Handango",
+  "aliases": [
+   "Handango Store",
+   "Handango InStep"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "deep"
+ },
+ {
+  "name": "SlideME",
+  "aliases": [
+   "Slide ME",
+   "SlideME Marketplace",
+   "SlideMe Market"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Cafe Bazaar",
+  "aliases": [
+   "Cafebazaar",
+   "Bazaar",
+   "Café Bazaar"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Myket",
+  "aliases": [
+   "Myket Store",
+   "Myket App Store"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Tencent MyApp",
+  "aliases": [
+   "MyApp",
+   "Yingyongbao",
+   "Tencent App Store"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Wandoujia",
+  "aliases": [
+   "Wandoujia App Store",
+   "Wandou Jia"
+  ],
+  "sub_kind": "third-party and alternative mobile stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Steam",
+  "aliases": [
+   "Steam Store",
+   "Valve Steam",
+   "Steam Deck store",
+   "Steam Deck Steam store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "common"
+ },
+ {
+  "name": "Epic Games Store",
+  "aliases": [
+   "Epic Store",
+   "EGS",
+   "Epic Games"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "common"
+ },
+ {
+  "name": "GOG",
+  "aliases": [
+   "GOG.com",
+   "Good Old Games",
+   "GOG Galaxy store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "common"
+ },
+ {
+  "name": "itch.io",
+  "aliases": [
+   "itch",
+   "itchio",
+   "itch io"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "common"
+ },
+ {
+  "name": "Humble Store",
+  "aliases": [
+   "Humble Bundle Store",
+   "Humble Bundle",
+   "Humble Games Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "common"
+ },
+ {
+  "name": "Origin",
+  "aliases": [
+   "EA Origin",
+   "Origin Store",
+   "EA Origin Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "common"
+ },
+ {
+  "name": "Battle.net",
+  "aliases": [
+   "Battlenet",
+   "Battle.net shop",
+   "Blizzard Battle.net"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "common"
+ },
+ {
+  "name": "Green Man Gaming",
+  "aliases": [
+   "GMG",
+   "GreenManGaming"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Ubisoft Store",
+  "aliases": [
+   "Ubisoft Connect store",
+   "Uplay Shop",
+   "Ubisoft Connect",
+   "Uplay"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Fanatical",
+  "aliases": [
+   "Bundle Stars Fanatical",
+   "Fanatical Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "mid"
+ },
+ {
+  "name": "GamersGate",
+  "aliases": [
+   "Gamers Gate",
+   "GamersGate Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Meta Quest Store",
+  "aliases": [
+   "Oculus Store",
+   "Quest Store",
+   "Oculus Quest Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Gamesplanet",
+  "aliases": [
+   "Games Planet",
+   "Gamesplanet Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "deep"
+ },
+ {
+  "name": "IndieGameStand",
+  "aliases": [
+   "Indie Game Stand",
+   "IGS"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Bundle Stars",
+  "aliases": [
+   "BundleStars",
+   "Bundle Stars Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Game Jolt",
+  "aliases": [
+   "GameJolt",
+   "Game Jolt Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Big Fish Games",
+  "aliases": [
+   "Big Fish",
+   "BigFish",
+   "Big Fish Games Store"
+  ],
+  "sub_kind": "PC game stores",
+  "depth": "deep"
+ },
+ {
+  "name": "PlayStation Store",
+  "aliases": [
+   "PSN Store",
+   "PS Store",
+   "PlayStation Network Store",
+   "PlayStation Network"
+  ],
+  "sub_kind": "console and handheld stores",
+  "depth": "common"
+ },
+ {
+  "name": "Nintendo eShop",
+  "aliases": [
+   "eShop",
+   "Nintendo Switch eShop",
+   "Nintendo Store",
+   "e-shop"
+  ],
+  "sub_kind": "console and handheld stores",
+  "depth": "common"
+ },
+ {
+  "name": "Xbox Games Store",
+  "aliases": [
+   "Xbox Store",
+   "Xbox Marketplace",
+   "Xbox Live Marketplace",
+   "Xbox Games Marketplace"
+  ],
+  "sub_kind": "console and handheld stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Xbox Live Arcade",
+  "aliases": [
+   "XBLA",
+   "Xbox Arcade",
+   "Xbox 360 Marketplace"
+  ],
+  "sub_kind": "console and handheld stores",
+  "depth": "deep"
+ },
+ {
+  "name": "DSi Shop",
+  "aliases": [
+   "Nintendo DSi Shop",
+   "DSiWare Shop",
+   "DSi Shop Channel",
+   "Nintendo DSi Shop Channel"
+  ],
+  "sub_kind": "console and handheld stores",
+  "depth": "deep"
+ },
+ {
+  "name": "PlayStation Mobile",
+  "aliases": [
+   "PlayStation Suite",
+   "PS Mobile",
+   "PlayStation Mobile Store"
+  ],
+  "sub_kind": "console and handheld stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Store",
+  "aliases": [
+   "Windows Store",
+   "MS Store",
+   "Microsoft App Store"
+  ],
+  "sub_kind": "desktop OS app stores",
+  "depth": "common"
+ },
+ {
+  "name": "Mac App Store",
+  "aliases": [
+   "MAS",
+   "macOS App Store",
+   "Apple Mac App Store"
+  ],
+  "sub_kind": "desktop OS app stores",
+  "depth": "common"
+ },
+ {
+  "name": "Snap Store",
+  "aliases": [
+   "Snapcraft Store",
+   "Snapcraft",
+   "Ubuntu Snap Store"
+  ],
+  "sub_kind": "desktop OS app stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Flathub",
+  "aliases": [
+   "Flat Hub",
+   "Flathub.org"
+  ],
+  "sub_kind": "desktop OS app stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Setapp",
+  "aliases": [
+   "Set App",
+   "Setapp Store"
+  ],
+  "sub_kind": "desktop OS app stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel AppUp",
+  "aliases": [
+   "Intel AppUp Center",
+   "AppUp",
+   "Intel App Up"
+  ],
+  "sub_kind": "desktop OS app stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Wii Shop Channel",
+  "aliases": [
+   "Wii Shop",
+   "Wii Store",
+   "Wii Shop Channel Store"
+  ],
+  "sub_kind": "closed or legacy stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Desura",
+  "aliases": [
+   "Desura Store",
+   "Desura Digital Distribution"
+  ],
+  "sub_kind": "closed or legacy stores",
+  "depth": "mid"
+ },
+ {
+  "name": "GameTap",
+  "aliases": [
+   "Game Tap",
+   "GameTap Store"
+  ],
+  "sub_kind": "closed or legacy stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Palm App Catalog",
+  "aliases": [
+   "HP App Catalog",
+   "webOS App Catalog",
+   "Palm Software Store"
+  ],
+  "sub_kind": "closed or legacy stores",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Marketplace for Mobile",
+  "aliases": [
+   "Windows Mobile Marketplace",
+   "Windows Marketplace Mobile"
+  ],
+  "sub_kind": "closed or legacy stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Games for Windows Marketplace",
+  "aliases": [
+   "Games for Windows Live Marketplace",
+   "GFWL Marketplace",
+   "Games for Windows Live"
+  ],
+  "sub_kind": "closed or legacy stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Direct2Drive",
+  "aliases": [
+   "Direct 2 Drive",
+   "D2D",
+   "Direct2Drive Store"
+  ],
+  "sub_kind": "closed or legacy stores",
+  "depth": "deep"
+ },
+ {
+  "name": "Impulse",
+  "aliases": [
+   "Stardock Impulse",
+   "Impulse Driven",
+   "Impulse Reactor"
+  ],
+  "sub_kind": "closed or legacy stores",
+  "depth": "deep"
+ }
+]

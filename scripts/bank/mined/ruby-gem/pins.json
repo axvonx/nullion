@@ -1,0 +1,67 @@
+{
+ "bitflip": {
+  "name": "camping",
+  "why": "other: _why the lucky stiff wrote Camping as a full MVC web framework in under 4KB of Ruby, before he vanished from the internet in 2009."
+ },
+ "womm": [
+  {
+   "name": "hpricot",
+   "kind": "insider",
+   "why": "Ruby veterans type it to nod at _why's vanished HTML parser, the Nokogiri predecessor, a shibboleth of Ruby lore.",
+   "sceptic": "Strongest case against: it is a dead, obscure-ish library no ordinary tech-literate player would type sincerely (they'd say Rails, Nokogiri, RSpec), but that obscurity is offset by a nameable reputation: _why the Lucky Stiff's vanished HTML parser, a famous piece of Ruby lore (the Nokogiri predecessor, the 2009 disappearance, 'Why's Poignant Guide') that Rubyists invoke to signal they were there, so it holds as an insider pick."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "mongrel",
+    "why": "first: Zed Shaw's Mongrel used a Ragel-generated HTTP parser, and that parser was reused by later Ruby servers including Thin, Unicorn and Puma."
+   },
+   {
+    "name": "trollop",
+    "why": "oddity: The trollop gem was renamed to optimist in 2018 because its name was considered offensive, and it was republished under the new name."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A Ruby web microframework published as the camping gem on RubyGems.org. It is probably below the ~600 download cap, but the scope spec names camping as a hand-added historical/Bit Flip item, so it counts.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Camping was written by _why the lucky stiff as a Rails-like MVC microframework kept under 4KB of code, and _why erased his online presence in 2009.",
+   "why": "Strongest case against: it is rare mainly because it is low-download and old, and its only membership route is the owner's hand-add. But it is in the spec, players almost never type it, and the _why story makes Ruby veterans smile when it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "camping",
+    "member": true,
+    "member_why": "A web microframework published as a gem and hand-added in the scope spec as a historical/Bit Flip item.",
+    "kind": "other",
+    "famous_for": "_why the lucky stiff wrote Camping as a full MVC web framework in under 4KB of Ruby, before he vanished from the internet in 2009.",
+    "why": "It is a long-dormant niche microframework that almost no player types, but Rubyists recognise it at once from the _why legend."
+   },
+   {
+    "name": "mongrel",
+    "member": true,
+    "member_why": "A Ruby HTTP server published as the mongrel gem, the standard Rails app server of the mid-2000s.",
+    "kind": "first",
+    "famous_for": "Zed Shaw's Mongrel used a Ragel-generated HTTP parser, and that parser was reused by later Ruby servers including Thin, Unicorn and Puma.",
+    "why": "It has been superseded for over a decade, so players reach for puma or unicorn instead, yet its parser still lives on in those servers."
+   },
+   {
+    "name": "trollop",
+    "member": true,
+    "member_why": "A command-line option-parsing library published as the trollop gem.",
+    "kind": "oddity",
+    "famous_for": "The trollop gem was renamed to optimist in 2018 because its name was considered offensive, and it was republished under the new name.",
+    "why": "It is a small utility gem under a retired name that few players would think to type."
+   }
+  ],
+  "recommended": "camping",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

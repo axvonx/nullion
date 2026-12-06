@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "iLoo",
+  "why": "oddity: MSN UK announced an internet-connected portable toilet for summer festivals in 2003; Microsoft called it a hoax, then confirmed it was real but cancelled."
+ },
+ "womm": [],
+ "womm_none": "The famous vaporware answers (Duke Nukem Forever, Half-Life 3, Copland, Phantom, Xanadu) are textbook picks that tech-literate players type sincerely, and most are named in the prompt itself. Nothing else is a joke or insider shibboleth that people bring up to signal.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Konix Multisystem",
+    "why": "oddity: The Konix Multisystem was to ship with an optional motorised Power Chair that tilted the player in time with the game, but the console was cancelled before release."
+   },
+   {
+    "name": "Atari Mindlink",
+    "why": "oddity: The Atari Mindlink was a headband controller that read forehead and eyebrow muscle movements via an infrared sensor; it was cancelled, reportedly partly because testers got headaches."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Project Xanadu",
+    "kind": "insider",
+    "why": "Ted Nelson's hypertext project, mocked in Wired's 'The Curse of Xanadu' as the longest-running vaporware, is the field's in-joke. But it is named in the prompt, so many players would type it sincerely."
+   },
+   {
+    "name": "Windows Cairo",
+    "kind": "insider",
+    "why": "Microsoft's mid-1990s object-oriented Windows successor, never shipped as announced, is a deep cut that insiders bring up. Many tech-literate players may still know it as a textbook case."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A hardware product MSN UK publicly announced in 2003 and never produced, so it is unreleased hardware on Wikipedia's list of vaporware.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "In 2003 MSN UK announced the iLoo, a portable festival toilet with a keyboard, flat screen and internet access; Microsoft first dismissed it as a hoax, then admitted it was real and cancelled it.",
+   "why": "Strongest case against: it was arguably a marketing stunt, not a product meant for sale. But it was formally announced and then withdrawn, so it is a member. It is not obscure for lack of a story, since the internet toilet and Microsoft's hoax-then-real reversal make it memorable. Almost no player would think of a toilet when naming vaporware, so it is rare."
+  },
+  "contenders": [
+   {
+    "name": "iLoo",
+    "member": true,
+    "member_why": "Announced hardware (an internet-equipped portable toilet) that was never produced.",
+    "kind": "oddity",
+    "famous_for": "MSN UK announced an internet-connected portable toilet for summer festivals in 2003; Microsoft called it a hoax, then confirmed it was real but cancelled.",
+    "why": "Players reach for games and consoles; an internet toilet is something nobody types but everyone enjoys on reveal."
+   },
+   {
+    "name": "Konix Multisystem",
+    "member": true,
+    "member_why": "A British games console announced and demoed around 1989 that was never released.",
+    "kind": "oddity",
+    "famous_for": "The Konix Multisystem was to ship with an optional motorised Power Chair that tilted the player in time with the game, but the console was cancelled before release.",
+    "why": "A little-known British console; only retro-hardware enthusiasts would type it."
+   },
+   {
+    "name": "Atari Mindlink",
+    "member": true,
+    "member_why": "An Atari 2600/7800 controller peripheral announced in 1984 and never released.",
+    "kind": "oddity",
+    "famous_for": "The Atari Mindlink was a headband controller that read forehead and eyebrow muscle movements via an infrared sensor; it was cancelled, reportedly partly because testers got headaches.",
+    "why": "An obscure cancelled peripheral that players naming vaporware rarely think of."
+   }
+  ],
+  "recommended": "iLoo",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

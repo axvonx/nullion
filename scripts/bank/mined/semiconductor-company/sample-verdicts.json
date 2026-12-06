@@ -1,0 +1,102 @@
+{
+ "Biren Technology": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chinese GPU fabless firm, Wikipedia fabless category; obscure so heisenbug fits."
+ },
+ "Rapidus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Japanese foundry company, Wikipedia foundry category; specialist knowledge, race fits."
+ },
+ "Hua Hong Semiconductor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chinese pure-play foundry, listed in fab list; specialist-level."
+ },
+ "Vanguard International Semiconductor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Taiwanese foundry in foundry category; obscure, heisenbug fits."
+ },
+ "ChangXin Memory Technologies": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chinese DRAM maker (CXMT), in foundry category; race plausible."
+ },
+ "Dynex Semiconductor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "UK power semiconductor maker still operating; niche, heisenbug fits."
+ },
+ "Airoha": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Airoha Technology, MediaTek subsidiary making Bluetooth/networking chips; Linux dts vendor dir; niche."
+ },
+ "Hygon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Chinese x86 CPU designer, fabless category; niche."
+ },
+ "Astera Labs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fabless connectivity chip company, public since 2024; specialist-level."
+ },
+ "THine Electronics": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Japanese fabless firm, in fabless category; obscure."
+ },
+ "Silicon Labs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's microcontroller sub-kind and as a race example; fabless category."
+ },
+ "Texas Instruments": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Major chipmaker, scope lists it as npe-tier; 'Memory leak' (leak) is one step off the npe example."
+ },
+ "Silex Microsystems": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Swedish MEMS foundry in fab list, still operating; obscure."
+ },
+ "AMD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope's accepts list; top-of-mind answer, Null pointer exception tier plausible."
+ },
+ "ASIX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Taiwanese fabless maker of USB/Ethernet controllers; in fabless category; obscure."
+ },
+ "ON Semiconductor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Analog/power chipmaker named in scope; now onsemi; race fits."
+ },
+ "Elmos Semiconductor": {
+  "member": true,
+  "tier_ok": true,
+  "why": "German automotive chipmaker still operating; niche."
+ },
+ "SiTime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fabless MEMS timing chipmaker, public; specialist-level."
+ },
+ "MediaTek": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Major fabless firm, scope lists it as leak example."
+ },
+ "X-Fab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Analog/mixed-signal foundry still operating; specialist-level."
+ }
+}

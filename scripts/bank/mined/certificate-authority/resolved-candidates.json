@@ -1,0 +1,56 @@
+{
+ "certificate-authority": [
+  {
+   "name": "Symantec",
+   "aliases": [
+    "Norton SSL"
+   ],
+   "judge": "leak",
+   "why": "Distrusted CA, in scope"
+  },
+  {
+   "name": "Sectigo",
+   "aliases": [
+    "Comodo",
+    "Comodo CA"
+   ],
+   "judge": "off-by-one",
+   "why": "Current public CA, ex-Comodo"
+  },
+  {
+   "name": "Google Trust Services",
+   "aliases": [
+    "Google"
+   ],
+   "judge": "npe",
+   "why": "Google's own trusted roots"
+  },
+  {
+   "name": "Amazon Trust Services",
+   "aliases": [
+    "AWS Certificate Manager",
+    "Amazon"
+   ],
+   "judge": "leak",
+   "why": "Amazon's own trusted roots"
+  },
+  {
+   "name": "TrustCor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Distrusted CA, removed 2022"
+  },
+  {
+   "name": "WoSign",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Distrusted CA, removed 2016"
+  },
+  {
+   "name": "Certum",
+   "aliases": [],
+   "judge": "race",
+   "why": "Included Polish public CA"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+[
+ {
+  "name": "80",
+  "aliases": [
+   "HTTP",
+   "port 80",
+   "www"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "443",
+  "aliases": [
+   "HTTPS",
+   "port 443",
+   "SSL",
+   "TLS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "8080",
+  "aliases": [
+   "HTTP alternate",
+   "HTTP proxy",
+   "port 8080",
+   "http-alt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "22",
+  "aliases": [
+   "SSH",
+   "Secure Shell",
+   "port 22",
+   "SFTP"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "23",
+  "aliases": [
+   "Telnet",
+   "port 23"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "3389",
+  "aliases": [
+   "RDP",
+   "Remote Desktop",
+   "port 3389",
+   "ms-wbt-server"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "5900",
+  "aliases": [
+   "VNC",
+   "port 5900",
+   "RFB"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "21",
+  "aliases": [
+   "FTP",
+   "port 21",
+   "File Transfer Protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "20",
+  "aliases": [
+   "FTP data",
+   "ftp-data",
+   "port 20"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "445",
+  "aliases": [
+   "SMB",
+   "CIFS",
+   "Microsoft-DS",
+   "port 445"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "69",
+  "aliases": [
+   "TFTP",
+   "Trivial File Transfer Protocol",
+   "port 69"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "25",
+  "aliases": [
+   "SMTP",
+   "port 25",
+   "Simple Mail Transfer Protocol"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "110",
+  "aliases": [
+   "POP3",
+   "port 110",
+   "Post Office Protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "143",
+  "aliases": [
+   "IMAP",
+   "port 143",
+   "Internet Message Access Protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "587",
+  "aliases": [
+   "SMTP submission",
+   "submission",
+   "port 587"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "465",
+  "aliases": [
+   "SMTPS",
+   "SMTP over TLS",
+   "port 465"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "993",
+  "aliases": [
+   "IMAPS",
+   "IMAP over TLS",
+   "port 993"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "995",
+  "aliases": [
+   "POP3S",
+   "POP3 over TLS",
+   "port 995"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "53",
+  "aliases": [
+   "DNS",
+   "Domain Name System",
+   "port 53"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "123",
+  "aliases": [
+   "NTP",
+   "Network Time Protocol",
+   "port 123"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "389",
+  "aliases": [
+   "LDAP",
+   "port 389"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "67",
+  "aliases": [
+   "DHCP server",
+   "BOOTP server",
+   "bootps",
+   "port 67"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "161",
+  "aliases": [
+   "SNMP",
+   "port 161"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "514",
+  "aliases": [
+   "syslog",
+   "rsh",
+   "remote shell",
+   "port 514"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "179",
+  "aliases": [
+   "BGP",
+   "Border Gateway Protocol",
+   "port 179"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "3306",
+  "aliases": [
+   "MySQL",
+   "MariaDB",
+   "port 3306"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "5432",
+  "aliases": [
+   "PostgreSQL",
+   "Postgres",
+   "port 5432"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "6379",
+  "aliases": [
+   "Redis",
+   "port 6379"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "1433",
+  "aliases": [
+   "SQL Server",
+   "MSSQL",
+   "Microsoft SQL Server",
+   "port 1433"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "27017",
+  "aliases": [
+   "MongoDB",
+   "Mongo",
+   "port 27017"
+  ],
+  "tier": "npe"
+ }
+]

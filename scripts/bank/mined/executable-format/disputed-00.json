@@ -1,0 +1,42 @@
+[
+ {
+  "name": "VMS image",
+  "a": {
+   "name": "VMS image",
+   "aliases": [
+    "OpenVMS image"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": ".oat",
+  "a": {
+   "name": ".oat",
+   "aliases": [
+    "OAT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Architecture Neutral Distribution Format",
+  "a": null,
+  "b": {
+   "name": "Architecture Neutral Distribution Format",
+   "aliases": [
+    "ANDF",
+    "TenDRA Distribution Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Architecture Neutral Distribution Format (Wikipedia Category:Executable file formats (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

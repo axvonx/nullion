@@ -1,0 +1,262 @@
+[
+ {
+  "name": "Enter",
+  "aliases": [
+   "enter key",
+   "return key"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Space bar",
+  "aliases": [
+   "spacebar",
+   "space key",
+   "space"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Tab",
+  "aliases": [
+   "tab key",
+   "tabulator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Backspace",
+  "aliases": [
+   "back space",
+   "bksp",
+   "backspace key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Delete",
+  "aliases": [
+   "del",
+   "delete key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Return",
+  "aliases": [
+   "carriage return",
+   "return key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Insert",
+  "aliases": [
+   "ins",
+   "insert key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Shift",
+  "aliases": [
+   "shift key"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ctrl",
+  "aliases": [
+   "control",
+   "control key",
+   "ctrl key"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Alt",
+  "aliases": [
+   "alt key",
+   "alternate"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows key",
+  "aliases": [
+   "win key",
+   "windows logo key",
+   "winkey"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Command",
+  "aliases": [
+   "cmd",
+   "command key",
+   "apple key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Option",
+  "aliases": [
+   "opt",
+   "option key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Fn",
+  "aliases": [
+   "function key modifier",
+   "fn key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Caps Lock",
+  "aliases": [
+   "capslock",
+   "caps",
+   "caps lock key"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Num Lock",
+  "aliases": [
+   "numlock",
+   "number lock",
+   "num lock key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Scroll Lock",
+  "aliases": [
+   "scrolllock",
+   "scroll lock key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Home",
+  "aliases": [
+   "home key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "End",
+  "aliases": [
+   "end key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Page Up",
+  "aliases": [
+   "pageup",
+   "pgup",
+   "page up key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Page Down",
+  "aliases": [
+   "pagedown",
+   "pgdn",
+   "pgdown",
+   "page down key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Up Arrow",
+  "aliases": [
+   "up arrow key",
+   "arrow up",
+   "cursor up"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Down Arrow",
+  "aliases": [
+   "down arrow key",
+   "arrow down",
+   "cursor down"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Left Arrow",
+  "aliases": [
+   "left arrow key",
+   "arrow left",
+   "cursor left"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Right Arrow",
+  "aliases": [
+   "right arrow key",
+   "arrow right",
+   "cursor right"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Escape",
+  "aliases": [
+   "esc",
+   "escape key"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Print Screen",
+  "aliases": [
+   "printscreen",
+   "prtsc",
+   "prt sc",
+   "prtscn",
+   "print scrn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Pause/Break",
+  "aliases": [
+   "pause",
+   "pause break",
+   "pausebreak"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "F1",
+  "aliases": [
+   "f1 key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "F5",
+  "aliases": [
+   "f5 key"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "F12",
+  "aliases": [
+   "f12 key"
+  ],
+  "tier": "npe"
+ }
+]

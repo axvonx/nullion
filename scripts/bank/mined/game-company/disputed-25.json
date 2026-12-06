@@ -1,0 +1,469 @@
+[
+ {
+  "name": "Take-Two Interactive",
+  "a": {
+   "name": "Take-Two Interactive",
+   "aliases": [
+    "Take-Two"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Visual Concepts",
+  "a": {
+   "name": "Visual Concepts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Visual Concepts (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Firaxis",
+  "a": {
+   "name": "Firaxis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Firaxis Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Hangar 13",
+  "a": {
+   "name": "Hangar 13",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hangar 13 (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Cloud Chamber",
+  "a": {
+   "name": "Cloud Chamber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar North",
+  "a": {
+   "name": "Rockstar North",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar London",
+  "a": {
+   "name": "Rockstar London",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar Leeds",
+  "a": {
+   "name": "Rockstar Leeds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar Lincoln",
+  "a": {
+   "name": "Rockstar Lincoln",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar India",
+  "a": {
+   "name": "Rockstar India",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar New England",
+  "a": {
+   "name": "Rockstar New England",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar San Diego",
+  "a": {
+   "name": "Rockstar San Diego",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar Toronto",
+  "a": {
+   "name": "Rockstar Toronto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Games Rockstar India Rockstar Leeds Rockstar Lincoln Rockstar London Rockstar New England Rockstar North Rockstar San Diego Rockstar Toronto (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rockstar Dundee",
+  "a": {
+   "name": "Rockstar Dundee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rockstar Dundee (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Private Division",
+  "a": {
+   "name": "Private Division",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Private Division (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EA DICE",
+  "a": {
+   "name": "EA DICE",
+   "aliases": [
+    "EA Digital Illusions",
+    "DICE",
+    "Digital Illusions CE"
+   ],
+   "judge": "race",
+   "evidence": "EA Digital Illusions (EA DICE) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EA Black Box",
+  "a": {
+   "name": "EA Black Box",
+   "aliases": [
+    "Black Box Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EA Black Box (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EA Gothenburg",
+  "a": {
+   "name": "EA Gothenburg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EA Gothenburg (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EA Phenomic",
+  "a": {
+   "name": "EA Phenomic",
+   "aliases": [
+    "Phenomic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EA Phenomic (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EA Salt Lake",
+  "a": {
+   "name": "EA Salt Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EA Salt Lake (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EA Tiburon",
+  "a": {
+   "name": "EA Tiburon",
+   "aliases": [
+    "EA Orlando",
+    "Tiburon Entertainment"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EA Tiburon (formerly EA Orlando, Tiburon Entertainment) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "EA Vancouver",
+  "a": {
+   "name": "EA Vancouver",
+   "aliases": [
+    "Distinctive Software"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EA Vancouver (formerly Distinctive Software) (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Motive Studio",
+  "a": {
+   "name": "Motive Studio",
+   "aliases": [
+    "EA Motive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Motive Studio (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Danger Close Games",
+  "a": {
+   "name": "Danger Close Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Danger Close Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Visceral Games",
+  "a": {
+   "name": "Visceral Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Visceral Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Criterion",
+  "a": {
+   "name": "Criterion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Criterion Games (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Vicarious Visions",
+  "a": {
+   "name": "Vicarious Visions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vicarious Visions (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Toys for Bob",
+  "a": {
+   "name": "Toys for Bob",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toys for Bob (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "High Moon Studios",
+  "a": {
+   "name": "High Moon Studios",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "High Moon Studios (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Beenox",
+  "a": {
+   "name": "Beenox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beenox (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Radical Entertainment",
+  "a": {
+   "name": "Radical Entertainment",
+   "aliases": [
+    "Radical"
+   ],
+   "judge": "race",
+   "evidence": "Radical Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Activision Blizzard",
+  "a": {
+   "name": "Activision Blizzard",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Blue Byte",
+  "a": {
+   "name": "Blue Byte",
+   "aliases": [
+    "Ubisoft Blue Byte"
+   ],
+   "judge": "race",
+   "evidence": "Ubisoft Blue Byte (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Ubisoft Reflections",
+  "a": {
+   "name": "Ubisoft Reflections",
+   "aliases": [
+    "Reflections Interactive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ubisoft Reflections (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Ubisoft Leamington",
+  "a": {
+   "name": "Ubisoft Leamington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ubisoft Leamington (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Massive Entertainment",
+  "a": {
+   "name": "Massive Entertainment",
+   "aliases": [
+    "Massive"
+   ],
+   "judge": "race",
+   "evidence": "Massive Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Red Storm Entertainment",
+  "a": {
+   "name": "Red Storm Entertainment",
+   "aliases": [
+    "Red Storm"
+   ],
+   "judge": "race",
+   "evidence": "Red Storm Entertainment (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Ubisoft Montreal",
+  "a": {
+   "name": "Ubisoft Montreal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Ankama",
+  "a": {
+   "name": "Ankama",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ankama (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Atelier 801",
+  "a": {
+   "name": "Atelier 801",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atelier 801 (Wikipedia page: List of video game developers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ }
+]

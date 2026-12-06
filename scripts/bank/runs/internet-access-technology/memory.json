@@ -1,0 +1,755 @@
+{
+ "subkinds": [
+  {
+   "name": "dial-up and ISDN: dial-up",
+   "answers": [
+    {
+     "name": "dial-up",
+     "aliases": [
+      "dialup",
+      "dial up",
+      "dial-up internet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "56k dial-up",
+     "aliases": [
+      "56k modem",
+      "56k",
+      "V.90"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet access",
+     "why": "general access list"
+    }
+   ]
+  },
+  {
+   "name": "dial-up and ISDN: ISDN",
+   "answers": [
+    {
+     "name": "ISDN",
+     "aliases": [
+      "Integrated Services Digital Network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Basic Rate ISDN",
+     "aliases": [
+      "BRI",
+      "ISDN BRI",
+      "ISDN2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Primary Rate ISDN",
+     "aliases": [
+      "PRI",
+      "ISDN PRI",
+      "ISDN30"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Integrated Services Digital Network",
+     "why": "ISDN articles"
+    }
+   ]
+  },
+  {
+   "name": "DSL: ADSL family",
+   "answers": [
+    {
+     "name": "DSL",
+     "aliases": [
+      "digital subscriber line",
+      "xDSL"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ADSL",
+     "aliases": [
+      "asymmetric digital subscriber line"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ADSL2+",
+     "aliases": [
+      "ADSL2 plus",
+      "ADSL2Plus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ADSL2",
+     "aliases": [
+      "ADSL 2",
+      "G.992.3"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital subscriber line",
+     "why": "DSL variants"
+    }
+   ]
+  },
+  {
+   "name": "DSL: VDSL family",
+   "answers": [
+    {
+     "name": "VDSL",
+     "aliases": [
+      "very high bit rate DSL",
+      "very-high-bit-rate digital subscriber line"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "G.fast",
+     "aliases": [
+      "G.fast DSL",
+      "Gfast",
+      "G.9701"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VDSL2",
+     "aliases": [
+      "VDSL 2",
+      "G.993.2"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital subscriber line",
+     "why": "DSL variants"
+    }
+   ]
+  },
+  {
+   "name": "DSL: symmetric and legacy DSL",
+   "answers": [
+    {
+     "name": "SDSL",
+     "aliases": [
+      "symmetric DSL",
+      "symmetric digital subscriber line"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HDSL",
+     "aliases": [
+      "high bit rate DSL",
+      "high-bit-rate digital subscriber line"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HDSL2",
+     "aliases": [
+      "HDSL 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SHDSL",
+     "aliases": [
+      "G.shdsl",
+      "single-pair high-speed DSL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IDSL",
+     "aliases": [
+      "ISDN DSL",
+      "ISDN digital subscriber line"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RADSL",
+     "aliases": [
+      "rate-adaptive DSL",
+      "rate adaptive digital subscriber line"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Digital subscriber line",
+     "why": "DSL variants"
+    }
+   ]
+  },
+  {
+   "name": "cable",
+   "answers": [
+    {
+     "name": "cable",
+     "aliases": [
+      "cable internet",
+      "cable broadband",
+      "cable modem internet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DOCSIS",
+     "aliases": [
+      "Data Over Cable Service Interface Specification"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DOCSIS 3.1",
+     "aliases": [
+      "DOCSIS3.1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HFC",
+     "aliases": [
+      "hybrid fibre-coaxial",
+      "hybrid fiber-coaxial",
+      "hybrid fiber coax"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DOCSIS 3.0",
+     "aliases": [
+      "DOCSIS3.0",
+      "DOCSIS 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DOCSIS 4.0",
+     "aliases": [
+      "DOCSIS4.0",
+      "DOCSIS 4"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet access",
+     "why": "general access list"
+    }
+   ]
+  },
+  {
+   "name": "fibre: FTTx premises",
+   "answers": [
+    {
+     "name": "fibre",
+     "aliases": [
+      "fiber",
+      "fibre optic",
+      "fiber optic",
+      "fibre internet",
+      "fiber internet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FTTH",
+     "aliases": [
+      "fiber to the home",
+      "fibre to the home"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FTTP",
+     "aliases": [
+      "fiber to the premises",
+      "fibre to the premises"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FTTC",
+     "aliases": [
+      "fiber to the cabinet",
+      "fibre to the cabinet",
+      "fiber to the curb",
+      "fibre to the kerb"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FTTB",
+     "aliases": [
+      "fiber to the building",
+      "fibre to the building"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FTTN",
+     "aliases": [
+      "fiber to the node",
+      "fibre to the node"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FTTx",
+     "aliases": [
+      "fiber to the x",
+      "fibre to the x"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fiber to the premises",
+     "why": "FTTx articles"
+    }
+   ]
+  },
+  {
+   "name": "fibre: PON",
+   "answers": [
+    {
+     "name": "GPON",
+     "aliases": [
+      "gigabit passive optical network",
+      "G-PON"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EPON",
+     "aliases": [
+      "Ethernet passive optical network",
+      "Ethernet PON"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XG-PON",
+     "aliases": [
+      "XGPON",
+      "10G-PON"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XGS-PON",
+     "aliases": [
+      "XGSPON",
+      "10G symmetric PON"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NG-PON2",
+     "aliases": [
+      "NGPON2",
+      "TWDM-PON"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "10G-EPON",
+     "aliases": [
+      "10GEPON",
+      "10G EPON"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fiber to the premises",
+     "why": "FTTx articles"
+    }
+   ]
+  },
+  {
+   "name": "satellite: geostationary",
+   "answers": [
+    {
+     "name": "satellite",
+     "aliases": [
+      "satellite internet",
+      "satellite broadband",
+      "sat internet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "geostationary satellite",
+     "aliases": [
+      "GEO satellite",
+      "geostationary satellite internet"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Satellite Internet access",
+     "why": "satellite access"
+    }
+   ]
+  },
+  {
+   "name": "satellite: LEO",
+   "answers": [
+    {
+     "name": "Starlink",
+     "aliases": [
+      "SpaceX Starlink"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LEO satellite",
+     "aliases": [
+      "low Earth orbit satellite",
+      "LEO satellite internet",
+      "low earth orbit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Project Kuiper",
+     "aliases": [
+      "Amazon Kuiper",
+      "Kuiper"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Satellite Internet access",
+     "why": "satellite access"
+    }
+   ]
+  },
+  {
+   "name": "fixed and local wireless: fixed wireless",
+   "answers": [
+    {
+     "name": "fixed wireless",
+     "aliases": [
+      "fixed wireless access",
+      "FWA",
+      "fixed wireless internet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WiMAX",
+     "aliases": [
+      "IEEE 802.16",
+      "802.16"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mobile WiMAX",
+     "aliases": [
+      "802.16e",
+      "IEEE 802.16e"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LMDS",
+     "aliases": [
+      "local multipoint distribution service"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MMDS",
+     "aliases": [
+      "multichannel multipoint distribution service",
+      "wireless cable"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:WiMAX",
+     "why": "WiMAX articles"
+    }
+   ]
+  },
+  {
+   "name": "fixed and local wireless: Wi-Fi and balloon or metro",
+   "answers": [
+    {
+     "name": "Wi-Fi",
+     "aliases": [
+      "WiFi",
+      "wi fi",
+      "WLAN",
+      "wireless LAN"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ricochet",
+     "aliases": [
+      "Metricom Ricochet",
+      "Ricochet wireless"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Project Loon",
+     "aliases": [
+      "Loon",
+      "Google Loon"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wi-Fi",
+     "why": "Wi-Fi articles"
+    }
+   ]
+  },
+  {
+   "name": "cellular: 2G",
+   "answers": [
+    {
+     "name": "2G",
+     "aliases": [
+      "second generation",
+      "2G data"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GPRS",
+     "aliases": [
+      "general packet radio service",
+      "2.5G"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EDGE",
+     "aliases": [
+      "Enhanced Data rates for GSM Evolution",
+      "2.75G"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CDPD",
+     "aliases": [
+      "cellular digital packet data"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CDMA2000 1xRTT",
+     "aliases": [
+      "1xRTT",
+      "CDMA 1xRTT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "cellular: 3G",
+   "answers": [
+    {
+     "name": "3G",
+     "aliases": [
+      "third generation",
+      "3G data"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HSPA",
+     "aliases": [
+      "high speed packet access"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HSPA+",
+     "aliases": [
+      "HSPA plus",
+      "evolved HSPA",
+      "HSPAP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HSDPA",
+     "aliases": [
+      "high-speed downlink packet access",
+      "3.5G"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HSUPA",
+     "aliases": [
+      "high-speed uplink packet access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UMTS",
+     "aliases": [
+      "universal mobile telecommunications system",
+      "WCDMA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EV-DO",
+     "aliases": [
+      "EVDO",
+      "evolution-data optimized"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "cellular: 4G and 5G",
+   "answers": [
+    {
+     "name": "4G",
+     "aliases": [
+      "LTE",
+      "long term evolution",
+      "4G LTE",
+      "fourth generation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "5G",
+     "aliases": [
+      "5G NR",
+      "5G New Radio",
+      "fifth generation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LTE-Advanced",
+     "aliases": [
+      "LTE Advanced",
+      "LTE-A"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mobile telecommunications standards",
+     "why": "cellular standards"
+    }
+   ]
+  },
+  {
+   "name": "wired Ethernet access",
+   "answers": [
+    {
+     "name": "Ethernet",
+     "aliases": [
+      "wired Ethernet",
+      "Ethernet internet",
+      "wired connection"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Metro Ethernet",
+     "aliases": [
+      "metropolitan Ethernet",
+      "Metro-E",
+      "carrier Ethernet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ethernet in the First Mile",
+     "aliases": [
+      "EFM",
+      "IEEE 802.3ah",
+      "802.3ah"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Ethernet",
+     "why": "Ethernet articles"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

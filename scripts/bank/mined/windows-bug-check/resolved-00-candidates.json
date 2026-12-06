@@ -1,0 +1,47 @@
+{
+ "windows-bug-check": [
+  {
+   "name": "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_LIVEDUMP",
+   "aliases": [
+    "0x16F",
+    "0x0000016F",
+    "CLUSTER_CSV_STATE_TRANSITION_INTERVAL_TIMEOUT_LIVEDUMP"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Filename-derived; exact name uncertain"
+  },
+  {
+   "name": "SYSTEM_THREAD_EXCEPTION_NOT_HANDLED_M",
+   "aliases": [
+    "0x1000007E"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented bug check, filename evidence"
+  },
+  {
+   "name": "UNEXPECTED_KERNEL_MODE_TRAP_M",
+   "aliases": [
+    "0x1000007F"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented bug check, filename evidence"
+  },
+  {
+   "name": "KERNEL_MODE_EXCEPTION_NOT_HANDLED_M",
+   "aliases": [
+    "0x1000008E"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented bug check, filename evidence"
+  },
+  {
+   "name": "THREAD_STUCK_IN_DEVICE_DRIVER_M",
+   "aliases": [
+    "0x100000EA"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented bug check, filename evidence"
+  }
+ ]
+}

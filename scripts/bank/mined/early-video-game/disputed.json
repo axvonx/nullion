@@ -1,0 +1,324 @@
+[
+ {
+  "name": "FreeCell",
+  "a": {
+   "name": "FreeCell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "games/freecell-solver (Repology freebsd category games (package names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aklabeth",
+  "a": null,
+  "b": {
+   "name": "Aklabeth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "games/aklabeth (Repology freebsd category games (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Traders",
+  "a": null,
+  "b": {
+   "name": "Star Traders",
+   "aliases": [
+    "star_traders"
+   ],
+   "judge": "heisenbug",
+   "evidence": "games/star_traders (Repology freebsd category games (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lunar Lander",
+  "a": {
+   "name": "Lunar Lander",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lunar Lander (video game genre) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  "b": {
+   "name": "Lunar Lander",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lunar Lander (video game genre) (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Android Nim",
+  "a": {
+   "name": "Android Nim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Android Nim (Wikipedia Category:Public-domain software with source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Basketball (Atari)",
+  "a": {
+   "name": "Basketball (Atari)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Blast Off",
+  "a": {
+   "name": "Blast Off",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blast Off (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F-1",
+  "a": null,
+  "b": {
+   "name": "F-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F-1 (arcade game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Basketball",
+  "a": null,
+  "b": {
+   "name": "Basketball",
+   "aliases": [
+    "Atari Basketball"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Basketball (1979 video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Quiz Show",
+  "a": null,
+  "b": {
+   "name": "Quiz Show",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quiz Show (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Deep Scan",
+  "a": null,
+  "b": {
+   "name": "Deep Scan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deep Scan (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Basketball",
+  "a": {
+   "name": "Basketball",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Basketball (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Blackjack",
+  "a": {
+   "name": "Blackjack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Blackjack (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": {
+   "name": "Blackjack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blackjack (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Bowling",
+  "a": {
+   "name": "Bowling",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bowling (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Home Run",
+  "a": {
+   "name": "Home Run",
+   "aliases": [
+    "Home Run Baseball"
+   ],
+   "judge": "race",
+   "evidence": "Home Run BaseballSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Slot Machine",
+  "a": {
+   "name": "Slot Machine",
+   "aliases": [
+    "Slots"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Slot Machine SlotsSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Math Gran Prix",
+  "a": {
+   "name": "Math Gran Prix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Math Gran Prix (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Basic Math",
+  "a": {
+   "name": "Basic Math",
+   "aliases": [
+    "Fun with Numbers",
+    "Math"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Basic Math Fun with Numbers MathSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Backgammon",
+  "a": {
+   "name": "Backgammon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Backgammon (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Flag Capture",
+  "a": {
+   "name": "Flag Capture",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Flag Capture CaptureSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Hangman",
+  "a": {
+   "name": "Hangman",
+   "aliases": [
+    "Spelling"
+   ],
+   "judge": "leak",
+   "evidence": "Hangman SpellingSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": {
+   "name": "Hangman",
+   "aliases": [
+    "Spelling"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hangman SpellingSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Superman",
+  "a": {
+   "name": "Superman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Superman (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Sea Wolf",
+  "a": {
+   "name": "Sea Wolf",
+   "aliases": [
+    "Seawolf"
+   ],
+   "judge": "race",
+   "evidence": "Seawolf (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Video Olympics",
+  "a": null,
+  "b": {
+   "name": "Video Olympics",
+   "aliases": [
+    "Pong Sports"
+   ],
+   "judge": "race",
+   "evidence": "Video Olympics Pong SportsSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "3-D Tic-Tac-Toe",
+  "a": null,
+  "b": {
+   "name": "3-D Tic-Tac-Toe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3-D Tic-Tac-Toe (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Pong",
+  "a": null,
+  "b": {
+   "name": "Pong",
+   "aliases": [
+    "Arcade Pong"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Video Olympics Pong SportsSears (Wikipedia page: List of Atari 2600 games (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

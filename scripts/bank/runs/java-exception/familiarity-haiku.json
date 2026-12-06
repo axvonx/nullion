@@ -1,0 +1,53 @@
+{
+ "Error": {
+  "score": 3.0
+ },
+ "Exception": {
+  "score": 5.0
+ },
+ "IllegalStateException": {
+  "score": 4.0
+ },
+ "RuntimeException": {
+  "score": 5.0
+ },
+ "Throwable": {
+  "score": 4.0
+ },
+ "UnsupportedOperationException": {
+  "score": 4.0
+ },
+ "NoSuchElementException": {
+  "score": 3.0
+ },
+ "NoSuchMethodException": {
+  "score": 2.0
+ },
+ "UnsupportedEncodingException": {
+  "score": 1.0
+ },
+ "UnknownHostException": {
+  "score": 3.0
+ },
+ "SQLException": {
+  "score": 4.0
+ },
+ "InterruptedException": {
+  "score": 4.0
+ },
+ "NoSuchMethodError": {
+  "score": 2.0
+ },
+ "ConcurrentModificationException": {
+  "score": 4.0
+ },
+ "TimeoutException": {
+  "score": 3.0
+ },
+ "IOError": {
+  "score": 1.0
+ },
+ "NoClassDefFoundError": {
+  "score": 4.0
+ }
+}

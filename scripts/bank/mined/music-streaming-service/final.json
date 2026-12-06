@@ -1,0 +1,507 @@
+{
+ "music-streaming-service": [
+  {
+   "name": "Spotify",
+   "aliases": [
+    "Spotify Kids"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Music",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pandora",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "YouTube Music",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Amazon Music",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Tidal",
+   "aliases": [
+    "WiMP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Deezer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SoundCloud",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Napster",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Qobuz",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Rdio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Grooveshark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rhapsody",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Slacker Radio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KKBOX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iHeartRadio",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bandcamp",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Play Music",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [
+    "Groove Music Pass",
+    "Xbox Music",
+    "Xbox Music Pass"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Last.fm",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mixcloud",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Songza",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Anghami",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JioSaavn",
+   "aliases": [
+    "Saavn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NetEase Cloud Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Audiomack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "QQ Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Melon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yandex Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Joox",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gaana",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Line Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KuGou",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Baidu Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IDAGIO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beats Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MOG",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Simfy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guvera",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MixRadio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jango",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TikTok Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iTunes Radio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LiveOne",
+   "aliases": [
+    "LiveXLive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stingray Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Naver Vibe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Raaga",
+   "aliases": [
+    "Raaga.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yahoo! Music Unlimited",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zune Pass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Primephonic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boomplay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bugs",
+   "aliases": [
+    "Bugs!"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genie Music",
+   "aliases": [
+    "KT Genie Music"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KakaoMusic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Claro Música",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Milk Music",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moov",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Patari",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rara",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pulselocker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "24Six",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AliMusic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nintendo Music",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RockMyRun",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sua Música",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electric Jukebox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ROXi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Blinkbox Music",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Unlimited",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Musicovery",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ubuntu One Music",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mflow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thumbplay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thesixtyone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AccuRadio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spinner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Batanga Radio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radical.fm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turntable.fm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aftown",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GYROstream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GhostTunes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Mixcrate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Murfie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "pin": "bitflip"
+  },
+  {
+   "name": "PeopleSound",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SoundClick",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Style Jukebox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wowloud",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zedwap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Baboom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Yahoo! Music Unlimited",
+    "b": "Music Unlimited",
+    "score": 1.47,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Claro Música",
+    "b": "Sua Música",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "music-streaming-service": [
+   "music streaming",
+   "streaming service",
+   "music service"
+  ]
+ }
+}

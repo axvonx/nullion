@@ -1,0 +1,102 @@
+{
+ "robibyte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Robi is the IEC-style binary prefix (2^90) listed on Wikipedia's Binary prefix page; robibyte is in the IEC binary series and very obscure."
+ },
+ "trit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Trit (ternary digit) is a named unit of information in Wikipedia's Orders of magnitude (data) line; obscure. 'ternary digit' and 'trinary digit' are aliases."
+ },
+ "yottabyte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SI byte multiple listed in the spec; the spec's own example tier is heisenbug."
+ },
+ "halfword": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Halfword is a real architecture unit (half of a word), supported by the kernel source line. It is more of a leak-level term than a race."
+ },
+ "nat": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Nat is an information-theory unit (Wikipedia 'Nat (unit)'). The spec's example tier is race, not leak."
+ },
+ "hextet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hextet is in Wikipedia's Units of information category (a 16-bit group, or 6 bits). Very obscure, so heisenbug fits."
+ },
+ "gibibyte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IEC binary multiple; the spec's example tier is leak."
+ },
+ "petabit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SI bit multiple (10^15 bits) is allowed by the spec's bit-multiples rule. No source line, but it exists. Obscure, so heisenbug is plausible."
+ },
+ "terabyte": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Terabyte is an SI byte multiple that nearly everyone knows. The spec's example tier is npe."
+ },
+ "kilobit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SI bit multiple named in the spec; its example tier is leak, and the source line mentions kilobits."
+ },
+ "zebibyte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IEC binary multiple (2^70 bytes), very obscure; the source line lists zebi."
+ },
+ "nibble": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Architecture unit (4 bits) in the Units of information category; the spec's example tier is npe."
+ },
+ "ronnabyte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SI byte multiple (10^27 bytes) named in the spec; very obscure, so heisenbug fits."
+ },
+ "byte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Base unit that nearly everyone names first; off-by-one fits."
+ },
+ "mebibit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IEC bit multiple (2^20 bits) allowed by the spec. No source line, but it is real and obscure."
+ },
+ "gigabit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SI bit multiple named in the spec. It is fairly known and plausibly leak-level."
+ },
+ "exbibyte": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IEC binary multiple (2^60 bytes); the source line lists exbi, and it is obscure."
+ },
+ "dword": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Architecture unit named in the spec; the spec's example tier is leak, and kernel source lines support it."
+ },
+ "exabit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SI bit multiple (10^18 bits), shown in the Orders of magnitude (data) line; obscure."
+ },
+ "longword": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Longword is a real architecture unit (a 32-bit word on VAX/Alpha, and in other contexts). The source line shows 'long word'. It is specialist-level."
+ }
+}

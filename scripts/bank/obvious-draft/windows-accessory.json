@@ -1,0 +1,331 @@
+[
+ {
+  "name": "Notepad",
+  "aliases": [
+   "notepad.exe",
+   "Windows Notepad"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Paint",
+  "aliases": [
+   "MS Paint",
+   "Microsoft Paint",
+   "mspaint"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Calculator",
+  "aliases": [
+   "calc",
+   "Windows Calculator",
+   "calc.exe"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "WordPad",
+  "aliases": [
+   "Word Pad",
+   "write.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Snipping Tool",
+  "aliases": [
+   "Snipping",
+   "Snip tool"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sticky Notes",
+  "aliases": [
+   "Stickies",
+   "Microsoft Sticky Notes"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Minesweeper",
+  "aliases": [
+   "Mine Sweeper",
+   "winmine",
+   "Microsoft Minesweeper"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Solitaire",
+  "aliases": [
+   "Klondike",
+   "sol.exe",
+   "Windows Solitaire"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FreeCell",
+  "aliases": [
+   "Free Cell",
+   "freecell.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hearts",
+  "aliases": [
+   "Windows Hearts",
+   "Microsoft Hearts"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Space Cadet Pinball",
+  "aliases": [
+   "3D Pinball",
+   "Pinball",
+   "3D Pinball Space Cadet"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Spider Solitaire",
+  "aliases": [
+   "Spider",
+   "Windows Spider Solitaire"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Internet Explorer",
+  "aliases": [
+   "IE",
+   "MSIE",
+   "iexplore"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Microsoft Edge",
+  "aliases": [
+   "Edge",
+   "Edge browser"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Outlook Express",
+  "aliases": [
+   "OE",
+   "msimn"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Messenger",
+  "aliases": [
+   "MSN Messenger",
+   "msmsgs"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Media Player",
+  "aliases": [
+   "WMP",
+   "Media Player",
+   "wmplayer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Movie Maker",
+  "aliases": [
+   "Movie Maker",
+   "WMM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sound Recorder",
+  "aliases": [
+   "sndrec32",
+   "Windows Sound Recorder"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Task Manager",
+  "aliases": [
+   "taskmgr",
+   "Windows Task Manager"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "File Explorer",
+  "aliases": [
+   "Windows Explorer",
+   "Explorer",
+   "explorer.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Control Panel",
+  "aliases": [
+   "control.exe",
+   "Windows Control Panel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Command Prompt",
+  "aliases": [
+   "cmd",
+   "cmd.exe",
+   "DOS prompt",
+   "MS-DOS Prompt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Registry Editor",
+  "aliases": [
+   "regedit",
+   "regedit.exe",
+   "regedt32"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Terminal",
+  "aliases": [
+   "wt.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PowerShell",
+  "aliases": [
+   "Windows PowerShell",
+   "powershell.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Disk Defragmenter",
+  "aliases": [
+   "Defrag",
+   "defrag.exe",
+   "Defragment"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ping",
+  "aliases": [
+   "ping.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ipconfig",
+  "aliases": [
+   "ipconfig.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Mail",
+  "aliases": [
+   "Windows Mail app",
+   "Mail app"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Calendar",
+  "aliases": [
+   "Windows Calendar app",
+   "Calendar app"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Maps",
+  "aliases": [
+   "Windows Maps",
+   "Bing Maps"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Photos",
+  "aliases": [
+   "Microsoft Photos",
+   "Windows Photos"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Clock",
+  "aliases": [
+   "Alarms & Clock",
+   "Alarms and Clock"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Weather",
+  "aliases": [
+   "MSN Weather",
+   "Bing Weather"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xbox",
+  "aliases": [
+   "Xbox app",
+   "Xbox Console Companion"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Microsoft Store",
+  "aliases": [
+   "Windows Store",
+   "Store"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cortana",
+  "aliases": [
+   "Cortana app"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Narrator",
+  "aliases": [
+   "Windows Narrator",
+   "narrator.exe"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "On-Screen Keyboard",
+  "aliases": [
+   "OSK",
+   "Onscreen Keyboard",
+   "osk.exe"
+  ],
+  "tier": "npe"
+ }
+]

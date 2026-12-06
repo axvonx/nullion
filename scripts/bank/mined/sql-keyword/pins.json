@@ -1,0 +1,52 @@
+{
+ "bitflip": {
+  "name": "LEAKPROOF",
+  "why": "cautionary: PostgreSQL 9.2 introduced LEAKPROOF to fix the leaky-view problem, where a user-defined function in a WHERE clause could see rows that a security_barrier view or row-level security policy was meant to hide."
+ },
+ "womm": [],
+ "womm_none": "LATERAL, ILIKE and SAVEPOINT are known sincerely by ordinary SQL users and have no in-joke or shibboleth reputation, so typing them signals nothing.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "SIMILAR TO",
+    "why": "oddity: SQL:1999's SIMILAR TO is a hybrid pattern syntax that combines LIKE's % and _ wildcards with regex operators, and PostgreSQL is essentially the only major engine that implements it."
+   },
+   {
+    "name": "INHERITS",
+    "why": "first: PostgreSQL's table inheritance (CREATE TABLE ... INHERITS) survives from Michael Stonebraker's object-relational POSTGRES project at Berkeley, which is where the database's name comes from."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "PostgreSQL 9.2 added LEAKPROOF because a cheap user-defined function in a WHERE clause could run before a security_barrier view's filter and expose hidden rows, for example by raising an error or notice; only superusers may mark a function LEAKPROOF.",
+   "why": "The strongest case against it: it reads as an obscure function attribute that only DBAs who manage row-level security ever write. Players still almost never type it, and the leaky-view story is a real, retold security lesson rather than mere obscurity, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "LEAKPROOF",
+    "kind": "cautionary",
+    "famous_for": "PostgreSQL 9.2 introduced LEAKPROOF to fix the leaky-view problem, where a user-defined function in a WHERE clause could see rows that a security_barrier view or row-level security policy was meant to hide.",
+    "why": "It is a security-niche function attribute that is absent from tutorials and everyday queries."
+   },
+   {
+    "name": "SIMILAR TO",
+    "kind": "oddity",
+    "famous_for": "SQL:1999's SIMILAR TO is a hybrid pattern syntax that combines LIKE's % and _ wildcards with regex operators, and PostgreSQL is essentially the only major engine that implements it.",
+    "why": "Players reach for LIKE or REGEXP and rarely know this standard oddity exists."
+   },
+   {
+    "name": "INHERITS",
+    "kind": "first",
+    "famous_for": "PostgreSQL's table inheritance (CREATE TABLE ... INHERITS) survives from Michael Stonebraker's object-relational POSTGRES project at Berkeley, which is where the database's name comes from.",
+    "why": "Table inheritance is a PostgreSQL-only feature that is rarely used today, so almost nobody types it."
+   }
+  ],
+  "recommended": "LEAKPROOF",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

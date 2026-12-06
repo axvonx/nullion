@@ -1,0 +1,507 @@
+{
+ "email-standard": [
+  {
+   "name": "SMTP",
+   "aliases": [
+    "Simple Mail Transfer Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "SMTP Authentication (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "IMAP",
+   "aliases": [
+    "Internet Message Access Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "IMAP IDLE (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "POP3",
+   "aliases": [
+    "Post Office Protocol"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Post Office Protocol (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "SPF",
+   "aliases": [
+    "Sender Policy Framework"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Sender Policy Framework (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "DKIM",
+   "aliases": [
+    "DomainKeys Identified Mail"
+   ],
+   "judge": "off-by-one",
+   "evidence": "DomainKeys Identified Mail (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "DMARC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DMARC (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "MIME",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "S/MIME (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "S/MIME",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "S/MIME (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Greylisting",
+   "aliases": [
+    "Greylisting (email)",
+    "graylisting"
+   ],
+   "judge": "npe",
+   "evidence": "Greylisting (email) (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Opportunistic TLS",
+   "aliases": [
+    "STARTTLS"
+   ],
+   "judge": "npe",
+   "evidence": "Opportunistic TLS (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "OpenPGP",
+   "aliases": [
+    "PGP",
+    "Pretty Good Privacy"
+   ],
+   "judge": "leak",
+   "evidence": "OpenPGP (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "DNSBL",
+   "aliases": [
+    "Domain Name System blocklist"
+   ],
+   "judge": "leak",
+   "evidence": "Domain Name System blocklist (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "ARC",
+   "aliases": [
+    "Authenticated Received Chain"
+   ],
+   "judge": "leak",
+   "evidence": "Authenticated Received Chain (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Sender ID",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sender ID (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "SMTP Authentication",
+   "aliases": [
+    "SMTP AUTH"
+   ],
+   "judge": "leak",
+   "evidence": "SMTP Authentication (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "SMTPS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SMTPS (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "BIMI",
+   "aliases": [
+    "Brand Indicators for Message Identification"
+   ],
+   "judge": "race",
+   "evidence": "Brand Indicators for Message Identification (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Hashcash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hashcash (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "DANE",
+   "aliases": [
+    "DNS-based Authentication of Named Entities"
+   ],
+   "judge": "race",
+   "evidence": "DNS-based Authentication of Named Entities (Wikipedia Category:Cryptographic protocols (article titles))"
+  },
+  {
+   "name": "JMAP",
+   "aliases": [
+    "JSON Meta Application Protocol"
+   ],
+   "judge": "race",
+   "evidence": "JSON Meta Application Protocol (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Exchange ActiveSync",
+   "aliases": [
+    "EAS"
+   ],
+   "judge": "race",
+   "evidence": "Exchange ActiveSync (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "MAPI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MAPI (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Sieve",
+   "aliases": [
+    "Sieve (mail filtering language)"
+   ],
+   "judge": "race",
+   "evidence": "Sieve (mail filtering language) (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Maildir",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Maildir (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "mbox",
+   "aliases": [
+    "Mbox"
+   ],
+   "judge": "race",
+   "evidence": "Mbox (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "Quoted-printable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quoted-printable (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "Sender Rewriting Scheme",
+   "aliases": [
+    "SRS"
+   ],
+   "judge": "race",
+   "evidence": "Sender Rewriting Scheme (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "CRAM-MD5",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CRAM-MD5 (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Abuse Reporting Format",
+   "aliases": [
+    "ARF"
+   ],
+   "judge": "race",
+   "evidence": "Abuse Reporting Format (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Feedback loop (email)",
+   "aliases": [
+    "email feedback loop"
+   ],
+   "judge": "race",
+   "evidence": "Feedback loop (email) (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Nolisting",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nolisting (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Challenge–response spam filtering",
+   "aliases": [
+    "challenge-response"
+   ],
+   "judge": "race",
+   "evidence": "Challenge–response spam filtering (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Variable envelope return path",
+   "aliases": [
+    "VERP"
+   ],
+   "judge": "race",
+   "evidence": "Variable envelope return path (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "Uuencoding",
+   "aliases": [
+    "UUencode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uuencoding (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "X.400",
+   "aliases": [
+    "Message Handling System",
+    "Message Oriented Text Interchange Systems",
+    "MOTIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aeronautical Message Handling System (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "Local Mail Transfer Protocol",
+   "aliases": [
+    "LMTP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Local Mail Transfer Protocol (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Author Domain Signing Practices",
+   "aliases": [
+    "ADSP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Author Domain Signing Practices (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Bounce Address Tag Validation",
+   "aliases": [
+    "BATV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bounce Address Tag Validation (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Vouch by Reference",
+   "aliases": [
+    "VBR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Vouch by Reference (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Certified Server Validation",
+   "aliases": [
+    "CSV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Certified Server Validation (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Callback verification",
+   "aliases": [
+    "sender address verification"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Callback verification (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Forward-confirmed reverse DNS",
+   "aliases": [
+    "FCrDNS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Forward-confirmed reverse DNS (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Distributed Checksum Clearinghouse",
+   "aliases": [
+    "DCC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Distributed Checksum Clearinghouse (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Chung Kwei",
+   "aliases": [
+    "Chung Kwei (algorithm)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chung Kwei (algorithm) (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Sparse binary polynomial hashing",
+   "aliases": [
+    "SBPH"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sparse binary polynomial hashing (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Markovian discrimination",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Markovian discrimination (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Cost-based anti-spam systems",
+   "aliases": [
+    "Penny Black (research project)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cost-based anti-spam systems (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "POP before SMTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "POP before SMTP (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "On-Demand Mail Relay",
+   "aliases": [
+    "ODMR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "On-Demand Mail Relay (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "IMSP",
+   "aliases": [
+    "Interactive Mail Support Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IMSP (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Application Configuration Access Protocol",
+   "aliases": [
+    "ACAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Application Configuration Access Protocol (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Lemonade Profile",
+   "aliases": [
+    "Lemonade"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lemonade Profile (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Push-IMAP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Push-IMAP (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Simple Mail Access Protocol",
+   "aliases": [
+    "SMAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simple Mail Access Protocol (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Minger Email Address Verification Protocol",
+   "aliases": [
+    "Minger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Minger Email Address Verification Protocol (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "VPIM",
+   "aliases": [
+    "Voice Profile for Internet Messaging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VPIM (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  {
+   "name": "Trusted Email Open Standard",
+   "aliases": [
+    "TEOS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Trusted Email Open Standard (Wikipedia Category:Email authentication (article titles))"
+  },
+  {
+   "name": "Transport Neutral Encapsulation Format",
+   "aliases": [
+    "TNEF",
+    "winmail.dat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Transport Neutral Encapsulation Format (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "MHTML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MHTML (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "MIME Object Security Services",
+   "aliases": [
+    "MOSS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MIME Object Security Services (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "Signed and Encrypted Email Over The Internet",
+   "aliases": [
+    "SEEMail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Signed and Encrypted Email Over The Internet (Wikipedia Category:Email (article titles))"
+  },
+  {
+   "name": "Privacy-Enhanced Mail",
+   "aliases": [
+    "PEM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Privacy-Enhanced Mail (Wikipedia Category:Cryptographic protocols (article titles))"
+  },
+  {
+   "name": "Mixmaster anonymous remailer",
+   "aliases": [
+    "Mixmaster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mixmaster anonymous remailer (Wikipedia Category:Cryptographic protocols (article titles))"
+  },
+  {
+   "name": "Mixminion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mixminion (Wikipedia Category:Cryptographic protocols (article titles))"
+  },
+  {
+   "name": "T.37",
+   "aliases": [
+    "ITU-T T.37"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T.37 (Wikipedia Category:Email (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Hashcash",
+  "X.400",
+  "Greylisting"
+ ],
+ "bitflip_candidates": [
+  "Chung Kwei",
+  "Minger Email Address Verification Protocol",
+  "Transport Neutral Encapsulation Format"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "apple-product": [
+  {
+   "name": "Apple 5.25 Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple floppy drive peripheral"
+  },
+  {
+   "name": "Apple PC 5.25 Drive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded floppy drive peripheral"
+  },
+  {
+   "name": "Macintosh External Disk Drive",
+   "aliases": [
+    "Macintosh 800K External Drive"
+   ],
+   "judge": "heisenbug",
+   "why": "Apple peripheral, not a Mac"
+  },
+  {
+   "name": "Macintosh Numeric Keypad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded peripheral"
+  },
+  {
+   "name": "Apple Keyboard",
+   "aliases": [
+    "Apple Keyboard with Numeric Keypad"
+   ],
+   "judge": "leak",
+   "why": "Apple-branded keyboard peripheral"
+  },
+  {
+   "name": "Xserve",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Apple rack server, not Macintosh-named"
+  },
+  {
+   "name": "Xserve RAID",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple storage hardware"
+  },
+  {
+   "name": "Apple Modem 1200",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple-branded modem peripheral"
+  },
+  {
+   "name": "Polishing Cloth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Accessory, barely hardware"
+  },
+  {
+   "name": "Apple HomeView",
+   "aliases": [
+    "HomeView"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; unsure of device type"
+  }
+ ]
+}

@@ -1,0 +1,293 @@
+{
+ "well-known-port": [
+  {
+   "name": "200",
+   "aliases": [
+    "src"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, src"
+  },
+  {
+   "name": "215",
+   "aliases": [
+    "softpc"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, softpc"
+  },
+  {
+   "name": "219",
+   "aliases": [
+    "uarps"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, uarps"
+  },
+  {
+   "name": "222",
+   "aliases": [
+    "rsh-spx"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, rsh-spx"
+  },
+  {
+   "name": "243",
+   "aliases": [
+    "sur-meas"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, sur-meas"
+  },
+  {
+   "name": "247",
+   "aliases": [
+    "subntbcst_tftp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "257",
+   "aliases": [
+    "Secure Electronic Transaction"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, SET"
+  },
+  {
+   "name": "266",
+   "aliases": [
+    "sst",
+    "SCSI on ST"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, sst"
+  },
+  {
+   "name": "300",
+   "aliases": [
+    "tacacss"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "nmap-only; IANA assignment doubtful"
+  },
+  {
+   "name": "322",
+   "aliases": [
+    "rtsps"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, rtsps"
+  },
+  {
+   "name": "324",
+   "aliases": [
+    "rpki-rtr-tls"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "333",
+   "aliases": [
+    "texar"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, texar"
+  },
+  {
+   "name": "363",
+   "aliases": [
+    "rsvp_tunnel"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "369",
+   "aliases": [
+    "rpc2portmap"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "388",
+   "aliases": [
+    "unidata-ldm"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "407",
+   "aliases": [
+    "timbuktu"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "420",
+   "aliases": [
+    "smpte"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, smpte"
+  },
+  {
+   "name": "440",
+   "aliases": [
+    "sgcp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, sgcp"
+  },
+  {
+   "name": "487",
+   "aliases": [
+    "saft",
+    "Simple Asynchronous File Transfer"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, saft"
+  },
+  {
+   "name": "497",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA system port, retrospect"
+  },
+  {
+   "name": "509",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA system port, snare"
+  },
+  {
+   "name": "526",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA system port, tempo"
+  },
+  {
+   "name": "558",
+   "aliases": [
+    "sdnskmp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "560",
+   "aliases": [
+    "rmonitor"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "566",
+   "aliases": [
+    "streettalk"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "601",
+   "aliases": [
+    "syslog-conn"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "630",
+   "aliases": [
+    "rda",
+    "Remote Data Access"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, rda"
+  },
+  {
+   "name": "648",
+   "aliases": [
+    "rrp",
+    "Registry Registrar Protocol"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, rrp"
+  },
+  {
+   "name": "655",
+   "aliases": [
+    "tinc"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, tinc"
+  },
+  {
+   "name": "706",
+   "aliases": [
+    "silc"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, SILC"
+  },
+  {
+   "name": "712",
+   "aliases": [
+    "tbrpf"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, tbrpf"
+  },
+  {
+   "name": "774",
+   "aliases": [
+    "rpasswd"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port, rpasswd"
+  },
+  {
+   "name": "871",
+   "aliases": [
+    "supfilesrv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "898",
+   "aliases": [
+    "sun-manageconsole"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system port"
+  },
+  {
+   "name": "1099",
+   "aliases": [
+    "rmiregistry",
+    "java rmi registry"
+   ],
+   "judge": "race",
+   "why": "Well-known Java RMI registry port"
+  },
+  {
+   "name": "3301",
+   "aliases": [
+    "tarantool"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vendor registration, modestly recognised"
+  }
+ ]
+}

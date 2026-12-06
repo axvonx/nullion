@@ -1,0 +1,8210 @@
+{
+ "apache-project": [
+  {
+   "name": "Accumulo",
+   "aliases": [
+    "Apache Accumulo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ActiveMQ",
+   "aliases": [
+    "Apache ActiveMQ"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Airavata",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airflow",
+   "aliases": [
+    "Apache Airflow"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ant",
+   "aliases": [
+    "Apache Ant"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apex",
+   "aliases": [
+    "Apache Apex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aries",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arrow",
+   "aliases": [
+    "Apache Arrow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Avro",
+   "aliases": [
+    "Apache Avro"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Beam",
+   "aliases": [
+    "Apache Beam"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Beehive",
+   "aliases": [
+    "Apache Beehive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Brooklyn",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CXF",
+   "aliases": [
+    "Apache CXF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Calcite",
+   "aliases": [
+    "Apache Calcite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Camel",
+   "aliases": [
+    "Apache Camel"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CarbonData",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cassandra",
+   "aliases": [
+    "Apache Cassandra"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Cayenne",
+   "aliases": [
+    "Apache Cayenne"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CloudStack",
+   "aliases": [
+    "Apache CloudStack"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cocoon",
+   "aliases": [
+    "Apache Cocoon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commons",
+   "aliases": [
+    "Apache Commons"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Continuum",
+   "aliases": [
+    "Apache Continuum"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cordova",
+   "aliases": [
+    "Apache Cordova"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "CouchDB",
+   "aliases": [
+    "Apache CouchDB"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Derby",
+   "aliases": [
+    "Apache Derby"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Directory",
+   "aliases": [
+    "Apache Directory"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Drill",
+   "aliases": [
+    "Apache Drill"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Druid",
+   "aliases": [
+    "Apache Druid"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Empire-db",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Felix",
+   "aliases": [
+    "Apache Felix"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Flex",
+   "aliases": [
+    "Apache Flex"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Flink",
+   "aliases": [
+    "Apache Flink"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Geronimo",
+   "aliases": [
+    "Apache Geronimo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Giraph",
+   "aliases": [
+    "Apache Giraph"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Guacamole",
+   "aliases": [
+    "Apache Guacamole"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HBase",
+   "aliases": [
+    "Apache HBase"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HTTP Server",
+   "aliases": [
+    "httpd",
+    "Apache web server",
+    "Apache HTTP Server"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hadoop",
+   "aliases": [
+    "Apache Hadoop"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hama",
+   "aliases": [
+    "Apache Hama"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Harmony",
+   "aliases": [
+    "Apache Harmony"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helix",
+   "aliases": [
+    "Apache Helix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hive",
+   "aliases": [
+    "Apache Hive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Iceberg",
+   "aliases": [
+    "Apache Iceberg"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Impala",
+   "aliases": [
+    "Apache Impala"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ivy",
+   "aliases": [
+    "Apache Ivy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JMeter",
+   "aliases": [
+    "Apache JMeter"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Jackrabbit",
+   "aliases": [
+    "Apache Jackrabbit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "James",
+   "aliases": [
+    "Apache James"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jelly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jena",
+   "aliases": [
+    "Apache Jena"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kafka",
+   "aliases": [
+    "Apache Kafka"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Kudu",
+   "aliases": [
+    "Apache Kudu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kylin",
+   "aliases": [
+    "Apache Kylin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lucene",
+   "aliases": [
+    "Lucene Core",
+    "Apache Lucene"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "MINA",
+   "aliases": [
+    "Apache MINA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mahout",
+   "aliases": [
+    "Apache Mahout"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Marmotta",
+   "aliases": [
+    "Apache Marmotta"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maven",
+   "aliases": [
+    "Apache Maven"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mesos",
+   "aliases": [
+    "Apache Mesos"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MyFaces",
+   "aliases": [
+    "Apache MyFaces"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NiFi",
+   "aliases": [
+    "Apache NiFi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Nutch",
+   "aliases": [
+    "Apache Nutch"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ODE",
+   "aliases": [
+    "Apache ODE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OFBiz",
+   "aliases": [
+    "Apache OFBiz"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OJB",
+   "aliases": [
+    "ObJectRelationalBridge",
+    "Apache OJB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ORC",
+   "aliases": [
+    "Apache ORC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Oozie",
+   "aliases": [
+    "Apache Oozie"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenEJB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenJPA",
+   "aliases": [
+    "Apache OpenJPA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenMeetings",
+   "aliases": [
+    "Apache OpenMeetings"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenNLP",
+   "aliases": [
+    "Apache OpenNLP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenOffice",
+   "aliases": [
+    "OpenOffice.org",
+    "Apache OpenOffice"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PDFBox",
+   "aliases": [
+    "Apache PDFBox"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "POI",
+   "aliases": [
+    "Apache POI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Parquet",
+   "aliases": [
+    "Apache Parquet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [
+    "Apache Phoenix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pig",
+   "aliases": [
+    "Apache Pig"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pinot",
+   "aliases": [
+    "Apache Pinot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pivot",
+   "aliases": [
+    "Apache Pivot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Portable Runtime",
+   "aliases": [
+    "APR",
+    "Apache Portable Runtime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qpid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RocketMQ",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Roller",
+   "aliases": [
+    "Apache Roller"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SINGA",
+   "aliases": [
+    "Apache SINGA"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Samza",
+   "aliases": [
+    "Apache Samza"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sedona",
+   "aliases": [
+    "Apache Sedona"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Shiro",
+   "aliases": [
+    "Apache Shiro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sling",
+   "aliases": [
+    "Apache Sling"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Solr",
+   "aliases": [
+    "Apache Solr"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SpamAssassin",
+   "aliases": [
+    "Apache SpamAssassin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Spark",
+   "aliases": [
+    "Apache Spark"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Stanbol",
+   "aliases": [
+    "Apache Stanbol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Storm",
+   "aliases": [
+    "Apache Storm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Struts",
+   "aliases": [
+    "Struts 1",
+    "Apache Struts"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Subversion",
+   "aliases": [
+    "SVN",
+    "Apache Subversion"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "SystemDS",
+   "aliases": [
+    "Apache SystemDS",
+    "SystemML"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [
+    "Apache Tapestry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Taverna",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thrift",
+   "aliases": [
+    "Apache Thrift"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tika",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tomcat",
+   "aliases": [
+    "Apache Tomcat"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Traffic Server",
+   "aliases": [
+    "ATS",
+    "Apache Traffic Server"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Velocity",
+   "aliases": [
+    "Apache Velocity"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wicket",
+   "aliases": [
+    "Apache Wicket"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "XMLBeans",
+   "aliases": [
+    "Apache XMLBeans"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Xalan",
+   "aliases": [
+    "Apache Xalan"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xerces",
+   "aliases": [
+    "Apache Xerces"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "ZooKeeper",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "cTAKES",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sqoop",
+   "aliases": [
+    "Apache Sqoop"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "UIMA",
+   "aliases": [
+    "Apache UIMA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NetBeans",
+   "aliases": [
+    "Apache NetBeans"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Allura",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Batik",
+   "aliases": [
+    "Apache Batik"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Celix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [
+    "Apache Fortress"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Groovy",
+   "aliases": [
+    "Apache Groovy"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ignite",
+   "aliases": [
+    "Apache Ignite"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MXNet",
+   "aliases": [
+    "Apache MXNet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mynewt",
+   "aliases": [
+    "Apache Mynewt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OODT",
+   "aliases": [
+    "Apache OODT"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "OpenWebBeans",
+   "aliases": [
+    "Apache OpenWebBeans"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shale",
+   "aliases": [
+    "Apache Shale"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Superset",
+   "aliases": [
+    "Apache Superset"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TomEE",
+   "aliases": [
+    "Apache TomEE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iBATIS",
+   "aliases": [
+    "Apache iBATIS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Log4j",
+   "aliases": [
+    "Apache Log4j"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FreeMarker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Click",
+   "aliases": [
+    "Apache Click"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IoTDB",
+   "aliases": [
+    "Apache IoTDB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bean Scripting Framework",
+   "aliases": [
+    "BSF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pulsar",
+   "aliases": [
+    "Apache Pulsar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NuttX",
+   "aliases": [
+    "Apache NuttX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Doris",
+   "aliases": [
+    "Apache Doris"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Axis",
+   "aliases": [
+    "Apache Axis"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Karaf",
+   "aliases": [
+    "Apache Karaf"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zeppelin",
+   "aliases": [
+    "Apache Zeppelin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ambari",
+   "aliases": [
+    "Apache Ambari"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Flume",
+   "aliases": [
+    "Apache Flume"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hudi",
+   "aliases": [
+    "Apache Hudi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TVM",
+   "aliases": [
+    "Apache TVM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Aurora",
+   "aliases": [
+    "Apache Aurora"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dubbo",
+   "aliases": [
+    "Apache Dubbo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SkyWalking",
+   "aliases": [
+    "Apache SkyWalking"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Causeway",
+   "aliases": [
+    "Isis",
+    "Apache Isis",
+    "Apache Causeway"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Geode",
+   "aliases": [
+    "Apache Geode"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gump",
+   "aliases": [
+    "Apache Gump"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Libcloud",
+   "aliases": [
+    "Apache Libcloud"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lucene.NET",
+   "aliases": [
+    "Apache Lucene.NET"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenWhisk",
+   "aliases": [
+    "Apache OpenWhisk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ozone",
+   "aliases": [
+    "Apache Ozone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ranger",
+   "aliases": [
+    "Apache Ranger"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Synapse",
+   "aliases": [
+    "Apache Synapse"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Syncope",
+   "aliases": [
+    "Apache Syncope"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Turbine",
+   "aliases": [
+    "Apache Turbine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Whimsy",
+   "aliases": [
+    "Apache Whimsy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rat",
+   "aliases": [
+    "Apache Rat",
+    "Apache Creadur"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buildr",
+   "aliases": [
+    "Apache Buildr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chukwa",
+   "aliases": [
+    "Apache Chukwa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crimson",
+   "aliases": [
+    "Apache Crimson"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECS",
+   "aliases": [
+    "Apache ECS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Etch",
+   "aliases": [
+    "Apache Etch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Excalibur",
+   "aliases": [
+    "Apache Excalibur"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Forrest",
+   "aliases": [
+    "Apache Forrest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jakarta",
+   "aliases": [
+    "Apache Jakarta",
+    "Jakarta Project"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cactus",
+   "aliases": [
+    "Jakarta Cactus",
+    "Apache Cactus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lenya",
+   "aliases": [
+    "Apache Lenya"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lucy",
+   "aliases": [
+    "Apache Lucy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tuscany",
+   "aliases": [
+    "Apache Tuscany"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whirr",
+   "aliases": [
+    "Apache Whirr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wink",
+   "aliases": [
+    "Apache Wink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wookie",
+   "aliases": [
+    "Apache Wookie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xang",
+   "aliases": [
+    "Apache Xang"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xindice",
+   "aliases": [
+    "Apache Xindice"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zipkin",
+   "aliases": [
+    "Apache Zipkin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Axis2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mod_perl",
+   "aliases": [
+    "Apache mod_perl"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "mod_python",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wave",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ShardingSphere",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SeaTunnel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APISIX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Archiva",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsterixDB",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atlas",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bahir",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bigtop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bloodhound",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BookKeeper",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BRPC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BuildStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "BVal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Curator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Daffodil",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataFu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataFusion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DataSketches",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DeltaSpike",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DolphinScheduler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECharts",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EventMesh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fineract",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flagon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fluo",
+   "aliases": [
+    "Apache Fluo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gobblin",
+   "aliases": [
+    "Apache Gobblin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gora",
+   "aliases": [
+    "Apache Gora"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Griffin",
+   "aliases": [
+    "Apache Griffin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HAWQ",
+   "aliases": [
+    "Apache HAWQ"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hop",
+   "aliases": [
+    "Apache Hop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HttpComponents",
+   "aliases": [
+    "Apache HttpComponents"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "InLong",
+   "aliases": [
+    "Apache InLong"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "jclouds",
+   "aliases": [
+    "Apache jclouds"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Johnzon",
+   "aliases": [
+    "Apache Johnzon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JSPWiki",
+   "aliases": [
+    "Apache JSPWiki"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Juneau",
+   "aliases": [
+    "Apache Juneau"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kibble",
+   "aliases": [
+    "Apache Kibble"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Knox",
+   "aliases": [
+    "Apache Knox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kvrocks",
+   "aliases": [
+    "Apache Kvrocks"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MADlib",
+   "aliases": [
+    "Apache MADlib"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ManifoldCF",
+   "aliases": [
+    "Apache ManifoldCF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mnemonic",
+   "aliases": [
+    "Apache Mnemonic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Olingo",
+   "aliases": [
+    "Apache Olingo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pekko",
+   "aliases": [
+    "Apache Pekko"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PLC4X",
+   "aliases": [
+    "Apache PLC4X"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Portals",
+   "aliases": [
+    "Apache Portals"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ratis",
+   "aliases": [
+    "Apache Ratis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Royale",
+   "aliases": [
+    "Apache Royale"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rya",
+   "aliases": [
+    "Apache Rya"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Santuario",
+   "aliases": [
+    "Apache Santuario"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SDAP",
+   "aliases": [
+    "Apache SDAP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Serf",
+   "aliases": [
+    "Apache Serf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ServiceComb",
+   "aliases": [
+    "Apache ServiceComb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ServiceMix",
+   "aliases": [
+    "Apache ServiceMix"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ShenYu",
+   "aliases": [
+    "Apache ShenYu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SIS",
+   "aliases": [
+    "Spatial Information System",
+    "Apache SIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Steve",
+   "aliases": [
+    "Apache STeVe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StreamPipes",
+   "aliases": [
+    "Apache StreamPipes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Streams",
+   "aliases": [
+    "Apache Streams"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Submarine",
+   "aliases": [
+    "Apache Submarine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TinkerPop",
+   "aliases": [
+    "Apache TinkerPop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Traffic Control",
+   "aliases": [
+    "Apache Traffic Control"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unomi",
+   "aliases": [
+    "Apache Unomi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VCL",
+   "aliases": [
+    "Apache VCL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yetus",
+   "aliases": [
+    "Apache Yetus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YuniKorn",
+   "aliases": [
+    "Apache YuniKorn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Axiom",
+   "aliases": [
+    "Apache Axiom"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Woden",
+   "aliases": [
+    "Apache Woden"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Torque",
+   "aliases": [
+    "Apache Torque"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "JDO",
+   "aliases": [
+    "Apache JDO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kerby",
+   "aliases": [
+    "Apache Kerby"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "FtpServer",
+   "aliases": [
+    "Apache FtpServer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Vysper",
+   "aliases": [
+    "Apache Vysper"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "SSHD",
+   "aliases": [
+    "Apache SSHD"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Abdera",
+   "aliases": [
+    "Apache Abdera"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ACE",
+   "aliases": [
+    "Apache ACE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chemistry",
+   "aliases": [
+    "Apache Chemistry"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crunch",
+   "aliases": [
+    "Apache Crunch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deltacloud",
+   "aliases": [
+    "Apache Deltacloud"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DeviceMap",
+   "aliases": [
+    "Apache DeviceMap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DirectMemory",
+   "aliases": [
+    "Apache DirectMemory"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DRAT",
+   "aliases": [
+    "Apache DRAT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Eagle",
+   "aliases": [
+    "Apache Eagle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Falcon",
+   "aliases": [
+    "Apache Falcon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HiveMind",
+   "aliases": [
+    "Apache HiveMind"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Joshua",
+   "aliases": [
+    "Apache Joshua"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "jUDDI",
+   "aliases": [
+    "Apache jUDDI"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Lens",
+   "aliases": [
+    "Apache Lens"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MetaModel",
+   "aliases": [
+    "Apache MetaModel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metron",
+   "aliases": [
+    "Apache Metron"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MRUnit",
+   "aliases": [
+    "Apache MRUnit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oltu",
+   "aliases": [
+    "Apache Oltu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Onami",
+   "aliases": [
+    "Apache Onami"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ORO",
+   "aliases": [
+    "Apache ORO"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polygene",
+   "aliases": [
+    "Apache Polygene"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "REEF",
+   "aliases": [
+    "Apache REEF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Regexp",
+   "aliases": [
+    "Apache Regexp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "River",
+   "aliases": [
+    "Apache River"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sentry",
+   "aliases": [
+    "Apache Sentry"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stratos",
+   "aliases": [
+    "Apache Stratos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tajo",
+   "aliases": [
+    "Apache Tajo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tiles",
+   "aliases": [
+    "Apache Tiles"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trafodion",
+   "aliases": [
+    "Apache Trafodion"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Twill",
+   "aliases": [
+    "Apache Twill"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VXQuery",
+   "aliases": [
+    "Apache VXQuery"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WS Muse",
+   "aliases": [
+    "Apache Muse"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Log4net",
+   "aliases": [
+    "Apache log4net"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Log4cxx",
+   "aliases": [
+    "Apache log4cxx"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rivet",
+   "aliases": [
+    "Apache Rivet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Websh",
+   "aliases": [
+    "Apache Websh"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "ActiveMQ",
+    "b": "Hive",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ActiveMQ",
+    "b": "TVM",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ActiveMQ",
+    "b": "ACE",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airflow",
+    "b": "Arrow",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airflow",
+    "b": "Avro",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airflow",
+    "b": "Shiro",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airflow",
+    "b": "Karaf",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airflow",
+    "b": "Fluo",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Airflow",
+    "b": "Axiom",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Mahout",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Maven",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Nutch",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Pinot",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Tomcat",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Xalan",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Batik",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Ignite",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "MXNet",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Mynewt",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "iBATIS",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "NuttX",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "TVM",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Ranger",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Rat",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Cactus",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Xang",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Ratis",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Rya",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Santuario",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "ACE",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "DRAT",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Falcon",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "MRUnit",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ant",
+    "b": "Sentry",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Camel",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Felix",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Flex",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "HBase",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Helix",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "James",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Maven",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Phoenix",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Tapestry",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Shale",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Axis",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Synapse",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Pekko",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "PLC4X",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "SDAP",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Axiom",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "ACE",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Apex",
+    "b": "Eagle",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow",
+    "b": "Avro",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow",
+    "b": "Harmony",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow",
+    "b": "Aurora",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow",
+    "b": "HAWQ",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow",
+    "b": "ORO",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrow",
+    "b": "Tajo",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Harmony",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Marmotta",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Maven",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Pivot",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Shiro",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Spark",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Karaf",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Aurora",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Kvrocks",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Axiom",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "ORO",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "River",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Avro",
+    "b": "Tajo",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Camel",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "HBase",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Hama",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "James",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Jena",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Samza",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "XMLBeans",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "NetBeans",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Batik",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Lenya",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Streams",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Axiom",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Abdera",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Eagle",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beam",
+    "b": "Onami",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beehive",
+    "b": "Hive",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beehive",
+    "b": "Steve",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beehive",
+    "b": "River",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beehive",
+    "b": "Rivet",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CXF",
+    "b": "ORC",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CXF",
+    "b": "ECS",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CXF",
+    "b": "PLC4X",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CXF",
+    "b": "VCL",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CXF",
+    "b": "ACE",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Calcite",
+    "b": "Camel",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Calcite",
+    "b": "Shale",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Calcite",
+    "b": "Click",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Calcite",
+    "b": "Cactus",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Calcite",
+    "b": "Eagle",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "Cayenne",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "Guacamole",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "Hama",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "James",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "mod_perl",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "VCL",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "ACE",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "MetaModel",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Camel",
+    "b": "WS Muse",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cayenne",
+    "b": "Lucene",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cayenne",
+    "b": "Maven",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cayenne",
+    "b": "Lucene.NET",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CloudStack",
+    "b": "jclouds",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cocoon",
+    "b": "Commons",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cocoon",
+    "b": "Ozone",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cocoon",
+    "b": "Falcon",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cocoon",
+    "b": "ORO",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Commons",
+    "b": "Ozone",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Commons",
+    "b": "Crimson",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cordova",
+    "b": "Gora",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cordova",
+    "b": "ORO",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CouchDB",
+    "b": "Nutch",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CouchDB",
+    "b": "IoTDB",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CouchDB",
+    "b": "jclouds",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CouchDB",
+    "b": "Crunch",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "Directory",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "ODE",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "mod_perl",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "Rya",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "Serf",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "Kerby",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "Abdera",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "DRAT",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "Sentry",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Derby",
+    "b": "VXQuery",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Directory",
+    "b": "DirectMemory",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Drill",
+    "b": "Druid",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Drill",
+    "b": "Roller",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Drill",
+    "b": "Doris",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Drill",
+    "b": "Hudi",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Drill",
+    "b": "mod_perl",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Drill",
+    "b": "DRAT",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Drill",
+    "b": "Twill",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Druid",
+    "b": "Kudu",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Druid",
+    "b": "UIMA",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Druid",
+    "b": "Doris",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Druid",
+    "b": "Hudi",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Druid",
+    "b": "DRAT",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Druid",
+    "b": "MRUnit",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Felix",
+    "b": "Flex",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Felix",
+    "b": "Flink",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Felix",
+    "b": "Helix",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Felix",
+    "b": "NiFi",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Felix",
+    "b": "Phoenix",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Felix",
+    "b": "Fluo",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Flink",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Helix",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Shale",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Flume",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Lenya",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Fluo",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "PLC4X",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Eagle",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Lens",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flex",
+    "b": "Tiles",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Kylin",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "MINA",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "NiFi",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Sling",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Click",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Wink",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Fluo",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Gobblin",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Griffin",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Olingo",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Falcon",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flink",
+    "b": "Lens",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Geronimo",
+    "b": "Groovy",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Geronimo",
+    "b": "Metron",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Giraph",
+    "b": "Rat",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Giraph",
+    "b": "Gora",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Giraph",
+    "b": "Rya",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Guacamole",
+    "b": "ACE",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "Hama",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "Hive",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "Shale",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "iBATIS",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "Axis",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "Synapse",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "HAWQ",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "Serf",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "ACE",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HBase",
+    "b": "WS Muse",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HTTP Server",
+    "b": "Traffic Server",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HTTP Server",
+    "b": "FtpServer",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HTTP Server",
+    "b": "River",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HTTP Server",
+    "b": "Websh",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hadoop",
+    "b": "Sqoop",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hadoop",
+    "b": "Hop",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hadoop",
+    "b": "JDO",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hadoop",
+    "b": "ORO",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Harmony",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "James",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Kafka",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Maven",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Samza",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Xalan",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "UIMA",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Shale",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Karaf",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Ambari",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "HAWQ",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Axiom",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hama",
+    "b": "Onami",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Harmony",
+    "b": "Shiro",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Harmony",
+    "b": "Crimson",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Helix",
+    "b": "Hive",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Helix",
+    "b": "Phoenix",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Helix",
+    "b": "Hudi",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Ivy",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Maven",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Oozie",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Pivot",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Shiro",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Shale",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Hudi",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Whirr",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Steve",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "HiveMind",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "River",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Tiles",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hive",
+    "b": "Rivet",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Iceberg",
+    "b": "River",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Impala",
+    "b": "Xalan",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Impala",
+    "b": "UIMA",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "POI",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "Pig",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "Pivot",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "Groovy",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "TVM",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "Whimsy",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "Rya",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "SIS",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "VCL",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "Vysper",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "River",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ivy",
+    "b": "Rivet",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMeter",
+    "b": "James",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMeter",
+    "b": "MXNet",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMeter",
+    "b": "Mynewt",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMeter",
+    "b": "TomEE",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMeter",
+    "b": "Metron",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMeter",
+    "b": "Sentry",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jackrabbit",
+    "b": "Jakarta",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "Jena",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "Mesos",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "MyFaces",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "Axis",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "ECS",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "Streams",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "ACE",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "Lens",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "James",
+    "b": "WS Muse",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "MINA",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "Maven",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "OpenJPA",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "SINGA",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "Sedona",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "Lenya",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "Juneau",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "Woden",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "Eagle",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "Lens",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jena",
+    "b": "Onami",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kafka",
+    "b": "Karaf",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kafka",
+    "b": "Jakarta",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kudu",
+    "b": "Hudi",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kudu",
+    "b": "Dubbo",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kudu",
+    "b": "jUDDI",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "MINA",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "Sling",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "SkyWalking",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "Wink",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "Zipkin",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "Gobblin",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "Knox",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "Olingo",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kylin",
+    "b": "Lens",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "Flume",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "Lucene.NET",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "Lenya",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "Lucy",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "Juneau",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "ACE",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "Falcon",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "Lens",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucene",
+    "b": "Polygene",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "Maven",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "Pinot",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "SINGA",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "Samza",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "Sling",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "UIMA",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "MXNet",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "Lenya",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "Wink",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "Unomi",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "HiveMind",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MINA",
+    "b": "Onami",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahout",
+    "b": "Marmotta",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahout",
+    "b": "Tomcat",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahout",
+    "b": "Rat",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahout",
+    "b": "Hop",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mahout",
+    "b": "MRUnit",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marmotta",
+    "b": "Aurora",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maven",
+    "b": "MyFaces",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maven",
+    "b": "UIMA",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maven",
+    "b": "Xang",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maven",
+    "b": "ACE",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maven",
+    "b": "Lens",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maven",
+    "b": "Metron",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Maven",
+    "b": "WS Muse",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "MyFaces",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "Solr",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "Causeway",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "Crimson",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "ECS",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "SIS",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "SSHD",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "Lens",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "Metron",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "Stratos",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mesos",
+    "b": "WS Muse",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MyFaces",
+    "b": "Yetus",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MyFaces",
+    "b": "ACE",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NiFi",
+    "b": "Causeway",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NiFi",
+    "b": "Griffin",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NiFi",
+    "b": "Unomi",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NiFi",
+    "b": "Onami",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nutch",
+    "b": "NuttX",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nutch",
+    "b": "Etch",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nutch",
+    "b": "Lucy",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nutch",
+    "b": "Crunch",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "OJB",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "ORC",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Oozie",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "POI",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Roller",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "OODT",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "TomEE",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "IoTDB",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Geode",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Ozone",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "ECS",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Wookie",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "mod_perl",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Hop",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Royale",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Woden",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Torque",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "JDO",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "Abdera",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "ACE",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "MetaModel",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ODE",
+    "b": "ORO",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OFBiz",
+    "b": "OJB",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OFBiz",
+    "b": "POI",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OFBiz",
+    "b": "Gobblin",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OJB",
+    "b": "ORC",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OJB",
+    "b": "POI",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OJB",
+    "b": "Log4j",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OJB",
+    "b": "IoTDB",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OJB",
+    "b": "Hop",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OJB",
+    "b": "JDO",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OJB",
+    "b": "ORO",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "POI",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Roller",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Solr",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Storm",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Tomcat",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Xerces",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Doris",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Aurora",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Rat",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "ECS",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Gora",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Hop",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Rya",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "VCL",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Torque",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "JDO",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "ACE",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "Crunch",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ORC",
+    "b": "ORO",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oozie",
+    "b": "POI",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oozie",
+    "b": "OODT",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oozie",
+    "b": "Ozone",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oozie",
+    "b": "Wookie",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oozie",
+    "b": "ORO",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenJPA",
+    "b": "OpenNLP",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenJPA",
+    "b": "Lenya",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenJPA",
+    "b": "Woden",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenJPA",
+    "b": "Onami",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenMeetings",
+    "b": "OpenWebBeans",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenNLP",
+    "b": "mod_perl",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OpenNLP",
+    "b": "Woden",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PDFBox",
+    "b": "POI",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PDFBox",
+    "b": "Dubbo",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PDFBox",
+    "b": "JDO",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Phoenix",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Pig",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Pinot",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Pivot",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Doris",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Wookie",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Zipkin",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Hop",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Olingo",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Pekko",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "SIS",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Unomi",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "JDO",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "Onami",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "POI",
+    "b": "ORO",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parquet",
+    "b": "Spark",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parquet",
+    "b": "Torque",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parquet",
+    "b": "Rivet",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Phoenix",
+    "b": "Woden",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Phoenix",
+    "b": "Onami",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "Pinot",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "Pivot",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "SINGA",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "Sling",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "Ignite",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "Zipkin",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "Hop",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "InLong",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "Olingo",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pig",
+    "b": "SIS",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "Pivot",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "Ignite",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "OODT",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "IoTDB",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "Wink",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "Zipkin",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "InLong",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "Knox",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "Olingo",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "Portals",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pinot",
+    "b": "Oltu",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pivot",
+    "b": "OODT",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pivot",
+    "b": "IoTDB",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pivot",
+    "b": "Portals",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pivot",
+    "b": "Oltu",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pivot",
+    "b": "Rivet",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Portable Runtime",
+    "b": "Jakarta",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Roller",
+    "b": "Solr",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Roller",
+    "b": "Aurora",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Roller",
+    "b": "Ranger",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Roller",
+    "b": "Royale",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Roller",
+    "b": "ORO",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Roller",
+    "b": "River",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "Sedona",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "Sling",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "UIMA",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "Causeway",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "Synapse",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "Wink",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "Xang",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "Gora",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "InLong",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "Olingo",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "SDAP",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SINGA",
+    "b": "SIS",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samza",
+    "b": "Ambari",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samza",
+    "b": "SDAP",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samza",
+    "b": "Streams",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sedona",
+    "b": "Lenya",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sedona",
+    "b": "SDAP",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sedona",
+    "b": "ShenYu",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sedona",
+    "b": "JDO",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sedona",
+    "b": "Metron",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sedona",
+    "b": "Onami",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sedona",
+    "b": "Sentry",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "Solr",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "Hudi",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "Causeway",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "Whirr",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "Hop",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "Serf",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "SIS",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "SSHD",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "ORO",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shiro",
+    "b": "Stratos",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "Solr",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "SkyWalking",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "Causeway",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "Wink",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "Xang",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "Gobblin",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "InLong",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "Olingo",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sling",
+    "b": "SIS",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "Spark",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "Stanbol",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "Storm",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "Sqoop",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "Shale",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "Gora",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "Serf",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "Oltu",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solr",
+    "b": "ORO",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spark",
+    "b": "Pulsar",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spark",
+    "b": "JSPWiki",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spark",
+    "b": "SDAP",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spark",
+    "b": "Serf",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spark",
+    "b": "Vysper",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stanbol",
+    "b": "Storm",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stanbol",
+    "b": "Shale",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stanbol",
+    "b": "Stratos",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stanbol",
+    "b": "Tajo",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Struts",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Tomcat",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "TomEE",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "TVM",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Gora",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Serf",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Streams",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Torque",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "ORO",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Sentry",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Stratos",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Storm",
+    "b": "Tajo",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Struts",
+    "b": "Thrift",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Struts",
+    "b": "SIS",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Struts",
+    "b": "Streams",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Struts",
+    "b": "Torque",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Struts",
+    "b": "MRUnit",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Struts",
+    "b": "Sentry",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Struts",
+    "b": "Stratos",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SystemDS",
+    "b": "SSHD",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapestry",
+    "b": "Chemistry",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapestry",
+    "b": "Sentry",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Thrift",
+    "b": "Rivet",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tomcat",
+    "b": "TomEE",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tomcat",
+    "b": "TVM",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tomcat",
+    "b": "Rat",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tomcat",
+    "b": "Cactus",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Traffic Server",
+    "b": "Ratis",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Traffic Server",
+    "b": "Traffic Control",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Traffic Server",
+    "b": "FtpServer",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Velocity",
+    "b": "Lucy",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wicket",
+    "b": "Click",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wicket",
+    "b": "Wink",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wicket",
+    "b": "Wookie",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wicket",
+    "b": "ACE",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wicket",
+    "b": "Rivet",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XMLBeans",
+    "b": "Xalan",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XMLBeans",
+    "b": "NetBeans",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XMLBeans",
+    "b": "Xang",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "XMLBeans",
+    "b": "Lens",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Xalan",
+    "b": "Xang",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Xalan",
+    "b": "Falcon",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Xalan",
+    "b": "Lens",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Xerces",
+    "b": "ECS",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Xerces",
+    "b": "ACE",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sqoop",
+    "b": "OODT",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sqoop",
+    "b": "Syncope",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sqoop",
+    "b": "Hop",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sqoop",
+    "b": "SDAP",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sqoop",
+    "b": "ORO",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UIMA",
+    "b": "Flume",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UIMA",
+    "b": "Hudi",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UIMA",
+    "b": "Gump",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UIMA",
+    "b": "Unomi",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UIMA",
+    "b": "Axiom",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UIMA",
+    "b": "jUDDI",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NetBeans",
+    "b": "OpenWebBeans",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NetBeans",
+    "b": "Lens",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batik",
+    "b": "iBATIS",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batik",
+    "b": "Axis",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batik",
+    "b": "Ambari",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batik",
+    "b": "Rat",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batik",
+    "b": "Wink",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batik",
+    "b": "Ratis",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Batik",
+    "b": "DRAT",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fortress",
+    "b": "Forrest",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Groovy",
+    "b": "Royale",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Groovy",
+    "b": "Rya",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Groovy",
+    "b": "ORO",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "Xindice",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ignite",
+    "b": "MRUnit",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MXNet",
+    "b": "Mynewt",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MXNet",
+    "b": "Etch",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MXNet",
+    "b": "Xang",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MXNet",
+    "b": "Xindice",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MXNet",
+    "b": "Metron",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MXNet",
+    "b": "MRUnit",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MXNet",
+    "b": "WS Muse",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MXNet",
+    "b": "Log4net",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mynewt",
+    "b": "Yetus",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mynewt",
+    "b": "MRUnit",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OODT",
+    "b": "IoTDB",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OODT",
+    "b": "Geode",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OODT",
+    "b": "Ozone",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OODT",
+    "b": "Woden",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OODT",
+    "b": "DRAT",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OODT",
+    "b": "Oltu",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OODT",
+    "b": "ORO",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "Synapse",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "HAWQ",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "Royale",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "SDAP",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "Serf",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "ShenYu",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "SSHD",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "ACE",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "Eagle",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "Joshua",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "Lens",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shale",
+    "b": "WS Muse",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Superset",
+    "b": "Serf",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Superset",
+    "b": "Vysper",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Superset",
+    "b": "WS Muse",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TomEE",
+    "b": "TVM",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TomEE",
+    "b": "Steve",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TomEE",
+    "b": "Torque",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TomEE",
+    "b": "REEF",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TomEE",
+    "b": "Tajo",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TomEE",
+    "b": "WS Muse",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iBATIS",
+    "b": "Axis",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iBATIS",
+    "b": "Ambari",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iBATIS",
+    "b": "Causeway",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iBATIS",
+    "b": "Rat",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iBATIS",
+    "b": "Cactus",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iBATIS",
+    "b": "Ratis",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iBATIS",
+    "b": "SIS",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "iBATIS",
+    "b": "Tiles",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Log4j",
+    "b": "Fluo",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Log4j",
+    "b": "InLong",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Log4j",
+    "b": "Log4net",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Log4j",
+    "b": "Log4cxx",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Click",
+    "b": "Wink",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Click",
+    "b": "VCL",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IoTDB",
+    "b": "Oltu",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pulsar",
+    "b": "Buildr",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NuttX",
+    "b": "Knox",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "Axis",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "Hudi",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "Causeway",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "Crimson",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "Forrest",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "Gora",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "Portals",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "Ratis",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "SIS",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "JDO",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "DRAT",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Doris",
+    "b": "ORO",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Axis",
+    "b": "Causeway",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Axis",
+    "b": "Axis2",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Axis",
+    "b": "Ratis",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Axis",
+    "b": "SIS",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Axis",
+    "b": "Axiom",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Axis",
+    "b": "Onami",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Axis",
+    "b": "Tiles",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Karaf",
+    "b": "Aurora",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Karaf",
+    "b": "Rat",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Karaf",
+    "b": "Jakarta",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Karaf",
+    "b": "Gora",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Karaf",
+    "b": "Serf",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Karaf",
+    "b": "Abdera",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Karaf",
+    "b": "DRAT",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Karaf",
+    "b": "REEF",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zeppelin",
+    "b": "Zipkin",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ambari",
+    "b": "Abdera",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ambari",
+    "b": "MRUnit",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ambari",
+    "b": "Onami",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flume",
+    "b": "Gump",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flume",
+    "b": "Lucy",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flume",
+    "b": "Fluo",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flume",
+    "b": "Lens",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flume",
+    "b": "Oltu",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flume",
+    "b": "WS Muse",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hudi",
+    "b": "Whirr",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hudi",
+    "b": "Unomi",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hudi",
+    "b": "SSHD",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hudi",
+    "b": "jUDDI",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TVM",
+    "b": "Rat",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TVM",
+    "b": "Steve",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TVM",
+    "b": "VCL",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aurora",
+    "b": "Rat",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aurora",
+    "b": "Gora",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aurora",
+    "b": "Royale",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aurora",
+    "b": "Abdera",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Aurora",
+    "b": "ORO",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dubbo",
+    "b": "Fluo",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dubbo",
+    "b": "JDO",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Causeway",
+    "b": "Chukwa",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Causeway",
+    "b": "Cactus",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Causeway",
+    "b": "Ratis",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Causeway",
+    "b": "SIS",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Causeway",
+    "b": "SSHD",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Causeway",
+    "b": "Tiles",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Causeway",
+    "b": "WS Muse",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Geode",
+    "b": "mod_perl",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Geode",
+    "b": "Gora",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Geode",
+    "b": "Woden",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Geode",
+    "b": "MetaModel",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Geode",
+    "b": "REEF",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gump",
+    "b": "Unomi",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Libcloud",
+    "b": "jclouds",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Libcloud",
+    "b": "Deltacloud",
+    "score": 1.26,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ozone",
+    "b": "Wookie",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ozone",
+    "b": "Johnzon",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ozone",
+    "b": "ORO",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ozone",
+    "b": "Log4net",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ranger",
+    "b": "Rat",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ranger",
+    "b": "Xang",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ranger",
+    "b": "Royale",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ranger",
+    "b": "Rya",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ranger",
+    "b": "ACE",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ranger",
+    "b": "Eagle",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ranger",
+    "b": "Regexp",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ranger",
+    "b": "River",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Synapse",
+    "b": "Syncope",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Synapse",
+    "b": "SDAP",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbine",
+    "b": "Submarine",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbine",
+    "b": "River",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Turbine",
+    "b": "Tiles",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Whimsy",
+    "b": "Whirr",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Whimsy",
+    "b": "SIS",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "Cactus",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "Gora",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "Ratis",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "Royale",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "Rya",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "Abdera",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "ACE",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "DRAT",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "MRUnit",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "ORO",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "River",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "Stratos",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rat",
+    "b": "Rivet",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Buildr",
+    "b": "Abdera",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Chukwa",
+    "b": "Joshua",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Crimson",
+    "b": "Ratis",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Etch",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Cactus",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "SIS",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "VCL",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Yetus",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "ACE",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Lens",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Tiles",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ECS",
+    "b": "Websh",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Etch",
+    "b": "Yetus",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Etch",
+    "b": "Rivet",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Etch",
+    "b": "Websh",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Forrest",
+    "b": "Rivet",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jakarta",
+    "b": "Cactus",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cactus",
+    "b": "Ratis",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cactus",
+    "b": "Yetus",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cactus",
+    "b": "ACE",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lenya",
+    "b": "Lucy",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lenya",
+    "b": "Rya",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lenya",
+    "b": "ShenYu",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lenya",
+    "b": "Lens",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lenya",
+    "b": "Sentry",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucy",
+    "b": "Tuscany",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucy",
+    "b": "Fluo",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucy",
+    "b": "PLC4X",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lucy",
+    "b": "Oltu",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tuscany",
+    "b": "Yetus",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Whirr",
+    "b": "Wink",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wink",
+    "b": "JSPWiki",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wink",
+    "b": "Woden",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wink",
+    "b": "Twill",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wookie",
+    "b": "Kibble",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wookie",
+    "b": "Woden",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wookie",
+    "b": "ORO",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Xang",
+    "b": "Eagle",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mod_perl",
+    "b": "Woden",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "mod_perl",
+    "b": "MetaModel",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DataFu",
+    "b": "DataFusion",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fluo",
+    "b": "Unomi",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fluo",
+    "b": "Falcon",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fluo",
+    "b": "Oltu",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gobblin",
+    "b": "Olingo",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gora",
+    "b": "Portals",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gora",
+    "b": "Ratis",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gora",
+    "b": "Rya",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gora",
+    "b": "DRAT",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gora",
+    "b": "Onami",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gora",
+    "b": "ORO",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hop",
+    "b": "JDO",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hop",
+    "b": "ORO",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InLong",
+    "b": "Olingo",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InLong",
+    "b": "Falcon",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "jclouds",
+    "b": "Deltacloud",
+    "score": 1.37,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "jclouds",
+    "b": "jUDDI",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Juneau",
+    "b": "Joshua",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kibble",
+    "b": "Tiles",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Knox",
+    "b": "Pekko",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Knox",
+    "b": "Unomi",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mnemonic",
+    "b": "Metron",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Olingo",
+    "b": "ORO",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLC4X",
+    "b": "Log4cxx",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Portals",
+    "b": "Ratis",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Portals",
+    "b": "Tiles",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ratis",
+    "b": "Rya",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ratis",
+    "b": "SIS",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ratis",
+    "b": "Streams",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ratis",
+    "b": "DRAT",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ratis",
+    "b": "Stratos",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ratis",
+    "b": "Tiles",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Royale",
+    "b": "Rya",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Royale",
+    "b": "ACE",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Royale",
+    "b": "Eagle",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Royale",
+    "b": "ORO",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rya",
+    "b": "Kerby",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rya",
+    "b": "Abdera",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rya",
+    "b": "ACE",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rya",
+    "b": "DRAT",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rya",
+    "b": "ORO",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rya",
+    "b": "Sentry",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDAP",
+    "b": "SSHD",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDAP",
+    "b": "DRAT",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serf",
+    "b": "Steve",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serf",
+    "b": "Kerby",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serf",
+    "b": "Vysper",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serf",
+    "b": "REEF",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serf",
+    "b": "River",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serf",
+    "b": "Sentry",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serf",
+    "b": "WS Muse",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ServiceComb",
+    "b": "ServiceMix",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ServiceComb",
+    "b": "DeviceMap",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ServiceMix",
+    "b": "DeviceMap",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ShenYu",
+    "b": "Joshua",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ShenYu",
+    "b": "Sentry",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SIS",
+    "b": "SSHD",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Steve",
+    "b": "Streams",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Steve",
+    "b": "FtpServer",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Steve",
+    "b": "REEF",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Steve",
+    "b": "WS Muse",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StreamPipes",
+    "b": "Streams",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Streams",
+    "b": "Stratos",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unomi",
+    "b": "MRUnit",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Unomi",
+    "b": "Onami",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VCL",
+    "b": "ACE",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yetus",
+    "b": "Lens",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yetus",
+    "b": "Oltu",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Yetus",
+    "b": "WS Muse",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Axiom",
+    "b": "Tajo",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Woden",
+    "b": "Lens",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Torque",
+    "b": "ORO",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JDO",
+    "b": "Joshua",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JDO",
+    "b": "jUDDI",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JDO",
+    "b": "ORO",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JDO",
+    "b": "Tajo",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kerby",
+    "b": "Sentry",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kerby",
+    "b": "VXQuery",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FtpServer",
+    "b": "River",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vysper",
+    "b": "River",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SSHD",
+    "b": "Websh",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abdera",
+    "b": "ACE",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Abdera",
+    "b": "DRAT",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACE",
+    "b": "Eagle",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ACE",
+    "b": "Falcon",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Crunch",
+    "b": "MRUnit",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DRAT",
+    "b": "Stratos",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DRAT",
+    "b": "Rivet",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eagle",
+    "b": "Lens",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eagle",
+    "b": "REEF",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eagle",
+    "b": "Regexp",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lens",
+    "b": "Polygene",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lens",
+    "b": "Tiles",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lens",
+    "b": "Websh",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Metron",
+    "b": "ORO",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Metron",
+    "b": "Sentry",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MRUnit",
+    "b": "Rivet",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "REEF",
+    "b": "Regexp",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "REEF",
+    "b": "River",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "REEF",
+    "b": "Rivet",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "River",
+    "b": "VXQuery",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "River",
+    "b": "Rivet",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stratos",
+    "b": "Tajo",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiles",
+    "b": "Twill",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Log4net",
+    "b": "Log4cxx",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "apache-project": [
+   "Apache",
+   "ASF",
+   "Apache Software Foundation"
+  ]
+ }
+}

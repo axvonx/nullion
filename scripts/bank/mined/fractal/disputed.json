@@ -1,0 +1,79 @@
+[
+ {
+  "name": "Lakes of Wada",
+  "a": {
+   "name": "Lakes of Wada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lakes of Wada (Wikipedia Category:Fractals (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Genesio-Tesi chaotic attractor",
+  "a": {
+   "name": "Genesio-Tesi chaotic attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genesio-Tesi chaotic attractor (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Newton fractal",
+  "a": null,
+  "b": {
+   "name": "Newton fractal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nova fractal - derived from Newton fractal (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lorenz attractor",
+  "a": null,
+  "b": {
+   "name": "Lorenz attractor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rössler attractor",
+  "a": null,
+  "b": {
+   "name": "Rössler attractor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hénon attractor",
+  "a": null,
+  "b": {
+   "name": "Hénon attractor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Duffing attractor",
+  "a": null,
+  "b": {
+   "name": "Duffing attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

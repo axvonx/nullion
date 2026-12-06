@@ -1,0 +1,737 @@
+{
+ "data-breach": [
+  {
+   "name": "Equifax",
+   "aliases": [
+    "2017 Equifax data breach"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2017 Equifax data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Yahoo",
+   "aliases": [
+    "Yahoo data breaches",
+    "Yahoo!"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Yahoo data breaches (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Target",
+   "aliases": [
+    "Target Corporation"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Target Corporation (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "LinkedIn",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "LinkedIn, eHarmony, Last.fm (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Adobe",
+   "aliases": [
+    "Adobe Systems Incorporated",
+    "Adobe Inc."
+   ],
+   "judge": "off-by-one",
+   "evidence": "Adobe Systems Incorporated (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Ashley Madison",
+   "aliases": [
+    "Ashley Madison data breach"
+   ],
+   "judge": "npe",
+   "evidence": "Ashley Madison data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "OPM",
+   "aliases": [
+    "Office of Personnel Management data breach",
+    "2015 Office of Personnel Management data breach"
+   ],
+   "judge": "npe",
+   "evidence": "2015 Office of Personnel Management data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Marriott",
+   "aliases": [
+    "Marriott International",
+    "Starwood"
+   ],
+   "judge": "npe",
+   "evidence": "Marriott International (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Capital One",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Capital One (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Home Depot",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Home Depot (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Facebook",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Facebook–Cambridge Analytica data scandal (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Uber",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Uber Files (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Sony Pictures",
+   "aliases": [
+    "2014 Sony Pictures hack",
+    "Sony Pictures Entertainment hack"
+   ],
+   "judge": "leak",
+   "evidence": "2014 Sony Pictures hack (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Sony PlayStation Network",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sony PlayStation Network (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "MOVEit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Collection #1",
+   "aliases": [
+    "Collection No. 1"
+   ],
+   "judge": "leak",
+   "evidence": "Collection No. 1 (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Panama Papers",
+   "aliases": [
+    "Mossack Fonseca"
+   ],
+   "judge": "leak",
+   "evidence": "Mossack Fonseca (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Pandora Papers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pandora Papers (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Paradise Papers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paradise Papers (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "T-Mobile",
+   "aliases": [
+    "T-Mobile data breach"
+   ],
+   "judge": "leak",
+   "evidence": "Metro by T-Mobile (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "SolarWinds",
+   "aliases": [
+    "2020 United States federal government data breach",
+    "Sunburst"
+   ],
+   "judge": "leak",
+   "evidence": "SolarWinds (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [
+    "Snowflake data breach"
+   ],
+   "judge": "leak",
+   "evidence": "Snowflake data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "JPMorgan Chase",
+   "aliases": [
+    "2014 JPMorgan Chase data breach",
+    "JP Morgan Chase"
+   ],
+   "judge": "leak",
+   "evidence": "2014 JPMorgan Chase data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "British Airways",
+   "aliases": [
+    "British Airways data breach"
+   ],
+   "judge": "leak",
+   "evidence": "British Airways data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Optus",
+   "aliases": [
+    "2022 Optus data breach"
+   ],
+   "judge": "leak",
+   "evidence": "2022 Optus data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "23andMe",
+   "aliases": [
+    "23andMe data leak"
+   ],
+   "judge": "leak",
+   "evidence": "23andMe data leak (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "MySpace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Myspace (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Dropbox",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dropbox (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "RockYou",
+   "aliases": [
+    "RockYou!"
+   ],
+   "judge": "leak",
+   "evidence": "RockYou! (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Democratic National Committee email leak",
+   "aliases": [
+    "2016 Democratic National Committee email leak",
+    "DNC leak"
+   ],
+   "judge": "leak",
+   "evidence": "2016 Democratic National Committee email leak (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Podesta emails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Podesta emails (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Ticketmaster",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ticketmaster (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "AT&T",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AT&T (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "MGM Resorts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MGM Resorts (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "LastPass",
+   "aliases": [
+    "LastPass 2022 data breach"
+   ],
+   "judge": "leak",
+   "evidence": "LastPass (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Twitter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Twitter (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Reddit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Reddit (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Zappos",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zappos (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Neiman Marcus",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Neiman Marcus (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Wendy's",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Wendy's (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Staples",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Staples (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Evernote",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Evernote (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "LivingSocial",
+   "aliases": [
+    "Living Social"
+   ],
+   "judge": "race",
+   "evidence": "Living Social (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Gawker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gawker (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tumblr (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Friend Finder Network",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Friend Finder Network (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "MyHeritage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MyHeritage (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Quora",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quora (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zynga (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Dubsmash",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dubsmash (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Wattpad",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wattpad (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Canva",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Canva (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Heartland Payment Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Heartland Payment Systems (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Anthem",
+   "aliases": [
+    "Anthem Inc.",
+    "Anthem medical data breach"
+   ],
+   "judge": "race",
+   "evidence": "Anthem medical data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "TJX",
+   "aliases": [
+    "TK / TJ Maxx",
+    "TJ Maxx"
+   ],
+   "judge": "race",
+   "evidence": "TK / TJ Maxx (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "ChoicePoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ChoicePoint (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Accellion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Medibank",
+   "aliases": [
+    "Medibank & AHM"
+   ],
+   "judge": "race",
+   "evidence": "Medibank & AHM (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Epik",
+   "aliases": [
+    "2021 Epik data breach"
+   ],
+   "judge": "race",
+   "evidence": "2021 Epik data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Exactis",
+   "aliases": [
+    "Exactis data breach"
+   ],
+   "judge": "race",
+   "evidence": "Exactis data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Verifications.io",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Verifications.io (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "National Public Data",
+   "aliases": [
+    "2024 National Public Data breach"
+   ],
+   "judge": "race",
+   "evidence": "2024 National Public Data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Stratfor",
+   "aliases": [
+    "Stratfor email leak"
+   ],
+   "judge": "race",
+   "evidence": "Stratfor email leak (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "BlueLeaks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlueLeaks (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Football Leaks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Football Leaks (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Swiss Leaks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Swiss Leaks (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Suisse Secrets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Suisse Secrets (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Syria Files",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Syria Files (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Uber Files",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Uber Files (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Fishrot Files",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fishrot Files (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Xinjiang Police Files",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Xinjiang Police Files (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Shanghai police database leak",
+   "aliases": [
+    "Shanghai National Police Database"
+   ],
+   "judge": "race",
+   "evidence": "Shanghai police database leak (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Zhenhua Data leak",
+   "aliases": [
+    "Zhenhua Data"
+   ],
+   "judge": "race",
+   "evidence": "Zhenhua Data leak (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Climatic Research Unit email controversy",
+   "aliases": [
+    "Climategate",
+    "Climatic Research Unit documents"
+   ],
+   "judge": "race",
+   "evidence": "Climatic Research Unit documents (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Sarah Palin email hack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sarah Palin email hack (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "2017 Macron e-mail leaks",
+   "aliases": [
+    "Macron leaks"
+   ],
+   "judge": "race",
+   "evidence": "2017 Macron e-mail leaks (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "DCLeaks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DCLeaks (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "United Kingdom child benefit data breach",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "United Kingdom child benefit data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Commission on Elections data breach",
+   "aliases": [
+    "COMELEC breach"
+   ],
+   "judge": "race",
+   "evidence": "Commission on Elections data breach (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "DataSpii",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DataSpii (Wikipedia Category:Data breaches (article titles))"
+  },
+  {
+   "name": "Deloitte",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Deloitte (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Quest Diagnostics",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quest Diagnostics (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "LifeLabs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LifeLabs (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Desjardins",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Desjardins (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Latitude Financial",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Latitude Financial (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "MediSecure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MediSecure (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Community Health Systems",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Community Health Systems (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Excellus BlueCross BlueShield",
+   "aliases": [
+    "Excellus"
+   ],
+   "judge": "race",
+   "evidence": "Excellus BlueCross BlueShield (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "SingHealth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SingHealth (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Global Payments",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Global Payments (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Hannaford Brothers",
+   "aliases": [
+    "Hannaford Brothers Supermarket Chain"
+   ],
+   "judge": "race",
+   "evidence": "Hannaford Brothers Supermarket Chain (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "TalkTalk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TalkTalk (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "VTech",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VTech (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Clearview AI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Clearview AI (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Korea Credit Bureau",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Korea Credit Bureau (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Benesse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Benesse (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Dai Nippon Printing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dai Nippon Printing (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "2026 Canvas data breach",
+   "aliases": [
+    "Canvas"
+   ],
+   "judge": "race",
+   "evidence": "2026 Canvas data breach (Wikipedia Category:2026 data breaches (article titles))"
+  },
+  {
+   "name": "CardSystems",
+   "aliases": [
+    "CardSystems Solutions Inc."
+   ],
+   "judge": "heisenbug",
+   "evidence": "CardSystems Solutions Inc. (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Premera",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Premera (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Change Healthcare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Change Healthcare (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Vastaamo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vastaamo (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Cutout.Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cutout.Pro (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Dedalus Biologie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dedalus Biologie (a division of Dedalus Global) (Wikipedia page: List of data breaches (list entries))"
+  },
+  {
+   "name": "Okta support system",
+   "aliases": [
+    "Okta"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "RockYou2021",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Collection #1",
+  "Heartland Payment Systems",
+  "RockYou"
+ ],
+ "bitflip_candidates": [
+  "Vastaamo",
+  "CardSystems",
+  "Cutout.Pro"
+ ]
+}

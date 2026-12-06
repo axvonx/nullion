@@ -1,0 +1,59 @@
+{
+ "etc-file": [
+  {
+   "name": "minfree",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "OpenBSD /etc/minfree savecore file"
+  },
+  {
+   "name": "ntpd.conf",
+   "aliases": [],
+   "judge": "race",
+   "why": "Base system ntpd config in /etc"
+  },
+  {
+   "name": "named.conf",
+   "aliases": [],
+   "judge": "race",
+   "why": "BIND config, top-level in /etc"
+  },
+  {
+   "name": "man.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "BSD man configuration in /etc"
+  },
+  {
+   "name": "login.conf",
+   "aliases": [],
+   "judge": "race",
+   "why": "BSD login class database"
+  },
+  {
+   "name": "mailer.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "NetBSD top-level; OpenBSD in mail/"
+  },
+  {
+   "name": "wscons.conf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NetBSD wscons config in /etc"
+  },
+  {
+   "name": "auto_master",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Automounter master map in /etc"
+  },
+  {
+   "name": "shrc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "NetBSD system-wide sh startup"
+  }
+ ]
+}

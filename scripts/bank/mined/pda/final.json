@@ -1,0 +1,819 @@
+{
+ "pda": [
+  {
+   "name": "Apple Newton",
+   "aliases": [
+    "MessagePad",
+    "Newton MessagePad",
+    "Newton"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Agenda VR3",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Archos PMA400",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari Portfolio",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Avigo 10",
+   "aliases": [
+    "Texas Instruments Avigo",
+    "Avigo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ben NanoNote",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio BE-300",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Casio Cassiopeia",
+   "aliases": [
+    "Cassiopeia"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Compaq C series",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cybiko",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EO Personal Communicator",
+   "aliases": [
+    "EO 440",
+    "EO 880"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fossil Wrist PDA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Franklin eBookMan",
+   "aliases": [
+    "eBookMan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Garmin iQue",
+   "aliases": [
+    "iQue 3600"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gemini PDA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 200LX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP 300LX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 620LX",
+   "aliases": [
+    "HP 660LX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP 95LX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP Jornada",
+   "aliases": [
+    "Jornada",
+    "HP Jornada 560 series"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HTC Blue Angel",
+   "aliases": [
+    "Qtek 9090"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HTC Magician",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HTC Wizard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HTC Universal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HTC Prophet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC Apache",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC TyTN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "O2 Xda",
+   "aliases": [
+    "XDA",
+    "XDA Flame"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HandEra",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Simon",
+   "aliases": [
+    "Simon Personal Communicator"
+   ],
+   "judge": "leak",
+   "pin": "bitflip"
+  },
+  {
+   "name": "IBM WorkPad",
+   "aliases": [
+    "WorkPad",
+    "IBM WorkPad Z50"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iPAQ",
+   "aliases": [
+    "HP iPAQ",
+    "Compaq iPAQ"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Itsy Pocket Computer",
+   "aliases": [
+    "Itsy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LifeDrive",
+   "aliases": [
+    "Palm LifeDrive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Magic Link",
+   "aliases": [
+    "Sony Magic Link"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motorola Envoy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motorola Marco",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MobilePro",
+   "aliases": [
+    "NEC MobilePro"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia 9210 Communicator",
+   "aliases": [
+    "Nokia 9210",
+    "Nokia Communicator",
+    "Nokia 9300",
+    "Nokia 9500 Communicator",
+    "Nokia 9500"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Osaris",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PalmPilot",
+   "aliases": [
+    "PalmPilot Professional",
+    "Pilot 1000",
+    "Pilot 5000",
+    "Palm Pilot 1000",
+    "Pilot Professional"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Palm III",
+   "aliases": [
+    "Palm 3",
+    "Palm IIIc",
+    "Palm IIIe",
+    "Palm IIIx",
+    "Palm IIIxe"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Palm V",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Palm VII",
+   "aliases": [
+    "Palm VIIx"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Palm i705",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Palm m100",
+   "aliases": [
+    "Palm m100 series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Palm m500",
+   "aliases": [
+    "Palm m500 series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Palm Tungsten",
+   "aliases": [
+    "Tungsten"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Palm TX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Palm Zire",
+   "aliases": [
+    "Zire Handheld",
+    "Zire",
+    "Zire 31",
+    "Zire 72"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Palm Treo",
+   "aliases": [
+    "Treo",
+    "Treo 90",
+    "Treo 180",
+    "Treo 600",
+    "Treo 650",
+    "Treo 680",
+    "Treo 700p",
+    "Treo 700w",
+    "Treo 700wx",
+    "Treo 750",
+    "Treo 755p"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Amstrad PenPad",
+   "aliases": [
+    "PenPad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Philips Nino",
+   "aliases": [
+    "Nino"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Philips Velo",
+   "aliases": [
+    "Velo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pocket LOOX",
+   "aliases": [
+    "Fujitsu Siemens Loox",
+    "Loox",
+    "Fujitsu Siemens Pocket LOOX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pocket Viewer",
+   "aliases": [
+    "Sharp Pocket Viewer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Psion Organiser",
+   "aliases": [
+    "Psion Organizer",
+    "Organiser II"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Psion Revo",
+   "aliases": [
+    "Revo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Psion Series 3",
+   "aliases": [
+    "Psion 3",
+    "Psion 3a"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Psion Series 5",
+   "aliases": [
+    "Psion 5",
+    "Psion 5mx"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Psion Series 7",
+   "aliases": [
+    "Psion 7",
+    "Psion netBook"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Psion Siena",
+   "aliases": [
+    "Siena"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "REX 5000",
+   "aliases": [
+    "Franklin REX",
+    "REX 6000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Samsung SPH-i300",
+   "aliases": [
+    "Samsung SPH-i500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp Wizard",
+   "aliases": [
+    "Wizard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp Zaurus",
+   "aliases": [
+    "Zaurus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sony Clié",
+   "aliases": [
+    "CLIÉ",
+    "Clie",
+    "Sony CLIÉ NX Series",
+    "Sony CLIÉ NR Series",
+    "Sony CLIÉ TJ Series",
+    "Sony CLIÉ UX Series",
+    "Sony CLIÉ PEG-N760C",
+    "Sony CLIÉ PEG-NZ90",
+    "Sony CLIÉ PEG-SJ22",
+    "Sony CLIÉ PEG-SJ33",
+    "Sony CLIÉ PEG-SL10",
+    "Sony CLIÉ PEG-TG50",
+    "Sony CLIÉ PEG-TH55",
+    "Sony CLIÉ PEG-VZ90"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "T-Mobile Sidekick",
+   "aliases": [
+    "Sidekick",
+    "Danger Hiptop",
+    "Hiptop"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tapwave Zodiac",
+   "aliases": [
+    "Zodiac"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vadem Clio",
+   "aliases": [
+    "Clio"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yopy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acer N series",
+   "aliases": [
+    "Acer n30"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dell Axim",
+   "aliases": [
+    "Axim"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Canon X-07",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio PB-1000",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tandy Pocket Computer",
+   "aliases": [
+    "Radio Shack Pocket Computer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Husky",
+   "aliases": [
+    "Husky (computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Palm Top PC 110",
+   "aliases": [
+    "IBM PC110"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pandora",
+   "aliases": [
+    "OpenPandora",
+    "Pandora (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Poqet PC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zeos Pocket PC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "uConsole",
+   "aliases": [
+    "ClockworkPi uConsole"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BlackBerry 950",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "RIM-900",
+   "aliases": [
+    "Inter@ctive Pager 900"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "eMate 300",
+   "aliases": [
+    "Apple eMate"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HTC Artemis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC Gene",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC P3600",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC P4350",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zire 22",
+   "aliases": [
+    "Z22"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trium Mondo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-71B",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-75",
+   "aliases": [
+    "HP 75C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI-74",
+   "aliases": [
+    "TI-74 BASICALC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ockel Sirius B",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vulcan FlipStart",
+   "aliases": [
+    "FlipStart"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Handspring Visor",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Psion Teklogix Workabout",
+   "aliases": [
+    "Workabout"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1500",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motorola Zoomer",
+   "aliases": [
+    "Zoomer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ruputer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Toshiba Libretto",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Toshiba Dynapocket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Mio P550",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Asus P535",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Ericsson R380",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Sony Ericsson P800",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Casio BE-300",
+    "b": "Casio PB-1000",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EO Personal Communicator",
+    "b": "IBM Simon",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HTC Wizard",
+    "b": "Sharp Wizard",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Itsy Pocket Computer",
+    "b": "Tandy Pocket Computer",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Magic Link",
+    "b": "Sony Clié",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Palm III",
+    "b": "Palm V",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Palm III",
+    "b": "Palm VII",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Palm III",
+    "b": "Palm Zire",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Palm V",
+    "b": "Palm VII",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Palm Zire",
+    "b": "Palm Treo",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Palm Zire",
+    "b": "Zire 22",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "pda": [
+   "PDA",
+   "handheld",
+   "palmtop",
+   "pocket computer",
+   "Palm",
+   "Psion",
+   "Zaurus",
+   "iPAQ",
+   "Pocket PC"
+  ]
+ }
+}

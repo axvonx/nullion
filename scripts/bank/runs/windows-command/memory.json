@@ -1,0 +1,891 @@
+{
+ "subkinds": [
+  {
+   "name": "file and directory commands",
+   "answers": [
+    {
+     "name": "dir",
+     "aliases": [
+      "directory",
+      "list directory"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "cd",
+     "aliases": [
+      "chdir",
+      "change directory"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "copy",
+     "aliases": [
+      "file copy"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "del",
+     "aliases": [
+      "delete",
+      "erase"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "mkdir",
+     "aliases": [
+      "make directory",
+      "make dir"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ren",
+     "aliases": [
+      "rename"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "move",
+     "aliases": [
+      "move file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "xcopy",
+     "aliases": [
+      "extended copy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "robocopy",
+     "aliases": [
+      "robust file copy",
+      "robust copy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "attrib",
+     "aliases": [
+      "attributes",
+      "file attributes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tree",
+     "aliases": [
+      "directory tree"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rmdir",
+     "aliases": [
+      "remove directory",
+      "remove dir"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "icacls",
+     "aliases": [
+      "integrity control acls"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "takeown",
+     "aliases": [
+      "take ownership"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mklink",
+     "aliases": [
+      "make link",
+      "symlink"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "replace",
+     "aliases": [
+      "replace files"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "makecab",
+     "aliases": [
+      "make cabinet",
+      "make cab"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "forfiles",
+     "aliases": [
+      "for files"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "official Windows commands reference pages"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications/cmdutils",
+     "why": "ReactOS command-line utilities"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows commands",
+     "why": "Wikipedia Windows commands articles"
+    }
+   ]
+  },
+  {
+   "name": "disk and filesystem utilities",
+   "answers": [
+    {
+     "name": "chkdsk",
+     "aliases": [
+      "check disk",
+      "checkdisk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "format",
+     "aliases": [
+      "format disk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "diskpart",
+     "aliases": [
+      "disk partition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "defrag",
+     "aliases": [
+      "defragment",
+      "disk defragmenter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fsutil",
+     "aliases": [
+      "file system utility"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "label",
+     "aliases": [
+      "volume label"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "vol",
+     "aliases": [
+      "volume"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "scandisk",
+     "aliases": [
+      "scan disk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "convert",
+     "aliases": [
+      "convert fat to ntfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "chkntfs",
+     "aliases": [
+      "check ntfs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mountvol",
+     "aliases": [
+      "mount volume"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fdisk",
+     "aliases": [
+      "dos fdisk"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "official reference includes disk commands"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/system",
+     "why": "ReactOS system tools such as diskpart"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:External DOS commands",
+     "why": "external DOS commands incl. fdisk, scandisk"
+    }
+   ]
+  },
+  {
+   "name": "network commands",
+   "answers": [
+    {
+     "name": "ipconfig",
+     "aliases": [
+      "ip config",
+      "ip configuration"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ping",
+     "aliases": [
+      "packet internet groper"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "tracert",
+     "aliases": [
+      "trace route",
+      "traceroute"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "netstat",
+     "aliases": [
+      "network statistics"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "nslookup",
+     "aliases": [
+      "name server lookup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "arp",
+     "aliases": [
+      "address resolution protocol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "route",
+     "aliases": [
+      "routing table"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "netsh",
+     "aliases": [
+      "network shell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pathping",
+     "aliases": [
+      "path ping"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "hostname",
+     "aliases": [
+      "host name"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nbtstat",
+     "aliases": [
+      "netbios statistics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "getmac",
+     "aliases": [
+      "get mac address"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tftp",
+     "aliases": [
+      "trivial file transfer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications/network",
+     "why": "ReactOS network utilities"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "official reference includes network commands"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows commands",
+     "why": "Wikipedia Windows commands articles"
+    }
+   ]
+  },
+  {
+   "name": "process, system and boot commands",
+   "answers": [
+    {
+     "name": "tasklist",
+     "aliases": [
+      "task list"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "taskkill",
+     "aliases": [
+      "task kill"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "shutdown",
+     "aliases": [
+      "shut down"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "systeminfo",
+     "aliases": [
+      "system info"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sfc",
+     "aliases": [
+      "system file checker",
+      "scannow"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "bcdedit",
+     "aliases": [
+      "boot configuration data editor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dism",
+     "aliases": [
+      "deployment image servicing and management"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sc",
+     "aliases": [
+      "service control"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wmic",
+     "aliases": [
+      "wmi command line"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "schtasks",
+     "aliases": [
+      "scheduled tasks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bootrec",
+     "aliases": [
+      "boot recovery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "driverquery",
+     "aliases": [
+      "driver query"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "openfiles",
+     "aliases": [
+      "open files"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "official reference includes system commands"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications/cmdutils",
+     "why": "ReactOS tasklist, taskkill, systeminfo"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows commands",
+     "why": "Wikipedia Windows commands articles"
+    }
+   ]
+  },
+  {
+   "name": "batch and shell built-ins",
+   "answers": [
+    {
+     "name": "echo",
+     "aliases": [
+      "print"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "set",
+     "aliases": [
+      "set variable"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pause",
+     "aliases": [
+      "press any key"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "if",
+     "aliases": [
+      "if statement"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "for",
+     "aliases": [
+      "for loop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "goto",
+     "aliases": [
+      "go to"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "call",
+     "aliases": [
+      "call batch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rem",
+     "aliases": [
+      "remark",
+      "comment"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "title",
+     "aliases": [
+      "window title"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "prompt",
+     "aliases": [
+      "command prompt text"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "doskey",
+     "aliases": [
+      "dos key"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "setlocal",
+     "aliases": [
+      "set local"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "shift",
+     "aliases": [
+      "shift parameters"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ftype",
+     "aliases": [
+      "file type"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/shell/cmd",
+     "why": "ReactOS cmd.exe source with internal commands"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "official reference includes batch built-ins"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows commands",
+     "why": "Wikipedia Windows commands articles"
+    }
+   ]
+  },
+  {
+   "name": "user, policy and security commands",
+   "answers": [
+    {
+     "name": "net",
+     "aliases": [
+      "net user",
+      "net use"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "whoami",
+     "aliases": [
+      "who am i"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gpupdate",
+     "aliases": [
+      "group policy update"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gpresult",
+     "aliases": [
+      "group policy result"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "runas",
+     "aliases": [
+      "run as"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cacls",
+     "aliases": [
+      "change acls"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cipher",
+     "aliases": [
+      "encrypt files"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "klist",
+     "aliases": [
+      "kerberos tickets"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "auditpol",
+     "aliases": [
+      "audit policy"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "official reference includes security commands"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications/cmdutils",
+     "why": "ReactOS whoami and similar utilities"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows commands",
+     "why": "Wikipedia Windows commands articles"
+    }
+   ]
+  },
+  {
+   "name": "text and console utilities",
+   "answers": [
+    {
+     "name": "cls",
+     "aliases": [
+      "clear screen",
+      "clear"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "type",
+     "aliases": [
+      "display file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "more",
+     "aliases": [
+      "page output"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "find",
+     "aliases": [
+      "find text"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "findstr",
+     "aliases": [
+      "find string"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sort",
+     "aliases": [
+      "sort lines"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mode",
+     "aliases": [
+      "console mode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "edlin",
+     "aliases": [
+      "line editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "debug",
+     "aliases": [
+      "dos debug"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/applications/cmdutils",
+     "why": "ReactOS more, find, sort, and similar"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/windowsserverdocs",
+     "path": "WindowsServerDocs/administration/windows-commands",
+     "why": "official reference includes text utilities"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows commands",
+     "why": "Wikipedia Windows commands articles"
+    }
+   ]
+  },
+  {
+   "name": "legacy DOS commands",
+   "answers": [
+    {
+     "name": "deltree",
+     "aliases": [
+      "delete tree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "subst",
+     "aliases": [
+      "substitute drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mem",
+     "aliases": [
+      "memory"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fc",
+     "aliases": [
+      "file compare"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "append",
+     "aliases": [
+      "append path"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "assign",
+     "aliases": [
+      "assign drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "join",
+     "aliases": [
+      "join drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "share",
+     "aliases": [
+      "file sharing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "graphics",
+     "aliases": [
+      "graphics printing"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:External DOS commands",
+     "why": "external MS-DOS commands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_DOS_commands",
+     "why": "list of DOS commands"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:ReactOS commands",
+     "why": "ReactOS commands incl. DOS-style ones"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,683 @@
+{
+ "office-program": [
+  {
+   "name": "Word",
+   "aliases": [
+    "Microsoft Word"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Excel",
+   "aliases": [
+    "Microsoft Excel"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PowerPoint",
+   "aliases": [
+    "Microsoft PowerPoint"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Outlook",
+   "aliases": [
+    "Microsoft Outlook"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Access",
+   "aliases": [
+    "Microsoft Access"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OneNote",
+   "aliases": [
+    "Microsoft OneNote"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Publisher",
+   "aliases": [
+    "Microsoft Publisher"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Visio",
+   "aliases": [
+    "Microsoft Visio"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Project",
+   "aliases": [
+    "Microsoft Project"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Teams",
+   "aliases": [
+    "Microsoft Teams"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FrontPage",
+   "aliases": [
+    "Microsoft FrontPage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "InfoPath",
+   "aliases": [
+    "Microsoft InfoPath"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Binder",
+   "aliases": [
+    "Microsoft Office Binder",
+    "Office Binder",
+    "Microsoft Binder"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Skype for Business",
+   "aliases": [
+    "Lync",
+    "Microsoft Lync",
+    "Communicator",
+    "Office Communicator"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Planner",
+   "aliases": [
+    "Microsoft Planner"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Forms",
+   "aliases": [
+    "Microsoft Forms"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Entourage",
+   "aliases": [
+    "Microsoft Entourage"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SharePoint Workspace",
+   "aliases": [
+    "Microsoft SharePoint Workspace",
+    "Groove",
+    "Office Groove",
+    "Microsoft Groove",
+    "Microsoft Office Groove"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Sway",
+   "aliases": [
+    "Microsoft Sway"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Picture Manager",
+   "aliases": [
+    "Microsoft Office Picture Manager",
+    "Office Picture Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Loop",
+   "aliases": [
+    "Microsoft Loop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Photo Editor",
+   "aliases": [
+    "Microsoft Photo Editor"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Clip Organizer",
+   "aliases": [
+    "Microsoft Clip Organizer",
+    "Clip Gallery"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SharePoint Designer",
+   "aliases": [
+    "Microsoft SharePoint Designer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delve",
+   "aliases": [
+    "Office Delve",
+    "Microsoft Delve"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Lens",
+   "aliases": [
+    "Office Lens"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clipchamp",
+   "aliases": [
+    "Microsoft Clipchamp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PhotoDraw",
+   "aliases": [
+    "Microsoft PhotoDraw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Office Document Imaging",
+   "aliases": [
+    "Microsoft Office Document Imaging",
+    "MODI",
+    "Document Imaging"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "To Do",
+   "aliases": [
+    "Microsoft To Do"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Schedule+",
+   "aliases": [
+    "Microsoft Schedule+",
+    "Schedule Plus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bookings",
+   "aliases": [
+    "Microsoft Bookings"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Document Scanning",
+   "aliases": [
+    "Office Document Scanning",
+    "Microsoft Office Document Scanning"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Data Analyzer",
+   "aliases": [
+    "Microsoft Data Analyzer",
+    "Office Data Analyzer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InterConnect",
+   "aliases": [
+    "Microsoft InterConnect"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stream",
+   "aliases": [
+    "Microsoft Stream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Whiteboard",
+   "aliases": [
+    "Microsoft Whiteboard"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Viva Engage",
+   "aliases": [
+    "Yammer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kaizala",
+   "aliases": [
+    "Microsoft Kaizala"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Microsoft Query",
+   "aliases": [
+    "MS Query"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Lists",
+   "aliases": [
+    "Microsoft Lists"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Word",
+    "b": "Forms",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Word",
+    "b": "Sway",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Word",
+    "b": "Loop",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Word",
+    "b": "To Do",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Word",
+    "b": "Whiteboard",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Excel",
+    "b": "Access",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Excel",
+    "b": "Delve",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlook",
+    "b": "Loop",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlook",
+    "b": "To Do",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access",
+    "b": "Teams",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access",
+    "b": "Microsoft Lens",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access",
+    "b": "Lists",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OneNote",
+    "b": "Project",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OneNote",
+    "b": "Entourage",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OneNote",
+    "b": "Loop",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OneNote",
+    "b": "Microsoft Lens",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OneNote",
+    "b": "To Do",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Publisher",
+    "b": "Binder",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Publisher",
+    "b": "Planner",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Publisher",
+    "b": "Microsoft Query",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Publisher",
+    "b": "Lists",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Visio",
+    "b": "Lists",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Project",
+    "b": "InterConnect",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Teams",
+    "b": "Forms",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Teams",
+    "b": "Microsoft Lens",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Teams",
+    "b": "Stream",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Teams",
+    "b": "Lists",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FrontPage",
+    "b": "Entourage",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binder",
+    "b": "Planner",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binder",
+    "b": "Picture Manager",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binder",
+    "b": "Delve",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binder",
+    "b": "Bookings",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Binder",
+    "b": "Microsoft Query",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Skype for Business",
+    "b": "Planner",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Skype for Business",
+    "b": "Sway",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Skype for Business",
+    "b": "Loop",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Skype for Business",
+    "b": "Microsoft Lens",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Planner",
+    "b": "Microsoft Lens",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Forms",
+    "b": "Stream",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SharePoint Workspace",
+    "b": "SharePoint Designer",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sway",
+    "b": "Microsoft Lens",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sway",
+    "b": "Stream",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Loop",
+    "b": "Microsoft Lens",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Loop",
+    "b": "To Do",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Photo Editor",
+    "b": "PhotoDraw",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Photo Editor",
+    "b": "To Do",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Lens",
+    "b": "Lists",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PhotoDraw",
+    "b": "To Do",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Office Document Imaging",
+    "b": "Document Scanning",
+    "score": 1.15,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "To Do",
+    "b": "Whiteboard",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Stream",
+    "b": "Lists",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "office-program": [
+   "Microsoft Office",
+   "Microsoft 365",
+   "Office 365",
+   "Office suite"
+  ]
+ }
+}

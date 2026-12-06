@@ -1,0 +1,1349 @@
+[
+ {
+  "name": "EC2",
+  "aliases": [
+   "Amazon EC2",
+   "AWS EC2",
+   "Elastic Compute Cloud"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "common"
+ },
+ {
+  "name": "Lambda",
+  "aliases": [
+   "AWS Lambda"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "common"
+ },
+ {
+  "name": "ECS",
+  "aliases": [
+   "Amazon ECS",
+   "Elastic Container Service"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "common"
+ },
+ {
+  "name": "EKS",
+  "aliases": [
+   "Amazon EKS",
+   "Elastic Kubernetes Service"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "common"
+ },
+ {
+  "name": "Fargate",
+  "aliases": [
+   "AWS Fargate"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "common"
+ },
+ {
+  "name": "Elastic Beanstalk",
+  "aliases": [
+   "AWS Elastic Beanstalk",
+   "Beanstalk"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "common"
+ },
+ {
+  "name": "Lightsail",
+  "aliases": [
+   "Amazon Lightsail"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "mid"
+ },
+ {
+  "name": "Batch",
+  "aliases": [
+   "AWS Batch"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "mid"
+ },
+ {
+  "name": "ECR",
+  "aliases": [
+   "Amazon ECR",
+   "Elastic Container Registry"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "mid"
+ },
+ {
+  "name": "Outposts",
+  "aliases": [
+   "AWS Outposts"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "mid"
+ },
+ {
+  "name": "App Runner",
+  "aliases": [
+   "AWS App Runner"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Proton",
+  "aliases": [
+   "AWS Proton"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Wavelength",
+  "aliases": [
+   "AWS Wavelength"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "deep"
+ },
+ {
+  "name": "Serverless Application Repository",
+  "aliases": [
+   "AWS Serverless Application Repository",
+   "SAR"
+  ],
+  "sub_kind": "compute and containers",
+  "depth": "deep"
+ },
+ {
+  "name": "S3",
+  "aliases": [
+   "Amazon S3",
+   "AWS S3",
+   "Simple Storage Service"
+  ],
+  "sub_kind": "storage",
+  "depth": "common"
+ },
+ {
+  "name": "EBS",
+  "aliases": [
+   "Amazon EBS",
+   "Elastic Block Store"
+  ],
+  "sub_kind": "storage",
+  "depth": "common"
+ },
+ {
+  "name": "EFS",
+  "aliases": [
+   "Amazon EFS",
+   "Elastic File System"
+  ],
+  "sub_kind": "storage",
+  "depth": "common"
+ },
+ {
+  "name": "Glacier",
+  "aliases": [
+   "Amazon Glacier",
+   "S3 Glacier",
+   "AWS Glacier"
+  ],
+  "sub_kind": "storage",
+  "depth": "common"
+ },
+ {
+  "name": "FSx",
+  "aliases": [
+   "Amazon FSx"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Storage Gateway",
+  "aliases": [
+   "AWS Storage Gateway"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "AWS Backup",
+  "aliases": [
+   "Backup"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Snowball",
+  "aliases": [
+   "AWS Snowball",
+   "Snowball Edge"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "DataSync",
+  "aliases": [
+   "AWS DataSync"
+  ],
+  "sub_kind": "storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Snowmobile",
+  "aliases": [
+   "AWS Snowmobile"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Snowcone",
+  "aliases": [
+   "AWS Snowcone"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Transfer Family",
+  "aliases": [
+   "AWS Transfer Family"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Elastic Disaster Recovery",
+  "aliases": [
+   "AWS Elastic Disaster Recovery",
+   "AWS DRS"
+  ],
+  "sub_kind": "storage",
+  "depth": "deep"
+ },
+ {
+  "name": "DynamoDB",
+  "aliases": [
+   "Amazon DynamoDB",
+   "AWS DynamoDB",
+   "Dynamo DB"
+  ],
+  "sub_kind": "databases",
+  "depth": "common"
+ },
+ {
+  "name": "RDS",
+  "aliases": [
+   "Amazon RDS",
+   "Relational Database Service"
+  ],
+  "sub_kind": "databases",
+  "depth": "common"
+ },
+ {
+  "name": "Aurora",
+  "aliases": [
+   "Amazon Aurora"
+  ],
+  "sub_kind": "databases",
+  "depth": "common"
+ },
+ {
+  "name": "Redshift",
+  "aliases": [
+   "Amazon Redshift"
+  ],
+  "sub_kind": "databases",
+  "depth": "common"
+ },
+ {
+  "name": "ElastiCache",
+  "aliases": [
+   "Amazon ElastiCache",
+   "Elasticache"
+  ],
+  "sub_kind": "databases",
+  "depth": "common"
+ },
+ {
+  "name": "DocumentDB",
+  "aliases": [
+   "Amazon DocumentDB"
+  ],
+  "sub_kind": "databases",
+  "depth": "mid"
+ },
+ {
+  "name": "Neptune",
+  "aliases": [
+   "Amazon Neptune"
+  ],
+  "sub_kind": "databases",
+  "depth": "mid"
+ },
+ {
+  "name": "Database Migration Service",
+  "aliases": [
+   "AWS DMS",
+   "AWS Database Migration Service"
+  ],
+  "sub_kind": "databases",
+  "depth": "mid"
+ },
+ {
+  "name": "Timestream",
+  "aliases": [
+   "Amazon Timestream"
+  ],
+  "sub_kind": "databases",
+  "depth": "deep"
+ },
+ {
+  "name": "QLDB",
+  "aliases": [
+   "Amazon QLDB",
+   "Quantum Ledger Database"
+  ],
+  "sub_kind": "databases",
+  "depth": "deep"
+ },
+ {
+  "name": "Keyspaces",
+  "aliases": [
+   "Amazon Keyspaces"
+  ],
+  "sub_kind": "databases",
+  "depth": "deep"
+ },
+ {
+  "name": "MemoryDB",
+  "aliases": [
+   "Amazon MemoryDB",
+   "MemoryDB for Redis"
+  ],
+  "sub_kind": "databases",
+  "depth": "deep"
+ },
+ {
+  "name": "Aurora DSQL",
+  "aliases": [
+   "Amazon Aurora DSQL",
+   "DSQL"
+  ],
+  "sub_kind": "databases",
+  "depth": "deep"
+ },
+ {
+  "name": "CloudFront",
+  "aliases": [
+   "Amazon CloudFront"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "common"
+ },
+ {
+  "name": "Route 53",
+  "aliases": [
+   "Amazon Route 53",
+   "Route53",
+   "AWS Route 53"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "common"
+ },
+ {
+  "name": "VPC",
+  "aliases": [
+   "Amazon VPC",
+   "Virtual Private Cloud"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "common"
+ },
+ {
+  "name": "API Gateway",
+  "aliases": [
+   "Amazon API Gateway",
+   "AWS API Gateway"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "common"
+ },
+ {
+  "name": "Elastic Load Balancing",
+  "aliases": [
+   "ELB",
+   "AWS ELB",
+   "Elastic Load Balancer",
+   "Application Load Balancer"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "common"
+ },
+ {
+  "name": "Direct Connect",
+  "aliases": [
+   "AWS Direct Connect"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "mid"
+ },
+ {
+  "name": "Global Accelerator",
+  "aliases": [
+   "AWS Global Accelerator"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "mid"
+ },
+ {
+  "name": "Transit Gateway",
+  "aliases": [
+   "AWS Transit Gateway"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "mid"
+ },
+ {
+  "name": "PrivateLink",
+  "aliases": [
+   "AWS PrivateLink"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "deep"
+ },
+ {
+  "name": "App Mesh",
+  "aliases": [
+   "AWS App Mesh"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "deep"
+ },
+ {
+  "name": "Cloud Map",
+  "aliases": [
+   "AWS Cloud Map"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "deep"
+ },
+ {
+  "name": "Network Firewall",
+  "aliases": [
+   "AWS Network Firewall"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "deep"
+ },
+ {
+  "name": "VPC Lattice",
+  "aliases": [
+   "Amazon VPC Lattice"
+  ],
+  "sub_kind": "networking and content delivery",
+  "depth": "deep"
+ },
+ {
+  "name": "IAM",
+  "aliases": [
+   "AWS IAM",
+   "Identity and Access Management"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "common"
+ },
+ {
+  "name": "KMS",
+  "aliases": [
+   "AWS KMS",
+   "Key Management Service"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "common"
+ },
+ {
+  "name": "Cognito",
+  "aliases": [
+   "Amazon Cognito"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "common"
+ },
+ {
+  "name": "GuardDuty",
+  "aliases": [
+   "Amazon GuardDuty"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "mid"
+ },
+ {
+  "name": "WAF",
+  "aliases": [
+   "AWS WAF",
+   "Web Application Firewall"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "mid"
+ },
+ {
+  "name": "Shield",
+  "aliases": [
+   "AWS Shield"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "mid"
+ },
+ {
+  "name": "Secrets Manager",
+  "aliases": [
+   "AWS Secrets Manager"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "mid"
+ },
+ {
+  "name": "Inspector",
+  "aliases": [
+   "Amazon Inspector"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "mid"
+ },
+ {
+  "name": "Certificate Manager",
+  "aliases": [
+   "AWS Certificate Manager",
+   "ACM"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "mid"
+ },
+ {
+  "name": "Security Hub",
+  "aliases": [
+   "AWS Security Hub"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "mid"
+ },
+ {
+  "name": "Macie",
+  "aliases": [
+   "Amazon Macie"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "deep"
+ },
+ {
+  "name": "Detective",
+  "aliases": [
+   "Amazon Detective"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "deep"
+ },
+ {
+  "name": "CloudHSM",
+  "aliases": [
+   "AWS CloudHSM"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "deep"
+ },
+ {
+  "name": "Artifact",
+  "aliases": [
+   "AWS Artifact"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "deep"
+ },
+ {
+  "name": "IAM Identity Center",
+  "aliases": [
+   "AWS IAM Identity Center",
+   "AWS SSO",
+   "AWS Single Sign-On"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "deep"
+ },
+ {
+  "name": "Firewall Manager",
+  "aliases": [
+   "AWS Firewall Manager"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "deep"
+ },
+ {
+  "name": "Verified Permissions",
+  "aliases": [
+   "Amazon Verified Permissions"
+  ],
+  "sub_kind": "security, identity and compliance",
+  "depth": "deep"
+ },
+ {
+  "name": "SQS",
+  "aliases": [
+   "Amazon SQS",
+   "Simple Queue Service"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "common"
+ },
+ {
+  "name": "SNS",
+  "aliases": [
+   "Amazon SNS",
+   "Simple Notification Service"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "common"
+ },
+ {
+  "name": "Athena",
+  "aliases": [
+   "Amazon Athena",
+   "AWS Athena"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "common"
+ },
+ {
+  "name": "Kinesis",
+  "aliases": [
+   "Amazon Kinesis",
+   "Kinesis Data Streams"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "common"
+ },
+ {
+  "name": "EMR",
+  "aliases": [
+   "Amazon EMR",
+   "Elastic MapReduce"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "Glue",
+  "aliases": [
+   "AWS Glue"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "EventBridge",
+  "aliases": [
+   "Amazon EventBridge",
+   "CloudWatch Events"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "Step Functions",
+  "aliases": [
+   "AWS Step Functions"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "QuickSight",
+  "aliases": [
+   "Amazon QuickSight"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "OpenSearch Service",
+  "aliases": [
+   "Amazon OpenSearch Service",
+   "OpenSearch",
+   "Amazon Elasticsearch Service"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "MSK",
+  "aliases": [
+   "Amazon MSK",
+   "Managed Streaming for Apache Kafka"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "AppSync",
+  "aliases": [
+   "AWS AppSync"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "Amazon MQ",
+  "aliases": [
+   "AWS MQ"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "mid"
+ },
+ {
+  "name": "Lake Formation",
+  "aliases": [
+   "AWS Lake Formation"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "deep"
+ },
+ {
+  "name": "AppFlow",
+  "aliases": [
+   "Amazon AppFlow"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "deep"
+ },
+ {
+  "name": "Data Exchange",
+  "aliases": [
+   "AWS Data Exchange"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "deep"
+ },
+ {
+  "name": "CloudSearch",
+  "aliases": [
+   "Amazon CloudSearch"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "deep"
+ },
+ {
+  "name": "Simple Workflow Service",
+  "aliases": [
+   "Amazon SWF",
+   "SWF"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "deep"
+ },
+ {
+  "name": "Clean Rooms",
+  "aliases": [
+   "AWS Clean Rooms"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "deep"
+ },
+ {
+  "name": "DataZone",
+  "aliases": [
+   "Amazon DataZone"
+  ],
+  "sub_kind": "analytics and integration",
+  "depth": "deep"
+ },
+ {
+  "name": "SageMaker",
+  "aliases": [
+   "Amazon SageMaker",
+   "AWS SageMaker"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "common"
+ },
+ {
+  "name": "Bedrock",
+  "aliases": [
+   "Amazon Bedrock",
+   "AWS Bedrock"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "common"
+ },
+ {
+  "name": "Rekognition",
+  "aliases": [
+   "Amazon Rekognition"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "common"
+ },
+ {
+  "name": "Comprehend",
+  "aliases": [
+   "Amazon Comprehend"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "Polly",
+  "aliases": [
+   "Amazon Polly"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "Textract",
+  "aliases": [
+   "Amazon Textract"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "Lex",
+  "aliases": [
+   "Amazon Lex"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "Transcribe",
+  "aliases": [
+   "Amazon Transcribe"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "Translate",
+  "aliases": [
+   "Amazon Translate"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "Amazon Q",
+  "aliases": [
+   "Q Developer",
+   "Amazon Q Developer"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "DeepRacer",
+  "aliases": [
+   "AWS DeepRacer"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "mid"
+ },
+ {
+  "name": "Forecast",
+  "aliases": [
+   "Amazon Forecast"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "Personalize",
+  "aliases": [
+   "Amazon Personalize"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "Kendra",
+  "aliases": [
+   "Amazon Kendra"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "Fraud Detector",
+  "aliases": [
+   "Amazon Fraud Detector"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "DeepLens",
+  "aliases": [
+   "AWS DeepLens"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "Comprehend Medical",
+  "aliases": [
+   "Amazon Comprehend Medical"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "Lookout for Equipment",
+  "aliases": [
+   "Amazon Lookout for Equipment"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "Panorama",
+  "aliases": [
+   "AWS Panorama"
+  ],
+  "sub_kind": "machine learning and AI",
+  "depth": "deep"
+ },
+ {
+  "name": "CloudFormation",
+  "aliases": [
+   "AWS CloudFormation"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "common"
+ },
+ {
+  "name": "CloudWatch",
+  "aliases": [
+   "Amazon CloudWatch",
+   "AWS CloudWatch"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "common"
+ },
+ {
+  "name": "CloudTrail",
+  "aliases": [
+   "AWS CloudTrail"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "CodeBuild",
+  "aliases": [
+   "AWS CodeBuild"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "CodePipeline",
+  "aliases": [
+   "AWS CodePipeline"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "CodeCommit",
+  "aliases": [
+   "AWS CodeCommit"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "CodeDeploy",
+  "aliases": [
+   "AWS CodeDeploy"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Systems Manager",
+  "aliases": [
+   "AWS Systems Manager",
+   "SSM"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "X-Ray",
+  "aliases": [
+   "AWS X-Ray",
+   "Xray"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "AWS Config",
+  "aliases": [
+   "Config"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Organizations",
+  "aliases": [
+   "AWS Organizations"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Amplify",
+  "aliases": [
+   "AWS Amplify"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Trusted Advisor",
+  "aliases": [
+   "AWS Trusted Advisor"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Control Tower",
+  "aliases": [
+   "AWS Control Tower"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Service Catalog",
+  "aliases": [
+   "AWS Service Catalog"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "deep"
+ },
+ {
+  "name": "CodeArtifact",
+  "aliases": [
+   "AWS CodeArtifact"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "deep"
+ },
+ {
+  "name": "CloudShell",
+  "aliases": [
+   "AWS CloudShell"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Fault Injection Service",
+  "aliases": [
+   "AWS Fault Injection Service",
+   "AWS FIS"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Managed Grafana",
+  "aliases": [
+   "Amazon Managed Grafana"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Cost Explorer",
+  "aliases": [
+   "AWS Cost Explorer"
+  ],
+  "sub_kind": "developer and management tools",
+  "depth": "deep"
+ },
+ {
+  "name": "WorkSpaces",
+  "aliases": [
+   "Amazon WorkSpaces",
+   "AWS WorkSpaces"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "mid"
+ },
+ {
+  "name": "Connect",
+  "aliases": [
+   "Amazon Connect"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "mid"
+ },
+ {
+  "name": "Chime",
+  "aliases": [
+   "Amazon Chime"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "mid"
+ },
+ {
+  "name": "IoT Core",
+  "aliases": [
+   "AWS IoT Core",
+   "AWS IoT"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "mid"
+ },
+ {
+  "name": "SES",
+  "aliases": [
+   "Amazon SES",
+   "Simple Email Service"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "mid"
+ },
+ {
+  "name": "GameLift",
+  "aliases": [
+   "Amazon GameLift"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "mid"
+ },
+ {
+  "name": "Braket",
+  "aliases": [
+   "Amazon Braket"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "Ground Station",
+  "aliases": [
+   "AWS Ground Station"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "RoboMaker",
+  "aliases": [
+   "AWS RoboMaker"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "WorkMail",
+  "aliases": [
+   "Amazon WorkMail"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "WorkDocs",
+  "aliases": [
+   "Amazon WorkDocs"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "Pinpoint",
+  "aliases": [
+   "Amazon Pinpoint"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "AppStream 2.0",
+  "aliases": [
+   "Amazon AppStream",
+   "AppStream"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "IoT Greengrass",
+  "aliases": [
+   "AWS IoT Greengrass",
+   "Greengrass"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "MediaConvert",
+  "aliases": [
+   "AWS Elemental MediaConvert"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "Managed Blockchain",
+  "aliases": [
+   "Amazon Managed Blockchain"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "Wickr",
+  "aliases": [
+   "AWS Wickr"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "SimSpace Weaver",
+  "aliases": [
+   "AWS SimSpace Weaver"
+  ],
+  "sub_kind": "end-user, IoT and specialty services",
+  "depth": "deep"
+ },
+ {
+  "name": "SimpleDB",
+  "aliases": [
+   "Amazon SimpleDB",
+   "Simple DB"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Cloud9",
+  "aliases": [
+   "AWS Cloud9"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "CodeStar",
+  "aliases": [
+   "AWS CodeStar"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Elastic Transcoder",
+  "aliases": [
+   "Amazon Elastic Transcoder"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Data Pipeline",
+  "aliases": [
+   "AWS Data Pipeline"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Sumerian",
+  "aliases": [
+   "Amazon Sumerian"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Honeycode",
+  "aliases": [
+   "Amazon Honeycode"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Alexa for Business",
+  "aliases": [
+   "Amazon Alexa for Business"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "OpsWorks",
+  "aliases": [
+   "AWS OpsWorks"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "CodeWhisperer",
+  "aliases": [
+   "Amazon CodeWhisperer"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "CloudEndure",
+  "aliases": [
+   "CloudEndure Disaster Recovery"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Elastic Inference",
+  "aliases": [
+   "Amazon Elastic Inference"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Cloud Directory",
+  "aliases": [
+   "Amazon Cloud Directory"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon Machine Learning",
+  "aliases": [
+   "Amazon ML"
+  ],
+  "sub_kind": "retired services",
+  "depth": "deep"
+ }
+]

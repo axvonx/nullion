@@ -1,0 +1,215 @@
+[
+ {
+  "name": "Content-Type",
+  "aliases": [
+   "content type"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Date",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Content-Length",
+  "aliases": [
+   "content length"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Content-Encoding",
+  "aliases": [
+   "content encoding"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Content-Disposition",
+  "aliases": [
+   "content disposition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Host",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Accept",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "User-Agent",
+  "aliases": [
+   "user agent",
+   "UA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Referer",
+  "aliases": [
+   "referrer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Origin",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Accept-Language",
+  "aliases": [
+   "accept language"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Accept-Encoding",
+  "aliases": [
+   "accept encoding"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Authorization",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Cookie",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Set-Cookie",
+  "aliases": [
+   "set cookie"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WWW-Authenticate",
+  "aliases": [
+   "www authenticate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cache-Control",
+  "aliases": [
+   "cache control"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ETag",
+  "aliases": [
+   "entity tag",
+   "e-tag"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Expires",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Last-Modified",
+  "aliases": [
+   "last modified"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "If-None-Match",
+  "aliases": [
+   "if none match"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "If-Modified-Since",
+  "aliases": [
+   "if modified since"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Vary",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Location",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Server",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Allow",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Access-Control-Allow-Origin",
+  "aliases": [
+   "cors header",
+   "access control allow origin"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Content-Security-Policy",
+  "aliases": [
+   "CSP",
+   "content security policy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Strict-Transport-Security",
+  "aliases": [
+   "HSTS",
+   "strict transport security"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "X-Frame-Options",
+  "aliases": [
+   "x frame options"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "X-Content-Type-Options",
+  "aliases": [
+   "x content type options"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "X-Forwarded-For",
+  "aliases": [
+   "XFF",
+   "x forwarded for"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Connection",
+  "aliases": [],
+  "tier": "npe"
+ }
+]

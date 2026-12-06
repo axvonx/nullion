@@ -1,0 +1,836 @@
+## source: Repology rosa_13 category Archiving/Backup (package names)
+afio
+amanda
+backintime
+backupninja
+backuponcd
+backuppc
+bacula
+borgbackup
+buffer
+bup
+cloudsend.sh
+copyfs
+cpio
+dar
+deja-dup
+diskimg
+dump
+duplicity
+dvdisaster
+extract-xiso
+fastdup
+fsarchiver
+ghbackup
+just-backup-btrfs
+kbackup
+kfoldersync
+luckybackup
+mindi
+mindi-busybox
+mondo
+mt-st
+mtf
+mtx
+owncloud
+owncloud-client
+partimage
+pax
+percona-xtrabackup9.7
+perl-MondoRescue
+plasma5-kup
+plasma6-kbackup
+plasma6-kup
+qt5-fsarchiver
+qt6-fsarchiver
+rclone-browser
+reoback
+rsnapshot
+sharutils
+snapper
+snapraid
+tar
+urbackup-client
+urbackup-server
+## source: Repology liguros_develop category app-backup (package names)
+app-backup/amanda
+app-backup/backintime
+app-backup/backup-manager
+app-backup/backupninja
+app-backup/backuppc
+app-backup/blocksync-fast
+app-backup/borgbackup
+app-backup/borgmatic
+app-backup/btrbk
+app-backup/btrfs-backup
+app-backup/burp
+app-backup/ccollect
+app-backup/cdbackup
+app-backup/cdbkup
+app-backup/consul-backinator
+app-backup/cpdup
+app-backup/dar
+app-backup/deja-dup
+app-backup/dirvish
+app-backup/duplicati
+app-backup/duplicity
+app-backup/duply
+app-backup/fsarchiver
+app-backup/grub-btrfs
+app-backup/hdup
+app-backup/kio-snapshot
+app-backup/kopia
+app-backup/kopia-ui-bin
+app-backup/mirdir
+app-backup/pdumpfs
+app-backup/pika-backup
+app-backup/portage-snapper
+app-backup/rdedup
+app-backup/rdiff-backup
+app-backup/rdumpfs
+app-backup/rdup
+app-backup/rear
+app-backup/reoback
+app-backup/restic
+app-backup/restic-browser
+app-backup/rsnapshot
+app-backup/sarab
+app-backup/simplebackup
+app-backup/snapper
+app-backup/snapper-rollback
+app-backup/spideroak-bin
+app-backup/synology-cloud-station-backup
+app-backup/tarsnap
+app-backup/timeshift
+app-backup/timeshift-autosnap
+app-backup/tsm
+app-backup/untangle-https-backup
+app-backup/vorta
+## source: Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names)
+backupninja
+borgbackup
+borgmatic
+btar
+bup
+cpio
+dc3dd
+ddrescueview
+dds2tar
+deja-dup
+dirvish
+dump
+duplicity
+ebiso
+freedup
+fsarchiver
+fsvs
+grsync
+innoextract
+luckybackup
+mylvmbackup
+par
+par2cmdline
+rdiff-backup
+rear23a
+rear27a
+restic
+rsnapshot
+star
+storeBackup
+tar
+tarix
+trello-full-backup
+unpack-install-jammer
+vorta
+xtrabackup
+## source: Wikipedia Category:Backup software (article titles)
+@MAX SyncUp
+Acronis True Image
+Allway Sync
+Amanda (software)
+Apple Devices
+Arcserve
+Areca Backup
+Argentum Backup
+Automated system recovery
+Back in Time (Linux software)
+Backblaze
+Backup Exec
+Backup Express
+Backup and Restore
+Backup software
+BackupAssist
+BackupPC
+Bacula
+Bare-metal restore
+Barracuda Networks
+Borg (backup software)
+Box Backup
+Bup
+Business continuance volume
+Bvckup 2
+Casync
+Clonezilla
+Cobian Backup
+Commvault
+Core International
+Cpio
+Dar (disk archiver)
+DirSync Pro
+Dmailer
+Dropsuite
+Dump (Unix)
+Duplicati
+Duplicity (software)
+EMC NetWorker
+ElephantDrive
+Enterprise Archive Solution
+FSArchiver
+Fabrik Inc.
+FastBack
+FlyBack
+FreeFileSync
+Genie Backup Manager
+Ghost (disk utility)
+GoodSync
+HP MediaSmart Server
+IBM Tivoli Storage Manager
+IDrive Inc.
+IFolder
+InMage
+Infinite Disk
+Jungle Disk
+K9Copy
+KeepVault
+Kleo Bare Metal Backup
+Laplink
+Laplink PCmover
+LuckyBackup
+MOBILedit
+MSP360
+Macrium Reflect
+Microsoft Tape Format
+Mklivecd
+Mondo Rescue
+NEC HYDRAstor
+NTBackup
+NetVault Backup
+Norton 360
+OpenText Data Protector
+Partclone
+Partimage
+Proxmox Backup Server
+QNAP Systems
+Rclone
+Rdiff-backup
+RecoverPoint
+Redo Rescue
+Remastersys
+Remote backup service
+Restic
+Retrospect (software)
+Rsync
+Symantec Online Backup
+Syncdocs
+Syncovery
+Syncthing
+Tape management system
+Tar (computing)
+Tarsnap
+UDPCast
+Unison (software)
+Veeam Backup & Replication
+WBAdmin
+WDU (software)
+Windows Backup (2023)
+Windows Home Server
+Windows Live OneCare
+Yosemite Server Backup
+Zero-knowledge service
+Zmanda
+## source: Wikipedia Category:Free backup software (article titles)
+Amanda (software)
+Areca Backup
+Back in Time (Linux software)
+BackupPC
+Bacula
+Borg (backup software)
+Box Backup
+Bup
+Casync
+Clonezilla
+Cobian Backup
+Cpio
+Dar (disk archiver)
+DirSync Pro
+Dump (Unix)
+Duplicati
+Duplicity (software)
+FSArchiver
+FlyBack
+FreeFileSync
+K9Copy
+LuckyBackup
+Mondo Rescue
+Partclone
+Partimage
+Proxmox Backup Server
+Rclone
+Rdiff-backup
+Redo Rescue
+Remastersys
+Rsync
+Syncthing
+Tar (computing)
+UDPCast
+Unison (software)
+Zmanda
+## source: Wikipedia Category:Backup software for Linux (article titles)
+Back in Time (Linux software)
+BackupPC
+Bacula
+Borg (backup software)
+Box Backup
+Bup
+Casync
+Clonezilla
+CloudMe
+Code42
+Diino
+DirSync Pro
+Dropbox
+Duplicity (software)
+EMC NetWorker
+Egnyte
+FlyBack
+Fruux
+IFolder
+LuckyBackup
+MSP360
+Mklivecd
+Mondo Rescue
+PCloud
+Rclone
+Rsync
+SecureSafe
+SparkleShare
+SpiderOak
+Tresorit
+Ubuntu One
+Yandex Disk
+Yosemite Server Backup
+ZumoDrive
+## source: Wikipedia Category:Disk cloning (article titles)
+Acronis True Image
+Apple Software Restore
+Carbon Copy Cloner
+Clonezilla
+Dd (Unix)
+Disk cloning
+FOG Project
+FSArchiver
+Ghost (disk utility)
+Kleo Bare Metal Backup
+Macrium Reflect
+Partimage
+Partition-Saving
+UDPCast
+## source: Wikipedia Category:Online backup services (article titles)
+Amazon Drive
+Attix5 Online Backup
+Backblaze
+Bitcasa
+CTERA Networks
+Carbonite, Inc.
+CloudMe
+Cloudike
+Cryptee
+Diino
+Dropbox
+Dropmyemail
+Egnyte
+Google Drive
+Hotfile
+I-drive
+Livedrive
+MiMedia
+Moozone
+Mozy
+Norton Zone
+OneDrive
+PCloud
+Proton Drive
+Remote backup service
+SecureSafe
+SparkleShare
+Style Jukebox
+Syncdocs
+Tarsnap
+TitanFile
+Tresorit
+Ubuntu One
+Wasabi Technologies
+Yandex Disk
+ZumoDrive
+## source: Wikipedia Category:Backup (article titles)
+@MAX SyncUp
+Acronis True Image
+Allway Sync
+Amazon Drive
+Apple Devices
+Apple Software Restore
+Arcserve
+Attix5 Online Backup
+Automated system recovery
+Autosave
+Backblaze
+Backup
+Backup Express
+Backup and Restore
+Backup battery
+Backup rotation scheme
+Backup site
+Backup software
+BackupAssist
+Bacula
+Bare-metal restore
+Barracuda Networks
+Bitcasa
+Buffalo network-attached storage series
+Business continuance volume
+Business continuity and disaster recovery auditing
+Business continuity planning
+Bvckup 2
+CTERA Networks
+Carbon Copy Cloner
+Carbonite, Inc.
+Clonezilla
+CloudMe
+Cloudike
+Cold data
+Commvault
+Continuous data protection
+Core International
+Cryptee
+D/CAS
+Data embassy
+Data preservation
+Data recovery
+Dd (Unix)
+Defensive computing
+Differential backup
+Diino
+Disk cloning
+Disk staging
+Disk-based backup
+Dmailer
+Dropbox
+Dropmyemail
+Dropsuite
+Egnyte
+ElephantDrive
+Enterprise Archive Solution
+FOG Project
+FSArchiver
+Fabrik Inc.
+Ghost (disk utility)
+Glossary of backup terms
+GoodSync
+Google Drive
+HP MediaSmart Server
+Hotfile
+I-drive
+IBM Tivoli Storage Manager
+IDrive Inc.
+IFolder
+IT disaster recovery
+InMage
+Incremental backup
+Jungle Disk
+KeepVault
+Key Management Interoperability Protocol
+Kleo Bare Metal Backup
+LAN-free backup
+Laplink
+Laplink PCmover
+Livedrive
+MOBILedit
+MSP360
+Macrium Reflect
+MiMedia
+Moozone
+Mozy
+NDMP
+NEC HYDRAstor
+NetVault Backup
+Norton 360
+Norton Zone
+Off-site data protection
+OneDrive
+OpenText Data Protector
+PCloud
+Partclone
+Partimage
+Partition-Saving
+Proton Drive
+Proxmox Backup Server
+QNAP Systems
+RecoverPoint
+Recovery Toolbox
+Remote backup service
+Restic
+SecureSafe
+Snapshot (computer storage)
+SparkleShare
+Style Jukebox
+Symantec Online Backup
+Syncdocs
+Syncovery
+System image
+Tape management system
+Tarsnap
+TitanFile
+Tresorit
+UDPCast
+Ubuntu One
+Veeam Backup & Replication
+Virtual tape library
+WDU (software)
+Wasabi Technologies
+Windows Backup (2023)
+Windows Home Server
+Windows Live OneCare
+World Backup Day
+Yandex Disk
+Zero-knowledge service
+ZumoDrive
+## source: Wikipedia Category:Unix archivers and compression-related utilities (article titles)
+Apache Subversion
+Ar (Unix)
+Backup-file Format
+Bzip2
+Compress (software)
+Concurrent Versions System
+Cpio
+Dump (Unix)
+FreeArc
+Gzip
+Info-ZIP
+Pack (software)
+Pax (command)
+Shar (file format)
+Source Code Control System
+Tar (computing)
+XZ Utils
+## source: Wikipedia page: Comparison of backup software (list entries)
+List
+Package
+AMANDA
+Areca Backup
+Attic
+BackupPC
+Bacula
+Back In Time
+BitTorrent
+Borg (fork of Attic)
+Box Backup
+Bup
+cpio
+Cobian Backup (v11)
+Cwrsync - Rsync for Windows
+DirSync Pro
+DAR
+dcfldd
+dd
+dump
+duplicity
+Duplicati
+FlyBack
+git
+git-annex
+Kopia
+luckyBackup
+Mondo Rescue
+Redo Backup and Recovery
+rdiff-backup
+rsync
+star/gtar
+zsync
+zpaq
+## source: Wikipedia page: List of backup software (list entries)
+Free and open-source software
+Name
+Amanda
+Attic
+BackupPC
+Back In Time
+Bacula
+BorgBackup
+Box Backup
+Bup
+DAR
+DirSync Pro
+Duplicati
+duplicity
+FlyBack
+FreeFileSync
+git-annex
+luckyBackup
+Proxmox Backup Server
+Restic
+rdiff-backup
+rsnapshot
+Proprietary
+@MAX SyncUp
+Acronis True Image
+Argentum Backup
+BackupAssist
+Backup Exec
+Bacula Enterprise
+Bvckup 2
+Catalogic DPX
+MSP360 Backup
+Cobian Backup
+Cohesity
+Commvault
+Comodo Backup
+Crashplan
+Dmailer Backup
+EMC NetWorker
+Genie Backup Manager
+HP Data Protector
+IBM Spectrum Protect (Tivoli Storage Manager)
+Image for Windows
+Infinite Disk
+InMage DR-Scout
+KeepVault
+Macrium Reflect
+NetVault Backup
+Norton 360
+Norton Ghost
+Novabackup
+NTBackup
+Retrospect
+Rubrik
+SpiderOak
+Syncovery
+System Center Data Protection Manager
+Time Machine
+Tonido Backup
+Windows Backup and Restore
+Defunct software
+Mac Backup aka MobileMe
+Areca Backup
+Mozy
+Yosemite Server Backup
+SyncToy
+X-Copy
+## source: src/freebsd (head nouns: backup, snapshot, imaging)
+2  consistent snapshot
+## source: src/illumos-gate (head nouns: backup, snapshot, imaging)
+## source: src/xnu (head nouns: backup, snapshot, imaging)
+## source: kernel (head nouns: backup, snapshot, imaging)
+14  release_dentry_name_snapshot
+14  take_dentry_name_snapshot
+13  name_snapshot
+12  create snapshot
+12  atomic snapshot
+7  creating snapshot
+6  last snapshot
+6  make backup
+5  consistent snapshot
+5  update backup
+5  btrfs_root_last_snapshot
+5  primary backup
+4  neigh_ha_snapshot
+4  MPTCP_PM_ADDR_FLAG_BACKUP
+4  bool backup
+4  last_snapshot
+4  zone_page_state_snapshot
+4  btrfs_start_delalloc_snapshot
+4  btrfs_set_root_last_snapshot
+4  btrfs_drop_snapshot
+4  current snapshot
+4  delete snapshot
+4  CONFIG_TRACER_SNAPSHOT
+4  allocate snapshot
+4  alloc_snapshot
+3  return snapshot
+3  free snapshot
+3  lockless snapshot
+3  return backup
+3  IP_VS_STATE_BACKUP
+3  sunrpc_cache_requests_snapshot
+3  requested snapshot
+3  bpf_get_branch_snapshot
+3  between snapshot
+3  page_snapshot
+3  folio_snapshot
+3  just snapshot
+3  subvolume snapshot
+3  used snapshot
+3  btrfs_pending_snapshot
+3  into snapshot
+3  but snapshot
+3  previous snapshot
+3  ceph_subvol_metric_snapshot
+3  time snapshot
+3  checkpoint snapshot
+3  creates snapshot
+3  racy snapshot
+3  ftrace_boot_snapshot
+3  cond_snapshot
+3  tracing_snapshot
+3  tracing_disarm_snapshot
+3  fresh backup
+2  atomically snapshot
+2  __hw_addr_list_snapshot
+2  returns snapshot
+2  list snapshot
+2  both snapshot
+2  sb_occ_snapshot
+2  mptcp_pm_is_backup
+2  MPTCP_ATTR_BACKUP
+2  mptcp_userspace_pm_is_backup
+2  mptcp_pm_nl_is_backup
+2  immediate snapshot
+2  region snapshot
+2  DEVLINK_ATTR_REGION_SNAPSHOT
+2  DEVLINK_CMD_SB_OCC_SNAPSHOT
+2  phy_mse_snapshot
+2  state snapshot
+2  quality imaging
+2  high quality imaging
+2  NILFS_SNAPSHOT
+2  configured backup
+2  btrfs_root_backup
+2  grace-period snapshot
+2  point-in-time snapshot
+2  also updates backup
+2  updates backup
+2  incremental backup
+2  are just snapshot
+2  parent snapshot
+2  btrfs subvolume snapshot
+2  send snapshot
+2  deleting snapshot
+2  we create snapshot
+2  btrfs_clean_one_deleted_snapshot
+2  btrfs_reloc_post_snapshot
+2  special snapshot
+2  btrfs_reloc_pre_snapshot
+2  qgroup_account_snapshot
+2  created snapshot
+2  called snapshot
+2  old snapshot
+2  pending snapshot
+2  create_pending_snapshot
+2  pending_snapshot
+2  corrupt snapshot
+2  bool snapshot
+2  ensure snapshot
+2  support snapshot
+2  deleted snapshot
+2  actual snapshot
+2  where snapshot
+2  stale snapshot
+2  ceph_subvolume_metrics_snapshot
+2  failed snapshot
+2  long snapshot
+2  gdt backup
+2  write backup
+2  into backup
+2  commit snapshot
+2  stable snapshot
+2  log snapshot
+2  nilfs_cpfile_is_snapshot
+2  Opt_snapshot
+2  through snapshot
+2  cb_ro_snapshot
+2  ocfs2_write_super_or_backup
+2  kstat_get_irq_since_snapshot
+2  hibernation_snapshot
+2  internal snapshot
+2  allocated_snapshot
+2  do_allocate_snapshot
+2  tracing_alloc_snapshot
+2  trigger snapshot
+2  tracer_uses_snapshot
+2  trace_allocate_snapshot
+2  allocates snapshot
+2  free_snapshot
+2  tracing_arm_snapshot
+2  system time snapshot
+2  BPF_FUNC_get_branch_snapshot
+2  system memory snapshot
+2  memory snapshot
+2  read-only snapshot
+2  development snapshot
+2  results snapshot
+2  device-mapper snapshot
+2  external snapshot
+2  metadata snapshot
+2  device-caps snapshot
+2  nvm-flash snapshot
+2  mode snapshot
+2  online backup
+2  de backup
+2  superblock backup
+## source: src/postgres (head nouns: backup, snapshot, imaging)
+13  base backup
+9  incremental backup
+6  during backup
+6  make backup
+5  exported snapshot
+4  previous backup
+3  about backup
+3  prior backup
+3  read backup
+3  transaction snapshot
+3  mvcc snapshot
+3  serializable snapshot
+3  out backup
+3  consistent snapshot
+3  restoring backup
+3  full backup
+3  complete backup
+3  import snapshot
+2  statistics snapshot
+2  pg_stat_clear_snapshot
+2  BASE_BACKUP
+2  initial snapshot
+2  txid_snapshot
+2  pg_snapshot
+2  id snapshot
+2  compress backup
+2  since backup
+2  export snapshot
+2  send backup
+2  stop backup
+2  set transaction snapshot
+2  pg_log_standby_snapshot
+2  instantaneous snapshot
+2  pgVerifyBackup
+2  git snapshot
+2  on-line backup
+2  represents snapshot
+2  previous base backup
+2  online backup
+2  later incremental backup
+2  level backup
+2  file system backup
+2  synthetic full backup
+2  system snapshot
+2  system backup
+2  archive backup
+2  earlier backup
+2  file system snapshot
+2  system level backup
+2  incremental base backup
+2  recovery snapshot
+2  pg_export_snapshot
+2  return snapshot
+2  made backup
+2  though snapshot
+2  synchronized snapshot
+2  safe snapshot

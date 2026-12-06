@@ -1,0 +1,868 @@
+{
+ "subkinds": [
+  {
+   "name": "media servers and libraries",
+   "answers": [
+    {
+     "name": "Plex",
+     "aliases": [
+      "Plex Media Server",
+      "plexmediaserver"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Jellyfin",
+     "aliases": [
+      "jellyfin media server"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Emby",
+     "aliases": [
+      "Emby Server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Navidrome",
+     "aliases": [
+      "navidrome music server"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Audiobookshelf",
+     "aliases": [
+      "ABS",
+      "audiobook shelf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kavita",
+     "aliases": [
+      "kavitareader"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sonarr",
+     "aliases": [
+      "sonarr tv"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Radarr",
+     "aliases": [
+      "radarr movies"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Calibre-Web",
+     "aliases": [
+      "calibre web",
+      "calibreweb"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Komga",
+     "aliases": [
+      "komga comics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tautulli",
+     "aliases": [
+      "plexpy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Funkwhale",
+     "aliases": [
+      "funkwhale audio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Airsonic-Advanced",
+     "aliases": [
+      "airsonic",
+      "subsonic fork"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Media servers",
+     "why": "media server software"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "per-app files with tags incl. media streaming"
+    }
+   ]
+  },
+  {
+   "name": "home automation",
+   "answers": [
+    {
+     "name": "Home Assistant",
+     "aliases": [
+      "HA",
+      "hass",
+      "homeassistant"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "openHAB",
+     "aliases": [
+      "open hab",
+      "openhab"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Node-RED",
+     "aliases": [
+      "node red",
+      "nodered"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Domoticz",
+     "aliases": [
+      "domoticz home automation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ioBroker",
+     "aliases": [
+      "io broker",
+      "iobroker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zigbee2MQTT",
+     "aliases": [
+      "zigbee2mqtt",
+      "z2m"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Homebridge",
+     "aliases": [
+      "home bridge"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Home automation",
+     "why": "home automation software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smart home hubs",
+     "why": "smart home hubs"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "home automation entries"
+    }
+   ]
+  },
+  {
+   "name": "network-wide ad and tracker blocking",
+   "answers": [
+    {
+     "name": "Pi-hole",
+     "aliases": [
+      "pihole",
+      "pi hole"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AdGuard Home",
+     "aliases": [
+      "adguardhome",
+      "adguard",
+      "AGH"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Technitium DNS Server",
+     "aliases": [
+      "technitium",
+      "technitium dns"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blocky",
+     "aliases": [
+      "blocky dns"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "DNS and ad blocking entries"
+    }
+   ]
+  },
+  {
+   "name": "password managers",
+   "answers": [
+    {
+     "name": "Vaultwarden",
+     "aliases": [
+      "bitwarden_rs",
+      "bitwarden rs"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bitwarden",
+     "aliases": [
+      "bitwarden server",
+      "bitwarden self-hosted"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Passbolt",
+     "aliases": [
+      "passbolt ce"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Psono",
+     "aliases": [
+      "psono password manager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Padloc",
+     "aliases": [
+      "padloc password manager"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free password managers",
+     "why": "free password managers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Password managers",
+     "why": "password managers"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "password manager entries"
+    }
+   ]
+  },
+  {
+   "name": "file sync, cloud and document storage",
+   "answers": [
+    {
+     "name": "Nextcloud",
+     "aliases": [
+      "next cloud"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ownCloud",
+     "aliases": [
+      "own cloud",
+      "owncloud"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Syncthing",
+     "aliases": [
+      "sync thing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Immich",
+     "aliases": [
+      "immich photos"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Paperless-ngx",
+     "aliases": [
+      "paperless",
+      "paperless ngx",
+      "paperlessngx"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Seafile",
+     "aliases": [
+      "seafile server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PhotoPrism",
+     "aliases": [
+      "photo prism"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stirling-PDF",
+     "aliases": [
+      "stirling pdf",
+      "stirlingpdf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "File Browser",
+     "aliases": [
+      "filebrowser"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pydio Cells",
+     "aliases": [
+      "pydio",
+      "cells"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Filestash",
+     "aliases": [
+      "filestash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lychee",
+     "aliases": [
+      "lychee photo"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cloud storage",
+     "why": "cloud storage software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software for cloud computing",
+     "why": "free cloud software"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "file sync and document entries"
+    }
+   ]
+  },
+  {
+   "name": "git hosting and code forges",
+   "answers": [
+    {
+     "name": "GitLab",
+     "aliases": [
+      "gitlab ce",
+      "git lab",
+      "gitlab community edition"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gitea",
+     "aliases": [
+      "gitea server"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Forgejo",
+     "aliases": [
+      "forgejo codeberg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gogs",
+     "aliases": [
+      "gogs git"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OneDev",
+     "aliases": [
+      "one dev",
+      "onedev"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gitblit",
+     "aliases": [
+      "git blit",
+      "gitblit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cgit",
+     "aliases": [
+      "cgit web"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kallithea",
+     "aliases": [
+      "kallithea scm"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "software development and git entries"
+    }
+   ]
+  },
+  {
+   "name": "CMS, blogging and wikis",
+   "answers": [
+    {
+     "name": "WordPress",
+     "aliases": [
+      "wordpress.org",
+      "wp",
+      "word press"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ghost",
+     "aliases": [
+      "ghost blog",
+      "ghost cms"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MediaWiki",
+     "aliases": [
+      "media wiki"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Drupal",
+     "aliases": [
+      "drupal cms"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Joomla",
+     "aliases": [
+      "joomla cms"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DokuWiki",
+     "aliases": [
+      "doku wiki",
+      "dokuwiki"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BookStack",
+     "aliases": [
+      "book stack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wiki.js",
+     "aliases": [
+      "wikijs",
+      "wiki js"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Grav",
+     "aliases": [
+      "grav cms"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TiddlyWiki",
+     "aliases": [
+      "tiddly wiki",
+      "tiddlywiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XWiki",
+     "aliases": [
+      "x wiki"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WriteFreely",
+     "aliases": [
+      "write freely",
+      "writefreely"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wiki software",
+     "why": "wiki engines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Free content management systems",
+     "why": "free CMSs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Blog software",
+     "why": "blogging platforms"
+    }
+   ]
+  },
+  {
+   "name": "social networks and chat",
+   "answers": [
+    {
+     "name": "Mastodon",
+     "aliases": [
+      "mastodon social"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mattermost",
+     "aliases": [
+      "matter most"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Discourse",
+     "aliases": [
+      "discourse forum"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Matrix Synapse",
+     "aliases": [
+      "synapse",
+      "matrix",
+      "synapse matrix"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rocket.Chat",
+     "aliases": [
+      "rocketchat",
+      "rocket chat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zulip",
+     "aliases": [
+      "zulip chat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lemmy",
+     "aliases": [
+      "lemmy fediverse"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PeerTube",
+     "aliases": [
+      "peer tube",
+      "peertube"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Misskey",
+     "aliases": [
+      "miss key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pleroma",
+     "aliases": [
+      "pleroma fediverse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Friendica",
+     "aliases": [
+      "friendica social"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GoToSocial",
+     "aliases": [
+      "go to social",
+      "gotosocial"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "communication and social entries"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Self-hosting software",
+     "why": "self-hosted software"
+    }
+   ]
+  },
+  {
+   "name": "web analytics and monitoring",
+   "answers": [
+    {
+     "name": "Plausible",
+     "aliases": [
+      "plausible analytics"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Uptime Kuma",
+     "aliases": [
+      "uptimekuma",
+      "uptime-kuma"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Grafana",
+     "aliases": [
+      "grafana dashboards"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Matomo",
+     "aliases": [
+      "piwik"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Umami",
+     "aliases": [
+      "umami analytics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Netdata",
+     "aliases": [
+      "net data"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zabbix",
+     "aliases": [
+      "zabbix monitoring"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Healthchecks",
+     "aliases": [
+      "healthchecks.io",
+      "health checks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gatus",
+     "aliases": [
+      "gatus status"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "analytics and monitoring entries"
+    }
+   ]
+  },
+  {
+   "name": "feed readers, bookmarks and recipes",
+   "answers": [
+    {
+     "name": "FreshRSS",
+     "aliases": [
+      "fresh rss"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Miniflux",
+     "aliases": [
+      "mini flux"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Linkding",
+     "aliases": [
+      "link ding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wallabag",
+     "aliases": [
+      "walla bag"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mealie",
+     "aliases": [
+      "mealie recipes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tiny Tiny RSS",
+     "aliases": [
+      "ttrss",
+      "tt-rss"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tandoor Recipes",
+     "aliases": [
+      "tandoor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shiori",
+     "aliases": [
+      "shiori bookmarks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shaarli",
+     "aliases": [
+      "shaarli bookmarks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Grocy",
+     "aliases": [
+      "grocy household"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "feed, bookmark and recipe entries"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

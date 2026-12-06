@@ -1,0 +1,73 @@
+{
+ "gui-toolkit": [
+  {
+   "name": "Tk",
+   "aliases": [
+    "Tcl/Tk",
+    "Tk (software)"
+   ],
+   "judge": "leak",
+   "why": "Named retro toolkit in scope"
+  },
+  {
+   "name": "CEGUI",
+   "aliases": [],
+   "judge": "race",
+   "why": "Real standalone widget toolkit"
+  },
+  {
+   "name": "Hildon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "GTK-based Maemo toolkit; mobile?"
+  },
+  {
+   "name": "Zune",
+   "aliases": [
+    "Zune (widget toolkit)"
+   ],
+   "judge": "heisenbug",
+   "why": "AROS MUI-clone widget toolkit"
+  },
+  {
+   "name": "Intuition",
+   "aliases": [
+    "BOOPSI"
+   ],
+   "judge": "race",
+   "why": "Amiga toolkit named in scope"
+  },
+  {
+   "name": "MyGUI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Game-oriented GUI library"
+  },
+  {
+   "name": "Kirigami",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "KDE Qt Quick UI framework"
+  },
+  {
+   "name": "Xmt",
+   "aliases": [
+    "Motif Tools"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Motif extension toolkit"
+  },
+  {
+   "name": "Lazarus Component Library",
+   "aliases": [
+    "LCL"
+   ],
+   "judge": "leak",
+   "why": "LCL listed in scope"
+  }
+ ]
+}

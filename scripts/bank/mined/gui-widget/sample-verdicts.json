@@ -1,0 +1,102 @@
+{
+ "scroll bar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core widget, listed in spec examples; Wikipedia Scrollbar. Off-by-one plausible."
+ },
+ "text field": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real widget (text box article, TextField dirs); spec lists text field as npe, not leak."
+ },
+ "wheel picker": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named picker widget (iOS UIPickerView wheel); spec lists picker under selection; race plausible."
+ },
+ "timeline": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named component in Ant Design and Mantine, a data display widget; but fairly niche, race fits better than leak."
+ },
+ "bottom navigation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Material's named kind (BottomNavigation); race plausible."
+ },
+ "breadcrumb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists breadcrumb as race; Wikipedia and Ant/MUI evidence."
+ },
+ "navigation bar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real widget (Flutter NavigationBar, Wikipedia article); leak plausible."
+ },
+ "password field": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Text input sub-kind in spec; Mantine PasswordInput; leak plausible."
+ },
+ "cascader": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named component in Ant Design; obscure, heisenbug fits."
+ },
+ "label": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Label listed in data display sub-kinds; common widget, npe plausible."
+ },
+ "address bar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia GUI control category article; a generic kind of widget, not one app's feature; leak plausible."
+ },
+ "heads-up display": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game HUD is a GUI element per spec (game HUDs); Wikipedia category; race plausible."
+ },
+ "refresh indicator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Flutter/Material widget kind (pull-to-refresh indicator); obscure, heisenbug fits."
+ },
+ "icon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Icon is a named GUI element kind; Wikipedia article; leak plausible."
+ },
+ "gauge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gauge is a known GUI widget (Gtk/Tk/Win32 gauge control, dashboard gauges); from memory but confident; leak/race plausible."
+ },
+ "command palette": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article in GUI element categories; named kind; race plausible though leak close."
+ },
+ "minimap": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Minimap is a named UI element in games and code editors; Wikipedia Mini-map; race plausible."
+ },
+ "radio button": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists radio button as npe; aliases fine."
+ },
+ "toolbar": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists toolbar as leak; Toolbar dirs and Wikipedia."
+ },
+ "accordion": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Spec lists accordion as race; MUI Accordion evidence."
+ }
+}

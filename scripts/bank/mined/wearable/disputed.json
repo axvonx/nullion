@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Fitbit",
+  "a": {
+   "name": "Fitbit",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Huawei Band",
+  "a": {
+   "name": "Huawei Band",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jawbone UP",
+  "a": {
+   "name": "Jawbone UP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TicWatch",
+  "a": {
+   "name": "TicWatch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ultrahuman",
+  "a": {
+   "name": "Ultrahuman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wahoo",
+  "a": {
+   "name": "Wahoo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Open Smartwatch",
+  "a": {
+   "name": "Open Smartwatch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Seiko Data 2000",
+  "a": {
+   "name": "Seiko Data 2000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Smart Personal Objects Technology",
+  "a": null,
+  "b": {
+   "name": "Smart Personal Objects Technology",
+   "aliases": [
+    "SPOT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Smart Personal Objects Technology (Wikipedia Category:Smartwatches (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Colmi",
+  "a": null,
+  "b": {
+   "name": "Colmi",
+   "aliases": [
+    "colmi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "colmi (Freeyourgadget/Gadgetbridge/app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices (dir names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,778 @@
+[
+ {
+  "name": "Plex",
+  "aliases": [
+   "Plex Media Server",
+   "plexmediaserver"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Jellyfin",
+  "aliases": [
+   "jellyfin media server"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Emby",
+  "aliases": [
+   "Emby Server"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "common"
+ },
+ {
+  "name": "Navidrome",
+  "aliases": [
+   "navidrome music server"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Audiobookshelf",
+  "aliases": [
+   "ABS",
+   "audiobook shelf"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Kavita",
+  "aliases": [
+   "kavitareader"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Sonarr",
+  "aliases": [
+   "sonarr tv"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Radarr",
+  "aliases": [
+   "radarr movies"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Calibre-Web",
+  "aliases": [
+   "calibre web",
+   "calibreweb"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Komga",
+  "aliases": [
+   "komga comics"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Tautulli",
+  "aliases": [
+   "plexpy"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Funkwhale",
+  "aliases": [
+   "funkwhale audio"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Airsonic-Advanced",
+  "aliases": [
+   "airsonic",
+   "subsonic fork"
+  ],
+  "sub_kind": "media servers and libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Home Assistant",
+  "aliases": [
+   "HA",
+   "hass",
+   "homeassistant"
+  ],
+  "sub_kind": "home automation",
+  "depth": "common"
+ },
+ {
+  "name": "openHAB",
+  "aliases": [
+   "open hab",
+   "openhab"
+  ],
+  "sub_kind": "home automation",
+  "depth": "mid"
+ },
+ {
+  "name": "Node-RED",
+  "aliases": [
+   "node red",
+   "nodered"
+  ],
+  "sub_kind": "home automation",
+  "depth": "mid"
+ },
+ {
+  "name": "Domoticz",
+  "aliases": [
+   "domoticz home automation"
+  ],
+  "sub_kind": "home automation",
+  "depth": "deep"
+ },
+ {
+  "name": "ioBroker",
+  "aliases": [
+   "io broker",
+   "iobroker"
+  ],
+  "sub_kind": "home automation",
+  "depth": "deep"
+ },
+ {
+  "name": "Zigbee2MQTT",
+  "aliases": [
+   "zigbee2mqtt",
+   "z2m"
+  ],
+  "sub_kind": "home automation",
+  "depth": "deep"
+ },
+ {
+  "name": "Homebridge",
+  "aliases": [
+   "home bridge"
+  ],
+  "sub_kind": "home automation",
+  "depth": "mid"
+ },
+ {
+  "name": "Pi-hole",
+  "aliases": [
+   "pihole",
+   "pi hole"
+  ],
+  "sub_kind": "network-wide ad and tracker blocking",
+  "depth": "common"
+ },
+ {
+  "name": "AdGuard Home",
+  "aliases": [
+   "adguardhome",
+   "adguard",
+   "AGH"
+  ],
+  "sub_kind": "network-wide ad and tracker blocking",
+  "depth": "common"
+ },
+ {
+  "name": "Technitium DNS Server",
+  "aliases": [
+   "technitium",
+   "technitium dns"
+  ],
+  "sub_kind": "network-wide ad and tracker blocking",
+  "depth": "deep"
+ },
+ {
+  "name": "Blocky",
+  "aliases": [
+   "blocky dns"
+  ],
+  "sub_kind": "network-wide ad and tracker blocking",
+  "depth": "deep"
+ },
+ {
+  "name": "Vaultwarden",
+  "aliases": [
+   "bitwarden_rs",
+   "bitwarden rs"
+  ],
+  "sub_kind": "password managers",
+  "depth": "common"
+ },
+ {
+  "name": "Bitwarden",
+  "aliases": [
+   "bitwarden server",
+   "bitwarden self-hosted"
+  ],
+  "sub_kind": "password managers",
+  "depth": "common"
+ },
+ {
+  "name": "Passbolt",
+  "aliases": [
+   "passbolt ce"
+  ],
+  "sub_kind": "password managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Psono",
+  "aliases": [
+   "psono password manager"
+  ],
+  "sub_kind": "password managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Padloc",
+  "aliases": [
+   "padloc password manager"
+  ],
+  "sub_kind": "password managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Nextcloud",
+  "aliases": [
+   "next cloud"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "common"
+ },
+ {
+  "name": "ownCloud",
+  "aliases": [
+   "own cloud",
+   "owncloud"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "common"
+ },
+ {
+  "name": "Syncthing",
+  "aliases": [
+   "sync thing"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "common"
+ },
+ {
+  "name": "Immich",
+  "aliases": [
+   "immich photos"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "common"
+ },
+ {
+  "name": "Paperless-ngx",
+  "aliases": [
+   "paperless",
+   "paperless ngx",
+   "paperlessngx"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "common"
+ },
+ {
+  "name": "Seafile",
+  "aliases": [
+   "seafile server"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "common"
+ },
+ {
+  "name": "PhotoPrism",
+  "aliases": [
+   "photo prism"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Stirling-PDF",
+  "aliases": [
+   "stirling pdf",
+   "stirlingpdf"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "mid"
+ },
+ {
+  "name": "File Browser",
+  "aliases": [
+   "filebrowser"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "mid"
+ },
+ {
+  "name": "Pydio Cells",
+  "aliases": [
+   "pydio",
+   "cells"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Filestash",
+  "aliases": [
+   "filestash"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "deep"
+ },
+ {
+  "name": "Lychee",
+  "aliases": [
+   "lychee photo"
+  ],
+  "sub_kind": "file sync, cloud and document storage",
+  "depth": "deep"
+ },
+ {
+  "name": "GitLab",
+  "aliases": [
+   "gitlab ce",
+   "git lab",
+   "gitlab community edition"
+  ],
+  "sub_kind": "git hosting and code forges",
+  "depth": "common"
+ },
+ {
+  "name": "Gitea",
+  "aliases": [
+   "gitea server"
+  ],
+  "sub_kind": "git hosting and code forges",
+  "depth": "common"
+ },
+ {
+  "name": "Forgejo",
+  "aliases": [
+   "forgejo codeberg"
+  ],
+  "sub_kind": "git hosting and code forges",
+  "depth": "common"
+ },
+ {
+  "name": "Gogs",
+  "aliases": [
+   "gogs git"
+  ],
+  "sub_kind": "git hosting and code forges",
+  "depth": "mid"
+ },
+ {
+  "name": "OneDev",
+  "aliases": [
+   "one dev",
+   "onedev"
+  ],
+  "sub_kind": "git hosting and code forges",
+  "depth": "deep"
+ },
+ {
+  "name": "Gitblit",
+  "aliases": [
+   "git blit",
+   "gitblit"
+  ],
+  "sub_kind": "git hosting and code forges",
+  "depth": "deep"
+ },
+ {
+  "name": "cgit",
+  "aliases": [
+   "cgit web"
+  ],
+  "sub_kind": "git hosting and code forges",
+  "depth": "deep"
+ },
+ {
+  "name": "Kallithea",
+  "aliases": [
+   "kallithea scm"
+  ],
+  "sub_kind": "git hosting and code forges",
+  "depth": "deep"
+ },
+ {
+  "name": "WordPress",
+  "aliases": [
+   "wordpress.org",
+   "wp",
+   "word press"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "common"
+ },
+ {
+  "name": "Ghost",
+  "aliases": [
+   "ghost blog",
+   "ghost cms"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "common"
+ },
+ {
+  "name": "MediaWiki",
+  "aliases": [
+   "media wiki"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "common"
+ },
+ {
+  "name": "Drupal",
+  "aliases": [
+   "drupal cms"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "common"
+ },
+ {
+  "name": "Joomla",
+  "aliases": [
+   "joomla cms"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "common"
+ },
+ {
+  "name": "DokuWiki",
+  "aliases": [
+   "doku wiki",
+   "dokuwiki"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "mid"
+ },
+ {
+  "name": "BookStack",
+  "aliases": [
+   "book stack"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "mid"
+ },
+ {
+  "name": "Wiki.js",
+  "aliases": [
+   "wikijs",
+   "wiki js"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "mid"
+ },
+ {
+  "name": "Grav",
+  "aliases": [
+   "grav cms"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "TiddlyWiki",
+  "aliases": [
+   "tiddly wiki",
+   "tiddlywiki"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "XWiki",
+  "aliases": [
+   "x wiki"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "WriteFreely",
+  "aliases": [
+   "write freely",
+   "writefreely"
+  ],
+  "sub_kind": "CMS, blogging and wikis",
+  "depth": "deep"
+ },
+ {
+  "name": "Mastodon",
+  "aliases": [
+   "mastodon social"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "common"
+ },
+ {
+  "name": "Mattermost",
+  "aliases": [
+   "matter most"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "common"
+ },
+ {
+  "name": "Discourse",
+  "aliases": [
+   "discourse forum"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "common"
+ },
+ {
+  "name": "Matrix Synapse",
+  "aliases": [
+   "synapse",
+   "matrix",
+   "synapse matrix"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "common"
+ },
+ {
+  "name": "Rocket.Chat",
+  "aliases": [
+   "rocketchat",
+   "rocket chat"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "common"
+ },
+ {
+  "name": "Zulip",
+  "aliases": [
+   "zulip chat"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "mid"
+ },
+ {
+  "name": "Lemmy",
+  "aliases": [
+   "lemmy fediverse"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "mid"
+ },
+ {
+  "name": "PeerTube",
+  "aliases": [
+   "peer tube",
+   "peertube"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "mid"
+ },
+ {
+  "name": "Misskey",
+  "aliases": [
+   "miss key"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "deep"
+ },
+ {
+  "name": "Pleroma",
+  "aliases": [
+   "pleroma fediverse"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "deep"
+ },
+ {
+  "name": "Friendica",
+  "aliases": [
+   "friendica social"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "deep"
+ },
+ {
+  "name": "GoToSocial",
+  "aliases": [
+   "go to social",
+   "gotosocial"
+  ],
+  "sub_kind": "social networks and chat",
+  "depth": "deep"
+ },
+ {
+  "name": "Plausible",
+  "aliases": [
+   "plausible analytics"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "common"
+ },
+ {
+  "name": "Uptime Kuma",
+  "aliases": [
+   "uptimekuma",
+   "uptime-kuma"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "common"
+ },
+ {
+  "name": "Grafana",
+  "aliases": [
+   "grafana dashboards"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "common"
+ },
+ {
+  "name": "Matomo",
+  "aliases": [
+   "piwik"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "common"
+ },
+ {
+  "name": "Umami",
+  "aliases": [
+   "umami analytics"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "mid"
+ },
+ {
+  "name": "Netdata",
+  "aliases": [
+   "net data"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "mid"
+ },
+ {
+  "name": "Zabbix",
+  "aliases": [
+   "zabbix monitoring"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "mid"
+ },
+ {
+  "name": "Healthchecks",
+  "aliases": [
+   "healthchecks.io",
+   "health checks"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "deep"
+ },
+ {
+  "name": "Gatus",
+  "aliases": [
+   "gatus status"
+  ],
+  "sub_kind": "web analytics and monitoring",
+  "depth": "deep"
+ },
+ {
+  "name": "FreshRSS",
+  "aliases": [
+   "fresh rss"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "mid"
+ },
+ {
+  "name": "Miniflux",
+  "aliases": [
+   "mini flux"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "mid"
+ },
+ {
+  "name": "Linkding",
+  "aliases": [
+   "link ding"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "mid"
+ },
+ {
+  "name": "Wallabag",
+  "aliases": [
+   "walla bag"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "mid"
+ },
+ {
+  "name": "Mealie",
+  "aliases": [
+   "mealie recipes"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "mid"
+ },
+ {
+  "name": "Tiny Tiny RSS",
+  "aliases": [
+   "ttrss",
+   "tt-rss"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "mid"
+ },
+ {
+  "name": "Tandoor Recipes",
+  "aliases": [
+   "tandoor"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "deep"
+ },
+ {
+  "name": "Shiori",
+  "aliases": [
+   "shiori bookmarks"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "deep"
+ },
+ {
+  "name": "Shaarli",
+  "aliases": [
+   "shaarli bookmarks"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "deep"
+ },
+ {
+  "name": "Grocy",
+  "aliases": [
+   "grocy household"
+  ],
+  "sub_kind": "feed readers, bookmarks and recipes",
+  "depth": "deep"
+ }
+]

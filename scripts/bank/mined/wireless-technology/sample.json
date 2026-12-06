@@ -1,0 +1,158 @@
+[
+ {
+  "name": "Zigbee",
+  "aliases": [
+   "802.15.4",
+   "IEEE 802.15.4"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "IEEE 802.22",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ISA100.11a",
+  "aliases": [
+   "ISA100 Wireless"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ambient backscatter",
+  "aliases": [
+   "Backscatter communication"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Qi",
+  "aliases": [
+   "Qi (standard)",
+   "Inductive charging",
+   "Qi wireless charging",
+   "Qi charging",
+   "wireless charging",
+   "Qi2"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "Thread (network protocol)",
+   "Thread protocol",
+   "Thread network",
+   "Thread Group"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ONE-NET",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IQRF",
+  "aliases": [
+   "IQRF mesh"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AirFuel",
+  "aliases": [
+   "AirFuel Resonant"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mioty",
+  "aliases": [
+   "TS-UNB"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NB-Fi",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EnOcean",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wi-Fi",
+  "aliases": [
+   "802.11",
+   "IEEE 802.11",
+   "Wireless LAN",
+   "WLAN",
+   "Wi-Fi 7",
+   "wireless internet"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Wi-SUN",
+  "aliases": [
+   "Wireless Smart Utility Network"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DASH7",
+  "aliases": [
+   "DASH7 Alliance Protocol",
+   "D7A"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AX.25",
+  "aliases": [
+   "AX25"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Free-space optical communication",
+  "aliases": [
+   "Free-space optics",
+   "FSO",
+   "Optical wireless communications",
+   "Optical wireless"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Bluetooth Low Energy",
+  "aliases": [
+   "BLE",
+   "Bluetooth LE",
+   "Bluetooth Smart",
+   "Bluetooth 4.0 LE"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Ultra-wideband",
+  "aliases": [
+   "UWB",
+   "C-UWB"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Dedicated short-range communications",
+  "aliases": [
+   "DSRC",
+   "IEEE 802.11p",
+   "CALM M5"
+  ],
+  "tier": "Memory leak"
+ }
+]

@@ -1,0 +1,45 @@
+{
+ "3d-modeling-software": [
+  {
+   "name": "Tinkercad",
+   "aliases": [
+    "Autodesk Tinkercad"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "browser-based, CAD-leaning beginner modeler"
+  },
+  {
+   "name": "Xfrog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "procedural plant 3D modeler"
+  },
+  {
+   "name": "SpeedTree",
+   "aliases": [],
+   "judge": "race",
+   "why": "standalone tree modeling application"
+  },
+  {
+   "name": "Curvy 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Amiga NURBS modeling and animation"
+  },
+  {
+   "name": "SANDDE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Pixar in-house stereoscopic animation tool"
+  },
+  {
+   "name": "solidThinking Evolve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "industrial design modeler, CAD-adjacent"
+  }
+ ]
+}

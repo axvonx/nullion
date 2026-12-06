@@ -1,0 +1,413 @@
+{
+ "pda": [
+  {
+   "name": "BlackBerry 950",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "1998 RIM pager-organiser, PDA category"
+  },
+  {
+   "name": "RIM-900",
+   "aliases": [
+    "RIM 900",
+    "Inter@ctive Pager 900"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Early RIM two-way pager handheld"
+  },
+  {
+   "name": "eMate 300",
+   "aliases": [
+    "Apple eMate",
+    "EMate 300"
+   ],
+   "judge": "leak",
+   "why": "Apple Newton-based clamshell handheld"
+  },
+  {
+   "name": "HP 660LX",
+   "aliases": [],
+   "judge": "race",
+   "why": "HP Palm-size Windows CE handheld"
+  },
+  {
+   "name": "HTC Artemis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows Mobile PDA-phone, pre-2007"
+  },
+  {
+   "name": "HTC Gene",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows Mobile PDA-phone, pre-2007"
+  },
+  {
+   "name": "HTC P3600",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows Mobile PDA-phone, 2007"
+  },
+  {
+   "name": "HTC P4350",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows Mobile PDA-phone, 2007"
+  },
+  {
+   "name": "IBM WorkPad Z50",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IBM Windows CE palmtop"
+  },
+  {
+   "name": "Nokia 9500 Communicator",
+   "aliases": [
+    "Nokia 9500"
+   ],
+   "judge": "race",
+   "why": "Clamshell communicator handheld, 2004"
+  },
+  {
+   "name": "Nokia 9300",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Communicator handheld, 2005"
+  },
+  {
+   "name": "Pilot 1000",
+   "aliases": [
+    "Palm Pilot 1000"
+   ],
+   "judge": "race",
+   "why": "First Palm Pilot, 1996"
+  },
+  {
+   "name": "PalmPilot Professional",
+   "aliases": [
+    "Pilot Professional"
+   ],
+   "judge": "race",
+   "why": "Palm Pilot model, 1997"
+  },
+  {
+   "name": "Palm IIIc",
+   "aliases": [],
+   "judge": "race",
+   "why": "First colour Palm"
+  },
+  {
+   "name": "Palm IIIe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Palm III variant"
+  },
+  {
+   "name": "Palm IIIx",
+   "aliases": [],
+   "judge": "race",
+   "why": "Palm III variant"
+  },
+  {
+   "name": "Palm IIIxe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Palm III variant"
+  },
+  {
+   "name": "Palm VIIx",
+   "aliases": [],
+   "judge": "race",
+   "why": "Wireless Palm VII successor"
+  },
+  {
+   "name": "Zire 31",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Palm Zire PDA"
+  },
+  {
+   "name": "Zire 72",
+   "aliases": [],
+   "judge": "race",
+   "why": "Palm Zire PDA with camera"
+  },
+  {
+   "name": "Zire 22",
+   "aliases": [
+    "Z22"
+   ],
+   "judge": "heisenbug",
+   "why": "Palm Zire PDA"
+  },
+  {
+   "name": "Treo 90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Handspring Treo PDA, no phone"
+  },
+  {
+   "name": "Treo 180",
+   "aliases": [],
+   "judge": "race",
+   "why": "Early Palm OS PDA-phone"
+  },
+  {
+   "name": "Treo 600",
+   "aliases": [],
+   "judge": "race",
+   "why": "Pre-2007 Treo PDA-phone"
+  },
+  {
+   "name": "Treo 650",
+   "aliases": [],
+   "judge": "race",
+   "why": "Pre-2007 Treo PDA-phone"
+  },
+  {
+   "name": "Treo 680",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2006 Palm OS Treo"
+  },
+  {
+   "name": "Treo 700p",
+   "aliases": [],
+   "judge": "race",
+   "why": "2006 Palm OS Treo"
+  },
+  {
+   "name": "Treo 700w",
+   "aliases": [],
+   "judge": "race",
+   "why": "2005 Windows Mobile Treo"
+  },
+  {
+   "name": "Treo 700wx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2006 Windows Mobile Treo"
+  },
+  {
+   "name": "Treo 750",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Early 2007, borderline era"
+  },
+  {
+   "name": "REX 6000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Credit-card-sized organiser, PDA category"
+  },
+  {
+   "name": "Samsung SPH-i500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Palm OS PDA-phone"
+  },
+  {
+   "name": "Sony Clié NR series",
+   "aliases": [
+    "Sony CLIÉ NR Series"
+   ],
+   "judge": "heisenbug",
+   "why": "Clié product line"
+  },
+  {
+   "name": "Sony Clié NX series",
+   "aliases": [
+    "Sony CLIÉ NX Series"
+   ],
+   "judge": "race",
+   "why": "Clié product line"
+  },
+  {
+   "name": "Sony Clié TJ series",
+   "aliases": [
+    "Sony CLIÉ TJ Series"
+   ],
+   "judge": "heisenbug",
+   "why": "Clié product line"
+  },
+  {
+   "name": "Sony Clié UX series",
+   "aliases": [
+    "Sony CLIÉ UX Series"
+   ],
+   "judge": "heisenbug",
+   "why": "Clié product line"
+  },
+  {
+   "name": "Sony Clié PEG-N760C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Specific Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-NZ90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Specific Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-SJ22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Specific Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-SJ33",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Specific Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-SL10",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Palm OS Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-TG50",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Palm OS Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-TH55",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Palm OS Clié model"
+  },
+  {
+   "name": "Sony Clié PEG-VZ90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named Palm OS Clié model"
+  },
+  {
+   "name": "Trium Mondo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pre-2007 Windows Mobile PDA phone"
+  },
+  {
+   "name": "HP-71B",
+   "aliases": [
+    "HP 71B"
+   ],
+   "judge": "race",
+   "why": "BASIC handheld computer"
+  },
+  {
+   "name": "HP-75",
+   "aliases": [
+    "HP 75C"
+   ],
+   "judge": "heisenbug",
+   "why": "Handheld computer with keyboard"
+  },
+  {
+   "name": "TI-74",
+   "aliases": [
+    "TI-74 BASICALC"
+   ],
+   "judge": "heisenbug",
+   "why": "Programmable BASIC handheld computer"
+  },
+  {
+   "name": "Ockel Sirius B",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Handheld PC"
+  },
+  {
+   "name": "Vulcan FlipStart",
+   "aliases": [
+    "FlipStart"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Pocket PC, maybe beyond palmtop"
+  },
+  {
+   "name": "Handspring Visor",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Classic Palm OS PDA"
+  },
+  {
+   "name": "Psion Teklogix Workabout",
+   "aliases": [
+    "Workabout"
+   ],
+   "judge": "heisenbug",
+   "why": "Rugged industrial handheld"
+  },
+  {
+   "name": "Sharp PC-1500",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Pocket computer, in scope list"
+  },
+  {
+   "name": "Motorola Zoomer",
+   "aliases": [
+    "Zoomer"
+   ],
+   "judge": "race",
+   "why": "Early pen-based PDA"
+  },
+  {
+   "name": "Ruputer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wearable handheld, unsure PDA"
+  },
+  {
+   "name": "Toshiba Libretto",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mini handheld PC line"
+  },
+  {
+   "name": "Toshiba Dynapocket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Name tied to 2010 phone"
+  },
+  {
+   "name": "Mio P550",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Windows Mobile PDA phone"
+  },
+  {
+   "name": "Asus P535",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Date near 2007 cutoff"
+  },
+  {
+   "name": "Ericsson R380",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Early PDA-phone hybrid"
+  },
+  {
+   "name": "Sony Ericsson P800",
+   "aliases": [],
+   "judge": "race",
+   "why": "Pre-2007 PDA-phone hybrid"
+  }
+ ]
+}

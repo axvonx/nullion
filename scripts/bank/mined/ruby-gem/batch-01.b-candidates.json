@@ -1,0 +1,1050 @@
+{
+ "ruby-gem": [
+  {
+   "name": "rails",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rb-rails (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rb-rake (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "bundler",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rb-bundler (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rspec",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rb-rspec (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "nokogiri",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-nokogiri (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-rack (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "sinatra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb19-sinatra (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "activerecord",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-activerecord (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "activesupport",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-activesupport (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "json",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-json (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "minitest",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-minitest (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "capistrano",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-capistrano (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "cucumber",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-cucumber (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "sqlite3",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rb-sqlite3 (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "capybara",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-capybara (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "thor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-thor (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "unicorn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-unicorn (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "sequel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-sequel (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "mocha",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-mocha (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "i18n",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-i18n (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "mail",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-mail (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "httparty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-httparty (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rest-client",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-rest-client (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "selenium-webdriver",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-selenium-webdriver (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "mechanize",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-mechanize (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "foreman",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-foreman (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "guard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-guard (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "dotenv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-dotenv (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "database_cleaner",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-database_cleaner (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rspec-rails",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-rspec-rails (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rack-test",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-rack-test (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "railties",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-railties (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "actionpack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-actionpack (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "actionmailer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-actionmailer (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "activemodel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-activemodel (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "eventmachine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-eventmachine (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "ffi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-bzip2-ffi (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "addressable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-addressable (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "builder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-builder (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "concurrent-ruby",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-concurrent-ruby (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "tzinfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-tzinfo (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-rdoc (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "kramdown",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-kramdown (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "liquid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-liquid (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rouge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-rouge (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "sass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-jekyll-sass-converter (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "listen",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-listen (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rubyzip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-rubyzip (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rexml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-rexml (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-webrick (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "bigdecimal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-bigdecimal (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "parser",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-help_parser (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "hashie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-hashie (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "multi_json",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-multi_json (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "mime-types",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-mime-types (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "public_suffix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-public_suffix (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "erubi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-erubi (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "erubis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-erubis (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "excon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-excon (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "coderay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-coderay (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "method_source",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-method_source (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "net-ssh",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-net-ssh (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "net-scp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-net-scp (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "net-sftp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-net-sftp (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "highline",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-highline (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-rmagick (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "will_paginate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-will_paginate (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "timeout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-timeout (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "stringio",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-stringio (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "racc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-racc (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "psych",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-psych (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "base64",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-base64 (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "diff-lcs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-diff-lcs (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "msgpack",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-msgpack (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "oauth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-oauth (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "http",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-http (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "launchy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-launchy (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "execjs",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb-execjs (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "arel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rb19-arel (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "i18n-tasks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "mini_portile2",
+   "aliases": [
+    "mini_portile"
+   ],
+   "judge": "race",
+   "evidence": "rb-mini_portile (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "mime-types-data",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-mime-types-data (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "http-cookie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-http-cookie (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "http-accept",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-http-accept (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "http_parser.rb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-http_parser.rb (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "domain_name",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-domain_name (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "unf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-unf (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "unf_ext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-unf_ext (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "multipart-post",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-multipart-post (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "netrc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-netrc (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "net-ftp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-net-ftp (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "net-protocol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-net-protocol (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "optimist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-optimist (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "trollop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-trollop (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "parallel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-parallel (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "pastel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-pastel (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "tty-color",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-color (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "tty-cursor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-cursor (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "tty-prompt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-prompt (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "tty-reader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-reader (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "tty-screen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-tty-screen (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "terminal-table",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-terminal-table (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "unicode-display_width",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-unicode-display_width (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "colorize",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-colorize (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "term-ansicolor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-term-ansicolor (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rainbow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-rainbow (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "tins",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-tins (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "ast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-ast (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "ruby_parser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-ruby_parser (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "sexp_processor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-sexp_processor (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "ruby2ruby",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-ruby2ruby (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "safe_yaml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-safe_yaml (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "thread_safe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-thread_safe (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "daemons",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-daemons (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "chronic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-chronic (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "htmlentities",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-htmlentities (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "gettext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-gettext (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "locale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-locale (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "sass-embedded",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-sass-embedded (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "sass-listen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-sass-listen (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "kramdown-parser-gfm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-kramdown-parser-gfm (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "jekyll-sass-converter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-jekyll-sass-converter (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "jekyll-sitemap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-jekyll-sitemap (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "jekyll-watch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-jekyll-watch (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "mercenary",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-mercenary (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "colorator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-colorator (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "forwardable-extended",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-forwardable-extended (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "pathutil",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-pathutil (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "em-websocket",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-em-websocket (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "terminal-notifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-terminal-notifier (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rb-fsevent",
+   "aliases": [
+    "fsevent"
+   ],
+   "judge": "race",
+   "evidence": "rb-fsevent (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "mustache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-mustache (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "redcloth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-redcloth (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "rdiscount",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-rdiscount (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "uuidtools",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-uuidtools (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "xml-simple",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-xml-simple (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "singleton",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-singleton (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "matrix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-matrix (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "drb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-drb (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "fiddle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-fiddle (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "observable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-observable (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "forwardable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-forwardable (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "hoe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-hoe (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "cri",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb-cri (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "factory_girl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-factory_girl (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "shoulda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-shoulda (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "cucumber-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-cucumber-rails (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "gherkin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-gherkin (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "reek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-reek (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "flay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-flay (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "flog",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-flog (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "authlogic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-authlogic (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "crack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-crack (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "yajl",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-yajl (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "linecache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-linecache (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "columnize",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-columnize (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "gli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rb19-gli (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "hirb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb19-hirb (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "hpricot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-hpricot (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "zentest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-zentest (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "equalizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-equalizer (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "memoizable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-memoizable (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "toml-rb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-toml-rb (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "version_gem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-version_gem (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "snaky_hash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-snaky_hash (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "simple_oauth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-simple_oauth (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "pkg-config",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-pkg-config (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "posix-spawn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-posix-spawn (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "plist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-plist (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "wisper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-wisper (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "text",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-text (Repology macports category ruby (package names))"
+  },
+  {
+   "name": "heroku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rb-heroku (Repology macports category ruby (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "hpricot",
+  "redcloth",
+  "eventmachine"
+ ],
+ "bitflip_candidates": [
+  "hirb",
+  "zentest",
+  "yajl"
+ ]
+}

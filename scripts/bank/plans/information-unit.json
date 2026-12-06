@@ -1,0 +1,84 @@
+{
+ "heads": [
+  "byte",
+  "bit",
+  "word",
+  "nibble",
+  "octet",
+  "qubit"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/nasm",
+  "src/postgres",
+  "src/llvm",
+  "src/cpython-docs"
+ ],
+ "wiki": [
+  "Category:Units of information",
+  "Category:Data unit"
+ ],
+ "wikilist": [
+  "Binary prefix",
+  "Orders of magnitude (data)"
+ ],
+ "context": [
+  "byte",
+  "bit",
+  "unit of information",
+  "data size",
+  "information"
+ ],
+ "covers": {
+  "base units": [
+   "Category:Units of information",
+   "Category:Data unit",
+   "src/linux",
+   "kernel",
+   "src/freebsd"
+  ],
+  "SI byte multiples": [
+   "Category:Units of information",
+   "Category:Data unit",
+   "Orders of magnitude (data)",
+   "Binary prefix",
+   "kernel",
+   "src/linux"
+  ],
+  "IEC binary multiples": [
+   "Category:Units of information",
+   "Category:Data unit",
+   "Binary prefix",
+   "Orders of magnitude (data)",
+   "kernel",
+   "src/linux",
+   "src/freebsd"
+  ],
+  "bit multiples": [
+   "Category:Units of information",
+   "Category:Data unit",
+   "Binary prefix",
+   "Orders of magnitude (data)",
+   "kernel",
+   "src/linux"
+  ],
+  "architecture units": [
+   "Category:Units of information",
+   "Category:Data unit",
+   "src/nasm",
+   "src/llvm",
+   "src/linux",
+   "src/freebsd",
+   "kernel"
+  ],
+  "information-theory units": [
+   "Category:Units of information",
+   "Category:Data unit",
+   "Orders of magnitude (data)",
+   "src/cpython-docs",
+   "src/postgres"
+  ]
+ }
+}

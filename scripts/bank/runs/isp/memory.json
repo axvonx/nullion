@@ -1,0 +1,1087 @@
+{
+ "subkinds": [
+  {
+   "name": "US cable and telco ISPs",
+   "answers": [
+    {
+     "name": "Comcast",
+     "aliases": [
+      "Xfinity",
+      "Comcast Business",
+      "Comcast Cable"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AT&T",
+     "aliases": [
+      "ATT",
+      "AT and T",
+      "AT&T U-verse",
+      "U-verse"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Verizon",
+     "aliases": [
+      "Verizon Fios",
+      "Fios",
+      "Verizon Wireless"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Spectrum",
+     "aliases": [
+      "Charter",
+      "Charter Communications",
+      "Charter Spectrum"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CenturyLink",
+     "aliases": [
+      "Lumen",
+      "Lumen Technologies",
+      "CenturyTel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cox",
+     "aliases": [
+      "Cox Communications",
+      "Cox Cable"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Frontier",
+     "aliases": [
+      "Frontier Communications",
+      "Frontier FiberOptic"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Optimum",
+     "aliases": [
+      "Altice",
+      "Altice USA",
+      "Cablevision"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Time Warner Cable",
+     "aliases": [
+      "TWC",
+      "Road Runner",
+      "Roadrunner"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mediacom",
+     "aliases": [
+      "Mediacom Communications"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Suddenlink",
+     "aliases": [
+      "Cequel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Qwest",
+     "aliases": [
+      "Qwest Communications",
+      "US West"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BellSouth",
+     "aliases": [
+      "Bell South"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WideOpenWest",
+     "aliases": [
+      "WOW",
+      "WOW Internet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cincinnati Bell",
+     "aliases": [
+      "altafiber",
+      "Altafiber"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Consolidated Communications",
+     "aliases": [
+      "Fidium",
+      "Fidium Fiber"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Brightspeed",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Sparklight",
+     "aliases": [
+      "Cable One"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Midco",
+     "aliases": [
+      "Midcontinent Communications"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Astound Broadband",
+     "aliases": [
+      "Astound",
+      "RCN",
+      "Grande Communications"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Breezeline",
+     "aliases": [
+      "Atlantic Broadband"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of the United States",
+     "why": "US ISP members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cable television companies of the United States",
+     "why": "US cable operators selling broadband"
+    }
+   ]
+  },
+  {
+   "name": "New-entrant fiber and regional ISPs",
+   "answers": [
+    {
+     "name": "Google Fiber",
+     "aliases": [
+      "GFiber",
+      "Google Fibre"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windstream",
+     "aliases": [
+      "Kinetic",
+      "Windstream Kinetic"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ziply Fiber",
+     "aliases": [
+      "Ziply",
+      "Frontier Northwest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sonic",
+     "aliases": [
+      "Sonic.net",
+      "Sonic Internet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Metronet",
+     "aliases": [
+      "Metronet Fiber"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ting Internet",
+     "aliases": [
+      "Ting Fiber"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Starry",
+     "aliases": [
+      "Starry Internet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EPB",
+     "aliases": [
+      "EPB Fiber",
+      "Electric Power Board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hotwire Communications",
+     "aliases": [
+      "Hotwire"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GoNetspeed",
+     "aliases": [
+      "Go Netspeed"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nextlink Internet",
+     "aliases": [
+      "Nextlink"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rise Broadband",
+     "aliases": [
+      "Rise"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bluepeak",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wireless Internet service providers",
+     "why": "regional and fixed wireless ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of the United States",
+     "why": "includes small regional ISPs"
+    }
+   ]
+  },
+  {
+   "name": "Historic and dial-up ISPs",
+   "answers": [
+    {
+     "name": "AOL",
+     "aliases": [
+      "America Online",
+      "AOL Dial-up"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "EarthLink",
+     "aliases": [
+      "Earthlink",
+      "Earth Link"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NetZero",
+     "aliases": [
+      "Net Zero"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Prodigy",
+     "aliases": [
+      "Prodigy Internet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CompuServe",
+     "aliases": [
+      "Compu Serve",
+      "CIS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Juno",
+     "aliases": [
+      "Juno Online"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PSINet",
+     "aliases": [
+      "PSI Net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Demon Internet",
+     "aliases": [
+      "Demon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Freeserve",
+     "aliases": [
+      "Free serve"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Netcom",
+     "aliases": [
+      "NETCOM On-Line"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Excite@Home",
+     "aliases": [
+      "@Home",
+      "At Home Network",
+      "Excite at Home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MSN",
+     "aliases": [
+      "Microsoft Network",
+      "MSN Internet Access"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blueyonder",
+     "aliases": [
+      "Blue Yonder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MindSpring",
+     "aliases": [
+      "Mind Spring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Verio",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "UUNET",
+     "aliases": [
+      "UU Net",
+      "UUNet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Delphi",
+     "aliases": [
+      "Delphi Internet Services"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Erols",
+     "aliases": [
+      "Erols Internet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Concentric Network",
+     "aliases": [
+      "Concentric"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PeoplePC",
+     "aliases": [
+      "People PC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Covad",
+     "aliases": [
+      "Covad Communications"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Metricom",
+     "aliases": [
+      "Ricochet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pipex",
+     "aliases": [
+      "Dial Pipex",
+      "PIPEX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Madasafish",
+     "aliases": [
+      "Mad as a fish"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LineOne",
+     "aliases": [
+      "Line One"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Be Unlimited",
+     "aliases": [
+      "Be Internet",
+      "Be there"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct Internet service providers",
+     "why": "defunct ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Former internet service providers of the United Kingdom",
+     "why": "defunct UK ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Pre–World Wide Web online services",
+     "why": "early online services like CompuServe, Prodigy"
+    }
+   ]
+  },
+  {
+   "name": "National incumbents and regional ISPs worldwide",
+   "answers": [
+    {
+     "name": "BT",
+     "aliases": [
+      "British Telecom",
+      "BT Broadband",
+      "BT Group"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Telstra",
+     "aliases": [
+      "Telstra BigPond",
+      "BigPond"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sky Broadband",
+     "aliases": [
+      "Sky",
+      "BSkyB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Virgin Media",
+     "aliases": [
+      "Virgin Broadband",
+      "NTL",
+      "Telewest"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TalkTalk",
+     "aliases": [
+      "Talk Talk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Orange",
+     "aliases": [
+      "France Telecom",
+      "Wanadoo",
+      "Orange France"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rogers",
+     "aliases": [
+      "Rogers Communications"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bell Canada",
+     "aliases": [
+      "Bell",
+      "Bell Internet",
+      "Sympatico"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Deutsche Telekom",
+     "aliases": [
+      "T-Online",
+      "Telekom",
+      "DTAG"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Airtel",
+     "aliases": [
+      "Bharti Airtel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Plusnet",
+     "aliases": [
+      "Plus Net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zen Internet",
+     "aliases": [
+      "Zen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tiscali",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "NTT",
+     "aliases": [
+      "Nippon Telegraph and Telephone",
+      "OCN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Telus",
+     "aliases": [
+      "TELUS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Optus",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "iiNet",
+     "aliases": [
+      "iinet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Telefónica",
+     "aliases": [
+      "Telefonica",
+      "Movistar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Swisscom",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "KPN",
+     "aliases": [
+      "Royal KPN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BSNL",
+     "aliases": [
+      "Bharat Sanchar Nigam"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "China Telecom",
+     "aliases": [
+      "ChinaNet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EE",
+     "aliases": [
+      "Everything Everywhere"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Singtel",
+     "aliases": [
+      "SingNet",
+      "Singapore Telecom"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shaw",
+     "aliases": [
+      "Shaw Communications"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hyperoptic",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Gigaclear",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Community Fibre",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Kabel Deutschland",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Fastweb",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Rostelecom",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SK Broadband",
+     "aliases": [
+      "SK Telecom",
+      "SKB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StarHub",
+     "aliases": [
+      "Star Hub"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ziggo",
+     "aliases": [
+      "UPC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Proximus",
+     "aliases": [
+      "Belgacom",
+      "Skynet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of the United Kingdom",
+     "why": "UK ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers of India",
+     "why": "Indian ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers",
+     "why": "top-level ISP category"
+    }
+   ]
+  },
+  {
+   "name": "Satellite ISPs",
+   "answers": [
+    {
+     "name": "Starlink",
+     "aliases": [
+      "SpaceX Starlink"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HughesNet",
+     "aliases": [
+      "Hughes Network Systems",
+      "DirecWay",
+      "Hughes",
+      "EchoStar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Viasat",
+     "aliases": [
+      "Exede",
+      "WildBlue",
+      "Wild Blue"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Starband",
+     "aliases": [
+      "Star Band"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tooway",
+     "aliases": [
+      "Eutelsat Tooway"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Skymesh",
+     "aliases": [
+      "SkyMesh"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xplornet",
+     "aliases": [
+      "Xplore"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Satellite Internet access",
+     "why": "satellite internet providers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Communications satellite operators",
+     "why": "operators, filter to retail"
+    }
+   ]
+  },
+  {
+   "name": "Mobile carriers that sell data",
+   "answers": [
+    {
+     "name": "T-Mobile",
+     "aliases": [
+      "T Mobile",
+      "TMobile",
+      "Metro by T-Mobile"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Vodafone",
+     "aliases": [
+      "Vodafone UK",
+      "Vodafone Group"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jio",
+     "aliases": [
+      "Reliance Jio",
+      "JioFiber"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sprint",
+     "aliases": [
+      "Sprint Nextel",
+      "Sprint PCS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Boost Mobile",
+     "aliases": [
+      "Boost",
+      "Dish Wireless"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Fi",
+     "aliases": [
+      "Project Fi",
+      "Fi Wireless"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "US Cellular",
+     "aliases": [
+      "UScellular",
+      "United States Cellular"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cricket Wireless",
+     "aliases": [
+      "Cricket"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "O2",
+     "aliases": [
+      "Telefonica O2",
+      "Virgin Media O2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Three",
+     "aliases": [
+      "Three UK",
+      "Hutchison 3G"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vodafone Idea",
+     "aliases": [
+      "Vi",
+      "Idea Cellular"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mint Mobile",
+     "aliases": [
+      "Mint"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digicel",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "TracFone",
+     "aliases": [
+      "Tracfone Wireless",
+      "Straight Talk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NTT Docomo",
+     "aliases": [
+      "Docomo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Safaricom",
+     "aliases": [
+      "M-Pesa operator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nextel",
+     "aliases": [
+      "Nextel Communications"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Visible",
+     "aliases": [
+      "Visible Wireless"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Telcel",
+     "aliases": [
+      "Telcel Mexico"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_network_operators_of_Europe",
+     "why": "European mobile operators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_network_operators_of_the_Americas",
+     "why": "Americas mobile operators"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_mobile_network_operators_of_the_Asia_Pacific_region",
+     "why": "Asia-Pacific mobile operators"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Business and enterprise ISPs",
+   "answers": [
+    {
+     "name": "Zayo",
+     "aliases": [
+      "Zayo Group"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lightpath",
+     "aliases": [
+      "Optimum Lightpath"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Colt Technology Services",
+     "aliases": [
+      "Colt",
+      "COLT Telecom"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Integra Telecom",
+     "aliases": [
+      "Integra"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "XO Communications",
+     "aliases": [
+      "XO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tw telecom",
+     "aliases": [
+      "Time Warner Telecom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cbeyond",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Speakeasy",
+     "aliases": [
+      "Speakeasy Network"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet service providers",
+     "why": "includes business ISPs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Defunct Internet service providers",
+     "why": "defunct business ISPs"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

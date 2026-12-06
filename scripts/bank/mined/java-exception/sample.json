@@ -1,0 +1,109 @@
+[
+ {
+  "name": "InterruptedIOException",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DirectoryNotEmptyException",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "UnrecoverableKeyException",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SocketTimeoutException",
+  "aliases": [
+   "socket timeout"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "NoSuchFieldError",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ClosedFileSystemException",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SQLInvalidAuthorizationSpecException",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MissingFormatArgumentException",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NoSuchProviderException",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ReadOnlyBufferException",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MalformedURLException",
+  "aliases": [
+   "malformed url"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "InstantiationError",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ClassNotFoundException",
+  "aliases": [
+   "CNFE",
+   "class not found"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Throwable",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "IllegalMonitorStateException",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IllegalFormatArgumentIndexException",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NotLinkException",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TimeoutException",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DataFormatException",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AbstractMethodError",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,31 @@
+[
+ {
+  "name": "ListEnt",
+  "a": {
+   "name": "ListEnt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "listent (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NotMyFault",
+  "a": {
+   "name": "NotMyFault",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "notmyfault (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  "b": {
+   "name": "NotMyFault",
+   "aliases": [
+    "not my fault"
+   ],
+   "judge": "heisenbug",
+   "evidence": "notmyfault (MicrosoftDocs/sysinternals/sysinternals/downloads (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

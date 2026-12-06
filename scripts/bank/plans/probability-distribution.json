@@ -1,0 +1,87 @@
+{
+ "listings": [
+  {
+   "repo": "JuliaStats/Distributions.jl",
+   "path": "src/univariate/continuous",
+   "type": "file"
+  },
+  {
+   "repo": "JuliaStats/Distributions.jl",
+   "path": "src/univariate/discrete",
+   "type": "file"
+  },
+  {
+   "repo": "boostorg/math",
+   "path": "include/boost/math/distributions",
+   "type": "file"
+  },
+  {
+   "repo": "pytorch/pytorch",
+   "path": "torch/distributions",
+   "type": "file",
+   "exclude": "^(__init__|constraints|constraint_registry|distribution|exp_family|kl|transforms|utils|transformed_distribution|independent|mixture_same_family)$"
+  }
+ ],
+ "heads": [
+  "distribution"
+ ],
+ "trees": [
+  "src/cpython-docs",
+  "src/rust"
+ ],
+ "wiki": [
+  "Category:Probability distributions",
+  "Category:Types of probability distributions",
+  "Category:Compound probability distributions",
+  "Category:Multivariate continuous distributions"
+ ],
+ "wikilist": [
+  "List of probability distributions"
+ ],
+ "context": [
+  "distribution",
+  "probability",
+  "random variable"
+ ],
+ "covers": {
+  "continuous univariate": [
+   "JuliaStats/Distributions.jl/src/univariate/continuous",
+   "boostorg/math/include/boost/math/distributions",
+   "pytorch/pytorch/torch/distributions",
+   "Category:Probability distributions",
+   "List of probability distributions"
+  ],
+  "discrete univariate": [
+   "JuliaStats/Distributions.jl/src/univariate/discrete",
+   "boostorg/math/include/boost/math/distributions",
+   "pytorch/pytorch/torch/distributions",
+   "Category:Probability distributions",
+   "List of probability distributions"
+  ],
+  "sampling distributions": [
+   "JuliaStats/Distributions.jl/src/univariate/continuous",
+   "boostorg/math/include/boost/math/distributions",
+   "Category:Probability distributions",
+   "List of probability distributions"
+  ],
+  "multivariate": [
+   "Category:Multivariate continuous distributions",
+   "pytorch/pytorch/torch/distributions",
+   "Category:Probability distributions",
+   "List of probability distributions"
+  ],
+  "directional and circular": [
+   "JuliaStats/Distributions.jl/src/univariate/continuous",
+   "pytorch/pytorch/torch/distributions",
+   "Category:Probability distributions",
+   "List of probability distributions"
+  ],
+  "mixture and compound named families": [
+   "Category:Compound probability distributions",
+   "Category:Types of probability distributions",
+   "JuliaStats/Distributions.jl/src/univariate/discrete",
+   "pytorch/pytorch/torch/distributions",
+   "List of probability distributions"
+  ]
+ }
+}

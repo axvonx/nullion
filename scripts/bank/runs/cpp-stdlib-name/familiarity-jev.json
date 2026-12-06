@@ -1,0 +1,954 @@
+{
+ "sort": {
+  "score": 5.14,
+  "confidence": 0.64
+ },
+ "set": {
+  "score": 4.5,
+  "confidence": 0.6
+ },
+ "function": {
+  "score": 4.13,
+  "confidence": 0.42
+ },
+ "cout": {
+  "score": 5.53,
+  "confidence": 0.65
+ },
+ "cin": {
+  "score": 5.23,
+  "confidence": 0.54
+ },
+ "string": {
+  "score": 5.93,
+  "confidence": 0.73
+ },
+ "map": {
+  "score": 4.95,
+  "confidence": 0.71
+ },
+ "list": {
+  "score": 4.07,
+  "confidence": 0.4
+ },
+ "array": {
+  "score": 4.07,
+  "confidence": 0.4
+ },
+ "pair": {
+  "score": 4.14,
+  "confidence": 0.44
+ },
+ "optional": {
+  "score": 3.18,
+  "confidence": 0.36
+ },
+ "thread": {
+  "score": 3.71,
+  "confidence": 0.48
+ },
+ "mutex": {
+  "score": 3.5,
+  "confidence": 0.59
+ },
+ "queue": {
+  "score": 4.3,
+  "confidence": 0.5
+ },
+ "stack": {
+  "score": 4.39,
+  "confidence": 0.53
+ },
+ "deque": {
+  "score": 3.34,
+  "confidence": 0.3
+ },
+ "unique_ptr": {
+  "score": 4.32,
+  "confidence": 0.56
+ },
+ "shared_ptr": {
+  "score": 4.09,
+  "confidence": 0.46
+ },
+ "unordered_map": {
+  "score": 4.44,
+  "confidence": 0.6
+ },
+ "unordered_set": {
+  "score": 3.96,
+  "confidence": 0.43
+ },
+ "exception": {
+  "score": 4.46,
+  "confidence": 0.45
+ },
+ "iostream": {
+  "score": 5.04,
+  "confidence": 0.44
+ },
+ "find": {
+  "score": 4.15,
+  "confidence": 0.44
+ },
+ "move": {
+  "score": 3.57,
+  "confidence": 0.21
+ },
+ "reverse": {
+  "score": 3.92,
+  "confidence": 0.33
+ },
+ "min": {
+  "score": 4.02,
+  "confidence": 0.3
+ },
+ "max": {
+  "score": 4.09,
+  "confidence": 0.32
+ },
+ "transform": {
+  "score": 2.84,
+  "confidence": 0.49
+ },
+ "vector": {
+  "score": 5.72,
+  "confidence": 0.7
+ },
+ "bind": {
+  "score": 2.27,
+  "confidence": 0.52
+ },
+ "forward": {
+  "score": 2.81,
+  "confidence": 0.32
+ },
+ "any": {
+  "score": 1.39,
+  "confidence": 0.52
+ },
+ "variant": {
+  "score": 2.38,
+  "confidence": 0.64
+ },
+ "atomic": {
+  "score": 2.57,
+  "confidence": 0.66
+ },
+ "future": {
+  "score": 2.62,
+  "confidence": 0.62
+ },
+ "complex": {
+  "score": 2.73,
+  "confidence": 0.49
+ },
+ "iterator": {
+  "score": 4.38,
+  "confidence": 0.5
+ },
+ "allocator": {
+  "score": 2.03,
+  "confidence": 0.61
+ },
+ "count": {
+  "score": 2.93,
+  "confidence": 0.32
+ },
+ "fill": {
+  "score": 2.52,
+  "confidence": 0.44
+ },
+ "unique": {
+  "score": 3.1,
+  "confidence": 0.36
+ },
+ "remove": {
+  "score": 2.62,
+  "confidence": 0.39
+ },
+ "replace": {
+  "score": 1.83,
+  "confidence": 0.41
+ },
+ "distance": {
+  "score": 2.23,
+  "confidence": 0.52
+ },
+ "advance": {
+  "score": 2.59,
+  "confidence": 0.51
+ },
+ "next": {
+  "score": 1.81,
+  "confidence": 0.3
+ },
+ "expected": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "format": {
+  "score": 1.89,
+  "confidence": 0.3
+ },
+ "equal": {
+  "score": 2.36,
+  "confidence": 0.26
+ },
+ "partition": {
+  "score": 2.24,
+  "confidence": 0.56
+ },
+ "search": {
+  "score": 2.04,
+  "confidence": 0.34
+ },
+ "runtime_error": {
+  "score": 2.88,
+  "confidence": 0.44
+ },
+ "weak_ptr": {
+  "score": 2.47,
+  "confidence": 0.62
+ },
+ "make_unique": {
+  "score": 2.78,
+  "confidence": 0.48
+ },
+ "make_shared": {
+  "score": 2.74,
+  "confidence": 0.47
+ },
+ "cerr": {
+  "score": 3.61,
+  "confidence": 0.19
+ },
+ "ifstream": {
+  "score": 3.65,
+  "confidence": 0.28
+ },
+ "ofstream": {
+  "score": 3.38,
+  "confidence": 0.29
+ },
+ "stringstream": {
+  "score": 3.84,
+  "confidence": 0.38
+ },
+ "accumulate": {
+  "score": 2.92,
+  "confidence": 0.46
+ },
+ "lock_guard": {
+  "score": 2.58,
+  "confidence": 0.59
+ },
+ "async": {
+  "score": 2.31,
+  "confidence": 0.64
+ },
+ "less": {
+  "score": 2.34,
+  "confidence": 0.54
+ },
+ "out_of_range": {
+  "score": 2.92,
+  "confidence": 0.38
+ },
+ "bad_alloc": {
+  "score": 2.63,
+  "confidence": 0.47
+ },
+ "tuple": {
+  "score": 2.91,
+  "confidence": 0.48
+ },
+ "swap": {
+  "score": 4.5,
+  "confidence": 0.43
+ },
+ "copy": {
+  "score": 3.59,
+  "confidence": 0.23
+ },
+ "condition_variable": {
+  "score": 2.36,
+  "confidence": 0.6
+ },
+ "string_view": {
+  "score": 3.22,
+  "confidence": 0.34
+ },
+ "span": {
+  "score": 2.07,
+  "confidence": 0.66
+ },
+ "bitset": {
+  "score": 2.75,
+  "confidence": 0.55
+ },
+ "regex": {
+  "score": 3.2,
+  "confidence": 0.36
+ },
+ "forward_list": {
+  "score": 1.79,
+  "confidence": 0.68
+ },
+ "multimap": {
+  "score": 2.44,
+  "confidence": 0.65
+ },
+ "auto_ptr": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "hash": {
+  "score": 3.12,
+  "confidence": 0.27
+ },
+ "reference_wrapper": {
+  "score": 1.4,
+  "confidence": 0.72
+ },
+ "invoke": {
+  "score": 1.03,
+  "confidence": 0.68
+ },
+ "for_each": {
+  "score": 2.85,
+  "confidence": 0.48
+ },
+ "count_if": {
+  "score": 2.7,
+  "confidence": 0.53
+ },
+ "find_if": {
+  "score": 3.21,
+  "confidence": 0.52
+ },
+ "remove_if": {
+  "score": 2.75,
+  "confidence": 0.52
+ },
+ "stable_sort": {
+  "score": 2.62,
+  "confidence": 0.54
+ },
+ "lower_bound": {
+  "score": 2.81,
+  "confidence": 0.51
+ },
+ "upper_bound": {
+  "score": 2.56,
+  "confidence": 0.55
+ },
+ "all_of": {
+  "score": 2.16,
+  "confidence": 0.62
+ },
+ "any_of": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "shuffle": {
+  "score": 2.95,
+  "confidence": 0.38
+ },
+ "merge": {
+  "score": 2.57,
+  "confidence": 0.48
+ },
+ "rotate": {
+  "score": 1.94,
+  "confidence": 0.47
+ },
+ "prev": {
+  "score": 1.22,
+  "confidence": 0.57
+ },
+ "exchange": {
+  "score": 2.37,
+  "confidence": 0.26
+ },
+ "barrier": {
+  "score": 1.52,
+  "confidence": 0.56
+ },
+ "initializer_list": {
+  "score": 2.26,
+  "confidence": 0.58
+ },
+ "print": {
+  "score": 1.55,
+  "confidence": 0.55
+ },
+ "istream": {
+  "score": 3.01,
+  "confidence": 0.4
+ },
+ "ostream": {
+  "score": 3.6,
+  "confidence": 0.21
+ },
+ "fstream": {
+  "score": 3.78,
+  "confidence": 0.32
+ },
+ "ios": {
+  "score": 2.51,
+  "confidence": 0.48
+ },
+ "insert_iterator": {
+  "score": 1.17,
+  "confidence": 0.75
+ },
+ "empty": {
+  "score": 1.47,
+  "confidence": 0.48
+ },
+ "copy_if": {
+  "score": 1.95,
+  "confidence": 0.66
+ },
+ "is_sorted": {
+  "score": 2.25,
+  "confidence": 0.61
+ },
+ "max_element": {
+  "score": 2.98,
+  "confidence": 0.44
+ },
+ "min_element": {
+  "score": 2.92,
+  "confidence": 0.48
+ },
+ "mismatch": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "next_permutation": {
+  "score": 2.36,
+  "confidence": 0.62
+ },
+ "nth_element": {
+  "score": 1.91,
+  "confidence": 0.66
+ },
+ "plus": {
+  "score": 2.08,
+  "confidence": 0.24
+ },
+ "priority_queue": {
+  "score": 3.58,
+  "confidence": 0.25
+ },
+ "mem_fn": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "binary_search": {
+  "score": 3.4,
+  "confidence": 0.25
+ },
+ "none_of": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "clamp": {
+  "score": 2.06,
+  "confidence": 0.44
+ },
+ "shared_mutex": {
+  "score": 1.61,
+  "confidence": 0.62
+ },
+ "latch": {
+  "score": 1.69,
+  "confidence": 0.54
+ },
+ "flat_map": {
+  "score": 1.25,
+  "confidence": 0.69
+ },
+ "flat_set": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "mdspan": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "source_location": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "stop_token": {
+  "score": 0.82,
+  "confidence": 0.68
+ },
+ "streambuf": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "locale": {
+  "score": 2.13,
+  "confidence": 0.61
+ },
+ "codecvt": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "ratio": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "allocator_traits": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "construct_at": {
+  "score": 1.06,
+  "confidence": 0.7
+ },
+ "destroy": {
+  "score": 1.17,
+  "confidence": 0.58
+ },
+ "pointer_traits": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "addressof": {
+  "score": 1.54,
+  "confidence": 0.54
+ },
+ "unary_function": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "bind_front": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "function_ref": {
+  "score": 1.22,
+  "confidence": 0.73
+ },
+ "identity": {
+  "score": 1.16,
+  "confidence": 0.45
+ },
+ "not_fn": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "back_insert_iterator": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "front_insert_iterator": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "istream_iterator": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "ostream_iterator": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "iter_swap": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "iterator_traits": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "move_iterator": {
+  "score": 1.42,
+  "confidence": 0.71
+ },
+ "reverse_iterator": {
+  "score": 2.14,
+  "confidence": 0.62
+ },
+ "data": {
+  "score": 1.37,
+  "confidence": 0.32
+ },
+ "size": {
+  "score": 3.11,
+  "confidence": 0.0
+ },
+ "as_const": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "declval": {
+  "score": 0.98,
+  "confidence": 0.71
+ },
+ "in_place": {
+  "score": 1.41,
+  "confidence": 0.6
+ },
+ "integer_sequence": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "to_underlying": {
+  "score": 1.05,
+  "confidence": 0.73
+ },
+ "adjacent_find": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "copy_backward": {
+  "score": 1.94,
+  "confidence": 0.63
+ },
+ "copy_n": {
+  "score": 1.7,
+  "confidence": 0.6
+ },
+ "equal_range": {
+  "score": 1.93,
+  "confidence": 0.66
+ },
+ "fill_n": {
+  "score": 1.68,
+  "confidence": 0.64
+ },
+ "find_end": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "find_first_of": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "find_if_not": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "generate": {
+  "score": 2.17,
+  "confidence": 0.36
+ },
+ "includes": {
+  "score": 2.33,
+  "confidence": 0.19
+ },
+ "inplace_merge": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "is_heap": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "is_permutation": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "lexicographical_compare": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "make_heap": {
+  "score": 1.72,
+  "confidence": 0.59
+ },
+ "minmax": {
+  "score": 2.65,
+  "confidence": 0.49
+ },
+ "minmax_element": {
+  "score": 1.91,
+  "confidence": 0.66
+ },
+ "move_backward": {
+  "score": 1.17,
+  "confidence": 0.69
+ },
+ "partial_sort": {
+  "score": 1.88,
+  "confidence": 0.67
+ },
+ "partial_sort_copy": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "pop_heap": {
+  "score": 1.88,
+  "confidence": 0.66
+ },
+ "prev_permutation": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "push_heap": {
+  "score": 1.65,
+  "confidence": 0.61
+ },
+ "remove_copy": {
+  "score": 1.36,
+  "confidence": 0.71
+ },
+ "remove_copy_if": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "replace_copy": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "replace_if": {
+  "score": 1.82,
+  "confidence": 0.66
+ },
+ "reverse_copy": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "rotate_copy": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "sample": {
+  "score": 0.98,
+  "confidence": 0.49
+ },
+ "set_difference": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "set_union": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "sort_heap": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "stable_partition": {
+  "score": 1.67,
+  "confidence": 0.61
+ },
+ "swap_ranges": {
+  "score": 1.69,
+  "confidence": 0.61
+ },
+ "unique_copy": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "counting_semaphore": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "text_encoding": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "allocator_arg_t": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "allocate_at_least": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "assume_aligned": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "inout_ptr": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "out_ptr": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "raw_storage_iterator": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "uses_allocator": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "align": {
+  "score": 1.72,
+  "confidence": 0.48
+ },
+ "binary_function": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "binary_negate": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "unary_negate": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "bind_back": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "binder1st": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "binder2nd": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "boyer_moore_searcher": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "default_searcher": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "mem_fun_ref": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "pointer_to_binary_function": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "pointer_to_unary_function": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "common_iterator": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "counted_iterator": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "default_sentinel": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "istreambuf_iterator": {
+  "score": 0.91,
+  "confidence": 0.75
+ },
+ "ostreambuf_iterator": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "iter_move": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "move_sentinel": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "make_reverse_iterator": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "unreachable_sentinel": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "forward_like": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "piecewise_construct": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "for_each_n": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "generate_n": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "is_heap_until": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "is_partitioned": {
+  "score": 1.02,
+  "confidence": 0.73
+ },
+ "is_sorted_until": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "lexicographical_compare_three_way": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "partition_copy": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "partition_point": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "replace_copy_if": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "search_n": {
+  "score": 1.03,
+  "confidence": 0.75
+ },
+ "set_intersection": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "set_symmetric_difference": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "shift_left": {
+  "score": 1.07,
+  "confidence": 0.48
+ },
+ "shift_right": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "is_sufficiently_aligned": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "incrementable_traits": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "constant_wrapper": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "projected": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "rel_ops": {
+  "score": 0.51,
+  "confidence": 0.76
+ }
+}

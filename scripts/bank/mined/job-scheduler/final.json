@@ -1,0 +1,233 @@
+{
+ "job-scheduler": [
+  {
+   "name": "cron",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Slurm",
+   "aliases": [
+    "Slurm Workload Manager"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "at",
+   "aliases": [
+    "At (command)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Windows Task Scheduler",
+   "aliases": [
+    "Task Scheduler"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HTCondor",
+   "aliases": [
+    "Condor"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "LSF",
+   "aliases": [
+    "IBM Spectrum LSF",
+    "Platform LSF"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PBS",
+   "aliases": [
+    "Portable Batch System",
+    "Qsub"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "anacron",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "systemd timers",
+   "aliases": [
+    "systemd"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Grid Engine",
+   "aliases": [
+    "Oracle Grid Engine",
+    "Univa Grid Engine",
+    "Sun Grid Engine",
+    "Univa"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Quartz",
+   "aliases": [
+    "Quartz (scheduler)",
+    "Quartz Scheduler"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kubernetes CronJob",
+   "aliases": [
+    "Kubernetes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "launchd",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TORQUE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maui",
+   "aliases": [
+    "Maui Cluster Scheduler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JCL",
+   "aliases": [
+    "Job Control Language"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "fcron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenLava",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Altair Accelerator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VisualCron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Automate Schedule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProActive",
+   "aliases": [
+    "ProActive Scheduler"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GridWay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows HPC Server",
+   "aliases": [
+    "Windows HPC Server 2008"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SynfiniWay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xgrid",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JES",
+   "aliases": [
+    "MVS Job Entry Subsystems",
+    "JES2",
+    "JES3"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Grid MP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Supervisor Monitoring Scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PTC Scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "IBM Spectrum Symphony",
+   "aliases": [
+    "Symphony (software)",
+    "Platform Symphony"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Windows Task Scheduler",
+    "b": "PTC Scheduler",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LSF",
+    "b": "IBM Spectrum Symphony",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "job-scheduler": [
+   "job scheduler",
+   "workload manager",
+   "batch",
+   "cron",
+   "cluster",
+   "workflow"
+  ]
+ }
+}

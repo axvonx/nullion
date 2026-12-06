@@ -1,0 +1,921 @@
+[
+ {
+  "name": "Array",
+  "aliases": [
+   "Arrays"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Object",
+  "aliases": [
+   "Objects"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "String",
+  "aliases": [
+   "Strings"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Date",
+  "aliases": [
+   "Dates"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Promise",
+  "aliases": [
+   "Promises"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Map",
+  "aliases": [
+   "Maps"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Set",
+  "aliases": [
+   "Sets"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Number",
+  "aliases": [
+   "Numbers"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Boolean",
+  "aliases": [
+   "Booleans"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "RegExp",
+  "aliases": [
+   "Regex",
+   "RegularExpression"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Function",
+  "aliases": [
+   "Functions"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "common"
+ },
+ {
+  "name": "Symbol",
+  "aliases": [
+   "Symbols"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "mid"
+ },
+ {
+  "name": "Proxy",
+  "aliases": [
+   "Proxies"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "mid"
+ },
+ {
+  "name": "WeakMap",
+  "aliases": [
+   "Weak Map"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "mid"
+ },
+ {
+  "name": "BigInt",
+  "aliases": [
+   "Big Int"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "mid"
+ },
+ {
+  "name": "Uint8Array",
+  "aliases": [
+   "Uint 8 Array"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "mid"
+ },
+ {
+  "name": "WeakSet",
+  "aliases": [
+   "Weak Set"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "deep"
+ },
+ {
+  "name": "WeakRef",
+  "aliases": [
+   "Weak Ref",
+   "Weak Reference"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "deep"
+ },
+ {
+  "name": "FinalizationRegistry",
+  "aliases": [
+   "Finalization Registry"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "deep"
+ },
+ {
+  "name": "DataView",
+  "aliases": [
+   "Data View"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "deep"
+ },
+ {
+  "name": "SharedArrayBuffer",
+  "aliases": [
+   "Shared Array Buffer"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "deep"
+ },
+ {
+  "name": "Float64Array",
+  "aliases": [
+   "Float 64 Array"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "deep"
+ },
+ {
+  "name": "ArrayBuffer",
+  "aliases": [
+   "Array Buffer"
+  ],
+  "sub_kind": "global constructors",
+  "depth": "mid"
+ },
+ {
+  "name": "Math",
+  "aliases": [
+   "Math object"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "common"
+ },
+ {
+  "name": "JSON",
+  "aliases": [
+   "JSON object"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "common"
+ },
+ {
+  "name": "Intl",
+  "aliases": [
+   "Internationalization"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "common"
+ },
+ {
+  "name": "Reflect",
+  "aliases": [
+   "Reflection"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "common"
+ },
+ {
+  "name": "Atomics",
+  "aliases": [
+   "Atomic"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "mid"
+ },
+ {
+  "name": "Intl.DateTimeFormat",
+  "aliases": [
+   "DateTimeFormat"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "mid"
+ },
+ {
+  "name": "Intl.NumberFormat",
+  "aliases": [
+   "NumberFormat"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "mid"
+ },
+ {
+  "name": "Intl.Collator",
+  "aliases": [
+   "Collator"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "deep"
+ },
+ {
+  "name": "Intl.Segmenter",
+  "aliases": [
+   "Segmenter"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "deep"
+ },
+ {
+  "name": "Intl.PluralRules",
+  "aliases": [
+   "PluralRules"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "deep"
+ },
+ {
+  "name": "Intl.RelativeTimeFormat",
+  "aliases": [
+   "RelativeTimeFormat"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "deep"
+ },
+ {
+  "name": "Intl.ListFormat",
+  "aliases": [
+   "ListFormat"
+  ],
+  "sub_kind": "namespace objects",
+  "depth": "deep"
+ },
+ {
+  "name": "Error",
+  "aliases": [
+   "Error object"
+  ],
+  "sub_kind": "error types",
+  "depth": "common"
+ },
+ {
+  "name": "TypeError",
+  "aliases": [
+   "Type Error"
+  ],
+  "sub_kind": "error types",
+  "depth": "common"
+ },
+ {
+  "name": "RangeError",
+  "aliases": [
+   "Range Error"
+  ],
+  "sub_kind": "error types",
+  "depth": "common"
+ },
+ {
+  "name": "SyntaxError",
+  "aliases": [
+   "Syntax Error"
+  ],
+  "sub_kind": "error types",
+  "depth": "common"
+ },
+ {
+  "name": "ReferenceError",
+  "aliases": [
+   "Reference Error"
+  ],
+  "sub_kind": "error types",
+  "depth": "common"
+ },
+ {
+  "name": "EvalError",
+  "aliases": [
+   "Eval Error"
+  ],
+  "sub_kind": "error types",
+  "depth": "mid"
+ },
+ {
+  "name": "URIError",
+  "aliases": [
+   "URI Error"
+  ],
+  "sub_kind": "error types",
+  "depth": "mid"
+ },
+ {
+  "name": "AggregateError",
+  "aliases": [
+   "Aggregate Error"
+  ],
+  "sub_kind": "error types",
+  "depth": "deep"
+ },
+ {
+  "name": "parseInt",
+  "aliases": [
+   "parse int"
+  ],
+  "sub_kind": "global functions",
+  "depth": "common"
+ },
+ {
+  "name": "parseFloat",
+  "aliases": [
+   "parse float"
+  ],
+  "sub_kind": "global functions",
+  "depth": "common"
+ },
+ {
+  "name": "isNaN",
+  "aliases": [
+   "is nan"
+  ],
+  "sub_kind": "global functions",
+  "depth": "common"
+ },
+ {
+  "name": "isFinite",
+  "aliases": [
+   "is finite"
+  ],
+  "sub_kind": "global functions",
+  "depth": "common"
+ },
+ {
+  "name": "eval",
+  "aliases": [
+   "evaluate"
+  ],
+  "sub_kind": "global functions",
+  "depth": "common"
+ },
+ {
+  "name": "encodeURIComponent",
+  "aliases": [
+   "encode uri component"
+  ],
+  "sub_kind": "global functions",
+  "depth": "mid"
+ },
+ {
+  "name": "decodeURIComponent",
+  "aliases": [
+   "decode uri component"
+  ],
+  "sub_kind": "global functions",
+  "depth": "mid"
+ },
+ {
+  "name": "encodeURI",
+  "aliases": [
+   "encode uri"
+  ],
+  "sub_kind": "global functions",
+  "depth": "mid"
+ },
+ {
+  "name": "decodeURI",
+  "aliases": [
+   "decode uri"
+  ],
+  "sub_kind": "global functions",
+  "depth": "deep"
+ },
+ {
+  "name": "undefined",
+  "aliases": [
+   "undef"
+  ],
+  "sub_kind": "global value properties",
+  "depth": "common"
+ },
+ {
+  "name": "NaN",
+  "aliases": [
+   "not a number"
+  ],
+  "sub_kind": "global value properties",
+  "depth": "common"
+ },
+ {
+  "name": "Infinity",
+  "aliases": [
+   "infinite"
+  ],
+  "sub_kind": "global value properties",
+  "depth": "common"
+ },
+ {
+  "name": "globalThis",
+  "aliases": [
+   "global this"
+  ],
+  "sub_kind": "global value properties",
+  "depth": "mid"
+ },
+ {
+  "name": "JSON.stringify",
+  "aliases": [
+   "stringify"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "JSON.parse",
+  "aliases": [
+   "json parse"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Object.keys",
+  "aliases": [
+   "keys"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Array.from",
+  "aliases": [
+   "array from"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Promise.all",
+  "aliases": [
+   "promise all"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Math.max",
+  "aliases": [
+   "max"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Math.floor",
+  "aliases": [
+   "floor"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Object.assign",
+  "aliases": [
+   "assign"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Array.isArray",
+  "aliases": [
+   "is array"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Object.entries",
+  "aliases": [
+   "entries"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Math.random",
+  "aliases": [
+   "random"
+  ],
+  "sub_kind": "static methods",
+  "depth": "common"
+ },
+ {
+  "name": "Object.freeze",
+  "aliases": [
+   "freeze"
+  ],
+  "sub_kind": "static methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Promise.allSettled",
+  "aliases": [
+   "allSettled"
+  ],
+  "sub_kind": "static methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Promise.race",
+  "aliases": [
+   "promise race"
+  ],
+  "sub_kind": "static methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Object.fromEntries",
+  "aliases": [
+   "fromEntries"
+  ],
+  "sub_kind": "static methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Number.isInteger",
+  "aliases": [
+   "isInteger"
+  ],
+  "sub_kind": "static methods",
+  "depth": "mid"
+ },
+ {
+  "name": "Object.groupBy",
+  "aliases": [
+   "groupBy"
+  ],
+  "sub_kind": "static methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Array.fromAsync",
+  "aliases": [
+   "fromAsync"
+  ],
+  "sub_kind": "static methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Atomics.waitAsync",
+  "aliases": [
+   "waitAsync"
+  ],
+  "sub_kind": "static methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Reflect.ownKeys",
+  "aliases": [
+   "ownKeys"
+  ],
+  "sub_kind": "static methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Math.clz32",
+  "aliases": [
+   "clz32"
+  ],
+  "sub_kind": "static methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Math.fround",
+  "aliases": [
+   "fround"
+  ],
+  "sub_kind": "static methods",
+  "depth": "deep"
+ },
+ {
+  "name": "String.raw",
+  "aliases": [
+   "string raw"
+  ],
+  "sub_kind": "static methods",
+  "depth": "deep"
+ },
+ {
+  "name": "Symbol.asyncIterator",
+  "aliases": [
+   "asyncIterator"
+  ],
+  "sub_kind": "static methods",
+  "depth": "deep"
+ },
+ {
+  "name": "push",
+  "aliases": [
+   "Array.prototype.push"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "filter",
+  "aliases": [
+   "Array.prototype.filter"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "forEach",
+  "aliases": [
+   "for each",
+   "Array.prototype.forEach"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "toString",
+  "aliases": [
+   "to string",
+   "Object.prototype.toString"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "slice",
+  "aliases": [
+   "Array.prototype.slice"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "splice",
+  "aliases": [
+   "Array.prototype.splice"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "reduce",
+  "aliases": [
+   "Array.prototype.reduce"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "join",
+  "aliases": [
+   "Array.prototype.join"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "indexOf",
+  "aliases": [
+   "index of"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "includes",
+  "aliases": [
+   "Array.prototype.includes"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "common"
+ },
+ {
+  "name": "flat",
+  "aliases": [
+   "Array.prototype.flat"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "mid"
+ },
+ {
+  "name": "flatMap",
+  "aliases": [
+   "flat map",
+   "Array.prototype.flatMap"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "mid"
+ },
+ {
+  "name": "padStart",
+  "aliases": [
+   "pad start",
+   "String.prototype.padStart"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "mid"
+ },
+ {
+  "name": "findLast",
+  "aliases": [
+   "find last"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "mid"
+ },
+ {
+  "name": "localeCompare",
+  "aliases": [
+   "locale compare"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "mid"
+ },
+ {
+  "name": "copyWithin",
+  "aliases": [
+   "copy within"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "deep"
+ },
+ {
+  "name": "toSpliced",
+  "aliases": [
+   "to spliced"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "deep"
+ },
+ {
+  "name": "toSorted",
+  "aliases": [
+   "to sorted"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "deep"
+ },
+ {
+  "name": "codePointAt",
+  "aliases": [
+   "code point at"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "deep"
+ },
+ {
+  "name": "matchAll",
+  "aliases": [
+   "match all"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "deep"
+ },
+ {
+  "name": "toWellFormed",
+  "aliases": [
+   "to well formed"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "deep"
+ },
+ {
+  "name": "getTimezoneOffset",
+  "aliases": [
+   "get timezone offset"
+  ],
+  "sub_kind": "prototype methods",
+  "depth": "deep"
+ },
+ {
+  "name": "escape",
+  "aliases": [
+   "escape function"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "mid"
+ },
+ {
+  "name": "unescape",
+  "aliases": [
+   "unescape function"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "mid"
+ },
+ {
+  "name": "substr",
+  "aliases": [
+   "sub str"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "mid"
+ },
+ {
+  "name": "__proto__",
+  "aliases": [
+   "dunder proto",
+   "proto"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "mid"
+ },
+ {
+  "name": "getYear",
+  "aliases": [
+   "get year"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "deep"
+ },
+ {
+  "name": "anchor",
+  "aliases": [
+   "String.prototype.anchor"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "deep"
+ },
+ {
+  "name": "trimLeft",
+  "aliases": [
+   "trim left"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "deep"
+ },
+ {
+  "name": "toGMTString",
+  "aliases": [
+   "to gmt string"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "deep"
+ },
+ {
+  "name": "__defineGetter__",
+  "aliases": [
+   "define getter"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "deep"
+ },
+ {
+  "name": "__lookupGetter__",
+  "aliases": [
+   "lookup getter"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "deep"
+ },
+ {
+  "name": "setYear",
+  "aliases": [
+   "set year"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "deep"
+ },
+ {
+  "name": "fontcolor",
+  "aliases": [
+   "font color"
+  ],
+  "sub_kind": "Annex B legacy items",
+  "depth": "deep"
+ }
+]

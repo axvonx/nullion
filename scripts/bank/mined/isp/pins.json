@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": "BowieNet",
+  "why": "other: David Bowie launched BowieNet in 1998 as his own dial-up ISP, giving subscribers internet access and bowie.net email addresses."
+ },
+ "womm": [
+  {
+   "name": "Panix",
+   "kind": "insider",
+   "why": "Sysadmins bring it up as the 1996 SYN-flood victim and the target of the 2005 domain hijack, so typing it signals real Internet-history knowledge.",
+   "sceptic": "Strongest case against: it's obscure to an ordinary tech-literate player, who would name Comcast or AT&T, so no one types it sincerely; but it holds as an insider pick because Panix is the old New York ISP famed as the first SYN-flood victim (1996) and the 2005 domain-hijack target, a widely told Internet-history lore that people cite to signal depth."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "The World",
+    "why": "first: The World, launched in 1989 by Software Tool & Die, is widely cited as the first commercial ISP to sell dial-up internet access to the public."
+   },
+   {
+    "name": "Connexion by Boeing",
+    "why": "cautionary: Boeing launched Connexion in 2004 to sell in-flight broadband over satellite and shut it down in 2006 after too few airlines and passengers signed up."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Demon Internet",
+    "kind": "insider",
+    "why": "UK old-timers cite it as the classic early British ISP, known for the Godfrey v Demon libel case, but ordinary UK players would also type it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An internet service provider: BowieNet sold dial-up internet access to paying subscribers (launched 1998, run with UltraStar), so it is a retail ISP, not just a fan site.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "BowieNet was a dial-up ISP launched by David Bowie in 1998 that gave subscribers internet access, a bowie.net email address and exclusive content, making him the first major artist to run his own ISP.",
+   "why": "Strongest case against: it might read as a celebrity fan club with a website rather than an ISP. It did sell access, though, so it is a member. Players naming ISPs reach for Comcast, AOL or BT, and almost nobody remembers BowieNet, so it is rare. The rock-star-runs-an-ISP story makes players say 'oh, that's a great one' when it is revealed."
+  },
+  "contenders": [
+   {
+    "name": "BowieNet",
+    "member": true,
+    "member_why": "A retail dial-up ISP that sold internet access to subscribers.",
+    "kind": "other",
+    "famous_for": "David Bowie launched BowieNet in 1998 as his own dial-up ISP, giving subscribers internet access and bowie.net email addresses.",
+    "why": "A short-lived late-1990s celebrity venture that almost no player would type, but a delightful reveal."
+   },
+   {
+    "name": "The World",
+    "member": true,
+    "member_why": "A commercial ISP (Software Tool & Die, Brookline, Massachusetts) that sold dial-up internet access to the public.",
+    "kind": "first",
+    "famous_for": "The World, launched in 1989 by Software Tool & Die, is widely cited as the first commercial ISP to sell dial-up internet access to the public.",
+    "why": "Only internet historians know it, and its generic name makes it an answer almost nobody types."
+   },
+   {
+    "name": "Connexion by Boeing",
+    "member": true,
+    "member_why": "An ISP that sold in-flight internet access to airline passengers.",
+    "kind": "cautionary",
+    "famous_for": "Boeing launched Connexion in 2004 to sell in-flight broadband over satellite and shut it down in 2006 after too few airlines and passengers signed up.",
+    "why": "An obscure, short-lived aviation service that players do not think of as an ISP."
+   }
+  ],
+  "recommended": "BowieNet",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

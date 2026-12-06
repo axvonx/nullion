@@ -1,0 +1,355 @@
+[
+ {
+  "name": "Array",
+  "aliases": [
+   "Arrays"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Object",
+  "aliases": [
+   "Objects"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "String",
+  "aliases": [
+   "Strings"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Date",
+  "aliases": [
+   "Dates"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Promise",
+  "aliases": [
+   "Promises"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Map",
+  "aliases": [
+   "Maps"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Set",
+  "aliases": [
+   "Sets"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Number",
+  "aliases": [
+   "Numbers"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Boolean",
+  "aliases": [
+   "Booleans"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RegExp",
+  "aliases": [
+   "Regex",
+   "RegularExpression"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Function",
+  "aliases": [
+   "Functions"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Math",
+  "aliases": [
+   "Math object"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JSON",
+  "aliases": [
+   "JSON object"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Intl",
+  "aliases": [
+   "Internationalization"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Reflect",
+  "aliases": [
+   "Reflection"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Error",
+  "aliases": [
+   "Error object"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "TypeError",
+  "aliases": [
+   "Type Error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RangeError",
+  "aliases": [
+   "Range Error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SyntaxError",
+  "aliases": [
+   "Syntax Error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ReferenceError",
+  "aliases": [
+   "Reference Error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "parseInt",
+  "aliases": [
+   "parse int"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "parseFloat",
+  "aliases": [
+   "parse float"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "isNaN",
+  "aliases": [
+   "is nan"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "isFinite",
+  "aliases": [
+   "is finite"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "eval",
+  "aliases": [
+   "evaluate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "undefined",
+  "aliases": [
+   "undef"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NaN",
+  "aliases": [
+   "not a number"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Infinity",
+  "aliases": [
+   "infinite"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JSON.stringify",
+  "aliases": [
+   "stringify"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JSON.parse",
+  "aliases": [
+   "json parse"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Object.keys",
+  "aliases": [
+   "keys"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Array.from",
+  "aliases": [
+   "array from"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Promise.all",
+  "aliases": [
+   "promise all"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Math.max",
+  "aliases": [
+   "max"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Math.floor",
+  "aliases": [
+   "floor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Object.assign",
+  "aliases": [
+   "assign"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Array.isArray",
+  "aliases": [
+   "is array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Object.entries",
+  "aliases": [
+   "entries"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Math.random",
+  "aliases": [
+   "random"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "push",
+  "aliases": [
+   "Array.prototype.push"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "map",
+  "aliases": [
+   "Array.prototype.map"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "filter",
+  "aliases": [
+   "Array.prototype.filter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "forEach",
+  "aliases": [
+   "for each",
+   "Array.prototype.forEach"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "toString",
+  "aliases": [
+   "to string",
+   "Object.prototype.toString"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "slice",
+  "aliases": [
+   "Array.prototype.slice"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "splice",
+  "aliases": [
+   "Array.prototype.splice"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "reduce",
+  "aliases": [
+   "Array.prototype.reduce"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "join",
+  "aliases": [
+   "Array.prototype.join"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "indexOf",
+  "aliases": [
+   "index of"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "includes",
+  "aliases": [
+   "Array.prototype.includes"
+  ],
+  "tier": "npe"
+ }
+]

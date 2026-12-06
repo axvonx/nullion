@@ -1,0 +1,236 @@
+{
+ "emoji": [
+  {
+   "name": "A button (blood type)",
+   "aliases": [
+    "a button blood type"
+   ],
+   "judge": "race",
+   "why": "CLDR name, 🅰️"
+  },
+  {
+   "name": "AB button (blood type)",
+   "aliases": [
+    "ab button blood type"
+   ],
+   "judge": "race",
+   "why": "CLDR name, 🆎"
+  },
+  {
+   "name": "B button (blood type)",
+   "aliases": [
+    "b button blood type"
+   ],
+   "judge": "race",
+   "why": "CLDR name, 🅱️"
+  },
+  {
+   "name": "O button (blood type)",
+   "aliases": [
+    "o button blood type"
+   ],
+   "judge": "race",
+   "why": "CLDR name, 🅾️"
+  },
+  {
+   "name": "backhand index pointing down",
+   "aliases": [
+    "point down"
+   ],
+   "judge": "leak",
+   "why": "CLDR name, 👇"
+  },
+  {
+   "name": "backhand index pointing left",
+   "aliases": [
+    "point left"
+   ],
+   "judge": "leak",
+   "why": "CLDR name, 👈"
+  },
+  {
+   "name": "backhand index pointing right",
+   "aliases": [
+    "point right"
+   ],
+   "judge": "npe",
+   "why": "CLDR name, 👉"
+  },
+  {
+   "name": "backhand index pointing up",
+   "aliases": [
+    "point up 2"
+   ],
+   "judge": "leak",
+   "why": "CLDR name, 👆"
+  },
+  {
+   "name": "cow face",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CLDR name, 🐮"
+  },
+  {
+   "name": "eight o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕗"
+  },
+  {
+   "name": "eight-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕣"
+  },
+  {
+   "name": "eleven o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕚"
+  },
+  {
+   "name": "eleven-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕦"
+  },
+  {
+   "name": "five o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕔"
+  },
+  {
+   "name": "five-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕠"
+  },
+  {
+   "name": "four o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕓"
+  },
+  {
+   "name": "four-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕟"
+  },
+  {
+   "name": "nine o'clock",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕘"
+  },
+  {
+   "name": "nine-thirty",
+   "aliases": [],
+   "judge": "race",
+   "why": "CLDR clock face 🕤"
+  },
+  {
+   "name": "Japanese \"acceptable\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🉑"
+  },
+  {
+   "name": "Japanese \"application\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈸"
+  },
+  {
+   "name": "Japanese \"bargain\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🉐"
+  },
+  {
+   "name": "Japanese \"congratulations\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, ㊗️"
+  },
+  {
+   "name": "Japanese \"discount\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈹"
+  },
+  {
+   "name": "Japanese \"free of charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈚"
+  },
+  {
+   "name": "Japanese \"here\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈁"
+  },
+  {
+   "name": "Japanese \"monthly amount\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈷️"
+  },
+  {
+   "name": "Japanese \"no vacancy\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈵"
+  },
+  {
+   "name": "Japanese \"not free of charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈶"
+  },
+  {
+   "name": "Japanese \"open for business\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈺"
+  },
+  {
+   "name": "Japanese \"passing grade\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈴"
+  },
+  {
+   "name": "Japanese \"prohibited\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈲"
+  },
+  {
+   "name": "Japanese \"reserved\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈯"
+  },
+  {
+   "name": "Japanese \"secret\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, ㊙️"
+  },
+  {
+   "name": "Japanese \"service charge\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈂️"
+  },
+  {
+   "name": "Japanese \"vacancy\" button",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CLDR name, 🈳"
+  }
+ ]
+}

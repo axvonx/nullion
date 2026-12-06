@@ -1,0 +1,69 @@
+{
+ "bitflip": {
+  "name": "Mac OS X Server 1.0",
+  "why": "first: Released in March 1999, it was the first shipping Mac OS built on NeXT's Mach-based technology, two years before Cheetah, wearing the classic Platinum appearance instead of Aqua."
+ },
+ "womm": [
+  {
+   "name": "Copland",
+   "kind": "insider",
+   "why": "The famously doomed Mac OS 8 successor that Apple cancelled in 1996 before buying NeXT; people bring it up to show they know Apple's history, though some tech-literate players may type it sincerely.",
+   "sceptic": "Strongest case against: tech-literate players who know Apple history might type it sincerely, but Copland was never released and is not a shipped version, so few ordinary players would offer it as a plain answer; its reputation is well known as the canonical vaporware, the cancelled 1996 Mac OS 8 successor whose failure led Apple to buy NeXT, which people cite to signal Apple-history depth, so it holds."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Mac OS X Public Beta",
+    "why": "oddity: In September 2000 Apple sold the Mac OS X Public Beta for $29.95, so users paid to test the first public release of the Aqua interface."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Rhapsody",
+    "kind": "insider",
+    "why": "The unreleased NeXT-based OS that led to Mac OS X Server 1.0; Mac historians name it to show insider knowledge, but it is fairly well known."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A shipped release of the Mac operating system; the scope lists Mac OS X Server 1.0 under server editions counted as their base release, and as Rhapsody's commercial form it is a Mac OS release, not NeXTSTEP or Darwin.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "Released in March 1999, Mac OS X Server 1.0 was the first shipping Apple OS built on NeXT's Mach-based technology, two years before Mac OS X 10.0 Cheetah, yet it wore the classic Mac OS 8 Platinum look instead of Aqua.",
+   "why": "Strongest case against: it is a server SKU, and it can look like Rhapsody under another name. But the scope explicitly includes it. Few players type it, since they reach for the cats, the California names or System 7. The story behind it, a NeXT-based Mac OS shipping before Mac OS X with a classic skin, is a real reveal."
+  },
+  "contenders": [
+   {
+    "name": "Mac OS X Server 1.0",
+    "member": true,
+    "member_why": "Server edition of a Mac OS release; explicitly in scope.",
+    "kind": "first",
+    "famous_for": "Released in March 1999, it was the first shipping Mac OS built on NeXT's Mach-based technology, two years before Cheetah, wearing the classic Platinum appearance instead of Aqua.",
+    "why": "Players name the client cats and modern releases; almost nobody remembers the 1999 server release."
+   },
+   {
+    "name": "Copland",
+    "member": true,
+    "member_why": "Cancelled Mac OS release, explicitly in scope.",
+    "kind": "cautionary",
+    "famous_for": "Apple cancelled Copland in 1996 after years of delays, then bought NeXT for about $429 million, which brought Steve Jobs back to Apple.",
+    "why": "Mac history buffs know it, but ordinary players naming Mac versions rarely think of a release that never shipped; its story is better known than its name, so it is less rare than the pick."
+   },
+   {
+    "name": "Mac OS X Public Beta",
+    "member": true,
+    "member_why": "A publicly released Mac OS X version, listed in the scope's sub-kinds.",
+    "kind": "oddity",
+    "famous_for": "In September 2000 Apple sold the Mac OS X Public Beta for $29.95, so users paid to test the first public release of the Aqua interface.",
+    "why": "Players skip straight to Cheetah or later releases; the paid beta is rarely remembered."
+   }
+  ],
+  "recommended": "Mac OS X Server 1.0",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

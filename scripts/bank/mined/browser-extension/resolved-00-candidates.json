@@ -1,0 +1,75 @@
+{
+ "browser-extension": [
+  {
+   "name": "LanguageTool",
+   "aliases": [
+    "Language Tool"
+   ],
+   "judge": "leak",
+   "why": "Named in scope; widely used"
+  },
+  {
+   "name": "Google Toolbar",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Historic, millions of users"
+  },
+  {
+   "name": "FireFTP",
+   "aliases": [],
+   "judge": "race",
+   "why": "Popular Firefox add-on"
+  },
+  {
+   "name": "Copyfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "User base unverified"
+  },
+  {
+   "name": "BeeLine Reader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "User base unverified"
+  },
+  {
+   "name": "Cooliris",
+   "aliases": [
+    "PicLens"
+   ],
+   "judge": "race",
+   "why": "Popular historic browser add-on"
+  },
+  {
+   "name": "Yahoo Axis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mostly a browser; unsure"
+  },
+  {
+   "name": "Google Sidewiki",
+   "aliases": [
+    "Sidewiki"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Toolbar feature; user base unclear"
+  },
+  {
+   "name": "Mozilla Archive Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Long-standing add-on; users unverified"
+  },
+  {
+   "name": "Chrome Remote Desktop",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Web Store extension, millions of users"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "heads": [
+  "Zaurus",
+  "iPAQ",
+  "Psion",
+  "Palm",
+  "Newton",
+  "Jornada",
+  "Cassiopeia",
+  "Clie",
+  "Axim",
+  "Visor",
+  "Treo",
+  "Workabout"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd"
+ ],
+ "wiki": [
+  "Category:Personal digital assistants",
+  "Category:Palm OS devices",
+  "Category:Windows Mobile Classic devices",
+  "Category:Windows Mobile Professional devices",
+  "Category:68k-based mobile devices",
+  "Category:Windows CE devices",
+  "Category:Handheld personal computers",
+  "Category:Personal information managers",
+  "Category:IBM PC compatibles",
+  "Category:Computer-related introductions in 1993"
+ ],
+ "context": [
+  "PDA",
+  "handheld",
+  "palmtop",
+  "pocket computer",
+  "Palm",
+  "Psion",
+  "Zaurus",
+  "iPAQ",
+  "Pocket PC"
+ ],
+ "covers": {
+  "PDAs": [
+   "Category:Personal digital assistants",
+   "Category:Palm OS devices",
+   "Category:Windows Mobile Classic devices",
+   "Category:Windows Mobile Professional devices",
+   "Category:Windows CE devices",
+   "src/linux",
+   "kernel"
+  ],
+  "Pen-based and early handhelds": [
+   "Category:Personal digital assistants",
+   "Category:68k-based mobile devices",
+   "Category:Computer-related introductions in 1993",
+   "src/linux",
+   "kernel"
+  ],
+  "Palmtop and clamshell handhelds": [
+   "Category:Handheld personal computers",
+   "Category:Personal information managers",
+   "Category:IBM PC compatibles",
+   "Category:Personal digital assistants",
+   "src/linux"
+  ],
+  "Rugged and industrial handhelds": [
+   "Category:Windows CE devices",
+   "Category:Windows Mobile Professional devices",
+   "Category:Handheld personal computers",
+   "src/linux"
+  ]
+ }
+}

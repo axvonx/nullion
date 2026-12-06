@@ -1,0 +1,69 @@
+{
+ "listings": [
+  {
+   "repo": "Zygo/xscreensaver",
+   "path": "hacks/config",
+   "type": "file",
+   "exclude": "^(README.*|Makefile.*|.*\\.dtd)$"
+  }
+ ],
+ "heads": [
+  "screensaver",
+  "screen saver",
+  "screenblanker"
+ ],
+ "trees": [
+  "src/win32",
+  "src/linux",
+  "src/freebsd",
+  "src/illumos-gate",
+  "src/xnu"
+ ],
+ "wiki": [
+  "Category:Screensavers"
+ ],
+ "repology": [
+  {
+   "repo": "os4depot",
+   "category": "graphics/screenblanker"
+  }
+ ],
+ "context": [
+  "screensaver",
+  "screen saver",
+  "screen blanker"
+ ],
+ "covers": {
+  "OS-bundled screensavers": [
+   "Category:Screensavers",
+   "src/win32",
+   "src/xnu",
+   "src/linux"
+  ],
+  "Collection modules for X11": [
+   "Zygo/xscreensaver/hacks/config",
+   "src/linux",
+   "src/freebsd",
+   "src/illumos-gate"
+  ],
+  "Classic Mac and DOS savers": [
+   "Category:Screensavers",
+   "os4depot/graphics/screenblanker"
+  ],
+  "Commercial and standalone savers": [
+   "Category:Screensavers",
+   "os4depot/graphics/screenblanker",
+   "src/win32"
+  ],
+  "Platform-specific savers": [
+   "Category:Screensavers",
+   "src/xnu",
+   "src/linux"
+  ],
+  "Classic-effect savers": [
+   "Zygo/xscreensaver/hacks/config",
+   "os4depot/graphics/screenblanker",
+   "Category:Screensavers"
+  ]
+ }
+}

@@ -1,0 +1,780 @@
+{
+ "electronic-component": [
+  {
+   "name": "vacuum tube",
+   "aliases": [
+    "valve",
+    "thermionic valve"
+   ],
+   "judge": "race",
+   "evidence": "807 (vacuum tube) (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "triode",
+   "aliases": [
+    "Audion"
+   ],
+   "judge": "race",
+   "evidence": "955 acorn triode (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "tetrode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Beam tetrode (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "pentode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pentode (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "beam tetrode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beam tetrode (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "nonode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nonode (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "double diode triode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Double diode triode (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "pentagrid converter",
+   "aliases": [
+    "pentagrid",
+    "heptode"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pentagrid converter (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "Nixie tube",
+   "aliases": [
+    "Nixie"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nixie tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "Dekatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dekatron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "thyratron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thyratron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "ignitron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ignitron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "krytron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Krytron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "trigatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trigatron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "crossatron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crossatron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "cathode ray tube",
+   "aliases": [
+    "CRT"
+   ],
+   "judge": "race",
+   "evidence": "Cathode ray tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "magnetron",
+   "aliases": [
+    "cavity magnetron"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cavity magnetron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "klystron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Klystron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "traveling-wave tube",
+   "aliases": [
+    "TWT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Traveling-wave tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "backward-wave oscillator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Backward-wave oscillator (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "gyrotron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gyrotron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "vircator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vircator (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "twystron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Twystron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "crossed-field amplifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crossed-field amplifier (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "inductive output tube",
+   "aliases": [
+    "IOT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Inductive output tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "magic eye tube",
+   "aliases": [
+    "magic eye"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Magic eye tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "nuvistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nuvistor (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "acorn tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acorn tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "compactron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compactron (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "Crookes tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crookes tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "Geissler tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Geissler tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "voltage-regulator tube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Voltage-regulator tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "mercury-arc valve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mercury-arc valve (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "photomultiplier tube",
+   "aliases": [
+    "PMT"
+   ],
+   "judge": "race",
+   "evidence": "Photomultiplier tube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "phototube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phototube (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "neon lamp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Neon lamp (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "spark gap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spark gap (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "pseudospark switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pseudospark switch (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "cryotron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cryotron (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "relay",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Buchholz relay (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "reed relay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reed relay (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "solid-state relay",
+   "aliases": [
+    "SSR"
+   ],
+   "judge": "race",
+   "evidence": "Solid-state relay (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "mercury relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mercury relay (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "Buchholz relay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buchholz relay (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "contactor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Contactor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "stepping switch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stepping switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "switch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pseudospark switch (Wikipedia Category:Vacuum tubes (article titles))"
+  },
+  {
+   "name": "reed switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reed switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "mercury switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mercury switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "DIP switch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DIP switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "rotary switch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rotary switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "push-button",
+   "aliases": [
+    "pushbutton"
+   ],
+   "judge": "npe",
+   "evidence": "Push-button (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "limit switch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Limit switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "knife switch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Knife switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "float switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Float switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "membrane switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Membrane switch (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "thermal cutoff",
+   "aliases": [
+    "thermal fuse"
+   ],
+   "judge": "race",
+   "evidence": "Thermal cutoff (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "vacuum interrupter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vacuum interrupter (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "optocoupler",
+   "aliases": [
+    "opto-isolator",
+    "optoisolator",
+    "opto-coupler"
+   ],
+   "judge": "leak",
+   "evidence": "Opto-isolator (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "thyristor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Emitter turn off thyristor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "silicon-controlled rectifier",
+   "aliases": [
+    "SCR"
+   ],
+   "judge": "race",
+   "evidence": "Silicon controlled rectifier (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "triac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TRIAC (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "diac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DIAC (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "quadrac",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quadrac (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "Shockley diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shockley diode (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "Trisil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trisil (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "gate turn-off thyristor",
+   "aliases": [
+    "GTO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gate turn-off thyristor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "integrated gate-commutated thyristor",
+   "aliases": [
+    "IGCT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Integrated gate-commutated thyristor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "emitter turn-off thyristor",
+   "aliases": [
+    "ETO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Emitter turn off thyristor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "MOS-controlled thyristor",
+   "aliases": [
+    "MCT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MOS-controlled thyristor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "static induction thyristor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOS composite static induction thyristor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "static induction transistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Static induction transistor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "IGBT",
+   "aliases": [
+    "insulated-gate bipolar transistor"
+   ],
+   "judge": "leak",
+   "evidence": "Insulated-gate bipolar transistor (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "MOSFET",
+   "aliases": [
+    "metal-oxide-semiconductor field-effect transistor"
+   ],
+   "judge": "leak",
+   "evidence": "Power MOSFET (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "power MOSFET",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Power MOSFET (Wikipedia Category:Switches (article titles))"
+  },
+  {
+   "name": "LDMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDMOS (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "VMOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VMOS (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "floating-gate MOSFET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Floating-gate MOSFET (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "FinFET",
+   "aliases": [
+    "fin field-effect transistor"
+   ],
+   "judge": "race",
+   "evidence": "Fin field-effect transistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "high-electron-mobility transistor",
+   "aliases": [
+    "HEMT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-electron-mobility transistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "thin-film transistor",
+   "aliases": [
+    "TFT"
+   ],
+   "judge": "race",
+   "evidence": "Thin-film transistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "ISFET",
+   "aliases": [
+    "ion-sensitive field-effect transistor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISFET (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "ChemFET",
+   "aliases": [
+    "chemical field-effect transistor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chemical field-effect transistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "photodiode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Avalanche photodiode (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "avalanche photodiode",
+   "aliases": [
+    "APD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avalanche photodiode (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "single-photon avalanche diode",
+   "aliases": [
+    "SPAD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Single-photon avalanche diode (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "PIN diode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PIN diode (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "silicon photomultiplier",
+   "aliases": [
+    "SiPM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silicon photomultiplier (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "photoresistor",
+   "aliases": [
+    "LDR",
+    "photocell",
+    "light-dependent resistor"
+   ],
+   "judge": "leak",
+   "evidence": "Photoresistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "thermistor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thermistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "thermocouple",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thermocouple (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "resistance thermometer",
+   "aliases": [
+    "RTD"
+   ],
+   "judge": "race",
+   "evidence": "Resistance thermometer (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "strain gauge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Strain gauge (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "load cell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Load cell (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "Hall effect sensor",
+   "aliases": [
+    "Hall-effect sensor"
+   ],
+   "judge": "leak",
+   "evidence": "Hall-effect sensor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "force-sensing resistor",
+   "aliases": [
+    "FSR"
+   ],
+   "judge": "race",
+   "evidence": "Force-sensing resistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "chemiresistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chemiresistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "sensistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sensistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "bolometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bolometer (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "microbolometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microbolometer (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "pellistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pellistor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "barretter",
+   "aliases": [
+    "hot-wire barretter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hot-wire barretter (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "coherer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coherer (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "Golay cell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Golay cell (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "linear variable differential transformer",
+   "aliases": [
+    "LVDT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Linear variable differential transformer (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "rotary variable differential transformer",
+   "aliases": [
+    "RVDT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rotary variable differential transformer (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "resolver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Resolver (electrical) (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "rotary encoder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rotary encoder (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "string potentiometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "String potentiometer (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "carbon microphone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carbon microphone (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "ribbon microphone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ribbon microphone (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "microphone",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Boundary microphone (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "transition-edge sensor",
+   "aliases": [
+    "TES"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Transition-edge sensor (Wikipedia Category:Sensors (article titles))"
+  },
+  {
+   "name": "superconducting tunnel junction",
+   "aliases": [
+    "Josephson junction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Superconducting tunnel junction (Wikipedia Category:Sensors (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Nixie tube",
+  "thyratron",
+  "triac"
+ ],
+ "bitflip_candidates": [
+  "cryotron",
+  "krytron",
+  "coherer"
+ ]
+}

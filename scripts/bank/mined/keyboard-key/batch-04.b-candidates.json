@@ -1,0 +1,160 @@
+{
+ "keyboard-key": [
+  {
+   "name": "Enter",
+   "aliases": [
+    "Return"
+   ],
+   "judge": "off-by-one",
+   "evidence": "38  return key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Shift",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "4  shift key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Space bar",
+   "aliases": [
+    "Space key"
+   ],
+   "judge": "off-by-one",
+   "evidence": "3  space key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Backspace",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2  backspace key (src/vte (head nouns: key))"
+  },
+  {
+   "name": "Delete",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "7  delete key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Caps Lock",
+   "aliases": [
+    "capslock"
+   ],
+   "judge": "npe",
+   "evidence": "2  capslock key (src/vte (head nouns: key))"
+  },
+  {
+   "name": "Ctrl",
+   "aliases": [
+    "Control"
+   ],
+   "judge": "npe",
+   "evidence": "5  control key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Function key",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "6  function key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Arrow key",
+   "aliases": [
+    "Cursor key"
+   ],
+   "judge": "npe",
+   "evidence": "4  cursor key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Up arrow",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Down arrow",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "2  down arrow key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Num Lock",
+   "aliases": [
+    "numlock"
+   ],
+   "judge": "leak",
+   "evidence": "2  numlock key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Insert",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "7  insert key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Fn",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "7  fn key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Command",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "4  command key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Meta",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "3  NFTA_META_KEY (kernel (head nouns: key))"
+  },
+  {
+   "name": "Super",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  super key (kernel (head nouns: key))"
+  },
+  {
+   "name": "SysRq",
+   "aliases": [
+    "Magic SysRq key",
+    "sysrq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "6  register_sysrq_key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Attention",
+   "aliases": [
+    "ATTN",
+    "Attention key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4  attention key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Copy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "4  copy key (kernel (head nouns: key))"
+  },
+  {
+   "name": "Program function key",
+   "aliases": [
+    "PF key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3  PF_KEY (kernel (head nouns: key))"
+  }
+ ],
+ "womm_candidates": [
+  "SysRq",
+  "Meta",
+  "Super"
+ ],
+ "bitflip_candidates": [
+  "Attention",
+  "Copy",
+  "Program function key"
+ ]
+}

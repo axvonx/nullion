@@ -1,0 +1,90 @@
+{
+ "error": "`/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/harvest.py go-stdlib-package` exited 1: le \"/Users/axvon/nullion/scripts/harvest.py\", line 332, in extract\n    raise RuntimeError(\n    ...<2 lines>...\n        + \". Fix the regex, or say \\\"partial\\\" with the reason if those lines are not entries.\")\nRuntimeError: extract src/golang/api/go1.txt: the regex matched 6590 of 30871 entry lines (21%, below 95%). Unmatched shapes: 'a a (a-9), a A_A a-a' x2598; 'a a (a-a9), a A_A a-a' x2595; 'a a (a-9-a), a A_A a-a' x1667; 'a a (a-a9-a), a A_A a-a' x1664; 'a a (a-a), a A_A a-a' x878; 'a a (a-a9), a A_A_A a-a' x736. Fix the regex, or say \"partial\" with the reason if those lines are not entries.",
+ "plan": {
+  "sparse": [
+   {
+    "repo": "golang/go",
+    "dir": "golang",
+    "paths": [
+     "api"
+    ]
+   }
+  ],
+  "listings": [
+   {
+    "repo": "golang/go",
+    "path": "src",
+    "type": "dir",
+    "exclude": "^(cmd|internal|vendor|builtin)$"
+   },
+   {
+    "repo": "golang/go",
+    "path": "src/encoding",
+    "type": "dir"
+   },
+   {
+    "repo": "golang/go",
+    "path": "src/go",
+    "type": "dir"
+   },
+   {
+    "repo": "golang/go",
+    "path": "src/crypto",
+    "type": "dir"
+   },
+   {
+    "repo": "golang/go",
+    "path": "src/net",
+    "type": "dir"
+   },
+   {
+    "repo": "golang/go",
+    "path": "src/runtime",
+    "type": "dir"
+   }
+  ],
+  "extract": [
+   {
+    "tree": "src/golang",
+    "file": "api/go1.txt",
+    "regex": "^pkg ([a-z0-9/]+),"
+   },
+   {
+    "tree": "src/golang",
+    "file": "api/go1.21.txt",
+    "regex": "^pkg ([a-z0-9/]+),"
+   },
+   {
+    "tree": "src/golang",
+    "file": "api/go1.22.txt",
+    "regex": "^pkg ([a-z0-9/]+),"
+   },
+   {
+    "tree": "src/golang",
+    "file": "api/go1.23.txt",
+    "regex": "^pkg ([a-z0-9/]+),"
+   }
+  ],
+  "covers": {
+   "top-level packages": [
+    "golang/go/src",
+    "src/golang/api/go1.txt",
+    "src/golang/api/go1.21.txt",
+    "src/golang/api/go1.23.txt"
+   ],
+   "nested subpackages": [
+    "golang/go/src/encoding",
+    "golang/go/src/go",
+    "golang/go/src/crypto",
+    "golang/go/src/net",
+    "golang/go/src/runtime",
+    "src/golang/api/go1.txt",
+    "src/golang/api/go1.21.txt",
+    "src/golang/api/go1.23.txt"
+   ],
+   "versioned paths": [
+    "src/golang/api/go1.22.txt"
+   ]
+  }
+ }
+}

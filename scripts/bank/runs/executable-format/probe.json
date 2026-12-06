@@ -1,0 +1,541 @@
+[
+ {
+  "name": "ELF",
+  "aliases": [
+   "Executable and Linkable Format",
+   ".elf",
+   "elf binary"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "common"
+ },
+ {
+  "name": "a.out",
+  "aliases": [
+   "aout",
+   "assembler output",
+   ".out"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "common"
+ },
+ {
+  "name": ".so",
+  "aliases": [
+   "shared object",
+   "shared library",
+   "so file"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "common"
+ },
+ {
+  "name": "COFF",
+  "aliases": [
+   "Common Object File Format"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "mid"
+ },
+ {
+  "name": "XCOFF",
+  "aliases": [
+   "Extended COFF",
+   "AIX XCOFF"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "mid"
+ },
+ {
+  "name": "ECOFF",
+  "aliases": [
+   "Extended COFF Ultrix",
+   "MIPS ECOFF"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "mid"
+ },
+ {
+  "name": "bFLT",
+  "aliases": [
+   "FLAT",
+   "binary flat format",
+   "flat binary executable"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "mid"
+ },
+ {
+  "name": "FDPIC",
+  "aliases": [
+   "ELF FDPIC",
+   "FDPIC ELF"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "deep"
+ },
+ {
+  "name": "SOM",
+  "aliases": [
+   "System Object Model",
+   "HP-UX SOM"
+  ],
+  "sub_kind": "Native Unix and Linux loader formats",
+  "depth": "deep"
+ },
+ {
+  "name": "PE",
+  "aliases": [
+   "Portable Executable",
+   "PE32",
+   "PE32+"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "common"
+ },
+ {
+  "name": ".exe",
+  "aliases": [
+   "exe",
+   "exe file",
+   "executable file"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "common"
+ },
+ {
+  "name": ".dll",
+  "aliases": [
+   "dll",
+   "dynamic link library"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "common"
+ },
+ {
+  "name": "COM",
+  "aliases": [
+   ".com",
+   "com file",
+   "DOS COM"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "common"
+ },
+ {
+  "name": "MZ",
+  "aliases": [
+   "DOS MZ",
+   "DOS EXE",
+   "MZ executable"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "mid"
+ },
+ {
+  "name": "NE",
+  "aliases": [
+   "New Executable",
+   "NE executable",
+   "Win16 NE"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "mid"
+ },
+ {
+  "name": "LX",
+  "aliases": [
+   "Linear Executable",
+   "OS/2 LX",
+   "LX executable"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "mid"
+ },
+ {
+  "name": "LE",
+  "aliases": [
+   "LE executable",
+   "Linear Executable LE"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "mid"
+ },
+ {
+  "name": ".sys",
+  "aliases": [
+   "sys driver",
+   "sys file",
+   "Windows driver"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "mid"
+ },
+ {
+  "name": "PIF",
+  "aliases": [
+   "Program Information File",
+   ".pif"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "deep"
+ },
+ {
+  "name": "VxD",
+  "aliases": [
+   "Virtual Device Driver",
+   ".vxd"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "deep"
+ },
+ {
+  "name": "EFI application",
+  "aliases": [
+   ".efi",
+   "UEFI executable",
+   "EFI executable"
+  ],
+  "sub_kind": "Windows and DOS formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Mach-O",
+  "aliases": [
+   "Mach object",
+   "Mach-O binary",
+   "macho"
+  ],
+  "sub_kind": "Apple formats",
+  "depth": "common"
+ },
+ {
+  "name": ".dylib",
+  "aliases": [
+   "dylib",
+   "dynamic library",
+   "Mach-O dylib"
+  ],
+  "sub_kind": "Apple formats",
+  "depth": "mid"
+ },
+ {
+  "name": "PEF",
+  "aliases": [
+   "Preferred Executable Format",
+   "Classic Mac PEF"
+  ],
+  "sub_kind": "Apple formats",
+  "depth": "mid"
+ },
+ {
+  "name": "CFM",
+  "aliases": [
+   "Code Fragment Manager",
+   "CFM executable"
+  ],
+  "sub_kind": "Apple formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Hunk",
+  "aliases": [
+   "Amiga Hunk",
+   "AmigaOS Hunk",
+   "Amiga executable"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "mid"
+ },
+ {
+  "name": "VMS image",
+  "aliases": [
+   "OpenVMS image",
+   "VMS EXE",
+   "VMS executable"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Atari TOS PRG",
+  "aliases": [
+   "GEMDOS PRG",
+   "TOS executable",
+   ".prg Atari"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "mid"
+ },
+ {
+  "name": "CP/M COM",
+  "aliases": [
+   "CP/M .COM",
+   "CP/M executable"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "AIF",
+  "aliases": [
+   "ARM Image Format",
+   "Acorn AIF"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "OS/360 load module",
+  "aliases": [
+   "MVS load module",
+   "IBM load module"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "DOL",
+  "aliases": [
+   "GameCube DOL",
+   "Dolphin executable"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "XBE",
+  "aliases": [
+   "Xbox executable",
+   "Xbox XBE"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "XEX",
+  "aliases": [
+   "Xbox 360 executable",
+   "Xbox 360 XEX"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "SELF",
+  "aliases": [
+   "Signed ELF",
+   "PlayStation SELF"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "NSO",
+  "aliases": [
+   "Nintendo Switch NSO",
+   "Switch executable"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "NRO",
+  "aliases": [
+   "Nintendo Switch NRO",
+   "Homebrew NRO"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "PS-X EXE",
+  "aliases": [
+   "PSX EXE",
+   "PlayStation EXE"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "PRC",
+  "aliases": [
+   "Palm OS PRC",
+   "Palm resource",
+   "Palm executable"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "E32Image",
+  "aliases": [
+   "Symbian E32",
+   "Symbian executable"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "NLM",
+  "aliases": [
+   "NetWare Loadable Module",
+   "NetWare NLM"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "OS-9 module",
+  "aliases": [
+   "OS-9 executable",
+   "Microware OS-9 module"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Commodore PRG",
+  "aliases": [
+   "C64 PRG",
+   "PRG file Commodore"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Atari binary load file",
+  "aliases": [
+   "Atari DOS binary",
+   "Atari 8-bit binary load"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": "RT-11 SAV",
+  "aliases": [
+   "RT-11 save image",
+   "SAV file"
+  ],
+  "sub_kind": "Other legacy and platform formats",
+  "depth": "deep"
+ },
+ {
+  "name": ".class",
+  "aliases": [
+   "Java class",
+   "class file",
+   "Java class file"
+  ],
+  "sub_kind": "Bytecode and VM executable formats",
+  "depth": "common"
+ },
+ {
+  "name": ".wasm",
+  "aliases": [
+   "WebAssembly",
+   "wasm",
+   "WebAssembly binary"
+  ],
+  "sub_kind": "Bytecode and VM executable formats",
+  "depth": "common"
+ },
+ {
+  "name": ".dex",
+  "aliases": [
+   "Dalvik Executable",
+   "DEX",
+   "Dalvik bytecode"
+  ],
+  "sub_kind": "Bytecode and VM executable formats",
+  "depth": "mid"
+ },
+ {
+  "name": "CIL assembly",
+  "aliases": [
+   "CIL",
+   "MSIL",
+   "managed assembly",
+   ".NET assembly"
+  ],
+  "sub_kind": "Bytecode and VM executable formats",
+  "depth": "mid"
+ },
+ {
+  "name": ".oat",
+  "aliases": [
+   "OAT",
+   "ART OAT",
+   "Android OAT"
+  ],
+  "sub_kind": "Bytecode and VM executable formats",
+  "depth": "mid"
+ },
+ {
+  "name": ".vdex",
+  "aliases": [
+   "VDEX",
+   "ART vdex"
+  ],
+  "sub_kind": "Bytecode and VM executable formats",
+  "depth": "deep"
+ },
+ {
+  "name": "CAP file",
+  "aliases": [
+   "Java Card CAP",
+   "Converted Applet"
+  ],
+  "sub_kind": "Bytecode and VM executable formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Universal binary",
+  "aliases": [
+   "Universal Mach-O",
+   "universal executable",
+   "Apple universal binary"
+  ],
+  "sub_kind": "Multi-architecture containers",
+  "depth": "common"
+ },
+ {
+  "name": "fat binary",
+  "aliases": [
+   "fat binaries",
+   "fat executable",
+   "multi-architecture binary"
+  ],
+  "sub_kind": "Multi-architecture containers",
+  "depth": "mid"
+ },
+ {
+  "name": "APE",
+  "aliases": [
+   "Actually Portable Executable",
+   "Cosmopolitan APE"
+  ],
+  "sub_kind": "Multi-architecture containers",
+  "depth": "mid"
+ },
+ {
+  "name": "Fat ELF",
+  "aliases": [
+   "FatELF",
+   "fat ELF binary"
+  ],
+  "sub_kind": "Multi-architecture containers",
+  "depth": "deep"
+ },
+ {
+  "name": "APK",
+  "aliases": [
+   ".apk",
+   "Android Package",
+   "Android application"
+  ],
+  "sub_kind": "Android and mobile application binaries",
+  "depth": "common"
+ }
+]

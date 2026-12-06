@@ -1,0 +1,249 @@
+{
+ "executable-format": [
+  {
+   "name": "ELF",
+   "aliases": [
+    "Executable and Linkable Format",
+    "elf binary",
+    ".so"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PE",
+   "aliases": [
+    "Portable Executable",
+    "PE32",
+    "PE32+",
+    ".exe",
+    ".dll"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mach-O",
+   "aliases": [
+    ".dylib"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "a.out",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "COM",
+   "aliases": [
+    "COM file",
+    "COM (DOS)",
+    "COM (CP/M)",
+    ".com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": ".class",
+   "aliases": [
+    "Java class file",
+    "class file"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "WebAssembly",
+   "aliases": [
+    ".wasm",
+    "wasm"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Universal binary",
+   "aliases": [
+    "universal binaries"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "COFF",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NE",
+   "aliases": [
+    "New Executable"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": ".dex",
+   "aliases": [
+    "Dalvik Executable",
+    "dex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "APK",
+   "aliases": [
+    "Android Package"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fat binary",
+   "aliases": [
+    "fat binaries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hunk",
+   "aliases": [
+    "Amiga Hunk"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MZ",
+   "aliases": [
+    "DOS MZ executable",
+    "MZ (DOS)",
+    "DOS EXE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PEF",
+   "aliases": [
+    "Preferred Executable Format",
+    "Preferred Executable"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "bFLT",
+   "aliases": [
+    "FLAT",
+    "flat binary",
+    "binary flat format"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Actually Portable Executable",
+   "aliases": [
+    "APE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NetWare Loadable Module",
+   "aliases": [
+    "NLM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Arm Image Format",
+   "aliases": [
+    "AIF"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "LE",
+   "aliases": [
+    "Linear Executable"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XCOFF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECOFF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FDPIC",
+   "aliases": [
+    "FDPIC ELF"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GEMDOS PRG",
+   "aliases": [
+    "Atari TOS PRG",
+    "TOS PRG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GOFF",
+   "aliases": [
+    "Generalized Object File Format"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OS/360 Object File Format",
+   "aliases": [
+    "OS/360",
+    "OS/360 load module"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOM",
+   "aliases": [
+    "HP SOM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP/M-86 CMD",
+   "aliases": [
+    "CMD file (CP/M)",
+    "CMD (CP/M)",
+    "CMD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CP/M-68K",
+   "aliases": [
+    "CP/M-68K executable"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FlexOS 186",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FlexOS 286",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PIF",
+   "aliases": [
+    "Program information file"
+   ],
+   "judge": "race"
+  }
+ ]
+}

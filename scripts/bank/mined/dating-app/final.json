@@ -1,0 +1,653 @@
+{
+ "dating-app": [
+  {
+   "name": "Tinder",
+   "aliases": [
+    "Tinder (app)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bumble",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Hinge",
+   "aliases": [
+    "Hinge (app)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Grindr",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Match.com",
+   "aliases": [
+    "Match"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "OkCupid",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "eHarmony",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Plenty of Fish",
+   "aliases": [
+    "pof"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zoosk",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Badoo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Coffee Meets Bagel",
+   "aliases": [
+    "cmb"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Happn",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Feeld",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The League",
+   "aliases": [
+    "The League (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Facebook Dating",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Adult FriendFinder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Christian Mingle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JDate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Raya",
+   "aliases": [
+    "Raya (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hily",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Scruff",
+   "aliases": [
+    "Scruff (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jack'd",
+   "aliases": [
+    "Jackd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Taimi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hornet",
+   "aliases": [
+    "Hornet (app)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gaydar",
+   "aliases": [
+    "Gaydar (website)",
+    "GuySpy"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Adam4Adam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Muzz",
+   "aliases": [
+    "Muzz (dating app)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blued",
+   "aliases": [
+    "Blued (app)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Manhunt",
+   "aliases": [
+    "Manhunt (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sniffies",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meetic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Twoo",
+   "aliases": [
+    "Twoo.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chemistry.com",
+   "aliases": [
+    "Chemistry"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Operation Match",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Paktor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Her",
+   "aliases": [
+    "Her (dating app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sugarbook",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seeking",
+   "aliases": [
+    "Seeking.com",
+    "Seeking Arrangement"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MillionaireMatch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lox Club",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JSwipe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hint",
+   "aliases": [
+    "Hint (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clover",
+   "aliases": [
+    "Clover (mobile app)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Blendr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DOWN",
+   "aliases": [
+    "DOWN (app)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Duolicious",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bristlr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perfectmatch.com",
+   "aliases": [
+    "PerfectMatch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shabbat.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SawYouAtSinai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SingleMuslim.com",
+   "aliases": [
+    "SingleMuslim"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WhiteDate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wyldfire",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radiate",
+   "aliases": [
+    "Radiate (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Righter",
+   "aliases": [
+    "Righter (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Maple Match",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lex",
+   "aliases": [
+    "Lex (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Recon",
+   "aliases": [
+    "Recon (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Romeo",
+   "aliases": [
+    "Romeo (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Squirt.org",
+   "aliases": [
+    "Squirt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Manjam",
+   "aliases": [
+    "Manjam.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atraf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dbna",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fitlads",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gay.com",
+   "aliases": [
+    "Gays.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tastebuds.fm",
+   "aliases": [
+    "Tastebuds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Breeze",
+   "aliases": [
+    "Breeze (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chyrpe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Once",
+   "aliases": [
+    "Once (dating platform)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SALT",
+   "aliases": [
+    "SALT (dating app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cheekd",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FlipMe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Find Your FaceMate",
+   "aliases": [
+    "FaceMate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpeedDate.com",
+   "aliases": [
+    "SpeedDate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SettleForLove",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SingldOut",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "S'More",
+   "aliases": [
+    "S'More (dating app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Right Stuff",
+   "aliases": [
+    "The Right Stuff (app)",
+    "The Right Stuff (dating web site)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JWed.com",
+   "aliases": [
+    "JWed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3FUN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DateMySchool",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Delta App",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FirstDate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lifeknot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MPWH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OUTeverywhere",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "True",
+   "aliases": [
+    "True (dating service)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Huggle",
+   "aliases": [
+    "Huggle (app)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Spoonr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Pure",
+   "aliases": [
+    "Pure (app)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Gay.com ← Gays.com"
+  ],
+  "decisions": [
+   {
+    "a": "Hinge",
+    "b": "Hint",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Match.com",
+    "b": "Operation Match",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Match.com",
+    "b": "Perfectmatch.com",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Match.com",
+    "b": "Maple Match",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hornet",
+    "b": "Hint",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Muzz",
+    "b": "Her",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Muzz",
+    "b": "SALT",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Manhunt",
+    "b": "Romeo",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Her",
+    "b": "SALT",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Her",
+    "b": "S'More",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Her",
+    "b": "The Right Stuff",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gay.com",
+    "b": "Gays.com",
+    "score": 1.12,
+    "vetted": "same",
+    "same": true
+   }
+  ]
+ },
+ "_context": {
+  "dating-app": [
+   "dating",
+   "online dating",
+   "dating app",
+   "dating site"
+  ]
+ }
+}

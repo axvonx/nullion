@@ -1,0 +1,1242 @@
+{
+ "Array": {
+  "score": 6.11,
+  "confidence": 0.71
+ },
+ "Boolean": {
+  "score": 4.76,
+  "confidence": 0.44
+ },
+ "Error": {
+  "score": 4.93,
+  "confidence": 0.41
+ },
+ "JSON": {
+  "score": 5.16,
+  "confidence": 0.53
+ },
+ "Math": {
+  "score": 6.07,
+  "confidence": 0.7
+ },
+ "Number": {
+  "score": 5.0,
+  "confidence": 0.45
+ },
+ "String": {
+  "score": 5.64,
+  "confidence": 0.66
+ },
+ "keys": {
+  "score": 4.01,
+  "confidence": 0.36
+ },
+ "JSON.stringify": {
+  "score": 4.74,
+  "confidence": 0.54
+ },
+ "JSON.parse": {
+  "score": 4.83,
+  "confidence": 0.5
+ },
+ "BigInt": {
+  "score": 3.36,
+  "confidence": 0.27
+ },
+ "Date": {
+  "score": 5.49,
+  "confidence": 0.66
+ },
+ "Function": {
+  "score": 4.59,
+  "confidence": 0.42
+ },
+ "Infinity": {
+  "score": 3.36,
+  "confidence": 0.2
+ },
+ "NaN": {
+  "score": 4.4,
+  "confidence": 0.4
+ },
+ "Object": {
+  "score": 5.78,
+  "confidence": 0.69
+ },
+ "RegExp": {
+  "score": 4.63,
+  "confidence": 0.53
+ },
+ "eval": {
+  "score": 4.54,
+  "confidence": 0.45
+ },
+ "isNaN": {
+  "score": 4.41,
+  "confidence": 0.45
+ },
+ "parseFloat": {
+  "score": 4.78,
+  "confidence": 0.52
+ },
+ "parseInt": {
+  "score": 5.72,
+  "confidence": 0.69
+ },
+ "undefined": {
+  "score": 4.48,
+  "confidence": 0.36
+ },
+ "TypeError": {
+  "score": 4.11,
+  "confidence": 0.38
+ },
+ "SyntaxError": {
+  "score": 3.69,
+  "confidence": 0.2
+ },
+ "ReferenceError": {
+  "score": 3.25,
+  "confidence": 0.26
+ },
+ "at": {
+  "score": 1.63,
+  "confidence": 0.63
+ },
+ "concat": {
+  "score": 4.03,
+  "confidence": 0.28
+ },
+ "entries": {
+  "score": 2.9,
+  "confidence": 0.42
+ },
+ "every": {
+  "score": 3.35,
+  "confidence": 0.26
+ },
+ "fill": {
+  "score": 2.76,
+  "confidence": 0.5
+ },
+ "find": {
+  "score": 3.56,
+  "confidence": 0.22
+ },
+ "forEach": {
+  "score": 4.66,
+  "confidence": 0.45
+ },
+ "includes": {
+  "score": 3.89,
+  "confidence": 0.34
+ },
+ "indexOf": {
+  "score": 4.62,
+  "confidence": 0.46
+ },
+ "join": {
+  "score": 4.29,
+  "confidence": 0.4
+ },
+ "pop": {
+  "score": 4.77,
+  "confidence": 0.46
+ },
+ "push": {
+  "score": 4.81,
+  "confidence": 0.47
+ },
+ "reverse": {
+  "score": 4.15,
+  "confidence": 0.36
+ },
+ "shift": {
+  "score": 3.51,
+  "confidence": 0.2
+ },
+ "slice": {
+  "score": 4.71,
+  "confidence": 0.51
+ },
+ "some": {
+  "score": 3.26,
+  "confidence": 0.27
+ },
+ "sort": {
+  "score": 4.62,
+  "confidence": 0.46
+ },
+ "splice": {
+  "score": 3.8,
+  "confidence": 0.28
+ },
+ "unshift": {
+  "score": 3.45,
+  "confidence": 0.2
+ },
+ "replace": {
+  "score": 4.67,
+  "confidence": 0.46
+ },
+ "split": {
+  "score": 4.54,
+  "confidence": 0.46
+ },
+ "startsWith": {
+  "score": 3.52,
+  "confidence": 0.16
+ },
+ "substring": {
+  "score": 4.04,
+  "confidence": 0.28
+ },
+ "toLowerCase": {
+  "score": 4.67,
+  "confidence": 0.26
+ },
+ "toUpperCase": {
+  "score": 4.68,
+  "confidence": 0.28
+ },
+ "trim": {
+  "score": 4.22,
+  "confidence": 0.42
+ },
+ "getDate": {
+  "score": 3.6,
+  "confidence": 0.09
+ },
+ "getDay": {
+  "score": 3.28,
+  "confidence": 0.24
+ },
+ "getFullYear": {
+  "score": 3.46,
+  "confidence": 0.14
+ },
+ "getHours": {
+  "score": 3.32,
+  "confidence": 0.2
+ },
+ "getMinutes": {
+  "score": 2.66,
+  "confidence": 0.4
+ },
+ "getMonth": {
+  "score": 3.12,
+  "confidence": 0.3
+ },
+ "getSeconds": {
+  "score": 2.56,
+  "confidence": 0.45
+ },
+ "getTime": {
+  "score": 3.4,
+  "confidence": 0.14
+ },
+ "Object.assign": {
+  "score": 3.65,
+  "confidence": 0.28
+ },
+ "Object.create": {
+  "score": 3.05,
+  "confidence": 0.38
+ },
+ "Object.defineProperty": {
+  "score": 2.68,
+  "confidence": 0.49
+ },
+ "Object.freeze": {
+  "score": 3.0,
+  "confidence": 0.4
+ },
+ "Math.PI": {
+  "score": 4.5,
+  "confidence": 0.2
+ },
+ "Math.abs": {
+  "score": 5.17,
+  "confidence": 0.47
+ },
+ "Math.ceil": {
+  "score": 4.8,
+  "confidence": 0.36
+ },
+ "Math.floor": {
+  "score": 5.23,
+  "confidence": 0.52
+ },
+ "Math.max": {
+  "score": 5.19,
+  "confidence": 0.52
+ },
+ "Math.min": {
+  "score": 4.48,
+  "confidence": 0.36
+ },
+ "Math.pow": {
+  "score": 4.3,
+  "confidence": 0.32
+ },
+ "Math.round": {
+  "score": 5.55,
+  "confidence": 0.6
+ },
+ "Math.sqrt": {
+  "score": 5.07,
+  "confidence": 0.45
+ },
+ "Promise.all": {
+  "score": 3.94,
+  "confidence": 0.34
+ },
+ "Promise.reject": {
+  "score": 3.56,
+  "confidence": 0.19
+ },
+ "Promise.resolve": {
+  "score": 3.67,
+  "confidence": 0.24
+ },
+ "length": {
+  "score": 4.47,
+  "confidence": 0.1
+ },
+ "Array.from": {
+  "score": 3.82,
+  "confidence": 0.31
+ },
+ "Array.isArray": {
+  "score": 3.57,
+  "confidence": 0.19
+ },
+ "ArrayBuffer": {
+  "score": 2.32,
+  "confidence": 0.62
+ },
+ "DataView": {
+  "score": 1.77,
+  "confidence": 0.59
+ },
+ "FinalizationRegistry": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Iterator": {
+  "score": 2.28,
+  "confidence": 0.52
+ },
+ "Map": {
+  "score": 5.39,
+  "confidence": 0.62
+ },
+ "Promise": {
+  "score": 5.34,
+  "confidence": 0.63
+ },
+ "Proxy": {
+  "score": 2.67,
+  "confidence": 0.56
+ },
+ "Set": {
+  "score": 4.16,
+  "confidence": 0.44
+ },
+ "Symbol": {
+  "score": 3.22,
+  "confidence": 0.33
+ },
+ "Temporal": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "Uint8Array": {
+  "score": 2.56,
+  "confidence": 0.57
+ },
+ "WeakMap": {
+  "score": 2.27,
+  "confidence": 0.66
+ },
+ "WeakRef": {
+  "score": 1.46,
+  "confidence": 0.72
+ },
+ "WeakSet": {
+  "score": 1.66,
+  "confidence": 0.66
+ },
+ "decodeURI": {
+  "score": 3.28,
+  "confidence": 0.3
+ },
+ "decodeURIComponent": {
+  "score": 3.39,
+  "confidence": 0.24
+ },
+ "encodeURI": {
+  "score": 3.41,
+  "confidence": 0.25
+ },
+ "encodeURIComponent": {
+  "score": 3.72,
+  "confidence": 0.28
+ },
+ "isFinite": {
+  "score": 3.19,
+  "confidence": 0.28
+ },
+ "RangeError": {
+  "score": 2.73,
+  "confidence": 0.46
+ },
+ "Symbol.iterator": {
+  "score": 2.08,
+  "confidence": 0.64
+ },
+ "filter": {
+  "score": 4.83,
+  "confidence": 0.58
+ },
+ "findIndex": {
+  "score": 3.23,
+  "confidence": 0.32
+ },
+ "flat": {
+  "score": 2.2,
+  "confidence": 0.62
+ },
+ "flatMap": {
+  "score": 2.35,
+  "confidence": 0.62
+ },
+ "lastIndexOf": {
+  "score": 2.51,
+  "confidence": 0.51
+ },
+ "reduce": {
+  "score": 4.05,
+  "confidence": 0.4
+ },
+ "reduceRight": {
+  "score": 1.97,
+  "confidence": 0.63
+ },
+ "toLocaleString": {
+  "score": 3.01,
+  "confidence": 0.36
+ },
+ "toString": {
+  "score": 4.34,
+  "confidence": 0.38
+ },
+ "values": {
+  "score": 2.66,
+  "confidence": 0.48
+ },
+ "charAt": {
+  "score": 3.52,
+  "confidence": 0.11
+ },
+ "charCodeAt": {
+  "score": 2.48,
+  "confidence": 0.53
+ },
+ "endsWith": {
+  "score": 2.99,
+  "confidence": 0.42
+ },
+ "localeCompare": {
+  "score": 2.03,
+  "confidence": 0.59
+ },
+ "match": {
+  "score": 3.51,
+  "confidence": 0.18
+ },
+ "matchAll": {
+  "score": 1.69,
+  "confidence": 0.63
+ },
+ "padEnd": {
+  "score": 2.55,
+  "confidence": 0.56
+ },
+ "padStart": {
+  "score": 2.87,
+  "confidence": 0.45
+ },
+ "repeat": {
+  "score": 2.88,
+  "confidence": 0.44
+ },
+ "replaceAll": {
+  "score": 2.82,
+  "confidence": 0.44
+ },
+ "search": {
+  "score": 2.83,
+  "confidence": 0.41
+ },
+ "trimEnd": {
+  "score": 2.05,
+  "confidence": 0.57
+ },
+ "trimStart": {
+  "score": 2.16,
+  "confidence": 0.54
+ },
+ "valueOf": {
+  "score": 2.28,
+  "confidence": 0.53
+ },
+ "getMilliseconds": {
+  "score": 2.27,
+  "confidence": 0.5
+ },
+ "getTimezoneOffset": {
+  "score": 1.89,
+  "confidence": 0.53
+ },
+ "getUTCDate": {
+  "score": 2.06,
+  "confidence": 0.44
+ },
+ "getUTCFullYear": {
+  "score": 2.04,
+  "confidence": 0.45
+ },
+ "getUTCHours": {
+  "score": 2.73,
+  "confidence": 0.43
+ },
+ "getUTCMinutes": {
+  "score": 1.99,
+  "confidence": 0.5
+ },
+ "getUTCMonth": {
+  "score": 2.08,
+  "confidence": 0.41
+ },
+ "getUTCSeconds": {
+  "score": 1.98,
+  "confidence": 0.46
+ },
+ "setDate": {
+  "score": 3.35,
+  "confidence": 0.19
+ },
+ "setFullYear": {
+  "score": 2.43,
+  "confidence": 0.48
+ },
+ "setHours": {
+  "score": 3.11,
+  "confidence": 0.29
+ },
+ "setMinutes": {
+  "score": 2.48,
+  "confidence": 0.49
+ },
+ "setMonth": {
+  "score": 2.32,
+  "confidence": 0.53
+ },
+ "setSeconds": {
+  "score": 2.29,
+  "confidence": 0.54
+ },
+ "setTime": {
+  "score": 2.65,
+  "confidence": 0.4
+ },
+ "toDateString": {
+  "score": 2.35,
+  "confidence": 0.52
+ },
+ "toISOString": {
+  "score": 3.47,
+  "confidence": 0.17
+ },
+ "toJSON": {
+  "score": 2.57,
+  "confidence": 0.45
+ },
+ "toLocaleDateString": {
+  "score": 2.26,
+  "confidence": 0.54
+ },
+ "toLocaleTimeString": {
+  "score": 2.15,
+  "confidence": 0.53
+ },
+ "toUTCString": {
+  "score": 1.84,
+  "confidence": 0.55
+ },
+ "add": {
+  "score": 2.46,
+  "confidence": 0.5
+ },
+ "clear": {
+  "score": 2.36,
+  "confidence": 0.52
+ },
+ "delete": {
+  "score": 2.85,
+  "confidence": 0.3
+ },
+ "has": {
+  "score": 2.46,
+  "confidence": 0.48
+ },
+ "Object.defineProperties": {
+  "score": 2.13,
+  "confidence": 0.62
+ },
+ "Object.fromEntries": {
+  "score": 2.6,
+  "confidence": 0.54
+ },
+ "Object.getOwnPropertyDescriptor": {
+  "score": 1.98,
+  "confidence": 0.58
+ },
+ "Object.getOwnPropertyNames": {
+  "score": 2.33,
+  "confidence": 0.55
+ },
+ "Object.getPrototypeOf": {
+  "score": 2.33,
+  "confidence": 0.55
+ },
+ "Object.hasOwn": {
+  "score": 2.5,
+  "confidence": 0.49
+ },
+ "Object.is": {
+  "score": 2.23,
+  "confidence": 0.57
+ },
+ "Object.isFrozen": {
+  "score": 1.6,
+  "confidence": 0.63
+ },
+ "Object.seal": {
+  "score": 1.74,
+  "confidence": 0.59
+ },
+ "Object.setPrototypeOf": {
+  "score": 1.87,
+  "confidence": 0.53
+ },
+ "Math.E": {
+  "score": 3.33,
+  "confidence": 0.15
+ },
+ "Math.acos": {
+  "score": 3.24,
+  "confidence": 0.2
+ },
+ "Math.asin": {
+  "score": 2.78,
+  "confidence": 0.39
+ },
+ "Math.atan": {
+  "score": 2.49,
+  "confidence": 0.47
+ },
+ "Math.atan2": {
+  "score": 2.98,
+  "confidence": 0.38
+ },
+ "Math.cos": {
+  "score": 4.55,
+  "confidence": 0.22
+ },
+ "Math.exp": {
+  "score": 3.53,
+  "confidence": 0.17
+ },
+ "Math.log": {
+  "score": 4.93,
+  "confidence": 0.38
+ },
+ "Math.log10": {
+  "score": 3.52,
+  "confidence": 0.16
+ },
+ "Math.log2": {
+  "score": 3.1,
+  "confidence": 0.34
+ },
+ "Math.random": {
+  "score": 5.76,
+  "confidence": 0.7
+ },
+ "Math.sign": {
+  "score": 2.91,
+  "confidence": 0.41
+ },
+ "Math.sin": {
+  "score": 4.76,
+  "confidence": 0.29
+ },
+ "Math.tan": {
+  "score": 3.84,
+  "confidence": 0.0
+ },
+ "Math.trunc": {
+  "score": 2.67,
+  "confidence": 0.49
+ },
+ "Promise.any": {
+  "score": 2.04,
+  "confidence": 0.57
+ },
+ "Promise.race": {
+  "score": 2.75,
+  "confidence": 0.5
+ },
+ "Reflect.apply": {
+  "score": 3.03,
+  "confidence": 0.21
+ },
+ "Reflect.get": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "Intl": {
+  "score": 1.78,
+  "confidence": 0.6
+ },
+ "Intl.DateTimeFormat": {
+  "score": 2.12,
+  "confidence": 0.62
+ },
+ "Intl.NumberFormat": {
+  "score": 1.98,
+  "confidence": 0.66
+ },
+ "Reflect.has": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "Atomics": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "Reflect": {
+  "score": 2.13,
+  "confidence": 0.6
+ },
+ "SharedArrayBuffer": {
+  "score": 1.17,
+  "confidence": 0.73
+ },
+ "TypedArray": {
+  "score": 2.15,
+  "confidence": 0.64
+ },
+ "globalThis": {
+  "score": 1.98,
+  "confidence": 0.64
+ },
+ "EvalError": {
+  "score": 1.69,
+  "confidence": 0.6
+ },
+ "URIError": {
+  "score": 1.73,
+  "confidence": 0.59
+ },
+ "Symbol.toPrimitive": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "Symbol.toStringTag": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "findLast": {
+  "score": 1.4,
+  "confidence": 0.72
+ },
+ "findLastIndex": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "toReversed": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "toSorted": {
+  "score": 1.36,
+  "confidence": 0.74
+ },
+ "toSpliced": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "with": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "subarray": {
+  "score": 1.46,
+  "confidence": 0.69
+ },
+ "byteLength": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "byteOffset": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "buffer": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "codePointAt": {
+  "score": 1.57,
+  "confidence": 0.68
+ },
+ "normalize": {
+  "score": 1.11,
+  "confidence": 0.78
+ },
+ "toLocaleLowerCase": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "toLocaleUpperCase": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "getUTCDay": {
+  "score": 2.31,
+  "confidence": 0.49
+ },
+ "getUTCMilliseconds": {
+  "score": 1.74,
+  "confidence": 0.54
+ },
+ "setMilliseconds": {
+  "score": 2.08,
+  "confidence": 0.44
+ },
+ "setUTCDate": {
+  "score": 1.82,
+  "confidence": 0.55
+ },
+ "setUTCFullYear": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "setUTCHours": {
+  "score": 2.42,
+  "confidence": 0.53
+ },
+ "setUTCMilliseconds": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "setUTCMinutes": {
+  "score": 2.02,
+  "confidence": 0.46
+ },
+ "setUTCMonth": {
+  "score": 1.9,
+  "confidence": 0.53
+ },
+ "setUTCSeconds": {
+  "score": 1.89,
+  "confidence": 0.52
+ },
+ "toTimeString": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "difference": {
+  "score": 0.58,
+  "confidence": 0.68
+ },
+ "intersection": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "size": {
+  "score": 2.81,
+  "confidence": 0.36
+ },
+ "union": {
+  "score": 0.78,
+  "confidence": 0.68
+ },
+ "Object.getOwnPropertyDescriptors": {
+  "score": 1.08,
+  "confidence": 0.74
+ },
+ "Object.getOwnPropertySymbols": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "Object.groupBy": {
+  "score": 1.3,
+  "confidence": 0.73
+ },
+ "Object.isExtensible": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "Object.isSealed": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "Object.preventExtensions": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "Math.LN10": {
+  "score": 1.71,
+  "confidence": 0.57
+ },
+ "Math.LN2": {
+  "score": 2.21,
+  "confidence": 0.38
+ },
+ "Math.SQRT2": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "Math.acosh": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "Math.asinh": {
+  "score": 0.75,
+  "confidence": 0.75
+ },
+ "Math.atanh": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "Math.cbrt": {
+  "score": 1.88,
+  "confidence": 0.55
+ },
+ "Math.cosh": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "Math.hypot": {
+  "score": 1.63,
+  "confidence": 0.65
+ },
+ "Math.sinh": {
+  "score": 1.31,
+  "confidence": 0.66
+ },
+ "Math.tanh": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "Promise.allSettled": {
+  "score": 2.3,
+  "confidence": 0.6
+ },
+ "Promise.try": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Promise.withResolvers": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "Reflect.construct": {
+  "score": 1.03,
+  "confidence": 0.75
+ },
+ "Reflect.deleteProperty": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "Reflect.ownKeys": {
+  "score": 1.28,
+  "confidence": 0.73
+ },
+ "Atomics.and": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Atomics.exchange": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Atomics.load": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "Atomics.or": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Atomics.store": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Atomics.wait": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Atomics.xor": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Intl.Collator": {
+  "score": 1.11,
+  "confidence": 0.79
+ },
+ "Intl.ListFormat": {
+  "score": 0.78,
+  "confidence": 0.79
+ },
+ "Intl.Locale": {
+  "score": 0.94,
+  "confidence": 0.78
+ },
+ "Intl.PluralRules": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "Intl.RelativeTimeFormat": {
+  "score": 1.24,
+  "confidence": 0.76
+ },
+ "Intl.Segmenter": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Reflect.defineProperty": {
+  "score": 1.19,
+  "confidence": 0.75
+ },
+ "Reflect.getOwnPropertyDescriptor": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "Reflect.getPrototypeOf": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Reflect.setPrototypeOf": {
+  "score": 1.19,
+  "confidence": 0.73
+ },
+ "Atomics.add": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "Atomics.sub": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "AggregateError": {
+  "score": 1.3,
+  "confidence": 0.75
+ },
+ "AsyncFunction": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "AsyncGeneratorFunction": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "GeneratorFunction": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "DisposableStack": {
+  "score": 0.72,
+  "confidence": 0.73
+ },
+ "AsyncDisposableStack": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "SuppressedError": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "escape": {
+  "score": 2.02,
+  "confidence": 0.44
+ },
+ "unescape": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "Symbol.unscopables": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Symbol.species": {
+  "score": 1.19,
+  "confidence": 0.73
+ },
+ "copyWithin": {
+  "score": 1.09,
+  "confidence": 0.81
+ },
+ "isWellFormed": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "toWellFormed": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "anchor": {
+  "score": 0.63,
+  "confidence": 0.76
+ },
+ "big": {
+  "score": 0.55,
+  "confidence": 0.75
+ },
+ "bold": {
+  "score": 0.85,
+  "confidence": 0.73
+ },
+ "fixed": {
+  "score": 0.64,
+  "confidence": 0.73
+ },
+ "fontcolor": {
+  "score": 1.02,
+  "confidence": 0.77
+ },
+ "fontsize": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "italics": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "link": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "small": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "strike": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "sub": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "substr": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "sup": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "isDisjointFrom": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "isSubsetOf": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "isSupersetOf": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "symmetricDifference": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "Math.LOG10E": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "Math.LOG2E": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "Math.SQRT1_2": {
+  "score": 0.77,
+  "confidence": 0.73
+ },
+ "Math.clz32": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Math.expm1": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "Math.f16round": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "Math.fround": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Math.imul": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "Math.log1p": {
+  "score": 1.5,
+  "confidence": 0.66
+ },
+ "Atomics.compareExchange": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Atomics.isLockFree": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Atomics.notify": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "Atomics.waitAsync": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Intl.DisplayNames": {
+  "score": 0.71,
+  "confidence": 0.76
+ },
+ "Intl.DurationFormat": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Reflect.isExtensible": {
+  "score": 1.06,
+  "confidence": 0.75
+ },
+ "Reflect.preventExtensions": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "getYear": {
+  "score": 1.32,
+  "confidence": 0.64
+ }
+}

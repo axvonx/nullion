@@ -1,0 +1,59 @@
+{
+ "sparse": [
+  {
+   "repo": "postgres/postgres",
+   "dir": "postgres-kw",
+   "paths": [
+    "src/include/parser"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/postgres-kw",
+   "file": "src/include/parser/kwlist.h",
+   "regex": "^PG_KEYWORD\\(\"([a-z_0-9]+)\"",
+   "partial": "kwlist.h is a C header with license comments, include guards and macro boilerplate; only the PG_KEYWORD(\"word\", ...) lines are keywords, so the regex takes just those lines"
+  }
+ ],
+ "wiki": [
+  "Category:SQL keywords"
+ ],
+ "context": [
+  "SQL"
+ ],
+ "covers": {
+  "query clauses": [
+   "src/postgres-kw",
+   "Category:SQL keywords"
+  ],
+  "joins and set operations": [
+   "src/postgres-kw",
+   "Category:SQL keywords"
+  ],
+  "data manipulation": [
+   "src/postgres-kw",
+   "Category:SQL keywords"
+  ],
+  "data definition": [
+   "src/postgres-kw",
+   "Category:SQL keywords"
+  ],
+  "constraints and keys": [
+   "src/postgres-kw",
+   "Category:SQL keywords"
+  ],
+  "predicates and operators": [
+   "src/postgres-kw",
+   "Category:SQL keywords"
+  ],
+  "expressions and conditionals": [
+   "src/postgres-kw",
+   "Category:SQL keywords"
+  ],
+  "transactions and access control": [
+   "src/postgres-kw",
+   "Category:SQL keywords"
+  ]
+ }
+}

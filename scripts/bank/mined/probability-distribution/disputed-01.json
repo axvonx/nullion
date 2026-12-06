@@ -1,0 +1,233 @@
+[
+ {
+  "name": "Tracy-Widom",
+  "a": null,
+  "b": {
+   "name": "Tracy-Widom",
+   "aliases": [
+    "Tracy–Widom distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tracy–Widom distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "type-2 Gumbel",
+  "a": null,
+  "b": {
+   "name": "type-2 Gumbel",
+   "aliases": [
+    "Type-2 Gumbel distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Type-2 Gumbel distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "type-1 Gumbel",
+  "a": null,
+  "b": {
+   "name": "type-1 Gumbel",
+   "aliases": [
+    "The type-1 Gumbel distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The type-1 Gumbel distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "uniform distribution on a Stiefel manifold",
+  "a": null,
+  "b": {
+   "name": "uniform distribution on a Stiefel manifold",
+   "aliases": [
+    "Uniform distribution on a Stiefel manifold"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Uniform distribution on a Stiefel manifold (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yule-Simon",
+  "a": null,
+  "b": {
+   "name": "Yule-Simon",
+   "aliases": [
+    "Yule–Simon distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yule–Simon distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Taleb distribution",
+  "a": null,
+  "b": {
+   "name": "Taleb distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Taleb distribution (Wikipedia Category:Types of probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zipf-Mandelbrot",
+  "a": null,
+  "b": {
+   "name": "Zipf-Mandelbrot",
+   "aliases": [
+    "Zipf–Mandelbrot law",
+    "Zipf–Mandelbrot distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Zipf–Mandelbrot law is a discrete power law distribution which is a generalization of the Zipf distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zipf",
+  "a": null,
+  "b": {
+   "name": "Zipf",
+   "aliases": [
+    "Zipf distribution",
+    "Zipf's law"
+   ],
+   "judge": "race",
+   "evidence": "The Zipf–Mandelbrot law is a discrete power law distribution which is a generalization of the Zipf distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maxwell-Boltzmann",
+  "a": null,
+  "b": {
+   "name": "Maxwell-Boltzmann",
+   "aliases": [
+    "Maxwell–Boltzmann distribution",
+    "Maxwell distribution"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "discrete compound Poisson",
+  "a": null,
+  "b": {
+   "name": "discrete compound Poisson",
+   "aliases": [
+    "The discrete compound Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The discrete compound Poisson distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hardy distribution",
+  "a": null,
+  "b": {
+   "name": "Hardy distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Hardy distribution, which describes the probabilities of the hole scores for a given golf player. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "von Mises-Fisher",
+  "a": null,
+  "b": {
+   "name": "von Mises-Fisher",
+   "aliases": [
+    "von Mises–Fisher distribution",
+    "vMF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The von Mises–Fisher distribution on the N-dimensional sphere has the von Mises distribution as a special case. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "reciprocal distribution",
+  "a": null,
+  "b": {
+   "name": "reciprocal distribution",
+   "aliases": [
+    "log-uniform",
+    "loguniform"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The reciprocal distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hartman-Watson",
+  "a": null,
+  "b": {
+   "name": "Hartman-Watson",
+   "aliases": [
+    "Hartman–Watson distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Hartman–Watson distribution (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Behrens-Fisher",
+  "a": null,
+  "b": {
+   "name": "Behrens-Fisher",
+   "aliases": [
+    "Behrens–Fisher distribution"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multivariate Behrens–Fisher problem (Wikipedia Category:Multivariate continuous distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "hyperbolic distribution",
+  "a": null,
+  "b": {
+   "name": "hyperbolic distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Generalised hyperbolic distribution (Wikipedia Category:Probability distributions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chen distribution",
+  "a": null,
+  "b": {
+   "name": "Chen distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Chen distribution. (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Balding-Nichols",
+  "a": null,
+  "b": {
+   "name": "Balding-Nichols",
+   "aliases": [
+    "Balding–Nichols model"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Balding–Nichols model (Wikipedia page: List of probability distributions (list entries))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

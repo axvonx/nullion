@@ -1,0 +1,49 @@
+{
+ "environment-variable": [
+  {
+   "name": "PATHEXT",
+   "aliases": [
+    "%PATHEXT%"
+   ],
+   "judge": "race",
+   "why": "Documented Windows cmd variable"
+  },
+  {
+   "name": "LOGONSERVER",
+   "aliases": [
+    "%LOGONSERVER%"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Windows variable"
+  },
+  {
+   "name": "INSTALL_MOD_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "kbuild-documented; maybe not environment"
+  },
+  {
+   "name": "INSTALL_HDR_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "kbuild-documented; maybe not environment"
+  },
+  {
+   "name": "INSTALL_PATH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "kbuild-documented; maybe not environment"
+  },
+  {
+   "name": "SYSTEMD_UNIT_PATH",
+   "aliases": [
+    "$SYSTEMD_UNIT_PATH"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented in systemd man pages"
+  }
+ ]
+}

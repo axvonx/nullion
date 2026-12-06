@@ -1,0 +1,101 @@
+{
+ "sparse": [
+  {
+   "repo": "golang/go",
+   "dir": "golang",
+   "paths": [
+    "api"
+   ]
+  }
+ ],
+ "listings": [
+  {
+   "repo": "golang/go",
+   "path": "src",
+   "type": "dir",
+   "exclude": "^(cmd|internal|vendor|builtin)$"
+  },
+  {
+   "repo": "golang/go",
+   "path": "src/encoding",
+   "type": "dir"
+  },
+  {
+   "repo": "golang/go",
+   "path": "src/go",
+   "type": "dir"
+  },
+  {
+   "repo": "golang/go",
+   "path": "src/crypto",
+   "type": "dir"
+  },
+  {
+   "repo": "golang/go",
+   "path": "src/net",
+   "type": "dir"
+  },
+  {
+   "repo": "golang/go",
+   "path": "src/runtime",
+   "type": "dir"
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/golang",
+   "file": "api/go1.txt",
+   "regex": "^pkg ([a-z0-9/]+)[ ,]"
+  },
+  {
+   "tree": "src/golang",
+   "file": "api/go1.21.txt",
+   "regex": "^pkg ([a-z0-9/]+)[ ,]"
+  },
+  {
+   "tree": "src/golang",
+   "file": "api/go1.22.txt",
+   "regex": "^pkg ([a-z0-9/]+)[ ,]"
+  },
+  {
+   "tree": "src/golang",
+   "file": "api/go1.23.txt",
+   "regex": "^pkg ([a-z0-9/]+)[ ,]"
+  },
+  {
+   "tree": "src/golang",
+   "file": "api/go1.24.txt",
+   "regex": "^pkg ([a-z0-9/]+)[ ,]"
+  },
+  {
+   "tree": "src/golang",
+   "file": "api/go1.25.txt",
+   "regex": "^pkg ([a-z0-9/]+)[ ,]"
+  }
+ ],
+ "covers": {
+  "top-level packages": [
+   "golang/go/src",
+   "src/golang/api/go1.txt",
+   "src/golang/api/go1.21.txt",
+   "src/golang/api/go1.23.txt",
+   "src/golang/api/go1.25.txt"
+  ],
+  "nested subpackages": [
+   "golang/go/src/encoding",
+   "golang/go/src/go",
+   "golang/go/src/crypto",
+   "golang/go/src/net",
+   "golang/go/src/runtime",
+   "src/golang/api/go1.txt",
+   "src/golang/api/go1.21.txt",
+   "src/golang/api/go1.23.txt",
+   "src/golang/api/go1.24.txt",
+   "src/golang/api/go1.25.txt"
+  ],
+  "versioned paths": [
+   "src/golang/api/go1.22.txt",
+   "src/golang/api/go1.23.txt"
+  ]
+ }
+}

@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Motion controller",
+  "a": {
+   "name": "Motion controller",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Motion controller (Wikipedia Category:Game controllers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PlayStation controller",
+  "a": {
+   "name": "PlayStation controller",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PlayStation controller (Wikipedia Category:Game controllers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Doctor V64",
+  "a": {
+   "name": "Doctor V64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doctor V64 (Wikipedia Category:Nintendo 64 accessories (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dreamcast controller",
+  "a": {
+   "name": "Dreamcast controller",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nintendo 64 controller",
+  "a": {
+   "name": "Nintendo 64 controller",
+   "aliases": [
+    "N64 controller"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Commodore 1350",
+  "a": {
+   "name": "Commodore 1350",
+   "aliases": [
+    "Commodore 1350 mouse"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mouse (mamedev/mame/src/devices/bus/snes_ctrl (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Direct-drive sim racing wheel",
+  "a": {
+   "name": "Direct-drive sim racing wheel",
+   "aliases": [
+    "Direct-drive wheel"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Direct-drive sim racing wheel (Wikipedia Category:Video game accessories (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Toys-to-life",
+  "a": {
+   "name": "Toys-to-life",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Toys-to-life (Wikipedia Category:Video game accessories (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Panther XL",
+  "a": null,
+  "b": {
+   "name": "Panther XL",
+   "aliases": [
+    "Madcatz Panther XL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Panther XL (Wikipedia Category:Video game accessories (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gravis Stinger",
+  "a": null,
+  "b": {
+   "name": "Gravis Stinger",
+   "aliases": [
+    "stinger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "stinger (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spaceball",
+  "a": null,
+  "b": {
+   "name": "Spaceball",
+   "aliases": [
+    "Spaceball 4000 FLX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "spaceball (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Creative Blaster GamePad Cobra",
+  "a": null,
+  "b": {
+   "name": "Creative Blaster GamePad Cobra",
+   "aliases": [
+    "cobra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cobra (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InterAct HammerHead",
+  "a": null,
+  "b": {
+   "name": "InterAct HammerHead",
+   "aliases": [
+    "interact"
+   ],
+   "judge": "heisenbug",
+   "evidence": "interact (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Oculus Rift",
+  "a": null,
+  "b": {
+   "name": "Oculus Rift",
+   "aliases": [
+    "Oculus Rift CV1"
+   ],
+   "judge": "leak",
+   "evidence": "Oculus Rift CV1 (Wikipedia Category:Video game accessories (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Oculus Rift S",
+  "a": null,
+  "b": {
+   "name": "Oculus Rift S",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oculus Rift S (Wikipedia Category:Video game accessories (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "VFX1 Headgear",
+  "a": null,
+  "b": {
+   "name": "VFX1 Headgear",
+   "aliases": [
+    "VFX1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VFX1 Headgear (Wikipedia Category:Video game accessories (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

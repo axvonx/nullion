@@ -1,0 +1,101 @@
+{
+ "wiki": [
+  "Category:Backup software",
+  "Category:Free backup software",
+  "Category:Backup software for Linux",
+  "Category:Disk cloning",
+  "Category:Online backup services",
+  "Category:Backup",
+  "Category:Unix archivers and compression-related utilities"
+ ],
+ "repology": [
+  {
+   "repo": "rosa_13",
+   "category": "Archiving/Backup"
+  },
+  {
+   "repo": "liguros_develop",
+   "category": "app-backup"
+  },
+  {
+   "repo": "opensuse_leap_15_6",
+   "category": "Productivity/Archiving/Backup"
+  }
+ ],
+ "wikilist": [
+  "Comparison of backup software",
+  "List of backup software"
+ ],
+ "heads": [
+  "backup",
+  "snapshot",
+  "imaging"
+ ],
+ "trees": [
+  "src/freebsd",
+  "src/illumos-gate",
+  "src/xnu",
+  "kernel",
+  "src/postgres"
+ ],
+ "context": [
+  "backup",
+  "restore",
+  "snapshot",
+  "disk image",
+  "cloning"
+ ],
+ "covers": {
+  "file and directory backup tools": [
+   "Category:Free backup software",
+   "Category:Backup software for Linux",
+   "Category:Backup software",
+   "Comparison of backup software",
+   "rosa_13/Archiving/Backup",
+   "liguros_develop/app-backup",
+   "opensuse_leap_15_6/Productivity/Archiving/Backup"
+  ],
+  "enterprise backup suites and services": [
+   "Category:Backup software",
+   "Category:Free backup software",
+   "Comparison of backup software",
+   "List of backup software",
+   "Category:Backup"
+  ],
+  "disk imaging and cloning tools": [
+   "Category:Disk cloning",
+   "Category:Free backup software",
+   "Category:Backup software",
+   "Comparison of backup software",
+   "rosa_13/Archiving/Backup"
+  ],
+  "OS-integrated backup and snapshot systems": [
+   "Category:Backup software",
+   "Category:Backup",
+   "Comparison of backup software",
+   "List of backup software",
+   "src/xnu",
+   "src/freebsd"
+  ],
+  "consumer and cloud backup services": [
+   "Category:Online backup services",
+   "Category:Backup software",
+   "Comparison of backup software",
+   "List of backup software"
+  ],
+  "database and VM backup tools": [
+   "Category:Backup software",
+   "Comparison of backup software",
+   "List of backup software",
+   "src/postgres",
+   "opensuse_leap_15_6/Productivity/Archiving/Backup"
+  ],
+  "classic Unix dump utilities": [
+   "Category:Unix archivers and compression-related utilities",
+   "Category:Free backup software",
+   "src/freebsd",
+   "src/illumos-gate",
+   "kernel"
+  ]
+ }
+}

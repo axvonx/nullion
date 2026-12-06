@@ -1,0 +1,327 @@
+{
+ "well-known-port": [
+  {
+   "name": "589",
+   "aliases": [
+    "eyelink"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "621",
+   "aliases": [
+    "escp-ip"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "642",
+   "aliases": [
+    "esro-emsdp"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "910",
+   "aliases": [
+    "kink",
+    "Kerberized Internet Negotiation of Keys"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "347",
+   "aliases": [
+    "fatserv"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "373",
+   "aliases": [
+    "legent-1"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "374",
+   "aliases": [
+    "legent-2"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "686",
+   "aliases": [
+    "hcp-wismar"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "902",
+   "aliases": [
+    "ideafarm-door",
+    "iss-realsecure"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "903",
+   "aliases": [
+    "ideafarm-panic",
+    "iss-console-mgr"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "635",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "IANA system-range port, mount"
+  },
+  {
+   "name": "660",
+   "aliases": [
+    "mac-srvr-admin"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "456",
+   "aliases": [
+    "macon"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "313",
+   "aliases": [
+    "magenta-logic"
+   ],
+   "judge": "heisenbug",
+   "why": "IANA system-range port"
+  },
+  {
+   "name": "1414",
+   "aliases": [
+    "ibm-mqseries",
+    "IBM MQ"
+   ],
+   "judge": "race",
+   "why": "Widely known MQ port"
+  },
+  {
+   "name": "1701",
+   "aliases": [
+    "l2f",
+    "L2TP"
+   ],
+   "judge": "race",
+   "why": "Well-known L2TP port"
+  },
+  {
+   "name": "1720",
+   "aliases": [
+    "h323hostcall",
+    "H.323"
+   ],
+   "judge": "race",
+   "why": "H.323 call setup port"
+  },
+  {
+   "name": "2380",
+   "aliases": [
+    "etcd-server"
+   ],
+   "judge": "race",
+   "why": "Well-known etcd peer port"
+  },
+  {
+   "name": "3050",
+   "aliases": [
+    "gds_db",
+    "Firebird"
+   ],
+   "judge": "heisenbug",
+   "why": "Firebird database port"
+  },
+  {
+   "name": "3268",
+   "aliases": [
+    "globalcatLDAP",
+    "Global Catalog"
+   ],
+   "judge": "race",
+   "why": "AD Global Catalog port"
+  },
+  {
+   "name": "3269",
+   "aliases": [
+    "globalcatLDAPssl"
+   ],
+   "judge": "heisenbug",
+   "why": "AD Global Catalog over TLS"
+  },
+  {
+   "name": "4369",
+   "aliases": [
+    "epmd",
+    "Erlang Port Mapper"
+   ],
+   "judge": "race",
+   "why": "Well-known Erlang epmd port"
+  },
+  {
+   "name": "4569",
+   "aliases": [
+    "iax",
+    "IAX2"
+   ],
+   "judge": "heisenbug",
+   "why": "Asterisk IAX2 port"
+  },
+  {
+   "name": "4739",
+   "aliases": [
+    "ipfix",
+    "IPFIX"
+   ],
+   "judge": "heisenbug",
+   "why": "IPFIX flow export port"
+  },
+  {
+   "name": "5355",
+   "aliases": [
+    "llmnr",
+    "LLMNR"
+   ],
+   "judge": "race",
+   "why": "Well-known LLMNR port"
+  },
+  {
+   "name": "6697",
+   "aliases": [
+    "ircs-u",
+    "IRC over TLS"
+   ],
+   "judge": "race",
+   "why": "Standard IRC TLS port"
+  },
+  {
+   "name": "9418",
+   "aliases": [
+    "git"
+   ],
+   "judge": "race",
+   "why": "Git protocol port"
+  },
+  {
+   "name": "1719",
+   "aliases": [
+    "h323gatestat"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure H.323 registration"
+  },
+  {
+   "name": "2404",
+   "aliases": [
+    "iec-104"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ICS-known, few others"
+  },
+  {
+   "name": "8008",
+   "aliases": [
+    "http-alt"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Minor HTTP alternate"
+  },
+  {
+   "name": "7474",
+   "aliases": [
+    "neo4j"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Vendor-specific, niche"
+  },
+  {
+   "name": "4840",
+   "aliases": [
+    "opcua-tcp",
+    "OPC UA"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Industrial niche"
+  },
+  {
+   "name": "4420",
+   "aliases": [
+    "nvm-express",
+    "NVMe-oF"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Storage niche"
+  },
+  {
+   "name": "6432",
+   "aliases": [
+    "pgbouncer",
+    "PgBouncer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Convention, not clearly standard"
+  },
+  {
+   "name": "6653",
+   "aliases": [
+    "openflow",
+    "OpenFlow"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SDN niche"
+  },
+  {
+   "name": "6640",
+   "aliases": [
+    "ovsdb",
+    "OVSDB"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "SDN niche"
+  },
+  {
+   "name": "3493",
+   "aliases": [
+    "NUT",
+    "Network UPS Tools"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Niche UPS tool port"
+  }
+ ]
+}

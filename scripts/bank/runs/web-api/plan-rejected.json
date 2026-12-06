@@ -1,0 +1,102 @@
+{
+ "error": "npm run bank:index failed:\n\n RUN  v5.1.2 /Users/axvon/nullion\n\n \u276f src/data/bank-index.test.ts (1 test | 1 failed) 39ms\n   \u276f bank index (1)\n     \u00d7 bank/index.md is up to date (run `npm run bank:index` after editing a category) 39ms\n\n Test Files  1 failed (1)\n      Tests  1 failed (1)\n   Start at  18:49:05\n   Duration  365ms (transform 70%, import 16%, tests 14%, worker 1%)\n\n(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - import \"./src/data/writing-format\" without a file extension (vite.config.ts:5:34). Add the file extension\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 1 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  src/data/bank-index.test.ts > bank index > b",
+ "plan": {
+  "listings": [
+   {
+    "repo": "mdn/content",
+    "path": "files/en-us/web/api",
+    "type": "dir"
+   },
+   {
+    "repo": "mdn/browser-compat-data",
+    "path": "api",
+    "type": "file"
+   },
+   {
+    "repo": "w3c/webref",
+    "path": "ed/idl",
+    "type": "file"
+   },
+   {
+    "repo": "web-platform-dx/web-features",
+    "path": "features",
+    "type": "file"
+   }
+  ],
+  "wiki": [
+   "Category:Web standards",
+   "Category:HTML5",
+   "Category:Ajax (programming)",
+   "Category:Web development",
+   "Category:Web programming",
+   "Category:Graphics standards",
+   "Category:3D graphics APIs"
+  ],
+  "context": [
+   "Web API",
+   "browser",
+   "JavaScript",
+   "MDN"
+  ],
+  "covers": {
+   "networking and messaging": [
+    "mdn/content/files/en-us/web/api",
+    "mdn/browser-compat-data/api",
+    "w3c/webref/ed/idl",
+    "web-platform-dx/web-features/features",
+    "Category:Ajax (programming)",
+    "Category:Web development",
+    "Category:Web standards"
+   ],
+   "storage and caching": [
+    "mdn/content/files/en-us/web/api",
+    "mdn/browser-compat-data/api",
+    "w3c/webref/ed/idl",
+    "web-platform-dx/web-features/features"
+   ],
+   "workers and background": [
+    "mdn/content/files/en-us/web/api",
+    "mdn/browser-compat-data/api",
+    "w3c/webref/ed/idl",
+    "web-platform-dx/web-features/features"
+   ],
+   "DOM and document": [
+    "mdn/content/files/en-us/web/api",
+    "mdn/browser-compat-data/api",
+    "w3c/webref/ed/idl",
+    "web-platform-dx/web-features/features"
+   ],
+   "graphics, audio and media": [
+    "mdn/content/files/en-us/web/api",
+    "mdn/browser-compat-data/api",
+    "w3c/webref/ed/idl",
+    "web-platform-dx/web-features/features",
+    "Category:HTML5",
+    "Category:Graphics standards",
+    "Category:3D graphics APIs",
+    "Category:Web standards",
+    "Category:Web programming",
+    "Category:Web development"
+   ],
+   "device and hardware access": [
+    "mdn/content/files/en-us/web/api",
+    "mdn/browser-compat-data/api",
+    "w3c/webref/ed/idl",
+    "web-platform-dx/web-features/features",
+    "Category:HTML5"
+   ],
+   "security, identity and payments": [
+    "mdn/content/files/en-us/web/api",
+    "mdn/browser-compat-data/api",
+    "w3c/webref/ed/idl",
+    "web-platform-dx/web-features/features"
+   ],
+   "platform and performance": [
+    "mdn/content/files/en-us/web/api",
+    "mdn/browser-compat-data/api",
+    "w3c/webref/ed/idl",
+    "web-platform-dx/web-features/features"
+   ]
+  }
+ }
+}

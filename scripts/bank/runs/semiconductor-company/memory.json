@@ -1,0 +1,708 @@
+{
+ "subkinds": [
+  {
+   "name": "integrated device manufacturers",
+   "answers": [
+    {
+     "name": "Intel",
+     "aliases": [
+      "Intel Corporation",
+      "Intel Corp"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Samsung",
+     "aliases": [
+      "Samsung Electronics",
+      "Samsung Semiconductor"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Texas Instruments",
+     "aliases": [
+      "TI",
+      "TI Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Infineon",
+     "aliases": [
+      "Infineon Technologies"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "STMicroelectronics",
+     "aliases": [
+      "ST",
+      "STMicro",
+      "ST Micro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Toshiba",
+     "aliases": [
+      "Toshiba Electronic Devices",
+      "Toshiba Semiconductor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sony Semiconductor Solutions",
+     "aliases": [
+      "Sony",
+      "Sony Semiconductor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ROHM",
+     "aliases": [
+      "Rohm Semiconductor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nexperia",
+     "aliases": [
+      "Nexperia BV"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Elmos Semiconductor",
+     "aliases": [
+      "Elmos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sanken Electric",
+     "aliases": [
+      "Sanken"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shindengen",
+     "aliases": [
+      "Shindengen Electric"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor companies",
+     "why": "broad list of chip companies"
+    }
+   ]
+  },
+  {
+   "name": "fabless designers",
+   "answers": [
+    {
+     "name": "AMD",
+     "aliases": [
+      "Advanced Micro Devices"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "NVIDIA",
+     "aliases": [
+      "Nvidia Corporation",
+      "Nvidia Corp"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Qualcomm",
+     "aliases": [
+      "Qualcomm Technologies"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Broadcom",
+     "aliases": [
+      "Broadcom Inc",
+      "Broadcom Corporation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MediaTek",
+     "aliases": [
+      "Media Tek"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Marvell",
+     "aliases": [
+      "Marvell Technology",
+      "Marvell Semiconductor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Realtek",
+     "aliases": [
+      "Realtek Semiconductor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lattice Semiconductor",
+     "aliases": [
+      "Lattice"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cirrus Logic",
+     "aliases": [
+      "Cirrus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HiSilicon",
+     "aliases": [
+      "Hisilicon",
+      "Huawei HiSilicon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Novatek",
+     "aliases": [
+      "Novatek Microelectronics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cerebras",
+     "aliases": [
+      "Cerebras Systems"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Altera",
+     "aliases": [
+      "Altera Corporation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Allwinner",
+     "aliases": [
+      "Allwinner Technology"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rockchip",
+     "aliases": [
+      "Rockchip Electronics",
+      "Fuzhou Rockchip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amlogic",
+     "aliases": [
+      "Amlogic Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Unisoc",
+     "aliases": [
+      "Spreadtrum",
+      "UNISOC Technologies"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phison",
+     "aliases": [
+      "Phison Electronics"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tenstorrent",
+     "aliases": [
+      "Tenstorrent Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Himax",
+     "aliases": [
+      "Himax Technologies"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Silicon Motion",
+     "aliases": [
+      "Silicon Motion Technology",
+      "SMI"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fabless semiconductor companies",
+     "why": "direct member list"
+    },
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm64/boot/dts",
+     "why": "vendor directories name SoC makers"
+    }
+   ]
+  },
+  {
+   "name": "pure-play foundries",
+   "answers": [
+    {
+     "name": "TSMC",
+     "aliases": [
+      "Taiwan Semiconductor Manufacturing Company",
+      "Taiwan Semiconductor Manufacturing"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GlobalFoundries",
+     "aliases": [
+      "GlobalFoundries Inc",
+      "Global Foundries",
+      "GloFo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UMC",
+     "aliases": [
+      "United Microelectronics Corporation",
+      "United Microelectronics"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SMIC",
+     "aliases": [
+      "Semiconductor Manufacturing International Corporation",
+      "Semiconductor Manufacturing International"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hua Hong Semiconductor",
+     "aliases": [
+      "Hua Hong",
+      "Huahong"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tower Semiconductor",
+     "aliases": [
+      "Tower Semi",
+      "TowerJazz"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SkyWater Technology",
+     "aliases": [
+      "SkyWater",
+      "Skywater Technology Foundry"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "X-FAB",
+     "aliases": [
+      "X-FAB Silicon Foundries",
+      "XFAB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rapidus",
+     "aliases": [
+      "Rapidus Corporation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Powerchip Semiconductor Manufacturing",
+     "aliases": [
+      "PSMC",
+      "Powerchip"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Foundry semiconductor companies",
+     "why": "direct member list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_semiconductor_fabrication_plants",
+     "why": "fab operators by site"
+    }
+   ]
+  },
+  {
+   "name": "microcontroller and embedded chipmakers",
+   "answers": [
+    {
+     "name": "NXP",
+     "aliases": [
+      "NXP Semiconductors",
+      "Freescale"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Renesas",
+     "aliases": [
+      "Renesas Electronics"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Microchip",
+     "aliases": [
+      "Microchip Technology",
+      "Atmel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Silicon Labs",
+     "aliases": [
+      "Silicon Laboratories"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nordic Semiconductor",
+     "aliases": [
+      "Nordic",
+      "Nordic Semi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Espressif",
+     "aliases": [
+      "Espressif Systems"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nuvoton",
+     "aliases": [
+      "Nuvoton Technology"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Padauk",
+     "aliases": [
+      "Padauk Technology"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Holtek",
+     "aliases": [
+      "Holtek Semiconductor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GigaDevice",
+     "aliases": [
+      "GigaDevice Semiconductor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "torvalds/linux",
+     "path": "arch/arm/boot/dts",
+     "why": "vendor directories name SoC and MCU makers"
+    },
+    {
+     "kind": "local",
+     "ref": "kernel/linux-src/Documentation/devicetree/bindings/vendor-prefixes.yaml",
+     "why": "vendor prefix list includes many chipmakers"
+    }
+   ]
+  },
+  {
+   "name": "analog, power and RF chipmakers",
+   "answers": [
+    {
+     "name": "Analog Devices",
+     "aliases": [
+      "ADI",
+      "Analog Devices Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ON Semiconductor",
+     "aliases": [
+      "onsemi",
+      "ON Semi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Skyworks",
+     "aliases": [
+      "Skyworks Solutions"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Qorvo",
+     "aliases": [
+      "Qorvo Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wolfspeed",
+     "aliases": [
+      "Cree"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vishay",
+     "aliases": [
+      "Vishay Intertechnology"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Diodes Incorporated",
+     "aliases": [
+      "Diodes Inc",
+      "Diodes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Monolithic Power Systems",
+     "aliases": [
+      "MPS",
+      "Monolithic Power"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Allegro MicroSystems",
+     "aliases": [
+      "Allegro Micro",
+      "Allegro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Melexis",
+     "aliases": [
+      "Melexis NV"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Efficient Power Conversion",
+     "aliases": [
+      "EPC",
+      "EPC Co"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alpha and Omega Semiconductor",
+     "aliases": [
+      "AOS",
+      "Alpha Omega Semiconductor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Semiconductor companies of the United States",
+     "why": "many analog and power firms"
+    }
+   ]
+  },
+  {
+   "name": "memory and storage chipmakers",
+   "answers": [
+    {
+     "name": "Micron",
+     "aliases": [
+      "Micron Technology",
+      "Crucial"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SK hynix",
+     "aliases": [
+      "Hynix",
+      "SK Hynix Inc"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kioxia",
+     "aliases": [
+      "Toshiba Memory"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Winbond",
+     "aliases": [
+      "Winbond Electronics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nanya Technology",
+     "aliases": [
+      "Nanya"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SanDisk",
+     "aliases": [
+      "Sandisk Corporation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Macronix",
+     "aliases": [
+      "Macronix International",
+      "MXIC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "YMTC",
+     "aliases": [
+      "Yangtze Memory Technologies",
+      "Yangtze Memory"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CXMT",
+     "aliases": [
+      "ChangXin Memory Technologies",
+      "ChangXin Memory"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Computer memory companies",
+     "why": "memory firms"
+    }
+   ]
+  },
+  {
+   "name": "IP-core and chip-architecture designers",
+   "answers": [
+    {
+     "name": "Arm",
+     "aliases": [
+      "ARM Holdings",
+      "Arm Holdings",
+      "Advanced RISC Machines"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Imagination Technologies",
+     "aliases": [
+      "Imagination",
+      "PowerVR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rambus",
+     "aliases": [
+      "Rambus Inc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SiFive",
+     "aliases": [
+      "SiFive Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Andes Technology",
+     "aliases": [
+      "Andes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CEVA",
+     "aliases": [
+      "Ceva Inc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Arm Holdings",
+     "why": "Arm and related entities"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

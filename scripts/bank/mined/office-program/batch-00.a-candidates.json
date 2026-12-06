@@ -1,0 +1,254 @@
+{
+ "office-program": [
+  {
+   "name": "Word",
+   "aliases": [
+    "Microsoft Word"
+   ],
+   "judge": "off-by-one",
+   "evidence": "CoWord (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Excel",
+   "aliases": [
+    "Microsoft Excel"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Excel Services (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "PowerPoint",
+   "aliases": [
+    "Microsoft PowerPoint"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Anti-PowerPoint Party (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Outlook",
+   "aliases": [
+    "Microsoft Outlook"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Outlook (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Access",
+   "aliases": [
+    "Microsoft Access"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Access (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "OneNote",
+   "aliases": [
+    "Microsoft OneNote"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft OneNote (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Publisher",
+   "aliases": [
+    "Microsoft Publisher"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Publisher (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Visio",
+   "aliases": [
+    "Microsoft Visio"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Visio (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Project",
+   "aliases": [
+    "Microsoft Project"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Project (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Teams",
+   "aliases": [
+    "Microsoft Teams"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Teams (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "FrontPage",
+   "aliases": [
+    "Microsoft FrontPage"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft FrontPage (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "InfoPath",
+   "aliases": [
+    "Microsoft InfoPath"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft InfoPath (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Binder",
+   "aliases": [
+    "Microsoft Office Binder",
+    "Office Binder"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Skype for Business",
+   "aliases": [
+    "Lync",
+    "Microsoft Lync"
+   ],
+   "judge": "leak",
+   "evidence": "Skype for Business (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Planner",
+   "aliases": [
+    "Microsoft Planner"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Planner (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Forms",
+   "aliases": [
+    "Microsoft Forms"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft Forms (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Entourage",
+   "aliases": [
+    "Microsoft Entourage"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Entourage (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "SharePoint Workspace",
+   "aliases": [
+    "Microsoft SharePoint Workspace",
+    "Groove",
+    "Office Groove"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft SharePoint Workspace (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Sway",
+   "aliases": [
+    "Microsoft Sway"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Sway (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Picture Manager",
+   "aliases": [
+    "Microsoft Office Picture Manager",
+    "Office Picture Manager"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Office Picture Manager (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Loop",
+   "aliases": [
+    "Microsoft Loop"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Loop (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Photo Editor",
+   "aliases": [
+    "Microsoft Photo Editor"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Photo Editor (Wikipedia Category:Microsoft software (article titles))"
+  },
+  {
+   "name": "Clip Organizer",
+   "aliases": [
+    "Microsoft Clip Organizer",
+    "Clip Gallery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "SharePoint Designer",
+   "aliases": [
+    "Microsoft SharePoint Designer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft SharePoint Designer (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Delve",
+   "aliases": [
+    "Office Delve",
+    "Microsoft Delve"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Microsoft Lens",
+   "aliases": [
+    "Office Lens"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Clipchamp",
+   "aliases": [
+    "Microsoft Clipchamp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Clipchamp (Wikipedia Category:Microsoft software (article titles))"
+  },
+  {
+   "name": "PhotoDraw",
+   "aliases": [
+    "Microsoft PhotoDraw"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft PhotoDraw (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  {
+   "name": "Office Document Imaging",
+   "aliases": [
+    "Microsoft Office Document Imaging",
+    "MODI"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Entourage",
+  "Binder",
+  "SharePoint Workspace"
+ ],
+ "bitflip_candidates": [
+  "Clip Organizer",
+  "PhotoDraw",
+  "Office Document Imaging"
+ ]
+}

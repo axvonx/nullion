@@ -1,0 +1,937 @@
+{
+ "http-header": [
+  {
+   "name": "Accept",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Accept-CH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Charset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Accept-Datetime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Accept-Language",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Accept-Patch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Post",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Query",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Ranges",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Allow-Credentials",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Allow-Headers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Allow-Methods",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Allow-Origin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Expose-Headers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Max-Age",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Request-Headers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Request-Method",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Activate-Storage-Access",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A-IM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Age",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Allow",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Alt-Svc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alt-Used",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attribution-Reporting-Eligible",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attribution-Reporting-Register-Source",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attribution-Reporting-Register-Trigger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Authorization",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Available-Dictionary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cache-Control",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Clear-Site-Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Connection",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Content-Digest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Content-Disposition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-DPR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Content-Encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Content-Language",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-Length",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Content-Location",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-MD5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Content-Range",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-Security-Policy",
+   "aliases": [
+    "CSP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Content-Security-Policy-Report-Only",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-Type",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cookie",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Critical-CH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-Origin-Embedder-Policy",
+   "aliases": [
+    "COEP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-Origin-Embedder-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-Origin-Opener-Policy",
+   "aliases": [
+    "COOP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-Origin-Resource-Policy",
+   "aliases": [
+    "CORP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Date",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Delta-Base",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Device-Memory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dictionary-ID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DNT",
+   "aliases": [
+    "Do Not Track"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Downlink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DPR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Early-Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ETag",
+   "aliases": [
+    "Entity Tag"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Expect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Expect-CT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Expires",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Forwarded",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "From",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Host",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HTTP2-Settings",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Idempotency-Key",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-Match",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-Modified-Since",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-None-Match",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-Range",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-Unmodified-Since",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Integrity-Policy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Integrity-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keep-Alive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Last-Modified",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Link",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Location",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Max-Forwards",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NEL",
+   "aliases": [
+    "Network Error Logging"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "No-Vary-Search",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Observe-Browsing-Topics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Origin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Origin-Agent-Cluster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "P3P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Permissions-Policy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Permissions-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pragma",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Prefer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Preference-Applied",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Priority",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Proxy-Authenticate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Proxy-Authorization",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Public-Key-Pins",
+   "aliases": [
+    "HPKP",
+    "HTTP Public Key Pinning"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Range",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Referer",
+   "aliases": [
+    "Referrer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Referrer-Policy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Refresh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Report-To",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reporting-Endpoints",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Repr-Digest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Retry-After",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RTT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Save-Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Browsing-Topics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Device-Memory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-DPR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Prefers-Color-Scheme",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Prefers-Reduced-Motion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Prefers-Reduced-Transparency",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Arch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Bitness",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Form-Factors",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Full-Version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Full-Version-List",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Model",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Platform",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Platform-Version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-WoW64",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Viewport-Height",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Viewport-Width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-Dest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-Mode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-Site",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-Storage-Access",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-User",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-GPC",
+   "aliases": [
+    "Global Privacy Control"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Private-State-Token",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Private-State-Token-Crypto-Version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Private-State-Token-Lifetime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Purpose",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Redemption-Record",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Speculation-Tags",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-WebSocket-Accept",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-WebSocket-Extensions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-WebSocket-Key",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sec-WebSocket-Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-WebSocket-Version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Server",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Server-Timing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Service-Worker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Service-Worker-Allowed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Service-Worker-Navigation-Preload",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Set-Cookie",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Set-Login",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SourceMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Speculation-Rules",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strict-Transport-Security",
+   "aliases": [
+    "HSTS",
+    "HTTP Strict Transport Security"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Supports-Loading-Mode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timing-Allow-Origin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trailer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Transfer-Encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Upgrade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Upgrade-Insecure-Requests",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Use-As-Dictionary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "User-Agent",
+   "aliases": [
+    "User-Agent header"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Vary",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Via",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Viewport-Width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Want-Content-Digest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Want-Repr-Digest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warning",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WWW-Authenticate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Content-Type-Options",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-DNS-Prefetch-Control",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-Forwarded-For",
+   "aliases": [
+    "XFF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "X-Forwarded-Host",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Forwarded-Proto",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Frame-Options",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Permitted-Cross-Domain-Policies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-Powered-By",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Robots-Tag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-XSS-Protection",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

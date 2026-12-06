@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Actually Portable Executable",
+  "why": "oddity: Justine Tunney's Cosmopolitan libc (2020) produces single files that are at once an MZ/PE executable and a shell script, run unmodified on Linux, macOS, Windows and the BSDs, and can boot on bare metal."
+ },
+ "womm": [],
+ "womm_none": "a.out and COFF are textbook sincere answers; Hunk is a deep cut known mainly to Amiga people and has no widely shared in-joke reputation, so nothing passes all three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "MZ",
+    "why": "other: The format's magic bytes 'MZ' are the initials of Microsoft engineer Mark Zbikowski, and every Windows .exe still begins with them followed by a DOS stub that prints 'This program cannot be run in DOS mode.'"
+   },
+   {
+    "name": "Fat binary",
+    "why": "first: NeXT introduced multi-architecture 'fat' binaries in NeXTSTEP 3.1 (1993), the direct ancestor of Apple's Universal binaries for the PowerPC-to-Intel and Intel-to-Apple-silicon transitions."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Hunk",
+    "kind": "insider",
+    "why": "Amiga veterans would type AmigaOS's Hunk format to show deep knowledge, but it lacks a widely recognised in-joke reputation."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A multi-platform executable format (a polyglot loader layout) listed in scope under multi-architecture containers and allowed as APE in the In rulings.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Created by Justine Tunney in 2020 for Cosmopolitan libc, an Actually Portable Executable is one file that is simultaneously a valid DOS/Windows MZ/PE executable and a Unix shell script, runs natively on Linux, macOS, Windows, FreeBSD, OpenBSD and NetBSD, and can even boot on bare metal.",
+   "why": "The strongest case against it is that it is a polyglot of existing formats rather than a format of its own, and it is known to Hacker News readers. Still, it is explicitly in scope, it is very recent and niche, and ordinary players reach for ELF, PE or .exe, not APE."
+  },
+  "contenders": [
+   {
+    "name": "Actually Portable Executable",
+    "member": true,
+    "member_why": "An executable file format: a polyglot single binary that operating system loaders run directly.",
+    "kind": "oddity",
+    "famous_for": "Justine Tunney's Cosmopolitan libc (2020) produces single files that are at once an MZ/PE executable and a shell script, run unmodified on Linux, macOS, Windows and the BSDs, and can boot on bare metal.",
+    "why": "It is recent and niche; almost no one types it, but knowledgeable players love the trick once it is revealed."
+   },
+   {
+    "name": "MZ",
+    "member": true,
+    "member_why": "The DOS EXE executable format, which survives as the header stub of every PE file.",
+    "kind": "other",
+    "famous_for": "The format's magic bytes 'MZ' are the initials of Microsoft engineer Mark Zbikowski, and every Windows .exe still begins with them followed by a DOS stub that prints 'This program cannot be run in DOS mode.'",
+    "why": "Players type PE or .exe rather than the DOS-era format name, though the magic-bytes trivia is better known than APE."
+   },
+   {
+    "name": "Fat binary",
+    "member": true,
+    "member_why": "A multi-architecture executable container, listed in scope.",
+    "kind": "first",
+    "famous_for": "NeXT introduced multi-architecture 'fat' binaries in NeXTSTEP 3.1 (1993), the direct ancestor of Apple's Universal binaries for the PowerPC-to-Intel and Intel-to-Apple-silicon transitions.",
+    "why": "Players think of Universal binary, if they think of multi-architecture formats at all; the generic term is seldom typed."
+   }
+  ],
+  "recommended": "Actually Portable Executable",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

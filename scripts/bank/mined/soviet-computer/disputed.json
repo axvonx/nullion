@@ -1,0 +1,104 @@
+[
+ {
+  "name": "BESM-6",
+  "a": {
+   "name": "BESM-6",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BESM-6 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HRS-100",
+  "a": {
+   "name": "HRS-100",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HRS-100 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "M-20",
+  "a": {
+   "name": "M-20",
+   "aliases": [
+    "M series",
+    "M series (computer)"
+   ],
+   "judge": "race",
+   "evidence": "M series (computer) (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIR-2",
+  "a": {
+   "name": "MIR-2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIR-2 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MIR-3",
+  "a": {
+   "name": "MIR-3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MIR-3 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SM-1420",
+  "a": {
+   "name": "SM-1420",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SM-1420 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Setun-70",
+  "a": {
+   "name": "Setun-70",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Setun-70 (Wikipedia Category:Soviet computer systems (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MAŤO",
+  "a": {
+   "name": "MAŤO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MAŤO (Wikipedia Category:Home computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Interak",
+  "a": {
+   "name": "Interak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Interak (Wikipedia Category:Personal computers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

@@ -1,0 +1,374 @@
+[
+ {
+  "name": "David Shulman",
+  "a": {
+   "name": "David Shulman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "David Shulman (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Donald Davies",
+  "a": {
+   "name": "Donald Davies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Donald Davies (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Richard Leibler",
+  "a": {
+   "name": "Richard Leibler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Richard Leibler (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robert Morris",
+  "a": {
+   "name": "Robert Morris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robert Morris (cryptographer) (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Terry Welch",
+  "a": {
+   "name": "Terry Welch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alan Turing",
+  "a": {
+   "name": "Alan Turing",
+   "aliases": [
+    "Turing"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alastair Denniston",
+  "a": null,
+  "b": {
+   "name": "Alastair Denniston",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alastair Denniston (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Helen Nibouar",
+  "a": null,
+  "b": {
+   "name": "Helen Nibouar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Helen Nibouar (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Henri Braquenié",
+  "a": null,
+  "b": {
+   "name": "Henri Braquenié",
+   "aliases": [
+    "Henri Braquenie"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Henri Braquenié (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "John Somers (courtier)",
+  "a": null,
+  "b": {
+   "name": "John Somers (courtier)",
+   "aliases": [
+    "John Somers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "John Somers (courtier) (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jérôme Pasquier",
+  "a": null,
+  "b": {
+   "name": "Jérôme Pasquier",
+   "aliases": [
+    "Jerome Pasquier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jérôme Pasquier (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Leonard Hooper",
+  "a": null,
+  "b": {
+   "name": "Leonard Hooper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Leonard Hooper (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maksymilian Ciężki",
+  "a": null,
+  "b": {
+   "name": "Maksymilian Ciężki",
+   "aliases": [
+    "Maksymilian Ciezki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maksymilian Ciężki (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Margaret Crosby",
+  "a": null,
+  "b": {
+   "name": "Margaret Crosby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Margaret Crosby (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Melvin Currie",
+  "a": null,
+  "b": {
+   "name": "Melvin Currie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Melvin Currie (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Michael Wood (cryptographer)",
+  "a": null,
+  "b": {
+   "name": "Michael Wood (cryptographer)",
+   "aliases": [
+    "Michael Wood"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Michael Wood (cryptographer) (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robert Morris (cryptographer)",
+  "a": null,
+  "b": {
+   "name": "Robert Morris (cryptographer)",
+   "aliases": [
+    "Robert Morris Sr."
+   ],
+   "judge": "heisenbug",
+   "evidence": "Robert Morris (cryptographer) (Wikipedia Category:Cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Danny Dolev",
+  "a": null,
+  "b": {
+   "name": "Danny Dolev",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Danny Dolev (Wikipedia Category:Modern cryptographers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Giovanni Fontana (engineer)",
+  "a": null,
+  "b": {
+   "name": "Giovanni Fontana (engineer)",
+   "aliases": [
+    "Giovanni Fontana"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Giovanni Fontana (engineer) wrote two encrypted books. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alec Naylor Dakin",
+  "a": null,
+  "b": {
+   "name": "Alec Naylor Dakin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alec Naylor Dakin, UK, Hut 4, Bletchley Park during World War II. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ludomir Danilewicz",
+  "a": null,
+  "b": {
+   "name": "Ludomir Danilewicz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ludomir Danilewicz, Poland, Biuro Szyfrow, helped to construct the Enigma machine copies to break the ciphers. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jean Argles",
+  "a": null,
+  "b": {
+   "name": "Jean Argles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jean Argles (1925–2023), British code breaker in World War II (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Frank W. Lewis",
+  "a": null,
+  "b": {
+   "name": "Frank W. Lewis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Frank W. Lewis US, worked with William F. Friedman, puzzle master (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Consuelo Milner",
+  "a": null,
+  "b": {
+   "name": "Consuelo Milner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Consuelo Milner, US, cryptographer for the Naval Applied Science Lab. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Betty Webb (code breaker)",
+  "a": null,
+  "b": {
+   "name": "Betty Webb (code breaker)",
+   "aliases": [
+    "Betty Webb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Betty Webb (code breaker), British codebreaker during World War II (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Karl Stein",
+  "a": null,
+  "b": {
+   "name": "Karl Stein",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karl Stein German, Head of the Division IVa (security of own processes) at Cipher Department of the High Command of the Wehrmacht. Discoverer of Stein manifold. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gottfried Köthe",
+  "a": null,
+  "b": {
+   "name": "Gottfried Köthe",
+   "aliases": [
+    "Gottfried Kothe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gottfried Köthe German, Cryptanalyst at OKW. Mathematician created theory of topological vector spaces. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wolfgang Franz",
+  "a": null,
+  "b": {
+   "name": "Wolfgang Franz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wolfgang Franz German, Mathematician who worked at OKW. Later significant discoveries in Topology. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Werner Weber",
+  "a": null,
+  "b": {
+   "name": "Werner Weber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Werner Weber German, Mathematician at OKW. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Georg Aumann",
+  "a": null,
+  "b": {
+   "name": "Georg Aumann",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Georg Aumann German, Mathematician at OKW. His doctoral student was Friedrich L. Bauer. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alexander Aigner",
+  "a": null,
+  "b": {
+   "name": "Alexander Aigner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alexander Aigner German, Mathematician who worked at OKW. (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lowell Frazer",
+  "a": null,
+  "b": {
+   "name": "Lowell Frazer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lowell Frazer, US, National Security Agency (Wikipedia page: List of cryptographers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

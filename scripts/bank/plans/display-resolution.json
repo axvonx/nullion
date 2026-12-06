@@ -1,0 +1,87 @@
+{
+ "heads": [
+  "VGA",
+  "SVGA",
+  "XGA",
+  "SXGA",
+  "UXGA",
+  "QXGA",
+  "WXGA",
+  "CGA",
+  "EGA",
+  "HD",
+  "UHD",
+  "4K",
+  "8K"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/win32",
+  "src/windows-driver-docs"
+ ],
+ "wiki": [
+  "Category:Computer display standards",
+  "Category:VESA",
+  "Category:Graphics standards",
+  "Category:Video formats",
+  "Category:Television terminology"
+ ],
+ "wikilist": [
+  "Graphics display resolution"
+ ],
+ "context": [
+  "resolution",
+  "display",
+  "graphics",
+  "video mode"
+ ],
+ "covers": {
+  "legacy PC graphics standards": [
+   "Category:Computer display standards",
+   "Category:Graphics standards",
+   "Graphics display resolution",
+   "src/linux",
+   "src/freebsd",
+   "kernel"
+  ],
+  "VGA-family computer display standards": [
+   "Category:Computer display standards",
+   "Category:VESA",
+   "Category:Graphics standards",
+   "Graphics display resolution",
+   "src/linux",
+   "src/freebsd",
+   "src/win32",
+   "src/windows-driver-docs",
+   "kernel"
+  ],
+  "high-end computer display standards": [
+   "Category:Computer display standards",
+   "Category:VESA",
+   "Category:Graphics standards",
+   "Graphics display resolution",
+   "src/linux",
+   "src/windows-driver-docs"
+  ],
+  "HD video resolutions": [
+   "Category:Video formats",
+   "Category:Television terminology",
+   "Graphics display resolution",
+   "src/linux",
+   "src/win32",
+   "kernel"
+  ],
+  "UHD and K resolutions": [
+   "Category:Video formats",
+   "Category:Television terminology",
+   "Graphics display resolution",
+   "src/linux",
+   "src/win32",
+   "src/xnu",
+   "kernel"
+  ]
+ }
+}

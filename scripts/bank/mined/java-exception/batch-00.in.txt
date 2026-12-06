@@ -1,0 +1,1313 @@
+## source: openjdk/jdk/src/java.base/share/classes/java/lang (file names)
+AbstractMethodError
+ArithmeticException
+ArrayIndexOutOfBoundsException
+ArrayStoreException
+AssertionError
+BootstrapMethodError
+ClassCastException
+ClassCircularityError
+ClassFormatError
+ClassNotFoundException
+CloneNotSupportedException
+EnumConstantNotPresentException
+Error
+Exception
+ExceptionInInitializerError
+IdentityException
+IllegalAccessError
+IllegalAccessException
+IllegalArgumentException
+IllegalCallerException
+IllegalMonitorStateException
+IllegalStateException
+IllegalThreadStateException
+IncompatibleClassChangeError
+IndexOutOfBoundsException
+InstantiationError
+InstantiationException
+InternalError
+InterruptedException
+LayerInstantiationException
+LinkageError
+MatchException
+NegativeArraySizeException
+NoClassDefFoundError
+NoSuchFieldError
+NoSuchFieldException
+NoSuchMethodError
+NoSuchMethodException
+NullPointerException
+NumberFormatException
+OutOfMemoryError
+ReflectiveOperationException
+RuntimeException
+SecurityException
+StackOverflowError
+StringIndexOutOfBoundsException
+ThreadDeath
+Throwable
+TypeNotPresentException
+UnknownError
+UnsatisfiedLinkError
+UnsupportedClassVersionError
+UnsupportedOperationException
+VerifyError
+VirtualMachineError
+WrongThreadException
+## source: openjdk/jdk/src/java.base/share/classes/java/util (file names)
+ConcurrentModificationException
+DuplicateFormatFlagsException
+EmptyStackException
+FormatFlagsConversionMismatchException
+FormatterClosedException
+IllegalFormatArgumentIndexException
+IllegalFormatCodePointException
+IllegalFormatConversionException
+IllegalFormatException
+IllegalFormatFlagsException
+IllegalFormatPrecisionException
+IllegalFormatWidthException
+IllformedLocaleException
+InputMismatchException
+InvalidPropertiesFormatException
+MissingFormatArgumentException
+MissingFormatWidthException
+MissingResourceException
+NoSuchElementException
+TooManyListenersException
+UnknownFormatConversionException
+UnknownFormatFlagsException
+## source: openjdk/jdk/src/java.base/share/classes/java/util/concurrent (file names)
+AbstractExecutorService
+ArrayBlockingQueue
+BlockingDeque
+BlockingQueue
+BrokenBarrierException
+Callable
+CancellationException
+CompletableFuture
+CompletionException
+CompletionService
+CompletionStage
+ConcurrentHashMap
+ConcurrentLinkedDeque
+ConcurrentLinkedQueue
+ConcurrentMap
+ConcurrentNavigableMap
+ConcurrentSkipListMap
+ConcurrentSkipListSet
+CopyOnWriteArrayList
+CopyOnWriteArraySet
+CountDownLatch
+CountedCompleter
+CyclicBarrier
+DelayQueue
+DelayScheduler
+Delayed
+Exchanger
+ExecutionException
+Executor
+ExecutorCompletionService
+ExecutorService
+Executors
+Flow
+ForkJoinPool
+ForkJoinTask
+ForkJoinWorkerThread
+Future
+FutureTask
+Helpers
+Joiners
+LinkedBlockingDeque
+LinkedBlockingQueue
+LinkedTransferQueue
+Phaser
+PriorityBlockingQueue
+RecursiveAction
+RecursiveTask
+RejectedExecutionException
+RejectedExecutionHandler
+RunnableFuture
+RunnableScheduledFuture
+ScheduledExecutorService
+ScheduledFuture
+ScheduledThreadPoolExecutor
+Semaphore
+StructureViolationException
+StructuredTaskScope
+StructuredTaskScopeImpl
+SubmissionPublisher
+SynchronousQueue
+ThreadFactory
+ThreadLocalRandom
+ThreadPerTaskExecutor
+ThreadPoolExecutor
+TimeUnit
+TimeoutException
+TransferQueue
+package-info
+## source: openjdk/jdk/src/java.base/share/classes/java/io (file names)
+CharConversionException
+EOFException
+FileNotFoundException
+IOError
+IOException
+InterruptedIOException
+InvalidClassException
+InvalidObjectException
+NotActiveException
+NotSerializableException
+ObjectStreamException
+OptionalDataException
+StreamCorruptedException
+SyncFailedException
+UTFDataFormatException
+UncheckedIOException
+UnsupportedEncodingException
+WriteAbortedException
+## source: openjdk/jdk/src/java.base/share/classes/java/nio/file (file names)
+AccessDeniedException
+AtomicMoveNotSupportedException
+ClosedDirectoryStreamException
+ClosedFileSystemException
+ClosedWatchServiceException
+DirectoryIteratorException
+DirectoryNotEmptyException
+FileAlreadyExistsException
+FileSystemAlreadyExistsException
+FileSystemException
+FileSystemLoopException
+FileSystemNotFoundException
+InvalidPathException
+NoSuchFileException
+NotDirectoryException
+NotLinkException
+ProviderMismatchException
+ProviderNotFoundException
+ReadOnlyFileSystemException
+## source: openjdk/jdk/src/java.base/share/classes/java/net (file names)
+BindException
+ConnectException
+HttpRetryException
+MalformedURLException
+NoRouteToHostException
+PortUnreachableException
+ProtocolException
+SocketException
+SocketTimeoutException
+URISyntaxException
+UnknownHostException
+UnknownServiceException
+## source: openjdk/jdk/src/java.base/share/classes/java/security (file names)
+AccessControlException
+DigestException
+GeneralSecurityException
+InvalidAlgorithmParameterException
+InvalidKeyException
+InvalidParameterException
+KeyException
+KeyManagementException
+KeyStoreException
+NoSuchAlgorithmException
+NoSuchProviderException
+PrivilegedActionException
+ProviderException
+SignatureException
+UnrecoverableEntryException
+UnrecoverableKeyException
+## source: openjdk/jdk/src/java.base/share/classes/java/lang/reflect (file names)
+AccessFlag
+AccessibleObject
+AnnotatedArrayType
+AnnotatedElement
+AnnotatedParameterizedType
+AnnotatedType
+AnnotatedTypeVariable
+AnnotatedWildcardType
+Array
+ClassFileFormatVersion
+Constructor
+Executable
+Field
+GenericArrayType
+GenericDeclaration
+GenericSignatureFormatError
+InaccessibleObjectException
+InvocationHandler
+InvocationTargetException
+MalformedParameterizedTypeException
+MalformedParametersException
+Member
+Method
+Modifier
+Parameter
+ParameterizedType
+Proxy
+ProxyGenerator
+RecordComponent
+ReflectAccess
+ReflectPermission
+Type
+TypeVariable
+UndeclaredThrowableException
+WildcardType
+package-info
+## source: openjdk/jdk/src/java.base/share/classes/javax/net/ssl (file names)
+CertPathTrustManagerParameters
+ExtendedSSLSession
+HandshakeCompletedEvent
+HandshakeCompletedListener
+HostnameVerifier
+HttpsURLConnection
+KeyManager
+KeyManagerFactory
+KeyManagerFactorySpi
+KeyStoreBuilderParameters
+ManagerFactoryParameters
+SNIHostName
+SNIMatcher
+SNIServerName
+SSLContext
+SSLContextSpi
+SSLEngine
+SSLEngineResult
+SSLException
+SSLHandshakeException
+SSLKeyException
+SSLParameters
+SSLPeerUnverifiedException
+SSLPermission
+SSLProtocolException
+SSLServerSocket
+SSLServerSocketFactory
+SSLSession
+SSLSessionBindingEvent
+SSLSessionBindingListener
+SSLSessionContext
+SSLSocket
+SSLSocketFactory
+StandardConstants
+TrustManager
+TrustManagerFactory
+TrustManagerFactorySpi
+X509ExtendedKeyManager
+X509ExtendedTrustManager
+X509KeyManager
+X509TrustManager
+package-info
+## source: openjdk/jdk/src/java.sql/share/classes/java/sql (file names)
+BatchUpdateException
+SQLClientInfoException
+SQLDataException
+SQLException
+SQLFeatureNotSupportedException
+SQLIntegrityConstraintViolationException
+SQLInvalidAuthorizationSpecException
+SQLNonTransientConnectionException
+SQLNonTransientException
+SQLRecoverableException
+SQLSyntaxErrorException
+SQLTimeoutException
+SQLTransactionRollbackException
+SQLTransientConnectionException
+SQLTransientException
+## source: Wikipedia Category:Java (article titles)
+1867 Java earthquake
+1985 Borobudur bombing
+2003 Marriott Hotel bombing
+2006 Yogyakarta earthquake
+2009 Jakarta bombings
+2010 eruptions of Mount Merapi
+2011 Cirebon bombing
+2016 Jakarta attacks
+2017 Liga 3 Special Region of Yogyakarta
+2018 Liga 3 Special Region of Yogyakarta
+2021 Liga 3 Special Region of Yogyakarta
+2022 Liga 3 Special Region of Yogyakarta
+2023 Liga 3 Special Region of Yogyakarta
+Abangan
+Abdul Rahman Saleh (prosecutor)
+Abdul Wahab Hasbullah
+Abdurrahman Wahid
+Abelmoschus angulosus
+Abelmoschus crinitus
+Abelmoschus rhodopetalus
+Abroma
+Abu Bakar Ba'asyir
+Acacia oraria
+Achmad Djajadiningrat
+Achmad Soebardjo
+Achmadi Hadisoemarto
+Addie MS
+Adinda Cresheilla
+Adinia Wirasti
+Adinobotrys atropurpureus
+Adipati Dolken
+Adipati Soejono
+Adjie Massaid
+Adrianus Djajasepoetra
+Adrianus Sunarko
+Aeschynanthus horsfieldii
+Aghniny Haque
+Aglaia elliptica
+Aglaia odoratissima
+Agnes Rahajeng
+Agni Pratistha
+Ags. Arya Dipayana
+Agung Prasetyo (footballer, born 1978)
+Agung Suprayogi
+Agung Supriyanto
+Agustinus Adisutjipto
+Ahmad Bustomi
+Ahmad Yani
+Aidiopsis
+Aiman Witjaksono
+Airlangga
+Al Azhar Memorial Garden
+Al-Bantani
+Alamuddin Dimyati Rois
+Alangium chinense
+Albertus Soegijapranata
+Aldi Satya Mahendra
+Alexandra Gottardo
+Ali Maksum
+Ali Sastroamidjojo
+Alice Dewey
+Alip Ba Ta
+Alocasia indica
+Alocasia longiloba
+Aloysius Maryadi Sutrisnaatmaka
+Aloysius Sudarso
+Alsophila hymenodes
+Alsophila javanica
+Alsophila junghuhniana
+Alstonia spatulata
+Alya Nurshabrina
+Alysicarpus rugosus
+Alyssa Soebandono
+Amangkurat III of Mataram
+Amara (singer)
+Amien Rais
+Amir Murtono
+Anaphalis javanica
+Anas Urbaningrum
+Anaxagorea javanica
+Andhi Nirwanto
+Andik Vermansah
+Angelesia splendens
+Anggika Bölsterli
+Anggun
+Ani Yudhoyono
+Anindito Wahyu
+Anindya Kusuma Putri
+Anisoptera costata
+Anthoshorea javanica
+Antidesma acidum
+Antidesma tomentosum
+Anton Soedjarwo
+Antonius Agus Sriyono
+Anwar Tjokroaminoto
+Apheromeris
+Archidendron jiringa
+Arenga obtusifolia
+Ari Lasso
+Aria Wiraraja
+Arif Ariyanto
+Arif Suyono
+Ario Bayu
+Aris Alfiansyah
+Artocarpus glaucus
+Artocarpus gomezianus
+Artocarpus integer
+Artocarpus rigidus
+Arya Penangsang
+Asia Source
+Asmu
+Asparagus racemosus
+Astana Anyar bombing
+Astana Giribangun
+Astana Pajimatan Himagiri
+Astrid Susanto
+Atilah Soeryadjaya
+Atmono Suryo
+Attack on Selarong
+Atuna excelsa
+August Melasz
+Aurora Ribero
+Ayke Agus
+Ayu Maulida
+Azima sarmentosa
+B. J. Habibie
+Babad Diponegoro
+Baccaurea polyneura
+Baeckea frutescens
+Bali Strait Bridge
+Balitung
+Bali–Java Powerline
+Bambang Pamungkas
+Bambang Sukowiyono
+Bandung metropolitan area
+Banten
+Banten invasions of Pajajaran
+Bantenese people
+Banteng
+Banyumasan people
+Barleria prionitis
+Basuki (comedian)
+Basuki Probowinoto
+Battle of Fort Vredeburg
+Battle of Genter
+Battle of Kotabaru
+Beatrix de Rijk
+Bedil tombak
+Begonia longifolia
+Begonia tenuifolia
+Beilschmiedia lucidula
+Bendo (knife)
+Benedict Anderson
+Bengawan
+Benjamin Galstaun
+Bentara Budaya Yogyakarta
+Beny Wahyudi
+Bicolored roundleaf bat
+Billy Syahputra
+Boediono
+Boentaran Martoatmodjo
+Bonnaya ciliata
+Bouea macrophylla
+Breynia cernua
+Bridelia ovata
+Bruguiera sexangula
+Budi Djiwandono
+Budi Gunawan
+Budi Sudarsono
+Bunga Jelitha
+Calamus javensis
+Calamus tenuis
+Calophyllum soulattri
+Calophyllum tetrapterum
+Camelia Malik
+Candi War Cemetery
+Carallia brachiata
+Carex breviscapa
+Carex commixta
+Carex graeffeana
+Carex helferi
+Carex myosurus
+Carex tricephala
+Carissa Putri
+Casearia flavovirens
+Castanopsis argentea
+Casuarina junghuhniana
+Cathormion
+Cave nectar bat
+Celtis tetrandra
+Central Java
+Centrostachys
+Cetbang
+Cheniella glauca
+Chloris barbata
+Choirul Huda
+Christian Sugiono
+Cindy Fatika Sari
+Cinnamomum burmanni
+Cinnamomum iners
+Cirebon metropolitan area
+Cissus discolor
+Cita Citata
+Citra Scholastika
+CitraLand Cibubur
+Clear-winged woolly bat
+Cleome angulata
+Clifford Geertz
+Coat of arms of Central Java
+Coat of arms of East Java
+Coat of arms of West Java
+Coat of arms of the Special Region of Yogyakarta
+Coscinium fenestratum
+Crateva magna
+Crepidium rheedei
+Crotalaria laburnifolia
+Cryptocarya densiflora
+Cryptocarya nitens
+Curcuma aeruginosa
+Curcuma petiolata
+Cycas javana
+Cyclea barbata
+Cyclocarpa
+Cynanchum hooperianum
+Cyperus cuspidatus
+Cyperus cyperoides
+Cyperus digitatus
+Cyperus exaltatus
+Cyperus multispicatus
+Cyperus tenuispica
+Cyperus trialatus
+Cyrtosia javanica
+Dadang Wigiarto
+Dading Kalbuadi
+Dalbergia latifolia
+Daluang paper
+Danang Jarwo Wihatmoko
+Danarto
+Dang Hyang Nirartha
+Daniel Mananta
+Darius Sinathrya
+Darsono
+Dasia olivacea
+Dedi Haryanto
+Demak–Majapahit conflicts
+Dendrobium geminatum
+Denny Caknan
+Devaraja
+Dhanu Rosadhe
+Diah Hadaning
+Diah Permatasari (actress)
+Dian Sastrowardoyo
+Didi Kempot
+Didi Petet
+Didik Nini Thowok
+Didissandra elongata
+Didit Hediprasetyo
+Didymocheton gaudichaudianus
+Didymocheton mollissimus
+Digera
+Dillenia pentagyna
+Dimas Arika Mihardja
+Diocese of Surabaya
+Diospyros fasciculosa
+Diplazium dilatatum
+Diploclisia
+Diponegoro
+Dipterocarpus borneensis
+Dipterocarpus retusus
+Djamil Suherman
+Djarot Saiful Hidayat
+Djoko Suyanto
+Djokosoedjono
+Dono (comedian)
+Duchy of Daya Luhur
+Duke of Pakualaman
+Dulmatin
+Dutch–Mataram conflicts
+Dysoxylum acutangulum
+East Java
+East Javan langur
+Ebiet G. Ade
+Edy Rahmayadi
+Ekor lotong
+Elephas hysudrindicus
+Elly Yunara
+Elvira Devinamira
+Emil Dardak
+Emilia Contessa
+Endocomia macrocoma
+Engelhardia rigida
+Engelhardia serrata
+Epy Kusnandar
+Eragrostis minor
+Erina Gudono
+Ernest Douwes Dekker
+Erwiana Sulistyaningsih
+Eutropis rugifera
+Eva Celia
+Evan Dimas
+Evarcha cancellata
+F. X. Hadi Rudyatmo
+F. X. Sudjasmin
+Fachruddin Aryanto
+Fatahillah
+Fauzi Bowo
+Feni Rose
+Feroniella
+Fibraurea tinctoria
+Ficus albipila
+Ficus annulata
+Ficus binnendykii
+Ficus consociata
+Ficus deltoidea
+Ficus depressa
+Ficus grossularioides
+Ficus montana
+Ficus opposita
+Ficus pisocarpa
+Ficus retusa
+Ficus rumphii
+Ficus simplicissima
+Ficus sumatrana
+Ficus superba
+Fiona Mollison
+Firsta Yufi
+Fitra Ismu Kusumo
+Floscopa scandens
+Fransiskus Xaverius Sukendar Wignyosumarta
+Frederick Cook (cricketer)
+Fredericus Soetrisno Harjadi
+Freya Jayawardana
+Gading Marten
+Gajah Mada
+Galang Hendra Pratama
+Galih Sudaryono
+Galium rotundifolium
+Gamelan Sekaten
+Garcinia dulcis
+Garcinia subelliptica
+Garin Nugroho
+Garut orange
+Gatot Nurmantyo
+Gatot Soebroto
+Gavin Kwan Adsit
+Gayatri Rajapatni
+General Offensive of 1 March 1949
+Gerard Schurmann
+Gerry Salim
+Gesang Martohartono
+Gibran Marten
+Gibran Rakabuming Raka
+Girigondo
+Girindrawardhana
+Giring Ganesha
+Gista Putri
+Gita Wirjawan
+Glycosmis lanceolata
+Goniothalamus macrophyllus
+Gonocephalus chamaeleontinus
+Gonocephalus kuhlii
+Grave of Sukarno
+Greater Jakarta Metropolitan Regional Police
+Gunawan Dwi Cahyo
+Gunung Sewu
+Gymnosphaera gigantea
+Gymnosphaera glabra
+Gynura procumbens
+H.J. de Graaf
+Haematocarpus
+Hairless bat
+Hamengkubuwono IX
+Hamengkubuwono X
+Hansamu Yama Pranata
+Hanslia
+Happy Asmara
+Hardjonagoro
+Hariono
+Harmoko
+Harnoko Dewantoro
+Hartini
+Hartono Rekso Dharsono
+Hary Gunarto
+Hashim Djojohadikusumo
+Hasri Ainun Habibie
+Hayam Wuruk
+Hellinsia haplistes
+Hendrik Brocks
+Hendro Kartiko
+Heptapleurum actinophyllum
+Heptapleurum aromaticum
+Heptapleurum polybotryum
+Hermawan
+Heru Hartanto Subolo
+Heynella
+Hibiscus vitifolius
+Hinduism in Java
+Homalium tomentosum
+Hopea sangal
+Horsfield's fruit bat
+Hoya amicabilis
+Hoya imperialis
+Hoya lasiantha
+Hymenorchis
+Hymenorchis javanica
+Ian Antono
+Ignacio Kristanyo Hardojo
+Ignatius Joseph Kasimo Hendrowahyono
+Ignatius Suharyo Hardjoatmodjo
+Igor Hmelnitsky
+Ilex spicata
+Imam Sufaat
+Imam Utomo
+Indan (weapon)
+Indigofera cordifolia
+Indigofera linifolia
+Indonesia Convention Exhibition
+Indonesian Fascist Party
+Indonesian National Route 1
+Indonesian National Route 20
+Indonesian mass killings of 1965–66
+Indra Birowo
+Indra Lesmana
+Indri Hapsari Soeharto
+Indriati Iskak
+Indro (comedian)
+Inul Daratista
+Ipan Priyanto
+Ira Koesno
+Iriana
+Iskaq Tjokrohadisurjo
+Istinggar
+Isyana Sarasvati
+Iwan Fals
+J. B. Sumarlin
+J. Soedradjad Djiwandono
+Jakob Oetama
+Java
+Java Man
+Java War (1741–1743)
+Java arquebus
+Java pipistrelle
+Javan elephant
+Javan leopard
+Javan mastiff bat
+Javan rhinoceros
+Javan rusa
+Javan spitting cobra
+Javan surili
+Javan tailless fruit bat
+Javan thick-thumbed bat
+Javan tiger
+Javan warty pig
+Javanese Court Gamelan
+Javanese French Guianans
+Javanese Kshatriya
+Javanese New Caledonians
+Javanese Surinamese
+Javanese contact with Australia
+Javanese culture
+Javanese diaspora
+Javanese historical texts
+Javanese people
+Jawa Timur Park
+Jayakatwang
+Jayakatwang rebellion
+Jayanegara
+Jember Fashion Carnaval
+Jessica Mila
+Jihane Almira Chedid
+Jimmy Suparno
+Johan Frederik Holleman
+Johan Yoga Utama
+John Pemberton (anthropologist)
+Jojo Draven
+Joko Anwar
+Joko Sasongko
+Joko Widodo
+Julia Adolfs
+Julius Darmaatmadja
+Juncus wallichianus
+Justinus Darmojuwono
+Kaesang Pangarep
+Kahono Martohadinegoro
+Kahuripan
+Kahuripan (train)
+Kali Bekasi
+Kalibanteng War Cemetery
+Kalophrynus minusculus
+Kancil's Tale of Freedom
+Kangean people
+Karambit
+Karangtengah inscription
+Karawang International Industrial City
+Karina Basrewan
+Kasepuhan Banten Kidul
+Kasino (comedian)
+Kediri kingdom
+Kedu Residency
+Kelurak inscription
+Kembang Kuning War Cemetery
+Kemben
+Kerajaan Ubur-Ubur
+Kertajaya
+Kertanagara
+Ki Amuk
+Ki Hajar Dewantara
+Ki Wasyid
+Kiandra Ramadhipa
+Knema corticosa
+Knema laurina
+Kodam IV/Diponegoro
+Koentjaraningrat
+Kota Jababeka
+Kris
+Kris Biantoro
+Krisdayanti
+Krishna Balagita
+Kublai Khan's campaigns
+Kurnia Sandy
+Kurniawan Dwi Yulianto
+Kusmayanto Kadiman
+Kusno Danupoyo
+Kyai Maja
+Kyai Sadrach
+L. B. Moerdani
+Lala Karmela
+Lambertus Johannes Toxopeus
+Laportea interrupta
+Lasianthus tomentosus
+Laudya Cynthia Bella
+Laura Basuki
+Lela (cannon)
+Leo Soekoto
+Lesser brown horseshoe bat
+Lestari Moerdijat
+Leucocasia gigantea
+Leuwigajah War Cemetery
+Liebigia
+Lily Chodidjah Wahid
+Lily Estelita Liana
+Linggadjati Agreement
+Lippo Cikarang
+Liquidambar excelsa
+Listyo Sigit Prabowo
+Lithocarpus indutus
+Lithocarpus platycarpus
+Litsea cubeba
+Litsea monopetala
+Loa Sek Hie
+Lodaya
+Lokapala (king)
+Lolo Soetoro
+Long-tongued nectar bat
+Lukman Sardi
+Lumnitzera racemosa
+Luna Maya
+Luwuk (sword)
+M. C. Ricklefs
+Madiun River
+Madura
+Maduran leaf-nosed bat
+Madurese people
+Magnolia elegans
+Magnolia montana
+Magnolia sumatrana
+Magnolia sumatrana var. glauca
+Maia Estianty
+Majapahit–Sundanese conflicts
+Malabar (train)
+Mallotus korthalsii
+Mangifera lalijiwa
+Mangkualaman
+Mar'ie Muhammad
+Marcel Chandrawinata
+Marco Kartodikromo
+Maria Hertogh
+Maria Rahajeng
+Maria Selena Nurcahya
+Maria Ulfah
+Mariana Renata
+Marina Joesoef
+Mario Rokhmanto
+Marisa Sartika Maladewi
+Marlia Hardi
+Marsypopetalum pallidum
+Mataram Sultanate
+Mataram–Blambangan wars
+Maudy Ayunda
+Mayor of Yogyakarta
+Mbah Maridjan
+Mbah Surip
+Mecopus (plant)
+Medang Kamulan
+Meganthropus
+Megawati Sukarnoputri
+Meikarta
+Meiogyne cylindrocarpa
+Meiogyne virgata
+Melani Leimena Suharli
+Melati Tedja
+Melicope accedens
+Melliza Xaviera
+Merope angulata
+Mesty Ariotedjo
+Mey Chan
+Mien Brodjo
+Miftah Maulana Habiburrohman
+Millettia xylocarpa
+Minute fruit bat
+Mira Lesmana
+Mitrephora polypyrena
+Moedjair
+Mohammad Roem
+Mongol invasion of Java
+Mooryati Soedibyo
+Morinda coreia
+Morus macroura
+Mpu Panuluh
+Mpu Sedah
+Mpu Sindok
+Muammar Z.A.
+Muchdi Purwopranjono
+Muhaimin Iskandar
+Muhamad Yunus
+Muhammad Dahlan (Indonesian minister)
+Muhammad Ilyas (politician)
+Muhammad Prasetyo
+Muhammad Ridwan
+Mukti Ali
+Munir Said Thalib
+Murder of Muhammad Naufal Zidan
+Musa salaccensis
+Mussaenda uniflora
+Nadine Ames
+Nadine Chandrawinata
+Nafa Urbach
+Nageia wallichiana
+Nagita Slavina
+Najas halophila
+Names of Java
+Naura Ayu
+Naysila Mirdad
+Neocollettia
+Nepenthes spathulata
+Ngatmin Nanto
+Ngesti Pandawa
+Ngile (village)
+Nh. Dini
+Nia Daniati
+Nicholas Saputra
+Niobe ground squirrel
+Nirwan Dewanto
+Nitya Krishinda Maheswari
+Nopendi
+North Coast Road (Java)
+Notoleptopus
+Notonagoro
+Notonindito
+Nugroho (diplomat)
+Nur Mahmudi Ismail
+Nurcholish Madjid
+Nymphaea rubra
+Nyssa javanica
+Oetomo Ramelan
+Omar Daniel (actor)
+Onghokham
+Operation Kraai
+Ophiuros exaltatus
+Orthosiphon thymiflorus
+Osing people
+Osvaldo Haay
+Otto Soemarwoto
+Ouret lanata
+Paiso
+Pakualaman
+Pandanus leram
+Pandu War Cemetery
+Pangrango (train)
+Paracroton pendulus
+Pararchidendron
+Paraserianthes
+Pasisir
+Pasundan derby
+Payena acuminata
+Pendapa Tulungagung
+Peperomia gedehana
+Peperomia hallieri
+Peperomia hirticaulis
+Peperomia pangerangoana
+Peperomia tjibodasana
+Peperomia ventenatii
+Pericampylus
+Permainan-Tabal
+Perry Warjiyo
+Peter Carey (historian)
+Petrus Josephus Zoetmulder
+Phyllanthus subscandens
+Pierre Coffin
+Pierre Roland
+Pigeye shark
+Pikiran Rakyat
+Pinkan Mambo
+Platycerium bifurcatum
+Pleiospermium littorale
+Plenasium banksiifolium
+Plered
+Plumpungan Inscription
+Plumutan, Bancak, Semarang
+Podocarpus bracteatus
+Podocarpus teysmannii
+Pollycarpus Priyanto
+Poppy Mercury
+Prabowo Subianto
+Pramoedya Ananta Toer
+Pramono Anung
+Pramono Edhie Wibowo
+Pratikno
+Preanger Regencies Residency
+Premna parasitica
+Princess Mangkubumi
+Princess Megonondo
+Prisia Nasution
+Prismatomeris javanica
+Probo Yulastoro
+Pseudocophotis sumatrana
+Pseuduvaria latifolia
+Pseuduvaria reticulata
+Pseuduvaria rugosa
+Ptychopyxis javanica
+Puan Maharani
+Public administration of Java
+Pulchrana baramica
+Purnomo Yusgiantoro
+Putri Kus Wisnu Wardani
+Putri Raemawasti
+Pycnospora
+Pygmy fruit bat
+Quercus argentata
+Quercus gemelliflora
+Quercus lineata
+Raas cat
+Rachmawati Sukarnoputri
+Raden Ajeng Srimulat
+Raden Kusen
+Raden Patah
+Raden Saleh
+Radin Mas Ayu
+Rafflesia patma
+Rafflesia zollingeriana
+Rahadyan Sastrowardoyo
+Rahma Landy Sjahruddin
+Rakai Pikatan
+Randy Pangalila
+Ranomi Kromowidjojo
+Rara Koestijah
+Rasjidi
+Rasmoyo
+Ratna Mohini
+Ratu Hemas
+Reisa Kartikasari
+Rendra
+Rendra Karno
+Retno Marsudi
+Revo Soekatno
+Rini Soemarno
+Rio Dewanto
+Ririn Dwi Ariyanti
+Robertus Rubiyatmoko
+Rostellularia procumbens
+Roy Marten
+Roy Suryo
+Rubus niveus
+Ruslan Abdulgani
+Ryuji Utomo
+Sack of Singapore
+Sack of Yogyakarta
+Sagittaria montevidensis
+Sahal Mahfudh
+Said Djauharsjah Jenie
+Saifuddin Zuhri
+Salacca affinis
+Salomonia cantoniensis
+Samaragrawira
+Samaratungga
+Sambungmacan crania
+Samsul Hadi
+San Diego Hills
+Sancaka
+Sandhy Sondoro
+Sandjoto Pamungkas
+Sandrina Malakiano
+Sanggar Agung
+Sanjaya dynasty
+Sapardi Djoko Damono
+Sarimin Reksodihardjo
+Sartono
+Sarwo Edhie Wibowo
+Sastromoeljono
+Sastrowardoyo family
+Satrio Piningit
+Satyagraha Hoerip
+Saurauia bracteosa
+Schisandra propinqua
+Scindapsus treubii
+Sean Gelael
+Sekarmadji Maridjan Kartosoewirjo
+Selliguea feei
+Selo Soemardjan
+Semarang Residency
+Semarang metropolitan area
+Sentot Prawirodirdjo
+Serajoedal Stoomtram Maatschappij
+Serayu (train)
+Servaea murina
+Sha Ine Febriyanti
+Shailendra dynasty
+Si Jagur
+Sidarto Danusubroto
+Sidik Djojosukarto
+Sigi Wimala
+Sigit Suryantoro Widiyanto
+Sigit Witjaksono
+Silvery gibbon
+Siswono Yudo Husodo
+Siti Fadilah Supari
+Siti Hardiyanti Rukmana
+Siti Hartinah
+Siti Oetari
+Sjumandjaja
+Slamet Rijadi
+Slamet Suyata Sastramihardja
+Smilax blumei
+Soedarpo Sastrosatomo
+Soediro
+Soegondo Djojopoespito
+Soekarwo
+Soekiman Wirjosandjojo
+Soekotjo Sastrodinoto
+Soelaeman Pringgodigdo
+Soemarno Sosroatmodjo
+Soenario
+Soeratin Sosrosoegondo
+Soero Adinegoro
+Soero Pernollo
+Soetjipto
+Soimah Pancawati
+Solo Man
+Sony Dwi Kuncoro
+Sophia Latjuba
+Sophie Kirana
+Special Region of Yogyakarta
+Sphaeropteris squamulata
+Sphenomorphus necopinatus
+Sphenomorphus sanctus
+Sri Adiningsih
+Sri Koesnapsijah
+Sri Mulyani
+Sri Oetari Ratna Dewi
+Srihadi Soedarsono
+Stachyphrynium placentarium
+Stephania reticulata
+Stephanotis volubilis
+Stephen C. Headley
+Streblus asper
+Strobilanthes crispa
+Stylidium javanicum
+Subagio Sastrowardoyo
+Subangkit
+Sudharmono
+Sudharnoto
+Sudirman
+Sudjiatmi
+Suharso
+Suharto
+Suhita
+Sukarno
+Suko Martono
+Sukuh
+Sultan Hadlirin
+Sumitro Djojohadikusumo
+Summarecon Bekasi
+Sunaryati Hartono
+Sunda Kingdom
+Sunda Strait Bridge
+Sundanese people
+Supriyadi
+Surabaya bombings
+Surakarta Sunanate
+Suryadi (politician)
+Suryopratomo
+Susi Pudjiastuti
+Susilo Bambang Yudhoyono
+Sutiyoso
+Suzzanna
+Syaukat Banjaransari
+Symplocos cochinchinensis
+Symplocos fasciculata
+Syzygium antisepticum
+Syzygium claviflorum
+Syzygium myrtifolium
+Syzygium polycephalum
+Syzygium racemosum
+Taksaka
+Tang Liangli
+Taufik Kurniawan
+Taufikurrahman Saleh
+Tawang Alun
+Teguh Setyabudi
+Tetragonocarpus
+Theodoor Gautier Thomas Pigeaud
+Thianella
+Third Javanese War of Succession
+Thomas Djiwandono
+Thrixspermum centipeda
+Tiara Andini
+Timonius timon
+Timur Pradopo
+Tio Pakusadewo
+Titiek Puspa
+Titiek Suharto
+Tolé Madna
+Tommy Suharto
+Tonny Koeswoyo
+Tora Sudiro
+Toto Koopman
+Trans-Java Toll Road
+Tri Rismaharini
+Tri Tepusan inscription
+Tribhuwana Wijayatunggadewi
+Trichoglottis pusilla
+Trichosanthes scabra
+Trichosanthes tricuspidata
+Trie Utami
+Trijoto Abdullah
+Trimeresurus insularis
+Trinil Fauna
+Trinil H. K. Fauna
+Trunajaya
+Trunajaya rebellion
+Try Sutrisno
+Tukul Arwana
+Tuti Indra Malaon
+Umar Patek
+Umarjadi Njotowijono
+Uncaria elliptica
+Unique Priscilla
+Urduja
+Uston Nawawi
+Utricularia aurea
+Uvaria dulcis
+Vachellia tomentosa
+Vania Fitryanti
+Vatica venulosa
+Veda Pratama
+Very Idham Henyansyah
+Vice Governor of Yogyakarta
+Vicky Shu
+Victoria Kosasie
+Vikramavardhana
+Wage Rudolf Supratman
+Wahib Wahab
+Wahyu Kristanto
+Wahyu Wijiastanto
+Waldjinah
+Water caltrop
+Wawa of Mataram
+Wawan Widiantoro
+Wedung
+Wendy Armoko
+West Java
+West Javan langur
+Widodo Adi Sutjipto
+Widodo Budidarmo
+Widyawati
+Willem Mauritius van Eldik
+Wilopo
+Wiluyo Puspoyudo
+Winanto Adi
+Wiranto
+Wismoyo Arismunandar
+Woodwardia unigemmata
+Xanthophyllum griffithii
+Yahya Cholil Staquf
+Yanuar Tri Firmanda
+Yasinta Aurellia
+Yenny Wahid
+Yogyakarta
+Yogyakarta City Regional House of Representatives
+Yogyakarta Sultanate
+Yongki Aribowo
+Yos Sudarso
+Yuki Kato (actress)
+Yuni Shara
+Yustinus Harjosusanto
+Zack Lee
+Zuccarinia
+Zukhriatul Hafizah

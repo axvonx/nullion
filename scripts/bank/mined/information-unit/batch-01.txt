@@ -1,0 +1,1401 @@
+## source: kernel (head nouns: byte, bit, word, nibble, octet, qubit)
+   530  test_bit
+   438  set_bit
+   297  clear_bit
+   164  test_and_set_bit
+   146  size byte
+   143  __set_bit
+   134  test_and_clear_bit
+   106  set bit
+    89  int bit
+    74  significant bit
+    73  xfs_bit
+    68  many byte
+    67  length byte
+    65  last byte
+    65  __clear_bit
+    62  d byte
+    60  BITS_PER_BYTE
+    58  clear bit
+    57  bit word
+    56  int byte
+    53  how many byte
+    52  flag bit
+    50  for_each_set_bit
+    49  mode bit
+    49  feature bit
+    47  find_next_bit
+    47  dirty bit
+    45  data byte
+    45  high bit
+    44  len byte
+    44  least significant bit
+    41  size_t byte
+    40  status bit
+    38  zu byte
+    37  most significant bit
+    37  setting bit
+    36  network byte
+    36  zero byte
+    35  unsigned int bit
+    35  wait_on_bit
+    34  u byte
+    33  u64 byte
+    33  four byte
+    32  lower bit
+    32  wake_up_bit
+    31  little bit
+    30  padding byte
+    30  data bit
+    29  offset byte
+    29  mask bit
+    29  find_first_bit
+    29  order bit
+    28  assign_bit
+    28  host byte
+    28  state bit
+    28  find_next_zero_bit
+    27  inet_test_bit
+    27  upper bit
+    27  extra byte
+    27  low bit
+    27  following bit
+    26  amount byte
+    26  null byte
+    26  clear_and_wake_up_bit
+    25  reserved bit
+    24  return byte
+    24  remaining byte
+    24  return bit
+    24  long bit
+    22  long byte
+    21  read byte
+    21  find_first_zero_bit
+    21  are bit
+    21  zero bit
+    21  unsigned int byte
+    21  many bit
+    21  are byte
+    21  quite bit
+    20  second byte
+    20  four bit
+    20  llu byte
+    20  u32 bit
+    20  at bit
+    20  address bit
+    20  register bit
+    20  high byte
+    20  little-endian byte
+    19  valid bit
+    19  buffer byte
+    19  unsigned long bit
+    19  free bit
+    19  extra bit
+    19  lu byte
+    18  total byte
+    18  low order bit
+    18  pending bit
+    18  last bit
+    18  lowest bit
+    18  enable bit
+    18  count byte
+    18  unused bit
+    18  size bit
+    18  where bit
+    17  wait_bit
+    17  sk_set_bit
+    17  at byte
+    17  __test_and_clear_bit
+    17  control bit
+    17  range byte
+    17  top bit
+    17  write byte
+    17  type bit
+    17  clearing bit
+    16  unsigned long byte
+    16  eight byte
+    16  btrfs_clear_extent_bit
+    15  IP_TUNNEL_CSUM_BIT
+    15  payload byte
+    15  u32 byte
+    15  inet6_test_bit
+    15  remaining bit
+    15  bitmap bit
+    14  sk_clear_bit
+    14  __test_and_set_bit
+    14  find_last_bit
+    14  zd byte
+    14  permission bit
+    14  n byte
+    13  last_byte
+    13  additional byte
+    13  nul byte
+    13  significant byte
+    13  upper byte
+    13  read bit
+    13  next bit
+    13  start_bit
+    13  write bit
+    12  reserved byte
+    12  key byte
+    12  highest bit
+    12  starting bit
+    12  invalid bit
+    12  contains bit
+    12  error bit
+    12  low byte
+    12  how many bit
+    12  VMA_SHARED_BIT
+    12  protection bit
+    12  btrfs_set_extent_bit
+    11  next byte
+    11  key word
+    11  random byte
+    11  IP_TUNNEL_KEY_BIT
+    11  packet byte
+    11  pad byte
+    11  high order bit
+    11  least bit
+    11  eight bit
+    11  start_byte
+    11  both bit
+    11  array byte
+    11  raw byte
+    11  cpuid bit
+    11  end_bit
+    11  data word
+    11  setgid bit
+    10  ld byte
+    10  value byte
+    10  IP_TUNNEL_ERSPAN_OPT_BIT
+    10  free byte
+    10  tcp_flag_word
+    10  limit byte
+    10  last word
+    10  into byte
+    10  contiguous bit
+    10  start bit
+    10  x byte
+    10  than byte
+    10  BIT_WORD
+    10  tag bit
+    10  stop bit
+    10  u8 byte
+    10  capability bit
+    10  status word
+    10  set byte
+    10  individual bit
+    10  accessed bit
+    10  x bit
+     9  IP_TUNNEL_DONT_FRAGMENT_BIT
+     9  ignore bit
+     9  enough byte
+     9  lower byte
+     9  size_t bit
+     9  current bit
+     9  copied byte
+     9  IPS_ASSURED_BIT
+     9  d bit
+     9  parity bit
+     9  check bit
+     9  trailing byte
+     9  status byte
+     9  offset bit
+     9  unknown bit
+     9  access bit
+     9  signature byte
+     9  id bit
+     9  contains byte
+     9  string byte
+     9  VMA_LOCKED_BIT
+     9  VMA_NORESERVE_BIT
+     8  address byte
+     8  received byte
+     8  few word
+     8  IP_TUNNEL_GENEVE_OPT_BIT
+     8  few byte
+     8  higher bit
+     8  inet_assign_bit
+     8  containing bit
+     8  value bit
+     8  ecn bit
+     8  send byte
+     8  length bit
+     8  type byte
+     8  cleared bit
+     8  int word
+     8  starting byte
+     8  least byte
+     8  input bit
+     8  test bit
+     8  enabled bit
+     8  control byte
+     8  filter bit
+     8  used bit
+     8  command byte
+     8  out byte
+     8  sgid bit
+     8  padding bit
+     8  top byte
+     8  sets bit
+     8  control word
+     8  bottom bit
+     8  long word
+     8  most significant byte
+     8  end_byte
+     8  VMA_MAYWRITE_BIT
+     8  but bit
+     8  ssize_t byte
+     8  sticky bit
+     8  btrfs_find_first_extent_bit
+     8  low-order bit
+     8  ext4_set_bit
+     7  IP_TUNNEL_VXLAN_OPT_BIT
+     7  IP_TUNNEL_SEQ_BIT
+     7  written byte
+     7  second bit
+     7  IPS_CONFIRMED_BIT
+     7  IPS_SEEN_REPLY_BIT
+     7  IPS_OFFLOAD_BIT
+     7  matching bit
+     7  define bit
+     7  uninitialized byte
+     7  flags bit
+     7  double word
+     7  interrupt bit
+     7  endian byte
+     7  additional bit
+     7  specified byte
+     7  special bit
+     7  check byte
+     7  uffd bit
+     7  page_size byte
+     7  VMA_WRITE_BIT
+     7  file byte
+     7  invalid byte
+     7  n bit
+     7  third byte
+     6  least-significant bit
+     6  header byte
+     6  copy bit
+     6  copy byte
+     6  returns byte
+     6  random bit
+     6  even bit
+     6  unit byte
+     6  convert byte
+     6  unset bit
+     6  IPS_SEQ_ADJUST_BIT
+     6  count bit
+     6  range bit
+     6  few bit
+     6  cwr bit
+     6  bitmap byte
+     6  look bit
+     6  flip bit
+     6  key bit
+     6  wait bit
+     6  represents bit
+     6  valid byte
+     6  via bit
+     6  little endian byte
+     6  current byte
+     6  receive byte
+     6  actual byte
+     6  sign bit
+     6  present bit
+     6  out bit
+     6  into word
+     6  flags word
+     6  mark bit
+     6  VMA_MAYSHARE_BIT
+     6  pte bit
+     6  possible bit
+     6  block byte
+     6  VMA_HUGEPAGE_BIT
+     6  first_bit
+     6  test_and_change_bit
+     6  up bit
+     6  XFS_INODES_PER_HOLEMASK_BIT
+     6  extent bit
+     6  EXTENT_MAP_LAST_BYTE
+     6  whether bit
+     6  writeback bit
+     6  terminating null byte
+     6  following byte
+     6  actual bit
+     6  into bit
+     6  unsigned byte
+     6  w bit
+     6  ext4_test_bit
+     6  inode bit
+     6  suballoc bit
+     6  ocfs2_test_bit
+     5  MBit
+     5  __assign_bit
+     5  store bit
+     5  available byte
+     5  change_bit
+     5  inet_clear_bit
+     5  reset bit
+     5  BalaBit
+     5  IPS_EXPECTED_BIT
+     5  bits byte
+     5  common bit
+     5  flag byte
+     5  inet_set_bit
+     5  sequence byte
+     5  IP_TUNNEL_NO_KEY_BIT
+     5  leave bit
+     5  bitmap word
+     5  u16 bit
+     5  _BIT
+     5  array bit
+     5  maximum byte
+     5  request bit
+     5  toggle bit
+     5  vector bit
+     5  exec bit
+     5  defined bit
+     5  distance byte
+     5  format bit
+     5  contain bit
+     5  least significant byte
+     5  index byte
+     5  just byte
+     5  incompat bit
+     5  change bit
+     5  encoded bit
+     5  next word
+     5  than bit
+     5  unsigned long word
+     5  found bit
+     5  except bit
+     5  off bit
+     5  requested byte
+     5  stored bit
+     5  within byte
+     5  soft-dirty bit
+     5  referenced bit
+     5  allocated byte
+     5  VMA_DONTEXPAND_BIT
+     5  clear dirty bit
+     5  end byte
+     5  since byte
+     5  update bit
+     5  shadow byte
+     5  various bit
+     5  used byte
+     5  calculate byte
+     5  name byte
+     5  else byte
+     5  metadata byte
+     5  clear_extent_bit
+     5  lld byte
+     5  deny bit
+     5  fewer byte
+     5  current word
+     5  clears bit
+     5  whose bit
+     5  immutable bit
+     5  u bit
+     5  oversized bit
+     5  futex_waiters bit
+     5  bit byte
+     5  exactly bit
+     5  AddressingMode7Bit
+     5  high nibble
+     5  executable bit
+     5  unused high bit
+     5  de bit
+     4  response byte
+     4  syn bit
+     4  high-order bit
+     4  significant octet
+     4  IP_TUNNEL_OAM_BIT
+     4  s64 byte
+     4  next_bit
+     4  local bit
+     4  lower nibble
+     4  endian word
+     4  field byte
+     4  find_next_and_bit
+     4  IPS_HW_OFFLOAD_BIT
+     4  NF_CT_STATE_UNTRACKED_BIT
+     4  NF_CT_STATE_BIT
+     4  amount bit
+     4  map bit
+     4  packet bit
+     4  arbitrary byte
+     4  IPS_HELPER_BIT
+     4  miscellaneous bit
+     4  char byte
+     4  field bit
+     4  accessing byte
+     4  ack bit
+     4  urgent byte
+     4  things bit
+     4  determine byte
+     4  list byte
+     4  char bit
+     4  xdr_decode_word
+     4  reserve byte
+     4  features bit
+     4  for_each_clear_bit
+     4  zero_bit
+     4  changing bit
+     4  tail bit
+     4  either bit
+     4  unused byte
+     4  hash byte
+     4  direction bit
+     4  info bit
+     4  means bit
+     4  requested bit
+     4  magic byte
+     4  width byte
+     4  futex word
+     4  accessible byte
+     4  ecc byte
+     4  also bit
+     4  right bit
+     4  transmitted byte
+     4  completed byte
+     4  unsupported bit
+     4  spare bit
+     4  rf bit
+     4  list bit
+     4  attribute byte
+     4  mask byte
+     4  _bit
+     4  disable bit
+     4  disk byte
+     4  add bit
+     4  code bit
+     4  through bit
+     4  find_nth_bit
+     4  WORK_STRUCT_PENDING_BIT
+     4  many word
+     4  start word
+     4  important bit
+     4  buf byte
+     4  find bit
+     4  most-significant bit
+     4  empty bit
+     4  next set bit
+     4  note bit
+     4  waiters bit
+     4  allocate bit
+     4  VMA_PFNMAP_BIT
+     4  pte accessed bit
+     4  VMA_ACCOUNT_BIT
+     4  handle byte
+     4  sync bit
+     4  xfs_next_bit
+     4  DEFINE_WAIT_BIT
+     4  long long byte
+     4  version bit
+     4  aligned byte
+     4  btrfs_test_range_bit
+     4  uptodate bit
+     4  starting at bit
+     4  u32 word
+     4  opaque byte
+     4  region byte
+     4  different bit
+     4  f2fs_test_bit
+     4  sequence bit
+     4  bitstream_read_byte
+     4  containing byte
+     4  ext4_clear_bit
+     4  DLM_DFL_USER_BIT
+     4  exactly byte
+     4  input byte
+     4  busy bit
+     4  ocfs2_clear_bit
+     4  ocfs2_set_bit
+     4  ocfs2_find_next_zero_bit
+     4  than word
+     4  bi_bvec_gap_bit
+     4  irq bit
+     4  message byte
+     4  execute bit
+     4  MByte
+     4  write word
+     4  once bit
+     4  id byte
+     4  read word
+     4  i2c_smbus_write_byte
+     4  command word
+     4  up byte
+     4  works bit
+     4  i2c_smbus_read_byte
+     4  nx bit
+     4  KByte
+     3  added bit
+     3  acked byte
+     3  fill byte
+     3  overhead byte
+     3  can_inv_filter bit
+     3  values bit
+     3  illegal byte
+     3  lowest-order bit
+     3  IP_TUNNEL_SIT_ISATAP_BIT
+     3  IP_TUNNEL_NOCACHE_BIT
+     3  worth byte
+     3  most significant octet
+     3  IP_TUNNEL_CRIT_OPT_BIT
+     3  perform byte
+     3  down byte
+     3  non-zero bit
+     3  bitmask bit
+     3  keepalive byte
+     3  tag byte
+     3  BR_PROXYARP_WIFI_BIT
+     3  BR_MULTICAST_TO_UNICAST_BIT
+     3  BR_PROXYARP_BIT
+     3  BR_VLAN_TUNNEL_BIT
+     3  previous byte
+     3  hash bit
+     3  cfi bit
+     3  generic bit
+     3  total octet
+     3  b bit
+     3  IPS_FIXED_TIMEOUT_BIT
+     3  __IPS_MAX_BIT
+     3  NF_CT_STATE_INVALID_BIT
+     3  case byte
+     3  define byte
+     3  generation bit
+     3  inet6_assign_bit
+     3  file bit
+     3  length word
+     3  unsigned char byte
+     3  udp_test_bit
+     3  sending byte
+     3  what byte
+     3  IP_TUNNEL_VTI_BIT
+     3  third word
+     3  df bit
+     3  msb bit
+     3  __change_bit
+     3  starts at byte
+     3  xdr_encode_word
+     3  out_of_line_wait_on_bit
+     3  xdr word
+     3  stale bit
+     3  kernel bit
+     3  crc byte
+     3  six byte
+     3  reversed byte
+     3  highest-order bit
+     3  ce bit
+     3  bit bit
+     3  ETHTOOL_A_BITSET_BITS_BIT
+     3  modifying bit
+     3  neither bit
+     3  link mode bit
+     3  too many bit
+     3  unsigned int word
+     3  inet6_set_bit
+     3  last four byte
+     3  masked bit
+     3  reason bit
+     3  but byte
+     3  tp_feature_req_word
+     3  unknown byte
+     3  cause bit
+     3  AUDIT_BIT
+     3  AUDIT_WORD
+     3  contiguous byte
+     3  make bit
+     3  counter bit
+     3  fourth byte
+     3  active bit
+     3  second word
+     3  tree byte
+     3  about bit
+     3  code word
+     3  page bit
+     3  dei bit
+     3  starting at byte
+     3  Elf32_Word
+     3  specifies bit
+     3  fractional bit
+     3  page flag bit
+     3  rate bit
+     3  attribute bit
+     3  length octet
+     3  specify bit
+     3  upper nibble
+     3  maximum bit
+     3  fragment byte
+     3  lower word
+     3  between bit
+     3  status_byte
+     3  entry byte
+     3  spare byte
+     3  sync byte
+     3  supported bit
+     3  class bit
+     3  channel report word
+     3  report word
+     3  share bit
+     3  part bit
+     3  bits_per_word
+     3  enable_bit
+     3  disable_bit
+     3  I2C_FUNC_SMBUS_READ_BYTE
+     3  I2C_FUNC_SMBUS_WRITE_BYTE
+     3  possible flag bit
+     3  else bit
+     3  quota byte
+     3  cpu byte
+     3  response word
+     3  required byte
+     3  ls bit
+     3  table byte
+     3  exclude bit
+     3  global bit
+     3  final word
+     3  total bit
+     3  find_bit
+     3  find_first_and_bit
+     3  unsigned bit
+     3  literal byte
+     3  zeroed bit
+     3  just bit
+     3  lower-order bit
+     3  higher-order bit
+     3  stored byte
+     3  output byte
+     3  trailing nul byte
+     3  changed bit
+     3  write_byte
+     3  parity byte
+     3  zeroed byte
+     3  indicate bit
+     3  logical byte
+     3  kasan_check_byte
+     3  order_per_bit
+     3  counter byte
+     3  VMA_LOCKONFAULT_BIT
+     3  uffd pte bit
+     3  VMA_MIXEDMAP_BIT
+     3  encryption bit
+     3  VMA_HUGETLB_BIT
+     3  shift byte
+     3  VMA_GROWSDOWN_BIT
+     3  last set bit
+     3  pair bit
+     3  soft dirty bit
+     3  extent byte
+     3  initialized byte
+     3  tricky bit
+     3  xor_unlock_is_negative_byte
+     3  u64 word
+     3  __mm_flags_get_word
+     3  inode_wake_up_bit
+     3  security bit
+     3  table bit
+     3  partial word
+     3  information bit
+     3  unwritten bit
+     3  compute byte
+     3  set word
+     3  run bit
+     3  delalloc byte
+     3  subpage dirty bit
+     3  extent_buffer_test_bit
+     3  fixup bit
+     3  reference bit
+     3  disk_byte
+     3  updated bit
+     3  dirty byte
+     3  consecutive byte
+     3  cache bit
+     3  u64 bit
+     3  start byte
+     3  within word
+     3  specified bit
+     3  want bit
+     3  respective bit
+     3  state_flag_bit
+     3  owner_flag_bit
+     3  fail bit
+     3  nfs_page_group_sync_on_bit
+     3  write padding byte
+     3  wasted byte
+     3  CEPH_I_POOL_PERM_BIT
+     3  CEPH_I_ERROR_FILELOCK_BIT
+     3  cap bit
+     3  exact byte
+     3  position byte
+     3  max_bit
+     3  means byte
+     3  i bit
+     3  u8 bit
+     3  RES_RG_BIT
+     3  ext4_find_next_zero_bit
+     3  swap byte
+     3  DLM_IFL_MSTCPY_BIT
+     3  matching byte
+     3  file mode bit
+     3  zx byte
+     3  up word
+     3  ocfs2_find_next_bit
+     3  i_suballoc_bit
+     3  different byte
+     3  detailed bit
+     3  futex_owner_died bit
+     3  waiter bit
+     3  we bit
+     3  EVENT_FILE_FL_SOFT_DISABLED_BIT
+     3  time bit
+     3  locked bit
+     3  shift bit
+     3  matches bit
+     3  most bit
+     3  stack byte
+     3  machine word
+     3  phys_gap_bit
+     3  big-endian byte
+     3  standard bit
+     3  alpha bit
+     3  representing bit
+     3  put byte
+     3  always byte
+     3  msr bit
+     3  separate bit
+     3  addresses byte
+     3  defines bit
+     3  available bit
+     3  alarm bit
+     3  like bit
+     3  sixteen bit
+     3  option bit
+     3  checksum byte
+     3  registers bit
+     3  load word
+     3  code byte
+     3  channel command word
+     3  memory byte
+     3  memory bit
+     3  report bit
+     3  returns bit
+     3  indicates bit
+     3  byte word
+     3  denotes bit
+     3  denotes padding bit
+     3  remaining unused bit
+     3  dei byte
+     3  wrap common bit
+     2  messy bit
+     2  batadv_test_bit
+     2  save bit
+     2  removed byte
+     2  batadv_set_bit
+     2  eth_hlen byte
+     2  reads byte
+     2  saved byte
+     2  can_err_flag bit
+     2  X25_STD_M_BIT
+     2  X25_EXT_M_BIT
+     2  X25_Q_BIT
+     2  q bit
+     2  scale byte
+     2  u octet
+     2  IP_TUNNEL_STRICT_BIT
+     2  where byte
+     2  off byte
+     2  stale byte
+     2  eat byte
+     2  least size byte
+     2  IFLA_STATS_FILTER_BIT
+     2  feature_bit
+     2  prio bit
+     2  estimation byte
+     2  readable byte
+     2  we byte
+     2  highest nibble
+     2  FDB_NOTIFY_INACTIVE_BIT
+     2  BR_PORT_MAB_BIT
+     2  FDB_NOTIFY_BIT
+     2  BR_BPDU_GUARD_BIT
+     2  BR_LEARNING_BIT
+     2  BR_NEIGH_SUPPRESS_BIT
+     2  BR_MULTICAST_FAST_LEAVE_BIT
+     2  BR_ISOLATED_BIT
+     2  BR_MCAST_FLOOD_BIT
+     2  BR_ROOT_BLOCK_BIT
+     2  BR_FLOOD_BIT
+     2  BR_BCAST_FLOOD_BIT
+     2  BR_HAIRPIN_MODE_BIT
+     2  BR_ADMIN_COST_BIT
+     2  BR_MRP_AWARE_BIT
+     2  NAT_ARP_BIT
+     2  process byte
+     2  added byte
+     2  high-order byte
+     2  vid bit
+     2  nlk_test_bit
+     2  plus byte
+     2  shared bit
+     2  signal bit
+     2  blocking bit
+     2  are word
+     2  IP_TUNNEL_GTP_OPT_BIT
+     2  IP_TUNNEL_PFCP_OPT_BIT
+     2  clear pending bit
+     2  frozen bit
+     2  running bit
+     2  add byte
+     2  step bit
+     2  according bit
+     2  table containing bit
+     2  lower four bit
+     2  assured bit
+     2  seen_reply bit
+     2  IPS_DYING_BIT
+     2  define word
+     2  group bit
+     2  tcp ecn bit
+     2  XT_STATE_BIT
+     2  IPS_SRC_NAT_DONE_BIT
+     2  tcpoptstrip_test_bit
+     2  set octet
+     2  u64_stats_t byte
+     2  IPS_DST_NAT_BIT
+     2  IPS_SRC_NAT_BIT
+     2  XT_CONNTRACK_STATE_BIT
+     2  packets byte
+     2  ic bit
+     2  fragment bit
+     2  nack bit
+     2  avail bit
+     2  desired bit
+     2  pkts byte
+     2  iif pkts byte
+     2  queued byte
+     2  common control bit
+     2  rate byte
+     2  ect bit
+     2  marker byte
+     2  esp marker byte
+     2  ack byte
+     2  still bit
+     2  rst bit
+     2  odd bit
+     2  maintain copy bit
+     2  dscp bit
+     2  int octet
+     2  rewrote bit
+     2  making bit
+     2  start putting byte
+     2  putting byte
+     2  unsigned char bit
+     2  skip bit
+     2  skipped bit
+     2  initial byte
+     2  encoded byte
+     2  four octet
+     2  still byte
+     2  IW_PRIV_TYPE_BYTE
+     2  listed bit
+     2  general byte
+     2  case bit
+     2  p bit
+     2  req bit
+     2  tcp byte
+     2  urg_rx_byte
+     2  leading byte
+     2  poll_bit
+     2  final bit
+     2  concatenated byte
+     2  compare byte
+     2  sctp_test_T_bit
+     2  o byte
+     2  seems bit
+     2  chunk byte
+     2  initial bit
+     2  subtract byte
+     2  aligned word
+     2  modify bit
+     2  ETHTOOL_LINK_MODE_FEC_RS_BIT
+     2  ETHTOOL_LINK_MODE_FEC_LLRS_BIT
+     2  ETHTOOL_LINK_MODE_FEC_NONE_BIT
+     2  ETHTOOL_LINK_MODE_FEC_BASER_BIT
+     2  cap_bit
+     2  non-zero byte
+     2  fn_bit
+     2  inet6_clear_bit
+     2  expressed bit
+     2  highest order bit
+     2  override bit
+     2  more-data bit
+     2  tim bit
+     2  operational bit
+     2  level bit
+     2  skip byte
+     2  signed byte
+     2  inexpensive bit
+     2  rds_cong_clear_bit
+     2  rds_cong_set_bit
+     2  p byte
+     2  feature_req_word
+     2  timestamp bit
+     2  seq_bit
+     2  nat bit
+     2  d unknown byte
+     2  care bit
+     2  non-masked bit
+     2  c_iflag bit
+     2  c_cflag bit
+     2  c_oflag bit
+     2  clear unknown bit
+     2  signals bit
+     2  unsent byte
+     2  back byte
+     2  ready bit
+     2  event bit
+     2  salt byte
+     2  low four bit
+     2  plane byte
+     2  speed bit
+     2  directly accessible byte
+     2  BPF_RINGBUF_BUSY_BIT
+     2  BPF_RINGBUF_DISCARD_BIT
+     2  addr bit
+     2  memory read byte
+     2  command bit
+     2  trigger bit
+     2  Elf64_Word
+     2  final byte
+     2  value word
+     2  class0 fractional bit
+     2  class0_bit
+     2  motion vector bit
+     2  vector fractional bit
+     2  class0 bit
+     2  vector class0 bit
+     2  precision fractional bit
+     2  link bit
+     2  units byte
+     2  integer bit
+     2  undefined bit
+     2  reserved word
+     2  lowermost bit
+     2  big endian byte
+     2  uppermost bit
+     2  incoming byte
+     2  transport bit
+     2  allow bit
+     2  s_isgid bit
+     2  supported feature bit
+     2  include bit
+     2  missing byte
+     2  token byte
+     2  midi byte
+     2  always bit
+     2  read-only bit
+     2  processor status word
+     2  io_int_word
+     2  line byte
+     2  access control bit
+     2  blob byte
+     2  nine bit
+     2  attr bit
+     2  wakeup bit
+     2  uncompressed byte
+     2  change byte
+     2  match bit
+     2  allocated bit
+     2  config bit
+     2  correspond bit
+     2  chosen bit
+     2  generic status bit
+     2  ignored bit
+     2  meaning bit
+     2  allowed bit
+     2  spi transfer word
+     2  sequence word
+     2  per-word bit
+     2  transfer word
+     2  assume bit
+     2  on-disk bit
+     2  merkle tree byte
+     2  descriptor byte
+     2  I2C_FUNC_SMBUS_BYTE
+     2  wr bit
+     2  allocation bit
+     2  synchronization byte
+     2  SPI_IOC_RD_BITS_PER_WORD
+     2  SPI_IOC_WR_BITS_PER_WORD
+     2  consider byte
+     2  used word
+     2  input argument word
+     2  argument word
+     2  became bit
+     2  configurable cpuid bit
+     2  trailing bit
+     2  either word
+     2  covers byte
+     2  decoded byte
+     2  five bit
+     2  j bit
+     2  seven bit
+     2  gzip flag byte
+     2  bits bit
+     2  l bit
+     2  free word
+     2  find_next_andnot_bit
+     2  find_random_bit
+     2  random set bit
+     2  indexing bit
+     2  ten bit
+     2  n-th bit
+     2  moved bit
+     2  remove bit
+     2  overwrites byte
+     2  wrong magic byte
+     2  little endian word
+     2  guard bit
+     2  test_find_nth_bit
+     2  trailing null byte
+     2  reversed host byte
+     2  u16 word
+     2  c bit
+     2  contains zero byte
+     2  split into word
+     2  element byte
+     2  dst byte
+     2  contain word
+     2  CHAR_BIT
+     2  adjacent bit
+     2  set individual bit
+     2  preserve bit
+     2  nr bit
+     2  alignment byte
+     2  wastes bit
+     2  io byte
+     2  llx inside bit
+     2  inside bit
+     2  folio_wait_bit
+     2  pte write bit
+     2  uffd-wp bit
+     2  freed byte
+     2  area byte
+     2  allocate byte
+     2  between byte
+     2  managed bit
+     2  allocation byte
+     2  caching bit
+     2  writable bit
+     2  VMA_SOFTDIRTY_BIT
+     2  pa byte
+     2  VMA_MAYREAD_BIT
+     2  VMA_DONTCOPY_BIT
+     2  VMA_EXEC_BIT
+     2  VMA_DONTDUMP_BIT
+     2  VMA_READ_BIT
+     2  VMA_MAYEXEC_BIT
+     2  set_shrinker_bit
+     2  otherwise byte
+     2  VMA_MAYBE_GUARD_BIT
+     2  rest bit
+     2  lots bit
+     2  storing bit
+     2  VMA_IO_BIT
+     2  last little bit
+     2  young bit
+     2  corrupted byte
+     2  shadow_byte
+     2  physical byte
+     2  usage byte
+     2  device byte
+     2  missing bit
+     2  setuid bit
+     2  fair bit
+     2  output bit
+     2  see bit
+     2  are there bit
+     2  there bit
+     2  loff_t byte
+     2  fasync bit
+     2  walk word
+     2  uapi bit
+     2  counts byte
+     2  real byte
+     2  last_bit
+     2  offsets bit
+     2  mark byte
+     2  move bit
+     2  __XFS_IPINNED_BIT
+     2  ili_fields bit
+     2  inode byte
+     2  log incompat bit
+     2  xfs_dir2_db_off_to_byte
+     2  xfs_dir2_da_to_byte
+     2  span byte
+     2  represents byte
+     2  holemask bit
+     2  contig state bit
+     2  temp byte
+     2  item byte
+     2  llx byte
+     2  enough free byte
+     2  useful bit
+     2  over word
+     2  previous word
+     2  starting word
+     2  next zero bit
+     2  simple bit
+     2  reserve metadata byte
+     2  area bit
+     2  exclusive bit
+     2  btrfs_find_contiguous_extent_bit
+     2  btrfs_convert_extent_bit
+     2  BIT_BYTE
+     2  write len byte
+     2  progress bit
+     2  indexed byte
+     2  data_size byte
+     2  shareable bit
+     2  reclaimed byte
+     2  delalloc bit
+     2  extent_delalloc bit
+     2  lu bit
+     2  num byte
+     2  const u64 byte
+     2  truncate byte
+     2  __start_bit
+     2  read n byte
+     2  btrfs_free_space_test_bit
+     2  find_first_clear_extent_bit
+     2  prev_bit
+     2  multi byte
+     2  cross byte
+     2  ORANGEFS_ERROR_BIT
+     2  set sticky bit
+     2  unix mode bit
+     2  unix permission bit
+     2  digest byte
+     2  directory check byte
+     2  arbitrary bit
+     2  u+ byte
+     2  context byte
+     2  read length byte
+     2  freeing bit
+     2  leading bit
+     2  how many word
+     2  scan word
+     2  find free bit
+     2  start at byte
+     2  end at byte
+     2  at mode bit
+     2  nfs4_opaque_limit byte
+     2  than nfs4_opaque_limit byte
+     2  reserve bit
+     2  calculate remaining byte
+     2  most len byte
+     2  spreads bit
+     2  tested bit
+     2  unexpected byte
+     2  bud byte
+     2  many free byte
+     2  max_write_size byte
+     2  UBIFS_PADDING_BYTE
+     2  terminating zero byte
+     2  CEPH_I_FLUSH_SNAPS_BIT
+     2  ensure bit
+     2  modified bit
+     2  CEPH_DENTRY_ASYNC_UNLINK_BIT
+     2  async unlink bit
+     2  unlink bit
+     2  CEPH_I_EVICT_ON_FINAL_IPUT_BIT
+     2  CEPH_I_ASYNC_CHECK_CAPS_BIT
+     2  CEPH_I_ASYNC_CREATE_BIT
+     2  CEPH_DENTRY_ASYNC_CREATE_BIT
+     2  max byte
+     2  f2fs_set_bit
+     2  ubh_find_next_zero_bit
+     2  FUSE_INT_REQ_BIT
+     2  cluster bit
+     2  no-fat-chain bit
+     2  requests len byte
+     2  next_zero_bit
+     2  ext2_find_next_zero_bit
+     2  four null byte
+     2  non-zero word
+     2  NTFS_FLAGS_SHUTDOWN_BIT
+     2  directory bit
+     2  zone_bit
+     2  how much byte
+     2  much byte
+     2  indx_used_bit
+     2  zero valid bit
+     2  e8 byte
+     2  many extra bit
+     2  match offset bit
+     2  recovery bit
+     2  ext4_test_and_set_bit
+     2  verified bit
+     2  ext4_grpblk_t bit
+     2  ext4_test_and_clear_bit
+     2  mb_correct_addr_and_bit
+     2  new_extra_isize byte
+     2  enough bit
+     2  test_and_clear_wake_up_bit
+     2  ext4_inode_state_wait_bit
+     2  ext4_inode_state_wait_word
+     2  goodbye sticky bit
+     2  find_inode_bit
+     2  head bit
+     2  end bit
+     2  checks bit
+     2  buffer dirty bit
+     2  segments byte
+     2  hfs_bmap_clear_bit
+     2  relative bit
+     2  hfs_bmap_test_bit
+     2  th bit
+     2  DLM_IFL_DEAD_BIT
+     2  DLM_DFL_ORPHAN_BIT
+     2  DLM_IFL_ENDOFLIFE_BIT
+     2  leftover byte
+     2  xino bit
+     2  umode_t bit
+     2  convert permission bit
+     2  common byte
+     2  reset byte
+     2  greater than byte
+     2  report byte
+     2  identical byte
+     2  i byte
+     2  constant byte
+     2  load bit
+     2  minix_set_bit
+     2  occupancy byte
+     2  capabilities word
+     2  bits_wanted contiguous bit
+     2  suballoc_bit
+     2  ocfs2_test_inode_bit
+     2  llu bit
+     2  u used bit
+     2  max bitmap bit
+     2  union byte
+     2  new_bit
+     2  ocfs2_node_map_clear_bit
+     2  ocfs2_node_map_set_bit
+     2  base_bit
+     2  ocfs2_node_map_test_bit
+     2  knows bit
+     2  allocator bit
+     2  alloc bit
+     2  configfs bit
+     2  dlm_lockres_set_refmap_bit
+     2  dlm_lockres_clear_refmap_bit
+     2  tiny bit
+     2  minimum bit
+     2  already set bit
+     2  since word
+     2  middle bit
+     2  JOBCTL_TRAPPING_BIT
+     2  lower eight bit
+     2  unknown flag bit
+     2  owner_died bit
+     2  max bit
+     2  tif_test_bit
+     2  EVENT_FILE_FL_FILTERED_BIT
+     2  previous bit
+     2  force bit
+     2  internal bit
+     2  size word
+     2  capacity byte
+     2  page byte
+     2  transition bit
+     2  lose bit
+     2  offset word
+     2  type word
+     2  top word
+     2  stored word
+     2  tif bit
+     2  load byte
+     2  oneshot mask bit
+     2  atomic byte
+     2  full byte
+     2  support atomic byte
+     2  sure bit
+     2  arch_test_bit
+     2  read_bit
+     2  usage bit
+     2  read fail bit
+     2  include word
+     2  topology bit
+     2  __wake_up_bit
+     2  __wait_on_bit
+     2  semantics bit
+     2  word word
+     2  jobctl bit
+     2  broadcast bit
+     2  oneshot bit
+     2  masks bit
+     2  mask out bit
+     2  measured byte
+     2  scanning bit
+     2  disabled bit
+     2  sample bit
+     2  likely bit
+     2  known bit
+     2  affect byte
+     2  discard bit
+     2  initialize byte
+     2  touch byte
+     2  writes byte
+     2  sbitmap_set_bit
+     2  sbitmap_clear_bit
+     2  host_byte
+     2  gap bit
+     2  atomic bit
+     2  everything byte
+     2  QWord
+     2  DWord
+     2  success bit
+     2  shifting bit
+     2  implementation bit
+     2  interesting bit
+     2  acts bit
+     2  leaves bit
+     2  encodes bit
+     2  field encodes bit
+     2  bpp bit
+     2  describes bit
+     2  proprietary word
+     2  five word
+     2  contains word
+     2  GByte
+     2  memory info bit
+     2  ftrace buffer bit
+     2  timer info bit
+     2  panic bit
+     2  acpi_events bit
+     2  tasks info bit
+     2  buffer bit
+     2  thus bit
+     2  either byte
+     2  tsx feature bit
+     2  ecc bit
+     2  what bit
+     2  suid bit
+     2  precious byte
+     2  thousand byte
+     2  system byte
+     2  quota_sz byte
+     2  resulting byte
+     2  fua bit
+     2  way bit
+     2  you bit
+     2  privilege escalation bit
+     2  escalation bit
+     2  sizes byte
+     2  subsequent byte

@@ -1,0 +1,43 @@
+{
+ "error": "scripts/bank/mined/game-of-life-pattern already holds hand-run outputs (['batch-00.in.txt', 'batch-00.a-candidates.json', 'batch-00.a-aliases.json']...): rerun with --force to discard them and start this category over",
+ "plan": {
+  "wiki": [
+   "Category:Patterns"
+  ],
+  "wikilist": [
+   "Conway's Game of Life"
+  ],
+  "context": [
+   "Game of Life",
+   "Conway's Life",
+   "Conway",
+   "cellular automaton"
+  ],
+  "covers": {
+   "still lifes": [
+    "Conway's Game of Life",
+    "Category:Patterns"
+   ],
+   "oscillators": [
+    "Conway's Game of Life",
+    "Category:Patterns"
+   ],
+   "spaceships": [
+    "Conway's Game of Life",
+    "Category:Patterns"
+   ],
+   "methuselahs": [
+    "Conway's Game of Life",
+    "Category:Patterns"
+   ],
+   "guns, puffers and breeders": [
+    "Conway's Game of Life",
+    "Category:Patterns"
+   ],
+   "large named constructions": [
+    "Conway's Game of Life",
+    "Category:Patterns"
+   ]
+  }
+ }
+}

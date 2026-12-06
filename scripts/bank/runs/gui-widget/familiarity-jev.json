@@ -1,0 +1,426 @@
+{
+ "checkbox": {
+  "score": 5.61,
+  "confidence": 0.68
+ },
+ "slider": {
+  "score": 4.34,
+  "confidence": 0.53
+ },
+ "scroll bar": {
+  "score": 4.81,
+  "confidence": 0.55
+ },
+ "menu": {
+  "score": 4.97,
+  "confidence": 0.54
+ },
+ "drop-down list": {
+  "score": 5.26,
+  "confidence": 0.63
+ },
+ "toggle switch": {
+  "score": 3.68,
+  "confidence": 0.08
+ },
+ "button": {
+  "score": 6.49,
+  "confidence": 0.76
+ },
+ "radio button": {
+  "score": 5.15,
+  "confidence": 0.62
+ },
+ "menu bar": {
+  "score": 4.59,
+  "confidence": 0.49
+ },
+ "context menu": {
+  "score": 3.85,
+  "confidence": 0.26
+ },
+ "progress bar": {
+  "score": 5.1,
+  "confidence": 0.59
+ },
+ "text area": {
+  "score": 4.16,
+  "confidence": 0.45
+ },
+ "badge": {
+  "score": 2.3,
+  "confidence": 0.53
+ },
+ "card": {
+  "score": 2.81,
+  "confidence": 0.29
+ },
+ "data grid": {
+  "score": 4.27,
+  "confidence": 0.5
+ },
+ "list": {
+  "score": 4.34,
+  "confidence": 0.51
+ },
+ "label": {
+  "score": 4.77,
+  "confidence": 0.6
+ },
+ "hyperlink": {
+  "score": 3.35,
+  "confidence": 0.21
+ },
+ "chart": {
+  "score": 2.41,
+  "confidence": 0.51
+ },
+ "calendar": {
+  "score": 2.96,
+  "confidence": 0.42
+ },
+ "panel": {
+  "score": 3.81,
+  "confidence": 0.31
+ },
+ "combo box": {
+  "score": 4.09,
+  "confidence": 0.48
+ },
+ "list box": {
+  "score": 4.04,
+  "confidence": 0.44
+ },
+ "spinner": {
+  "score": 3.08,
+  "confidence": 0.4
+ },
+ "toolbar": {
+  "score": 4.51,
+  "confidence": 0.49
+ },
+ "status bar": {
+  "score": 4.2,
+  "confidence": 0.4
+ },
+ "tab": {
+  "score": 4.46,
+  "confidence": 0.53
+ },
+ "dialog": {
+  "score": 4.86,
+  "confidence": 0.54
+ },
+ "tooltip": {
+  "score": 4.34,
+  "confidence": 0.46
+ },
+ "date picker": {
+  "score": 3.8,
+  "confidence": 0.32
+ },
+ "time picker": {
+  "score": 2.38,
+  "confidence": 0.6
+ },
+ "color picker": {
+  "score": 3.27,
+  "confidence": 0.3
+ },
+ "hamburger menu": {
+  "score": 4.32,
+  "confidence": 0.4
+ },
+ "toggle button": {
+  "score": 3.19,
+  "confidence": 0.34
+ },
+ "text field": {
+  "score": 5.82,
+  "confidence": 0.74
+ },
+ "password field": {
+  "score": 3.92,
+  "confidence": 0.34
+ },
+ "search box": {
+  "score": 3.97,
+  "confidence": 0.31
+ },
+ "file chooser": {
+  "score": 4.13,
+  "confidence": 0.43
+ },
+ "stepper": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "avatar": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ "carousel": {
+  "score": 2.52,
+  "confidence": 0.51
+ },
+ "icon": {
+  "score": 3.21,
+  "confidence": 0.22
+ },
+ "banner": {
+  "score": 2.66,
+  "confidence": 0.45
+ },
+ "skeleton screen": {
+  "score": 1.74,
+  "confidence": 0.54
+ },
+ "command palette": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "taskbar": {
+  "score": 2.1,
+  "confidence": 0.43
+ },
+ "navigation bar": {
+  "score": 3.88,
+  "confidence": 0.31
+ },
+ "pagination": {
+  "score": 2.66,
+  "confidence": 0.45
+ },
+ "timeline": {
+  "score": 1.48,
+  "confidence": 0.6
+ },
+ "title bar": {
+  "score": 3.01,
+  "confidence": 0.31
+ },
+ "gauge": {
+  "score": 1.99,
+  "confidence": 0.48
+ },
+ "rich text editor": {
+  "score": 2.38,
+  "confidence": 0.26
+ },
+ "sidebar": {
+  "score": 3.39,
+  "confidence": 0.23
+ },
+ "autocomplete": {
+  "score": 3.52,
+  "confidence": 0.17
+ },
+ "address bar": {
+  "score": 3.09,
+  "confidence": 0.31
+ },
+ "range slider": {
+  "score": 2.82,
+  "confidence": 0.48
+ },
+ "pie menu": {
+  "score": 1.56,
+  "confidence": 0.67
+ },
+ "tree view": {
+  "score": 4.05,
+  "confidence": 0.43
+ },
+ "toast": {
+  "score": 3.47,
+  "confidence": 0.2
+ },
+ "snackbar": {
+  "score": 2.67,
+  "confidence": 0.51
+ },
+ "popover": {
+  "score": 3.43,
+  "confidence": 0.43
+ },
+ "accordion": {
+  "score": 2.58,
+  "confidence": 0.57
+ },
+ "breadcrumb": {
+  "score": 3.01,
+  "confidence": 0.38
+ },
+ "split button": {
+  "score": 2.0,
+  "confidence": 0.64
+ },
+ "rating": {
+  "score": 2.78,
+  "confidence": 0.4
+ },
+ "segmented control": {
+  "score": 2.0,
+  "confidence": 0.68
+ },
+ "chip": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "bottom sheet": {
+  "score": 2.4,
+  "confidence": 0.59
+ },
+ "bottom navigation": {
+  "score": 2.94,
+  "confidence": 0.42
+ },
+ "app bar": {
+  "score": 2.91,
+  "confidence": 0.45
+ },
+ "split pane": {
+  "score": 2.91,
+  "confidence": 0.48
+ },
+ "infobar": {
+  "score": 1.13,
+  "confidence": 0.64
+ },
+ "color swatch": {
+  "score": 1.74,
+  "confidence": 0.58
+ },
+ "magnifier": {
+  "score": 1.47,
+  "confidence": 0.6
+ },
+ "group box": {
+  "score": 3.04,
+  "confidence": 0.42
+ },
+ "heads-up display": {
+  "score": 1.32,
+  "confidence": 0.67
+ },
+ "wheel picker": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "divider": {
+  "score": 2.6,
+  "confidence": 0.53
+ },
+ "color wheel": {
+  "score": 2.57,
+  "confidence": 0.42
+ },
+ "navigation drawer": {
+  "score": 2.88,
+  "confidence": 0.47
+ },
+ "health bar": {
+  "score": 2.78,
+  "confidence": 0.36
+ },
+ "minimap": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "overflow menu": {
+  "score": 3.06,
+  "confidence": 0.35
+ },
+ "action sheet": {
+  "score": 1.96,
+  "confidence": 0.64
+ },
+ "inspector window": {
+  "score": 2.78,
+  "confidence": 0.42
+ },
+ "palette window": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "ribbon": {
+  "score": 2.89,
+  "confidence": 0.39
+ },
+ "floating action button": {
+  "score": 2.43,
+  "confidence": 0.6
+ },
+ "masked input": {
+  "score": 1.82,
+  "confidence": 0.57
+ },
+ "pin input": {
+  "score": 2.18,
+  "confidence": 0.54
+ },
+ "navigation rail": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "speed dial": {
+  "score": 1.09,
+  "confidence": 0.64
+ },
+ "knob": {
+  "score": 2.25,
+  "confidence": 0.6
+ },
+ "menu extra": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "disclosure triangle": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "cycle button": {
+  "score": 1.27,
+  "confidence": 0.52
+ },
+ "transfer list": {
+  "score": 1.04,
+  "confidence": 0.78
+ },
+ "cascader": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "popconfirm": {
+  "score": 1.71,
+  "confidence": 0.53
+ },
+ "marquee": {
+  "score": 1.83,
+  "confidence": 0.56
+ },
+ "compare slider": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "refresh indicator": {
+  "score": 2.24,
+  "confidence": 0.51
+ },
+ "tag input": {
+  "score": 1.56,
+  "confidence": 0.67
+ },
+ "adjustment handle": {
+  "score": 1.97,
+  "confidence": 0.43
+ },
+ "balloon tip": {
+  "score": 1.54,
+  "confidence": 0.63
+ },
+ "hover card": {
+  "score": 1.54,
+  "confidence": 0.62
+ }
+}

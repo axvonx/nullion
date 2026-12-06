@@ -1,0 +1,80 @@
+{
+ "tech-flop": [
+  {
+   "name": "Google+",
+   "aliases": [
+    "Google Plus"
+   ],
+   "judge": "npe",
+   "evidence": "Google Answers (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Wave (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "IGTV",
+   "aliases": [
+    "Instagram TV"
+   ],
+   "judge": "race",
+   "evidence": "IGTV (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Path",
+   "aliases": [
+    "Path social network"
+   ],
+   "judge": "race",
+   "evidence": "Main path analysis (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "Peach social network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peach (social network) (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Jelly",
+   "aliases": [
+    "Jelly app"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jelly (app) (Wikipedia Category:Social information processing (article titles))"
+  },
+  {
+   "name": "Yahoo Go",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Go (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "ZTE Open",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZTE Open (Wikipedia Category:Smartphones (article titles))"
+  },
+  {
+   "name": "Koo",
+   "aliases": [
+    "Koo social network"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Koo (social network) (Wikipedia Category:Social information processing (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Google Wave",
+  "Path",
+  "Jelly"
+ ],
+ "bitflip_candidates": [
+  "Peach",
+  "ZTE Open",
+  "Yahoo Go"
+ ]
+}

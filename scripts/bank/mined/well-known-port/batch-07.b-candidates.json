@@ -1,0 +1,239 @@
+{
+ "well-known-port": [
+  {
+   "name": "43",
+   "aliases": [
+    "whois"
+   ],
+   "judge": "leak",
+   "evidence": "whois - 43 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "177",
+   "aliases": [
+    "xdmcp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xdmcp - 177 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "210",
+   "aliases": [
+    "z39.50"
+   ],
+   "judge": "heisenbug",
+   "evidence": "z39.50 - 210 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "513",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "who - 513 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "565",
+   "aliases": [
+    "whoami"
+   ],
+   "judge": "heisenbug",
+   "evidence": "whoami - 565 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5900",
+   "aliases": [
+    "vnc"
+   ],
+   "judge": "leak",
+   "evidence": "vnc - 5900 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5985",
+   "aliases": [
+    "wsman",
+    "winrm"
+   ],
+   "judge": "race",
+   "evidence": "wsman - 5985 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5986",
+   "aliases": [
+    "wsmans"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wsmans - 5986 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "4789",
+   "aliases": [
+    "vxlan"
+   ],
+   "judge": "race",
+   "evidence": "vxlan - 4789 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5353",
+   "aliases": [
+    "zeroconf",
+    "mdns"
+   ],
+   "judge": "race",
+   "evidence": "zeroconf - 5353 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5222",
+   "aliases": [
+    "xmpp-client",
+    "xmpp"
+   ],
+   "judge": "race",
+   "evidence": "xmpp - 8010 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "5269",
+   "aliases": [
+    "xmpp-server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xmpp-server - 5269 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "3074",
+   "aliases": [
+    "xbox"
+   ],
+   "judge": "race",
+   "evidence": "xbox - 3074 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "1512",
+   "aliases": [
+    "wins"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wins - 1512 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "82",
+   "aliases": [
+    "xfer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xfer - 82 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "52",
+   "aliases": [
+    "xns-time"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xns-time - 52 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "54",
+   "aliases": [
+    "xns-ch"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xns-ch - 54 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "56",
+   "aliases": [
+    "xns-auth"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xns-auth - 56 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "58",
+   "aliases": [
+    "xns-mail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xns-mail - 58 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "165",
+   "aliases": [
+    "xns-courier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xns-courier - 165 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "173",
+   "aliases": [
+    "xyplex-mux"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xyplex-mux - 173 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "175",
+   "aliases": [
+    "vmnet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vmnet - 175 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "258",
+   "aliases": [
+    "yak-chat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "yak-chat - 258 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "346",
+   "aliases": [
+    "zserv"
+   ],
+   "judge": "heisenbug",
+   "evidence": "zserv - 346 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "482",
+   "aliases": [
+    "xlog"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xlog - 482 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "602",
+   "aliases": [
+    "xmlrpc-beep"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xmlrpc-beep - 602 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "765",
+   "aliases": [
+    "webster"
+   ],
+   "judge": "heisenbug",
+   "evidence": "webster - 2627 (src/nmap/nmap-services (registry lines))"
+  },
+  {
+   "name": "776",
+   "aliases": [
+    "wpages"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wpages - 776 (src/nmap/nmap-services (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "43",
+  "5900",
+  "5985"
+ ],
+ "bitflip_candidates": [
+  "258",
+  "765",
+  "52"
+ ]
+}

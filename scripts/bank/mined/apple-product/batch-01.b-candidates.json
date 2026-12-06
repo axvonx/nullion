@@ -1,0 +1,489 @@
+{
+ "apple-product": [
+  {
+   "name": "iPhone",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "IPhone Duo (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPad",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "IPad (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPod",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "IPod (Wikipedia Category:Digital audio players (article titles))"
+  },
+  {
+   "name": "Apple Watch",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apple Watch (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "AirPods",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "iPad Air",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPad Air (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPad mini",
+   "aliases": [
+    "iPad Mini"
+   ],
+   "judge": "npe",
+   "evidence": "IPad Mini (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPad Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPad Pro (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPod Classic",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPod Classic (Wikipedia Category:Digital audio players (article titles))"
+  },
+  {
+   "name": "iPod nano",
+   "aliases": [
+    "iPod Nano"
+   ],
+   "judge": "npe",
+   "evidence": "IPod Nano (Wikipedia Category:Digital audio players (article titles))"
+  },
+  {
+   "name": "iPod shuffle",
+   "aliases": [
+    "iPod Shuffle"
+   ],
+   "judge": "npe",
+   "evidence": "IPod Shuffle (Wikipedia Category:Digital audio players (article titles))"
+  },
+  {
+   "name": "iPod touch",
+   "aliases": [
+    "iPod Touch"
+   ],
+   "judge": "npe",
+   "evidence": "IPod Touch (Wikipedia Category:Digital audio players (article titles))"
+  },
+  {
+   "name": "iPod mini",
+   "aliases": [
+    "iPod Mini"
+   ],
+   "judge": "leak",
+   "evidence": "IPod Mini (Wikipedia Category:Digital audio players (article titles))"
+  },
+  {
+   "name": "Apple Vision Pro",
+   "aliases": [
+    "Vision Pro"
+   ],
+   "judge": "npe",
+   "evidence": "Apple Vision Pro (Wikipedia Category:Spatial computing (article titles))"
+  },
+  {
+   "name": "Apple Watch Ultra",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Watch Ultra (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Apple Watch SE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple Watch SE (Wikipedia Category:Smartwatches (article titles))"
+  },
+  {
+   "name": "Studio Display",
+   "aliases": [
+    "Apple Studio Display"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Studio Display (1998–2004) (Wikipedia Category:Liquid crystal displays (article titles))"
+  },
+  {
+   "name": "Thunderbolt Display",
+   "aliases": [
+    "Apple Thunderbolt Display"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Thunderbolt Display (Wikipedia Category:Liquid crystal displays (article titles))"
+  },
+  {
+   "name": "Pro Display XDR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pro Display XDR (Wikipedia Category:Liquid crystal displays (article titles))"
+  },
+  {
+   "name": "iPhone 3G",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 3G (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 3GS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 3GS (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 4 (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 4s",
+   "aliases": [
+    "iPhone 4S"
+   ],
+   "judge": "npe",
+   "evidence": "iPhone 4s (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 5",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 5 (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 5c",
+   "aliases": [
+    "iPhone 5C"
+   ],
+   "judge": "leak",
+   "evidence": "iPhone 5c (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 5s",
+   "aliases": [
+    "iPhone 5S"
+   ],
+   "judge": "npe",
+   "evidence": "iPhone 5s (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 6",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 6 / 6 Plus (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 6s",
+   "aliases": [
+    "iPhone 6S"
+   ],
+   "judge": "npe",
+   "evidence": "iPhone 6s / 6s Plus (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 7",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 7 / 7 Plus (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 8",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 8 / 8 Plus (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone X",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone X (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone XS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iPhone XS / XS Max (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone XR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iPhone XR (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone SE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone SE (1st) (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 11",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 11 (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 11 Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 11 Pro / 11 Pro Max (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 12",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 12 / 12 mini (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 12 mini",
+   "aliases": [
+    "iPhone 12 Mini"
+   ],
+   "judge": "leak",
+   "evidence": "IPhone (Wikipedia Category:Digital audio players (article titles))"
+  },
+  {
+   "name": "iPhone 12 Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 12 Pro / 12 Pro Max (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 13",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 13 / 13 mini (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 13 mini",
+   "aliases": [
+    "iPhone 13 Mini"
+   ],
+   "judge": "leak",
+   "evidence": "IPhone (Wikipedia Category:Digital audio players (article titles))"
+  },
+  {
+   "name": "iPhone 13 Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 13 Pro / 13 Pro Max (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 14",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 14 / 14 Plus (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 14 Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 14 Pro / 14 Pro Max (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 15",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 15 / 15 Plus (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 15 Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 15 Pro / 15 Pro Max (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 16",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 16 / 16 Plus (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 16 Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 16 Pro / 16 Pro Max (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 16e",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iPhone 16e (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 17",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 17 (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 17 Pro",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone 17 Pro / 17 Pro Max (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iPhone Air (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPhone 17e",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "iPhone 17e (Wikipedia page: List of iPhone models (list entries))"
+  },
+  {
+   "name": "iPad 2",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IPad 2 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPad Air 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IPad Air 2 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPad mini 2",
+   "aliases": [
+    "iPad Mini 2"
+   ],
+   "judge": "leak",
+   "evidence": "IPad Mini 2 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPad mini 3",
+   "aliases": [
+    "iPad Mini 3"
+   ],
+   "judge": "leak",
+   "evidence": "IPad Mini 3 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "iPad mini 4",
+   "aliases": [
+    "iPad Mini 4"
+   ],
+   "judge": "leak",
+   "evidence": "IPad Mini 4 (Wikipedia Category:Tablet computers (article titles))"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Apple Pencil",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Magic Mouse",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "AirTag",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "AirPort Extreme",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Newton MessagePad",
+   "aliases": [
+    "Newton",
+    "MessagePad"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Lisa",
+   "aliases": [
+    "Apple Lisa"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "LaserWriter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "iPod Hi-Fi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Pippin",
+   "aliases": [
+    "Apple Pippin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "QuickTake",
+   "aliases": [
+    "Apple QuickTake"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "ImageWriter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Newton MessagePad",
+  "Lisa",
+  "iPhone 5c"
+ ],
+ "bitflip_candidates": [
+  "Pippin",
+  "QuickTake",
+  "ImageWriter"
+ ]
+}

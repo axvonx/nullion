@@ -1,0 +1,190 @@
+[
+ {
+  "name": "MOV",
+  "aliases": [
+   "MOVS",
+   "MOVZ",
+   "MOVK",
+   "MOVN"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ADD",
+  "aliases": [
+   "ADDS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SUB",
+  "aliases": [
+   "SUBS"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CMP",
+  "aliases": [
+   "compare"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "ANDS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ORR",
+  "aliases": [
+   "ORRS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EOR",
+  "aliases": [
+   "EORS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MVN",
+  "aliases": [
+   "MVNS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LSL",
+  "aliases": [
+   "LSLS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LSR",
+  "aliases": [
+   "LSRS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BIC",
+  "aliases": [
+   "BICS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LDR",
+  "aliases": [
+   "load register"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "STR",
+  "aliases": [
+   "store register"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LDP",
+  "aliases": [
+   "load pair"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "STP",
+  "aliases": [
+   "store pair"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LDRB",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "B",
+  "aliases": [
+   "BEQ",
+   "BNE",
+   "BGT",
+   "BLT",
+   "BGE",
+   "BLE",
+   "branch"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BL",
+  "aliases": [
+   "BLEQ",
+   "branch with link"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BX",
+  "aliases": [
+   "BXEQ",
+   "branch exchange"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RET",
+  "aliases": [
+   "return"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CBZ",
+  "aliases": [
+   "compare and branch if zero"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MUL",
+  "aliases": [
+   "MULS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NOP",
+  "aliases": [
+   "no operation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SVC",
+  "aliases": [
+   "SWI",
+   "supervisor call"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PUSH",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "POP",
+  "aliases": [],
+  "tier": "npe"
+ }
+]

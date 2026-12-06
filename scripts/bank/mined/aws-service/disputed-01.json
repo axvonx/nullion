@@ -1,0 +1,303 @@
+[
+ {
+  "name": "Amazon EMR Serverless",
+  "a": {
+   "name": "Amazon EMR Serverless",
+   "aliases": [
+    "EMR Serverless",
+    "emrserverless"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-emrserverless (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon CloudWatch Evidently",
+  "a": {
+   "name": "Amazon CloudWatch Evidently",
+   "aliases": [
+    "CloudWatch Evidently",
+    "Evidently"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-evidently (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AWS Fault Injection Service",
+  "a": {
+   "name": "AWS Fault Injection Service",
+   "aliases": [
+    "Fault Injection Simulator",
+    "FIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-fis (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon CloudWatch Internet Monitor",
+  "a": {
+   "name": "Amazon CloudWatch Internet Monitor",
+   "aliases": [
+    "Internet Monitor",
+    "internetmonitor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-internetmonitor (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AWS IoT Wireless",
+  "a": {
+   "name": "AWS IoT Wireless",
+   "aliases": [
+    "IoT Core for LoRaWAN"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-iot (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon Kinesis Data Analytics",
+  "a": {
+   "name": "Amazon Kinesis Data Analytics",
+   "aliases": [
+    "Kinesis Analytics",
+    "kinesisanalytics"
+   ],
+   "judge": "race",
+   "evidence": "aws-kinesisanalytics (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AWS Network Manager",
+  "a": {
+   "name": "AWS Network Manager",
+   "aliases": [
+    "Network Manager",
+    "networkmanager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-networkmanager (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon OpenSearch Service",
+  "a": {
+   "name": "Amazon OpenSearch Service",
+   "aliases": [
+    "OpenSearch Service",
+    "Amazon OpenSearch",
+    "opensearchservice"
+   ],
+   "judge": "leak",
+   "evidence": "aws-opensearchservice (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon OpenSearch Serverless",
+  "a": {
+   "name": "Amazon OpenSearch Serverless",
+   "aliases": [
+    "OpenSearch Serverless",
+    "opensearchserverless"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-opensearchserverless (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon Redshift Serverless",
+  "a": {
+   "name": "Amazon Redshift Serverless",
+   "aliases": [
+    "Redshift Serverless",
+    "redshiftserverless"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-redshiftserverless (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AWS Resource Explorer",
+  "a": {
+   "name": "AWS Resource Explorer",
+   "aliases": [
+    "Resource Explorer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon Route 53 Application Recovery Controller",
+  "a": {
+   "name": "Amazon Route 53 Application Recovery Controller",
+   "aliases": [
+    "Route 53 ARC",
+    "Route 53 Application Recovery Controller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Amazon Route 53 (Wikipedia Category:Amazon Web Services (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AWS Well-Architected Tool",
+  "a": {
+   "name": "AWS Well-Architected Tool",
+   "aliases": [
+    "Well-Architected Tool",
+    "wellarchitected"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-wellarchitected (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon Connect Wisdom",
+  "a": {
+   "name": "Amazon Connect Wisdom",
+   "aliases": [
+    "Wisdom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-wisdom (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon WorkSpaces Web",
+  "a": {
+   "name": "Amazon WorkSpaces Web",
+   "aliases": [
+    "WorkSpaces Web",
+    "WorkSpaces Secure Browser",
+    "workspacesweb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-workspacesweb (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon WorkSpaces Thin Client",
+  "a": {
+   "name": "Amazon WorkSpaces Thin Client",
+   "aliases": [
+    "WorkSpaces Thin Client",
+    "workspacesthinclient"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-workspacesthinclient (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kinesis Data Analytics",
+  "a": null,
+  "b": {
+   "name": "Kinesis Data Analytics",
+   "aliases": [
+    "Managed Service for Apache Flink"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Fault Injection Service",
+  "a": null,
+  "b": {
+   "name": "Fault Injection Service",
+   "aliases": [
+    "AWS FIS"
+   ],
+   "judge": "race",
+   "evidence": "aws-fis (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Launch Wizard",
+  "a": null,
+  "b": {
+   "name": "Launch Wizard",
+   "aliases": [
+    "AWS Launch Wizard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Parallel Computing Service",
+  "a": null,
+  "b": {
+   "name": "Parallel Computing Service",
+   "aliases": [
+    "AWS PCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-pcs (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Omics",
+  "a": null,
+  "b": {
+   "name": "Omics",
+   "aliases": [
+    "Amazon Omics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-omics (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CodeGuru Reviewer",
+  "a": null,
+  "b": {
+   "name": "CodeGuru Reviewer",
+   "aliases": [
+    "Amazon CodeGuru Reviewer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-01.txt"
+ }
+]

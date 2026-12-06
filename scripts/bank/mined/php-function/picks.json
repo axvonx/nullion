@@ -1,0 +1,13 @@
+{
+ "womm_candidates": [
+  "levenshtein",
+  "str_rot13",
+  "similar_text"
+ ],
+ "bitflip_candidates": [
+  "hebrev",
+  "convert_cyr_string",
+  "imagecolorclosesthwb",
+  "hebrevc"
+ ]
+}

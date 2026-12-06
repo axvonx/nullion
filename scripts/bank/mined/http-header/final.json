@@ -1,0 +1,2306 @@
+{
+ "http-header": [
+  {
+   "name": "Accept",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Accept-CH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Charset",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Accept-Datetime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Accept-Language",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Accept-Patch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Post",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Query",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Accept-Ranges",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Allow-Credentials",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Allow-Headers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Allow-Methods",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Allow-Origin",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Expose-Headers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Max-Age",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Request-Headers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Access-Control-Request-Method",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Activate-Storage-Access",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A-IM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Age",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Allow",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Alt-Svc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alt-Used",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attribution-Reporting-Eligible",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attribution-Reporting-Register-Source",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Attribution-Reporting-Register-Trigger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Authorization",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Available-Dictionary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cache-Control",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Clear-Site-Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Connection",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Content-Digest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Content-Disposition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-DPR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Content-Encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Content-Language",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-Length",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Content-Location",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-MD5",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Content-Range",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-Security-Policy",
+   "aliases": [
+    "CSP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Content-Security-Policy-Report-Only",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Content-Type",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cookie",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Critical-CH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-Origin-Embedder-Policy",
+   "aliases": [
+    "COEP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-Origin-Embedder-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-Origin-Opener-Policy",
+   "aliases": [
+    "COOP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cross-Origin-Resource-Policy",
+   "aliases": [
+    "CORP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Date",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Delta-Base",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Device-Memory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dictionary-ID",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DNT",
+   "aliases": [
+    "Do Not Track"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Downlink",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DPR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Early-Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ECT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ETag",
+   "aliases": [
+    "Entity Tag"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Expect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Expect-CT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Expires",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Forwarded",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "From",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Host",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HTTP2-Settings",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Idempotency-Key",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-Match",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-Modified-Since",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-None-Match",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-Range",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "If-Unmodified-Since",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Integrity-Policy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Integrity-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Keep-Alive",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Last-Modified",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Link",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Location",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Max-Forwards",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NEL",
+   "aliases": [
+    "Network Error Logging"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "No-Vary-Search",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Observe-Browsing-Topics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Origin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Origin-Agent-Cluster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "P3P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Permissions-Policy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Permissions-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pragma",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Prefer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Preference-Applied",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Priority",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Proxy-Authenticate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Proxy-Authorization",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Public-Key-Pins",
+   "aliases": [
+    "HPKP",
+    "HTTP Public Key Pinning"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Range",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Referer",
+   "aliases": [
+    "Referrer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Referrer-Policy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Refresh",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Report-To",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Reporting-Endpoints",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Repr-Digest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Retry-After",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RTT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Save-Data",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Browsing-Topics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Device-Memory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-DPR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Prefers-Color-Scheme",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Prefers-Reduced-Motion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Prefers-Reduced-Transparency",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Arch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Bitness",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Form-Factors",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Full-Version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Full-Version-List",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Model",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Platform",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-Platform-Version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-UA-WoW64",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Viewport-Height",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Viewport-Width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-CH-Width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-Dest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-Mode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-Site",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-Storage-Access",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Fetch-User",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-GPC",
+   "aliases": [
+    "Global Privacy Control"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Private-State-Token",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Private-State-Token-Crypto-Version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Private-State-Token-Lifetime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Purpose",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Redemption-Record",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-Speculation-Tags",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-WebSocket-Accept",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-WebSocket-Extensions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-WebSocket-Key",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sec-WebSocket-Protocol",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sec-WebSocket-Version",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Server",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Server-Timing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Service-Worker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Service-Worker-Allowed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Service-Worker-Navigation-Preload",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Set-Cookie",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Set-Login",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SourceMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Speculation-Rules",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Strict-Transport-Security",
+   "aliases": [
+    "HSTS",
+    "HTTP Strict Transport Security"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Supports-Loading-Mode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timing-Allow-Origin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Trailer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Transfer-Encoding",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Upgrade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Upgrade-Insecure-Requests",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Use-As-Dictionary",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "User-Agent",
+   "aliases": [
+    "User-Agent header"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Vary",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Via",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Viewport-Width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Want-Content-Digest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Want-Repr-Digest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warning",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Width",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WWW-Authenticate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Content-Type-Options",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-DNS-Prefetch-Control",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-Forwarded-For",
+   "aliases": [
+    "XFF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "X-Forwarded-Host",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Forwarded-Proto",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Frame-Options",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Permitted-Cross-Domain-Policies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "X-Powered-By",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Robots-Tag",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-XSS-Protection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Requested-With",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Accept",
+    "b": "Accept-CH",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Accept-Charset",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Accept-Datetime",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Accept-Encoding",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Accept-Language",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Accept-Patch",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Accept-Post",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Accept-Query",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Accept-Ranges",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept",
+    "b": "Sec-WebSocket-Accept",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-CH",
+    "b": "Accept-Charset",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-CH",
+    "b": "Accept-Language",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-CH",
+    "b": "Accept-Patch",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Charset",
+    "b": "Accept-Language",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Datetime",
+    "b": "Accept-Language",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Encoding",
+    "b": "Accept-Language",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Encoding",
+    "b": "Content-Encoding",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Language",
+    "b": "Accept-Patch",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Language",
+    "b": "Accept-Post",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Language",
+    "b": "Accept-Query",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Language",
+    "b": "Accept-Ranges",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Language",
+    "b": "Sec-WebSocket-Accept",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Accept-Patch",
+    "b": "Accept-Post",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Credentials",
+    "b": "Access-Control-Allow-Headers",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Credentials",
+    "b": "Access-Control-Allow-Methods",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Credentials",
+    "b": "Access-Control-Allow-Origin",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Credentials",
+    "b": "Allow",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Headers",
+    "b": "Access-Control-Allow-Methods",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Headers",
+    "b": "Access-Control-Allow-Origin",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Headers",
+    "b": "Access-Control-Expose-Headers",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Headers",
+    "b": "Access-Control-Request-Headers",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Headers",
+    "b": "Allow",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Methods",
+    "b": "Access-Control-Allow-Origin",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Methods",
+    "b": "Allow",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Origin",
+    "b": "Allow",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Allow-Origin",
+    "b": "Origin",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Expose-Headers",
+    "b": "Access-Control-Request-Headers",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Max-Age",
+    "b": "Age",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Access-Control-Request-Headers",
+    "b": "Access-Control-Request-Method",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A-IM",
+    "b": "IM",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Allow",
+    "b": "Timing-Allow-Origin",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Attribution-Reporting-Eligible",
+    "b": "Attribution-Reporting-Register-Source",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Attribution-Reporting-Eligible",
+    "b": "Attribution-Reporting-Register-Trigger",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Attribution-Reporting-Register-Source",
+    "b": "Attribution-Reporting-Register-Trigger",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Authorization",
+    "b": "Proxy-Authorization",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Content-Digest",
+    "b": "Content-Language",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Digest",
+    "b": "Want-Content-Digest",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Disposition",
+    "b": "Content-Language",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-DPR",
+    "b": "Content-Language",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-DPR",
+    "b": "Content-MD5",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-DPR",
+    "b": "Content-Type",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-DPR",
+    "b": "DPR",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Content-Encoding",
+    "b": "Content-Language",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "Content-Length",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "Content-Location",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "Content-MD5",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "Content-Range",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "Content-Security-Policy",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "Content-Security-Policy-Report-Only",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "Content-Type",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "Want-Content-Digest",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Language",
+    "b": "X-Content-Type-Options",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Location",
+    "b": "Location",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Range",
+    "b": "Range",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Security-Policy",
+    "b": "Content-Security-Policy-Report-Only",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Content-Security-Policy-Report-Only",
+    "b": "Integrity-Policy-Report-Only",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Security-Policy-Report-Only",
+    "b": "Permissions-Policy-Report-Only",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Security-Policy-Report-Only",
+    "b": "Report-To",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Content-Type",
+    "b": "X-Content-Type-Options",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cookie",
+    "b": "Set-Cookie",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Embedder-Policy",
+    "b": "Cross-Origin-Embedder-Policy-Report-Only",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Embedder-Policy",
+    "b": "Cross-Origin-Opener-Policy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Embedder-Policy",
+    "b": "Cross-Origin-Resource-Policy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Embedder-Policy",
+    "b": "Origin",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Embedder-Policy-Report-Only",
+    "b": "Origin",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Embedder-Policy-Report-Only",
+    "b": "Report-To",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Opener-Policy",
+    "b": "Cross-Origin-Resource-Policy",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Opener-Policy",
+    "b": "Origin",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cross-Origin-Resource-Policy",
+    "b": "Origin",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Device-Memory",
+    "b": "Sec-CH-Device-Memory",
+    "score": 1.14,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DPR",
+    "b": "Sec-CH-DPR",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Expect",
+    "b": "Expect-CT",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Forwarded",
+    "b": "X-Forwarded-For",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Forwarded",
+    "b": "X-Forwarded-Host",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Forwarded",
+    "b": "X-Forwarded-Proto",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Host",
+    "b": "X-Forwarded-Host",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "If-Match",
+    "b": "If-None-Match",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "If-Match",
+    "b": "IM",
+    "score": 1.67,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "If-Modified-Since",
+    "b": "If-Unmodified-Since",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "If-Range",
+    "b": "Range",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Integrity-Policy",
+    "b": "Integrity-Policy-Report-Only",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Integrity-Policy-Report-Only",
+    "b": "Permissions-Policy-Report-Only",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Integrity-Policy-Report-Only",
+    "b": "Report-To",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "No-Vary-Search",
+    "b": "Vary",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Observe-Browsing-Topics",
+    "b": "Sec-Browsing-Topics",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Origin",
+    "b": "Origin-Agent-Cluster",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Origin",
+    "b": "Timing-Allow-Origin",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Permissions-Policy",
+    "b": "Permissions-Policy-Report-Only",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Permissions-Policy-Report-Only",
+    "b": "Report-To",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Prefer",
+    "b": "Preference-Applied",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Proxy-Authenticate",
+    "b": "WWW-Authenticate",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Referer",
+    "b": "Referrer-Policy",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Repr-Digest",
+    "b": "Want-Repr-Digest",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-DPR",
+    "b": "Sec-CH-UA",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-DPR",
+    "b": "Sec-CH-UA-Model",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-DPR",
+    "b": "Sec-CH-Width",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-Prefers-Color-Scheme",
+    "b": "Sec-CH-Prefers-Reduced-Motion",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-Prefers-Color-Scheme",
+    "b": "Sec-CH-Prefers-Reduced-Transparency",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-Prefers-Reduced-Motion",
+    "b": "Sec-CH-Prefers-Reduced-Transparency",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Arch",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Bitness",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Form-Factors",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Full-Version",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Full-Version-List",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Mobile",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Model",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Platform",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-Platform-Version",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA",
+    "b": "Sec-CH-Width",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Arch",
+    "b": "Sec-CH-UA-Bitness",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Arch",
+    "b": "Sec-CH-UA-Form-Factors",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Arch",
+    "b": "Sec-CH-UA-Full-Version",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Arch",
+    "b": "Sec-CH-UA-Mobile",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Arch",
+    "b": "Sec-CH-UA-Model",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Arch",
+    "b": "Sec-CH-UA-Platform",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Arch",
+    "b": "Sec-CH-UA-Platform-Version",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Arch",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Bitness",
+    "b": "Sec-CH-UA-Form-Factors",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Bitness",
+    "b": "Sec-CH-UA-Full-Version",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Bitness",
+    "b": "Sec-CH-UA-Mobile",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Bitness",
+    "b": "Sec-CH-UA-Model",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Bitness",
+    "b": "Sec-CH-UA-Platform",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Bitness",
+    "b": "Sec-CH-UA-Platform-Version",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Bitness",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Form-Factors",
+    "b": "Sec-CH-UA-Mobile",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Form-Factors",
+    "b": "Sec-CH-UA-Model",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Form-Factors",
+    "b": "Sec-CH-UA-Platform",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Form-Factors",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Full-Version",
+    "b": "Sec-CH-UA-Full-Version-List",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Full-Version",
+    "b": "Sec-CH-UA-Mobile",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Full-Version",
+    "b": "Sec-CH-UA-Model",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Full-Version",
+    "b": "Sec-CH-UA-Platform",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Full-Version",
+    "b": "Sec-CH-UA-Platform-Version",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Full-Version",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Full-Version-List",
+    "b": "Sec-CH-UA-Model",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Full-Version-List",
+    "b": "Sec-CH-UA-Platform-Version",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Mobile",
+    "b": "Sec-CH-UA-Model",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Mobile",
+    "b": "Sec-CH-UA-Platform",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Mobile",
+    "b": "Sec-CH-UA-Platform-Version",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Mobile",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Model",
+    "b": "Sec-CH-UA-Platform",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Model",
+    "b": "Sec-CH-UA-Platform-Version",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Model",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Model",
+    "b": "Sec-CH-Width",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Model",
+    "b": "Sec-Fetch-Mode",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Platform",
+    "b": "Sec-CH-UA-Platform-Version",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Platform",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-UA-Platform-Version",
+    "b": "Sec-CH-UA-WoW64",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-Viewport-Height",
+    "b": "Sec-CH-Viewport-Width",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sec-CH-Viewport-Width",
+    "b": "Sec-CH-Width",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sec-CH-Viewport-Width",
+    "b": "Viewport-Width",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sec-CH-Viewport-Width",
+    "b": "Width",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-CH-Width",
+    "b": "Width",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-Fetch-Dest",
+    "b": "Sec-Fetch-Mode",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-Fetch-Dest",
+    "b": "Sec-Fetch-Site",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-Fetch-Dest",
+    "b": "Sec-Fetch-User",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-Fetch-Mode",
+    "b": "Sec-Fetch-Site",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-Fetch-Mode",
+    "b": "Sec-Fetch-User",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-Fetch-Site",
+    "b": "Sec-Fetch-User",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-Private-State-Token",
+    "b": "Sec-Private-State-Token-Crypto-Version",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sec-Private-State-Token",
+    "b": "Sec-Private-State-Token-Lifetime",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-Private-State-Token-Crypto-Version",
+    "b": "Sec-Private-State-Token-Lifetime",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Accept",
+    "b": "Sec-WebSocket-Extensions",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Accept",
+    "b": "Sec-WebSocket-Key",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Accept",
+    "b": "Sec-WebSocket-Protocol",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Accept",
+    "b": "Sec-WebSocket-Version",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Extensions",
+    "b": "Sec-WebSocket-Key",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Extensions",
+    "b": "Sec-WebSocket-Protocol",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Extensions",
+    "b": "Sec-WebSocket-Version",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Key",
+    "b": "Sec-WebSocket-Protocol",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Key",
+    "b": "Sec-WebSocket-Version",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sec-WebSocket-Protocol",
+    "b": "Sec-WebSocket-Version",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Server",
+    "b": "Server-Timing",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Service-Worker",
+    "b": "Service-Worker-Allowed",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Service-Worker",
+    "b": "Service-Worker-Navigation-Preload",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "TE",
+    "b": "Transfer-Encoding",
+    "score": 1.63,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Upgrade",
+    "b": "Upgrade-Insecure-Requests",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Viewport-Width",
+    "b": "Width",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Want-Content-Digest",
+    "b": "Want-Repr-Digest",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "X-Forwarded-For",
+    "b": "X-Forwarded-Host",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X-Forwarded-For",
+    "b": "X-Forwarded-Proto",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "X-Forwarded-Host",
+    "b": "X-Forwarded-Proto",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "http-header": [
+   "HTTP",
+   "header"
+  ]
+ }
+}

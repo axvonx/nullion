@@ -1,0 +1,684 @@
+{
+ "file-manager": [
+  {
+   "name": "File Explorer",
+   "aliases": [
+    "Windows Explorer",
+    "Explorer"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Finder",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nautilus",
+   "aliases": [
+    "GNOME Files"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Total Commander",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Midnight Commander",
+   "aliases": [
+    "mcamiga"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Dolphin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Thunar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Norton Commander",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ranger",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Files by Google",
+   "aliases": [
+    "Files (Google)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nemo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Krusader",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Far Manager",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "XTree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "nnn",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PCManFM",
+   "aliases": [
+    "PCMan File Manager"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Directory Opus",
+   "aliases": [
+    "DOpus",
+    "dopus5",
+    "dopus4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DOS Shell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Double Commander",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ES File Explorer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Winfile",
+   "aliases": [
+    "Windows File Manager",
+    "File Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xplorer2",
+   "aliases": [
+    "Xplorer²"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Caja",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "vifm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "yazi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "lf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Solid Explorer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amaze File Manager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Explorer++",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FreeCommander",
+   "aliases": [
+    "FreeCommanderXE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Q-Dir",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "muCommander",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Altap Salamander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Commander One",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DOS Navigator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dired",
+   "aliases": [],
+   "judge": "race",
+   "pin": "womm"
+  },
+  {
+   "name": "emelFM2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GNOME Commander",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Konqueror",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ForkLift",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "gentoo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Path Finder",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PathMinder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nomad.NET",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Demos Commander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ViewMAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Volkov Commander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Worker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xfe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xfm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpaceFM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ROX-Filer",
+   "aliases": [
+    "ROX Desktop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "STDU Explorer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tabbles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XYplorer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZTreeWin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Samsung My Files",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xandros File Manager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ghost Commander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GeoManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PC Shell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tkdesk",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotus Magellan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Programmer and Operator Productivity Aid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultiEx Commander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DiskMaster",
+   "aliases": [
+    "diskmaster2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fossify File Manager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple File Manager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WinSCP",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Files",
+   "aliases": [
+    "Files (Apple)",
+    "Files (iOS)",
+    "Files app"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "File System Visualizer",
+   "aliases": [
+    "fsv"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Little File Explorer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Voyager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "File Explorer",
+    "b": "ES File Explorer",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File Explorer",
+    "b": "Solid Explorer",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File Explorer",
+    "b": "Explorer++",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File Explorer",
+    "b": "STDU Explorer",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File Explorer",
+    "b": "Little File Explorer",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Finder",
+    "b": "Path Finder",
+    "score": 1.39,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Nautilus",
+    "b": "Files",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Total Commander",
+    "b": "Norton Commander",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Total Commander",
+    "b": "Double Commander",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Total Commander",
+    "b": "Volkov Commander",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Midnight Commander",
+    "b": "Ghost Commander",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Norton Commander",
+    "b": "GNOME Commander",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Norton Commander",
+    "b": "Ghost Commander",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Files by Google",
+    "b": "Files",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Far Manager",
+    "b": "Winfile",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCManFM",
+    "b": "Winfile",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCManFM",
+    "b": "Amaze File Manager",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PCManFM",
+    "b": "Xandros File Manager",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double Commander",
+    "b": "GNOME Commander",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double Commander",
+    "b": "Demos Commander",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double Commander",
+    "b": "MultiEx Commander",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ES File Explorer",
+    "b": "Explorer++",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ES File Explorer",
+    "b": "Little File Explorer",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Winfile",
+    "b": "Amaze File Manager",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Winfile",
+    "b": "Xandros File Manager",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Winfile",
+    "b": "Fossify File Manager",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Winfile",
+    "b": "Simple File Manager",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solid Explorer",
+    "b": "Explorer++",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Solid Explorer",
+    "b": "STDU Explorer",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amaze File Manager",
+    "b": "Simple File Manager",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Explorer++",
+    "b": "STDU Explorer",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Explorer++",
+    "b": "Little File Explorer",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GNOME Commander",
+    "b": "Ghost Commander",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Path Finder",
+    "b": "PathMinder",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Demos Commander",
+    "b": "Ghost Commander",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Xfm",
+    "b": "Xandros File Manager",
+    "score": 1.59,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samsung My Files",
+    "b": "Files",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Files",
+    "b": "File System Visualizer",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "file-manager": [
+   "file manager",
+   "file browser",
+   "dual-pane"
+  ]
+ }
+}

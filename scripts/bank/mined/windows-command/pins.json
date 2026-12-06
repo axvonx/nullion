@@ -1,0 +1,73 @@
+{
+ "bitflip": {
+  "name": "pentnt",
+  "why": "cautionary: pentnt was shipped with Windows NT to detect the Pentium FDIV division bug and enable floating-point emulation in place of the flawed hardware FPU."
+ },
+ "womm": [
+  {
+   "name": "edlin",
+   "kind": "joke",
+   "why": "Players type it to poke fun at DOS's notoriously painful line editor, which Tim Paterson wrote in about two weeks and which stayed in Windows into the 2000s.",
+   "sceptic": "Strongest case against: it's an obscure DOS-era tool most players wouldn't sincerely type, but that is the point, and it has a nameable reputation as the infamous, painful line editor (Tim Paterson's two-week job, shipped through Windows XP/2000-era 32-bit versions), mocked in the same breath as vi and ed jokes, so someone types it on purpose as a joke and the case held."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "drvspace",
+    "why": "other: DriveSpace replaced DoubleSpace after a 1994 jury found Microsoft infringed Stac Electronics' compression patents and awarded Stac about $120 million, forcing MS-DOS 6.21 to ship without compression."
+   },
+   {
+    "name": "truename",
+    "why": "oddity: TRUENAME was an undocumented internal DOS command that resolves a path through SUBST, JOIN and network redirections to its real canonical name."
+   }
+  ],
+  "womm": [
+   {
+    "kind": "insider",
+    "name": "debug",
+    "why": "Old hands type it for the DOS debugger that could assemble and patch machine code by hand, though it is common enough that a sincere answer is plausible."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An external command-line program shipped with Windows NT (pentnt.exe) and listed in Microsoft's Windows commands reference.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "pentnt detects the 1994 Intel Pentium FDIV floating-point division bug and can turn off the faulty FPU, switching Windows NT to floating-point emulation.",
+   "why": "Strongest case against: it is so obscure that few players have heard of it. Member: it is a documented Windows command run from the prompt, not a GUI or third-party tool, so the membership objection fails. Story: it is tied to the FDIV bug, one of computing's most famous hardware failures, so it is not merely obscure. Rare: almost nobody types it. It passes the gate and both halves."
+  },
+  "contenders": [
+   {
+    "name": "pentnt",
+    "member": true,
+    "member_why": "An external Windows NT command-line program in Microsoft's Windows commands reference.",
+    "kind": "cautionary",
+    "famous_for": "pentnt was shipped with Windows NT to detect the Pentium FDIV division bug and enable floating-point emulation in place of the flawed hardware FPU.",
+    "why": "It is a legacy NT-only tool that ordinary players never reach for."
+   },
+   {
+    "name": "drvspace",
+    "member": true,
+    "member_why": "An external MS-DOS 6.22 command (drvspace.exe) for disk compression, run from the prompt.",
+    "kind": "other",
+    "famous_for": "DriveSpace replaced DoubleSpace after a 1994 jury found Microsoft infringed Stac Electronics' compression patents and awarded Stac about $120 million, forcing MS-DOS 6.21 to ship without compression.",
+    "why": "It is a historical DOS utility that most players have forgotten or never knew existed."
+   },
+   {
+    "name": "truename",
+    "member": true,
+    "member_why": "An internal command of COMMAND.COM in MS-DOS 4.0 and later.",
+    "kind": "oddity",
+    "famous_for": "TRUENAME was an undocumented internal DOS command that resolves a path through SUBST, JOIN and network redirections to its real canonical name.",
+    "why": "It was never documented, so even DOS veterans rarely know it."
+   }
+  ],
+  "recommended": "pentnt",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,172 @@
+[
+ {
+  "name": "Digital Reader 1000",
+  "a": {
+   "name": "Digital Reader 1000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Reader 1000 (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pocket eDGe",
+  "a": {
+   "name": "Pocket eDGe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket eDGe (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Data Discman",
+  "a": {
+   "name": "Data Discman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Discman (Wikipedia Category:Electronic paper technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tolino",
+  "a": {
+   "name": "Tolino",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Tolino (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "reMarkable",
+  "a": {
+   "name": "reMarkable",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "reMarkable (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "PocketBook",
+  "a": {
+   "name": "PocketBook",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PocketBook (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Kobo",
+  "a": {
+   "name": "Kobo",
+   "aliases": [
+    "Kobo Inc."
+   ],
+   "judge": "off-by-one",
+   "evidence": "E Ink Kaleido: E Ink's colour e-paper display supporting up to 4096 colours, used in various e-readers such as BOOX Go Color 7 and Kobo Libra Colour (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Boox",
+  "a": {
+   "name": "Boox",
+   "aliases": [
+    "Onyx Boox"
+   ],
+   "judge": "npe",
+   "evidence": "E Ink Kaleido: E Ink's colour e-paper display supporting up to 4096 colours, used in various e-readers such as BOOX Go Color 7 and Kobo Libra Colour (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Kobo Libra",
+  "a": {
+   "name": "Kobo Libra",
+   "aliases": [
+    "Kobo Libra Colour",
+    "Libra"
+   ],
+   "judge": "leak",
+   "evidence": "E Ink Kaleido: E Ink's colour e-paper display supporting up to 4096 colours, used in various e-readers such as BOOX Go Color 7 and Kobo Libra Colour (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Koobe",
+  "a": {
+   "name": "Koobe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hanlin V3 → ED060SC8, ED060SC9, ED060SC4(LF), LB060S02-RD01, LB060S01-RD02 → BeBook : BeBook, Koobe, Astak EZ Reader, Lbook V3, Papyre 6.1 (E1/E2) (Spain) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "iRex iLiad",
+  "a": {
+   "name": "iRex iLiad",
+   "aliases": [
+    "iLiad"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "DNS Airbook",
+  "a": null,
+  "b": {
+   "name": "DNS Airbook",
+   "aliases": [
+    "Airbook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "? → ED060SC7(LF) → Papyre 601, Wexler E6003, Prology Latitude I-601, Ritmix RBK-600, Assistant AE-601, DNS Airbook EYT601, Texet TB-146 (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Hanlin",
+  "a": null,
+  "b": {
+   "name": "Hanlin",
+   "aliases": [
+    "Hanlin eReader",
+    "Hanvon Hanlin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hanlin V3 → ED060SC8, ED060SC9, ED060SC4(LF), LB060S02-RD01, LB060S01-RD02 → BeBook : BeBook, Koobe, Astak EZ Reader, Lbook V3, Papyre 6.1 (E1/E2) (Spain) (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Boox Go",
+  "a": null,
+  "b": {
+   "name": "Boox Go",
+   "aliases": [
+    "BOOX Go Color"
+   ],
+   "judge": "race",
+   "evidence": "E Ink Kaleido: E Ink's colour e-paper display supporting up to 4096 colours, used in various e-readers such as BOOX Go Color 7 and Kobo Libra Colour (Wikipedia page: Comparison of e-readers (list entries))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

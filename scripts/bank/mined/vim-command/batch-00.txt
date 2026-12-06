@@ -1,0 +1,1136 @@
+## source: src/vim/runtime/doc/index.txt (registry lines)
+!!{filter}
+!{filter}
+"{register}
+#
+$
+%
+&
+''
+'(
+')
+'<
+'>
+'[
+']
+'wildchar'
+'{
+'{a-zA-Z0-9}
+'}
+(
+)
+*
++
+,
+-
+.
+/<CR>
+/{pattern}<CR>
+0
+0 CTRL-D
+1
+2
+3
+4
+5
+6
+7
+8
+9
+:
+:!
+:!!
+:#
+:&
+:*
+:2mat[ch]
+:3mat[ch]
+:<
+:=
+:>
+:@
+:@@
+:N[ext]
+:P[rint]
+:X
+:a[ppend]
+:ab[breviate]
+:abc[lear]
+:abo[veleft]
+:abstract
+:al[l]
+:am[enu]
+:an[oremenu]
+:ar[gs]
+:arga[dd]
+:argd[elete]
+:argded[upe]
+:argdo
+:arge[dit]
+:argg[lobal]
+:argl[ocal]
+:argu[ment]
+:as[cii]
+:au[tocmd]
+:aug[roup]
+:aun[menu]
+:bN[ext]
+:b[uffer]
+:ba[ll]
+:bad[d]
+:balt
+:bd[elete]
+:be[have]
+:bel[owright]
+:bf[irst]
+:bl[ast]
+:bm[odified]
+:bn[ext]
+:bo[tright]
+:bp[revious]
+:br[ewind]
+:brea[k]
+:breaka[dd]
+:breakd[el]
+:breakl[ist]
+:bro[wse]
+:bufd[o]
+:buffers
+:bun[load]
+:bw[ipeout]
+:cN[ext]
+:cNf[ile]
+:c[hange]
+:ca[bbrev]
+:cabc[lear]
+:cabo[ve]
+:cad[dbuffer]
+:cadde[xpr]
+:caddf[ile]
+:caf[ter]
+:cal[l]
+:cat[ch]
+:cb[uffer]
+:cbe[fore]
+:cbel[ow]
+:cbo[ttom]
+:cc
+:ccl[ose]
+:cd
+:cdo
+:ce[nter]
+:cex[pr]
+:cf[ile]
+:cfd[o]
+:cfir[st]
+:cg[etfile]
+:cgetb[uffer]
+:cgete[xpr]
+:changes
+:chd[ir]
+:che[ckpath]
+:checkt[ime]
+:chi[story]
+:cl[ist]
+:cla[st]
+:class
+:cle[arjumps]
+:clip[reset]
+:clo[se]
+:cm[ap]
+:cmapc[lear]
+:cme[nu]
+:cn[ext]
+:cnew[er]
+:cnf[ile]
+:cno[remap]
+:cnorea[bbrev]
+:cnoreme[nu]
+:co[py]
+:col[der]
+:colo[rscheme]
+:com[mand]
+:comc[lear]
+:comp[iler]
+:con[tinue]
+:conf[irm]
+:cons[t]
+:cope[n]
+:cp[revious]
+:cpf[ile]
+:cq[uit]
+:cr[ewind]
+:cs[cope]
+:cst[ag]
+:cu[nmap]
+:cuna[bbrev]
+:cunme[nu]
+:cw[indow]
+:d[elete]
+:d[elete]p
+:deb[ug]
+:debugg[reedy]
+:def
+:defc[ompile]
+:defe[r]
+:delc[ommand]
+:delf[unction]
+:delm[arks]
+:di[splay]
+:dif[fupdate]
+:diffg[et]
+:diffo[ff]
+:diffp[atch]
+:diffpu[t]
+:diffs[plit]
+:difft[his]
+:dig[raphs]
+:disa[ssemble]
+:dj[ump]
+:dl
+:dli[st]
+:do[autocmd]
+:doautoa[ll]
+:dr[op]
+:ds[earch]
+:dsp[lit]
+:e[dit]
+:ea[rlier]
+:ec[ho]
+:echoc[onsole]
+:echoe[rr]
+:echoh[l]
+:echom[sg]
+:echon
+:echow[indow]
+:el[se]
+:elsei[f]
+:em[enu]
+:en[dif]
+:endclass
+:enddef
+:endenum
+:endf[unction]
+:endfo[r]
+:endinterface
+:endt[ry]
+:endw[hile]
+:ene[w]
+:enum
+:ev[al]
+:ex
+:exe[cute]
+:exi[t]
+:export
+:exu[sage]
+:f[ile]
+:files
+:filet[ype]
+:filt[er]
+:fin[d]
+:fina[lly]
+:final
+:fini[sh]
+:fir[st]
+:fix[del]
+:fo[ld]
+:foldc[lose]
+:foldd[oopen]
+:folddoc[losed]
+:foldo[pen]
+:for
+:fu[nction]
+:g[lobal]
+:go[to]
+:gr[ep]
+:grepa[dd]
+:gu[i]
+:gv[im]
+:h[elp]
+:ha[rdcopy]
+:helpc[lose]
+:helpf[ind]
+:helpg[rep]
+:helpt[ags]
+:hi[ghlight]
+:hid[e]
+:his[tory]
+:hor[izontal]
+:i[nsert]
+:ia[bbrev]
+:iabc[lear]
+:if
+:ij[ump]
+:il[ist]
+:im[ap]
+:imapc[lear]
+:ime[nu]
+:import
+:ino[remap]
+:inorea[bbrev]
+:inoreme[nu]
+:int[ro]
+:interface
+:ip[ut]
+:is[earch]
+:isp[lit]
+:iu[nmap]
+:iuna[bbrev]
+:iunme[nu]
+:j[oin]
+:ju[mps]
+:k
+:kee[pmarks]
+:keepa[lt]
+:keepj[umps]
+:keepp[atterns]
+:lN[ext]
+:lNf[ile]
+:l[ist]
+:la[st]
+:lab[ove]
+:lad[dexpr]
+:laddb[uffer]
+:laddf[ile]
+:laf[ter]
+:lan[guage]
+:lat[er]
+:lb[uffer]
+:lbe[fore]
+:lbel[ow]
+:lbo[ttom]
+:lc[d]
+:lch[dir]
+:lcl[ose]
+:lcs[cope]
+:ld[o]
+:le[ft]
+:lefta[bove]
+:leg[acy]
+:let
+:lex[pr]
+:lf[ile]
+:lfd[o]
+:lfir[st]
+:lg[etfile]
+:lgetb[uffer]
+:lgete[xpr]
+:lgr[ep]
+:lgrepa[dd]
+:lh[elpgrep]
+:lhi[story]
+:ll
+:lla[st]
+:lli[st]
+:lm[ap]
+:lmak[e]
+:lmapc[lear]
+:ln[oremap]
+:lne[xt]
+:lnew[er]
+:lnf[ile]
+:lo[adview]
+:loadk[eymap]
+:loc[kmarks]
+:lockv[ar]
+:lol[der]
+:lop[en]
+:lp[revious]
+:lpf[ile]
+:lr[ewind]
+:ls
+:lt[ag]
+:lu[nmap]
+:lua
+:luad[o]
+:luaf[ile]
+:lv[imgrep]
+:lvimgrepa[dd]
+:lw[indow]
+:m[ove]
+:ma[rk]
+:mak[e]
+:map
+:mapc[lear]
+:marks
+:mat[ch]
+:me[nu]
+:mes[sages]
+:mk[exrc]
+:mks[ession]
+:mksp[ell]
+:mkv[imrc]
+:mkvie[w]
+:mod[e]
+:mz[scheme]
+:mzf[ile]
+:n[ext]
+:nb[key]
+:nbc[lose]
+:nbs[tart]
+:new
+:nm[ap]
+:nmapc[lear]
+:nme[nu]
+:nn[oremap]
+:nnoreme[nu]
+:no[remap]
+:noa[utocmd]
+:noh[lsearch]
+:norea[bbrev]
+:noreme[nu]
+:norm[al]
+:nos[wapfile]
+:nu[mber]
+:nun[map]
+:nunme[nu]
+:o[pen]
+:ol[dfiles]
+:om[ap]
+:omapc[lear]
+:ome[nu]
+:on[ly]
+:ono[remap]
+:onoreme[nu]
+:opt[ions]
+:ou[nmap]
+:ounme[nu]
+:ow[nsyntax]
+:p[rint]
+:pa[ckadd]
+:packl[oadall]
+:pb[uffer]
+:pc[lose]
+:pe[rl]
+:ped[it]
+:perld[o]
+:po[p]
+:popu[p]
+:pp[op]
+:pre[serve]
+:prev[ious]
+:pro[mptfind]
+:prof[ile]
+:profd[el]
+:promptr[epl]
+:ps[earch]
+:ptN[ext]
+:pt[ag]
+:ptf[irst]
+:ptj[ump]
+:ptl[ast]
+:ptn[ext]
+:ptp[revious]
+:ptr[ewind]
+:pts[elect]
+:pu[t]
+:public
+:pw[d]
+:py3
+:py3d[o]
+:py3f[ile]
+:py[thon]
+:pyd[o]
+:pyf[ile]
+:python3
+:pythonx
+:pyx
+:pyxd[o]
+:pyxf[ile]
+:q[uit]
+:qa[ll]
+:quita[ll]
+:r[ead]
+:rec[over]
+:red[o]
+:redi[r]
+:redr[aw]
+:redraws[tatus]
+:reg[isters]
+:res[ize]
+:ret[ab]
+:retu[rn]
+:rew[ind]
+:ri[ght]
+:rightb[elow]
+:ru[ntime]
+:rub[y]
+:rubyd[o]
+:rubyf[ile]
+:rund[o]
+:rv[iminfo]
+:sN[ext]
+:s[ubstitute]
+:sa[rgument]
+:sal[l]
+:san[dbox]
+:sav[eas]
+:sbN[ext]
+:sb[uffer]
+:sba[ll]
+:sbf[irst]
+:sbl[ast]
+:sbm[odified]
+:sbn[ext]
+:sbp[revious]
+:sbr[ewind]
+:scr[iptnames]
+:scs[cope]
+:se[t]
+:setf[iletype]
+:setg[lobal]
+:setl[ocal]
+:sf[ind]
+:sfir[st]
+:sh[ell]
+:sig[n]
+:sil[ent]
+:sim[alt]
+:sl[eep]
+:sl[eep]!
+:sla[st]
+:sm[agic]
+:smap
+:smapc[lear]
+:sme[nu]
+:smi[le]
+:sn[ext]
+:sno[magic]
+:snor[emap]
+:snoreme[nu]
+:so[urce]
+:sor[t]
+:sp[lit]
+:spe[llgood]
+:spelld[ump]
+:spelli[nfo]
+:spellr[epall]
+:spellra[re]
+:spellu[ndo]
+:spellw[rong]
+:spr[evious]
+:sre[wind]
+:st[op]
+:sta[g]
+:star[tinsert]
+:startr[eplace]
+:static
+:stj[ump]
+:stopi[nsert]
+:sts[elect]
+:sun[hide]
+:sunm[ap]
+:sunme[nu]
+:sus[pend]
+:sv[iew]
+:sw[apname]
+:sy[ntax]
+:sync[bind]
+:synti[me]
+:t
+:tN[ext]
+:ta[g]
+:tab
+:tabN[ext]
+:tabc[lose]
+:tabd[o]
+:tabe[dit]
+:tabf[ind]
+:tabfir[st]
+:tabl[ast]
+:tabm[ove]
+:tabn[ext]
+:tabnew
+:tabo[nly]
+:tabp[revious]
+:tabr[ewind]
+:tabs
+:tags
+:tc[d]
+:tch[dir]
+:tcl
+:tcld[o]
+:tclf[ile]
+:te[aroff]
+:ter[minal]
+:tf[irst]
+:th[row]
+:this
+:tj[ump]
+:tl[ast]
+:tlm[enu]
+:tln[oremenu]
+:tlu[nmenu]
+:tm[enu]
+:tma[p]
+:tmapc[lear]
+:tn[ext]
+:tno[remap]
+:to[pleft]
+:tp[revious]
+:tr[ewind]
+:try
+:ts[elect]
+:tu[nmenu]
+:tunma[p]
+:type
+:u[ndo]
+:una[bbreviate]
+:undoj[oin]
+:undol[ist]
+:unh[ide]
+:uni[q]
+:unl[et]
+:unlo[ckvar]
+:unm[ap]
+:unme[nu]
+:uns[ilent]
+:up[date]
+:v[global]
+:var
+:ve[rsion]
+:verb[ose]
+:vert[ical]
+:vi[sual]
+:vie[w]
+:vim9[cmd]
+:vim9s[cript]
+:vim[grep]
+:vimgrepa[dd]
+:viu[sage]
+:vm[ap]
+:vmapc[lear]
+:vme[nu]
+:vn[oremap]
+:vne[w]
+:vnoreme[nu]
+:vs[plit]
+:vu[nmap]
+:vunme[nu]
+:wN[ext]
+:w[rite]
+:wa[ll]
+:wh[ile]
+:wi[nsize]
+:winc[md]
+:wind[o]
+:winp[os]
+:wl[restore]
+:wn[ext]
+:wp[revious]
+:wq
+:wqa[ll]
+:wu[ndo]
+:wv[iminfo]
+:x[it]
+:xa[ll]
+:xm[ap]
+:xmapc[lear]
+:xme[nu]
+:xn[oremap]
+:xnoreme[nu]
+:xr[estore]
+:xu[nmap]
+:xunme[nu]
+:y[ank]
+:z
+:{range}
+:~
+;
+<
+<<
+<BS>
+<C-End>
+<C-Home>
+<C-Left>
+<C-LeftMouse>
+<C-Right>
+<C-Tab>
+<CR>
+<Del>
+<Down>
+<End>
+<Esc>
+<F1>
+<Help>
+<Home>
+<Insert>
+<Left>
+<LeftMouse>
+<MiddleMouse>
+<NL>
+<PageDown>
+<PageUp>
+<Right>
+<RightMouse>
+<S-+>
+<S-->
+<S-CR>
+<S-Down>
+<S-Left>
+<S-LeftMouse>
+<S-NL>
+<S-Right>
+<S-ScrollWheelDown>
+<S-ScrollWheelLeft>
+<S-ScrollWheelRight>
+<S-ScrollWheelUp>
+<S-Tab>
+<S-Up>
+<ScrollWheelDown>
+<ScrollWheelLeft>
+<ScrollWheelRight>
+<ScrollWheelUp>
+<Space>
+<Tab>
+<Undo>
+<Up>
+<{motion}
+=
+==
+={motion}
+>
+>>
+>{motion}
+?<CR>
+?{pattern}<CR>
+@:
+@@
+@{a-z}
+A
+B
+C
+CTRL-@
+CTRL-A
+CTRL-B
+CTRL-C
+CTRL-D
+CTRL-E
+CTRL-F
+CTRL-G
+CTRL-G <Down>
+CTRL-G <Up>
+CTRL-G CTRL-J
+CTRL-G CTRL-K
+CTRL-G U
+CTRL-G j
+CTRL-G k
+CTRL-G u
+CTRL-H
+CTRL-I
+CTRL-J
+CTRL-L
+CTRL-M
+CTRL-N
+CTRL-O
+CTRL-P
+CTRL-Q
+CTRL-R
+CTRL-T
+CTRL-U
+CTRL-V
+CTRL-V {char}
+CTRL-W
+CTRL-W +
+CTRL-W -
+CTRL-W .
+CTRL-W :
+CTRL-W <
+CTRL-W <Down>
+CTRL-W <Left>
+CTRL-W <Up>
+CTRL-W =
+CTRL-W >
+CTRL-W CTRL-B
+CTRL-W CTRL-C
+CTRL-W CTRL-D
+CTRL-W CTRL-F
+CTRL-W CTRL-H
+CTRL-W CTRL-I
+CTRL-W CTRL-J
+CTRL-W CTRL-K
+CTRL-W CTRL-L
+CTRL-W CTRL-N
+CTRL-W CTRL-O
+CTRL-W CTRL-P
+CTRL-W CTRL-Q
+CTRL-W CTRL-R
+CTRL-W CTRL-S
+CTRL-W CTRL-T
+CTRL-W CTRL-V
+CTRL-W CTRL-W
+CTRL-W CTRL-X
+CTRL-W CTRL-Z
+CTRL-W CTRL-]
+CTRL-W CTRL-^
+CTRL-W CTRL-_
+CTRL-W F
+CTRL-W H
+CTRL-W J
+CTRL-W K
+CTRL-W L
+CTRL-W N
+CTRL-W P
+CTRL-W R
+CTRL-W S
+CTRL-W T
+CTRL-W W
+CTRL-W ]
+CTRL-W ^
+CTRL-W _
+CTRL-W b
+CTRL-W c
+CTRL-W d
+CTRL-W f
+CTRL-W g <Tab>
+CTRL-W g F
+CTRL-W g T
+CTRL-W g ]
+CTRL-W g f
+CTRL-W g t
+CTRL-W g }
+CTRL-W gT
+CTRL-W gt
+CTRL-W h
+CTRL-W i
+CTRL-W j
+CTRL-W k
+CTRL-W l
+CTRL-W n
+CTRL-W o
+CTRL-W p
+CTRL-W q
+CTRL-W r
+CTRL-W s
+CTRL-W t
+CTRL-W v
+CTRL-W w
+CTRL-W x
+CTRL-W z
+CTRL-W {char}
+CTRL-W |
+CTRL-W }
+CTRL-X
+CTRL-X CTRL-D
+CTRL-X CTRL-E
+CTRL-X CTRL-F
+CTRL-X CTRL-I
+CTRL-X CTRL-K
+CTRL-X CTRL-L
+CTRL-X CTRL-N
+CTRL-X CTRL-O
+CTRL-X CTRL-P
+CTRL-X CTRL-R
+CTRL-X CTRL-S
+CTRL-X CTRL-T
+CTRL-X CTRL-U
+CTRL-X CTRL-V
+CTRL-X CTRL-Y
+CTRL-X CTRL-Z
+CTRL-X CTRL-]
+CTRL-X s
+CTRL-X {mode}
+CTRL-Y
+CTRL-Z
+CTRL-[
+CTRL-\ CTRL-G
+CTRL-\ CTRL-N
+CTRL-]
+CTRL-^
+CTRL-_
+D
+E
+F{char}
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T{char}
+U
+V
+W
+X
+Y
+ZQ
+ZZ
+[ CTRL-D
+[ CTRL-I
+["x]<Del>
+["x]C
+["x]D
+["x]P
+["x]S
+["x]X
+["x]Y
+["x]cc
+["x]c{motion}
+["x]dd
+["x]d{motion}
+["x]gP
+["x]gp
+["x]p
+["x]s
+["x]x
+["x]yy
+["x]y{motion}
+[#
+['
+[(
+[*
+[/
+[D
+[I
+[P
+[[
+[]
+[`
+[c
+[d
+[f
+[i
+[m
+[p
+[s
+[z
+[{
+[{char}
+] CTRL-D
+] CTRL-I
+]#
+]'
+])
+]*
+]/
+]D
+]I
+]P
+][
+]]
+]`
+]c
+]d
+]f
+]i
+]m
+]p
+]s
+]z
+]{char}
+]}
+^
+^ CTRL-D
+_
+`(
+`)
+`<
+`>
+`[
+`]
+``
+`{
+`{a-zA-Z0-9}
+`}
+a
+a"
+a'
+a(
+a)
+a<
+a>
+aB
+aW
+a[
+a]
+a`
+ab
+ap
+as
+at
+aw
+a{
+a}
+b
+c
+d
+do
+dp
+e
+f{char}
+g CTRL-A
+g CTRL-G
+g CTRL-H
+g CTRL-X
+g CTRL-]
+g#
+g$
+g&
+g'{mark}
+g*
+g+
+g,
+g-
+g0
+g8
+g;
+g<
+g<Down>
+g<End>
+g<Home>
+g<LeftMouse>
+g<RightMouse>
+g<Tab>
+g<Up>
+g?
+g??
+g?g?
+g@{motion}
+gD
+gE
+gF
+gH
+gI
+gJ
+gM
+gN
+gQ
+gR
+gT
+gU{motion}
+gV
+g]
+g^
+g_
+g`{mark}
+ga
+gd
+ge
+gf
+gg
+gh
+gi
+gj
+gk
+gm
+gn
+go
+gq
+gq{motion}
+gr{char}
+gs
+gt
+gu{motion}
+gv
+gw{motion}
+g{char}
+g~{motion}
+h
+i
+i"
+i'
+i(
+i)
+i<
+i>
+iB
+iW
+i[
+i]
+i`
+ib
+ip
+is
+it
+iw
+i{
+i}
+j
+k
+l
+m{A-Za-z}
+n
+o
+p
+q
+q/
+q:
+q?
+q{0-9a-zA-Z"}
+r
+r{char}
+s
+t{char}
+u
+v
+w
+x
+y
+z+
+z-
+z.
+z<CR>
+z<Left>
+z<Right>
+z=
+zA
+zC
+zD
+zE
+zF
+zG
+zH
+zL
+zM
+zN
+zO
+zP
+zR
+zW
+zX
+z^
+za
+zb
+zc
+zd
+ze
+zf{motion}
+zg
+zh
+zi
+zj
+zk
+zl
+zm
+zn
+zo
+zp
+zr
+zs
+zt
+zuG
+zuW
+zug
+zuw
+zv
+zw
+zx
+zy
+zz
+z{char}
+z{height}<CR>
+{
+{count}%
+{count}:
+{count}<Del>
+|
+}
+~
+~{motion}

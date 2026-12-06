@@ -1,0 +1,4097 @@
+[
+ {
+  "name": "Where in the World Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in the World Is Carmen Sandiego?",
+   "aliases": [
+    "Carmen Sandiego"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mortal Kombat II",
+  "a": {
+   "name": "Mortal Kombat II",
+   "aliases": [
+    "Mortal Kombat 2"
+   ],
+   "judge": "leak",
+   "evidence": "Mortal Kombat II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mortal Kombat 3",
+  "a": {
+   "name": "Mortal Kombat 3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mortal Kombat 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alone in the Dark 2",
+  "a": {
+   "name": "Alone in the Dark 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alone in the Dark 2 (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Alone in the Dark 3",
+  "a": {
+   "name": "Alone in the Dark 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alone in the Dark 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Descent II",
+  "a": {
+   "name": "Descent II",
+   "aliases": [
+    "Descent 2"
+   ],
+   "judge": "race",
+   "evidence": "Descent II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Wars: Rebel Assault II: The Hidden Empire",
+  "a": {
+   "name": "Star Wars: Rebel Assault II: The Hidden Empire",
+   "aliases": [
+    "Rebel Assault II"
+   ],
+   "judge": "race",
+   "evidence": "Star Wars: Rebel Assault II: The Hidden Empire (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jazz Jackrabbit 2",
+  "a": {
+   "name": "Jazz Jackrabbit 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jazz Jackrabbit 2 (Wikipedia Category:Shareware games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Duke Nukem 3D: Atomic Edition",
+  "a": {
+   "name": "Duke Nukem 3D: Atomic Edition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Uplink",
+  "a": {
+   "name": "Uplink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uplink (video game) (Wikipedia Category:Shareware games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zone 66",
+  "a": {
+   "name": "Zone 66",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zone 66 (Wikipedia Category:Shareware games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maelstrom",
+  "a": {
+   "name": "Maelstrom",
+   "aliases": [
+    "Maelstrom (1992 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Maelstrom (1992 video game) (Wikipedia Category:Shareware games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hugo",
+  "a": {
+   "name": "Hugo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Civilization II",
+  "a": {
+   "name": "Civilization II",
+   "aliases": [
+    "Civilization 2"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Populous II: Trials of the Olympian Gods",
+  "a": {
+   "name": "Populous II: Trials of the Olympian Gods",
+   "aliases": [
+    "Populous II"
+   ],
+   "judge": "race",
+   "evidence": "Populous II: Trials of the Olympian Gods (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Magic Carpet 2",
+  "a": {
+   "name": "Magic Carpet 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magic Carpet 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Earthworm Jim 2",
+  "a": {
+   "name": "Earthworm Jim 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Earthworm Jim 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Screamer 2",
+  "a": {
+   "name": "Screamer 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Screamer 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pinball Fantasies",
+  "a": {
+   "name": "Pinball Fantasies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pinball Fantasies (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Little Big Adventure 2",
+  "a": {
+   "name": "Little Big Adventure 2",
+   "aliases": [
+    "Twinsen's Odyssey"
+   ],
+   "judge": "race",
+   "evidence": "Little Big Adventure 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe",
+  "a": {
+   "name": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe",
+   "aliases": [
+    "Simon the Sorcerer II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Simon the Sorcerer II: The Lion, the Wizard and the Wardrobe (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Return to Zork",
+  "a": {
+   "name": "Return to Zork",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Return to Zork (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zork Zero",
+  "a": {
+   "name": "Zork Zero",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zork Zero (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zork Nemesis",
+  "a": {
+   "name": "Zork Nemesis",
+   "aliases": [
+    "Nemesis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zork Nemesis (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lands of Lore: Guardians of Destiny",
+  "a": {
+   "name": "Lands of Lore: Guardians of Destiny",
+   "aliases": [
+    "Lands of Lore 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lands of Lore: Guardians of Destiny (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Death Knights of Krynn",
+  "a": {
+   "name": "Death Knights of Krynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Death Knights of Krynn (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Dark Queen of Krynn",
+  "a": {
+   "name": "The Dark Queen of Krynn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Dark Queen of Krynn (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dark Sun: Wake of the Ravager",
+  "a": {
+   "name": "Dark Sun: Wake of the Ravager",
+   "aliases": [
+    "Wake of the Ravager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dark Sun: Wake of the Ravager (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Realms of Arkania: Star Trail",
+  "a": {
+   "name": "Realms of Arkania: Star Trail",
+   "aliases": [
+    "Star Trail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realms of Arkania: Star Trail (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Realms of Arkania: Shadows over Riva",
+  "a": {
+   "name": "Realms of Arkania: Shadows over Riva",
+   "aliases": [
+    "Shadows over Riva"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Realms of Arkania: Shadows over Riva (Wikipedia Category:DOS/4GW games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ravenloft: Stone Prophet",
+  "a": {
+   "name": "Ravenloft: Stone Prophet",
+   "aliases": [
+    "Stone Prophet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ravenloft: Stone Prophet (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Starflight 2: Trade Routes of the Cloud Nebula",
+  "a": {
+   "name": "Starflight 2: Trade Routes of the Cloud Nebula",
+   "aliases": [
+    "Starflight II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Starflight 2: Trade Routes of the Cloud Nebula (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Control II",
+  "a": {
+   "name": "Star Control II",
+   "aliases": [
+    "Star Control 2",
+    "The Ur-Quan Masters"
+   ],
+   "judge": "leak",
+   "evidence": "Star Control II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Control 3",
+  "a": {
+   "name": "Star Control 3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Star Control 3 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Trek: Judgment Rites",
+  "a": {
+   "name": "Star Trek: Judgment Rites",
+   "aliases": [
+    "Judgment Rites"
+   ],
+   "judge": "race",
+   "evidence": "Star Trek: Judgment Rites (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jagged Alliance: Deadly Games",
+  "a": {
+   "name": "Jagged Alliance: Deadly Games",
+   "aliases": [
+    "Deadly Games"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jagged Alliance: Deadly Games (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Heroes of Might and Magic II",
+  "a": {
+   "name": "Heroes of Might and Magic II",
+   "aliases": [
+    "Heroes of Might and Magic II: The Succession Wars"
+   ],
+   "judge": "race",
+   "evidence": "Heroes of Might and Magic II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Afterlife",
+  "a": {
+   "name": "Afterlife",
+   "aliases": [
+    "Afterlife (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Afterlife (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Capitalism",
+  "a": {
+   "name": "Capitalism",
+   "aliases": [
+    "Capitalism (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Capitalism (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Castles",
+  "a": {
+   "name": "Castles",
+   "aliases": [
+    "Castles (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Castles (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Battle Isle",
+  "a": {
+   "name": "Battle Isle",
+   "aliases": [
+    "Battle Isle (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Battle Isle 2200 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Silent Service II",
+  "a": {
+   "name": "Silent Service II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Silent Service II (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "F-15 Strike Eagle III",
+  "a": {
+   "name": "F-15 Strike Eagle III",
+   "aliases": [
+    "F-15 Strike Eagle 3"
+   ],
+   "judge": "heisenbug",
+   "evidence": "F-15 Strike Eagle III (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aces of the Deep",
+  "a": {
+   "name": "Aces of the Deep",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aces of the Deep (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Pandora Directive",
+  "a": {
+   "name": "The Pandora Directive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Pandora Directive (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Day of the Tentacle",
+  "a": {
+   "name": "Day of the Tentacle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Secret of Monkey Island",
+  "a": {
+   "name": "The Secret of Monkey Island",
+   "aliases": [
+    "Monkey Island"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Indiana Jones and the Fate of Atlantis",
+  "a": {
+   "name": "Indiana Jones and the Fate of Atlantis",
+   "aliases": [
+    "Fate of Atlantis"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Maniac Mansion",
+  "a": {
+   "name": "Maniac Mansion",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sam & Max Hit the Road",
+  "a": {
+   "name": "Sam & Max Hit the Road",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Full Throttle",
+  "a": {
+   "name": "Full Throttle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Grim Fandango",
+  "a": {
+   "name": "Grim Fandango",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dragonsphere",
+  "a": {
+   "name": "Dragonsphere",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dragonsphere (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Atlantis: The Lost Tales",
+  "a": {
+   "name": "Atlantis: The Lost Tales",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Atlantis: The Lost Tales (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Crusader: No Regret",
+  "a": {
+   "name": "Crusader: No Regret",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crusader: No Regret (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Crystals of Arborea",
+  "a": {
+   "name": "Crystals of Arborea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crystals of Arborea (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wizard Wars",
+  "a": {
+   "name": "Wizard Wars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wizard Wars (video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hind",
+  "a": {
+   "name": "Hind",
+   "aliases": [
+    "Hind (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hind (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Apache",
+  "a": {
+   "name": "Apache",
+   "aliases": [
+    "Apache (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shattered Steel",
+  "a": {
+   "name": "Shattered Steel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shattered Steel (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Time Commando",
+  "a": {
+   "name": "Time Commando",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Time Commando (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ultimate Body Blows",
+  "a": {
+   "name": "Ultimate Body Blows",
+   "aliases": [
+    "Body Blows"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ultimate Body Blows (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Litil Divil",
+  "a": {
+   "name": "Litil Divil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Litil Divil (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Teenagent",
+  "a": {
+   "name": "Teenagent",
+   "aliases": [
+    "Teen Agent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Teenagent (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Prehistorik 2",
+  "a": {
+   "name": "Prehistorik 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Prehistorik 2 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lollypop",
+  "a": {
+   "name": "Lollypop",
+   "aliases": [
+    "Lollypop (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lollypop (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nitro Racers",
+  "a": {
+   "name": "Nitro Racers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nitro Racers (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Slipstream 5000",
+  "a": {
+   "name": "Slipstream 5000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slipstream 5000 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Normality",
+  "a": {
+   "name": "Normality",
+   "aliases": [
+    "Normality (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Normality (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Eradicator",
+  "a": {
+   "name": "Eradicator",
+   "aliases": [
+    "Eradicator (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eradicator (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robinson's Requiem",
+  "a": {
+   "name": "Robinson's Requiem",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robinson's Requiem (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Subwar 2050",
+  "a": {
+   "name": "Subwar 2050",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Subwar 2050 (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zone Raiders",
+  "a": {
+   "name": "Zone Raiders",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zone Raiders (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Operation Body Count",
+  "a": {
+   "name": "Operation Body Count",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Operation Body Count (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tank: The M1A1 Abrams Battle Tank Simulation",
+  "a": {
+   "name": "Tank: The M1A1 Abrams Battle Tank Simulation",
+   "aliases": [
+    "M1 Tank Platoon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tank: The M1A1 Abrams Battle Tank Simulation (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ports of Call",
+  "a": {
+   "name": "Ports of Call",
+   "aliases": [
+    "Ports of Call (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ports of Call (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Patrician",
+  "a": {
+   "name": "The Patrician",
+   "aliases": [
+    "The Patrician (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Patrician (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Seven Cities of Gold",
+  "a": {
+   "name": "The Seven Cities of Gold",
+   "aliases": [
+    "Seven Cities of Gold"
+   ],
+   "judge": "race",
+   "evidence": "The Seven Cities of Gold (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sword of the Samurai",
+  "a": {
+   "name": "Sword of the Samurai",
+   "aliases": [
+    "Sword of the Samurai (1989 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sword of the Samurai (1989 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Personal Nightmare",
+  "a": {
+   "name": "Personal Nightmare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Personal Nightmare (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Waxworks",
+  "a": {
+   "name": "Waxworks",
+   "aliases": [
+    "Waxworks (1992 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Waxworks (1992 video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mechanized Assault & Exploration",
+  "a": {
+   "name": "Mechanized Assault & Exploration",
+   "aliases": [
+    "MAX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mechanized Assault & Exploration (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Conquest of the New World",
+  "a": {
+   "name": "Conquest of the New World",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Conquest of the New World (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BloodNet",
+  "a": {
+   "name": "BloodNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BloodNet (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Challenge of the Five Realms",
+  "a": {
+   "name": "Challenge of the Five Realms",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Challenge of the Five Realms (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Iron & Blood: Warriors of Ravenloft",
+  "a": {
+   "name": "Iron & Blood: Warriors of Ravenloft",
+   "aliases": [
+    "Iron and Blood"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Iron & Blood: Warriors of Ravenloft (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Across the Rhine",
+  "a": {
+   "name": "Across the Rhine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Across the Rhine (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "World of Aden: Thunderscape",
+  "a": {
+   "name": "World of Aden: Thunderscape",
+   "aliases": [
+    "Thunderscape"
+   ],
+   "judge": "heisenbug",
+   "evidence": "World of Aden: Thunderscape (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Privateer 2: The Darkening",
+  "a": {
+   "name": "Privateer 2: The Darkening",
+   "aliases": [
+    "Privateer 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Privateer 2: The Darkening (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chip 'n Dale Rescue Rangers: The Adventures in Nimnul's Castle",
+  "a": {
+   "name": "Chip 'n Dale Rescue Rangers: The Adventures in Nimnul's Castle",
+   "aliases": [
+    "Chip 'n Dale Rescue Rangers"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chip 'n Dale Rescue Rangers: The Adventures in Nimnul's Castle (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Terra Nova: Strike Force Centauri",
+  "a": {
+   "name": "Terra Nova: Strike Force Centauri",
+   "aliases": [
+    "Terra Nova"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Terra Nova: Strike Force Centauri (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FX Fighter",
+  "a": {
+   "name": "FX Fighter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FX Fighter (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Total Pinball 3D",
+  "a": {
+   "name": "Total Pinball 3D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Total Pinball 3D (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SSN-21 Seawolf",
+  "a": {
+   "name": "SSN-21 Seawolf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSN-21 Seawolf (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gary Grigsby's War in Russia",
+  "a": {
+   "name": "Gary Grigsby's War in Russia",
+   "aliases": [
+    "War in Russia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gary Grigsby's War in Russia (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hoops",
+  "a": {
+   "name": "Hoops",
+   "aliases": [
+    "Hoops (1986 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hoops (1986 video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dune II: The Building of a Dynasty",
+  "a": {
+   "name": "Dune II: The Building of a Dynasty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Police Quest: SWAT",
+  "a": null,
+  "b": {
+   "name": "Police Quest: SWAT",
+   "aliases": [
+    "Police Quest: SWAT 2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Police Quest: SWAT (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Police Quest: Open Season",
+  "a": null,
+  "b": {
+   "name": "Police Quest: Open Season",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Police Quest: Open Season (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Worlds of Ultima",
+  "a": null,
+  "b": {
+   "name": "Worlds of Ultima",
+   "aliases": [
+    "Worlds of Ultima: The Savage Empire",
+    "Ultima: Worlds of Adventure 2: Martian Dreams"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ultima: Worlds of Adventure 2: Martian Dreams (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wing Commander Academy",
+  "a": null,
+  "b": {
+   "name": "Wing Commander Academy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wing Commander Academy (video game) (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SimHealth",
+  "a": null,
+  "b": {
+   "name": "SimHealth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SimHealth (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tetris Classic",
+  "a": null,
+  "b": {
+   "name": "Tetris Classic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tetris Classic (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Legend of Kyrandia: Hand of Fate",
+  "a": null,
+  "b": {
+   "name": "The Legend of Kyrandia: Hand of Fate",
+   "aliases": [
+    "Legend of Kyrandia",
+    "The Legend of Kyrandia: Malcolm's Revenge"
+   ],
+   "judge": "race",
+   "evidence": "The Legend of Kyrandia: Hand of Fate (Wikipedia Category:Games commercially released with DOSBox (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "JetFighter II: Advanced Tactical Fighter",
+  "a": null,
+  "b": {
+   "name": "JetFighter II: Advanced Tactical Fighter",
+   "aliases": [
+    "JetFighter",
+    "JetFighter III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JetFighter II: Advanced Tactical Fighter (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dark Ages",
+  "a": null,
+  "b": {
+   "name": "Dark Ages",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dark Ages (1991 video game) (Wikipedia Category:Apogee games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Captain Comic II: Fractured Reality",
+  "a": null,
+  "b": {
+   "name": "Captain Comic II: Fractured Reality",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Captain Comic II: Fractured Reality (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Epic",
+  "a": null,
+  "b": {
+   "name": "Epic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bloodstone: An Epic Dwarven Tale (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Eric the Unready",
+  "a": null,
+  "b": {
+   "name": "Eric the Unready",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eric the Unready (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EcoQuest: The Search for Cetus",
+  "a": null,
+  "b": {
+   "name": "EcoQuest: The Search for Cetus",
+   "aliases": [
+    "EcoQuest"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EcoQuest: The Search for Cetus (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Island of Dr. Brain",
+  "a": null,
+  "b": {
+   "name": "The Island of Dr. Brain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Island of Dr. Brain (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shadow President",
+  "a": null,
+  "b": {
+   "name": "Shadow President",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shadow President (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hockey League Simulator 2",
+  "a": null,
+  "b": {
+   "name": "Hockey League Simulator 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hockey League Simulator 2 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Front Page Sports Football",
+  "a": null,
+  "b": {
+   "name": "Front Page Sports Football",
+   "aliases": [
+    "Front Page Sports Football Pro",
+    "Front Page Sports Baseball"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Front Page Sports Baseball (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "John Madden Football II",
+  "a": null,
+  "b": {
+   "name": "John Madden Football II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "John Madden Football II (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Earl Weaver Baseball II",
+  "a": null,
+  "b": {
+   "name": "Earl Weaver Baseball II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Earl Weaver Baseball II (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mega Man",
+  "a": null,
+  "b": {
+   "name": "Mega Man",
+   "aliases": [
+    "Mega Man (1990 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Mega Man (1990 video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zorro",
+  "a": null,
+  "b": {
+   "name": "Zorro",
+   "aliases": [
+    "Zorro (1995 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zorro (1995 video game) (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Terminator: Future Shock",
+  "a": null,
+  "b": {
+   "name": "The Terminator: Future Shock",
+   "aliases": [
+    "The Terminator: Rampage",
+    "The Terminator 2029"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Terminator 2029 (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dino Dig",
+  "a": null,
+  "b": {
+   "name": "Dino Dig",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aliens: A Comic Book Adventure",
+  "a": null,
+  "b": {
+   "name": "Aliens: A Comic Book Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aliens: A Comic Book Adventure (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "An American Tail: The Computer Adventures of Fievel and His Friends",
+  "a": null,
+  "b": {
+   "name": "An American Tail: The Computer Adventures of Fievel and His Friends",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "An American Tail: The Computer Adventures of Fievel and His Friends (Wikipedia Category:DOS-only games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Earthworm Jim 2",
+  "a": {
+   "name": "Earthworm Jim 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Earthworm Jim 2 (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Toy Story",
+  "a": {
+   "name": "Toy Story",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toy Story (video game) (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Terramex",
+  "a": {
+   "name": "Terramex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terramex (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Prehistorik Man",
+  "a": {
+   "name": "Prehistorik Man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prehistorik Man (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Zool",
+  "a": {
+   "name": "Zool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zool (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "The New Zealand Story",
+  "a": {
+   "name": "The New Zealand Story",
+   "aliases": [
+    "The NewZealand Story",
+    "New Zealand Story"
+   ],
+   "judge": "race",
+   "evidence": "The NewZealand Story (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Commander Keen in Aliens Ate My Babysitter",
+  "a": null,
+  "b": {
+   "name": "Commander Keen in Aliens Ate My Babysitter",
+   "aliases": [
+    "Aliens Ate My Babysitter"
+   ],
+   "judge": "race",
+   "evidence": "Commander Keen in Aliens Ate My Babysitter (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Commander Keen in Goodbye, Galaxy",
+  "a": null,
+  "b": {
+   "name": "Commander Keen in Goodbye, Galaxy",
+   "aliases": [
+    "Goodbye, Galaxy",
+    "Goodbye Galaxy"
+   ],
+   "judge": "race",
+   "evidence": "Commander Keen in Goodbye, Galaxy (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Commander Keen in Invasion of the Vorticons",
+  "a": null,
+  "b": {
+   "name": "Commander Keen in Invasion of the Vorticons",
+   "aliases": [
+    "Invasion of the Vorticons"
+   ],
+   "judge": "race",
+   "evidence": "Commander Keen in Invasion of the Vorticons (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Commander Keen in Keen Dreams",
+  "a": null,
+  "b": {
+   "name": "Commander Keen in Keen Dreams",
+   "aliases": [
+    "Keen Dreams"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Commander Keen in Keen Dreams (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Radical Rex",
+  "a": null,
+  "b": {
+   "name": "Radical Rex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radical Rex (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PO'ed",
+  "a": {
+   "name": "PO'ed",
+   "aliases": [
+    "Poed"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PO'ed (Wikipedia Category:First-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Super 3D Noah's Ark",
+  "a": {
+   "name": "Super 3D Noah's Ark",
+   "aliases": [
+    "Noah's Ark 3D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Super 3D Noah's Ark (Wikipedia Category:First-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Bloodwings: Pumpkinhead's Revenge",
+  "a": null,
+  "b": {
+   "name": "Bloodwings: Pumpkinhead's Revenge",
+   "aliases": [
+    "Bloodwings"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bloodwings: Pumpkinhead's Revenge (Wikipedia Category:First-person shooters (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Space Hulk: Vengeance of the Blood Angels",
+  "a": null,
+  "b": {
+   "name": "Space Hulk: Vengeance of the Blood Angels",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Space Hulk: Vengeance of the Blood Angels (Wikipedia Category:First-person shooters (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Stellar 7: Draxon's Revenge",
+  "a": null,
+  "b": {
+   "name": "Stellar 7: Draxon's Revenge",
+   "aliases": [
+    "Draxon's Revenge"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stellar 7: Draxon's Revenge (Wikipedia Category:First-person shooters (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Blam! Machinehead",
+  "a": null,
+  "b": {
+   "name": "Blam! Machinehead",
+   "aliases": [
+    "Machinehead"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Blam! Machinehead (Wikipedia Category:First-person shooters (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "CyClones",
+  "a": null,
+  "b": {
+   "name": "CyClones",
+   "aliases": [
+    "Cyclones"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CyClones (Wikipedia Category:First-person shooters (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Hopkins FBI",
+  "a": null,
+  "b": {
+   "name": "Hopkins FBI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hopkins FBI (Wikipedia Category:First-person shooters (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Command & Conquer",
+  "a": {
+   "name": "Command & Conquer",
+   "aliases": [
+    "Command & Conquer (1995 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Command & Conquer (1995 video game) (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Command & Conquer: Red Alert",
+  "a": {
+   "name": "Command & Conquer: Red Alert",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Command & Conquer: Red Alert (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Crobots",
+  "a": {
+   "name": "Crobots",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crobots (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Redneck Deer Huntin'",
+  "a": {
+   "name": "Redneck Deer Huntin'",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Redneck Deer Huntin' (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "3-D Body Adventure",
+  "a": {
+   "name": "3-D Body Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3-D Body Adventure (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "3-D Dinosaur Adventure",
+  "a": {
+   "name": "3-D Dinosaur Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3-D Dinosaur Adventure (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Isle of the Dead",
+  "a": {
+   "name": "Isle of the Dead",
+   "aliases": [
+    "Isle of the Dead (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Isle of the Dead (video game) (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "NAM",
+  "a": {
+   "name": "NAM",
+   "aliases": [
+    "NAM (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NAM (video game) (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Quarantine II: Road Warrior",
+  "a": {
+   "name": "Quarantine II: Road Warrior",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quarantine II: Road Warrior (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Skynet",
+  "a": {
+   "name": "Skynet",
+   "aliases": [
+    "Skynet (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Skynet (video game) (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Alpha Waves",
+  "a": {
+   "name": "Alpha Waves",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alpha Waves (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Beneath a Steel Sky",
+  "a": {
+   "name": "Beneath a Steel Sky",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beneath a Steel Sky (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Beyond Castle Wolfenstein",
+  "a": {
+   "name": "Beyond Castle Wolfenstein",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beyond Castle Wolfenstein (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Brány Skeldalu",
+  "a": {
+   "name": "Brány Skeldalu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brány Skeldalu (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "God of Thunder",
+  "a": {
+   "name": "God of Thunder",
+   "aliases": [
+    "God of Thunder (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "God of Thunder (video game) (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "The Clue!",
+  "a": {
+   "name": "The Clue!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Clue! (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Tornado",
+  "a": {
+   "name": "Tornado",
+   "aliases": [
+    "Tornado (1993 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tornado (1993 video game) (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Black Crypt",
+  "a": {
+   "name": "Black Crypt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Black Crypt (Wikipedia Category:First-person party-based dungeon crawler video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Might and Magic VI: The Mandate of Heaven",
+  "a": {
+   "name": "Might and Magic VI: The Mandate of Heaven",
+   "aliases": [
+    "Mandate of Heaven"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Might and Magic VI: The Mandate of Heaven (Wikipedia Category:First-person party-based dungeon crawler video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Swords and Serpents",
+  "a": {
+   "name": "Swords and Serpents",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Swords and Serpents (Wikipedia Category:First-person party-based dungeon crawler video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Fate: Gates of Dawn",
+  "a": {
+   "name": "Fate: Gates of Dawn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fate: Gates of Dawn (Wikipedia Category:First-person party-based dungeon crawler video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Corporation",
+  "a": null,
+  "b": {
+   "name": "Corporation",
+   "aliases": [
+    "Corporation (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Corporation (video game) (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Cyberdillo",
+  "a": null,
+  "b": {
+   "name": "Cyberdillo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberdillo (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Hopkins FBI",
+  "a": null,
+  "b": {
+   "name": "Hopkins FBI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hopkins FBI (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Super 3D Noah's Ark",
+  "a": null,
+  "b": {
+   "name": "Super 3D Noah's Ark",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super 3D Noah's Ark (Wikipedia Category:Sprite-based first-person shooters (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Triplane Turmoil",
+  "a": null,
+  "b": {
+   "name": "Triplane Turmoil",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Triplane Turmoil (Wikipedia Category:Commercial video games with freely available source code (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Adventure Construction Set",
+  "a": {
+   "name": "Adventure Construction Set",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Adventure Construction Set (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Adventureland",
+  "a": {
+   "name": "Adventureland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Adventureland (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Akalabeth: World of Doom",
+  "a": {
+   "name": "Akalabeth: World of Doom",
+   "aliases": [
+    "Akalabeth"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Akalabeth: World of Doom (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Another World",
+  "a": {
+   "name": "Another World",
+   "aliases": [
+    "Out of This World"
+   ],
+   "judge": "leak",
+   "evidence": "Another World (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Arkanoid: Revenge of Doh",
+  "a": {
+   "name": "Arkanoid: Revenge of Doh",
+   "aliases": [
+    "Revenge of Doh"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid: Revenge of Doh (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Arthur: The Quest for Excalibur",
+  "a": {
+   "name": "Arthur: The Quest for Excalibur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arthur: The Quest for Excalibur (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Autoduel",
+  "a": {
+   "name": "Autoduel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Autoduel (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Barbarian: The Ultimate Warrior",
+  "a": {
+   "name": "Barbarian: The Ultimate Warrior",
+   "aliases": [
+    "Barbarian"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Barbarian: The Ultimate Warrior (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Clue: Master Detective",
+  "a": {
+   "name": "Clue: Master Detective",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clue: Master Detective (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Deja Vu II: Lost in Las Vegas",
+  "a": {
+   "name": "Deja Vu II: Lost in Las Vegas",
+   "aliases": [
+    "Deja Vu II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Deja Vu II: Lost in Las Vegas (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Flight Simulator II",
+  "a": {
+   "name": "Flight Simulator II",
+   "aliases": [
+    "Microsoft Flight Simulator"
+   ],
+   "judge": "leak",
+   "evidence": "Flight Simulator II (1983 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Ghostbusters",
+  "a": {
+   "name": "Ghostbusters",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ghostbusters (1984 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Hacker",
+  "a": {
+   "name": "Hacker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hacker (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Hacker II: The Doomsday Papers",
+  "a": {
+   "name": "Hacker II: The Doomsday Papers",
+   "aliases": [
+    "Hacker II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hacker II: The Doomsday Papers (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Impossible Mission II",
+  "a": {
+   "name": "Impossible Mission II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Impossible Mission II (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "King's Quest II",
+  "a": {
+   "name": "King's Quest II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "King's Quest II (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "King's Quest III",
+  "a": {
+   "name": "King's Quest III",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "King's Quest III (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "King's Quest IV",
+  "a": {
+   "name": "King's Quest IV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "King's Quest IV (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "World Class Leader Board",
+  "a": {
+   "name": "World Class Leader Board",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World Class Leader Board (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Microsoft Adventure",
+  "a": {
+   "name": "Microsoft Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Adventure (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Might and Magic II: Gates to Another World",
+  "a": {
+   "name": "Might and Magic II: Gates to Another World",
+   "aliases": [
+    "Might and Magic II"
+   ],
+   "judge": "race",
+   "evidence": "Might and Magic II: Gates to Another World (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Suspect",
+  "a": {
+   "name": "Suspect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Suspect (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "The Witness",
+  "a": {
+   "name": "The Witness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Witness (1983 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Deadline",
+  "a": {
+   "name": "Deadline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deadline (1982 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Space Quest II",
+  "a": {
+   "name": "Space Quest II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Quest II (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Summer Games II",
+  "a": {
+   "name": "Summer Games II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Summer Games II (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Telengard",
+  "a": {
+   "name": "Telengard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telengard (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "The Black Cauldron",
+  "a": {
+   "name": "The Black Cauldron",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Black Cauldron (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Ultima II: The Revenge of the Enchantress",
+  "a": {
+   "name": "Ultima II: The Revenge of the Enchantress",
+   "aliases": [
+    "Ultima II"
+   ],
+   "judge": "race",
+   "evidence": "Ultima II: The Revenge of the Enchantress (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Ultima III: Exodus",
+  "a": {
+   "name": "Ultima III: Exodus",
+   "aliases": [
+    "Ultima III",
+    "Exodus"
+   ],
+   "judge": "race",
+   "evidence": "Ultima III: Exodus (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Ultima IV: Quest of the Avatar",
+  "a": {
+   "name": "Ultima IV: Quest of the Avatar",
+   "aliases": [
+    "Ultima IV"
+   ],
+   "judge": "race",
+   "evidence": "Ultima IV: Quest of the Avatar (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Ultima V: Warriors of Destiny",
+  "a": {
+   "name": "Ultima V: Warriors of Destiny",
+   "aliases": [
+    "Ultima V"
+   ],
+   "judge": "race",
+   "evidence": "Ultima V: Warriors of Destiny (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Wizardry II: The Knight of Diamonds",
+  "a": {
+   "name": "Wizardry II: The Knight of Diamonds",
+   "aliases": [
+    "Wizardry II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wizardry II: The Knight of Diamonds (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Wizardry III: Legacy of Llylgamyn",
+  "a": {
+   "name": "Wizardry III: Legacy of Llylgamyn",
+   "aliases": [
+    "Wizardry III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wizardry III: Legacy of Llylgamyn (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Wizardry IV: The Return of Werdna",
+  "a": {
+   "name": "Wizardry IV: The Return of Werdna",
+   "aliases": [
+    "Wizardry IV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wizardry IV: The Return of Werdna (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Wizardry V: Heart of the Maelstrom",
+  "a": {
+   "name": "Wizardry V: Heart of the Maelstrom",
+   "aliases": [
+    "Wizardry V"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Wizardry V: Heart of the Maelstrom (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Where in the U.S.A. Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in the U.S.A. Is Carmen Sandiego?",
+   "aliases": [
+    "Where in the USA Is Carmen Sandiego"
+   ],
+   "judge": "race",
+   "evidence": "Where in the U.S.A. Is Carmen Sandiego? (1986 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Where in Europe Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in Europe Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Where in Europe Is Carmen Sandiego? (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Where in Time Is Carmen Sandiego?",
+  "a": {
+   "name": "Where in Time Is Carmen Sandiego?",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Where in Time Is Carmen Sandiego? (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Wizard's Crown",
+  "a": {
+   "name": "Wizard's Crown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wizard's Crown (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "War in Middle Earth",
+  "a": {
+   "name": "War in Middle Earth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "War in Middle Earth (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Ikari Warriors",
+  "a": {
+   "name": "Ikari Warriors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ikari Warriors (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Platoon",
+  "a": {
+   "name": "Platoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Platoon (1988 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Mars Saga",
+  "a": {
+   "name": "Mars Saga",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mars Saga (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Journey",
+  "a": {
+   "name": "Journey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Journey (1989 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Airball",
+  "a": {
+   "name": "Airball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Airball (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "The Hunt for Red October",
+  "a": {
+   "name": "The Hunt for Red October",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Hunt for Red October (1987 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Spirit of Excalibur",
+  "a": {
+   "name": "Spirit of Excalibur",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Spirit of Excalibur (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Sherlock: The Riddle of the Crown Jewels",
+  "a": {
+   "name": "Sherlock: The Riddle of the Crown Jewels",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sherlock: The Riddle of the Crown Jewels (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Tass Times in Tonetown",
+  "a": {
+   "name": "Tass Times in Tonetown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tass Times in Tonetown (Wikipedia Category:Apple II games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Fahrenheit 451",
+  "a": null,
+  "b": {
+   "name": "Fahrenheit 451",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fahrenheit 451 (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Nord and Bert Couldn't Make Head or Tail of It",
+  "a": null,
+  "b": {
+   "name": "Nord and Bert Couldn't Make Head or Tail of It",
+   "aliases": [
+    "Nord and Bert"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nord and Bert Couldn't Make Head or Tail of It (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Championship Lode Runner",
+  "a": null,
+  "b": {
+   "name": "Championship Lode Runner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Championship Lode Runner (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Sokoban",
+  "a": null,
+  "b": {
+   "name": "Sokoban",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sokoban (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Writer Rabbit",
+  "a": null,
+  "b": {
+   "name": "Writer Rabbit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Writer Rabbit (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Paperboy",
+  "a": null,
+  "b": {
+   "name": "Paperboy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paperboy (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Commando",
+  "a": null,
+  "b": {
+   "name": "Commando",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Commando (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Space Ace",
+  "a": null,
+  "b": {
+   "name": "Space Ace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Ace (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Starglider",
+  "a": null,
+  "b": {
+   "name": "Starglider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Starglider (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Ballblazer",
+  "a": null,
+  "b": {
+   "name": "Ballblazer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ballblazer (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Spy vs. Spy",
+  "a": null,
+  "b": {
+   "name": "Spy vs. Spy",
+   "aliases": [
+    "Spy vs. Spy (1984 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Spy vs. Spy (1984 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Lords of Conquest",
+  "a": null,
+  "b": {
+   "name": "Lords of Conquest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lords of Conquest (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Empire: Wargame of the Century",
+  "a": null,
+  "b": {
+   "name": "Empire: Wargame of the Century",
+   "aliases": [
+    "Empire"
+   ],
+   "judge": "race",
+   "evidence": "Empire (1973 video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "The Ancient Art of War",
+  "a": null,
+  "b": {
+   "name": "The Ancient Art of War",
+   "aliases": [
+    "Ancient Art of War"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Ancient Art of War (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "The Ancient Art of War at Sea",
+  "a": null,
+  "b": {
+   "name": "The Ancient Art of War at Sea",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Ancient Art of War at Sea (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Puzznic",
+  "a": null,
+  "b": {
+   "name": "Puzznic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Puzznic (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Bad Dudes Vs. DragonNinja",
+  "a": null,
+  "b": {
+   "name": "Bad Dudes Vs. DragonNinja",
+   "aliases": [
+    "Bad Dudes"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bad Dudes Vs. DragonNinja (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Rastan Saga",
+  "a": null,
+  "b": {
+   "name": "Rastan Saga",
+   "aliases": [
+    "Rastan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rastan Saga (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Bubble Ghost",
+  "a": null,
+  "b": {
+   "name": "Bubble Ghost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bubble Ghost (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Techno Cop",
+  "a": null,
+  "b": {
+   "name": "Techno Cop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Techno Cop (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Rocky's Boots",
+  "a": null,
+  "b": {
+   "name": "Rocky's Boots",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rocky's Boots (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Robot Odyssey",
+  "a": null,
+  "b": {
+   "name": "Robot Odyssey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robot Odyssey (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Gertrude's Puzzles",
+  "a": null,
+  "b": {
+   "name": "Gertrude's Puzzles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gertrude's Puzzles (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Odell Lake",
+  "a": null,
+  "b": {
+   "name": "Odell Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Odell Lake (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Phantasie",
+  "a": null,
+  "b": {
+   "name": "Phantasie",
+   "aliases": [
+    "Phantasie II",
+    "Phantasie III"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Phantasie (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Uninvited",
+  "a": null,
+  "b": {
+   "name": "Uninvited",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Uninvited (video game) (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Robotfindskitten",
+  "a": null,
+  "b": {
+   "name": "Robotfindskitten",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robotfindskitten (Wikipedia Category:Apple II games (article titles))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Microsoft Adventure",
+  "a": {
+   "name": "Microsoft Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Microsoft Adventure",
+    "Adventure"
+   ],
+   "judge": "leak",
+   "evidence": "Mickey's Racing Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Pitfall!",
+  "a": {
+   "name": "Pitfall!",
+   "aliases": [
+    "Pitfall"
+   ],
+   "judge": "npe",
+   "evidence": "Pitfall! (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Colossal Cave Adventure",
+  "a": {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Adventure",
+    "Colossal Cave"
+   ],
+   "judge": "race",
+   "evidence": "Mickey's Racing Adventure (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Sargon",
+  "a": {
+   "name": "Sargon",
+   "aliases": [
+    "Sargon (chess)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sargon (chess) (Wikipedia Category:CP/M games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "The Elder Scrolls",
+  "a": null,
+  "b": {
+   "name": "The Elder Scrolls",
+   "aliases": [
+    "Elder Scrolls"
+   ],
+   "judge": "npe",
+   "evidence": "The Elder Scrolls (Wikipedia Category:Microsoft games (article titles))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Dragon's Lair",
+  "a": null,
+  "b": {
+   "name": "Dragon's Lair",
+   "aliases": [
+    "Dragon's Lair (1983 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Dragon's Lair (1983 video game) (Wikipedia Category:CP/M games (article titles))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "Pac-Man",
+  "a": {
+   "name": "Pac-Man",
+   "aliases": [
+    "Pacman"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ms. Pac-Man (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": {
+   "name": "Pac-Man",
+   "aliases": [
+    "Pacman"
+   ],
+   "judge": "leak",
+   "evidence": "Ms. Pac-Man (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Arkanoid",
+  "a": {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Arkanoid (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "RoboCop 2",
+  "a": {
+   "name": "RoboCop 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RoboCop 2 (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "After Burner",
+  "a": {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "After Burner (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Alien Syndrome",
+  "a": {
+   "name": "Alien Syndrome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alien Syndrome (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Archon: The Light and the Dark",
+  "a": {
+   "name": "Archon: The Light and the Dark",
+   "aliases": [
+    "Archon"
+   ],
+   "judge": "race",
+   "evidence": "Archon II: Adept (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Bloodwych",
+  "a": {
+   "name": "Bloodwych",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bloodwych (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Boulder Dash Construction Kit",
+  "a": {
+   "name": "Boulder Dash Construction Kit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boulder Dash Construction Kit (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Buggy Boy",
+  "a": {
+   "name": "Buggy Boy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Buggy Boy (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Chase H.Q.",
+  "a": {
+   "name": "Chase H.Q.",
+   "aliases": [
+    "Chase HQ"
+   ],
+   "judge": "race",
+   "evidence": "Chase H.Q. (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Shufflepuck Café",
+  "a": {
+   "name": "Shufflepuck Café",
+   "aliases": [
+    "Shufflepuck Cafe"
+   ],
+   "judge": "race",
+   "evidence": "Shufflepuck Café (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "World Games",
+  "a": {
+   "name": "World Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alternative World Games (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "The Light Corridor",
+  "a": {
+   "name": "The Light Corridor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Light Corridor (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "War in Middle Earth",
+  "a": {
+   "name": "War in Middle Earth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "War in Middle Earth (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Dick Tracy",
+  "a": {
+   "name": "Dick Tracy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dick Tracy (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Corruption",
+  "a": {
+   "name": "Corruption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Corruption (1988 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Fish!",
+  "a": {
+   "name": "Fish!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fish! (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Pirate Adventure",
+  "a": {
+   "name": "Pirate Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pirate Adventure (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Hacker",
+  "a": null,
+  "b": {
+   "name": "Hacker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hacker (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Hacker II: The Doomsday Papers",
+  "a": null,
+  "b": {
+   "name": "Hacker II: The Doomsday Papers",
+   "aliases": [
+    "Hacker II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hacker II: The Doomsday Papers (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Operation Thunderbolt",
+  "a": null,
+  "b": {
+   "name": "Operation Thunderbolt",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Operation Thunderbolt (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Pac-Mania",
+  "a": null,
+  "b": {
+   "name": "Pac-Mania",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pac-Mania (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Platoon",
+  "a": null,
+  "b": {
+   "name": "Platoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Platoon (1988 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Rampart",
+  "a": null,
+  "b": {
+   "name": "Rampart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rampart (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Rampage",
+  "a": null,
+  "b": {
+   "name": "Rampage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rampage (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Rainbow Islands",
+  "a": null,
+  "b": {
+   "name": "Rainbow Islands",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rainbow Islands (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Sokoban",
+  "a": null,
+  "b": {
+   "name": "Sokoban",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sokoban (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Space Harrier",
+  "a": null,
+  "b": {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Harrier (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Spy vs. Spy",
+  "a": null,
+  "b": {
+   "name": "Spy vs. Spy",
+   "aliases": [
+    "Spy vs Spy"
+   ],
+   "judge": "race",
+   "evidence": "Spy vs. Spy (1984 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Super Cars",
+  "a": null,
+  "b": {
+   "name": "Super Cars",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Cars (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Super Hang-On",
+  "a": null,
+  "b": {
+   "name": "Super Hang-On",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Hang-On (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Total Recall",
+  "a": null,
+  "b": {
+   "name": "Total Recall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Total Recall (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Colossal Adventure",
+  "a": null,
+  "b": {
+   "name": "Colossal Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Colossal Adventure (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "The Dungeon Master",
+  "a": null,
+  "b": {
+   "name": "The Dungeon Master",
+   "aliases": [
+    "Dungeon Master"
+   ],
+   "judge": "race",
+   "evidence": "The Dungeon Master (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles",
+  "a": null,
+  "b": {
+   "name": "Teenage Mutant Ninja Turtles",
+   "aliases": [
+    "TMNT"
+   ],
+   "judge": "leak",
+   "evidence": "Teenage Mutant Ninja Turtles (NES video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Ghouls 'n Ghosts",
+  "a": null,
+  "b": {
+   "name": "Ghouls 'n Ghosts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ghouls 'n Ghosts (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Strider",
+  "a": null,
+  "b": {
+   "name": "Strider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strider (1989 arcade game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Thunder Blade",
+  "a": null,
+  "b": {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thunder Blade (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Forgotten Worlds",
+  "a": null,
+  "b": {
+   "name": "Forgotten Worlds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forgotten Worlds (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Narc",
+  "a": null,
+  "b": {
+   "name": "Narc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Narc (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Spy Hunter",
+  "a": null,
+  "b": {
+   "name": "Spy Hunter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spy Hunter (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Blasteroids",
+  "a": null,
+  "b": {
+   "name": "Blasteroids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blasteroids (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Bad Street Brawler",
+  "a": null,
+  "b": {
+   "name": "Bad Street Brawler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bad Street Brawler (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Fighter Bomber",
+  "a": null,
+  "b": {
+   "name": "Fighter Bomber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fighter Bomber (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Skyfox",
+  "a": null,
+  "b": {
+   "name": "Skyfox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skyfox (1984 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Super Monaco GP",
+  "a": null,
+  "b": {
+   "name": "Super Monaco GP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Monaco GP (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Arkanoid",
+  "a": {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Arkanoid (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Arkanoid: Revenge of Doh",
+  "a": {
+   "name": "Arkanoid: Revenge of Doh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid: Revenge of Doh (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Beach Head",
+  "a": {
+   "name": "Beach Head",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beach Head (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Blasteroids",
+  "a": {
+   "name": "Blasteroids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blasteroids (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Colossal Adventure",
+  "a": {
+   "name": "Colossal Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Colossal Adventure (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Indoor Sports",
+  "a": {
+   "name": "Indoor Sports",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Indoor Sports (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Marble Madness",
+  "a": {
+   "name": "Marble Madness",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Marble Madness (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "MicroProse Soccer",
+  "a": {
+   "name": "MicroProse Soccer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MicroProse Soccer (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Narc",
+  "a": {
+   "name": "Narc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Narc (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Pac-Mania",
+  "a": {
+   "name": "Pac-Mania",
+   "aliases": [
+    "Pac Mania"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pac-Mania (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Paperboy 2",
+  "a": {
+   "name": "Paperboy 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paperboy 2 (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Shufflepuck Café",
+  "a": {
+   "name": "Shufflepuck Café",
+   "aliases": [
+    "Shufflepuck Cafe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shufflepuck Café (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Street Sports Basketball",
+  "a": {
+   "name": "Street Sports Basketball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Street Sports Basketball (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles",
+  "a": {
+   "name": "Teenage Mutant Ninja Turtles",
+   "aliases": [
+    "TMNT"
+   ],
+   "judge": "leak",
+   "evidence": "Teenage Mutant Ninja Turtles (NES video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Temple of Apshai Trilogy",
+  "a": {
+   "name": "Temple of Apshai Trilogy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Temple of Apshai Trilogy (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "The Witness",
+  "a": {
+   "name": "The Witness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Witness (1983 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Titus the Fox",
+  "a": {
+   "name": "Titus the Fox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Titus the Fox (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "War in Middle Earth",
+  "a": {
+   "name": "War in Middle Earth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "War in Middle Earth (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "GBA Championship Basketball: Two-on-Two",
+  "a": {
+   "name": "GBA Championship Basketball: Two-on-Two",
+   "aliases": [
+    "GBA Championship Basketball"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GBA Championship Basketball: Two-on-Two (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "GFL Championship Football",
+  "a": {
+   "name": "GFL Championship Football",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GFL Championship Football (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Space Harrier",
+  "a": null,
+  "b": {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Harrier (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Turbo OutRun",
+  "a": null,
+  "b": {
+   "name": "Turbo OutRun",
+   "aliases": [
+    "Turbo Out Run"
+   ],
+   "judge": "race",
+   "evidence": "Turbo OutRun (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Thunder Blade",
+  "a": null,
+  "b": {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thunder Blade (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Super Hang-On",
+  "a": null,
+  "b": {
+   "name": "Super Hang-On",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Hang-On (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Spy Hunter",
+  "a": null,
+  "b": {
+   "name": "Spy Hunter",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Spy Hunter (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Toobin'",
+  "a": null,
+  "b": {
+   "name": "Toobin'",
+   "aliases": [
+    "Toobin"
+   ],
+   "judge": "race",
+   "evidence": "Toobin' (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Puzznic",
+  "a": null,
+  "b": {
+   "name": "Puzznic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Puzznic (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "10th Frame",
+  "a": null,
+  "b": {
+   "name": "10th Frame",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "10th Frame (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Super Monaco GP",
+  "a": null,
+  "b": {
+   "name": "Super Monaco GP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Monaco GP (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Grand Prix Circuit",
+  "a": null,
+  "b": {
+   "name": "Grand Prix Circuit",
+   "aliases": [
+    "Grand Prix Circuit (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Grand Prix Circuit (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "RoadBlasters",
+  "a": null,
+  "b": {
+   "name": "RoadBlasters",
+   "aliases": [
+    "Road Blasters"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RoadBlasters (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Power Drift",
+  "a": null,
+  "b": {
+   "name": "Power Drift",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Power Drift (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Buggy Boy",
+  "a": null,
+  "b": {
+   "name": "Buggy Boy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Buggy Boy (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "4x4 Off-Road Racing",
+  "a": null,
+  "b": {
+   "name": "4x4 Off-Road Racing",
+   "aliases": [
+    "4x4 Offroad Racing"
+   ],
+   "judge": "heisenbug",
+   "evidence": "4x4 Off-Road Racing (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Bionic Commando",
+  "a": null,
+  "b": {
+   "name": "Bionic Commando",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bionic Commando (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Contra",
+  "a": null,
+  "b": {
+   "name": "Contra",
+   "aliases": [
+    "Contra (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Contra (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Ghouls 'n Ghosts",
+  "a": null,
+  "b": {
+   "name": "Ghouls 'n Ghosts",
+   "aliases": [
+    "Ghouls n Ghosts"
+   ],
+   "judge": "race",
+   "evidence": "Ghouls 'n Ghosts (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Dark Side",
+  "a": null,
+  "b": {
+   "name": "Dark Side",
+   "aliases": [
+    "Dark Side (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dark Side (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Corruption",
+  "a": null,
+  "b": {
+   "name": "Corruption",
+   "aliases": [
+    "Corruption (1988 video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Corruption (1988 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Escape from Singe's Castle",
+  "a": null,
+  "b": {
+   "name": "Escape from Singe's Castle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Escape from Singe's Castle (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "The Hunt for Red October",
+  "a": null,
+  "b": {
+   "name": "The Hunt for Red October",
+   "aliases": [
+    "The Hunt for Red October (1990 video game)"
+   ],
+   "judge": "race",
+   "evidence": "The Hunt for Red October (1987 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "The Blues Brothers",
+  "a": null,
+  "b": {
+   "name": "The Blues Brothers",
+   "aliases": [
+    "The Blues Brothers (video game)"
+   ],
+   "judge": "race",
+   "evidence": "The Blues Brothers (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Michael Jackson's Moonwalker",
+  "a": null,
+  "b": {
+   "name": "Michael Jackson's Moonwalker",
+   "aliases": [
+    "Moonwalker"
+   ],
+   "judge": "race",
+   "evidence": "Michael Jackson's Moonwalker (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Total Recall",
+  "a": null,
+  "b": {
+   "name": "Total Recall",
+   "aliases": [
+    "Total Recall (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Total Recall (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Pit-Fighter",
+  "a": null,
+  "b": {
+   "name": "Pit-Fighter",
+   "aliases": [
+    "Pit Fighter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pit-Fighter (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Xybots",
+  "a": null,
+  "b": {
+   "name": "Xybots",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Xybots (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "The Light Corridor",
+  "a": null,
+  "b": {
+   "name": "The Light Corridor",
+   "aliases": [
+    "Light Corridor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Light Corridor (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Chicago 90",
+  "a": null,
+  "b": {
+   "name": "Chicago 90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chicago 90 (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Bomb Jack",
+  "a": null,
+  "b": {
+   "name": "Bomb Jack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bomb Jack (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ }
+]

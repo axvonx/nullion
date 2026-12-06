@@ -1,0 +1,74 @@
+{
+ "chart-type": [
+  {
+   "name": "chord diagram",
+   "aliases": [
+    "Chord diagram (information visualization)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "dot plot",
+   "aliases": [
+    "Dot plot (bioinformatics)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "fan chart",
+   "aliases": [
+    "Fan chart (statistics)",
+    "Fan chart (time series)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "waterfall chart",
+   "aliases": [
+    "waterfall plot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "probability plot correlation coefficient plot",
+   "aliases": [
+    "PPCC plot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "regression control chart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "distribution-free control chart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thematic map",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multivariate map",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "streamtube plot",
+   "aliases": [
+    "streamtube"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "funnel area chart",
+   "aliases": [
+    "funnelarea"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

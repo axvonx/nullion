@@ -1,0 +1,1172 @@
+{
+ "subkinds": [
+  {
+   "name": "networking and messaging",
+   "answers": [
+    {
+     "name": "Fetch API",
+     "aliases": [
+      "fetch",
+      "Fetch",
+      "Request",
+      "Response"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "XMLHttpRequest",
+     "aliases": [
+      "XHR",
+      "AJAX",
+      "xhr request"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "WebSocket",
+     "aliases": [
+      "WebSockets",
+      "WebSocket API",
+      "websockets api"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Server-Sent Events",
+     "aliases": [
+      "EventSource",
+      "SSE",
+      "server sent events"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Beacon API",
+     "aliases": [
+      "sendBeacon",
+      "navigator beacon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Broadcast Channel API",
+     "aliases": [
+      "BroadcastChannel",
+      "broadcast channel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Channel Messaging API",
+     "aliases": [
+      "MessageChannel",
+      "MessagePort",
+      "message channel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Streams API",
+     "aliases": [
+      "ReadableStream",
+      "WritableStream",
+      "web streams"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WebTransport",
+     "aliases": [
+      "WebTransport API",
+      "web transport"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Network Information API",
+     "aliases": [
+      "NetworkInformation",
+      "navigator connection"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reporting API",
+     "aliases": [
+      "ReportingObserver",
+      "reporting observer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Compression Streams API",
+     "aliases": [
+      "CompressionStream",
+      "DecompressionStream"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/api",
+     "why": "MDN Web API reference directories"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "api",
+     "why": "one JSON file per API interface"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/webref",
+     "path": "ed/idl",
+     "why": "IDL files named per spec"
+    }
+   ]
+  },
+  {
+   "name": "storage and caching",
+   "answers": [
+    {
+     "name": "Web Storage API",
+     "aliases": [
+      "localStorage",
+      "sessionStorage",
+      "web storage",
+      "Storage"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IndexedDB",
+     "aliases": [
+      "IndexedDB API",
+      "indexed db",
+      "IDBDatabase",
+      "IDBFactory"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cache API",
+     "aliases": [
+      "CacheStorage",
+      "caches"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "File API",
+     "aliases": [
+      "FileReader",
+      "Blob",
+      "File"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cookie Store API",
+     "aliases": [
+      "CookieStore",
+      "cookie store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "File System API",
+     "aliases": [
+      "FileSystemHandle",
+      "FileSystemFileHandle",
+      "filesystem api"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "File System Access API",
+     "aliases": [
+      "showOpenFilePicker",
+      "native file system api"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Storage API",
+     "aliases": [
+      "StorageManager",
+      "storage manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Origin Private File System",
+     "aliases": [
+      "OPFS",
+      "origin private filesystem"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Storage Access API",
+     "aliases": [
+      "requestStorageAccess",
+      "storage access"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Storage Buckets API",
+     "aliases": [
+      "StorageBucket",
+      "storage buckets"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/api",
+     "why": "MDN Web API reference directories"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "api",
+     "why": "one JSON file per API interface"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/webref",
+     "path": "ed/idl",
+     "why": "IDL files named per spec"
+    }
+   ]
+  },
+  {
+   "name": "workers and background",
+   "answers": [
+    {
+     "name": "Web Workers API",
+     "aliases": [
+      "Web Workers",
+      "Web Worker",
+      "Worker",
+      "dedicated worker"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Service Worker API",
+     "aliases": [
+      "Service Worker",
+      "Service Workers",
+      "ServiceWorker",
+      "serviceworker"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Push API",
+     "aliases": [
+      "PushManager",
+      "web push",
+      "push notifications api"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shared Workers",
+     "aliases": [
+      "SharedWorker",
+      "shared worker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Background Sync API",
+     "aliases": [
+      "background sync",
+      "SyncManager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Background Fetch API",
+     "aliases": [
+      "background fetch",
+      "BackgroundFetchManager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Periodic Background Sync API",
+     "aliases": [
+      "periodic background sync",
+      "PeriodicSyncManager"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Background Tasks API",
+     "aliases": [
+      "requestIdleCallback",
+      "cooperative scheduling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Content Index API",
+     "aliases": [
+      "ContentIndex",
+      "content index"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CSS Painting API",
+     "aliases": [
+      "Houdini paint worklet",
+      "PaintWorklet",
+      "Worklet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/api",
+     "why": "MDN Web API reference directories"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "api",
+     "why": "one JSON file per API interface"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/webref",
+     "path": "ed/idl",
+     "why": "IDL files named per spec"
+    }
+   ]
+  },
+  {
+   "name": "DOM and document",
+   "answers": [
+    {
+     "name": "DOM",
+     "aliases": [
+      "Document Object Model",
+      "DOM API",
+      "Document",
+      "Window",
+      "Element"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Clipboard API",
+     "aliases": [
+      "Clipboard",
+      "navigator clipboard",
+      "ClipboardItem"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "History API",
+     "aliases": [
+      "History",
+      "pushState",
+      "session history"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MutationObserver",
+     "aliases": [
+      "Mutation Observer",
+      "mutation observer api"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Intersection Observer API",
+     "aliases": [
+      "IntersectionObserver",
+      "intersection observer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Drag and Drop API",
+     "aliases": [
+      "HTML Drag and Drop",
+      "DataTransfer",
+      "drag and drop",
+      "dragdrop"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Resize Observer API",
+     "aliases": [
+      "ResizeObserver",
+      "resize observer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pointer Events",
+     "aliases": [
+      "Pointer Events API",
+      "PointerEvent"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Selection API",
+     "aliases": [
+      "Selection",
+      "getSelection"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Range",
+     "aliases": [
+      "Range API",
+      "DOM Range"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pointer Lock API",
+     "aliases": [
+      "pointer lock",
+      "requestPointerLock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "View Transition API",
+     "aliases": [
+      "view transitions",
+      "ViewTransition"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Popover API",
+     "aliases": [
+      "popover",
+      "HTMLElement popover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Navigation API",
+     "aliases": [
+      "navigation",
+      "window.navigation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CSS Custom Highlight API",
+     "aliases": [
+      "Highlight API",
+      "custom highlight"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/api",
+     "why": "MDN Web API reference directories"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "api",
+     "why": "one JSON file per API interface"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/webref",
+     "path": "ed/idl",
+     "why": "IDL files named per spec"
+    }
+   ]
+  },
+  {
+   "name": "graphics, audio and media",
+   "answers": [
+    {
+     "name": "Canvas API",
+     "aliases": [
+      "Canvas",
+      "canvas element",
+      "CanvasRenderingContext2D",
+      "2D canvas"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "WebGL",
+     "aliases": [
+      "WebGL API",
+      "WebGL2",
+      "WebGLRenderingContext"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Web Audio API",
+     "aliases": [
+      "AudioContext",
+      "web audio"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WebRTC",
+     "aliases": [
+      "WebRTC API",
+      "RTCPeerConnection",
+      "web real-time communication"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Web Speech API",
+     "aliases": [
+      "SpeechRecognition",
+      "SpeechSynthesis",
+      "speech synthesis"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WebGPU",
+     "aliases": [
+      "WebGPU API",
+      "web gpu",
+      "GPUDevice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Media Capture and Streams API",
+     "aliases": [
+      "getUserMedia",
+      "MediaStream",
+      "media streams",
+      "Media Streams API"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MediaRecorder API",
+     "aliases": [
+      "MediaRecorder",
+      "media recorder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Web Animations API",
+     "aliases": [
+      "Animation",
+      "WAAPI",
+      "element animate"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Media Session API",
+     "aliases": [
+      "MediaSession",
+      "media session"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Picture-in-Picture API",
+     "aliases": [
+      "PiP API",
+      "picture in picture"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Encrypted Media Extensions",
+     "aliases": [
+      "EME",
+      "Encrypted Media Extensions API"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Media Source Extensions",
+     "aliases": [
+      "MSE",
+      "MediaSource",
+      "Media Source API"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WebCodecs API",
+     "aliases": [
+      "WebCodecs",
+      "VideoDecoder",
+      "VideoEncoder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Screen Capture API",
+     "aliases": [
+      "getDisplayMedia",
+      "screen capture"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OffscreenCanvas",
+     "aliases": [
+      "OffscreenCanvas API",
+      "offscreen canvas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Image Capture API",
+     "aliases": [
+      "ImageCapture",
+      "image capture"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WebVTT API",
+     "aliases": [
+      "VTTCue",
+      "TextTrack",
+      "Web Video Text Tracks"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/api",
+     "why": "MDN Web API reference directories"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "api",
+     "why": "one JSON file per API interface"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/webref",
+     "path": "ed/idl",
+     "why": "IDL files named per spec"
+    }
+   ]
+  },
+  {
+   "name": "device and hardware access",
+   "answers": [
+    {
+     "name": "Geolocation API",
+     "aliases": [
+      "Geolocation",
+      "navigator.geolocation",
+      "geolocation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Gamepad API",
+     "aliases": [
+      "Gamepad",
+      "gamepads"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Web Bluetooth API",
+     "aliases": [
+      "Web Bluetooth",
+      "Bluetooth API",
+      "navigator bluetooth"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WebUSB API",
+     "aliases": [
+      "WebUSB",
+      "Web USB",
+      "USB API"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Web Serial API",
+     "aliases": [
+      "Web Serial",
+      "WebSerial",
+      "serial api"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WebXR Device API",
+     "aliases": [
+      "WebXR",
+      "WebXR API",
+      "XRSession"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Battery Status API",
+     "aliases": [
+      "Battery API",
+      "getBattery",
+      "BatteryManager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vibration API",
+     "aliases": [
+      "navigator vibrate",
+      "Vibration"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Device Orientation Events",
+     "aliases": [
+      "DeviceOrientationEvent",
+      "DeviceMotionEvent",
+      "device orientation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Web MIDI API",
+     "aliases": [
+      "Web MIDI",
+      "MIDIAccess",
+      "MIDI API"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WebHID API",
+     "aliases": [
+      "WebHID",
+      "Web HID",
+      "HID API"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Web NFC API",
+     "aliases": [
+      "Web NFC",
+      "NDEFReader",
+      "NFC API"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Generic Sensor API",
+     "aliases": [
+      "Sensor APIs",
+      "Accelerometer",
+      "Gyroscope",
+      "sensor api"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ambient Light Sensor",
+     "aliases": [
+      "AmbientLightSensor",
+      "ambient light api"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Compute Pressure API",
+     "aliases": [
+      "PressureObserver",
+      "compute pressure"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Screen Orientation API",
+     "aliases": [
+      "ScreenOrientation",
+      "screen orientation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Barcode Detection API",
+     "aliases": [
+      "BarcodeDetector",
+      "barcode detector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EyeDropper API",
+     "aliases": [
+      "EyeDropper",
+      "eye dropper"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/api",
+     "why": "MDN Web API reference directories"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "api",
+     "why": "one JSON file per API interface"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/webref",
+     "path": "ed/idl",
+     "why": "IDL files named per spec"
+    }
+   ]
+  },
+  {
+   "name": "security, identity and payments",
+   "answers": [
+    {
+     "name": "Web Crypto API",
+     "aliases": [
+      "SubtleCrypto",
+      "crypto.subtle",
+      "WebCrypto",
+      "web cryptography api"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Web Authentication API",
+     "aliases": [
+      "WebAuthn",
+      "web authn",
+      "passkeys api"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Credential Management API",
+     "aliases": [
+      "CredentialsContainer",
+      "credential management",
+      "navigator credentials"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Payment Request API",
+     "aliases": [
+      "PaymentRequest",
+      "payment request"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Permissions API",
+     "aliases": [
+      "Permissions",
+      "navigator permissions"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Trusted Types API",
+     "aliases": [
+      "Trusted Types",
+      "TrustedHTML"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Federated Credential Management API",
+     "aliases": [
+      "FedCM",
+      "FedCM API"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digital Credentials API",
+     "aliases": [
+      "digital credentials",
+      "DigitalCredential"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Secure Payment Confirmation API",
+     "aliases": [
+      "SPC",
+      "secure payment confirmation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Payment Handler API",
+     "aliases": [
+      "payment handler",
+      "PaymentRequestEvent"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HTML Sanitizer API",
+     "aliases": [
+      "Sanitizer API",
+      "Sanitizer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Idle Detection API",
+     "aliases": [
+      "IdleDetector",
+      "idle detection"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/api",
+     "why": "MDN Web API reference directories"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "api",
+     "why": "one JSON file per API interface"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/webref",
+     "path": "ed/idl",
+     "why": "IDL files named per spec"
+    }
+   ]
+  },
+  {
+   "name": "platform and performance",
+   "answers": [
+    {
+     "name": "Notifications API",
+     "aliases": [
+      "Notification",
+      "web notifications",
+      "notification api"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fullscreen API",
+     "aliases": [
+      "requestFullscreen",
+      "fullscreen"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Console API",
+     "aliases": [
+      "console",
+      "Console"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Performance API",
+     "aliases": [
+      "Performance",
+      "performance.now",
+      "PerformanceObserver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Web Locks API",
+     "aliases": [
+      "Web Locks",
+      "LockManager",
+      "navigator locks"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Page Visibility API",
+     "aliases": [
+      "Page Visibility",
+      "visibilitychange",
+      "document visibility"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Web Share API",
+     "aliases": [
+      "navigator share",
+      "Web Share",
+      "share api"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Screen Wake Lock API",
+     "aliases": [
+      "Wake Lock API",
+      "WakeLock",
+      "wake lock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Resource Timing API",
+     "aliases": [
+      "PerformanceResourceTiming",
+      "resource timing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Navigation Timing API",
+     "aliases": [
+      "PerformanceNavigationTiming",
+      "navigation timing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "User Timing API",
+     "aliases": [
+      "performance.mark",
+      "performance.measure",
+      "user timing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Long Tasks API",
+     "aliases": [
+      "PerformanceLongTaskTiming",
+      "long tasks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Badging API",
+     "aliases": [
+      "setAppBadge",
+      "badging"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Window Management API",
+     "aliases": [
+      "getScreenDetails",
+      "multi-screen window placement"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Keyboard API",
+     "aliases": [
+      "Keyboard Lock",
+      "navigator keyboard",
+      "keyboard map"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Visual Viewport API",
+     "aliases": [
+      "VisualViewport",
+      "visual viewport"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Prioritized Task Scheduling API",
+     "aliases": [
+      "Scheduler API",
+      "scheduler.postTask",
+      "task scheduling"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "mdn/content",
+     "path": "files/en-us/web/api",
+     "why": "MDN Web API reference directories"
+    },
+    {
+     "kind": "github",
+     "ref": "mdn/browser-compat-data",
+     "path": "api",
+     "why": "one JSON file per API interface"
+    },
+    {
+     "kind": "github",
+     "ref": "w3c/webref",
+     "path": "ed/idl",
+     "why": "IDL files named per spec"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

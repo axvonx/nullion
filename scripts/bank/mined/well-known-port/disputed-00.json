@@ -1,0 +1,531 @@
+[
+ {
+  "name": "11",
+  "a": null,
+  "b": {
+   "name": "11",
+   "aliases": [
+    "systat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "11 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "42",
+  "a": null,
+  "b": {
+   "name": "42",
+   "aliases": [
+    "WINS",
+    "nameserver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "42 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "49",
+  "a": null,
+  "b": {
+   "name": "49",
+   "aliases": [
+    "TACACS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "49 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "70",
+  "a": null,
+  "b": {
+   "name": "70",
+   "aliases": [
+    "Gopher"
+   ],
+   "judge": "heisenbug",
+   "evidence": "70 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "512",
+  "a": null,
+  "b": {
+   "name": "512",
+   "aliases": [
+    "rexec",
+    "comsat",
+    "biff"
+   ],
+   "judge": "heisenbug",
+   "evidence": "512 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "540",
+  "a": null,
+  "b": {
+   "name": "540",
+   "aliases": [
+    "UUCP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "540 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "544",
+  "a": null,
+  "b": {
+   "name": "544",
+   "aliases": [
+    "kshell"
+   ],
+   "judge": "heisenbug",
+   "evidence": "544 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "546",
+  "a": null,
+  "b": {
+   "name": "546",
+   "aliases": [
+    "DHCPv6 client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "546 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "547",
+  "a": null,
+  "b": {
+   "name": "547",
+   "aliases": [
+    "DHCPv6 server"
+   ],
+   "judge": "heisenbug",
+   "evidence": "547 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "1080",
+  "a": null,
+  "b": {
+   "name": "1080",
+   "aliases": [
+    "SOCKS"
+   ],
+   "judge": "race",
+   "evidence": "1080 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "5222",
+  "a": null,
+  "b": {
+   "name": "5222",
+   "aliases": [
+    "XMPP"
+   ],
+   "judge": "race",
+   "evidence": "5222 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "9092",
+  "a": null,
+  "b": {
+   "name": "9092",
+   "aliases": [
+    "Kafka"
+   ],
+   "judge": "race",
+   "evidence": "9092 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "47808",
+  "a": {
+   "name": "47808",
+   "aliases": [
+    "BACnet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "47808–47823 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "393",
+  "a": {
+   "name": "393",
+   "aliases": [
+    "dis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dis - 393 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "530",
+  "a": {
+   "name": "530",
+   "aliases": [
+    "courier"
+   ],
+   "judge": "heisenbug",
+   "evidence": "courier - 530 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "531",
+  "a": {
+   "name": "531",
+   "aliases": [
+    "conference"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conference - 531 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "542",
+  "a": {
+   "name": "542",
+   "aliases": [
+    "commerce"
+   ],
+   "judge": "heisenbug",
+   "evidence": "commerce - 542 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "588",
+  "a": {
+   "name": "588",
+   "aliases": [
+    "cal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cal - 588 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "998",
+  "a": {
+   "name": "998",
+   "aliases": [
+    "busboy"
+   ],
+   "judge": "heisenbug",
+   "evidence": "busboy - 998 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "1000",
+  "a": {
+   "name": "1000",
+   "aliases": [
+    "cadlock"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cadlock - 1000 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "2000",
+  "a": {
+   "name": "2000",
+   "aliases": [
+    "cisco-sccp",
+    "SCCP",
+    "Skinny"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cisco-sccp - 2000 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "2401",
+  "a": {
+   "name": "2401",
+   "aliases": [
+    "cvspserver",
+    "CVS pserver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cvspserver - 2401 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "2628",
+  "a": {
+   "name": "2628",
+   "aliases": [
+    "dict",
+    "DICT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dict - 2628 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "3551",
+  "a": {
+   "name": "3551",
+   "aliases": [
+    "apcupsd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "apcupsd - 3551 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "3632",
+  "a": {
+   "name": "3632",
+   "aliases": [
+    "distcc",
+    "distccd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "distcc - 3632 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "5308",
+  "a": {
+   "name": "5308",
+   "aliases": [
+    "cfengine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cfengine - 5308 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "437",
+  "a": null,
+  "b": {
+   "name": "437",
+   "aliases": [
+    "comscm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "comscm - 437 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "466",
+  "a": null,
+  "b": {
+   "name": "466",
+   "aliases": [
+    "digital-vrc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "digital-vrc - 466 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "619",
+  "a": null,
+  "b": {
+   "name": "619",
+   "aliases": [
+    "compaq-evm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "compaq-evm - 619 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "699",
+  "a": null,
+  "b": {
+   "name": "699",
+   "aliases": [
+    "accessnetwork"
+   ],
+   "judge": "heisenbug",
+   "evidence": "accessnetwork - 699 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "711",
+  "a": null,
+  "b": {
+   "name": "711",
+   "aliases": [
+    "cisco-tdp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cisco-tdp - 711 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "774",
+  "a": null,
+  "b": {
+   "name": "774",
+   "aliases": [
+    "acmaint_dbd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "acmaint_dbd - 774 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "775",
+  "a": null,
+  "b": {
+   "name": "775",
+   "aliases": [
+    "acmaint_transd"
+   ],
+   "judge": "heisenbug",
+   "evidence": "acmaint_transd - 775 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "799",
+  "a": null,
+  "b": {
+   "name": "799",
+   "aliases": [
+    "controlit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "controlit - 799 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "847",
+  "a": null,
+  "b": {
+   "name": "847",
+   "aliases": [
+    "dhcp-failover2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dhcp-failover2 - 847 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "854",
+  "a": null,
+  "b": {
+   "name": "854",
+   "aliases": [
+    "dlep"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dlep - 854 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "1701",
+  "a": null,
+  "b": {
+   "name": "1701",
+   "aliases": [
+    "L2TP"
+   ],
+   "judge": "race",
+   "evidence": "L2TP - 1701 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "3300",
+  "a": null,
+  "b": {
+   "name": "3300",
+   "aliases": [
+    "ceph"
+   ],
+   "judge": "race",
+   "evidence": "ceph - 3300 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "375",
+  "a": {
+   "name": "375",
+   "aliases": [
+    "hassle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "hassle - 375 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "143",
+  "a": {
+   "name": "143",
+   "aliases": [
+    "imap",
+    "IMAP"
+   ],
+   "judge": "npe",
+   "evidence": "imap - 143 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ }
+]

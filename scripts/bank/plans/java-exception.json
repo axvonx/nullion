@@ -1,0 +1,111 @@
+{
+ "listings": [
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/lang",
+   "type": "file",
+   "exclude": "^(?!.*(Exception|Error|ThreadDeath|Throwable)$)"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/util",
+   "type": "file",
+   "exclude": "^(?!.*Exception$)"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/util/concurrent",
+   "type": "file"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/io",
+   "type": "file",
+   "exclude": "^(?!.*(Exception|Error)$)"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/nio/file",
+   "type": "file",
+   "exclude": "^(?!.*Exception$)"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/net",
+   "type": "file",
+   "exclude": "^(?!.*Exception$)"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/security",
+   "type": "file",
+   "exclude": "^(?!.*Exception$)"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/java/lang/reflect",
+   "type": "file"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.base/share/classes/javax/net/ssl",
+   "type": "file"
+  },
+  {
+   "repo": "openjdk/jdk",
+   "path": "src/java.sql/share/classes/java/sql",
+   "type": "file",
+   "exclude": "^(?!.*Exception$)"
+  }
+ ],
+ "heads": [
+  "Exception",
+  "Error"
+ ],
+ "trees": [
+  "src/openjdk"
+ ],
+ "wiki": [
+  "Category:Java"
+ ],
+ "context": [
+  "Java",
+  "exception",
+  "JDK"
+ ],
+ "covers": {
+  "unchecked runtime exceptions": [
+   "openjdk/jdk/src/java.base/share/classes/java/lang",
+   "openjdk/jdk/src/java.base/share/classes/java/util",
+   "src/openjdk"
+  ],
+  "checked exceptions": [
+   "openjdk/jdk/src/java.base/share/classes/java/lang",
+   "openjdk/jdk/src/java.base/share/classes/java/io",
+   "openjdk/jdk/src/java.sql/share/classes/java/sql",
+   "openjdk/jdk/src/java.base/share/classes/java/util/concurrent",
+   "src/openjdk"
+  ],
+  "errors": [
+   "openjdk/jdk/src/java.base/share/classes/java/lang",
+   "openjdk/jdk/src/java.base/share/classes/java/io",
+   "openjdk/jdk/src/java.base/share/classes/java/lang/reflect",
+   "src/openjdk"
+  ],
+  "concurrency and collection exceptions": [
+   "openjdk/jdk/src/java.base/share/classes/java/util",
+   "openjdk/jdk/src/java.base/share/classes/java/util/concurrent",
+   "src/openjdk"
+  ],
+  "package-specific exceptions": [
+   "openjdk/jdk/src/java.base/share/classes/java/io",
+   "openjdk/jdk/src/java.base/share/classes/java/nio/file",
+   "openjdk/jdk/src/java.base/share/classes/java/net",
+   "openjdk/jdk/src/java.base/share/classes/java/security",
+   "openjdk/jdk/src/java.base/share/classes/javax/net/ssl",
+   "openjdk/jdk/src/java.sql/share/classes/java/sql",
+   "openjdk/jdk/src/java.base/share/classes/java/lang/reflect",
+   "src/openjdk"
+  ]
+ }
+}

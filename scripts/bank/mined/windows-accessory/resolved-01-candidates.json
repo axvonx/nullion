@@ -1,0 +1,164 @@
+{
+ "windows-accessory": [
+  {
+   "name": "Space Cadet Pinball",
+   "aliases": [
+    "Full Tilt! Pinball",
+    "3D Pinball for Windows"
+   ],
+   "judge": "race",
+   "why": "Bundled pinball game"
+  },
+  {
+   "name": "Mahjong Titans",
+   "aliases": [
+    "Microsoft Mahjong"
+   ],
+   "judge": "race",
+   "why": "Vista bundled game"
+  },
+  {
+   "name": "Hyperbowl Plus! Edition",
+   "aliases": [
+    "Hyperbowl"
+   ],
+   "judge": "heisenbug",
+   "why": "Plus! pack game"
+  },
+  {
+   "name": "HTML Help",
+   "aliases": [
+    "hh.exe",
+    "Microsoft Compiled HTML Help"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Help viewer or format?"
+  },
+  {
+   "name": "Briefcase",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Shell feature, not program"
+  },
+  {
+   "name": "Direct Cable Connection",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled accessory"
+  },
+  {
+   "name": "HyperTerminal",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled terminal accessory"
+  },
+  {
+   "name": "Phone Dialer",
+   "aliases": [
+    "dialer.exe"
+   ],
+   "judge": "heisenbug",
+   "why": "Bundled accessory"
+  },
+  {
+   "name": "Backup and Restore",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Windows 7 backup utility"
+  },
+  {
+   "name": "System Restore",
+   "aliases": [],
+   "judge": "leak",
+   "why": "User-launched system utility"
+  },
+  {
+   "name": "Recovery Console",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Setup-disc console, borderline"
+  },
+  {
+   "name": "Mshta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure bundled executable"
+  },
+  {
+   "name": "Net",
+   "aliases": [
+    "Net (command)"
+   ],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Route",
+   "aliases": [
+    "Route (command)"
+   ],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Comp",
+   "aliases": [
+    "File Compare"
+   ],
+   "judge": "heisenbug",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Convert",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Find",
+   "aliases": [
+    "Find (Windows)"
+   ],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "Ftype",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cmd built-in, not own program"
+  },
+  {
+   "name": "Tree",
+   "aliases": [
+    "Tree (command)"
+   ],
+   "judge": "race",
+   "why": "Bundled command-line tool"
+  },
+  {
+   "name": "OpenSSH",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled with Windows 10/11"
+  },
+  {
+   "name": "Windows Backup",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Overlaps Backup and Restore"
+  }
+ ]
+}

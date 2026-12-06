@@ -1,0 +1,59 @@
+{
+ "email-client": [
+  {
+   "name": "Insight",
+   "aliases": [
+    "Insight (email client)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wikipedia email client; obscure, unverified"
+  },
+  {
+   "name": "Windows Mail",
+   "aliases": [
+    "Mail (Windows)"
+   ],
+   "judge": "leak",
+   "why": "Microsoft desktop mail client"
+  },
+  {
+   "name": "Outlook on the web",
+   "aliases": [
+    "Outlook Web App",
+    "Outlook Web Access",
+    "OWA"
+   ],
+   "judge": "leak",
+   "why": "Hosted Exchange webmail client"
+  },
+  {
+   "name": "Hotmail",
+   "aliases": [
+    "MSN Hotmail"
+   ],
+   "judge": "npe",
+   "why": "Consumer webmail service"
+  },
+  {
+   "name": "SIGAINT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Darknet hosted email service"
+  },
+  {
+   "name": "Kolab Now",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hosted groupware mail service"
+  },
+  {
+   "name": "Titan Mail",
+   "aliases": [
+    "Titan (email)"
+   ],
+   "judge": "heisenbug",
+   "why": "Hosted business email service"
+  }
+ ]
+}

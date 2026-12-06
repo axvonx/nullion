@@ -1,0 +1,152 @@
+[
+ {
+  "name": "Diffusion-limited aggregation",
+  "aliases": [
+   "DLA"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mandelbulb",
+  "aliases": [
+   "Mandelbulb fractal",
+   "3D Mandelbrot"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Sierpiński carpet",
+  "aliases": [
+   "Sierpinski carpet"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Minkowski sausage",
+  "aliases": [
+   "Minkowski island"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sierpiński triangle",
+  "aliases": [
+   "Sierpinski triangle",
+   "Sierpiński gasket",
+   "Sierpinski gasket",
+   "Sierpinski sieve"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Julia set",
+  "aliases": [
+   "Filled Julia set",
+   "Julia",
+   "Julia fractal"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Smith–Volterra–Cantor set",
+  "aliases": [
+   "Smith-Volterra-Cantor set",
+   "Fat Cantor set"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Blancmange curve",
+  "aliases": [
+   "Takagi curve"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Clifford attractor",
+  "aliases": [
+   "Clifford fractal map"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Burke-Shaw attractor",
+  "aliases": [
+   "Burke-Shaw chaotic attractor"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fractal flame",
+  "aliases": [
+   "flame fractal"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Rauzy fractal",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lorenz attractor",
+  "aliases": [
+   "Lorenz system",
+   "Lorenz butterfly",
+   "Lorenz"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Peano curve",
+  "aliases": [
+   "Peano space-filling curve"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mosely snowflake",
+  "aliases": [
+   "Lost Tetrahedron",
+   "Mosely fractal"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Halvorsen attractor",
+  "aliases": [
+   "Halvorsen chaotic attractor"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mandelbrot set",
+  "aliases": [
+   "Mandelbrot fractal",
+   "Mandelbrot",
+   "the Mandelbrot set"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Koch snowflake",
+  "aliases": [
+   "Koch curve",
+   "Koch star",
+   "Koch island"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Moore curve",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tinkerbell map",
+  "aliases": [
+   "Tinkerbell attractor"
+  ],
+  "tier": "Heisenbug"
+ }
+]

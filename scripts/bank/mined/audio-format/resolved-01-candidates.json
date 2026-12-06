@@ -1,0 +1,169 @@
+{
+ "audio-format": [
+  {
+   "name": "LPCNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "neural speech codec; evidence is package name"
+  },
+  {
+   "name": "DXD",
+   "aliases": [
+    "Digital eXtreme Definition"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "PCM spec, borders on sample rate"
+  },
+  {
+   "name": "General MIDI",
+   "aliases": [],
+   "judge": "race",
+   "why": "named MIDI standard"
+  },
+  {
+   "name": "LPAC",
+   "aliases": [
+    "Lossless predictive audio compression"
+   ],
+   "judge": "heisenbug",
+   "why": "named lossless codec"
+  },
+  {
+   "name": "DRA",
+   "aliases": [
+    "Dynamic Resolution Adaptation"
+   ],
+   "judge": "heisenbug",
+   "why": "Chinese audio codec standard"
+  },
+  {
+   "name": "MPEG Multichannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MPEG-2 extension, unclear naming"
+  },
+  {
+   "name": "Siren",
+   "aliases": [
+    "Siren (codec)"
+   ],
+   "judge": "heisenbug",
+   "why": "Polycom speech codec"
+  },
+  {
+   "name": "MLP",
+   "aliases": [
+    "Meridian Lossless Packing"
+   ],
+   "judge": "race",
+   "why": "named lossless codec"
+  },
+  {
+   "name": "HD-AAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named AAC lossless extension"
+  },
+  {
+   "name": "µ-law",
+   "aliases": [
+    "mu-law",
+    "ulaw",
+    "μ-law PCM",
+    "u-law"
+   ],
+   "judge": "leak",
+   "why": "named telephony companding codec"
+  },
+  {
+   "name": "A-law",
+   "aliases": [
+    "A-law PCM",
+    "alaw"
+   ],
+   "judge": "leak",
+   "why": "named telephony companding codec"
+  },
+  {
+   "name": "Siren 22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named wideband speech codec"
+  },
+  {
+   "name": "Cook Codec",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "RealAudio codec"
+  },
+  {
+   "name": "DTS-HD Master Audio",
+   "aliases": [],
+   "judge": "race",
+   "why": "named DTS lossless codec"
+  },
+  {
+   "name": "DV Audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "audio track of DV container"
+  },
+  {
+   "name": "Matroska",
+   "aliases": [
+    "MKA"
+   ],
+   "judge": "race",
+   "why": "container covering MKA audio"
+  },
+  {
+   "name": "WebM",
+   "aliases": [],
+   "judge": "npe",
+   "why": "container with audio profile"
+  },
+  {
+   "name": "MP4",
+   "aliases": [
+    "M4A",
+    "MPEG-4 Part 14"
+   ],
+   "judge": "npe",
+   "why": "container including M4A audio"
+  },
+  {
+   "name": "ATRAC3",
+   "aliases": [],
+   "judge": "race",
+   "why": "named ATRAC variant"
+  },
+  {
+   "name": "ATRAC3plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named ATRAC variant"
+  },
+  {
+   "name": "ATRAC9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named ATRAC variant"
+  },
+  {
+   "name": "G.723",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ITU speech codec family"
+  },
+  {
+   "name": "SWF ADPCM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named ADPCM variant"
+  }
+ ]
+}

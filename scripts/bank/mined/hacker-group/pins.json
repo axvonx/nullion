@@ -1,0 +1,63 @@
+{
+ "bitflip": {
+  "name": "Goatse Security",
+  "why": "other: Goatse Security's 2010 disclosure of about 114,000 AT&T iPad users' email addresses led to Andrew Auernheimer's conviction, which the Third Circuit vacated in 2014 on venue grounds."
+ },
+ "womm": [],
+ "womm_none": "No candidate is typed on purpose and known as the clever answer: the in-joke names are either sincere answers any tech reader knows (Anonymous, LulzSec, Lizard Squad) or deep cuts without a field-wide signalling reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Team Xecuter",
+    "why": "other: Team Xecuter sold Nintendo Switch modchips, and member Gary Bowser was sentenced in 2022 to 40 months in prison and ordered to pay Nintendo $14.5 million."
+   },
+   {
+    "name": "The Shadow Brokers",
+    "why": "cautionary: The Shadow Brokers leaked NSA-linked tools including the EternalBlue exploit in April 2017, which was then used in the WannaCry ransomware outbreak."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Cult of the Dead Cow",
+    "kind": "insider",
+    "why": "Players type it to show historical depth, since it coined 'hacktivism', released Back Orifice, and counted Beto O'Rourke as a member, but many tech readers know it, so it barely misses."
+   },
+   {
+    "name": "L0pht",
+    "kind": "insider",
+    "why": "Known as the Boston hackerspace whose members told the US Senate in 1998 they could take down the internet in 30 minutes, but it is more a textbook history answer than an in-joke."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "In 2010 Goatse Security exposed the email addresses of about 114,000 AT&T iPad 3G owners through a public web endpoint; member Andrew 'weev' Auernheimer was convicted, and the Third Circuit vacated the conviction in 2014 on venue grounds.",
+   "why": "Strongest case against: it was a short-lived grey-hat outfit known mainly for one incident, players know weev better than the group, and the shock-site name could read as a joke answer rather than a story. It still passes. The 2010 AT&T iPad breach and the overturned conviction are a well-documented, retold case, and almost nobody types this name for 'hacker group'."
+  },
+  "contenders": [
+   {
+    "name": "Goatse Security",
+    "kind": "other",
+    "famous_for": "Goatse Security's 2010 disclosure of about 114,000 AT&T iPad users' email addresses led to Andrew Auernheimer's conviction, which the Third Circuit vacated in 2014 on venue grounds.",
+    "why": "A tiny grey-hat group named after a shock-site meme; players reach for Anonymous or LulzSec, not this."
+   },
+   {
+    "name": "Team Xecuter",
+    "kind": "other",
+    "famous_for": "Team Xecuter sold Nintendo Switch modchips, and member Gary Bowser was sentenced in 2022 to 40 months in prison and ordered to pay Nintendo $14.5 million.",
+    "why": "Known as a console-modding crew rather than a hacker group, so players rarely think of it here, though the Bowser name is a widely retold meme."
+   },
+   {
+    "name": "The Shadow Brokers",
+    "kind": "cautionary",
+    "famous_for": "The Shadow Brokers leaked NSA-linked tools including the EternalBlue exploit in April 2017, which was then used in the WannaCry ransomware outbreak.",
+    "why": "Recognised by security-literate players, but few type it for this prompt; it is less rare than the other two."
+   }
+  ],
+  "recommended": "Goatse Security",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

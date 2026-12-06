@@ -1,0 +1,51 @@
+{
+ "sparse": [
+  {
+   "repo": "vim/vim",
+   "dir": "vim",
+   "paths": [
+    "runtime/doc"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/vim",
+   "file": "runtime/doc/index.txt",
+   "regex": "^\\|[^|\\s]+\\|\\t+([^\\t]+?)\\s*\\t",
+   "partial": "index.txt is Vim's command index; the regex takes only the table rows (|tag| <tab> command <tab> description) that list built-in commands, skipping prose and headings"
+  },
+  {
+   "tree": "src/vim",
+   "file": "runtime/doc/tags",
+   "regex": "^(:[A-Za-z]\\w*)\\t",
+   "partial": "the tags file indexes every help topic (options, functions, variables); the regex takes only the Ex command tags that start with a colon followed by a letter"
+  }
+ ],
+ "covers": {
+  "operators": [
+   "src/vim"
+  ],
+  "motions": [
+   "src/vim"
+  ],
+  "text-object selections": [
+   "src/vim"
+  ],
+  "normal-mode actions": [
+   "src/vim"
+  ],
+  "Ex commands": [
+   "src/vim"
+  ],
+  "window, tab and buffer commands": [
+   "src/vim"
+  ],
+  "marks, registers and jumps": [
+   "src/vim"
+  ],
+  "folding, search and tag commands": [
+   "src/vim"
+  ]
+ }
+}

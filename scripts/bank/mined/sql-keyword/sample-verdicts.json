@@ -1,0 +1,102 @@
+{
+ "OFF": {
+  "member": true,
+  "why": "PostgreSQL kwlist.h non-reserved keyword (SET ... OFF, e.g. ALTER TABLE ... ), listed in engine keywords.",
+  "tier_ok": false
+ },
+ "FOREIGN KEY": {
+  "member": true,
+  "why": "Standard SQL constraint clause; kwlist has foreign. Real, well known.",
+  "tier_ok": false
+ },
+ "LOGGED": {
+  "member": true,
+  "why": "PostgreSQL keyword (CREATE LOGGED TABLE / SET LOGGED) in kwlist.h.",
+  "tier_ok": true
+ },
+ "HAVING": {
+  "member": true,
+  "why": "Standard clause with Wikipedia article and kwlist entry.",
+  "tier_ok": true
+ },
+ "PARTITION BY": {
+  "member": true,
+  "why": "Window clause in standard SQL; kwlist has partition. Scope lists it as an example.",
+  "tier_ok": true
+ },
+ "DEPENDS ON": {
+  "member": true,
+  "why": "PostgreSQL ALTER ... DEPENDS ON EXTENSION; kwlist has depends, a non-reserved keyword. Multi-word form is a clause, but the alias 'depends' is the actual keyword.",
+  "tier_ok": true
+ },
+ "DICTIONARY": {
+  "member": true,
+  "why": "PostgreSQL non-reserved keyword (text search dictionary) in kwlist.h.",
+  "tier_ok": true
+ },
+ "EXTENSION": {
+  "member": true,
+  "why": "PostgreSQL keyword (CREATE EXTENSION) in kwlist.h.",
+  "tier_ok": false
+ },
+ "PLAN": {
+  "member": true,
+  "why": "Keyword in kwlist.h; PLANS is an inflection alias.",
+  "tier_ok": false
+ },
+ "ATTRIBUTE": {
+  "member": true,
+  "why": "PostgreSQL non-reserved keyword in kwlist.h (also standard).",
+  "tier_ok": false
+ },
+ "PREPARED": {
+  "member": true,
+  "why": "PostgreSQL keyword (COMMIT PREPARED) in kwlist.h.",
+  "tier_ok": false
+ },
+ "LOCAL": {
+  "member": true,
+  "why": "Standard SQL keyword (SET LOCAL, LOCAL temp) in kwlist.h.",
+  "tier_ok": false
+ },
+ "ACCESS": {
+  "member": true,
+  "why": "PostgreSQL non-reserved keyword (ACCESS SHARE lock mode, etc.) in kwlist.h.",
+  "tier_ok": false
+ },
+ "VARIADIC": {
+  "member": true,
+  "why": "PostgreSQL reserved keyword for variadic function arguments in kwlist.h.",
+  "tier_ok": true
+ },
+ "PROCEDURE": {
+  "member": true,
+  "why": "Standard keyword (CREATE PROCEDURE) in kwlist.h.",
+  "tier_ok": false
+ },
+ "NOT": {
+  "member": true,
+  "why": "Core SQL logical operator keyword, in kwlist.h and scope's predicates list.",
+  "tier_ok": false
+ },
+ "OMIT": {
+  "member": true,
+  "why": "PostgreSQL keyword (JSON_QUERY ... OMIT QUOTES) in kwlist.h.",
+  "tier_ok": true
+ },
+ "ASC": {
+  "member": true,
+  "why": "Standard ORDER BY sort direction keyword in kwlist.h; widely known.",
+  "tier_ok": false
+ },
+ "ABSENT": {
+  "member": true,
+  "why": "PostgreSQL keyword (ABSENT ON NULL in JSON constructors) in kwlist.h.",
+  "tier_ok": true
+ },
+ "ASSIGNMENT": {
+  "member": true,
+  "why": "PostgreSQL keyword (CREATE CAST ... AS ASSIGNMENT) in kwlist.h.",
+  "tier_ok": true
+ }
+}

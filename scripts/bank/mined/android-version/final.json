@@ -1,0 +1,2126 @@
+{
+ "android-version": [
+  {
+   "name": "Cupcake",
+   "aliases": [
+    "Android Cupcake",
+    "Android 1.5"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Donut",
+   "aliases": [
+    "Android Donut",
+    "Android 1.6"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Eclair",
+   "aliases": [
+    "Android Eclair",
+    "Android 2.0",
+    "Android 2.1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Froyo",
+   "aliases": [
+    "Android Froyo",
+    "Android 2.2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gingerbread",
+   "aliases": [
+    "Android Gingerbread",
+    "Android 2.3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Honeycomb",
+   "aliases": [
+    "Android Honeycomb",
+    "Android 3.0",
+    "Android 3.1",
+    "Android 3.2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ice Cream Sandwich",
+   "aliases": [
+    "Android Ice Cream Sandwich",
+    "ICS",
+    "Android 4.0"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jelly Bean",
+   "aliases": [
+    "Android Jelly Bean",
+    "Android 4.1",
+    "Android 4.2",
+    "Android 4.3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "KitKat",
+   "aliases": [
+    "Android KitKat",
+    "Android 4.4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lollipop",
+   "aliases": [
+    "Android Lollipop",
+    "Android 5.0",
+    "Android 5.1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Marshmallow",
+   "aliases": [
+    "Android Marshmallow",
+    "Android 6.0"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nougat",
+   "aliases": [
+    "Android Nougat",
+    "Android 7.0",
+    "Android 7.1"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Oreo",
+   "aliases": [
+    "Android Oreo",
+    "Android 8.0",
+    "Android 8.1"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pie",
+   "aliases": [
+    "Android Pie",
+    "Android 9",
+    "Android 9 Pie"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Petit Four",
+   "aliases": [
+    "Android 1.1",
+    "Android Petit Four"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Quince Tart",
+   "aliases": [
+    "Android 10",
+    "Android Quince Tart"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red Velvet Cake",
+   "aliases": [
+    "Android Red Velvet Cake"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Snow Cone",
+   "aliases": [
+    "Android 12",
+    "Android Snow Cone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Snow Cone v2",
+   "aliases": [
+    "Android 12L",
+    "12L"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tiramisu",
+   "aliases": [
+    "Android 13",
+    "Android Tiramisu"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Upside Down Cake",
+   "aliases": [
+    "Android 14",
+    "Android Upside Down Cake"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vanilla Ice Cream",
+   "aliases": [
+    "Android Vanilla Ice Cream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Baklava",
+   "aliases": [
+    "Android Baklava"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cinnamon Bun",
+   "aliases": [
+    "Android 17",
+    "Android Cinnamon Bun"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Cupcake",
+    "b": "Donut",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Eclair",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Froyo",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Gingerbread",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Honeycomb",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Ice Cream Sandwich",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Jelly Bean",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "KitKat",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Lollipop",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Marshmallow",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Nougat",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Oreo",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Pie",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Petit Four",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Quince Tart",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Red Velvet Cake",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Snow Cone",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Snow Cone v2",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Tiramisu",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Upside Down Cake",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Vanilla Ice Cream",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Baklava",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cupcake",
+    "b": "Cinnamon Bun",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Eclair",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Froyo",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Gingerbread",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Honeycomb",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Ice Cream Sandwich",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Jelly Bean",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "KitKat",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Lollipop",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Marshmallow",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Nougat",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Oreo",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Pie",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Petit Four",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Quince Tart",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Red Velvet Cake",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Snow Cone",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Snow Cone v2",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Tiramisu",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Upside Down Cake",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Vanilla Ice Cream",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Baklava",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Donut",
+    "b": "Cinnamon Bun",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Froyo",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Gingerbread",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Honeycomb",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Ice Cream Sandwich",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Jelly Bean",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "KitKat",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Lollipop",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Marshmallow",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Nougat",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Oreo",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Pie",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Petit Four",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Quince Tart",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Red Velvet Cake",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Snow Cone",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Snow Cone v2",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Tiramisu",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Upside Down Cake",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Vanilla Ice Cream",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Baklava",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Eclair",
+    "b": "Cinnamon Bun",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Gingerbread",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Honeycomb",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Ice Cream Sandwich",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Jelly Bean",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "KitKat",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Lollipop",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Marshmallow",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Nougat",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Oreo",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Pie",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Petit Four",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Quince Tart",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Red Velvet Cake",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Snow Cone",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Snow Cone v2",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Tiramisu",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Upside Down Cake",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Vanilla Ice Cream",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Baklava",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Froyo",
+    "b": "Cinnamon Bun",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Honeycomb",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Ice Cream Sandwich",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Jelly Bean",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "KitKat",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Lollipop",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Marshmallow",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Nougat",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Oreo",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Pie",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Petit Four",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Quince Tart",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Red Velvet Cake",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Snow Cone",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Snow Cone v2",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Tiramisu",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Upside Down Cake",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Vanilla Ice Cream",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Baklava",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gingerbread",
+    "b": "Cinnamon Bun",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Ice Cream Sandwich",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Jelly Bean",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "KitKat",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Lollipop",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Marshmallow",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Nougat",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Oreo",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Pie",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Petit Four",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Quince Tart",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Red Velvet Cake",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Snow Cone",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Snow Cone v2",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Tiramisu",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Upside Down Cake",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Vanilla Ice Cream",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Baklava",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Honeycomb",
+    "b": "Cinnamon Bun",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Jelly Bean",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "KitKat",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Lollipop",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Marshmallow",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Nougat",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Oreo",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Pie",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Petit Four",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Quince Tart",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Red Velvet Cake",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Snow Cone",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Tiramisu",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Upside Down Cake",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Vanilla Ice Cream",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Baklava",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ice Cream Sandwich",
+    "b": "Cinnamon Bun",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "KitKat",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Lollipop",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Marshmallow",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Nougat",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Oreo",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Pie",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Petit Four",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Quince Tart",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Red Velvet Cake",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Snow Cone",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Snow Cone v2",
+    "score": 0.49,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Tiramisu",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Upside Down Cake",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Vanilla Ice Cream",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Baklava",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jelly Bean",
+    "b": "Cinnamon Bun",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Lollipop",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Marshmallow",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Nougat",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Oreo",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Pie",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Petit Four",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Quince Tart",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Red Velvet Cake",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Snow Cone",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Tiramisu",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Upside Down Cake",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Vanilla Ice Cream",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Baklava",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KitKat",
+    "b": "Cinnamon Bun",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Marshmallow",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Nougat",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Oreo",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Pie",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Petit Four",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Quince Tart",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Red Velvet Cake",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Snow Cone",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Snow Cone v2",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Tiramisu",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Upside Down Cake",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Vanilla Ice Cream",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Baklava",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lollipop",
+    "b": "Cinnamon Bun",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Nougat",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Oreo",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Pie",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Petit Four",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Quince Tart",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Red Velvet Cake",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Snow Cone",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Tiramisu",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Upside Down Cake",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Vanilla Ice Cream",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Baklava",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marshmallow",
+    "b": "Cinnamon Bun",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Oreo",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Pie",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Petit Four",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Quince Tart",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Red Velvet Cake",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Snow Cone",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Snow Cone v2",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Tiramisu",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Upside Down Cake",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Vanilla Ice Cream",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Baklava",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nougat",
+    "b": "Cinnamon Bun",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Pie",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Petit Four",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Quince Tart",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Red Velvet Cake",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Snow Cone",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Snow Cone v2",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Tiramisu",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Upside Down Cake",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Vanilla Ice Cream",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Baklava",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Oreo",
+    "b": "Cinnamon Bun",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Petit Four",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Quince Tart",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Red Velvet Cake",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Snow Cone",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Snow Cone v2",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Tiramisu",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Upside Down Cake",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Vanilla Ice Cream",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Baklava",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pie",
+    "b": "Cinnamon Bun",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Quince Tart",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Red Velvet Cake",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Snow Cone",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Snow Cone v2",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Tiramisu",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Upside Down Cake",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Vanilla Ice Cream",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Baklava",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Petit Four",
+    "b": "Cinnamon Bun",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quince Tart",
+    "b": "Red Velvet Cake",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quince Tart",
+    "b": "Snow Cone",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quince Tart",
+    "b": "Snow Cone v2",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quince Tart",
+    "b": "Tiramisu",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quince Tart",
+    "b": "Upside Down Cake",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quince Tart",
+    "b": "Vanilla Ice Cream",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quince Tart",
+    "b": "Baklava",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Quince Tart",
+    "b": "Cinnamon Bun",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Velvet Cake",
+    "b": "Snow Cone",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Velvet Cake",
+    "b": "Snow Cone v2",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Velvet Cake",
+    "b": "Tiramisu",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Velvet Cake",
+    "b": "Upside Down Cake",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Velvet Cake",
+    "b": "Vanilla Ice Cream",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Velvet Cake",
+    "b": "Baklava",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Velvet Cake",
+    "b": "Cinnamon Bun",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone",
+    "b": "Snow Cone v2",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Snow Cone",
+    "b": "Tiramisu",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone",
+    "b": "Upside Down Cake",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone",
+    "b": "Vanilla Ice Cream",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone",
+    "b": "Baklava",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone",
+    "b": "Cinnamon Bun",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone v2",
+    "b": "Tiramisu",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone v2",
+    "b": "Upside Down Cake",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone v2",
+    "b": "Vanilla Ice Cream",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone v2",
+    "b": "Baklava",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snow Cone v2",
+    "b": "Cinnamon Bun",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiramisu",
+    "b": "Upside Down Cake",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiramisu",
+    "b": "Vanilla Ice Cream",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiramisu",
+    "b": "Baklava",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tiramisu",
+    "b": "Cinnamon Bun",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Upside Down Cake",
+    "b": "Vanilla Ice Cream",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Upside Down Cake",
+    "b": "Baklava",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Upside Down Cake",
+    "b": "Cinnamon Bun",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vanilla Ice Cream",
+    "b": "Baklava",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vanilla Ice Cream",
+    "b": "Cinnamon Bun",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Baklava",
+    "b": "Cinnamon Bun",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "android-version": [
+   "Android"
+  ]
+ }
+}

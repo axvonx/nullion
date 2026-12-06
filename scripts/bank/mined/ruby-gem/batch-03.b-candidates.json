@@ -1,0 +1,1064 @@
+{
+ "ruby-gem": [
+  {
+   "name": "rails",
+   "aliases": [
+    "ruby on rails"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ruby-dotenv-rails (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rake-compiler (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "bundler",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rubygem-bundler (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rspec",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ruby-rspec (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "devise",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "rubygem-devise (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "nokogiri",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ruby-nokogiri (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "puma",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rubygem-puma (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "sidekiq",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sidekiq (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "rack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ruby-protocol-rack (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "activerecord",
+   "aliases": [
+    "active record"
+   ],
+   "judge": "npe",
+   "evidence": "rubygem-activerecord-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "sinatra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rubygem-sinatra (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "jekyll",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "jekyll (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "capistrano",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "capistrano (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "cucumber",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cucumber (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "pry",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "rubygem-pry (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "unicorn",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unicorn (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "minitest",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ruby-minitest (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "capybara",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-rubocop-capybara (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "factory_bot",
+   "aliases": [
+    "factory bot",
+    "factorybot"
+   ],
+   "judge": "leak",
+   "evidence": "ruby-rubocop-factory-bot (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "thor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-thor (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "pg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-pg (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "sqlite3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-sqlite3 (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "sequel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-sequel (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "simplecov",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-simplecov (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "webmock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-webmock-2_3 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "omniauth",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-omniauth (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "bcrypt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-bcrypt (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "jwt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-json-jwt (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "activesupport",
+   "aliases": [
+    "active support"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-activesupport-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "actionpack",
+   "aliases": [
+    "action pack"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-actionpack-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "actionmailer",
+   "aliases": [
+    "action mailer"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-actionmailer-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "activejob",
+   "aliases": [
+    "active job"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-activejob-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "activemodel",
+   "aliases": [
+    "active model"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-activemodel-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "actionview",
+   "aliases": [
+    "action view"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-actionview-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "actioncable",
+   "aliases": [
+    "action cable"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-actioncable-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "activestorage",
+   "aliases": [
+    "active storage"
+   ],
+   "judge": "leak",
+   "evidence": "ruby-active-storage-validations (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "railties",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-railties-5.2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rubocop-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-rubocop-rails (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rubocop-minitest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-rubocop-minitest (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rspec-core",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-rspec-core (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rspec-expectations",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-rspec-expectations (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rspec-mocks",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-rspec-mocks (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rspec-support",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rspec-support (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rspec-its",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rspec-its (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "passenger",
+   "aliases": [
+    "phusion passenger"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-passenger (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "fluentd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fluentd (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "metasploit-framework",
+   "aliases": [
+    "metasploit"
+   ],
+   "judge": "race",
+   "evidence": "Metasploit (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "cocoapods",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CocoaPods (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "chef",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Progress Chef (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "puppet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "puppet-lint (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "yard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "yard (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RDoc (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "padrino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Padrino (web framework) (Wikipedia Category:Web frameworks (article titles))"
+  },
+  {
+   "name": "grape",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-grape (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "watir",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Watir (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "geocoder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Geocoder (Ruby) (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "foreman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Foreman (software) (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "haml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-haml (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "sass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-sass (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "eventmachine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-eventmachine (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "mongrel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mongrel (web server) (Wikipedia Category:Ruby (programming language) (article titles))"
+  },
+  {
+   "name": "webrick",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-webrick (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "hpricot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-hpricot (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "coderay",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "coderay (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "addressable",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-addressable (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "builder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-builder (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "diff-lcs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-diff-lcs (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "excon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-excon (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "execjs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-execjs (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "erubis",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-erubis (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "erubi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-erubi (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "highline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-highline (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "hoe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-hoe (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "httpclient",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-httpclient (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "i18n",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-i18n (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "kramdown",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-kramdown (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "liquid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-liquid (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "mail",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-mail (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "mechanize",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-mechanize (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "method_source",
+   "aliases": [
+    "method-source"
+   ],
+   "judge": "race",
+   "evidence": "ruby-method-source (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "mocha",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-mocha (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "msgpack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-msgpack (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "multi_json",
+   "aliases": [
+    "multi-json"
+   ],
+   "judge": "race",
+   "evidence": "ruby-multi-json (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "mustache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-mustache (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "net-ssh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-net-ssh (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "net-scp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-net-scp (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "net-sftp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-net-sftp (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "net-ldap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-net-ldap (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "oauth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-oauth (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "oauth2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-oauth2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "pdf-reader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-pdf-reader (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "prawn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-prawn (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rack-test",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ruby-rack-test (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rack-protection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rack-protection (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "redcarpet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-redcarpet (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rest-client",
+   "aliases": [
+    "restclient"
+   ],
+   "judge": "race",
+   "evidence": "ruby-rest-client (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-rmagick (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "sprockets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-sprockets (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "sprockets-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-sprockets-rails (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "term-ansicolor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-term-ansicolor (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "terminal-table",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-terminal-table (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "test-unit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-test-unit (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "tzinfo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-tzinfo (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "will_paginate",
+   "aliases": [
+    "will-paginate"
+   ],
+   "judge": "race",
+   "evidence": "ruby-will-paginate (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "yajl-ruby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "concurrent-ruby",
+   "aliases": [
+    "concurrent ruby"
+   ],
+   "judge": "race",
+   "evidence": "rubygem-concurrent-ruby (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "faraday",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-faraday (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "ffi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-gir-ffi (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "globalid",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-globalid (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "hashie",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-hashie (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "jbuilder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-jbuilder (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "json-schema",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-json-schema (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "listen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-listen (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "loofah",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-loofah (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "mime-types",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-mime-types (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "mini_mime",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-mini_mime (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "mini_portile2",
+   "aliases": [
+    "mini_portile"
+   ],
+   "judge": "race",
+   "evidence": "rubygem-mini_portile2 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "nio4r",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-nio4r (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "parallel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-parallel (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "public_suffix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-public_suffix (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rexml",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rexml (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rouge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rouge-1 (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "rubyzip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-rubyzip (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "slim",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-slim (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "spring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-spring (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "tilt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-tilt (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "turbolinks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-turbolinks (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "uglifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-uglifier (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "warden",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-warden (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "web-console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-web-console (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "webpacker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-webpacker (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "byebug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rubygem-byebug (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "bootsnap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-bootsnap (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "binding_of_caller",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-binding_of_caller (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "delayed_job",
+   "aliases": [
+    "delayed job"
+   ],
+   "judge": "leak",
+   "evidence": "rubygem-delayed_job (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "arel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-arel (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "asciidoctor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-asciidoctor (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "bunny",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-bunny (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "daemons",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-daemons (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "simplecov-html",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-simplecov-html (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "sshkit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-sshkit (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "coffee-script",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-coffee-script-source (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "coffee-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-coffee-rails (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "sass-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rubygem-sass-rails (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "jquery-rails",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-jquery-rails (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "factory_girl",
+   "aliases": [
+    "factory girl"
+   ],
+   "judge": "race",
+   "evidence": "rubygem-factory_girl (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "shoulda-matchers",
+   "aliases": [
+    "shoulda matchers"
+   ],
+   "judge": "race",
+   "evidence": "ruby-shoulda-matchers (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "ruby_parser",
+   "aliases": [
+    "ruby-parser"
+   ],
+   "judge": "race",
+   "evidence": "rubygem-ruby_parser (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "sexp_processor",
+   "aliases": [
+    "sexp-processor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ruby-sexp-processor (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rake-compiler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "rake-compiler (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rb-inotify",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-rb-inotify (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rb-fsevent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-rb-fsevent (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "trollop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-trollop (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "sigdump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-sigdump (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "little-plugger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rubygem-little-plugger (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "thread_safe",
+   "aliases": [
+    "thread-safe"
+   ],
+   "judge": "race",
+   "evidence": "rubygem-thread_safe (Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names))"
+  },
+  {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-treetop (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rodauth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-rodauth (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "roda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-roda (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "shrine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-shrine (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "view_component",
+   "aliases": [
+    "view-component",
+    "viewcomponent"
+   ],
+   "judge": "race",
+   "evidence": "ruby-view-component (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "rbs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-rbs (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "prism",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-prism (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "kamal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ruby-kamal (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "httpx",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-httpx (Repology ubuntu_27_04 category universe/ruby (package names))"
+  },
+  {
+   "name": "io-event",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ruby-io-event (Repology ubuntu_27_04 category universe/ruby (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "hpricot",
+  "mongrel",
+  "eventmachine"
+ ],
+ "bitflip_candidates": [
+  "sigdump",
+  "little-plugger",
+  "trollop"
+ ]
+}

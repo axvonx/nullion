@@ -1,0 +1,165 @@
+{
+ "certificate-authority": [
+  {
+   "name": "Let's Encrypt",
+   "aliases": [
+    "ISRG",
+    "Internet Security Research Group"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Let's Encrypt (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "DigiCert",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DigiCert (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "DigiNotar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DigiNotar (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "eMudhra",
+   "aliases": [
+    "EMudhra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EMudhra (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Entrust",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Entrust (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Equifax",
+   "aliases": [
+    "Equifax Secure"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Equifax (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "GeoTrust",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GeoTrust (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "GlobalSign",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "GlobalSign (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "GoDaddy",
+   "aliases": [
+    "Starfield Technologies"
+   ],
+   "judge": "off-by-one",
+   "evidence": "GoDaddy (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "IdenTrust",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IdenTrust (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Network Solutions",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Network Solutions (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "StartCom",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StartCom (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Thawte",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Thawte (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "VeriSign",
+   "aliases": [
+    "Verisign"
+   ],
+   "judge": "npe",
+   "evidence": "Verisign (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "PKIoverheid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PKIoverheid (Wikipedia Category:Certificate authorities (article titles))"
+  },
+  {
+   "name": "Symantec",
+   "aliases": [
+    "Gen Digital",
+    "Norton SSL"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sectigo",
+   "aliases": [
+    "Comodo",
+    "Comodo CA"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Trust Services",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Amazon Trust Services",
+   "aliases": [
+    "AWS Certificate Manager"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "TrustCor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "WoSign",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Certum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "DigiNotar",
+  "WoSign",
+  "Thawte"
+ ],
+ "bitflip_candidates": [
+  "Equifax",
+  "PKIoverheid",
+  "TrustCor"
+ ]
+}

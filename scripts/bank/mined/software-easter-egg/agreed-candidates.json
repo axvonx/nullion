@@ -1,0 +1,64 @@
+{
+ "software-easter-egg": [
+  {
+   "name": "Emacs M-x tetris",
+   "aliases": [
+    "Emacs tetris",
+    "tetris"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Emacs M-x doctor",
+   "aliases": [
+    "Emacs doctor",
+    "doctor"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Diablo II cow level",
+   "aliases": [
+    "Cow level",
+    "Secret Cow Level",
+    "Diablo II secret cow level"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "The Book of Mozilla",
+   "aliases": [
+    "about:mozilla",
+    "Book of Mozilla",
+    "Firefox about:mozilla"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chrome Dino",
+   "aliases": [
+    "Dinosaur Game",
+    "Chrome dinosaur game",
+    "T-Rex game",
+    "Chrome T-Rex runner"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Konami Code",
+   "aliases": [
+    "Konami Code Easter egg"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Android Honeycomb Tron bumblebee",
+   "aliases": [
+    "Honeycomb bumblebee Easter egg",
+    "Android Honeycomb Easter egg",
+    "Honeycomb bumblebee"
+   ],
+   "judge": "race"
+  }
+ ]
+}

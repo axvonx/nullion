@@ -1,0 +1,249 @@
+{
+ "sql-keyword": [
+  {
+   "name": "DO",
+   "aliases": [],
+   "judge": "leak",
+   "why": "PostgreSQL keyword, DO block"
+  },
+  {
+   "name": "REPLACE",
+   "aliases": [],
+   "judge": "leak",
+   "why": "CREATE OR REPLACE keyword"
+  },
+  {
+   "name": "RELEASE",
+   "aliases": [],
+   "judge": "leak",
+   "why": "RELEASE SAVEPOINT keyword"
+  },
+  {
+   "name": "ARRAY",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standard reserved keyword"
+  },
+  {
+   "name": "TO",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Reserved keyword, RENAME TO, GRANT TO"
+  },
+  {
+   "name": "CONCURRENTLY",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL index keyword"
+  },
+  {
+   "name": "FOREIGN",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Reserved word, FOREIGN KEY"
+  },
+  {
+   "name": "PASSWORD",
+   "aliases": [],
+   "judge": "race",
+   "why": "PostgreSQL non-reserved keyword"
+  },
+  {
+   "name": "AGGREGATE",
+   "aliases": [],
+   "judge": "race",
+   "why": "CREATE AGGREGATE keyword"
+  },
+  {
+   "name": "CAST",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Standard reserved keyword"
+  },
+  {
+   "name": "WRAPPER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "FOREIGN DATA WRAPPER keyword"
+  },
+  {
+   "name": "QUOTES",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "JSON_QUERY option keyword"
+  },
+  {
+   "name": "SYSID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Legacy PostgreSQL non-reserved keyword"
+  },
+  {
+   "name": "LSN",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "heisenbug",
+   "why": "In kwlist; unsure it's keyword"
+  },
+  {
+   "name": "NFC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unicode normal form keyword"
+  },
+  {
+   "name": "NFD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unicode normal form keyword"
+  },
+  {
+   "name": "NFKC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unicode normal form keyword"
+  },
+  {
+   "name": "NFKD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Unicode normal form keyword"
+  },
+  {
+   "name": "STANDALONE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XMLROOT option keyword"
+  },
+  {
+   "name": "WHITESPACE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XML option keyword"
+  },
+  {
+   "name": "STRIP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XML STRIP WHITESPACE keyword"
+  },
+  {
+   "name": "FINALIZE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DETACH PARTITION FINALIZE keyword"
+  },
+  {
+   "name": "REPACK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Newer PostgreSQL command keyword"
+  },
+  {
+   "name": "ABSENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "ABSENT ON NULL keyword"
+  },
+  {
+   "name": "CSV",
+   "aliases": [],
+   "judge": "race",
+   "why": "COPY format keyword"
+  },
+  {
+   "name": "HEADER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "COPY HEADER option keyword"
+  },
+  {
+   "name": "INLINE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DO INLINE handler keyword"
+  },
+  {
+   "name": "SUPPORT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Function SUPPORT keyword"
+  },
+  {
+   "name": "UNENCRYPTED",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Role password keyword"
+  },
+  {
+   "name": "UNTIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VALID UNTIL keyword"
+  },
+  {
+   "name": "DEPENDS ON",
+   "aliases": [
+    "depends"
+   ],
+   "judge": "heisenbug",
+   "why": "DEPENDS ON EXTENSION clause"
+  },
+  {
+   "name": "COMPRESSION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Column COMPRESSION keyword"
+  },
+  {
+   "name": "CONSTRAINTS",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "race",
+   "why": "SET CONSTRAINTS; plural of CONSTRAINT"
+  },
+  {
+   "name": "DOCUMENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XML DOCUMENT keyword"
+  },
+  {
+   "name": "CONTENT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "XML CONTENT keyword"
+  },
+  {
+   "name": "NATIONAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Standard NATIONAL CHARACTER keyword"
+  },
+  {
+   "name": "TARGET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MERGE-related non-reserved keyword"
+  },
+  {
+   "name": "SOURCE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "MERGE USING source keyword"
+  },
+  {
+   "name": "EXPRESSION",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Generated column keyword"
+  },
+  {
+   "name": "SEQUENCES",
+   "aliases": [],
+   "confidence": "low",
+   "judge": "heisenbug",
+   "why": "ALL SEQUENCES; plural of SEQUENCE"
+  }
+ ]
+}

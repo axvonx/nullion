@@ -1,0 +1,329 @@
+{
+ "antivirus": [
+  {
+   "name": "360 Total Security",
+   "aliases": [
+    "Qihoo 360"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AOL Active Virus Shield",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AVG AntiVirus",
+   "aliases": [
+    "AVG",
+    "AVG Technologies"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Avast Antivirus",
+   "aliases": [
+    "Avast",
+    "Avast One"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Avira",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bitdefender",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ClamAV",
+   "aliases": [
+    "Clam AntiVirus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ClamTk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ClamWin Free Antivirus",
+   "aliases": [
+    "ClamWin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Comodo Internet Security",
+   "aliases": [
+    "Comodo",
+    "Comodo Mobile Security"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Disinfectant",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dr Solomon's Antivirus",
+   "aliases": [
+    "Dr Solomon's"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dr.Web",
+   "aliases": [
+    "Doctor Web"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DriveSentry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ESET NOD32",
+   "aliases": [
+    "ESET",
+    "NOD32"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "eSafe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F-Secure",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "F-PROT",
+   "aliases": [
+    "FRISK Software International"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "G Data CyberDefense",
+   "aliases": [
+    "G Data"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ad-Aware",
+   "aliases": [
+    "Lavasoft"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "IObit Malware Fighter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Immunet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Intego",
+   "aliases": [
+    "VirusBarrier"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kaspersky Anti-Virus",
+   "aliases": [
+    "Kaspersky",
+    "Kaspersky Internet Security",
+    "Kaspersky Lab"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "MSAV",
+   "aliases": [
+    "Microsoft Anti-Virus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Malwarebytes",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "McAfee",
+   "aliases": [
+    "McAfee Antivirus",
+    "McAfee VirusScan"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Defender Antivirus",
+   "aliases": [
+    "Windows Defender",
+    "Microsoft Defender"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Security Essentials",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mks vir",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NANO Antivirus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Norton AntiVirus",
+   "aliases": [
+    "Norton",
+    "Norton 360",
+    "Norton Internet Security",
+    "Norton Security",
+    "Symantec"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Norton Power Eraser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Panda Cloud Antivirus",
+   "aliases": [
+    "Panda",
+    "Panda Security"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Prevx",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quick Heal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sophos",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Surfshark Antivirus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ThunderByte Antivirus",
+   "aliases": [
+    "Thunderbyte",
+    "TBAV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Trend Micro Internet Security",
+   "aliases": [
+    "Trend Micro"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Vba32 AntiVirus",
+   "aliases": [
+    "VBA32"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VirusBuster",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Webroot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Live OneCare",
+   "aliases": [
+    "OneCare"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Microsoft Safety Scanner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Malicious Software Removal Tool",
+   "aliases": [
+    "MSRT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SUPERAntiSpyware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spybot – Search & Destroy",
+   "aliases": [
+    "Spybot",
+    "Spybot Search & Destroy"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CounterSpy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CA Anti-Spyware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpySubtract",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MacScan",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

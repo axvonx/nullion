@@ -1,0 +1,1087 @@
+{
+ "subkinds": [
+  {
+   "name": "process tools",
+   "answers": [
+    {
+     "name": "Process Explorer",
+     "aliases": [
+      "procexp",
+      "proc exp",
+      "process explorer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Process Monitor",
+     "aliases": [
+      "procmon",
+      "proc mon",
+      "process monitor"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ProcDump",
+     "aliases": [
+      "proc dump",
+      "procdump"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Handle",
+     "aliases": [
+      "handle.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ListDLLs",
+     "aliases": [
+      "list dlls",
+      "listdll",
+      "listdlls.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VMMap",
+     "aliases": [
+      "vm map",
+      "vmmap.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PsKill",
+     "aliases": [
+      "ps kill",
+      "pskill.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PsList",
+     "aliases": [
+      "ps list",
+      "pslist.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Process Explorer for Linux",
+     "aliases": [
+      "procexp linux"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PsSuspend",
+     "aliases": [
+      "ps suspend",
+      "pssuspend.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Procdump for Linux",
+     "aliases": [
+      "procdump linux"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Strings",
+     "aliases": [
+      "strings.exe",
+      "strings64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PendMoves",
+     "aliases": [
+      "pend moves",
+      "pendmoves.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LiveKd",
+     "aliases": [
+      "live kd",
+      "livekd.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ProcessTree",
+     "aliases": [
+      "process tree"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads",
+     "why": "Learn Sysinternals tool pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sysinternals/downloads/process-utilities",
+     "why": "Process utilities index"
+    }
+   ]
+  },
+  {
+   "name": "file and disk tools",
+   "answers": [
+    {
+     "name": "Sigcheck",
+     "aliases": [
+      "sig check",
+      "sigcheck.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SDelete",
+     "aliases": [
+      "secure delete",
+      "s delete",
+      "sdelete.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Streams",
+     "aliases": [
+      "streams.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Contig",
+     "aliases": [
+      "contig.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DiskView",
+     "aliases": [
+      "disk view",
+      "diskview.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Disk2vhd",
+     "aliases": [
+      "disk to vhd",
+      "disk2vhd.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DiskMon",
+     "aliases": [
+      "disk mon",
+      "diskmon.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Disk Usage",
+     "aliases": [
+      "du",
+      "du.exe",
+      "diskusage"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Junction",
+     "aliases": [
+      "junction.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Filemon",
+     "aliases": [
+      "file mon",
+      "filemon.exe",
+      "file monitor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sync",
+     "aliases": [
+      "sync.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NTFSInfo",
+     "aliases": [
+      "ntfs info",
+      "ntfsinfo.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PageDefrag",
+     "aliases": [
+      "page defrag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MoveFile",
+     "aliases": [
+      "move file",
+      "movefile.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VolumeID",
+     "aliases": [
+      "volume id",
+      "volumeid.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CacheSet",
+     "aliases": [
+      "cache set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FindLinks",
+     "aliases": [
+      "find links",
+      "findlinks.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DiskExt",
+     "aliases": [
+      "disk ext",
+      "diskext.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Regjump",
+     "aliases": [
+      "reg jump",
+      "regjump.exe"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads",
+     "why": "Learn Sysinternals tool pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sysinternals/downloads/file-and-disk-utilities",
+     "why": "File and disk utilities index"
+    }
+   ]
+  },
+  {
+   "name": "security tools",
+   "answers": [
+    {
+     "name": "Sysmon",
+     "aliases": [
+      "system monitor",
+      "sysmon.exe"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Autoruns",
+     "aliases": [
+      "auto runs",
+      "autorunsc",
+      "autoruns.exe"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AccessChk",
+     "aliases": [
+      "access chk",
+      "access check",
+      "accesschk.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AccessEnum",
+     "aliases": [
+      "access enum",
+      "accessenum.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ShareEnum",
+     "aliases": [
+      "share enum",
+      "shareenum.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RootkitRevealer",
+     "aliases": [
+      "rootkit revealer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LogonSessions",
+     "aliases": [
+      "logon sessions",
+      "logonsessions.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SDelete",
+     "aliases": [
+      "secure delete"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NewSID",
+     "aliases": [
+      "new sid",
+      "newsid.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sysmon for Linux",
+     "aliases": [
+      "sysmonforlinux"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sigcheck",
+     "aliases": [
+      "sig check"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ADInsight",
+     "aliases": [
+      "ad insight"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ADExplorer",
+     "aliases": [
+      "ad explorer",
+      "active directory explorer",
+      "adexplorer.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AdRestore",
+     "aliases": [
+      "ad restore",
+      "adrestore.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ShellRunas",
+     "aliases": [
+      "shell runas",
+      "shellrunas.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sysmon Event Viewer",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads",
+     "why": "Learn Sysinternals tool pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sysinternals/downloads/security-utilities",
+     "why": "Security utilities index"
+    }
+   ]
+  },
+  {
+   "name": "network tools",
+   "answers": [
+    {
+     "name": "TCPView",
+     "aliases": [
+      "tcp view",
+      "tcpview.exe",
+      "tcpvcon"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PsPing",
+     "aliases": [
+      "ps ping",
+      "psping.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Whois",
+     "aliases": [
+      "whois.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Process Monitor",
+     "aliases": [
+      "procmon"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TCPvcon",
+     "aliases": [
+      "tcp vcon",
+      "tcpvcon.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsFile",
+     "aliases": [
+      "ps file",
+      "psfile.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PipeList",
+     "aliases": [
+      "pipe list",
+      "pipelist.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ShareEnum",
+     "aliases": [
+      "share enum"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AD Explorer",
+     "aliases": [
+      "adexplorer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hex2dec",
+     "aliases": [
+      "hex to dec",
+      "hex2dec.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PsLoggedOn",
+     "aliases": [
+      "ps logged on",
+      "psloggedon.exe"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads",
+     "why": "Learn Sysinternals tool pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sysinternals/downloads/networking-utilities",
+     "why": "Networking utilities index"
+    }
+   ]
+  },
+  {
+   "name": "system information tools",
+   "answers": [
+    {
+     "name": "WinObj",
+     "aliases": [
+      "win obj",
+      "winobj.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BgInfo",
+     "aliases": [
+      "bg info",
+      "background info",
+      "bginfo.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PsInfo",
+     "aliases": [
+      "ps info",
+      "psinfo.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CoreInfo",
+     "aliases": [
+      "core info",
+      "coreinfo.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsLoggedOn",
+     "aliases": [
+      "ps logged on"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsService",
+     "aliases": [
+      "ps service",
+      "psservice.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsGetSid",
+     "aliases": [
+      "ps get sid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RAMMap",
+     "aliases": [
+      "ram map",
+      "rammap.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LoadOrder",
+     "aliases": [
+      "load order",
+      "loadord"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ClockRes",
+     "aliases": [
+      "clock res",
+      "clockres.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Winobj",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Autologon",
+     "aliases": [
+      "auto logon",
+      "autologon.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RegDelNull",
+     "aliases": [
+      "reg del null",
+      "regdelnull.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Regmon",
+     "aliases": [
+      "reg mon",
+      "registry monitor",
+      "regmon.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Process Explorer",
+     "aliases": [
+      "procexp"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Notmyfault",
+     "aliases": [
+      "not my fault",
+      "notmyfault.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LiveKd",
+     "aliases": [
+      "live kd"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlueScreen",
+     "aliases": [
+      "blue screen screen saver",
+      "bluescreen.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sysinternals Suite",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Handle",
+     "aliases": [
+      "handle.exe"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PsLogList",
+     "aliases": [
+      "ps log list"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RegistryUsage",
+     "aliases": [
+      "registry usage",
+      "ru.exe"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads",
+     "why": "Learn Sysinternals tool pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sysinternals/downloads/system-information",
+     "why": "System information index"
+    }
+   ]
+  },
+  {
+   "name": "PsTools remote and admin utilities",
+   "answers": [
+    {
+     "name": "PsExec",
+     "aliases": [
+      "ps exec",
+      "psexec.exe",
+      "psexec64"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "PsTools",
+     "aliases": [
+      "ps tools",
+      "pstools"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PsShutdown",
+     "aliases": [
+      "ps shutdown",
+      "psshutdown.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsPasswd",
+     "aliases": [
+      "ps passwd",
+      "ps password",
+      "pspasswd.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsSuspend",
+     "aliases": [
+      "ps suspend"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsGetSid",
+     "aliases": [
+      "ps get sid",
+      "psgetsid.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsLogList",
+     "aliases": [
+      "ps log list",
+      "psloglist.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsKill",
+     "aliases": [
+      "ps kill"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PsList",
+     "aliases": [
+      "ps list"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsInfo",
+     "aliases": [
+      "ps info"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsFile",
+     "aliases": [
+      "ps file"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsService",
+     "aliases": [
+      "ps service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsLoggedOn",
+     "aliases": [
+      "ps logged on"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PsPing",
+     "aliases": [
+      "ps ping"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sysinternals/downloads/pstools",
+     "why": "PsTools page listing members"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads",
+     "why": "Learn Sysinternals tool pages"
+    }
+   ]
+  },
+  {
+   "name": "desktop utilities",
+   "answers": [
+    {
+     "name": "ZoomIt",
+     "aliases": [
+      "zoom it",
+      "zoomit.exe"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Desktops",
+     "aliases": [
+      "desktops.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BgInfo",
+     "aliases": [
+      "bg info",
+      "background info"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RAMMap",
+     "aliases": [
+      "ram map"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Autologon",
+     "aliases": [
+      "auto logon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RegJump",
+     "aliases": [
+      "reg jump"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Coreinfo",
+     "aliases": [
+      "core info"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlueScreen",
+     "aliases": [
+      "blue screen"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cacheset",
+     "aliases": [
+      "cache set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Winobj",
+     "aliases": [
+      "win obj"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ShellRunas",
+     "aliases": [
+      "shell runas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zoomit",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Volumeid",
+     "aliases": [
+      "volume id"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Disk2vhd",
+     "aliases": [
+      "disk2vhd"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://learn.microsoft.com/en-us/sysinternals/downloads/desktop-utilities",
+     "why": "Desktop utilities index"
+    },
+    {
+     "kind": "github",
+     "ref": "MicrosoftDocs/sysinternals",
+     "path": "sysinternals/downloads",
+     "why": "Learn Sysinternals tool pages"
+    }
+   ]
+  },
+  {
+   "name": "retired tools",
+   "answers": [
+    {
+     "name": "Filemon",
+     "aliases": [
+      "file mon",
+      "file monitor",
+      "filemon.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Regmon",
+     "aliases": [
+      "reg mon",
+      "registry monitor",
+      "regmon.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NewSID",
+     "aliases": [
+      "new sid",
+      "newsid.exe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DiskMon",
+     "aliases": [
+      "disk mon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RootkitRevealer",
+     "aliases": [
+      "rootkit revealer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PageDefrag",
+     "aliases": [
+      "page defrag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Portmon",
+     "aliases": [
+      "port mon",
+      "portmon.exe",
+      "port monitor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TDIMon",
+     "aliases": [
+      "tdi mon",
+      "tdimon.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FileMon for Windows",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Diskmon",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Sysinternals Process Explorer Linux",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BootVis",
+     "aliases": [
+      "boot vis"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Insight for Active Directory",
+     "aliases": [
+      "adinsight"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft free software",
+     "why": "Category listing Microsoft free tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Sysinternals",
+     "why": "Sysinternals article documenting retired tools"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

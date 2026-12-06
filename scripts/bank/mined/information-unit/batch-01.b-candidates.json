@@ -1,0 +1,95 @@
+{
+ "information-unit": [
+  {
+   "name": "bit",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "530  test_bit (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "byte",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "146  size byte (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "word",
+   "aliases": [
+    "machine word"
+   ],
+   "judge": "npe",
+   "evidence": "57  bit word (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "nibble",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "5  high nibble (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "octet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "4  significant octet (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "megabit",
+   "aliases": [
+    "MBit"
+   ],
+   "judge": "race",
+   "evidence": "5  MBit (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "kilobyte",
+   "aliases": [
+    "KByte"
+   ],
+   "judge": "off-by-one",
+   "evidence": "4  KByte (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "megabyte",
+   "aliases": [
+    "MByte"
+   ],
+   "judge": "off-by-one",
+   "evidence": "4  MByte (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "gigabyte",
+   "aliases": [
+    "GByte"
+   ],
+   "judge": "off-by-one",
+   "evidence": "2  GByte (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "dword",
+   "aliases": [
+    "DWord",
+    "double word"
+   ],
+   "judge": "leak",
+   "evidence": "7  double word (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  },
+  {
+   "name": "qword",
+   "aliases": [
+    "QWord"
+   ],
+   "judge": "race",
+   "evidence": "2  QWord (kernel (head nouns: byte, bit, word, nibble, octet, qubit))"
+  }
+ ],
+ "womm_candidates": [
+  "nibble",
+  "octet",
+  "dword"
+ ],
+ "bitflip_candidates": [
+  "qword",
+  "megabit",
+  "octet"
+ ]
+}

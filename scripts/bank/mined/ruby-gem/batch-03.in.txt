@@ -1,0 +1,980 @@
+## source: Repology ubuntu_27_04 category universe/ruby (package names)
+bake
+capistrano
+coderay
+compass-fancy-buttons-plugin
+compass-h5bp-plugin
+compass-layoutgala-plugin
+cucumber
+dnsruby
+gem2deb
+imagetooth
+jekyll
+jruby
+lvmsync
+mailcatcher
+puppet-lint
+rake-compiler
+rbenv
+ruby-action-text-trix
+ruby-active-storage-validations
+ruby-addressable
+ruby-aggregate
+ruby-amazing-print
+ruby-amazon-ec2
+ruby-amq-protocol
+ruby-amqp
+ruby-anonymous-loader
+ruby-ascii85
+ruby-async-actor
+ruby-async-container
+ruby-async-container-supervisor
+ruby-async-dns
+ruby-async-htty
+ruby-async-service
+ruby-async-signals
+ruby-async-webdriver
+ruby-async-websocket
+ruby-auth-sanitizer
+ruby-barby
+ruby-bcrypt
+ruby-bio
+ruby-blankslate
+ruby-brotli
+ruby-build
+ruby-build-dependency
+ruby-build-environment
+ruby-build-files
+ruby-build-files-monitor
+ruby-build-graph
+ruby-build-makefile
+ruby-build-text
+ruby-build-uri
+ruby-builder
+ruby-bunny
+ruby-cable-ready
+ruby-cairo
+ruby-cassiopee
+ruby-chronic
+ruby-chunky-png
+ruby-clap
+ruby-classifier
+ruby-cmdparse
+ruby-coffee-script-source
+ruby-content-disposition
+ruby-contest
+ruby-counter-culture
+ruby-country-select
+ruby-css-inline
+ruby-cucumber-ci-environment
+ruby-cucumber-cucumber-expressions
+ruby-cucumber-gherkin
+ruby-cucumber-html-formatter
+ruby-cucumber-messages
+ruby-cucumber-tag-expressions
+ruby-daemons
+ruby-dbus
+ruby-debian
+ruby-diff-lcs
+ruby-directory-watcher
+ruby-discard
+ruby-docx
+ruby-domain-name
+ruby-dotenv-rails
+ruby-down
+ruby-dry-struct
+ruby-eb
+ruby-eim-xml
+ruby-elastic-transport
+ruby-em-http-request
+ruby-erubis
+ruby-escape-utils
+ruby-event-stream-parser
+ruby-eventmachine
+ruby-excon
+ruby-execjs
+ruby-exif
+ruby-extlib
+ruby-fakefs
+ruby-fast-gettext
+ruby-fast-stemmer
+ruby-fast-xs
+ruby-feedparser
+ruby-ferrum
+ruby-fftw3
+ruby-fiber-annotation
+ruby-fiber-storage
+ruby-file-tail
+ruby-filewatcher
+ruby-flexmock
+ruby-formatador
+ruby-forme
+ruby-fssm
+ruby-gapic-common
+ruby-gd
+ruby-gelf
+ruby-gemoji
+ruby-gettext
+ruby-gir-ffi
+ruby-git
+ruby-gnuplot
+ruby-goldiloader
+ruby-google-cloud-logging
+ruby-google-cloud-logging-v2
+ruby-google-logging-utils
+ruby-googleapis-common-protos
+ruby-gpgme
+ruby-graffiti
+ruby-gretel
+ruby-grib
+ruby-groupdate
+ruby-gruff
+ruby-gsl
+ruby-haml
+ruby-hdfeos5
+ruby-highline
+ruby-hike
+ruby-hikidoc
+ruby-histogram
+ruby-hmac
+ruby-hoe
+ruby-htmlentities
+ruby-httpclient
+ruby-httpx
+ruby-i18n
+ruby-image-science
+ruby-importmap-rails
+ruby-indentation
+ruby-inline
+ruby-inline-svg
+ruby-instantiator
+ruby-introspection
+ruby-io-endpoint
+ruby-io-event
+ruby-io-stream
+ruby-io-watch
+ruby-ioquatix-build
+ruby-ipaddress
+ruby-journey
+ruby-jquery-rails
+ruby-kamal
+ruby-kgio
+ruby-kramdown
+ruby-language-server-protocol
+ruby-lapack
+ruby-libxml
+ruby-lint-roller
+ruby-liquid
+ruby-llhttp
+ruby-llm
+ruby-llm-schema
+ruby-locale
+ruby-log4r
+ruby-mab
+ruby-magic
+ruby-mail
+ruby-manpages
+ruby-maruku
+ruby-mathml
+ruby-mcp
+ruby-mechanize
+ruby-memory
+ruby-memory-leak
+ruby-metaclass
+ruby-metaid
+ruby-method-source
+ruby-metrics
+ruby-minitest
+ruby-minitest-mock
+ruby-minitest-sus
+ruby-mixlib-authentication
+ruby-mixlib-cli
+ruby-mixlib-config
+ruby-mixlib-log
+ruby-mixlib-shellout
+ruby-mize
+ruby-mocha
+ruby-module-methods
+ruby-moneta
+ruby-mp3tag
+ruby-mprelude
+ruby-msgpack
+ruby-multi-json
+ruby-multibitnums
+ruby-mustache
+ruby-narray
+ruby-narray-miss
+ruby-ncurses
+ruby-net-http-digest-auth
+ruby-net-http-persistent
+ruby-net-irc
+ruby-net-ldap
+ruby-net-scp
+ruby-net-sftp
+ruby-net-ssh
+ruby-net-ssh-gateway
+ruby-net-ssh-multi
+ruby-netcdf
+ruby-ninix-fmo
+ruby-nokogiri
+ruby-nokogiri-html5-inference
+ruby-noticed
+ruby-ntlm
+ruby-oauth
+ruby-oauth-tty
+ruby-odbc
+ruby-ogginfo
+ruby-oily-png
+ruby-ole
+ruby-open4
+ruby-openid
+ruby-openvoxserver-ca
+ruby-pagy
+ruby-password
+ruby-pdf-inspector
+ruby-pdf-reader
+ruby-peach
+ruby-perfect-toml
+ruby-pg
+ruby-phlex
+ruby-phlex-rails
+ruby-pkg-config
+ruby-polyglot
+ruby-posix-spawn
+ruby-prawn
+ruby-prism
+ruby-process-executer
+ruby-process-group
+ruby-process-metrics
+ruby-process-terminal
+ruby-progressbar
+ruby-protocol-grpc
+ruby-protocol-htty
+ruby-protocol-multipart
+ruby-protocol-rack
+ruby-protocol-url
+ruby-protocol-websocket
+ruby-public-activity
+ruby-rack-cache
+ruby-rack-mini-profiler
+ruby-rack-ssl
+ruby-rack-test
+ruby-rack-unreloader
+ruby-rack-utf8-sanitizer
+ruby-rails-assets-punycode
+ruby-raindrops
+ruby-rake-compiler-dock
+ruby-ranked-model
+ruby-rb-inotify
+ruby-rbs
+ruby-rc4
+ruby-rchardet
+ruby-rdiscount
+ruby-redcarpet
+ruby-redcloth
+ruby-refract
+ruby-requestjs-rails
+ruby-rest-client
+ruby-rmagick
+ruby-roda
+ruby-rodauth
+ruby-ronn
+ruby-rqrcode
+ruby-rr
+ruby-rspec
+ruby-rubocop-capybara
+ruby-rubocop-discourse
+ruby-rubocop-discourse-base
+ruby-rubocop-factory-bot
+ruby-rubocop-minitest
+ruby-rubocop-rails
+ruby-rubocop-rspec-rails
+ruby-ruby-lsp
+ruby-ruby2ruby
+ruby-rubymail
+ruby-samovar
+ruby-sass
+ruby-schematist
+ruby-sdl
+ruby-selma
+ruby-sequel
+ruby-sequel-pg
+ruby-serialport
+ruby-sexp-processor
+ruby-shadow
+ruby-shoulda
+ruby-shoulda-context
+ruby-shoulda-matchers
+ruby-shrine
+ruby-slop
+ruby-smarter-csv
+ruby-spreadsheet
+ruby-sprockets
+ruby-sqlite3
+ruby-stackdriver-core
+ruby-stimulus-rails
+ruby-stimulus-reflex
+ruby-stomp
+ruby-string-format
+ruby-strong-migrations
+ruby-sus
+ruby-sus-fixtures-async
+ruby-sus-fixtures-async-http
+ruby-sus-fixtures-benchmark
+ruby-sus-fixtures-console
+ruby-sus-fixtures-openssl
+ruby-sus-fixtures-time
+ruby-svg-graph
+ruby-sys-uname
+ruby-systemu
+ruby-teapot
+ruby-term-ansicolor
+ruby-terminal-table
+ruby-termios
+ruby-test-declarative
+ruby-test-unit
+ruby-text
+ruby-text-format
+ruby-thor
+ruby-thread-local
+ruby-tioga
+ruby-tokyocabinet
+ruby-toys
+ruby-toys-core
+ruby-trailblazer-option
+ruby-treetop
+ruby-tsort
+ruby-ttfunk
+ruby-tzinfo
+ruby-uconv
+ruby-unf
+ruby-unf-ext
+ruby-unicode-emoji
+ruby-uuidtools
+ruby-validatable
+ruby-view-component
+ruby-webrobots
+ruby-whitewash
+ruby-will-paginate
+ruby-xml-simple
+ruby-xmlparser
+ruby-yajl
+ruby-zoom
+shelr
+stompserver
+syncache
+tomo
+unicorn
+whatweb
+yard
+## source: Repology opensuse_leap_15_5 category Development/Languages/Ruby (package names)
+ruby
+ruby-bundled-gems-rpmhelper
+ruby-common
+ruby2.5
+rubygem-abstract
+rubygem-abstract_method
+rubygem-actioncable-5.2
+rubygem-actioncable-5_1
+rubygem-actionmailer-5.2
+rubygem-actionmailer-5_1
+rubygem-actionpack-5.2
+rubygem-actionpack-5_1
+rubygem-actionview-5.2
+rubygem-actionview-5_1
+rubygem-active_link_to
+rubygem-activejob-5.2
+rubygem-activejob-5_1
+rubygem-activemodel-5.2
+rubygem-activemodel-5_1
+rubygem-activerecord-5.2
+rubygem-activerecord-5_1
+rubygem-activestorage-5.2
+rubygem-activesupport-5.2
+rubygem-activesupport-5_0
+rubygem-activesupport-5_1
+rubygem-addressable
+rubygem-addressable-2_3
+rubygem-aes_key_wrap
+rubygem-airbrussh
+rubygem-amq-protocol
+rubygem-amqp
+rubygem-archive-tar-minitar
+rubygem-arel
+rubygem-arel-6
+rubygem-arel-9
+rubygem-asciidoctor
+rubygem-attr_required
+rubygem-autoprefixer-rails
+rubygem-axiom-types
+rubygem-base32
+rubygem-bcrypt
+rubygem-bcrypt_pbkdf
+rubygem-bcrypt_pbkdf-1.1
+rubygem-bindata
+rubygem-bindex
+rubygem-binding_of_caller
+rubygem-bootsnap
+rubygem-buff-extensions
+rubygem-buff-ruby_engine
+rubygem-builder
+rubygem-bundler
+rubygem-byebug
+rubygem-cfa
+rubygem-cfa_grub2
+rubygem-cheetah
+rubygem-childprocess
+rubygem-childprocess-0_6
+rubygem-childprocess-2.0
+rubygem-cloud-instancetype
+rubygem-coderay
+rubygem-coercible
+rubygem-coffee-rails
+rubygem-coffee-script
+rubygem-coffee-script-source
+rubygem-colored
+rubygem-concurrent-ruby
+rubygem-crack
+rubygem-crass
+rubygem-debug_inspector
+rubygem-delayed_job
+rubygem-descendants_tracker
+rubygem-devise
+rubygem-devise-i18n
+rubygem-devise_ldap_authenticatable
+rubygem-diff-lcs
+rubygem-diffy
+rubygem-docile
+rubygem-docile-1_1
+rubygem-docker-api
+rubygem-domain_name
+rubygem-ed25519
+rubygem-em-websocket
+rubygem-equalizer
+rubygem-erubi
+rubygem-erubis
+rubygem-eventmachine
+rubygem-excon
+rubygem-execjs
+rubygem-factory_girl
+rubygem-fake_ftp
+rubygem-fake_ftp-0_1
+rubygem-faraday
+rubygem-faraday-0_12
+rubygem-faraday_middleware
+rubygem-fast_gettext
+rubygem-fast_gettext-1.1
+rubygem-ffi
+rubygem-fog-core
+rubygem-fog-json
+rubygem-fog-libvirt
+rubygem-fog-xml
+rubygem-font-awesome-rails
+rubygem-formatador
+rubygem-forwardable-extended
+rubygem-gem2rpm
+rubygem-get_process_mem
+rubygem-gettext
+rubygem-gettext_i18n_rails
+rubygem-gettext_i18n_rails_js
+rubygem-gli
+rubygem-globalid
+rubygem-grape
+rubygem-gravatar_image_tag
+rubygem-gssapi
+rubygem-gyoku
+rubygem-haml
+rubygem-haml-rails
+rubygem-hamster
+rubygem-hashdiff
+rubygem-hashicorp-checkpoint
+rubygem-hashie
+rubygem-hcl-checker
+rubygem-highline
+rubygem-hike-1_2
+rubygem-hitimes
+rubygem-hpricot
+rubygem-html2haml
+rubygem-http-cookie
+rubygem-http_parser.rb
+rubygem-httpclient
+rubygem-i18n
+rubygem-i18n-0_6
+rubygem-i18n-1.1
+rubygem-i18n-1.8
+rubygem-ice_nine
+rubygem-jbuilder
+rubygem-jekyll-watch
+rubygem-jquery-rails
+rubygem-js-routes
+rubygem-json-jwt
+rubygem-json-schema
+rubygem-json-schema-2_2
+rubygem-json_pure
+rubygem-jwt
+rubygem-jwt-1_5
+rubygem-kgio
+rubygem-kramdown
+rubygem-libyui-rake
+rubygem-lino
+rubygem-liquid-3
+rubygem-listen
+rubygem-little-plugger
+rubygem-locale
+rubygem-log4r
+rubygem-logging
+rubygem-loofah
+rubygem-mail
+rubygem-marcel
+rubygem-metaclass
+rubygem-method_source
+rubygem-mime-types
+rubygem-mime-types-1
+rubygem-mime-types-data
+rubygem-mimemagic
+rubygem-mini_mime
+rubygem-mini_portile2
+rubygem-mixlib-config
+rubygem-msgpack
+rubygem-multi_json
+rubygem-multi_xml
+rubygem-multipart-post
+rubygem-mustache
+rubygem-mustermann
+rubygem-mustermann-grape
+rubygem-net-ldap
+rubygem-net-scp
+rubygem-net-sftp
+rubygem-net-ssh
+rubygem-net-ssh-4_1
+rubygem-net-ssh-5.0
+rubygem-net-ssh-gateway
+rubygem-netrc
+rubygem-nio4r
+rubygem-nokogiri
+rubygem-nori
+rubygem-oauth
+rubygem-oauth2
+rubygem-omniauth
+rubygem-omniauth-github
+rubygem-omniauth-gitlab
+rubygem-omniauth-google-oauth2
+rubygem-omniauth-oauth
+rubygem-omniauth-oauth2
+rubygem-open4
+rubygem-openid_connect
+rubygem-orm_adapter
+rubygem-packaging_rake_tasks
+rubygem-paint
+rubygem-parallel
+rubygem-parallel_tests
+rubygem-passenger
+rubygem-path_expander
+rubygem-pathutil
+rubygem-pg
+rubygem-pkg-config
+rubygem-po_to_json
+rubygem-polyglot
+rubygem-pry
+rubygem-pry-doc
+rubygem-public_suffix
+rubygem-puma
+rubygem-rack
+rubygem-rack-1_6
+rubygem-rack-accept
+rubygem-rack-oauth2
+rubygem-rack-protection
+rubygem-rack-proxy
+rubygem-rack-test-0_6
+rubygem-rails-5.2
+rubygem-rails-5_1
+rubygem-rails-deprecated_sanitizer
+rubygem-rails-dom-testing
+rubygem-rails-html-sanitizer
+rubygem-rails_stdout_logging
+rubygem-railties-5.2
+rubygem-railties-5_1
+rubygem-raindrops
+rubygem-rake
+rubygem-rake-11_3
+rubygem-rake-12_0
+rubygem-rb-fsevent
+rubygem-rb-inotify
+rubygem-rb-kqueue
+rubygem-rdiscount
+rubygem-redcarpet
+rubygem-responders
+rubygem-rest-client
+rubygem-rexml
+rubygem-rice
+rubygem-ronn
+rubygem-rouge-1
+rubygem-rspec
+rubygem-rspec-3_5
+rubygem-rspec-core
+rubygem-rspec-core-3_5
+rubygem-rspec-expectations
+rubygem-rspec-expectations-3_5
+rubygem-rspec-its
+rubygem-rspec-mocks
+rubygem-rspec-mocks-3_5
+rubygem-rspec-support
+rubygem-rspec-support-3_5
+rubygem-ruby-augeas
+rubygem-ruby-dbus
+rubygem-ruby-fcgi
+rubygem-ruby-libvirt
+rubygem-ruby-openid
+rubygem-ruby-terraform
+rubygem-ruby_dep
+rubygem-ruby_dep-1_3
+rubygem-ruby_dig
+rubygem-ruby_parser
+rubygem-rubyntlm
+rubygem-rubyzip
+rubygem-rubyzip-1.3
+rubygem-safe_yaml
+rubygem-sass
+rubygem-sass-listen
+rubygem-sass-rails
+rubygem-sass-rails-5.1
+rubygem-securecompare
+rubygem-sexp_processor
+rubygem-sigdump
+rubygem-simplecov
+rubygem-simplecov-html
+rubygem-simpleidn
+rubygem-sinatra
+rubygem-slim
+rubygem-spring
+rubygem-spring-watcher-listen
+rubygem-sprockets
+rubygem-sprockets-rails
+rubygem-sqlite3
+rubygem-sshkit
+rubygem-swd
+rubygem-temple
+rubygem-term-ansicolor
+rubygem-test-unit
+rubygem-text
+rubygem-thor
+rubygem-thor-0_19
+rubygem-thread_safe
+rubygem-tilt
+rubygem-tilt-1_4
+rubygem-tins
+rubygem-treetop-1_4
+rubygem-trollop
+rubygem-turbolinks
+rubygem-turbolinks-source
+rubygem-tzinfo
+rubygem-tzinfo-1.2
+rubygem-uglifier
+rubygem-unf
+rubygem-unf_ext
+rubygem-url_safe_base64
+rubygem-vagrant-spec
+rubygem-vagrant_cloud
+rubygem-validate_email
+rubygem-validate_url
+rubygem-virtus
+rubygem-warden
+rubygem-web-console
+rubygem-webfinger
+rubygem-webmock-2_3
+rubygem-webpacker
+rubygem-webrick
+rubygem-websocket-driver-0_6
+rubygem-websocket-extensions
+rubygem-winrm
+rubygem-winrm-2_1
+rubygem-winrm-elevated
+rubygem-winrm-fs
+rubygem-xdg-2
+rubygem-yard
+rubygem-yast-rake
+vagrant
+## source: Wikipedia Category:Web frameworks (article titles)
+A-Frame (software)
+AIDA/Web
+ASP.NET
+ASP.NET Core
+ASP.NET MVC
+ASP.NET Razor
+ASP.NET Web Forms
+ATL Server
+Adobe AIR
+Ametys CMS
+Anaconda (software company)
+Angular (web framework)
+AngularJS
+Apache Click
+Apache Cocoon
+Apache Cordova
+Apache Flex
+Apache Shale
+Apache Sling
+Apache Struts
+Apache Struts 1
+Apache Tapestry
+Apache Wicket
+AppFuse
+Appery.io
+BEdita
+Backdrop CMS
+Barracuda (web framework)
+Base One Foundation Component Library
+Bindows
+Biopython
+CakePHP
+Castle Project
+Catalyst (software)
+CherryPy
+CocoonJS
+CodeCharge Studio
+CodeIgniter
+ColdBox Platform
+Crypton (framework)
+CubicWeb
+Curl (programming language)
+Dancer (software)
+DataFlex
+Direct Web Remoting
+Django (web framework)
+Dojo (web framework)
+Drogon (software)
+Drupal
+Echo (framework)
+Elm (programming language)
+Ember.js
+Express.js
+Ext JS
+FHTML
+FastAPI
+Fastify
+Fat-Free Framework
+Flask (web framework)
+Fluid UI
+Foundation (framework)
+FuelPHP
+Gatsby (software)
+GetSimple CMS
+Google Apps Script
+Google Web Toolkit
+Grails (framework)
+Gyroscope (software)
+Hammerkit
+Hono.js
+Horde (software)
+Htmx
+IAd Producer
+IBM WebSphere Application Server
+IBM WebSphere Application Server Community Edition
+ICEfaces
+ImpressPages
+Ionic (mobile app framework)
+JBoss Seam
+JHipster
+JQuery
+JQuery Mobile
+JWt (Java web toolkit)
+Jakarta EE
+Jamroom
+JavaFX
+Joomla
+Kitura
+Knockout (web framework)
+LYME (software bundle)
+Laminas
+Laravel
+Li3 (software)
+Lift (web framework)
+Lime (test framework)
+Lively Kernel
+MEAN (solution stack)
+MODX
+Merb
+Meteor (web framework)
+Microframework
+Microsoft Silverlight
+Mojolicious
+MooTools
+Mozilla Skywriter
+NativeScript
+Neos Flow
+NestJS
+Next.js
+Novius OS
+NumPy
+Nuxt
+Obidos (software)
+Open Semantic Framework
+OpenLaszlo
+Oracle Application Express
+Orchard Project
+PEAR
+PHPUnit
+PRADO (framework)
+Padrino (web framework)
+Pandas (software)
+Pandesic
+Pantheon Systems
+Phalcon (framework)
+Phoenix (web framework)
+Play Framework
+Plone (software)
+Polymer (library)
+ProcessWire
+Pylons project
+Python (programming language)
+Qcodo
+Qooxdoo
+Quarkus
+Quasar Framework
+Quixote (web framework)
+RapidSMS
+React Router
+RichFaces
+Rocket (web framework)
+Ruby on Rails
+Sails.js
+Scalatra
+SciPy
+Scikit-learn
+Seaside (software)
+Sencha Touch
+Servant (web framework)
+Serverless Framework
+Shiny (web framework)
+SignalR
+Silverstripe CMS
+Sinatra (software)
+Snap (web framework)
+Solution stack
+Spring Boot
+Spring Framework
+Spring Roo
+SproutCore
+Stripes (framework)
+Sun Web Developer Pack
+Svelte
+SwellRT
+Symfony
+TYPO3
+Titanium SDK
+Topincs
+Tornado (web server)
+TurboGears
+Vaadin
+Vapor (web framework)
+Vue.js
+WaveMaker
+Web framework
+Web2py
+WebObjects
+WebSphere sMash
+Wt (web toolkit)
+XOOPS
+Yesod (web framework)
+Yii
+ZK (framework)
+Zope
+## source: Wikipedia Category:Ruby (programming language) (article titles)
+Alaveteli
+BOSH (software)
+BioRuby
+BitTorious
+Blacklight (software)
+Blueprint (CSS framework)
+Bogus (Ruby)
+Capistrano (software)
+Capybara (software)
+Cloud Foundry
+CocoaPods
+Concerto Signage
+Cucumber (software)
+Danbooru
+Decidim
+Discourse (software)
+ERuby
+EventMachine
+Exercism
+Factory Bot (Rails Testing)
+Fat comma
+Feedbin
+Fluentd
+Foreman (software)
+Geocoder (Ruby)
+GitLab
+Gollum (software)
+Hackety Hack
+Haml
+Homebrew (package manager)
+HotRuby
+Hydra OMS
+Instiki
+IronRuby
+JRuby
+Jekyll (software)
+Loomio
+MacRuby
+MagLev (software)
+ManageIQ
+Markaby
+Mastodon (social network)
+Merb
+Metasploit
+Mod ruby
+Mongrel (web server)
+Mruby
+Mushroom Observer
+Network Applied Communication Laboratory
+Nokogiri (software)
+OpenNebula
+OpenProject
+Padrino (web framework)
+Phusion Passenger
+PrecisionFDA
+Programming Ruby
+Progress Chef
+Pry (software)
+Puma (web server)
+Puppet (software)
+RDoc
+RSpec
+Rack (web server interface)
+Rake (software)
+Redmine
+Rubinius
+Ruby (programming language)
+Ruby Central
+Ruby License
+Ruby MRI
+Ruby Version Manager
+Ruby on Rails
+RubyCocoa
+RubyForge
+RubyGems
+RubyKaigi
+RubyMotion
+RubySpec
+Sass (style sheet language)
+Sidekiq
+Sinatra (software)
+Sonic Pi
+Spree Commerce
+TaskJuggler
+ThingSpeak
+Travis CI
+Uconv
+Umlaut (software)
+Unicorn (web server)
+WEBrick
+Wakame-vdc
+Watir
+Why the lucky stiff
+Why's (poignant) Guide to Ruby
+YARV
+YaST
+Yukihiro Matsumoto
+Zammad

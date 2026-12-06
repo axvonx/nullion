@@ -1,0 +1,1197 @@
+{
+ "subkinds": [
+  {
+   "name": "query clauses",
+   "answers": [
+    {
+     "name": "SELECT",
+     "aliases": [
+      "select statement"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FROM",
+     "aliases": [
+      "from clause"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "WHERE",
+     "aliases": [
+      "where clause"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GROUP BY",
+     "aliases": [
+      "groupby",
+      "group by clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ORDER BY",
+     "aliases": [
+      "orderby",
+      "order by clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HAVING",
+     "aliases": [
+      "having clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DISTINCT",
+     "aliases": [
+      "select distinct"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LIMIT",
+     "aliases": [
+      "limit clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "OFFSET",
+     "aliases": [
+      "offset clause"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TOP",
+     "aliases": [
+      "select top"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FETCH FIRST",
+     "aliases": [
+      "fetch first rows only",
+      "fetch next"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WINDOW",
+     "aliases": [
+      "window clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QUALIFY",
+     "aliases": [
+      "qualify clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TABLESAMPLE",
+     "aliases": [
+      "table sample"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CONNECT BY",
+     "aliases": [
+      "connect by prior"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "START WITH",
+     "aliases": [
+      "start with clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PIVOT",
+     "aliases": [
+      "pivot clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UNPIVOT",
+     "aliases": [
+      "unpivot clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ROWNUM",
+     "aliases": [
+      "row num"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres-kw/src/include/parser",
+     "path": "kwlist.h",
+     "why": "PostgreSQL keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+     "why": "keywords across SQL standard versions and PostgreSQL"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sqlite.org/lang_keywords.html",
+     "why": "SQLite keyword list"
+    }
+   ]
+  },
+  {
+   "name": "joins and set operations",
+   "answers": [
+    {
+     "name": "JOIN",
+     "aliases": [
+      "join clause"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "INNER JOIN",
+     "aliases": [
+      "inner"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LEFT JOIN",
+     "aliases": [
+      "left outer join",
+      "left"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RIGHT JOIN",
+     "aliases": [
+      "right outer join",
+      "right"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UNION",
+     "aliases": [
+      "union operator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ON",
+     "aliases": [
+      "on clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UNION ALL",
+     "aliases": [
+      "union all operator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FULL OUTER JOIN",
+     "aliases": [
+      "full join",
+      "full outer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CROSS JOIN",
+     "aliases": [
+      "cross"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "INTERSECT",
+     "aliases": [
+      "intersect operator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EXCEPT",
+     "aliases": [
+      "except operator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "USING",
+     "aliases": [
+      "using clause"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NATURAL JOIN",
+     "aliases": [
+      "natural"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LATERAL",
+     "aliases": [
+      "lateral join"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MINUS",
+     "aliases": [
+      "minus operator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "STRAIGHT_JOIN",
+     "aliases": [
+      "straight join"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CROSS APPLY",
+     "aliases": [
+      "apply"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OUTER APPLY",
+     "aliases": [
+      "outer apply operator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres-kw/src/include/parser",
+     "path": "kwlist.h",
+     "why": "PostgreSQL keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/keywords.html",
+     "why": "MySQL keywords and reserved words"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+     "why": "standard and PostgreSQL keywords"
+    }
+   ]
+  },
+  {
+   "name": "data manipulation",
+   "answers": [
+    {
+     "name": "INSERT",
+     "aliases": [
+      "insert into"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "UPDATE",
+     "aliases": [
+      "update statement"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DELETE",
+     "aliases": [
+      "delete from"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "INTO",
+     "aliases": [
+      "into clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VALUES",
+     "aliases": [
+      "values clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SET",
+     "aliases": [
+      "set clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MERGE",
+     "aliases": [
+      "merge into"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TRUNCATE",
+     "aliases": [
+      "truncate table"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RETURNING",
+     "aliases": [
+      "returning clause"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "REPLACE",
+     "aliases": [
+      "replace into"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ON CONFLICT",
+     "aliases": [
+      "on conflict do update",
+      "upsert"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ON DUPLICATE KEY UPDATE",
+     "aliases": [
+      "on duplicate key"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OUTPUT",
+     "aliases": [
+      "output clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DO NOTHING",
+     "aliases": [
+      "on conflict do nothing"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "INSERT OR REPLACE",
+     "aliases": [
+      "or replace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OVERRIDING SYSTEM VALUE",
+     "aliases": [
+      "overriding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LOW_PRIORITY",
+     "aliases": [
+      "low priority"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IGNORE",
+     "aliases": [
+      "insert ignore"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres-kw/src/include/parser",
+     "path": "kwlist.h",
+     "why": "PostgreSQL keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/keywords.html",
+     "why": "MySQL keywords and reserved words"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sqlite.org/lang_keywords.html",
+     "why": "SQLite keyword list"
+    }
+   ]
+  },
+  {
+   "name": "data definition",
+   "answers": [
+    {
+     "name": "CREATE",
+     "aliases": [
+      "create statement"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ALTER",
+     "aliases": [
+      "alter table"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DROP",
+     "aliases": [
+      "drop table"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TABLE",
+     "aliases": [
+      "create table"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "INDEX",
+     "aliases": [
+      "create index"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VIEW",
+     "aliases": [
+      "create view"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SCHEMA",
+     "aliases": [
+      "create schema"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TRIGGER",
+     "aliases": [
+      "create trigger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SEQUENCE",
+     "aliases": [
+      "create sequence"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DATABASE",
+     "aliases": [
+      "create database"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MATERIALIZED VIEW",
+     "aliases": [
+      "matview"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TABLESPACE",
+     "aliases": [
+      "create tablespace"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CLUSTER",
+     "aliases": [
+      "cluster table"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VACUUM",
+     "aliases": [
+      "vacuum command"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PRAGMA",
+     "aliases": [
+      "sqlite pragma"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AUTO_INCREMENT",
+     "aliases": [
+      "auto increment",
+      "autoincrement"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IDENTITY",
+     "aliases": [
+      "identity column"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres-kw/src/include/parser",
+     "path": "kwlist.h",
+     "why": "PostgreSQL keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sqlite.org/lang_keywords.html",
+     "why": "SQLite keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/keywords.html",
+     "why": "MySQL keywords and reserved words"
+    }
+   ]
+  },
+  {
+   "name": "constraints and keys",
+   "answers": [
+    {
+     "name": "PRIMARY KEY",
+     "aliases": [
+      "primary"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FOREIGN KEY",
+     "aliases": [
+      "foreign"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NOT NULL",
+     "aliases": [
+      "notnull"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UNIQUE",
+     "aliases": [
+      "unique constraint"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DEFAULT",
+     "aliases": [
+      "default value"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CHECK",
+     "aliases": [
+      "check constraint"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "REFERENCES",
+     "aliases": [
+      "references clause"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CASCADE",
+     "aliases": [
+      "on delete cascade"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CONSTRAINT",
+     "aliases": [
+      "add constraint"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DEFERRABLE",
+     "aliases": [
+      "not deferrable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "INITIALLY DEFERRED",
+     "aliases": [
+      "initially immediate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EXCLUDE",
+     "aliases": [
+      "exclusion constraint"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GENERATED ALWAYS",
+     "aliases": [
+      "generated always as"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RESTRICT",
+     "aliases": [
+      "on delete restrict"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NO ACTION",
+     "aliases": [
+      "noaction"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WITHOUT ROWID",
+     "aliases": [
+      "without rowid table"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres-kw/src/include/parser",
+     "path": "kwlist.h",
+     "why": "PostgreSQL keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+     "why": "standard and PostgreSQL keywords"
+    }
+   ]
+  },
+  {
+   "name": "predicates and operators",
+   "answers": [
+    {
+     "name": "AND",
+     "aliases": [
+      "and operator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "OR",
+     "aliases": [
+      "or operator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "NOT",
+     "aliases": [
+      "not operator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IN",
+     "aliases": [
+      "in operator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LIKE",
+     "aliases": [
+      "like operator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BETWEEN",
+     "aliases": [
+      "between and"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EXISTS",
+     "aliases": [
+      "not exists"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IS NULL",
+     "aliases": [
+      "is not null"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NULL",
+     "aliases": [
+      "null keyword"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ANY",
+     "aliases": [
+      "any operator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ALL",
+     "aliases": [
+      "all operator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SOME",
+     "aliases": [
+      "some operator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ILIKE",
+     "aliases": [
+      "case insensitive like"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ESCAPE",
+     "aliases": [
+      "like escape"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SIMILAR TO",
+     "aliases": [
+      "similar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IS DISTINCT FROM",
+     "aliases": [
+      "is not distinct from"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GLOB",
+     "aliases": [
+      "glob operator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "REGEXP",
+     "aliases": [
+      "rlike"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OVERLAPS",
+     "aliases": [
+      "overlaps predicate"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres-kw/src/include/parser",
+     "path": "kwlist.h",
+     "why": "PostgreSQL keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.sqlite.org/lang_keywords.html",
+     "why": "SQLite keyword list"
+    }
+   ]
+  },
+  {
+   "name": "expressions and conditionals",
+   "answers": [
+    {
+     "name": "CASE",
+     "aliases": [
+      "case when"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WHEN",
+     "aliases": [
+      "when clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "THEN",
+     "aliases": [
+      "then clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ELSE",
+     "aliases": [
+      "else clause"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "END",
+     "aliases": [
+      "end case"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AS",
+     "aliases": [
+      "alias"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WITH",
+     "aliases": [
+      "with clause",
+      "cte",
+      "common table expression"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "OVER",
+     "aliases": [
+      "over clause"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PARTITION BY",
+     "aliases": [
+      "partition"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RECURSIVE",
+     "aliases": [
+      "with recursive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FILTER",
+     "aliases": [
+      "filter clause"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ROWS BETWEEN",
+     "aliases": [
+      "rows"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UNBOUNDED PRECEDING",
+     "aliases": [
+      "unbounded following"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WITHIN GROUP",
+     "aliases": [
+      "within group clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GROUPING SETS",
+     "aliases": [
+      "grouping sets clause"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ROLLUP",
+     "aliases": [
+      "with rollup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CUBE",
+     "aliases": [
+      "with cube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NULLS FIRST",
+     "aliases": [
+      "nulls last"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CURRENT ROW",
+     "aliases": [
+      "current row frame"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WITH ORDINALITY",
+     "aliases": [
+      "ordinality"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres-kw/src/include/parser",
+     "path": "kwlist.h",
+     "why": "PostgreSQL keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+     "why": "standard and PostgreSQL keywords"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/keywords.html",
+     "why": "MySQL keywords and reserved words"
+    }
+   ]
+  },
+  {
+   "name": "transactions and access control",
+   "answers": [
+    {
+     "name": "BEGIN",
+     "aliases": [
+      "begin transaction"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "COMMIT",
+     "aliases": [
+      "commit transaction"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ROLLBACK",
+     "aliases": [
+      "roll back"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GRANT",
+     "aliases": [
+      "grant privileges"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "REVOKE",
+     "aliases": [
+      "revoke privileges"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SAVEPOINT",
+     "aliases": [
+      "save point"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LOCK",
+     "aliases": [
+      "lock table"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "START TRANSACTION",
+     "aliases": [
+      "start transaction statement"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RELEASE SAVEPOINT",
+     "aliases": [
+      "release"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DENY",
+     "aliases": [
+      "deny permission"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISOLATION LEVEL",
+     "aliases": [
+      "set transaction isolation level"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FOR UPDATE",
+     "aliases": [
+      "select for update"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SKIP LOCKED",
+     "aliases": [
+      "skip locked rows"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NOWAIT",
+     "aliases": [
+      "no wait"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DECLARE",
+     "aliases": [
+      "declare cursor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CURSOR",
+     "aliases": [
+      "declare cursor for"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LOOP",
+     "aliases": [
+      "loop statement"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres-kw/src/include/parser",
+     "path": "kwlist.h",
+     "why": "PostgreSQL keyword list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.postgresql.org/docs/current/sql-keywords-appendix.html",
+     "why": "standard and PostgreSQL keywords"
+    },
+    {
+     "kind": "url",
+     "ref": "https://dev.mysql.com/doc/refman/8.0/en/keywords.html",
+     "why": "MySQL keywords and reserved words"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

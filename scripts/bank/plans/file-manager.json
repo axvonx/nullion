@@ -1,0 +1,69 @@
+{
+ "wiki": [
+  "Category:Free file managers",
+  "Category:Orthodox file managers",
+  "Category:Navigational file managers",
+  "Category:File managers that use GTK",
+  "Category:File managers for Microsoft Windows"
+ ],
+ "wikilist": [
+  "Comparison of file managers"
+ ],
+ "repology": [
+  {
+   "repo": "fdroid",
+   "category": "File Manager"
+  },
+  {
+   "repo": "npackd_stable",
+   "category": "Tools/File Managers"
+  },
+  {
+   "repo": "epel_7",
+   "category": "Applications/File"
+  },
+  {
+   "repo": "os4depot",
+   "category": "utility/filetool"
+  }
+ ],
+ "context": [
+  "file manager",
+  "file browser",
+  "dual-pane"
+ ],
+ "covers": {
+  "OS-bundled graphical file managers": [
+   "Category:File managers that use GTK",
+   "Category:Free file managers",
+   "Category:Navigational file managers",
+   "Category:File managers for Microsoft Windows",
+   "Comparison of file managers",
+   "repology:epel_7/Applications/File"
+  ],
+  "Dual-pane (orthodox) managers": [
+   "Category:Orthodox file managers",
+   "Category:Free file managers",
+   "Category:File managers for Microsoft Windows",
+   "Comparison of file managers"
+  ],
+  "Terminal and TUI managers": [
+   "Category:Free file managers",
+   "Category:Orthodox file managers",
+   "Comparison of file managers",
+   "repology:epel_7/Applications/File"
+  ],
+  "Historical file managers": [
+   "Category:File managers for Microsoft Windows",
+   "Category:Navigational file managers",
+   "Category:Orthodox file managers",
+   "Comparison of file managers",
+   "repology:os4depot/utility/filetool"
+  ],
+  "Mobile file managers": [
+   "Category:Navigational file managers",
+   "Comparison of file managers",
+   "repology:fdroid/File Manager"
+  ]
+ }
+}

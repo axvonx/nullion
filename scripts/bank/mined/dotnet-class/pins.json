@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "TypedReference",
+  "why": "oddity: TypedReference is the type behind C#'s undocumented hidden keywords __makeref, __refvalue, __reftype and __arglist."
+ },
+ "womm": [],
+ "womm_none": "None of the proposed names has a nameable reputation as the clever answer. Lazy, Interlocked, WeakReference, ArrayPool and SpinLock are real threading and memory types that experienced devs type sincerely, and none is a field in-joke or shibboleth.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "JapaneseCalendar",
+    "why": "cautionary: When Japan's Reiwa era began on 1 May 2019, Microsoft had to ship updates to Windows and .NET so that JapaneseCalendar could handle the new era name, an event dubbed a mini-Y2K."
+   },
+   {
+    "name": "UTF7Encoding",
+    "why": "cautionary: In .NET 5, Microsoft marked UTF-7 support obsolete (warning SYSLIB0001) because UTF-7 is insecure and almost never needed."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "System.TypedReference is a public struct in the BCL System namespace, and the scope admits BCL structs. The case against it: it is a byref-like plumbing type that players don't treat as a class. But the In rule names ref structs (Span), so it counts.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "TypedReference is the type behind C#'s undocumented hidden keywords __makeref, __refvalue, __reftype and __arglist.",
+   "why": "Almost nobody types it, so it is not too well known. It is also not merely obscure, because the secret undocumented C# keywords are a real story that .NET developers retell."
+  },
+  "contenders": [
+   {
+    "name": "TypedReference",
+    "member": true,
+    "member_why": "Public BCL struct (System.TypedReference), and the scope admits ref structs.",
+    "kind": "oddity",
+    "famous_for": "TypedReference is the type behind C#'s undocumented hidden keywords __makeref, __refvalue, __reftype and __arglist.",
+    "why": "It is an internal-feeling interop type that even experienced C# developers rarely meet."
+   },
+   {
+    "name": "JapaneseCalendar",
+    "member": true,
+    "member_why": "Public BCL class in System.Globalization.",
+    "kind": "cautionary",
+    "famous_for": "When Japan's Reiwa era began on 1 May 2019, Microsoft had to ship updates to Windows and .NET so that JapaneseCalendar could handle the new era name, an event dubbed a mini-Y2K.",
+    "why": "Players reaching for globalization types type CultureInfo, not a specific calendar class."
+   },
+   {
+    "name": "UTF7Encoding",
+    "member": true,
+    "member_why": "Public BCL class in System.Text.",
+    "kind": "cautionary",
+    "famous_for": "In .NET 5, Microsoft marked UTF-7 support obsolete (warning SYSLIB0001) because UTF-7 is insecure and almost never needed.",
+    "why": "Players name Encoding or UTF8Encoding, and UTF-7 is a forgotten encoding."
+   }
+  ],
+  "recommended": "TypedReference",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,458 @@
+{
+ "keyboard-key": [
+  {
+   "name": "Alt",
+   "aliases": [
+    "Alt key"
+   ],
+   "judge": "npe",
+   "evidence": "Alt key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "AltGr",
+   "aliases": [
+    "Alt Graph",
+    "AltGr key"
+   ],
+   "judge": "leak",
+   "evidence": "AltGr key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Arrow keys",
+   "aliases": [
+    "Arrow key",
+    "Cursor keys"
+   ],
+   "judge": "npe",
+   "evidence": "Arrow keys (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Backspace",
+   "aliases": [
+    "Backspace key"
+   ],
+   "judge": "npe",
+   "evidence": "Backspace (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Break",
+   "aliases": [
+    "Break key",
+    "Pause/Break"
+   ],
+   "judge": "race",
+   "evidence": "Break key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Caps Lock",
+   "aliases": [
+    "Capslock"
+   ],
+   "judge": "npe",
+   "evidence": "Caps Lock (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Command",
+   "aliases": [
+    "Command key",
+    "Cmd"
+   ],
+   "judge": "npe",
+   "evidence": "Command key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Compose",
+   "aliases": [
+    "Compose key"
+   ],
+   "judge": "race",
+   "evidence": "Compose key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Ctrl",
+   "aliases": [
+    "Control",
+    "Control key"
+   ],
+   "judge": "npe",
+   "evidence": "Control key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Delete",
+   "aliases": [
+    "Delete key",
+    "Del"
+   ],
+   "judge": "npe",
+   "evidence": "Control-Alt-Delete (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "End",
+   "aliases": [
+    "End key"
+   ],
+   "judge": "leak",
+   "evidence": "End key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Enter",
+   "aliases": [
+    "Enter key"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Enter and return keys (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Return",
+   "aliases": [
+    "Return key"
+   ],
+   "judge": "npe",
+   "evidence": "Enter and return keys (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Escape",
+   "aliases": [
+    "Esc",
+    "Esc key"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Esc key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "F-Lock",
+   "aliases": [
+    "F Lock",
+    "Function Lock"
+   ],
+   "judge": "race",
+   "evidence": "F-Lock (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Fn",
+   "aliases": [
+    "Fn key",
+    "Function"
+   ],
+   "judge": "leak",
+   "evidence": "Fn key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Function key",
+   "aliases": [
+    "F keys"
+   ],
+   "judge": "npe",
+   "evidence": "Function key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Gold",
+   "aliases": [
+    "Gold key",
+    "DEC Gold key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gold key (DEC) (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Help",
+   "aliases": [
+    "Help key"
+   ],
+   "judge": "race",
+   "evidence": "Help key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Home",
+   "aliases": [
+    "Home key"
+   ],
+   "judge": "leak",
+   "evidence": "Home key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Insert",
+   "aliases": [
+    "Insert key",
+    "Ins"
+   ],
+   "judge": "race",
+   "evidence": "Insert key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Menu",
+   "aliases": [
+    "Menu key",
+    "Application key"
+   ],
+   "judge": "race",
+   "evidence": "Menu key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Meta",
+   "aliases": [
+    "Meta key"
+   ],
+   "judge": "race",
+   "evidence": "Meta key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Num Lock",
+   "aliases": [
+    "Numlock"
+   ],
+   "judge": "leak",
+   "evidence": "Num Lock (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Option",
+   "aliases": [
+    "Option key"
+   ],
+   "judge": "leak",
+   "evidence": "Option key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Page Up",
+   "aliases": [
+    "PgUp"
+   ],
+   "judge": "leak",
+   "evidence": "Page Up and Page Down keys (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Page Down",
+   "aliases": [
+    "PgDn"
+   ],
+   "judge": "leak",
+   "evidence": "Page Up and Page Down keys (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Power",
+   "aliases": [
+    "Power key"
+   ],
+   "judge": "leak",
+   "evidence": "Power key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Print Screen",
+   "aliases": [
+    "PrtSc",
+    "PrtScn"
+   ],
+   "judge": "leak",
+   "evidence": "Print Screen (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Scroll Lock",
+   "aliases": [
+    "ScrLk"
+   ],
+   "judge": "race",
+   "evidence": "Scroll Lock (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Shift",
+   "aliases": [
+    "Shift key"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Shift key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Space bar",
+   "aliases": [
+    "Spacebar",
+    "Space"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Space bar (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Super",
+   "aliases": [
+    "Super key"
+   ],
+   "judge": "race",
+   "evidence": "Super key (keyboard button) (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "SysRq",
+   "aliases": [
+    "System request",
+    "Sys Rq"
+   ],
+   "judge": "heisenbug",
+   "evidence": "System request (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Tab",
+   "aliases": [
+    "Tab key"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Tab key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Windows key",
+   "aliases": [
+    "Win key",
+    "Windows logo key"
+   ],
+   "judge": "npe",
+   "evidence": "Windows key (Wikipedia Category:Computer keys (article titles))"
+  },
+  {
+   "name": "Backslash",
+   "aliases": [
+    "Backslash key"
+   ],
+   "judge": "leak",
+   "evidence": "Backslash (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Backtick",
+   "aliases": [
+    "Grave",
+    "Grave accent key"
+   ],
+   "judge": "leak",
+   "evidence": "Backtick (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Semicolon",
+   "aliases": [
+    "Semicolon key"
+   ],
+   "judge": "leak",
+   "evidence": "Semicolon (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Tilde",
+   "aliases": [
+    "Tilde key"
+   ],
+   "judge": "leak",
+   "evidence": "Tilde (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Apostrophe",
+   "aliases": [
+    "Apostrophe key",
+    "Quote key"
+   ],
+   "judge": "leak",
+   "evidence": "Apostrophe (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Comma",
+   "aliases": [
+    "Comma key"
+   ],
+   "judge": "leak",
+   "evidence": "Comma (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Slash",
+   "aliases": [
+    "Slash key"
+   ],
+   "judge": "leak",
+   "evidence": "Slash (punctuation) (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Asterisk",
+   "aliases": [
+    "Asterisk key",
+    "Keypad Multiply"
+   ],
+   "judge": "leak",
+   "evidence": "Asterisk (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Hankaku/Zenkaku",
+   "aliases": [
+    "Zenkaku/Hankaku",
+    "Half-width/Full-width",
+    "Zenkaku",
+    "Hankaku"
+   ],
+   "judge": "heisenbug",
+   "evidence": "halfwidth/fullwidth (hankaku/zenkaku ) at the top left key of the keyboard (Wikipedia page: Language input keys (list entries))"
+  },
+  {
+   "name": "Eisu",
+   "aliases": [
+    "Eisū",
+    "Alphanumeric key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "alphanumeric (eisū ), combined with non-language specific key (Wikipedia page: Language input keys (list entries))"
+  },
+  {
+   "name": "Muhenkan",
+   "aliases": [
+    "Non-conversion",
+    "Non-convert"
+   ],
+   "judge": "heisenbug",
+   "evidence": "non-conversion (muhenkan ), on the left of the space bar (Wikipedia page: Language input keys (list entries))"
+  },
+  {
+   "name": "Henkan",
+   "aliases": [
+    "Conversion key",
+    "Convert"
+   ],
+   "judge": "heisenbug",
+   "evidence": "conversion (henkan ), on the right of the space bar (Wikipedia page: Language input keys (list entries))"
+  },
+  {
+   "name": "Katakana/Hiragana/Romaji",
+   "aliases": [
+    "Kana",
+    "Hiragana",
+    "Katakana"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kana ligature (Wikipedia Category:Typographical symbols (article titles))"
+  },
+  {
+   "name": "Kanji",
+   "aliases": [
+    "Kanji key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kanji (Wikipedia page: Language input keys (list entries))"
+  },
+  {
+   "name": "Han/Yeong",
+   "aliases": [
+    "Hangul",
+    "HanYeong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hangul characters are printed on the keys. (Wikipedia page: Language input keys (list entries))"
+  },
+  {
+   "name": "Hanja",
+   "aliases": [
+    "Hanja key"
+   ],
+   "judge": "heisenbug",
+   "evidence": "There are two additional keys: Han/Yeong (or HanYeong) and Hanja (or Hanja) keys. They do not exist as independent keys on some keyboards. (Wikipedia page: Language input keys (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "SysRq",
+  "Compose",
+  "Scroll Lock"
+ ],
+ "bitflip_candidates": [
+  "Gold",
+  "Hankaku/Zenkaku",
+  "F-Lock"
+ ]
+}

@@ -1,0 +1,866 @@
+{
+ "ruby-gem": [
+  {
+   "name": "rails",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "gem-angular-rails-templates (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rake",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "gem-packaging-rake-tasks (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rspec",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "gem-async-rspec (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "nokogiri",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gem-nokogiri (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "sidekiq",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gem-gitlab-sidekiq-fetcher (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gem-faraday-rack (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "sinatra",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gem-sinatra (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rubocop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gem-danger-rubocop (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "minitest",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "gem-ci-reporter-minitest (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "capybara",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-capybara (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "factory_bot",
+   "aliases": [
+    "factory-bot"
+   ],
+   "judge": "leak",
+   "evidence": "gem-factory-bot (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "factory_bot_rails",
+   "aliases": [
+    "factory-bot-rails"
+   ],
+   "judge": "leak",
+   "evidence": "gem-factory-bot-rails (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "thor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-thor (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "pg",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-pg (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "jekyll",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-jekyll (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "simplecov",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-simplecov (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "webmock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-webmock (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "pry",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-pry (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "redis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-redis (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mysql2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-mysql2 (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "sqlite3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-sqlite3 (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "jwt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-jwt (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "faraday",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-async-http-faraday (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "httparty",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-httparty (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "json",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-extconf-compile-commands-json (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mocha",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-mocha (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rest-client",
+   "aliases": [
+    "rest_client"
+   ],
+   "judge": "leak",
+   "evidence": "gem-rest-client (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "haml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-haml (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "sass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-bootstrap-sass (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "guard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-guard (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "byebug",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-byebug (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "faker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-faker (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mail",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-mail (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "i18n",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-doorkeeper-i18n (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "tzinfo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-tzinfo (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "concurrent-ruby",
+   "aliases": [
+    "concurrent_ruby"
+   ],
+   "judge": "leak",
+   "evidence": "gem-concurrent-ruby (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "addressable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-addressable (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "builder",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-builder (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rexml",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-rexml (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "thin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-thin (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "bcrypt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-bcrypt (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "sequel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-sequel (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "yard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-yard (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-rdoc (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "chef",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-chef (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "puppet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-foreman-puppet (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "cucumber",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-cucumber (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rspec-rails",
+   "aliases": [
+    "rspec_rails"
+   ],
+   "judge": "leak",
+   "evidence": "gem-rspec-rails (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "ffi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-ffi (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "eventmachine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-eventmachine (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "excon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-excon (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "multi_json",
+   "aliases": [
+    "multi-json"
+   ],
+   "judge": "leak",
+   "evidence": "gem-multi-json (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mime-types",
+   "aliases": [
+    "mime_types"
+   ],
+   "judge": "leak",
+   "evidence": "gem-mime-types (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mini_mime",
+   "aliases": [
+    "mini-mime"
+   ],
+   "judge": "leak",
+   "evidence": "gem-mini-mime (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mini_magick",
+   "aliases": [
+    "mini-magick"
+   ],
+   "judge": "leak",
+   "evidence": "gem-mini-magick (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "public_suffix",
+   "aliases": [
+    "public-suffix"
+   ],
+   "judge": "leak",
+   "evidence": "gem-public-suffix (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "net-ssh",
+   "aliases": [
+    "net_ssh"
+   ],
+   "judge": "leak",
+   "evidence": "gem-net-ssh (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "redcarpet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-redcarpet (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "kramdown",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-kramdown (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "liquid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-liquid (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "capistrano",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-capistrano (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "resque",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-resque (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "delayed_job",
+   "aliases": [
+    "delayed-job"
+   ],
+   "judge": "leak",
+   "evidence": "gem-delayed-job (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "pundit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-pundit (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "oj",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-oj (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "dotenv",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-dotenv (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "zeitwerk",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-zeitwerk (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "graphql",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-graphql (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "vcr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-vcr (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "timecop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-timecop (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "database_cleaner",
+   "aliases": [
+    "database-cleaner"
+   ],
+   "judge": "leak",
+   "evidence": "gem-database-cleaner (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "shoulda-matchers",
+   "aliases": [
+    "shoulda_matchers"
+   ],
+   "judge": "leak",
+   "evidence": "gem-shoulda-matchers (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rubyzip",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-rubyzip (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "tilt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-tilt (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "hashie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-hashie (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "coderay",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-coderay (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rainbow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-rainbow (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "parallel",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-minitest-parallel-fork (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "colorize",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "gem-colorize (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "awesome_print",
+   "aliases": [
+    "awesome-print"
+   ],
+   "judge": "leak",
+   "evidence": "gem-awesome-print (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "fluentd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-fluentd (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "dalli",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-dalli (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "bunny",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-bunny (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "msgpack",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-msgpack (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "bson",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-bson (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mongo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-em-mongo (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "facter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-facter (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "ohai",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-ohai (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "foreman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-chef-handler-foreman (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "hiera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-hiera (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "tty-prompt",
+   "aliases": [
+    "tty_prompt"
+   ],
+   "judge": "race",
+   "evidence": "gem-tty-prompt (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "stackprof",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-stackprof (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "parslet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-parslet (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "sprockets",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-sprockets (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "turbolinks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-gitlab-turbolinks-classic (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "coffee-script",
+   "aliases": [
+    "coffee_script"
+   ],
+   "judge": "race",
+   "evidence": "gem-coffee-script (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "uglifier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-uglifier (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rb-inotify",
+   "aliases": [
+    "rb_inotify"
+   ],
+   "judge": "race",
+   "evidence": "gem-rb-inotify (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "listen",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-listen (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "will_paginate",
+   "aliases": [
+    "will-paginate"
+   ],
+   "judge": "race",
+   "evidence": "gem-will-paginate (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "friendly_id",
+   "aliases": [
+    "friendly-id"
+   ],
+   "judge": "race",
+   "evidence": "gem-friendly-id (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "draper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-draper (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "doorkeeper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-doorkeeper (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "kgio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-kgio (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "nio4r",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-nio4r (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "ethon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-ethon (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "typhoeus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-faraday-typhoeus (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mustache",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-mustache (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "highline",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-highline (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "hoe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-hoe (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "jeweler",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-jeweler (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "parser",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-actionpack-xml_parser (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "racc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-racc (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rbs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-rbs (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "solargraph",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-solargraph (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "redcloth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-redcloth (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "gem-rmagick (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "hpricot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-hpricot (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "mongrel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-mongrel (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "polyglot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-polyglot (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "treetop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-treetop (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "rubyforge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-rubyforge (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "spork",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-spork (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "poltergeist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-poltergeist (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "fakeweb",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-fakeweb (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "zentest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-zentest (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "bluecloth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-bluecloth (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "maruku",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-maruku (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "fssm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-fssm (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "therubyrhino",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-therubyrhino (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "xmpp4r",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-xmpp4r (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "blankslate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-blankslate (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "andand",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-andand (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "echoe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gem-echoe (Repology altsisyphus category Development/Ruby (package names))"
+  },
+  {
+   "name": "memcache-client",
+   "aliases": [
+    "memcache_client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gem-memcache-client (Repology altsisyphus category Development/Ruby (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "hpricot",
+  "mongrel",
+  "poltergeist"
+ ],
+ "bitflip_candidates": [
+  "zentest",
+  "therubyrhino",
+  "blankslate"
+ ]
+}

@@ -1,0 +1,239 @@
+[
+ {
+  "name": "4500",
+  "a": null,
+  "b": {
+   "name": "4500",
+   "aliases": [
+    "sae-urn",
+    "ipsec nat-t"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sae-urn - 4500 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-05.txt"
+ },
+ {
+  "name": "508",
+  "a": {
+   "name": "508",
+   "aliases": [
+    "xvttp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xvttp - 508 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "682",
+  "a": {
+   "name": "682",
+   "aliases": [
+    "xfr"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xfr - 682 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "677",
+  "a": {
+   "name": "677",
+   "aliases": [
+    "vpp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vpp - 677 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "672",
+  "a": {
+   "name": "672",
+   "aliases": [
+    "vpps-qua"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vpps-qua - 672 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "676",
+  "a": {
+   "name": "676",
+   "aliases": [
+    "vpps-via"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vpps-via - 676 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "214",
+  "a": {
+   "name": "214",
+   "aliases": [
+    "vmpwscs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vmpwscs - 214 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "265",
+  "a": {
+   "name": "265",
+   "aliases": [
+    "x-bone-ctl"
+   ],
+   "judge": "heisenbug",
+   "evidence": "x-bone-ctl - 265 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "312",
+  "a": {
+   "name": "312",
+   "aliases": [
+    "vslmp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vslmp - 312 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "317",
+  "a": {
+   "name": "317",
+   "aliases": [
+    "zannet"
+   ],
+   "judge": "heisenbug",
+   "evidence": "zannet - 317 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "400",
+  "a": {
+   "name": "400",
+   "aliases": [
+    "work-sol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "work-sol - 400 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "577",
+  "a": {
+   "name": "577",
+   "aliases": [
+    "vnas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vnas - 577 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "780",
+  "a": {
+   "name": "780",
+   "aliases": [
+    "wpgs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wpgs - 780 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "911",
+  "a": {
+   "name": "911",
+   "aliases": [
+    "xact-backup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "xact-backup - 911 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "996",
+  "a": {
+   "name": "996",
+   "aliases": [
+    "vsinet",
+    "xtreelic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vsinet - 996 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "9090",
+  "a": {
+   "name": "9090",
+   "aliases": [
+    "websm",
+    "zeus-admin"
+   ],
+   "judge": "race",
+   "evidence": "websm - 9090 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "9200",
+  "a": {
+   "name": "9200",
+   "aliases": [
+    "wap-wsp"
+   ],
+   "judge": "race",
+   "evidence": "wap-wsp - 9200 (src/nmap/nmap-services (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "1512",
+  "a": null,
+  "b": {
+   "name": "1512",
+   "aliases": [
+    "wins"
+   ],
+   "judge": "heisenbug",
+   "evidence": "wins - 1512 (src/nmap/nmap-services (registry lines))"
+  },
+  "batch": "batch-07.txt"
+ }
+]

@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Petit Four",
+  "why": "oddity: Android 1.1 was known internally as Petit Four before the alphabetical dessert scheme began with Cupcake (1.5)."
+ },
+ "womm": [],
+ "womm_none": "Every accepted answer is either a well-known public dessert name that players type sincerely (Froyo, Honeycomb, Tiramisu) or an internal codename with no in-joke reputation, so none passes all three tests.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Baklava",
+    "why": "oddity: Android 16's codename Baklava wrapped the dessert alphabet back to B after Vanilla Ice Cream (15), skipping W through Z."
+   },
+   {
+    "name": "Quince Tart",
+    "why": "other: Android 10 (Quince Tart) was the first release Google shipped without a public dessert name, ending the dessert branding in 2019."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "The scope explicitly lists Petit Four as the internal codename of Android 1.1, an Android release.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Android 1.1 was known internally as Petit Four, a dessert name that predates the alphabetical scheme Google began with Cupcake (1.5), so the dessert line does not start at A or C.",
+   "why": "The case against: it was never a public name, and some argue it was a milestone label rather than a true release codename, so it could look like mere trivia. Still, players list the alphabetical desserts from Cupcake onward and almost never reach for a pre-Cupcake name. Its story, a dessert name that breaks the famous A-to-Z order, is a real oddity that knowledgeable players enjoy."
+  },
+  "contenders": [
+   {
+    "name": "Petit Four",
+    "member": true,
+    "member_why": "Internal dessert codename of Android 1.1.",
+    "kind": "oddity",
+    "famous_for": "Android 1.1 was known internally as Petit Four before the alphabetical dessert scheme began with Cupcake (1.5).",
+    "why": "It sits outside the memorised Cupcake-to-Pie sequence and was never marketed, so almost nobody types it."
+   },
+   {
+    "name": "Baklava",
+    "member": true,
+    "member_why": "Internal dessert codename of Android 16.",
+    "kind": "oddity",
+    "famous_for": "Android 16's codename Baklava wrapped the dessert alphabet back to B after Vanilla Ice Cream (15), skipping W through Z.",
+    "why": "It is an internal codename for a number-branded release, and it is too recent for most players to know."
+   },
+   {
+    "name": "Quince Tart",
+    "member": true,
+    "member_why": "Internal dessert codename of Android 10.",
+    "kind": "other",
+    "famous_for": "Android 10 (Quince Tart) was the first release Google shipped without a public dessert name, ending the dessert branding in 2019.",
+    "why": "Players know Android 10 by its number and rarely know its internal dessert name."
+   }
+  ],
+  "recommended": "Petit Four",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

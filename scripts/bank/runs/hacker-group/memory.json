@@ -1,0 +1,775 @@
+{
+ "subkinds": [
+  {
+   "name": "hacktivist collectives",
+   "answers": [
+    {
+     "name": "Anonymous",
+     "aliases": [
+      "Anon",
+      "Anonymous hackers"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LulzSec",
+     "aliases": [
+      "Lulz Security"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Lapsus$",
+     "aliases": [
+      "Lapsus",
+      "LAPSUS$ group",
+      "DEV-0537"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cult of the Dead Cow",
+     "aliases": [
+      "cDc",
+      "The Cult of the Dead Cow"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Killnet",
+     "aliases": [
+      "KillNet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Syrian Electronic Army",
+     "aliases": [
+      "SEA"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Anonymous Sudan",
+     "aliases": [
+      "Storm-1359"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Predatory Sparrow",
+     "aliases": [
+      "Gonjeshke Darande"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cyber Partisans",
+     "aliases": [
+      "Belarusian Cyber Partisans",
+      "Kiberpartizany"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Electronic Disturbance Theater",
+     "aliases": [
+      "EDT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Goatse Security",
+     "aliases": [
+      "GoatSec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CyberBerkut",
+     "aliases": [
+      "Cyber Berkut"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NoName057(16)",
+     "aliases": [
+      "NoName057",
+      "NoName 057"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GhostSec",
+     "aliases": [
+      "Ghost Security Group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CyberAv3ngers",
+     "aliases": [
+      "Cyber Avengers",
+      "CyberAvengers"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Anonymous (hacker group)",
+     "why": "Anonymous-related pages and offshoots"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacker groups",
+     "why": "main category of hacker groups"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_hacker_groups",
+     "why": "list of hacker groups by type"
+    }
+   ]
+  },
+  {
+   "name": "state-sponsored threat actors",
+   "answers": [
+    {
+     "name": "Lazarus Group",
+     "aliases": [
+      "Lazarus",
+      "Hidden Cobra",
+      "Zinc",
+      "Diamond Sleet"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Fancy Bear",
+     "aliases": [
+      "APT28",
+      "Sofacy",
+      "Strontium",
+      "Forest Blizzard",
+      "Pawn Storm",
+      "Sednit"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cozy Bear",
+     "aliases": [
+      "APT29",
+      "The Dukes",
+      "Nobelium",
+      "Midnight Blizzard"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Sandworm",
+     "aliases": [
+      "Sandworm Team",
+      "APT44",
+      "Voodoo Bear",
+      "Seashell Blizzard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Equation Group",
+     "aliases": [
+      "Equation"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Turla",
+     "aliases": [
+      "Snake",
+      "Venomous Bear",
+      "Secret Blizzard",
+      "Waterbug"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Charming Kitten",
+     "aliases": [
+      "APT35",
+      "Phosphorus",
+      "Mint Sandstorm",
+      "Newscaster"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hafnium",
+     "aliases": [
+      "Silk Typhoon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Energetic Bear",
+     "aliases": [
+      "Dragonfly",
+      "Crouching Yeti",
+      "Berserk Bear"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gamaredon",
+     "aliases": [
+      "Gamaredon Group",
+      "Primitive Bear",
+      "Armageddon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MuddyWater",
+     "aliases": [
+      "Seedworm",
+      "Mercury",
+      "Mango Sandstorm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Andariel",
+     "aliases": [
+      "Silent Chollima",
+      "Onyx Sleet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bluenoroff",
+     "aliases": [
+      "APT38",
+      "Stardust Chollima"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Darkhotel",
+     "aliases": [
+      "DarkHotel",
+      "Dubnium"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cadet Blizzard",
+     "aliases": [
+      "Ember Bear",
+      "UAC-0056"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "why": "MITRE ATT&CK intrusion-set objects (groups)"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "why": "MITRE ATT&CK groups index"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Russian advanced persistent threat groups",
+     "why": "state actors, Russia"
+    }
+   ]
+  },
+  {
+   "name": "numbered and vendor-named APT clusters",
+   "answers": [
+    {
+     "name": "APT1",
+     "aliases": [
+      "Comment Crew",
+      "Comment Panda",
+      "Unit 61398",
+      "PLA Unit 61398"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Volt Typhoon",
+     "aliases": [
+      "Vanguard Panda",
+      "Bronze Silhouette"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Salt Typhoon",
+     "aliases": [
+      "GhostEmperor",
+      "Earth Estries"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Kimsuky",
+     "aliases": [
+      "APT43",
+      "Velvet Chollima",
+      "Emerald Sleet",
+      "Thallium"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "APT41",
+     "aliases": [
+      "Winnti",
+      "Barium",
+      "Wicked Panda",
+      "Double Dragon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "APT10",
+     "aliases": [
+      "Stone Panda",
+      "Cloud Hopper",
+      "Menupass",
+      "Potassium"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "APT33",
+     "aliases": [
+      "Elfin",
+      "Refined Kitten",
+      "Peach Sandstorm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "APT34",
+     "aliases": [
+      "OilRig",
+      "Helix Kitten",
+      "Hazel Sandstorm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mustang Panda",
+     "aliases": [
+      "TA416",
+      "RedDelta",
+      "Bronze President"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OceanLotus",
+     "aliases": [
+      "APT32",
+      "SeaLotus",
+      "Canvas Cyclone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Winnti Group",
+     "aliases": [
+      "Winnti Umbrella",
+      "Blackfly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Naikon",
+     "aliases": [
+      "APT30",
+      "Override Panda"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ke3chang",
+     "aliases": [
+      "APT15",
+      "Vixen Panda",
+      "Nickel",
+      "Playful Dragon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Patchwork",
+     "aliases": [
+      "Dropping Elephant",
+      "Chinastrats",
+      "Monsoon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SideWinder",
+     "aliases": [
+      "Rattlesnake",
+      "T-APT-04",
+      "Razor Tiger"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "why": "ATT&CK groups with APT numbers and aliases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "why": "MITRE group list with aliases"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Advanced_persistent_threat",
+     "why": "APT article listing named groups"
+    }
+   ]
+  },
+  {
+   "name": "hacker clubs and underground crews",
+   "answers": [
+    {
+     "name": "Chaos Computer Club",
+     "aliases": [
+      "CCC"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "The 414s",
+     "aliases": [
+      "414s",
+      "414 gang",
+      "414 hackers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Legion of Doom",
+     "aliases": [
+      "LoD",
+      "The Legion of Doom"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Masters of Deception",
+     "aliases": [
+      "MoD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "L0pht",
+     "aliases": [
+      "L0pht Heavy Industries",
+      "The L0pht",
+      "Lopht"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Milw0rm",
+     "aliases": [
+      "Milworm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "w00w00",
+     "aliases": [
+      "w00w00 Security Development"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TESO",
+     "aliases": [
+      "Team TESO",
+      "teso"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ADM",
+     "aliases": [
+      "ADM crew",
+      "Association De Malfaiteurs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Level Seven Crew",
+     "aliases": [
+      "Level Seven",
+      "Level 7 Crew"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacker groups",
+     "why": "hacker groups past and present"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Legion of Doom (hacker group)",
+     "why": "LoD members and related crews"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_hacker_groups",
+     "why": "historic and current groups"
+    }
+   ]
+  },
+  {
+   "name": "financially motivated criminal crews",
+   "answers": [
+    {
+     "name": "Scattered Spider",
+     "aliases": [
+      "UNC3944",
+      "Octo Tempest",
+      "0ktapus",
+      "Muddled Libra"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ShinyHunters",
+     "aliases": [
+      "Shiny Hunters"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Evil Corp",
+     "aliases": [
+      "Indrik Spider",
+      "Dridex gang"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lizard Squad",
+     "aliases": [
+      "LizardSquad"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "FIN7",
+     "aliases": [
+      "Carbon Spider",
+      "Navigator Group"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Carbanak",
+     "aliases": [
+      "Carbanak Group",
+      "Anunak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wizard Spider",
+     "aliases": [
+      "UNC1878",
+      "Grim Spider"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Magecart",
+     "aliases": [
+      "Magecart groups"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cobalt Group",
+     "aliases": [
+      "Cobalt Gang",
+      "Gold Kingswood"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FIN6",
+     "aliases": [
+      "Skeleton Spider",
+      "ITG08"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TA505",
+     "aliases": [
+      "Graceful Spider",
+      "Hive0065"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "The Dark Overlord",
+     "aliases": [
+      "TDO"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "refs/attack-enterprise.json",
+     "why": "ATT&CK includes FIN and criminal groups"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "why": "MITRE groups incl. FIN7, Carbanak, TA505"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hacker groups",
+     "why": "includes criminal crews"
+    }
+   ]
+  },
+  {
+   "name": "ransomware gangs run as named groups",
+   "answers": [
+    {
+     "name": "LockBit",
+     "aliases": [
+      "LockBit gang",
+      "LockBitSupp",
+      "LockBit group"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Conti",
+     "aliases": [
+      "Conti gang",
+      "Conti group"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "REvil",
+     "aliases": [
+      "Sodinokibi",
+      "Sodin",
+      "Revil gang"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DarkSide",
+     "aliases": [
+      "Darkside",
+      "DarkSide gang"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BlackCat",
+     "aliases": [
+      "ALPHV",
+      "AlphV",
+      "Noberus"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clop",
+     "aliases": [
+      "Cl0p",
+      "CL0P",
+      "Clop gang"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maze",
+     "aliases": [
+      "Maze gang",
+      "Maze ransomware group"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hive",
+     "aliases": [
+      "Hive gang",
+      "Hive ransomware group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Black Basta",
+     "aliases": [
+      "BlackBasta"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Akira",
+     "aliases": [
+      "Akira gang",
+      "Akira ransomware group"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.ransomware.live/groups",
+     "why": "tracker listing ransomware groups"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_hacker_groups",
+     "why": "includes ransomware gangs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://attack.mitre.org/groups/",
+     "why": "some ransomware crews as groups"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -1,0 +1,28 @@
+{
+ "e-reader": [
+  {
+   "name": "Rocket eBook",
+   "aliases": [
+    "Rocket e-Book",
+    "NuvoMedia Rocket eBook"
+   ],
+   "judge": "race",
+   "evidence": "Rocket eBook (Wikipedia Category:Electronic publishing (article titles))"
+  },
+  {
+   "name": "SoftBook",
+   "aliases": [
+    "SoftBook Reader"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SoftBook (Wikipedia Category:Electronic publishing (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Rocket eBook"
+ ],
+ "bitflip_candidates": [
+  "SoftBook",
+  "Rocket eBook"
+ ]
+}

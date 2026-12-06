@@ -1,0 +1,539 @@
+{
+ "subkinds": [
+  {
+   "name": "base units",
+   "answers": [
+    {
+     "name": "bit",
+     "aliases": [
+      "binary digit",
+      "bits"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "byte",
+     "aliases": [
+      "bytes"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "octet",
+     "aliases": [
+      "octets"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "qubit",
+     "aliases": [
+      "quantum bit",
+      "qbit"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Units of information",
+     "why": "core category listing bit, byte, qubit and others"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Units_of_information",
+     "why": "overview article listing base and derived units"
+    }
+   ]
+  },
+  {
+   "name": "SI byte multiples",
+   "answers": [
+    {
+     "name": "kilobyte",
+     "aliases": [
+      "kbyte",
+      "kilobytes"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "megabyte",
+     "aliases": [
+      "mbyte",
+      "megabytes"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "gigabyte",
+     "aliases": [
+      "gbyte",
+      "gigabytes",
+      "gig"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "terabyte",
+     "aliases": [
+      "tbyte",
+      "terabytes"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "petabyte",
+     "aliases": [
+      "pbyte",
+      "petabytes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "exabyte",
+     "aliases": [
+      "ebyte",
+      "exabytes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zettabyte",
+     "aliases": [
+      "zbyte",
+      "zettabytes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "yottabyte",
+     "aliases": [
+      "ybyte",
+      "yottabytes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ronnabyte",
+     "aliases": [
+      "ronnabytes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "quettabyte",
+     "aliases": [
+      "quettabytes"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+     "why": "lists SI byte multiples up to quetta"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Metric_prefix",
+     "why": "SI prefix list including ronna and quetta"
+    }
+   ]
+  },
+  {
+   "name": "IEC binary multiples",
+   "answers": [
+    {
+     "name": "kibibyte",
+     "aliases": [
+      "kib",
+      "kibibytes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mebibyte",
+     "aliases": [
+      "mib",
+      "mebibytes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gibibyte",
+     "aliases": [
+      "gib",
+      "gibibytes"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tebibyte",
+     "aliases": [
+      "tib",
+      "tebibytes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pebibyte",
+     "aliases": [
+      "pib",
+      "pebibytes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "exbibyte",
+     "aliases": [
+      "eib",
+      "exbibytes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "zebibyte",
+     "aliases": [
+      "zib",
+      "zebibytes"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "yobibyte",
+     "aliases": [
+      "yib",
+      "yobibytes"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Binary_prefix",
+     "why": "IEC binary prefix table kibi through yobi"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Binary prefixes",
+     "why": "binary prefix articles"
+    }
+   ]
+  },
+  {
+   "name": "bit multiples",
+   "answers": [
+    {
+     "name": "kilobit",
+     "aliases": [
+      "kbit",
+      "kilobits"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "megabit",
+     "aliases": [
+      "mbit",
+      "megabits"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gigabit",
+     "aliases": [
+      "gbit",
+      "gigabits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "terabit",
+     "aliases": [
+      "tbit",
+      "terabits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "petabit",
+     "aliases": [
+      "pbit",
+      "petabits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "kibibit",
+     "aliases": [
+      "kibit",
+      "kibibits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mebibit",
+     "aliases": [
+      "mibit",
+      "mebibits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gibibit",
+     "aliases": [
+      "gibit",
+      "gibibits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "exabit",
+     "aliases": [
+      "ebit",
+      "exabits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "zettabit",
+     "aliases": [
+      "zbit",
+      "zettabits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "yottabit",
+     "aliases": [
+      "ybit",
+      "yottabits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ronnabit",
+     "aliases": [
+      "ronnabits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "quettabit",
+     "aliases": [
+      "quettabits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tebibit",
+     "aliases": [
+      "tibit",
+      "tebibits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pebibit",
+     "aliases": [
+      "pibit",
+      "pebibits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "exbibit",
+     "aliases": [
+      "eibit",
+      "exbibits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "zebibit",
+     "aliases": [
+      "zibit",
+      "zebibits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "yobibit",
+     "aliases": [
+      "yibit",
+      "yobibits"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+     "why": "bit and byte magnitudes"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Binary_prefix",
+     "why": "IEC prefixes apply to bits too"
+    }
+   ]
+  },
+  {
+   "name": "architecture units",
+   "answers": [
+    {
+     "name": "nibble",
+     "aliases": [
+      "nybble",
+      "nyble",
+      "half byte"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "word",
+     "aliases": [
+      "machine word",
+      "words"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "dword",
+     "aliases": [
+      "double word",
+      "doubleword"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "qword",
+     "aliases": [
+      "quad word",
+      "quadword"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "halfword",
+     "aliases": [
+      "half word",
+      "hword"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "oword",
+     "aliases": [
+      "octaword",
+      "octa word"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "longword",
+     "aliases": [
+      "long word"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tword",
+     "aliases": [
+      "tbyte",
+      "ten byte"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "yword",
+     "aliases": [
+      "ymmword"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "zword",
+     "aliases": [
+      "zmmword"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Word_(computer_architecture)",
+     "why": "word sizes and derived terms"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "why": "FOLDOC entries for nibble, word, longword"
+    }
+   ]
+  },
+  {
+   "name": "information-theory units",
+   "answers": [
+    {
+     "name": "shannon",
+     "aliases": [
+      "shannons"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nat",
+     "aliases": [
+      "nit",
+      "nepit",
+      "natural unit of information"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "hartley",
+     "aliases": [
+      "hartleys",
+      "dit",
+      "decimal digit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ban",
+     "aliases": [
+      "bans"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "deciban",
+     "aliases": [
+      "decibans"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Units of information",
+     "why": "includes shannon, nat, hartley"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Units_of_information",
+     "why": "information-theory units section"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

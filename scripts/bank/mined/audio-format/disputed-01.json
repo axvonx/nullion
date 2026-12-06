@@ -1,0 +1,295 @@
+[
+ {
+  "name": "LPCNet",
+  "a": null,
+  "b": {
+   "name": "LPCNet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "audio/lpcnet (Repology freebsd category audio (package names))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "GSF",
+  "a": null,
+  "b": {
+   "name": "GSF",
+   "aliases": [
+    "Game Boy Advance Sound Format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "DXD",
+  "a": {
+   "name": "DXD",
+   "aliases": [
+    "Digital eXtreme Definition"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Digital eXtreme Definition (Wikipedia Category:Audio file formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "General MIDI",
+  "a": {
+   "name": "General MIDI",
+   "aliases": [
+    "GM"
+   ],
+   "judge": "race",
+   "evidence": "General MIDI (Wikipedia Category:Audio file formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "LPAC",
+  "a": {
+   "name": "LPAC",
+   "aliases": [
+    "Lossless predictive audio compression"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lossless predictive audio compression (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "DRA",
+  "a": {
+   "name": "DRA",
+   "aliases": [
+    "Dynamic Resolution Adaptation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamic Resolution Adaptation (Wikipedia Category:Audio file formats (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MPEG Multichannel",
+  "a": null,
+  "b": {
+   "name": "MPEG Multichannel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MPEG Multichannel (Wikipedia Category:Audio file formats (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Siren",
+  "a": null,
+  "b": {
+   "name": "Siren",
+   "aliases": [
+    "Siren (codec)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Siren (codec) (Wikipedia Category:Audio file formats (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "MLP",
+  "a": null,
+  "b": {
+   "name": "MLP",
+   "aliases": [
+    "Meridian Lossless Packing"
+   ],
+   "judge": "race",
+   "evidence": "Meridian Lossless Packing (Wikipedia Category:Lossless audio codecs (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "HD-AAC",
+  "a": {
+   "name": "HD-AAC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HD-AAC (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "µ-law",
+  "a": {
+   "name": "µ-law",
+   "aliases": [
+    "mu-law",
+    "ulaw",
+    "μ-law PCM",
+    "u-law"
+   ],
+   "judge": "leak",
+   "evidence": "A-law PCM (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "A-law",
+  "a": {
+   "name": "A-law",
+   "aliases": [
+    "A-law PCM",
+    "alaw"
+   ],
+   "judge": "leak",
+   "evidence": "A-law PCM (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Siren 22",
+  "a": {
+   "name": "Siren 22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Siren 22 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Cook Codec",
+  "a": {
+   "name": "Cook Codec",
+   "aliases": [
+    "Cook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cook Codec (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "DTS-HD Master Audio",
+  "a": {
+   "name": "DTS-HD Master Audio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DTS-HD Master Audio (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "DV Audio",
+  "a": {
+   "name": "DV Audio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DV Audio (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "Matroska",
+  "a": {
+   "name": "Matroska",
+   "aliases": [
+    "MKA"
+   ],
+   "judge": "race",
+   "evidence": "Matroska (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "WebM",
+  "a": {
+   "name": "WebM",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "WebM (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "MP4",
+  "a": {
+   "name": "MP4",
+   "aliases": [
+    "M4A",
+    "MPEG-4 Part 14"
+   ],
+   "judge": "npe",
+   "evidence": "MP4 (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  "b": null,
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "ATRAC3",
+  "a": null,
+  "b": {
+   "name": "ATRAC3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ATRAC3 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "ATRAC3plus",
+  "a": null,
+  "b": {
+   "name": "ATRAC3plus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATRAC3plus (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "ATRAC9",
+  "a": null,
+  "b": {
+   "name": "ATRAC9",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATRAC9 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "G.723",
+  "a": null,
+  "b": {
+   "name": "G.723",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "G.723.1 (Wikipedia page: Comparison of audio coding formats (list entries))"
+  },
+  "batch": "batch-04.txt"
+ },
+ {
+  "name": "SWF ADPCM",
+  "a": null,
+  "b": {
+   "name": "SWF ADPCM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FLV only supports AAC, MP3, LPCM, A-law PCM, μ-law PCM, Speex, Asao and SWF ADPCM. (Wikipedia page: Comparison of container formats (list entries))"
+  },
+  "batch": "batch-04.txt"
+ }
+]

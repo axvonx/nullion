@@ -1,0 +1,887 @@
+{
+ "backup-tool": [
+  {
+   "name": "rsync",
+   "aliases": [
+    "Rsync"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Rsync (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "tar",
+   "aliases": [
+    "Tar (computing)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "tar (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "dump",
+   "aliases": [
+    "Dump (Unix)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "dump (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Time Machine",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Clonezilla",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Clonezilla (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "cpio",
+   "aliases": [
+    "Cpio"
+   ],
+   "judge": "leak",
+   "evidence": "cpio (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Borg",
+   "aliases": [
+    "BorgBackup",
+    "borgbackup",
+    "Borg (backup software)"
+   ],
+   "judge": "npe",
+   "evidence": "borgbackup (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Attic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Attic (Wikipedia page: Comparison of backup software (list entries))"
+  },
+  {
+   "name": "restic",
+   "aliases": [
+    "Restic"
+   ],
+   "judge": "npe",
+   "evidence": "app-backup/restic (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Bacula",
+   "aliases": [
+    "Bacula Enterprise"
+   ],
+   "judge": "npe",
+   "evidence": "bacula (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Veeam",
+   "aliases": [
+    "Veeam Backup & Replication"
+   ],
+   "judge": "npe",
+   "evidence": "Veeam Backup & Replication (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Acronis True Image",
+   "aliases": [
+    "Acronis"
+   ],
+   "judge": "npe",
+   "evidence": "Acronis True Image (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Duplicity",
+   "aliases": [
+    "duplicity",
+    "Duplicity (software)"
+   ],
+   "judge": "leak",
+   "evidence": "duplicity (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "duply",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/duply (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "rsnapshot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "rsnapshot (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Amanda",
+   "aliases": [
+    "AMANDA",
+    "Amanda (software)"
+   ],
+   "judge": "leak",
+   "evidence": "amanda (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Zmanda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zmanda (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Norton Ghost",
+   "aliases": [
+    "Ghost (disk utility)"
+   ],
+   "judge": "leak",
+   "evidence": "Ghost (disk utility) (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Backblaze",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Backblaze (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "BackupPC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "backuppc (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Timeshift",
+   "aliases": [
+    "timeshift"
+   ],
+   "judge": "race",
+   "evidence": "app-backup/timeshift (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Macrium Reflect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Macrium Reflect (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "pgBackRest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Partimage",
+   "aliases": [
+    "partimage"
+   ],
+   "judge": "heisenbug",
+   "evidence": "partimage (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "FSArchiver",
+   "aliases": [
+    "fsarchiver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsarchiver (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "AFIO",
+   "aliases": [
+    "afio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "afio (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Mydumper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Kopia",
+   "aliases": [
+    "kopia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "app-backup/kopia (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Bareos",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Back In Time",
+   "aliases": [
+    "backintime",
+    "Back in Time (Linux software)"
+   ],
+   "judge": "race",
+   "evidence": "backintime (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Déjà Dup",
+   "aliases": [
+    "deja-dup",
+    "Deja Dup"
+   ],
+   "judge": "race",
+   "evidence": "deja-dup (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Vorta",
+   "aliases": [
+    "vorta"
+   ],
+   "judge": "race",
+   "evidence": "app-backup/vorta (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Pika Backup",
+   "aliases": [
+    "pika-backup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "app-backup/pika-backup (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "borgmatic",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "app-backup/borgmatic (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "btrbk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/btrbk (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Snapper",
+   "aliases": [
+    "snapper"
+   ],
+   "judge": "race",
+   "evidence": "snapper (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "dar",
+   "aliases": [
+    "DAR",
+    "Dar (disk archiver)"
+   ],
+   "judge": "race",
+   "evidence": "dar (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "bup",
+   "aliases": [
+    "Bup"
+   ],
+   "judge": "race",
+   "evidence": "bup (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "rdiff-backup",
+   "aliases": [
+    "Rdiff-backup"
+   ],
+   "judge": "race",
+   "evidence": "app-backup/rdiff-backup (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Duplicati",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "app-backup/duplicati (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "backupninja",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "backupninja (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "luckyBackup",
+   "aliases": [
+    "LuckyBackup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "luckybackup (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Dirvish",
+   "aliases": [
+    "dirvish"
+   ],
+   "judge": "heisenbug",
+   "evidence": "app-backup/dirvish (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Burp",
+   "aliases": [
+    "burp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "app-backup/burp (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Tarsnap",
+   "aliases": [
+    "tarsnap"
+   ],
+   "judge": "race",
+   "evidence": "app-backup/tarsnap (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Relax-and-Recover",
+   "aliases": [
+    "rear"
+   ],
+   "judge": "race",
+   "evidence": "app-backup/rear (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Mondo Rescue",
+   "aliases": [
+    "mondo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "mondo (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Partclone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Partclone (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Redo Rescue",
+   "aliases": [
+    "Redo Backup and Recovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Redo Rescue (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "UDPCast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UDPCast (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "FOG Project",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FOG Project (Wikipedia Category:Disk cloning (article titles))"
+  },
+  {
+   "name": "Apple Software Restore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple Software Restore (Wikipedia Category:Disk cloning (article titles))"
+  },
+  {
+   "name": "Carbon Copy Cloner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carbon Copy Cloner (Wikipedia Category:Disk cloning (article titles))"
+  },
+  {
+   "name": "SuperDuper!",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "CrashPlan",
+   "aliases": [
+    "Crashplan",
+    "Code42"
+   ],
+   "judge": "leak",
+   "evidence": "Code42 (Wikipedia Category:Backup software for Linux (article titles))"
+  },
+  {
+   "name": "Carbonite",
+   "aliases": [
+    "Carbonite, Inc."
+   ],
+   "judge": "leak",
+   "evidence": "Carbonite, Inc. (Wikipedia Category:Online backup services (article titles))"
+  },
+  {
+   "name": "Mozy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mozy (Wikipedia Category:Online backup services (article titles))"
+  },
+  {
+   "name": "Backup Exec",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Backup Exec (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Veritas NetBackup",
+   "aliases": [
+    "NetBackup"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Commvault",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Commvault (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Cohesity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cohesity (Wikipedia page: List of backup software (list entries))"
+  },
+  {
+   "name": "Rubrik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rubrik (Wikipedia page: List of backup software (list entries))"
+  },
+  {
+   "name": "EMC NetWorker",
+   "aliases": [
+    "Dell Networker",
+    "NetWorker"
+   ],
+   "judge": "race",
+   "evidence": "EMC NetWorker (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "IBM Spectrum Protect",
+   "aliases": [
+    "IBM Tivoli Storage Manager",
+    "Tivoli Storage Manager",
+    "tsm"
+   ],
+   "judge": "race",
+   "evidence": "app-backup/tsm (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Arcserve",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arcserve (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Retrospect",
+   "aliases": [
+    "Retrospect (software)"
+   ],
+   "judge": "race",
+   "evidence": "Retrospect (software) (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "NTBackup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NTBackup (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Windows Backup and Restore",
+   "aliases": [
+    "Backup and Restore"
+   ],
+   "judge": "race",
+   "evidence": "Backup and Restore (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "WBAdmin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WBAdmin (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "File History",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Volume Shadow Copy Service",
+   "aliases": [
+    "VSS"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "System Restore",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Proxmox Backup Server",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Proxmox Backup Server (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Percona XtraBackup",
+   "aliases": [
+    "xtrabackup",
+    "percona-xtrabackup"
+   ],
+   "judge": "race",
+   "evidence": "xtrabackup (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  {
+   "name": "Barman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Velero",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "pg_basebackup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "mysqldump",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "mylvmbackup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mylvmbackup (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  {
+   "name": "Areca Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Areca Backup (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Box Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Box Backup (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Cobian Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cobian Backup (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "FlyBack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FlyBack (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Bvckup 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bvckup 2 (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "BackupAssist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BackupAssist (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Genie Backup Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Genie Backup Manager (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Casync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casync (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "SpiderOak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/spideroak-bin (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Jungle Disk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jungle Disk (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "IDrive",
+   "aliases": [
+    "IDrive Inc."
+   ],
+   "judge": "race",
+   "evidence": "IDrive Inc. (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Livedrive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Livedrive (Wikipedia Category:Online backup services (article titles))"
+  },
+  {
+   "name": "ElephantDrive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ElephantDrive (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "MSP360",
+   "aliases": [
+    "CloudBerry Backup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MSP360 (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "NetVault Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetVault Backup (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "OpenText Data Protector",
+   "aliases": [
+    "HP Data Protector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OpenText Data Protector (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Yosemite Server Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yosemite Server Backup (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Image for Windows",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Image for Windows (Wikipedia page: List of backup software (list entries))"
+  },
+  {
+   "name": "Catalogic DPX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Catalogic DPX (Wikipedia page: List of backup software (list entries))"
+  },
+  {
+   "name": "Novabackup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Novabackup (Wikipedia page: List of backup software (list entries))"
+  },
+  {
+   "name": "System Center Data Protection Manager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System Center Data Protection Manager (Wikipedia page: List of backup software (list entries))"
+  },
+  {
+   "name": "Kleo Bare Metal Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kleo Bare Metal Backup (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "FastBack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FastBack (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "KeepVault",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "KeepVault (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "InMage",
+   "aliases": [
+    "InMage DR-Scout"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InMage (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "UrBackup",
+   "aliases": [
+    "urbackup-server",
+    "urbackup-client"
+   ],
+   "judge": "heisenbug",
+   "evidence": "urbackup-client (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "storeBackup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "storeBackup (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  {
+   "name": "FSVS",
+   "aliases": [
+    "fsvs"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsvs (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  {
+   "name": "hdup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/hdup (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "rdup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/rdup (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "pdumpfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/pdumpfs (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "rdumpfs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/rdumpfs (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "cpdup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/cpdup (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "rdedup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/rdedup (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "ccollect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-backup/ccollect (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "Backup Manager",
+   "aliases": [
+    "backup-manager"
+   ],
+   "judge": "heisenbug",
+   "evidence": "app-backup/backup-manager (Repology liguros_develop category app-backup (package names))"
+  },
+  {
+   "name": "btar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "btar (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  {
+   "name": "dds2tar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dds2tar (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  {
+   "name": "star",
+   "aliases": [
+    "star/gtar"
+   ],
+   "judge": "heisenbug",
+   "evidence": "star (Repology opensuse_leap_15_6 category Productivity/Archiving/Backup (package names))"
+  },
+  {
+   "name": "reoback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "reoback (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "KBackup",
+   "aliases": [
+    "kbackup",
+    "plasma6-kbackup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kbackup (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Kup Backup System",
+   "aliases": [
+    "plasma5-kup",
+    "plasma6-kup"
+   ],
+   "judge": "heisenbug",
+   "evidence": "plasma5-kup (Repology rosa_13 category Archiving/Backup (package names))"
+  },
+  {
+   "name": "Argentum Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Argentum Backup (Wikipedia Category:Backup software (article titles))"
+  },
+  {
+   "name": "Comodo Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Comodo Backup (Wikipedia page: List of backup software (list entries))"
+  },
+  {
+   "name": "Tonido Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tonido Backup (Wikipedia page: List of backup software (list entries))"
+  },
+  {
+   "name": "Attix5 Online Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Attix5 Online Backup (Wikipedia Category:Online backup services (article titles))"
+  },
+  {
+   "name": "Backup Express",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Backup Express (Wikipedia Category:Backup software (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Bacula",
+  "Duplicity",
+  "Norton Ghost"
+ ],
+ "bitflip_candidates": [
+  "AFIO",
+  "pdumpfs",
+  "Casync"
+ ]
+}

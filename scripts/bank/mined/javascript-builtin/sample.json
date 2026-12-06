@@ -1,0 +1,128 @@
+[
+ {
+  "name": "decodeURI",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "WeakMap",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Object.create",
+  "aliases": [
+   "create"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "URIError",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "copyWithin",
+  "aliases": [
+   "Array.prototype.copyWithin"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AggregateError",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "getUTCSeconds",
+  "aliases": [
+   "Date.prototype.getUTCSeconds"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Object.getOwnPropertyNames",
+  "aliases": [
+   "getOwnPropertyNames"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "getTimezoneOffset",
+  "aliases": [
+   "Date.prototype.getTimezoneOffset"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "DataView",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Math.pow",
+  "aliases": [
+   "pow"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Reflect.preventExtensions",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "getSeconds",
+  "aliases": [
+   "Date.prototype.getSeconds"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Reflect.ownKeys",
+  "aliases": [
+   "ownKeys"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "sup",
+  "aliases": [
+   "String.prototype.sup"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Math.PI",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "push",
+  "aliases": [
+   "Array.prototype.push"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "toUpperCase",
+  "aliases": [
+   "String.prototype.toUpperCase"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "setUTCDate",
+  "aliases": [
+   "Date.prototype.setUTCDate"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Math.ceil",
+  "aliases": [
+   "ceil"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

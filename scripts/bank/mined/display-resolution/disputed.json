@@ -1,0 +1,121 @@
+[
+ {
+  "name": "HD",
+  "a": {
+   "name": "HD",
+   "aliases": [
+    "HD Ready",
+    "High Definition"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ultra HD Blu-ray (Wikipedia Category:Computer display standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UHD",
+  "a": {
+   "name": "UHD",
+   "aliases": [
+    "Ultra HD",
+    "Ultra-high-definition television"
+   ],
+   "judge": "npe",
+   "evidence": "Ultra HD Blu-ray (Wikipedia Category:Computer display standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QHD",
+  "a": {
+   "name": "QHD",
+   "aliases": [
+    "Quad HD",
+    "QuadHD"
+   ],
+   "judge": "leak",
+   "evidence": "qHD (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WQHD",
+  "a": {
+   "name": "WQHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "qHD",
+  "a": {
+   "name": "qHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qHD (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mode 13h",
+  "a": {
+   "name": "Mode 13h",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mode 13h (Wikipedia Category:Computer display standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mode X",
+  "a": {
+   "name": "Mode X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mode X (Wikipedia Category:Computer display standards (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "qHD",
+  "a": null,
+  "b": {
+   "name": "qHD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "qHD (Wikipedia page: Graphics display resolution (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tandy Graphics Adapter",
+  "a": null,
+  "b": {
+   "name": "Tandy Graphics Adapter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tandy Graphics Adapter (Wikipedia Category:Computer display standards (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Plantronics Colorplus",
+  "a": null,
+  "b": {
+   "name": "Plantronics Colorplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Plantronics Colorplus (Wikipedia Category:Computer display standards (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

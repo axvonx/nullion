@@ -1,0 +1,145 @@
+{
+ "error": "npm run bank:index failed:\n\n RUN  v5.1.2 /Users/axvon/nullion\n\n \u276f src/data/bank-index.test.ts (1 test | 1 failed) 52ms\n   \u276f bank index (1)\n     \u00d7 bank/index.md is up to date (run `npm run bank:index` after editing a category) 52ms\n\n Test Files  1 failed (1)\n      Tests  1 failed (1)\n   Start at  18:40:16\n   Duration  381ms (transform 67%, tests 17%, import 15%, worker 1%)\n\n(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - import \"./src/data/writing-format\" without a file extension (vite.config.ts:5:34). Add the file extension\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 1 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  src/data/bank-index.test.ts > bank index > b",
+ "plan": {
+  "listings": [
+   {
+    "repo": "ip7z/7zip",
+    "path": "CPP/7zip/Archive",
+    "type": "dir"
+   },
+   {
+    "repo": "libarchive/libarchive",
+    "path": "libarchive",
+    "type": "file",
+    "exclude": "^(?!archive_read_support_format_).*"
+   }
+  ],
+  "heads": [
+   "archive",
+   "archives",
+   "tarball",
+   "archiver"
+  ],
+  "trees": [
+   "kernel",
+   "src/cpython",
+   "src/freebsd",
+   "src/linux",
+   "src/illumos-gate",
+   "src/xnu"
+  ],
+  "wiki": [
+   "Category:Archive formats",
+   "Category:File archivers",
+   "Category:Data compression software",
+   "Category:Windows compression software",
+   "Category:Unix archivers and compression-related utilities",
+   "Category:Classic Mac OS-only software"
+  ],
+  "wikilist": [
+   "Comparison of archive formats",
+   "Comparison of file archivers"
+  ],
+  "repology": [
+   {
+    "repo": "freebsd",
+    "category": "archivers"
+   },
+   {
+    "repo": "liguros_develop",
+    "category": "app-arch"
+   },
+   {
+    "repo": "rosa_13",
+    "category": "Archiving/Compression"
+   },
+   {
+    "repo": "openmamba",
+    "category": "Applications/Archiving"
+   },
+   {
+    "repo": "cygwin",
+    "category": "Archive"
+   },
+   {
+    "repo": "os4depot",
+    "category": "utility/archive"
+   },
+   {
+    "repo": "t2",
+    "category": "extra/archive"
+   }
+  ],
+  "context": [
+   "archive",
+   "archiver",
+   "file format",
+   "compression"
+  ],
+  "covers": {
+   "archive-and-compress containers": [
+    "ip7z/7zip/CPP/7zip/Archive",
+    "libarchive/libarchive/libarchive",
+    "Category:Archive formats",
+    "Category:File archivers",
+    "Category:Data compression software",
+    "Category:Windows compression software",
+    "Comparison of archive formats",
+    "Comparison of file archivers",
+    "repology:freebsd/archivers",
+    "repology:liguros_develop/app-arch",
+    "repology:os4depot/utility/archive"
+   ],
+   "bundling-only archives": [
+    "ip7z/7zip/CPP/7zip/Archive",
+    "libarchive/libarchive/libarchive",
+    "Category:Archive formats",
+    "Category:Unix archivers and compression-related utilities",
+    "Comparison of archive formats",
+    "src/freebsd",
+    "src/illumos-gate",
+    "kernel"
+   ],
+   "Unix and package-style archives": [
+    "ip7z/7zip/CPP/7zip/Archive",
+    "libarchive/libarchive/libarchive",
+    "Category:Archive formats",
+    "Comparison of archive formats",
+    "src/cpython",
+    "src/freebsd",
+    "src/linux",
+    "repology:liguros_develop/app-arch",
+    "repology:t2/extra/archive"
+   ],
+   "classic Mac and microcomputer archives": [
+    "Category:Classic Mac OS-only software",
+    "Category:Data compression software",
+    "Category:Archive formats",
+    "Comparison of archive formats",
+    "Comparison of file archivers",
+    "repology:os4depot/utility/archive",
+    "src/xnu"
+   ],
+   "self-extracting and installer archives": [
+    "ip7z/7zip/CPP/7zip/Archive",
+    "Category:Archive formats",
+    "Category:File archivers",
+    "Comparison of archive formats",
+    "Comparison of file archivers",
+    "repology:cygwin/Archive",
+    "repology:openmamba/Applications/Archiving"
+   ],
+   "modern and solid archives": [
+    "ip7z/7zip/CPP/7zip/Archive",
+    "libarchive/libarchive/libarchive",
+    "Category:Archive formats",
+    "Category:File archivers",
+    "Comparison of archive formats",
+    "src/linux",
+    "kernel",
+    "repology:rosa_13/Archiving/Compression"
+   ]
+  },
+  "main": {}
+ }
+}

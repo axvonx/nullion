@@ -1,0 +1,41 @@
+{
+ "file-manager": [
+  {
+   "name": "WinSCP",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "SFTP client; Norton-style UI, unsure"
+  },
+  {
+   "name": "Files (Apple)",
+   "aliases": [
+    "Files (iOS)",
+    "Files app"
+   ],
+   "judge": "leak",
+   "why": "iOS file manager, named in scope"
+  },
+  {
+   "name": "File System Visualizer",
+   "aliases": [
+    "fsv"
+   ],
+   "judge": "heisenbug",
+   "why": "3D navigational file manager"
+  },
+  {
+   "name": "Little File Explorer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "F-Droid file manager app"
+  },
+  {
+   "name": "Voyager",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "F-Droid file manager; generic name"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "vim-command": [
+  {
+   "name": ":pydo",
+   "aliases": [
+    ":pyd"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":pyfile",
+   "aliases": [
+    ":pyf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":pythonx",
+   "aliases": [
+    ":pyx"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":pyxdo",
+   "aliases": [
+    ":pyxd"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":pyxfile",
+   "aliases": [
+    ":pyxf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Python"
+  },
+  {
+   "name": ":rubydo",
+   "aliases": [
+    ":rubyd"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Ruby"
+  },
+  {
+   "name": ":rubyfile",
+   "aliases": [
+    ":rubyf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Ruby"
+  },
+  {
+   "name": ":tcldo",
+   "aliases": [
+    ":tcld"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Tcl"
+  },
+  {
+   "name": ":tclfile",
+   "aliases": [
+    ":tclf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Tcl"
+  },
+  {
+   "name": ":mzfile",
+   "aliases": [
+    ":mzf"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, MzScheme"
+  },
+  {
+   "name": ":class",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim9 Ex command"
+  },
+  {
+   "name": ":enum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim9 Ex command"
+  },
+  {
+   "name": ":interface",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim9 Ex command"
+  },
+  {
+   "name": ":import",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim9 Ex command"
+  },
+  {
+   "name": ":legacy",
+   "aliases": [
+    ":leg"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":nbkey",
+   "aliases": [
+    ":nb"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Netbeans Ex command"
+  },
+  {
+   "name": ":nbstart",
+   "aliases": [
+    ":nbs"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Netbeans Ex command"
+  },
+  {
+   "name": ":nbclose",
+   "aliases": [
+    ":nbc"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Netbeans Ex command"
+  },
+  {
+   "name": ":simalt",
+   "aliases": [
+    ":sim"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command, Windows GUI"
+  },
+  {
+   "name": ":clipreset",
+   "aliases": [
+    ":clip"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":behave",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":wlrestore",
+   "aliases": [
+    ":wl"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":xrestore",
+   "aliases": [
+    ":xr"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":fixdel",
+   "aliases": [
+    ":fix"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":loadkeymap",
+   "aliases": [
+    ":loadk"
+   ],
+   "judge": "heisenbug",
+   "why": "Documented Ex command"
+  },
+  {
+   "name": ":compiler",
+   "aliases": [
+    ":comp"
+   ],
+   "judge": "race",
+   "why": "Bundled runtime Ex command"
+  },
+  {
+   "name": "X",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Normal-mode delete before cursor"
+  },
+  {
+   "name": "S",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Normal-mode substitute line"
+  },
+  {
+   "name": "R",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Normal-mode Replace mode"
+  },
+  {
+   "name": "U",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Normal-mode undo line"
+  },
+  {
+   "name": "gP",
+   "aliases": [],
+   "judge": "race",
+   "why": "Normal-mode put before, cursor after"
+  },
+  {
+   "name": "I",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Normal-mode insert at line start"
+  },
+  {
+   "name": "A",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Normal-mode append at line end"
+  },
+  {
+   "name": "O",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Normal-mode open line above"
+  },
+  {
+   "name": "gI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Normal-mode insert at column 1"
+  },
+  {
+   "name": "V",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Linewise Visual mode"
+  },
+  {
+   "name": "gN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Search backward, select match"
+  },
+  {
+   "name": "gH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Select mode, linewise"
+  },
+  {
+   "name": "gV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Avoid reselecting Visual area"
+  }
+ ]
+}

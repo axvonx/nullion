@@ -1,0 +1,68 @@
+{
+ "display-resolution": [
+  {
+   "name": "HD",
+   "aliases": [
+    "HD Ready",
+    "High Definition"
+   ],
+   "judge": "off-by-one",
+   "why": "HD video resolution label"
+  },
+  {
+   "name": "UHD",
+   "aliases": [
+    "Ultra HD",
+    "Ultra-high-definition television"
+   ],
+   "judge": "npe",
+   "why": "UHD resolution standard"
+  },
+  {
+   "name": "QHD",
+   "aliases": [
+    "Quad HD",
+    "QuadHD"
+   ],
+   "judge": "leak",
+   "why": "2560x1440 named resolution"
+  },
+  {
+   "name": "WQHD",
+   "aliases": [],
+   "judge": "race",
+   "why": "Wide QHD; real, no batch line"
+  },
+  {
+   "name": "qHD",
+   "aliases": [],
+   "judge": "race",
+   "why": "Quarter HD 960x540 label"
+  },
+  {
+   "name": "Mode 13h",
+   "aliases": [],
+   "judge": "race",
+   "why": "VGA graphics mode standard"
+  },
+  {
+   "name": "Mode X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unofficial tweaked VGA mode"
+  },
+  {
+   "name": "Tandy Graphics Adapter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Legacy PC graphics adapter"
+  },
+  {
+   "name": "Plantronics Colorplus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "CGA-extension legacy graphics adapter"
+  }
+ ]
+}

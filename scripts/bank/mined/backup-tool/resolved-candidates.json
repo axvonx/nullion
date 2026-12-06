@@ -1,0 +1,142 @@
+{
+ "backup-tool": [
+  {
+   "name": "Zmanda",
+   "aliases": [],
+   "judge": "race",
+   "why": "Amanda commercial backup suite"
+  },
+  {
+   "name": "Mydumper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named in scope"
+  },
+  {
+   "name": "UDPCast",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "multicast imaging, borderline"
+  },
+  {
+   "name": "SuperDuper!",
+   "aliases": [],
+   "judge": "race",
+   "why": "named in scope"
+  },
+  {
+   "name": "pg_basebackup",
+   "aliases": [],
+   "judge": "race",
+   "why": "named in scope"
+  },
+  {
+   "name": "mysqldump",
+   "aliases": [],
+   "judge": "leak",
+   "why": "logical database backup tool"
+  },
+  {
+   "name": "Casync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "content-addressed sync, borderline"
+  },
+  {
+   "name": "InMage",
+   "aliases": [
+    "InMage DR-Scout"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "CDP/replication, borderline"
+  },
+  {
+   "name": "btar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tar-based backup tool"
+  },
+  {
+   "name": "dds2tar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "tape backup tool"
+  },
+  {
+   "name": "star",
+   "aliases": [
+    "star/gtar"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "tar archiver with dump"
+  },
+  {
+   "name": "Tonido Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named backup product"
+  },
+  {
+   "name": "dd",
+   "aliases": [
+    "Dd (Unix)"
+   ],
+   "judge": "npe",
+   "why": "classic disk imaging tool"
+  },
+  {
+   "name": "Windows Backup",
+   "aliases": [
+    "Windows Backup (2023)"
+   ],
+   "judge": "leak",
+   "why": "OS-integrated backup"
+  },
+  {
+   "name": "btrfs-backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Btrfs snapshot backup tool"
+  },
+  {
+   "name": "SnapRAID",
+   "aliases": [
+    "snapraid"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "parity snapshot backup, borderline"
+  },
+  {
+   "name": "consul-backinator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Consul backup tool"
+  },
+  {
+   "name": "zpaq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "journaling archiver, borderline"
+  },
+  {
+   "name": "Dmailer Backup",
+   "aliases": [
+    "Dmailer"
+   ],
+   "judge": "heisenbug",
+   "why": "named backup product"
+  },
+  {
+   "name": "Symantec Online Backup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named cloud backup service"
+  }
+ ]
+}

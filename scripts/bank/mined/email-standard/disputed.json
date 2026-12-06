@@ -1,0 +1,185 @@
+[
+ {
+  "name": "Opportunistic TLS",
+  "a": {
+   "name": "Opportunistic TLS",
+   "aliases": [
+    "STARTTLS"
+   ],
+   "judge": "npe",
+   "evidence": "Opportunistic TLS (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MHTML",
+  "a": {
+   "name": "MHTML",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MHTML (Wikipedia Category:Email (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "T.37",
+  "a": {
+   "name": "T.37",
+   "aliases": [
+    "ITU-T T.37"
+   ],
+   "judge": "heisenbug",
+   "evidence": "T.37 (Wikipedia Category:Email (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IMAP IDLE",
+  "a": null,
+  "b": {
+   "name": "IMAP IDLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IMAP IDLE (Wikipedia Category:Internet mail protocols (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nilsimsa",
+  "a": null,
+  "b": {
+   "name": "Nilsimsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nilsimsa (Wikipedia Category:Email authentication (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Address munging",
+  "a": null,
+  "b": {
+   "name": "Address munging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Address munging (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Enriched text",
+  "a": null,
+  "b": {
+   "name": "Enriched text",
+   "aliases": [
+    "text/enriched"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Enriched text (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MMDF",
+  "a": null,
+  "b": {
+   "name": "MMDF",
+   "aliases": [
+    "Multichannel Memorandum Distribution Facility"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MMDF (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mail-11",
+  "a": null,
+  "b": {
+   "name": "Mail-11",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mail-11 (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Internet Mail 2000",
+  "a": null,
+  "b": {
+   "name": "Internet Mail 2000",
+   "aliases": [
+    "IM2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Mail 2000 (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QWK (file format)",
+  "a": null,
+  "b": {
+   "name": "QWK (file format)",
+   "aliases": [
+    "QWK"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QWK (file format) (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Milter",
+  "a": null,
+  "b": {
+   "name": "Milter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Milter (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aeronautical Message Handling System",
+  "a": null,
+  "b": {
+   "name": "Aeronautical Message Handling System",
+   "aliases": [
+    "AMHS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Aeronautical Message Handling System (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Military Message Handling System",
+  "a": null,
+  "b": {
+   "name": "Military Message Handling System",
+   "aliases": [
+    "MMHS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Military Message Handling System (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Message Oriented Text Interchange Systems",
+  "a": null,
+  "b": {
+   "name": "Message Oriented Text Interchange Systems",
+   "aliases": [
+    "MOTIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Message Oriented Text Interchange Systems (Wikipedia Category:Email (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

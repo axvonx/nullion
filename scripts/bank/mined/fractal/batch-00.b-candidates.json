@@ -1,0 +1,98 @@
+{
+ "fractal": [
+  {
+   "name": "Mandelbrot set",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Plotting algorithms for the Mandelbrot set (Wikipedia Category:Fractals (article titles))"
+  },
+  {
+   "name": "Julia set",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Julia set - derived from complex quadratic map (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Koch snowflake",
+   "aliases": [
+    "Koch curve"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Koch snowflake - special case of de Rham curve (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Tricorn",
+   "aliases": [
+    "Mandelbar"
+   ],
+   "judge": "leak",
+   "evidence": "Tricorn (mathematics) (Wikipedia Category:Fractals (article titles))"
+  },
+  {
+   "name": "Newton fractal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nova fractal - derived from Newton fractal (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Nova fractal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nova fractal - derived from Newton fractal (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Quaternionic fractal",
+   "aliases": [
+    "Quaternion Julia set"
+   ],
+   "judge": "race",
+   "evidence": "Quaternionic fractal - three dimensional complex quadratic map (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Gravity set",
+   "aliases": [
+    "Mitchell-Green gravity set"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gravity set, or Mitchell-Green gravity set (Wikipedia page: List of chaotic maps (list entries))"
+  },
+  {
+   "name": "Lorenz attractor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Rössler attractor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Hénon attractor",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Duffing attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sprott-Linz attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Attractor (Wikipedia Category:Complex dynamics (article titles))"
+  },
+  {
+   "name": "Sakarya attractor",
+   "aliases": [
+    "Sakarya chaotic attractor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sakarya chaotic attractor (Wikipedia page: List of chaotic maps (list entries))"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "sparse": [
+  {
+   "repo": "chocolate-doom/chocolate-doom",
+   "dir": "chocolate-doom",
+   "paths": [
+    "src/doom"
+   ]
+  },
+  {
+   "repo": "id-Software/Quake",
+   "dir": "quake",
+   "paths": [
+    "WinQuake"
+   ]
+  },
+  {
+   "repo": "id-Software/Quake-2",
+   "dir": "quake2",
+   "paths": [
+    "game"
+   ]
+  }
+ ],
+ "extract": [
+  {
+   "tree": "src/chocolate-doom",
+   "file": "src/doom/st_stuff.c",
+   "regex": "CHEAT\\(\"([A-Za-z0-9_]+)\"",
+   "partial": "st_stuff.c is Doom status-bar code; only the CHEAT(\"...\") lines define typed cheat codes, the rest of the file is unrelated"
+  },
+  {
+   "tree": "src/chocolate-doom",
+   "file": "src/doom/am_map.c",
+   "regex": "CHEAT\\(\"([A-Za-z0-9_]+)\"",
+   "partial": "am_map.c is automap code; only the CHEAT(\"...\") lines (iddt) are cheat codes"
+  },
+  {
+   "tree": "src/quake",
+   "file": "WinQuake/host_cmd.c",
+   "regex": "Cmd_AddCommand \\(\"(god|notarget|noclip|fly|give)\"",
+   "partial": "host_cmd.c registers many ordinary console commands; the regex takes only the cheat commands (god, notarget, noclip, fly, give)"
+  },
+  {
+   "tree": "src/quake2",
+   "file": "game/g_cmds.c",
+   "regex": "Q_stricmp \\(cmd, \"(god|notarget|noclip|give)\"\\)",
+   "partial": "g_cmds.c handles all client commands; the regex takes only the cheat commands (god, notarget, noclip, give)"
+  }
+ ],
+ "wiki": [
+  "Category:Cheating in video games"
+ ],
+ "wikilist": [
+  "Konami Code",
+  "Cheating in video games"
+ ],
+ "context": [
+  "cheat",
+  "cheat code",
+  "password",
+  "video game",
+  "console command"
+ ],
+ "covers": {
+  "typed cheat words and phrases": [
+   "src/chocolate-doom",
+   "Category:Cheating in video games",
+   "Cheating in video games"
+  ],
+  "passwords": [
+   "Cheating in video games",
+   "Category:Cheating in video games"
+  ],
+  "button-sequence codes": [
+   "Konami Code",
+   "Cheating in video games",
+   "Category:Cheating in video games"
+  ],
+  "console cheat commands": [
+   "src/quake",
+   "src/quake2",
+   "src/chocolate-doom",
+   "Cheating in video games",
+   "Category:Cheating in video games"
+  ]
+ }
+}

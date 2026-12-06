@@ -1,0 +1,76 @@
+{
+ "listings": [
+  {
+   "repo": "awesome-selfhosted/awesome-selfhosted-data",
+   "path": "software",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Self-hosting software",
+  "Category:Media servers",
+  "Category:Home automation",
+  "Category:Smart home hubs",
+  "Category:Password managers",
+  "Category:Free password managers",
+  "Category:Cloud storage",
+  "Category:Free software for cloud computing",
+  "Category:Open-source software hosting facilities",
+  "Category:Open-source cloud applications",
+  "Category:Groupware"
+ ],
+ "repology": [
+  {
+   "repo": "fdroid",
+   "category": "DNS & Hosts"
+  }
+ ],
+ "covers": {
+  "media servers and libraries": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Media servers",
+   "Category:Self-hosting software"
+  ],
+  "home automation": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Home automation",
+   "Category:Smart home hubs"
+  ],
+  "network-wide ad and tracker blocking": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "fdroid/DNS & Hosts"
+  ],
+  "password managers": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Password managers",
+   "Category:Free password managers"
+  ],
+  "file sync, cloud and document storage": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Cloud storage",
+   "Category:Free software for cloud computing",
+   "Category:Open-source cloud applications"
+  ],
+  "git hosting and code forges": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Open-source software hosting facilities"
+  ],
+  "CMS, blogging and wikis": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Self-hosting software"
+  ],
+  "social networks and chat": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Groupware",
+   "Category:Open-source cloud applications"
+  ],
+  "web analytics and monitoring": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Self-hosting software"
+  ],
+  "feed readers, bookmarks and recipes": [
+   "awesome-selfhosted/awesome-selfhosted-data/software",
+   "Category:Self-hosting software"
+  ]
+ }
+}

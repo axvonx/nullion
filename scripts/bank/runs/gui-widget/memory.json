@@ -1,0 +1,920 @@
+{
+ "subkinds": [
+  {
+   "name": "buttons and toggles",
+   "answers": [
+    {
+     "name": "button",
+     "aliases": [
+      "push button",
+      "command button",
+      "pushbutton"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "checkbox",
+     "aliases": [
+      "check box",
+      "tick box",
+      "tickbox"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "radio button",
+     "aliases": [
+      "option button",
+      "radio",
+      "radiobutton"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "toggle switch",
+     "aliases": [
+      "switch",
+      "toggle",
+      "on/off switch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "toggle button",
+     "aliases": [
+      "togglebutton",
+      "latching button"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "split button",
+     "aliases": [
+      "splitbutton",
+      "dropdown button",
+      "drop-down button"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "segmented control",
+     "aliases": [
+      "segmented button",
+      "button bar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "floating action button",
+     "aliases": [
+      "FAB",
+      "floating button"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tri-state checkbox",
+     "aliases": [
+      "indeterminate checkbox",
+      "three-state checkbox",
+      "tristate checkbox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "rocker switch",
+     "aliases": [
+      "rocker",
+      "rocker button"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical control elements",
+     "path": "",
+     "why": "general widget articles incl. buttons and toggles"
+    },
+    {
+     "kind": "github",
+     "ref": "flutter/flutter",
+     "path": "packages/flutter/lib/src/material",
+     "why": "Material button, switch, checkbox, radio files"
+    },
+    {
+     "kind": "github",
+     "ref": "flutter/flutter",
+     "path": "packages/flutter/lib/src/cupertino",
+     "why": "iOS-style button, switch, segmented control"
+    }
+   ]
+  },
+  {
+   "name": "text input",
+   "answers": [
+    {
+     "name": "text field",
+     "aliases": [
+      "text box",
+      "textbox",
+      "input field",
+      "edit box",
+      "textfield"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "text area",
+     "aliases": [
+      "textarea",
+      "multiline text box",
+      "multi-line text field"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "password field",
+     "aliases": [
+      "password box",
+      "password input",
+      "secure text field"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "search box",
+     "aliases": [
+      "search bar",
+      "search field",
+      "search input"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "spinner",
+     "aliases": [
+      "spin box",
+      "spinbox",
+      "numeric up-down",
+      "up-down control"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rich text editor",
+     "aliases": [
+      "WYSIWYG editor",
+      "rich text box",
+      "richtextbox"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "autocomplete",
+     "aliases": [
+      "autosuggest",
+      "typeahead",
+      "auto-complete field"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "masked input",
+     "aliases": [
+      "input mask",
+      "masked text box",
+      "masked edit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "token field",
+     "aliases": [
+      "tokenfield",
+      "tag input",
+      "tag field"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OTP input",
+     "aliases": [
+      "PIN input",
+      "pin field",
+      "verification code input"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical control elements",
+     "path": "",
+     "why": "includes text box, spinner and related controls"
+    },
+    {
+     "kind": "github",
+     "ref": "mantinedev/mantine",
+     "path": "packages/@mantine/core/src/components",
+     "why": "Mantine inputs: TextInput, PasswordInput, PinInput, TagsInput"
+    },
+    {
+     "kind": "github",
+     "ref": "ant-design/ant-design",
+     "path": "components",
+     "why": "Input, InputNumber, AutoComplete, Mentions"
+    }
+   ]
+  },
+  {
+   "name": "selection and lists",
+   "answers": [
+    {
+     "name": "drop-down list",
+     "aliases": [
+      "dropdown",
+      "drop-down menu",
+      "dropdown list",
+      "pull-down list",
+      "drop down"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "combo box",
+     "aliases": [
+      "combobox",
+      "combo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "list box",
+     "aliases": [
+      "listbox",
+      "list control",
+      "select list"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "date picker",
+     "aliases": [
+      "datepicker",
+      "calendar picker",
+      "date chooser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "color picker",
+     "aliases": [
+      "colour picker",
+      "color chooser",
+      "colorpicker"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "file chooser",
+     "aliases": [
+      "file picker",
+      "file selector",
+      "file open dialog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "time picker",
+     "aliases": [
+      "timepicker",
+      "time chooser",
+      "clock picker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "dual list box",
+     "aliases": [
+      "transfer list",
+      "shuttle list",
+      "pick list",
+      "dual listbox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wheel picker",
+     "aliases": [
+      "scroll wheel picker",
+      "spinner wheel",
+      "drum picker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "checked list box",
+     "aliases": [
+      "checkbox list",
+      "check list box",
+      "checklistbox"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical control elements",
+     "path": "",
+     "why": "includes list box, combo box, drop-down list"
+    },
+    {
+     "kind": "github",
+     "ref": "mui/material-ui",
+     "path": "packages/mui-material/src",
+     "why": "Select, Autocomplete, ToggleButtonGroup, pickers-adjacent components"
+    },
+    {
+     "kind": "github",
+     "ref": "material-components/material-components-android",
+     "path": "lib/java/com/google/android/material",
+     "why": "datepicker, timepicker, chip, textfield dirs"
+    }
+   ]
+  },
+  {
+   "name": "range and value controls",
+   "answers": [
+    {
+     "name": "slider",
+     "aliases": [
+      "trackbar",
+      "track bar",
+      "slide control"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "scroll bar",
+     "aliases": [
+      "scrollbar",
+      "scroll-bar"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "range slider",
+     "aliases": [
+      "dual slider",
+      "double slider",
+      "two-thumb slider"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "stepper",
+     "aliases": [
+      "numeric stepper",
+      "increment stepper",
+      "NSStepper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "seek bar",
+     "aliases": [
+      "seekbar",
+      "scrub bar",
+      "timeline slider"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "knob",
+     "aliases": [
+      "rotary knob",
+      "dial",
+      "rotary control"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fader",
+     "aliases": [
+      "channel fader",
+      "audio fader",
+      "mixer fader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "scrubber",
+     "aliases": [
+      "scrubbing bar",
+      "jog scrubber",
+      "playhead scrubber"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "jog dial",
+     "aliases": [
+      "jog wheel",
+      "shuttle dial"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical control elements",
+     "path": "",
+     "why": "includes slider, scrollbar, spinner"
+    },
+    {
+     "kind": "github",
+     "ref": "material-components/material-components-android",
+     "path": "lib/java/com/google/android/material",
+     "why": "slider and related component dirs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Graphical_control_element",
+     "path": "",
+     "why": "overview table of control elements"
+    }
+   ]
+  },
+  {
+   "name": "menus",
+   "answers": [
+    {
+     "name": "menu",
+     "aliases": [
+      "drop-down menu",
+      "menu list",
+      "dropdown menu"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "menu bar",
+     "aliases": [
+      "menubar",
+      "menu strip",
+      "main menu"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "context menu",
+     "aliases": [
+      "right-click menu",
+      "shortcut menu",
+      "popup menu",
+      "pop-up menu",
+      "contextual menu"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "hamburger menu",
+     "aliases": [
+      "hamburger button",
+      "hamburger icon",
+      "three-line menu"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pie menu",
+     "aliases": [
+      "radial menu",
+      "pie chart menu",
+      "circular menu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ribbon",
+     "aliases": [
+      "ribbon bar",
+      "ribbon interface",
+      "ribbon toolbar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "cascading menu",
+     "aliases": [
+      "submenu",
+      "sub-menu",
+      "nested menu",
+      "fly-out menu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "marking menu",
+     "aliases": [
+      "gesture menu",
+      "marking menus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mega menu",
+     "aliases": [
+      "mega-menu",
+      "megamenu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "system menu",
+     "aliases": [
+      "window menu",
+      "control menu",
+      "system box menu"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical user interface elements",
+     "path": "",
+     "why": "includes menu-related GUI elements"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical control elements",
+     "path": "",
+     "why": "includes menu bar, context menu, pie menu"
+    },
+    {
+     "kind": "github",
+     "ref": "flutter/flutter",
+     "path": "packages/flutter/lib/src/material",
+     "why": "menu_bar, popup_menu, menu_anchor files"
+    }
+   ]
+  },
+  {
+   "name": "containers and navigation",
+   "answers": [
+    {
+     "name": "tab",
+     "aliases": [
+      "tabs",
+      "tab page",
+      "tab strip"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tree view",
+     "aliases": [
+      "tree",
+      "treeview",
+      "tree control",
+      "outline view"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "toolbar",
+     "aliases": [
+      "tool bar",
+      "button bar",
+      "tool strip"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "status bar",
+     "aliases": [
+      "statusbar",
+      "status line",
+      "status strip"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sidebar",
+     "aliases": [
+      "side bar",
+      "side panel",
+      "navigation pane"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "accordion",
+     "aliases": [
+      "accordion menu",
+      "collapsible panel",
+      "collapsible sections"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "breadcrumb",
+     "aliases": [
+      "breadcrumbs",
+      "breadcrumb trail",
+      "breadcrumb bar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pagination",
+     "aliases": [
+      "pager",
+      "page navigation",
+      "paginator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "split pane",
+     "aliases": [
+      "splitter",
+      "split view",
+      "paned window",
+      "split container"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "navigation rail",
+     "aliases": [
+      "nav rail",
+      "side rail",
+      "navigationrail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "disclosure triangle",
+     "aliases": [
+      "disclosure arrow",
+      "expander arrow",
+      "twisty"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical control elements",
+     "path": "",
+     "why": "includes tabs, tree view, toolbar, status bar"
+    },
+    {
+     "kind": "github",
+     "ref": "ant-design/ant-design",
+     "path": "components",
+     "why": "Tabs, Tree, Breadcrumb, Pagination, Menu, Collapse"
+    },
+    {
+     "kind": "github",
+     "ref": "mantinedev/mantine",
+     "path": "packages/@mantine/core/src/components",
+     "why": "Tabs, Tree, Breadcrumbs, Pagination, Accordion, Stepper"
+    }
+   ]
+  },
+  {
+   "name": "data display",
+   "answers": [
+    {
+     "name": "table",
+     "aliases": [
+      "table view",
+      "tableview",
+      "grid table"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "progress bar",
+     "aliases": [
+      "progressbar",
+      "progress indicator",
+      "loading bar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "label",
+     "aliases": [
+      "static text",
+      "text label",
+      "caption"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "tooltip",
+     "aliases": [
+      "tool tip",
+      "hover text",
+      "screentip",
+      "hint"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "data grid",
+     "aliases": [
+      "datagrid",
+      "grid view",
+      "gridview",
+      "spreadsheet grid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "badge",
+     "aliases": [
+      "notification badge",
+      "counter badge",
+      "badge count"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "avatar",
+     "aliases": [
+      "profile picture",
+      "user avatar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sparkline",
+     "aliases": [
+      "spark line",
+      "inline chart",
+      "spark chart"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "throbber",
+     "aliases": [
+      "busy indicator",
+      "activity indicator",
+      "loading spinner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "property grid",
+     "aliases": [
+      "property sheet",
+      "property inspector",
+      "propertygrid"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical control elements",
+     "path": "",
+     "why": "includes progress bar, tooltip, and others"
+    },
+    {
+     "kind": "github",
+     "ref": "mui/material-ui",
+     "path": "packages/mui-material/src",
+     "why": "Table, Badge, Avatar, Tooltip, LinearProgress, Chip"
+    },
+    {
+     "kind": "github",
+     "ref": "ant-design/ant-design",
+     "path": "components",
+     "why": "Table, Badge, Avatar, Progress, Tooltip, Statistic"
+    }
+   ]
+  },
+  {
+   "name": "windows and transient messages",
+   "answers": [
+    {
+     "name": "dialog",
+     "aliases": [
+      "dialog box",
+      "dialogue",
+      "dialog window",
+      "dialogue box"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "alert",
+     "aliases": [
+      "message box",
+      "messagebox",
+      "alert box",
+      "alert dialog"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "modal",
+     "aliases": [
+      "modal dialog",
+      "modal window",
+      "modal popup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "toast",
+     "aliases": [
+      "toast notification",
+      "toast message",
+      "toast popup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "snackbar",
+     "aliases": [
+      "snack bar",
+      "snackbar message"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "popover",
+     "aliases": [
+      "pop-over",
+      "popup",
+      "popover window"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "balloon tip",
+     "aliases": [
+      "balloon notification",
+      "balloon tooltip",
+      "balloon help"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "sheet",
+     "aliases": [
+      "modal sheet",
+      "dialog sheet",
+      "bottom sheet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "teaching tip",
+     "aliases": [
+      "coach mark",
+      "coachmark",
+      "feature tour tip"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Graphical user interface elements",
+     "path": "",
+     "why": "includes dialogs, notifications, and transient elements"
+    },
+    {
+     "kind": "github",
+     "ref": "material-components/material-components-android",
+     "path": "lib/java/com/google/android/material",
+     "why": "snackbar, bottomsheet, dialog component dirs"
+    },
+    {
+     "kind": "github",
+     "ref": "mantinedev/mantine",
+     "path": "packages/@mantine/core/src/components",
+     "why": "Modal, Notification, Drawer, HoverCard, Popover"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

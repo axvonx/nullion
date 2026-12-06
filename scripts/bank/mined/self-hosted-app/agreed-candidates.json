@@ -1,0 +1,1026 @@
+{
+ "self-hosted-app": [
+  {
+   "name": "Nextcloud",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Plex",
+   "aliases": [
+    "Plex Media Server"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jellyfin",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Pi-hole",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Home Assistant",
+   "aliases": [
+    "HASS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mastodon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GitLab",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gitea",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Bitwarden",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Emby",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Immich",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Paperless-ngx",
+   "aliases": [
+    "Paperless"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Plausible Analytics",
+   "aliases": [
+    "Plausible"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Discourse",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Joomla",
+   "aliases": [
+    "Joomla!"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Drupal",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Moodle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Ollama",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Open WebUI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "n8n",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kodi",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Odoo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Joplin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jitsi Meet",
+   "aliases": [
+    "Jitsi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Matomo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Calibre",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Radarr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "qBittorrent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PeerTube",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ghost",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MediaWiki",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "phpBB",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Redmine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ownCloud",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CyberChef",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PostHog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Magento Open Source",
+   "aliases": [
+    "Magento"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PrestaShop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenCart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Diaspora",
+   "aliases": [
+    "diaspora*"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Heimdall",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dashy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lidarr",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Audiobookshelf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Navidrome",
+   "aliases": [
+    "Navidrome Music Server",
+    "navidrome-music-server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Miniflux",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FreshRSS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Forgejo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gogs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Firefly III",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grocy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BookStack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HedgeDoc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Etherpad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Outline",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Penpot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Planka",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kanboard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Healthchecks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ntfy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gotify",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Listmonk",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Memos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Karakeep",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Linkwarden",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Komga",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Koel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Funkwhale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pixelfed",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lemmy",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Misskey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pleroma",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Friendica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Flarum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NodeBB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MyBB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Owncast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Frigate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OctoPrint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apache Guacamole",
+   "aliases": [
+    "Guacamole"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MeshCentral",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ampache",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PhotoPrism",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Piwigo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "changedetection.io",
+   "aliases": [
+    "changedetection"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NocoDB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Baserow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Budibase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Appsmith",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Metabase",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Redash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apache Superset",
+   "aliases": [
+    "Superset"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Directus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CryptPad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Passbolt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Overleaf",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Invoice Ninja",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Akaunting",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dolibarr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ERPNext",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenProject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chatwoot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "openHAB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Domoticz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mopidy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mailcow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mail-in-a-Box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Radicale",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ombi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Calibre-Web",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "code-server",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GlitchTip",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Countly",
+   "aliases": [
+    "countly-community-edition"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GoAccess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Actual Budget",
+   "aliases": [
+    "Actual"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Habitica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mobilizon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Homarr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Filestash",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pydio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cloudreve",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mautic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Craft CMS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pterodactyl",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kavita",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mealie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Linkding",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DokuWiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gerbera",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Psono",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ioBroker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FHEM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Baïkal",
+   "aliases": [
+    "Baikal"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LazyLibrarian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mylar3",
+   "aliases": [
+    "Mylar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kapowarr",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ghostfolio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Papermerge",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mayan EDMS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Concrete CMS",
+   "aliases": [
+    "concrete-5-cms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bludit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PufferPanel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kimai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leantime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FreeScout",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nextcloud",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Jellyfin",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ownCloud",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GitLab",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Gitea",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Forgejo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mattermost",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rocket.Chat",
+   "aliases": [
+    "RocketChat",
+    "Rocket Chat"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Seafile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pydio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Collabora Online",
+   "aliases": [
+    "Collabora"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jitsi",
+   "aliases": [
+    "Jitsi Meet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BigBlueButton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Galene",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zimbra",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SOGo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Horde",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kolab",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kopano",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Scalix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EGroupware",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Group-Office",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Open-Xchange",
+   "aliases": [
+    "OX App Suite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tine 2.0",
+   "aliases": [
+    "Tine"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tiki Wiki CMS Groupware",
+   "aliases": [
+    "Tiki Wiki",
+    "Tiki"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HumHub",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flarum",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "phpBB",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Vanilla Forums",
+   "aliases": [
+    "Vanilla"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FUDforum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phorum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Beehive Forum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foswiki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TWiki",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gollum",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mayan EDMS",
+   "aliases": [
+    "Mayan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenKM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LogicalDOC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kallithea",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tahoe-LAFS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Citadel/UX",
+   "aliases": [
+    "Citadel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Feng Office",
+   "aliases": [
+    "Feng Office Community Edition"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyn.in",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Simple Groupware",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kune",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mindquarry",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

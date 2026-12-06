@@ -1,0 +1,95 @@
+# Name a 3D modeling or animation program
+id: 3d-modeling-software · domain: data-graphics-algorithms · status: draft
+> A 3D modeling, sculpting or animation application (Blender, Maya, 3ds Max, ZBrush, Houdini, LightWave, Wings 3D), but not standalone renderers, game engines or CAD programs.
+
+## Off-by-one
+- Maya | Autodesk Maya (auto)
+- 3ds Max | Autodesk 3ds Max | 3D Studio Max (auto)
+- ZBrush (auto)
+- Cinema 4D | C4D | Maxon Cinema 4D (auto)
+
+## Null pointer exception
+- Blender | Blender (software) (auto)
+- Houdini | Houdini (software) (auto)
+- LightWave 3D | LightWave (auto)
+- Wings 3D (auto)
+- Mudbox | Autodesk Mudbox (auto)
+- Softimage | Autodesk Softimage | Softimage 3D (auto)
+- Silo | Silo (software) (auto)
+- SketchUp | Google SketchUp | SketchUp Make | SketchUp Desktop (auto)
+
+## Memory leak
+- modo | Modo (software) (auto)
+- Sculptris | Pixologic Sculptris (auto)
+- 3D-Coat (auto)
+- MotionBuilder | Autodesk MotionBuilder (auto)
+- trueSpace | Caligari trueSpace (auto)
+- MakeHuman (auto)
+- Daz Studio | Daz 3D (auto)
+- Bryce | Bryce (software) (auto)
+- Source Filmmaker | SFM (auto)
+- MikuMikuDance | MMD (auto)
+- Poser | Poser (software) (auto)
+- Paint 3D | Microsoft Paint 3D (auto)
+
+## Race condition
+- Animation:Master | Hash Animation Master (auto)
+- iClone | Reallusion iClone (auto)
+- Hexagon | Hexagon (software) | DAZ Hexagon (auto)
+- Nendo (auto)
+- Anim8or (auto)
+- Art of Illusion | AoI (auto)
+- Clara.io (auto)
+- Carrara | Carrara (software) (auto)
+- Cheetah3D (auto)
+- form-Z (auto)
+- Metasequoia | Metasequoia (software) (auto)
+- Strata 3D | Strata | StrataVision 3D (auto)
+- Realsoft 3D (auto)
+- AC3D (auto)
+- 3D Slash (auto)
+- Muvizu (auto)
+- Oculus Medium | Meta Quest Medium (auto)
+- Adobe Substance 3D Modeler | Substance Modeler | Substance 3D Modeler (auto)
+- Swift 3D (auto)
+- Ray Dream Studio | Ray Dream (auto)
+- Imagine | Imagine (3D modeling software) (auto)
+- Gmax | Discreet gmax (auto)
+- Aladdin4D (auto)
+- 3DCrafter (auto)
+- Amapi (auto)
+- Infini-D (auto)
+- Zmodeler | ZModeler3 (auto)
+- Moviestorm (auto)
+- 3D Movie Maker (auto)
+
+## Heisenbug
+- Electric Image Animation System | EIAS | Electric Image (auto)
+- Wavefront Advanced Visualizer | The Advanced Visualizer (auto)
+- Alias PowerAnimator | PowerAnimator (auto)
+- TDI Explore | Thomson Digital Image Explore (auto)
+- Akeytsu (auto)
+- Nawmal (auto)
+- Seamless3d (auto)
+- Messiah | Messiah (software) (auto)
+- Mirai | Mirai (software) (auto)
+- TurboSilver (auto)
+- Amiga Reflections | Reflections (auto)
+- Twixt | Twixt animation system (auto)
+- Verto Studio 3D (auto)
+- Antics3D (auto)
+
+## Bit Flip
+- Sculpt 3D
+
+## Inbox
+- SANDDE (suggested: heisenbug)
+- Shade 3D | Shade (suggested: race)
+- E-on Vue | Vue (suggested: race)
+- CityEngine | Esri CityEngine (suggested: race)
+- OpenFX (suggested: heisenbug)
+- Tinkercad | Autodesk Tinkercad (suggested: leak)
+- Xfrog (suggested: heisenbug)
+- SpeedTree (suggested: race)
+- Curvy 3D (suggested: heisenbug)
+- solidThinking Evolve (suggested: heisenbug)

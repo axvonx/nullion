@@ -1,0 +1,102 @@
+{
+ "UMIN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 NEON instruction (UMIN) listed in arm64asm tables; obscure, so Heisenbug fits."
+ },
+ "TRN2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 NEON transpose instruction in arm64asm tables; deep internals tier fits."
+ },
+ "CSINV": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real A64 conditional select instruction in arm64asm tables, but it is a sibling of CSINC (listed as heisenbug-level) and less known than CSEL; Heisenbug fits better than Race."
+ },
+ "UADDLP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 NEON unsigned add long pairwise in arm64asm tables; very obscure."
+ },
+ "LDRSHT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A32/T32 unprivileged load signed halfword in armasm tables; obscure."
+ },
+ "SXTAB": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A32/T32 sign-extend-and-add-byte in armasm tables; obscure."
+ },
+ "LD3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 NEON structure load (LD3) in arm64asm tables; LD3R is a separate mnemonic but this is its own base."
+ },
+ "BIC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real base mnemonic in both ISAs and listed as a leak example in scope; BICS is the S-suffix alias."
+ },
+ "REVSH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A32/T32 byte-reverse signed halfword in armasm tables; obscure."
+ },
+ "STRT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A32/T32 unprivileged store in armasm tables; obscure."
+ },
+ "SHA256SU0": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 crypto extension instruction in arm64asm tables; deep internals."
+ },
+ "SHSUB8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A32 parallel signed halving subtract in armasm tables; very obscure."
+ },
+ "SQRSHRN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 NEON saturating rounding shift right narrow; SQRSHRN2 is the upper-half variant, an alias of the same base."
+ },
+ "ORR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real base mnemonic in both ISAs and listed as a leak example in scope; ORRS is the S-suffix alias."
+ },
+ "SMINP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 NEON signed minimum pairwise in arm64asm tables; obscure."
+ },
+ "FMADD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 scalar floating-point fused multiply-add in arm64asm tables; specialist-only, Heisenbug plausible."
+ },
+ "LD3R": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 NEON load-and-replicate instruction in arm64asm tables, its own mnemonic distinct from LD3; obscure."
+ },
+ "QSUB8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A32 saturating parallel byte subtract in armasm tables; very obscure."
+ },
+ "STXR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 store-exclusive register in arm64asm tables; the sibling LDXR is a race example, so Race fits."
+ },
+ "SQSHRUN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real A64 NEON saturating shift right unsigned narrow; SQSHRUN2 is the upper-half variant alias."
+ }
+}

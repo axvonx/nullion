@@ -1,0 +1,22 @@
+{
+ "well-known-ip-address": [
+  {
+   "name": "0.0.0.0",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "0.0.0.0 (Wikipedia Category:IP addresses (article titles))"
+  },
+  {
+   "name": "1.1.1.1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "1.1.1.1 (Wikipedia Category:IP addresses (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "1.1.1.1"
+ ],
+ "bitflip_candidates": [
+  "0.0.0.0"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "error": "npm run bank:index failed:\n\n RUN  v5.1.2 /Users/axvon/nullion\n\n \u276f src/data/bank-index.test.ts (1 test | 1 failed) 35ms\n   \u276f bank index (1)\n     \u00d7 bank/index.md is up to date (run `npm run bank:index` after editing a category) 34ms\n\n Test Files  1 failed (1)\n      Tests  1 failed (1)\n   Start at  18:43:39\n   Duration  596ms (transform 75%, import 18%, tests 7%)\n\n(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:\n  - import \"./src/data/writing-format\" without a file extension (vite.config.ts:5:34). Add the file extension\nSet `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.\n\n\u23af\u23af\u23af\u23af\u23af\u23af\u23af Failed Tests 1 \u23af\u23af\u23af\u23af\u23af\u23af\u23af\n\n FAIL  src/data/bank-index.test.ts > bank index > bank/index.md",
+ "plan": {
+  "wiki": [
+   "Category:Nokia mobile phones",
+   "Category:Mobile phones with an integrated hardware keyboard",
+   "Category:Mobile phones with infrared transmitter",
+   "Category:Mobile phones introduced in 2005",
+   "Category:Alcatel mobile phones"
+  ],
+  "wikilist": [
+   "List of Nokia products"
+  ],
+  "context": [
+   "mobile phone",
+   "cell phone",
+   "cellular",
+   "handset",
+   "smartphone"
+  ],
+  "covers": {
+   "early analog and brick phones": [
+    "Category:Nokia mobile phones",
+    "List of Nokia products"
+   ],
+   "classic feature phones": [
+    "Category:Nokia mobile phones",
+    "List of Nokia products",
+    "Category:Mobile phones with infrared transmitter",
+    "Category:Alcatel mobile phones"
+   ],
+   "flip, clamshell and slider phones": [
+    "Category:Mobile phones with infrared transmitter",
+    "Category:Mobile phones introduced in 2005",
+    "Category:Nokia mobile phones",
+    "List of Nokia products"
+   ],
+   "early smartphones and messaging phones": [
+    "Category:Mobile phones with an integrated hardware keyboard",
+    "Category:Mobile phones with infrared transmitter",
+    "Category:Nokia mobile phones",
+    "List of Nokia products"
+   ],
+   "fashion, music and camera phones": [
+    "Category:Mobile phones introduced in 2005",
+    "Category:Mobile phones with infrared transmitter",
+    "Category:Nokia mobile phones",
+    "List of Nokia products"
+   ],
+   "gaming phones": [
+    "Category:Nokia mobile phones",
+    "List of Nokia products"
+   ]
+  }
+ }
+}

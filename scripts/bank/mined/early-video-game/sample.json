@@ -1,0 +1,135 @@
+[
+ {
+  "name": "Hunt the Wumpus",
+  "aliases": [
+   "Wumpus",
+   "wump",
+   "Hunt Wumpus"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Bouncing Ball",
+  "aliases": [
+   "Bouncing Ball Brookhaven"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Speed Race",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Slot Racers",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Doctor Pong",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Starship 1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Star Raiders",
+  "aliases": [
+   "Star Raiders Atari"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Combat",
+  "aliases": [
+   "Atari Combat",
+   "Combat 2600"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Steeplechase",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lemonade Stand",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Destruction Derby",
+  "aliases": [
+   "Destruction Derby Exidy"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Santa Paravia en Fiumaccio",
+  "aliases": [
+   "Santa Paravia"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tanktics",
+  "aliases": [
+   "Tanktics: Computer Game of Armored Combat on the Eastern Front"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Basic Math",
+  "aliases": [
+   "Fun with Numbers"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gotcha",
+  "aliases": [
+   "Gotcha Atari"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Street Racer",
+  "aliases": [
+   "Speedway II"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Breakout",
+  "aliases": [
+   "Breakaway IV",
+   "Atari Breakout"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Indy 500",
+  "aliases": [
+   "Race"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Colossal Cave Adventure",
+  "aliases": [
+   "Adventure",
+   "Colossal Cave",
+   "ADVENT",
+   "open-adventure"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Codebreaker",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

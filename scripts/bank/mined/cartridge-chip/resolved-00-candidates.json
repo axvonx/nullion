@@ -1,0 +1,19 @@
+{
+ "cartridge-chip": [
+  {
+   "name": "ST011",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SNES NEC DSP coprocessor, Shogi 2"
+  },
+  {
+   "name": "TxSROM",
+   "aliases": [
+    "TxSRom"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MMC3 variant board, mapper 118"
+  }
+ ]
+}

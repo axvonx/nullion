@@ -1,0 +1,156 @@
+[
+ {
+  "name": "beta negative binomial",
+  "aliases": [
+   "beta negative binomial distribution",
+   "The beta negative binomial distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "negative binomial",
+  "aliases": [
+   "Pascal distribution",
+   "Negative binomial distribution",
+   "Pascal",
+   "NB distribution"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Hermite",
+  "aliases": [
+   "Hermite distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Cantor",
+  "aliases": [
+   "Cantor distribution"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "generalized chi-squared",
+  "aliases": [
+   "Generalized chi-squared distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "shifted Gompertz",
+  "aliases": [
+   "Shifted Gompertz distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dirichlet-multinomial",
+  "aliases": [
+   "multivariate Pólya",
+   "Dirichlet-multinomial distribution"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tweedie",
+  "aliases": [
+   "Tweedie distribution",
+   "compound Poisson-gamma"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "exponential-logarithmic",
+  "aliases": [
+   "Exponential-logarithmic distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "log-Cauchy",
+  "aliases": [
+   "Log-Cauchy distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Wakeby",
+  "aliases": [
+   "Wakeby distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "q-Gaussian",
+  "aliases": [
+   "Tsallis distribution",
+   "Q-Gaussian distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "reciprocal",
+  "aliases": [
+   "loguniform",
+   "reciprocal distribution"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Balding-Nichols",
+  "aliases": [
+   "Balding–Nichols",
+   "Balding-Nichols model",
+   "Balding–Nichols model"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Burr",
+  "aliases": [
+   "Burr distribution",
+   "Burr type XII"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "discrete Weibull",
+  "aliases": [
+   "Discrete Weibull distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Skellam",
+  "aliases": [
+   "Skellam distribution"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Benford's law",
+  "aliases": [
+   "Benford distribution",
+   "first-digit law"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Gauss-Kuzmin",
+  "aliases": [
+   "Gauss–Kuzmin",
+   "Gauss–Kuzmin distribution"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kaniadakis Erlang",
+  "aliases": [
+   "Kaniadakis Erlang distribution",
+   "kappa-Erlang"
+  ],
+  "tier": "Heisenbug"
+ }
+]

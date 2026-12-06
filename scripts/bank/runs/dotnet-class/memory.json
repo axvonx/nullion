@@ -1,0 +1,741 @@
+{
+ "subkinds": [
+  {
+   "name": "static utility classes",
+   "answers": [
+    {
+     "name": "Console",
+     "aliases": [
+      "System.Console"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Math",
+     "aliases": [
+      "System.Math"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Convert",
+     "aliases": [
+      "System.Convert"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Environment",
+     "aliases": [
+      "System.Environment"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GC",
+     "aliases": [
+      "System.GC",
+      "garbage collector"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Marshal",
+     "aliases": [
+      "System.Runtime.InteropServices.Marshal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BitConverter",
+     "aliases": [
+      "System.BitConverter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Buffer",
+     "aliases": [
+      "System.Buffer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Unsafe",
+     "aliases": [
+      "System.Runtime.CompilerServices.Unsafe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RuntimeHelpers",
+     "aliases": [
+      "System.Runtime.CompilerServices.RuntimeHelpers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NativeLibrary",
+     "aliases": [
+      "System.Runtime.InteropServices.NativeLibrary"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BitOperations",
+     "aliases": [
+      "System.Numerics.BitOperations"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System",
+     "why": "core static classes live here"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices",
+     "why": "Marshal, NativeLibrary and kin"
+    }
+   ]
+  },
+  {
+   "name": "core and base types",
+   "answers": [
+    {
+     "name": "Object",
+     "aliases": [
+      "System.Object"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "String",
+     "aliases": [
+      "System.String"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Array",
+     "aliases": [
+      "System.Array"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Type",
+     "aliases": [
+      "System.Type"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Random",
+     "aliases": [
+      "System.Random"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Enum",
+     "aliases": [
+      "System.Enum"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Stopwatch",
+     "aliases": [
+      "System.Diagnostics.Stopwatch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Attribute",
+     "aliases": [
+      "System.Attribute"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Activator",
+     "aliases": [
+      "System.Activator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lazy",
+     "aliases": [
+      "Lazy<T>",
+      "System.Lazy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WeakReference",
+     "aliases": [
+      "System.WeakReference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ConditionalWeakTable",
+     "aliases": [
+      "System.Runtime.CompilerServices.ConditionalWeakTable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TypedReference",
+     "aliases": [
+      "System.TypedReference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AssemblyLoadContext",
+     "aliases": [
+      "System.Runtime.Loader.AssemblyLoadContext"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System",
+     "why": "base types in System namespace"
+    }
+   ]
+  },
+  {
+   "name": "collections",
+   "answers": [
+    {
+     "name": "List",
+     "aliases": [
+      "List<T>",
+      "System.Collections.Generic.List"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dictionary",
+     "aliases": [
+      "Dictionary<TKey,TValue>",
+      "System.Collections.Generic.Dictionary"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "HashSet",
+     "aliases": [
+      "HashSet<T>"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Queue",
+     "aliases": [
+      "Queue<T>"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Stack",
+     "aliases": [
+      "Stack<T>"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ConcurrentDictionary",
+     "aliases": [
+      "System.Collections.Concurrent.ConcurrentDictionary"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SortedDictionary",
+     "aliases": [
+      "SortedDictionary<TKey,TValue>"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LinkedList",
+     "aliases": [
+      "LinkedList<T>"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ImmutableArray",
+     "aliases": [
+      "System.Collections.Immutable.ImmutableArray"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PriorityQueue",
+     "aliases": [
+      "PriorityQueue<TElement,TPriority>"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FrozenDictionary",
+     "aliases": [
+      "System.Collections.Frozen.FrozenDictionary"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CollectionsMarshal",
+     "aliases": [
+      "System.Runtime.InteropServices.CollectionsMarshal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ImmutableInterlocked",
+     "aliases": [
+      "System.Collections.Immutable.ImmutableInterlocked"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Collections/Generic",
+     "why": "generic collections"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Collections.Immutable/src/System/Collections/Immutable",
+     "why": "immutable collections"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Collections/src/System/Collections/Generic",
+     "why": "SortedSet, LinkedList, PriorityQueue"
+    }
+   ]
+  },
+  {
+   "name": "text and formatting",
+   "answers": [
+    {
+     "name": "StringBuilder",
+     "aliases": [
+      "System.Text.StringBuilder"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Regex",
+     "aliases": [
+      "System.Text.RegularExpressions.Regex",
+      "regular expression"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Encoding",
+     "aliases": [
+      "System.Text.Encoding"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CultureInfo",
+     "aliases": [
+      "System.Globalization.CultureInfo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "StringComparer",
+     "aliases": [
+      "System.StringComparer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UTF8Encoding",
+     "aliases": [
+      "System.Text.UTF8Encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CompositeFormat",
+     "aliases": [
+      "System.Text.CompositeFormat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StringInfo",
+     "aliases": [
+      "System.Globalization.StringInfo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Utf8JsonReader",
+     "aliases": [
+      "System.Text.Json.Utf8JsonReader"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Text",
+     "why": "text types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Globalization",
+     "why": "culture and formatting types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Text.RegularExpressions/src/System/Text/RegularExpressions",
+     "why": "regex types"
+    }
+   ]
+  },
+  {
+   "name": "I/O and networking",
+   "answers": [
+    {
+     "name": "File",
+     "aliases": [
+      "System.IO.File"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Path",
+     "aliases": [
+      "System.IO.Path"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Stream",
+     "aliases": [
+      "System.IO.Stream"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HttpClient",
+     "aliases": [
+      "System.Net.Http.HttpClient"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Directory",
+     "aliases": [
+      "System.IO.Directory"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "StreamReader",
+     "aliases": [
+      "System.IO.StreamReader"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Socket",
+     "aliases": [
+      "System.Net.Sockets.Socket"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MemoryStream",
+     "aliases": [
+      "System.IO.MemoryStream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FileStream",
+     "aliases": [
+      "System.IO.FileStream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SocketsHttpHandler",
+     "aliases": [
+      "System.Net.Http.SocketsHttpHandler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PipeReader",
+     "aliases": [
+      "System.IO.Pipelines.PipeReader"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MemoryMappedFile",
+     "aliases": [
+      "System.IO.MemoryMappedFiles.MemoryMappedFile"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/IO",
+     "why": "file and stream types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Net.Http/src/System/Net/Http",
+     "why": "HTTP types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Net.Sockets/src/System/Net/Sockets",
+     "why": "socket types"
+    }
+   ]
+  },
+  {
+   "name": "threading and tasks",
+   "answers": [
+    {
+     "name": "Thread",
+     "aliases": [
+      "System.Threading.Thread"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Task",
+     "aliases": [
+      "System.Threading.Tasks.Task"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Parallel",
+     "aliases": [
+      "System.Threading.Tasks.Parallel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ThreadPool",
+     "aliases": [
+      "System.Threading.ThreadPool"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Timer",
+     "aliases": [
+      "System.Threading.Timer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Interlocked",
+     "aliases": [
+      "System.Threading.Interlocked"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SemaphoreSlim",
+     "aliases": [
+      "System.Threading.SemaphoreSlim"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CancellationTokenSource",
+     "aliases": [
+      "System.Threading.CancellationTokenSource"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Monitor",
+     "aliases": [
+      "System.Threading.Monitor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SpinLock",
+     "aliases": [
+      "System.Threading.SpinLock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Barrier",
+     "aliases": [
+      "System.Threading.Barrier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ReaderWriterLockSlim",
+     "aliases": [
+      "System.Threading.ReaderWriterLockSlim"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AsyncLocal",
+     "aliases": [
+      "AsyncLocal<T>",
+      "System.Threading.AsyncLocal"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Threading",
+     "why": "threading primitives"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Threading/Tasks",
+     "why": "task types"
+    }
+   ]
+  },
+  {
+   "name": "memory and value types",
+   "answers": [
+    {
+     "name": "DateTime",
+     "aliases": [
+      "System.DateTime"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TimeSpan",
+     "aliases": [
+      "System.TimeSpan"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Guid",
+     "aliases": [
+      "System.Guid",
+      "uuid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Span",
+     "aliases": [
+      "Span<T>",
+      "System.Span"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Memory",
+     "aliases": [
+      "Memory<T>",
+      "System.Memory"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ArrayPool",
+     "aliases": [
+      "ArrayPool<T>",
+      "System.Buffers.ArrayPool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MemoryMarshal",
+     "aliases": [
+      "System.Runtime.InteropServices.MemoryMarshal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ReadOnlySequence",
+     "aliases": [
+      "System.Buffers.ReadOnlySequence"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MemoryPool",
+     "aliases": [
+      "System.Buffers.MemoryPool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SearchValues",
+     "aliases": [
+      "System.Buffers.SearchValues"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System/Buffers",
+     "why": "buffer and memory types"
+    },
+    {
+     "kind": "github",
+     "ref": "dotnet/runtime",
+     "path": "src/libraries/System.Private.CoreLib/src/System",
+     "why": "DateTime, TimeSpan, Guid, Span"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

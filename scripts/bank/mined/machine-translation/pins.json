@@ -1,0 +1,71 @@
+{
+ "bitflip": {
+  "name": "AN/GSQ-16 Automatic Language Translator",
+  "why": "oddity: It held its Russian-English dictionary on a rotating glass photoscopic disk read optically, and the US Air Force used it to translate Soviet technical literature in the early 1960s."
+ },
+ "womm": [],
+ "womm_none": "Babel Fish is typed sincerely by many players as a real AltaVista product, and Georgetown–IBM and METEO are textbook or already named in the accepts line, so no answer both signals cleverness and is a sincere answer for nobody.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "METEO System",
+    "why": "feat: From 1981 to 2001 METEO automatically translated Environment Canada's weather forecasts between English and French, and it is often cited as one of the most successful real-world MT deployments."
+   },
+   {
+    "name": "Talkman",
+    "why": "oddity: Talkman was a 2005 PlayStation Portable title that used a clip-on microphone to translate spoken phrases between languages, presented by a cartoon bird mascot."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Babel Fish",
+    "kind": "joke",
+    "why": "Players type it for the Hitchhiker's Guide pun, but it was also a real AltaVista service many would give sincerely."
+   },
+   {
+    "name": "Georgetown–IBM experiment",
+    "kind": "insider",
+    "why": "Insiders cite the 1954 demo and its 'solved in three to five years' overpromise, but it is a textbook origin story, not a field in-joke."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A dedicated Russian-to-English machine translation system built by IBM for the US Air Force.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "The AN/GSQ-16 (IBM Mark II) stored its Russian-English dictionary on a rotating glass 'photoscopic' disk read optically, and the US Air Force Foreign Technology Division used it to translate Soviet documents in the early 1960s.",
+   "why": "The strongest case against it is that a military-designated machine is just obscure hardware. But it is a genuine translation system, almost no player would type a military nomenclature code, and the glass-disk optical memory makes a real story, not mere obscurity."
+  },
+  "contenders": [
+   {
+    "name": "AN/GSQ-16 Automatic Language Translator",
+    "member": true,
+    "member_why": "A dedicated Russian-English machine translation system (IBM Mark II) built for the US Air Force.",
+    "kind": "oddity",
+    "famous_for": "It held its Russian-English dictionary on a rotating glass photoscopic disk read optically, and the US Air Force used it to translate Soviet technical literature in the early 1960s.",
+    "why": "Players reach for Google Translate or Georgetown-IBM; nobody types a military AN/ designation."
+   },
+   {
+    "name": "METEO System",
+    "member": true,
+    "member_why": "A rule-based English-French machine translation system for weather bulletins.",
+    "kind": "feat",
+    "famous_for": "From 1981 to 2001 METEO automatically translated Environment Canada's weather forecasts between English and French, and it is often cited as one of the most successful real-world MT deployments.",
+    "why": "Known to MT historians but rarely typed by ordinary tech-literate players."
+   },
+   {
+    "name": "Talkman",
+    "member": true,
+    "member_why": "A speech translation software product for the Sony PSP.",
+    "kind": "oddity",
+    "famous_for": "Talkman was a 2005 PlayStation Portable title that used a clip-on microphone to translate spoken phrases between languages, presented by a cartoon bird mascot.",
+    "why": "Players don't think of a handheld game console title as a translation system."
+   }
+  ],
+  "recommended": "AN/GSQ-16 Automatic Language Translator",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

@@ -1,0 +1,247 @@
+{
+ "vim-command": [
+  {
+   "name": "gr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "virtual replace normal command"
+  },
+  {
+   "name": "gF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "edit file under cursor at line"
+  },
+  {
+   "name": "gD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "goto global declaration"
+  },
+  {
+   "name": "z<CR>",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scroll line to top"
+  },
+  {
+   "name": "z-",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scroll line to bottom"
+  },
+  {
+   "name": "zH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scroll half screen left"
+  },
+  {
+   "name": "zL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scroll half screen right"
+  },
+  {
+   "name": "zA",
+   "aliases": [],
+   "judge": "race",
+   "why": "toggle fold recursively"
+  },
+  {
+   "name": "zO",
+   "aliases": [],
+   "judge": "race",
+   "why": "open folds recursively"
+  },
+  {
+   "name": "zC",
+   "aliases": [],
+   "judge": "race",
+   "why": "close folds recursively"
+  },
+  {
+   "name": "zD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "delete folds recursively"
+  },
+  {
+   "name": "zE",
+   "aliases": [],
+   "judge": "race",
+   "why": "eliminate all folds"
+  },
+  {
+   "name": "zM",
+   "aliases": [],
+   "judge": "race",
+   "why": "close all folds"
+  },
+  {
+   "name": "zR",
+   "aliases": [],
+   "judge": "race",
+   "why": "open all folds"
+  },
+  {
+   "name": "zN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "enable folding"
+  },
+  {
+   "name": "zX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "re-apply foldlevel"
+  },
+  {
+   "name": "zG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mark word spelled good"
+  },
+  {
+   "name": "zW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "mark word spelled wrong"
+  },
+  {
+   "name": "Q",
+   "aliases": [],
+   "judge": "race",
+   "why": "enter Ex mode"
+  },
+  {
+   "name": "d",
+   "aliases": [],
+   "judge": "npe",
+   "why": "delete operator"
+  },
+  {
+   "name": "c",
+   "aliases": [],
+   "judge": "npe",
+   "why": "change operator"
+  },
+  {
+   "name": "==",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "real; no evidence line"
+  },
+  {
+   "name": "gq",
+   "aliases": [],
+   "judge": "leak",
+   "why": "format operator"
+  },
+  {
+   "name": "gU",
+   "aliases": [],
+   "judge": "race",
+   "why": "uppercase operator"
+  },
+  {
+   "name": "zf",
+   "aliases": [],
+   "judge": "leak",
+   "why": "create fold operator"
+  },
+  {
+   "name": "W",
+   "aliases": [],
+   "judge": "npe",
+   "why": "WORD forward motion"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "npe",
+   "why": "WORD backward motion"
+  },
+  {
+   "name": "E",
+   "aliases": [],
+   "judge": "npe",
+   "why": "WORD end motion"
+  },
+  {
+   "name": "gE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "WORD end backward motion"
+  },
+  {
+   "name": "F",
+   "aliases": [],
+   "judge": "leak",
+   "why": "find char backward"
+  },
+  {
+   "name": "T",
+   "aliases": [],
+   "judge": "leak",
+   "why": "till char backward"
+  },
+  {
+   "name": "gM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "middle of text line"
+  },
+  {
+   "name": "j",
+   "aliases": [],
+   "judge": "npe",
+   "why": "down motion"
+  },
+  {
+   "name": "k",
+   "aliases": [],
+   "judge": "npe",
+   "why": "up motion"
+  },
+  {
+   "name": "gj",
+   "aliases": [],
+   "judge": "race",
+   "why": "down screen line"
+  },
+  {
+   "name": "-",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "real motion; no evidence line"
+  },
+  {
+   "name": "G",
+   "aliases": [],
+   "judge": "npe",
+   "why": "goto last line"
+  },
+  {
+   "name": "H",
+   "aliases": [],
+   "judge": "leak",
+   "why": "top of window motion"
+  },
+  {
+   "name": "L",
+   "aliases": [],
+   "judge": "leak",
+   "why": "bottom of window motion"
+  },
+  {
+   "name": "}",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "real motion; no evidence line"
+  }
+ ]
+}

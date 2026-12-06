@@ -1,0 +1,101 @@
+[
+ {
+  "name": "LazyConstant",
+  "a": null,
+  "b": {
+   "name": "LazyConstant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LazyConstant (openjdk/jdk/src/java.base/share/classes/java/lang (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ListFormat",
+  "a": null,
+  "b": {
+   "name": "ListFormat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ListFormat (openjdk/jdk/src/java.base/share/classes/java/text (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BinaryEncodable",
+  "a": null,
+  "b": {
+   "name": "BinaryEncodable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BinaryEncodable (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PEM",
+  "a": null,
+  "b": {
+   "name": "PEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEM (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PEMDecoder",
+  "a": null,
+  "b": {
+   "name": "PEMDecoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEMDecoder (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PEMEncoder",
+  "a": null,
+  "b": {
+   "name": "PEMEncoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PEMEncoder (openjdk/jdk/src/java.base/share/classes/java/security (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ScrollPaneAdjustable",
+  "a": null,
+  "b": {
+   "name": "ScrollPaneAdjustable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ScrollPaneAdjustable (openjdk/jdk/src/java.desktop/share/classes/java/awt (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InternalFrameFocusTraversalPolicy",
+  "a": null,
+  "b": {
+   "name": "InternalFrameFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InternalFrameFocusTraversalPolicy (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SwingHeavyWeight",
+  "a": null,
+  "b": {
+   "name": "SwingHeavyWeight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SwingHeavyWeight (openjdk/jdk/src/java.desktop/share/classes/javax/swing (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

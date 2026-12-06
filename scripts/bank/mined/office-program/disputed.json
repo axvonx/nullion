@@ -1,0 +1,156 @@
+[
+ {
+  "name": "To Do",
+  "a": null,
+  "b": {
+   "name": "To Do",
+   "aliases": [
+    "Microsoft To Do"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft To Do (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stream",
+  "a": null,
+  "b": {
+   "name": "Stream",
+   "aliases": [
+    "Microsoft Stream"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Stream (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Whiteboard",
+  "a": null,
+  "b": {
+   "name": "Whiteboard",
+   "aliases": [
+    "Microsoft Whiteboard"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Whiteboard (Wikipedia Category:Microsoft software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bookings",
+  "a": null,
+  "b": {
+   "name": "Bookings",
+   "aliases": [
+    "Microsoft Bookings"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Bookings (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Viva Engage",
+  "a": null,
+  "b": {
+   "name": "Viva Engage",
+   "aliases": [
+    "Yammer"
+   ],
+   "judge": "race",
+   "evidence": "Viva Engage (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kaizala",
+  "a": null,
+  "b": {
+   "name": "Kaizala",
+   "aliases": [
+    "Microsoft Kaizala"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Kaizala (Wikipedia Category:Microsoft Office (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Microsoft Query",
+  "a": null,
+  "b": {
+   "name": "Microsoft Query",
+   "aliases": [
+    "MS Query"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Query (Wikipedia Category:Microsoft software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lists",
+  "a": {
+   "name": "Lists",
+   "aliases": [
+    "Microsoft Lists"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Lists (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Viva Engage",
+  "a": {
+   "name": "Viva Engage",
+   "aliases": [
+    "Yammer"
+   ],
+   "judge": "race",
+   "evidence": "Viva Engage (formerly Yammer) (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Stream",
+  "a": {
+   "name": "Stream",
+   "aliases": [
+    "Microsoft Stream"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Stream is a corporate video sharing service for enterprise users with an Office 365 Academic or Enterprise license. (Wikipedia page: Microsoft Office (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Loop",
+  "a": null,
+  "b": {
+   "name": "Loop",
+   "aliases": [
+    "Microsoft Loop"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Microsoft Mail",
+  "a": null,
+  "b": {
+   "name": "Microsoft Mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Mail (Wikipedia page: Microsoft 365 (list entries))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

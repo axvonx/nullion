@@ -1,0 +1,101 @@
+{
+ "dotnet-class": [
+  {
+   "name": "LoaderOptimizationAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL attribute"
+  },
+  {
+   "name": "TaskAsyncEnumerableExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public static BCL class"
+  },
+  {
+   "name": "SpanLineEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Public only in recent .NET"
+  },
+  {
+   "name": "SpanRuneEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL ref struct"
+  },
+  {
+   "name": "StringRuneEnumerator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL struct"
+  },
+  {
+   "name": "PosixSignalContext",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public sealed BCL class"
+  },
+  {
+   "name": "ComImportAttribute",
+   "aliases": [],
+   "judge": "race",
+   "why": "Public BCL attribute"
+  },
+  {
+   "name": "DefaultParameterValueAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL attribute"
+  },
+  {
+   "name": "DispIdAttribute",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL attribute"
+  },
+  {
+   "name": "HttpRequestOptionsKey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL generic struct"
+  },
+  {
+   "name": "SocketInformation",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL struct"
+  },
+  {
+   "name": "SocketReceiveFromResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL struct"
+  },
+  {
+   "name": "SocketReceiveMessageFromResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL struct"
+  },
+  {
+   "name": "UdpReceiveResult",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public BCL struct"
+  },
+  {
+   "name": "StringNormalizationExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public static BCL class"
+  },
+  {
+   "name": "TupleExtensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Public static BCL class"
+  }
+ ]
+}

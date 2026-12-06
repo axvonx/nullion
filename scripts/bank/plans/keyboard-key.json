@@ -1,0 +1,119 @@
+{
+ "heads": [
+  "key"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/freebsd",
+  "src/xnu",
+  "src/win32",
+  "src/windows-driver-docs",
+  "src/xtermjs",
+  "src/kitty-docs",
+  "src/wezterm-docs",
+  "src/vte",
+  "src/konsole",
+  "src/pyte"
+ ],
+ "extract": [
+  {
+   "tree": "src/libxkbcommon",
+   "file": "include/xkbcommon/xkbcommon-keysyms.h",
+   "regex": "^#define XKB_KEY_(\\S+)\\s",
+   "partial": "the header also defines non-key keysyms (letters, Greek and other symbols); the regex takes every XKB_KEY_ define and the later filter keeps only named keys"
+  },
+  {
+   "tree": "src/linux",
+   "file": "include/uapi/linux/input-event-codes.h",
+   "regex": "^#define KEY_(\\S+)\\s",
+   "partial": "the header also holds BTN_, REL_, ABS_ and other non-key defines; the regex takes only the KEY_ lines and the later filter drops non-keyboard codes"
+  }
+ ],
+ "wiki": [
+  "Category:Computer keys",
+  "Category:Typographical symbols"
+ ],
+ "wikilist": [
+  "Language input keys"
+ ],
+ "context": [
+  "key",
+  "keyboard"
+ ],
+ "covers": {
+  "editing and whitespace keys": [
+   "Category:Computer keys",
+   "src/libxkbcommon",
+   "src/linux",
+   "src/freebsd",
+   "src/win32"
+  ],
+  "modifier keys": [
+   "Category:Computer keys",
+   "src/libxkbcommon",
+   "src/linux",
+   "src/freebsd",
+   "src/xnu",
+   "src/win32",
+   "src/kitty-docs",
+   "src/wezterm-docs"
+  ],
+  "lock keys": [
+   "Category:Computer keys",
+   "src/libxkbcommon",
+   "src/linux",
+   "src/freebsd",
+   "src/win32"
+  ],
+  "navigation keys": [
+   "Category:Computer keys",
+   "src/libxkbcommon",
+   "src/linux",
+   "src/freebsd",
+   "src/xtermjs"
+  ],
+  "system and control keys": [
+   "Category:Computer keys",
+   "src/libxkbcommon",
+   "src/linux",
+   "src/freebsd",
+   "src/win32",
+   "kernel"
+  ],
+  "function keys": [
+   "src/libxkbcommon",
+   "src/linux",
+   "src/freebsd",
+   "src/kitty-docs",
+   "src/xtermjs"
+  ],
+  "keypad keys": [
+   "src/libxkbcommon",
+   "src/linux",
+   "src/freebsd",
+   "src/win32",
+   "src/vte"
+  ],
+  "media and hotkey keys": [
+   "src/libxkbcommon",
+   "src/linux",
+   "src/windows-driver-docs",
+   "src/win32",
+   "src/xnu"
+  ],
+  "IME and international keys": [
+   "Language input keys",
+   "src/libxkbcommon",
+   "src/linux",
+   "src/win32",
+   "src/freebsd"
+  ],
+  "punctuation and symbol keys when they have a key name of their own": [
+   "Category:Typographical symbols",
+   "src/libxkbcommon",
+   "src/linux",
+   "src/win32"
+  ]
+ }
+}

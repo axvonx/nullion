@@ -1,0 +1,717 @@
+{
+ "smart-home": [
+  {
+   "name": "Home Connect",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bosch/Siemens appliance platform"
+  },
+  {
+   "name": "Neato",
+   "aliases": [
+    "Neato Robotics"
+   ],
+   "judge": "race",
+   "why": "Wi-Fi robot vacuum brand"
+  },
+  {
+   "name": "Govee",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Smart lighting brand"
+  },
+  {
+   "name": "BTHome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "BLE sensor format; evidence mismatched"
+  },
+  {
+   "name": "LG ThinQ",
+   "aliases": [
+    "ThinQ"
+   ],
+   "judge": "race",
+   "why": "LG smart appliance platform"
+  },
+  {
+   "name": "Leviton Decora Smart",
+   "aliases": [
+    "Decora Smart",
+    "Leviton Decora",
+    "Decora Wi-Fi"
+   ],
+   "judge": "race",
+   "why": "Leviton smart switch line"
+  },
+  {
+   "name": "Evohome",
+   "aliases": [
+    "Honeywell Evohome"
+   ],
+   "judge": "race",
+   "why": "Honeywell multi-zone heating system"
+  },
+  {
+   "name": "EZVIZ",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart home camera brand"
+  },
+  {
+   "name": "Flic",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart button brand"
+  },
+  {
+   "name": "Moen Flo",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart water shutoff device"
+  },
+  {
+   "name": "Freedompro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure home automation brand"
+  },
+  {
+   "name": "Google Assistant",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Google voice assistant"
+  },
+  {
+   "name": "Intesis",
+   "aliases": [
+    "IntesisHome"
+   ],
+   "judge": "heisenbug",
+   "why": "HVAC smart gateway brand"
+  },
+  {
+   "name": "Legrand",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Broad electrical brand, home lines"
+  },
+  {
+   "name": "MELCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mitsubishi Electric HVAC cloud"
+  },
+  {
+   "name": "NuHeat",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart floor heating thermostats"
+  },
+  {
+   "name": "BleBox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart home controller brand"
+  },
+  {
+   "name": "BTicino",
+   "aliases": [
+    "Legrand BTicino"
+   ],
+   "judge": "heisenbug",
+   "why": "MyHome automation brand"
+  },
+  {
+   "name": "Chacon DIO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Chacon home automation line"
+  },
+  {
+   "name": "Comelit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Home automation and intercom brand"
+  },
+  {
+   "name": "Egardia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Home alarm system"
+  },
+  {
+   "name": "openHAB",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Open-source home automation"
+  },
+  {
+   "name": "TP-Link Kasa",
+   "aliases": [
+    "Kasa"
+   ],
+   "judge": "leak",
+   "why": "Smart plug and bulb line"
+  },
+  {
+   "name": "deCONZ",
+   "aliases": [
+    "ConBee"
+   ],
+   "judge": "race",
+   "why": "Zigbee gateway software"
+  },
+  {
+   "name": "Sengled",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Smart bulb brand"
+  },
+  {
+   "name": "Innr",
+   "aliases": [],
+   "judge": "race",
+   "why": "Zigbee smart lighting brand"
+  },
+  {
+   "name": "Tedee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart lock brand"
+  },
+  {
+   "name": "Loqed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart lock brand"
+  },
+  {
+   "name": "Danalock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart lock brand"
+  },
+  {
+   "name": "Schlage",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Smart lock brand"
+  },
+  {
+   "name": "Kwikset",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Smart lock brand"
+  },
+  {
+   "name": "Yale",
+   "aliases": [
+    "Yale Smart Lock"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Lock brand, smart line"
+  },
+  {
+   "name": "Drayton Wiser",
+   "aliases": [
+    "Wiser Heat"
+   ],
+   "judge": "heisenbug",
+   "why": "Smart heating system"
+  },
+  {
+   "name": "Warmup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart thermostat brand"
+  },
+  {
+   "name": "Sinope",
+   "aliases": [
+    "Neviweb"
+   ],
+   "judge": "race",
+   "why": "Smart thermostat brand"
+  },
+  {
+   "name": "Nobø Hub",
+   "aliases": [
+    "Nobo"
+   ],
+   "judge": "heisenbug",
+   "why": "Nobø heating hub"
+  },
+  {
+   "name": "Venstar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart thermostat brand"
+  },
+  {
+   "name": "Sensi",
+   "aliases": [
+    "Emerson Sensi"
+   ],
+   "judge": "race",
+   "why": "Emerson smart thermostat line"
+  },
+  {
+   "name": "Rachio",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart sprinkler controller brand"
+  },
+  {
+   "name": "OpenSprinkler",
+   "aliases": [],
+   "judge": "race",
+   "why": "Open irrigation controller, network-controlled"
+  },
+  {
+   "name": "Gardena Smart System",
+   "aliases": [
+    "Gardena"
+   ],
+   "judge": "race",
+   "why": "Garden automation ecosystem"
+  },
+  {
+   "name": "Orbit B-hyve",
+   "aliases": [
+    "B-hyve"
+   ],
+   "judge": "race",
+   "why": "Smart irrigation controller line"
+  },
+  {
+   "name": "Hydrawise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hunter smart irrigation platform"
+  },
+  {
+   "name": "Yandex Alice",
+   "aliases": [
+    "Yandex Station",
+    "Yandex Smart Home"
+   ],
+   "judge": "heisenbug",
+   "why": "Voice assistant and smart home"
+  },
+  {
+   "name": "LG ThinQ",
+   "aliases": [
+    "ThinQ",
+    "SmartThinQ"
+   ],
+   "judge": "race",
+   "why": "LG appliance smart platform"
+  },
+  {
+   "name": "Home Connect",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bosch/Siemens appliance platform"
+  },
+  {
+   "name": "Hunter Douglas PowerView",
+   "aliases": [
+    "PowerView"
+   ],
+   "judge": "heisenbug",
+   "why": "Smart motorized shades system"
+  },
+  {
+   "name": "Tellstick",
+   "aliases": [
+    "Telldus"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation gateway brand"
+  },
+  {
+   "name": "pilight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Open-source home automation software"
+  },
+  {
+   "name": "Verisure",
+   "aliases": [],
+   "judge": "race",
+   "why": "Connected home alarm system"
+  },
+  {
+   "name": "DoorBird",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart IP video doorbell"
+  },
+  {
+   "name": "Bond Home",
+   "aliases": [
+    "Bond Bridge"
+   ],
+   "judge": "heisenbug",
+   "why": "Fan/shade smart bridge"
+  },
+  {
+   "name": "Broadlink",
+   "aliases": [],
+   "judge": "race",
+   "why": "Smart plug/IR remote brand"
+  },
+  {
+   "name": "Mi-Light",
+   "aliases": [
+    "MiLight",
+    "LimitlessLED"
+   ],
+   "judge": "race",
+   "why": "Smart LED bulb line"
+  },
+  {
+   "name": "HomeWizard",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart energy/plug brand"
+  },
+  {
+   "name": "OpenWebNet",
+   "aliases": [
+    "BTicino MyHome",
+    "MyHome"
+   ],
+   "judge": "heisenbug",
+   "why": "BTicino home automation protocol"
+  },
+  {
+   "name": "Rademacher HomePilot",
+   "aliases": [
+    "HomePilot"
+   ],
+   "judge": "heisenbug",
+   "why": "Shutter automation hub"
+  },
+  {
+   "name": "Elro Connects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart home alarm system"
+  },
+  {
+   "name": "Orvibo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart plug/hub brand"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [
+    "Apple HomePod",
+    "Siri"
+   ],
+   "judge": "npe",
+   "why": "Apple smart speaker/home hub"
+  },
+  {
+   "name": "WiZ",
+   "aliases": [
+    "Wiz Connected"
+   ],
+   "judge": "race",
+   "why": "Signify smart lighting brand"
+  },
+  {
+   "name": "WLED",
+   "aliases": [],
+   "judge": "race",
+   "why": "LED controller firmware for home"
+  },
+  {
+   "name": "Velux",
+   "aliases": [
+    "Velux Active"
+   ],
+   "judge": "race",
+   "why": "Smart skylight/blind system"
+  },
+  {
+   "name": "HomeView",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; unsure of product"
+  },
+  {
+   "name": "HomeOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Research home OS, unclear branding"
+  },
+  {
+   "name": "homee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart home hub brand"
+  },
+  {
+   "name": "Aladdin Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart garage door opener"
+  },
+  {
+   "name": "Konnected",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Alarm panel smart retrofit"
+  },
+  {
+   "name": "Awair",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Air monitor; borderline smart home"
+  },
+  {
+   "name": "Abode",
+   "aliases": [
+    "Abode Systems"
+   ],
+   "judge": "race",
+   "why": "DIY smart security system"
+  },
+  {
+   "name": "Cync",
+   "aliases": [
+    "GE Cync"
+   ],
+   "judge": "race",
+   "why": "Smart lighting platform"
+  },
+  {
+   "name": "Deako",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart light switches"
+  },
+  {
+   "name": "Verisure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Connected home alarm brand"
+  },
+  {
+   "name": "Universal Devices ISY",
+   "aliases": [
+    "ISY994",
+    "ISY"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation controller line"
+  },
+  {
+   "name": "LCN",
+   "aliases": [
+    "Local Control Network"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation bus system"
+  },
+  {
+   "name": "LiteJet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Home lighting control system"
+  },
+  {
+   "name": "EEBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Smart home energy protocol"
+  },
+  {
+   "name": "European Home Systems Protocol",
+   "aliases": [
+    "EHS"
+   ],
+   "judge": "heisenbug",
+   "why": "Historical home automation standard"
+  },
+  {
+   "name": "XAP Home Automation protocol",
+   "aliases": [
+    "xAP"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation protocol"
+  },
+  {
+   "name": "Butler in a Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure home automation product"
+  },
+  {
+   "name": "Muzzley",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Smart home app platform, unsure"
+  },
+  {
+   "name": "AlertMe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct UK smart home platform"
+  },
+  {
+   "name": "Twine",
+   "aliases": [
+    "Twine device"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Connected sensor, home use unclear"
+  },
+  {
+   "name": "Telldus",
+   "aliases": [
+    "TellStick",
+    "Tellduslive"
+   ],
+   "judge": "heisenbug",
+   "why": "Home automation gateway brand"
+  },
+  {
+   "name": "Aeotec",
+   "aliases": [],
+   "judge": "race",
+   "why": "Z-Wave smart home maker"
+  },
+  {
+   "name": "Yale",
+   "aliases": [
+    "Yale Smart Alarm",
+    "Yale Access"
+   ],
+   "judge": "leak",
+   "why": "Smart lock brand"
+  },
+  {
+   "name": "Honeywell Home",
+   "aliases": [
+    "Honeywell",
+    "Lyric",
+    "Honeywell Lyric",
+    "Honeywell T87"
+   ],
+   "judge": "leak",
+   "why": "Smart thermostat brand"
+  },
+  {
+   "name": "Venstar",
+   "aliases": [],
+   "judge": "race",
+   "why": "Networked thermostat brand"
+  },
+  {
+   "name": "Toon",
+   "aliases": [
+    "Eneco Toon"
+   ],
+   "judge": "race",
+   "why": "Smart thermostat platform"
+  },
+  {
+   "name": "OpenTherm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Heating protocol, borderline home automation"
+  },
+  {
+   "name": "Revolv",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct smart home hub"
+  },
+  {
+   "name": "Staples Connect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defunct smart home hub"
+  },
+  {
+   "name": "Bluetooth Mesh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named home automation standard"
+  },
+  {
+   "name": "Dynalite",
+   "aliases": [
+    "DyNet"
+   ],
+   "judge": "heisenbug",
+   "why": "Lighting control automation system"
+  },
+  {
+   "name": "BatiBUS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Building bus, home scope unsure"
+  },
+  {
+   "name": "iSocket",
+   "aliases": [
+    "ISocket"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Smart plug, obscure"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft (software)"
+   ],
+   "judge": "leak",
+   "why": "Open-source voice assistant"
+  },
+  {
+   "name": "Amazon Sidewalk",
+   "aliases": [
+    "Sidewalk"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Device mesh network, borderline"
+  },
+  {
+   "name": "AllJoyn",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "General IoT framework, borderline"
+  },
+  {
+   "name": "HomeLink Wireless Control System",
+   "aliases": [
+    "HomeLink"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Car garage remote, borderline"
+  }
+ ]
+}

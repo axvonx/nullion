@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Kodi",
+  "aliases": [
+   "XBMC",
+   "Xbox Media Center"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Uptime Kuma",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mopidy",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Magento Open Source",
+  "aliases": [
+   "Magento"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Akaunting",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Metabase",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AdGuard Home",
+  "aliases": [
+   "adguard",
+   "AGH"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HortusFox",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Piwigo",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Wallabag",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dawarich",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gollum",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Linkwarden",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OnlyOffice",
+  "aliases": [
+   "ONLYOFFICE Docs",
+   "ONLYOFFICE Document Server",
+   "TeamLab"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Grist",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gerrit",
+  "aliases": [
+   "Gerrit Code Review"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Node-RED",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Jami",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Zimbra",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Koha",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

@@ -1,0 +1,513 @@
+[
+ {
+  "name": "RealAudio",
+  "a": {
+   "name": "RealAudio",
+   "aliases": [
+    "Cook codec"
+   ],
+   "judge": "race",
+   "evidence": "codec (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DST",
+  "a": {
+   "name": "DST",
+   "aliases": [
+    "Direct Stream Transfer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "G.721",
+  "a": null,
+  "b": {
+   "name": "G.721",
+   "aliases": [
+    "G72x",
+    "G.723 ADPCM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "g72x (libsndfile/libsndfile/src (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MPEG-4 ALS",
+  "a": null,
+  "b": {
+   "name": "MPEG-4 ALS",
+   "aliases": [
+    "ALS",
+    "alsdec"
+   ],
+   "judge": "heisenbug",
+   "evidence": "alsdec (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "APAC",
+  "a": null,
+  "b": {
+   "name": "APAC",
+   "aliases": [
+    "Marian's A-pac"
+   ],
+   "judge": "heisenbug",
+   "evidence": "apac (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cook",
+  "a": null,
+  "b": {
+   "name": "Cook",
+   "aliases": [
+    "RealAudio Cook",
+    "RealAudio G2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cook (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DTS-HD",
+  "a": null,
+  "b": {
+   "name": "DTS-HD",
+   "aliases": [
+    "dca_xll",
+    "DTS-HD Master Audio"
+   ],
+   "judge": "race",
+   "evidence": "dca_xll (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DV audio",
+  "a": null,
+  "b": {
+   "name": "DV audio",
+   "aliases": [
+    "dvaudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dvaudio (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FastAudio",
+  "a": null,
+  "b": {
+   "name": "FastAudio",
+   "aliases": [
+    "fastaudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fastaudio (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ADPCM",
+  "a": null,
+  "b": {
+   "name": "ADPCM",
+   "aliases": [
+    "adpcm",
+    "Adaptive Differential PCM"
+   ],
+   "judge": "leak",
+   "evidence": "ima_adpcm (libsndfile/libsndfile/src (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DPCM",
+  "a": null,
+  "b": {
+   "name": "DPCM",
+   "aliases": [
+    "dpcm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dpcm (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BMV audio",
+  "a": null,
+  "b": {
+   "name": "BMV audio",
+   "aliases": [
+    "bmvaudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bmvaudio (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DSICIN audio",
+  "a": null,
+  "b": {
+   "name": "DSICIN audio",
+   "aliases": [
+    "dsicinaudio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "dsicinaudio (FFmpeg/FFmpeg/libavcodec (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FLAC",
+  "a": null,
+  "b": {
+   "name": "FLAC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "flac (libsndfile/libsndfile/src (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Audible AA",
+  "a": {
+   "name": "Audible AA",
+   "aliases": [
+    "aa"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Audible AAX",
+  "a": {
+   "name": "Audible AAX",
+   "aliases": [
+    "AAX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Interplay ACM",
+  "a": {
+   "name": "Interplay ACM",
+   "aliases": [
+    "ACM"
+   ],
+   "judge": "heisenbug",
+   "evidence": "acm (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ACT",
+  "a": {
+   "name": "ACT",
+   "aliases": [
+    "ACT voice recorder format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "act (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PCM",
+  "a": {
+   "name": "PCM",
+   "aliases": [
+    "raw PCM"
+   ],
+   "judge": "npe",
+   "evidence": "pcm (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RKAU",
+  "a": {
+   "name": "RKAU",
+   "aliases": [
+    "RKA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "rka (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "RealAudio",
+  "a": {
+   "name": "RealAudio",
+   "aliases": [
+    "RA"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WavArc",
+  "a": {
+   "name": "WavArc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "wavarc (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "FSB",
+  "a": {
+   "name": "FSB",
+   "aliases": [
+    "FMOD Sample Bank"
+   ],
+   "judge": "heisenbug",
+   "evidence": "fsb (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AVR",
+  "a": {
+   "name": "AVR",
+   "aliases": [
+    "Audio Visual Research format"
+   ],
+   "judge": "heisenbug",
+   "evidence": "avr (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Matroska audio",
+  "a": null,
+  "b": {
+   "name": "Matroska audio",
+   "aliases": [
+    "MKA"
+   ],
+   "judge": "race",
+   "evidence": "matroska (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "CD-ROM XA",
+  "a": null,
+  "b": {
+   "name": "CD-ROM XA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "xa (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "VAG",
+  "a": null,
+  "b": {
+   "name": "VAG",
+   "aliases": [
+    "PlayStation VAG"
+   ],
+   "judge": "heisenbug",
+   "evidence": "vag (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "WSD",
+  "a": null,
+  "b": {
+   "name": "WSD",
+   "aliases": [
+    "Wideband Single-bit Data"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bit (FFmpeg/FFmpeg/libavformat (file names))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AMR-WB+",
+  "a": {
+   "name": "AMR-WB+",
+   "aliases": [
+    "Extended Adaptive Multi-Rate – Wideband"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Extended Adaptive Multi-Rate – Wideband (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SDDS",
+  "a": {
+   "name": "SDDS",
+   "aliases": [
+    "Sony Dynamic Digital Sound"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sony Dynamic Digital Sound (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MQA",
+  "a": {
+   "name": "MQA",
+   "aliases": [
+    "Master Quality Authenticated"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Master Quality Authenticated (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "OSQ",
+  "a": {
+   "name": "OSQ",
+   "aliases": [
+    "Original Sound Quality"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Original Sound Quality (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "DRA",
+  "a": {
+   "name": "DRA",
+   "aliases": [
+    "Dynamic Resolution Adaptation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynamic Resolution Adaptation (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "b": null,
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "QCELP",
+  "a": null,
+  "b": {
+   "name": "QCELP",
+   "aliases": [
+    "Qualcomm code-excited linear prediction"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Qualcomm code-excited linear prediction (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MBE",
+  "a": null,
+  "b": {
+   "name": "MBE",
+   "aliases": [
+    "Multi-Band Excitation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Multi-Band Excitation (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "FS-1016",
+  "a": null,
+  "b": {
+   "name": "FS-1016",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FS-1016 (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "NICAM",
+  "a": null,
+  "b": {
+   "name": "NICAM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NICAM (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MP3 Surround",
+  "a": null,
+  "b": {
+   "name": "MP3 Surround",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MP3 Surround (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "SVOPC",
+  "a": null,
+  "b": {
+   "name": "SVOPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SVOPC (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "MusicDNA",
+  "a": null,
+  "b": {
+   "name": "MusicDNA",
+   "aliases": [
+    "MusicDNA (file format)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MusicDNA (file format) (Wikipedia Category:Audio codecs (article titles))"
+  },
+  "batch": "batch-02.txt"
+ }
+]

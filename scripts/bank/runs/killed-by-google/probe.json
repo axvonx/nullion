@@ -1,0 +1,629 @@
+[
+ {
+  "name": "Google Reader",
+  "aliases": [
+   "Reader",
+   "Google RSS reader"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "iGoogle",
+  "aliases": [
+   "Google personalized homepage",
+   "i google"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Inbox",
+  "aliases": [
+   "Inbox by Gmail",
+   "Inbox"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Code",
+  "aliases": [
+   "Google Code Project Hosting",
+   "code.google.com"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Fusion Tables",
+  "aliases": [
+   "Fusion Tables"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Checkout",
+  "aliases": [
+   "Checkout"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Flu Trends",
+  "aliases": [
+   "Flu Trends"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Health",
+  "aliases": [
+   "Health"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Cloud Print",
+  "aliases": [
+   "Cloud Print"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Notebook",
+  "aliases": [
+   "Notebook"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Answers",
+  "aliases": [
+   "Answers"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Knol",
+  "aliases": [
+   "Google Knol"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Squared",
+  "aliases": [
+   "Squared"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Currents",
+  "aliases": [
+   "Currents"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Bookmarks",
+  "aliases": [
+   "Bookmarks"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Map Maker",
+  "aliases": [
+   "Map Maker"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Base",
+  "aliases": [
+   "Base"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Code Search",
+  "aliases": [
+   "Code Search"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Moderator",
+  "aliases": [
+   "Moderator"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Panoramio",
+  "aliases": [
+   "Panoramio"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google PowerMeter",
+  "aliases": [
+   "PowerMeter",
+   "Power Meter"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Sets",
+  "aliases": [
+   "Sets"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Directory",
+  "aliases": [
+   "Directory"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Correlate",
+  "aliases": [
+   "Correlate"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Image Labeler",
+  "aliases": [
+   "Image Labeler"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Fast Flip",
+  "aliases": [
+   "Fast Flip"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Dictionary",
+  "aliases": [
+   "Dictionary"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Translator Toolkit",
+  "aliases": [
+   "Translator Toolkit"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Offers",
+  "aliases": [
+   "Offers"
+  ],
+  "sub_kind": "web apps and information services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google+",
+  "aliases": [
+   "Google Plus",
+   "Google+ social network"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Orkut",
+  "aliases": [
+   "Google Orkut"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Jaiku",
+  "aliases": [
+   "Google Jaiku"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Buzz",
+  "aliases": [
+   "Buzz"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Wave",
+  "aliases": [
+   "Wave"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Talk",
+  "aliases": [
+   "Gtalk",
+   "Google Chat old",
+   "GChat"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Hangouts",
+  "aliases": [
+   "Hangouts",
+   "Google Hangout"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Allo",
+  "aliases": [
+   "Allo"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Latitude",
+  "aliases": [
+   "Latitude"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "common"
+ },
+ {
+  "name": "Dodgeball",
+  "aliases": [
+   "Google Dodgeball"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Friend Connect",
+  "aliases": [
+   "Friend Connect"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Spaces",
+  "aliases": [
+   "Spaces"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Schemer",
+  "aliases": [
+   "Schemer"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Hotpot",
+  "aliases": [
+   "Hotpot"
+  ],
+  "sub_kind": "social and communication services",
+  "depth": "deep"
+ },
+ {
+  "name": "Picasa",
+  "aliases": [
+   "Google Picasa"
+  ],
+  "sub_kind": "desktop and mobile software",
+  "depth": "common"
+ },
+ {
+  "name": "Google Desktop",
+  "aliases": [
+   "Google Desktop Search"
+  ],
+  "sub_kind": "desktop and mobile software",
+  "depth": "common"
+ },
+ {
+  "name": "Google Goggles",
+  "aliases": [
+   "Goggles"
+  ],
+  "sub_kind": "desktop and mobile software",
+  "depth": "common"
+ },
+ {
+  "name": "Google Trips",
+  "aliases": [
+   "Trips"
+  ],
+  "sub_kind": "desktop and mobile software",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Toolbar for Firefox",
+  "aliases": [
+   "Google Toolbar",
+   "Firefox Google Toolbar"
+  ],
+  "sub_kind": "desktop and mobile software",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Pack",
+  "aliases": [
+   "Pack"
+  ],
+  "sub_kind": "desktop and mobile software",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Datally",
+  "aliases": [
+   "Datally"
+  ],
+  "sub_kind": "desktop and mobile software",
+  "depth": "deep"
+ },
+ {
+  "name": "Stadia",
+  "aliases": [
+   "Google Stadia"
+  ],
+  "sub_kind": "gaming and streaming platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Google Play Music",
+  "aliases": [
+   "Play Music",
+   "Google Music"
+  ],
+  "sub_kind": "gaming and streaming platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Google Podcasts",
+  "aliases": [
+   "Podcasts"
+  ],
+  "sub_kind": "gaming and streaming platforms",
+  "depth": "common"
+ },
+ {
+  "name": "YouTube Gaming",
+  "aliases": [
+   "Youtube Gaming app"
+  ],
+  "sub_kind": "gaming and streaming platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Spotlight Stories",
+  "aliases": [
+   "Spotlight Stories"
+  ],
+  "sub_kind": "gaming and streaming platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Glass",
+  "aliases": [
+   "Glass",
+   "Project Glass",
+   "Glass Explorer Edition"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "common"
+ },
+ {
+  "name": "Google Nexus",
+  "aliases": [
+   "Nexus",
+   "Nexus phones",
+   "Nexus tablets",
+   "Nexus series"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "common"
+ },
+ {
+  "name": "Chromecast",
+  "aliases": [
+   "Google Chromecast"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "common"
+ },
+ {
+  "name": "Google Cardboard",
+  "aliases": [
+   "Cardboard"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "common"
+ },
+ {
+  "name": "Google Jamboard",
+  "aliases": [
+   "Jamboard"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "common"
+ },
+ {
+  "name": "Nexus Q",
+  "aliases": [
+   "Google Nexus Q"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "mid"
+ },
+ {
+  "name": "Daydream View",
+  "aliases": [
+   "Google Daydream",
+   "Daydream"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Clips",
+  "aliases": [
+   "Clips camera"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "deep"
+ },
+ {
+  "name": "Project Tango",
+  "aliases": [
+   "Google Tango",
+   "Tango"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "deep"
+ },
+ {
+  "name": "Nexus Player",
+  "aliases": [
+   "Google Nexus Player"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Search Appliance",
+  "aliases": [
+   "Google Mini",
+   "GSA"
+  ],
+  "sub_kind": "hardware lines",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Video",
+  "aliases": [
+   "Google Video service"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Gears",
+  "aliases": [
+   "Gears"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "common"
+ },
+ {
+  "name": "Sidewiki",
+  "aliases": [
+   "Google Sidewiki"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Lively",
+  "aliases": [
+   "Lively"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Page Creator",
+  "aliases": [
+   "Page Creator"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Web Accelerator",
+  "aliases": [
+   "Web Accelerator"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Chrome Frame",
+  "aliases": [
+   "Chrome Frame"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Browser Sync",
+  "aliases": [
+   "Browser Sync"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Swiffy",
+  "aliases": [
+   "Swiffy"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "deep"
+ },
+ {
+  "name": "PageSpeed Service",
+  "aliases": [
+   "Google PageSpeed Service"
+  ],
+  "sub_kind": "browser and web-platform services",
+  "depth": "deep"
+ }
+]

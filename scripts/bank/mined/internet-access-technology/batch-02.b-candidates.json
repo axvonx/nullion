@@ -1,0 +1,167 @@
+{
+ "internet-access-technology": [
+  {
+   "name": "ADSL",
+   "aliases": [
+    "G.992.1",
+    "G.dmt",
+    "Asymmetric DSL"
+   ],
+   "judge": "npe",
+   "evidence": "ADSL (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "ADSL2",
+   "aliases": [
+    "G.992.3"
+   ],
+   "judge": "race",
+   "evidence": "G.992.3 Annex L (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "ADSL2+",
+   "aliases": [
+    "G.992.5",
+    "ADSL2 plus"
+   ],
+   "judge": "race",
+   "evidence": "G.992.5 (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "READSL2",
+   "aliases": [
+    "Reach Extended ADSL2",
+    "G.992.3 Annex L"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.992.3 Annex L (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "G.lite",
+   "aliases": [
+    "G.992.2",
+    "G.992.4",
+    "splitterless ADSL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.992.2 (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "ISDN",
+   "aliases": [
+    "Basic Rate Interface",
+    "Primary Rate Interface",
+    "BRI",
+    "PRI"
+   ],
+   "judge": "npe",
+   "evidence": "Basic Rate Interface (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "IDSL",
+   "aliases": [
+    "ISDN digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISDN digital subscriber line (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "VDSL",
+   "aliases": [
+    "VDSL2",
+    "G.993.2"
+   ],
+   "judge": "leak",
+   "evidence": "VDSL (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "HDSL",
+   "aliases": [
+    "High-bit-rate digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-bit-rate digital subscriber line (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "SHDSL",
+   "aliases": [
+    "Single-pair high-speed digital subscriber line",
+    "G.991.2",
+    "G.SHDSL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Single-pair high-speed digital subscriber line (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "G.fast",
+   "aliases": [
+    "G.9701"
+   ],
+   "judge": "race",
+   "evidence": "G.fast (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "GPON",
+   "aliases": [
+    "G-PON",
+    "Gigabit PON",
+    "G.984"
+   ],
+   "judge": "leak",
+   "evidence": "G-PON encapsulation method (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "BPON",
+   "aliases": [
+    "G.983",
+    "Broadband PON"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.983 (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "XG-PON",
+   "aliases": [
+    "10G-PON",
+    "Higher Speed PON",
+    "G.987"
+   ],
+   "judge": "heisenbug",
+   "evidence": "10G-PON (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "NG-PON2",
+   "aliases": [
+    "G.989"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NG-PON2 (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "V.92",
+   "aliases": [
+    "ITU-T V.92"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ITU-T V.92 (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "Switched 56",
+   "aliases": [
+    "Switch56"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Switch56 (Wikipedia Category:Telecommunication protocols (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "G.fast",
+  "HDSL",
+  "GPON"
+ ],
+ "bitflip_candidates": [
+  "Switched 56",
+  "IDSL",
+  "READSL2"
+ ]
+}

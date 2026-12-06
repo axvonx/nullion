@@ -1,0 +1,49 @@
+{
+ "job-scheduler": [
+  {
+   "name": "Xgrid",
+   "aliases": [],
+   "judge": "race",
+   "why": "Apple grid job controller"
+  },
+  {
+   "name": "JES",
+   "aliases": [
+    "MVS Job Entry Subsystems",
+    "JES2",
+    "JES3"
+   ],
+   "judge": "race",
+   "why": "Mainframe batch job entry subsystems"
+  },
+  {
+   "name": "Grid MP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Grid workload manager product"
+  },
+  {
+   "name": "Supervisor Monitoring Scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear system, title-only evidence"
+  },
+  {
+   "name": "PTC Scheduler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unclear system, title-only evidence"
+  },
+  {
+   "name": "IBM Spectrum Symphony",
+   "aliases": [
+    "Symphony (software)",
+    "Platform Symphony"
+   ],
+   "judge": "heisenbug",
+   "why": "Grid workload manager"
+  }
+ ]
+}

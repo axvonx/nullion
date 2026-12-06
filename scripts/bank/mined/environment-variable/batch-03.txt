@@ -1,0 +1,842 @@
+## source: kernel (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+     2  currently supported flags
+     2  internal code path
+     2  key flags
+     2  longer path
+     2  rx data path
+     2  overwrite mask flags
+     2  ro root
+     2  LIBCLANG_PATH
+     2  interconnect path
+     2  firmware search path
+     2  CONFIG_EXTRA_FIRMWARE_DIR
+     2  tty flags
+     2  across root
+     2  cxl path
+     2  decoders root
+     2  region root
+     2  above path
+     2  usb home
+     2  host root
+     2  bitmap processing path
+     2  enum gpiod_flags flags
+     2  gpiod_flags flags
+     2  gpiod_flags
+     2  install path
+     2  installation path
+     2  compiler flags
+     2  particular flags
+     2  compilation flags
+     2  message-passing path
+     2  define flags
+     2  specifies path
+     2  xfer_flags
+     2  spi mode flags
+     2  directive path
+     2  related path
+     2  early_pg_dir
+     2  length flags
+     2  age flags
+     2  fp_flags
+     2  about flags
+     2  drive flags
+     2  edge flags
+     2  drivers set flags
+     2  audio flags
+     2  audio capability flags
+     2  added format flags
+     2  output capability flags
+     2  targets flags
+     2  timing flags
+     2  parameters flags
+     2  kernel root
+     2  build dir
+     2  provide path
+     2  in_accel_z_en root
+     2  in_accel_filter_low_pass_3db_frequency root
+     2  threshold root
+     2  in_accel_sampling_frequency root
+     2  normal root
+     2  early_init_dt_scan_root
+     2  associated flags
+     2  de root
+     2  acesso root
+     2  read_verify flags
+     2  numbering space flags
+     2  mount point path
+     2  rcu-walk path
+     2  subsequent path
+     2  resolves path
+     2  o write path
+     2  complete file path
+## source: src/linux (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+    19  int flags
+    12  inverse flags
+    11  unsigned int flags
+    11  set flags
+    10  feature flags
+     9  possible flags
+     6  various flags
+     6  char flags
+     6  capability flags
+     5  char path
+     5  following flags
+     5  bit flags
+     5  data path
+     5  control flags
+     5  add flags
+     5  unsigned char flags
+     4  descriptor flags
+     4  tree root
+     4  open_flags
+     4  additional flags
+     4  configuration flags
+     4  debug flags
+     4  mask flags
+     3  msg_flags
+     3  i_flags
+     3  tunnel flags
+     3  internal flags
+     3  header flags
+     3  write flags
+     3  data flags
+     3  contains flags
+     3  u32 flags
+     3  adding flags
+     3  device path
+     3  defined flags
+     3  request flags
+     3  optional flags
+     3  state flags
+     3  sqe_flags
+     3  s_flags
+     3  option flags
+     3  per-block flags
+     3  XT_TCP_INV_FLAGS
+     2  ss_flags
+     2  batadv_tt_client_flags
+     2  multicast flags
+     2  related flags
+     2  client flags
+     2  ifi_flags
+     2  u64 flags
+     2  reset flags
+     2  extension flags
+     2  o_flags
+     2  rule flags
+     2  hw path
+     2  compatibility flags
+     2  interrupt flags
+     2  d_flags
+     2  event flags
+     2  fields flags
+     2  rx path
+     2  CEC_MSG_SET_STREAM_PATH
+     2  table flags
+     2  fast path
+     2  supported flags
+     2  compat_ro_flags
+     2  incompat_flags
+     2  compat_flags
+     2  extra flags
+     2  tcp_flags
+     2  query_flags
+     2  region flags
+     2  used flags
+     2  connection flags
+     2  containing flags
+     2  extended flags
+     2  device_path
+     2  features flags
+     2  output flags
+     2  so_timestamping flags
+     2  description flags
+     2  informational flags
+     2  query flags
+     2  handling flags
+     2  capabilities flags
+     2  fsync_flags
+     2  file flags
+     2  occurred against dir
+     2  against dir
+     2  set_flags
+     2  command flags
+     2  O_PATH
+     2  vd_flags
+     2  accounting flags
+     2  superblock flags
+     2  checkpoint flags
+     2  receive path
+     2  eos_flags
+     2  bitmask flags
+     2  clear flags
+     2  mode flags
+     2  supported mask flags
+     2  absolute path
+     2  sb_flags
+     2  valid flags
+     2  special flags
+     2  cp_flags
+     2  tcp flags
+     2  __UAPI_DEF_IF_NET_DEVICE_FLAGS
+     2  permission flags
+     2  inode flags
+     2  block flags
+     2  ip_conntrack_dir
+     2  enable flags
+     2  maxlen_flags
+## source: src/freebsd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+    67  int flags
+    65  fa flags
+    22  following flags
+    12  va flags
+    10  code path
+    10  uint32_t flags
+    10  optional flags
+     8  u_int flags
+     5  control flags
+     5  set flags
+     5  transmit path
+     4  receive path
+     4  width flags
+     4  following optional flags
+     4  supported flags
+     4  full path
+     3  ar flags
+     3  uint16_t flags
+     3  m_flags
+     3  fn callout_reset_sbt flags
+     3  callout_reset_sbt flags
+     3  pp flags
+     3  driver flags
+     3  type flags
+     2  request flags
+     2  enum intr_type flags
+     2  intr_type flags
+     2  various flags
+     2  ioflag various flags
+     2  sets flags
+     2  csp_flags
+     2  mount root
+     2  bitfield flags
+     2  size flags
+     2  inheritance flags
+     2  locking flags
+     2  additional locking flags
+     2  copy-on-write flags
+     2  locktype flags
+     2  fa locktype flags
+     2  valid flags
+     2  o path
+     2  csum_flags
+     2  if_flags
+     2  returns flags
+     2  normal receive path
+     2  capability flags
+## source: src/xnu (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+## source: src/illumos-gate (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+## source: src/cpython (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+    19  absolute path
+    15  search path
+    13  full path
+    12  file path
+     9  relative path
+     9  return path
+     7  file system path
+     7  system path
+     7  set flags
+     6  square root
+     6  import path
+     5  meta_path
+     5  representing path
+     5  final path
+     5  directory path
+     5  default root
+     5  following flags
+     4  meta path
+     4  returns path
+     4  unc path
+     4  is_dir
+     4  PurePath
+     4  containing path
+     4  returns root
+     4  filesystem path
+     4  module search path
+     3  compiler flags
+     3  script path
+     3  destination path
+     3  make path
+     3  input path
+     3  whether path
+     3  leading path
+     3  support path
+     3  list path
+     3  root_dir
+     3  contain path
+     3  various flags
+     2  construct path
+     2  different path
+     2  about path
+     2  manipulate path
+     2  valid path
+     2  offers high-level path
+     2  local path
+     2  returned path
+     2  exception path
+     2  letter root
+     2  drive letter root
+     2  windows path
+     2  high-level path
+     2  call path
+     2  code path
+     2  uri path
+     2  potentially unsafe path
+     2  pathlib import path
+     2  are path
+     2  unsafe path
+     2  whose path
+     2  ttk root
+     2  import ttk root
+     2  within root
+     2  at root
+     2  output_dir
+     2  passed path
+     2  match path
+     2  PosixPath
+     2  package path
+     2  name path
+     2  resolving path
+     2  bit flags
+     2  return root
+     2  open path
+     2  optional flags
+     2  list flags
+     2  separate path
+     2  both flags
+     2  another path
+     2  empty path
+     2  name dir
+     2  both path
+     2  either path
+     2  original path
+     2  conversion flags
+     2  integer square root
+     2  user home
+     2  file_path
+     2  remove path
+     2  set root
+     2  run_path
+     2  specified path
+     2  contains path
+     2  than root
+     2  chown path
+     2  MAX_PATH
+## source: src/systemd (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+    40  file system path
+    40  system path
+    39  absolute path
+    24  specified path
+    21  object path
+    18  search path
+    17  file path
+    17  directory path
+    14  XDG_RUNTIME_DIR
+    13  node path
+    12  device node path
+    10  source path
+     9  full path
+     9  device path
+     9  specified root
+     8  destination path
+     8  image path
+     8  expects path
+     8  following flags
+     7  system root
+     7  specifies path
+     7  list path
+     7  contains path
+     7  control group path
+     7  group path
+     7  load path
+     6  backing root
+     6  socket path
+     6  relative path
+     6  sysfs path
+     6  verity root
+     5  partition flags
+     5  config search path
+     5  owned root
+     5  target path
+     5  set path
+     5  XDG_CONFIG_HOME
+     5  file system root
+     5  d-bus path
+     5  pam_systemd_home
+     5  different path
+     5  unit search path
+     4  either path
+     4  gpt partition flags
+     4  executable path
+     4  O_PATH
+     4  host root
+     4  XDG_STATE_HOME
+     4  storage root
+     4  configure root
+     4  real root
+     4  second path
+     4  secondary home
+     4  primary home
+     4  ProtectHome
+     4  running root
+     4  o path
+     4  d-bus object path
+     4  accepts path
+     4  journal path
+     4  system journal path
+     4  unit load path
+     4  SourcePath
+     3  under path
+     3  user home
+     3  print path
+     3  used root
+     3  block device path
+     3  normalized path
+     3  create home
+     3  returned path
+     3  url-file path
+     3  regular-file path
+     3  validates root
+     3  mount root
+     3  voa load path
+     3  case root
+     3  containing root
+     3  out o path
+     3  bus object path
+     3  read-only root
+     3  automatic root
+     3  NetworkNamespacePath
+     3  into root
+     3  IPCNamespacePath
+     3  TTYPath
+     3  XDG_CACHE_HOME
+     3  access root
+     3  set root
+     3  pair path
+     3  specify path
+     3  RebootWithFlags
+     3  unit path
+     3  bus path
+     3  unit file path
+     3  inspect home
+     3  existing home
+     3  XDG_DATA_HOME
+     3  SYSTEMD_UNIT_PATH
+     3  CERTIFICATE_ROOT
+     2  directory root
+     2  type path
+     2  os root
+     2  are root
+     2  prints path
+     2  boot root
+     2  various path
+     2  listed path
+     2  LoaderBootCountPath
+     2  unless root
+     2  ID_NET_NAME_PATH
+     2  LD_LIBRARY_PATH
+     2  cgroup path
+     2  tty path
+     2  below root
+     2  valid d-bus path
+     2  runs root
+     2  possible flags
+     2  run root
+     2  specifying path
+     2  once home
+     2  case path
+     2  out flags
+     2  validated root
+     2  configured root
+     2  configures root
+     2  valid object path
+     2  mount path
+     2  content path
+     2  ExecSearchPath
+     2  MountFlags
+     2  match root
+     2  UserNamespacePath
+     2  prefix path
+     2  include path
+     2  mounting root
+     2  both path
+     2  output path
+     2  reverse path
+     2  ipv4 reverse path
+     2  socket_path
+     2  returns path
+     2  binary path
+     2  share home
+     2  USER_ENV_GENERATOR_DIR
+     2  additional flags
+     2  IPIngressFilterPath
+     2  IPEgressFilterPath
+     2  contains root
+     2  UnitPath
+     2  indicating path
+     2  file search path
+     2  job_path
+     2  options flags
+     2  unlocking home
+     2  specified home
+     2  active home
+     2  unlocks home
+     2  list home
+     2  record home
+     2  remove home
+     2  access home
+     2  switches path
+     2  internet root
+     2  contain path
+     2  configuration path
+     2  accept path
+     2  old root
+     2  sets path
+     2  binds home
+     2  gid home
+     2  root root
+     2  specified image path
+     2  writable root
+     2  mounted root
+     2  phase path
+     2  define path
+     2  SD_BUS_TYPE_OBJECT_PATH
+     2  become root
+     2  alternative path
+     2  dns root
+     2  persistent path
+     2  made root
+     2  towards root
+     2  read root
+     2  where root
+     2  image root
+     2  changes root
+     2  are secondary home
+     2  ssh root
+     2  name path
+     2  readonly path
+     2  PoolPath
+     2  image object path
+## source: src/llvm (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+    13  code path
+    13  file path
+    11  absolute path
+    11  compiler flags
+     9  full path
+     7  specify path
+     6  along path
+     6  source path
+     5  at root
+     5  linker flags
+     5  DCMAKE_C_FLAGS
+     4  return root
+     4  tree root
+     4  fast path
+     4  DCMAKE_CXX_FLAGS
+     4  search path
+     4  relative path
+     4  additional flags
+     4  set flags
+     4  module flags
+     4  input path
+     4  following flags
+     4  critical path
+     3  CMAKE_CURRENT_SOURCE_DIR
+     3  LLVM_INSTALL_OCAMLDOC_HTML_DIR
+     3  CMAKE_CURRENT_BINARY_DIR
+     3  CMAKE_C_FLAGS
+     3  LLVM_INSTALL_DOXYGEN_HTML_DIR
+     3  return path
+     3  complete path
+     3  getRoot
+     3  diverged path
+     3  slow path
+     3  hot path
+     3  compilation flags
+     3  command line flags
+     3  line flags
+     3  extra flags
+     3  different path
+     3  closed path
+     3  library search path
+     3  flow path
+     3  control flow path
+     3  identify root
+     3  related flags
+     3  are flags
+     3  bit flags
+     3  _FLAGS
+     3  feature flags
+     3  install path
+     3  cold path
+     3  uint16_t flags
+     2  LLVM_NATIVE_TOOL_DIR
+     2  FFI_INCLUDE_DIR
+     2  CMAKE_BINARY_DIR
+     2  add path
+     2  llvm root
+     2  CMAKE_MODULE_PATH
+     2  _SOURCE_DIR
+     2  FFI_LIBRARY_DIR
+     2  LLVM_EXAMPLES_INSTALL_DIR
+     2  LLVM_TOOLS_BINARY_DIR
+     2  LLVM_UBSAN_FLAGS
+     2  LLVM_LIT_TOOLS_DIR
+     2  LLVM_INSTALL_PACKAGE_DIR
+     2  LLVM_CMAKE_DIR
+     2  LLVM_UTILS_INSTALL_DIR
+     2  LLVM_TOOLS_INSTALL_DIR
+     2  compile flags
+     2  last path
+     2  path path
+     2  into root
+     2  clear path
+     2  node root
+     2  valid path
+     2  bulk path
+     2  else return root
+     2  square root
+     2  disjoint path
+     2  within root
+     2  e path
+     2  instruction flags
+     2  list flags
+     2  stack root
+     2  LLVM_DOXYGEN_QHELPGENERATOR_PATH
+     2  branch path
+     2  execution path
+     2  include path
+     2  correct path
+     2  executed path
+     2  you root
+     2  static path
+     2  spFlags
+     2  llvm flags
+     2  target-specific flags
+     2  TSFlags
+     2  unwind path
+     2  LLVM_OBJ_ROOT
+     2  InstalledDir
+     2  local path
+     2  object root
+     2  how flags
+     2  uint32_t flags
+     2  file system path
+     2  windows path
+     2  system path
+     2  repository root
+     2  source dir
+     2  build flags
+     2  string path
+     2  than root
+     2  optional flags
+     2  poison-generating flags
+     2  fast-math flags
+     2  gc root
+     2  contains root
+     2  function flags
+     2  various flags
+     2  infer flags
+     2  test_exec_root
+     2  cmake path
+     2  URI_ENCODED_OS_FILE_PATH
+     2  provide path
+     2  object file path
+     2  source file path
+     2  symbol-related flags
+     2  print path
+     2  section-related flags
+     2  output path
+## source: src/openjdk (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+    76  docRoot
+    15  int flags
+     9  getStreamAndOpFlags
+     8  return root
+     8  operation flags
+     7  opFlags
+     6  sourceFlags
+     6  getOpFlags
+     5  isRoot
+     5  class path
+     5  source flags
+     4  param flags
+     4  set flags
+     4  getFlags
+     4  return flags
+     4  opflags operation flags
+     4  fastPath
+     4  stream flags
+     3  fast path
+     3  at root
+     3  returns root
+     3  private string flags
+     3  specified flags
+     3  string flags
+     3  format flags
+     3  code flags
+     3  constructor root
+     3  sourceOrOpFlags
+     3  toStreamFlags
+     2  state flags
+     2  int dir
+     2  assert root
+     2  javaHome
+     2  code path
+     2  FormattableFlags
+     2  following flags
+     2  valid flags
+     2  bit flags
+     2  module path
+     2  application module path
+     2  intermediate operation flags
+     2  thisOpFlags
+     2  getStreamFlags
+     2  combineOpFlags
+     2  file path
+     2  matchRoot
+     2  change root
+     2  getRoot
+     2  InvokeAnyRoot
+     2  quietlyCompleteRoot
+## source: src/rust (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+     5  fast path
+     4  absolute path
+     4  code path
+     4  let root
+     4  current_dir
+     3  directory path
+     3  empty path
+     3  read_dir
+     3  is_dir
+     3  temp_dir
+     3  ReadDir
+     3  let path
+     3  returns path
+     2  file path
+     2  how path
+     2  get_current_dir
+     2  symlink_dir
+     2  makes path
+     2  about path
+     2  home_dir
+     2  crate root
+     2  program path
+     2  executable path
+     2  at root
+     2  windows path
+     2  internal root
+     2  empty root
+     2  left_root
+     2  let mut root
+     2  right_root
+     2  emptied_internal_root
+     2  mut root
+     2  but root
+     2  mut path
+     2  specified path
+     2  let dir
+     2  new_path
+     2  over path
+     2  let mut path
+     2  return path
+     2  as_path
+     2  component path
+     2  link_path
+     2  full path
+     2  printing path
+     2  original path
+     2  relative path
+     2  create_dir
+     2  fn path
+## source: src/linux-admin-guide (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+     9  root root
+     6  code path
+     5  absolute path
+     5  relative path
+     5  dev path
+     4  pcie root
+     3  owned root
+     3  full path
+     3  following flags
+     3  executed root
+     3  taint flags
+     3  page flags
+     3  local path
+     3  mount root
+     3  error path
+     3  real root
+     3  set flags
+     3  selects path
+     3  next path
+     3  sysfs path
+     3  dev_path
+     3  device path
+     2  run root
+     2  namespace root
+     2  fast path
+     2  target path
+     2  unexpected page flags
+     2  change root
+     2  nfs root
+     2  current root
+     2  find root
+     2  at root
+     2  hot path
+     2  across path
+     2  different path
+     2  pivot_root
+     2  down root
+     2  executable path
+     2  data path
+     2  device root
+     2  initialize root
+     2  user root
+     2  writing path
+     2  memcg_path
+     2  int flags
+     2  selected path
+     2  metadata root
+## source: src/win32 (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+     3  default creation flags
+     3  creation flags
+     2  dwFlags
+## source: src/windows-driver-docs (head nouns: PATH, HOME, DIR, FLAGS, TMPDIR, LIBRARY_PATH, ROOT)
+    17  DataPath
+     9  RegistryPath
+     5  registry path
+     5  understanding path
+     5  object flags
+     5  device object flags
+     5  code path
+     4  paging path
+     4  registration flags
+     4  MofImagePath
+     3  device instance path
+     3  wmi registration flags
+     3  instance path
+     3  full path
+     3  specify path
+     3  POOL_FLAGS
+     3  checking flags
+     2  InPath
+     2  execution path
+     2  system paging path
+     2  illustrating path
+     2  irp path
+     2  hibernate path
+     2  puszContainerPath
+     2  valid path
+     2  pool_flags
+     2  fFlags
+     2  set flags
+     2  specifies path
+     2  following flags

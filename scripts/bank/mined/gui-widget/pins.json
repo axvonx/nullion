@@ -1,0 +1,69 @@
+{
+ "bitflip": {
+  "name": "cover flow",
+  "why": "other: Created by independent developers and bought by Apple in 2006, Cover Flow figured in Mirror Worlds' patent suit, which won a $625.5 million jury verdict against Apple in 2010 that was later overturned."
+ },
+ "womm": [
+  {
+   "name": "throbber",
+   "kind": "joke",
+   "why": "Players type it to show they know the Netscape/Mozilla-era in-joke name for the spinning loading icon, a name the field loves to tease about.",
+   "sceptic": "Strongest case against: it is a niche term an ordinary player wouldn't type sincerely, since most would answer 'progress bar' or 'spinner', so test 2 holds; its reputation is well known as the jokey Netscape/Mozilla-era name for the animated loading icon (the Netscape logo animation), listed on Wikipedia and in the Jargon File and often cited as a quirky UI term, so it holds as a joke pick."
+  }
+ ],
+ "womm_none": "",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "hamburger menu",
+    "why": "first: The three-line icon was designed by Norm Cox for the Xerox Star workstation around 1981, decades before it became ubiquitous on mobile."
+   }
+  ],
+  "womm": [
+   {
+    "name": "pie menu",
+    "kind": "insider",
+    "why": "HCI-literate players type it as a deep cut from Kurtenbach and Buxton's research and from games and Maya, but it is probably too well known to pass the sincere-answer test."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named browsing widget: a 3D carousel of flipping cover images. It began as Apple's feature, but 'coverflow' is now a generic carousel kind in many UI libraries.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Cover Flow was created by independent developers Andrew Coulter Enright and Jonathan del Strother before Apple bought it in 2006. It was among the features cited in Mirror Worlds' patent suit, in which a 2010 Texas jury awarded $625.5 million against Apple before the judge overturned the verdict.",
+   "why": "Strongest case against membership: it is Apple's branded feature in iTunes and Finder, so it could count as an app-specific feature, and it is a view mode rather than a control. It still passes because it spread as a generic carousel widget. Players naming widgets reach for controls like button or slider, and few remember this once-famous Apple view."
+  },
+  "contenders": [
+   {
+    "name": "cover flow",
+    "member": true,
+    "member_why": "A named 3D cover-carousel browsing widget, copied as a generic component by many libraries.",
+    "kind": "other",
+    "famous_for": "Created by independent developers and bought by Apple in 2006, Cover Flow figured in Mirror Worlds' patent suit, which won a $625.5 million jury verdict against Apple in 2010 that was later overturned.",
+    "why": "It is a retired Apple feature that players rarely think of as a widget, though they recognise it instantly."
+   },
+   {
+    "name": "hamburger menu",
+    "member": true,
+    "member_why": "A named menu widget: a three-line icon that opens a navigation menu.",
+    "kind": "first",
+    "famous_for": "The three-line icon was designed by Norm Cox for the Xerox Star workstation around 1981, decades before it became ubiquitous on mobile.",
+    "why": "It is moderately rare: the name is familiar, but players listing widgets seldom type it. The Xerox Star origin surprises most people."
+   },
+   {
+    "name": "throbber",
+    "member": true,
+    "member_why": "A named activity indicator: an animated graphic showing that a load is in progress.",
+    "kind": "other",
+    "famous_for": "The name comes from early browsers' animated busy icons, Mosaic's spinning globe and Netscape's 'N' with meteors, which Netscape called the throbber.",
+    "why": "Players type spinner or progress bar. 'Throbber' is an odd term that few know but many enjoy once it is revealed."
+   }
+  ],
+  "recommended": "cover flow",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

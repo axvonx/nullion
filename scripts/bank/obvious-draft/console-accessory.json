@@ -1,0 +1,299 @@
+[
+ {
+  "name": "Xbox controller",
+  "aliases": [
+   "Xbox gamepad",
+   "Xbox 360 controller",
+   "Xbox One controller",
+   "Xbox Wireless Controller"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DualShock",
+  "aliases": [
+   "DualShock 4",
+   "DualShock 2",
+   "PS4 controller",
+   "PlayStation controller",
+   "PS controller"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Joy-Con",
+  "aliases": [
+   "Joy Con",
+   "JoyCon",
+   "Joycons",
+   "Switch Joy-Con"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DualSense",
+  "aliases": [
+   "PS5 controller",
+   "DualSense controller",
+   "PlayStation 5 controller"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Joystick",
+  "aliases": [
+   "joy stick",
+   "arcade joystick"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pro Controller",
+  "aliases": [
+   "Switch Pro Controller",
+   "Nintendo Switch Pro Controller"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GameCube controller",
+  "aliases": [
+   "GC controller",
+   "Nintendo GameCube controller"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nintendo 64 controller",
+  "aliases": [
+   "N64 controller",
+   "N64 pad",
+   "three-pronged controller"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xbox Elite Controller",
+  "aliases": [
+   "Elite Controller",
+   "Xbox Elite Wireless Controller",
+   "Elite Series 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Wii Remote",
+  "aliases": [
+   "Wiimote",
+   "Wii controller",
+   "Wii Remote Plus"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Zapper",
+  "aliases": [
+   "NES Zapper",
+   "Nintendo Zapper",
+   "NES Light Gun",
+   "Wii Zapper"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PlayStation Move",
+  "aliases": [
+   "PS Move",
+   "Move controller",
+   "PlayStation Move Motion Controller"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nunchuk",
+  "aliases": [
+   "Wii Nunchuk",
+   "Wii Nunchuck",
+   "Nunchuck"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Super Scope",
+  "aliases": [
+   "SNES Super Scope",
+   "Nintendo Scope",
+   "Super Scope 6"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kinect",
+  "aliases": [
+   "Xbox Kinect",
+   "Kinect sensor",
+   "Xbox 360 Kinect",
+   "Project Natal"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "EyeToy",
+  "aliases": [
+   "Eye Toy",
+   "PS2 EyeToy",
+   "PlayStation EyeToy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Balance Board",
+  "aliases": [
+   "Wii Balance Board",
+   "Wii Fit Balance Board",
+   "Wii Fit board"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Power Glove",
+  "aliases": [
+   "Nintendo Power Glove",
+   "NES Power Glove",
+   "Mattel Power Glove"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Guitar Hero guitar",
+  "aliases": [
+   "guitar controller",
+   "Guitar Hero controller",
+   "Rock Band guitar",
+   "plastic guitar"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Dance pad",
+  "aliases": [
+   "dance mat",
+   "DDR pad",
+   "Dance Dance Revolution pad",
+   "dance platform"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Steering wheel",
+  "aliases": [
+   "racing wheel",
+   "wheel controller",
+   "driving wheel",
+   "force feedback wheel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Atari paddle",
+  "aliases": [
+   "paddle controller",
+   "Atari paddles",
+   "Pong paddle",
+   "paddle"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Arcade stick",
+  "aliases": [
+   "fight stick",
+   "fightstick",
+   "arcade fightstick"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Rumble Pak",
+  "aliases": [
+   "Rumble Pack",
+   "N64 Rumble Pak",
+   "Nintendo 64 Rumble Pak"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Memory Card",
+  "aliases": [
+   "memory card",
+   "PlayStation Memory Card",
+   "PS1 memory card",
+   "GameCube memory card"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Controller Pak",
+  "aliases": [
+   "N64 Controller Pak",
+   "Nintendo 64 Controller Pak",
+   "Memory Pak"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Game Genie",
+  "aliases": [
+   "Galoob Game Genie",
+   "NES Game Genie",
+   "Game Genie cheat cartridge"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "GameShark",
+  "aliases": [
+   "Game Shark",
+   "Gameshark",
+   "Mad Catz GameShark"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Action Replay",
+  "aliases": [
+   "Pro Action Replay",
+   "Datel Action Replay",
+   "Action Replay cartridge"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Xbox Live headset",
+  "aliases": [
+   "Xbox headset",
+   "Xbox 360 headset",
+   "Xbox chat headset"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "R.O.B.",
+  "aliases": [
+   "ROB",
+   "Robotic Operating Buddy",
+   "Family Computer Robot",
+   "NES Robot"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "amiibo",
+  "aliases": [
+   "Amiibo",
+   "Nintendo amiibo",
+   "amiibo figures"
+  ],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,690 @@
+{
+ "subkinds": [
+  {
+   "name": "transport and retrieval protocols",
+   "answers": [
+    {
+     "name": "SMTP",
+     "aliases": [
+      "Simple Mail Transfer Protocol",
+      "RFC 821",
+      "RFC 5321"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IMAP",
+     "aliases": [
+      "Internet Message Access Protocol",
+      "IMAP4"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "POP3",
+     "aliases": [
+      "Post Office Protocol",
+      "POP"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ESMTP",
+     "aliases": [
+      "Extended SMTP",
+      "Extended Simple Mail Transfer Protocol"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SMTP AUTH",
+     "aliases": [
+      "SMTP Authentication",
+      "RFC 4954"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LMTP",
+     "aliases": [
+      "Local Mail Transfer Protocol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JMAP",
+     "aliases": [
+      "JSON Meta Application Protocol"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Message Submission",
+     "aliases": [
+      "Mail Submission Agent protocol",
+      "RFC 6409",
+      "SMTP submission"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SMTPS",
+     "aliases": [
+      "SMTP over TLS",
+      "Implicit TLS SMTP"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sieve",
+     "aliases": [
+      "Sieve mail filtering language",
+      "RFC 5228"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Delivery Status Notification",
+     "aliases": [
+      "DSN",
+      "SMTP DSN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Message Disposition Notification",
+     "aliases": [
+      "MDN",
+      "read receipt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ManageSieve",
+     "aliases": [
+      "MANAGESIEVE protocol",
+      "RFC 5804"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SMTPUTF8",
+     "aliases": [
+      "SMTP UTF8 extension",
+      "RFC 6531"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CHUNKING",
+     "aliases": [
+      "BDAT",
+      "SMTP Chunking"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SMTP Pipelining",
+     "aliases": [
+      "PIPELINING",
+      "RFC 2920"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ETRN",
+     "aliases": [
+      "SMTP ETRN",
+      "Extended Turn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ODMR",
+     "aliases": [
+      "On-Demand Mail Relay",
+      "ATRN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BURL",
+     "aliases": [
+      "URLAUTH",
+      "SMTP URL submission"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "POP2",
+     "aliases": [
+      "Post Office Protocol version 2",
+      "Post Office Protocol 2"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet mail protocols",
+     "why": "Wikipedia category of mail protocols"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/iana-service-names-port-numbers.csv",
+     "path": "",
+     "why": "lists smtp, imap, pop3, lmtp, submission service names"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC titles for mail extensions"
+    }
+   ]
+  },
+  {
+   "name": "message formats",
+   "answers": [
+    {
+     "name": "MIME",
+     "aliases": [
+      "Multipurpose Internet Mail Extensions",
+      "RFC 2045"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RFC 5322",
+     "aliases": [
+      "RFC 2822",
+      "Internet Message Format"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RFC 822",
+     "aliases": [
+      "RFC822",
+      "Standard for ARPA Internet Text Messages"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mbox",
+     "aliases": [
+      "mbox format",
+      "mboxrd",
+      "mboxo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Maildir",
+     "aliases": [
+      "Maildir format",
+      "Maildir++"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Quoted-printable",
+     "aliases": [
+      "quoted printable",
+      "QP encoding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Email Address Internationalization",
+     "aliases": [
+      "EAI",
+      "Internationalized Email",
+      "internationalized email addresses"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TNEF",
+     "aliases": [
+      "Transport Neutral Encapsulation Format",
+      "winmail.dat"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MHTML",
+     "aliases": [
+      "MIME HTML",
+      "RFC 2557"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ARF",
+     "aliases": [
+      "Abuse Reporting Format",
+      "Feedback Loop Format"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Email",
+     "why": "general email articles including formats"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/rfc-index.xml",
+     "path": "",
+     "why": "RFC titles for message format specs"
+    }
+   ]
+  },
+  {
+   "name": "sender authentication",
+   "answers": [
+    {
+     "name": "SPF",
+     "aliases": [
+      "Sender Policy Framework"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DKIM",
+     "aliases": [
+      "DomainKeys Identified Mail"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "DMARC",
+     "aliases": [
+      "Domain-based Message Authentication, Reporting and Conformance",
+      "Domain-based Message Authentication"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ARC",
+     "aliases": [
+      "Authenticated Received Chain"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BIMI",
+     "aliases": [
+      "Brand Indicators for Message Identification"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sender ID",
+     "aliases": [
+      "SenderID"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DomainKeys",
+     "aliases": [
+      "Yahoo DomainKeys",
+      "Domain Keys"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sender Rewriting Scheme",
+     "aliases": [
+      "SRS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VBR",
+     "aliases": [
+      "Vouch By Reference"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ATPS",
+     "aliases": [
+      "Authorized Third-Party Signatures"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BATV",
+     "aliases": [
+      "Bounce Address Tag Validation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Caller ID for Email",
+     "aliases": [
+      "Caller-ID",
+      "Microsoft Caller ID"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Email authentication",
+     "why": "Wikipedia category of email authentication methods"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Email_authentication",
+     "why": "overview article listing authentication schemes"
+    }
+   ]
+  },
+  {
+   "name": "email security and encryption",
+   "answers": [
+    {
+     "name": "S/MIME",
+     "aliases": [
+      "Secure/Multipurpose Internet Mail Extensions",
+      "SMIME"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PGP",
+     "aliases": [
+      "Pretty Good Privacy",
+      "OpenPGP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "STARTTLS",
+     "aliases": [
+      "RFC 3207",
+      "SMTP STARTTLS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MTA-STS",
+     "aliases": [
+      "SMTP MTA Strict Transport Security",
+      "MTA Strict Transport Security"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DANE",
+     "aliases": [
+      "DNS-based Authentication of Named Entities",
+      "SMTP DANE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TLS-RPT",
+     "aliases": [
+      "SMTP TLS Reporting",
+      "TLS Reporting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PGP/MIME",
+     "aliases": [
+      "OpenPGP MIME",
+      "RFC 3156"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MOSS",
+     "aliases": [
+      "MIME Object Security Services"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Privacy-Enhanced Mail",
+     "aliases": [
+      "PEM",
+      "Privacy Enhanced Mail"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Web Key Directory",
+     "aliases": [
+      "WKD",
+      "OpenPGP Web Key Directory"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Autocrypt",
+     "aliases": [
+      "Autocrypt standard"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Email encryption",
+     "why": "Wikipedia category of email encryption topics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Email_encryption",
+     "why": "overview of email encryption standards"
+    }
+   ]
+  },
+  {
+   "name": "legacy mail standards",
+   "answers": [
+    {
+     "name": "X.400",
+     "aliases": [
+      "X400",
+      "Message Handling System",
+      "MHS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "UUCP mail",
+     "aliases": [
+      "UUCP",
+      "bang path",
+      "uucp email"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UUencode",
+     "aliases": [
+      "uuencode",
+      "UUencoding",
+      "uuencoded"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BinHex",
+     "aliases": [
+      "BinHex 4.0",
+      "binhex encoding"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RFC 733",
+     "aliases": [
+      "Standard for the Format of ARPA Network Text Messages"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mail Transfer Protocol",
+     "aliases": [
+      "RFC 772",
+      "MTP"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Internet mail protocols",
+     "why": "includes historical mail protocols"
+    },
+    {
+     "kind": "local",
+     "ref": "refs/foldoc-Dictionary.txt",
+     "path": "",
+     "why": "FOLDOC has entries for X.400, UUCP, uuencode"
+    }
+   ]
+  },
+  {
+   "name": "anti-spam schemes and techniques",
+   "answers": [
+    {
+     "name": "greylisting",
+     "aliases": [
+      "graylisting",
+      "greylist",
+      "graylist"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bayesian filtering",
+     "aliases": [
+      "Bayesian spam filtering",
+      "naive Bayes spam filter",
+      "Bayesian filter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DNSBL",
+     "aliases": [
+      "DNS blacklist",
+      "DNS blocklist",
+      "RBL",
+      "Realtime Blackhole List"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hashcash",
+     "aliases": [
+      "hash cash"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tarpitting",
+     "aliases": [
+      "tarpit",
+      "SMTP tarpit",
+      "tarpitting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Challenge-response spam filtering",
+     "aliases": [
+      "challenge response",
+      "challenge-response"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nolisting",
+     "aliases": [
+      "no listing",
+      "MX nolisting"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FCrDNS",
+     "aliases": [
+      "Forward-confirmed reverse DNS",
+      "reverse DNS check"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sender address verification",
+     "aliases": [
+      "callback verification",
+      "SMTP callout",
+      "address callout"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DCC",
+     "aliases": [
+      "Distributed Checksum Clearinghouse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "URIBL",
+     "aliases": [
+      "URI blacklist",
+      "SURBL",
+      "URI DNSBL"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spam trap",
+     "aliases": [
+      "spamtrap",
+      "honeypot email address"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Early talker detection",
+     "aliases": [
+      "greet pause",
+      "SMTP greet pause"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Anti-spam",
+     "why": "Wikipedia category of anti-spam topics"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Anti-spam_techniques",
+     "why": "article enumerating anti-spam techniques"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

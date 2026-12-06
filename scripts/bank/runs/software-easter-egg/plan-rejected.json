@@ -1,0 +1,99 @@
+{
+ "error": "software-easter-egg: only 9 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "plan": {
+  "listings": [
+   {
+    "repo": "emacs-mirror/emacs",
+    "path": "lisp/play",
+    "type": "file"
+   }
+  ],
+  "heads": [
+   "Easter egg",
+   "easter egg"
+  ],
+  "trees": [
+   "src/vim",
+   "src/cpython",
+   "src/cpython-docs",
+   "src/redis",
+   "src/nmap",
+   "src/linux",
+   "src/freebsd",
+   "src/chocolate-doom",
+   "src/quake",
+   "src/quake2",
+   "src/postgres",
+   "src/systemd",
+   "src/xnu",
+   "src/illumos-gate",
+   "src/llvm",
+   "src/openjdk",
+   "src/win32",
+   "kernel"
+  ],
+  "wiki": [
+   "Category:Easter egg",
+   "Category:Easter egg (media)",
+   "Category:Secret Mode games"
+  ],
+  "wikilist": [
+   "Easter egg (media)"
+  ],
+  "context": [
+   "Easter egg",
+   "easter egg",
+   "hidden"
+  ],
+  "covers": {
+   "Game secrets": [
+    "Category:Easter egg (media)",
+    "Category:Secret Mode games",
+    "Category:Easter egg",
+    "Easter egg (media)",
+    "src/chocolate-doom",
+    "src/quake",
+    "src/quake2"
+   ],
+   "Office and desktop application eggs": [
+    "Category:Easter egg",
+    "Category:Easter egg (media)",
+    "Easter egg (media)",
+    "src/win32"
+   ],
+   "Operating system eggs": [
+    "Category:Easter egg",
+    "Easter egg (media)",
+    "src/linux",
+    "src/freebsd",
+    "src/xnu",
+    "src/illumos-gate",
+    "kernel"
+   ],
+   "Command-line and developer tool eggs": [
+    "emacs-mirror/emacs/lisp/play",
+    "src/vim",
+    "src/cpython",
+    "src/cpython-docs",
+    "src/redis",
+    "src/nmap",
+    "src/postgres",
+    "src/systemd",
+    "src/llvm",
+    "src/openjdk",
+    "Category:Easter egg",
+    "Easter egg (media)"
+   ],
+   "Web and browser eggs": [
+    "Category:Easter egg",
+    "Category:Easter egg (media)",
+    "Easter egg (media)"
+   ],
+   "Konami Code eggs": [
+    "Category:Easter egg",
+    "Easter egg (media)",
+    "Category:Easter egg (media)"
+   ]
+  }
+ }
+}

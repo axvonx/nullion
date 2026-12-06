@@ -1,0 +1,67 @@
+{
+ "bitflip": {
+  "name": "NotMyFault",
+  "why": "oddity: NotMyFault exists to blue-screen Windows on demand through its driver myfault.sys, so the resulting crash dump names 'myfault' as the culprit."
+ },
+ "womm": [],
+ "womm_none": "Sysmon and Handle are sincere answers for any tech-literate player; Filemon and Regmon are remembered as Process Monitor's predecessors rather than typed to show off; NewSID is only a near miss.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "RootkitRevealer",
+    "why": "other: In October 2005 Mark Russinovich used RootkitRevealer to discover the rootkit hidden by Sony BMG's XCP CD copy protection, which led to a recall and lawsuits."
+   },
+   {
+    "name": "NewSID",
+    "why": "cautionary: NewSID was retired in November 2009 when Russinovich's post 'The Machine SID Duplication Myth' showed that duplicate machine SIDs, the problem NewSID existed to fix, did not actually matter."
+   }
+  ],
+  "womm": [
+   {
+    "name": "NewSID",
+    "kind": "insider",
+    "why": "Retired in 2009 when Russinovich debunked the duplicate machine SID myth, so admins bring it up to show they know the lore, but it may be too obscure to count as a known show-off pick."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "NotMyFault is a Sysinternals tool listed on the Microsoft Learn Sysinternals index, used to crash, hang or leak memory in Windows on purpose.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "NotMyFault deliberately crashes Windows with a blue screen through its driver, myfault.sys, so the crash dump blames a driver literally named 'myfault'; Russinovich uses it in Windows Internals and his crash-dump talks.",
+   "why": "Strongest case against: it is a demo and test utility that only debugging-course attendees know. It is still a real suite member, almost nobody types it, and a tool built to crash your own machine is a recognisable oddity, so it passes."
+  },
+  "contenders": [
+   {
+    "name": "NotMyFault",
+    "member": true,
+    "member_why": "A Sysinternals tool on the Learn index for triggering crashes, hangs and leaks.",
+    "kind": "oddity",
+    "famous_for": "NotMyFault exists to blue-screen Windows on demand through its driver myfault.sys, so the resulting crash dump names 'myfault' as the culprit.",
+    "why": "It is a niche teaching and testing tool; players reach for Process Explorer, Autoruns or PsExec first."
+   },
+   {
+    "name": "RootkitRevealer",
+    "member": true,
+    "member_why": "A retired Sysinternals rootkit-detection tool documented on Wikipedia.",
+    "kind": "other",
+    "famous_for": "In October 2005 Mark Russinovich used RootkitRevealer to discover the rootkit hidden by Sony BMG's XCP CD copy protection, which led to a recall and lawsuits.",
+    "why": "It is retired and rarely remembered by name, although the Sony BMG rootkit scandal itself is famous."
+   },
+   {
+    "name": "NewSID",
+    "member": true,
+    "member_why": "A retired Sysinternals tool for changing a machine's SID, documented on Wikipedia.",
+    "kind": "cautionary",
+    "famous_for": "NewSID was retired in November 2009 when Russinovich's post 'The Machine SID Duplication Myth' showed that duplicate machine SIDs, the problem NewSID existed to fix, did not actually matter.",
+    "why": "It has been retired since 2009 and is remembered mainly by older Windows admins who cloned disks."
+   }
+  ],
+  "recommended": "NotMyFault",
+  "tricky": true,
+  "tricky_why": "NotMyFault passes and is the confirmed pick, but RootkitRevealer's link to the 2005 Sony BMG rootkit scandal is arguably a bigger, more widely retold story. The owner should decide whether to keep NotMyFault or switch to RootkitRevealer."
+ },
+ "womm_dropped": []
+}

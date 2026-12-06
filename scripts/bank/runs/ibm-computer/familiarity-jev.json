@@ -1,0 +1,982 @@
+{
+ "IBM 701": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "IBM AS/400": {
+  "score": 2.72,
+  "confidence": 0.64
+ },
+ "ThinkPad": {
+  "score": 4.07,
+  "confidence": 0.4
+ },
+ "IBM RS/6000": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "Deep Blue": {
+  "score": 4.02,
+  "confidence": 0.36
+ },
+ "IBM Watson": {
+  "score": 3.98,
+  "confidence": 0.29
+ },
+ "IBM Z": {
+  "score": 2.39,
+  "confidence": 0.52
+ },
+ "IBM PCjr": {
+  "score": 2.01,
+  "confidence": 0.6
+ },
+ "IBM PS/2": {
+  "score": 3.29,
+  "confidence": 0.5
+ },
+ "IBM PC": {
+  "score": 6.06,
+  "confidence": 0.78
+ },
+ "IBM PC XT": {
+  "score": 3.41,
+  "confidence": 0.43
+ },
+ "IBM System/360": {
+  "score": 3.78,
+  "confidence": 0.4
+ },
+ "IBM Blue Gene": {
+  "score": 1.93,
+  "confidence": 0.48
+ },
+ "IBM 1401": {
+  "score": 1.56,
+  "confidence": 0.57
+ },
+ "IBM System p": {
+  "score": 1.41,
+  "confidence": 0.64
+ },
+ "Harvard Mark I": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "IBM 1620": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "IBM 305 RAMAC": {
+  "score": 0.92,
+  "confidence": 0.68
+ },
+ "IBM 704": {
+  "score": 1.16,
+  "confidence": 0.64
+ },
+ "IBM 709": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ "IBM 7090": {
+  "score": 1.56,
+  "confidence": 0.58
+ },
+ "IBM BladeCenter": {
+  "score": 1.76,
+  "confidence": 0.53
+ },
+ "IBM Power Systems": {
+  "score": 2.03,
+  "confidence": 0.44
+ },
+ "IBM eServer": {
+  "score": 1.95,
+  "confidence": 0.48
+ },
+ "IBM System x": {
+  "score": 2.04,
+  "confidence": 0.42
+ },
+ "Summit": {
+  "score": 1.61,
+  "confidence": 0.56
+ },
+ "IBM Aptiva": {
+  "score": 1.99,
+  "confidence": 0.62
+ },
+ "IBM PC Convertible": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "IBM PC AT": {
+  "score": 3.53,
+  "confidence": 0.2
+ },
+ "IBM Portable Personal Computer": {
+  "score": 0.99,
+  "confidence": 0.7
+ },
+ "ThinkPad T series": {
+  "score": 3.6,
+  "confidence": 0.2
+ },
+ "ThinkPad X series": {
+  "score": 3.18,
+  "confidence": 0.02
+ },
+ "IBM 3090": {
+  "score": 1.5,
+  "confidence": 0.57
+ },
+ "IBM 4300": {
+  "score": 1.02,
+  "confidence": 0.66
+ },
+ "IBM System/370": {
+  "score": 2.57,
+  "confidence": 0.53
+ },
+ "IBM System/390": {
+  "score": 1.79,
+  "confidence": 0.5
+ },
+ "IBM 7094": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "IBM ThinkCentre": {
+  "score": 2.62,
+  "confidence": 0.5
+ },
+ "iSeries": {
+  "score": 1.63,
+  "confidence": 0.61
+ },
+ "IBM RT PC": {
+  "score": 1.21,
+  "confidence": 0.69
+ },
+ "ASC Purple": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "ASCI White": {
+  "score": 1.35,
+  "confidence": 0.57
+ },
+ "Deep Thought": {
+  "score": 2.42,
+  "confidence": 0.46
+ },
+ "IBM 1130": {
+  "score": 0.94,
+  "confidence": 0.68
+ },
+ "IBM 650": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "IBM 702": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "IBM 7030 Stretch": {
+  "score": 1.01,
+  "confidence": 0.7
+ },
+ "IBM 7070": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "IBM Naval Ordnance Research Calculator": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "IBM Q System One": {
+  "score": 1.09,
+  "confidence": 0.69
+ },
+ "IBM Q System Two": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ "IBM RAD6000": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "IBM Series/1": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "IBM System 9000": {
+  "score": 1.0,
+  "confidence": 0.62
+ },
+ "IBM System/3": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "IBM System/34": {
+  "score": 1.31,
+  "confidence": 0.63
+ },
+ "IBM System/36": {
+  "score": 1.54,
+  "confidence": 0.5
+ },
+ "IBM System/38": {
+  "score": 1.18,
+  "confidence": 0.67
+ },
+ "IBM System z9": {
+  "score": 1.16,
+  "confidence": 0.67
+ },
+ "MareNostrum": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "Mira": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "IBM PureSystems": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "Roadrunner": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "Sequoia": {
+  "score": 1.47,
+  "confidence": 0.55
+ },
+ "Sierra": {
+  "score": 1.2,
+  "confidence": 0.58
+ },
+ "IBM z10": {
+  "score": 1.73,
+  "confidence": 0.51
+ },
+ "IBM z13": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "IBM z14": {
+  "score": 1.81,
+  "confidence": 0.48
+ },
+ "IBM z15": {
+  "score": 1.7,
+  "confidence": 0.55
+ },
+ "IBM z196": {
+  "score": 0.93,
+  "confidence": 0.65
+ },
+ "IBM zEC12": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "IBM NetVista": {
+  "score": 1.45,
+  "confidence": 0.66
+ },
+ "IBM PS/1": {
+  "score": 1.72,
+  "confidence": 0.57
+ },
+ "IBM PS/2 Model 30": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "ThinkPad 600": {
+  "score": 2.52,
+  "confidence": 0.18
+ },
+ "ThinkPad 700": {
+  "score": 1.82,
+  "confidence": 0.48
+ },
+ "ThinkPad 701": {
+  "score": 1.27,
+  "confidence": 0.57
+ },
+ "ThinkPad A series": {
+  "score": 1.88,
+  "confidence": 0.43
+ },
+ "ThinkPad R series": {
+  "score": 2.27,
+  "confidence": 0.32
+ },
+ "IBM 303X": {
+  "score": 1.21,
+  "confidence": 0.62
+ },
+ "IBM 308X": {
+  "score": 1.02,
+  "confidence": 0.65
+ },
+ "IBM System/360 Model 30": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "IBM System/360 Model 40": {
+  "score": 1.18,
+  "confidence": 0.42
+ },
+ "IBM System/360 Model 50": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "IBM System/360 Model 65": {
+  "score": 1.03,
+  "confidence": 0.6
+ },
+ "IBM System/360 Model 67": {
+  "score": 1.29,
+  "confidence": 0.56
+ },
+ "IBM System/360 Model 85": {
+  "score": 1.02,
+  "confidence": 0.63
+ },
+ "IBM System/360 Model 91": {
+  "score": 0.85,
+  "confidence": 0.6
+ },
+ "IBM System/370 Model 145": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "IBM System/370 Model 155": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "IBM System/370 Model 165": {
+  "score": 0.67,
+  "confidence": 0.69
+ },
+ "IBM System/370 Model 168": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "IBM RS/6000 SP": {
+  "score": 1.19,
+  "confidence": 0.66
+ },
+ "IBM 705": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "IBM 1410": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "IBM 1440": {
+  "score": 1.15,
+  "confidence": 0.64
+ },
+ "IBM 1460": {
+  "score": 0.87,
+  "confidence": 0.68
+ },
+ "System/370 Model 158": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "ES/9000": {
+  "score": 1.16,
+  "confidence": 0.63
+ },
+ "Space Shuttle General Purpose Computer": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "IBM 700/7000 series": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "ThinkPad T42": {
+  "score": 2.94,
+  "confidence": 0.35
+ },
+ "IBM 5550": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "IBM Displaywriter System": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "IBM Palm Top PC 110": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "AN/FSQ-31 SAC Data Processing System": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "AN/FSQ-32": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "AN/FSQ-7 Combat Direction Central": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "AN/FSQ-8 Combat Control Central": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ASCI Blue Pacific": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Aquasar": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Bluefire": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Fermi": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Galileo": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Gemini Guidance Computer": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "IBM 1500": {
+  "score": 0.47,
+  "confidence": 0.75
+ },
+ "IBM 1800 Data Acquisition and Control System": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "IBM 5110": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "IBM 5120": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "IBM 5280 Distributed Data System": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "IBM 5520": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "IBM 603": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "IBM 604": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "IBM 608": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "IBM 610": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "IBM 7040": {
+  "score": 0.93,
+  "confidence": 0.67
+ },
+ "IBM 7080": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "IBM 7700 Data Acquisition System": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "IBM 7950 Harvest": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "IBM 8000": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "IBM 801": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "IBM 8100": {
+  "score": 0.93,
+  "confidence": 0.57
+ },
+ "IBM Advanced/36": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "IBM CPC": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "IBM IntelliStation": {
+  "score": 1.33,
+  "confidence": 0.69
+ },
+ "IBM SSEC": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "IBM System/23 Datamaster": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "IBM System/32": {
+  "score": 1.36,
+  "confidence": 0.64
+ },
+ "IBM System/4 Pi": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "IBM System/7": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "JUGENE": {
+  "score": 1.02,
+  "confidence": 0.62
+ },
+ "JUQUEEN": {
+  "score": 1.05,
+  "confidence": 0.62
+ },
+ "Launch Vehicle Digital Computer": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Magerit": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Pico": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Shaheen": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "SuperMUC": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Yellowstone": {
+  "score": 1.13,
+  "confidence": 0.57
+ },
+ "IBM 3270 PC": {
+  "score": 1.0,
+  "confidence": 0.64
+ },
+ "IBM JX": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "IBM PCradio": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "IBM PS/2 Model 25": {
+  "score": 1.71,
+  "confidence": 0.52
+ },
+ "IBM PS/2 Model 80": {
+  "score": 1.6,
+  "confidence": 0.56
+ },
+ "IBM PS/55": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "IBM PS/ValuePoint": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "ThinkPad 560": {
+  "score": 2.34,
+  "confidence": 0.27
+ },
+ "ThinkPad 750": {
+  "score": 2.01,
+  "confidence": 0.4
+ },
+ "ThinkPad 770": {
+  "score": 2.15,
+  "confidence": 0.32
+ },
+ "ThinkPad Power Series": {
+  "score": 1.53,
+  "confidence": 0.54
+ },
+ "ThinkPad TransNote": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "ThinkPad i Series": {
+  "score": 1.57,
+  "confidence": 0.54
+ },
+ "IBM 9020": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "IBM 9370": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "IBM Multiprise": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "IBM System/360 Model 195": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "IBM System/360 Model 20": {
+  "score": 1.13,
+  "confidence": 0.44
+ },
+ "IBM System/360 Model 22": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "IBM System/360 Model 25": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "IBM System/360 Model 44": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "IBM System/360 Model 75": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "IBM System/370 Model 115": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "IBM System/370 Model 135": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "IBM System/370 Model 148": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "IBM Intelligent Cluster": {
+  "score": 0.75,
+  "confidence": 0.65
+ },
+ "IBM 1450": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "IBM 1240": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "IBM 1420": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "IBM 7010": {
+  "score": 0.98,
+  "confidence": 0.68
+ },
+ "IBM 7072": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "IBM 7074": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "IBM 7044": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "IBM 7094 II": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "IBM 605": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "IBM 607": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "IBM 609": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "IBM 628": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "System/360 Model 95": {
+  "score": 1.36,
+  "confidence": 0.53
+ },
+ "System/370 Model 125": {
+  "score": 1.24,
+  "confidence": 0.57
+ },
+ "System/370 Model 138": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "System/370 Model 195": {
+  "score": 1.19,
+  "confidence": 0.58
+ },
+ "IBM 3083": {
+  "score": 1.05,
+  "confidence": 0.64
+ },
+ "IBM 4321": {
+  "score": 1.43,
+  "confidence": 0.54
+ },
+ "IBM 4331": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "IBM 4361": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "IBM 4381": {
+  "score": 0.9,
+  "confidence": 0.54
+ },
+ "IBM 3790": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "IBM 9672": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "IBM PC XT/286": {
+  "score": 2.36,
+  "confidence": 0.49
+ },
+ "IBM System/88": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "IBM System Cluster 1350": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "IBM OpenPower": {
+  "score": 1.14,
+  "confidence": 0.66
+ },
+ "IBM Kittyhawk": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "IBM Office System/6": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "IBM Relay Calculator": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "ASC-15 Titan II Guidance Computer": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "Saturn Guidance Computer": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Skylab Onboard Computers": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "AN/ASQ-155": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "IBM 1710": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "IBM 1720": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "IBM 5531": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "IBM 7531": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "IBM TouchMobile": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "IBM Leapfrog": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "IBM PS/2 Model 50": {
+  "score": 1.75,
+  "confidence": 0.5
+ },
+ "IBM PS/2 Model 55 SX": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "IBM PS/2 Model 60": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "IBM PS/2 Model 70": {
+  "score": 1.19,
+  "confidence": 0.64
+ },
+ "IBM PS/2 Model CL57 SX": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "IBM PS/2 Model L40 SX": {
+  "score": 1.18,
+  "confidence": 0.62
+ },
+ "IBM PS/2 E": {
+  "score": 1.57,
+  "confidence": 0.55
+ },
+ "IBM PS/2 Note": {
+  "score": 1.31,
+  "confidence": 0.61
+ },
+ "IBM PS/55 Note": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "ThinkPad 220": {
+  "score": 2.1,
+  "confidence": 0.33
+ },
+ "ThinkPad 240": {
+  "score": 2.0,
+  "confidence": 0.38
+ },
+ "ThinkPad 300": {
+  "score": 2.36,
+  "confidence": 0.25
+ },
+ "ThinkPad 310": {
+  "score": 1.81,
+  "confidence": 0.48
+ },
+ "ThinkPad 350": {
+  "score": 1.81,
+  "confidence": 0.45
+ },
+ "ThinkPad 360": {
+  "score": 1.47,
+  "confidence": 0.51
+ },
+ "ThinkPad 365": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "ThinkPad 380": {
+  "score": 1.8,
+  "confidence": 0.44
+ },
+ "ThinkPad 500": {
+  "score": 2.25,
+  "confidence": 0.31
+ },
+ "ThinkPad 570": {
+  "score": 2.0,
+  "confidence": 0.38
+ },
+ "ThinkPad 755": {
+  "score": 1.69,
+  "confidence": 0.48
+ },
+ "ThinkPad 760": {
+  "score": 1.46,
+  "confidence": 0.57
+ },
+ "ThinkPad G series": {
+  "score": 1.51,
+  "confidence": 0.53
+ },
+ "ThinkPad T20 series": {
+  "score": 2.3,
+  "confidence": 0.3
+ },
+ "ThinkPad T41": {
+  "score": 2.97,
+  "confidence": 0.32
+ },
+ "IBM System/370-XA": {
+  "score": 1.19,
+  "confidence": 0.64
+ },
+ "QCDOC": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "IBM eServer 32x": {
+  "score": 1.06,
+  "confidence": 0.68
+ },
+ "IBM CPC-II": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "IBM 7532": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "IBM 7552": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "IBM 9003": {
+  "score": 0.29,
+  "confidence": 0.86
+ }
+}

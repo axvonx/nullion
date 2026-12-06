@@ -1,0 +1,533 @@
+[
+ {
+  "name": "Access Analyzer",
+  "a": {
+   "name": "Access Analyzer",
+   "aliases": [
+    "accessanalyzer",
+    "IAM Access Analyzer"
+   ],
+   "judge": "race",
+   "evidence": "accessanalyzer (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AppConfig",
+  "a": {
+   "name": "AppConfig",
+   "aliases": [
+    "appconfig"
+   ],
+   "judge": "race",
+   "evidence": "appconfig (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AppFlow",
+  "a": {
+   "name": "AppFlow",
+   "aliases": [
+    "appflow"
+   ],
+   "judge": "race",
+   "evidence": "appflow (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Application Auto Scaling",
+  "a": {
+   "name": "Application Auto Scaling",
+   "aliases": [
+    "applicationautoscaling"
+   ],
+   "judge": "race",
+   "evidence": "applicationautoscaling (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Auto Scaling",
+  "a": {
+   "name": "Auto Scaling",
+   "aliases": [
+    "autoscaling",
+    "EC2 Auto Scaling"
+   ],
+   "judge": "race",
+   "evidence": "autoscaling (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Security Token Service",
+  "a": {
+   "name": "Security Token Service",
+   "aliases": [
+    "STS"
+   ],
+   "judge": "race",
+   "evidence": "sts (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AppFabric",
+  "a": {
+   "name": "AppFabric",
+   "aliases": [
+    "appfabric"
+   ],
+   "judge": "heisenbug",
+   "evidence": "appfabric (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Application Discovery Service",
+  "a": {
+   "name": "Application Discovery Service",
+   "aliases": [
+    "applicationdiscoveryservice",
+    "discovery"
+   ],
+   "judge": "heisenbug",
+   "evidence": "applicationdiscoveryservice (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Application Insights",
+  "a": {
+   "name": "Application Insights",
+   "aliases": [
+    "applicationinsights"
+   ],
+   "judge": "heisenbug",
+   "evidence": "applicationinsights (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Application Signals",
+  "a": {
+   "name": "Application Signals",
+   "aliases": [
+    "applicationsignals"
+   ],
+   "judge": "heisenbug",
+   "evidence": "applicationsignals (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Application Cost Profiler",
+  "a": {
+   "name": "Application Cost Profiler",
+   "aliases": [
+    "applicationcostprofiler"
+   ],
+   "judge": "heisenbug",
+   "evidence": "applicationcostprofiler (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "B2B Data Interchange",
+  "a": {
+   "name": "B2B Data Interchange",
+   "aliases": [
+    "b2bi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "b2bi (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Billing Conductor",
+  "a": {
+   "name": "Billing Conductor",
+   "aliases": [
+    "billingconductor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "billingconductor (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chatbot",
+  "a": {
+   "name": "Chatbot",
+   "aliases": [
+    "AWS Chatbot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "chatbot (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CodeStar",
+  "a": {
+   "name": "CodeStar",
+   "aliases": [
+    "codestarconnections"
+   ],
+   "judge": "heisenbug",
+   "evidence": "codestarconnections (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Comprehend Medical",
+  "a": {
+   "name": "Comprehend Medical",
+   "aliases": [
+    "comprehendmedical"
+   ],
+   "judge": "heisenbug",
+   "evidence": "comprehendmedical (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DataBrew",
+  "a": {
+   "name": "DataBrew",
+   "aliases": [
+    "Glue DataBrew",
+    "databrew"
+   ],
+   "judge": "heisenbug",
+   "evidence": "databrew (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fraud Detector",
+  "a": {
+   "name": "Fraud Detector",
+   "aliases": [
+    "frauddetector"
+   ],
+   "judge": "heisenbug",
+   "evidence": "frauddetector (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Import/Export",
+  "a": {
+   "name": "Import/Export",
+   "aliases": [
+    "importexport"
+   ],
+   "judge": "heisenbug",
+   "evidence": "importexport (boto/botocore/botocore/data (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Internet Monitor",
+  "a": {
+   "name": "Internet Monitor",
+   "aliases": [
+    "internetmonitor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "internetmonitor (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kinesis Data Analytics",
+  "a": {
+   "name": "Kinesis Data Analytics",
+   "aliases": [
+    "kinesisanalytics",
+    "kinesisanalyticsv2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kinesisanalytics (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Launch Wizard",
+  "a": {
+   "name": "Launch Wizard",
+   "aliases": [
+    "launchwizard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "launchwizard (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HealthImaging",
+  "a": {
+   "name": "HealthImaging",
+   "aliases": [
+    "medicalimaging"
+   ],
+   "judge": "heisenbug",
+   "evidence": "medicalimaging (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Q Business",
+  "a": {
+   "name": "Q Business",
+   "aliases": [
+    "qbusiness"
+   ],
+   "judge": "heisenbug",
+   "evidence": "qbusiness (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Signer",
+  "a": {
+   "name": "Signer",
+   "aliases": [
+    "AWS Signer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "signer (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Verified Permissions",
+  "a": {
+   "name": "Verified Permissions",
+   "aliases": [
+    "verifiedpermissions"
+   ],
+   "judge": "heisenbug",
+   "evidence": "verifiedpermissions (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Voice ID",
+  "a": {
+   "name": "Voice ID",
+   "aliases": [
+    "voiceid"
+   ],
+   "judge": "heisenbug",
+   "evidence": "voiceid (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Fargate",
+  "a": null,
+  "b": {
+   "name": "Fargate",
+   "aliases": [
+    "AWS Fargate"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Aurora",
+  "a": null,
+  "b": {
+   "name": "Aurora",
+   "aliases": [
+    "Amazon Aurora"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Artifact",
+  "a": null,
+  "b": {
+   "name": "Artifact",
+   "aliases": [
+    "AWS Artifact"
+   ],
+   "judge": "race",
+   "evidence": "artifact (aws/aws-sdk-go-v2/service (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Savings Plans",
+  "a": null,
+  "b": {
+   "name": "Savings Plans",
+   "aliases": [
+    "AWS Savings Plans"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Elastic Transcoder",
+  "a": null,
+  "b": {
+   "name": "Elastic Transcoder",
+   "aliases": [
+    "Amazon Elastic Transcoder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "QLDB",
+  "a": null,
+  "b": {
+   "name": "QLDB",
+   "aliases": [
+    "Amazon QLDB",
+    "Quantum Ledger Database"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Snowmobile",
+  "a": null,
+  "b": {
+   "name": "Snowmobile",
+   "aliases": [
+    "AWS Snowmobile"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nova Act",
+  "a": null,
+  "b": {
+   "name": "Nova Act",
+   "aliases": [
+    "Amazon Nova Act"
+   ],
+   "judge": "heisenbug",
+   "evidence": "client-nova-act (aws/aws-sdk-js-v3/clients (dir names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AWS AppFabric",
+  "a": {
+   "name": "AWS AppFabric",
+   "aliases": [
+    "AppFabric",
+    "appfabric"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-appfabric (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Application Auto Scaling",
+  "a": {
+   "name": "Application Auto Scaling",
+   "aliases": [
+    "applicationautoscaling"
+   ],
+   "judge": "race",
+   "evidence": "aws-applicationautoscaling (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon EC2 Auto Scaling",
+  "a": {
+   "name": "Amazon EC2 Auto Scaling",
+   "aliases": [
+    "EC2 Auto Scaling",
+    "AWS Auto Scaling",
+    "autoscaling"
+   ],
+   "judge": "leak",
+   "evidence": "aws-autoscaling (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "AWS Glue DataBrew",
+  "a": {
+   "name": "AWS Glue DataBrew",
+   "aliases": [
+    "DataBrew",
+    "databrew"
+   ],
+   "judge": "heisenbug",
+   "evidence": "aws-databrew (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Amazon DynamoDB Accelerator",
+  "a": {
+   "name": "Amazon DynamoDB Accelerator",
+   "aliases": [
+    "DAX",
+    "dax"
+   ],
+   "judge": "race",
+   "evidence": "aws-dax (aws/aws-cdk/packages/aws-cdk-lib (dir names))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

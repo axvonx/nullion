@@ -1,0 +1,280 @@
+{
+ "tech-flop": [
+  {
+   "name": "Betamax",
+   "aliases": [
+    "Sony Betamax",
+    "Beta"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Betamax (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "HD DVD",
+   "aliases": [
+    "High Definition DVD"
+   ],
+   "judge": "leak",
+   "evidence": "HD DVD (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "LaserDisc",
+   "aliases": [
+    "Laserdisc",
+    "Laser Disc",
+    "DiscoVision"
+   ],
+   "judge": "leak",
+   "evidence": "DiscoVision (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "MiniDisc",
+   "aliases": [
+    "Mini Disc",
+    "MD"
+   ],
+   "judge": "race",
+   "evidence": "Hi-MD (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [
+    "Philips CD-i",
+    "Compact Disc Interactive"
+   ],
+   "judge": "race",
+   "evidence": "CD-i (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "Digital Audio Tape",
+   "aliases": [
+    "DAT"
+   ],
+   "judge": "race",
+   "evidence": "Digital Audio Tape (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "Digital Compact Cassette",
+   "aliases": [
+    "DCC"
+   ],
+   "judge": "race",
+   "evidence": "Digital Compact Cassette (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "Xbox 360 HD DVD Player",
+   "aliases": [
+    "Xbox 360 HD DVD add-on"
+   ],
+   "judge": "race",
+   "evidence": "Xbox 360 HD DVD Player (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "Super Audio CD",
+   "aliases": [
+    "SACD"
+   ],
+   "judge": "race",
+   "evidence": "Super Audio CD (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "DVD-Audio",
+   "aliases": [
+    "DVD-A"
+   ],
+   "judge": "race",
+   "evidence": "DVD-Audio (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "DIVX",
+   "aliases": [
+    "Digital Video Express",
+    "Divx disc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DIVX (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "Universal Media Disc",
+   "aliases": [
+    "UMD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Universal Media Disc (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "Elcaset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elcaset (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "DataPlay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DataPlay (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "Nuon",
+   "aliases": [
+    "Nuon (DVD technology)",
+    "VM Labs Nuon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nuon (DVD technology) (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "Game Wave Family Entertainment System",
+   "aliases": [
+    "Game Wave"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Game Wave Family Entertainment System (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "LaserActive",
+   "aliases": [
+    "Pioneer LaserActive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LaserActive (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "DualDisc",
+   "aliases": [
+    "Dual Disc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "DualDisc (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [
+    "EZ-D"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Flexplay (Wikipedia Category:DVD (article titles))"
+  },
+  {
+   "name": "Cartrivision",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cartrivision (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "Video 2000",
+   "aliases": [
+    "V2000",
+    "Philips Video 2000"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Video 2000 (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "Capacitance Electronic Disc",
+   "aliases": [
+    "CED",
+    "SelectaVision",
+    "RCA SelectaVision"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Capacitance Electronic Disc (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "Electronic Video Recording",
+   "aliases": [
+    "EVR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Electronic Video Recording (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "Video High Density",
+   "aliases": [
+    "VHD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Video High Density (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "Television Electronic Disc",
+   "aliases": [
+    "TeD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Television Electronic Disc (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "PXL2000",
+   "aliases": [
+    "Fisher-Price PXL 2000",
+    "PXL-2000",
+    "Pixelvision"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PXL2000 (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "VideoNow",
+   "aliases": [
+    "Hasbro VideoNow"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VideoNow (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "MicroMV",
+   "aliases": [
+    "Micro MV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MicroMV (Wikipedia Category:Video storage (article titles))"
+  },
+  {
+   "name": "PlayTape",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PlayTape (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "Pocket Rockers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket Rockers (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "Highway Hi-Fi",
+   "aliases": [
+    "Chrysler Highway Hi-Fi"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Highway Hi-Fi (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "SlotMusic",
+   "aliases": [
+    "slotMusic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SlotMusic (Wikipedia Category:Audio storage (article titles))"
+  },
+  {
+   "name": "CD Video",
+   "aliases": [
+    "CDV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CD Video (Wikipedia Category:Audio storage (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "MiniDisc",
+  "LaserDisc",
+  "HD DVD"
+ ],
+ "bitflip_candidates": [
+  "Highway Hi-Fi",
+  "PXL2000",
+  "DIVX"
+ ]
+}

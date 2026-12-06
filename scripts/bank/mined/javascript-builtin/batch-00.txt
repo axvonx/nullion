@@ -1,0 +1,654 @@
+## source: tc39/test262/test/built-ins (dir names)
+AbstractModuleSource
+AggregateError
+Array
+ArrayBuffer
+ArrayIteratorPrototype
+AsyncDisposableStack
+AsyncFromSyncIteratorPrototype
+AsyncFunction
+AsyncGeneratorFunction
+AsyncGeneratorPrototype
+AsyncIteratorPrototype
+Atomics
+BigInt
+Boolean
+DataView
+Date
+DisposableStack
+Error
+FinalizationRegistry
+Function
+GeneratorFunction
+GeneratorPrototype
+Infinity
+Iterator
+JSON
+Map
+MapIteratorPrototype
+Math
+NaN
+NativeErrors
+Number
+Object
+Promise
+Proxy
+Reflect
+RegExp
+RegExpStringIteratorPrototype
+Set
+SetIteratorPrototype
+ShadowRealm
+SharedArrayBuffer
+String
+StringIteratorPrototype
+SuppressedError
+Symbol
+Temporal
+ThrowTypeError
+TypedArray
+TypedArrayConstructors
+Uint8Array
+WeakMap
+WeakRef
+WeakSet
+decodeURI
+decodeURIComponent
+encodeURI
+encodeURIComponent
+eval
+global
+isFinite
+isNaN
+parseFloat
+parseInt
+undefined
+## source: tc39/test262/test/built-ins/Array/prototype (dir names)
+Symbol.iterator
+Symbol.unscopables
+at
+concat
+copyWithin
+entries
+every
+fill
+filter
+find
+findIndex
+findLast
+findLastIndex
+flat
+flatMap
+forEach
+includes
+indexOf
+join
+keys
+lastIndexOf
+map
+pop
+push
+reduce
+reduceRight
+reverse
+shift
+slice
+some
+sort
+splice
+toLocaleString
+toReversed
+toSorted
+toSpliced
+toString
+unshift
+values
+with
+## source: tc39/test262/test/built-ins/String/prototype (dir names)
+Symbol.iterator
+at
+charAt
+charCodeAt
+codePointAt
+concat
+constructor
+endsWith
+includes
+indexOf
+isWellFormed
+lastIndexOf
+localeCompare
+match
+matchAll
+normalize
+padEnd
+padStart
+repeat
+replace
+replaceAll
+search
+slice
+split
+startsWith
+substring
+toLocaleLowerCase
+toLocaleUpperCase
+toLowerCase
+toString
+toUpperCase
+toWellFormed
+trim
+trimEnd
+trimStart
+valueOf
+## source: tc39/test262/test/built-ins/Date/prototype (dir names)
+Symbol.toPrimitive
+constructor
+getDate
+getDay
+getFullYear
+getHours
+getMilliseconds
+getMinutes
+getMonth
+getSeconds
+getTime
+getTimezoneOffset
+getUTCDate
+getUTCDay
+getUTCFullYear
+getUTCHours
+getUTCMilliseconds
+getUTCMinutes
+getUTCMonth
+getUTCSeconds
+setDate
+setFullYear
+setHours
+setMilliseconds
+setMinutes
+setMonth
+setSeconds
+setTime
+setUTCDate
+setUTCFullYear
+setUTCHours
+setUTCMilliseconds
+setUTCMinutes
+setUTCMonth
+setUTCSeconds
+toDateString
+toISOString
+toJSON
+toLocaleDateString
+toLocaleString
+toLocaleTimeString
+toString
+toTemporalInstant
+toTimeString
+toUTCString
+valueOf
+## source: tc39/test262/test/built-ins/TypedArray/prototype (dir names)
+Symbol.iterator
+Symbol.toStringTag
+at
+buffer
+byteLength
+byteOffset
+copyWithin
+entries
+every
+fill
+filter
+find
+findIndex
+findLast
+findLastIndex
+forEach
+includes
+indexOf
+join
+keys
+lastIndexOf
+length
+map
+reduce
+reduceRight
+reverse
+set
+slice
+some
+sort
+subarray
+toLocaleString
+toReversed
+toSorted
+toString
+values
+with
+## source: tc39/test262/test/built-ins/Set/prototype (dir names)
+Symbol.iterator
+Symbol.toStringTag
+add
+clear
+constructor
+delete
+difference
+entries
+forEach
+has
+intersection
+isDisjointFrom
+isSubsetOf
+isSupersetOf
+keys
+size
+symmetricDifference
+union
+values
+## source: tc39/test262/test/built-ins/Object (dir names)
+assign
+create
+defineProperties
+defineProperty
+entries
+freeze
+fromEntries
+getOwnPropertyDescriptor
+getOwnPropertyDescriptors
+getOwnPropertyNames
+getOwnPropertySymbols
+getPrototypeOf
+groupBy
+hasOwn
+internals
+is
+isExtensible
+isFrozen
+isSealed
+keys
+preventExtensions
+seal
+setPrototypeOf
+values
+## source: tc39/test262/test/built-ins/Math (dir names)
+E
+LN10
+LN2
+LOG10E
+LOG2E
+PI
+SQRT1_2
+SQRT2
+abs
+acos
+acosh
+asin
+asinh
+atan
+atan2
+atanh
+cbrt
+ceil
+clz32
+cos
+cosh
+exp
+expm1
+f16round
+floor
+fround
+hypot
+imul
+log
+log10
+log1p
+log2
+max
+min
+pow
+random
+round
+sign
+sin
+sinh
+sqrt
+sumPrecise
+tan
+tanh
+trunc
+## source: tc39/test262/test/built-ins/Promise (dir names)
+Symbol.species
+all
+allKeyed
+allSettled
+allSettledKeyed
+any
+race
+reject
+resolve
+try
+withResolvers
+## source: tc39/test262/test/built-ins/Reflect (dir names)
+apply
+construct
+defineProperty
+deleteProperty
+enumerate
+get
+getOwnPropertyDescriptor
+getPrototypeOf
+has
+isExtensible
+ownKeys
+preventExtensions
+set
+setPrototypeOf
+## source: tc39/test262/test/built-ins/Atomics (dir names)
+add
+and
+compareExchange
+exchange
+isLockFree
+load
+notify
+or
+pause
+store
+sub
+wait
+waitAsync
+xor
+## source: tc39/test262/test/intl402 (dir names)
+Array
+BigInt
+Collator
+Date
+DateTimeFormat
+DisplayNames
+DurationFormat
+FallbackSymbol
+Intl
+ListFormat
+Locale
+Number
+NumberFormat
+PluralRules
+RelativeTimeFormat
+Segmenter
+String
+Temporal
+TypedArray
+## source: tc39/test262/test/annexB/built-ins/String/prototype (dir names)
+anchor
+big
+blink
+bold
+fixed
+fontcolor
+fontsize
+italics
+link
+match
+matchAll
+replace
+replaceAll
+search
+small
+split
+strike
+sub
+substr
+sup
+trimLeft
+trimRight
+## source: Wikipedia Category:JavaScript (article titles)
+AG Grid
+ASP.NET AJAX
+Ace (editor)
+Adaptive web design
+Ajax (programming)
+Ajax4jsf
+Angular (web framework)
+AngularJS
+AnyChart
+Appcelerator
+Asm.js
+Asynchronous module definition
+Atom (text editor)
+BSON
+Babel (transcompiler)
+Babylon.js
+Backbone.js
+Bindows
+BioCompute Object
+BioJS
+Blend4Web
+Blockly
+Bondi (software)
+Bookmarklet
+Bootstrap (front-end framework)
+Brain.js
+Brendan Eich
+Browserify
+Bryntum
+Bun (software)
+CKEditor
+CSS framework
+CSS-in-JS
+Cable Haunt
+Chakra (JScript engine)
+Chakra (JavaScript engine)
+Chart.js
+Citadel/UX
+CodeMirror
+CodeSandbox
+Comet (programming)
+Common Package Specification
+CommonJS
+ContentTools
+CopperLicht
+Croissant (metadata format)
+Cross-origin resource sharing
+Crypton (framework)
+D3.js
+DaVinci (software)
+Deno (software)
+Desmos
+Direct Web Remoting
+DocumentCloud
+Dojo (web framework)
+Douglas Crockford
+Dropbox Paper
+ECMAScript version history
+ESLint
+Echo (framework)
+Embedded JavaScript
+Ember.js
+Emscripten
+Enyo (software)
+Esbuild
+Espruino
+Event bubbling
+Express.js
+Ext JS
+Ext.NET
+Fast Healthcare Interoperability Resources
+Fastify
+Firebug (software)
+Font Bomb
+Foundry VTT
+GNU LibreJS
+GeoJSON
+GlTF
+Gleam (programming language)
+Globalize (JavaScript library)
+Glow (JavaScript library)
+Gollum browser
+Google APIs
+Google Apps Script
+Google Closure Tools
+Google Web Toolkit
+Grunt (software)
+Gson
+Gulp.js
+Hancom Office
+Helmi Technologies
+Htmx
+Hypertext Application Language
+ICEfaces
+IUI (software)
+Immediately invoked function expression
+Index of JavaScript-related articles
+Ionic (mobile app framework)
+Isomorphic JavaScript
+JAMstack
+JData
+JMesh
+JPlayer
+JQT (software)
+JQWidgets
+JQuery
+JQuery Mobile
+JQuery UI
+JSDoc
+JSFuck
+JSGI
+JSHint
+JSLint
+JSON
+JSON Feed
+JSON Meta Application Protocol
+JSON Patch
+JSON Web Encryption
+JSON Web Signature
+JSON Web Token
+JSON streaming
+JSON-LD
+JSON-RPC
+JSON-WSP
+JSONP
+JSONPath
+JSONiq
+JSX (programming)
+JWt (Java web toolkit)
+Jackson (library)
+Jaql
+Jasmine (software)
+JavaScript
+JavaScript Style Sheets
+JavaScript library
+JavaScript syntax
+JavaScript templating
+JerryScript
+John Resig
+JsMath
+JsRender/JsViews
+JsSIP
+JsonML
+KaTeX
+Knockout (web framework)
+Kopano (software)
+Leaflet (software)
+Less (style sheet language)
+Lightbox (JavaScript)
+Lively Kernel
+Lodash
+Lottie (file format)
+MathJax
+Media queries
+Minification (programming)
+Mocha (JavaScript framework)
+MochiKit
+Modernizr
+Module bundler
+Monaca (software)
+Mongoose (MongoDB)
+MooTools
+Morfik FX
+Mozilla Raindrop
+Mustache (template system)
+Nashorn (JavaScript engine)
+NestJS
+Next Framework
+Node-RED
+Node.js
+Npm
+Npm left-pad incident
+ORBX.js
+OpenAPI Specification
+OpenAjax Alliance
+OpenJS Foundation
+OpenLaszlo
+OpenLayers
+OpenTravel Alliance
+OpenUI5
+OpenWebGlobe
+PDF.js
+PM2 (software)
+Parallax scrolling
+Peacenotwar
+Pinia
+Plotly
+Pnpm
+Polymer (library)
+Popcorn.js
+Progressive enhancement
+Prototype JavaScript Framework
+Prototype pollution
+Proxy auto-config
+Puffin Browser
+Push technology
+QML
+QUnit
+Qooxdoo
+RGraph
+Raphaël (JavaScript library)
+React (software)
+Redux (software)
+Rhino (JavaScript engine)
+River Trail (JavaScript engine)
+Ryan Dahl
+Sajax
+Samy (computer worm)
+Sencha Touch
+Serverless Framework
+ShapeJS
+Smile (data interchange format)
+Socket.IO
+SpiderMonkey
+SproutCore
+Spry framework
+Tamarin (software)
+Thing Description
+Three.js
+TinyMCE
+Underscore.js
+Unobtrusive JavaScript
+Userscript
+Userscript manager
+V8 (JavaScript engine)
+Vega and Vega-Lite visualisation grammars
+Velocity (JavaScript library)
+Verge3D
+Vue.js
+Vuex
+WAI-ARIA
+WYMeditor
+WaveMaker
+Web Application Messaging Protocol
+WebApp.Net
+Webix
+Webpack
+WinJS
+Wink toolkit
+Wt (web toolkit)
+XMLHttpRequest
+XMLSpy
+YUI Library
+YUI Rich Text Editor
+Yamanner
+Yarn (package manager)
+Yeoman (software)
+ZK (framework)
+Zarafa (software)

@@ -1,0 +1,1295 @@
+{
+ "subkinds": [
+  {
+   "name": "web servers and Java platforms",
+   "answers": [
+    {
+     "name": "Apache HTTP Server",
+     "aliases": [
+      "httpd",
+      "Apache web server",
+      "Apache HTTPD",
+      "Apache HTTP"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Tomcat",
+     "aliases": [
+      "Apache Tomcat",
+      "Catalina"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "TomEE",
+     "aliases": [
+      "Apache TomEE",
+      "Tom EE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Geronimo",
+     "aliases": [
+      "Apache Geronimo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Felix",
+     "aliases": [
+      "Apache Felix"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Karaf",
+     "aliases": [
+      "Apache Karaf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Traffic Server",
+     "aliases": [
+      "Apache Traffic Server",
+      "ATS",
+      "TrafficServer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sling",
+     "aliases": [
+      "Apache Sling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aries",
+     "aliases": [
+      "Apache Aries"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jackrabbit",
+     "aliases": [
+      "Apache Jackrabbit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OFBiz",
+     "aliases": [
+      "Apache OFBiz",
+      "Open For Business"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free web server software",
+     "why": "web servers incl. httpd, Tomcat, Traffic Server"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Software Foundation projects",
+     "why": "general ASF project category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html",
+     "why": "official ASF project listing"
+    }
+   ]
+  },
+  {
+   "name": "big data and processing",
+   "answers": [
+    {
+     "name": "Hadoop",
+     "aliases": [
+      "Apache Hadoop"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Spark",
+     "aliases": [
+      "Apache Spark"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Flink",
+     "aliases": [
+      "Apache Flink"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hive",
+     "aliases": [
+      "Apache Hive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pig",
+     "aliases": [
+      "Apache Pig"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Beam",
+     "aliases": [
+      "Apache Beam"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Storm",
+     "aliases": [
+      "Apache Storm"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arrow",
+     "aliases": [
+      "Apache Arrow"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Druid",
+     "aliases": [
+      "Apache Druid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Impala",
+     "aliases": [
+      "Apache Impala"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Parquet",
+     "aliases": [
+      "Apache Parquet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Avro",
+     "aliases": [
+      "Apache Avro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zeppelin",
+     "aliases": [
+      "Apache Zeppelin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Drill",
+     "aliases": [
+      "Apache Drill"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Iceberg",
+     "aliases": [
+      "Apache Iceberg"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hudi",
+     "aliases": [
+      "Apache Hudi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mahout",
+     "aliases": [
+      "Apache Mahout"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kudu",
+     "aliases": [
+      "Apache Kudu"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tez",
+     "aliases": [
+      "Apache Tez"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sqoop",
+     "aliases": [
+      "Apache Sqoop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samza",
+     "aliases": [
+      "Apache Samza"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Calcite",
+     "aliases": [
+      "Apache Calcite"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gobblin",
+     "aliases": [
+      "Apache Gobblin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Flume",
+     "aliases": [
+      "Apache Flume"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Hadoop",
+     "why": "Hadoop ecosystem projects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Software Foundation projects",
+     "why": "general ASF project category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html",
+     "why": "official ASF project listing"
+    }
+   ]
+  },
+  {
+   "name": "messaging and streaming",
+   "answers": [
+    {
+     "name": "Kafka",
+     "aliases": [
+      "Apache Kafka"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ActiveMQ",
+     "aliases": [
+      "Apache ActiveMQ",
+      "Active MQ"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Camel",
+     "aliases": [
+      "Apache Camel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NiFi",
+     "aliases": [
+      "Apache NiFi",
+      "Nifi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pulsar",
+     "aliases": [
+      "Apache Pulsar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RocketMQ",
+     "aliases": [
+      "Apache RocketMQ",
+      "Rocket MQ"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Qpid",
+     "aliases": [
+      "Apache Qpid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Artemis",
+     "aliases": [
+      "Apache ActiveMQ Artemis",
+      "ActiveMQ Artemis"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ServiceMix",
+     "aliases": [
+      "Apache ServiceMix",
+      "Service Mix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Synapse",
+     "aliases": [
+      "Apache Synapse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BookKeeper",
+     "aliases": [
+      "Apache BookKeeper",
+      "Book Keeper"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Message-oriented middleware",
+     "why": "brokers incl. ActiveMQ, Qpid, Kafka"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Enterprise application integration",
+     "why": "Camel, ServiceMix, Synapse"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html",
+     "why": "official ASF project listing"
+    }
+   ]
+  },
+  {
+   "name": "databases and search",
+   "answers": [
+    {
+     "name": "Cassandra",
+     "aliases": [
+      "Apache Cassandra"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CouchDB",
+     "aliases": [
+      "Apache CouchDB",
+      "Couch DB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "HBase",
+     "aliases": [
+      "Apache HBase",
+      "H Base"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lucene",
+     "aliases": [
+      "Apache Lucene"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Solr",
+     "aliases": [
+      "Apache Solr"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ignite",
+     "aliases": [
+      "Apache Ignite"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Doris",
+     "aliases": [
+      "Apache Doris"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Derby",
+     "aliases": [
+      "Apache Derby",
+      "Java DB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nutch",
+     "aliases": [
+      "Apache Nutch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tika",
+     "aliases": [
+      "Apache Tika"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pinot",
+     "aliases": [
+      "Apache Pinot"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Accumulo",
+     "aliases": [
+      "Apache Accumulo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Geode",
+     "aliases": [
+      "Apache Geode"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Phoenix",
+     "aliases": [
+      "Apache Phoenix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cayenne",
+     "aliases": [
+      "Apache Cayenne"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TinkerPop",
+     "aliases": [
+      "Apache TinkerPop",
+      "Tinker Pop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IoTDB",
+     "aliases": [
+      "Apache IoTDB",
+      "Iot DB"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HugeGraph",
+     "aliases": [
+      "Apache HugeGraph",
+      "Huge Graph"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Structured storage",
+     "why": "Cassandra, CouchDB, HBase etc."
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed data stores",
+     "why": "Ignite, Geode, Cassandra"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Bigtable implementations",
+     "why": "HBase, Accumulo, Cassandra"
+    }
+   ]
+  },
+  {
+   "name": "build, CI and developer tools",
+   "answers": [
+    {
+     "name": "Maven",
+     "aliases": [
+      "Apache Maven"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ant",
+     "aliases": [
+      "Apache Ant"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Groovy",
+     "aliases": [
+      "Apache Groovy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Subversion",
+     "aliases": [
+      "Apache Subversion",
+      "SVN"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NetBeans",
+     "aliases": [
+      "Apache NetBeans",
+      "Net Beans"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JMeter",
+     "aliases": [
+      "Apache JMeter",
+      "J Meter"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cordova",
+     "aliases": [
+      "Apache Cordova",
+      "PhoneGap"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ivy",
+     "aliases": [
+      "Apache Ivy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jena",
+     "aliases": [
+      "Apache Jena"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Thrift",
+     "aliases": [
+      "Apache Thrift"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yetus",
+     "aliases": [
+      "Apache Yetus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rat",
+     "aliases": [
+      "Apache Rat",
+      "Apache RAT",
+      "Release Audit Tool"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Buildr",
+     "aliases": [
+      "Apache Buildr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gump",
+     "aliases": [
+      "Apache Gump"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Continuum",
+     "aliases": [
+      "Apache Continuum"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Java development tools",
+     "why": "Maven, Ant, Ivy, NetBeans"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Build automation",
+     "why": "Maven, Ant, Ivy, Buildr"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html",
+     "why": "official ASF project listing"
+    }
+   ]
+  },
+  {
+   "name": "web frameworks and libraries",
+   "answers": [
+    {
+     "name": "Struts",
+     "aliases": [
+      "Apache Struts"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Log4j",
+     "aliases": [
+      "Apache Log4j",
+      "Log4j 2",
+      "Log4j2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Commons",
+     "aliases": [
+      "Apache Commons",
+      "Jakarta Commons"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "POI",
+     "aliases": [
+      "Apache POI"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wicket",
+     "aliases": [
+      "Apache Wicket"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Velocity",
+     "aliases": [
+      "Apache Velocity"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cocoon",
+     "aliases": [
+      "Apache Cocoon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Axis",
+     "aliases": [
+      "Apache Axis",
+      "Axis2",
+      "Apache Axis2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CXF",
+     "aliases": [
+      "Apache CXF"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shiro",
+     "aliases": [
+      "Apache Shiro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FreeMarker",
+     "aliases": [
+      "Apache FreeMarker",
+      "Free Marker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PDFBox",
+     "aliases": [
+      "Apache PDFBox",
+      "PDF Box"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MyFaces",
+     "aliases": [
+      "Apache MyFaces",
+      "My Faces"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tapestry",
+     "aliases": [
+      "Apache Tapestry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xerces",
+     "aliases": [
+      "Apache Xerces",
+      "Xerces-J"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Batik",
+     "aliases": [
+      "Apache Batik"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FOP",
+     "aliases": [
+      "Apache FOP",
+      "Formatting Objects Processor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Santuario",
+     "aliases": [
+      "Apache Santuario"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Johnzon",
+     "aliases": [
+      "Apache Johnzon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MINA",
+     "aliases": [
+      "Apache MINA",
+      "Mina"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Software Foundation projects",
+     "why": "general ASF project category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Software Foundation",
+     "why": "ASF parent category with subcategories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html",
+     "why": "official ASF project listing"
+    }
+   ]
+  },
+  {
+   "name": "cloud, infrastructure and ML",
+   "answers": [
+    {
+     "name": "ZooKeeper",
+     "aliases": [
+      "Apache ZooKeeper",
+      "Zookeeper",
+      "Zoo Keeper"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Airflow",
+     "aliases": [
+      "Apache Airflow"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Superset",
+     "aliases": [
+      "Apache Superset"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mesos",
+     "aliases": [
+      "Apache Mesos"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CloudStack",
+     "aliases": [
+      "Apache CloudStack",
+      "Cloud Stack"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ambari",
+     "aliases": [
+      "Apache Ambari"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MXNet",
+     "aliases": [
+      "Apache MXNet",
+      "MX Net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NuttX",
+     "aliases": [
+      "Apache NuttX",
+      "Nutt X"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenWhisk",
+     "aliases": [
+      "Apache OpenWhisk",
+      "Open Whisk"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Libcloud",
+     "aliases": [
+      "Apache Libcloud",
+      "Lib Cloud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ranger",
+     "aliases": [
+      "Apache Ranger"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SkyWalking",
+     "aliases": [
+      "Apache SkyWalking",
+      "Sky Walking"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "APISIX",
+     "aliases": [
+      "Apache APISIX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dubbo",
+     "aliases": [
+      "Apache Dubbo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TVM",
+     "aliases": [
+      "Apache TVM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SINGA",
+     "aliases": [
+      "Apache SINGA",
+      "Singa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mynewt",
+     "aliases": [
+      "Apache Mynewt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ozone",
+     "aliases": [
+      "Apache Ozone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Helix",
+     "aliases": [
+      "Apache Helix"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "YuniKorn",
+     "aliases": [
+      "Apache YuniKorn",
+      "Yunikorn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Knox",
+     "aliases": [
+      "Apache Knox"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atlas",
+     "aliases": [
+      "Apache Atlas"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free software for cloud computing",
+     "why": "CloudStack, Mesos, Libcloud"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cloud infrastructure",
+     "why": "cloud platforms incl. ASF ones"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html",
+     "why": "official ASF project listing"
+    }
+   ]
+  },
+  {
+   "name": "end-user and office software",
+   "answers": [
+    {
+     "name": "OpenOffice",
+     "aliases": [
+      "Apache OpenOffice",
+      "Open Office",
+      "OpenOffice.org",
+      "AOO"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SpamAssassin",
+     "aliases": [
+      "Apache SpamAssassin",
+      "Spam Assassin"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Guacamole",
+     "aliases": [
+      "Apache Guacamole"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fineract",
+     "aliases": [
+      "Apache Fineract"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "James",
+     "aliases": [
+      "Apache James",
+      "Java Apache Mail Enterprise Server"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenMeetings",
+     "aliases": [
+      "Apache OpenMeetings",
+      "Open Meetings"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Roller",
+     "aliases": [
+      "Apache Roller"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Allura",
+     "aliases": [
+      "Apache Allura"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Syncope",
+     "aliases": [
+      "Apache Syncope"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Software Foundation projects",
+     "why": "general ASF project category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Software Foundation",
+     "why": "ASF parent category with subcategories"
+    },
+    {
+     "kind": "url",
+     "ref": "https://projects.apache.org/projects.html",
+     "why": "official ASF project listing"
+    }
+   ]
+  },
+  {
+   "name": "retired Attic projects",
+   "answers": [
+    {
+     "name": "Wave",
+     "aliases": [
+      "Apache Wave",
+      "Google Wave"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Harmony",
+     "aliases": [
+      "Apache Harmony"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shindig",
+     "aliases": [
+      "Apache Shindig"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aurora",
+     "aliases": [
+      "Apache Aurora"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chukwa",
+     "aliases": [
+      "Apache Chukwa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Falcon",
+     "aliases": [
+      "Apache Falcon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tajo",
+     "aliases": [
+      "Apache Tajo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apex",
+     "aliases": [
+      "Apache Apex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sentry",
+     "aliases": [
+      "Apache Sentry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slider",
+     "aliases": [
+      "Apache Slider"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Whirr",
+     "aliases": [
+      "Apache Whirr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stratos",
+     "aliases": [
+      "Apache Stratos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Abdera",
+     "aliases": [
+      "Apache Abdera"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Excalibur",
+     "aliases": [
+      "Apache Excalibur"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Droids",
+     "aliases": [
+      "Apache Droids"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hama",
+     "aliases": [
+      "Apache Hama"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blur",
+     "aliases": [
+      "Apache Blur"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Twill",
+     "aliases": [
+      "Apache Twill"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Beehive",
+     "aliases": [
+      "Apache Beehive"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://attic.apache.org/projects.html",
+     "why": "official list of Attic (retired) projects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Apache Software Foundation projects",
+     "why": "includes retired projects"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

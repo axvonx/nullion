@@ -1,0 +1,141 @@
+{
+ "dos-game": [
+  {
+   "name": "Spy Hunter",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Official PC DOS port existed"
+  },
+  {
+   "name": "Puzznic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS port unverified"
+  },
+  {
+   "name": "10th Frame",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Access Software DOS release"
+  },
+  {
+   "name": "Super Monaco GP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS port uncertain"
+  },
+  {
+   "name": "Grand Prix Circuit",
+   "aliases": [
+    "Grand Prix Circuit (video game)"
+   ],
+   "judge": "race",
+   "why": "Accolade DOS release"
+  },
+  {
+   "name": "RoadBlasters",
+   "aliases": [
+    "Road Blasters"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS port uncertain"
+  },
+  {
+   "name": "Buggy Boy",
+   "aliases": [],
+   "judge": "race",
+   "why": "Official DOS port"
+  },
+  {
+   "name": "4x4 Off-Road Racing",
+   "aliases": [
+    "4x4 Offroad Racing"
+   ],
+   "judge": "heisenbug",
+   "why": "Epyx DOS release"
+  },
+  {
+   "name": "Contra",
+   "aliases": [
+    "Contra (video game)"
+   ],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "DOS release uncertain"
+  },
+  {
+   "name": "Dark Side",
+   "aliases": [
+    "Dark Side (video game)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Freescape DOS version likely"
+  },
+  {
+   "name": "Corruption",
+   "aliases": [
+    "Corruption (1988 video game)"
+   ],
+   "judge": "heisenbug",
+   "why": "Magnetic Scrolls DOS release"
+  },
+  {
+   "name": "The Hunt for Red October",
+   "aliases": [
+    "The Hunt for Red October (1990 video game)"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "DOS version differs from CPC"
+  },
+  {
+   "name": "The Blues Brothers",
+   "aliases": [
+    "The Blues Brothers (video game)"
+   ],
+   "judge": "race",
+   "why": "Titus DOS release"
+  },
+  {
+   "name": "Total Recall",
+   "aliases": [
+    "Total Recall (video game)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS port uncertain"
+  },
+  {
+   "name": "Pit-Fighter",
+   "aliases": [
+    "Pit Fighter"
+   ],
+   "judge": "heisenbug",
+   "why": "Domark DOS port"
+  },
+  {
+   "name": "Xybots",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Domark DOS port"
+  },
+  {
+   "name": "The Light Corridor",
+   "aliases": [
+    "Light Corridor"
+   ],
+   "judge": "heisenbug",
+   "why": "Infogrames DOS release"
+  },
+  {
+   "name": "Chicago 90",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Microids DOS release"
+  }
+ ]
+}

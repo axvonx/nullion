@@ -1,0 +1,252 @@
+{
+ "internet-acronym": [
+  {
+   "name": "LOL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "LOL (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "RTFM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RTFM (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "TL;DR",
+   "aliases": [
+    "tldr"
+   ],
+   "judge": "npe",
+   "evidence": "TL;DR (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "NSFW",
+   "aliases": [
+    "Not safe for work"
+   ],
+   "judge": "npe",
+   "evidence": "Not safe for work (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "YOLO",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "YOLO (aphorism) (Wikipedia Category:Acronyms (article titles))"
+  },
+  {
+   "name": "IANAL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IANAL (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "HTH",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "HTH, HAND (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "HAND",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HTH, HAND (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "AFAICR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AFAICR (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "AFAIU",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AFAIU (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "AIUI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "AIUI (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "ATFQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ATFQ (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "BBIAB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BBIAB (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "BTDT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BTDT (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "BTDTGTTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BTDTGTTS (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "CMIIW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CMIIW (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "CWOT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CWOT (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "DIAF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DIAF (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "GBTW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GBTW (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "IBTL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IBTL (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "IDTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IDTS (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "ITYM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ITYM (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "IYDMMA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IYDMMA (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "JFTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "JFTR (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "LYLAB",
+   "aliases": [
+    "Lylab"
+   ],
+   "judge": "heisenbug",
+   "evidence": "LYLAB (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "LYLAS",
+   "aliases": [
+    "Lylas"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lylas (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "LYSM",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LYSM (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "NFBSK",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NFBSK (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "ROFLOL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ROFLOL (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "TTYS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TTYS (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "TYVM",
+   "aliases": [
+    "Tyvm"
+   ],
+   "judge": "leak",
+   "evidence": "TYVM (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "TBQH",
+   "aliases": [
+    "Tbqh"
+   ],
+   "judge": "race",
+   "evidence": "Tbqh (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "TTBOMK",
+   "aliases": [
+    "Ttbomk"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ttbomk (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "YOYOW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YOYOW (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "ZOMG",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ZOMG (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "ZOMFG",
+   "aliases": [
+    "Zomfg"
+   ],
+   "judge": "race",
+   "evidence": "Zomfg (Wikipedia Category:Internet slang (article titles))"
+  },
+  {
+   "name": "ACAB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ACAB (Wikipedia Category:Acronyms (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "IANAL",
+  "ZOMG",
+  "ACAB"
+ ],
+ "bitflip_candidates": [
+  "BTDTGTTS",
+  "LYLAB",
+  "NFBSK"
+ ]
+}

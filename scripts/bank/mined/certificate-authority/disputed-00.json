@@ -1,0 +1,87 @@
+[
+ {
+  "name": "Symantec",
+  "a": null,
+  "b": {
+   "name": "Symantec",
+   "aliases": [
+    "Gen Digital",
+    "Norton SSL"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sectigo",
+  "a": null,
+  "b": {
+   "name": "Sectigo",
+   "aliases": [
+    "Comodo",
+    "Comodo CA"
+   ],
+   "judge": "off-by-one",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Trust Services",
+  "a": null,
+  "b": {
+   "name": "Google Trust Services",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Amazon Trust Services",
+  "a": null,
+  "b": {
+   "name": "Amazon Trust Services",
+   "aliases": [
+    "AWS Certificate Manager"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TrustCor",
+  "a": null,
+  "b": {
+   "name": "TrustCor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WoSign",
+  "a": null,
+  "b": {
+   "name": "WoSign",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Certum",
+  "a": null,
+  "b": {
+   "name": "Certum",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

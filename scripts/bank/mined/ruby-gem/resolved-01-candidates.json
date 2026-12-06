@@ -1,0 +1,208 @@
+{
+ "ruby-gem": [
+  {
+   "name": "rqrcode",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular QR code gem"
+  },
+  {
+   "name": "rqrcode_core",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "rqrcode dependency, cap unsure"
+  },
+  {
+   "name": "rotp",
+   "aliases": [],
+   "judge": "race",
+   "why": "widely used OTP gem"
+  },
+  {
+   "name": "prawn",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known PDF library"
+  },
+  {
+   "name": "pdf-core",
+   "aliases": [],
+   "judge": "race",
+   "why": "prawn dependency, high downloads"
+  },
+  {
+   "name": "ttfunk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "prawn dependency, high downloads"
+  },
+  {
+   "name": "pdf-reader",
+   "aliases": [],
+   "judge": "race",
+   "why": "popular PDF parser"
+  },
+  {
+   "name": "afm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "pdf-reader dependency, cap unsure"
+  },
+  {
+   "name": "ascii85",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "pdf-reader dependency, cap unsure"
+  },
+  {
+   "name": "hashery",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "pdf-reader dependency, cap unsure"
+  },
+  {
+   "name": "asciidoctor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "major documentation toolchain gem"
+  },
+  {
+   "name": "jaro_winkler",
+   "aliases": [],
+   "judge": "race",
+   "why": "rubocop dependency, very high downloads"
+  },
+  {
+   "name": "unicode-emoji",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "rubocop dependency, cap unsure"
+  },
+  {
+   "name": "colorize",
+   "aliases": [],
+   "judge": "leak",
+   "why": "popular terminal color gem"
+  },
+  {
+   "name": "tty-screen",
+   "aliases": [],
+   "judge": "race",
+   "why": "tty toolkit, high downloads"
+  },
+  {
+   "name": "tty-cursor",
+   "aliases": [],
+   "judge": "race",
+   "why": "tty toolkit, high downloads"
+  },
+  {
+   "name": "tty-command",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "tty toolkit, cap unsure"
+  },
+  {
+   "name": "tty-reader",
+   "aliases": [],
+   "judge": "race",
+   "why": "tty toolkit, high downloads"
+  },
+  {
+   "name": "commander",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "CLI gem, cap unsure"
+  },
+  {
+   "name": "cocoapods-downloader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cocoapods dependency, cap unsure"
+  },
+  {
+   "name": "CFPropertyList",
+   "aliases": [
+    "cfpropertylist"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "cocoapods dependency, cap unsure"
+  },
+  {
+   "name": "fastlane",
+   "aliases": [],
+   "judge": "leak",
+   "why": "well-known mobile automation gem"
+  },
+  {
+   "name": "sshkit",
+   "aliases": [],
+   "judge": "race",
+   "why": "capistrano dependency, high downloads"
+  },
+  {
+   "name": "airbrussh",
+   "aliases": [],
+   "judge": "race",
+   "why": "capistrano dependency, high downloads"
+  },
+  {
+   "name": "bcrypt_pbkdf",
+   "aliases": [],
+   "judge": "race",
+   "why": "net-ssh dependency, high downloads"
+  },
+  {
+   "name": "ed25519",
+   "aliases": [],
+   "judge": "race",
+   "why": "net-ssh dependency, high downloads"
+  },
+  {
+   "name": "rbnacl",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "libsodium binding, cap unsure"
+  },
+  {
+   "name": "oauth",
+   "aliases": [],
+   "judge": "leak",
+   "why": "classic OAuth gem"
+  },
+  {
+   "name": "oauth2",
+   "aliases": [],
+   "judge": "leak",
+   "why": "very high downloads"
+  },
+  {
+   "name": "warden",
+   "aliases": [],
+   "judge": "race",
+   "why": "devise dependency, very high downloads"
+  },
+  {
+   "name": "googleapis-common-protos-types",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "very high downloads"
+  },
+  {
+   "name": "bson",
+   "aliases": [],
+   "judge": "race",
+   "why": "mongo dependency, high downloads"
+  }
+ ]
+}

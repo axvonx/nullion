@@ -1,0 +1,240 @@
+{
+ "hacker-group": [
+  {
+   "name": "Scattered Spider",
+   "aliases": [
+    "UNC3944",
+    "Octo Tempest"
+   ],
+   "judge": "heisenbug",
+   "why": "Criminal crew; named in scope"
+  },
+  {
+   "name": "ShinyHunters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Criminal crew; named in scope"
+  },
+  {
+   "name": "Conti",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Ransomware gang; named in scope"
+  },
+  {
+   "name": "Equation Group",
+   "aliases": [],
+   "judge": "leak",
+   "why": "State actor; named in scope"
+  },
+  {
+   "name": "Fancy Bear",
+   "aliases": [
+    "APT28",
+    "Sofacy",
+    "Forest Blizzard",
+    "Strontium"
+   ],
+   "judge": "off-by-one",
+   "why": "State actor; named in scope"
+  },
+  {
+   "name": "Sandworm",
+   "aliases": [
+    "Voodoo Bear"
+   ],
+   "judge": "npe",
+   "why": "State actor; named in scope"
+  },
+  {
+   "name": "Lapsus$",
+   "aliases": [
+    "Lapsus"
+   ],
+   "judge": "leak",
+   "why": "Hacktivist/extortion crew; named in scope"
+  },
+  {
+   "name": "Gay Nigger Association of America",
+   "aliases": [
+    "GNAA"
+   ],
+   "judge": "race",
+   "why": "Known trolling/hacking collective"
+  },
+  {
+   "name": "Phantom Access",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wikipedia-listed hacker group"
+  },
+  {
+   "name": "PampaLeaks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hacktivist leak collective"
+  },
+  {
+   "name": "Pangu Team",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Jailbreak hacker team"
+  },
+  {
+   "name": "Helith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unverified"
+  },
+  {
+   "name": "Jabaroot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unverified"
+  },
+  {
+   "name": "Plover-NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unverified"
+  },
+  {
+   "name": "Jewish Internet Defense Force",
+   "aliases": [
+    "JIDF"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Online activists, not clearly hackers"
+  },
+  {
+   "name": "Cyber Jihad Movement",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; unclear hacking role"
+  },
+  {
+   "name": "Project Sauron",
+   "aliases": [
+    "ProjectSauron",
+    "Strider"
+   ],
+   "judge": "race",
+   "why": "Threat actor, Kaspersky-reported"
+  },
+  {
+   "name": "Team Jorge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Hack-for-hire unit; borderline"
+  },
+  {
+   "name": "Crime Boys",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unverified"
+  },
+  {
+   "name": "Insanity Zine Corp.",
+   "aliases": [
+    "Insanity Zine Corp"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure hacker crew"
+  },
+  {
+   "name": "GnosticPlayers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Possibly individual, not group"
+  },
+  {
+   "name": "Celeb Jihad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Leak group; hacking unclear"
+  },
+  {
+   "name": "Zeroday Emergency Response Team",
+   "aliases": [
+    "ZERT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Researcher group, not hackers"
+  },
+  {
+   "name": "Pakbugs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Defacement hacker group"
+  },
+  {
+   "name": "Voiceless Victims",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure; membership unverified"
+  },
+  {
+   "name": "Bureau 121",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "North Korean unit; agency-like"
+  },
+  {
+   "name": "Spies for Peace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Activist leakers; hacking borderline"
+  },
+  {
+   "name": "Jabber Zeus",
+   "aliases": [
+    "Jabber Zeus crew"
+   ],
+   "judge": "heisenbug",
+   "why": "Named financial crime crew"
+  },
+  {
+   "name": "Handala Hack Team",
+   "aliases": [
+    "Handala"
+   ],
+   "judge": "heisenbug",
+   "why": "Named hacktivist/state-linked group"
+  },
+  {
+   "name": "Evaluation Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unfamiliar APT list entry"
+  },
+  {
+   "name": "Scybers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Unfamiliar APT list entry"
+  },
+  {
+   "name": "Urpage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "APT list entry; obscure"
+  }
+ ]
+}

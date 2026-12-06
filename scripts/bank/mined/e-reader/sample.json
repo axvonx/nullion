@@ -1,0 +1,131 @@
+[
+ {
+  "name": "Nook GlowLight Plus",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "reMarkable",
+  "aliases": [
+   "reMarkable tablet",
+   "reMarkable 2",
+   "remarkable paper tablet",
+   "reMarkable Paper Pro",
+   "remarkable 1"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Ectaco jetBook",
+  "aliases": [
+   "jetBook"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kindle Oasis",
+  "aliases": [
+   "Amazon Kindle Oasis",
+   "Oasis"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Kindle Colorsoft",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "iRiver Story",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kindle Keyboard",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Kindle Voyage",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Rocket eBook",
+  "aliases": [
+   "NuvoMedia Rocket eBook"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kindle Paperwhite",
+  "aliases": [
+   "Paperwhite",
+   "Amazon Kindle Paperwhite"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Pandigital Novel",
+  "aliases": [
+   "Pandigital Novel Personal eReader"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FLEPia",
+  "aliases": [
+   "Fujitsu FLEPia"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Woxter Paperlight",
+  "aliases": [
+   "Paperlight"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Papyre",
+  "aliases": [
+   "Papyre 601"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Icarus Reader",
+  "aliases": [
+   "Icarus Sense",
+   "Icarus"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tolino",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Nook GlowLight",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Qumo Libro",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sony Digital Paper",
+  "aliases": [
+   "Sony DPT"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kindle Scribe Colorsoft",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

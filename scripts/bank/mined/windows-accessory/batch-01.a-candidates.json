@@ -1,0 +1,543 @@
+{
+ "windows-accessory": [
+  {
+   "name": "Snipping Tool",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Snipping Tool (Wikipedia Category:Windows 7 (article titles))"
+  },
+  {
+   "name": "Sticky Notes",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sticky Notes (Wikipedia Category:Windows 7 (article titles))"
+  },
+  {
+   "name": "Chess Titans",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chess Titans (Wikipedia Category:Windows 7 (article titles))"
+  },
+  {
+   "name": "Purble Place",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Purble Place (Wikipedia Category:Windows 7 (article titles))"
+  },
+  {
+   "name": "Windows DVD Maker",
+   "aliases": [
+    "DVD Maker"
+   ],
+   "judge": "race",
+   "evidence": "Windows DVD Maker (Wikipedia Category:Windows 7 (article titles))"
+  },
+  {
+   "name": "Backup and Restore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Backup and Restore (Wikipedia Category:Windows 7 (article titles))"
+  },
+  {
+   "name": "CD Player",
+   "aliases": [
+    "CD Player (Windows)"
+   ],
+   "judge": "race",
+   "evidence": "CD Player (Windows) (Wikipedia Category:Windows media players (article titles))"
+  },
+  {
+   "name": "DVD Player",
+   "aliases": [
+    "DVD Player (Windows)"
+   ],
+   "judge": "race",
+   "evidence": "DVD Player (Windows) (Wikipedia Category:Windows media players (article titles))"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Groove Music (Wikipedia Category:Windows media players (article titles))"
+  },
+  {
+   "name": "Microsoft Movies & TV",
+   "aliases": [
+    "Movies & TV"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Movies & TV (Wikipedia Category:Windows media players (article titles))"
+  },
+  {
+   "name": "Photos",
+   "aliases": [
+    "Photos (Windows)"
+   ],
+   "judge": "leak",
+   "evidence": "Photos (Windows) (Wikipedia Category:Windows media players (article titles))"
+  },
+  {
+   "name": "Windows Camera",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Camera (Wikipedia Category:Windows media players (article titles))"
+  },
+  {
+   "name": "Windows Media Center",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Media Center (Wikipedia Category:Windows media players (article titles))"
+  },
+  {
+   "name": "Windows Media Player",
+   "aliases": [
+    "Windows Media Player (2022)"
+   ],
+   "judge": "npe",
+   "evidence": "Windows Media Player (Wikipedia Category:Windows media players (article titles))"
+  },
+  {
+   "name": "Windows Movie Maker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Movie Maker (Wikipedia Category:Windows Live (article titles))"
+  },
+  {
+   "name": "Windows Photo Gallery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows Photo Gallery (Wikipedia Category:Windows Live (article titles))"
+  },
+  {
+   "name": "Internet Explorer",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Internet Explorer (Wikipedia Category:Windows web browsers (article titles))"
+  },
+  {
+   "name": "Microsoft Edge",
+   "aliases": [
+    "Microsoft Edge Legacy"
+   ],
+   "judge": "npe",
+   "evidence": "Microsoft Edge (Wikipedia Category:Windows web browsers (article titles))"
+  },
+  {
+   "name": "Outlook Express",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Outlook Express (Wikipedia Category:Windows web browsers (article titles))"
+  },
+  {
+   "name": "NetMeeting",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NetMeeting (Wikipedia Category:Internet Explorer (article titles))"
+  },
+  {
+   "name": "Windows Address Book",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Address Book (Wikipedia Category:Internet Explorer (article titles))"
+  },
+  {
+   "name": "Windows Messaging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Messaging (Wikipedia Category:Internet Explorer (article titles))"
+  },
+  {
+   "name": "Sound Recorder",
+   "aliases": [
+    "Sound Recorder (software)"
+   ],
+   "judge": "leak",
+   "evidence": "Sound Recorder (software) (Wikipedia Category:Microsoft Windows multimedia technology (article titles))"
+  },
+  {
+   "name": "Command Prompt",
+   "aliases": [
+    "Command Prompt (Windows)",
+    "cmd"
+   ],
+   "judge": "npe",
+   "evidence": "Command Prompt (Windows) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Windows Terminal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Terminal (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "PowerShell",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PowerShell (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "COMMAND.COM",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "COMMAND.COM (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "CHKDSK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CHKDSK (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "ScanDisk",
+   "aliases": [
+    "Microsoft ScanDisk"
+   ],
+   "judge": "leak",
+   "evidence": "Microsoft ScanDisk (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Ipconfig",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ipconfig (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Ping",
+   "aliases": [
+    "Ping (networking utility)"
+   ],
+   "judge": "leak",
+   "evidence": "PathPing (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Netstat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Netstat (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Nslookup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nslookup (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "PathPing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PathPing (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Netsh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Netsh (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Net",
+   "aliases": [
+    "Net (command)"
+   ],
+   "judge": "race",
+   "evidence": "Net (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Route",
+   "aliases": [
+    "Route (command)"
+   ],
+   "judge": "race",
+   "evidence": "Route (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Traceroute",
+   "aliases": [
+    "tracert"
+   ],
+   "judge": "leak",
+   "evidence": "Traceroute (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Finger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Finger (protocol) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "XCOPY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "XCOPY (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Robocopy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robocopy (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "ATTRIB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ATTRIB (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Cacls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cacls (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Comp",
+   "aliases": [
+    "File Compare"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Comp (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Convert",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Convert (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "DELTREE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DELTREE (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "DOSKEY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DOSKEY (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Debug",
+   "aliases": [
+    "Debug (command)"
+   ],
+   "judge": "race",
+   "evidence": "Debug (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Diskcomp",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diskcomp (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Diskcopy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diskcopy (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Diskpart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diskpart (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "DriveSpace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DriveSpace (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Edlin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edlin (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Exe2bin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Exe2bin (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Fdisk",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fdisk (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Find",
+   "aliases": [
+    "Find (Windows)"
+   ],
+   "judge": "race",
+   "evidence": "Find (Windows) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Findstr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Findstr (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Forfiles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forfiles (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Format",
+   "aliases": [
+    "Format (command)"
+   ],
+   "judge": "leak",
+   "evidence": "Cabinet (file format) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Ftype",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ftype (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "MS-DOS Editor",
+   "aliases": [
+    "EDIT.COM"
+   ],
+   "judge": "race",
+   "evidence": "MS-DOS Editor (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "MSCDEX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MSCDEX (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "NTBackup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NTBackup (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Recovery Console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Recovery Console (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Regsvr32",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Regsvr32 (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Runas",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Runas (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "SUBST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUBST (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "SULFNBK.EXE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SULFNBK.EXE (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "System File Checker",
+   "aliases": [
+    "sfc"
+   ],
+   "judge": "race",
+   "evidence": "System File Checker (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Tasklist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tasklist (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Tree",
+   "aliases": [
+    "Tree (command)"
+   ],
+   "judge": "race",
+   "evidence": "Tree (command) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Whoami",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Whoami (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "WBAdmin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "WBAdmin (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Bootcfg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bootcfg (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Windows File Recovery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Windows File Recovery (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Windows Package Manager",
+   "aliases": [
+    "winget"
+   ],
+   "judge": "race",
+   "evidence": "Windows Package Manager (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "OpenSSH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OpenSSH (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "curl",
+   "aliases": [
+    "CURL"
+   ],
+   "judge": "leak",
+   "evidence": "CURL (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "tar",
+   "aliases": [
+    "Tar (computing)"
+   ],
+   "judge": "leak",
+   "evidence": "Tar (computing) (Wikipedia Category:Windows commands (article titles))"
+  },
+  {
+   "name": "Windows Backup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Edlin",
+  "Windows Media Center",
+  "Purble Place"
+ ],
+ "bitflip_candidates": [
+  "SULFNBK.EXE",
+  "Windows Messaging",
+  "Exe2bin"
+ ]
+}

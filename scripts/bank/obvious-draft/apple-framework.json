@@ -1,0 +1,82 @@
+[
+ {
+  "name": "SwiftUI",
+  "aliases": [
+   "swift ui"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "UIKit",
+  "aliases": [
+   "ui kit"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "AppKit",
+  "aliases": [
+   "app kit"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Foundation",
+  "aliases": [
+   "foundation framework",
+   "nsfoundation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Core Data",
+  "aliases": [
+   "coredata"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Cocoa",
+  "aliases": [
+   "cocoa touch",
+   "cocoa framework"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Metal",
+  "aliases": [
+   "metal api"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AVFoundation",
+  "aliases": [
+   "av foundation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Core Animation",
+  "aliases": [
+   "coreanimation",
+   "quartz core"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ARKit",
+  "aliases": [
+   "ar kit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MapKit",
+  "aliases": [
+   "map kit"
+  ],
+  "tier": "npe"
+ }
+]

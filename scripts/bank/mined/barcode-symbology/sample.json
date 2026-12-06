@@ -1,0 +1,169 @@
+[
+ {
+  "name": "DataGlyph",
+  "aliases": [
+   "Glyphs",
+   "DataGlyphs"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "GS1 Composite",
+  "aliases": [
+   "Composite",
+   "Composite Code",
+   "CC-A",
+   "CC-B",
+   "CC-C"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Royal Mail Mailmark",
+  "aliases": [
+   "Mailmark",
+   "RM Mailmark C",
+   "RM Mailmark L"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Industrial 2 of 5",
+  "aliases": [
+   "Standard 2 of 5",
+   "Code 2 of 5",
+   "Two-out-of-five code",
+   "2of5",
+   "Code 25",
+   "Code 25 Non-interleaved 2 of 5"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Cauzin Softstrip",
+  "aliases": [
+   "Softstrip"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Matrix 2 of 5",
+  "aliases": [
+   "Code 2 of 5 Matrix"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Plessey",
+  "aliases": [
+   "Plessey Code"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Code 49",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Grid Matrix",
+  "aliases": [
+   "gridmtx"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "JAB Code",
+  "aliases": [
+   "Just Another Barcode"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Data Matrix",
+  "aliases": [
+   "dmatrix",
+   "Semacode",
+   "ECC200",
+   "Data Matrix code"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Korea Post barcode",
+  "aliases": [
+   "KoreaPost"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "POSTNET",
+  "aliases": [
+   "Postal Numeric Encoding Technique",
+   "USPS POSTNET"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Pharmazentralnummer",
+  "aliases": [
+   "PZN"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Intelligent Mail barcode",
+  "aliases": [
+   "imail",
+   "USPS OneCode",
+   "OneCode",
+   "IMb",
+   "USPS Intelligent Mail",
+   "USPS4CB",
+   "4-State Customer Barcode"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Code 39",
+  "aliases": [
+   "Code 3 of 9",
+   "Code 39 Extended",
+   "LOGMARS",
+   "Code39Reader",
+   "Code3Of9Extended",
+   "Extended Code 39"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "PDF417",
+  "aliases": [
+   "MicroPDF417",
+   "Portable Data File 417",
+   "Compact PDF417"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Code 32",
+  "aliases": [
+   "Italian Pharmacode",
+   "Farmacode"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Han Xin Code",
+  "aliases": [
+   "hanxin",
+   "Chinese Sensible Code"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DotCode",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

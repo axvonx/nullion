@@ -1,0 +1,195 @@
+[
+ {
+  "name": "SMTP",
+  "aliases": [
+   "Simple Mail Transfer Protocol",
+   "RFC 821",
+   "RFC 5321"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IMAP",
+  "aliases": [
+   "Internet Message Access Protocol",
+   "IMAP4"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "POP3",
+  "aliases": [
+   "Post Office Protocol",
+   "POP"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ESMTP",
+  "aliases": [
+   "Extended SMTP",
+   "Extended Simple Mail Transfer Protocol"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SMTP AUTH",
+  "aliases": [
+   "SMTP Authentication",
+   "RFC 4954"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MIME",
+  "aliases": [
+   "Multipurpose Internet Mail Extensions",
+   "RFC 2045"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RFC 5322",
+  "aliases": [
+   "RFC 2822",
+   "Internet Message Format"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RFC 822",
+  "aliases": [
+   "RFC822",
+   "Standard for ARPA Internet Text Messages"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mbox",
+  "aliases": [
+   "mbox format",
+   "mboxrd",
+   "mboxo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Maildir",
+  "aliases": [
+   "Maildir format",
+   "Maildir++"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SPF",
+  "aliases": [
+   "Sender Policy Framework"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DKIM",
+  "aliases": [
+   "DomainKeys Identified Mail"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "DMARC",
+  "aliases": [
+   "Domain-based Message Authentication, Reporting and Conformance",
+   "Domain-based Message Authentication"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ARC",
+  "aliases": [
+   "Authenticated Received Chain"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BIMI",
+  "aliases": [
+   "Brand Indicators for Message Identification"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sender ID",
+  "aliases": [
+   "SenderID"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "S/MIME",
+  "aliases": [
+   "Secure/Multipurpose Internet Mail Extensions",
+   "SMIME"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PGP",
+  "aliases": [
+   "Pretty Good Privacy",
+   "OpenPGP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "STARTTLS",
+  "aliases": [
+   "RFC 3207",
+   "SMTP STARTTLS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "X.400",
+  "aliases": [
+   "X400",
+   "Message Handling System",
+   "MHS"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "greylisting",
+  "aliases": [
+   "graylisting",
+   "greylist",
+   "graylist"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Bayesian filtering",
+  "aliases": [
+   "Bayesian spam filtering",
+   "naive Bayes spam filter",
+   "Bayesian filter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DNSBL",
+  "aliases": [
+   "DNS blacklist",
+   "DNS blocklist",
+   "RBL",
+   "Realtime Blackhole List"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Hashcash",
+  "aliases": [
+   "hash cash"
+  ],
+  "tier": "npe"
+ }
+]

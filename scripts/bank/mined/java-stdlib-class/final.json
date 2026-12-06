@@ -1,0 +1,6478 @@
+{
+ "java-stdlib-class": [
+  {
+   "name": "Appendable",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AutoCloseable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Boolean",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Byte",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CharSequence",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Character",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Class",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ClassLoader",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ClassValue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cloneable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Comparable",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Deprecated",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Double",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Enum",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Float",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FunctionalInterface",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InheritableThreadLocal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Integer",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Iterable",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Long",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Math",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Module",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ModuleLayer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Number",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Object",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Override",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Package",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Process",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ProcessBuilder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ProcessHandle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Readable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Record",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Runnable",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Runtime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RuntimePermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SafeVarargs",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ScopedValue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SecurityManager",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Short",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "StackTraceElement",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StackWalker",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StrictMath",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "String",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "StringBuffer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "StringBuilder",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SuppressWarnings",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "System",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Thread",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ThreadGroup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ThreadLocal",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Void",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AbstractCollection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AbstractList",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AbstractMap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AbstractQueue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AbstractSequentialList",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AbstractSet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ArrayDeque",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ArrayList",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Arrays",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Base64",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BitSet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Calendar",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Collection",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Collections",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Comparator",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Currency",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Date",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Deque",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dictionary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DoubleSummaryStatistics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EnumMap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EnumSet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Enumeration",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "EventListener",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EventListenerProxy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EventObject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Formattable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FormattableFlags",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Formatter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GregorianCalendar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HashMap",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HashSet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hashtable",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HexFormat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IdentityHashMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IntSummaryStatistics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Iterator",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LinkedHashMap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LinkedHashSet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LinkedList",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "List",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ListIterator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ListResourceBundle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Locale",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LongSummaryStatistics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Map",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "NavigableMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NavigableSet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Objects",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Observable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Observer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Optional",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OptionalDouble",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OptionalInt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OptionalLong",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrimitiveIterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PriorityQueue",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Properties",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PropertyPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PropertyResourceBundle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Queue",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Random",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RandomAccess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ResourceBundle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Scanner",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SequencedCollection",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SequencedMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SequencedSet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ServiceLoader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Set",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "SimpleTimeZone",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SortedMap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SortedSet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Spliterator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spliterators",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SplittableRandom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stack",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "StringJoiner",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StringTokenizer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TimeZone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Timer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TimerTask",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TreeMap",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TreeSet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "UUID",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Vector",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WeakHashMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BufferedInputStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BufferedOutputStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BufferedReader",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BufferedWriter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ByteArrayInputStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ByteArrayOutputStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CharArrayReader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CharArrayWriter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Closeable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Console",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DataInput",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DataInputStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DataOutput",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DataOutputStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Externalizable",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "File",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FileDescriptor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileFilter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FileInputStream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FileOutputStream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FilePermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FileReader",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FileWriter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "FilenameFilter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FilterInputStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FilterOutputStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FilterReader",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FilterWriter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flushable",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InputStream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "InputStreamReader",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LineNumberInputStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LineNumberReader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ObjectInput",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ObjectInputFilter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjectInputStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ObjectInputValidation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjectOutput",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ObjectOutputStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ObjectStreamClass",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjectStreamConstants",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjectStreamField",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OutputStream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OutputStreamWriter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PipedInputStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PipedOutputStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PipedReader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PipedWriter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrintStream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PrintWriter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PushbackInputStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PushbackReader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RandomAccessFile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Reader",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SequenceInputStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Serial",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Serializable",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SerializablePermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StreamTokenizer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StringBufferInputStream",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "StringReader",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StringWriter",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Writer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AccessMode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CopyOption",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DirectoryStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileStore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FileSystem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileSystems",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileVisitOption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FileVisitResult",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileVisitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Files",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LinkOption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinkPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenOption",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Path",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PathMatcher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Paths",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SecureDirectoryStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimpleFileVisitor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StandardCopyOption",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StandardOpenOption",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "StandardWatchEventKinds",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WatchEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WatchKey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WatchService",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Watchable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsynchronousByteChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsynchronousChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsynchronousChannelGroup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsynchronousFileChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AsynchronousServerSocketChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsynchronousSocketChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ByteChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Channel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Channels",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CompletionHandler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DatagramChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileLock",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GatheringByteChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InterruptibleChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MembershipKey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MulticastChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetworkChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pipe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ReadableByteChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ScatteringByteChannel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SeekableByteChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SelectableChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SelectionKey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Selector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ServerSocketChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SocketChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WritableByteChannel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AbstractExecutorService",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ArrayBlockingQueue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BlockingDeque",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BlockingQueue",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Callable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CompletableFuture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CompletionService",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CompletionStage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConcurrentHashMap",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConcurrentLinkedDeque",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConcurrentLinkedQueue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConcurrentMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ConcurrentNavigableMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConcurrentSkipListMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConcurrentSkipListSet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CopyOnWriteArrayList",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CopyOnWriteArraySet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CountDownLatch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CountedCompleter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyclicBarrier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DelayQueue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Delayed",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Exchanger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Executor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ExecutorCompletionService",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ExecutorService",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Executors",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Flow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ForkJoinPool",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ForkJoinTask",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ForkJoinWorkerThread",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Future",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FutureTask",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LinkedBlockingDeque",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LinkedBlockingQueue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LinkedTransferQueue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phaser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PriorityBlockingQueue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RecursiveAction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RecursiveTask",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RejectedExecutionHandler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RunnableFuture",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RunnableScheduledFuture",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ScheduledExecutorService",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ScheduledFuture",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ScheduledThreadPoolExecutor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Semaphore",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StructuredTaskScope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SubmissionPublisher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SynchronousQueue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ThreadFactory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ThreadLocalRandom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ThreadPoolExecutor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TimeUnit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TransferQueue",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BaseStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Collector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Collectors",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DoubleStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gatherer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gatherers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IntStream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LongStream",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stream",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "StreamSupport",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BiConsumer",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BiFunction",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BiPredicate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BinaryOperator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BooleanSupplier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Consumer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DoubleBinaryOperator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoubleConsumer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoubleFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoublePredicate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoubleSupplier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoubleToIntFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoubleToLongFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DoubleUnaryOperator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Function",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IntBinaryOperator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IntConsumer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IntFunction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IntPredicate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IntSupplier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IntToDoubleFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IntToLongFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IntUnaryOperator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LongBinaryOperator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LongConsumer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LongFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LongPredicate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LongSupplier",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LongToDoubleFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LongToIntFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LongUnaryOperator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjDoubleConsumer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjIntConsumer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ObjLongConsumer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Predicate",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Supplier",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ToDoubleBiFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ToDoubleFunction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ToIntBiFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ToIntFunction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ToLongBiFunction",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ToLongFunction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UnaryOperator",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Clock",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DayOfWeek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Duration",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Instant",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "InstantSource",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LocalDate",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LocalDateTime",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LocalTime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Month",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MonthDay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OffsetDateTime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OffsetTime",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Period",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Year",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "YearMonth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZoneId",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ZoneOffset",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ZonedDateTime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Annotation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AttributedCharacterIterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AttributedString",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bidi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BreakIterator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CharacterIterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ChoiceFormat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CollationElementIterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CollationKey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Collator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CompactNumberFormat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DateFormat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DateFormatSymbols",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DecimalFormat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DecimalFormatSymbols",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FieldPosition",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Format",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MessageFormat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Normalizer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NumberFormat",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ParsePosition",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RuleBasedCollator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimpleDateFormat",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "StringCharacterIterator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Authenticator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CacheRequest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CacheResponse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ContentHandler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ContentHandlerFactory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CookieHandler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CookieManager",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CookiePolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CookieStore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DatagramPacket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DatagramSocket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DatagramSocketImpl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DatagramSocketImplFactory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FileNameMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HttpCookie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HttpURLConnection",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IDN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inet4Address",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Inet6Address",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InetAddress",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "InetSocketAddress",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "InterfaceAddress",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JarURLConnection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MulticastSocket",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NetPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetworkInterface",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PasswordAuthentication",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProtocolFamily",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Proxy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProxySelector",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ResponseCache",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecureCacheResponse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ServerSocket",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Socket",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SocketAddress",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SocketImpl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SocketImplFactory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SocketOption",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SocketOptions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SocketPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StandardProtocolFamily",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StandardSocketOptions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "URL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "URLClassLoader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "URLConnection",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "URLDecoder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "URLEncoder",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "URLPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URLStreamHandler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URLStreamHandlerFactory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnixDomainSocketAddress",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AccessControlContext",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AccessController",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AlgorithmConstraints",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlgorithmParameterGenerator",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlgorithmParameterGeneratorSpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlgorithmParameters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlgorithmParametersSpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AllPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AsymmetricKey",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AuthProvider",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BasicPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Certificate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CodeSigner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CodeSource",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CryptoPrimitive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DigestInputStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DigestOutputStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DomainCombiner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DomainLoadStoreParameter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DrbgParameters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GuardedObject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Identity",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IdentityScope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Key",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeyFactory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeyFactorySpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeyPair",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeyPairGenerator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeyPairGeneratorSpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeyRep",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeyStore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeyStoreSpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MessageDigest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MessageDigestSpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PKCS12Attribute",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Permission",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PermissionCollection",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Permissions",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Policy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PolicySpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Principal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrivateKey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrivilegedAction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrivilegedExceptionAction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ProtectionDomain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Provider",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PublicKey",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SecureClassLoader",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecureRandom",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SecureRandomParameters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SecureRandomSpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Security",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SecurityPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Signature",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SignatureSpi",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SignedObject",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Signer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Timestamp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "URIParameter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnresolvedPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AccessFlag",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AccessibleObject",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AnnotatedArrayType",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AnnotatedElement",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AnnotatedParameterizedType",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AnnotatedType",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AnnotatedTypeVariable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AnnotatedWildcardType",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Array",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ClassFileFormatVersion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Constructor",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Executable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Field",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GenericArrayType",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GenericDeclaration",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InvocationHandler",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Member",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Method",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Modifier",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Parameter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ParameterizedType",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RecordComponent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ReflectPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Type",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TypeVariable",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WildcardType",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWTEvent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AWTEventMulticaster",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWTKeyStroke",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AWTPermission",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ActiveEvent",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Adjustable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlphaComposite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BasicStroke",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BorderLayout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BufferCapabilities",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Button",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Canvas",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CardLayout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Checkbox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CheckboxGroup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CheckboxMenuItem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Choice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Color",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Component",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ComponentOrientation",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Composite",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CompositeContext",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Container",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ContainerOrderFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cursor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DefaultFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultKeyboardFocusManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Desktop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dialog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dimension",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DisplayMode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Event",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EventQueue",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FileDialog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FlowLayout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Font",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FontMetrics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Frame",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GradientPaint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Graphics",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Graphics2D",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GraphicsConfigTemplate",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GraphicsConfiguration",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GraphicsDevice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GraphicsEnvironment",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GridBagConstraints",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GridBagLayout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GridLayout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Image",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ImageCapabilities",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Insets",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ItemSelectable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JobAttributes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeyEventDispatcher",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeyEventPostProcessor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "KeyboardFocusManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Label",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LayoutManager",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "LayoutManager2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LinearGradientPaint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MediaTracker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Menu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MenuBar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MenuComponent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MenuContainer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MenuItem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MenuShortcut",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MouseInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MultipleGradientPaint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PageAttributes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Paint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PaintContext",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Panel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Point",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PointerInfo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polygon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PopupMenu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PrintGraphics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PrintJob",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RadialGradientPaint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rectangle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RenderingHints",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robot",
+   "aliases": [
+    "java.awt.Robot"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ScrollPane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Scrollbar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SecondaryLoop",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shape",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SplashScreen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stroke",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SystemColor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SystemTray",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Taskbar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TextArea",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TextComponent",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TextField",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TexturePaint",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Toolkit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Transparency",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TrayIcon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Window",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AbstractAction",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AbstractButton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AbstractCellEditor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AbstractListModel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AbstractSpinnerModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Action",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ActionMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BorderFactory",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BoundedRangeModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Box",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BoxLayout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ButtonGroup",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ButtonModel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CellEditor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CellRendererPane",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ComboBoxEditor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ComboBoxModel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ComponentInputMap",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DebugGraphics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultBoundedRangeModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultButtonModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultCellEditor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultComboBoxModel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DefaultDesktopManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultFocusManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultListCellRenderer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DefaultListModel",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DefaultListSelectionModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultRowSorter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DefaultSingleSelectionModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DesktopManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DropMode",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FocusManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GrayFilter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GroupLayout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Icon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ImageIcon",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "InputMap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "InputVerifier",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JButton",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JCheckBox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JCheckBoxMenuItem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JColorChooser",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JComboBox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JComponent",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JDesktopPane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JDialog",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JEditorPane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JFileChooser",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JFormattedTextField",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JFrame",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JInternalFrame",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JLabel",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JLayer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JLayeredPane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JList",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JMenu",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JMenuBar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JMenuItem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JOptionPane",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JPanel",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JPasswordField",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JPopupMenu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JProgressBar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JRadioButton",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JRadioButtonMenuItem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JRootPane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JScrollBar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JScrollPane",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JSeparator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JSlider",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JSpinner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JSplitPane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JTabbedPane",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JTable",
+   "aliases": [
+    "javax.swing.JTable"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "JTextArea",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JTextField",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "JTextPane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JToggleButton",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JToolBar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JToolTip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JTree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JViewport",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "JWindow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KeyStroke",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LayoutFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LayoutStyle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ListCellRenderer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ListModel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ListSelectionModel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LookAndFeel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MenuElement",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MenuSelectionManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MutableComboBoxModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OverlayLayout",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Painter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Popup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PopupFactory",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProgressMonitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProgressMonitorInputStream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Renderer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RepaintManager",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RootPaneContainer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RowFilter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RowSorter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ScrollPaneConstants",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ScrollPaneLayout",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Scrollable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SingleSelectionModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SizeRequirements",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SizeSequence",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SortOrder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SortingFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpinnerDateModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpinnerListModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpinnerModel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpinnerNumberModel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spring",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SpringLayout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SwingConstants",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SwingContainer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SwingUtilities",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SwingWorker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ToolTipManager",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TransferHandler",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UIDefaults",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UIManager",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ViewportLayout",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "WindowConstants",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LazyConstant",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ListFormat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BinaryEncodable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PEMDecoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PEMEncoder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "ScrollPaneAdjustable",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InternalFrameFocusTraversalPolicy",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Boolean",
+    "b": "BooleanSupplier",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Byte",
+    "b": "ByteArrayInputStream",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Byte",
+    "b": "ByteArrayOutputStream",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Byte",
+    "b": "ByteChannel",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Character",
+    "b": "CharacterIterator",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Class",
+    "b": "ClassLoader",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Class",
+    "b": "ClassValue",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Class",
+    "b": "ClassFileFormatVersion",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleSummaryStatistics",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleStream",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleBinaryOperator",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleConsumer",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleFunction",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoublePredicate",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleSupplier",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleToIntFunction",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleToLongFunction",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double",
+    "b": "DoubleUnaryOperator",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enum",
+    "b": "EnumMap",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enum",
+    "b": "EnumSet",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enum",
+    "b": "Enumeration",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FunctionalInterface",
+    "b": "Function",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongSummaryStatistics",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongStream",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongBinaryOperator",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongConsumer",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongFunction",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongPredicate",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongSupplier",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongToDoubleFunction",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongToIntFunction",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Long",
+    "b": "LongUnaryOperator",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Module",
+    "b": "ModuleLayer",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Number",
+    "b": "NumberFormat",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "Objects",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectInput",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectInputFilter",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectInputStream",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectInputValidation",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectOutput",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectOutputStream",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectStreamClass",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectStreamConstants",
+    "score": 0.71,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Object",
+    "b": "ObjectStreamField",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Process",
+    "b": "ProcessBuilder",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Process",
+    "b": "ProcessHandle",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Readable",
+    "b": "ReadableByteChannel",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Record",
+    "b": "RecordComponent",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Runnable",
+    "b": "RunnableFuture",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Runnable",
+    "b": "RunnableScheduledFuture",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Runtime",
+    "b": "RuntimePermission",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SecurityManager",
+    "b": "Security",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StackTraceElement",
+    "b": "Stack",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StackWalker",
+    "b": "Stack",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "String",
+    "b": "StringBuffer",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "String",
+    "b": "StringBuilder",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "String",
+    "b": "StringJoiner",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "String",
+    "b": "StringTokenizer",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "String",
+    "b": "StringBufferInputStream",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "String",
+    "b": "StringReader",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "String",
+    "b": "StringWriter",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "String",
+    "b": "StringCharacterIterator",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StringBuffer",
+    "b": "StringBuilder",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "StringBuffer",
+    "b": "StringBufferInputStream",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "System",
+    "b": "SystemColor",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "System",
+    "b": "SystemTray",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Thread",
+    "b": "ThreadGroup",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Thread",
+    "b": "ThreadLocal",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Thread",
+    "b": "ThreadFactory",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Thread",
+    "b": "ThreadLocalRandom",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Thread",
+    "b": "ThreadPoolExecutor",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ThreadLocal",
+    "b": "ThreadLocalRandom",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AbstractCollection",
+    "b": "AbstractAction",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AbstractCollection",
+    "b": "AbstractCellEditor",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AbstractList",
+    "b": "AbstractSet",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AbstractList",
+    "b": "AbstractListModel",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AbstractQueue",
+    "b": "AbstractSet",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ArrayDeque",
+    "b": "Array",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ArrayList",
+    "b": "Arrays",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ArrayList",
+    "b": "Array",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Arrays",
+    "b": "Array",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collection",
+    "b": "Collections",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collection",
+    "b": "Collector",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collection",
+    "b": "Collectors",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collections",
+    "b": "Collector",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collections",
+    "b": "Collectors",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Date",
+    "b": "DateFormat",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Date",
+    "b": "DateFormatSymbols",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EventListener",
+    "b": "EventListenerProxy",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EventListener",
+    "b": "Event",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EventListenerProxy",
+    "b": "Event",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "EventObject",
+    "b": "Event",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Formattable",
+    "b": "FormattableFlags",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Formattable",
+    "b": "Formatter",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Formattable",
+    "b": "Format",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FormattableFlags",
+    "b": "Format",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Formatter",
+    "b": "Format",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IdentityHashMap",
+    "b": "Identity",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LinkedHashMap",
+    "b": "LinkedHashSet",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "List",
+    "b": "ListIterator",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "List",
+    "b": "ListResourceBundle",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "List",
+    "b": "ListCellRenderer",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "List",
+    "b": "ListModel",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "List",
+    "b": "ListSelectionModel",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "List",
+    "b": "ListFormat",
+    "score": 0.5,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Locale",
+    "b": "LocalDate",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Locale",
+    "b": "LocalTime",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NavigableMap",
+    "b": "NavigableSet",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Objects",
+    "b": "ObjectStreamClass",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Objects",
+    "b": "ObjectStreamConstants",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Objects",
+    "b": "ObjectStreamField",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Observable",
+    "b": "Observer",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optional",
+    "b": "OptionalDouble",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Optional",
+    "b": "OptionalInt",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Optional",
+    "b": "OptionalLong",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "OptionalInt",
+    "b": "OptionalLong",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PriorityQueue",
+    "b": "PriorityBlockingQueue",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Random",
+    "b": "RandomAccess",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Random",
+    "b": "RandomAccessFile",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RandomAccess",
+    "b": "RandomAccessFile",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SequencedMap",
+    "b": "SequencedSet",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spliterator",
+    "b": "Spliterators",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StringJoiner",
+    "b": "StringWriter",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Timer",
+    "b": "TimerTask",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BufferedInputStream",
+    "b": "BufferedOutputStream",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "BufferedReader",
+    "b": "BufferedWriter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ByteArrayInputStream",
+    "b": "ByteArrayOutputStream",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CharArrayReader",
+    "b": "CharArrayWriter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DataInput",
+    "b": "DataInputStream",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DataInputStream",
+    "b": "DataOutputStream",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DataOutput",
+    "b": "DataOutputStream",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileDescriptor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileFilter",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileInputStream",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileOutputStream",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FilePermission",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileReader",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileWriter",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FilenameFilter",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileStore",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileSystem",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileSystems",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileVisitOption",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileVisitResult",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileVisitor",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "Files",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileChannel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileLock",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileNameMap",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "File",
+    "b": "FileDialog",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileFilter",
+    "b": "FileWriter",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileFilter",
+    "b": "FilenameFilter",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FileInputStream",
+    "b": "FileOutputStream",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FilterInputStream",
+    "b": "FilterOutputStream",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FilterReader",
+    "b": "FilterWriter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InputStream",
+    "b": "InputStreamReader",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ObjectInput",
+    "b": "ObjectInputFilter",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ObjectInput",
+    "b": "ObjectInputStream",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ObjectInput",
+    "b": "ObjectInputValidation",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ObjectInput",
+    "b": "ObjectOutput",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ObjectInputFilter",
+    "b": "ObjectInputStream",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ObjectInputStream",
+    "b": "ObjectOutputStream",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ObjectOutput",
+    "b": "ObjectOutputStream",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ObjectStreamClass",
+    "b": "ObjectStreamConstants",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ObjectStreamClass",
+    "b": "ObjectStreamField",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OutputStream",
+    "b": "OutputStreamWriter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PipedInputStream",
+    "b": "PipedOutputStream",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PipedInputStream",
+    "b": "Pipe",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PipedOutputStream",
+    "b": "Pipe",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PipedReader",
+    "b": "Pipe",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PipedWriter",
+    "b": "Pipe",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serial",
+    "b": "Serializable",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serial",
+    "b": "SerializablePermission",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Serializable",
+    "b": "SerializablePermission",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StreamTokenizer",
+    "b": "Stream",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StringReader",
+    "b": "StringWriter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileStore",
+    "b": "FileVisitor",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileStore",
+    "b": "Files",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileSystem",
+    "b": "FileSystems",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FileSystem",
+    "b": "Files",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileSystems",
+    "b": "Files",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileVisitOption",
+    "b": "FileVisitor",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FileVisitResult",
+    "b": "FileVisitor",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Path",
+    "b": "PathMatcher",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Path",
+    "b": "Paths",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StandardCopyOption",
+    "b": "StandardOpenOption",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StandardCopyOption",
+    "b": "StandardSocketOptions",
+    "score": 0.86,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StandardOpenOption",
+    "b": "StandardSocketOptions",
+    "score": 0.84,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousByteChannel",
+    "b": "AsynchronousChannel",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousByteChannel",
+    "b": "AsynchronousChannelGroup",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousByteChannel",
+    "b": "AsynchronousFileChannel",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousByteChannel",
+    "b": "AsynchronousSocketChannel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousChannel",
+    "b": "AsynchronousChannelGroup",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousChannel",
+    "b": "AsynchronousFileChannel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousChannel",
+    "b": "AsynchronousServerSocketChannel",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousChannel",
+    "b": "AsynchronousSocketChannel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousChannelGroup",
+    "b": "AsynchronousFileChannel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousChannelGroup",
+    "b": "AsynchronousSocketChannel",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousFileChannel",
+    "b": "AsynchronousSocketChannel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AsynchronousServerSocketChannel",
+    "b": "AsynchronousSocketChannel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Channel",
+    "b": "Channels",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CompletionHandler",
+    "b": "CompletionStage",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MembershipKey",
+    "b": "Member",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ServerSocketChannel",
+    "b": "ServerSocket",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SocketChannel",
+    "b": "Socket",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ArrayBlockingQueue",
+    "b": "Array",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BlockingDeque",
+    "b": "BlockingQueue",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CompletionService",
+    "b": "CompletionStage",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConcurrentHashMap",
+    "b": "ConcurrentMap",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConcurrentLinkedDeque",
+    "b": "ConcurrentLinkedQueue",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConcurrentMap",
+    "b": "ConcurrentSkipListMap",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConcurrentSkipListMap",
+    "b": "ConcurrentSkipListSet",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CopyOnWriteArrayList",
+    "b": "CopyOnWriteArraySet",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Executor",
+    "b": "ExecutorCompletionService",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Executor",
+    "b": "ExecutorService",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Executor",
+    "b": "Executors",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ExecutorCompletionService",
+    "b": "ExecutorService",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ExecutorService",
+    "b": "Executors",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Flow",
+    "b": "FlowLayout",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Future",
+    "b": "FutureTask",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LinkedBlockingDeque",
+    "b": "LinkedBlockingQueue",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RunnableFuture",
+    "b": "RunnableScheduledFuture",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collector",
+    "b": "Collectors",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collector",
+    "b": "Collator",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Collectors",
+    "b": "Collator",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gatherer",
+    "b": "Gatherers",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Stream",
+    "b": "StreamSupport",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DoubleBinaryOperator",
+    "b": "DoubleUnaryOperator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DoubleFunction",
+    "b": "DoubleToIntFunction",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DoubleFunction",
+    "b": "DoubleToLongFunction",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DoubleToIntFunction",
+    "b": "DoubleToLongFunction",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IntToDoubleFunction",
+    "b": "IntToLongFunction",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LongBinaryOperator",
+    "b": "LongUnaryOperator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LongFunction",
+    "b": "LongToDoubleFunction",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LongFunction",
+    "b": "LongToIntFunction",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LongToDoubleFunction",
+    "b": "LongToIntFunction",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ToDoubleBiFunction",
+    "b": "ToDoubleFunction",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ToIntBiFunction",
+    "b": "ToIntFunction",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ToLongBiFunction",
+    "b": "ToLongFunction",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Instant",
+    "b": "InstantSource",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LocalDate",
+    "b": "LocalDateTime",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "LocalDate",
+    "b": "LocalTime",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LocalDateTime",
+    "b": "LocalTime",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Month",
+    "b": "MonthDay",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "OffsetDateTime",
+    "b": "OffsetTime",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Year",
+    "b": "YearMonth",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ChoiceFormat",
+    "b": "Choice",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DateFormat",
+    "b": "DateFormatSymbols",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DecimalFormat",
+    "b": "DecimalFormatSymbols",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FieldPosition",
+    "b": "Field",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ContentHandler",
+    "b": "ContentHandlerFactory",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CookieHandler",
+    "b": "CookieManager",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DatagramPacket",
+    "b": "DatagramSocket",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DatagramPacket",
+    "b": "DatagramSocketImpl",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DatagramSocket",
+    "b": "DatagramSocketImpl",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DatagramSocket",
+    "b": "DatagramSocketImplFactory",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DatagramSocketImpl",
+    "b": "DatagramSocketImplFactory",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Inet4Address",
+    "b": "InetAddress",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Inet4Address",
+    "b": "InetSocketAddress",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Inet6Address",
+    "b": "InetAddress",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Inet6Address",
+    "b": "InetSocketAddress",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "InetAddress",
+    "b": "InetSocketAddress",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Proxy",
+    "b": "ProxySelector",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Socket",
+    "b": "SocketAddress",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Socket",
+    "b": "SocketImpl",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Socket",
+    "b": "SocketImplFactory",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Socket",
+    "b": "SocketOption",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Socket",
+    "b": "SocketOptions",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Socket",
+    "b": "SocketPermission",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SocketImpl",
+    "b": "SocketImplFactory",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SocketOption",
+    "b": "SocketOptions",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "URLStreamHandler",
+    "b": "URLStreamHandlerFactory",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AccessControlContext",
+    "b": "AccessController",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AlgorithmParameterGenerator",
+    "b": "AlgorithmParameterGeneratorSpi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AlgorithmParameterGenerator",
+    "b": "AlgorithmParameters",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AlgorithmParameterGeneratorSpi",
+    "b": "AlgorithmParameters",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AlgorithmParameterGeneratorSpi",
+    "b": "AlgorithmParametersSpi",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AlgorithmParameters",
+    "b": "AlgorithmParametersSpi",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DigestInputStream",
+    "b": "DigestOutputStream",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Guard",
+    "b": "GuardedObject",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Identity",
+    "b": "IdentityScope",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KeyFactory",
+    "b": "KeyFactorySpi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "KeyPair",
+    "b": "KeyPairGenerator",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KeyPair",
+    "b": "KeyPairGeneratorSpi",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "KeyPairGenerator",
+    "b": "KeyPairGeneratorSpi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "KeyStore",
+    "b": "KeyStoreSpi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "KeyStore",
+    "b": "KeyStroke",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MessageDigest",
+    "b": "MessageDigestSpi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Permission",
+    "b": "PermissionCollection",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Permission",
+    "b": "Permissions",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Policy",
+    "b": "PolicySpi",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PrivilegedAction",
+    "b": "PrivilegedExceptionAction",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SecureRandom",
+    "b": "SecureRandomParameters",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SecureRandom",
+    "b": "SecureRandomSpi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Security",
+    "b": "SecurityPermission",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Signature",
+    "b": "SignatureSpi",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "AnnotatedArrayType",
+    "b": "AnnotatedType",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AnnotatedArrayType",
+    "b": "AnnotatedWildcardType",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AnnotatedType",
+    "b": "AnnotatedTypeVariable",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AnnotatedType",
+    "b": "AnnotatedWildcardType",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Parameter",
+    "b": "ParameterizedType",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Type",
+    "b": "TypeVariable",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AWTEvent",
+    "b": "AWTEventMulticaster",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Button",
+    "b": "ButtonGroup",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Button",
+    "b": "ButtonModel",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Checkbox",
+    "b": "CheckboxGroup",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Checkbox",
+    "b": "CheckboxMenuItem",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Component",
+    "b": "ComponentOrientation",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Component",
+    "b": "ComponentInputMap",
+    "score": 0.79,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Composite",
+    "b": "CompositeContext",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Container",
+    "b": "ContainerOrderFocusTraversalPolicy",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DefaultKeyboardFocusManager",
+    "b": "DefaultFocusManager",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Desktop",
+    "b": "DesktopManager",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Event",
+    "b": "EventQueue",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Font",
+    "b": "FontMetrics",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Graphics",
+    "b": "Graphics2D",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Graphics",
+    "b": "GraphicsConfigTemplate",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Graphics",
+    "b": "GraphicsConfiguration",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Graphics",
+    "b": "GraphicsDevice",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Graphics",
+    "b": "GraphicsEnvironment",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Graphics2D",
+    "b": "GraphicsDevice",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "GridBagLayout",
+    "b": "GridLayout",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Image",
+    "b": "ImageCapabilities",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Image",
+    "b": "ImageIcon",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LayoutManager",
+    "b": "LayoutManager2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Menu",
+    "b": "MenuBar",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Menu",
+    "b": "MenuComponent",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Menu",
+    "b": "MenuContainer",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Menu",
+    "b": "MenuItem",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Menu",
+    "b": "MenuShortcut",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Menu",
+    "b": "MenuElement",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Menu",
+    "b": "MenuSelectionManager",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paint",
+    "b": "PaintContext",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paint",
+    "b": "Painter",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Point",
+    "b": "PointerInfo",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PopupMenu",
+    "b": "Popup",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ScrollPane",
+    "b": "ScrollPaneConstants",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ScrollPane",
+    "b": "ScrollPaneLayout",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ScrollPane",
+    "b": "Scrollable",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ScrollPane",
+    "b": "ScrollPaneAdjustable",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Window",
+    "b": "WindowConstants",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AbstractAction",
+    "b": "AbstractButton",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "AbstractListModel",
+    "b": "AbstractSpinnerModel",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Action",
+    "b": "ActionMap",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DefaultButtonModel",
+    "b": "DefaultListModel",
+    "score": 0.91,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DefaultDesktopManager",
+    "b": "DefaultFocusManager",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DefaultListModel",
+    "b": "DefaultListSelectionModel",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DefaultListSelectionModel",
+    "b": "DefaultSingleSelectionModel",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JCheckBox",
+    "b": "JCheckBoxMenuItem",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JLayer",
+    "b": "JLayeredPane",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMenu",
+    "b": "JMenuBar",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JMenu",
+    "b": "JMenuItem",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JRadioButton",
+    "b": "JRadioButtonMenuItem",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JScrollBar",
+    "b": "JScrollPane",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "JTextArea",
+    "b": "JTextPane",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Popup",
+    "b": "PopupFactory",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ProgressMonitor",
+    "b": "ProgressMonitorInputStream",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SpinnerDateModel",
+    "b": "SpinnerListModel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SpinnerDateModel",
+    "b": "SpinnerModel",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SpinnerDateModel",
+    "b": "SpinnerNumberModel",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SpinnerListModel",
+    "b": "SpinnerModel",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SpinnerModel",
+    "b": "SpinnerNumberModel",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Spring",
+    "b": "SpringLayout",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SwingConstants",
+    "b": "SwingContainer",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "keys": {
+  "score": 3.0
+ },
+ "BigInt": {
+  "score": 3.0
+ },
+ "Infinity": {
+  "score": 3.0
+ },
+ "undefined": {
+  "score": 5.0
+ },
+ "TypeError": {
+  "score": 3.0
+ },
+ "SyntaxError": {
+  "score": 2.0
+ },
+ "ReferenceError": {
+  "score": 2.0
+ },
+ "concat": {
+  "score": 3.0
+ },
+ "every": {
+  "score": 2.0
+ },
+ "find": {
+  "score": 3.0
+ },
+ "includes": {
+  "score": 3.0
+ },
+ "reverse": {
+  "score": 3.0
+ },
+ "shift": {
+  "score": 2.0
+ },
+ "some": {
+  "score": 2.0
+ },
+ "splice": {
+  "score": 3.0
+ },
+ "unshift": {
+  "score": 2.0
+ },
+ "startsWith": {
+  "score": 2.0
+ },
+ "substring": {
+  "score": 3.0
+ },
+ "toLowerCase": {
+  "score": 3.0
+ },
+ "toUpperCase": {
+  "score": 3.0
+ },
+ "getDate": {
+  "score": 2.0
+ },
+ "getDay": {
+  "score": 2.0
+ },
+ "getFullYear": {
+  "score": 3.0
+ },
+ "getHours": {
+  "score": 2.0
+ },
+ "getMonth": {
+  "score": 2.0
+ },
+ "getTime": {
+  "score": 3.0
+ },
+ "Object.assign": {
+  "score": 3.0
+ },
+ "Object.create": {
+  "score": 3.0
+ },
+ "Math.PI": {
+  "score": 3.0
+ },
+ "Math.ceil": {
+  "score": 3.0
+ },
+ "Math.min": {
+  "score": 3.0
+ },
+ "Math.pow": {
+  "score": 2.0
+ },
+ "Promise.all": {
+  "score": 4.0
+ },
+ "Promise.reject": {
+  "score": 2.0
+ },
+ "Promise.resolve": {
+  "score": 3.0
+ },
+ "length": {
+  "score": 4.0
+ },
+ "Array.from": {
+  "score": 3.0
+ },
+ "Array.isArray": {
+  "score": 3.0
+ },
+ "Symbol": {
+  "score": 3.0
+ },
+ "decodeURI": {
+  "score": 1.0
+ },
+ "decodeURIComponent": {
+  "score": 2.0
+ },
+ "encodeURI": {
+  "score": 1.0
+ },
+ "encodeURIComponent": {
+  "score": 3.0
+ },
+ "isFinite": {
+  "score": 2.0
+ },
+ "findIndex": {
+  "score": 2.0
+ },
+ "toLocaleString": {
+  "score": 2.0
+ },
+ "toString": {
+  "score": 4.0
+ },
+ "charAt": {
+  "score": 3.0
+ },
+ "match": {
+  "score": 3.0
+ },
+ "setDate": {
+  "score": 1.0
+ },
+ "setHours": {
+  "score": 2.0
+ },
+ "toISOString": {
+  "score": 4.0
+ },
+ "delete": {
+  "score": 3.0
+ },
+ "Math.E": {
+  "score": 2.0
+ },
+ "Math.acos": {
+  "score": 2.0
+ },
+ "Math.asin": {
+  "score": 2.0
+ },
+ "Math.atan2": {
+  "score": 3.0
+ },
+ "Math.cos": {
+  "score": 3.0
+ },
+ "Math.exp": {
+  "score": 2.0
+ },
+ "Math.log": {
+  "score": 3.0
+ },
+ "Math.log10": {
+  "score": 1.0
+ },
+ "Math.log2": {
+  "score": 1.0
+ },
+ "Math.sin": {
+  "score": 3.0
+ },
+ "Math.tan": {
+  "score": 2.0
+ },
+ "Reflect.apply": {
+  "score": 1.0
+ },
+ "size": {
+  "score": 3.0
+ },
+ "Math.LN2": {
+  "score": 1.0
+ }
+}

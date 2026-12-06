@@ -1,0 +1,67 @@
+{
+ "bitflip": {
+  "name": "Murfie",
+  "why": "oddity: Murfie stored customers' mailed-in physical CDs in a warehouse and let them stream the rips and trade the discs online."
+ },
+ "womm": [],
+ "womm_none": "Grooveshark, Rdio and Spotify-tier names are sincere answers that tech-literate players type, and the rest are either obscure or have no in-joke reputation that players bring up to show off.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Baboom",
+    "why": "other: Baboom was the music service started by Megaupload founder Kim Dotcom, launched in 2015 after years of delays."
+   },
+   {
+    "name": "thesixtyone",
+    "why": "oddity: thesixtyone gamified music discovery: listeners earned reputation points and completed quests for 'bumping' songs before they became popular."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Zune Pass",
+    "kind": "joke",
+    "why": "Players might type it for the Zune's meme status as Microsoft's failed iPod rival, but it is also a known sincere answer for a defunct subscription service."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An online service that streamed music on demand to its users. The strongest case against it is that it was a personal-collection locker and used-CD marketplace with no licensed catalogue, closer to Ubuntu One Music than to Spotify. It still streamed music on demand under its own brand, which the scope's 'delivers music to listeners on demand' covers.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Murfie, founded in Madison, Wisconsin in 2012, had users mail in their physical CDs, kept the discs in its warehouse, and let owners stream or download the rips and trade the discs with other users.",
+   "why": "A small regional startup that almost no player has heard of or would type. The physical-discs-in-a-warehouse twist makes it a satisfying reveal."
+  },
+  "contenders": [
+   {
+    "name": "Murfie",
+    "member": true,
+    "member_why": "An online on-demand music streaming service built on users' own disc collections.",
+    "kind": "oddity",
+    "famous_for": "Murfie stored customers' mailed-in physical CDs in a warehouse and let them stream the rips and trade the discs online.",
+    "why": "A niche US startup that never reached mainstream awareness, so players don't reach for it."
+   },
+   {
+    "name": "Baboom",
+    "member": true,
+    "member_why": "A named online music streaming and store service.",
+    "kind": "other",
+    "famous_for": "Baboom was the music service started by Megaupload founder Kim Dotcom, launched in 2015 after years of delays.",
+    "why": "It is remembered as a footnote to the Kim Dotcom saga rather than as a music service, so nobody types it, but the name lands once revealed."
+   },
+   {
+    "name": "thesixtyone",
+    "member": true,
+    "member_why": "An online on-demand music streaming and discovery service for independent artists.",
+    "kind": "oddity",
+    "famous_for": "thesixtyone gamified music discovery: listeners earned reputation points and completed quests for 'bumping' songs before they became popular.",
+    "why": "It was a cult indie-discovery site from the late 2000s that ordinary players have forgotten."
+   }
+  ],
+  "recommended": "Murfie",
+  "tricky": true,
+  "tricky_why": "Murfie's membership is borderline: it streamed only users' own disc collections and had no licensed catalogue. Baboom is a cleaner member with an equally strong, more widely recognised story (Kim Dotcom). Recommendation: keep Murfie if a locker service counts as a streaming service, otherwise switch to Baboom."
+ },
+ "womm_dropped": []
+}

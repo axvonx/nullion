@@ -1,0 +1,652 @@
+[
+ {
+  "name": "Spotify",
+  "aliases": [
+   "Spotify Premium",
+   "Spotify Free"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "common"
+ },
+ {
+  "name": "Apple Music",
+  "aliases": [
+   "iTunes Music",
+   "Apple Music Sing"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "common"
+ },
+ {
+  "name": "YouTube Music",
+  "aliases": [
+   "YT Music",
+   "YouTube Premium Music"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "common"
+ },
+ {
+  "name": "Amazon Music",
+  "aliases": [
+   "Amazon Music Unlimited",
+   "Amazon Prime Music",
+   "Prime Music",
+   "Amazon Music HD"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "common"
+ },
+ {
+  "name": "Tidal",
+  "aliases": [
+   "TIDAL HiFi",
+   "Tidal Masters"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "common"
+ },
+ {
+  "name": "Deezer",
+  "aliases": [
+   "Deezer Premium",
+   "Deezer HiFi"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "common"
+ },
+ {
+  "name": "Napster",
+  "aliases": [
+   "Napster Music",
+   "Napster Unlimited"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "common"
+ },
+ {
+  "name": "Rhapsody",
+  "aliases": [
+   "Rhapsody Music",
+   "Rhapsody Unlimited"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "common"
+ },
+ {
+  "name": "Resso",
+  "aliases": [
+   "Resso Music"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "mid"
+ },
+ {
+  "name": "Rara",
+  "aliases": [
+   "Rara.com"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "deep"
+ },
+ {
+  "name": "Mflow",
+  "aliases": [
+   "Mflow Music"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "deep"
+ },
+ {
+  "name": "Muve Music",
+  "aliases": [
+   "Cricket Muve",
+   "Muve"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "deep"
+ },
+ {
+  "name": "Juke",
+  "aliases": [
+   "Juke Music",
+   "Best Buy Juke"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "deep"
+ },
+ {
+  "name": "Simfy",
+  "aliases": [
+   "Simfy Africa",
+   "Simfy Music"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "deep"
+ },
+ {
+  "name": "WiMP",
+  "aliases": [
+   "WiMP Music",
+   "Wimp Hifi"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "deep"
+ },
+ {
+  "name": "Sony Music Unlimited",
+  "aliases": [
+   "Music Unlimited",
+   "Qriocity"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "deep"
+ },
+ {
+  "name": "Ruckus",
+  "aliases": [
+   "Ruckus Network",
+   "Ruckus Music"
+  ],
+  "sub_kind": "on-demand subscription services",
+  "depth": "deep"
+ },
+ {
+  "name": "Pandora",
+  "aliases": [
+   "Pandora Radio",
+   "Pandora Music",
+   "Pandora Premium"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "common"
+ },
+ {
+  "name": "iHeartRadio",
+  "aliases": [
+   "iHeart Radio",
+   "iHeart",
+   "iHeartRadio app"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "common"
+ },
+ {
+  "name": "Last.fm",
+  "aliases": [
+   "LastFM",
+   "Last fm",
+   "Audioscrobbler"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "common"
+ },
+ {
+  "name": "Slacker Radio",
+  "aliases": [
+   "Slacker",
+   "Slacker Music"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "common"
+ },
+ {
+  "name": "Songza",
+  "aliases": [
+   "Songza Music"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "common"
+ },
+ {
+  "name": "8tracks",
+  "aliases": [
+   "8tracks radio",
+   "eight tracks"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "mid"
+ },
+ {
+  "name": "iTunes Radio",
+  "aliases": [
+   "Apple iTunes Radio"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "mid"
+ },
+ {
+  "name": "Jango",
+  "aliases": [
+   "Jango Radio"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "deep"
+ },
+ {
+  "name": "LAUNCHcast",
+  "aliases": [
+   "Launchcast Radio",
+   "Yahoo Launchcast"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "deep"
+ },
+ {
+  "name": "Musicovery",
+  "aliases": [
+   "Musicovery interactive webradio"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "deep"
+ },
+ {
+  "name": "Stingray Music",
+  "aliases": [
+   "Stingray",
+   "Stingray Digital Music"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "deep"
+ },
+ {
+  "name": "Mix Radio",
+  "aliases": [
+   "Nokia Mix Radio",
+   "Nokia Music",
+   "Nokia MixRadio"
+  ],
+  "sub_kind": "personalised radio-style streaming",
+  "depth": "deep"
+ },
+ {
+  "name": "Grooveshark",
+  "aliases": [
+   "Grooveshark Music"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "common"
+ },
+ {
+  "name": "Rdio",
+  "aliases": [
+   "Rdio Music"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "common"
+ },
+ {
+  "name": "Google Play Music",
+  "aliases": [
+   "Play Music",
+   "GPM",
+   "Google Music"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "common"
+ },
+ {
+  "name": "Turntable.fm",
+  "aliases": [
+   "Turntable",
+   "Turntable fm"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "common"
+ },
+ {
+  "name": "Zune Pass",
+  "aliases": [
+   "Zune Music Pass",
+   "Zune Music Pass subscription",
+   "Zune Marketplace"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "common"
+ },
+ {
+  "name": "Beats Music",
+  "aliases": [
+   "Beats by Dre Music",
+   "Beats Music app"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "common"
+ },
+ {
+  "name": "Groove Music",
+  "aliases": [
+   "Groove Music Pass",
+   "Microsoft Groove"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "common"
+ },
+ {
+  "name": "Mog",
+  "aliases": [
+   "MOG Music",
+   "MOG.com"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "mid"
+ },
+ {
+  "name": "Xbox Music",
+  "aliases": [
+   "Xbox Music Pass",
+   "Xbox Music service"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "mid"
+ },
+ {
+  "name": "Imeem",
+  "aliases": [
+   "imeem music"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "mid"
+ },
+ {
+  "name": "Myspace Music",
+  "aliases": [
+   "Myspace",
+   "MySpace Music"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "mid"
+ },
+ {
+  "name": "Lala",
+  "aliases": [
+   "Lala.com",
+   "Lala Music"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "deep"
+ },
+ {
+  "name": "Xiami Music",
+  "aliases": [
+   "Xiami",
+   "Alibaba Xiami"
+  ],
+  "sub_kind": "defunct and early services",
+  "depth": "deep"
+ },
+ {
+  "name": "NetEase Cloud Music",
+  "aliases": [
+   "NetEase Music",
+   "Wangyiyun",
+   "163 Music",
+   "NetEase Cloud"
+  ],
+  "sub_kind": "regional services",
+  "depth": "common"
+ },
+ {
+  "name": "KKBOX",
+  "aliases": [
+   "KK Box",
+   "KKBox Music"
+  ],
+  "sub_kind": "regional services",
+  "depth": "common"
+ },
+ {
+  "name": "Anghami",
+  "aliases": [
+   "Anghami Music"
+  ],
+  "sub_kind": "regional services",
+  "depth": "common"
+ },
+ {
+  "name": "JioSaavn",
+  "aliases": [
+   "Saavn",
+   "Jio Saavn",
+   "JioSaavn Pro"
+  ],
+  "sub_kind": "regional services",
+  "depth": "common"
+ },
+ {
+  "name": "QQ Music",
+  "aliases": [
+   "Tencent QQ Music",
+   "QQMusic"
+  ],
+  "sub_kind": "regional services",
+  "depth": "mid"
+ },
+ {
+  "name": "Kugou",
+  "aliases": [
+   "KuGou Music",
+   "Kugou Music"
+  ],
+  "sub_kind": "regional services",
+  "depth": "mid"
+ },
+ {
+  "name": "Gaana",
+  "aliases": [
+   "Gaana Music",
+   "Gaana.com"
+  ],
+  "sub_kind": "regional services",
+  "depth": "mid"
+ },
+ {
+  "name": "Melon",
+  "aliases": [
+   "Melon Music",
+   "Melon Korea"
+  ],
+  "sub_kind": "regional services",
+  "depth": "mid"
+ },
+ {
+  "name": "Yandex Music",
+  "aliases": [
+   "Yandex.Music",
+   "Yandex Muzyka"
+  ],
+  "sub_kind": "regional services",
+  "depth": "mid"
+ },
+ {
+  "name": "Boomplay",
+  "aliases": [
+   "Boomplay Music"
+  ],
+  "sub_kind": "regional services",
+  "depth": "mid"
+ },
+ {
+  "name": "Wynk Music",
+  "aliases": [
+   "Wynk",
+   "Airtel Wynk"
+  ],
+  "sub_kind": "regional services",
+  "depth": "mid"
+ },
+ {
+  "name": "Joox",
+  "aliases": [
+   "JOOX Music",
+   "Joox Tencent"
+  ],
+  "sub_kind": "regional services",
+  "depth": "mid"
+ },
+ {
+  "name": "Kuwo",
+  "aliases": [
+   "Kuwo Music",
+   "Kuwo Cloud"
+  ],
+  "sub_kind": "regional services",
+  "depth": "deep"
+ },
+ {
+  "name": "Hungama",
+  "aliases": [
+   "Hungama Music",
+   "Hungama Digital"
+  ],
+  "sub_kind": "regional services",
+  "depth": "deep"
+ },
+ {
+  "name": "Bugs",
+  "aliases": [
+   "Bugs Music",
+   "Bugs Korea"
+  ],
+  "sub_kind": "regional services",
+  "depth": "deep"
+ },
+ {
+  "name": "Genie Music",
+  "aliases": [
+   "Genie",
+   "Genie Korea"
+  ],
+  "sub_kind": "regional services",
+  "depth": "deep"
+ },
+ {
+  "name": "Zvuk",
+  "aliases": [
+   "Sber Zvuk",
+   "Zvooq",
+   "SberZvuk"
+  ],
+  "sub_kind": "regional services",
+  "depth": "deep"
+ },
+ {
+  "name": "SoundCloud",
+  "aliases": [
+   "Sound Cloud",
+   "SoundCloud Go"
+  ],
+  "sub_kind": "artist and upload platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Bandcamp",
+  "aliases": [
+   "Band camp",
+   "Bandcamp Music"
+  ],
+  "sub_kind": "artist and upload platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Audiomack",
+  "aliases": [
+   "Audio mack"
+  ],
+  "sub_kind": "artist and upload platforms",
+  "depth": "common"
+ },
+ {
+  "name": "Mixcloud",
+  "aliases": [
+   "Mix cloud"
+  ],
+  "sub_kind": "artist and upload platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Jamendo",
+  "aliases": [
+   "Jamendo Music"
+  ],
+  "sub_kind": "artist and upload platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Audius",
+  "aliases": [
+   "Audius Music",
+   "Audius protocol"
+  ],
+  "sub_kind": "artist and upload platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "ReverbNation",
+  "aliases": [
+   "Reverb Nation"
+  ],
+  "sub_kind": "artist and upload platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Qobuz",
+  "aliases": [
+   "Qobuz Studio",
+   "Qobuz Sublime"
+  ],
+  "sub_kind": "hi-res and classical specialists",
+  "depth": "common"
+ },
+ {
+  "name": "Idagio",
+  "aliases": [
+   "IDAGIO Classical"
+  ],
+  "sub_kind": "hi-res and classical specialists",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Music Classical",
+  "aliases": [
+   "Apple Classical"
+  ],
+  "sub_kind": "hi-res and classical specialists",
+  "depth": "mid"
+ },
+ {
+  "name": "Primephonic",
+  "aliases": [
+   "Prime Phonic"
+  ],
+  "sub_kind": "hi-res and classical specialists",
+  "depth": "deep"
+ },
+ {
+  "name": "Naxos Music Library",
+  "aliases": [
+   "Naxos Music",
+   "Naxos"
+  ],
+  "sub_kind": "hi-res and classical specialists",
+  "depth": "deep"
+ },
+ {
+  "name": "Presto Music",
+  "aliases": [
+   "Presto Classical",
+   "Presto"
+  ],
+  "sub_kind": "hi-res and classical specialists",
+  "depth": "deep"
+ },
+ {
+  "name": "Nugs.net",
+  "aliases": [
+   "Nugs",
+   "nugs.net music"
+  ],
+  "sub_kind": "hi-res and classical specialists",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,732 @@
+{
+ "subkinds": [
+  {
+   "name": "Relay and electromechanical computers",
+   "answers": [
+    {
+     "name": "Z3",
+     "aliases": [
+      "Zuse Z3",
+      "Zuse's Z3"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Harvard Mark I",
+     "aliases": [
+      "Mark I",
+      "IBM ASCC",
+      "Automatic Sequence Controlled Calculator",
+      "Harvard Mark 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zuse Z4",
+     "aliases": [
+      "Z4"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bell Labs Model V",
+     "aliases": [
+      "Bell Model V",
+      "Model V"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Harvard Mark II",
+     "aliases": [
+      "Mark II",
+      "Aiken Mark II"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Complex Number Calculator",
+     "aliases": [
+      "Bell Labs Model I",
+      "Stibitz Complex Number Calculator",
+      "Model K"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zuse Z2",
+     "aliases": [
+      "Z2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bell Labs Model VI",
+     "aliases": [
+      "Bell Model VI",
+      "Model VI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM SSEC",
+     "aliases": [
+      "Selective Sequence Electronic Calculator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BARK",
+     "aliases": [
+      "Binär Automatisk Relä Kalkylator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Electro-mechanical computers",
+     "why": "relay and electromechanical machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Timeline_of_computing_hardware_before_1950",
+     "why": "timeline naming early relay machines"
+    }
+   ]
+  },
+  {
+   "name": "Early electronic one-off computers",
+   "answers": [
+    {
+     "name": "ENIAC",
+     "aliases": [
+      "Electronic Numerical Integrator and Computer",
+      "Electronic Numerical Integrator and Calculator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Colossus",
+     "aliases": [
+      "Colossus computer",
+      "Colossus Mark 1",
+      "Colossus Mark 2",
+      "Colossus Mk II"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Manchester Baby",
+     "aliases": [
+      "SSEM",
+      "Small-Scale Experimental Machine",
+      "Manchester SSEM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Manchester Mark 1",
+     "aliases": [
+      "Manchester Mark I",
+      "Mark 1 Manchester",
+      "MADM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atanasoff-Berry Computer",
+     "aliases": [
+      "ABC",
+      "Atanasoff Berry Computer",
+      "Atanasoff–Berry Computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Whirlwind",
+     "aliases": [
+      "Whirlwind I",
+      "MIT Whirlwind"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Heath Robinson",
+     "aliases": [
+      "Heath Robinson machine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Harvard Mark III",
+     "aliases": [
+      "Mark III",
+      "Aiken Mark III"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Harvard Mark IV",
+     "aliases": [
+      "Mark IV",
+      "Aiken Mark IV"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:One-of-a-kind computers",
+     "why": "one-off machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Vacuum tube computers",
+     "why": "valve-based early computers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_vacuum-tube_computers",
+     "why": "list of vacuum-tube computers"
+    }
+   ]
+  },
+  {
+   "name": "Stored-program machines from the late 1940s and early 1950s",
+   "answers": [
+    {
+     "name": "EDSAC",
+     "aliases": [
+      "Electronic Delay Storage Automatic Calculator",
+      "Cambridge EDSAC"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LEO I",
+     "aliases": [
+      "LEO",
+      "Lyons Electronic Office",
+      "LEO 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EDVAC",
+     "aliases": [
+      "Electronic Discrete Variable Automatic Computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CSIRAC",
+     "aliases": [
+      "CSIR Mk 1",
+      "CSIRAC computer",
+      "CSIR Mark 1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BINAC",
+     "aliases": [
+      "Binary Automatic Computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pilot ACE",
+     "aliases": [
+      "Pilot Automatic Computing Engine",
+      "ACE Pilot Model"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IAS machine",
+     "aliases": [
+      "IAS computer",
+      "Princeton IAS machine",
+      "von Neumann machine",
+      "Institute for Advanced Study computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Harwell Dekatron Computer",
+     "aliases": [
+      "WITCH",
+      "Harwell computer",
+      "Wolverhampton Instrument for Teaching Computing from Harwell"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SEAC",
+     "aliases": [
+      "Standards Eastern Automatic Computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SWAC",
+     "aliases": [
+      "Standards Western Automatic Computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ILLIAC I",
+     "aliases": [
+      "ILLIAC",
+      "Illinois Automatic Computer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ORDVAC",
+     "aliases": [
+      "Ordnance Discrete Variable Automatic Computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EDSAC 2",
+     "aliases": [
+      "EDSAC II"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MESM",
+     "aliases": [
+      "Small Electronic Calculating Machine",
+      "МЭСМ"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MANIAC I",
+     "aliases": [
+      "MANIAC",
+      "Los Alamos MANIAC",
+      "Mathematical Analyzer Numerical Integrator and Computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "JOHNNIAC",
+     "aliases": [
+      "RAND JOHNNIAC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ORACLE",
+     "aliases": [
+      "Oak Ridge Automatic Computer and Logical Engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SILLIAC",
+     "aliases": [
+      "Sydney version of ILLIAC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WEIZAC",
+     "aliases": [
+      "Weizmann Automatic Computer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BESK",
+     "aliases": [
+      "Binär Elektronisk Sekvens Kalkylator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "APEXC",
+     "aliases": [
+      "All Purpose Electronic X-ray Computer",
+      "Birkbeck APEXC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ERMETH",
+     "aliases": [
+      "Elektronische Rechenmaschine der ETH"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DASK",
+     "aliases": [
+      "Dansk Aritmetisk Sekvens Kalkulator"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Early British computers",
+     "why": "EDSAC, LEO, ACE, Manchester machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1940s computers",
+     "why": "1940s machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_vacuum-tube_computers",
+     "why": "lists stored-program valve machines"
+    }
+   ]
+  },
+  {
+   "name": "Commercial and production series",
+   "answers": [
+    {
+     "name": "UNIVAC I",
+     "aliases": [
+      "UNIVAC",
+      "UNIVAC 1",
+      "Universal Automatic Computer",
+      "UNIVAC 1 computer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IBM 701",
+     "aliases": [
+      "Defense Calculator",
+      "IBM Defense Calculator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM 650",
+     "aliases": [
+      "IBM 650 Magnetic Drum Data Processing Machine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM 704",
+     "aliases": [
+      "704"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ferranti Mark 1",
+     "aliases": [
+      "Ferranti Mark I",
+      "Manchester Ferranti Mark 1",
+      "Ferranti Mark 1 Star"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ferranti Pegasus",
+     "aliases": [
+      "Pegasus",
+      "Pegasus computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LEO II",
+     "aliases": [
+      "LEO 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zuse Z22",
+     "aliases": [
+      "Z22"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UNIVAC II",
+     "aliases": [
+      "UNIVAC 2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 702",
+     "aliases": [
+      "702"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 709",
+     "aliases": [
+      "709"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UNIVAC 1103",
+     "aliases": [
+      "ERA 1103",
+      "UNIVAC 1103A"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bendix G-15",
+     "aliases": [
+      "G-15",
+      "Bendix G15"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LGP-30",
+     "aliases": [
+      "Librascope LGP-30",
+      "Royal McBee LGP-30"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "English Electric DEUCE",
+     "aliases": [
+      "DEUCE",
+      "Digital Electronic Universal Computing Engine"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ferranti Mercury",
+     "aliases": [
+      "Mercury"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM 705",
+     "aliases": [
+      "705"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Elliott 803",
+     "aliases": [
+      "803"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EMIDEC 1100",
+     "aliases": [
+      "EMIDEC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Burroughs 220",
+     "aliases": [
+      "Burroughs B220",
+      "B220"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ural-1",
+     "aliases": [
+      "Ural 1",
+      "Урал-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "M-20",
+     "aliases": [
+      "M20",
+      "М-20"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:IBM 700/7000 series",
+     "why": "IBM 701, 704, 709 and relatives"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Ferranti computers",
+     "why": "Ferranti Mark 1, Pegasus, Mercury"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:UNIVAC computers",
+     "why": "UNIVAC I, II and relatives"
+    }
+   ]
+  },
+  {
+   "name": "Early transistorised and 1950s military machines",
+   "answers": [
+    {
+     "name": "TX-0",
+     "aliases": [
+      "TX0",
+      "Transistorized Experimental computer zero"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SAGE AN/FSQ-7",
+     "aliases": [
+      "SAGE",
+      "AN/FSQ-7",
+      "FSQ-7",
+      "Semi-Automatic Ground Environment"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Harwell CADET",
+     "aliases": [
+      "CADET",
+      "Harwell Cadet",
+      "Transistor Computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TRADIC",
+     "aliases": [
+      "Bell Labs TRADIC",
+      "Transistor Digital Computer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BESM",
+     "aliases": [
+      "BESM-1",
+      "BESM-2",
+      "Bolshaya Elektronno-Schetnaya Mashina"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Strela",
+     "aliases": [
+      "Strela-1",
+      "Strela computer",
+      "Стрела"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Setun",
+     "aliases": [
+      "Setun computer",
+      "Сетунь"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TX-2",
+     "aliases": [
+      "TX2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "M-1",
+     "aliases": [
+      "M1 Soviet computer",
+      "М-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Metrovick 950",
+     "aliases": [
+      "Metropolitan-Vickers 950"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NORC",
+     "aliases": [
+      "Naval Ordnance Research Calculator",
+      "IBM NORC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Philco Transac S-2000",
+     "aliases": [
+      "Transac S-2000",
+      "Philco 2000",
+      "Philco S-2000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MOBIDIC",
+     "aliases": [
+      "Mobile Digital Computer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FUJIC",
+     "aliases": [
+      "FUJI Computer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mailüfterl",
+     "aliases": [
+      "Mailufterl",
+      "Mailuefterl"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Transistorized computers",
+     "why": "early transistor machines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Soviet computers",
+     "why": "BESM, Strela, M-1, Setun"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1950s computers",
+     "why": "1950s machines"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

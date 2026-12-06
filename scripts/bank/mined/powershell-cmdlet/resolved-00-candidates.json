@@ -1,0 +1,26 @@
+{
+ "powershell-cmdlet": [
+  {
+   "name": "Invoke-RestMethod",
+   "aliases": [
+    "irm"
+   ],
+   "judge": "race",
+   "why": "Real cmdlet; known to specialists"
+  },
+  {
+   "name": "Clear-Variable",
+   "aliases": [
+    "clv"
+   ],
+   "judge": "leak",
+   "why": "In-box Utility cmdlet"
+  },
+  {
+   "name": "ConvertFrom-SddlString",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "In-box Utility cmdlet, obscure"
+  }
+ ]
+}

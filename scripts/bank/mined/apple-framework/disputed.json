@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Quartz",
+  "a": {
+   "name": "Quartz",
+   "aliases": [
+    "Quartz (graphics layer)"
+   ],
+   "judge": "race",
+   "evidence": "Quartz (graphics layer) (Wikipedia Category:MacOS (article titles))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Portable Distributed Objects",
+  "a": null,
+  "b": {
+   "name": "Portable Distributed Objects",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Portable Distributed Objects (Wikipedia Category:MacOS (article titles))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

@@ -1,0 +1,214 @@
+{
+ "e-reader": [
+  {
+   "name": "Kindle",
+   "aliases": [
+    "Amazon Kindle",
+    "Amazon Kindle devices"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Amazon Kindle (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Nook",
+   "aliases": [
+    "Barnes & Noble Nook",
+    "Barnes & Noble Nook 1st Edition",
+    "Nook Color",
+    "Nook Simple Touch"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Barnes & Noble Nook (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Kobo",
+   "aliases": [
+    "Kobo eReader",
+    "Kobo Touch",
+    "Kobo Mini"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Kobo Aura (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Kobo Aura",
+   "aliases": [
+    "Kobo Aura HD"
+   ],
+   "judge": "leak",
+   "evidence": "Kobo Aura (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Kobo Glo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kobo Glo (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Onyx Boox",
+   "aliases": [
+    "Boox"
+   ],
+   "judge": "leak",
+   "evidence": "Onyx Boox (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "reMarkable",
+   "aliases": [
+    "ReMarkable"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ReMarkable (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Rocket eBook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rocket eBook (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "SoftBook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SoftBook (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Sony Reader",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Sony Reader (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Cybook",
+   "aliases": [
+    "Cybook Gen3",
+    "Cybook Opus",
+    "Cybook Orizon"
+   ],
+   "judge": "race",
+   "evidence": "Cybook Gen3 (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "iRex iLiad",
+   "aliases": [
+    "iLiad"
+   ],
+   "judge": "race",
+   "evidence": "ILiad (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "BeBook",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BeBook (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Alex eReader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alex eReader (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "COOL-ER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COOL-ER (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Digital Reader 1000",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digital Reader 1000 (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "EClicto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EClicto (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "eSlick",
+   "aliases": [
+    "ESlick"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ESlick (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Ectaco jetBook",
+   "aliases": [
+    "jetBook"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ectaco jetBook (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "EnTourage eDGe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EnTourage eDGe (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Pocket eDGe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocket eDGe (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "FLEPia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FLEPia (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Franklin eBookMan",
+   "aliases": [
+    "eBookMan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Franklin eBookMan (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Hanlin eReader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hanlin eReader (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "iRiver Story",
+   "aliases": [
+    "IRiver Story"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IRiver Story (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Samsung Papyrus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Samsung Papyrus (Wikipedia Category:Dedicated ebook devices (article titles))"
+  },
+  {
+   "name": "Sony Digital Paper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sony Digital Paper (Wikipedia Category:Electronic paper technology (article titles))"
+  },
+  {
+   "name": "Data Discman",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Data Discman (Wikipedia Category:Electronic paper technology (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Rocket eBook",
+  "Sony Reader",
+  "Cybook"
+ ],
+ "bitflip_candidates": [
+  "COOL-ER",
+  "FLEPia",
+  "Franklin eBookMan"
+ ]
+}

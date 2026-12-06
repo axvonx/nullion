@@ -1,0 +1,16 @@
+{
+ "womm_candidates": [
+  "Proxy",
+  "Atomics",
+  "WeakRef",
+  "Reflect",
+  "WeakMap"
+ ],
+ "bitflip_candidates": [
+  "escape",
+  "copyWithin",
+  "SuppressedError",
+  "clz32",
+  "blink"
+ ]
+}

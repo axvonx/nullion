@@ -1,0 +1,3306 @@
+{
+ "arm-instruction": [
+  {
+   "name": "MOV",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "MOV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ADD",
+   "aliases": [
+    "ADDS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "ADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDR",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "LDR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "B",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "B (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "CMP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SUB",
+   "aliases": [
+    "SUBS"
+   ],
+   "judge": "npe",
+   "evidence": "SUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "STR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "PUSH",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PUSH (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "POP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "POP (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "NOP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NOP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "RET",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "RET (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "AND",
+   "aliases": [
+    "ANDS"
+   ],
+   "judge": "leak",
+   "evidence": "Physical IP: Artisan PIK for Cortex-M33 TSMC 22ULL including memory compilers, logic libraries, GPIOs and documentation (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "ORR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ORR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "EOR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EOR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CBZ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CBZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CBNZ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CBNZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BIC",
+   "aliases": [
+    "BICS"
+   ],
+   "judge": "leak",
+   "evidence": "BIC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LSL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LSL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LSR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LSR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ASR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ASR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ROR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ROR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ADRP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ADRP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ADR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ADR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CSEL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CSEL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MVN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MVN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MUL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MUL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TST",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TST (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SVC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Supervisor (svc) mode: A privileged mode entered whenever the CPU is reset or when an SVC instruction is executed. (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "BX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "BLX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BLX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "BR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BLR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BLR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDM",
+   "aliases": [
+    "LDMDA",
+    "LDMDB",
+    "LDMIB"
+   ],
+   "judge": "leak",
+   "evidence": "LDM (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STM",
+   "aliases": [
+    "STMDA",
+    "STMDB",
+    "STMIB"
+   ],
+   "judge": "leak",
+   "evidence": "Debug & Trace: CoreSight SoC-400, CoreSight SDC-600, CoreSight STM-500, CoreSight System Trace Macrocell, CoreSight Trace Memory Controller (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "LDP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LDP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "STP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LDRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STRB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "STRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRH",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LDRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STRH",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "STRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MOVK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MOVK (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MOVZ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MOVZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MOVN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MOVN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MOVT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MOVT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "MLA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MLA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SDIV",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SDIV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UDIV",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UDIV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "RSB",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RSB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "ADC",
+   "aliases": [
+    "ADCS"
+   ],
+   "judge": "leak",
+   "evidence": "ADC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SBC",
+   "aliases": [
+    "SBCS"
+   ],
+   "judge": "leak",
+   "evidence": "SBC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "NEG",
+   "aliases": [
+    "NEGS"
+   ],
+   "judge": "leak",
+   "evidence": "NEG (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMN",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CMN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TEQ",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TEQ (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "WFI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WFI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "WFE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WFE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SEV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SEV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SEVL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEVL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "YIELD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "YIELD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MRS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MRS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MSR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MSR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "DMB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DMB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "DSB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DSB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ISB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ISB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMULL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UMULL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMULL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SMULL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMLAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UMLAL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLAL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SMLAL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDXR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LDXR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STXR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "STXR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDREX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LDREX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STREX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "STREX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDAR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LDAR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STLR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "STLR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDAXR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LDAXR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STLXR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "STLXR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CSET",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CSET (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CSINC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CSINC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CSINV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CSINV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CSNEG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CSNEG (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CINC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CINC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CINV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CINV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CNEG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CNEG (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CSETM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CSETM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CCMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CCMP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CCMN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CCMN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TBZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TBZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TBNZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TBNZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UBFX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UBFX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SBFX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SBFX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UBFM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UBFM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SBFM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SBFM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BFM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BFM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BFI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BFI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BFC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BFC (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "BFXIL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BFXIL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UBFIZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UBFIZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SBFIZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SBFIZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "EXTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXTR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BRK",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BRK (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BKPT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BKPT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "HLT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HLT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "HVC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HVC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SMC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ERET",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ERET (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "DRPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DRPS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "DCPS1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DCPS1 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "DCPS2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DCPS2 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "DCPS3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DCPS3 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CLREX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLREX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CLZ",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CLZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CLS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "RBIT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RBIT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "REV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "REV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "REV16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REV16 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "REV32",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REV32 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "REV64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REV64 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "REVSH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "REVSH (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "RRX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RRX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "RSC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RSC (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "NGC",
+   "aliases": [
+    "NGCS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "NGC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ORN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ORN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "EON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EON (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MADD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MSUB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MSUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MNEG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MNEG (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MLS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMADDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMADDL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMSUBL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMSUBL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMNEGL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMNEGL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMADDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMADDL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMSUBL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMSUBL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMNEGL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMNEGL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMULH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMULH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMULH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMULH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMAAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMAAL (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LSLV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LSLV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LSRV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LSRV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ASRV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ASRV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "RORV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RORV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SXTB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SXTB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SXTH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SXTH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SXTW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SXTW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UXTB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UXTB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UXTH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UXTH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDNP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDNP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STNP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STNP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDPSW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDPSW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRSB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LDRSB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRSH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LDRSH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRSW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LDRSW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDUR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDUR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDURB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDURB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDURH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDURH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDURSB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDURSB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDURSH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDURSH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDURSW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDURSW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STUR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STUR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STURB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STURB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STURH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STURH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDTR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDTRB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDTRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDTRH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDTRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDTRSB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDTRSB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDTRSH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDTRSH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDTRSW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDTRSW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STTR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STTR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STTRB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STTRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STTRH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STTRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDARB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDARB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDARH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDARH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDAXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDAXP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDAXRB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDAXRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDAXRH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDAXRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDXP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDXRB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDXRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDXRH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDXRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STLRB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STLRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STLRH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STLRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STLXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STLXP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STLXRB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STLXRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STLXRH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STLXRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STXP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STXRB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STXRB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "STXRH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STXRH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "PRFM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRFM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "PRFUM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PRFUM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SYS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SYSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYSL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "AT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "DC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "IC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TLBI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TLBI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "HINT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HINT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CRC32B",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRC32B (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CRC32H",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRC32H (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CRC32W",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRC32W (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CRC32X",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRC32X (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CRC32CB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRC32CB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CRC32CH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRC32CH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CRC32CW",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRC32CW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CRC32CX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CRC32CX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "AESD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AESD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "AESE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AESE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "AESIMC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AESIMC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "AESMC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AESMC (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA1C",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA1C (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA1H",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA1H (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA1M",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA1M (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA1P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA1P (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA1SU0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA1SU0 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA1SU1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA1SU1 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA256H",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA256H (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA256H2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA256H2 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA256SU0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA256SU0 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHA256SU1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHA256SU1 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FADD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FSUB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FSUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMUL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FMUL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FDIV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FDIV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMOV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FMOV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCMP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FCMP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FCVT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FSQRT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FSQRT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FABS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FABS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FNEG",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FNEG (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMSUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMSUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FNMADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FNMADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FNMSUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FNMSUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FNMUL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FNMUL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMAX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMIN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMAXNM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMAXNM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMINNM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMINNM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMAXNMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMAXNMP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMAXNMV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMAXNMV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMAXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMAXP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMAXV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMAXV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMINNMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMINNMP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMINNMV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMINNMV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMINP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMINP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMINV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMINV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMLA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMLS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FMULX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FMULX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FABD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FABD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FACGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FACGE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FACGT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FACGT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FADDP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FADDP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCCMP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCCMP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCCMPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCCMPE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCMEQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCMEQ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCMGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCMGE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCMGT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCMGT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCMLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCMLE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCMLT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCMLT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCMPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCMPE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCSEL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCSEL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTAS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTAU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTAU (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTL",
+   "aliases": [
+    "FCVTL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FCVTL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTMS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTMS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTMU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTMU (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTN",
+   "aliases": [
+    "FCVTN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FCVTN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTNS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTNS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTNU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTNU (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTPS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTPU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTPU (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTXN",
+   "aliases": [
+    "FCVTXN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FCVTXN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTZS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTZS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FCVTZU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FCVTZU (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRECPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRECPE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRECPS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRECPS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRECPX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRECPX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRINTA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRINTA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRINTI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRINTI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRINTM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRINTM (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRINTN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRINTN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRINTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRINTP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRINTX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRINTX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRINTZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRINTZ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRSQRTE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRSQRTE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "FRSQRTS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FRSQRTS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SCVTF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SCVTF (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UCVTF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UCVTF (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ABS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ABS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ADDHN",
+   "aliases": [
+    "ADDHN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ADDHN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ADDP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ADDP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ADDV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ADDV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BIF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BIF (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BIT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nvidia Carmel, Samsung M4 (\"Cheetah\"), Fujitsu A64FX (ARMv8 SVE 512-bit) (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "BSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BSL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMEQ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMEQ (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMGE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMGE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMGT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMGT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMHI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMHI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMHS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMHS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMLE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMLE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMLT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMLT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CMTST",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CMTST (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "CNT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CNT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "DUP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DUP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "EXT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EXT (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "INS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "INS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LD1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LD1 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LD1R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LD1R (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LD2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LD2 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LD2R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LD2R (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LD3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LD3 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LD3R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LD3R (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LD4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LD4 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "LD4R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LD4R (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ST1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ST1 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ST2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ST2 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ST3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ST3 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ST4",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ST4 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MOVI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MOVI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "MVNI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MVNI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "NOT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DNM (bits 20–23) is the do not modify bits. (Wikipedia page: ARM architecture family (list entries))"
+  },
+  {
+   "name": "PMUL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PMUL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "PMULL",
+   "aliases": [
+    "PMULL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PMULL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "RADDHN",
+   "aliases": [
+    "RADDHN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RADDHN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "RSHRN",
+   "aliases": [
+    "RSHRN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RSHRN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "RSUBHN",
+   "aliases": [
+    "RSUBHN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RSUBHN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SABA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SABA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SABAL",
+   "aliases": [
+    "SABAL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SABAL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SABD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SABD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SABDL",
+   "aliases": [
+    "SABDL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SABDL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SADALP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SADALP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SADDL",
+   "aliases": [
+    "SADDL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SADDL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SADDLP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SADDLP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SADDLV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SADDLV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SADDW",
+   "aliases": [
+    "SADDW2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SADDW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHLL",
+   "aliases": [
+    "SHLL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SHLL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHRN",
+   "aliases": [
+    "SHRN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SHRN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHSUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHSUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SLI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SLI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMAX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMAXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMAXP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMAXV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMAXV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMIN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMINP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMINP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMINV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMINV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLSL",
+   "aliases": [
+    "SMLSL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMLSL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMOV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMOV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQABS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQABS (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQDMLAL",
+   "aliases": [
+    "SQDMLAL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQDMLAL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQDMLSL",
+   "aliases": [
+    "SQDMLSL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQDMLSL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQDMULH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQDMULH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQDMULL",
+   "aliases": [
+    "SQDMULL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQDMULL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQNEG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQNEG (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQRDMULH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQRDMULH (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQRSHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQRSHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQRSHRN",
+   "aliases": [
+    "SQRSHRN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQRSHRN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQRSHRUN",
+   "aliases": [
+    "SQRSHRUN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQRSHRUN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQSHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQSHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQSHLU",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQSHLU (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQSHRN",
+   "aliases": [
+    "SQSHRN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQSHRN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQSHRUN",
+   "aliases": [
+    "SQSHRUN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQSHRUN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQSUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SQSUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQXTN",
+   "aliases": [
+    "SQXTN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQXTN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SQXTUN",
+   "aliases": [
+    "SQXTUN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SQXTUN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SRHADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRHADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SRI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRI (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SRSHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRSHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SRSHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRSHR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SRSRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRSRA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSHLL",
+   "aliases": [
+    "SSHLL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SSHLL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSHR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSRA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSUBL",
+   "aliases": [
+    "SSUBL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SSUBL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSUBW",
+   "aliases": [
+    "SSUBW2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SSUBW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SUBHN",
+   "aliases": [
+    "SUBHN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SUBHN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SUQADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SUQADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "SXTL",
+   "aliases": [
+    "SXTL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SXTL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TBL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TBL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TBX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TBX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TRN1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRN1 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "TRN2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TRN2 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UABA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UABA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UABAL",
+   "aliases": [
+    "UABAL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UABAL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UABD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UABD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UABDL",
+   "aliases": [
+    "UABDL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UABDL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UADALP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UADALP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UADDL",
+   "aliases": [
+    "UADDL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UADDL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UADDLP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UADDLP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UADDLV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UADDLV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UADDW",
+   "aliases": [
+    "UADDW2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UADDW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UHADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UHADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UHSUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UHSUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMAX (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMAXP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMAXP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMAXV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMAXV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMIN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMIN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMINP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMINP (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMINV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMINV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMLSL",
+   "aliases": [
+    "UMLSL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UMLSL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UMOV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UMOV (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQRSHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQRSHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQRSHRN",
+   "aliases": [
+    "UQRSHRN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UQRSHRN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQSHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQSHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQSHRN",
+   "aliases": [
+    "UQSHRN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UQSHRN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQSUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQSUB (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQXTN",
+   "aliases": [
+    "UQXTN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UQXTN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "URECPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URECPE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "URHADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URHADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "URSHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URSHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "URSHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URSHR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "URSQRTE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URSQRTE (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "URSRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "URSRA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "USHL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USHL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "USHLL",
+   "aliases": [
+    "USHLL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "USHLL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "USHR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USHR (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "USQADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USQADD (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "USRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USRA (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "USUBL",
+   "aliases": [
+    "USUBL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "USUBL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "USUBW",
+   "aliases": [
+    "USUBW2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "USUBW (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UXTL",
+   "aliases": [
+    "UXTL2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "UXTL (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UZP1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UZP1 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "UZP2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UZP2 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "XTN",
+   "aliases": [
+    "XTN2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XTN (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ZIP1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZIP1 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "ZIP2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ZIP2 (src/golang-arch/arm64/arm64asm/tables.go (registry lines))"
+  },
+  {
+   "name": "BXJ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BXJ (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "DBG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DBG (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRBT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDRBT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDRD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDREXB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDREXB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDREXD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDREXD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDREXH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDREXH (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRHT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDRHT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRSBT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDRSBT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRSHT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDRSHT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "LDRT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LDRT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "MOVW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MOVW (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "PKHBT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PKHBT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "PKHTB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PKHTB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "PLD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PLD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "PLI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PLI (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QADD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QADD16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QADD16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QADD8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QADD8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QASX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QASX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QDADD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QDADD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QDSUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QDSUB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QSAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QSAX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QSUB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QSUB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QSUB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QSUB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "QSUB8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "QSUB8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SADD16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SADD16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SADD8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SADD8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SASX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SASX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SEL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SEL (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SETEND",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SETEND (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHADD16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHADD16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHADD8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHADD8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHASX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHASX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHSAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHSAX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHSUB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHSUB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SHSUB8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHSUB8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLABB",
+   "aliases": [
+    "SMLABT",
+    "SMLATB",
+    "SMLATT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMLABB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLAD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLALBB",
+   "aliases": [
+    "SMLALBT",
+    "SMLALTB",
+    "SMLALTT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMLALBB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLALD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLALD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLAWB",
+   "aliases": [
+    "SMLAWT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMLAWB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLSD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLSD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMLSLD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMLSLD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMMLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMMLA (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMMLS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMMLS (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMMUL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMMUL (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMUAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMUAD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMULBB",
+   "aliases": [
+    "SMULBT",
+    "SMULTB",
+    "SMULTT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMULBB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMULWB",
+   "aliases": [
+    "SMULWT"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMULWB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SMUSD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SMUSD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSAT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSAT16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSAT16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSAX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSUB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSUB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SSUB8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SSUB8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STRBT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STRBT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STRD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STRD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STREXB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STREXB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STREXD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STREXD (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STREXH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STREXH (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STRHT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STRHT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "STRT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STRT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SWP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SWP (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SXTAB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SXTAB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SXTAB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SXTAB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SXTAH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SXTAH (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "SXTB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SXTB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UADD16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UADD16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UADD8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UADD8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UASX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UASX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UHADD16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UHADD16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UHADD8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UHADD8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UHASX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UHASX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UHSAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UHSAX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UHSUB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UHSUB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UHSUB8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UHSUB8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQADD16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQADD16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQADD8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQADD8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQASX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQASX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQSAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQSAX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQSUB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQSUB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UQSUB8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UQSUB8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "USAD8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USAD8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "USADA8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USADA8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "USAT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USAT (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "USAT16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USAT16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "USAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USAX (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "USUB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USUB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "USUB8",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "USUB8 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UXTAB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UXTAB (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UXTAB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UXTAB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UXTAH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UXTAH (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "UXTB16",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UXTB16 (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "VLDR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VLDR (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "VSTR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VSTR (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "VMOV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VMOV (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "VMRS",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VMRS (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  },
+  {
+   "name": "VMSR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VMSR (src/golang-arch/arm/armasm/tables.go (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "WFI",
+  "ADRP",
+  "CSEL"
+ ],
+ "bitflip_candidates": [
+  "PKHBT",
+  "SQRDMULH",
+  "UMAAL"
+ ]
+}

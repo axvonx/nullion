@@ -1,0 +1,41 @@
+{
+ "wiki": [
+  "Category:Chess engines",
+  "Category:Chess software",
+  "Category:Top Chess Engine Championship",
+  "Category:Applied machine learning"
+ ],
+ "repology": [
+  {
+   "repo": "packman_opensuse_tumbleweed",
+   "category": "Amusements/Games/Board/Chess"
+  }
+ ],
+ "context": [
+  "chess"
+ ],
+ "covers": {
+  "classical alpha-beta engines": [
+   "Category:Chess engines",
+   "Category:Top Chess Engine Championship",
+   "repology:packman_opensuse_tumbleweed/Amusements/Games/Board/Chess"
+  ],
+  "neural-network engines": [
+   "Category:Chess engines",
+   "Category:Applied machine learning",
+   "Category:Top Chess Engine Championship"
+  ],
+  "historical programs and early machines": [
+   "Category:Chess software",
+   "Category:Chess engines"
+  ],
+  "dedicated hardware and chess machines": [
+   "Category:Chess software",
+   "Category:Chess engines"
+  ],
+  "hobby, teaching and tiny engines": [
+   "Category:Chess engines",
+   "repology:packman_opensuse_tumbleweed/Amusements/Games/Board/Chess"
+  ]
+ }
+}

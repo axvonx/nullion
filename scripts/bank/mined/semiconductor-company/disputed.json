@@ -1,0 +1,288 @@
+[
+ {
+  "name": "Dynex Semiconductor",
+  "a": {
+   "name": "Dynex Semiconductor",
+   "aliases": [
+    "Dynex"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dynex Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EM Microelectronic",
+  "a": {
+   "name": "EM Microelectronic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EM Microelectronic (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cixtech",
+  "a": {
+   "name": "Cixtech",
+   "aliases": [
+    "cix"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cix (torvalds/linux/arch/arm64/boot/dts (dir names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Imagination Technologies",
+  "a": null,
+  "b": {
+   "name": "Imagination Technologies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Imagination Technologies (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OmniVision",
+  "a": null,
+  "b": {
+   "name": "OmniVision",
+   "aliases": [
+    "OmniVision Technologies"
+   ],
+   "judge": "race",
+   "evidence": "OmniVision Group (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "THine Electronics",
+  "a": null,
+  "b": {
+   "name": "THine Electronics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "THine Electronics (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MCube",
+  "a": null,
+  "b": {
+   "name": "MCube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MCube (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PEZY Computing",
+  "a": null,
+  "b": {
+   "name": "PEZY Computing",
+   "aliases": [
+    "PEZY"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PEZY Computing (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chelsio Communications",
+  "a": null,
+  "b": {
+   "name": "Chelsio Communications",
+   "aliases": [
+    "Chelsio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chelsio Communications (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Greenliant Systems",
+  "a": null,
+  "b": {
+   "name": "Greenliant Systems",
+   "aliases": [
+    "Greenliant"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Greenliant Systems (Wikipedia Category:Fabless semiconductor companies (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "C-Media",
+  "a": null,
+  "b": {
+   "name": "C-Media",
+   "aliases": [
+    "C-Media Electronics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "C-Media (Wikipedia Category:Taiwanese brands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SJ Semiconductor",
+  "a": null,
+  "b": {
+   "name": "SJ Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SJ Semiconductor (Wikipedia Category:Foundry semiconductor companies (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CEITEC",
+  "a": null,
+  "b": {
+   "name": "CEITEC",
+   "aliases": [
+    "Centro Nacional de Tecnologia Eletrônica Avançada"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CEITEC – Centro Nacional de Tecnologia Electrônica Avançada S.A (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Silterra",
+  "a": null,
+  "b": {
+   "name": "Silterra",
+   "aliases": [
+    "Silterra Malaysia"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Silterra Malaysia (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Episil",
+  "a": null,
+  "b": {
+   "name": "Episil",
+   "aliases": [
+    "Episil Semiconductor",
+    "Episil Technologies"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Episil Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Lite-On Semiconductor",
+  "a": null,
+  "b": {
+   "name": "Lite-On Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lite-On Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "WIN Semiconductors",
+  "a": null,
+  "b": {
+   "name": "WIN Semiconductors",
+   "aliases": [
+    "Win Semiconductor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Win Semiconductor (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Visera Technologies",
+  "a": null,
+  "b": {
+   "name": "Visera Technologies",
+   "aliases": [
+    "Visera"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Visera Technologies (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GTA Semiconductor",
+  "a": null,
+  "b": {
+   "name": "GTA Semiconductor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GTA Semiconductor (formerly ASMC) (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Shanghai Belling",
+  "a": null,
+  "b": {
+   "name": "Shanghai Belling",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shanghai Belling (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CR Micro",
+  "a": null,
+  "b": {
+   "name": "CR Micro",
+   "aliases": [
+    "CRMicro",
+    "China Resources Microelectronics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "CRMicro (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sanan Optoelectronics",
+  "a": null,
+  "b": {
+   "name": "Sanan Optoelectronics",
+   "aliases": [
+    "Sanan IC",
+    "San'an Optoelectronics"
+   ],
+   "judge": "heisenbug",
+   "evidence": "San'an Optoelectronics (Wikipedia page: List of semiconductor fabrication plants (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Taiwan Semiconductor Company Limited",
+  "a": null,
+  "b": {
+   "name": "Taiwan Semiconductor Company Limited",
+   "aliases": [
+    "Taiwan Semiconductor Co"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Taiwan Semiconductor Company Limited (Wikipedia Category:Taiwanese brands (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

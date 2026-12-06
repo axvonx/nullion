@@ -1,0 +1,229 @@
+{
+ "dos-game": [
+  {
+   "name": "Odell Lake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MECC title; DOS port unverified"
+  },
+  {
+   "name": "Phantasie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "SSI RPG, DOS release"
+  },
+  {
+   "name": "Uninvited",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "ICOM; DOS port unsure"
+  },
+  {
+   "name": "Colossal Cave Adventure",
+   "aliases": [
+    "Colossal Cave",
+    "Microsoft Adventure"
+   ],
+   "judge": "leak",
+   "why": "IF classic; Microsoft Adventure PC release"
+  },
+  {
+   "name": "Pitfall!",
+   "aliases": [
+    "Pitfall"
+   ],
+   "judge": "leak",
+   "why": "Activision PC release"
+  },
+  {
+   "name": "Sargon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS version unsure"
+  },
+  {
+   "name": "The Elder Scrolls",
+   "aliases": [
+    "Elder Scrolls"
+   ],
+   "judge": "npe",
+   "why": "Series; Arena/Daggerfall DOS"
+  },
+  {
+   "name": "Dragon's Lair",
+   "aliases": [],
+   "judge": "leak",
+   "why": "ReadySoft DOS version"
+  },
+  {
+   "name": "Pac-Man",
+   "aliases": [
+    "Pacman"
+   ],
+   "judge": "off-by-one",
+   "why": "Named in scope; DOS port"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope example; DOS port"
+  },
+  {
+   "name": "RoboCop 2",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "DOS release unconfirmed"
+  },
+  {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "race",
+   "why": "Activision DOS port"
+  },
+  {
+   "name": "Alien Syndrome",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "DOS port unconfirmed"
+  },
+  {
+   "name": "Archon: The Light and the Dark",
+   "aliases": [
+    "Archon"
+   ],
+   "judge": "race",
+   "why": "EA DOS release"
+  },
+  {
+   "name": "Bloodwych",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DOS release exists"
+  },
+  {
+   "name": "Boulder Dash Construction Kit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS version unsure"
+  },
+  {
+   "name": "Buggy Boy",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "DOS port unsure"
+  },
+  {
+   "name": "Shufflepuck Café",
+   "aliases": [
+    "Shufflepuck Cafe"
+   ],
+   "judge": "race",
+   "why": "Broderbund DOS release"
+  },
+  {
+   "name": "World Games",
+   "aliases": [],
+   "judge": "race",
+   "why": "Epyx DOS release"
+  },
+  {
+   "name": "The Light Corridor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Infogrames DOS release"
+  },
+  {
+   "name": "War in Middle Earth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "DOS release exists"
+  },
+  {
+   "name": "Dick Tracy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Several games; DOS one unsure"
+  },
+  {
+   "name": "Corruption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Magnetic Scrolls DOS release"
+  },
+  {
+   "name": "Fish!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Magnetic Scrolls DOS release"
+  },
+  {
+   "name": "Pirate Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scott Adams text adventure, DOS"
+  },
+  {
+   "name": "Hacker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Activision DOS release"
+  },
+  {
+   "name": "Hacker II: The Doomsday Papers",
+   "aliases": [
+    "Hacker II"
+   ],
+   "judge": "heisenbug",
+   "why": "Activision DOS release"
+  },
+  {
+   "name": "Platoon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ocean DOS release"
+  },
+  {
+   "name": "Rampart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DOS port unsure"
+  },
+  {
+   "name": "Rampage",
+   "aliases": [],
+   "judge": "race",
+   "why": "Activision DOS release"
+  },
+  {
+   "name": "Sokoban",
+   "aliases": [],
+   "judge": "race",
+   "why": "Official DOS release"
+  },
+  {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "DOS port unsure"
+  },
+  {
+   "name": "Spy vs. Spy",
+   "aliases": [
+    "Spy vs Spy"
+   ],
+   "judge": "race",
+   "why": "First Star DOS release"
+  }
+ ]
+}

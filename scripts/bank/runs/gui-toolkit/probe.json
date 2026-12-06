@@ -1,0 +1,670 @@
+[
+ {
+  "name": "Qt",
+  "aliases": [
+   "Qt Framework",
+   "Qt Widgets",
+   "QtWidgets",
+   "Qt5",
+   "Qt6",
+   "cute"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "GTK",
+  "aliases": [
+   "GTK+",
+   "Gtk",
+   "GTK3",
+   "GTK4",
+   "GIMP Toolkit",
+   "GTK2"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "wxWidgets",
+  "aliases": [
+   "wxwidgets",
+   "wx widgets",
+   "wxWindows"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "PyQt",
+  "aliases": [
+   "PyQt5",
+   "PyQt6",
+   "PyQt4"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "FLTK",
+  "aliases": [
+   "Fast Light Toolkit",
+   "Fast Light Tool Kit"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "PySide",
+  "aliases": [
+   "PySide2",
+   "PySide6",
+   "Qt for Python"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "wxPython",
+  "aliases": [
+   "wx python",
+   "wxpython"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "JUCE",
+  "aliases": [
+   "juce framework"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "FOX Toolkit",
+  "aliases": [
+   "FOX",
+   "Fox Toolkit",
+   "FXToolkit"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "IUP",
+  "aliases": [
+   "IUP Toolkit",
+   "Portable User Interface"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "libui",
+  "aliases": [
+   "libui-ng",
+   "andlabs libui"
+  ],
+  "sub_kind": "cross-platform widget toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Win32",
+  "aliases": [
+   "Win32 API",
+   "WinAPI",
+   "Windows API",
+   "win32 gui"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Cocoa",
+  "aliases": [
+   "Cocoa API",
+   "Cocoa framework"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "WPF",
+  "aliases": [
+   "Windows Presentation Foundation"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "WinForms",
+  "aliases": [
+   "Windows Forms",
+   "Win Forms",
+   "System.Windows.Forms"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "SwiftUI",
+  "aliases": [
+   "Swift UI"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "MFC",
+  "aliases": [
+   "Microsoft Foundation Classes",
+   "Microsoft Foundation Class"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "WinUI",
+  "aliases": [
+   "WinUI 3",
+   "WinUI3",
+   "Windows UI Library"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "AppKit",
+  "aliases": [
+   "App Kit",
+   "NSView framework"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Carbon",
+  "aliases": [
+   "Carbon API",
+   "Mac Carbon"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "Haiku Interface Kit",
+  "aliases": [
+   "Interface Kit",
+   "Haiku API"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Be API",
+  "aliases": [
+   "BeOS API",
+   "BeOS Interface Kit",
+   "BeAPI"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Mac Catalyst",
+  "aliases": [
+   "Catalyst",
+   "UIKit for Mac"
+  ],
+  "sub_kind": "OS-vendor UI frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Swing",
+  "aliases": [
+   "Java Swing",
+   "javax.swing",
+   "JFC"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "Tkinter",
+  "aliases": [
+   "tk inter",
+   "Python Tkinter",
+   "TKinter"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "AWT",
+  "aliases": [
+   "Abstract Window Toolkit",
+   "Java AWT"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "JavaFX",
+  "aliases": [
+   "Java FX",
+   "OpenJFX"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "SWT",
+  "aliases": [
+   "Standard Widget Toolkit",
+   "Eclipse SWT"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "VCL",
+  "aliases": [
+   "Visual Component Library",
+   "Delphi VCL"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "LCL",
+  "aliases": [
+   "Lazarus Component Library",
+   "Lazarus LCL"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "FireMonkey",
+  "aliases": [
+   "FMX",
+   "Delphi FireMonkey"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "PySimpleGUI",
+  "aliases": [
+   "Py Simple GUI",
+   "simplegui"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Gtk#",
+  "aliases": [
+   "Gtk Sharp",
+   "GtkSharp"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Qt Jambi",
+  "aliases": [
+   "QtJambi",
+   "Jambi"
+  ],
+  "sub_kind": "language-bundled toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Flutter",
+  "aliases": [
+   "Flutter framework",
+   "Flutter Desktop"
+  ],
+  "sub_kind": "cross-platform app frameworks with their own rendering",
+  "depth": "common"
+ },
+ {
+  "name": "Avalonia",
+  "aliases": [
+   "Avalonia UI",
+   "AvaloniaUI"
+  ],
+  "sub_kind": "cross-platform app frameworks with their own rendering",
+  "depth": "common"
+ },
+ {
+  "name": "Kivy",
+  "aliases": [
+   "kivy python"
+  ],
+  "sub_kind": "cross-platform app frameworks with their own rendering",
+  "depth": "mid"
+ },
+ {
+  "name": ".NET MAUI",
+  "aliases": [
+   "MAUI",
+   "Multi-platform App UI",
+   "dotnet maui"
+  ],
+  "sub_kind": "cross-platform app frameworks with their own rendering",
+  "depth": "mid"
+ },
+ {
+  "name": "Uno Platform",
+  "aliases": [
+   "Uno",
+   "UnoPlatform"
+  ],
+  "sub_kind": "cross-platform app frameworks with their own rendering",
+  "depth": "mid"
+ },
+ {
+  "name": "Compose Multiplatform",
+  "aliases": [
+   "Compose Desktop",
+   "JetBrains Compose"
+  ],
+  "sub_kind": "cross-platform app frameworks with their own rendering",
+  "depth": "mid"
+ },
+ {
+  "name": "Qt Quick",
+  "aliases": [
+   "QML",
+   "Qt QML",
+   "QtQuick"
+  ],
+  "sub_kind": "cross-platform app frameworks with their own rendering",
+  "depth": "mid"
+ },
+ {
+  "name": "Dear ImGui",
+  "aliases": [
+   "ImGui",
+   "imgui",
+   "Dear Imgui"
+  ],
+  "sub_kind": "immediate-mode GUI libraries",
+  "depth": "common"
+ },
+ {
+  "name": "egui",
+  "aliases": [
+   "egui rust",
+   "eframe"
+  ],
+  "sub_kind": "immediate-mode GUI libraries",
+  "depth": "mid"
+ },
+ {
+  "name": "Nuklear",
+  "aliases": [
+   "nuklear gui"
+  ],
+  "sub_kind": "immediate-mode GUI libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "raygui",
+  "aliases": [
+   "ray gui"
+  ],
+  "sub_kind": "immediate-mode GUI libraries",
+  "depth": "deep"
+ },
+ {
+  "name": "Motif",
+  "aliases": [
+   "OSF/Motif",
+   "Open Motif",
+   "Xm"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "common"
+ },
+ {
+  "name": "Tk",
+  "aliases": [
+   "Tcl/Tk",
+   "Tcl Tk",
+   "Tk toolkit"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Athena Widgets",
+  "aliases": [
+   "Athena Widget Set",
+   "Xaw",
+   "Athena"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "Intuition",
+  "aliases": [
+   "Amiga Intuition",
+   "AmigaOS Intuition"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "MUI",
+  "aliases": [
+   "Magic User Interface",
+   "Amiga MUI"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "ReAction",
+  "aliases": [
+   "Amiga ReAction"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "GEM",
+  "aliases": [
+   "Graphics Environment Manager",
+   "GEM AES"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "XView",
+  "aliases": [
+   "X View",
+   "OpenLook XView"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenLook",
+  "aliases": [
+   "Open Look",
+   "OPEN LOOK",
+   "OLIT"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "InterViews",
+  "aliases": [
+   "Inter Views"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenStep",
+  "aliases": [
+   "Open Step",
+   "NeXTSTEP",
+   "NeXTSTEP AppKit"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Turbo Vision",
+  "aliases": [
+   "TurboVision",
+   "TVision"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Macintosh Toolbox",
+  "aliases": [
+   "Mac Toolbox",
+   "Toolbox",
+   "Macintosh Toolbox ROM"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "MacApp",
+  "aliases": [
+   "Mac App framework"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "OWL",
+  "aliases": [
+   "ObjectWindows Library",
+   "ObjectWindows",
+   "Object Windows Library"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "GEOS",
+  "aliases": [
+   "GeoWorks",
+   "PC/GEOS",
+   "Ensemble"
+  ],
+  "sub_kind": "retro and historical toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "LVGL",
+  "aliases": [
+   "Light and Versatile Graphics Library",
+   "lvgl",
+   "LittlevGL"
+  ],
+  "sub_kind": "embedded GUI toolkits that run on desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "Slint",
+  "aliases": [
+   "SixtyFPS",
+   "slint ui"
+  ],
+  "sub_kind": "embedded GUI toolkits that run on desktop",
+  "depth": "mid"
+ },
+ {
+  "name": "emWin",
+  "aliases": [
+   "SEGGER emWin",
+   "em Win"
+  ],
+  "sub_kind": "embedded GUI toolkits that run on desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "TouchGFX",
+  "aliases": [
+   "Touch GFX"
+  ],
+  "sub_kind": "embedded GUI toolkits that run on desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "Qt for MCUs",
+  "aliases": [
+   "Qt for MCU",
+   "Qt Quick Ultralite"
+  ],
+  "sub_kind": "embedded GUI toolkits that run on desktop",
+  "depth": "deep"
+ },
+ {
+  "name": "Fyne",
+  "aliases": [
+   "Fyne.io",
+   "fyne go"
+  ],
+  "sub_kind": "Rust, Go and other modern native toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "iced",
+  "aliases": [
+   "iced rs",
+   "iced-rs"
+  ],
+  "sub_kind": "Rust, Go and other modern native toolkits",
+  "depth": "mid"
+ },
+ {
+  "name": "druid",
+  "aliases": [
+   "Druid Rust",
+   "linebender druid"
+  ],
+  "sub_kind": "Rust, Go and other modern native toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Xilem",
+  "aliases": [
+   "Xilem Rust"
+  ],
+  "sub_kind": "Rust, Go and other modern native toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Gio",
+  "aliases": [
+   "Gio UI",
+   "gioui"
+  ],
+  "sub_kind": "Rust, Go and other modern native toolkits",
+  "depth": "deep"
+ },
+ {
+  "name": "Walk",
+  "aliases": [
+   "lxn walk",
+   "Windows Application Library Kit"
+  ],
+  "sub_kind": "Rust, Go and other modern native toolkits",
+  "depth": "deep"
+ }
+]

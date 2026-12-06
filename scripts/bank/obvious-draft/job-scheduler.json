@@ -1,0 +1,90 @@
+[
+ {
+  "name": "cron",
+  "aliases": [
+   "crond",
+   "vixie cron"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Windows Task Scheduler",
+  "aliases": [
+   "Task Scheduler",
+   "Windows Scheduled Tasks",
+   "Scheduled Tasks"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "at",
+  "aliases": [
+   "atd"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "anacron",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "systemd timers",
+  "aliases": [
+   "systemd",
+   "systemd timer",
+   "systemd.timer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Slurm",
+  "aliases": [
+   "SLURM",
+   "Slurm Workload Manager",
+   "Simple Linux Utility for Resource Management"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "PBS",
+  "aliases": [
+   "Portable Batch System",
+   "PBS Pro",
+   "OpenPBS",
+   "PBS Professional"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LSF",
+  "aliases": [
+   "IBM Spectrum LSF",
+   "Load Sharing Facility",
+   "Platform LSF"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "HTCondor",
+  "aliases": [
+   "Condor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Control-M",
+  "aliases": [
+   "BMC Control-M",
+   "ControlM"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Airflow",
+  "aliases": [
+   "Apache Airflow"
+  ],
+  "tier": "off-by-one"
+ }
+]

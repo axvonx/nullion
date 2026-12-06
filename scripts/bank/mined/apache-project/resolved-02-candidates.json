@@ -1,0 +1,336 @@
+{
+ "apache-project": [
+  {
+   "name": "Steve",
+   "aliases": [
+    "STeVe",
+    "Apache STeVe"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF voting tools project"
+  },
+  {
+   "name": "StreamPipes",
+   "aliases": [
+    "Apache StreamPipes"
+   ],
+   "judge": "heisenbug",
+   "why": "Top-level ASF IoT project"
+  },
+  {
+   "name": "Streams",
+   "aliases": [
+    "Apache Streams"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real project; evidence line mismatched"
+  },
+  {
+   "name": "Submarine",
+   "aliases": [
+    "Apache Submarine"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF ML platform"
+  },
+  {
+   "name": "SystemDS",
+   "aliases": [
+    "Apache SystemDS",
+    "SystemML"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF ML project, ex-SystemML"
+  },
+  {
+   "name": "TinkerPop",
+   "aliases": [
+    "Apache TinkerPop"
+   ],
+   "judge": "race",
+   "why": "Top-level graph computing project"
+  },
+  {
+   "name": "Traffic Control",
+   "aliases": [
+    "Apache Traffic Control"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF CDN project"
+  },
+  {
+   "name": "Unomi",
+   "aliases": [
+    "Apache Unomi"
+   ],
+   "judge": "heisenbug",
+   "why": "Top-level ASF CDP project"
+  },
+  {
+   "name": "VCL",
+   "aliases": [
+    "Apache VCL"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF cloud project, Attic"
+  },
+  {
+   "name": "Yetus",
+   "aliases": [
+    "Apache Yetus"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF contribution tooling project"
+  },
+  {
+   "name": "YuniKorn",
+   "aliases": [
+    "Apache YuniKorn"
+   ],
+   "judge": "heisenbug",
+   "why": "Top-level ASF scheduler"
+  },
+  {
+   "name": "Axiom",
+   "aliases": [
+    "Apache Axiom"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Web Services XML project"
+  },
+  {
+   "name": "Woden",
+   "aliases": [
+    "Apache Woden"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF WSDL project, retired"
+  },
+  {
+   "name": "Torque",
+   "aliases": [
+    "Apache Torque"
+   ],
+   "judge": "race",
+   "why": "ASF Java ORM project"
+  },
+  {
+   "name": "JDO",
+   "aliases": [
+    "Apache JDO"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Java Data Objects project"
+  },
+  {
+   "name": "Kerby",
+   "aliases": [
+    "Apache Kerby"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Directory subproject, maybe not standalone"
+  },
+  {
+   "name": "Fortress",
+   "aliases": [
+    "Apache Fortress"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Directory subproject, maybe not standalone"
+  },
+  {
+   "name": "FtpServer",
+   "aliases": [
+    "Apache FtpServer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MINA subproject, maybe not standalone"
+  },
+  {
+   "name": "Vysper",
+   "aliases": [
+    "Apache Vysper"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MINA subproject, maybe not standalone"
+  },
+  {
+   "name": "SSHD",
+   "aliases": [
+    "Apache SSHD"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MINA subproject, maybe not standalone"
+  },
+  {
+   "name": "mod_perl",
+   "aliases": [
+    "Apache mod_perl"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Listed project but module-like"
+  },
+  {
+   "name": "Abdera",
+   "aliases": [
+    "Apache Abdera"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Atom project, Attic"
+  },
+  {
+   "name": "ACE",
+   "aliases": [
+    "Apache ACE"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF distribution framework, Attic"
+  },
+  {
+   "name": "Apex",
+   "aliases": [
+    "Apache Apex"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF stream engine, Attic"
+  },
+  {
+   "name": "Chemistry",
+   "aliases": [
+    "Apache Chemistry"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF CMIS project"
+  },
+  {
+   "name": "Click",
+   "aliases": [
+    "Apache Click"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF Java web framework, Attic"
+  },
+  {
+   "name": "Crunch",
+   "aliases": [
+    "Apache Crunch"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF MapReduce pipelines, Attic"
+  },
+  {
+   "name": "Deltacloud",
+   "aliases": [
+    "Apache Deltacloud"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF cloud API project, Attic"
+  },
+  {
+   "name": "DeviceMap",
+   "aliases": [
+    "Apache DeviceMap"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF device data project, Attic"
+  },
+  {
+   "name": "DirectMemory",
+   "aliases": [
+    "Apache DirectMemory"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF off-heap cache, Attic"
+  },
+  {
+   "name": "DRAT",
+   "aliases": [
+    "Apache DRAT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Status unclear, OODT-related"
+  },
+  {
+   "name": "Eagle",
+   "aliases": [
+    "Apache Eagle"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF analytics project, Attic"
+  },
+  {
+   "name": "Falcon",
+   "aliases": [
+    "Apache Falcon"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF data governance, Attic"
+  },
+  {
+   "name": "HiveMind",
+   "aliases": [
+    "Apache HiveMind"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF microkernel, Attic"
+  },
+  {
+   "name": "Joshua",
+   "aliases": [
+    "Apache Joshua"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Retired podling, listing unsure"
+  },
+  {
+   "name": "jUDDI",
+   "aliases": [
+    "Apache jUDDI"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Real project; evidence mentions committee"
+  },
+  {
+   "name": "Lens",
+   "aliases": [
+    "Apache Lens"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF analytics interface, Attic"
+  },
+  {
+   "name": "Marmotta",
+   "aliases": [
+    "Apache Marmotta"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF linked data platform, Attic"
+  },
+  {
+   "name": "MetaModel",
+   "aliases": [
+    "Apache MetaModel"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF data source project, Attic"
+  },
+  {
+   "name": "Metron",
+   "aliases": [
+    "Apache Metron"
+   ],
+   "judge": "heisenbug",
+   "why": "ASF security analytics, Attic"
+  }
+ ]
+}

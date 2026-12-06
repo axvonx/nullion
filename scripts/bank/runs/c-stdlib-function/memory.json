@@ -1,0 +1,900 @@
+{
+ "subkinds": [
+  {
+   "name": "formatted and character I/O",
+   "answers": [
+    {
+     "name": "printf",
+     "aliases": [
+      "print formatted",
+      "printf()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "scanf",
+     "aliases": [
+      "scanf()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "fgets",
+     "aliases": [
+      "fgets()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "puts",
+     "aliases": [
+      "puts()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "getchar",
+     "aliases": [
+      "getchar()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fprintf",
+     "aliases": [
+      "fprintf()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "snprintf",
+     "aliases": [
+      "snprintf()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "sscanf",
+     "aliases": [
+      "sscanf()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gets",
+     "aliases": [
+      "gets()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vsnprintf",
+     "aliases": [
+      "vsnprintf()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/stdio",
+     "why": "LLVM libc stdio function implementations"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/stdio",
+     "why": "musl stdio function sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/io",
+     "why": "C I/O function index"
+    }
+   ]
+  },
+  {
+   "name": "file and stream operations",
+   "answers": [
+    {
+     "name": "fopen",
+     "aliases": [
+      "fopen()",
+      "file open"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fclose",
+     "aliases": [
+      "fclose()",
+      "file close"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fread",
+     "aliases": [
+      "fread()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "fwrite",
+     "aliases": [
+      "fwrite()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fseek",
+     "aliases": [
+      "fseek()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "setvbuf",
+     "aliases": [
+      "setvbuf()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fgetpos",
+     "aliases": [
+      "fgetpos()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/stdio",
+     "why": "LLVM libc stream function sources"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/stdio",
+     "why": "musl stdio sources include file functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/io",
+     "why": "file access function table"
+    }
+   ]
+  },
+  {
+   "name": "memory management",
+   "answers": [
+    {
+     "name": "malloc",
+     "aliases": [
+      "malloc()",
+      "memory allocate"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "free",
+     "aliases": [
+      "free()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "calloc",
+     "aliases": [
+      "calloc()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "realloc",
+     "aliases": [
+      "realloc()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "aligned_alloc",
+     "aliases": [
+      "aligned_alloc()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "free_sized",
+     "aliases": [
+      "free_sized()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/stdlib",
+     "why": "LLVM libc stdlib incl. allocation functions"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/malloc",
+     "why": "musl allocator sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/memory",
+     "why": "C dynamic memory function list"
+    }
+   ]
+  },
+  {
+   "name": "string and memory functions",
+   "answers": [
+    {
+     "name": "strlen",
+     "aliases": [
+      "strlen()",
+      "string length"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "strcpy",
+     "aliases": [
+      "strcpy()",
+      "string copy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "strcmp",
+     "aliases": [
+      "strcmp()",
+      "string compare"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "memcpy",
+     "aliases": [
+      "memcpy()",
+      "memory copy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "memset",
+     "aliases": [
+      "memset()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "strcat",
+     "aliases": [
+      "strcat()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "strtok",
+     "aliases": [
+      "strtok()",
+      "string tokenize"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "memmove",
+     "aliases": [
+      "memmove()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "strcspn",
+     "aliases": [
+      "strcspn()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "memccpy",
+     "aliases": [
+      "memccpy()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/string",
+     "why": "LLVM libc string functions"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/string",
+     "why": "musl string function sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/string/byte",
+     "why": "null-terminated byte string functions"
+    }
+   ]
+  },
+  {
+   "name": "number conversion and utilities",
+   "answers": [
+    {
+     "name": "atoi",
+     "aliases": [
+      "atoi()",
+      "ascii to integer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "qsort",
+     "aliases": [
+      "qsort()",
+      "quick sort"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rand",
+     "aliases": [
+      "rand()",
+      "random"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "abs",
+     "aliases": [
+      "abs()",
+      "absolute value"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "strtol",
+     "aliases": [
+      "strtol()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bsearch",
+     "aliases": [
+      "bsearch()",
+      "binary search"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ldiv",
+     "aliases": [
+      "ldiv()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "at_quick_exit",
+     "aliases": [
+      "at_quick_exit()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/stdlib",
+     "why": "LLVM libc stdlib utilities"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/stdlib",
+     "why": "musl stdlib sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/algorithm",
+     "why": "qsort and bsearch listing"
+    }
+   ]
+  },
+  {
+   "name": "math",
+   "answers": [
+    {
+     "name": "sqrt",
+     "aliases": [
+      "sqrt()",
+      "square root"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pow",
+     "aliases": [
+      "pow()",
+      "power"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sin",
+     "aliases": [
+      "sin()",
+      "sine"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "floor",
+     "aliases": [
+      "floor()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ceil",
+     "aliases": [
+      "ceil()",
+      "ceiling"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fmod",
+     "aliases": [
+      "fmod()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "nextafter",
+     "aliases": [
+      "nextafter()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tgamma",
+     "aliases": [
+      "tgamma()",
+      "gamma function"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/math",
+     "why": "LLVM libc math functions"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/math",
+     "why": "musl math function sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/numeric/math",
+     "why": "common math function list"
+    }
+   ]
+  },
+  {
+   "name": "character classification",
+   "answers": [
+    {
+     "name": "toupper",
+     "aliases": [
+      "toupper()",
+      "to upper"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "isdigit",
+     "aliases": [
+      "isdigit()",
+      "is digit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "isalpha",
+     "aliases": [
+      "isalpha()",
+      "is alpha"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "isspace",
+     "aliases": [
+      "isspace()",
+      "is space"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "isxdigit",
+     "aliases": [
+      "isxdigit()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iscntrl",
+     "aliases": [
+      "iscntrl()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/ctype",
+     "why": "LLVM libc ctype functions"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/ctype",
+     "why": "musl ctype sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/string/byte",
+     "why": "character classification section"
+    }
+   ]
+  },
+  {
+   "name": "time",
+   "answers": [
+    {
+     "name": "time",
+     "aliases": [
+      "time()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "strftime",
+     "aliases": [
+      "strftime()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mktime",
+     "aliases": [
+      "mktime()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "difftime",
+     "aliases": [
+      "difftime()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "gmtime",
+     "aliases": [
+      "gmtime()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "timespec_get",
+     "aliases": [
+      "timespec_get()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/time",
+     "why": "LLVM libc time functions"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/time",
+     "why": "musl time sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/chrono",
+     "why": "C date and time utilities"
+    }
+   ]
+  },
+  {
+   "name": "program control and non-local jumps",
+   "answers": [
+    {
+     "name": "exit",
+     "aliases": [
+      "exit()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "abort",
+     "aliases": [
+      "abort()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "assert",
+     "aliases": [
+      "assert()",
+      "assert.h"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "signal",
+     "aliases": [
+      "signal()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "setjmp",
+     "aliases": [
+      "setjmp()",
+      "set jump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "longjmp",
+     "aliases": [
+      "longjmp()",
+      "long jump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "quick_exit",
+     "aliases": [
+      "quick_exit()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "_Exit",
+     "aliases": [
+      "_Exit()",
+      "underscore exit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/setjmp",
+     "why": "musl setjmp and longjmp sources"
+    },
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/exit",
+     "why": "musl exit, abort, atexit sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/program",
+     "why": "program support utilities list"
+    }
+   ]
+  },
+  {
+   "name": "variadic argument macros",
+   "answers": [
+    {
+     "name": "va_start",
+     "aliases": [
+      "va_start()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "va_arg",
+     "aliases": [
+      "va_arg()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "va_end",
+     "aliases": [
+      "va_end()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "va_copy",
+     "aliases": [
+      "va_copy()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/variadic",
+     "why": "variadic function macros list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:C standard library",
+     "why": "stdarg.h related articles"
+    }
+   ]
+  },
+  {
+   "name": "wide-character and multibyte functions",
+   "answers": [
+    {
+     "name": "wcslen",
+     "aliases": [
+      "wcslen()",
+      "wide string length"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wcscpy",
+     "aliases": [
+      "wcscpy()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wctomb",
+     "aliases": [
+      "wctomb()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "towupper",
+     "aliases": [
+      "towupper()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fgetwc",
+     "aliases": [
+      "fgetwc()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "bminor/musl",
+     "path": "src/multibyte",
+     "why": "musl multibyte and wide conversion sources"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/string/wide",
+     "why": "wide string function list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/string/multibyte",
+     "why": "multibyte string function list"
+    }
+   ]
+  },
+  {
+   "name": "threads, atomics and complex math",
+   "answers": [
+    {
+     "name": "thrd_create",
+     "aliases": [
+      "thrd_create()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mtx_lock",
+     "aliases": [
+      "mtx_lock()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "cnd_wait",
+     "aliases": [
+      "cnd_wait()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "atomic_load",
+     "aliases": [
+      "atomic_load()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "csqrt",
+     "aliases": [
+      "csqrt()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "call_once",
+     "aliases": [
+      "call_once()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "llvm/llvm-project",
+     "path": "libc/src/threads",
+     "why": "LLVM libc C11 threads functions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/thread",
+     "why": "C11 thread function list"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.cppreference.com/w/c/numeric/complex",
+     "why": "complex math function list"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

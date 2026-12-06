@@ -1,0 +1,157 @@
+{
+ "dos-game": [
+  {
+   "name": "Commander Keen",
+   "aliases": [
+    "Commander Keen in Invasion of the Vorticons",
+    "Commander Keen in Goodbye, Galaxy",
+    "Commander Keen in Aliens Ate My Babysitter",
+    "Commander Keen in Keen Dreams",
+    "Keen Dreams"
+   ],
+   "judge": "npe",
+   "evidence": "Commander Keen (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Duke Nukem",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Duke Nukem (video game) (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Duke Nukem II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Duke Nukem II (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Jazz Jackrabbit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jazz Jackrabbit (1994 video game) (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Jill of the Jungle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jill of the Jungle (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Rayman",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Rayman (video game) (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Earthworm Jim",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Earthworm Jim (video game) (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Earthworm Jim 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Earthworm Jim 2 (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "The Lost Vikings",
+   "aliases": [
+    "Lost Vikings"
+   ],
+   "judge": "leak",
+   "evidence": "The Lost Vikings (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Toy Story",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toy Story (video game) (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Bio Menace",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bio Menace (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Alien Rampage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alien Rampage (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Cosmo's Cosmic Adventure",
+   "aliases": [
+    "Cosmo's Cosmic Adventures"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cosmo's Cosmic Adventure (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Monster Bash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Monster Bash (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Realms of Chaos",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Realms of Chaos (video game) (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Ruff 'n' Tumble",
+   "aliases": [
+    "Ruff and Tumble"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ruff 'n' Tumble (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Terramex",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Terramex (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Prehistorik Man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Prehistorik Man (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Zool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zool (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "The New Zealand Story",
+   "aliases": [
+    "The NewZealand Story",
+    "New Zealand Story"
+   ],
+   "judge": "race",
+   "evidence": "The NewZealand Story (Wikipedia Category:Side-scrolling platformers (article titles))"
+  },
+  {
+   "name": "Pitfall: The Mayan Adventure",
+   "aliases": [
+    "Pitfall The Mayan Adventure"
+   ],
+   "judge": "race",
+   "evidence": "Pitfall: The Mayan Adventure (Wikipedia Category:Side-scrolling platformers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Jill of the Jungle",
+  "Duke Nukem II",
+  "Jazz Jackrabbit"
+ ],
+ "bitflip_candidates": [
+  "Realms of Chaos",
+  "Terramex",
+  "Monster Bash"
+ ]
+}

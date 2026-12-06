@@ -1,0 +1,132 @@
+[
+ {
+  "name": "GNUstep",
+  "aliases": [
+   "gnustep-gui"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SunView",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "XForms",
+  "aliases": [
+   "XForms (toolkit)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GEOS",
+  "aliases": [
+   "GEOS (16-bit operating system)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "MoOLIT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "X Toolkit Intrinsics",
+  "aliases": [
+   "libXt"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Tkinter",
+  "aliases": [
+   "py-tkinter",
+   "Tk (software)",
+   "Tk",
+   "Tcl/Tk",
+   "Python Tkinter"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "XVT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CopperSpice",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nuklear",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Fyne",
+  "aliases": [
+   "Fyne (software)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LessTif",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Flutter",
+  "aliases": [
+   "Flutter framework",
+   "Flutter Desktop"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Redkite",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lightweight User Interface Toolkit",
+  "aliases": [
+   "LWUIT"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OLIT",
+  "aliases": [
+   "OPEN LOOK Intrinsics Toolkit"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Zinc Application Framework",
+  "aliases": [
+   "Zinc"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows UI Library",
+  "aliases": [
+   "WinUI"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Fudgets",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PowerPlant",
+  "aliases": [
+   "Metrowerks PowerPlant",
+   "CodeWarrior PowerPlant"
+  ],
+  "tier": "Heisenbug"
+ }
+]

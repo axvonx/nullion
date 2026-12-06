@@ -1,0 +1,123 @@
+[
+ {
+  "name": "HP CalcPad",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HP-10B",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Casio HS-4",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Arithmaurel",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HP-34C",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HP 9g",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HP-42S",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Napier's bones",
+  "aliases": [
+   "Napier's rods"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "NumWorks",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TI-95",
+  "aliases": [
+   "TI-95 Procalc"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Elektronika B3-21",
+  "aliases": [
+   "B3-21"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TI BA II Plus",
+  "aliases": [
+   "BA II Plus",
+   "BA2 Plus",
+   "TI BA2+",
+   "BA II Plus Professional"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Sharp PC-1401",
+  "aliases": [
+   "pc1401"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Casio fx-3650P",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Elektronika MK-61",
+  "aliases": [
+   "MK-61"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Casio fx-82",
+  "aliases": [
+   "Casio fx-82 Solar",
+   "Casio fx-82 series",
+   "fx-82"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Voyage 200",
+  "aliases": [
+   "TI Voyage 200"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HP-19B",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TI-81",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "HP-55",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

@@ -1,0 +1,1278 @@
+{
+ "modern-ai-system": [
+  {
+   "name": "ChatGPT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Claude",
+   "aliases": [
+    "Claude (AI)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Gemini",
+   "aliases": [
+    "Google Gemini",
+    "Google Bard",
+    "Bard"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Alexa",
+   "aliases": [
+    "Amazon Alexa"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AlphaGo",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Copilot",
+   "aliases": [
+    "Copilot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "GPT-4",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GPT-3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GPT-2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GPT-1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPT-4o",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GPT-4.5",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GPT-4.1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GPT-5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GPT-5.1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GPT-5.2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GPT-5.4",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPT-5.5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPT-J",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPT-4Chan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GPT Image",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenAI o1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenAI o3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OpenAI o4-mini",
+   "aliases": [
+    "o4-mini"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OpenAI Codex",
+   "aliases": [
+    "Codex"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DALL-E",
+   "aliases": [
+    "DALL·E"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sora",
+   "aliases": [
+    "Sora (text-to-video model)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Stable Diffusion",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Imagen",
+   "aliases": [
+    "Imagen (text-to-image model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "FLUX.1",
+    "Flux (text-to-image model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ideogram",
+   "aliases": [
+    "Ideogram (text-to-image model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Adobe Firefly",
+   "aliases": [
+    "Firefly"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kandinsky",
+   "aliases": [
+    "Kandinsky (artificial intelligence)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NovelAI",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Riffusion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Suno",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Udio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "15.ai",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Veo",
+   "aliases": [
+    "Veo (text-to-video model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kling AI",
+   "aliases": [
+    "Kling"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dream Machine",
+   "aliases": [
+    "Dream Machine (text-to-video model)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VideoPoet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Segment Anything",
+   "aliases": [
+    "SAM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DeepDream",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StyleGAN",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WaveNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Llama",
+   "aliases": [
+    "Llama (language model)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Grok",
+   "aliases": [
+    "Grok (chatbot)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DeepSeek",
+   "aliases": [
+    "DeepSeek (AI)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Qwen",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gemma",
+   "aliases": [
+    "Gemma (language model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DBRX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IBM Granite",
+   "aliases": [
+    "Granite"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jais",
+   "aliases": [
+    "Jais (language model)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kimi",
+   "aliases": [
+    "Kimi (AI)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GLM",
+   "aliases": [
+    "ChatGLM",
+    "GLM (AI)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ernie Bot",
+   "aliases": [
+    "ERNIE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GigaChat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Huawei PanGu",
+   "aliases": [
+    "PanGu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Vicuna",
+   "aliases": [
+    "Vicuna LLM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stanford Alpaca",
+   "aliases": [
+    "Alpaca"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BERT",
+   "aliases": [
+    "BERT (language model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BLOOM",
+   "aliases": [
+    "BLOOM (language model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chinchilla",
+   "aliases": [
+    "Chinchilla (language model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PaLM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LaMDA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Minerva",
+   "aliases": [
+    "Minerva (model)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "T5",
+   "aliases": [
+    "T5 (language model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "XLNet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ELMo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Word2Vec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GloVe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phi",
+   "aliases": [
+    "Phi (language model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "OLMo",
+   "aliases": [
+    "OLMo (language model)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nemotron",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wu Dao",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gato",
+   "aliases": [
+    "Gato (DeepMind)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Genie",
+   "aliases": [
+    "Genie (world model)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sydney",
+   "aliases": [
+    "Sydney (Microsoft)",
+    "Bing Chat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AutoGPT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Character.ai",
+   "aliases": [
+    "Character AI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Replika",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tay",
+   "aliases": [
+    "Tay (chatbot)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zo",
+   "aliases": [
+    "Zo (chatbot)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xiaoice",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kuki AI",
+   "aliases": [
+    "Mitsuku",
+    "Kuki"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Neuro-sama",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chai AI",
+   "aliases": [
+    "Chai"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Doubao",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Perplexity AI",
+   "aliases": [
+    "Perplexity"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Meta AI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Brave Leo",
+   "aliases": [
+    "Leo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Q",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Devin AI",
+   "aliases": [
+    "Devin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Manus",
+   "aliases": [
+    "Manus (AI agent)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Assistant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cortana",
+   "aliases": [
+    "Cortana (virtual assistant)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bixby",
+   "aliases": [
+    "Bixby (software)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "S Voice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Now",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [
+    "Mycroft (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clova",
+   "aliases": [
+    "Clova (virtual assistant)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AliGenie",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Celia",
+   "aliases": [
+    "Celia (virtual assistant)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xiaowei",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlexNet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ResNet",
+   "aliases": [
+    "Residual neural network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VGG",
+   "aliases": [
+    "VGGNet"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SqueezeNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FaceNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LipNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlphaGo Zero",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AlphaZero",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MuZero",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AlphaFold",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AlphaStar",
+   "aliases": [
+    "AlphaStar (software)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AlphaTensor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlphaDev",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlphaChip",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlphaEvolve",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlphaGeometry",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AlphaGenome",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenAI Five",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "KataGo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leela Zero",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Leela Chess Zero",
+   "aliases": [
+    "Lc0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Darkforest",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DALL-E",
+   "aliases": [
+    "DALL·E"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Stable Diffusion",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Adobe Firefly",
+   "aliases": [
+    "Firefly"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Flux",
+   "aliases": [
+    "Flux (text-to-image model)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ideogram",
+   "aliases": [
+    "Ideogram (text-to-image model)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Imagen",
+   "aliases": [
+    "Imagen (text-to-image model)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kandinsky",
+   "aliases": [
+    "Kandinsky (artificial intelligence)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NovelAI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPT-1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BERT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "T5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "XLNet",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GPT-2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GPT-3",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "GPT-Neo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HyperCLOVA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Megatron-Turing NLG",
+   "aliases": [
+    "MT-NLG"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ernie Bot",
+   "aliases": [
+    "Ernie",
+    "Ernie 3.0 Titan",
+    "Wenxin Yiyan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Claude",
+   "aliases": [
+    "Claude 2",
+    "Claude 3",
+    "Claude 3.5",
+    "Claude 4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GLaM",
+   "aliases": [
+    "Generalist Language Model"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gopher",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LaMDA",
+   "aliases": [
+    "Language Models for Dialog Applications"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GPT-NeoX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PaLM",
+   "aliases": [
+    "Pathways Language Model"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "PaLM 2",
+   "aliases": [
+    "Pathways Language Model 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OPT",
+   "aliases": [
+    "Open Pretrained Transformer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YaLM 100B",
+   "aliases": [
+    "YaLM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Minerva",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BLOOM",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Galactica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AlexaTM",
+   "aliases": [
+    "AlexaTM 20B"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Llama",
+   "aliases": [
+    "Llama (Meta)",
+    "Llama 2",
+    "Llama 3",
+    "Llama 4"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Stanford Alpaca",
+   "aliases": [
+    "Alpaca"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GPT-4",
+   "aliases": [
+    "GPT-4.5"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "BloombergGPT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OpenAssistant",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vicuna",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jurassic-2",
+   "aliases": [
+    "Jurassic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "YandexGPT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Phi",
+   "aliases": [
+    "Phi-1",
+    "Phi-2",
+    "Phi-3",
+    "Phi-4"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mistral 7B",
+   "aliases": [
+    "Mistral Large"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mixtral",
+   "aliases": [
+    "Mixtral 8x7B",
+    "Mixtral 8x22B"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gemini",
+   "aliases": [
+    "Gemini 1.5",
+    "Gemini 2.0",
+    "Gemini 2.5",
+    "Gemini 3",
+    "Gemini Ultra",
+    "Bard"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Grok",
+   "aliases": [
+    "Grok-1",
+    "Grok-2",
+    "Grok 3",
+    "Grok 4"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "DeepSeek",
+   "aliases": [
+    "DeepSeek-R1",
+    "DeepSeek-V3",
+    "DeepSeek-V2",
+    "DeepSeek-LLM"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Gemma",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "OLMo",
+   "aliases": [
+    "Olmo 3",
+    "OLMo 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DBRX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Qwen",
+   "aliases": [
+    "Qwen2",
+    "Qwen2.5",
+    "Qwen3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Falcon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kimi",
+   "aliases": [
+    "Kimi K2.5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ChatGLM",
+   "aliases": [
+    "GLM-4.5"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Doubao",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GigaChat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Character.AI",
+   "aliases": [
+    "Character AI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Perplexity",
+   "aliases": [
+    "Perplexity AI"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Copilot",
+   "aliases": [
+    "Microsoft Copilot",
+    "GitHub Copilot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ChatGPT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GPT-4o",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OpenAI o1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GPT-5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Alexa",
+   "aliases": [
+    "Amazon Alexa"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Alice",
+   "aliases": [
+    "Yandex Alice"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AliGenie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bixby",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Assistant",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Cortana",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Eugene Goostman",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mycroft",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kuki",
+   "aliases": [
+    "Mitsuku"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Q",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Meta AI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Amazon Nova",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pixtral",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fugaku-LLM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Braina",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Viv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Celia",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Clova",
+   "aliases": [],
+   "judge": "race"
+  }
+ ]
+}

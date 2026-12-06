@@ -1,0 +1,1278 @@
+{
+ "apple-product": [
+  {
+   "name": "iPhone",
+   "aliases": [
+    "Apple iPhone",
+    "iphone2g"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPad",
+   "aliases": [
+    "Apple iPad"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPod",
+   "aliases": [
+    "Apple iPod"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Watch",
+   "aliases": [
+    "Apple Watch Series",
+    "watch"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "AirPods",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPad mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad Air",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod Classic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod nano",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod shuffle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod touch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone SE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone X",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 3G",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Watch SE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Watch Ultra",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AirPods Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AirPods Max",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EarPods",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV box",
+    "Apple TV (device)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HomePod",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HomePod mini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Vision Pro",
+   "aliases": [
+    "Vision Pro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Pencil",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AirTag",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPower",
+   "aliases": [
+    "AirPower (Apple)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "MagSafe charger",
+   "aliases": [
+    "MagSafe",
+    "MagSafe (wireless charger)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Magic Mouse",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Keyboard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Trackpad",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Smart Keyboard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Remote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Siri Remote",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iPod Hi-Fi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AirPort",
+   "aliases": [
+    "AirPort Base Station"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort Express",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort Extreme",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort Time Capsule",
+   "aliases": [
+    "Time Capsule"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "Apple 1",
+    "apple1"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [
+    "Apple 2",
+    "Apple ][",
+    "Apple II (original)",
+    "apple2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple II Plus",
+   "aliases": [
+    "Apple II+"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple IIe",
+   "aliases": [
+    "Apple 2e",
+    "apple2e"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple IIc",
+   "aliases": [
+    "Apple 2c"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple IIc Plus",
+   "aliases": [
+    "Apple IIc+"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple IIGS",
+   "aliases": [
+    "Apple 2GS",
+    "apple2gs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple IIe Card",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple III",
+   "aliases": [
+    "Apple 3",
+    "apple3"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Lisa",
+   "aliases": [
+    "Apple Lisa"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Newton MessagePad",
+   "aliases": [
+    "Newton",
+    "Apple Newton",
+    "MessagePad"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pippin",
+   "aliases": [
+    "Apple Pippin",
+    "Pippin Atmark",
+    "Apple Pippin Atmark"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuickTake",
+   "aliases": [
+    "Apple QuickTake"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iSight",
+   "aliases": [
+    "Apple iSight"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Interactive Television Box",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Network Server",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserWriter",
+   "aliases": [
+    "Apple LaserWriter",
+    "lwriter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Color LaserWriter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImageWriter",
+   "aliases": [
+    "Apple ImageWriter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StyleWriter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Silentype",
+   "aliases": [
+    "Silentype"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Daisy Wheel Printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Dot Matrix Printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple 410 Color Plotter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disk II",
+   "aliases": [
+    "Apple Disk II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple ProFile",
+   "aliases": [
+    "ProFile"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hard Disk 20",
+   "aliases": [
+    "Hard Disk 20SC",
+    "Apple Hard Disk 20"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Tape Backup 40SC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleCD",
+   "aliases": [
+    "AppleCD SC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerCD",
+   "aliases": [
+    "Apple PowerCD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macintosh External Disk Drive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Scanner",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple OneScanner",
+   "aliases": [
+    "OneScanner"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple USB Modem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Battery Charger",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Monitor II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Monitor III",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple AudioVision 14 Display",
+   "aliases": [
+    "AudioVision 14"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Cinema Display",
+   "aliases": [
+    "Cinema Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Studio Display",
+   "aliases": [
+    "Studio Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Thunderbolt Display",
+   "aliases": [
+    "Thunderbolt Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pro Display XDR",
+   "aliases": [
+    "Apple Pro Display XDR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPad",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPod",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Watch",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPad Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad Air",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad 2",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod touch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod nano",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod shuffle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod classic",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod mini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Vision Pro",
+   "aliases": [
+    "Vision Pro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Watch Ultra",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Watch SE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Studio Display",
+   "aliases": [
+    "Apple Studio Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Pro Display XDR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Thunderbolt Display",
+   "aliases": [
+    "Apple Thunderbolt Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 3G",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 3GS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 4",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 4s",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 5",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 5c",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 5s",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 6",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 6s",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone SE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 7",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 8",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone X",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone XS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone XR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 11",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 11 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 12",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 12 mini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 12 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 13",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 13 mini",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 13 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 14",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 14 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 15",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 15 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 16",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 16 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 16e",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone 17",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 17 Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone 17e",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "iPhone",
+   "aliases": [
+    "iPhone 3G",
+    "iPhone 4S",
+    "iPhone 5C",
+    "iPhone 17e"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPad",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "iPod",
+   "aliases": [
+    "iPod Classic"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple Watch",
+   "aliases": [
+    "Apple Watch Series 3",
+    "Apple Watch Edition",
+    "Apple Watch Hermès",
+    "Apple Watch Nike"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV HD"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "HomePod mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Pencil",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Mouse",
+   "aliases": [
+    "Magic Mouse 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Vision Pro",
+   "aliases": [
+    "Apple Vision Pro"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad mini",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad Air",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPad Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod nano",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod shuffle",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPod touch",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone SE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Watch Ultra",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Watch SE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AirPods Pro",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AirPods Max",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EarPods",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort Extreme",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "AirPort Express",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Capsule",
+   "aliases": [
+    "AirPort Time Capsule"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Magic Trackpad",
+   "aliases": [
+    "Magic Trackpad 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Magic Keyboard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Magic Keyboard for iPad",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Smart Keyboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Mighty Mouse",
+   "aliases": [
+    "Mighty Mouse"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Wireless Keyboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Siri Remote",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MagSafe Charger",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MagSafe Duo Charger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Battery Charger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iPod Hi-Fi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "iPod Radio Remote",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "iPod In-Ear Headphones",
+   "aliases": [
+    "In-Ear Headphones"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iPhone Bluetooth Headset",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Pro Speakers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AppleDesign Powered Speakers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Thunderbolt Display",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Studio Display",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Studio Display XDR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pro Display XDR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cinema Display",
+   "aliases": [
+    "Apple Cinema Display"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LED Cinema Display",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AppleVision",
+   "aliases": [
+    "AppleVision 1710",
+    "AppleVision 750"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Multiple Scan Display",
+   "aliases": [
+    "Apple Multiple Scan 14 Display",
+    "Apple Multiple Scan 15 Display"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Macintosh Portrait Display",
+   "aliases": [
+    "Macintosh Portrait Display"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Two Page Monochrome Monitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleColor RGB Monitor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monitor III",
+   "aliases": [
+    "Apple Monitor III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Newton",
+   "aliases": [
+    "Newton",
+    "Newton MessagePad",
+    "MessagePad",
+    "Newton MessagePad 110"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple II EuroPlus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple II J-Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple QuickTake",
+   "aliases": [
+    "QuickTake",
+    "Apple QuickTake 100"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Network Server",
+   "aliases": [
+    "Apple Network Server 700/150"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PowerCD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserWriter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LaserWriter Plus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserWriter Pro",
+   "aliases": [
+    "LaserWriter Pro 600",
+    "LaserWriter Pro 630",
+    "LaserWriter Pro 810"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Personal LaserWriter",
+   "aliases": [
+    "Personal LaserWriter LS",
+    "Personal LaserWriter 320"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImageWriter",
+   "aliases": [
+    "ImageWriter Wide Carriage"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImageWriter II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "StyleWriter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Color StyleWriter",
+   "aliases": [
+    "Color StyleWriter Pro",
+    "Color StyleWriter 2200",
+    "Color StyleWriter 2500",
+    "Color StyleWriter 4500",
+    "Color StyleWriter 6500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Silentype",
+   "aliases": [
+    "Silentype"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Daisy Wheel Printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Scribe Printer",
+   "aliases": [
+    "Apple Scribe",
+    "Scribe Printer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Color Printer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disk III",
+   "aliases": [
+    "Apple Disk III"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Disk IIc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple UniDisk 3.5",
+   "aliases": [
+    "UniDisk 3.5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Hard Disk 20SC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Tape Backup 40SC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple FDHD SuperDrive",
+   "aliases": [
+    "FDHD SuperDrive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "USB SuperDrive",
+   "aliases": [
+    "Apple USB SuperDrive",
+    "MacBook Air SuperDrive"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Apple Mouse IIc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple Modem",
+   "aliases": [
+    "Apple Modem 300",
+    "Apple Modem 1200"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AppleFax Modem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Apple LocalTalk Connector",
+   "aliases": [
+    "LocalTalk Connector"
+   ],
+   "judge": "heisenbug"
+  }
+ ]
+}

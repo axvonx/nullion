@@ -1,0 +1,512 @@
+{
+ "webcomic": [
+  {
+   "name": "xkcd",
+   "aliases": [
+    "Xkcd"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Time (xkcd) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Penny Arcade",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Penny Arcade (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Homestuck",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Homestuck (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Questionable Content",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Questionable Content (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Dinosaur Comics",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Dinosaur Comics (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Cyanide & Happiness",
+   "aliases": [
+    "Cyanide and Happiness"
+   ],
+   "judge": "npe",
+   "evidence": "Cyanide & Happiness (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Ctrl+Alt+Del",
+   "aliases": [
+    "Control Alt Delete",
+    "Ctrl Alt Del"
+   ],
+   "judge": "npe",
+   "evidence": "Ctrl+Alt+Del (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "The Order of the Stick",
+   "aliases": [
+    "Order of the Stick"
+   ],
+   "judge": "npe",
+   "evidence": "The Order of the Stick (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Megatokyo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Megatokyo (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "PvP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PvP (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Girl Genius",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Girl Genius (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "The Perry Bible Fellowship",
+   "aliases": [
+    "Perry Bible Fellowship"
+   ],
+   "judge": "leak",
+   "evidence": "The Perry Bible Fellowship (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Achewood",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Achewood (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Sinfest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sinfest (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Gunnerkrigg Court",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gunnerkrigg Court (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Dresden Codak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dresden Codak (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Schlock Mercenary",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Schlock Mercenary (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Erfworld",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Erfworld (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Hark! A Vagrant",
+   "aliases": [
+    "Hark A Vagrant"
+   ],
+   "judge": "race",
+   "evidence": "Hark! A Vagrant (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Wondermark",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wondermark (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Oglaf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oglaf (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Nimona",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nimona (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "User Friendly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "User Friendly (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Toothpaste for Dinner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Toothpaste for Dinner (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Terminal Lance",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Terminal Lance (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Kill Six Billion Demons",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kill Six Billion Demons (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Atomic Robo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Atomic Robo (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Bad Machinery",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bad Machinery (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Check, Please!",
+   "aliases": [
+    "Check Please"
+   ],
+   "judge": "race",
+   "evidence": "Check, Please! (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Cucumber Quest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cucumber Quest (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Cursed Princess Club",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cursed Princess Club (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Digger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Digger (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "FreakAngels",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FreakAngels (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Girls With Slingshots",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Girls With Slingshots (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Kevin and Kell",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kevin and Kell (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Sheldon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sheldon (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Strong Female Protagonist",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Strong Female Protagonist (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "SuperMutant Magic Academy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SuperMutant Magic Academy (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Sarah's Scribbles",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sarah's Scribbles (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "The Adventures of Dr. McNinja",
+   "aliases": [
+    "Dr. McNinja",
+    "Dr McNinja"
+   ],
+   "judge": "race",
+   "evidence": "The Adventures of Dr. McNinja (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "UnOrdinary",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UnOrdinary (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "On a Sunbeam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "On a Sunbeam (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Finnish Nightmares",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Finnish Nightmares (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Breaking Cat News",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Breaking Cat News (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "A Softer World",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A Softer World (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Hetalia: Axis Powers",
+   "aliases": [
+    "Hetalia"
+   ],
+   "judge": "race",
+   "evidence": "Hetalia: Axis Powers (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Diesel Sweeties",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diesel Sweeties (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Goblins",
+   "aliases": [
+    "Goblins (webcomic)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Goblins (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Explodingdog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Explodingdog (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Narbonic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Narbonic (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Doctor Fun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Doctor Fun (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Bob the Angry Flower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bob the Angry Flower (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Battlepug",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Battlepug (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Buck Godot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Buck Godot (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Dicebox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dicebox (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Inverloch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Inverloch (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Red String",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Red String (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Scary Go Round",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Scary Go Round (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Savage Chickens",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Savage Chickens (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "The Joy of Tech",
+   "aliases": [
+    "Joy of Tech"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Joy of Tech (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Unshelved",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Unshelved (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Ozy and Millie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ozy and Millie (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Sabrina Online",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sabrina Online (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Angry Little Girls",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Angry Little Girls (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Argon Zark!",
+   "aliases": [
+    "Argon Zark"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Argon Zark! (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Get Your War On",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Get Your War On (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Lethargic Lad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lethargic Lad (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Taproot",
+   "aliases": [
+    "Taproot: A Story About a Gardener and a Ghost"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Taproot: A Story About a Gardener and a Ghost (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Templar, Arizona",
+   "aliases": [
+    "Templar Arizona"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Templar, Arizona (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Witch Creek Road",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Witch Creek Road (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Bad Reporter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bad Reporter (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Real Life",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Real Life (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Sleepless Domain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sleepless Domain (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Ava's Demon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ava's Demon (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Johnny Wander",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Johnny Wander (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Sokora Refugees",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sokora Refugees (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Minus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Minus (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  },
+  {
+   "name": "Namesake",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Namesake (webcomic) (Wikipedia Category:Webcomics (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Achewood",
+  "Dresden Codak",
+  "Sinfest"
+ ],
+ "bitflip_candidates": [
+  "A Softer World",
+  "Explodingdog",
+  "Narbonic"
+ ]
+}

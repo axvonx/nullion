@@ -1,0 +1,161 @@
+[
+ {
+  "name": "Nokia N95",
+  "aliases": [
+   "N95",
+   "Nokia N95 8GB"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Nokia N73",
+  "aliases": [
+   "N73",
+   "Nokia N73 Music Edition"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LG VX8100",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nokia 7360",
+  "aliases": [
+   "7360"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Treo 700p",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nokia 6030",
+  "aliases": [
+   "6030"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Motorola Razr V3",
+  "aliases": [
+   "Motorola RAZR",
+   "RAZR",
+   "Motorola V3",
+   "RAZR V3i",
+   "RAZR V3c",
+   "RAZR V3x",
+   "RAZR V3xx",
+   "RAZR V3m",
+   "RAZR V3r",
+   "RAZR V3t",
+   "RAZR V3a",
+   "RAZR V3",
+   "Motorola RAZR V3i",
+   "V3i",
+   "Motorola RAZR V3x",
+   "V3x",
+   "Motorola RAZR V3xx",
+   "V3xx",
+   "V3"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Sony Ericsson Z800i",
+  "aliases": [
+   "Z800"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nokia 7610",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sony Ericsson K700",
+  "aliases": [
+   "K700i"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Treo 750",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nokia N93",
+  "aliases": [
+   "N93",
+   "Nokia N93i"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nokia E61",
+  "aliases": [
+   "E61",
+   "Nokia E61i"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Nokia 7260",
+  "aliases": [
+   "7260"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nokia 6103",
+  "aliases": [
+   "6103"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sony Ericsson K550",
+  "aliases": [
+   "K550i"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sony Ericsson W300i",
+  "aliases": [
+   "W300"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Sony Ericsson P900",
+  "aliases": [
+   "P900"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Motorola Rokr E1",
+  "aliases": [
+   "ROKR E1",
+   "Rokr",
+   "Motorola ROKR",
+   "iTunes phone",
+   "Motorola iTunes phone"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Sony Ericsson P990",
+  "aliases": [
+   "P990",
+   "P990i"
+  ],
+  "tier": "Race condition"
+ }
+]

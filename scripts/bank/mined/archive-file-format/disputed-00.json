@@ -1,0 +1,179 @@
+[
+ {
+  "name": "StuffIt X",
+  "a": null,
+  "b": {
+   "name": "StuffIt X",
+   "aliases": [
+    "SITX"
+   ],
+   "judge": "race",
+   "evidence": "StuffIt X (also SITx) (Wikipedia page: Comparison of archive formats (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Compact Pro",
+  "a": null,
+  "b": {
+   "name": "Compact Pro",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PackIt",
+  "a": null,
+  "b": {
+   "name": "PackIt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DiskDoubler",
+  "a": null,
+  "b": {
+   "name": "DiskDoubler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "AFA",
+  "a": null,
+  "b": {
+   "name": "AFA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "afa-viewer.lha (Repology os4depot category utility/archive (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Quadruple D",
+  "a": null,
+  "b": {
+   "name": "Quadruple D",
+   "aliases": [
+    "QDA"
+   ],
+   "judge": "heisenbug",
+   "evidence": ".qda (Wikipedia page: Comparison of archive formats (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "qpress",
+  "a": null,
+  "b": {
+   "name": "qpress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "archivers/qpress (Repology freebsd category archivers (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "KGB",
+  "a": null,
+  "b": {
+   "name": "KGB",
+   "aliases": [
+    "KGB Archiver"
+   ],
+   "judge": "heisenbug",
+   "evidence": "kgb_arch.lha (Repology os4depot category utility/archive (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RPA",
+  "a": null,
+  "b": {
+   "name": "RPA",
+   "aliases": [
+    "Ren'Py archive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MAR",
+  "a": null,
+  "b": {
+   "name": "MAR",
+   "aliases": [
+    "Mozilla Archive"
+   ],
+   "judge": "heisenbug",
+   "evidence": "archivers/mar (Repology freebsd category archivers (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "MPQ",
+  "a": null,
+  "b": {
+   "name": "MPQ",
+   "aliases": [
+    "Mo'PaQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PAQ (Wikipedia Category:Data compression software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ZArchive",
+  "a": null,
+  "b": {
+   "name": "ZArchive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-arch/zarchive (Repology liguros_develop category app-arch (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "asar",
+  "a": null,
+  "b": {
+   "name": "asar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-arch/asar (Repology liguros_develop category app-arch (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vimball",
+  "a": null,
+  "b": {
+   "name": "Vimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "app-arch/vimball (Repology liguros_develop category app-arch (package names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InstallShield CAB",
+  "a": null,
+  "b": {
+   "name": "InstallShield CAB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "batch": "batch-00.txt"
+ }
+]

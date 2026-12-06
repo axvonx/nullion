@@ -1,0 +1,602 @@
+{
+ "well-known-port": [
+  {
+   "name": "7",
+   "aliases": [
+    "Echo protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "7 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "9",
+   "aliases": [
+    "Discard"
+   ],
+   "judge": "heisenbug",
+   "evidence": "9 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "13",
+   "aliases": [
+    "Daytime"
+   ],
+   "judge": "heisenbug",
+   "evidence": "13 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "17",
+   "aliases": [
+    "QOTD",
+    "Quote of the Day"
+   ],
+   "judge": "heisenbug",
+   "evidence": "17 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "19",
+   "aliases": [
+    "Chargen",
+    "Character Generator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "19 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "20",
+   "aliases": [
+    "FTP data"
+   ],
+   "judge": "npe",
+   "evidence": "20 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "21",
+   "aliases": [
+    "FTP"
+   ],
+   "judge": "npe",
+   "evidence": "21 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "22",
+   "aliases": [
+    "SSH",
+    "SFTP",
+    "SCP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "22 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "23",
+   "aliases": [
+    "Telnet"
+   ],
+   "judge": "npe",
+   "evidence": "23 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "25",
+   "aliases": [
+    "SMTP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "25 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "37",
+   "aliases": [
+    "Time protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "37 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "43",
+   "aliases": [
+    "WHOIS"
+   ],
+   "judge": "race",
+   "evidence": "43 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "53",
+   "aliases": [
+    "DNS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "53 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "67",
+   "aliases": [
+    "DHCP server",
+    "BOOTP server"
+   ],
+   "judge": "race",
+   "evidence": "67 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "68",
+   "aliases": [
+    "DHCP client",
+    "BOOTP client"
+   ],
+   "judge": "race",
+   "evidence": "68 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "69",
+   "aliases": [
+    "TFTP"
+   ],
+   "judge": "race",
+   "evidence": "69 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "79",
+   "aliases": [
+    "Finger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "79 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "80",
+   "aliases": [
+    "HTTP"
+   ],
+   "judge": "off-by-one",
+   "evidence": "80 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "88",
+   "aliases": [
+    "Kerberos"
+   ],
+   "judge": "race",
+   "evidence": "88 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "110",
+   "aliases": [
+    "POP3"
+   ],
+   "judge": "npe",
+   "evidence": "110 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "111",
+   "aliases": [
+    "rpcbind",
+    "portmapper",
+    "Sun RPC"
+   ],
+   "judge": "race",
+   "evidence": "111 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "113",
+   "aliases": [
+    "ident",
+    "auth",
+    "Identification Protocol"
+   ],
+   "judge": "heisenbug",
+   "evidence": "113 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "119",
+   "aliases": [
+    "NNTP",
+    "Usenet"
+   ],
+   "judge": "race",
+   "evidence": "119 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "123",
+   "aliases": [
+    "NTP"
+   ],
+   "judge": "leak",
+   "evidence": "123 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "135",
+   "aliases": [
+    "MS RPC",
+    "DCE RPC endpoint mapper"
+   ],
+   "judge": "race",
+   "evidence": "135 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "137",
+   "aliases": [
+    "NetBIOS Name Service"
+   ],
+   "judge": "race",
+   "evidence": "137 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "138",
+   "aliases": [
+    "NetBIOS Datagram Service"
+   ],
+   "judge": "race",
+   "evidence": "138 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "139",
+   "aliases": [
+    "NetBIOS Session Service",
+    "NetBIOS-SSN"
+   ],
+   "judge": "leak",
+   "evidence": "139 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "143",
+   "aliases": [
+    "IMAP"
+   ],
+   "judge": "npe",
+   "evidence": "143 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "161",
+   "aliases": [
+    "SNMP"
+   ],
+   "judge": "leak",
+   "evidence": "161 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "162",
+   "aliases": [
+    "SNMP trap"
+   ],
+   "judge": "race",
+   "evidence": "162 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "179",
+   "aliases": [
+    "BGP"
+   ],
+   "judge": "leak",
+   "evidence": "179 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "194",
+   "aliases": [
+    "IRC"
+   ],
+   "judge": "heisenbug",
+   "evidence": "194 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "389",
+   "aliases": [
+    "LDAP"
+   ],
+   "judge": "leak",
+   "evidence": "389 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "443",
+   "aliases": [
+    "HTTPS"
+   ],
+   "judge": "off-by-one",
+   "evidence": "443 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "445",
+   "aliases": [
+    "SMB",
+    "Microsoft-DS",
+    "CIFS"
+   ],
+   "judge": "leak",
+   "evidence": "445 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "464",
+   "aliases": [
+    "kpasswd",
+    "Kerberos change password"
+   ],
+   "judge": "heisenbug",
+   "evidence": "464 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "465",
+   "aliases": [
+    "SMTPS"
+   ],
+   "judge": "race",
+   "evidence": "465 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "500",
+   "aliases": [
+    "ISAKMP",
+    "IKE"
+   ],
+   "judge": "race",
+   "evidence": "500 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "513",
+   "aliases": [
+    "rlogin"
+   ],
+   "judge": "race",
+   "evidence": "513 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "514",
+   "aliases": [
+    "syslog",
+    "rsh"
+   ],
+   "judge": "leak",
+   "evidence": "514 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "515",
+   "aliases": [
+    "LPD",
+    "line printer daemon"
+   ],
+   "judge": "race",
+   "evidence": "515 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "520",
+   "aliases": [
+    "RIP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "520 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "543",
+   "aliases": [
+    "klogin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "543 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "548",
+   "aliases": [
+    "AFP",
+    "Apple Filing Protocol"
+   ],
+   "judge": "race",
+   "evidence": "548 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "554",
+   "aliases": [
+    "RTSP"
+   ],
+   "judge": "race",
+   "evidence": "554 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "587",
+   "aliases": [
+    "SMTP submission"
+   ],
+   "judge": "race",
+   "evidence": "587 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "631",
+   "aliases": [
+    "IPP",
+    "CUPS"
+   ],
+   "judge": "race",
+   "evidence": "631 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "636",
+   "aliases": [
+    "LDAPS"
+   ],
+   "judge": "leak",
+   "evidence": "636 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "853",
+   "aliases": [
+    "DNS over TLS",
+    "DoT"
+   ],
+   "judge": "race",
+   "evidence": "853 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "873",
+   "aliases": [
+    "rsync"
+   ],
+   "judge": "heisenbug",
+   "evidence": "873 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "993",
+   "aliases": [
+    "IMAPS"
+   ],
+   "judge": "race",
+   "evidence": "993 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "995",
+   "aliases": [
+    "POP3S"
+   ],
+   "judge": "race",
+   "evidence": "995 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "1433",
+   "aliases": [
+    "MS SQL Server",
+    "MSSQL"
+   ],
+   "judge": "leak",
+   "evidence": "1433 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "1521",
+   "aliases": [
+    "Oracle listener",
+    "Oracle Database"
+   ],
+   "judge": "leak",
+   "evidence": "1521 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "1723",
+   "aliases": [
+    "PPTP"
+   ],
+   "judge": "race",
+   "evidence": "1723 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "1883",
+   "aliases": [
+    "MQTT"
+   ],
+   "judge": "race",
+   "evidence": "1883 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "2049",
+   "aliases": [
+    "NFS"
+   ],
+   "judge": "leak",
+   "evidence": "2049 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "3128",
+   "aliases": [
+    "Squid proxy"
+   ],
+   "judge": "race",
+   "evidence": "3128 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "3306",
+   "aliases": [
+    "MySQL"
+   ],
+   "judge": "npe",
+   "evidence": "3306 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "3389",
+   "aliases": [
+    "RDP",
+    "Remote Desktop"
+   ],
+   "judge": "race",
+   "evidence": "3389 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "5060",
+   "aliases": [
+    "SIP"
+   ],
+   "judge": "race",
+   "evidence": "5060 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "5432",
+   "aliases": [
+    "PostgreSQL",
+    "Postgres"
+   ],
+   "judge": "leak",
+   "evidence": "5432 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "5672",
+   "aliases": [
+    "AMQP",
+    "RabbitMQ"
+   ],
+   "judge": "race",
+   "evidence": "5672 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "5900",
+   "aliases": [
+    "VNC"
+   ],
+   "judge": "race",
+   "evidence": "VNC Remote Framebuffer (RFB) protocol — for incoming listening viewer (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "6379",
+   "aliases": [
+    "Redis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "6379 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "8080",
+   "aliases": [
+    "HTTP alternate",
+    "HTTP proxy"
+   ],
+   "judge": "npe",
+   "evidence": "8080 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "8443",
+   "aliases": [
+    "HTTPS alternate"
+   ],
+   "judge": "race",
+   "evidence": "8443 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "9200",
+   "aliases": [
+    "Elasticsearch"
+   ],
+   "judge": "race",
+   "evidence": "9200 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  },
+  {
+   "name": "11211",
+   "aliases": [
+    "memcached"
+   ],
+   "judge": "race",
+   "evidence": "11211 (Wikipedia page: List of TCP and UDP port numbers (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "79",
+  "19",
+  "6379"
+ ],
+ "bitflip_candidates": [
+  "17",
+  "873",
+  "113"
+ ]
+}

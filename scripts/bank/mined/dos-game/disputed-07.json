@@ -1,0 +1,461 @@
+[
+ {
+  "name": "Super Hang-On",
+  "a": null,
+  "b": {
+   "name": "Super Hang-On",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Hang-On (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Total Recall",
+  "a": null,
+  "b": {
+   "name": "Total Recall",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Total Recall (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Colossal Adventure",
+  "a": null,
+  "b": {
+   "name": "Colossal Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Colossal Adventure (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "The Dungeon Master",
+  "a": null,
+  "b": {
+   "name": "The Dungeon Master",
+   "aliases": [
+    "Dungeon Master"
+   ],
+   "judge": "race",
+   "evidence": "The Dungeon Master (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles",
+  "a": null,
+  "b": {
+   "name": "Teenage Mutant Ninja Turtles",
+   "aliases": [
+    "TMNT"
+   ],
+   "judge": "leak",
+   "evidence": "Teenage Mutant Ninja Turtles (NES video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Ghouls 'n Ghosts",
+  "a": null,
+  "b": {
+   "name": "Ghouls 'n Ghosts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ghouls 'n Ghosts (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Strider",
+  "a": null,
+  "b": {
+   "name": "Strider",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Strider (1989 arcade game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Thunder Blade",
+  "a": null,
+  "b": {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thunder Blade (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Forgotten Worlds",
+  "a": null,
+  "b": {
+   "name": "Forgotten Worlds",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forgotten Worlds (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Narc",
+  "a": null,
+  "b": {
+   "name": "Narc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Narc (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Spy Hunter",
+  "a": null,
+  "b": {
+   "name": "Spy Hunter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spy Hunter (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Blasteroids",
+  "a": null,
+  "b": {
+   "name": "Blasteroids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blasteroids (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Bad Street Brawler",
+  "a": null,
+  "b": {
+   "name": "Bad Street Brawler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bad Street Brawler (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Fighter Bomber",
+  "a": null,
+  "b": {
+   "name": "Fighter Bomber",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fighter Bomber (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Skyfox",
+  "a": null,
+  "b": {
+   "name": "Skyfox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Skyfox (1984 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Super Monaco GP",
+  "a": null,
+  "b": {
+   "name": "Super Monaco GP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Monaco GP (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  "batch": "batch-06.txt"
+ },
+ {
+  "name": "Arkanoid",
+  "a": {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Arkanoid (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Arkanoid: Revenge of Doh",
+  "a": {
+   "name": "Arkanoid: Revenge of Doh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arkanoid: Revenge of Doh (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Beach Head",
+  "a": {
+   "name": "Beach Head",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Beach Head (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Blasteroids",
+  "a": {
+   "name": "Blasteroids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blasteroids (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Colossal Adventure",
+  "a": {
+   "name": "Colossal Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Colossal Adventure (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Indoor Sports",
+  "a": {
+   "name": "Indoor Sports",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Indoor Sports (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Marble Madness",
+  "a": {
+   "name": "Marble Madness",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Marble Madness (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "MicroProse Soccer",
+  "a": {
+   "name": "MicroProse Soccer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MicroProse Soccer (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Narc",
+  "a": {
+   "name": "Narc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Narc (video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Pac-Mania",
+  "a": {
+   "name": "Pac-Mania",
+   "aliases": [
+    "Pac Mania"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pac-Mania (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Paperboy 2",
+  "a": {
+   "name": "Paperboy 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Paperboy 2 (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Shufflepuck Café",
+  "a": {
+   "name": "Shufflepuck Café",
+   "aliases": [
+    "Shufflepuck Cafe"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Shufflepuck Café (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Street Sports Basketball",
+  "a": {
+   "name": "Street Sports Basketball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Street Sports Basketball (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles",
+  "a": {
+   "name": "Teenage Mutant Ninja Turtles",
+   "aliases": [
+    "TMNT"
+   ],
+   "judge": "leak",
+   "evidence": "Teenage Mutant Ninja Turtles (NES video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Temple of Apshai Trilogy",
+  "a": {
+   "name": "Temple of Apshai Trilogy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Temple of Apshai Trilogy (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "The Witness",
+  "a": {
+   "name": "The Witness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Witness (1983 video game) (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Titus the Fox",
+  "a": {
+   "name": "Titus the Fox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Titus the Fox (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "War in Middle Earth",
+  "a": {
+   "name": "War in Middle Earth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "War in Middle Earth (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "GBA Championship Basketball: Two-on-Two",
+  "a": {
+   "name": "GBA Championship Basketball: Two-on-Two",
+   "aliases": [
+    "GBA Championship Basketball"
+   ],
+   "judge": "heisenbug",
+   "evidence": "GBA Championship Basketball: Two-on-Two (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "GFL Championship Football",
+  "a": {
+   "name": "GFL Championship Football",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GFL Championship Football (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Space Harrier",
+  "a": null,
+  "b": {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Harrier (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Turbo OutRun",
+  "a": null,
+  "b": {
+   "name": "Turbo OutRun",
+   "aliases": [
+    "Turbo Out Run"
+   ],
+   "judge": "race",
+   "evidence": "Turbo OutRun (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Thunder Blade",
+  "a": null,
+  "b": {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thunder Blade (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ },
+ {
+  "name": "Super Hang-On",
+  "a": null,
+  "b": {
+   "name": "Super Hang-On",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Hang-On (Wikipedia Category:Amstrad CPC games (article titles))"
+  },
+  "batch": "batch-07.txt"
+ }
+]

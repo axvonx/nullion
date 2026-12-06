@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Filen",
+  "aliases": [
+   "filen.io"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Samsung Cloud",
+  "aliases": [
+   "Samsung Drive",
+   "samsung cloud drive"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Icedrive",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Ubuntu One",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Syncthing",
+  "aliases": [
+   "Syncthing-Fork"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ownCloud",
+  "aliases": [
+   "owncloud infinite scale",
+   "ocis"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Internxt",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Google Drive",
+  "aliases": [
+   "GDrive",
+   "google docs storage"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Seafile",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Egnyte",
+  "aliases": [
+   "Egnyte Connect"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Yandex Disk",
+  "aliases": [
+   "Yandex.Disk",
+   "yandex drive"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CloudMe",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Humyo",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Amazon Drive",
+  "aliases": [
+   "Amazon Cloud Drive",
+   "acd"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Syncplicity",
+  "aliases": [
+   "Syncplicity by Axway"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "iDisk",
+  "aliases": [
+   "Apple iDisk"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Box",
+  "aliases": [
+   "Box, Inc.",
+   "Box Sync",
+   "box.com",
+   "box.net",
+   "box drive"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Google Photos",
+  "aliases": [
+   "g photos",
+   "picasa web albums"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Resilio Sync",
+  "aliases": [
+   "BitTorrent Sync",
+   "btsync",
+   "resilio"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Koofr",
+  "aliases": [
+   "koofr.eu"
+  ],
+  "tier": "Race condition"
+ }
+]

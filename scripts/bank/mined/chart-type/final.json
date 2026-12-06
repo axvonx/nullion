@@ -1,0 +1,171 @@
+{
+ "chart-type": [
+  {
+   "name": "probability plot correlation coefficient plot",
+   "aliases": [
+    "PPCC plot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "regression control chart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "distribution-free control chart",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "thematic map",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "multivariate map",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "streamtube plot",
+   "aliases": [
+    "streamtube"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "funnel area chart",
+   "aliases": [
+    "funnelarea"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "cone plot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "polar scatter plot",
+   "aliases": [
+    "scatterpolar"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "scatter plot",
+    "b": "polar scatter plot",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "line chart",
+    "b": "cone plot",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "area chart",
+    "b": "funnel area chart",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "funnel chart",
+    "b": "funnel area chart",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bode plot",
+    "b": "cone plot",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "polar area chart",
+    "b": "funnel area chart",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "scatter plot matrix",
+    "b": "polar scatter plot",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "3D scatter plot",
+    "b": "polar scatter plot",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "control chart",
+    "b": "regression control chart",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "control chart",
+    "b": "distribution-free control chart",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "multi-vari chart",
+    "b": "multivariate map",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "P–P plot",
+    "b": "probability plot correlation coefficient plot",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cobweb plot",
+    "b": "cone plot",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ragone plot",
+    "b": "cone plot",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "chart-type": [
+   "chart",
+   "plot",
+   "graph",
+   "diagram",
+   "map"
+  ]
+ }
+}

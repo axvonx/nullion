@@ -1,0 +1,234 @@
+[
+ {
+  "name": "Intel",
+  "aliases": [
+   "Intel Corporation",
+   "Intel Corp"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Samsung",
+  "aliases": [
+   "Samsung Electronics",
+   "Samsung Semiconductor"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Texas Instruments",
+  "aliases": [
+   "TI",
+   "TI Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Infineon",
+  "aliases": [
+   "Infineon Technologies"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "STMicroelectronics",
+  "aliases": [
+   "ST",
+   "STMicro",
+   "ST Micro"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Toshiba",
+  "aliases": [
+   "Toshiba Electronic Devices",
+   "Toshiba Semiconductor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AMD",
+  "aliases": [
+   "Advanced Micro Devices"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "NVIDIA",
+  "aliases": [
+   "Nvidia Corporation",
+   "Nvidia Corp"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Qualcomm",
+  "aliases": [
+   "Qualcomm Technologies"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Broadcom",
+  "aliases": [
+   "Broadcom Inc",
+   "Broadcom Corporation"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MediaTek",
+  "aliases": [
+   "Media Tek"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Marvell",
+  "aliases": [
+   "Marvell Technology",
+   "Marvell Semiconductor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Realtek",
+  "aliases": [
+   "Realtek Semiconductor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Lattice Semiconductor",
+  "aliases": [
+   "Lattice"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cirrus Logic",
+  "aliases": [
+   "Cirrus"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TSMC",
+  "aliases": [
+   "Taiwan Semiconductor Manufacturing Company",
+   "Taiwan Semiconductor Manufacturing"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GlobalFoundries",
+  "aliases": [
+   "GlobalFoundries Inc",
+   "Global Foundries",
+   "GloFo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UMC",
+  "aliases": [
+   "United Microelectronics Corporation",
+   "United Microelectronics"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SMIC",
+  "aliases": [
+   "Semiconductor Manufacturing International Corporation",
+   "Semiconductor Manufacturing International"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NXP",
+  "aliases": [
+   "NXP Semiconductors",
+   "Freescale"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Renesas",
+  "aliases": [
+   "Renesas Electronics"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Microchip",
+  "aliases": [
+   "Microchip Technology",
+   "Atmel"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Analog Devices",
+  "aliases": [
+   "ADI",
+   "Analog Devices Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ON Semiconductor",
+  "aliases": [
+   "onsemi",
+   "ON Semi"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Skyworks",
+  "aliases": [
+   "Skyworks Solutions"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Qorvo",
+  "aliases": [
+   "Qorvo Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Micron",
+  "aliases": [
+   "Micron Technology",
+   "Crucial"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SK hynix",
+  "aliases": [
+   "Hynix",
+   "SK Hynix Inc"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Kioxia",
+  "aliases": [
+   "Toshiba Memory"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Arm",
+  "aliases": [
+   "ARM Holdings",
+   "Arm Holdings",
+   "Advanced RISC Machines"
+  ],
+  "tier": "npe"
+ }
+]

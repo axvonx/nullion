@@ -1,0 +1,916 @@
+[
+ {
+  "name": "strlen",
+  "aliases": [
+   "strlen()",
+   "string length"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "explode",
+  "aliases": [
+   "explode()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "implode",
+  "aliases": [
+   "implode()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "substr",
+  "aliases": [
+   "substr()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "str_replace",
+  "aliases": [
+   "str_replace()",
+   "strreplace"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "strpos",
+  "aliases": [
+   "strpos()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "trim",
+  "aliases": [
+   "trim()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "sprintf",
+  "aliases": [
+   "sprintf()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "htmlspecialchars",
+  "aliases": [
+   "htmlspecialchars()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "strtolower",
+  "aliases": [
+   "strtolower()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "common"
+ },
+ {
+  "name": "levenshtein",
+  "aliases": [
+   "levenshtein()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "mid"
+ },
+ {
+  "name": "similar_text",
+  "aliases": [
+   "similar_text()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "mid"
+ },
+ {
+  "name": "wordwrap",
+  "aliases": [
+   "wordwrap()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "mid"
+ },
+ {
+  "name": "soundex",
+  "aliases": [
+   "soundex()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "deep"
+ },
+ {
+  "name": "metaphone",
+  "aliases": [
+   "metaphone()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "deep"
+ },
+ {
+  "name": "quoted_printable_encode",
+  "aliases": [
+   "quoted_printable_encode()"
+  ],
+  "sub_kind": "string functions",
+  "depth": "deep"
+ },
+ {
+  "name": "count",
+  "aliases": [
+   "count()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "common"
+ },
+ {
+  "name": "array_map",
+  "aliases": [
+   "array_map()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "common"
+ },
+ {
+  "name": "in_array",
+  "aliases": [
+   "in_array()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "common"
+ },
+ {
+  "name": "array_merge",
+  "aliases": [
+   "array_merge()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "common"
+ },
+ {
+  "name": "usort",
+  "aliases": [
+   "usort()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "common"
+ },
+ {
+  "name": "array_keys",
+  "aliases": [
+   "array_keys()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "common"
+ },
+ {
+  "name": "array_filter",
+  "aliases": [
+   "array_filter()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "common"
+ },
+ {
+  "name": "array_push",
+  "aliases": [
+   "array_push()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "common"
+ },
+ {
+  "name": "array_multisort",
+  "aliases": [
+   "array_multisort()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "mid"
+ },
+ {
+  "name": "array_chunk",
+  "aliases": [
+   "array_chunk()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "mid"
+ },
+ {
+  "name": "array_walk_recursive",
+  "aliases": [
+   "array_walk_recursive()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "deep"
+ },
+ {
+  "name": "array_diff_ukey",
+  "aliases": [
+   "array_diff_ukey()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "deep"
+ },
+ {
+  "name": "natcasesort",
+  "aliases": [
+   "natcasesort()"
+  ],
+  "sub_kind": "array functions",
+  "depth": "deep"
+ },
+ {
+  "name": "abs",
+  "aliases": [
+   "abs()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "common"
+ },
+ {
+  "name": "round",
+  "aliases": [
+   "round()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "common"
+ },
+ {
+  "name": "rand",
+  "aliases": [
+   "rand()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "common"
+ },
+ {
+  "name": "mt_rand",
+  "aliases": [
+   "mt_rand()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "common"
+ },
+ {
+  "name": "floor",
+  "aliases": [
+   "floor()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "common"
+ },
+ {
+  "name": "number_format",
+  "aliases": [
+   "number_format()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "common"
+ },
+ {
+  "name": "random_int",
+  "aliases": [
+   "random_int()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "common"
+ },
+ {
+  "name": "intdiv",
+  "aliases": [
+   "intdiv()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "mid"
+ },
+ {
+  "name": "fmod",
+  "aliases": [
+   "fmod()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "mid"
+ },
+ {
+  "name": "base_convert",
+  "aliases": [
+   "base_convert()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "mid"
+ },
+ {
+  "name": "bcadd",
+  "aliases": [
+   "bcadd()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "mid"
+ },
+ {
+  "name": "gmp_add",
+  "aliases": [
+   "gmp_add()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "mid"
+ },
+ {
+  "name": "gmp_powm",
+  "aliases": [
+   "gmp_powm()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "deep"
+ },
+ {
+  "name": "expm1",
+  "aliases": [
+   "expm1()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "deep"
+ },
+ {
+  "name": "lcg_value",
+  "aliases": [
+   "lcg_value()"
+  ],
+  "sub_kind": "math and number functions",
+  "depth": "deep"
+ },
+ {
+  "name": "file_get_contents",
+  "aliases": [
+   "file_get_contents()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "common"
+ },
+ {
+  "name": "fopen",
+  "aliases": [
+   "fopen()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "common"
+ },
+ {
+  "name": "fwrite",
+  "aliases": [
+   "fwrite()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "common"
+ },
+ {
+  "name": "file_put_contents",
+  "aliases": [
+   "file_put_contents()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "common"
+ },
+ {
+  "name": "unlink",
+  "aliases": [
+   "unlink()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "common"
+ },
+ {
+  "name": "mkdir",
+  "aliases": [
+   "mkdir()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "common"
+ },
+ {
+  "name": "flock",
+  "aliases": [
+   "flock()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "mid"
+ },
+ {
+  "name": "glob",
+  "aliases": [
+   "glob()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "mid"
+ },
+ {
+  "name": "stream_select",
+  "aliases": [
+   "stream_select()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "mid"
+ },
+ {
+  "name": "stream_wrapper_register",
+  "aliases": [
+   "stream_wrapper_register()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "deep"
+ },
+ {
+  "name": "fnmatch",
+  "aliases": [
+   "fnmatch()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "deep"
+ },
+ {
+  "name": "lchown",
+  "aliases": [
+   "lchown()"
+  ],
+  "sub_kind": "filesystem and stream functions",
+  "depth": "deep"
+ },
+ {
+  "name": "date",
+  "aliases": [
+   "date()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "common"
+ },
+ {
+  "name": "time",
+  "aliases": [
+   "time()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "common"
+ },
+ {
+  "name": "strtotime",
+  "aliases": [
+   "strtotime()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "common"
+ },
+ {
+  "name": "mktime",
+  "aliases": [
+   "mktime()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "common"
+ },
+ {
+  "name": "date_default_timezone_set",
+  "aliases": [
+   "date_default_timezone_set()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "common"
+ },
+ {
+  "name": "microtime",
+  "aliases": [
+   "microtime()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "common"
+ },
+ {
+  "name": "checkdate",
+  "aliases": [
+   "checkdate()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "mid"
+ },
+ {
+  "name": "date_diff",
+  "aliases": [
+   "date_diff()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "mid"
+ },
+ {
+  "name": "easter_date",
+  "aliases": [
+   "easter_date()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "deep"
+ },
+ {
+  "name": "date_sun_info",
+  "aliases": [
+   "date_sun_info()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "deep"
+ },
+ {
+  "name": "jdtogregorian",
+  "aliases": [
+   "jdtogregorian()"
+  ],
+  "sub_kind": "date and time functions",
+  "depth": "deep"
+ },
+ {
+  "name": "var_dump",
+  "aliases": [
+   "var_dump()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "common"
+ },
+ {
+  "name": "print_r",
+  "aliases": [
+   "print_r()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "common"
+ },
+ {
+  "name": "intval",
+  "aliases": [
+   "intval()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "common"
+ },
+ {
+  "name": "is_array",
+  "aliases": [
+   "is_array()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "common"
+ },
+ {
+  "name": "gettype",
+  "aliases": [
+   "gettype()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "common"
+ },
+ {
+  "name": "call_user_func",
+  "aliases": [
+   "call_user_func()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "common"
+ },
+ {
+  "name": "is_int",
+  "aliases": [
+   "is_int()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "common"
+ },
+ {
+  "name": "settype",
+  "aliases": [
+   "settype()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "mid"
+ },
+ {
+  "name": "func_get_args",
+  "aliases": [
+   "func_get_args()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "mid"
+ },
+ {
+  "name": "debug_zval_dump",
+  "aliases": [
+   "debug_zval_dump()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "deep"
+ },
+ {
+  "name": "forward_static_call_array",
+  "aliases": [
+   "forward_static_call_array()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "deep"
+ },
+ {
+  "name": "register_tick_function",
+  "aliases": [
+   "register_tick_function()"
+  ],
+  "sub_kind": "variable, type and function-handling functions",
+  "depth": "deep"
+ },
+ {
+  "name": "preg_match",
+  "aliases": [
+   "preg_match()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "common"
+ },
+ {
+  "name": "json_encode",
+  "aliases": [
+   "json_encode()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "common"
+ },
+ {
+  "name": "json_decode",
+  "aliases": [
+   "json_decode()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "common"
+ },
+ {
+  "name": "mysqli_query",
+  "aliases": [
+   "mysqli_query()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "common"
+ },
+ {
+  "name": "curl_exec",
+  "aliases": [
+   "curl_exec()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "common"
+ },
+ {
+  "name": "mb_strlen",
+  "aliases": [
+   "mb_strlen()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "common"
+ },
+ {
+  "name": "session_start",
+  "aliases": [
+   "session_start()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "common"
+ },
+ {
+  "name": "preg_replace",
+  "aliases": [
+   "preg_replace()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "common"
+ },
+ {
+  "name": "ctype_digit",
+  "aliases": [
+   "ctype_digit()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "mid"
+ },
+ {
+  "name": "imagecopyresampled",
+  "aliases": [
+   "imagecopyresampled()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "mid"
+ },
+ {
+  "name": "preg_quote",
+  "aliases": [
+   "preg_quote()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "mid"
+ },
+ {
+  "name": "simplexml_load_string",
+  "aliases": [
+   "simplexml_load_string()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "mid"
+ },
+ {
+  "name": "mb_strimwidth",
+  "aliases": [
+   "mb_strimwidth()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "deep"
+ },
+ {
+  "name": "preg_last_error_msg",
+  "aliases": [
+   "preg_last_error_msg()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "deep"
+ },
+ {
+  "name": "libxml_use_internal_errors",
+  "aliases": [
+   "libxml_use_internal_errors()"
+  ],
+  "sub_kind": "bundled-extension functions",
+  "depth": "deep"
+ },
+ {
+  "name": "mysql_query",
+  "aliases": [
+   "mysql_query()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "common"
+ },
+ {
+  "name": "mysql_connect",
+  "aliases": [
+   "mysql_connect()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "common"
+ },
+ {
+  "name": "ereg",
+  "aliases": [
+   "ereg()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "common"
+ },
+ {
+  "name": "mysql_fetch_array",
+  "aliases": [
+   "mysql_fetch_array()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "common"
+ },
+ {
+  "name": "money_format",
+  "aliases": [
+   "money_format()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "mid"
+ },
+ {
+  "name": "each",
+  "aliases": [
+   "each()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "mid"
+ },
+ {
+  "name": "create_function",
+  "aliases": [
+   "create_function()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "mid"
+ },
+ {
+  "name": "split",
+  "aliases": [
+   "split()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "mid"
+ },
+ {
+  "name": "mysql_real_escape_string",
+  "aliases": [
+   "mysql_real_escape_string()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "mid"
+ },
+ {
+  "name": "set_magic_quotes_runtime",
+  "aliases": [
+   "set_magic_quotes_runtime()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "deep"
+ },
+ {
+  "name": "fgetss",
+  "aliases": [
+   "fgetss()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "deep"
+ },
+ {
+  "name": "call_user_method",
+  "aliases": [
+   "call_user_method()"
+  ],
+  "sub_kind": "removed or deprecated functions",
+  "depth": "deep"
+ },
+ {
+  "name": "sizeof",
+  "aliases": [
+   "sizeof()"
+  ],
+  "sub_kind": "documented aliases",
+  "depth": "common"
+ },
+ {
+  "name": "join",
+  "aliases": [
+   "join()"
+  ],
+  "sub_kind": "documented aliases",
+  "depth": "common"
+ },
+ {
+  "name": "chop",
+  "aliases": [
+   "chop()"
+  ],
+  "sub_kind": "documented aliases",
+  "depth": "mid"
+ },
+ {
+  "name": "strchr",
+  "aliases": [
+   "strchr()"
+  ],
+  "sub_kind": "documented aliases",
+  "depth": "mid"
+ },
+ {
+  "name": "is_long",
+  "aliases": [
+   "is_long()"
+  ],
+  "sub_kind": "documented aliases",
+  "depth": "mid"
+ },
+ {
+  "name": "is_writeable",
+  "aliases": [
+   "is_writeable()"
+  ],
+  "sub_kind": "documented aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "ini_alter",
+  "aliases": [
+   "ini_alter()"
+  ],
+  "sub_kind": "documented aliases",
+  "depth": "deep"
+ },
+ {
+  "name": "diskfreespace",
+  "aliases": [
+   "diskfreespace()"
+  ],
+  "sub_kind": "documented aliases",
+  "depth": "deep"
+ }
+]

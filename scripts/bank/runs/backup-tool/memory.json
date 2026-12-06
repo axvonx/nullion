@@ -1,0 +1,1050 @@
+{
+ "subkinds": [
+  {
+   "name": "file and directory backup tools",
+   "answers": [
+    {
+     "name": "rsync",
+     "aliases": [
+      "rsync backup"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Borg",
+     "aliases": [
+      "BorgBackup",
+      "borg backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "restic",
+     "aliases": [
+      "restic backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Duplicity",
+     "aliases": [
+      "duplicity backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "rsnapshot",
+     "aliases": [
+      "rsnapshot backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Duplicati",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Kopia",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "rdiff-backup",
+     "aliases": [
+      "rdiff backup",
+      "rdiffbackup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BackupPC",
+     "aliases": [
+      "backup pc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Back In Time",
+     "aliases": [
+      "backintime"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Déjà Dup",
+     "aliases": [
+      "Deja Dup",
+      "dejadup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Vorta",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "UrBackup",
+     "aliases": [
+      "ur backup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tarsnap",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Duplicacy",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "bup",
+     "aliases": [
+      "bup backup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Attic",
+     "aliases": [
+      "attic backup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Burp",
+     "aliases": [
+      "burp backup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Obnam",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ZBackup",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "dar",
+     "aliases": [
+      "Disk ARchive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Areca Backup",
+     "aliases": [
+      "Areca"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cobian Backup",
+     "aliases": [
+      "Cobian"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Free backup software",
+     "path": "",
+     "why": "free file backup programs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Backup software for Linux",
+     "path": "",
+     "why": "Linux backup tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://github.com/restic/others",
+     "path": "",
+     "why": "restic's list of other backup solutions"
+    }
+   ]
+  },
+  {
+   "name": "enterprise backup suites and services",
+   "answers": [
+    {
+     "name": "Bacula",
+     "aliases": [
+      "bacula backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Veeam",
+     "aliases": [
+      "Veeam Backup",
+      "Veeam Backup & Replication"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Acronis",
+     "aliases": [
+      "Acronis Cyber Protect",
+      "Acronis Backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Amanda",
+     "aliases": [
+      "AMANDA",
+      "Advanced Maryland Automatic Network Disk Archiver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Veritas NetBackup",
+     "aliases": [
+      "NetBackup",
+      "Symantec NetBackup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Commvault",
+     "aliases": [
+      "Commvault Backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cohesity",
+     "aliases": [
+      "Cohesity DataProtect"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bareos",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "IBM Spectrum Protect",
+     "aliases": [
+      "Tivoli Storage Manager",
+      "TSM",
+      "IBM TSM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rubrik",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "AWS Backup",
+     "aliases": [
+      "Amazon Backup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Azure Backup",
+     "aliases": [
+      "Microsoft Azure Backup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dell EMC NetWorker",
+     "aliases": [
+      "NetWorker",
+      "Legato NetWorker",
+      "Dell Networker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Veritas Backup Exec",
+     "aliases": [
+      "Backup Exec",
+      "Symantec Backup Exec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arcserve",
+     "aliases": [
+      "ARCserve Backup",
+      "CA ARCserve"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HP Data Protector",
+     "aliases": [
+      "Data Protector",
+      "OmniBack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dell EMC Avamar",
+     "aliases": [
+      "Avamar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Druva",
+     "aliases": [
+      "Druva inSync"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Unitrends",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Nakivo",
+     "aliases": [
+      "NAKIVO Backup & Replication"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Quest NetVault",
+     "aliases": [
+      "NetVault Backup",
+      "NetVault"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Backup software",
+     "path": "",
+     "why": "general backup software incl. enterprise"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_backup_software",
+     "path": "",
+     "why": "comparison table of backup products"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_backup_software",
+     "path": "",
+     "why": "list of backup software"
+    }
+   ]
+  },
+  {
+   "name": "disk imaging and cloning tools",
+   "answers": [
+    {
+     "name": "Clonezilla",
+     "aliases": [
+      "clonezilla live"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Acronis True Image",
+     "aliases": [
+      "True Image",
+      "Acronis Cyber Protect Home Office"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Norton Ghost",
+     "aliases": [
+      "Ghost",
+      "Symantec Ghost"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Macrium Reflect",
+     "aliases": [
+      "Macrium"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Partclone",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Rescuezilla",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "AOMEI Backupper",
+     "aliases": [
+      "AOMEI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EaseUS Todo Backup",
+     "aliases": [
+      "EaseUS",
+      "Todo Backup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Partimage",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "FSArchiver",
+     "aliases": [
+      "fsarchiver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Redo Rescue",
+     "aliases": [
+      "Redo Backup",
+      "Redo Backup and Recovery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ntfsclone",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Mondo Rescue",
+     "aliases": [
+      "Mondorescue"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Relax-and-Recover",
+     "aliases": [
+      "ReaR",
+      "relax and recover"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StorageCraft ShadowProtect",
+     "aliases": [
+      "ShadowProtect"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Paragon Hard Disk Manager",
+     "aliases": [
+      "Paragon Backup & Recovery",
+      "Paragon Drive Backup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DriveImage XML",
+     "aliases": [
+      "Runtime DriveImage XML"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FOG Project",
+     "aliases": [
+      "FOG",
+      "FOG Server"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "g4l",
+     "aliases": [
+      "Ghost for Linux",
+      "Ghost4Linux"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Disk cloning",
+     "path": "",
+     "why": "disk cloning/imaging software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Backup software",
+     "path": "",
+     "why": "includes imaging products"
+    }
+   ]
+  },
+  {
+   "name": "OS-integrated backup and snapshot systems",
+   "answers": [
+    {
+     "name": "Time Machine",
+     "aliases": [
+      "Apple Time Machine",
+      "macOS Time Machine"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "System Restore",
+     "aliases": [
+      "Windows System Restore",
+      "restore points"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Timeshift",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "File History",
+     "aliases": [
+      "Windows File History"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Backup and Restore",
+     "aliases": [
+      "Backup and Restore",
+      "Windows Backup",
+      "Backup and Restore (Windows 7)"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Volume Shadow Copy Service",
+     "aliases": [
+      "VSS",
+      "Volume Shadow Copy",
+      "Shadow Copy"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Snapper",
+     "aliases": [
+      "SUSE Snapper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Server Backup",
+     "aliases": [
+      "WSB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NTBackup",
+     "aliases": [
+      "ntbackup.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "wbadmin",
+     "aliases": [
+      "wbadmin.exe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "btrbk",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Sanoid",
+     "aliases": [
+      "Syncoid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "zfs-auto-snapshot",
+     "aliases": [
+      "zfs auto snapshot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TimeVault",
+     "aliases": [
+      "Time Vault"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Previous Versions",
+     "aliases": [
+      "Windows Previous Versions"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Backup software",
+     "path": "",
+     "why": "includes OS-bundled backup tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Backup software for Linux",
+     "path": "",
+     "why": "Linux snapshot/backup frontends"
+    }
+   ]
+  },
+  {
+   "name": "consumer and cloud backup services",
+   "answers": [
+    {
+     "name": "Backblaze",
+     "aliases": [
+      "Backblaze Personal Backup",
+      "Backblaze Computer Backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CrashPlan",
+     "aliases": [
+      "Code42 CrashPlan"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Carbonite",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "iCloud Backup",
+     "aliases": [
+      "iCloud",
+      "Apple iCloud Backup"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Carbon Copy Cloner",
+     "aliases": [
+      "CCC",
+      "Bombich Carbon Copy Cloner"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SuperDuper!",
+     "aliases": [
+      "SuperDuper",
+      "Super Duper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arq",
+     "aliases": [
+      "Arq Backup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Retrospect",
+     "aliases": [
+      "EMC Retrospect",
+      "Dantz Retrospect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "IDrive",
+     "aliases": [
+      "IDrive Backup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google One Backup",
+     "aliases": [
+      "Google Backup",
+      "Google One"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mozy",
+     "aliases": [
+      "MozyHome",
+      "MozyPro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SpiderOak",
+     "aliases": [
+      "SpiderOak ONE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MSP360",
+     "aliases": [
+      "CloudBerry Backup",
+      "CloudBerry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Livedrive",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ElephantDrive",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Zoolz",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ChronoSync",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Get Backup Pro",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Online backup services",
+     "path": "",
+     "why": "cloud backup services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Backup software",
+     "path": "",
+     "why": "consumer products included"
+    }
+   ]
+  },
+  {
+   "name": "database and VM backup tools",
+   "answers": [
+    {
+     "name": "mysqldump",
+     "aliases": [
+      "mysql dump"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pg_dump",
+     "aliases": [
+      "pgdump",
+      "pg dump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pg_basebackup",
+     "aliases": [
+      "pgbasebackup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pgBackRest",
+     "aliases": [
+      "pgbackrest"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Barman",
+     "aliases": [
+      "pgbarman",
+      "Backup and Recovery Manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Percona XtraBackup",
+     "aliases": [
+      "XtraBackup",
+      "xtrabackup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Velero",
+     "aliases": [
+      "Heptio Velero",
+      "Ark"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RMAN",
+     "aliases": [
+      "Oracle Recovery Manager",
+      "Recovery Manager"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Proxmox Backup Server",
+     "aliases": [
+      "PBS",
+      "Proxmox Backup"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mongodump",
+     "aliases": [
+      "mongo dump"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mydumper",
+     "aliases": [
+      "mydumper"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mariabackup",
+     "aliases": [
+      "MariaDB Backup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WAL-G",
+     "aliases": [
+      "walg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WAL-E",
+     "aliases": [
+      "wale"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "VMware Data Protection",
+     "aliases": [
+      "vSphere Data Protection",
+      "VDP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vzdump",
+     "aliases": [
+      "Proxmox vzdump"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kasten K10",
+     "aliases": [
+      "Kasten",
+      "K10"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MySQL Enterprise Backup",
+     "aliases": [
+      "MEB",
+      "mysqlbackup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Percona Backup for MongoDB",
+     "aliases": [
+      "PBM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Litestream",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/postgres",
+     "path": "src/bin",
+     "why": "PostgreSQL client programs incl. pg_basebackup, pg_dump"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Backup software",
+     "path": "",
+     "why": "includes database and VM backup products"
+    },
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "yml entries incl. backup tools"
+    }
+   ]
+  },
+  {
+   "name": "classic Unix dump utilities",
+   "answers": [
+    {
+     "name": "tar",
+     "aliases": [
+      "tape archive",
+      "GNU tar"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "dump",
+     "aliases": [
+      "dump/restore",
+      "dump and restore",
+      "restore"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "cpio",
+     "aliases": [
+      "copy in copy out"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ufsdump",
+     "aliases": [
+      "ufsrestore"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "xfsdump",
+     "aliases": [
+      "xfsrestore"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AFIO",
+     "aliases": [
+      "afio"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "star",
+     "aliases": [
+      "schily star",
+      "Schily tar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pax",
+     "aliases": [
+      "portable archive exchange"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BRU",
+     "aliases": [
+      "Backup and Restore Utility",
+      "bru backup"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "vdump",
+     "aliases": [
+      "vrestore"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fbackup",
+     "aliases": [
+      "HP-UX fbackup"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/freebsd",
+     "path": "sbin",
+     "why": "FreeBSD base system incl. dump and restore"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Unix archivers and compression-related utilities",
+     "path": "",
+     "why": "tar, cpio, pax and relatives"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

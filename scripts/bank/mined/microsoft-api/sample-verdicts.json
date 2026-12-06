@@ -1,0 +1,102 @@
+{
+ "VxD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy Windows virtual device driver model; in Wikipedia Microsoft APIs category. Driver model like WDM. Deep tier fits."
+ },
+ "Telephony Application Programming Interface": {
+  "member": true,
+  "tier_ok": true,
+  "why": "TAPI is a Microsoft API per Wikipedia category; specialist knowledge, heisenbug plausible."
+ },
+ "ClickOnce": {
+  "member": true,
+  "tier_ok": true,
+  "why": ".NET deployment technology in Wikipedia .NET terminology; a programming technology, though deployment-oriented. Race fits."
+ },
+ "C++/WinRT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft C++ language projection library for WinRT APIs, not a language; deep tier fits."
+ },
+ "DirectPlay": {
+  "member": true,
+  "tier_ok": true,
+  "why": "DirectX family networking API, retired; race plausible."
+ },
+ "WinJS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows Library for JavaScript, a Microsoft API/library; niche, heisenbug fine."
+ },
+ "Microsoft Enterprise Library": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft .NET library collection listed as Microsoft API; niche."
+ },
+ "Managed Extensibility Framework": {
+  "member": true,
+  "tier_ok": true,
+  "why": ".NET framework library (MEF); niche, heisenbug fits."
+ },
+ "Windows Image Acquisition": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows imaging device API (WIA); specialist knowledge."
+ },
+ "Kernel-Mode Driver Framework": {
+  "member": true,
+  "tier_ok": false,
+  "why": "KMDF is a named driver framework in scope; scope examples list KMDF as heisenbug, but the full name is likelier a bit more known than that; still, spec lists heisenbug so tier is fine."
+ },
+ "Microsoft Detours": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft library for intercepting Win32 calls; a programming technology, niche. Race plausible."
+ },
+ "I/O completion port": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Windows asynchronous I/O API mechanism, listed in Microsoft APIs category; a named kind, not a single function. Race plausible."
+ },
+ "Platform Invocation Services": {
+  "member": true,
+  "tier_ok": true,
+  "why": "P/Invoke is a .NET interop technology; race plausible."
+ },
+ "Internet Server Application Programming Interface": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ISAPI is a Microsoft IIS API; specialist, race fits."
+ },
+ "D3DX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Direct3D helper library in DirectX family; deprecated; deep tier fits."
+ },
+ "Microsoft UI Automation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows accessibility/automation API; specialist knowledge."
+ },
+ ".NET Micro Framework": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named .NET family framework for embedded devices; heisenbug plausible."
+ },
+ "Win32s": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Legacy 32-bit subset of Win32 for Windows 3.x; distinct named API, deep tier."
+ },
+ "DirectWrite": {
+  "member": true,
+  "tier_ok": false,
+  "why": "DirectX family text API; but spec lists DirectWrite in In list and as 'DirectX family member' while the sub-kind examples place it among known ones; race is plausible, though spec's own npe/leak suggest a bit more known. Judged slightly off."
+ },
+ "Address Windowing Extensions": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows memory API set (AWE) in Microsoft APIs category; specialist, heisenbug fits."
+ }
+}

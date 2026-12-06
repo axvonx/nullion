@@ -1,0 +1,232 @@
+[
+ {
+  "name": "TI-84 Evo",
+  "a": {
+   "name": "TI-84 Evo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TI-84 Evo (Wikipedia page: Comparison of Texas Instruments graphing calculators (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP 30 series",
+  "a": {
+   "name": "HP 30 series",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP 30 series (Wikipedia Category:HP calculators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP-29C",
+  "a": {
+   "name": "HP-29C",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP-97",
+  "a": {
+   "name": "HP-97",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Casio V.P.A.M. calculators",
+  "a": {
+   "name": "Casio V.P.A.M. calculators",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Casio V.P.A.M. calculators (Wikipedia Category:Casio calculators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Organum Mathematicum",
+  "a": {
+   "name": "Organum Mathematicum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Organum Mathematicum (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pascaline",
+  "a": {
+   "name": "Pascaline",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pascaline (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  "b": {
+   "name": "Pascaline",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pascaline (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Millionaire (calculator)",
+  "a": {
+   "name": "The Millionaire (calculator)",
+   "aliases": [
+    "Millionaire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Millionaire (calculator) (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Specula Melitensis Encyclica",
+  "a": {
+   "name": "Specula Melitensis Encyclica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Specula Melitensis Encyclica (Wikipedia Category:Calculators (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI-84 Plus C Silver Edition",
+  "a": null,
+  "b": {
+   "name": "TI-84 Plus C Silver Edition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TI-84 Plus C Silver Edition (Wikipedia page: Comparison of Texas Instruments graphing calculators (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI-89 Titanium",
+  "a": null,
+  "b": {
+   "name": "TI-89 Titanium",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TI-89 Titanium (Wikipedia page: Comparison of Texas Instruments graphing calculators (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI-92 Plus",
+  "a": null,
+  "b": {
+   "name": "TI-92 Plus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TI-92 Plus (Wikipedia page: Comparison of Texas Instruments graphing calculators (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI-Nspire CX",
+  "a": null,
+  "b": {
+   "name": "TI-Nspire CX",
+   "aliases": [
+    "TI-Nspire CX CAS",
+    "TI-Nspire CX II",
+    "TI-Nspire CX II CAS"
+   ],
+   "judge": "leak",
+   "evidence": "TI-Nspire CX, TI-Nspire CX CAS (Wikipedia page: Comparison of Texas Instruments graphing calculators (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TI ViewScreen",
+  "a": null,
+  "b": {
+   "name": "TI ViewScreen",
+   "aliases": [
+    "ViewScreen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ViewScreen (Wikipedia Category:Graphing calculators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HP CalcPad",
+  "a": null,
+  "b": {
+   "name": "HP CalcPad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HP CalcPad (Wikipedia Category:HP calculators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Olivetti Divisumma",
+  "a": null,
+  "b": {
+   "name": "Olivetti Divisumma",
+   "aliases": [
+    "Divisumma"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Millionaire",
+  "a": null,
+  "b": {
+   "name": "The Millionaire",
+   "aliases": [
+    "Millionaire calculator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Millionaire (calculator) (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Marchant",
+  "a": null,
+  "b": {
+   "name": "Marchant",
+   "aliases": [
+    "Marchant Calculating Machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Friden",
+  "a": null,
+  "b": {
+   "name": "Friden",
+   "aliases": [
+    "Friden calculator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ }
+]

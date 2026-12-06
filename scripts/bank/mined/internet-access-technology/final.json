@@ -1,0 +1,1264 @@
+{
+ "internet-access-technology": [
+  {
+   "name": "dial-up",
+   "aliases": [
+    "dial-up internet access",
+    "56k modem"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DSL",
+   "aliases": [
+    "digital subscriber line",
+    "xDSL"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "cable",
+   "aliases": [
+    "cable internet",
+    "cable internet access",
+    "cable broadband"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "fibre",
+   "aliases": [
+    "fiber",
+    "fiber internet",
+    "fibre internet",
+    "fibre-optic internet",
+    "fiber optic internet"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "satellite",
+   "aliases": [
+    "satellite internet",
+    "satellite internet access",
+    "satellite broadband"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ADSL",
+   "aliases": [
+    "asymmetric digital subscriber line",
+    "G.992.1",
+    "ADSL2+",
+    "G.992.3",
+    "G.992.5",
+    "G.dmt",
+    "ADSL2",
+    "G.992.4",
+    "ADSL2 plus",
+    "G.992.2",
+    "Asymmetric DSL"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "ISDN",
+   "aliases": [
+    "integrated services digital network",
+    "basic rate ISDN",
+    "Basic Rate Interface",
+    "Primary Rate Interface",
+    "BRI",
+    "PRI"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Wi-Fi",
+   "aliases": [
+    "WLAN",
+    "wireless LAN",
+    "Wi-Fi 6",
+    "Wi-Fi 7"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "4G",
+   "aliases": [
+    "LTE",
+    "long term evolution",
+    "LTE (telecommunication)",
+    "E-UTRA",
+    "IMT Advanced"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "5G",
+   "aliases": [
+    "5G NR",
+    "new radio"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ethernet",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "3G",
+   "aliases": [
+    "third generation",
+    "IMT-2000"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VDSL",
+   "aliases": [
+    "VDSL2",
+    "very-high-bit-rate DSL",
+    "FS-VDSL",
+    "Very-high-bit-rate digital subscriber line",
+    "G.993.2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DOCSIS",
+   "aliases": [
+    "data over cable service interface specification"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "WiMAX",
+   "aliases": [
+    "IEEE 802.16",
+    "worldwide interoperability for microwave access"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FTTH",
+   "aliases": [
+    "fiber to the home",
+    "fibre to the home",
+    "FTTP",
+    "fiber to the premises",
+    "fibre to the premises"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "2G",
+   "aliases": [
+    "GPRS",
+    "EDGE",
+    "second generation",
+    "general packet radio service"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Starlink",
+   "aliases": [
+    "SpaceX Starlink"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "fixed wireless",
+   "aliases": [
+    "fixed wireless access",
+    "FWA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "G.fast",
+   "aliases": [
+    "G.fast DSL",
+    "G.9701"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HSPA",
+   "aliases": [
+    "High Speed Packet Access",
+    "HSDPA",
+    "HSPA+"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FTTC",
+   "aliases": [
+    "fiber to the curb",
+    "fibre to the cabinet",
+    "fibre to the kerb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Metro Ethernet",
+   "aliases": [
+    "metropolitan Ethernet",
+    "Carrier Ethernet"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HFC",
+   "aliases": [
+    "hybrid fiber-coaxial",
+    "hybrid fibre-coaxial",
+    "hybrid fibre coax"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PON",
+   "aliases": [
+    "passive optical network"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GPON",
+   "aliases": [
+    "gigabit passive optical network",
+    "Gigabit PON",
+    "G.984"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FTTx",
+   "aliases": [
+    "fiber to the x",
+    "fibre to the x"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "FTTB",
+   "aliases": [
+    "fiber to the building",
+    "fibre to the building"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SDSL",
+   "aliases": [
+    "symmetric digital subscriber line"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EV-DO",
+   "aliases": [
+    "Evolution-Data Optimized"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UMTS",
+   "aliases": [
+    "universal mobile telecommunications system"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "WiBro",
+   "aliases": [
+    "wireless broadband (Korea)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "broadband over power lines",
+   "aliases": [
+    "BPL",
+    "power-line communication",
+    "powerline internet"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "VSAT",
+   "aliases": [
+    "very-small-aperture terminal"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HDSL",
+   "aliases": [
+    "high-bit-rate digital subscriber line",
+    "HDSL2",
+    "high-bit-rate digital subscriber line 2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RADSL",
+   "aliases": [
+    "rate-adaptive digital subscriber line"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHDSL",
+   "aliases": [
+    "single-pair high-speed digital subscriber line",
+    "G.shdsl",
+    "G.991.2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IDSL",
+   "aliases": [
+    "ISDN digital subscriber line"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MSDSL",
+   "aliases": [
+    "multi-rate symmetric digital subscriber line"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Uni-DSL",
+   "aliases": [
+    "UDSL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1-Meg Modem",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Long Reach Ethernet",
+   "aliases": [
+    "LRE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDPD",
+   "aliases": [
+    "cellular digital packet data"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ricochet",
+   "aliases": [
+    "Ricochet (Internet service)",
+    "Ricochet Internet service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Project Loon",
+   "aliases": [
+    "Loon",
+    "Loon LLC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FTTN",
+   "aliases": [
+    "fiber to the node",
+    "fibre to the node"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FTTLA",
+   "aliases": [
+    "fiber to the last amplifier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FTTO",
+   "aliases": [
+    "fibre to the office"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FTTE",
+   "aliases": [
+    "fiber to the telecom enclosure"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RFoG",
+   "aliases": [
+    "radio frequency over glass"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "10G-EPON",
+   "aliases": [
+    "10 Gigabit EPON"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "10G-PON",
+   "aliases": [
+    "XG-PON",
+    "XGS-PON",
+    "Higher Speed PON",
+    "G.987"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NG-PON2",
+   "aliases": [
+    "TWDM-PON",
+    "G.989"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CorDECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "HiperMAN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IEEE 802.20",
+   "aliases": [
+    "MBWA",
+    "mobile broadband wireless access"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "white space internet",
+   "aliases": [
+    "Super Wi-Fi",
+    "TV white space broadband"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Teledesic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amazon Leo",
+   "aliases": [
+    "Project Kuiper",
+    "Kuiper"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Guowang",
+   "aliases": [
+    "China SatNet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qianfan",
+   "aliases": [
+    "Thousand Sails",
+    "Spacesail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BGAN",
+   "aliases": [
+    "Broadband Global Area Network"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "G.lite",
+   "aliases": [
+    "ADSL Lite",
+    "splitterless ADSL"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ethernet in the first mile",
+   "aliases": [
+    "EFM"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "EPoC",
+   "aliases": [
+    "EPON Protocol over Coax"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wireless local loop",
+   "aliases": [
+    "WLL"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Leased line",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BPON",
+   "aliases": [
+    "G.983",
+    "Broadband PON"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "6G",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "EPON",
+   "aliases": [
+    "Ethernet passive optical network"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "long-range Wi-Fi",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "O3b",
+   "aliases": [
+    "O3b Networks",
+    "O3b mPOWER"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "PHS",
+   "aliases": [
+    "Personal Handy-phone System"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "READSL2",
+   "aliases": [
+    "Reach Extended ADSL2",
+    "G.992.3 Annex L"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "V.92",
+   "aliases": [
+    "ITU-T V.92"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Switched 56",
+   "aliases": [
+    "Switch56"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "dial-up",
+    "b": "cable",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "ADSL",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "VDSL",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "G.fast",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "SDSL",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "HDSL",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "RADSL",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "SHDSL",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "IDSL",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "MSDSL",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DSL",
+    "b": "Uni-DSL",
+    "score": 1.29,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "cable",
+    "b": "fibre",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cable",
+    "b": "satellite",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "cable",
+    "b": "DOCSIS",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "FTTH",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "FTTC",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "HFC",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "FTTx",
+    "score": 1.58,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "FTTB",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "FTTN",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "FTTLA",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "FTTO",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "fibre",
+    "b": "FTTE",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "VDSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "SDSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "HDSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "RADSL",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "SHDSL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "IDSL",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "MSDSL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "Uni-DSL",
+    "score": 1.2,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "G.lite",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ADSL",
+    "b": "READSL2",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ISDN",
+    "b": "IDSL",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "white space internet",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Wi-Fi",
+    "b": "long-range Wi-Fi",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ethernet",
+    "b": "Metro Ethernet",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ethernet",
+    "b": "Long Reach Ethernet",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ethernet",
+    "b": "Ethernet in the first mile",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ethernet",
+    "b": "EPON",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "VDSL",
+    "b": "SDSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "VDSL",
+    "b": "HDSL",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VDSL",
+    "b": "IDSL",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VDSL",
+    "b": "Uni-DSL",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "WiMAX",
+    "b": "IEEE 802.20",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FTTH",
+    "b": "FTTC",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTH",
+    "b": "FTTx",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTH",
+    "b": "FTTB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTH",
+    "b": "FTTN",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTH",
+    "b": "FTTO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTH",
+    "b": "FTTE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTC",
+    "b": "FTTx",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTC",
+    "b": "FTTB",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTC",
+    "b": "FTTN",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTC",
+    "b": "FTTO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FTTC",
+    "b": "FTTE",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PON",
+    "b": "GPON",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PON",
+    "b": "10G-PON",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PON",
+    "b": "NG-PON2",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PON",
+    "b": "BPON",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PON",
+    "b": "EPON",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GPON",
+    "b": "10G-EPON",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GPON",
+    "b": "10G-PON",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GPON",
+    "b": "NG-PON2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GPON",
+    "b": "BPON",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "GPON",
+    "b": "EPON",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTx",
+    "b": "FTTB",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTx",
+    "b": "FTTN",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTx",
+    "b": "FTTO",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTx",
+    "b": "FTTE",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTB",
+    "b": "FTTN",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTB",
+    "b": "FTTO",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "FTTB",
+    "b": "FTTE",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDSL",
+    "b": "HDSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDSL",
+    "b": "RADSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDSL",
+    "b": "SHDSL",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SDSL",
+    "b": "IDSL",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "SDSL",
+    "b": "MSDSL",
+    "score": 1.08,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HDSL",
+    "b": "RADSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HDSL",
+    "b": "SHDSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "HDSL",
+    "b": "IDSL",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HDSL",
+    "b": "MSDSL",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "RADSL",
+    "b": "IDSL",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RADSL",
+    "b": "MSDSL",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHDSL",
+    "b": "MSDSL",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "SHDSL",
+    "b": "G.lite",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FTTN",
+    "b": "FTTO",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "FTTN",
+    "b": "FTTE",
+    "score": 1.25,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "10G-EPON",
+    "b": "10G-PON",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "10G-EPON",
+    "b": "EPON",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "NG-PON2",
+    "b": "BPON",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "EPoC",
+    "b": "EPON",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "internet-access-technology": [
+   "internet access",
+   "Internet",
+   "broadband",
+   "last mile"
+  ]
+ }
+}

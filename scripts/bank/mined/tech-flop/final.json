@@ -1,0 +1,1300 @@
+{
+ "tech-flop": [
+  {
+   "name": "Virtual Boy",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Wii U",
+   "aliases": [
+    "Nintendo Wii U"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Dreamcast",
+   "aliases": [
+    "Sega Dreamcast"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sega Saturn",
+   "aliases": [
+    "Saturn"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "32X",
+   "aliases": [
+    "Sega 32X"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "3DO",
+   "aliases": [
+    "3DO Interactive Multiplayer"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CD-i",
+   "aliases": [
+    "Philips CD-i",
+    "Compact Disc Interactive"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Atari Jaguar",
+   "aliases": [
+    "Jaguar"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kinect",
+   "aliases": [
+    "Xbox Kinect"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PlayStation Vita",
+   "aliases": [
+    "PS Vita"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Pippin",
+   "aliases": [
+    "Bandai Pippin",
+    "Pippin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PlayStation Home",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sega CD",
+   "aliases": [
+    "Mega-CD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amiga CD32",
+   "aliases": [
+    "CD32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CDTV",
+   "aliases": [
+    "Commodore CDTV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Playdia",
+   "aliases": [
+    "Bandai Playdia"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio Loopy",
+   "aliases": [
+    "Loopy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game.com",
+   "aliases": [
+    "Tiger Game.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "R-Zone",
+   "aliases": [
+    "Tiger R-Zone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "64DD",
+   "aliases": [
+    "Nintendo 64DD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zeebo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserActive",
+   "aliases": [
+    "Pioneer LaserActive"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super A'Can",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PC-FX",
+   "aliases": [
+    "NEC PC-FX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "V.Flash",
+   "aliases": [
+    "V.Smile V.Flash",
+    "VTech V.Flash"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HyperScan",
+   "aliases": [
+    "Mattel HyperScan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Video Information System",
+   "aliases": [
+    "Tandy VIS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nuon",
+   "aliases": [
+    "Nuon (DVD technology)",
+    "NUON DVD technology",
+    "VM Labs Nuon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari 5200",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PlayStation Classic",
+   "aliases": [
+    "PS Classic"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Games for Windows",
+   "aliases": [
+    "Games for Windows Live"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Groove Music",
+   "aliases": [
+    "Xbox Music"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Genesis Nomad",
+   "aliases": [
+    "Sega Nomad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PlayStation TV",
+   "aliases": [
+    "PS Vita TV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Neo Geo Pocket",
+   "aliases": [
+    "Neo Geo Pocket Color"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Fire Phone",
+   "aliases": [
+    "Fire Phone"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Phone",
+   "aliases": [
+    "Windows Phone 7",
+    "Windows Phone 8",
+    "Windows Phone 8.1",
+    "Windows 10 Mobile"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Firefox OS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nokia N-Gage",
+   "aliases": [
+    "N-Gage",
+    "N-Gage (service)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Palm Pre",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BlackBerry 10",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BlackBerry Priv",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Surface Duo",
+   "aliases": [
+    "Microsoft Surface Duo",
+    "Surface Duo 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nextbit Robin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTC First",
+   "aliases": [
+    "Facebook Home phone"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IBM Simon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IGTV",
+   "aliases": [
+    "Instagram TV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google+",
+   "aliases": [
+    "Google Plus"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [
+    "Wave"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Path",
+   "aliases": [
+    "Path social network",
+    "Path (social network)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Peach",
+   "aliases": [
+    "Peach social network",
+    "Peach (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jelly",
+   "aliases": [
+    "Jelly app",
+    "Jelly (app)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZTE Open",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Koo",
+   "aliases": [
+    "Koo social network",
+    "Koo (social network)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Betamax",
+   "aliases": [
+    "Beta",
+    "Sony Betamax"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HD DVD",
+   "aliases": [
+    "High-Definition DVD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DIVX",
+   "aliases": [
+    "Digital Video Express",
+    "Divx disc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MiniDisc",
+   "aliases": [
+    "Sony MiniDisc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Universal Media Disc",
+   "aliases": [
+    "UMD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LaserDisc",
+   "aliases": [
+    "DiscoVision",
+    "LaserDisc player"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Digital Audio Tape",
+   "aliases": [
+    "DAT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digital Compact Cassette",
+   "aliases": [
+    "DCC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Elcaset",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DataPlay",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PXL2000",
+   "aliases": [
+    "Pixelvision",
+    "Fisher-Price PXL 2000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cartrivision",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RCA SelectaVision",
+   "aliases": [
+    "SelectaVision",
+    "Capacitance Electronic Disc",
+    "CED"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Video 2000",
+   "aliases": [
+    "V2000",
+    "Philips Video 2000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Electronic Video Recording",
+   "aliases": [
+    "EVR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Video High Density",
+   "aliases": [
+    "VHD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Television Electronic Disc",
+   "aliases": [
+    "TeD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DVD-Audio",
+   "aliases": [
+    "DVD-A"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Super Audio CD",
+   "aliases": [
+    "SACD"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DualDisc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flexplay",
+   "aliases": [
+    "EZ-D",
+    "Flexplay disc"
+   ],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "PlayTape",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pocket Rockers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Highway Hi-Fi",
+   "aliases": [
+    "Chrysler Highway Hi-Fi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SlotMusic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VideoNow",
+   "aliases": [
+    "Hasbro VideoNow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xbox 360 HD DVD Player",
+   "aliases": [
+    "Xbox 360 HD DVD add-on"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MicroMV",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CD Video",
+   "aliases": [
+    "CDV"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Glass",
+   "aliases": [
+    "Glass"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Zune",
+   "aliases": [
+    "Microsoft Zune"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [
+    "Google Nexus Q"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Rabbit r1",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Apple Interactive Television Box",
+   "aliases": [
+    "AITV",
+    "Apple Interactive TV Box"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EnTourage eDGe",
+   "aliases": [
+    "eDGe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Stadia",
+   "aliases": [
+    "Stadia"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Allo",
+   "aliases": [
+    "Allo"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Daydream View",
+   "aliases": [
+    "Daydream",
+    "Daydream View",
+    "Google Daydream"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Google Helpouts",
+   "aliases": [
+    "Helpouts"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Lively",
+   "aliases": [
+    "Lively"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Knol",
+   "aliases": [
+    "Google Knol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Clips",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google TV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pixel Slate",
+   "aliases": [
+    "Google Pixel Slate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Offers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google Spaces",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google PowerMeter",
+   "aliases": [
+    "PowerMeter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Sidewiki",
+   "aliases": [
+    "Sidewiki"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hasbro iON",
+   "aliases": [
+    "iON"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "XBAND",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Action Max",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TurboGrafx-16",
+   "aliases": [
+    "PC Engine"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PSX",
+   "aliases": [
+    "PSX (digital video recorder)",
+    "Sony PSX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FM Towns Marty",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atari Jaguar CD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Atari XEGS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vectrex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TeraDrive",
+   "aliases": [
+    "Sega TeraDrive"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Amstrad Mega PC",
+   "aliases": [
+    "Mega PC"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "GX4000",
+   "aliases": [
+    "Amstrad GX4000"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Openmoko",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Ogo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "iPhone Air",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Kin",
+   "aliases": [
+    "Kin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP Veer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "webOS",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BlackBerry Passport",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Dell Streak",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nokia X",
+   "aliases": [
+    "Nokia X platform"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LG G5",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Microsoft Lumia 950",
+   "aliases": [
+    "Lumia 950"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yahoo Go",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yik Yak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hive Social",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Skype Qik",
+   "aliases": [
+    "Qik"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Aardvark",
+   "aliases": [
+    "Aardvark (search engine)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Digg",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Game Boy Advance Video",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Total Hi Def",
+   "aliases": [
+    "THD"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Game Wave Family Entertainment System",
+   "aliases": [
+    "Game Wave"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Rocket eBook",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Chumby",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xohm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Google OnHub",
+   "aliases": [
+    "OnHub"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Google Video",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nest Secure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Google Bulletin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "CD-i",
+    "b": "RCA SelectaVision",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "CD-i",
+    "b": "Television Electronic Disc",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Atari Jaguar",
+    "b": "Atari Jaguar CD",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation Vita",
+    "b": "PlayStation TV",
+    "score": 1.1,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "PlayStation Home",
+    "b": "PlayStation TV",
+    "score": 0.81,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sega CD",
+    "b": "Super Audio CD",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sega CD",
+    "b": "Amstrad Mega PC",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video Information System",
+    "b": "Video 2000",
+    "score": 0.59,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Nuon",
+    "b": "DVD-Audio",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BlackBerry 10",
+    "b": "BlackBerry Priv",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BlackBerry Priv",
+    "b": "BlackBerry Passport",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "IGTV",
+    "b": "Apple Interactive Television Box",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Wave",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Glass",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Nexus Q",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Stadia",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Allo",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Daydream View",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Helpouts",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Lively",
+    "score": 0.52,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Knol",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Clips",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google TV",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Pixel Slate",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Offers",
+    "score": 0.62,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Spaces",
+    "score": 0.88,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google PowerMeter",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Sidewiki",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google OnHub",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Video",
+    "score": 0.65,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google+",
+    "b": "Google Bulletin",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Wave",
+    "b": "Google TV",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Wave",
+    "b": "Game Wave Family Entertainment System",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Wave",
+    "b": "Google Video",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Path",
+    "b": "Peach",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Path",
+    "b": "Koo",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Peach",
+    "b": "Koo",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HD DVD",
+    "b": "DVD-Audio",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "HD DVD",
+    "b": "Xbox 360 HD DVD Player",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DIVX",
+    "b": "Video 2000",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "RCA SelectaVision",
+    "b": "Television Electronic Disc",
+    "score": 0.9,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video 2000",
+    "b": "Electronic Video Recording",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video 2000",
+    "b": "Video High Density",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video 2000",
+    "b": "CD Video",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video 2000",
+    "b": "PSX",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video 2000",
+    "b": "Game Boy Advance Video",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Video 2000",
+    "b": "Google Video",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DVD-Audio",
+    "b": "Xbox 360 HD DVD Player",
+    "score": 0.56,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "VideoNow",
+    "b": "Hasbro iON",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zune",
+    "b": "Microsoft Kin",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "tech-flop": [
+   "flop",
+   "commercial failure",
+   "discontinued",
+   "failed",
+   "shut down"
+  ]
+ }
+}

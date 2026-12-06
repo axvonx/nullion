@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Bitcasa",
+  "why": "cautionary: Bitcasa promised unlimited cloud storage for about $10 a month at TechCrunch Disrupt 2011, then abruptly ended the unlimited plan in 2014 with a short migration deadline before closing consumer storage in 2016."
+ },
+ "womm": [],
+ "womm_none": "Syncthing is loved on Hacker News and is typed sincerely, Ubuntu One is only mid-depth, and nothing here carries a nameable in-joke or shibboleth reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "MobileMe",
+    "why": "cautionary: After MobileMe's troubled 2008 launch, Steve Jobs reportedly asked the team 'Can anyone tell me what MobileMe is supposed to do?' and replaced its leader. Apple later replaced the service with iCloud."
+   },
+   {
+    "name": "Wuala",
+    "why": "oddity: Wuala, born from ETH Zurich research, let users trade spare local disk space for extra cloud storage until it dropped that feature in 2011, and it shut down in 2015."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Ubuntu One",
+    "kind": "insider",
+    "why": "Insiders cite Canonical's failed cloud storage and music service as a cautionary tale, but it is too mid-depth and has no strong in-joke reputation."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A hosted consumer cloud storage service with desktop sync and mount clients. It is a product, not a protocol or a vendor.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "Bitcasa launched at TechCrunch Disrupt 2011 promising unlimited ('infinite') cloud storage for about $10 a month. In late 2014 it scrapped the unlimited plan, giving users only a few weeks to move or lose their data, and it shut its consumer storage service in 2016.",
+   "why": "Strongest case against: it is merely a dead startup. But the 'infinite storage' promise that collapsed is a retold cautionary tale, and almost no player reaches for it ahead of Dropbox, Mega or even Ubuntu One."
+  },
+  "contenders": [
+   {
+    "name": "Bitcasa",
+    "member": true,
+    "member_why": "A hosted consumer cloud storage and sync service.",
+    "kind": "cautionary",
+    "famous_for": "Bitcasa promised unlimited cloud storage for about $10 a month at TechCrunch Disrupt 2011, then abruptly ended the unlimited plan in 2014 with a short migration deadline before closing consumer storage in 2016.",
+    "why": "A short-lived startup that players almost never type, though it is recognisable once revealed."
+   },
+   {
+    "name": "MobileMe",
+    "member": true,
+    "member_why": "Apple's paid hosted sync and storage service (iDisk, contacts and calendar sync) and the predecessor of iCloud.",
+    "kind": "cautionary",
+    "famous_for": "After MobileMe's troubled 2008 launch, Steve Jobs reportedly asked the team 'Can anyone tell me what MobileMe is supposed to do?' and replaced its leader. Apple later replaced the service with iCloud.",
+    "why": "Players type iCloud. MobileMe is remembered by Apple fans but is rarely typed as a cloud storage answer."
+   },
+   {
+    "name": "Wuala",
+    "member": true,
+    "member_why": "A hosted, client-side encrypted cloud storage and sync service from LaCie, later Seagate.",
+    "kind": "oddity",
+    "famous_for": "Wuala, born from ETH Zurich research, let users trade spare local disk space for extra cloud storage until it dropped that feature in 2011, and it shut down in 2015.",
+    "why": "A defunct Swiss service known mainly to privacy-minded users, so it is almost never typed."
+   }
+  ],
+  "recommended": "Bitcasa",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

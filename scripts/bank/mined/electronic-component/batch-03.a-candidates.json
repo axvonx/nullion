@@ -1,0 +1,314 @@
+{
+ "electronic-component": [
+  {
+   "name": "battery",
+   "aliases": [
+    "electric battery",
+    "primary battery"
+   ],
+   "judge": "off-by-one",
+   "evidence": "18650 battery (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "LED",
+   "aliases": [
+    "light-emitting diode"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Crystal LED (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "photodiode",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Avalanche photodiode (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "avalanche photodiode",
+   "aliases": [
+    "APD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Avalanche photodiode (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "laser diode",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Laser diode (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "PIN diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PIN diode (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "superluminescent diode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Superluminescent diode (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "single-photon avalanche diode",
+   "aliases": [
+    "SPAD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Single-photon avalanche diode (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "OLED",
+   "aliases": [
+    "organic light-emitting diode"
+   ],
+   "judge": "leak",
+   "evidence": "Flexible organic light-emitting diode (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "bolometer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bolometer (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "chemiresistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chemiresistor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "ISFET",
+   "aliases": [
+    "ion-sensitive field-effect transistor"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISFET (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "photoresistor",
+   "aliases": [
+    "LDR",
+    "photocell"
+   ],
+   "judge": "leak",
+   "evidence": "Photoresistor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "potentiometer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Potentiometer (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "thermistor",
+   "aliases": [
+    "NTC thermistor",
+    "ntc_thermistor"
+   ],
+   "judge": "leak",
+   "evidence": "Thermistor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "thermocouple",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thermocouple (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "strain gauge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Strain gauge (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "Hall effect sensor",
+   "aliases": [
+    "Hall-effect sensor"
+   ],
+   "judge": "race",
+   "evidence": "Hall-effect sensor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "force-sensing resistor",
+   "aliases": [
+    "FSR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Force-sensing resistor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "force-sensing capacitor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Force-sensing capacitor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "phototube",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Phototube (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "photomultiplier tube",
+   "aliases": [
+    "PMT"
+   ],
+   "judge": "race",
+   "evidence": "Photomultiplier tube (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "cathode-ray tube",
+   "aliases": [
+    "cathode ray tube",
+    "CRT"
+   ],
+   "judge": "leak",
+   "evidence": "3  cathode ray tube (kernel (head nouns: resistor, capacitor, inductor, transformer, diode, transistor, thyristor, tube, relay, switch, sensor, thermistor, regulator))"
+  },
+  {
+   "name": "solenoid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Solenoid (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "humistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Humistor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "sensistor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sensistor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "switch",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Float switch (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "limit switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Limit switch (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "float switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Float switch (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "rocker switch",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "2  rocker switch (kernel (head nouns: resistor, capacitor, inductor, transformer, diode, transistor, thyristor, tube, relay, switch, sensor, thermistor, regulator))"
+  },
+  {
+   "name": "analog switch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "2  analog switch (kernel (head nouns: resistor, capacitor, inductor, transformer, diode, transistor, thyristor, tube, relay, switch, sensor, thermistor, regulator))"
+  },
+  {
+   "name": "comparator",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Comparator (Wikipedia Category:Electronic amplifiers (article titles))"
+  },
+  {
+   "name": "op amp",
+   "aliases": [
+    "operational amplifier"
+   ],
+   "judge": "leak",
+   "evidence": "Operational amplifier (Wikipedia Category:Linear integrated circuits (article titles))"
+  },
+  {
+   "name": "555 timer",
+   "aliases": [
+    "555 timer IC"
+   ],
+   "judge": "race",
+   "evidence": "555 timer IC (Wikipedia Category:Linear integrated circuits (article titles))"
+  },
+  {
+   "name": "voltage regulator",
+   "aliases": [
+    "switching regulator",
+    "buck regulator"
+   ],
+   "judge": "race",
+   "evidence": "23  voltage regulator (kernel (head nouns: resistor, capacitor, inductor, transformer, diode, transistor, thyristor, tube, relay, switch, sensor, thermistor, regulator))"
+  },
+  {
+   "name": "low-dropout regulator",
+   "aliases": [
+    "LDO"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Low-dropout regulator (Wikipedia Category:Linear integrated circuits (article titles))"
+  },
+  {
+   "name": "operational transconductance amplifier",
+   "aliases": [
+    "OTA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Operational transconductance amplifier (Wikipedia Category:Linear integrated circuits (article titles))"
+  },
+  {
+   "name": "coherer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coherer (Wikipedia Category:Electronic amplifiers (article titles))"
+  },
+  {
+   "name": "resistance thermometer",
+   "aliases": [
+    "RTD"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Resistance thermometer (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "passive infrared sensor",
+   "aliases": [
+    "PIR sensor"
+   ],
+   "judge": "race",
+   "evidence": "Passive infrared sensor (Wikipedia Category:Transducers (article titles))"
+  },
+  {
+   "name": "shunt resistor",
+   "aliases": [
+    "sense resistor",
+    "current sense resistor"
+   ],
+   "judge": "race",
+   "evidence": "8  shunt resistor (kernel (head nouns: resistor, capacitor, inductor, transformer, diode, transistor, thyristor, tube, relay, switch, sensor, thermistor, regulator))"
+  },
+  {
+   "name": "variable capacitor",
+   "aliases": [
+    "tuning capacitor"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "photomultiplier tube",
+  "bolometer",
+  "strain gauge"
+ ],
+ "bitflip_candidates": [
+  "coherer",
+  "humistor",
+  "chemiresistor"
+ ]
+}

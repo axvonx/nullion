@@ -1,0 +1,69 @@
+{
+ "windows-service": [
+  {
+   "name": "BitLocker Drive Encryption Service",
+   "aliases": [
+    "BitLocker",
+    "BDESVC"
+   ],
+   "judge": "race",
+   "why": "default-install service, BDESVC"
+  },
+  {
+   "name": "System Event Notification Service",
+   "aliases": [
+    "SENS"
+   ],
+   "judge": "heisenbug",
+   "why": "default-install service, SENS"
+  },
+  {
+   "name": "OpenSSH Authentication Agent",
+   "aliases": [
+    "ssh-agent"
+   ],
+   "judge": "race",
+   "why": "ships in Windows 10+ image"
+  },
+  {
+   "name": "TPM Base Services",
+   "aliases": [
+    "TBS"
+   ],
+   "judge": "heisenbug",
+   "why": "real default service, TBS"
+  },
+  {
+   "name": "Remote Access Connection Manager",
+   "aliases": [
+    "RasMan"
+   ],
+   "judge": "race",
+   "why": "default-install service, RasMan"
+  },
+  {
+   "name": "Group Policy Client",
+   "aliases": [
+    "gpsvc"
+   ],
+   "judge": "race",
+   "why": "default-install service, gpsvc"
+  },
+  {
+   "name": "Telnet",
+   "aliases": [
+    "TlntSvr"
+   ],
+   "judge": "race",
+   "why": "shipped in XP-era default image"
+  },
+  {
+   "name": "Shell Hardware Detection",
+   "aliases": [
+    "ShellHWDetection"
+   ],
+   "judge": "race",
+   "why": "default-install service"
+  }
+ ]
+}

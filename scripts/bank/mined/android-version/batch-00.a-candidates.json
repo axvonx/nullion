@@ -1,0 +1,228 @@
+{
+ "android-version": [
+  {
+   "name": "Cupcake",
+   "aliases": [
+    "Android Cupcake",
+    "Android 1.5"
+   ],
+   "judge": "leak",
+   "evidence": "Android Cupcake (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Donut",
+   "aliases": [
+    "Android Donut",
+    "Android 1.6"
+   ],
+   "judge": "leak",
+   "evidence": "Android Donut (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Eclair",
+   "aliases": [
+    "Android Eclair",
+    "Android 2.0",
+    "Android 2.1"
+   ],
+   "judge": "leak",
+   "evidence": "Android Eclair (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Froyo",
+   "aliases": [
+    "Android Froyo",
+    "Android 2.2"
+   ],
+   "judge": "leak",
+   "evidence": "Android Froyo (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Gingerbread",
+   "aliases": [
+    "Android Gingerbread",
+    "Android 2.3"
+   ],
+   "judge": "npe",
+   "evidence": "Android Gingerbread (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Honeycomb",
+   "aliases": [
+    "Android Honeycomb",
+    "Android 3.0"
+   ],
+   "judge": "leak",
+   "evidence": "Android Honeycomb (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Ice Cream Sandwich",
+   "aliases": [
+    "Android Ice Cream Sandwich",
+    "ICS",
+    "Android 4.0"
+   ],
+   "judge": "leak",
+   "evidence": "Android Ice Cream Sandwich (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Jelly Bean",
+   "aliases": [
+    "Android Jelly Bean",
+    "Android 4.1",
+    "Android 4.2",
+    "Android 4.3"
+   ],
+   "judge": "npe",
+   "evidence": "Android Jelly Bean (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "KitKat",
+   "aliases": [
+    "Android KitKat",
+    "Android 4.4"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Android KitKat (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Lollipop",
+   "aliases": [
+    "Android Lollipop",
+    "Android 5.0",
+    "Android 5.1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Android Lollipop (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Marshmallow",
+   "aliases": [
+    "Android Marshmallow",
+    "Android 6.0"
+   ],
+   "judge": "npe",
+   "evidence": "Android Marshmallow (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Nougat",
+   "aliases": [
+    "Android Nougat",
+    "Android 7.0",
+    "Android 7.1"
+   ],
+   "judge": "npe",
+   "evidence": "Android Nougat (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Oreo",
+   "aliases": [
+    "Android Oreo",
+    "Android 8.0",
+    "Android 8.1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Android Oreo (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Pie",
+   "aliases": [
+    "Android Pie",
+    "Android 9"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Android Pie (Wikipedia Category:Android (operating system) versions (article titles))"
+  },
+  {
+   "name": "Petit Four",
+   "aliases": [
+    "Android 1.1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Quince Tart",
+   "aliases": [
+    "Android 10"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Red Velvet Cake",
+   "aliases": [
+    "Android 11"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Snow Cone",
+   "aliases": [
+    "Android 12"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Snow Cone v2",
+   "aliases": [
+    "Android 12L",
+    "12L"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Tiramisu",
+   "aliases": [
+    "Android 13"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Upside Down Cake",
+   "aliases": [
+    "Android 14"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Vanilla Ice Cream",
+   "aliases": [
+    "Android 15"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Baklava",
+   "aliases": [
+    "Android 16"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Cinnamon Bun",
+   "aliases": [
+    "Android 17"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "Froyo",
+  "Honeycomb",
+  "Tiramisu"
+ ],
+ "bitflip_candidates": [
+  "Petit Four",
+  "Snow Cone v2",
+  "Quince Tart"
+ ]
+}

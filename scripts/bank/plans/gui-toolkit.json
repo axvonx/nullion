@@ -1,0 +1,86 @@
+{
+ "heads": [
+  "toolkit",
+  "Toolkit",
+  "Widgets"
+ ],
+ "trees": [
+  "src/freebsd",
+  "src/cpython-docs",
+  "src/openjdk",
+  "src/linux",
+  "src/win32",
+  "src/xnu"
+ ],
+ "repology": [
+  {
+   "repo": "freebsd",
+   "category": "x11-toolkits"
+  }
+ ],
+ "wiki": [
+  "Category:Widget toolkits",
+  "Category:X-based libraries",
+  "Category:Free computer libraries",
+  "Category:C++ libraries",
+  "Category:Application programming interfaces",
+  "Category:Microsoft application programming interfaces",
+  "Category:Java (programming language) libraries"
+ ],
+ "context": [
+  "GUI",
+  "widget toolkit",
+  "user interface",
+  "windowing"
+ ],
+ "covers": {
+  "cross-platform widget toolkits": [
+   "Category:Widget toolkits",
+   "Category:X-based libraries",
+   "Category:Free computer libraries",
+   "Category:C++ libraries",
+   "repology:freebsd/x11-toolkits"
+  ],
+  "OS-vendor UI frameworks": [
+   "Category:Microsoft application programming interfaces",
+   "Category:Application programming interfaces",
+   "Category:Widget toolkits",
+   "src/win32",
+   "src/xnu"
+  ],
+  "language-bundled toolkits": [
+   "Category:Java (programming language) libraries",
+   "Category:Widget toolkits",
+   "src/cpython-docs",
+   "src/openjdk"
+  ],
+  "cross-platform app frameworks with their own rendering": [
+   "Category:Widget toolkits",
+   "Category:Free computer libraries",
+   "Category:C++ libraries",
+   "repology:freebsd/x11-toolkits"
+  ],
+  "immediate-mode GUI libraries": [
+   "Category:C++ libraries",
+   "Category:Free computer libraries",
+   "repology:freebsd/x11-toolkits"
+  ],
+  "retro and historical toolkits": [
+   "Category:Widget toolkits",
+   "Category:X-based libraries",
+   "Category:Application programming interfaces",
+   "src/freebsd",
+   "src/linux"
+  ],
+  "embedded GUI toolkits that run on desktop": [
+   "Category:Free computer libraries",
+   "Category:C++ libraries",
+   "repology:freebsd/x11-toolkits"
+  ],
+  "Rust, Go and other modern native toolkits": [
+   "Category:Free computer libraries",
+   "Category:Widget toolkits",
+   "repology:freebsd/x11-toolkits"
+  ]
+ }
+}

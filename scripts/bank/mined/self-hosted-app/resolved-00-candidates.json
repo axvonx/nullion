@@ -1,0 +1,253 @@
+{
+ "self-hosted-app": [
+  {
+   "name": "Bugzilla",
+   "aliases": [],
+   "judge": "leak",
+   "why": "awesome-selfhosted bug tracker"
+  },
+  {
+   "name": "Resilio Sync",
+   "aliases": [
+    "resilio-sync"
+   ],
+   "judge": "leak",
+   "why": "listed file sync app"
+  },
+  {
+   "name": "Homer",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed dashboard app"
+  },
+  {
+   "name": "Lychee",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed photo gallery"
+  },
+  {
+   "name": "ArchiveBox",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed web archiver"
+  },
+  {
+   "name": "Huginn",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed automation agents app"
+  },
+  {
+   "name": "PocketBase",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "backend framework, not end-user app"
+  },
+  {
+   "name": "MantisBT",
+   "aliases": [
+    "Mantis"
+   ],
+   "judge": "race",
+   "why": "listed bug tracker"
+  },
+  {
+   "name": "Kutt",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed URL shortener"
+  },
+  {
+   "name": "Mumble",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed voice chat server"
+  },
+  {
+   "name": "Deluge",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed torrent client"
+  },
+  {
+   "name": "pretix",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed ticketing app"
+  },
+  {
+   "name": "Koha",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed library system"
+  },
+  {
+   "name": "draw.io",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed diagram app"
+  },
+  {
+   "name": "Glance",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed dashboard app"
+  },
+  {
+   "name": "Docmost",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed wiki/docs app"
+  },
+  {
+   "name": "Jami",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed communication app"
+  },
+  {
+   "name": "Element",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Matrix client, maybe out"
+  },
+  {
+   "name": "LibreChat",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed AI chat app"
+  },
+  {
+   "name": "AnythingLLM",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed AI app"
+  },
+  {
+   "name": "LocalAI",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed AI app"
+  },
+  {
+   "name": "JupyterLab",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed notebook app"
+  },
+  {
+   "name": "Medusa",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "ambiguous name, two apps"
+  },
+  {
+   "name": "Plone",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed CMS"
+  },
+  {
+   "name": "Nginx Proxy Manager",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "proxy infrastructure borderline"
+  },
+  {
+   "name": "Firezone",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "VPN infrastructure borderline"
+  },
+  {
+   "name": "Jirafeau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed file sharing"
+  },
+  {
+   "name": "Dawarich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed location history app"
+  },
+  {
+   "name": "Gancio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed events calendar"
+  },
+  {
+   "name": "Omeka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed collections CMS"
+  },
+  {
+   "name": "DSpace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed repository app"
+  },
+  {
+   "name": "Gramps Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed genealogy app"
+  },
+  {
+   "name": "HortusFox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed plant manager"
+  },
+  {
+   "name": "Donetick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed chore tracker"
+  },
+  {
+   "name": "OpenCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed file sync/cloud"
+  },
+  {
+   "name": "Kiwix-serve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed offline content server"
+  },
+  {
+   "name": "Conduit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed Matrix homeserver"
+  },
+  {
+   "name": "Continuwuity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed Matrix homeserver"
+  },
+  {
+   "name": "Bagisto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed e-commerce app"
+  },
+  {
+   "name": "Contao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed CMS"
+  }
+ ]
+}

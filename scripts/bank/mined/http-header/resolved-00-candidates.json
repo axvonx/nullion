@@ -1,0 +1,10 @@
+{
+ "http-header": [
+  {
+   "name": "X-Requested-With",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Widely documented de facto AJAX header"
+  }
+ ]
+}

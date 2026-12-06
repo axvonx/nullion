@@ -1,0 +1,143 @@
+[
+ {
+  "name": "Yopy",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Dell Axim",
+  "aliases": [
+   "Axim",
+   "Dell Axim X50"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Tapwave Zodiac",
+  "aliases": [
+   "Zodiac"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "eMate 300",
+  "aliases": [
+   "Apple eMate"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "iPAQ",
+  "aliases": [
+   "HP iPAQ",
+   "Compaq iPAQ",
+   "iPAQ Pocket PC"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "HTC Blue Angel",
+  "aliases": [
+   "Qtek 9090"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Zeos Pocket PC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "uConsole",
+  "aliases": [
+   "ClockworkPi uConsole"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IBM Palm Top PC 110",
+  "aliases": [
+   "IBM PC110"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mio P550",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fossil Wrist PDA",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Palm i705",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HTC Magician",
+  "aliases": [
+   "Qtek S100",
+   "i-mate JAM"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Pocket LOOX",
+  "aliases": [
+   "Fujitsu Siemens Loox",
+   "Loox",
+   "Fujitsu Siemens Pocket LOOX"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HTC Prophet",
+  "aliases": [
+   "Qtek S200"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EO Personal Communicator",
+  "aliases": [
+   "EO 440",
+   "EO 880"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sharp Zaurus",
+  "aliases": [
+   "Zaurus",
+   "Sharp Zaurus SL-5500"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Avigo 10",
+  "aliases": [
+   "Texas Instruments Avigo",
+   "Avigo"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HP 620LX",
+  "aliases": [
+   "HP 660LX"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Toshiba Libretto",
+  "aliases": [
+   "Libretto",
+   "Libretto 50",
+   "Libretto 100CT"
+  ],
+  "tier": "Race condition"
+ }
+]

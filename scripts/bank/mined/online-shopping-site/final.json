@@ -1,0 +1,1667 @@
+{
+ "online-shopping-site": [
+  {
+   "name": "Amazon",
+   "aliases": [
+    "Amazon.com",
+    "Amazon Marketplace"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "eBay",
+   "aliases": [
+    "ebay.com"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Etsy",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Walmart",
+   "aliases": [
+    "Walmart.com"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Target",
+   "aliases": [
+    "Target Corporation",
+    "Target.com"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Temu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Best Buy",
+   "aliases": [
+    "BestBuy.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Newegg",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Costco",
+   "aliases": [
+    "Costco.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "IKEA",
+   "aliases": [
+    "Ikea.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Home Depot",
+   "aliases": [
+    "The Home Depot"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lowe's",
+   "aliases": [
+    "Lowes"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Wish",
+   "aliases": [
+    "Wish.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Zappos",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dell",
+   "aliases": [
+    "Dell.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Barnes & Noble",
+   "aliases": [
+    "BarnesandNoble.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sears",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Kmart",
+   "aliases": [
+    "Kmart.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Craigslist",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Chewy",
+   "aliases": [
+    "Chewy.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Wayfair",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Flipkart",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Gumtree",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kijiji",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mercari",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mercado Libre",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Rakuten",
+   "aliases": [
+    "Rakuten.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Poshmark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The RealReal",
+   "aliases": [
+    "RealReal"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sam's Club",
+   "aliases": [
+    "Sams Club"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "REI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Petco",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "JCPenney",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "L.L.Bean",
+   "aliases": [
+    "LL Bean"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lands' End",
+   "aliases": [
+    "Lands End"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Warby Parker",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Woot",
+   "aliases": [
+    "Woot.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Zulily",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "1-800-Flowers",
+   "aliases": [
+    "1-800-Flowers.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GameStop",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Microsoft Store",
+   "aliases": [
+    "Windows Store"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Google Store",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kindle Store",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bandcamp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wine.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dick's Sporting Goods",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Backcountry.com",
+   "aliases": [
+    "Backcountry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "B&H Photo",
+   "aliases": [
+    "B&H",
+    "B and H Photo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Adorama",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Micro Center",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TigerDirect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monoprice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crutchfield",
+   "aliases": [
+    "Crutchfield Corporation"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sweetwater",
+   "aliases": [
+    "Sweetwater Sound"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Reverb",
+   "aliases": [
+    "Reverb.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Adafruit",
+   "aliases": [
+    "Adafruit Industries"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SparkFun",
+   "aliases": [
+    "SparkFun Electronics"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ThinkGeek",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jet.com",
+   "aliases": [
+    "Jet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Diapers.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Drugstore.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zazzle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CafePress",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Threadless",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Teespring",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ThredUp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tradesy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fashionphile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Swappa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OfferUp",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Letgo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wallapop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Quikr",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gilt Groupe",
+   "aliases": [
+    "Gilt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fingerhut",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Powell's Books",
+   "aliases": [
+    "Powells"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alibris",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ThriftBooks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Better World Books",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chrome Web Store",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Amazon Appstore",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Zenni Optical",
+   "aliases": [
+    "Zenni"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Everlane",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ModCloth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nasty Gal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fanatics",
+   "aliases": [
+    "Fanatics, Inc."
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FreshDirect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Peapod",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boxed",
+   "aliases": [
+    "Boxed, Inc."
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Uncommon Goods",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goldbelly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Novica",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Storenvy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beatport",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Karmaloop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shopbop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yamibuy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Çiçeksepeti",
+   "aliases": [
+    "Ciceksepeti"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yihaodian",
+   "aliases": [
+    "Yihaodian.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pets.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "eToys.com",
+   "aliases": [
+    "eToys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Webvan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kozmo.com",
+   "aliases": [
+    "Kozmo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Value America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Cyberian Outpost",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Egghead Software",
+   "aliases": [
+    "Egghead",
+    "Egghead.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ashford.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HomeGrocer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Urbanfetch",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Half.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Piperlime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Endless.com",
+   "aliases": [
+    "Endless"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hayneedle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HauteLook",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Moosejaw",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CD Universe",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Macy's",
+   "aliases": [
+    "Macys.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Kohl's",
+   "aliases": [
+    "Kohls.com"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nordstrom Rack",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Disney Store",
+   "aliases": [
+    "shopDisney"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Build-A-Bear Workshop",
+   "aliases": [
+    "Build-A-Bear"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Toys \"R\" Us",
+   "aliases": [
+    "Toys R Us"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "KB Toys",
+   "aliases": [
+    "KBkids.com",
+    "KBtoys.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FAO Schwarz",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lakeshore Learning Materials",
+   "aliases": [
+    "Lakeshore Learning"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Oriental Trading Company",
+   "aliases": [
+    "Oriental Trading"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Entertainment Earth",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kidrobot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bonobos",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Vitacost",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OLX",
+   "aliases": [
+    "OLX Group"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Vinted",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Leboncoin",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Avito",
+   "aliases": [
+    "Avito.ru"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Kleinanzeigen",
+   "aliases": [
+    "eBay Kleinanzeigen"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sahibinden",
+   "aliases": [
+    "Sahibinden.com"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Njuškalo",
+   "aliases": [
+    "Njuskalo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "KupujemProdajem",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Divar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bikroy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ikman.lk",
+   "aliases": [
+    "Ikman"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Preloved",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Listia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Linio",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Momo.com",
+   "aliases": [
+    "momo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pinkoi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Poizon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Veepee",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BrickLink",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TCGplayer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bring a Trailer",
+   "aliases": [
+    "BaT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CGTrader",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Carsome",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kavak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Allbiz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OpenBazaar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Instashop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wristcheck",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Google Play",
+   "aliases": [
+    "Google Play Store",
+    "Play Store"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "App Store",
+   "aliases": [
+    "Apple App Store",
+    "App Store (Apple)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PlayStation Store",
+   "aliases": [
+    "PSN Store"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Xbox Games Store",
+   "aliases": [
+    "Xbox Store"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Galaxy Store",
+   "aliases": [
+    "Samsung Galaxy Store"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Huawei AppGallery",
+   "aliases": [
+    "AppGallery"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Itch.io",
+   "aliases": [
+    "itch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IndieGala",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Aptoide",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cafe Bazaar",
+   "aliases": [
+    "Bazaar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Meta Horizon Store",
+   "aliases": [
+    "Oculus Store"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TapTap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GetJar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Handango",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlackBerry World",
+   "aliases": [
+    "BlackBerry App World"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Marketplace",
+   "aliases": [
+    "Windows Marketplace for Mobile"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RuStore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Boo.com",
+   "aliases": [
+    "Boo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CDNow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Books-A-Million",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Chemdex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VerticalNet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DrinkExchange",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Music Boulevard",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Virgin Digital",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Amie Street",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lockerz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Backpage",
+   "aliases": [
+    "Backpage.com"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Krrb",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Silk Road",
+   "aliases": [
+    "Silk Road (marketplace)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "AlphaBay",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Agora",
+   "aliases": [
+    "Agora (online marketplace)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Archetyp Market",
+   "aliases": [
+    "Archetyp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Atlantis",
+   "aliases": [
+    "Atlantis (market)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Black Market Reloaded",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dream Market",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evolution",
+   "aliases": [
+    "Evolution (marketplace)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hansa",
+   "aliases": [
+    "Hansa (market)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hydra Market",
+   "aliases": [
+    "Hydra"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Russian Anonymous Marketplace",
+   "aliases": [
+    "RAMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sheep Marketplace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TheRealDeal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Utopia",
+   "aliases": [
+    "Utopia (marketplace)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "White House Market",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Groupon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Shutterfly",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "J.Crew",
+   "aliases": [
+    "J Crew"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Bass Pro Shops",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "System76",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Framework",
+   "aliases": [
+    "Framework Computer"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "TeePublic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Thrive Market",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Garden.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NetMarket",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ZipZoomfly",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fancy.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wanelo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bodybuilding.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Montgomery Ward",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Circuit City",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CompUSA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fry's Electronics",
+   "aliases": [
+    "Fry's"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ProFlowers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Whatnot",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Blue Nile",
+   "aliases": [
+    "Blue Nile Inc."
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Drizly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gopuff",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Future Shop",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UBid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "QuiBids",
+   "aliases": [
+    "QuiBids.com"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "DealDash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "GunBroker.com",
+   "aliases": [
+    "GunBroker"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vroom",
+   "aliases": [
+    "Vroom, Inc."
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Teachers Pay Teachers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Creative Market",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brandless",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eyebuydirect",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dermstore",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lillian Vernon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Funagain Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eBags.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Magazines.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DVDEmpire.com",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Meijer",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Amazon Fresh",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ekhanei",
+   "aliases": [
+    "Ekhanei.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AyosDito",
+   "aliases": [
+    "AyosDito.ph"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "88DB",
+   "aliases": [
+    "88DB.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PakWheels",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Xometry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Windows Phone Store",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ovi Store",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TJ Maxx",
+   "aliases": [
+    "T.J. Maxx"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Big Lots",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "BJ's Wholesale Club",
+   "aliases": [
+    "BJs"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "iBazar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cydia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Impulse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel AppUp",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CyberRebate",
+   "aliases": [
+    "CyberRebate.com"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "123 Importados",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Amazon",
+    "b": "Amazon Appstore",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Amazon",
+    "b": "Agora",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Amazon",
+    "b": "Amazon Fresh",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "eBay",
+    "b": "Kleinanzeigen",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "eBay",
+    "b": "eBags.com",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Walmart",
+    "b": "Kmart",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The RealReal",
+    "b": "TheRealDeal",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Woot",
+    "b": "Boo.com",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Microsoft Store",
+    "b": "Windows Phone Store",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Google Store",
+    "b": "Google Play",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Jet.com",
+    "b": "Pets.com",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pets.com",
+    "b": "eToys.com",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "eToys.com",
+    "b": "KB Toys",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kozmo.com",
+    "b": "Momo.com",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Macy's",
+    "b": "Fancy.com",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Momo.com",
+    "b": "Boo.com",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Google Play",
+    "b": "Galaxy Store",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "App Store",
+    "b": "PlayStation Store",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dream Market",
+    "b": "Hydra Market",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Evolution",
+    "b": "Utopia",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Thrive Market",
+    "b": "Creative Market",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "online-shopping-site": [
+   "online shopping",
+   "online store",
+   "e-commerce",
+   "marketplace",
+   "retailer"
+  ]
+ }
+}

@@ -1,0 +1,1684 @@
+{
+ "webcomic": [
+  {
+   "name": "xkcd",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Penny Arcade",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Homestuck",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Questionable Content",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Dinosaur Comics",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cyanide and Happiness",
+   "aliases": [
+    "Cyanide & Happiness"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Order of the Stick",
+   "aliases": [
+    "The Order of the Stick",
+    "OotS"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ctrl+Alt+Del",
+   "aliases": [
+    "Control Alt Delete",
+    "Ctrl+Alt+Del (webcomic)",
+    "Ctrl Alt Del"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Megatokyo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PvP",
+   "aliases": [
+    "PvP (webcomic)",
+    "Player vs Player"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Girl Genius",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Atomic Robo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The Perry Bible Fellowship",
+   "aliases": [
+    "Perry Bible Fellowship",
+    "PBF"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gunnerkrigg Court",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Achewood",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sinfest",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dresden Codak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hark! A Vagrant",
+   "aliases": [
+    "Hark A Vagrant"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Erfworld",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Oglaf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Schlock Mercenary",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Wondermark",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Toothpaste for Dinner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Adventures of Dr. McNinja",
+   "aliases": [
+    "Dr. McNinja",
+    "Dr McNinja",
+    "Adventures of Dr. McNinja"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "User Friendly",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "A Softer World",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nimona",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Kill Six Billion Demons",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Strong Female Protagonist",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SuperMutant Magic Academy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sarah's Scribbles",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Terminal Lance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bad Machinery",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Check, Please!",
+   "aliases": [
+    "Check Please",
+    "Check, Please! (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cursed Princess Club",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "UnOrdinary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Finnish Nightmares",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Angry Little Girls",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Kevin and Kell",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Diesel Sweeties",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goblins",
+   "aliases": [
+    "Goblins (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Argon Zark!",
+   "aliases": [
+    "Argon Zark"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bob the Angry Flower",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Explodingdog",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Doctor Fun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Narbonic",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sabrina Online",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Scary Go Round",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sheldon",
+   "aliases": [
+    "Sheldon (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Unshelved",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Joy of Tech",
+   "aliases": [
+    "Joy of Tech"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Digger",
+   "aliases": [
+    "Digger (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "FreakAngels",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Girls With Slingshots",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Savage Chickens",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ozy and Millie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Minus",
+   "aliases": [
+    "Minus (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buck Godot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Get Your War On",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Breaking Cat News",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cucumber Quest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Battlepug",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bad Reporter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Templar, Arizona",
+   "aliases": [
+    "Templar Arizona"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sleepless Domain",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Taproot",
+   "aliases": [
+    "Taproot: A Story About a Gardener and a Ghost"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ava's Demon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PhD Comics",
+   "aliases": [
+    "Piled Higher and Deeper"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sluggy Freelance",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Least I Could Do",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hyperbole and a Half",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Saturday Morning Breakfast Cereal",
+   "aliases": [
+    "SMBC"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Axe Cop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tower of God",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Solo Leveling",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lore Olympus",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "True Beauty",
+   "aliases": [
+    "True Beauty (webtoon)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lookism",
+   "aliases": [
+    "Lookism (manhwa)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "8-Bit Theater",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Awkward Zombie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Brawl in the Family",
+   "aliases": [
+    "Brawl in the Family (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Garfield Minus Garfield",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Goats",
+   "aliases": [
+    "Goats (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gunshow",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jesus and Mo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lackadaisy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Looking for Group",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Married to the Sea",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Octopus Pie",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Polandball",
+   "aliases": [
+    "Countryballs"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Real Life",
+   "aliases": [
+    "Real Life (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yehuda Moon and the Kickstand Cyclery",
+   "aliases": [
+    "Yehuda Moon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zen Pencils",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Existential Comics",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Unsounded",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Paranatural",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Eleceed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Omniscient Reader's Viewpoint",
+   "aliases": [
+    "Omniscient Reader"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cheese in the Trap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Along with the Gods",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Astounding Space Thrills",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Barkeater Lake",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bob and George",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boots and Pup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Boy on a Stick and Slither",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Broken Saints",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Buttercup Festival",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casey and Andy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Day by Day",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dueling Analogs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Eben 07",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fetus-X",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GU Comics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Inverloch",
+   "aliases": [
+    "Inverloch (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jane's World",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Johnny Wander",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lethargic Lad",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Little Dee",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Loxie & Zoot",
+   "aliases": [
+    "Loxie and Zoot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Makeshift Miracle",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Multiplex",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ménage à 3",
+   "aliases": [
+    "Menage a 3",
+    "Menage a Trois",
+    "Ménage à 3 (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Nothing Nice to Say",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oh My Gods!",
+   "aliases": [
+    "Oh My Gods"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PS238",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pictures for Sad Children",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pokey the Penguin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red String",
+   "aliases": [
+    "Red String (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sandra and Woo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shooting War",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shutterbug Follies",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skin Horse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sokora Refugees",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Spamusement!",
+   "aliases": [
+    "Spamusement"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Subnormality",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Surviving the World",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Black Cherry Bombshells",
+   "aliases": [
+    "Black Cherry Bombshells"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Dreamland Chronicles",
+   "aliases": [
+    "Dreamland Chronicles"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The PC Weenies",
+   "aliases": [
+    "PC Weenies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Phoenix Requiem",
+   "aliases": [
+    "Phoenix Requiem"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Theater Hopper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Van Von Hunter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wally and Osborne",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "What the Duck",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "White Ninja",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pepper&Carrot",
+   "aliases": [
+    "Pepper and Carrot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Whomp!",
+   "aliases": [
+    "Whomp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zahra's Paradise",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Qahera",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tahilalats",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Si Juki",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bugcat Capoo",
+   "aliases": [
+    "Capoo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sweet Home",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Gamer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Castle Swimmer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Agents of the Realm",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Oatmeal",
+   "aliases": [
+    "Oatmeal"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "One-Punch Man",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Noblesse",
+   "aliases": [
+    "Noblesse (manhwa)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hetalia: Axis Powers",
+   "aliases": [
+    "Hetalia"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Boy",
+   "aliases": [
+    "Space Boy (webcomic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Demonology 101",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dicebox",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guilded Age",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monster Pulse",
+   "aliases": [
+    "PULSE",
+    "PULSE (webtoon)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nowhere Girl",
+   "aliases": [
+    "Nowhere Girl (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polymer City Chronicles",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Skin Deep",
+   "aliases": [
+    "Skin Deep (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "No Rest for the Wicked",
+   "aliases": [
+    "No Rest for the Wicked (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ugly Hill",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "When I Am King",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Platinum Grit",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sosiaalisesti rajoittuneet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Salamander Dream",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "All Saints Street",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Laugh-Out-Loud Cats",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "New Adventures of Queen Victoria",
+   "aliases": [
+    "The New Adventures of Queen Victoria"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Planet Karen",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PartiallyClips",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mom's Cancer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Awkward Yeti",
+   "aliases": [
+    "Awkward Yeti"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Jellaby",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nodwick",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Henchgirl",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dandadan",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Spy × Family",
+   "aliases": [
+    "Spy x Family"
+   ],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Kaiju No. 8",
+   "aliases": [
+    "Kaiju No 8"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Wotakoi: Love Is Hard for Otaku",
+   "aliases": [
+    "Wotakoi"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Chiikawa",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "On a Sunbeam",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Witch Creek Road",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Namesake",
+   "aliases": [
+    "Namesake (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mob Psycho 100",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MS Paint Adventures",
+   "aliases": [
+    "MSPA"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Copper",
+   "aliases": [
+    "Copper (comic)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Red Meat",
+   "aliases": [
+    "Red Meat (comic strip)"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "The Beginning After the End",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Who Made Me a Princess",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Stand Still, Stay Silent",
+   "aliases": [
+    "Stand Still Stay Silent"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Misaeng",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "A Lesson Is Learned but the Damage Is Irreversible",
+   "aliases": [
+    "ALILBTDII"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "A Modest Destiny",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Afghanis-tan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bobbins",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bruno",
+   "aliases": [
+    "Bruno (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "El Listo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elsie Hooper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fission Chicken",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fuzzy Knights",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Galaxion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Girly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Gods of Arr-Kelaan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "High Moon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hitlercito",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Ma vie est tout à fait fascinante",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pibgorn",
+   "aliases": [
+    "Pibgorn (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Raruto",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sanitary Panels",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sin Titulo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snafu Comics",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sugarshock!",
+   "aliases": [
+    "Sugarshock"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Meek",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Ongoing Adventures of Rocket Llama",
+   "aliases": [
+    "Rocket Llama"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Town Called Dobson",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XDragoon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Witchy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hexie Farm",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Release that Witch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Under One Person",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Spiritpact",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Why Raeliana Ended Up at the Duke's Mansion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Villains Are Destined to Die",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Greatest Estate Developer",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Return of the Blossoming Blade",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Shadowbinders",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Third Shift Society",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tiger, Tiger",
+   "aliases": [
+    "Tiger Tiger",
+    "Tiger, Tiger (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Welcome to Convenience Store",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nano List",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Never Satisfied",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Live with Yourself!",
+   "aliases": [
+    "Live with Yourself"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Let's Play",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JL8",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Seasons of Blossom",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Unnie, I Like You!",
+   "aliases": [
+    "Unnie I Like You"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Suitor Armor",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Morgana and Oz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "O Human Star",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sunstone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wind Breaker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Fox Sister",
+   "aliases": [
+    "Fox Sister"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Working Daze",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Where the Buffalo Roam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dr. Frost",
+   "aliases": [
+    "Doctor Frost"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Really Heavy Greatcoat",
+   "aliases": [
+    "Really Heavy Greatcoat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gosu",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Death-Day",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "All of Us Are Dead",
+   "aliases": [
+    "All of Us Are Dead (webtoon)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Pain – When Will It End?",
+   "aliases": [
+    "The Pain: When Will It End?",
+    "The Pain"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arbit Choudhury",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Combo Rangers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Slow Wave",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bucko",
+   "aliases": [
+    "Bucko (comics)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Erma",
+   "aliases": [
+    "Erma (webtoon)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Heterogenia Linguistico",
+   "aliases": [
+    "Heterogenia"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hooky",
+   "aliases": [
+    "Hooky (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Irina: The Vampire Cosmonaut",
+   "aliases": [
+    "Irina the Vampire Cosmonaut"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kindergarten Wars",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motherlover",
+   "aliases": [
+    "Motherlover (webcomic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pixel",
+   "aliases": [
+    "Pixel (webcomic)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Rain",
+   "aliases": [
+    "Rain (webcomic)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Vampire Cheerleaders",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Widdershins",
+   "aliases": [
+    "Widdershins (comic)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Wumo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Orange Marmalade",
+   "aliases": [
+    "Orange Marmalade (webtoon)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Outrage",
+   "aliases": [
+    "Outrage (webtoon)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Fangs",
+   "aliases": [
+    "Fangs (webtoon)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Boxer",
+   "aliases": [
+    "The Boxer (manhwa)"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Monster Pulse ← PULSE"
+  ],
+  "decisions": [
+   {
+    "a": "PvP",
+    "b": "Pixel",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Goblins",
+    "b": "Minus",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Goblins",
+    "b": "Goats",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digger",
+    "b": "Pibgorn",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Digger",
+    "b": "Tiger, Tiger",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Minus",
+    "b": "Garfield Minus Garfield",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Minus",
+    "b": "Rain",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Real Life",
+    "b": "Rain",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red String",
+    "b": "Rain",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Monster Pulse",
+    "b": "PULSE",
+    "score": 1.18,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Bruno",
+    "b": "Pibgorn",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Bruno",
+    "b": "Rain",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "webcomic": [
+   "webcomic",
+   "comic"
+  ]
+ }
+}

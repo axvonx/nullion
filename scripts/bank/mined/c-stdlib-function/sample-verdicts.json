@@ -1,0 +1,102 @@
+{
+ "mtx_init": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C11 <threads.h> function; llvm libc threads source. Race tier fits like thrd_create."
+ },
+ "fputs": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard stdio function, listed in scope sub-kinds. Very commonly named, so npe is too deep a tier; off-by-one is more plausible."
+ },
+ "strrchr": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard <string.h> function. Companion of strchr (npe); leak is too deep, npe fits better."
+ },
+ "lgamma": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C99 <math.h> function. Specialist math function, race is plausible."
+ },
+ "fabs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard <math.h> function, listed in scope. Well known, npe fits."
+ },
+ "fminimum_mag": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C23 <math.h> function. Obscure, heisenbug fits."
+ },
+ "trunc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C99 <math.h> function. Moderately known, leak fits."
+ },
+ "vsnprintf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C99 <stdio.h> function. Less known variadic variant, race plausible."
+ },
+ "copysign": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C99 <math.h> function. Specialist knowledge, race fits."
+ },
+ "clock": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard <time.h> function, listed in scope. Leak tier plausible."
+ },
+ "ufromfp": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C23 <math.h> function. Very obscure, heisenbug fits."
+ },
+ "wctomb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard <stdlib.h> function, in scope sub-kinds. Multibyte function known to specialists, race fits."
+ },
+ "fminimum_mag_num": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C23 <math.h> function. Very obscure, heisenbug fits."
+ },
+ "strcspn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard <string.h> function. Less known, race plausible."
+ },
+ "time": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard <time.h> function, listed in scope. Widely known, npe fits."
+ },
+ "memcmp": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard <string.h> function, listed in scope. Very commonly named, so off-by-one is more plausible than npe."
+ },
+ "lrint": {
+  "member": true,
+  "tier_ok": true,
+  "why": "C99 <math.h> function. Specialist math, race plausible."
+ },
+ "mblen": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard <stdlib.h> multibyte function. Obscure, heisenbug plausible."
+ },
+ "ungetc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard <stdio.h> function. Moderately known, leak fits."
+ },
+ "wcstombs": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Standard <stdlib.h> multibyte function. Specialist, race fits."
+ }
+}

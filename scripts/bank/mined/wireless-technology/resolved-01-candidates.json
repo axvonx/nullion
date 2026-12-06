@@ -1,0 +1,45 @@
+{
+ "wireless-technology": [
+  {
+   "name": "IEEE 802.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named wireless regional area standard"
+  },
+  {
+   "name": "IEEE 802.20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile broadband standard, cellular-adjacent"
+  },
+  {
+   "name": "WaveLAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic pre-802.11 wireless LAN"
+  },
+  {
+   "name": "Local multipoint distribution service",
+   "aliases": [
+    "LMDS"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Fixed wireless, maybe broadcast service"
+  },
+  {
+   "name": "Microwave transmission",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Generic phrase for microwave links"
+  },
+  {
+   "name": "OCARI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named 802.15.4-based sensor protocol"
+  }
+ ]
+}

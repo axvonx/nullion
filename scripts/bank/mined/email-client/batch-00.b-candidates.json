@@ -1,0 +1,727 @@
+{
+ "email-client": [
+  {
+   "name": "Mozilla Thunderbird",
+   "aliases": [
+    "Thunderbird",
+    "MozillaThunderbird"
+   ],
+   "judge": "off-by-one",
+   "evidence": "MozillaThunderbird (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "Alpine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "alpine (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "mutt",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mutt (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "NeoMutt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "neomutt (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "aerc",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "aerc (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "Claws Mail",
+   "aliases": [
+    "claws-mail"
+   ],
+   "judge": "race",
+   "evidence": "claws-mail (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "Evolution",
+   "aliases": [
+    "GNOME Evolution"
+   ],
+   "judge": "npe",
+   "evidence": "evolution (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "Geary",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "geary (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "Balsa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mail-client/balsa (Repology liguros_develop category mail-client (package names))"
+  },
+  {
+   "name": "exmh",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "exmh (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "MH",
+   "aliases": [
+    "nmh",
+    "MH Message Handling System"
+   ],
+   "judge": "race",
+   "evidence": "nmh (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "meli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "meli (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "alot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mail-client/alot (Repology liguros_develop category mail-client (package names))"
+  },
+  {
+   "name": "Betterbird",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mail-client/betterbird-bin (Repology liguros_develop category mail-client (package names))"
+  },
+  {
+   "name": "Mailspring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mail-client/mailspring-bin (Repology liguros_develop category mail-client (package names))"
+  },
+  {
+   "name": "Proton Mail",
+   "aliases": [
+    "ProtonMail"
+   ],
+   "judge": "race",
+   "evidence": "mail-client/proton-mail-bin (Repology liguros_develop category mail-client (package names))"
+  },
+  {
+   "name": "Tuta Mail",
+   "aliases": [
+    "Tutanota",
+    "Tuta"
+   ],
+   "judge": "race",
+   "evidence": "mail-client/tutanota-desktop-bin (Repology liguros_develop category mail-client (package names))"
+  },
+  {
+   "name": "K-9 Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "K-9 Mail (Repology fdroid category Email (package names))"
+  },
+  {
+   "name": "FairEmail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FairEmail (Repology fdroid category Email (package names))"
+  },
+  {
+   "name": "Guerrilla Mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Guerrilla Mail (Repology fdroid category Email (package names))"
+  },
+  {
+   "name": "Infomaniak Mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Infomaniak Mail (Repology fdroid category Email (package names))"
+  },
+  {
+   "name": "Ltt.rs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ltt.rs (Repology fdroid category Email (package names))"
+  },
+  {
+   "name": "BlitzMail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlitzMail (Repology fdroid category Email (package names))"
+  },
+  {
+   "name": "mailx",
+   "aliases": [
+    "s-nail"
+   ],
+   "judge": "race",
+   "evidence": "mail-client/mailx (Repology liguros_develop category mail-client (package names))"
+  },
+  {
+   "name": "SimpleMail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "simplemail.lha (Repology os4depot category network/email (package names))"
+  },
+  {
+   "name": "YAM",
+   "aliases": [
+    "Yet Another Mailer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "yam.lha (Repology os4depot category network/email (package names))"
+  },
+  {
+   "name": "Sylpheed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sylpheed-src.lha (Repology os4depot category network/email (package names))"
+  },
+  {
+   "name": "Bower",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mail-client/bower (Repology liguros_develop category mail-client (package names))"
+  },
+  {
+   "name": "AOL Mail",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "AOL Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Acompli",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acompli (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Airmail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Airmail (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Alto Mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Alto Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Apple Mail",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Apple Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Becky!",
+   "aliases": [
+    "Becky! Internet Mail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Becky! (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Bloomba",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bloomba (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Canary Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Canary Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Claris Emailer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Claris Emailer (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Columbia MM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Columbia MM (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Courier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Courier (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "eM Client",
+   "aliases": [
+    "EM Client"
+   ],
+   "judge": "race",
+   "evidence": "EM Client (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "EPrompter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EPrompter (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "elm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Elm (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Eudora",
+   "aliases": [
+    "Eudora OSE"
+   ],
+   "judge": "npe",
+   "evidence": "Eudora (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Fastmail",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Fastmail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Forté Agent",
+   "aliases": [
+    "Forte Agent"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Forté Agent (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Foxmail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Foxmail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "GMX Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GMX Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "GNUMail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GNUMail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Gnus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gnus (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "GroupWise",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GroupWise (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "GyazMail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "GyazMail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "HCL Notes",
+   "aliases": [
+    "Lotus Notes"
+   ],
+   "judge": "leak",
+   "evidence": "HCL Notes (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Hey",
+   "aliases": [
+    "HEY"
+   ],
+   "judge": "race",
+   "evidence": "Hey (email service) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Hiri",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hiri (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Hushmail",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Hushmail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Inbox by Gmail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Inbox by Gmail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Internet Messaging Program",
+   "aliases": [
+    "IMP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Internet Messaging Program (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Kontact",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kontact (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mahogany",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mahogany (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mail (Windows)",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mail (Windows) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mail.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mail.com (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mail2web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mail2web (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "MailTime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MailTime (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mailbird",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mailbird (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mailbox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mailbox (application) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mailfence",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mailfence (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mailo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mailo (webmail service) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mailpile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mailpile (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mailplane",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mailplane (software) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Microsoft Entourage",
+   "aliases": [
+    "Entourage"
+   ],
+   "judge": "race",
+   "evidence": "Microsoft Entourage (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Microsoft Outlook",
+   "aliases": [
+    "Outlook"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Microsoft Outlook (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Outlook Express",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Outlook Express (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Outlook.com",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Outlook.com (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Modest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Modest (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mozilla Mail & Newsgroups",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mozilla Mail & Newsgroups (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mulberry",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mulberry (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "MyMail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MyMail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Mynigma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mynigma (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Netscape Messenger",
+   "aliases": [
+    "Netscape Mail & Newsgroups"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Netscape Mail & Newsgroups (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Nylas Mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nylas Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Oddpost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Oddpost (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Pegasus Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pegasus Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "PocketMail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PocketMail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Pocomail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pocomail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Polymail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Polymail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "PostPet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PostPet (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Postbox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Postbox (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Posteo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Posteo (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Yandex Mail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Yandex Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Zimbra",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zimbra (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sparrow (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Spike",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spike (application) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Superhuman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Superhuman (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Trojitá",
+   "aliases": [
+    "Trojita"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Trojitá (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Turnpike",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Turnpike (software) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Windows Live Mail",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Windows Live Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Windows Messaging",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Windows Messaging (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Yahoo Mail",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Yahoo Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "SquirrelMail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SquirrelMail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "RocketMail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RocketMail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "The Bat!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Bat! (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Titan",
+   "aliases": [
+    "Titan Mail"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Titan (email) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Tor Mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tor Mail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "TouchMail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TouchMail (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Lavabit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lavabit (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Simeon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Simeon (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Microsoft Mail",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microsoft Mail (Wikipedia Category:Microsoft email software (article titles))"
+  },
+  {
+   "name": "Roundcube",
+   "aliases": [
+    "roundcubemail"
+   ],
+   "judge": "leak",
+   "evidence": "roundcubemail (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  },
+  {
+   "name": "Pine",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pine (email client) (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "Gmail",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "GMail Drive (Wikipedia Category:Email clients (article titles))"
+  },
+  {
+   "name": "grommunio Web",
+   "aliases": [
+    "grommunio-web"
+   ],
+   "judge": "heisenbug",
+   "evidence": "grommunio-web (Repology opensuse_tumbleweed category Productivity/Networking/Email/Clients (package names))"
+  }
+ ],
+ "womm_candidates": [
+  "elm",
+  "Pegasus Mail",
+  "Claws Mail"
+ ],
+ "bitflip_candidates": [
+  "BlitzMail",
+  "Oddpost",
+  "Columbia MM"
+ ]
+}

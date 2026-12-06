@@ -1,0 +1,1095 @@
+{
+ "subkinds": [
+  {
+   "name": "core system and RPC",
+   "answers": [
+    {
+     "name": "Remote Procedure Call (RPC)",
+     "aliases": [
+      "RPC",
+      "RpcSs",
+      "Remote Procedure Call"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Task Scheduler",
+     "aliases": [
+      "Schedule",
+      "Scheduler",
+      "Task Scheduler service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Management Instrumentation",
+     "aliases": [
+      "WMI",
+      "Winmgmt"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Event Log",
+     "aliases": [
+      "Windows Event Log",
+      "eventlog"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Plug and Play",
+     "aliases": [
+      "PnP",
+      "PlugPlay"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DCOM Server Process Launcher",
+     "aliases": [
+      "DcomLaunch",
+      "DCOM Launcher"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RPC Endpoint Mapper",
+     "aliases": [
+      "RpcEptMapper",
+      "Endpoint Mapper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Installer",
+     "aliases": [
+      "msiserver",
+      "MSI Service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Group Policy Client",
+     "aliases": [
+      "gpsvc",
+      "GP Client"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "User Profile Service",
+     "aliases": [
+      "ProfSvc",
+      "Profile Service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Power",
+     "aliases": [
+      "Power service",
+      "Power Service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System Events Broker",
+     "aliases": [
+      "SystemEventsBroker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Background Tasks Infrastructure Service",
+     "aliases": [
+      "BrokerInfrastructure",
+      "BITS Infrastructure"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Management Service",
+     "aliases": [
+      "WManSvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Application Information",
+     "aliases": [
+      "Appinfo",
+      "AppInfo service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "COM+ Event System",
+     "aliases": [
+      "EventSystem",
+      "COM Plus Event System"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Distributed Transaction Coordinator",
+     "aliases": [
+      "MSDTC",
+      "DTC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Event Collector",
+     "aliases": [
+      "Wecsvc",
+      "Event Collector"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Service Control Manager",
+     "aliases": [
+      "SCM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shell Hardware Detection",
+     "aliases": [
+      "ShellHWDetection"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/services",
+     "why": "ReactOS reimplementations of core Windows services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows services",
+     "why": "Wikipedia category of Windows services"
+    }
+   ]
+  },
+  {
+   "name": "networking",
+   "answers": [
+    {
+     "name": "DHCP Client",
+     "aliases": [
+      "Dhcp",
+      "DHCP"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DNS Client",
+     "aliases": [
+      "Dnscache",
+      "DNS Cache"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Firewall",
+     "aliases": [
+      "Windows Defender Firewall",
+      "mpssvc",
+      "Firewall"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Remote Registry",
+     "aliases": [
+      "RemoteRegistry"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Workstation",
+     "aliases": [
+      "LanmanWorkstation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Server",
+     "aliases": [
+      "LanmanServer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Network Location Awareness",
+     "aliases": [
+      "NlaSvc",
+      "NLA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "World Wide Web Publishing Service",
+     "aliases": [
+      "W3SVC",
+      "IIS"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Remote Desktop Services",
+     "aliases": [
+      "TermService",
+      "Terminal Services",
+      "RDP service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Messenger",
+     "aliases": [
+      "Windows Messenger service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Routing and Remote Access",
+     "aliases": [
+      "RemoteAccess",
+      "RRAS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Netlogon",
+     "aliases": [
+      "Net Logon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Network Connections",
+     "aliases": [
+      "Netman"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TCP/IP NetBIOS Helper",
+     "aliases": [
+      "lmhosts",
+      "NetBIOS Helper"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Internet Connection Sharing",
+     "aliases": [
+      "SharedAccess",
+      "ICS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "WLAN AutoConfig",
+     "aliases": [
+      "Wlansvc",
+      "WLAN Service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Network List Service",
+     "aliases": [
+      "netprofm"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DHCP Server",
+     "aliases": [
+      "DHCPServer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DNS Server",
+     "aliases": [
+      "DNS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SSDP Discovery",
+     "aliases": [
+      "SSDPSRV",
+      "SSDP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Function Discovery Resource Publication",
+     "aliases": [
+      "FDResPub"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IP Helper",
+     "aliases": [
+      "iphlpsvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Computer Browser",
+     "aliases": [
+      "Browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetDDE",
+     "aliases": [
+      "Network DDE",
+      "Network Dynamic Data Exchange"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alerter",
+     "aliases": [
+      "Alerter service"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/services",
+     "why": "ReactOS service dirs such as dhcp, rpcss, tcpsvcs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows communication and services",
+     "why": "networking-related Windows services"
+    }
+   ]
+  },
+  {
+   "name": "security and identity",
+   "answers": [
+    {
+     "name": "Cryptographic Services",
+     "aliases": [
+      "CryptSvc",
+      "Crypto Services"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Security Accounts Manager",
+     "aliases": [
+      "SamSs",
+      "SAM"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Defender",
+     "aliases": [
+      "Microsoft Defender Antivirus Service",
+      "WinDefend",
+      "Defender"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Credential Manager",
+     "aliases": [
+      "VaultSvc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Security Center",
+     "aliases": [
+      "wscsvc",
+      "Windows Security Center"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Security Accounts Manager",
+     "aliases": [
+      "SamSs"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Security Service",
+     "aliases": [
+      "SecurityHealthService",
+      "Security Health Service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kerberos Key Distribution Center",
+     "aliases": [
+      "KDC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Active Directory Domain Services",
+     "aliases": [
+      "NTDS",
+      "AD DS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BitLocker Drive Encryption Service",
+     "aliases": [
+      "BDESVC",
+      "BitLocker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Smart Card",
+     "aliases": [
+      "SCardSvr"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Biometric Service",
+     "aliases": [
+      "WbioSrvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Secondary Logon",
+     "aliases": [
+      "seclogon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Encrypting File System",
+     "aliases": [
+      "EFS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Defender Antivirus Network Inspection Service",
+     "aliases": [
+      "WdNisSvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Defender Advanced Threat Protection Service",
+     "aliases": [
+      "Sense"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Credential Guard",
+     "aliases": [
+      "LsaIso"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Certificate Propagation",
+     "aliases": [
+      "CertPropSvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Netlogon Secure Channel",
+     "aliases": [
+      "Secure Channel"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "why": "includes security-related Windows components"
+    }
+   ]
+  },
+  {
+   "name": "update, time and maintenance",
+   "answers": [
+    {
+     "name": "Print Spooler",
+     "aliases": [
+      "Spooler",
+      "Printer Spooler"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Windows Update",
+     "aliases": [
+      "wuauserv",
+      "Automatic Updates"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BITS",
+     "aliases": [
+      "Background Intelligent Transfer Service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Time",
+     "aliases": [
+      "W32Time",
+      "Windows Time Service"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "SysMain",
+     "aliases": [
+      "Superfetch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Windows Modules Installer",
+     "aliases": [
+      "TrustedInstaller",
+      "Windows Module Installer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Update Orchestrator Service",
+     "aliases": [
+      "UsoSvc",
+      "USO"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Delivery Optimization",
+     "aliases": [
+      "DoSvc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Error Reporting Service",
+     "aliases": [
+      "WerSvc",
+      "WER"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Volume Shadow Copy",
+     "aliases": [
+      "VSS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Disk Defragmenter",
+     "aliases": [
+      "Defrag"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Backup",
+     "aliases": [
+      "SDRSVC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Diagnostic Policy Service",
+     "aliases": [
+      "DPS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Medic Service",
+     "aliases": [
+      "WaaSMedicSvc",
+      "WaaSMedic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Software Protection",
+     "aliases": [
+      "sppsvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Optimize drives",
+     "aliases": [
+      "defragsvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Performance Logs and Alerts",
+     "aliases": [
+      "pla"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Software Shadow Copy Provider",
+     "aliases": [
+      "swprv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Virtual Disk",
+     "aliases": [
+      "vds"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Storage Service",
+     "aliases": [
+      "StorSvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Insider Service",
+     "aliases": [
+      "wisvc"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/services",
+     "why": "includes spoolsv and related service dirs"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows services",
+     "why": "update and maintenance services"
+    }
+   ]
+  },
+  {
+   "name": "default-install client services",
+   "answers": [
+    {
+     "name": "Windows Search",
+     "aliases": [
+      "WSearch",
+      "Windows Search service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xbox Live Auth Manager",
+     "aliases": [
+      "XblAuthManager",
+      "Xbox Live Authentication"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bluetooth Support Service",
+     "aliases": [
+      "bthserv",
+      "Bluetooth service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Audio",
+     "aliases": [
+      "Audiosrv",
+      "Audio service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Clipboard User Service",
+     "aliases": [
+      "cbdhsvc",
+      "Clipboard service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xbox Live Game Save",
+     "aliases": [
+      "XblGameSave"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xbox Accessory Management Service",
+     "aliases": [
+      "XboxGipSvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Audio Endpoint Builder",
+     "aliases": [
+      "AudioEndpointBuilder"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Themes",
+     "aliases": [
+      "Windows Themes"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Print Workflow",
+     "aliases": [
+      "PrintWorkflowUserSvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Touch Keyboard and Handwriting Panel Service",
+     "aliases": [
+      "TabletInputService",
+      "TextInputManagementService"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Push Notifications System Service",
+     "aliases": [
+      "WpnService",
+      "WNS"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Geolocation Service",
+     "aliases": [
+      "lfsvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Connected Devices Platform Service",
+     "aliases": [
+      "CDPSvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Image Acquisition",
+     "aliases": [
+      "stisvc",
+      "WIA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Remote Desktop Configuration",
+     "aliases": [
+      "SessionEnv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fax",
+     "aliases": [
+      "Fax service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Indexing Service",
+     "aliases": [
+      "CiSvc",
+      "Index Server"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Telephony",
+     "aliases": [
+      "TapiSrv",
+      "TAPI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Superfetch",
+     "aliases": [
+      "Prefetch service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Downloaded Maps Manager",
+     "aliases": [
+      "MapsBroker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Mobile Hotspot Service",
+     "aliases": [
+      "icssvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Human Interface Device Service",
+     "aliases": [
+      "hidserv",
+      "HID service"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Program Compatibility Assistant Service",
+     "aliases": [
+      "PcaSvc",
+      "PCA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Camera Frame Server",
+     "aliases": [
+      "FrameServer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows components",
+     "why": "client components, some are services"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows services",
+     "why": "client default services"
+    }
+   ]
+  },
+  {
+   "name": "removed or legacy services",
+   "answers": [
+    {
+     "name": "Messenger",
+     "aliases": [
+      "Windows Messenger service",
+      "net send service"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alerter",
+     "aliases": [
+      "Alerter service"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NetDDE",
+     "aliases": [
+      "Network DDE",
+      "Network DDE DSDM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Indexing Service",
+     "aliases": [
+      "CiSvc",
+      "Index Server"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Telephony",
+     "aliases": [
+      "TapiSrv",
+      "TAPI"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Computer Browser",
+     "aliases": [
+      "Browser"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Automatic Updates",
+     "aliases": [
+      "wuauserv legacy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Remote Access Auto Connection Manager",
+     "aliases": [
+      "RasAuto"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ClipBook",
+     "aliases": [
+      "ClipSrv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fast User Switching Compatibility",
+     "aliases": [
+      "FastUserSwitchingCompatibility"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Help and Support",
+     "aliases": [
+      "helpsvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NT LM Security Support Provider",
+     "aliases": [
+      "NtLmSsp",
+      "NTLM SSP"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Uninterruptible Power Supply",
+     "aliases": [
+      "UPS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Media Center Service",
+     "aliases": [
+      "ehSched",
+      "ehRecvr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Terminal Services",
+     "aliases": [
+      "TermService legacy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Removable Storage",
+     "aliases": [
+      "NtmsSvc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Distributed Link Tracking Client",
+     "aliases": [
+      "TrkWks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Management Instrumentation Driver Extensions",
+     "aliases": [
+      "Wmi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IPsec Policy Agent",
+     "aliases": [
+      "PolicyAgent"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Smart Card Helper",
+     "aliases": [
+      "SCardDrv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows Defender Firewall/ICS",
+     "aliases": [
+      "SharedAccess legacy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Application Layer Gateway Service",
+     "aliases": [
+      "ALG"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Windows services",
+     "why": "includes removed services such as Messenger"
+    },
+    {
+     "kind": "github",
+     "ref": "reactos/reactos",
+     "path": "base/services",
+     "why": "ReactOS service implementations including legacy NT ones"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

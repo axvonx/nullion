@@ -1,0 +1,1010 @@
+{
+ "killed-by-google": [
+  {
+   "name": "Google Reader",
+   "aliases": [
+    "Reader"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google Reader – web-based news aggregator, capable of reading Atom and RSS feeds. Discontinued on July 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google+",
+   "aliases": [
+    "Google Plus"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Google Buzz (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Stadia",
+   "aliases": [
+    "Google Stadia",
+    "Stadia Controller"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Stadia Controller – game controller for Stadia. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Picasa",
+   "aliases": [
+    "Picasa Web Albums"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Visigami – image search application screen saver that searches files from Google Images, Picasa and Flickr. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Orkut",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Orkut (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Google Wave",
+   "aliases": [
+    "Wave"
+   ],
+   "judge": "npe",
+   "evidence": "Google Wave (Wikipedia Category:Google instant messaging software (article titles))"
+  },
+  {
+   "name": "Google Buzz",
+   "aliases": [
+    "Buzz"
+   ],
+   "judge": "npe",
+   "evidence": "Google Buzz (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Jaiku",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Jaiku (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Google Glass",
+   "aliases": [
+    "Glass"
+   ],
+   "judge": "npe",
+   "evidence": "Google Glass (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Google Talk",
+   "aliases": [
+    "Gtalk"
+   ],
+   "judge": "npe",
+   "evidence": "Google Talk (Wikipedia Category:Google instant messaging software (article titles))"
+  },
+  {
+   "name": "Google Hangouts",
+   "aliases": [
+    "Hangouts"
+   ],
+   "judge": "npe",
+   "evidence": "Google Hangouts (Wikipedia Category:Google instant messaging software (article titles))"
+  },
+  {
+   "name": "Google Allo",
+   "aliases": [
+    "Allo"
+   ],
+   "judge": "leak",
+   "evidence": "Google Allo (Wikipedia Category:Google instant messaging software (article titles))"
+  },
+  {
+   "name": "Google Duo",
+   "aliases": [
+    "Duo"
+   ],
+   "judge": "npe",
+   "evidence": "Google Duo – Free high quality video calling service for mobiles and desktops. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Podcasts",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Podcasts – Shut down on April 2 and replaced by YouTube Music. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Play Music",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Google Play Music – Google's music streaming service. Discontinued on December 3 and replaced by YouTube Music and Google Podcasts. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "iGoogle",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iGoogle – customisable homepage, which can contain web feeds and Google Gadgets. Discontinued on November 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Latitude",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Latitude – mobile geolocation tool that lets friends know where users are. Discontinued on August 9, with some functionality moved to Google+. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Video",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Video Player – view videos from Google Video. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google TV",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chromecast – Discontinued on August 6 and replaced by Google TV Streamer. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Chromecast",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Chromecast (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Google Nexus",
+   "aliases": [
+    "Nexus"
+   ],
+   "judge": "npe",
+   "evidence": "Google Nexus (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Nexus Q",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nexus Q (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Notebook",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Notebook – online note-taking and web-clipping application. Discontinued in July. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Health",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Google Answers",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Knol",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Knol – write authoritative articles related to various topics. Discontinued October 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Squared",
+   "aliases": [
+    "Squared"
+   ],
+   "judge": "race",
+   "evidence": "Squared – creates tables of information about a subject from unstructured data. Discontinued in September. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Desktop",
+   "aliases": [
+    "Desktop"
+   ],
+   "judge": "race",
+   "evidence": "Desktop applications (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Daydream View",
+   "aliases": [
+    "Google Daydream"
+   ],
+   "judge": "race",
+   "evidence": "Google Daydream (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Dodgeball",
+   "aliases": [
+    "Dodgeball (service)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Dodgeball (service) (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Google Sidewiki",
+   "aliases": [
+    "Sidewiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google Sidewiki – browser sidebar and service that allowed contributing and reading helpful information alongside any web page. Discontinued in December. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Web Accelerator",
+   "aliases": [
+    "Web Accelerator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Web Accelerator – increased load speed of web pages. No longer available for, or supported by, Google as of January 20. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Pack",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Photos Screensaver – slideshow screensaver as part of Google Pack, which displays images sourced from a hard disk, or through RSS and Atom Web feeds. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Friend Connect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Friend Connect (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Google Cardboard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Cardboard (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Google Clips",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Clips (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Google OnHub",
+   "aliases": [
+    "OnHub"
+   ],
+   "judge": "race",
+   "evidence": "Google OnHub (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Jamboard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jamboard (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Google Search Appliance",
+   "aliases": [
+    "Google Mini"
+   ],
+   "judge": "race",
+   "evidence": "Google Search Appliance (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Tango",
+   "aliases": [
+    "Project Tango",
+    "Tango (platform)"
+   ],
+   "judge": "race",
+   "evidence": "Tango (platform) (Wikipedia Category:Google hardware (article titles))"
+  },
+  {
+   "name": "Dropcam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dropcam – Shut down on April 8. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Nest Secure",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nest Secure – Pulled from Google Store in October 2020. Shut down on April 8. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Tables",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Tables – A business workflow automation tool. Discontinued on December 16. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Firebase Dynamic Links",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Firebase Dynamic Links – URL shortening service. Shut down on August 25. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Sky",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Sky – Website that offered the view of planets, stars and galaxies. Discontinued in August. Replaced by Google Maps in Space and Google Earth Pro. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "VPN by Google One",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "VPN by Google One – Shut down on June 20, citing low usage. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Keen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Keen – Shut down on March 24 and the website is no longer accessible. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Earth View",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Earth View – Website with a collection of satellite-captured wallpapers and Chromecast backgrounds. Shut down in mid-January. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Optimize",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Optimize – Freemium web analytics and testing tool. Shut down on September 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Cloud IoT Core",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Cloud IoT Core Service – Shut down on August 16. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Album Archive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Album Archive – Discontinued on July 19. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Code Competitions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Code Competitions – Discontinued on July 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Universal Analytics",
+   "aliases": [
+    "Google Universal Analytics"
+   ],
+   "judge": "race",
+   "evidence": "Google Universal Analytics – Shut down on July 1 and replaced by Google Analytics 4. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Grasshopper",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grasshopper – Shut down on June 15. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Now Launcher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Now Launcher – Discontinued in May. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Jacquard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jacquard – Shut down in April 24. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Currents",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Currents – internal enterprise communication tool, formerly Google+ for G Suite. Shut down on March, with users migrated to Spaces in Google Chat. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "YouTube Originals",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "YouTube Originals – discontinued on December 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Surveys",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Surveys – Market research tool. Discontinued on November 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "YouTube for Wii U",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YouTube for Wii U – Shut down in October. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Assistant Snapshot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Assistant Snapshot – The successor to Google Now that provided predictive cards with information and daily updates in the Google app for Android and iOS. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Cameos on Google",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cameos on Google – Cameos allowed celebrities, models and public figures to record video-based Q&A. Shut down on February 16. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Android Things",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Android Things – A part of Google Internet of Things (IoT). Shut down on January 5. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Bookmarks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Bookmarks – Online bookmarking service. Discontinued on September 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Tour Builder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tour Builder – allowed users to create and share interactive tours inside Google Earth. Shut down in July, replaced by new creation tools in Google Earth. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Poly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Poly – a service to browse, share and download 3D models. Shut down on June 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Tour Creator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tour Creator – allowed users to create immersive, 360° guided tours in the Expeditions app that could be viewed with VR devices. Shut down on June 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Timely",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Timely – an Android app that provided alarm, stopwatch and timer functions with synchronization across devices. Timely servers were shut down on May 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Go Links",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Go Links – a URL shortening service that also supported custom domain for customers of Google Workspace. Discontinued on April 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google App Maker",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google App Maker – allowed users to develop apps for businesses. Shut down on January 19 due to Google's acquisition of AppSheet. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Cloud Print",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Cloud Print – a cloud-based printing solution that has been in beta since 2010. Discontinued on December 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Station",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Station – service that allowed users to Spread Wi-Fi hotspots. Shut down on September 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Hire by Google",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hire by Google – applicant tracking system and recruiting software. Shut down on September 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Password Checkup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Password Checkup – an extension that warned of breached third-party logins. Shut down in July after it had been integrated with Chrome. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Shoelace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Shoelace – an app used to find group activities with others who share your interests. Shut down in May. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Neighbourly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Neighbourly – an experimental mobile app designed to help you learn about your neighborhood by asking other residents. Shut down on May 12. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Material Theme Editor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Material Theme Editor – plugin for Sketch app which allowed you to create a material-based design system for your app. Discontinued in March. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Fiber TV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fiber TV – an IPTV service bundled with Google Fiber. Discontinued on February 4. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "One Today",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "One Today – an app that allowed users to donate $1 to different organizations and discover how their donation would be used. Discontinued in January. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Androidify",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Androidify – allowed users to create a custom Android avatar. Discontinued in January. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Pinyin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Pinyin – Discontinued in March. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Mr. Jingles",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mr. Jingles – Google's notifications widget. Discontinued on March 7. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Jump",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Jump – cloud-based video stitching service. Discontinued June 28. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Works with Nest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Works with Nest the smart home platform of Google brand Nest. Users were asked to migrate to the Google Assistant platform. Support ended on August 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "YouTube Leanback",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "YouTube Leanback – a web application for control with a remote, intended for use with smart TVs and other similar devices. Discontinued on October 2. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Touring Bird",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Touring Bird – Travel website which facilitated booking tours, tickets and activities in top locations. The service was shut down on November 17. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Bulletin",
+   "aliases": [
+    "Bulletin (service)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bulletin (service) (Wikipedia Category:Blog hosting services (article titles))"
+  },
+  {
+   "name": "Google Fusion Tables",
+   "aliases": [
+    "Fusion Tables"
+   ],
+   "judge": "race",
+   "evidence": "Google Fusion Tables – A service for managing and visualizing data. The service was shut down on December 3. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Correlate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Correlate – finds search patterns which correspond with real-world trends. It was shut down on December 15, as a result of low usage. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Native Client",
+   "aliases": [
+    "Google Native Client",
+    "NaCl",
+    "PNaCl"
+   ],
+   "judge": "race",
+   "evidence": "Google Native Client (NaCL/PNaCl) – sandboxing technology for running a subset of native code. It was discontinued on December 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Datally",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Datally – Lets users save mobile data. Removed from Play Store in October. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Build with Chrome",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Build with Chrome – an initiative between Lego and Google to build the world using Lego. It was discontinued in March. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "City Tours",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "City Tours – overlay to Maps that shows interesting tours within a city. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Joga Bonito",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Joga Bonito – soccer community site. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Gesture Search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Gesture Search – Gesture search is a software that draws letters composed of the name of a program, contact or setting, it can find the latter (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Trendalyzer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Trendalyzer – data trend viewing platform. Discontinued in September. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Swiffy",
+   "aliases": [
+    "Swiffy"
+   ],
+   "judge": "race",
+   "evidence": "Google Swiffy – convert Adobe Flash files (SWF) into HTML5. Discontinued on July 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Glass OS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Glass OS – an operating system for Google Glass. Discontinued on June 20. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Spaces",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Spaces – group discussions and messaging. Discontinued on April 17. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Map Maker",
+   "aliases": [
+    "Map Maker"
+   ],
+   "judge": "race",
+   "evidence": "Google Map Maker – map editor with browser interface. Discontinued on April 1, replaced by Google Maps and Google Local Guides. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Hands Free",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Hands Free – retail checkout without using your phone or watch. Pilot started in the Bay area March 2016, but discontinued on February 8. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Maps Engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Maps Engine – develop geospatial applications. Discontinued on February 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Code",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Code Competitions – Discontinued on July 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Compare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Compare – comparison-shopping site for auto insurance, credit cards and mortgages (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Showtimes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Showtimes – movie showtime search engine. Discontinued on November 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "MyTracks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MyTracks – GPS logging. Shut down April 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Wildfire by Google",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wildfire by Google – social media marketing software (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Flu Trends",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Flu Trends – a web service to help predict outbreaks of flu activity. Discontinued on August 9. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Moderator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Moderator – rank user-submitted questions, suggestions and ideas via crowdsourcing. Discontinued on June 30. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Helpouts",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Helpouts – Hangout-based live video chat with experts. Discontinued on April 20. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Earth Enterprise",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Earth Enterprise – Google Earth for enterprise use. Discontinued on March 20. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "BebaPay",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BebaPay – prepaid ticket payment system. Discontinued on March 15. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Questions and Answers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Questions and Answers – community-driven knowledge market website. Discontinued on December 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Quickoffice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quickoffice – productivity suite for mobile devices. Discontinued in June, merged into Google Drive. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Offers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Offers – service offering discounts and coupons. Shut down on March 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Chrome Frame",
+   "aliases": [
+    "Chrome Frame"
+   ],
+   "judge": "race",
+   "evidence": "Google Chrome Frame – plugin for Internet Explorer that allowed web pages to be viewed using WebKit and the V8 JavaScript engine. Discontinued on February 25. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Schemer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Schemer – social search to find local activities. Discontinued on February 7. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Notifier",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Notifier – alerted users to new messages in their Gmail account. Discontinued on January 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Meebo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Meebo – A social networking website discontinued on June 6. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Building Maker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Building Maker – web-based building and editing tool to create 3D buildings for Google Earth. Discontinued on June 4. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "SMS Search",
+   "aliases": [
+    "Google SMS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SMS Search – mobile phone short message service. Discontinued on May 10. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Picnik",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Picnik – online photo editor. Discontinued on April 19, and moved to Google+ photo manager. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Insights for Search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Insights for Search – insights into Google search term usage. Discontinued September 27, merged in Google Trends. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Listen",
+   "aliases": [
+    "Google Listen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Listen – subscribe to and stream podcasts and Web audio. Discontinued in August. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "BumpTop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BumpTop – physics-based desktop application. Discontinued in August. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Website Optimizer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Website Optimizer – testing and optimization tool. Discontinued on August 1. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Slide.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Slide.com – Discontinued on March 6. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Code Search",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Code Search – software search engine. Discontinued on January 15. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Gears",
+   "aliases": [
+    "Google Gears"
+   ],
+   "judge": "race",
+   "evidence": "Gears – web browser features, enabling some new web applications. Removed from all platforms by November. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google PowerMeter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google PowerMeter – view building energy consumption. Discontinued on September 16. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Fast Flip",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Fast Flip – online news aggregator. Discontinued September 6. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Dictionary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Dictionary – standalone online dictionary service. Discontinued in August and integrated into Google Search. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Labs",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google X – redesigned Google search homepage. It appeared in Google Labs, but disappeared the following day for undisclosed reasons. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Script Converter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Script Converter - online transliteration tool between scripts. Shut down in July due to discontinuation of Google Labs. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Blog Search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Blog Search – weblog search engine. Discontinued on May 26. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Hotpot",
+   "aliases": [
+    "Google Hotpot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hotpot – local recommendation engine that allowed people to rate restaurants, hotels etc. and share them with friends. Moved to Google Places service in April. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Real Estate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google+ (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "GOOG-411",
+   "aliases": [
+    "Voice Local Search"
+   ],
+   "judge": "race",
+   "evidence": "Voice Search – automated voice system for web search using the telephone. Became Google Voice Local Search and integrated on the Google Mobile web site. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google SearchWiki",
+   "aliases": [
+    "SearchWiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google SearchWiki – annotate and re-order search results. Discontinued March 3, replaced by Google Stars. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Marratech e-Meeting",
+   "aliases": [
+    "Marratech"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Marratech e-Meeting – web conferencing software, used internally by Google's employees. Discontinued on February 19. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Living Stories",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Living Stories – collaboration with The New York Times and The Washington Post for presenting news. Discontinued in February. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Mashup Editor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Mashup Editor – web mashup creation with publishing, syntax highlighting, debugging. Discontinued in July; migrated to Google App Engine. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Catalogs",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google+ (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Google Lively",
+   "aliases": [
+    "Lively"
+   ],
+   "judge": "race",
+   "evidence": "Google Lively – 3D animated chat. Discontinued December 31. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "SearchMash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SearchMash – search engine to \"test innovative user interfaces\". Discontinued on November 24. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Browser Sync",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Browser Sync (Mozilla Firefox) – allowed Firefox users to synchronize settings across multiple computers. Discontinued in June. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Hello",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google+ (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Google Video Marketplace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Video Marketplace – store where videos could be bought and rented. Discontinued on August 15. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Deskbar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google Deskbar – desktop bar with a built-in mini browser. Discontinued May 8; replaced by a similar feature in Google Desktop. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Send to Phone",
+   "aliases": [
+    "Send to Phone"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Send to Phone – send links and other information from Firefox to their phone by text message. Discontinued on August 28, replaced by Google Chrome to Phone. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Google Related Links",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Google+ (Wikipedia Category:Defunct social networking services (article titles))"
+  },
+  {
+   "name": "Visigami",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Visigami – image search application screen saver that searches files from Google Images, Picasa and Flickr. (Wikipedia page: List of Google products (list entries))"
+  },
+  {
+   "name": "Quick Search Box",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Quick Search Box – search box, based on Quicksilver, easing access to installed applications and online searches. (Wikipedia page: List of Google products (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Google Wave",
+  "Nexus Q",
+  "Knol"
+ ],
+ "bitflip_candidates": [
+  "Mr. Jingles",
+  "BumpTop",
+  "Marratech e-Meeting"
+ ]
+}

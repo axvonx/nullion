@@ -1,0 +1,102 @@
+{
+ "GNUstep": {
+  "member": true,
+  "tier_ok": true,
+  "why": "GNUstep is an OpenStep-based GUI framework (gnustep-gui in x11-toolkits); race is plausible for specialists."
+ },
+ "SunView": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sun's historical windowing/widget toolkit, listed in Wikipedia Category:Widget toolkits; deep-obscure tier fits."
+ },
+ "XForms": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XForms is an X11 widget toolkit (x11-toolkits/xforms); obscure, so heisenbug fits."
+ },
+ "GEOS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The GEOS 16-bit OS is explicitly listed in scope as a historical toolkit; heisenbug matches the spec examples."
+ },
+ "MoOLIT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Motif-OPEN LOOK Intrinsics Toolkit is in Wikipedia Category:Widget toolkits; very obscure."
+ },
+ "X Toolkit Intrinsics": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Xt is the base for Motif and Athena widgets and is explicitly in scope; libXt is an alias, and race fits specialist knowledge."
+ },
+ "Tkinter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Tkinter is a spec example and off-by-one in the spec; the aliases are variants of it."
+ },
+ "XVT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "XVT is a cross-platform widget toolkit in Wikipedia Category:Widget toolkits; obscure."
+ },
+ "CopperSpice": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CopperSpice is a C++ GUI toolkit forked from Qt (x11-toolkits/copperspice); obscure."
+ },
+ "Nuklear": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nuklear is an immediate-mode GUI library listed in the scope sub-kinds; race is plausible."
+ },
+ "Fyne": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fyne is a Go GUI toolkit and is a spec example at the race tier."
+ },
+ "LessTif": {
+  "member": true,
+  "tier_ok": true,
+  "why": "LessTif is a free Motif clone, in Category:Widget toolkits; obscure."
+ },
+ "Flutter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Flutter is a cross-platform UI toolkit, named in the accept spec; npe fits the spec examples."
+ },
+ "Redkite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Redkite is a small C++ GUI toolkit (x11-toolkits/redkite); very obscure."
+ },
+ "Lightweight User Interface Toolkit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "LWUIT is a Java ME widget toolkit, in Category:Widget toolkits; obscure. It does run on desktop emulators."
+ },
+ "OLIT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OLIT is the OPEN LOOK Intrinsics Toolkit, explicitly named in the scope; obscure."
+ },
+ "Zinc Application Framework": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Zinc is a historical C++ GUI framework in Category:Widget toolkits; obscure."
+ },
+ "Windows UI Library": {
+  "member": true,
+  "tier_ok": false,
+  "why": "WinUI is an OS-vendor UI framework in scope, but the spec examples put it near the npe and leak tiers. Memory leak fits, but 'Windows UI Library' is the formal name and less commonly said; still plausible. Marked off since WinUI is the typical name and users know it more widely."
+ },
+ "Fudgets": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Fudgets is a Haskell GUI toolkit for X, in Category:Widget toolkits; deep obscure."
+ },
+ "PowerPlant": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PowerPlant is Metrowerks' Mac application framework with widgets (Category:Widget toolkits); obscure."
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "information-unit": [
+  {
+   "name": "bit",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "1-bit computing (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "byte",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Byte (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "nibble",
+   "aliases": [
+    "nybble",
+    "nyble"
+   ],
+   "judge": "npe",
+   "evidence": "Nibble (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "octet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Octet (computing) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "word",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Word (computer architecture) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "dword",
+   "aliases": [
+    "double word"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "qword",
+   "aliases": [
+    "quad word",
+    "quadword"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "hextet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hextet (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "qubit",
+   "aliases": [
+    "quantum bit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Qubit (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "qutrit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qutrit (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "qudit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Qudit (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "trit",
+   "aliases": [
+    "ternary digit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1.5849625 bits (log2 3) – approximate size of a trit (a base-3 digit) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "shannon",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shannon (unit) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "nat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nat (unit) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "hartley",
+   "aliases": [
+    "dit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hartley (unit) (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "ban",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "deciban",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "kilobyte",
+   "aliases": [
+    "kbyte"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Kilobyte (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "megabyte",
+   "aliases": [
+    "mbyte"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Megabyte (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "gigabyte",
+   "aliases": [
+    "gbyte"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Gigabyte (Wikipedia Category:Units of information (article titles))"
+  },
+  {
+   "name": "terabyte",
+   "aliases": [
+    "tbyte"
+   ],
+   "judge": "npe",
+   "evidence": "terabyte (TB) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "petabyte",
+   "aliases": [
+    "pbyte"
+   ],
+   "judge": "leak",
+   "evidence": "petabyte (PB) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "exabyte",
+   "aliases": [
+    "ebyte"
+   ],
+   "judge": "race",
+   "evidence": "exabyte (EB) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "zettabyte",
+   "aliases": [
+    "zbyte"
+   ],
+   "judge": "race",
+   "evidence": "zettabyte (ZB) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "yottabyte",
+   "aliases": [
+    "ybyte"
+   ],
+   "judge": "heisenbug",
+   "evidence": "yottabyte (YB) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "ronnabyte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "quettabyte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "kibibyte",
+   "aliases": [
+    "KiB"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "mebibyte",
+   "aliases": [
+    "MiB"
+   ],
+   "judge": "npe",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "gibibyte",
+   "aliases": [
+    "GiB"
+   ],
+   "judge": "leak",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "tebibyte",
+   "aliases": [
+    "TiB"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "pebibyte",
+   "aliases": [
+    "PiB"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "exbibyte",
+   "aliases": [
+    "EiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "zebibyte",
+   "aliases": [
+    "ZiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "yobibyte",
+   "aliases": [
+    "YiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "robibyte",
+   "aliases": [
+    "RiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "quebibyte",
+   "aliases": [
+    "QiB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "kilobit",
+   "aliases": [
+    "kbit"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "megabit",
+   "aliases": [
+    "mbit"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "gigabit",
+   "aliases": [
+    "gbit"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "terabit",
+   "aliases": [
+    "tbit"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "petabit",
+   "aliases": [
+    "pbit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "exabit",
+   "aliases": [
+    "ebit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "50,000,000,000,000,000,000 bits (50 exabit) (Wikipedia page: Orders of magnitude (data) (list entries))"
+  },
+  {
+   "name": "kibibit",
+   "aliases": [
+    "Kibit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "mebibit",
+   "aliases": [
+    "Mibit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "gibibit",
+   "aliases": [
+    "Gibit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "tebibit",
+   "aliases": [
+    "Tibit"
+   ],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "nibble",
+  "octet",
+  "yottabyte"
+ ],
+ "bitflip_candidates": [
+  "hartley",
+  "qutrit",
+  "deciban"
+ ]
+}

@@ -1,0 +1,964 @@
+{
+ "subkinds": [
+  {
+   "name": "string functions",
+   "answers": [
+    {
+     "name": "strlen",
+     "aliases": [
+      "strlen()",
+      "string length"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "explode",
+     "aliases": [
+      "explode()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "implode",
+     "aliases": [
+      "implode()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "substr",
+     "aliases": [
+      "substr()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "str_replace",
+     "aliases": [
+      "str_replace()",
+      "strreplace"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "strpos",
+     "aliases": [
+      "strpos()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "trim",
+     "aliases": [
+      "trim()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sprintf",
+     "aliases": [
+      "sprintf()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "htmlspecialchars",
+     "aliases": [
+      "htmlspecialchars()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "strtolower",
+     "aliases": [
+      "strtolower()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "levenshtein",
+     "aliases": [
+      "levenshtein()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "similar_text",
+     "aliases": [
+      "similar_text()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "wordwrap",
+     "aliases": [
+      "wordwrap()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "soundex",
+     "aliases": [
+      "soundex()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "metaphone",
+     "aliases": [
+      "metaphone()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "quoted_printable_encode",
+     "aliases": [
+      "quoted_printable_encode()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/strings/functions",
+     "why": "one file per string function"
+    }
+   ]
+  },
+  {
+   "name": "array functions",
+   "answers": [
+    {
+     "name": "count",
+     "aliases": [
+      "count()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "array_map",
+     "aliases": [
+      "array_map()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "in_array",
+     "aliases": [
+      "in_array()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "array_merge",
+     "aliases": [
+      "array_merge()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "usort",
+     "aliases": [
+      "usort()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "array_keys",
+     "aliases": [
+      "array_keys()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "array_filter",
+     "aliases": [
+      "array_filter()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "array_push",
+     "aliases": [
+      "array_push()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "array_multisort",
+     "aliases": [
+      "array_multisort()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "array_chunk",
+     "aliases": [
+      "array_chunk()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "array_walk_recursive",
+     "aliases": [
+      "array_walk_recursive()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "array_diff_ukey",
+     "aliases": [
+      "array_diff_ukey()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "natcasesort",
+     "aliases": [
+      "natcasesort()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/array/functions",
+     "why": "one file per array function"
+    }
+   ]
+  },
+  {
+   "name": "math and number functions",
+   "answers": [
+    {
+     "name": "abs",
+     "aliases": [
+      "abs()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "round",
+     "aliases": [
+      "round()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "rand",
+     "aliases": [
+      "rand()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mt_rand",
+     "aliases": [
+      "mt_rand()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "floor",
+     "aliases": [
+      "floor()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "number_format",
+     "aliases": [
+      "number_format()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "random_int",
+     "aliases": [
+      "random_int()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "intdiv",
+     "aliases": [
+      "intdiv()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "fmod",
+     "aliases": [
+      "fmod()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "base_convert",
+     "aliases": [
+      "base_convert()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "bcadd",
+     "aliases": [
+      "bcadd()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gmp_add",
+     "aliases": [
+      "gmp_add()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "gmp_powm",
+     "aliases": [
+      "gmp_powm()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "expm1",
+     "aliases": [
+      "expm1()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lcg_value",
+     "aliases": [
+      "lcg_value()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/math/functions",
+     "why": "core math functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/bc/functions",
+     "why": "BC Math functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/gmp/functions",
+     "why": "GMP functions"
+    }
+   ]
+  },
+  {
+   "name": "filesystem and stream functions",
+   "answers": [
+    {
+     "name": "file_get_contents",
+     "aliases": [
+      "file_get_contents()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "fopen",
+     "aliases": [
+      "fopen()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "fwrite",
+     "aliases": [
+      "fwrite()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "file_put_contents",
+     "aliases": [
+      "file_put_contents()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "unlink",
+     "aliases": [
+      "unlink()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mkdir",
+     "aliases": [
+      "mkdir()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "flock",
+     "aliases": [
+      "flock()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "glob",
+     "aliases": [
+      "glob()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "stream_select",
+     "aliases": [
+      "stream_select()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "stream_wrapper_register",
+     "aliases": [
+      "stream_wrapper_register()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fnmatch",
+     "aliases": [
+      "fnmatch()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "lchown",
+     "aliases": [
+      "lchown()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/filesystem/functions",
+     "why": "filesystem functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/stream/functions",
+     "why": "stream functions"
+    }
+   ]
+  },
+  {
+   "name": "date and time functions",
+   "answers": [
+    {
+     "name": "date",
+     "aliases": [
+      "date()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "time",
+     "aliases": [
+      "time()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "strtotime",
+     "aliases": [
+      "strtotime()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mktime",
+     "aliases": [
+      "mktime()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "date_default_timezone_set",
+     "aliases": [
+      "date_default_timezone_set()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "microtime",
+     "aliases": [
+      "microtime()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "checkdate",
+     "aliases": [
+      "checkdate()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "date_diff",
+     "aliases": [
+      "date_diff()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "easter_date",
+     "aliases": [
+      "easter_date()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "date_sun_info",
+     "aliases": [
+      "date_sun_info()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "jdtogregorian",
+     "aliases": [
+      "jdtogregorian()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/datetime/functions",
+     "why": "date/time functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/calendar/functions",
+     "why": "calendar extension functions"
+    }
+   ]
+  },
+  {
+   "name": "variable, type and function-handling functions",
+   "answers": [
+    {
+     "name": "var_dump",
+     "aliases": [
+      "var_dump()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "print_r",
+     "aliases": [
+      "print_r()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "intval",
+     "aliases": [
+      "intval()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "is_array",
+     "aliases": [
+      "is_array()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "gettype",
+     "aliases": [
+      "gettype()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "call_user_func",
+     "aliases": [
+      "call_user_func()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "is_int",
+     "aliases": [
+      "is_int()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "settype",
+     "aliases": [
+      "settype()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "func_get_args",
+     "aliases": [
+      "func_get_args()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "debug_zval_dump",
+     "aliases": [
+      "debug_zval_dump()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "forward_static_call_array",
+     "aliases": [
+      "forward_static_call_array()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "register_tick_function",
+     "aliases": [
+      "register_tick_function()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/var/functions",
+     "why": "variable handling functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/funchand/functions",
+     "why": "function handling functions"
+    }
+   ]
+  },
+  {
+   "name": "bundled-extension functions",
+   "answers": [
+    {
+     "name": "preg_match",
+     "aliases": [
+      "preg_match()"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "json_encode",
+     "aliases": [
+      "json_encode()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "json_decode",
+     "aliases": [
+      "json_decode()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mysqli_query",
+     "aliases": [
+      "mysqli_query()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "curl_exec",
+     "aliases": [
+      "curl_exec()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mb_strlen",
+     "aliases": [
+      "mb_strlen()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "session_start",
+     "aliases": [
+      "session_start()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "preg_replace",
+     "aliases": [
+      "preg_replace()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ctype_digit",
+     "aliases": [
+      "ctype_digit()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "imagecopyresampled",
+     "aliases": [
+      "imagecopyresampled()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "preg_quote",
+     "aliases": [
+      "preg_quote()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "simplexml_load_string",
+     "aliases": [
+      "simplexml_load_string()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mb_strimwidth",
+     "aliases": [
+      "mb_strimwidth()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "preg_last_error_msg",
+     "aliases": [
+      "preg_last_error_msg()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "libxml_use_internal_errors",
+     "aliases": [
+      "libxml_use_internal_errors()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/mbstring/functions",
+     "why": "mbstring functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/pcre/functions",
+     "why": "PCRE functions"
+    },
+    {
+     "kind": "github",
+     "ref": "php/doc-en",
+     "path": "reference/curl/functions",
+     "why": "cURL functions"
+    }
+   ]
+  },
+  {
+   "name": "removed or deprecated functions",
+   "answers": [
+    {
+     "name": "mysql_query",
+     "aliases": [
+      "mysql_query()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mysql_connect",
+     "aliases": [
+      "mysql_connect()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ereg",
+     "aliases": [
+      "ereg()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "mysql_fetch_array",
+     "aliases": [
+      "mysql_fetch_array()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "money_format",
+     "aliases": [
+      "money_format()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "each",
+     "aliases": [
+      "each()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "create_function",
+     "aliases": [
+      "create_function()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "split",
+     "aliases": [
+      "split()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "mysql_real_escape_string",
+     "aliases": [
+      "mysql_real_escape_string()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "set_magic_quotes_runtime",
+     "aliases": [
+      "set_magic_quotes_runtime()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "fgetss",
+     "aliases": [
+      "fgetss()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "call_user_method",
+     "aliases": [
+      "call_user_method()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/indexes.functions.php",
+     "path": "",
+     "why": "full function index incl. removed ones"
+    }
+   ]
+  },
+  {
+   "name": "documented aliases",
+   "answers": [
+    {
+     "name": "sizeof",
+     "aliases": [
+      "sizeof()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "join",
+     "aliases": [
+      "join()"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "chop",
+     "aliases": [
+      "chop()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "strchr",
+     "aliases": [
+      "strchr()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "is_long",
+     "aliases": [
+      "is_long()"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "is_writeable",
+     "aliases": [
+      "is_writeable()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ini_alter",
+     "aliases": [
+      "ini_alter()"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "diskfreespace",
+     "aliases": [
+      "diskfreespace()"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://www.php.net/manual/en/aliases.php",
+     "path": "",
+     "why": "List of function aliases"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

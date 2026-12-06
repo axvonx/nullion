@@ -1,0 +1,123 @@
+{
+ "internet-access-technology": [
+  {
+   "name": "GPRS",
+   "aliases": [
+    "general packet radio service"
+   ],
+   "judge": "leak",
+   "why": "2G cellular data access"
+  },
+  {
+   "name": "6G",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "cellular, not yet deployed"
+  },
+  {
+   "name": "ADSL2+",
+   "aliases": [
+    "ADSL2 plus",
+    "G.992.5"
+   ],
+   "judge": "race",
+   "why": "named ADSL variant"
+  },
+  {
+   "name": "ADSL2",
+   "aliases": [
+    "G.992.3"
+   ],
+   "judge": "race",
+   "why": "named ADSL variant"
+  },
+  {
+   "name": "HDSL2",
+   "aliases": [
+    "high-bit-rate digital subscriber line 2"
+   ],
+   "judge": "heisenbug",
+   "why": "HDSL family variant"
+  },
+  {
+   "name": "EPON",
+   "aliases": [
+    "Ethernet passive optical network"
+   ],
+   "judge": "heisenbug",
+   "why": "PON fibre variant"
+  },
+  {
+   "name": "long-range Wi-Fi",
+   "aliases": [
+    "long range wifi"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wi-Fi access variant, unclear"
+  },
+  {
+   "name": "O3b",
+   "aliases": [
+    "O3b Networks",
+    "O3b mPOWER"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "MEO satellite network, maybe provider"
+  },
+  {
+   "name": "FS-VDSL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "VDSL service architecture"
+  },
+  {
+   "name": "PHS",
+   "aliases": [
+    "Personal Handy-phone System"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "cellular-like data access"
+  },
+  {
+   "name": "READSL2",
+   "aliases": [
+    "Reach Extended ADSL2",
+    "G.992.3 Annex L"
+   ],
+   "judge": "heisenbug",
+   "why": "ADSL2 variant"
+  },
+  {
+   "name": "G.lite",
+   "aliases": [
+    "G.992.2",
+    "G.992.4",
+    "splitterless ADSL"
+   ],
+   "judge": "heisenbug",
+   "why": "ADSL variant"
+  },
+  {
+   "name": "V.92",
+   "aliases": [
+    "ITU-T V.92"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "dial-up modem standard"
+  },
+  {
+   "name": "Switched 56",
+   "aliases": [
+    "Switch56"
+   ],
+   "judge": "heisenbug",
+   "why": "telephone-line digital access"
+  }
+ ]
+}

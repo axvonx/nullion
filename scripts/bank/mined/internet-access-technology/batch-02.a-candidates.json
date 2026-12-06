@@ -1,0 +1,114 @@
+{
+ "internet-access-technology": [
+  {
+   "name": "ADSL",
+   "aliases": [
+    "G.992.1",
+    "G.992.2"
+   ],
+   "judge": "npe",
+   "evidence": "ADSL (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "ISDN",
+   "aliases": [
+    "Basic Rate Interface",
+    "Primary Rate Interface"
+   ],
+   "judge": "npe",
+   "evidence": "Basic Rate Interface (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "VDSL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "VDSL (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "GPON",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GPON (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "G.fast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "G.fast (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "ADSL2",
+   "aliases": [
+    "G.992.3",
+    "G.992.4"
+   ],
+   "judge": "race",
+   "evidence": "G.992.3 Annex L (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "ADSL2+",
+   "aliases": [
+    "G.992.5"
+   ],
+   "judge": "race",
+   "evidence": "G.992.5 (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "HDSL",
+   "aliases": [
+    "High-bit-rate digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "High-bit-rate digital subscriber line (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "SHDSL",
+   "aliases": [
+    "Single-pair high-speed digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Single-pair high-speed digital subscriber line (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "IDSL",
+   "aliases": [
+    "ISDN digital subscriber line"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISDN digital subscriber line (Wikipedia Category:Telecommunication protocols (article titles))"
+  },
+  {
+   "name": "BPON",
+   "aliases": [
+    "G.983"
+   ],
+   "judge": "heisenbug",
+   "evidence": "G.983 (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "10G-PON",
+   "aliases": [
+    "XG-PON",
+    "Higher Speed PON"
+   ],
+   "judge": "heisenbug",
+   "evidence": "10G-PON (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  },
+  {
+   "name": "NG-PON2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NG-PON2 (Wikipedia Category:ITU-T G Series Recommendations (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "ISDN",
+  "G.fast",
+  "GPON"
+ ],
+ "bitflip_candidates": [
+  "HDSL",
+  "IDSL",
+  "BPON"
+ ]
+}

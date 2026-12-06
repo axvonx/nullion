@@ -1,0 +1,723 @@
+{
+ "subkinds": [
+  {
+   "name": "academic and lab games",
+   "answers": [
+    {
+     "name": "Tennis for Two",
+     "aliases": [
+      "Tennis 4 Two",
+      "Higinbotham tennis"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Spacewar!",
+     "aliases": [
+      "Spacewar",
+      "Space War MIT",
+      "Spacewar PDP-1"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "OXO",
+     "aliases": [
+      "Noughts and Crosses",
+      "Noughts & Crosses EDSAC"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bertie the Brain",
+     "aliases": [
+      "Bertie",
+      "Bertie Brain"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Maze War",
+     "aliases": [
+      "Mazewar",
+      "Maze Wars"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nimrod",
+     "aliases": [
+      "Nimrod Nim",
+      "Ferranti Nimrod"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Space Travel",
+     "aliases": [
+      "Space Travel Ken Thompson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "The Sumer Game",
+     "aliases": [
+      "Sumer Game",
+      "Sumer"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Early history of video games",
+     "why": "covers pre-1970 lab and academic games"
+    }
+   ]
+  },
+  {
+   "name": "mainframe and PLATO games",
+   "answers": [
+    {
+     "name": "The Oregon Trail",
+     "aliases": [
+      "Oregon Trail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Star Trek",
+     "aliases": [
+      "Super Star Trek",
+      "Mayfield Star Trek",
+      "Star Trek 1971"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Empire",
+     "aliases": [
+      "Empire PLATO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spasim",
+     "aliases": [
+      "Space Simulation",
+      "Spasim PLATO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Avatar",
+     "aliases": [
+      "Avatar PLATO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Airfight",
+     "aliases": [
+      "Air Fight",
+      "Airfight PLATO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dnd",
+     "aliases": [
+      "DND PLATO",
+      "Dungeons and Dragons PLATO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Moria",
+     "aliases": [
+      "Moria PLATO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oubliette",
+     "aliases": [
+      "Oubliette PLATO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hamurabi",
+     "aliases": [
+      "Hammurabi",
+      "The Sumerian Game",
+      "Hamurabi BASIC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Lemonade Stand",
+     "aliases": [
+      "Lemonade",
+      "Lemonade Stand MECC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Trek73",
+     "aliases": [
+      "Trek 73"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wander",
+     "aliases": [
+      "Wander Langston"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Mainframe games",
+     "why": "mainframe game articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1975 video games",
+     "why": "year category with PLATO titles"
+    }
+   ]
+  },
+  {
+   "name": "arcade games",
+   "answers": [
+    {
+     "name": "Pong",
+     "aliases": [
+      "Atari Pong",
+      "Arcade Pong"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Space Invaders",
+     "aliases": [
+      "Space Invader",
+      "Invaders"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Asteroids",
+     "aliases": [
+      "Asteroid",
+      "Atari Asteroids"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Breakout",
+     "aliases": [
+      "Atari Breakout",
+      "Break Out"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Computer Space",
+     "aliases": [
+      "Computer Space Nutting"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Galaxian",
+     "aliases": [
+      "Galaxians"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lunar Lander",
+     "aliases": [
+      "Atari Lunar Lander",
+      "Lunar Landing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Death Race",
+     "aliases": [
+      "Exidy Death Race"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gunfight",
+     "aliases": [
+      "Gun Fight",
+      "Midway Gun Fight"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Night Driver",
+     "aliases": [
+      "Atari Night Driver"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Football",
+     "aliases": [
+      "Atari Football",
+      "Atari Football arcade"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gran Trak 10",
+     "aliases": [
+      "Gran Track 10",
+      "Grand Trak 10",
+      "Trak 10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Space Race",
+     "aliases": [
+      "Atari Space Race"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Space Wars",
+     "aliases": [
+      "Cinematronics Space Wars"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tank",
+     "aliases": [
+      "Kee Tank",
+      "Kee Games Tank"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Super Breakout",
+     "aliases": [
+      "Super Break Out"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sea Wolf",
+     "aliases": [
+      "Seawolf",
+      "Midway Sea Wolf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blockade",
+     "aliases": [
+      "Gremlin Blockade"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Head On",
+     "aliases": [
+      "Headon",
+      "Sega Head On"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gotcha",
+     "aliases": [
+      "Atari Gotcha"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Canyon Bomber",
+     "aliases": [
+      "Atari Canyon Bomber"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Speed Race",
+     "aliases": [
+      "Taito Speed Race"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sprint 2",
+     "aliases": [
+      "Sprint II",
+      "Atari Sprint 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fire Truck",
+     "aliases": [
+      "Firetruck",
+      "Atari Fire Truck"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Circus",
+     "aliases": [
+      "Exidy Circus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boot Hill",
+     "aliases": [
+      "Midway Boot Hill"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Heavyweight Champ",
+     "aliases": [
+      "Sega Heavyweight Champ"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tail Gunner",
+     "aliases": [
+      "Tailgunner",
+      "Vectorbeam Tail Gunner"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Warrior",
+     "aliases": [
+      "Vectorbeam Warrior"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Starhawk",
+     "aliases": [
+      "Star Hawk",
+      "Cinematronics Starhawk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gee Bee",
+     "aliases": [
+      "Geebee",
+      "Namco Gee Bee"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sky Raider",
+     "aliases": [
+      "Atari Sky Raider"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Orbit",
+     "aliases": [
+      "Atari Orbit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lunar Rescue",
+     "aliases": [
+      "Taito Lunar Rescue"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Astro Fighter",
+     "aliases": [
+      "Astrofighter",
+      "Data East Astro Fighter"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Monaco GP",
+     "aliases": [
+      "Monaco Grand Prix",
+      "Sega Monaco GP"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari arcade games",
+     "why": "Atari 1970s arcade titles; filter by date"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1979 video games",
+     "why": "year category, many arcade titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1978 video games",
+     "why": "year category, many arcade titles"
+    }
+   ]
+  },
+  {
+   "name": "home console and cartridge games",
+   "answers": [
+    {
+     "name": "Home Pong",
+     "aliases": [
+      "Pong home",
+      "Atari Home Pong"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Combat",
+     "aliases": [
+      "Atari Combat",
+      "Combat 2600"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Air-Sea Battle",
+     "aliases": [
+      "Air Sea Battle"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Surround",
+     "aliases": [
+      "Atari Surround"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Video Olympics",
+     "aliases": [
+      "Pong Sports"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Indy 500",
+     "aliases": [
+      "Indy500",
+      "Atari Indy 500"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Table Tennis",
+     "aliases": [
+      "Odyssey Table Tennis",
+      "Odyssey ping pong"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Haunted House",
+     "aliases": [
+      "Odyssey Haunted House"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shooting Gallery",
+     "aliases": [
+      "Odyssey Shooting Gallery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cat and Mouse",
+     "aliases": [
+      "Odyssey Cat and Mouse",
+      "Cat & Mouse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Street Racer",
+     "aliases": [
+      "Atari Street Racer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Basic Math",
+     "aliases": [
+      "Atari Basic Math"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Blackjack",
+     "aliases": [
+      "Atari Blackjack",
+      "Atari 2600 Blackjack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Outlaw",
+     "aliases": [
+      "Atari Outlaw"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slot Racers",
+     "aliases": [
+      "Atari Slot Racers"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Video Chess",
+     "aliases": [
+      "Atari Video Chess"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Maze Craze",
+     "aliases": [
+      "Atari Maze Craze"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Human Cannonball",
+     "aliases": [
+      "Atari Human Cannonball"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Magnavox Odyssey games",
+     "why": "Odyssey game titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1977 video games",
+     "why": "VCS launch-era titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari 2600 games",
+     "why": "filter to pre-1980 releases"
+    }
+   ]
+  },
+  {
+   "name": "early text and adventure games",
+   "answers": [
+    {
+     "name": "Colossal Cave Adventure",
+     "aliases": [
+      "Adventure",
+      "Colossal Cave",
+      "ADVENT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Zork",
+     "aliases": [
+      "Zork mainframe",
+      "Dungeon Zork"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Hunt the Wumpus",
+     "aliases": [
+      "Wumpus",
+      "Hunt Wumpus"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Adventureland",
+     "aliases": [
+      "Scott Adams Adventureland"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pirate Adventure",
+     "aliases": [
+      "Pirate Adventure Scott Adams"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Temple of Apshai",
+     "aliases": [
+      "Apshai",
+      "Datestones of Ryn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Akalabeth",
+     "aliases": [
+      "Akalabeth World of Doom",
+      "World of Doom"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Beneath Apple Manor",
+     "aliases": [
+      "Apple Manor"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Infocom games",
+     "why": "Zork family; filter to pre-1980 mainframe Zork"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:1979 video games",
+     "why": "early adventure and RPG releases"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

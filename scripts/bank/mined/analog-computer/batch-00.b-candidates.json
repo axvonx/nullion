@@ -1,0 +1,640 @@
+{
+ "analog-computer": [
+  {
+   "name": "Abacus",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Abacus (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Roman abacus",
+   "aliases": [
+    "Roman hand abacus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Roman abacus (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Suanpan",
+   "aliases": [
+    "Chinese abacus"
+   ],
+   "judge": "race",
+   "evidence": "Suanpan (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Soroban",
+   "aliases": [
+    "Japanese abacus"
+   ],
+   "judge": "race",
+   "evidence": "Soroban (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Salamis Tablet",
+   "aliases": [
+    "Salamis abacus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Salamis Tablet (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Counting board",
+   "aliases": [
+    "Reckoning board"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Reckoning board (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Counting rods",
+   "aliases": [
+    "Rod calculus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Counting rods (Wikipedia Category:Mathematical tools (article titles))"
+  },
+  {
+   "name": "Yupana",
+   "aliases": [
+    "Inca abacus"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Yupana (Wikipedia Category:Mathematical tools (article titles))"
+  },
+  {
+   "name": "Pace count beads",
+   "aliases": [
+    "Ranger beads"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pace count beads (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Slide rule",
+   "aliases": [
+    "Slide calculator",
+    "Slipstick"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Bygrave slide rule (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Bygrave slide rule",
+   "aliases": [
+    "Bygrave position-finder"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Bygrave slide rule (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Coggeshall slide rule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Coggeshall slide rule (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Thacher slide rule",
+   "aliases": [
+    "Thacher calculating instrument"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Thacher slide rule (Wikipedia page: Slide rule (list entries))"
+  },
+  {
+   "name": "Otis King",
+   "aliases": [
+    "Otis King calculator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Otis King (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Fuller calculator",
+   "aliases": [
+    "Fuller's spiral slide rule"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fuller calculator (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Boykin RotaRule",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The front side of a Boykin RotaRule Model 510 (Wikipedia page: Slide rule (list entries))"
+  },
+  {
+   "name": "E6-B flight computer",
+   "aliases": [
+    "E6B",
+    "Flight computer"
+   ],
+   "judge": "leak",
+   "evidence": "E6-B flight computer (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Napier's bones",
+   "aliases": [
+    "Napier's rods"
+   ],
+   "judge": "npe",
+   "evidence": "Napier's bones (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Genaille–Lucas rulers",
+   "aliases": [
+    "Genaille's rods"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Genaille–Lucas rulers (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Promptuary",
+   "aliases": [
+    "Napier's promptuary"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Promptuary (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Organum Mathematicum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Organum Mathematicum (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Rectangulus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rectangulus (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Sector",
+   "aliases": [
+    "Sector (instrument)",
+    "Proportional compass"
+   ],
+   "judge": "race",
+   "evidence": "Sector (instrument) (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Nomogram",
+   "aliases": [
+    "Nomograph",
+    "Alignment chart"
+   ],
+   "judge": "leak",
+   "evidence": "Nomogram (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Beevers–Lipson strips",
+   "aliases": [
+    "Beevers-Lipson strip"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Beevers–Lipson strip (Wikipedia Category:Mathematical tools (article titles))"
+  },
+  {
+   "name": "Stanhope Demonstrator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stanhope Demonstrator (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Pascaline",
+   "aliases": [
+    "Pascal's calculator"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Pascaline (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Arithmometer",
+   "aliases": [
+    "Thomas arithmometer"
+   ],
+   "judge": "leak",
+   "evidence": "Arithmometer (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Odhner Arithmometer",
+   "aliases": [
+    "Odhner calculator"
+   ],
+   "judge": "race",
+   "evidence": "Odhner Arithmometer (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Arithmaurel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Arithmaurel (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Curta",
+   "aliases": [
+    "Curta calculator"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Curta (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Comptometer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Comptometer (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Brunsviga",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Brunsviga (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Mercedes-Euklid",
+   "aliases": [
+    "Euklid calculator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mercedes-Euklid (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Millionaire calculator",
+   "aliases": [
+    "The Millionaire"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Millionaire (calculator) (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Leibniz Stepped Reckoner",
+   "aliases": [
+    "Stepped reckoner",
+    "Leibniz wheel"
+   ],
+   "judge": "leak",
+   "evidence": "Leibniz wheel (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Pinwheel calculator",
+   "aliases": [
+    "Baldwin calculator"
+   ],
+   "judge": "race",
+   "evidence": "Pinwheel calculator (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Difference Engine",
+   "aliases": [
+    "Babbage's Difference Engine"
+   ],
+   "judge": "npe",
+   "evidence": "Difference engine (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Analytical Engine",
+   "aliases": [
+    "Babbage's Analytical Engine"
+   ],
+   "judge": "npe",
+   "evidence": "Analytical engine (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Scheutz difference engine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "In 1875, Martin Wiberg re-designed the Babbage/Scheutz difference engine and built a version that was the size of a sewing machine. (Wikipedia page: Mechanical calculator (list entries))"
+  },
+  {
+   "name": "Wiberg difference engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Difference engine (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Torres y Quevedo's analogue calculating machines",
+   "aliases": [
+    "Torres Quevedo fusee sans fin machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Leonardo Torres y Quevedo's Analogue Calculating Machines based on \"fusee sans fin\" (Wikipedia page: Analog computer (list entries))"
+  },
+  {
+   "name": "Antikythera mechanism",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Antikythera mechanism (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Astrolabe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Astrolabe (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Mariner's astrolabe",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mariner's astrolabe (Wikipedia Category:Astronomical instruments (article titles))"
+  },
+  {
+   "name": "Equatorium",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Equatorium (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Torquetum",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Torquetum (Wikipedia Category:Astronomical instruments (article titles))"
+  },
+  {
+   "name": "Orrery",
+   "aliases": [
+    "Tellurion"
+   ],
+   "judge": "leak",
+   "evidence": "Orrery (Wikipedia Category:Astronomical instruments (article titles))"
+  },
+  {
+   "name": "Armillary sphere",
+   "aliases": [
+    "Astrarium"
+   ],
+   "judge": "race",
+   "evidence": "Armillary sphere (Wikipedia Category:Astronomical instruments (article titles))"
+  },
+  {
+   "name": "Planisphere",
+   "aliases": [
+    "Star wheel"
+   ],
+   "judge": "race",
+   "evidence": "Planisphere (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Volvelle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Volvelle (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Differential analyser",
+   "aliases": [
+    "Differential analyzer"
+   ],
+   "judge": "npe",
+   "evidence": "Differential analyser (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Ball-and-disk integrator",
+   "aliases": [
+    "Disk-and-wheel integrator"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ball-and-disk integrator (Wikipedia Category:Mechanical computers (article titles))"
+  },
+  {
+   "name": "Planimeter",
+   "aliases": [
+    "Dot planimeter"
+   ],
+   "judge": "leak",
+   "evidence": "Dot planimeter (Wikipedia Category:Mathematical tools (article titles))"
+  },
+  {
+   "name": "Integraph",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Integraph (Wikipedia Category:Mathematical tools (article titles))"
+  },
+  {
+   "name": "Tide-predicting machine",
+   "aliases": [
+    "Kelvin's tide-predicting machine",
+    "Tide-Predicting Machine No. 2"
+   ],
+   "judge": "race",
+   "evidence": "Tide-Predicting Machine No. 2 (Wikipedia Category:Mechanical calculators (article titles))"
+  },
+  {
+   "name": "Water integrator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Water integrator (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "MONIAC",
+   "aliases": [
+    "Phillips Machine"
+   ],
+   "judge": "leak",
+   "evidence": "Phillips Machine (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Mallock machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mallock machine (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Ishiguro Storm Surge Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ishiguro Storm Surge Computer (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Deltar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deltar (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Network analyzer (AC power)",
+   "aliases": [
+    "AC network analyzer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Network analyzer (AC power) (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "FERMIAC",
+   "aliases": [
+    "Monte Carlo trolley"
+   ],
+   "judge": "heisenbug",
+   "evidence": "FERMIAC (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Torpedo Data Computer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Torpedo Data Computer (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Rangekeeper",
+   "aliases": [
+    "Ford Rangekeeper"
+   ],
+   "judge": "race",
+   "evidence": "Rangekeeper (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Dumaresq",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dumaresq (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Vickers range clock",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vickers range clock (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Kerrison Predictor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Kerrison Predictor (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Battenberg course indicator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Battenberg course indicator (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Forbes Log",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Forbes Log (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Mark I Fire Control Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark I Fire Control Computer (Wikipedia Category:Mechanical computers (article titles))"
+  },
+  {
+   "name": "Boeing B-29 Central Fire Control System",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "Mischgerät",
+   "aliases": [
+    "V-2 guidance computer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mischgerät (V-2 guidance computer) (Wikipedia page: Analog computer (list entries))"
+  },
+  {
+   "name": "Globus IMP",
+   "aliases": [
+    "Voskhod Spacecraft Globus IMP navigation instrument"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Voskhod Spacecraft \"Globus\" IMP navigation instrument (Wikipedia Category:Mechanical computers (article titles))"
+  },
+  {
+   "name": "Norden bombsight",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Norden bombsight (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Mark XIV bomb sight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mark XIV bomb sight (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Stabilised Automatic Bomb Sight",
+   "aliases": [
+    "SABS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Stabilised Automatic Bomb Sight (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Course Setting Bomb Sight",
+   "aliases": [
+    "CSBS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Course Setting Bomb Sight (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Bombsight, Pilot-Directing, Mark III",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bombsight, Pilot-Directing, Mark III (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Low Level Bombsight, Mark III",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Low Level Bombsight, Mark III (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Sperry S-1",
+   "aliases": [
+    "Sperry bombsight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sperry S-1 (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Bombenzielanlage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bombenzielanlage (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Lotfernrohr 7",
+   "aliases": [
+    "Lotfe 7"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Lotfernrohr 7 (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Estoppey D-series",
+   "aliases": [
+    "Estoppey bombsight"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Estoppey D-series (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Drift Sight",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Drift Sight (Wikipedia Category:Analog computers (article titles))"
+  },
+  {
+   "name": "Digi-Comp I",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digi-Comp I (Wikipedia Category:Mechanical computers (article titles))"
+  },
+  {
+   "name": "Digi-Comp II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Digi-Comp II (Wikipedia Category:Mechanical computers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Napier's bones",
+  "Antikythera mechanism",
+  "Norden bombsight"
+ ],
+ "bitflip_candidates": [
+  "Torres y Quevedo's analogue calculating machines",
+  "FERMIAC",
+  "Water integrator"
+ ]
+}

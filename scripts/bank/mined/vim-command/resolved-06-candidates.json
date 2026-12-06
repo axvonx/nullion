@@ -1,0 +1,204 @@
+{
+ "vim-command": [
+  {
+   "name": "[I",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real command; evidence line mismatched"
+  },
+  {
+   "name": "[D",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real command; evidence line mismatched"
+  },
+  {
+   "name": "N",
+   "aliases": [],
+   "judge": "off-by-one",
+   "confidence": "low",
+   "why": "search backward; evidence mismatched"
+  },
+  {
+   "name": "m",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "set mark; evidence mismatched"
+  },
+  {
+   "name": "iW",
+   "aliases": [],
+   "judge": "leak",
+   "why": "WORD text object"
+  },
+  {
+   "name": "aW",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "WORD text object; evidence mismatched"
+  },
+  {
+   "name": "CTRL-W s",
+   "aliases": [
+    "CTRL-W CTRL-S"
+   ],
+   "judge": "leak",
+   "why": "split window"
+  },
+  {
+   "name": "CTRL-W v",
+   "aliases": [
+    "CTRL-W CTRL-V"
+   ],
+   "judge": "leak",
+   "why": "vertical split"
+  },
+  {
+   "name": "CTRL-W W",
+   "aliases": [],
+   "judge": "race",
+   "why": "previous window"
+  },
+  {
+   "name": "CTRL-W c",
+   "aliases": [],
+   "judge": "race",
+   "why": "close window"
+  },
+  {
+   "name": "CTRL-W o",
+   "aliases": [
+    "CTRL-W CTRL-O"
+   ],
+   "judge": "race",
+   "why": "only this window"
+  },
+  {
+   "name": "CTRL-W H",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window far left"
+  },
+  {
+   "name": "CTRL-W J",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to bottom"
+  },
+  {
+   "name": "CTRL-W K",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window to top"
+  },
+  {
+   "name": "CTRL-W L",
+   "aliases": [],
+   "judge": "race",
+   "why": "move window far right"
+  },
+  {
+   "name": "CTRL-W T",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "window to new tab"
+  },
+  {
+   "name": "CTRL-W R",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "rotate windows upwards"
+  },
+  {
+   "name": "CTRL-W _",
+   "aliases": [
+    "CTRL-W CTRL-_"
+   ],
+   "judge": "race",
+   "why": "maximize window height"
+  },
+  {
+   "name": "CTRL-W F",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "split, edit file with line"
+  },
+  {
+   "name": "CTRL-W P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "go to preview window"
+  },
+  {
+   "name": "CTRL-W S",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "split window"
+  },
+  {
+   "name": "CTRL-W N",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "new empty window"
+  },
+  {
+   "name": "CTRL-W gt",
+   "aliases": [
+    "CTRL-W g t"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence only shows g T"
+  },
+  {
+   "name": "CTRL-W gT",
+   "aliases": [
+    "CTRL-W g T"
+   ],
+   "judge": "heisenbug",
+   "why": "previous tab page"
+  },
+  {
+   "name": "gT",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "previous tab; evidence mismatched"
+  },
+  {
+   "name": ":j",
+   "aliases": [
+    ":join"
+   ],
+   "judge": "race",
+   "why": "Ex join"
+  },
+  {
+   "name": ":k",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Ex mark; evidence mismatched"
+  },
+  {
+   "name": ":u",
+   "aliases": [
+    ":undo"
+   ],
+   "judge": "race",
+   "why": "Ex undo"
+  },
+  {
+   "name": ":red",
+   "aliases": [
+    ":redo"
+   ],
+   "judge": "race",
+   "why": "Ex redo"
+  }
+ ]
+}

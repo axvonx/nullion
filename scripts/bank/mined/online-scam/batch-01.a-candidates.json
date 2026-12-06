@@ -1,0 +1,160 @@
+{
+ "online-scam": [
+  {
+   "name": "phishing",
+   "aliases": [
+    "bank login scam"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Phishing (Wikipedia Category:Types of cyberattacks (article titles))"
+  },
+  {
+   "name": "lottery scam",
+   "aliases": [
+    "lottery fraud"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Lottery scam (Wikipedia Category:Types of cyberattacks (article titles))"
+  },
+  {
+   "name": "romance scam",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Romance scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "grandparent scam",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Grandparent scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "tech support scam",
+   "aliases": [
+    "fake support call"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Fake support call (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "fake antivirus scam",
+   "aliases": [
+    "fake antivirus",
+    "scareware scam"
+   ],
+   "judge": "leak",
+   "evidence": "Fake antivirus (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "carding",
+   "aliases": [
+    "carding fraud"
+   ],
+   "judge": "race",
+   "evidence": "Carding (fraud) (Wikipedia Category:Types of cyberattacks (article titles))"
+  },
+  {
+   "name": "Spanish prisoner scam",
+   "aliases": [
+    "Spanish prisoner"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spanish Prisoner (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "call forwarding scam",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Call forwarding scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "fake job scam",
+   "aliases": [
+    "phony job offer scam",
+    "fake casting agent scam"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Fake casting agent scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "government impersonation scam",
+   "aliases": [
+    "pay up or be arrested scam"
+   ],
+   "judge": "leak",
+   "evidence": "Pay up or be arrested scam (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "rental scam",
+   "aliases": [
+    "rental scams"
+   ],
+   "judge": "leak",
+   "evidence": "Rental scams (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "mystery shopper scam",
+   "aliases": [
+    "mystery shopping scam"
+   ],
+   "judge": "race",
+   "evidence": "Mystery shopping (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "fake debt collector scam",
+   "aliases": [
+    "fraudulent collection agency"
+   ],
+   "judge": "race",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "diploma mill",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diploma mill (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "directory scam",
+   "aliases": [
+    "fraudulent directory solicitation"
+   ],
+   "judge": "heisenbug",
+   "evidence": "unverified: the filter says batch, no line names it"
+  },
+  {
+   "name": "psychic scam",
+   "aliases": [
+    "fortune-telling fraud"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fortune-telling fraud (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "Iraqi dinar scam",
+   "aliases": [
+    "Iraqi dinar"
+   ],
+   "judge": "race",
+   "evidence": "Iraqi Dinar (Wikipedia page: List of confidence tricks (list entries))"
+  },
+  {
+   "name": "recovery room scam",
+   "aliases": [
+    "recovery room"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Recovery room (Wikipedia page: List of confidence tricks (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "carding",
+  "Iraqi dinar scam",
+  "grandparent scam"
+ ],
+ "bitflip_candidates": [
+  "Spanish prisoner scam",
+  "recovery room scam",
+  "directory scam"
+ ]
+}

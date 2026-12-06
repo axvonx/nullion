@@ -1,0 +1,468 @@
+[
+ {
+  "name": "Kirby",
+  "a": {
+   "name": "Kirby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "kirby (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pelican Panel",
+  "a": {
+   "name": "Pelican Panel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pelican-panel (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Crafty Controller",
+  "a": {
+   "name": "Crafty Controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "crafty-controller (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pangolin",
+  "a": {
+   "name": "Pangolin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pangolin (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rallly",
+  "a": {
+   "name": "Rallly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rallly (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hoppscotch",
+  "a": null,
+  "b": {
+   "name": "Hoppscotch",
+   "aliases": [
+    "hoppscotch-community-edition"
+   ],
+   "judge": "race",
+   "evidence": "hoppscotch-community-edition (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Homepage",
+  "a": null,
+  "b": {
+   "name": "Homepage",
+   "aliases": [
+    "homepage-by-gethomepage"
+   ],
+   "judge": "race",
+   "evidence": "homepage-by-gethomepage (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vikunja",
+  "a": null,
+  "b": {
+   "name": "Vikunja",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wallabag",
+  "a": null,
+  "b": {
+   "name": "Wallabag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Uptime Kuma",
+  "a": null,
+  "b": {
+   "name": "Uptime Kuma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tandoor Recipes",
+  "a": null,
+  "b": {
+   "name": "Tandoor Recipes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Stirling PDF",
+  "a": null,
+  "b": {
+   "name": "Stirling PDF",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Bazarr",
+  "a": null,
+  "b": {
+   "name": "Bazarr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Jellyseerr",
+  "a": null,
+  "b": {
+   "name": "Jellyseerr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Prowlarr",
+  "a": null,
+  "b": {
+   "name": "Prowlarr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Calibre-Web Automated",
+  "a": null,
+  "b": {
+   "name": "Calibre-Web Automated",
+   "aliases": [
+    "calibre-web-automated"
+   ],
+   "judge": "heisenbug",
+   "evidence": "calibre-web-automated (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gonic",
+  "a": null,
+  "b": {
+   "name": "Gonic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "gonic (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Serviio",
+  "a": null,
+  "b": {
+   "name": "Serviio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Serviio (Wikipedia Category:Media servers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Universal Media Server",
+  "a": null,
+  "b": {
+   "name": "Universal Media Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Universal Media Server (Wikipedia Category:Media servers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PS3 Media Server",
+  "a": null,
+  "b": {
+   "name": "PS3 Media Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PS3 Media Server (Wikipedia Category:Media servers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Orthanc",
+  "a": null,
+  "b": {
+   "name": "Orthanc",
+   "aliases": [
+    "Orthanc (server)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Orthanc (server) (Wikipedia Category:Media servers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Node-RED",
+  "a": null,
+  "b": {
+   "name": "Node-RED",
+   "aliases": [
+    "node-red"
+   ],
+   "judge": "race",
+   "evidence": "node-red (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Syncthing",
+  "a": null,
+  "b": {
+   "name": "Syncthing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Seafile",
+  "a": null,
+  "b": {
+   "name": "Seafile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OnlyOffice",
+  "a": null,
+  "b": {
+   "name": "OnlyOffice",
+   "aliases": [
+    "onlyoffice"
+   ],
+   "judge": "heisenbug",
+   "evidence": "onlyoffice (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Docspell",
+  "a": null,
+  "b": {
+   "name": "Docspell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "docspell (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Documenso",
+  "a": null,
+  "b": {
+   "name": "Documenso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "documenso (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DocuSeal",
+  "a": null,
+  "b": {
+   "name": "DocuSeal",
+   "aliases": [
+    "docuseal"
+   ],
+   "judge": "heisenbug",
+   "evidence": "docuseal (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InvoicePlane",
+  "a": null,
+  "b": {
+   "name": "InvoicePlane",
+   "aliases": [
+    "invoiceplane"
+   ],
+   "judge": "heisenbug",
+   "evidence": "invoiceplane (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Grist",
+  "a": null,
+  "b": {
+   "name": "Grist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "grist (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Datasette",
+  "a": null,
+  "b": {
+   "name": "Datasette",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "datasette (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GoatCounter",
+  "a": null,
+  "b": {
+   "name": "GoatCounter",
+   "aliases": [
+    "goatcounter"
+   ],
+   "judge": "heisenbug",
+   "evidence": "goatcounter (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rocket.Chat",
+  "a": null,
+  "b": {
+   "name": "Rocket.Chat",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zulip",
+  "a": null,
+  "b": {
+   "name": "Zulip",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Akkoma",
+  "a": null,
+  "b": {
+   "name": "Akkoma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "akkoma (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "GoToSocial",
+  "a": null,
+  "b": {
+   "name": "GoToSocial",
+   "aliases": [
+    "gotosocial"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gotosocial (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hubzilla",
+  "a": null,
+  "b": {
+   "name": "Hubzilla",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "hubzilla (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BookWyrm",
+  "a": null,
+  "b": {
+   "name": "BookWyrm",
+   "aliases": [
+    "Bookwyrm"
+   ],
+   "judge": "heisenbug",
+   "evidence": "bookwyrm (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gitbucket",
+  "a": null,
+  "b": {
+   "name": "Gitbucket",
+   "aliases": [
+    "GitBucket"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gitbucket (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OneDev",
+  "a": null,
+  "b": {
+   "name": "OneDev",
+   "aliases": [
+    "onedev"
+   ],
+   "judge": "heisenbug",
+   "evidence": "onedev (awesome-selfhosted/awesome-selfhosted-data/software (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

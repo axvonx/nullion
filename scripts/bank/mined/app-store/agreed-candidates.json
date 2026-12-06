@@ -1,0 +1,319 @@
+{
+ "app-store": [
+  {
+   "name": "Steam",
+   "aliases": [
+    "Steam Store",
+    "Steam (service)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "App Store",
+   "aliases": [
+    "Apple App Store",
+    "iOS App Store",
+    "App Store (Apple)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Google Play",
+   "aliases": [
+    "Play Store",
+    "Google Play Store",
+    "Android Market"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Epic Games Store",
+   "aliases": [
+    "EGS",
+    "Epic Store"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Store",
+   "aliases": [
+    "Windows Store"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "GOG",
+   "aliases": [
+    "GOG.com",
+    "Good Old Games"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "itch.io",
+   "aliases": [
+    "itchio"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PlayStation Store",
+   "aliases": [
+    "PSN Store",
+    "PS Store"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Nintendo eShop",
+   "aliases": [
+    "eShop"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Amazon Appstore",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Xbox Games Store",
+   "aliases": [
+    "Xbox Store"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "F-Droid",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Galaxy Store",
+   "aliases": [
+    "Samsung Galaxy Store",
+    "Samsung Apps"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Huawei AppGallery",
+   "aliases": [
+    "AppGallery"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Aptoide",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ubisoft Connect",
+   "aliases": [
+    "Uplay",
+    "Ubisoft Store"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Meta Horizon Store",
+   "aliases": [
+    "Oculus Store",
+    "Meta Quest Store"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Origin",
+   "aliases": [
+    "EA App"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Cydia",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "AltStore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ovi Store",
+   "aliases": [
+    "Ovi (Nokia)",
+    "Nokia Store"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wii Shop Channel",
+   "aliases": [
+    "Wii Shop"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Windows Phone Store",
+   "aliases": [
+    "Windows Phone Marketplace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Green Man Gaming",
+   "aliases": [
+    "GMG"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cafe Bazaar",
+   "aliases": [
+    "Bazaar"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RuStore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TapTap",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IndieGala",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GamersGate",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nutaku",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Playism",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robot Cache",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Setapp",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ubuntu Software Center",
+   "aliases": [
+    "Ubuntu Software",
+    "Ubuntu Software Centre"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BlackBerry World",
+   "aliases": [
+    "BlackBerry App World"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GetJar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Desura",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Handango",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Marketplace for Mobile",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Marketplace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Opera Mobile Store",
+   "aliases": [
+    "Opera Mobile Apps Store"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PlayNow Arena",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Direct2Drive",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Impulse",
+   "aliases": [
+    "Impulse (software)",
+    "Stardock Impulse"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Intel AppUp",
+   "aliases": [
+    "AppUp center",
+    "Intel AppUp center"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Allmyapps",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GameHouse",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Manifesto Games",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Metaboli",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RealArcade",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

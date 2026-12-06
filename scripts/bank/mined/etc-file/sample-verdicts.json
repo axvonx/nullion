@@ -1,0 +1,102 @@
+{
+ "shadow": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core account database directly in /etc; scope example and sub-kind; off-by-one fits."
+ },
+ "netstart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "OpenBSD top-level /etc script (src line); obscure, race fits."
+ },
+ "udev": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Udev is a device manager daemon; its config is /etc/udev directory, but the answer names the program, and the evidence is the Wikipedia article about the daemon."
+ },
+ "passwd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Top-level /etc file in NetBSD src; scope example; off-by-one."
+ },
+ "security": {
+  "member": true,
+  "tier_ok": true,
+  "why": "NetBSD /etc/security is a top-level base file (also /etc/security dir on Linux); obscure enough for race."
+ },
+ "bashrc": {
+  "member": true,
+  "tier_ok": true,
+  "why": "/etc/bashrc is a system-wide shell file (Red Hat/macOS); sub-kind lists bash.bashrc/bashrc-style; npe plausible."
+ },
+ "crontab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "/etc/crontab top-level in OpenBSD and NetBSD src; sub-kind listed; leak fits."
+ },
+ "pam.d": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Top-level directory in /etc, in NetBSD src and the scope list; leak fits."
+ },
+ "fstab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core filesystem table, scope example; off-by-one."
+ },
+ "remote": {
+  "member": true,
+  "tier_ok": true,
+  "why": "/etc/remote is a NetBSD base file (tip remote host db); obscure so heisenbug fits."
+ },
+ "vfstab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Solaris counterpart of fstab, top-level /etc file; Wikipedia Fstab covers it; heisenbug fits."
+ },
+ "ttys": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as historical top-level file; OpenBSD src; race fits."
+ },
+ "sudoers": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope example; well known to many; npe fits."
+ },
+ "ftpusers": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Top-level base file in OpenBSD/NetBSD src; specialist knowledge, race fits."
+ },
+ "skel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Template directory directly in /etc; in scope list and NetBSD src; leak fits."
+ },
+ "issue": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pre-login banner file in /etc; scope example; leak fits."
+ },
+ "pf.conf": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Top-level /etc/pf.conf on OpenBSD base system; the evidence quote is only 'pf', but the file is real; race fits."
+ },
+ "services": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Top-level host/network lookup file in sub-kind list; leak/npe near enough."
+ },
+ "weekly": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Top-level /etc/weekly script in OpenBSD/NetBSD src; obscure so heisenbug fits."
+ },
+ "aliases": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Top-level mail aliases file /etc/aliases in NetBSD src; leak fits."
+ }
+}

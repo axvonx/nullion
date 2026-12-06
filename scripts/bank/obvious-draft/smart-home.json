@@ -1,0 +1,262 @@
+[
+ {
+  "name": "Philips Hue",
+  "aliases": [
+   "Hue",
+   "Hue Bridge",
+   "Hue Bulbs",
+   "Philips Hue Bridge"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ring",
+  "aliases": [
+   "Ring Doorbell",
+   "Ring Video Doorbell",
+   "Ring Alarm"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Ecobee",
+  "aliases": [
+   "Ecobee Thermostat",
+   "Ecobee SmartThermostat"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Sonos",
+  "aliases": [
+   "Sonos Speaker",
+   "Sonos One"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Roomba",
+  "aliases": [
+   "iRobot",
+   "iRobot Roomba"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Arlo",
+  "aliases": [
+   "Arlo Pro",
+   "Arlo Cameras"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TP-Link Kasa",
+  "aliases": [
+   "Kasa",
+   "Kasa Smart",
+   "TP-Link Tapo",
+   "Tapo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LIFX",
+  "aliases": [
+   "LIFX Bulb",
+   "LIFX Lights"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SimpliSafe",
+  "aliases": [
+   "Simplisafe Alarm"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Wyze",
+  "aliases": [
+   "Wyze Cam",
+   "Wyze Labs",
+   "Wyze Plug"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Blink",
+  "aliases": [
+   "Blink Camera",
+   "Blink XT",
+   "Blink Outdoor"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Belkin WeMo",
+  "aliases": [
+   "WeMo",
+   "Wemo Smart Plug",
+   "Belkin Wemo"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Nanoleaf",
+  "aliases": [
+   "Nanoleaf Aurora",
+   "Nanoleaf Shapes",
+   "Light Panels"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Eufy",
+  "aliases": [
+   "Eufy Security",
+   "Eufycam",
+   "Anker Eufy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amazon Alexa",
+  "aliases": [
+   "Alexa",
+   "Amazon Echo",
+   "Echo",
+   "Echo Dot",
+   "Alexa+"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Google Assistant",
+  "aliases": [
+   "Hey Google",
+   "OK Google",
+   "Assistant"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Siri",
+  "aliases": [
+   "Apple Siri",
+   "HomePod",
+   "HomePod mini",
+   "Apple HomePod"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Samsung Bixby",
+  "aliases": [
+   "Bixby"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Google Home",
+  "aliases": [
+   "Google Nest",
+   "Nest",
+   "Nest Thermostat",
+   "Nest Protect",
+   "Nest Hub",
+   "Nest Cam",
+   "Nest Mini",
+   "Google Nest Hub"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Apple HomeKit",
+  "aliases": [
+   "HomeKit",
+   "Apple Home",
+   "HomeKit Accessory Protocol"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SmartThings",
+  "aliases": [
+   "Samsung SmartThings",
+   "Smart Things"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IFTTT",
+  "aliases": [
+   "If This Then That"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Tuya",
+  "aliases": [
+   "Tuya Smart",
+   "Smart Life",
+   "Tuya Cloud"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Home Assistant",
+  "aliases": [
+   "HASS",
+   "Hass.io",
+   "HA",
+   "Home Assistant OS",
+   "Home Assistant Green"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Zigbee",
+  "aliases": [
+   "ZigBee",
+   "Zigbee Alliance",
+   "Zigbee 3.0"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Z-Wave",
+  "aliases": [
+   "ZWave",
+   "Z Wave",
+   "Z-Wave Long Range"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Matter",
+  "aliases": [
+   "Matter Protocol",
+   "Project CHIP",
+   "Connected Home over IP"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "Thread Protocol",
+   "Thread Group",
+   "OpenThread"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "X10",
+  "aliases": [
+   "X-10",
+   "X10 Powerline"
+  ],
+  "tier": "npe"
+ }
+]

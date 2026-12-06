@@ -1,0 +1,112 @@
+{
+ "analog-computer": [
+  {
+   "name": "Calculus ratiocinator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Leibniz's unbuilt concept, not machine"
+  },
+  {
+   "name": "Globus IMP",
+   "aliases": [
+    "Voskhod Globus IMP",
+    "Globus navigation instrument",
+    "Voskhod Spacecraft Globus IMP navigation instrument"
+   ],
+   "judge": "heisenbug",
+   "why": "Mechanical spacecraft navigation analog computer"
+  },
+  {
+   "name": "Torres y Quevedo's analogue calculating machines",
+   "aliases": [
+    "Torres Quevedo's analogue calculating machines",
+    "Torres Quevedo fusee sans fin machine"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Named mechanical analog machines, family"
+  },
+  {
+   "name": "Matchbox Educable Noughts and Crosses Engine",
+   "aliases": [
+    "MENACE"
+   ],
+   "judge": "heisenbug",
+   "why": "Named matchbox mechanical computer"
+  },
+  {
+   "name": "Dr. Nim",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Mechanical Nim-playing computer"
+  },
+  {
+   "name": "Turing Tumble",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mechanical computer toy, borderline"
+  },
+  {
+   "name": "A. W. Faber Model 366",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named slide rule model"
+  },
+  {
+   "name": "Hurter and Driffield's actinograph",
+   "aliases": [
+    "actinograph"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Slide-rule-like exposure calculator"
+  },
+  {
+   "name": "Beevers–Lipson strips",
+   "aliases": [
+    "Beevers–Lipson strip",
+    "Beevers-Lipson strip",
+    "Beevers-Lipson strips"
+   ],
+   "judge": "heisenbug",
+   "why": "Mechanical Fourier synthesis calculating aid"
+  },
+  {
+   "name": "Heathkit EC-1",
+   "aliases": [
+    "EC-1"
+   ],
+   "judge": "heisenbug",
+   "why": "Explicitly listed electronic analog computer"
+  },
+  {
+   "name": "EAI PACE",
+   "aliases": [
+    "PACE analog computer"
+   ],
+   "judge": "heisenbug",
+   "why": "Explicitly listed electronic analog computer"
+  },
+  {
+   "name": "Wiberg difference engine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Real geared difference engine"
+  },
+  {
+   "name": "Mariner's astrolabe",
+   "aliases": [],
+   "judge": "race",
+   "why": "Astrolabe kind, navigation variant"
+  },
+  {
+   "name": "Armillary sphere",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Astronomical model, not clearly calculating"
+  }
+ ]
+}

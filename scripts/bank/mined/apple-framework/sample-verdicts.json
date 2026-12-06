@@ -1,0 +1,102 @@
+{
+ "WeatherKit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public Apple framework (WeatherKit) listed in the developer docs and named in the scope spec; race tier is plausible."
+ },
+ "HomeKit": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Public framework named in the scope spec. It is fairly well known but not top-tier; leak fits better than npe."
+ },
+ "Core Text": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public text layout framework, in Wikipedia's MacOS APIs category. Leak is plausible."
+ },
+ "Core Image": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public image processing framework, in Wikipedia's MacOS APIs category. Leak is plausible."
+ },
+ "Metal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public graphics framework, listed as an example at npe. The aliases are variants of the same entry."
+ },
+ "ColorSync": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public color management framework, in Wikipedia's MacOS APIs category. Race is plausible."
+ },
+ "Security": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Security framework is in the scope spec's security sub-kind. The source lines are unrelated, but the framework is real. Race is plausible."
+ },
+ "Grand Central Dispatch": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec and listed as a leak example. GCD and libdispatch are aliases of it."
+ },
+ "Inter-App Audio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Deprecated public iOS audio technology, with a Wikipedia article. Heisenbug fits since it is obscure."
+ },
+ "Cocoa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Umbrella framework named in the scope spec and listed as an npe example. Cocoa Touch is arguably a distinct entry, but the aliases are acceptable."
+ },
+ "HealthKit": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Public framework named in the scope spec. It is less commonly named than npe suggests; leak fits better."
+ },
+ "Core Data": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as an off-by-one example in the scope spec."
+ },
+ "SwiftUI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as an off-by-one example in the scope spec."
+ },
+ "CloudKit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public framework named in the scope spec. Leak is plausible."
+ },
+ "Apple Type Services for Unicode Imaging": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Deprecated public text API (ATSUI) with a Wikipedia article. Heisenbug fits as it is historic and obscure."
+ },
+ "Core Foundation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as a leak example in the scope spec."
+ },
+ "WebKit": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Public Apple framework (WebKit/WKWebView). It is widely known, so it is likely a higher tier than npe is wrong for, but npe is acceptable; leaning too obscure is not the issue, so it is borderline. Judged that npe is slightly off and a better fit is off-by-one or npe."
+ },
+ "Core Audio": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public audio framework named in the scope spec. Leak is plausible."
+ },
+ "Quick Look": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Public QuickLook and QuickLookUI frameworks. Race is plausible."
+ },
+ "AVFoundation": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as an npe example in the scope spec."
+ }
+}

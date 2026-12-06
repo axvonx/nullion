@@ -1,0 +1,629 @@
+{
+ "self-hosted-app": [
+  {
+   "name": "Bugzilla",
+   "aliases": [],
+   "judge": "leak",
+   "why": "awesome-selfhosted bug tracker"
+  },
+  {
+   "name": "Resilio Sync",
+   "aliases": [
+    "resilio-sync"
+   ],
+   "judge": "leak",
+   "why": "listed file sync app"
+  },
+  {
+   "name": "Homer",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed dashboard app"
+  },
+  {
+   "name": "Lychee",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed photo gallery"
+  },
+  {
+   "name": "ArchiveBox",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed web archiver"
+  },
+  {
+   "name": "Huginn",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed automation agents app"
+  },
+  {
+   "name": "PocketBase",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "backend framework, not end-user app"
+  },
+  {
+   "name": "MantisBT",
+   "aliases": [
+    "Mantis"
+   ],
+   "judge": "race",
+   "why": "listed bug tracker"
+  },
+  {
+   "name": "Kutt",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed URL shortener"
+  },
+  {
+   "name": "Mumble",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed voice chat server"
+  },
+  {
+   "name": "Deluge",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed torrent client"
+  },
+  {
+   "name": "pretix",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed ticketing app"
+  },
+  {
+   "name": "Koha",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed library system"
+  },
+  {
+   "name": "draw.io",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed diagram app"
+  },
+  {
+   "name": "Glance",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed dashboard app"
+  },
+  {
+   "name": "Docmost",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed wiki/docs app"
+  },
+  {
+   "name": "Jami",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed communication app"
+  },
+  {
+   "name": "Element",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Matrix client, maybe out"
+  },
+  {
+   "name": "LibreChat",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed AI chat app"
+  },
+  {
+   "name": "AnythingLLM",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed AI app"
+  },
+  {
+   "name": "LocalAI",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed AI app"
+  },
+  {
+   "name": "JupyterLab",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed notebook app"
+  },
+  {
+   "name": "Medusa",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "ambiguous name, two apps"
+  },
+  {
+   "name": "Plone",
+   "aliases": [],
+   "judge": "race",
+   "why": "listed CMS"
+  },
+  {
+   "name": "Nginx Proxy Manager",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "proxy infrastructure borderline"
+  },
+  {
+   "name": "Firezone",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "VPN infrastructure borderline"
+  },
+  {
+   "name": "Jirafeau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed file sharing"
+  },
+  {
+   "name": "Dawarich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed location history app"
+  },
+  {
+   "name": "Gancio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed events calendar"
+  },
+  {
+   "name": "Omeka",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed collections CMS"
+  },
+  {
+   "name": "DSpace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed repository app"
+  },
+  {
+   "name": "Gramps Web",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed genealogy app"
+  },
+  {
+   "name": "HortusFox",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed plant manager"
+  },
+  {
+   "name": "Donetick",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed chore tracker"
+  },
+  {
+   "name": "OpenCloud",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed file sync/cloud"
+  },
+  {
+   "name": "Kiwix-serve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed offline content server"
+  },
+  {
+   "name": "Conduit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed Matrix homeserver"
+  },
+  {
+   "name": "Continuwuity",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed Matrix homeserver"
+  },
+  {
+   "name": "Bagisto",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed e-commerce app"
+  },
+  {
+   "name": "Contao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "listed CMS"
+  },
+  {
+   "name": "Kirby",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "flat-file CMS, source-available, listed"
+  },
+  {
+   "name": "Pelican Panel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "game server panel; scope borderline"
+  },
+  {
+   "name": "Crafty Controller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Minecraft server manager; scope borderline"
+  },
+  {
+   "name": "Pangolin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "tunneled reverse proxy; infrastructure-ish"
+  },
+  {
+   "name": "Rallly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "scheduling poll app, listed"
+  },
+  {
+   "name": "Hoppscotch",
+   "aliases": [
+    "hoppscotch-community-edition"
+   ],
+   "judge": "race",
+   "why": "API client, listed"
+  },
+  {
+   "name": "Homepage",
+   "aliases": [
+    "homepage-by-gethomepage"
+   ],
+   "judge": "race",
+   "why": "dashboard app, listed"
+  },
+  {
+   "name": "Vikunja",
+   "aliases": [],
+   "judge": "race",
+   "why": "task manager, listed"
+  },
+  {
+   "name": "Wallabag",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named in scope sub-kinds"
+  },
+  {
+   "name": "Uptime Kuma",
+   "aliases": [],
+   "judge": "race",
+   "why": "named in scope sub-kinds"
+  },
+  {
+   "name": "Tandoor Recipes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "recipe manager, listed"
+  },
+  {
+   "name": "Stirling PDF",
+   "aliases": [],
+   "judge": "race",
+   "why": "PDF tools app, listed"
+  },
+  {
+   "name": "Bazarr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "subtitle manager, listed"
+  },
+  {
+   "name": "Jellyseerr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "media request app, listed"
+  },
+  {
+   "name": "Prowlarr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "indexer manager, listed"
+  },
+  {
+   "name": "Calibre-Web Automated",
+   "aliases": [
+    "calibre-web-automated"
+   ],
+   "judge": "heisenbug",
+   "why": "ebook library app"
+  },
+  {
+   "name": "Gonic",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "music server, listed"
+  },
+  {
+   "name": "Serviio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DLNA media server; not clearly listed"
+  },
+  {
+   "name": "Universal Media Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "media server; unsure listed"
+  },
+  {
+   "name": "PS3 Media Server",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "old UMS predecessor; unsure"
+  },
+  {
+   "name": "Orthanc",
+   "aliases": [
+    "Orthanc (server)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DICOM server; domain borderline"
+  },
+  {
+   "name": "Node-RED",
+   "aliases": [
+    "node-red"
+   ],
+   "judge": "race",
+   "why": "automation app, listed"
+  },
+  {
+   "name": "Syncthing",
+   "aliases": [],
+   "judge": "race",
+   "why": "named in scope sub-kinds"
+  },
+  {
+   "name": "Seafile",
+   "aliases": [],
+   "judge": "race",
+   "why": "file sync, listed"
+  },
+  {
+   "name": "OnlyOffice",
+   "aliases": [
+    "onlyoffice"
+   ],
+   "judge": "heisenbug",
+   "why": "office suite, listed"
+  },
+  {
+   "name": "Docspell",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "document manager, listed"
+  },
+  {
+   "name": "Documenso",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "document signing, listed"
+  },
+  {
+   "name": "DocuSeal",
+   "aliases": [
+    "docuseal"
+   ],
+   "judge": "heisenbug",
+   "why": "document signing, listed"
+  },
+  {
+   "name": "InvoicePlane",
+   "aliases": [
+    "invoiceplane"
+   ],
+   "judge": "heisenbug",
+   "why": "invoicing app, listed"
+  },
+  {
+   "name": "Grist",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "spreadsheet-database app, listed"
+  },
+  {
+   "name": "Datasette",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "data exploration app, listed"
+  },
+  {
+   "name": "GoatCounter",
+   "aliases": [
+    "goatcounter"
+   ],
+   "judge": "heisenbug",
+   "why": "web analytics, listed"
+  },
+  {
+   "name": "Rocket.Chat",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named in scope sub-kinds"
+  },
+  {
+   "name": "Zulip",
+   "aliases": [],
+   "judge": "race",
+   "why": "team chat, listed"
+  },
+  {
+   "name": "Akkoma",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "fediverse server, listed"
+  },
+  {
+   "name": "GoToSocial",
+   "aliases": [
+    "gotosocial"
+   ],
+   "judge": "heisenbug",
+   "why": "fediverse server, listed"
+  },
+  {
+   "name": "Hubzilla",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "social platform, listed"
+  },
+  {
+   "name": "BookWyrm",
+   "aliases": [
+    "Bookwyrm"
+   ],
+   "judge": "heisenbug",
+   "why": "social reading network, listed"
+  },
+  {
+   "name": "Gitbucket",
+   "aliases": [
+    "GitBucket"
+   ],
+   "judge": "heisenbug",
+   "why": "git hosting, listed"
+  },
+  {
+   "name": "OneDev",
+   "aliases": [
+    "onedev"
+   ],
+   "judge": "heisenbug",
+   "why": "git hosting, listed"
+  },
+  {
+   "name": "Gerrit",
+   "aliases": [],
+   "judge": "race",
+   "why": "awesome-selfhosted code review"
+  },
+  {
+   "name": "Phorge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted forge"
+  },
+  {
+   "name": "BTCPay Server",
+   "aliases": [
+    "btcpay-server"
+   ],
+   "judge": "race",
+   "why": "awesome-selfhosted payment processor"
+  },
+  {
+   "name": "Poste.io",
+   "aliases": [
+    "poste.io"
+   ],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted mail server"
+  },
+  {
+   "name": "Vaultwarden",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named In by scope"
+  },
+  {
+   "name": "Hyphanet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted listed"
+  },
+  {
+   "name": "GNUnet",
+   "aliases": [
+    "gnunet"
+   ],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted listed"
+  },
+  {
+   "name": "OnionShare",
+   "aliases": [
+    "onionshare"
+   ],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted file sharing"
+  },
+  {
+   "name": "Taiga",
+   "aliases": [],
+   "judge": "race",
+   "why": "awesome-selfhosted project management"
+  },
+  {
+   "name": "Anubis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "listed, but infrastructure-like"
+  },
+  {
+   "name": "Navidrome",
+   "aliases": [],
+   "judge": "race",
+   "why": "named media server in scope"
+  },
+  {
+   "name": "Zarafa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "defunct groupware, not listed"
+  },
+  {
+   "name": "phpGroupWare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "old groupware, not listed"
+  },
+  {
+   "name": "Gitorious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "defunct git hosting software"
+  },
+  {
+   "name": "OpenDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "self-hostable suite, name ambiguous"
+  }
+ ]
+}

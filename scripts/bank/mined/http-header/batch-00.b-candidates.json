@@ -1,0 +1,1115 @@
+{
+ "http-header": [
+  {
+   "name": "Accept",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "accept (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Accept-CH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "accept-ch (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Accept-Encoding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "accept-encoding (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Accept-Language",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "accept-language (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Accept-Patch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "accept-patch (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Accept-Post",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "accept-post (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Accept-Query",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "accept-query (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Accept-Ranges",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "accept-ranges (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Access-Control-Allow-Credentials",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-allow-credentials (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Access-Control-Allow-Headers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-allow-headers (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Access-Control-Allow-Methods",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-allow-methods (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Access-Control-Allow-Origin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-allow-origin (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Access-Control-Expose-Headers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-expose-headers (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Access-Control-Max-Age",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-max-age (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Access-Control-Request-Headers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-request-headers (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Access-Control-Request-Method",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-request-method (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Activate-Storage-Access",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "activate-storage-access (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Age",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "access-control-max-age (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Allow",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "access-control-allow-credentials (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Alt-Svc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "alt-svc (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Alt-Used",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "alt-used (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Attribution-Reporting-Eligible",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "attribution-reporting-eligible (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Attribution-Reporting-Register-Source",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "attribution-reporting-register-source (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Attribution-Reporting-Register-Trigger",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "attribution-reporting-register-trigger (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Authorization",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "authorization (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Available-Dictionary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "available-dictionary (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Cache-Control",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cache-control (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Clear-Site-Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "clear-site-data (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Connection",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "connection (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Digest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "content-digest (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Disposition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "content-disposition (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-DPR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "content-dpr (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Encoding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "content-encoding (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Language",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "content-language (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Length",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "content-length (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Location",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "content-location (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Range",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "content-range (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Security-Policy",
+   "aliases": [
+    "Content Security Policy",
+    "CSP"
+   ],
+   "judge": "race",
+   "evidence": "content-security-policy (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Security-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "content-security-policy-report-only (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Content-Type",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "content-type (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Cookie",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "cookie (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Critical-CH",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "critical-ch (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Cross-Origin-Embedder-Policy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cross-origin-embedder-policy (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Cross-Origin-Embedder-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cross-origin-embedder-policy-report-only (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Cross-Origin-Opener-Policy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cross-origin-opener-policy (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Cross-Origin-Resource-Policy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "cross-origin-resource-policy (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Date",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "date (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Device-Memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "device-memory (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Dictionary-ID",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "dictionary-id (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "DNT",
+   "aliases": [
+    "Do Not Track"
+   ],
+   "judge": "race",
+   "evidence": "dnt (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Downlink",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "downlink (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "DPR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "content-dpr (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Early-Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "early-data (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "ECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ect (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "ETag",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "etag (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Expect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "expect (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Expect-CT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "expect-ct (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Expires",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "expires (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Forwarded",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "forwarded (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "From",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "from (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Host",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "host (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Idempotency-Key",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "idempotency-key (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "If-Match",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "if-match (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "If-Modified-Since",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "if-modified-since (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "If-None-Match",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "if-none-match (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "If-Range",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "if-range (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "If-Unmodified-Since",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "if-unmodified-since (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Integrity-Policy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "integrity-policy (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Integrity-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "integrity-policy-report-only (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Keep-Alive",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "keep-alive (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Last-Modified",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "last-modified (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Link",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "link (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Location",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "content-location (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Max-Forwards",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "max-forwards (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "NEL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nel (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "No-Vary-Search",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "no-vary-search (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Observe-Browsing-Topics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "observe-browsing-topics (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Origin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "access-control-allow-origin (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Origin-Agent-Cluster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "origin-agent-cluster (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Permissions-Policy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "permissions-policy (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Permissions-Policy-Report-Only",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "permissions-policy-report-only (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Pragma",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pragma (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Prefer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "prefer (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Preference-Applied",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "preference-applied (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Priority",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "priority (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Proxy-Authenticate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "proxy-authenticate (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Proxy-Authorization",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "proxy-authorization (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Range",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "content-range (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Referer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "referer (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Referrer-Policy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "referrer-policy (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Refresh",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "refresh (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Report-To",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "report-to (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Reporting-Endpoints",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "reporting-endpoints (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Repr-Digest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "repr-digest (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Retry-After",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "retry-after (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "RTT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "rtt (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Save-Data",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "save-data (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Browsing-Topics",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-browsing-topics (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-Device-Memory",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-device-memory (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-DPR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-dpr (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-Prefers-Color-Scheme",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-prefers-color-scheme (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-Prefers-Reduced-Motion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-prefers-reduced-motion (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-Prefers-Reduced-Transparency",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-prefers-reduced-transparency (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Arch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-arch (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Bitness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-bitness (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Form-Factors",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-form-factors (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Full-Version",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-full-version (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Full-Version-List",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-full-version-list (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Mobile",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-mobile (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Model",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-model (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Platform",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-platform (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-Platform-Version",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-platform-version (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-UA-WoW64",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-ua-wow64 (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-Viewport-Height",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-viewport-height (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-Viewport-Width",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-viewport-width (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-CH-Width",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-width (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Fetch-Dest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-fetch-dest (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Fetch-Mode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-fetch-mode (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Fetch-Site",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-fetch-site (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Fetch-Storage-Access",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-fetch-storage-access (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Fetch-User",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-fetch-user (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-GPC",
+   "aliases": [
+    "Global Privacy Control"
+   ],
+   "judge": "heisenbug",
+   "evidence": "sec-gpc (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Private-State-Token",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-private-state-token (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Private-State-Token-Crypto-Version",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-private-state-token-crypto-version (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Private-State-Token-Lifetime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-private-state-token-lifetime (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Purpose",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-purpose (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Redemption-Record",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-redemption-record (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-Speculation-Tags",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-speculation-tags (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-WebSocket-Accept",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-websocket-accept (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-WebSocket-Extensions",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-websocket-extensions (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-WebSocket-Key",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "sec-websocket-key (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-WebSocket-Protocol",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-websocket-protocol (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Sec-WebSocket-Version",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-websocket-version (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Server",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "server (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Server-Timing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "server-timing (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Service-Worker",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "service-worker (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Service-Worker-Allowed",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "service-worker-allowed (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Service-Worker-Navigation-Preload",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "service-worker-navigation-preload (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Set-Cookie",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "set-cookie (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Set-Login",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "set-login (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "SourceMap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sourcemap (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Speculation-Rules",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "speculation-rules (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Strict-Transport-Security",
+   "aliases": [
+    "HTTP Strict Transport Security",
+    "HSTS"
+   ],
+   "judge": "race",
+   "evidence": "strict-transport-security (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Supports-Loading-Mode",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "supports-loading-mode (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "TE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "te (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Timing-Allow-Origin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "timing-allow-origin (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Tk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "tk (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Trailer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "trailer (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Transfer-Encoding",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "transfer-encoding (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Upgrade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "upgrade (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Upgrade-Insecure-Requests",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "upgrade-insecure-requests (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Use-As-Dictionary",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "use-as-dictionary (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "User-Agent",
+   "aliases": [
+    "User-Agent header"
+   ],
+   "judge": "npe",
+   "evidence": "user-agent (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Vary",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "no-vary-search (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Via",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "via (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Viewport-Width",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-viewport-width (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Want-Content-Digest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "want-content-digest (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Want-Repr-Digest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "want-repr-digest (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Warning",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "warning (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "Width",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "sec-ch-viewport-width (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "WWW-Authenticate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "www-authenticate (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-Content-Type-Options",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "x-content-type-options (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-DNS-Prefetch-Control",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x-dns-prefetch-control (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-Forwarded-For",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "x-forwarded-for (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-Forwarded-Host",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "x-forwarded-host (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-Forwarded-Proto",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "x-forwarded-proto (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-Frame-Options",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "x-frame-options (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-Permitted-Cross-Domain-Policies",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "x-permitted-cross-domain-policies (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-Powered-By",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "x-powered-by (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-Robots-Tag",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "x-robots-tag (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "X-XSS-Protection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "x-xss-protection (mdn/content/files/en-us/web/http/reference/headers (dir names))"
+  },
+  {
+   "name": "A-IM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A-IM (Wikipedia page: List of HTTP header fields (list entries))"
+  },
+  {
+   "name": "Accept-Charset",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Accept-Charset (Wikipedia page: List of HTTP header fields (list entries))"
+  },
+  {
+   "name": "Accept-Datetime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Accept-Datetime (Wikipedia page: List of HTTP header fields (list entries))"
+  },
+  {
+   "name": "Content-MD5",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Content-MD5 (Wikipedia page: List of HTTP header fields (list entries))"
+  },
+  {
+   "name": "HTTP2-Settings",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HTTP2-Settings (Wikipedia page: List of HTTP header fields (list entries))"
+  },
+  {
+   "name": "Delta-Base",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Delta-Base (Wikipedia page: List of HTTP header fields (list entries))"
+  },
+  {
+   "name": "IM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "A-IM (Wikipedia page: List of HTTP header fields (list entries))"
+  },
+  {
+   "name": "P3P",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "P3P (Wikipedia page: List of HTTP header fields (list entries))"
+  },
+  {
+   "name": "Public-Key-Pins",
+   "aliases": [
+    "HTTP Public Key Pinning",
+    "HPKP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HTTP Public Key Pinning (Wikipedia Category:Hypertext Transfer Protocol headers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Expect-CT",
+  "X-Powered-By",
+  "Pragma"
+ ],
+ "bitflip_candidates": [
+  "Sec-Purpose",
+  "Accept-Datetime",
+  "P3P"
+ ]
+}

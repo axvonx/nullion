@@ -1,0 +1,66 @@
+{
+ "bitflip": {
+  "name": "Flexplay",
+  "why": "oddity: Flexplay DVDs became unreadable about 48 hours after the package was opened, because a layer in the disc oxidised on contact with air."
+ },
+ "womm": [],
+ "womm_none": "The famous flops here (Virtual Boy, Zune, Google Wave, Nokia N-Gage) are answers a tech-literate player would type sincerely, and the deeper cuts are obscure rather than known as a shibboleth.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "PXL2000",
+    "why": "oddity: The PXL2000 recorded low-resolution black-and-white video onto ordinary audio cassettes by running the tape at high speed, and it later became a cult tool for experimental filmmakers."
+   },
+   {
+    "name": "XBAND",
+    "why": "first: XBAND was a dial-up modem cartridge for the SNES and Genesis that offered online matchmaking and multiplayer over phone lines in the mid-1990s."
+   }
+  ],
+  "womm": [
+   {
+    "name": "DIVX",
+    "kind": "insider",
+    "why": "Circuit City's pay-per-view DVD format that self-locked discs, an in-the-know flop pick, though many tech-literate players would type it sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A consumer media format sold to customers as a product: disposable 'rental' DVDs that shipped in 2003 (Disney tested them as EZ-D), sold poorly and were abandoned.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "Flexplay DVDs were designed to self-destruct: once the airtight package was opened, a dye layer oxidised and the disc became unreadable after about 48 hours.",
+   "why": "The strongest case against it is that it might be merely obscure, but it is a shipped, failed product with a memorable gimmick, so it is not just obscure. Players reach for Betamax, HD DVD or MiniDisc for a failed format. Almost nobody types Flexplay, yet the self-destructing-DVD story lands at once when revealed."
+  },
+  "contenders": [
+   {
+    "name": "Flexplay",
+    "member": true,
+    "member_why": "A failed consumer media format that actually shipped (disposable DVDs, 2003).",
+    "kind": "oddity",
+    "famous_for": "Flexplay DVDs became unreadable about 48 hours after the package was opened, because a layer in the disc oxidised on contact with air.",
+    "why": "Players pick famous format wars, such as Betamax and HD DVD, not this short-lived disposable-disc experiment."
+   },
+   {
+    "name": "PXL2000",
+    "member": true,
+    "member_why": "Consumer hardware: a Fisher-Price toy camcorder sold in 1987 that failed commercially and was discontinued.",
+    "kind": "oddity",
+    "famous_for": "The PXL2000 recorded low-resolution black-and-white video onto ordinary audio cassettes by running the tape at high speed, and it later became a cult tool for experimental filmmakers.",
+    "why": "It was a toy-aisle flop that almost no player thinks of as a tech failure."
+   },
+   {
+    "name": "XBAND",
+    "member": true,
+    "member_why": "A consumer hardware accessory and online service that launched in 1994 and was shut down after weak uptake.",
+    "kind": "first",
+    "famous_for": "XBAND was a dial-up modem cartridge for the SNES and Genesis that offered online matchmaking and multiplayer over phone lines in the mid-1990s.",
+    "why": "Players remember failed consoles, not an obscure modem peripheral for 16-bit consoles."
+   }
+  ],
+  "recommended": "Flexplay",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

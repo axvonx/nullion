@@ -1,0 +1,935 @@
+{
+ "online-shopping-site": [
+  {
+   "name": "Amazon",
+   "aliases": [
+    "Amazon Marketplace",
+    "Amazon.com"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Amazon Appstore (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "eBay",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "EBay (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Etsy",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Etsy (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Walmart",
+   "aliases": [
+    "Walmart.com"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Walmart (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Target",
+   "aliases": [
+    "Target Corporation"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Target Corporation (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Best Buy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Best Buy (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Temu",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Temu (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Newegg",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Newegg (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Costco",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Costco (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "IKEA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IKEA (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  {
+   "name": "Wayfair",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wayfair (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Chewy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chewy (company) (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Craigslist",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "24 Hours on Craigslist (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Gumtree",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gumtree (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Kijiji",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kijiji (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Mercari",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Mercari (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Mercado Libre",
+   "aliases": [
+    "MercadoLibre"
+   ],
+   "judge": "leak",
+   "evidence": "MercadoLibre (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Flipkart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Flipkart (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  {
+   "name": "Rakuten",
+   "aliases": [
+    "Rakuten.com"
+   ],
+   "judge": "leak",
+   "evidence": "Rakuten.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Wish",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Wish (company) (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Poshmark",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Poshmark (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Zazzle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Zazzle (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "ThredUp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ThredUp (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "The RealReal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "The RealReal (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Zappos",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zappos (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Jet.com",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Jet.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Woot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Woot (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Webvan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Webvan (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Pets.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pets.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "eToys",
+   "aliases": [
+    "EToys.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EToys.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Kozmo.com",
+   "aliases": [
+    "Kozmo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kozmo.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Value America",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Value America (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Cyberian Outpost",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberian Outpost (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Egghead Software",
+   "aliases": [
+    "Egghead"
+   ],
+   "judge": "race",
+   "evidence": "Egghead Software (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Diapers.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Diapers.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Drugstore.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Drugstore.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "HomeGrocer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HomeGrocer (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Urbanfetch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Urbanfetch (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Fingerhut",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fingerhut (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Lands' End",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lands' End (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "L.L.Bean",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "L.L.Bean (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Zulily",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zulily (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Gilt Groupe",
+   "aliases": [
+    "Gilt"
+   ],
+   "judge": "race",
+   "evidence": "Gilt Groupe (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "HauteLook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "HauteLook (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Shopbop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shopbop (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Backcountry.com",
+   "aliases": [
+    "Backcountry"
+   ],
+   "judge": "race",
+   "evidence": "Backcountry.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Moosejaw",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Moosejaw (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Bodybuilding.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bodybuilding.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "CafePress",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CafePress (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Teespring",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Teespring (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Threadless",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Threadless (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Bandcamp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bandcamp (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Beatport",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beatport (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Alibris",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alibris (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Half.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Half.com (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Barnes & Noble",
+   "aliases": [
+    "Barnesandnoble.com"
+   ],
+   "judge": "leak",
+   "evidence": "Amazon.com, Inc. v. Barnesandnoble.com, Inc. (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Powell's Books",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Powell's Books (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "ThriftBooks",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThriftBooks (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Better World Books",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Better World Books (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Monoprice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Monoprice (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Adafruit",
+   "aliases": [
+    "Adafruit Industries"
+   ],
+   "judge": "race",
+   "evidence": "Adafruit Industries (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "SparkFun",
+   "aliases": [
+    "SparkFun Electronics"
+   ],
+   "judge": "race",
+   "evidence": "SparkFun Electronics (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Micro Center",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Micro Center (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "TigerDirect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TigerDirect (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "B&H Photo",
+   "aliases": [
+    "B&H"
+   ],
+   "judge": "race",
+   "evidence": "B&H Photo (Wikipedia Category:Consumer electronics retailers of the United States (article titles))"
+  },
+  {
+   "name": "Adorama",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Adorama (Wikipedia Category:Consumer electronics retailers of the United States (article titles))"
+  },
+  {
+   "name": "Crutchfield",
+   "aliases": [
+    "Crutchfield Corporation"
+   ],
+   "judge": "race",
+   "evidence": "Crutchfield Corporation (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Sweetwater",
+   "aliases": [
+    "Sweetwater Sound"
+   ],
+   "judge": "race",
+   "evidence": "Sweetwater Sound (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "ThinkGeek",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ThinkGeek (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Sears",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sears (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "JCPenney",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "JCPenney (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Montgomery Ward",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Montgomery Ward (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Circuit City",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Circuit City (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "CompUSA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CompUSA (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Fry's Electronics",
+   "aliases": [
+    "Fry's"
+   ],
+   "judge": "race",
+   "evidence": "Fry's Electronics (Wikipedia Category:Consumer electronics retailers of the United States (article titles))"
+  },
+  {
+   "name": "Dell",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dell (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Microsoft Store",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Microsoft Store (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Google Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Google Store (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  {
+   "name": "Kindle Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kindle Store (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Amazon Appstore",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Amazon Appstore (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Chrome Web Store",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chrome Web Store (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "GameStop",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GameStop (Wikipedia Category:Consumer electronics retailers of the United States (article titles))"
+  },
+  {
+   "name": "1-800-Flowers.com",
+   "aliases": [
+    "1-800-Flowers"
+   ],
+   "judge": "race",
+   "evidence": "1-800-Flowers.com, Inc. (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "ProFlowers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ProFlowers (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "FreshDirect",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "FreshDirect (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Peapod",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Peapod (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Wine.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wine.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Petco",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Petco (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Dick's Sporting Goods",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dick's Sporting Goods (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "REI",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "REI (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Home Depot",
+   "aliases": [
+    "The Home Depot"
+   ],
+   "judge": "npe",
+   "evidence": "Home Depot (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  {
+   "name": "Lowe's",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Lowe's (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  {
+   "name": "Kmart",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kmart (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  {
+   "name": "Sam's Club",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Sam's Club (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "OfferUp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OfferUp (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Letgo",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Letgo (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Wallapop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wallapop (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Quikr",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Quikr (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Swappa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Swappa (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Reverb",
+   "aliases": [
+    "Reverb.com"
+   ],
+   "judge": "race",
+   "evidence": "Reverb.com (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Everlane",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Everlane (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Warby Parker",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Warby Parker (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Zenni Optical",
+   "aliases": [
+    "Zenni"
+   ],
+   "judge": "race",
+   "evidence": "Zenni Optical (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Whatnot",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Whatnot (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Novica",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Novica (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Boxed",
+   "aliases": [
+    "Boxed, Inc."
+   ],
+   "judge": "race",
+   "evidence": "Boxed, Inc. (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Karmaloop",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Karmaloop (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "ModCloth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ModCloth (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Nasty Gal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Nasty Gal (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Fashionphile",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fashionphile (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Tradesy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tradesy (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Storenvy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Storenvy (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Hayneedle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hayneedle (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Blue Nile",
+   "aliases": [
+    "Blue Nile Inc."
+   ],
+   "judge": "race",
+   "evidence": "Blue Nile Inc. (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Drizly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Drizly (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Gopuff",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gopuff (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Yihaodian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yihaodian (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  {
+   "name": "Future Shop",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Future Shop (Wikipedia Category:Superstores in the United States (article titles))"
+  },
+  {
+   "name": "Çiçeksepeti",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Çiçeksepeti (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Yamibuy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yamibuy (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "UBid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UBid (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "QuiBids",
+   "aliases": [
+    "QuiBids.com"
+   ],
+   "judge": "heisenbug",
+   "evidence": "QuiBids.com (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "DealDash",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DealDash (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "GunBroker.com",
+   "aliases": [
+    "GunBroker"
+   ],
+   "judge": "race",
+   "evidence": "GunBroker.com (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Vroom",
+   "aliases": [
+    "Vroom, Inc."
+   ],
+   "judge": "race",
+   "evidence": "Vroom, Inc. (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Teachers Pay Teachers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Teachers Pay Teachers (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Creative Market",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Creative Market (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Goldbelly",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Goldbelly (Wikipedia Category:Online marketplaces of the United States (article titles))"
+  },
+  {
+   "name": "Uncommon Goods",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Uncommon Goods (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Brandless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brandless (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Fanatics",
+   "aliases": [
+    "Fanatics, Inc."
+   ],
+   "judge": "race",
+   "evidence": "Fanatics, Inc. (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Eyebuydirect",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Eyebuydirect (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Dermstore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dermstore (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Lillian Vernon",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lillian Vernon (company) (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Entertainment Earth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Entertainment Earth (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Funagain Games",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Funagain Games (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "CD Universe",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "CD Universe (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "eBags.com",
+   "aliases": [
+    "EBags.com"
+   ],
+   "judge": "race",
+   "evidence": "EBags.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Ashford.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ashford.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Shoes.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shoes.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Endless.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Endless.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Piperlime",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Piperlime (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "Magazines.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Magazines.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  },
+  {
+   "name": "DVDEmpire.com",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DVDEmpire.com (Wikipedia Category:Online retailers of the United States (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Webvan",
+  "Kozmo.com",
+  "eToys"
+ ],
+ "bitflip_candidates": [
+  "Cyberian Outpost",
+  "Value America",
+  "Urbanfetch"
+ ]
+}

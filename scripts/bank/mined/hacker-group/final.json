@@ -1,0 +1,2314 @@
+{
+ "hacker-group": [
+  {
+   "name": "Anonymous",
+   "aliases": [
+    "Anonymous (hacker group)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LulzSec",
+   "aliases": [
+    "Lulz Security"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lazarus Group",
+   "aliases": [
+    "APT38",
+    "Hidden Cobra",
+    "Zinc"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Chaos Computer Club",
+   "aliases": [
+    "CCC"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Cozy Bear",
+   "aliases": [
+    "APT29",
+    "Midnight Blizzard",
+    "The Dukes",
+    "Nobelium"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "The 414s",
+   "aliases": [
+    "414s",
+    "414 gang"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Legion of Doom",
+   "aliases": [
+    "LoD",
+    "Legion of Doom (hacker group)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "PLA Unit 61398",
+   "aliases": [
+    "APT1",
+    "Comment Crew",
+    "Unit 61398"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Syrian Electronic Army",
+   "aliases": [
+    "SEA"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Lizard Squad",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Anonymous Sudan",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cult of the Dead Cow",
+   "aliases": [
+    "cDc",
+    "cDc Communications"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Lapsus$",
+   "aliases": [
+    "DEV-0537",
+    "Lapsus"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Turla",
+   "aliases": [
+    "Venomous Bear",
+    "Snake",
+    "Turla (malware)",
+    "Uroburos",
+    "Waterbug"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Masters of Deception",
+   "aliases": [
+    "MoD"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Killnet",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FIN7",
+   "aliases": [
+    "Carbon Spider"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Carbanak",
+   "aliases": [
+    "Anunak"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "REvil",
+   "aliases": [
+    "Sodinokibi"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "LockBit",
+   "aliases": [
+    "LockBit gang"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DarkSide",
+   "aliases": [
+    "DarkSide (hacker group)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The Shadow Brokers",
+   "aliases": [
+    "Shadow Brokers"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Wizard Spider",
+   "aliases": [
+    "Grim Spider",
+    "TrickBot gang",
+    "UNC1878"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Clop",
+   "aliases": [
+    "Cl0p",
+    "Clop (hacker group)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BlackCat",
+   "aliases": [
+    "ALPHV"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Akira",
+   "aliases": [
+    "Akira (ransomware)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hive",
+   "aliases": [
+    "Hive (ransomware)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vice Society",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Dark Overlord",
+   "aliases": [
+    "The Dark Overlord (hacker group)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Predatory Sparrow",
+   "aliases": [
+    "Gonjeshke Darande"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Cyber Partisans",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CyberBerkut",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Noname057(16)",
+   "aliases": [
+    "NoName057"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MuddyWater",
+   "aliases": [
+    "Seedworm",
+    "MuddyWater (hacker group)",
+    "Mercury"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rocket Kitten",
+   "aliases": [
+    "Flying Kitten"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ricochet Chollima",
+   "aliases": [
+    "APT37",
+    "ScarCruft"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ghostwriter",
+   "aliases": [
+    "Ghostwriter (hacker group)",
+    "UNC1151"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Iranian Cyber Army",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yemen Cyber Army",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Honker Union",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Red Hacker Alliance",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "L0pht",
+   "aliases": [
+    "L0pht Heavy Industries"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Milw0rm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Level Seven",
+   "aliases": [
+    "Level Seven (hacker group)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UGNazi",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Antisec Movement",
+   "aliases": [
+    "AntiSec"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "OurMine",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RedHack",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Xbox Underground",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Goatse Security",
+   "aliases": [
+    "GoatSec"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Ghost Security",
+   "aliases": [
+    "GhostSec"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ghost Squad Hackers",
+   "aliases": [
+    "GSH"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "NullCrew",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MalSec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SiegedSec",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Void Manticore",
+   "aliases": [
+    "Handala Hack Team",
+    "Banished Kitten",
+    "Storm-0842",
+    "Handala"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dark Storm Team",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Qilin",
+   "aliases": [
+    "Agenda",
+    "Qilin (cybercrime group)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rhysida",
+   "aliases": [
+    "Rhysida (hacker group)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "RagnarLocker",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Royal",
+   "aliases": [
+    "Royal (cyber gang)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Play",
+   "aliases": [
+    "Play (hacker group)",
+    "PlayCrypt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Gentlemen",
+   "aliases": [
+    "The Gentlemen (ransomware group)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Scattered Lapsus$ Hunters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PLATINUM",
+   "aliases": [
+    "PLATINUM (cybercrime group)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Infraud Organization",
+   "aliases": [
+    "Infraud"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phone Losers of America",
+   "aliases": [
+    "PLA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TESO",
+   "aliases": [
+    "TESO (Austrian hacker group)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "W00w00",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "P.H.I.R.M.",
+   "aliases": [
+    "PHIRM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hacktivismo",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "World of Hell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Insanity Zine Corp.",
+   "aliases": [
+    "Insanity Zine Corp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genocide2600",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GlobalHell",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Global kOS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hackweiser",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hack Canada",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anonymous International",
+   "aliases": [
+    "Shaltai Boltai",
+    "Shaltay Boltay"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AnonCoders",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Anonplus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bangladesh Black Hat Hackers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Crime Boys",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Croatian Revolution Hackers",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyber Jihad Movement",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deface Peru",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Derp",
+   "aliases": [
+    "Derp (hacker group)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GoldenJackal",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Guacamaya",
+   "aliases": [
+    "Guacamaya (hacktivist group)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Islamic State Hacking Division",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Israeli Elite Force",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Legion Hacktivist Group",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lords of Dharmaraja",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LulzRaft",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LulzSecPeru",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Network Crack Program Hacker Group",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pakbugs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Powerful Greek Army",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Prime Suspectz",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sakura Samurai",
+   "aliases": [
+    "Sakura Samurai (group)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Securax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stargazer Goblin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tapandegan",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Team Xecuter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Teamp0ison",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TeslaTeam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Unknowns",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TurkHackTeam",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UXu",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ukrainian Cyber Alliance",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Dark Basin",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Berserk Bear",
+   "aliases": [
+    "Dragonfly",
+    "Energetic Bear",
+    "Crouching Yeti"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Charming Kitten",
+   "aliases": [
+    "APT35",
+    "Phosphorus",
+    "Mint Sandstorm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Fancy Bear",
+   "aliases": [
+    "APT28",
+    "Sofacy",
+    "Strontium",
+    "Forest Blizzard",
+    "Sednit"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Sandworm",
+   "aliases": [
+    "Sandworm (hacker group)",
+    "Voodoo Bear",
+    "APT44",
+    "Unit 74455"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Scattered Spider",
+   "aliases": [
+    "UNC3944",
+    "Octo Tempest"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Telecomix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elfin Team",
+   "aliases": [
+    "APT33",
+    "Refined Kitten"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Numbered Panda",
+   "aliases": [
+    "APT12",
+    "DynCalc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LightBasin",
+   "aliases": [
+    "UNC1945"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gamaredon",
+   "aliases": [
+    "Primitive Bear",
+    "Armageddon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "DarkHotel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Double Dragon",
+   "aliases": [
+    "APT41",
+    "Winnti Group",
+    "Barium",
+    "Axiom"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "DCLeaks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The Binary Guardians",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Red Apollo",
+   "aliases": [
+    "APT10",
+    "Stone Panda",
+    "Cicada",
+    "menuPass"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "CyberResistance",
+   "aliases": [
+    "InformNapalm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ShadowCrew",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Conti",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Equation Group",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Hafnium",
+   "aliases": [
+    "Silk Typhoon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "IT Army of Ukraine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NCPH",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PampaLeaks",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Piratas Unidos Argentinos",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT2",
+   "aliases": [
+    "PLA Unit 61486",
+    "Unit 61486"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT3",
+   "aliases": [
+    "Buckeye"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "APT15",
+   "aliases": [
+    "Vixen Panda",
+    "Ke3chang"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT17",
+   "aliases": [
+    "DeputyDog"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT18",
+   "aliases": [
+    "Dynamite Panda",
+    "Scandium"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT19",
+   "aliases": [
+    "Codoso Team"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT20",
+   "aliases": [
+    "Wocao"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT22",
+   "aliases": [
+    "Suckfly"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT26",
+   "aliases": [
+    "Turbine Panda"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT27",
+   "aliases": [
+    "Emissary Panda"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT30",
+   "aliases": [
+    "Naikon",
+    "PLA Unit 78020",
+    "Unit 78020"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "APT31",
+   "aliases": [
+    "Zirconium",
+    "Violet Typhoon"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "APT40",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tropic Trooper",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Volt Typhoon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Flax Typhoon",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Charcoal Typhoon",
+   "aliases": [
+    "Chromium"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Salmon Typhoon",
+   "aliases": [
+    "Sodium"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Salt Typhoon",
+   "aliases": [
+    "GhostEmperor",
+    "FamousSparrow"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Liminal Panda",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MirrorFace",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mustang Panda",
+   "aliases": [
+    "UNC6384"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "UNC3886",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Phantom Taurus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UNC2814",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Animal Farm",
+   "aliases": [
+    "SNOWGLOBE",
+    "ATK8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gorgon Group",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Transparent Tribe",
+   "aliases": [
+    "APT36",
+    "Operation C-Major"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SideCopy",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helix Kitten",
+   "aliases": [
+    "APT34",
+    "OilRig"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pioneer Kitten",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Remix Kitten",
+   "aliases": [
+    "APT39",
+    "ITG07",
+    "Chafer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Kimsuky",
+   "aliases": [
+    "APT43"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "StrongPity",
+   "aliases": [
+    "APT-C-41",
+    "Promethium"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sea Turtle",
+   "aliases": [
+    "Marbled Dust",
+    "Teal Kurma",
+    "Silicon",
+    "Cosmic Wolf",
+    "UNC1326"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SandCat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "OceanLotus",
+   "aliases": [
+    "APT32"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "APT-C-35",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bahamut",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Confucius",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hangover Group",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ModifiedElephant",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Patchwork",
+   "aliases": [
+    "Dark Samurai"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SideWinder",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ShinyHunters",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gay Nigger Association of America",
+   "aliases": [
+    "GNAA"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Phantom Access",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pangu Team",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Helith",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Jabaroot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Plover-NET",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Jewish Internet Defense Force",
+   "aliases": [
+    "JIDF"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Project Sauron",
+   "aliases": [
+    "Strider"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Team Jorge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "GnosticPlayers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Celeb Jihad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Zeroday Emergency Response Team",
+   "aliases": [
+    "ZERT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Voiceless Victims",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Bureau 121",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Spies for Peace",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Jabber Zeus",
+   "aliases": [
+    "Jabber Zeus crew"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Evaluation Group",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Scybers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Urpage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Anonymous",
+    "b": "Anonymous Sudan",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "DarkSide",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "Clop",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "MuddyWater",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "Ghostwriter",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "Rhysida",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "Play",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "Anonymous International",
+    "score": 1.46,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "Derp",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Anonymous",
+    "b": "Sandworm",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "LulzSec",
+    "b": "LulzSecPeru",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "Ricochet Chollima",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "Charming Kitten",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "Elfin Team",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "APT3",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "APT30",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "APT31",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "Transparent Tribe",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "Helix Kitten",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "Remix Kitten",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lazarus Group",
+    "b": "OceanLotus",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cozy Bear",
+    "b": "Fancy Bear",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cozy Bear",
+    "b": "APT2",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cozy Bear",
+    "b": "APT20",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cozy Bear",
+    "b": "APT22",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cozy Bear",
+    "b": "APT26",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Cozy Bear",
+    "b": "APT27",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "Phone Losers of America",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "Numbered Panda",
+    "score": 0.74,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "Red Apollo",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "APT2",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "APT15",
+    "score": 0.44,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "APT17",
+    "score": 0.46,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "APT18",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "APT19",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "PLA Unit 61398",
+    "b": "APT30",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Syrian Electronic Army",
+    "b": "Sea Turtle",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lapsus$",
+    "b": "Scattered Lapsus$ Hunters",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DarkSide",
+    "b": "Clop",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DarkSide",
+    "b": "MuddyWater",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DarkSide",
+    "b": "Ghostwriter",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DarkSide",
+    "b": "Rhysida",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DarkSide",
+    "b": "Play",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DarkSide",
+    "b": "Derp",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DarkSide",
+    "b": "Sandworm",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clop",
+    "b": "MuddyWater",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clop",
+    "b": "Ghostwriter",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clop",
+    "b": "Rhysida",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clop",
+    "b": "Play",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clop",
+    "b": "Derp",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Clop",
+    "b": "Sandworm",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Akira",
+    "b": "Hive",
+    "score": 0.51,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MuddyWater",
+    "b": "Ghostwriter",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MuddyWater",
+    "b": "Rhysida",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MuddyWater",
+    "b": "Play",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MuddyWater",
+    "b": "Derp",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "MuddyWater",
+    "b": "Sandworm",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "Charming Kitten",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "Elfin Team",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "APT3",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "APT30",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "APT31",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "Transparent Tribe",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "Helix Kitten",
+    "score": 0.28,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "Remix Kitten",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ricochet Chollima",
+    "b": "OceanLotus",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ghostwriter",
+    "b": "Rhysida",
+    "score": 0.55,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ghostwriter",
+    "b": "Play",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ghostwriter",
+    "b": "Derp",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ghostwriter",
+    "b": "Sandworm",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Iranian Cyber Army",
+    "b": "Yemen Cyber Army",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Hacker Alliance",
+    "b": "RedHack",
+    "score": 1.28,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Goatse Security",
+    "b": "Ghost Security",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Qilin",
+    "b": "PLATINUM",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rhysida",
+    "b": "Play",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rhysida",
+    "b": "Derp",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rhysida",
+    "b": "Sandworm",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Play",
+    "b": "Derp",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Play",
+    "b": "Sandworm",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Phone Losers of America",
+    "b": "APT2",
+    "score": 0.83,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Phone Losers of America",
+    "b": "APT30",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Derp",
+    "b": "Sandworm",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Guacamaya",
+    "b": "Legion Hacktivist Group",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sakura Samurai",
+    "b": "Patchwork",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Charming Kitten",
+    "b": "Elfin Team",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Charming Kitten",
+    "b": "APT3",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Charming Kitten",
+    "b": "APT30",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Charming Kitten",
+    "b": "APT31",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Charming Kitten",
+    "b": "Transparent Tribe",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Charming Kitten",
+    "b": "Helix Kitten",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Charming Kitten",
+    "b": "Remix Kitten",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Charming Kitten",
+    "b": "OceanLotus",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fancy Bear",
+    "b": "APT2",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fancy Bear",
+    "b": "APT20",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fancy Bear",
+    "b": "APT22",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fancy Bear",
+    "b": "APT26",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fancy Bear",
+    "b": "APT27",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sandworm",
+    "b": "Double Dragon",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sandworm",
+    "b": "APT40",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Sandworm",
+    "b": "Kimsuky",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elfin Team",
+    "b": "APT3",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elfin Team",
+    "b": "APT30",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elfin Team",
+    "b": "APT31",
+    "score": 0.31,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elfin Team",
+    "b": "Transparent Tribe",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elfin Team",
+    "b": "Helix Kitten",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elfin Team",
+    "b": "Remix Kitten",
+    "score": 0.37,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Elfin Team",
+    "b": "OceanLotus",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Numbered Panda",
+    "b": "Red Apollo",
+    "score": 0.57,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Numbered Panda",
+    "b": "APT15",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Numbered Panda",
+    "b": "APT17",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Numbered Panda",
+    "b": "APT18",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Numbered Panda",
+    "b": "APT19",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Numbered Panda",
+    "b": "APT26",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Numbered Panda",
+    "b": "APT27",
+    "score": 1.45,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Double Dragon",
+    "b": "APT40",
+    "score": 0.48,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Double Dragon",
+    "b": "Kimsuky",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Apollo",
+    "b": "APT15",
+    "score": 0.45,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Apollo",
+    "b": "APT17",
+    "score": 0.33,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Apollo",
+    "b": "APT18",
+    "score": 0.53,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Red Apollo",
+    "b": "APT19",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Equation Group",
+    "b": "Evaluation Group",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hafnium",
+    "b": "APT31",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hafnium",
+    "b": "Salmon Typhoon",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hafnium",
+    "b": "Salt Typhoon",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT3",
+    "b": "Transparent Tribe",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT3",
+    "b": "Helix Kitten",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT3",
+    "b": "Remix Kitten",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT3",
+    "b": "OceanLotus",
+    "score": 0.29,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT30",
+    "b": "Transparent Tribe",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT30",
+    "b": "Helix Kitten",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT30",
+    "b": "Remix Kitten",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT30",
+    "b": "OceanLotus",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT31",
+    "b": "Volt Typhoon",
+    "score": 1.5,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "APT31",
+    "b": "Salt Typhoon",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT31",
+    "b": "Transparent Tribe",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT31",
+    "b": "Helix Kitten",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT31",
+    "b": "Remix Kitten",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT31",
+    "b": "OceanLotus",
+    "score": 0.61,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "APT40",
+    "b": "Kimsuky",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Volt Typhoon",
+    "b": "Salt Typhoon",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Salmon Typhoon",
+    "b": "Salt Typhoon",
+    "score": 1.69,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Transparent Tribe",
+    "b": "Helix Kitten",
+    "score": 0.27,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Transparent Tribe",
+    "b": "Remix Kitten",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Transparent Tribe",
+    "b": "OceanLotus",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Helix Kitten",
+    "b": "Remix Kitten",
+    "score": 0.64,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Helix Kitten",
+    "b": "OceanLotus",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Remix Kitten",
+    "b": "OceanLotus",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StrongPity",
+    "b": "APT-C-35",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Trojitá",
+  "aliases": [
+   "Trojita"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "KMail",
+  "aliases": [
+   "KDE Mail"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MailTime",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Kolab Now",
+  "aliases": [
+   "Kolab"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Forté Agent",
+  "aliases": [
+   "Forte Agent"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Fastmail",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Pine",
+  "aliases": [
+   "Pine (email client)",
+   "Program for Internet News and Email"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Alpine",
+  "aliases": [
+   "Alpine (email client)",
+   "Alternatively Licensed Program for Internet News and Email"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Titan Mail",
+  "aliases": [
+   "Titan (email)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mailpile",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Ltt.rs",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hotmail",
+  "aliases": [
+   "MSN Hotmail",
+   "Windows Live Hotmail"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "exmh",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Spike",
+  "aliases": [
+   "Spike (application)"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Mynigma",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Roundcube",
+  "aliases": [
+   "roundcubemail",
+   "Roundcube Webmail"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "IMP",
+  "aliases": [
+   "Internet Messaging Program"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RocketMail",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "mutt",
+  "aliases": [
+   "Mutt (email client)"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "aerc",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

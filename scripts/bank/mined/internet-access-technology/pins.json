@@ -1,0 +1,72 @@
+{
+ "bitflip": {
+  "name": "CorDECT",
+  "why": "first: IIT Madras's TeNeT group built CorDECT on the DECT cordless-phone standard to deliver low-cost voice plus 35/70 kbit/s internet to rural India."
+ },
+ "womm": [],
+ "womm_none": "No candidate is both a deliberate show-off move and clearly not a sincere answer: ISDN, DOCSIS, WiMAX, G.fast and GPON are what ordinary tech readers type sincerely, and the rest are obscure rather than known as in-jokes.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Teledesic",
+    "why": "cautionary: Teledesic was a Craig McCaw venture backed by Bill Gates that planned an 'internet in the sky' of 840 low-Earth-orbit satellites, later cut to 288, and suspended satellite work in 2002 after launching only one experimental satellite."
+   },
+   {
+    "name": "Ricochet",
+    "why": "oddity: Metricom's Ricochet network delivered wireless internet through a mesh of shoebox-sized radios mounted on streetlight poles, and Metricom went bankrupt in 2001."
+   }
+  ],
+  "womm": [
+   {
+    "name": "broadband over power lines",
+    "kind": "joke",
+    "why": "Players may bring up 'internet through the wall socket' as a quirky pick, but its reputation as an in-joke is thin and many would type it sincerely."
+   },
+   {
+    "name": "ISDN",
+    "kind": "joke",
+    "why": "The 'It Still Does Nothing' backronym is a known in-joke, but ISDN is also a textbook sincere answer."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A wireless local loop access technology: DECT-based radio last-mile links that connected subscribers to the telephone network and to dial-up-class internet.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "CorDECT was developed by the TeNeT group at IIT Madras, led by Ashok Jhunjhunwala, from the European DECT cordless-phone standard to give rural Indian villages simultaneous voice and 35/70 kbit/s internet; it powered n-Logue's village internet kiosks.",
+   "why": "Case against: it could be dismissed as an obscure regional wireless local loop product, and its story is solid but not jaw-dropping. Still, almost no player outside Indian telecom history would type it, and repurposing a cordless-phone standard to bring the internet to villages is a real, retellable origin story."
+  },
+  "contenders": [
+   {
+    "name": "CorDECT",
+    "member": true,
+    "member_why": "Wireless local loop last-mile access technology.",
+    "kind": "first",
+    "famous_for": "IIT Madras's TeNeT group built CorDECT on the DECT cordless-phone standard to deliver low-cost voice plus 35/70 kbit/s internet to rural India.",
+    "why": "Virtually unknown outside Indian telecom circles, so players almost never type it."
+   },
+   {
+    "name": "Teledesic",
+    "member": true,
+    "member_why": "A planned LEO satellite internet access system, a forerunner of Starlink.",
+    "kind": "cautionary",
+    "famous_for": "Teledesic was a Craig McCaw venture backed by Bill Gates that planned an 'internet in the sky' of 840 low-Earth-orbit satellites, later cut to 288, and suspended satellite work in 2002 after launching only one experimental satellite.",
+    "why": "A failed 1990s project that players don't recall, though the Gates-backed pre-Starlink failure is widely retold once revealed."
+   },
+   {
+    "name": "Ricochet",
+    "member": true,
+    "member_why": "Historical wireless metropolitan internet access technology.",
+    "kind": "oddity",
+    "famous_for": "Metricom's Ricochet network delivered wireless internet through a mesh of shoebox-sized radios mounted on streetlight poles, and Metricom went bankrupt in 2001.",
+    "why": "A short-lived late-1990s service that few players remember, but the streetlight-mesh story is memorable."
+   }
+  ],
+  "recommended": "CorDECT",
+  "tricky": true,
+  "tricky_why": "CorDECT passes and is the confirmed pick. Teledesic may have the stronger and more widely retold story: a Bill Gates-backed 840-satellite pre-Starlink constellation that collapsed. The owner should decide whether to keep CorDECT or switch to Teledesic."
+ },
+ "womm_dropped": []
+}

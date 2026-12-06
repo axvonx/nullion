@@ -1,0 +1,82 @@
+{
+ "mac-bundled-app": [
+  {
+   "name": "iWork",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Preinstalled Apple suite"
+  },
+  {
+   "name": "iLife",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Preinstalled Apple suite"
+  },
+  {
+   "name": "Messages",
+   "aliases": [
+    "iChat"
+   ],
+   "judge": "leak",
+   "why": "Bundled app; iChat successor"
+  },
+  {
+   "name": "Music",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Bundled; iTunes successor"
+  },
+  {
+   "name": "Photos",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Bundled; iPhoto successor"
+  },
+  {
+   "name": "Journal",
+   "aliases": [],
+   "judge": "race",
+   "why": "Bundled with recent macOS"
+  },
+  {
+   "name": "Find My",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Bundled since Catalina"
+  },
+  {
+   "name": "Note Pad",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Classic desk accessory"
+  },
+  {
+   "name": "Puzzle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Classic desk accessory"
+  },
+  {
+   "name": "System Settings",
+   "aliases": [
+    "System Preferences"
+   ],
+   "judge": "npe",
+   "why": "Bundled settings app"
+  },
+  {
+   "name": "Cyberdog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Apple bundled classic internet suite"
+  },
+  {
+   "name": "AppleWorks",
+   "aliases": [
+    "ClarisWorks"
+   ],
+   "judge": "race",
+   "why": "Preinstalled on iMacs"
+  }
+ ]
+}

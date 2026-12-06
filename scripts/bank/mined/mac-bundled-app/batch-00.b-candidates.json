@@ -1,0 +1,467 @@
+{
+ "mac-bundled-app": [
+  {
+   "name": "Calculator",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Calculator (Apple) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Calendar",
+   "aliases": [
+    "iCal"
+   ],
+   "judge": "npe",
+   "evidence": "Calendar (Apple) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Contacts",
+   "aliases": [
+    "Address Book"
+   ],
+   "judge": "npe",
+   "evidence": "Contacts (Apple) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Font Book",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Font Book (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Front Row",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Front Row (software) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Grapher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Grapher (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Messages",
+   "aliases": [
+    "iChat"
+   ],
+   "judge": "leak",
+   "evidence": "IChat (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "iDVD",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IDVD (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "iMovie",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IMovie (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Photos",
+   "aliases": [
+    "iPhoto"
+   ],
+   "judge": "npe",
+   "evidence": "IPhoto (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "iSync",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ISync (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "iWeb",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IWeb (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Keynote",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Keynote (presentation software) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Numbers",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Numbers (spreadsheet) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Pages",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pages (word processor) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Sherlock",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sherlock (software) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "System Settings",
+   "aliases": [
+    "System Preferences"
+   ],
+   "judge": "npe",
+   "evidence": "System Settings (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "TextEdit",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TextEdit (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Time Machine",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Time Machine (macOS) (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Disk Copy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk Copy (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Disk First Aid",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk First Aid (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "MacPaint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MacPaint (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "MacWrite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "MacWrite (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "SimpleText",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SimpleText (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "TeachText",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TeachText (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Apple HD SC Setup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple HD SC Setup (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Apple File Exchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Apple File Exchange (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "PC Exchange",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PC Exchange (Wikipedia Category:Classic Mac OS-only software (article titles))"
+  },
+  {
+   "name": "Cyberdog",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberdog (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "HyperCard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HyperCard (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "AppleWorks",
+   "aliases": [
+    "ClarisWorks"
+   ],
+   "judge": "race",
+   "evidence": "AppleWorks (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Safari",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Safari (web browser) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Mail",
+   "aliases": [
+    "Apple Mail"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple Mail (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Maps",
+   "aliases": [
+    "Apple Maps"
+   ],
+   "judge": "npe",
+   "evidence": "Apple Maps (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Podcasts",
+   "aliases": [
+    "Apple Podcasts"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Podcasts (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Books",
+   "aliases": [
+    "Apple Books",
+    "iBooks"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Books (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "iTunes",
+   "aliases": [
+    "Apple Music"
+   ],
+   "judge": "npe",
+   "evidence": "Apple Music (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "News",
+   "aliases": [
+    "Apple News"
+   ],
+   "judge": "leak",
+   "evidence": "Apple News (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Clock",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clock (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Dictionary",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dictionary (software) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Disk Utility",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Disk Utility (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "FaceTime",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FaceTime (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Freeform",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Freeform (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Home",
+   "aliases": [
+    "Apple Home"
+   ],
+   "judge": "leak",
+   "evidence": "Apple Home (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Notes",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Notes (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Photo Booth",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Photo Booth (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Preview",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Preview (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Reminders",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Reminders (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Shortcuts",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Shortcuts (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Stickies",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stickies (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Weather",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "The Weather Network (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Translate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Translate (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Passwords",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Passwords (Apple) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Automator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Automator (macOS) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Dashboard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dashboard (macOS) (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "Boot Camp Assistant",
+   "aliases": [
+    "Boot Camp"
+   ],
+   "judge": "race",
+   "evidence": "Boot Camp (software) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Keychain Access",
+   "aliases": [
+    "Keychain"
+   ],
+   "judge": "race",
+   "evidence": "Keychain (software) (Wikipedia Category:MacOS (article titles))"
+  },
+  {
+   "name": "QuickTime Player",
+   "aliases": [
+    "QuickTime"
+   ],
+   "judge": "npe",
+   "evidence": "QuickTime Broadcaster (Wikipedia Category:MacOS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "GarageBand",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GarageBand (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Finder",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "MultiFinder (Wikipedia Category:Classic Mac OS-only software made by Apple Inc. (article titles))"
+  },
+  {
+   "name": "Apple TV",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Apple TV (device) (Wikipedia Category:Apple Inc. software (article titles))"
+  },
+  {
+   "name": "Terminal",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Activity Monitor",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Console",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Chess",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Image Capture",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Key Caps",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Chooser",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Scrapbook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Digital Color Meter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "memory (no source)"
+  }
+ ],
+ "womm_candidates": [
+  "HyperCard",
+  "MacPaint",
+  "Stickies"
+ ],
+ "bitflip_candidates": [
+  "Cyberdog",
+  "Apple HD SC Setup",
+  "Grapher"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "idspispopd",
+  "why": "other: IDSPISPOPD stands for 'Smashing Pumpkins Into Small Piles Of Putrid Debris' and was replaced by idclip in Doom II."
+ },
+ "womm": [],
+ "womm_none": "IDKFA, idclip, notarget and god are sincere answers any Doom or Quake player would type, and none is known as an in-joke or shibboleth that signals insider status.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "idclip",
+    "why": "other: idclip was introduced in Doom II to replace the original Doom's no-clip cheat idspispopd, and Doom-engine source ports accept it in both games."
+   },
+   {
+    "name": "idmypos",
+    "why": "oddity: idmypos prints the player's map coordinates and facing angle in hexadecimal, a developer debug aid left in the shipped game."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A typed cheat word built into Doom (1993) that turns on no-clipping.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "IDSPISPOPD abbreviates 'Smashing Pumpkins Into Small Piles Of Putrid Debris', and Doom II dropped it in favour of the plainer idclip.",
+   "why": "Strongest case against: Doom fans may know it, so it is not truly rare. But players reach for IDDQD, IDKFA and noclip first, and almost nobody remembers this jumbled string. Its acronym backstory is a real, retold piece of id lore, not just obscurity."
+  },
+  "contenders": [
+   {
+    "name": "idspispopd",
+    "member": true,
+    "member_why": "A Doom typed cheat code (no-clipping).",
+    "kind": "other",
+    "famous_for": "IDSPISPOPD stands for 'Smashing Pumpkins Into Small Piles Of Putrid Debris' and was replaced by idclip in Doom II.",
+    "why": "It is overshadowed by IDDQD, IDKFA and noclip, and its unpronounceable spelling means players rarely type it."
+   },
+   {
+    "name": "idclip",
+    "member": true,
+    "member_why": "A Doom II typed cheat code (no-clipping).",
+    "kind": "other",
+    "famous_for": "idclip was introduced in Doom II to replace the original Doom's no-clip cheat idspispopd, and Doom-engine source ports accept it in both games.",
+    "why": "Players name noclip or IDDQD rather than the Doom-specific spelling, and its story is only borrowed from idspispopd."
+   },
+   {
+    "name": "idmypos",
+    "member": true,
+    "member_why": "A Doom typed cheat code that shows the player's position.",
+    "kind": "oddity",
+    "famous_for": "idmypos prints the player's map coordinates and facing angle in hexadecimal, a developer debug aid left in the shipped game.",
+    "why": "It has no gameplay effect, so almost no player remembers it."
+   }
+  ],
+  "recommended": "idspispopd",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

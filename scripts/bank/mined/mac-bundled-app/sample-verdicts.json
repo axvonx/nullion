@@ -1,0 +1,102 @@
+{
+ "Shortcuts": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple Shortcuts is bundled with macOS since Monterey (Wikipedia: Shortcuts (Apple)); a leak-tier rating fits as less commonly named."
+ },
+ "Stickies": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as an everyday app, and the spec lists it as race tier."
+ },
+ "Terminal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Utilities-folder app; the spec lists it as npe tier."
+ },
+ "iDVD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "iLife app (Wikipedia: IDVD), and the spec lists iDVD under iLife; leak tier is plausible."
+ },
+ "QuickTime Player": {
+  "member": true,
+  "tier_ok": true,
+  "why": "The spec names QuickTime Player as a bundled app; npe is plausible. The alias 'QuickTime' is fine."
+ },
+ "Scrapbook": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac desk accessory, listed in the spec as heisenbug tier."
+ },
+ "Maps": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Bundled with macOS since Mavericks, but the spec puts Maps among the everyday apps; off-by-one is too common a rating, and npe or leak fits better than the top tier."
+ },
+ "Photo Booth": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled app (Wikipedia: Photo Booth); the spec lists it as race tier."
+ },
+ "SimpleText": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac OS app (Wikipedia: SimpleText); the spec lists it as heisenbug tier."
+ },
+ "TeachText": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Classic Mac OS text editor bundled with System software (Wikipedia: TeachText), the predecessor of SimpleText; heisenbug is plausible."
+ },
+ "MacPaint": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the accepts list, and the spec lists it as race tier."
+ },
+ "Time Machine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Backup app bundled with macOS since Leopard, with a GUI (Wikipedia: Time Machine (macOS)); npe is plausible. The alias 'Time Machine backup' is just a descriptive variant."
+ },
+ "Reminders": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled since OS X Mountain Lion (Wikipedia: Reminders (Apple)); npe is plausible."
+ },
+ "Disk Utility": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Utilities-folder app; the spec lists it as leak tier."
+ },
+ "HyperCard": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the accepts list, and the spec lists it as race tier."
+ },
+ "FaceTime": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Bundled app; the spec lists it as leak tier."
+ },
+ "Weather": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Weather app bundled with macOS since Sonoma (Wikipedia: Weather (Apple)); leak tier is plausible."
+ },
+ "Dictionary": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dictionary is a bundled macOS app (Wikipedia: Dictionary (software)); leak is plausible."
+ },
+ "iMovie": {
+  "member": true,
+  "tier_ok": true,
+  "why": "iLife app; the spec lists it as leak tier."
+ },
+ "iWeb": {
+  "member": true,
+  "tier_ok": true,
+  "why": "iLife app (Wikipedia: IWeb), and the spec lists iWeb under iLife; race is plausible."
+ }
+}

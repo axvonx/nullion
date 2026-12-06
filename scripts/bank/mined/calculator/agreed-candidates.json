@@ -1,0 +1,726 @@
+{
+ "calculator": [
+  {
+   "name": "TI-74",
+   "aliases": [
+    "TI-74 BASICALC"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI-80",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TI-81",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-82",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-83",
+   "aliases": [
+    "TI-83 Plus",
+    "TI-83 series",
+    "TI-83 Plus Silver Edition"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TI-84 Plus",
+   "aliases": [
+    "TI-84",
+    "TI-84 Plus series",
+    "TI-84 Plus Silver Edition",
+    "TI-84 Plus C Silver Edition"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TI-84 Plus CE",
+   "aliases": [
+    "TI-84 Plus CE series",
+    "TI-84 Plus CE Python"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "TI-83 Premium CE",
+   "aliases": [
+    "TI-83 Premium CE Edition Python"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI-85",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-86",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-89",
+   "aliases": [
+    "TI-89 series",
+    "TI-89 Titanium"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-92",
+   "aliases": [
+    "TI-92 II",
+    "TI-92 Plus",
+    "TI-92 series"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Voyage 200",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TI-Nspire",
+   "aliases": [
+    "TI-Nspire series",
+    "TI-Nspire CAS",
+    "TI-Nspire CX",
+    "TI-Nspire CX CAS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "TI-73",
+   "aliases": [
+    "TI-73 series",
+    "TI-73 Explorer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI-55",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TI-57",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TI-59",
+   "aliases": [
+    "TI-58",
+    "TI-59 / TI-58"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "TI-68",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TI-95",
+   "aliases": [
+    "TI-95 Procalc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP 10s",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 20b",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 30b",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 33s",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 35s",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP 38G",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP 39G",
+   "aliases": [
+    "HP 39/40 series",
+    "HP 40G"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-48",
+   "aliases": [
+    "HP 48 series",
+    "HP 48G",
+    "HP-48GX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-50g",
+   "aliases": [
+    "HP 49/50 series",
+    "HP-49g"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HP 9g",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP Prime",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP Voyager",
+   "aliases": [
+    "HP Voyager series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hewlett-Packard 9100A",
+   "aliases": [
+    "HP 9100A",
+    "HP-9100"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP 9800 series",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-01",
+   "aliases": [
+    "HP-01 calculator watch"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-10B",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-17B",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-18C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-19B",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-19C",
+   "aliases": [
+    "HP-29C",
+    "HP-19C/-29C"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-20S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-21",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-22",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-22S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-25",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-27",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-27S",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HP-28",
+   "aliases": [
+    "HP-28 series",
+    "HP-28C",
+    "HP-28S"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-32S",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-34C",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-35",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "HP-41C",
+   "aliases": [
+    "HP-41"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-42S",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-45",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-55",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HP-65",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-67",
+   "aliases": [
+    "HP-67/97",
+    "HP-97"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "HP-12C",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "HP-15C",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HP-16C",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Casio 14 series",
+   "aliases": [
+    "Casio 14-A"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio 301",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio fx-9850G",
+   "aliases": [
+    "Casio 9850 series",
+    "cfx9850",
+    "Casio fx-9850",
+    "CFX-9850"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Casio fx-9860G",
+   "aliases": [
+    "Casio 9860 series",
+    "Casio fx-9860"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Casio AL-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio AL-10",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio Algebra FX",
+   "aliases": [
+    "Casio Algebra FX Series"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Casio ClassPad",
+   "aliases": [
+    "Casio ClassPad 300",
+    "ClassPad"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Casio FX-502P",
+   "aliases": [
+    "Casio FX-502P series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio FX-602P",
+   "aliases": [
+    "Casio FX-602P series"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio FX-603P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio FX-702P",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Casio FX-850P",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio Film Card calculators",
+   "aliases": [
+    "Casio Film Card"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio HS-4",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio fx-3650P",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Casio fx-39",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio fx-3900Pv",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Casio fx-7000G",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Casio fx-82",
+   "aliases": [
+    "Casio fx-82 Solar",
+    "Casio fx-82 series"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Casio Prizm",
+   "aliases": [
+    "Casio fx-CG10",
+    "Casio fx-CG20"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp PC-1211",
+   "aliases": [
+    "PC-1211"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp PC-1251",
+   "aliases": [
+    "pc1251",
+    "PC-1251"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1350",
+   "aliases": [
+    "pc1350",
+    "PC-1350"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1401",
+   "aliases": [
+    "pc1401",
+    "PC-1401"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1403",
+   "aliases": [
+    "pc1403",
+    "PC-1403"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-1500",
+   "aliases": [
+    "pc1500",
+    "PC-1500"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Sharp PC-1600",
+   "aliases": [
+    "PC-1600"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-E220",
+   "aliases": [
+    "pce220",
+    "PC-E220"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp PC-E500S",
+   "aliases": [
+    "PC-E500"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sharp EL-5120",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "NumWorks",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Elektronika B3-21",
+   "aliases": [
+    "B3-21"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektronika B3-34",
+   "aliases": [
+    "B3-34"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektronika MK-52",
+   "aliases": [
+    "MK-52"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektronika MK-61",
+   "aliases": [
+    "MK-61"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Monroe Epic",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Programma 101",
+   "aliases": [
+    "Olivetti Programma 101",
+    "P101"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "A. W. Faber Model 366",
+   "aliases": [
+    "Faber Model 366"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arithmaurel",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arithmometer",
+   "aliases": [
+    "Thomas Arithmometer"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Brunsviga",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Comptometer",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Curta",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Bygrave slide rule",
+   "aliases": [
+    "Bygrave"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Coggeshall slide rule",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "E6-B flight computer",
+   "aliases": [
+    "E6-B"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fuller calculator",
+   "aliases": [
+    "Fuller cylindrical slide rule"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Genaille–Lucas rulers",
+   "aliases": [
+    "Genaille-Lucas rulers"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mercedes-Euklid",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Napier's bones",
+   "aliases": [
+    "Napier's rods"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Odhner Arithmometer",
+   "aliases": [
+    "Odhner"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Otis King",
+   "aliases": [
+    "Otis King calculator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rectangulus",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Stepped reckoner",
+   "aliases": [
+    "Leibniz stepped reckoner"
+   ],
+   "judge": "race"
+  }
+ ]
+}

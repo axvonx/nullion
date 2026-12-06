@@ -1,0 +1,122 @@
+{
+ "cron": {
+  "score": 4.83,
+  "confidence": 0.66
+ },
+ "Slurm": {
+  "score": 3.21,
+  "confidence": 0.72
+ },
+ "at": {
+  "score": 3.18,
+  "confidence": 0.56
+ },
+ "Airflow": {
+  "score": 3.37,
+  "confidence": 0.62
+ },
+ "Windows Task Scheduler": {
+  "score": 3.75,
+  "confidence": 0.29
+ },
+ "LSF": {
+  "score": 2.18,
+  "confidence": 0.67
+ },
+ "anacron": {
+  "score": 1.99,
+  "confidence": 0.46
+ },
+ "systemd timers": {
+  "score": 2.84,
+  "confidence": 0.7
+ },
+ "Kubernetes CronJob": {
+  "score": 3.41,
+  "confidence": 0.58
+ },
+ "Control-M": {
+  "score": 2.34,
+  "confidence": 0.6
+ },
+ "HTCondor": {
+  "score": 2.28,
+  "confidence": 0.6
+ },
+ "PBS": {
+  "score": 2.7,
+  "confidence": 0.72
+ },
+ "Grid Engine": {
+  "score": 2.36,
+  "confidence": 0.61
+ },
+ "Quartz": {
+  "score": 2.6,
+  "confidence": 0.57
+ },
+ "launchd": {
+  "score": 2.12,
+  "confidence": 0.63
+ },
+ "OpenLava": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "VisualCron": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "Windows HPC Server": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Xgrid": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "TORQUE": {
+  "score": 2.29,
+  "confidence": 0.6
+ },
+ "Maui": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "JCL": {
+  "score": 1.41,
+  "confidence": 0.62
+ },
+ "fcron": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Altair Accelerator": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Automate Schedule": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "ProActive": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "GridWay": {
+  "score": 0.75,
+  "confidence": 0.74
+ },
+ "SynfiniWay": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Grid MP": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "IBM Spectrum Symphony": {
+  "score": 0.75,
+  "confidence": 0.72
+ }
+}

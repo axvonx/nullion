@@ -1,0 +1,29 @@
+{
+ "chart-type": [
+  {
+   "name": "scatter plot",
+   "aliases": [
+    "scatterplot",
+    "cross-plot",
+    "crossplot"
+   ],
+   "judge": "off-by-one",
+   "why": "Core plot; cross-plot is an alias"
+  },
+  {
+   "name": "cone plot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "3D vector-field plot; only a trace dir"
+  },
+  {
+   "name": "polar scatter plot",
+   "aliases": [
+    "scatterpolar"
+   ],
+   "judge": "race",
+   "why": "Scatter on polar axes; named variant"
+  }
+ ]
+}

@@ -1,0 +1,878 @@
+{
+ "subkinds": [
+  {
+   "name": "smartwatch lines",
+   "answers": [
+    {
+     "name": "Apple Watch",
+     "aliases": [
+      "iWatch",
+      "Apple Watch Ultra"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Galaxy Watch",
+     "aliases": [
+      "Samsung Galaxy Watch",
+      "Samsung Watch"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pebble",
+     "aliases": [
+      "Pebble Watch",
+      "Pebble Time"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pixel Watch",
+     "aliases": [
+      "Google Pixel Watch"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Huawei Watch",
+     "aliases": [
+      "Huawei Watch GT"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Samsung Gear",
+     "aliases": [
+      "Galaxy Gear",
+      "Gear S",
+      "Gear Fit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Fossil Gen",
+     "aliases": [
+      "Fossil Q",
+      "Fossil Smartwatch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TicWatch",
+     "aliases": [
+      "Mobvoi TicWatch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Moto 360",
+     "aliases": [
+      "Motorola Moto 360"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sony SmartWatch",
+     "aliases": [
+      "Sony Smart Watch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LG Watch",
+     "aliases": [
+      "LG G Watch",
+      "LG Watch Urbane"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Asus ZenWatch",
+     "aliases": [
+      "ZenWatch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OnePlus Watch",
+     "aliases": [
+      "One Plus Watch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Montblanc Summit",
+     "aliases": [
+      "Montblanc Smartwatch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TAG Heuer Connected",
+     "aliases": [
+      "Tag Heuer Smartwatch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Skagen Falster",
+     "aliases": [
+      "Falster"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wena Wrist",
+     "aliases": [
+      "Sony Wena",
+      "Wena"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kronaby",
+     "aliases": [
+      "Kronaby Smartwatch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Martian Notifier",
+     "aliases": [
+      "Martian Watches"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Matrix PowerWatch",
+     "aliases": [
+      "PowerWatch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Vector Watch",
+     "aliases": [
+      "Vector Luna"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Qualcomm Toq",
+     "aliases": [
+      "Toq"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Neptune Pine",
+     "aliases": [
+      "Pine smartwatch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cookoo Watch",
+     "aliases": [
+      "Cookoo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kreyos Meteor",
+     "aliases": [
+      "Kreyos"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "I'm Watch",
+     "aliases": [
+      "Im Watch",
+      "i'm Watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oppo Watch",
+     "aliases": [
+      "OPPO Watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Honor MagicWatch",
+     "aliases": [
+      "Honor Watch",
+      "Magic Watch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smartwatches",
+     "why": "main smartwatch category"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Wear OS devices",
+     "why": "Wear OS watch lines"
+    },
+    {
+     "kind": "github",
+     "ref": "Freeyourgadget/Gadgetbridge",
+     "path": "app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices",
+     "why": "supported device families by maker"
+    }
+   ]
+  },
+  {
+   "name": "fitness tracker and band lines",
+   "answers": [
+    {
+     "name": "Fitbit",
+     "aliases": [
+      "Fitbit Charge",
+      "Fitbit Versa",
+      "Fitbit Flex"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mi Band",
+     "aliases": [
+      "Xiaomi Mi Band",
+      "Xiaomi Smart Band",
+      "Mi Smart Band"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Huawei Band",
+     "aliases": [
+      "Huawei Honor Band"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Withings",
+     "aliases": [
+      "Withings Steel HR",
+      "Withings ScanWatch",
+      "Nokia Steel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Amazfit",
+     "aliases": [
+      "Huami Amazfit",
+      "Zepp Amazfit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Whoop",
+     "aliases": [
+      "Whoop Strap",
+      "WHOOP band"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jawbone UP",
+     "aliases": [
+      "Jawbone",
+      "UP24",
+      "Jawbone UP band"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft Band",
+     "aliases": [
+      "MS Band"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Galaxy Fit",
+     "aliases": [
+      "Samsung Galaxy Fit",
+      "Samsung Gear Fit"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Misfit Shine",
+     "aliases": [
+      "Misfit",
+      "Misfit Wearables"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nike FuelBand",
+     "aliases": [
+      "Nike+ FuelBand",
+      "FuelBand"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Honor Band",
+     "aliases": [
+      "Huawei Honor Band"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Oppo Band",
+     "aliases": [
+      "OPPO Band"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Realme Band",
+     "aliases": [
+      "Realme Smart Band"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Basis Peak",
+     "aliases": [
+      "Basis Band",
+      "Basis B1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Moov Now",
+     "aliases": [
+      "Moov"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Striiv",
+     "aliases": [
+      "Striiv Fusion"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sony SmartBand",
+     "aliases": [
+      "Sony Smart Band"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Razer Nabu",
+     "aliases": [
+      "Nabu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LG Lifeband Touch",
+     "aliases": [
+      "LG Lifeband"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Runtastic Orbit",
+     "aliases": [
+      "Orbit tracker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mio Alpha",
+     "aliases": [
+      "Mio Slice",
+      "Mio Global"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epson Pulsense",
+     "aliases": [
+      "Pulsense"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Polar Loop",
+     "aliases": [
+      "Polar Loop band"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Biostrap",
+     "aliases": [
+      "Biostrap Wristband"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Activity trackers",
+     "why": "activity tracker lines"
+    },
+    {
+     "kind": "github",
+     "ref": "Freeyourgadget/Gadgetbridge",
+     "path": "app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices",
+     "why": "band families such as Mi Band, Huawei, Amazfit"
+    }
+   ]
+  },
+  {
+   "name": "sports and outdoor watch brands",
+   "answers": [
+    {
+     "name": "Garmin",
+     "aliases": [
+      "Garmin Forerunner",
+      "Garmin Fenix",
+      "Garmin Vivoactive",
+      "Garmin Venu",
+      "Garmin Instinct"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Polar",
+     "aliases": [
+      "Polar Vantage",
+      "Polar Ignite",
+      "Polar Electro"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Suunto",
+     "aliases": [
+      "Suunto Spartan",
+      "Suunto Ambit",
+      "Suunto Core"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Coros",
+     "aliases": [
+      "Coros Pace",
+      "Coros Apex",
+      "Coros Vertix"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wahoo",
+     "aliases": [
+      "Wahoo Elemnt Rival",
+      "Wahoo Fitness"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TomTom Runner",
+     "aliases": [
+      "TomTom Spark",
+      "TomTom Multi-Sport",
+      "TomTom Watch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Casio Pro Trek",
+     "aliases": [
+      "Pro Trek Smart",
+      "Casio WSD-F"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mio",
+     "aliases": [
+      "Mio Global",
+      "Mio Alpha"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magellan Echo",
+     "aliases": [
+      "Magellan Switch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epson Runsense",
+     "aliases": [
+      "Runsense",
+      "Epson SF"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Adidas miCoach",
+     "aliases": [
+      "miCoach",
+      "Adidas Smart Run"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bryton",
+     "aliases": [
+      "Bryton Cardio",
+      "Bryton Rider"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Garmin",
+     "why": "Garmin products and lines"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Activity trackers",
+     "why": "sports tracker lines"
+    },
+    {
+     "kind": "github",
+     "ref": "Freeyourgadget/Gadgetbridge",
+     "path": "app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices",
+     "why": "Garmin, Polar, Suunto-type device families"
+    }
+   ]
+  },
+  {
+   "name": "smart rings",
+   "answers": [
+    {
+     "name": "Oura",
+     "aliases": [
+      "Oura Ring",
+      "Ōura"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Galaxy Ring",
+     "aliases": [
+      "Samsung Galaxy Ring",
+      "Samsung Ring"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ultrahuman",
+     "aliases": [
+      "Ultrahuman Ring",
+      "Ultrahuman Ring Air"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RingConn",
+     "aliases": [
+      "RingConn Gen 2",
+      "Ring Conn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Circular Ring",
+     "aliases": [
+      "Circular smart ring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Movano Evie",
+     "aliases": [
+      "Evie Ring",
+      "Movano Ring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Motiv Ring",
+     "aliases": [
+      "Motiv"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ringly",
+     "aliases": [
+      "Ringly smart ring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Token Ring",
+     "aliases": [
+      "Token smart ring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nimb",
+     "aliases": [
+      "Nimb ring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Luna Ring",
+     "aliases": [
+      "Noise Luna",
+      "Luna smart ring"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Colmi Ring",
+     "aliases": [
+      "Colmi R02",
+      "Colmi"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "Freeyourgadget/Gadgetbridge",
+     "path": "app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices",
+     "why": "includes Colmi smart ring support"
+    }
+   ]
+  },
+  {
+   "name": "wrist computers and databank watches",
+   "answers": [
+    {
+     "name": "Casio Databank",
+     "aliases": [
+      "Casio Data Bank",
+      "Databank",
+      "Casio DB"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Timex Datalink",
+     "aliases": [
+      "Datalink",
+      "Timex Data Link"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Casio Calculator Watch",
+     "aliases": [
+      "Calculator watch",
+      "Casio CA-53W"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Microsoft SPOT",
+     "aliases": [
+      "SPOT watch",
+      "Smart Watch SPOT",
+      "Microsoft Smart Watch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Seiko Data 2000",
+     "aliases": [
+      "Data 2000",
+      "Seiko UC-2000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Seiko RC-1000",
+     "aliases": [
+      "Seiko Wrist Terminal",
+      "RC-1000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM WatchPad",
+     "aliases": [
+      "Linux Watch",
+      "IBM Linux Watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fossil Wrist PDA",
+     "aliases": [
+      "Fossil Palm Watch",
+      "Wrist PDA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Epson Ruputer",
+     "aliases": [
+      "Ruputer",
+      "Seiko Ruputer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zypad",
+     "aliases": [
+      "Eurotech Zypad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pulsar Calculator",
+     "aliases": [
+      "Pulsar calculator watch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wearable computers",
+     "why": "wrist computers and wearable computing devices"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Smartwatches",
+     "why": "historical smartwatch and wrist computer lines"
+    }
+   ]
+  },
+  {
+   "name": "open-hardware and hobbyist watches",
+   "answers": [
+    {
+     "name": "PineTime",
+     "aliases": [
+      "Pine64 PineTime",
+      "Pine Time"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bangle.js",
+     "aliases": [
+      "Bangle JS",
+      "Banglejs",
+      "Espruino Bangle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Open Smartwatch",
+     "aliases": [
+      "OpenSmartwatch",
+      "OSW"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Watchy",
+     "aliases": [
+      "SQFMI Watchy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "T-Watch",
+     "aliases": [
+      "LilyGO T-Watch",
+      "TTGO T-Watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eZ430-Chronos",
+     "aliases": [
+      "TI Chronos",
+      "Chronos watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "inPulse",
+     "aliases": [
+      "Allerta inPulse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MetaWatch",
+     "aliases": [
+      "MetaWatch Frame",
+      "Meta Watch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hexiwear",
+     "aliases": [
+      "NXP Hexiwear"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Simband",
+     "aliases": [
+      "Samsung Simband"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sensor Watch",
+     "aliases": [
+      "Oddly Specific Sensor Watch"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Smartwatches",
+     "why": "lists PineTime and other open lines"
+    },
+    {
+     "kind": "github",
+     "ref": "Freeyourgadget/Gadgetbridge",
+     "path": "app/src/main/java/nodomain/freeyourgadget/gadgetbridge/devices",
+     "why": "supports PineTime, Bangle.js and similar"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

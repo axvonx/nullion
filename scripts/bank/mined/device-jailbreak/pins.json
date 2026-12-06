@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Fugu14",
+  "why": "feat: Fugu14 was an open-source, fully untethered jailbreak for iOS 14.3-14.5.1, reviving untethered jailbreaks years after they had died out."
+ },
+ "womm": [],
+ "womm_none": "redsn0w, Absinthe, PwnageTool, checkra1n and Greenpois0n are the famous, textbook jailbreak names that any tech-literate player types sincerely, so they signal nothing, and no candidate is a joke or in-joke pick.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "limera1n",
+    "why": "other: George Hotz released limera1n in October 2010 just before the Chronic Dev Team's planned greenpois0n launch, and the team switched greenpois0n to limera1n so it would not burn its own SHAtter bootrom exploit."
+   },
+   {
+    "name": "JailbreakMe",
+    "why": "oddity: JailbreakMe 3.0 (2011) jailbroke iPhones and the iPad 2 just by opening a web page, using a PDF font exploit in Safari, and comex then took an internship at Apple."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A named iOS jailbreak tool with its own exploit chain: Linus Henze's untethered jailbreak for iOS 14.3-14.5.1.",
+   "verdict": "pass",
+   "kind": "feat",
+   "famous_for": "Fugu14 (2021) was a fully untethered, open-source iOS 14 jailbreak, the first public untether in years after untethers had disappeared around the iOS 9 era.",
+   "why": "Strongest case against: it is a version-specific tool that is less famous than unc0ver or checkra1n, and its untether story is mostly known to jailbreak insiders. Still, ordinary players would reach for unc0ver, checkra1n or evasi0n, not this, and the untether revival is a real, checkable story, so it is rare and notable."
+  },
+  "contenders": [
+   {
+    "name": "Fugu14",
+    "member": true,
+    "member_why": "Named iOS jailbreak tool with its own exploit chain.",
+    "kind": "feat",
+    "famous_for": "Fugu14 was an open-source, fully untethered jailbreak for iOS 14.3-14.5.1, reviving untethered jailbreaks years after they had died out.",
+    "why": "It is a niche, version-specific tool that only jailbreak followers remember by name."
+   },
+   {
+    "name": "limera1n",
+    "member": true,
+    "member_why": "Named iOS bootrom exploit and George Hotz's jailbreak tool.",
+    "kind": "other",
+    "famous_for": "George Hotz released limera1n in October 2010 just before the Chronic Dev Team's planned greenpois0n launch, and the team switched greenpois0n to limera1n so it would not burn its own SHAtter bootrom exploit.",
+    "why": "Players type checkm8 for bootrom exploits; older bootrom exploits like limera1n are rarely recalled."
+   },
+   {
+    "name": "JailbreakMe",
+    "member": true,
+    "member_why": "Named browser-based iOS jailbreak tool by comex.",
+    "kind": "oddity",
+    "famous_for": "JailbreakMe 3.0 (2011) jailbroke iPhones and the iPad 2 just by opening a web page, using a PDF font exploit in Safari, and comex then took an internship at Apple.",
+    "why": "It is less typed than unc0ver or checkra1n, but it is better known than the other two contenders, so it is the weakest on rarity."
+   }
+  ],
+  "recommended": "Fugu14",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

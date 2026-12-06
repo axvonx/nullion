@@ -1,0 +1,243 @@
+[
+ {
+  "name": "rsync",
+  "aliases": [
+   "rsync backup"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Borg",
+  "aliases": [
+   "BorgBackup",
+   "borg backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "restic",
+  "aliases": [
+   "restic backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Duplicity",
+  "aliases": [
+   "duplicity backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "rsnapshot",
+  "aliases": [
+   "rsnapshot backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Duplicati",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Kopia",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "Bacula",
+  "aliases": [
+   "bacula backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Veeam",
+  "aliases": [
+   "Veeam Backup",
+   "Veeam Backup & Replication"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Acronis",
+  "aliases": [
+   "Acronis Cyber Protect",
+   "Acronis Backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Amanda",
+  "aliases": [
+   "AMANDA",
+   "Advanced Maryland Automatic Network Disk Archiver"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Veritas NetBackup",
+  "aliases": [
+   "NetBackup",
+   "Symantec NetBackup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Commvault",
+  "aliases": [
+   "Commvault Backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Cohesity",
+  "aliases": [
+   "Cohesity DataProtect"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Clonezilla",
+  "aliases": [
+   "clonezilla live"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Acronis True Image",
+  "aliases": [
+   "True Image",
+   "Acronis Cyber Protect Home Office"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Norton Ghost",
+  "aliases": [
+   "Ghost",
+   "Symantec Ghost"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Macrium Reflect",
+  "aliases": [
+   "Macrium"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Time Machine",
+  "aliases": [
+   "Apple Time Machine",
+   "macOS Time Machine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "System Restore",
+  "aliases": [
+   "Windows System Restore",
+   "restore points"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Timeshift",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "File History",
+  "aliases": [
+   "Windows File History"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Windows Backup and Restore",
+  "aliases": [
+   "Backup and Restore",
+   "Windows Backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Volume Shadow Copy Service",
+  "aliases": [
+   "VSS",
+   "Volume Shadow Copy",
+   "Shadow Copy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Backblaze",
+  "aliases": [
+   "Backblaze Personal Backup",
+   "Backblaze Computer Backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CrashPlan",
+  "aliases": [
+   "Code42 CrashPlan"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Carbonite",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "iCloud Backup",
+  "aliases": [
+   "iCloud",
+   "Apple iCloud Backup"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Carbon Copy Cloner",
+  "aliases": [
+   "CCC",
+   "Bombich Carbon Copy Cloner"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "mysqldump",
+  "aliases": [
+   "mysql dump"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "tar",
+  "aliases": [
+   "tape archive",
+   "GNU tar"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "dump",
+  "aliases": [
+   "dump/restore",
+   "dump and restore",
+   "restore"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cpio",
+  "aliases": [
+   "copy in copy out"
+  ],
+  "tier": "npe"
+ }
+]

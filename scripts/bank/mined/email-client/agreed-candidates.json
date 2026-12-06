@@ -1,0 +1,651 @@
+{
+ "email-client": [
+  {
+   "name": "Thunderbird",
+   "aliases": [
+    "Mozilla Thunderbird",
+    "MozillaThunderbird",
+    "thunderbird-bin"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "aerc",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alpine",
+   "aliases": [
+    "Alpine (email client)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Claws Mail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Evolution",
+   "aliases": [
+    "GNOME Evolution"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Geary",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "mutt",
+   "aliases": [
+    "Mutt (email client)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "NeoMutt",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MH",
+   "aliases": [
+    "nmh",
+    "MH Message Handling System"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "exmh",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Roundcube",
+   "aliases": [
+    "roundcubemail"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Grommunio Web",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "mailx",
+   "aliases": [
+    "s-nail",
+    "Mail (Unix)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "alot",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Balsa",
+   "aliases": [
+    "Balsa (email client)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Betterbird",
+   "aliases": [
+    "betterbird-bin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "bower",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailspring",
+   "aliases": [
+    "mailspring-bin"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Proton Mail",
+   "aliases": [
+    "proton-mail-bin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tuta Mail",
+   "aliases": [
+    "Tutanota",
+    "Tuta",
+    "tutanota-desktop-bin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "BlitzMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FairEmail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "K-9 Mail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guerrilla Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Infomaniak Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ltt.rs",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SimpleMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sylpheed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "YAM",
+   "aliases": [
+    "Yet Another Mailer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AOL Mail",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Acompli",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Airmail",
+   "aliases": [
+    "Airmail (email client)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple Mail",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Becky!",
+   "aliases": [
+    "Becky! Internet Mail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Bloomba",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Canary Mail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Claris Emailer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Columbia MM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Courier",
+   "aliases": [
+    "Courier (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "eM Client",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EPrompter",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "elm",
+   "aliases": [
+    "Elm (email client)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eudora",
+   "aliases": [
+    "Eudora (email client)",
+    "Eudora OSE"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Fastmail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Forté Agent",
+   "aliases": [
+    "Forte Agent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Foxmail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GMX Mail",
+   "aliases": [
+    "GMX"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "GNUMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gmail",
+   "aliases": [
+    "Google Mail"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Gnus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GroupWise",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GyazMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Lotus Notes",
+   "aliases": [
+    "HCL Notes",
+    "IBM Notes"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hey",
+   "aliases": [
+    "Hey (email service)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Hiri",
+   "aliases": [
+    "Hiri (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Hushmail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Inbox by Gmail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "IMP",
+   "aliases": [
+    "Internet Messaging Program"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kontact",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zimbra",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lavabit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mail.com",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mail2web",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailfence",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mailo",
+   "aliases": [
+    "Mailo (webmail service)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Posteo",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yandex Mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mahogany",
+   "aliases": [
+    "Mahogany (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailbird",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mailbox",
+   "aliases": [
+    "Mailbox (application)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "MailTime",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mailpile",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mailplane",
+   "aliases": [
+    "Mailplane (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microsoft Entourage",
+   "aliases": [
+    "Entourage"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Modest",
+   "aliases": [
+    "Modest (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mozilla Mail & Newsgroups",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Netscape Messenger",
+   "aliases": [
+    "Netscape Mail & Newsgroups",
+    "Netscape Mail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mulberry",
+   "aliases": [
+    "Mulberry (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MyMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mynigma",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nylas Mail",
+   "aliases": [
+    "Nylas N1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Oddpost",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Outlook Express",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Outlook.com",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Pegasus Mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PocketMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pocomail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Polymail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PostPet",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Postbox",
+   "aliases": [
+    "Postbox (email client)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Simeon",
+   "aliases": [
+    "Simeon (email client)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Sparrow",
+   "aliases": [
+    "Sparrow (email client)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Spike",
+   "aliases": [
+    "Spike (application)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SquirrelMail",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Superhuman",
+   "aliases": [
+    "Superhuman (email client)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Trojitá",
+   "aliases": [
+    "Trojita"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Turnpike",
+   "aliases": [
+    "Turnpike (software)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Bat!",
+   "aliases": [
+    "The Bat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tor Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TouchMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Windows Live Mail",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Windows Messaging",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Yahoo Mail",
+   "aliases": [
+    "Yahoo! Mail"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Microsoft Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Outlook",
+   "aliases": [
+    "Microsoft Outlook",
+    "Outlook for Windows"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "RocketMail",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pine",
+   "aliases": [
+    "Pine (email client)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "meli",
+   "aliases": [
+    "meli-with-debug-tracing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Alto Mail",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

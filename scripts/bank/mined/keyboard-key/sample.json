@@ -1,0 +1,144 @@
+[
+ {
+  "name": "Alt Erase",
+  "aliases": [
+   "Alternate Erase"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mic Mute",
+  "aliases": [
+   "XF86AudioMicMute",
+   "Microphone Mute"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Hangul Banja",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Camera",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "F19",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "F22",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mode Switch",
+  "aliases": [
+   "Arabic_switch",
+   "Greek_switch",
+   "Hangul_switch",
+   "Hebrew_switch",
+   "script_switch"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "F16",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Enter",
+  "aliases": [
+   "Enter key",
+   "Return",
+   "Return key",
+   "carriage return"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Exit",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "6",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Shift Lock",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Assistant",
+  "aliases": [
+   "XF86Assistant"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Print Screen",
+  "aliases": [
+   "PrtSc",
+   "PrtScn",
+   "Print",
+   "SunPrint_Screen",
+   "3270_PrintScreen",
+   "Print Scr",
+   "print scrn"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Left arrow",
+  "aliases": [
+   "Left",
+   "left arrow key",
+   "arrow left",
+   "cursor left"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Browser Back",
+  "aliases": [
+   "XF86Back",
+   "Back"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mail",
+  "aliases": [
+   "XF86Mail",
+   "Launch Mail",
+   "Email"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Minus",
+  "aliases": [
+   "Hyphen"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "4",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Tools",
+  "aliases": [
+   "XF86Tools"
+  ],
+  "tier": "Race condition"
+ }
+]

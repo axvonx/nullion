@@ -1,0 +1,187 @@
+{
+ "ibm-computer": [
+  {
+   "name": "QCDOC",
+   "aliases": [
+    "QCD On a Chip"
+   ],
+   "judge": "heisenbug",
+   "why": "IBM-built supercomputer for QCD"
+  },
+  {
+   "name": "Cyclops64",
+   "aliases": [
+    "IBM Cyclops64"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Research many-core system, chip-like"
+  },
+  {
+   "name": "IBM Pluggable Sequence Relay Calculator",
+   "aliases": [
+    "IBM Relay Calculator",
+    "Aberdeen Machine"
+   ],
+   "judge": "heisenbug",
+   "why": "Early relay calculator machine"
+  },
+  {
+   "name": "IBM 5280",
+   "aliases": [
+    "5280",
+    "Distributed Data System"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Small business system, maybe terminal"
+  },
+  {
+   "name": "System z10",
+   "aliases": [
+    "IBM System z10",
+    "z10 EC",
+    "z10 BC"
+   ],
+   "judge": "race",
+   "why": "Mainframe model line"
+  },
+  {
+   "name": "zEnterprise 114",
+   "aliases": [
+    "z114"
+   ],
+   "judge": "heisenbug",
+   "why": "Mainframe model"
+  },
+  {
+   "name": "zEnterprise EC12",
+   "aliases": [
+    "zEC12"
+   ],
+   "judge": "race",
+   "why": "Mainframe model"
+  },
+  {
+   "name": "zEnterprise BC12",
+   "aliases": [
+    "zBC12"
+   ],
+   "judge": "heisenbug",
+   "why": "Mainframe model"
+  },
+  {
+   "name": "IBM z14",
+   "aliases": [
+    "z14"
+   ],
+   "judge": "race",
+   "why": "Mainframe model"
+  },
+  {
+   "name": "IBM z15",
+   "aliases": [
+    "z15"
+   ],
+   "judge": "race",
+   "why": "Mainframe model, named in scope"
+  },
+  {
+   "name": "System z",
+   "aliases": [
+    "IBM System z"
+   ],
+   "judge": "leak",
+   "why": "Mainframe brand line"
+  },
+  {
+   "name": "IBM eServer 32x",
+   "aliases": [
+    "eServer 325",
+    "eServer 326"
+   ],
+   "judge": "heisenbug",
+   "why": "AMD-based server line"
+  },
+  {
+   "name": "IBM CPC-II",
+   "aliases": [
+    "CPC-II"
+   ],
+   "judge": "heisenbug",
+   "why": "Card Programmed Calculator, early electronic"
+  },
+  {
+   "name": "IBM 3033",
+   "aliases": [
+    "3033"
+   ],
+   "judge": "heisenbug",
+   "why": "Real mainframe processor complex"
+  },
+  {
+   "name": "IBM 3090",
+   "aliases": [
+    "3090"
+   ],
+   "judge": "leak",
+   "why": "Mainframe family in scope"
+  },
+  {
+   "name": "RS/6000",
+   "aliases": [
+    "IBM RS/6000",
+    "RS6000"
+   ],
+   "judge": "npe",
+   "why": "Midrange line in scope"
+  },
+  {
+   "name": "IBM Netfinity",
+   "aliases": [
+    "Netfinity",
+    "PC Server"
+   ],
+   "judge": "race",
+   "why": "x86 server line"
+  },
+  {
+   "name": "IBM eServer",
+   "aliases": [
+    "eServer"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Umbrella brand, not single line"
+  },
+  {
+   "name": "IBM 7532",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Industrial computer"
+  },
+  {
+   "name": "IBM 7552",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Industrial computer"
+  },
+  {
+   "name": "IBM 9003",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Industrial computer"
+  },
+  {
+   "name": "IBM SurePOS",
+   "aliases": [
+    "SurePOS 500",
+    "SurePOS 300",
+    "SurePOS 700"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "POS retail system, borderline"
+  }
+ ]
+}

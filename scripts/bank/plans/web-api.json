@@ -1,0 +1,86 @@
+{
+ "listings": [
+  {
+   "repo": "mdn/content",
+   "path": "files/en-us/web/api",
+   "type": "dir"
+  },
+  {
+   "repo": "mdn/browser-compat-data",
+   "path": "api",
+   "type": "file"
+  },
+  {
+   "repo": "w3c/webref",
+   "path": "ed/idl",
+   "type": "file"
+  }
+ ],
+ "wiki": [
+  "Category:Web standards",
+  "Category:HTML5",
+  "Category:Ajax (programming)",
+  "Category:Web development",
+  "Category:Web programming",
+  "Category:Graphics standards",
+  "Category:3D graphics APIs"
+ ],
+ "context": [
+  "Web API",
+  "browser",
+  "JavaScript",
+  "MDN"
+ ],
+ "covers": {
+  "networking and messaging": [
+   "mdn/content/files/en-us/web/api",
+   "mdn/browser-compat-data/api",
+   "w3c/webref/ed/idl",
+   "Category:Ajax (programming)",
+   "Category:Web development",
+   "Category:Web standards"
+  ],
+  "storage and caching": [
+   "mdn/content/files/en-us/web/api",
+   "mdn/browser-compat-data/api",
+   "w3c/webref/ed/idl"
+  ],
+  "workers and background": [
+   "mdn/content/files/en-us/web/api",
+   "mdn/browser-compat-data/api",
+   "w3c/webref/ed/idl"
+  ],
+  "DOM and document": [
+   "mdn/content/files/en-us/web/api",
+   "mdn/browser-compat-data/api",
+   "w3c/webref/ed/idl"
+  ],
+  "graphics, audio and media": [
+   "mdn/content/files/en-us/web/api",
+   "mdn/browser-compat-data/api",
+   "w3c/webref/ed/idl",
+   "Category:HTML5",
+   "Category:Graphics standards",
+   "Category:3D graphics APIs",
+   "Category:Web standards",
+   "Category:Web programming",
+   "Category:Web development"
+  ],
+  "device and hardware access": [
+   "mdn/content/files/en-us/web/api",
+   "mdn/browser-compat-data/api",
+   "w3c/webref/ed/idl",
+   "Category:HTML5"
+  ],
+  "security, identity and payments": [
+   "mdn/content/files/en-us/web/api",
+   "mdn/browser-compat-data/api",
+   "w3c/webref/ed/idl"
+  ],
+  "platform and performance": [
+   "mdn/content/files/en-us/web/api",
+   "mdn/browser-compat-data/api",
+   "w3c/webref/ed/idl"
+  ]
+ }
+}

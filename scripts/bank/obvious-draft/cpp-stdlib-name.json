@@ -1,0 +1,407 @@
+[
+ {
+  "name": "vector",
+  "aliases": [
+   "std::vector",
+   "std vector"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "list",
+  "aliases": [
+   "std::list",
+   "linked list"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "array",
+  "aliases": [
+   "std::array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "deque",
+  "aliases": [
+   "std::deque",
+   "double ended queue"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "map",
+  "aliases": [
+   "std::map",
+   "ordered map"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "set",
+  "aliases": [
+   "std::set"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "unordered_map",
+  "aliases": [
+   "std::unordered_map",
+   "unordered map"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "stack",
+  "aliases": [
+   "std::stack"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "queue",
+  "aliases": [
+   "std::queue"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "unordered_set",
+  "aliases": [
+   "std::unordered_set",
+   "unordered set"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "priority_queue",
+  "aliases": [
+   "std::priority_queue",
+   "priority queue"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "string",
+  "aliases": [
+   "std::string"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "string_view",
+  "aliases": [
+   "std::string_view",
+   "string view"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "span",
+  "aliases": [
+   "std::span"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "unique_ptr",
+  "aliases": [
+   "std::unique_ptr",
+   "unique pointer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "shared_ptr",
+  "aliases": [
+   "std::shared_ptr",
+   "shared pointer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "weak_ptr",
+  "aliases": [
+   "std::weak_ptr",
+   "weak pointer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "make_unique",
+  "aliases": [
+   "std::make_unique"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "make_shared",
+  "aliases": [
+   "std::make_shared"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "allocator",
+  "aliases": [
+   "std::allocator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "cout",
+  "aliases": [
+   "std::cout",
+   "console out"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cin",
+  "aliases": [
+   "std::cin",
+   "console in"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "cerr",
+  "aliases": [
+   "std::cerr"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ostream",
+  "aliases": [
+   "std::ostream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "istream",
+  "aliases": [
+   "std::istream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "iostream",
+  "aliases": [
+   "std::iostream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ifstream",
+  "aliases": [
+   "std::ifstream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ofstream",
+  "aliases": [
+   "std::ofstream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "fstream",
+  "aliases": [
+   "std::fstream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "stringstream",
+  "aliases": [
+   "std::stringstream",
+   "string stream"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sort",
+  "aliases": [
+   "std::sort"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "find",
+  "aliases": [
+   "std::find"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "transform",
+  "aliases": [
+   "std::transform"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "copy",
+  "aliases": [
+   "std::copy"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "for_each",
+  "aliases": [
+   "std::for_each",
+   "foreach"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "accumulate",
+  "aliases": [
+   "std::accumulate"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "thread",
+  "aliases": [
+   "std::thread"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "mutex",
+  "aliases": [
+   "std::mutex"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "lock_guard",
+  "aliases": [
+   "std::lock_guard",
+   "lock guard"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "condition_variable",
+  "aliases": [
+   "std::condition_variable",
+   "condvar"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "atomic",
+  "aliases": [
+   "std::atomic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "future",
+  "aliases": [
+   "std::future"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "async",
+  "aliases": [
+   "std::async"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "pair",
+  "aliases": [
+   "std::pair"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "tuple",
+  "aliases": [
+   "std::tuple"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "optional",
+  "aliases": [
+   "std::optional"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "variant",
+  "aliases": [
+   "std::variant"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "function",
+  "aliases": [
+   "std::function"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "move",
+  "aliases": [
+   "std::move"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "swap",
+  "aliases": [
+   "std::swap"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "less",
+  "aliases": [
+   "std::less"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "exception",
+  "aliases": [
+   "std::exception"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "runtime_error",
+  "aliases": [
+   "std::runtime_error",
+   "runtime error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "out_of_range",
+  "aliases": [
+   "std::out_of_range",
+   "out of range"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "bad_alloc",
+  "aliases": [
+   "std::bad_alloc",
+   "bad alloc"
+  ],
+  "tier": "npe"
+ }
+]

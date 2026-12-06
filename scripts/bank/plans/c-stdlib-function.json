@@ -1,0 +1,104 @@
+{
+ "listings": [
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libc/src/stdio",
+   "type": "file",
+   "exclude": "^(CMakeLists|README|.*_test)"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libc/src/stdlib",
+   "type": "file",
+   "exclude": "^(CMakeLists|README|.*_test)"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libc/src/string",
+   "type": "file",
+   "exclude": "^(CMakeLists|README|.*_test)"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libc/src/math",
+   "type": "file",
+   "exclude": "^(CMakeLists|README|.*_test)"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libc/src/ctype",
+   "type": "file",
+   "exclude": "^(CMakeLists|README|.*_test)"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libc/src/time",
+   "type": "file",
+   "exclude": "^(CMakeLists|README|.*_test)"
+  },
+  {
+   "repo": "llvm/llvm-project",
+   "path": "libc/src/threads",
+   "type": "file",
+   "exclude": "^(CMakeLists|README|.*_test)"
+  }
+ ],
+ "wiki": [
+  "Category:C standard library"
+ ],
+ "context": [
+  "C standard library",
+  "libc",
+  "stdlib"
+ ],
+ "covers": {
+  "formatted and character I/O": [
+   "llvm/llvm-project/libc/src/stdio",
+   "Category:C standard library"
+  ],
+  "file and stream operations": [
+   "llvm/llvm-project/libc/src/stdio",
+   "Category:C standard library"
+  ],
+  "memory management": [
+   "llvm/llvm-project/libc/src/stdlib",
+   "Category:C standard library"
+  ],
+  "string and memory functions": [
+   "llvm/llvm-project/libc/src/string",
+   "Category:C standard library"
+  ],
+  "number conversion and utilities": [
+   "llvm/llvm-project/libc/src/stdlib",
+   "Category:C standard library"
+  ],
+  "math": [
+   "llvm/llvm-project/libc/src/math",
+   "Category:C standard library"
+  ],
+  "character classification": [
+   "llvm/llvm-project/libc/src/ctype",
+   "Category:C standard library"
+  ],
+  "time": [
+   "llvm/llvm-project/libc/src/time",
+   "Category:C standard library"
+  ],
+  "program control and non-local jumps": [
+   "llvm/llvm-project/libc/src/stdlib",
+   "Category:C standard library"
+  ],
+  "variadic argument macros": [
+   "Category:C standard library"
+  ],
+  "wide-character and multibyte functions": [
+   "llvm/llvm-project/libc/src/stdlib",
+   "Category:C standard library"
+  ],
+  "threads, atomics and complex math": [
+   "llvm/llvm-project/libc/src/threads",
+   "llvm/llvm-project/libc/src/math",
+   "Category:C standard library"
+  ]
+ }
+}

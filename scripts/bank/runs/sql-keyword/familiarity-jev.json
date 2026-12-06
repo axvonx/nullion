@@ -1,0 +1,1610 @@
+{
+ "SELECT": {
+  "score": 5.89,
+  "confidence": 0.71
+ },
+ "WHERE": {
+  "score": 5.62,
+  "confidence": 0.68
+ },
+ "INSERT": {
+  "score": 5.08,
+  "confidence": 0.66
+ },
+ "UPDATE": {
+  "score": 4.63,
+  "confidence": 0.55
+ },
+ "DELETE": {
+  "score": 4.84,
+  "confidence": 0.6
+ },
+ "FROM": {
+  "score": 5.38,
+  "confidence": 0.6
+ },
+ "GROUP BY": {
+  "score": 4.0,
+  "confidence": 0.42
+ },
+ "ORDER BY": {
+  "score": 4.36,
+  "confidence": 0.5
+ },
+ "DISTINCT": {
+  "score": 4.04,
+  "confidence": 0.42
+ },
+ "UNION": {
+  "score": 3.96,
+  "confidence": 0.41
+ },
+ "DROP": {
+  "score": 4.07,
+  "confidence": 0.42
+ },
+ "ALTER": {
+  "score": 3.85,
+  "confidence": 0.34
+ },
+ "AND": {
+  "score": 5.5,
+  "confidence": 0.58
+ },
+ "NULL": {
+  "score": 4.52,
+  "confidence": 0.5
+ },
+ "IN": {
+  "score": 4.24,
+  "confidence": 0.43
+ },
+ "AS": {
+  "score": 3.93,
+  "confidence": 0.38
+ },
+ "INTO": {
+  "score": 3.43,
+  "confidence": 0.22
+ },
+ "ON": {
+  "score": 4.07,
+  "confidence": 0.36
+ },
+ "INNER JOIN": {
+  "score": 3.92,
+  "confidence": 0.4
+ },
+ "LEFT JOIN": {
+  "score": 3.99,
+  "confidence": 0.4
+ },
+ "RIGHT JOIN": {
+  "score": 3.26,
+  "confidence": 0.3
+ },
+ "ASC": {
+  "score": 3.28,
+  "confidence": 0.29
+ },
+ "DESC": {
+  "score": 3.98,
+  "confidence": 0.36
+ },
+ "OUTER JOIN": {
+  "score": 3.79,
+  "confidence": 0.34
+ },
+ "ELSE": {
+  "score": 3.72,
+  "confidence": 0.14
+ },
+ "IS": {
+  "score": 3.68,
+  "confidence": 0.22
+ },
+ "DATABASE": {
+  "score": 2.17,
+  "confidence": 0.39
+ },
+ "SCHEMA": {
+  "score": 3.21,
+  "confidence": 0.34
+ },
+ "FOR": {
+  "score": 3.09,
+  "confidence": 0.18
+ },
+ "TO": {
+  "score": 3.55,
+  "confidence": 0.09
+ },
+ "WITH": {
+  "score": 2.96,
+  "confidence": 0.44
+ },
+ "OVER": {
+  "score": 2.21,
+  "confidence": 0.59
+ },
+ "NATURAL JOIN": {
+  "score": 2.08,
+  "confidence": 0.62
+ },
+ "USING": {
+  "score": 3.32,
+  "confidence": 0.26
+ },
+ "JOIN": {
+  "score": 5.0,
+  "confidence": 0.7
+ },
+ "HAVING": {
+  "score": 3.32,
+  "confidence": 0.29
+ },
+ "CREATE": {
+  "score": 4.79,
+  "confidence": 0.63
+ },
+ "TABLE": {
+  "score": 4.78,
+  "confidence": 0.54
+ },
+ "OR": {
+  "score": 4.91,
+  "confidence": 0.36
+ },
+ "NOT": {
+  "score": 4.56,
+  "confidence": 0.47
+ },
+ "LIKE": {
+  "score": 4.68,
+  "confidence": 0.58
+ },
+ "SET": {
+  "score": 3.83,
+  "confidence": 0.32
+ },
+ "VALUES": {
+  "score": 3.34,
+  "confidence": 0.24
+ },
+ "INDEX": {
+  "score": 3.4,
+  "confidence": 0.49
+ },
+ "VIEW": {
+  "score": 3.46,
+  "confidence": 0.26
+ },
+ "LIMIT": {
+  "score": 4.37,
+  "confidence": 0.55
+ },
+ "CASE": {
+  "score": 3.59,
+  "confidence": 0.23
+ },
+ "EXISTS": {
+  "score": 3.39,
+  "confidence": 0.28
+ },
+ "TRUNCATE": {
+  "score": 3.32,
+  "confidence": 0.28
+ },
+ "CHECK": {
+  "score": 2.88,
+  "confidence": 0.45
+ },
+ "DEFAULT": {
+  "score": 3.28,
+  "confidence": 0.26
+ },
+ "REFERENCES": {
+  "score": 2.82,
+  "confidence": 0.48
+ },
+ "CONSTRAINT": {
+  "score": 2.62,
+  "confidence": 0.55
+ },
+ "OFFSET": {
+  "score": 3.24,
+  "confidence": 0.32
+ },
+ "BETWEEN": {
+  "score": 3.74,
+  "confidence": 0.28
+ },
+ "FULL JOIN": {
+  "score": 3.15,
+  "confidence": 0.36
+ },
+ "CROSS JOIN": {
+  "score": 2.59,
+  "confidence": 0.54
+ },
+ "EXCEPT": {
+  "score": 2.61,
+  "confidence": 0.53
+ },
+ "INTERSECT": {
+  "score": 2.34,
+  "confidence": 0.63
+ },
+ "GRANT": {
+  "score": 2.46,
+  "confidence": 0.6
+ },
+ "REVOKE": {
+  "score": 2.33,
+  "confidence": 0.64
+ },
+ "COMMIT": {
+  "score": 3.69,
+  "confidence": 0.28
+ },
+ "ROLLBACK": {
+  "score": 3.49,
+  "confidence": 0.48
+ },
+ "BEGIN": {
+  "score": 2.45,
+  "confidence": 0.57
+ },
+ "TRANSACTION": {
+  "score": 2.88,
+  "confidence": 0.44
+ },
+ "WHEN": {
+  "score": 3.85,
+  "confidence": 0.29
+ },
+ "THEN": {
+  "score": 2.9,
+  "confidence": 0.38
+ },
+ "END": {
+  "score": 2.27,
+  "confidence": 0.31
+ },
+ "ANY": {
+  "score": 2.37,
+  "confidence": 0.54
+ },
+ "ALL": {
+  "score": 3.38,
+  "confidence": 0.22
+ },
+ "SEQUENCE": {
+  "score": 2.17,
+  "confidence": 0.62
+ },
+ "COLUMN": {
+  "score": 2.78,
+  "confidence": 0.35
+ },
+ "LOCK": {
+  "score": 2.56,
+  "confidence": 0.53
+ },
+ "SAVEPOINT": {
+  "score": 1.62,
+  "confidence": 0.63
+ },
+ "EXPLAIN": {
+  "score": 2.45,
+  "confidence": 0.58
+ },
+ "ANALYZE": {
+  "score": 2.05,
+  "confidence": 0.44
+ },
+ "VACUUM": {
+  "score": 1.64,
+  "confidence": 0.58
+ },
+ "DECLARE": {
+  "score": 2.88,
+  "confidence": 0.44
+ },
+ "CURSOR": {
+  "score": 2.21,
+  "confidence": 0.6
+ },
+ "PROCEDURE": {
+  "score": 3.03,
+  "confidence": 0.38
+ },
+ "FUNCTION": {
+  "score": 3.3,
+  "confidence": 0.27
+ },
+ "CALL": {
+  "score": 2.43,
+  "confidence": 0.57
+ },
+ "COPY": {
+  "score": 1.88,
+  "confidence": 0.48
+ },
+ "TEMPORARY": {
+  "score": 2.7,
+  "confidence": 0.48
+ },
+ "USER": {
+  "score": 2.58,
+  "confidence": 0.46
+ },
+ "RECURSIVE": {
+  "score": 1.98,
+  "confidence": 0.66
+ },
+ "WINDOW": {
+  "score": 1.88,
+  "confidence": 0.62
+ },
+ "FETCH": {
+  "score": 2.09,
+  "confidence": 0.6
+ },
+ "RANGE": {
+  "score": 1.56,
+  "confidence": 0.55
+ },
+ "CURRENT": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "FILTER": {
+  "score": 2.15,
+  "confidence": 0.6
+ },
+ "GROUPS": {
+  "score": 1.9,
+  "confidence": 0.37
+ },
+ "MATCHED": {
+  "score": 1.32,
+  "confidence": 0.65
+ },
+ "MATCH": {
+  "score": 1.63,
+  "confidence": 0.58
+ },
+ "CLUSTER": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "RENAME": {
+  "score": 2.15,
+  "confidence": 0.59
+ },
+ "ISOLATION": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "LEVEL": {
+  "score": 1.76,
+  "confidence": 0.49
+ },
+ "READ": {
+  "score": 1.52,
+  "confidence": 0.52
+ },
+ "WRITE": {
+  "score": 1.27,
+  "confidence": 0.6
+ },
+ "ONLY": {
+  "score": 1.31,
+  "confidence": 0.56
+ },
+ "DOMAIN": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "TYPE": {
+  "score": 1.88,
+  "confidence": 0.39
+ },
+ "ROLE": {
+  "score": 2.04,
+  "confidence": 0.62
+ },
+ "POLICY": {
+  "score": 1.2,
+  "confidence": 0.6
+ },
+ "EXTENSION": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "RULE": {
+  "score": 0.97,
+  "confidence": 0.51
+ },
+ "NEW": {
+  "score": 1.94,
+  "confidence": 0.44
+ },
+ "CONTINUE": {
+  "score": 1.96,
+  "confidence": 0.37
+ },
+ "LOCAL": {
+  "score": 1.56,
+  "confidence": 0.55
+ },
+ "WORK": {
+  "score": 1.35,
+  "confidence": 0.5
+ },
+ "CHAIN": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "FIRST": {
+  "score": 1.85,
+  "confidence": 0.45
+ },
+ "NEXT": {
+  "score": 1.58,
+  "confidence": 0.53
+ },
+ "CLOSE": {
+  "score": 1.86,
+  "confidence": 0.51
+ },
+ "OUT": {
+  "score": 2.26,
+  "confidence": 0.32
+ },
+ "SIMILAR TO": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "STORED": {
+  "score": 2.41,
+  "confidence": 0.28
+ },
+ "INCREMENT": {
+  "score": 1.54,
+  "confidence": 0.54
+ },
+ "CACHE": {
+  "score": 1.51,
+  "confidence": 0.61
+ },
+ "PARTIAL": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "SIMPLE": {
+  "score": 1.23,
+  "confidence": 0.55
+ },
+ "INCLUDE": {
+  "score": 1.91,
+  "confidence": 0.49
+ },
+ "NO ACTION": {
+  "score": 1.08,
+  "confidence": 0.67
+ },
+ "AUTHORIZATION": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "BOTH": {
+  "score": 1.71,
+  "confidence": 0.54
+ },
+ "SEARCH": {
+  "score": 1.17,
+  "confidence": 0.6
+ },
+ "WITHOUT": {
+  "score": 1.7,
+  "confidence": 0.54
+ },
+ "WITHIN": {
+  "score": 1.41,
+  "confidence": 0.57
+ },
+ "SHARE": {
+  "score": 1.17,
+  "confidence": 0.58
+ },
+ "ACCESS": {
+  "score": 1.77,
+  "confidence": 0.45
+ },
+ "SECURITY": {
+  "score": 1.6,
+  "confidence": 0.55
+ },
+ "DEFINER": {
+  "score": 0.81,
+  "confidence": 0.69
+ },
+ "PARALLEL": {
+  "score": 1.44,
+  "confidence": 0.62
+ },
+ "COST": {
+  "score": 1.2,
+  "confidence": 0.6
+ },
+ "ENABLE": {
+  "score": 1.65,
+  "confidence": 0.54
+ },
+ "VALIDATE": {
+  "score": 1.45,
+  "confidence": 0.57
+ },
+ "IMPORT": {
+  "score": 1.3,
+  "confidence": 0.61
+ },
+ "OPERATOR": {
+  "score": 1.06,
+  "confidence": 0.64
+ },
+ "SERVER": {
+  "score": 1.09,
+  "confidence": 0.69
+ },
+ "TRANSFORM": {
+  "score": 1.43,
+  "confidence": 0.56
+ },
+ "STATISTICS": {
+  "score": 1.54,
+  "confidence": 0.54
+ },
+ "PATH": {
+  "score": 1.14,
+  "confidence": 0.56
+ },
+ "TEMPLATE": {
+  "score": 1.09,
+  "confidence": 0.62
+ },
+ "EVENT": {
+  "score": 1.66,
+  "confidence": 0.55
+ },
+ "STORAGE": {
+  "score": 1.26,
+  "confidence": 0.57
+ },
+ "PRECISION": {
+  "score": 1.84,
+  "confidence": 0.51
+ },
+ "KEY": {
+  "score": 3.75,
+  "confidence": 0.19
+ },
+ "LABEL": {
+  "score": 1.34,
+  "confidence": 0.58
+ },
+ "SHOW": {
+  "score": 2.83,
+  "confidence": 0.47
+ },
+ "ENCODING": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "VALID": {
+  "score": 1.27,
+  "confidence": 0.34
+ },
+ "ERROR": {
+  "score": 1.5,
+  "confidence": 0.53
+ },
+ "INPUT": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ "OFF": {
+  "score": 1.67,
+  "confidence": 0.4
+ },
+ "OBJECT": {
+  "score": 1.53,
+  "confidence": 0.55
+ },
+ "CLASS": {
+  "score": 1.33,
+  "confidence": 0.48
+ },
+ "ATTRIBUTE": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "DO": {
+  "score": 1.49,
+  "confidence": 0.54
+ },
+ "RELEASE": {
+  "score": 1.68,
+  "confidence": 0.52
+ },
+ "AGGREGATE": {
+  "score": 1.42,
+  "confidence": 0.59
+ },
+ "CAST": {
+  "score": 3.7,
+  "confidence": 0.31
+ },
+ "PLAN": {
+  "score": 1.15,
+  "confidence": 0.44
+ },
+ "YEAR": {
+  "score": 2.21,
+  "confidence": 0.34
+ },
+ "SECOND": {
+  "score": 1.09,
+  "confidence": 0.6
+ },
+ "AT": {
+  "score": 2.14,
+  "confidence": 0.34
+ },
+ "GROUPING": {
+  "score": 1.79,
+  "confidence": 0.52
+ },
+ "STATEMENT": {
+  "score": 1.41,
+  "confidence": 0.61
+ },
+ "PARAMETER": {
+  "score": 1.34,
+  "confidence": 0.62
+ },
+ "PRIMARY KEY": {
+  "score": 4.3,
+  "confidence": 0.47
+ },
+ "FOREIGN KEY": {
+  "score": 3.93,
+  "confidence": 0.38
+ },
+ "UNIQUE": {
+  "score": 3.62,
+  "confidence": 0.24
+ },
+ "CASCADE": {
+  "score": 2.31,
+  "confidence": 0.62
+ },
+ "TRIGGER": {
+  "score": 3.04,
+  "confidence": 0.42
+ },
+ "SOME": {
+  "score": 1.93,
+  "confidence": 0.5
+ },
+ "TRUE": {
+  "score": 3.02,
+  "confidence": 0.28
+ },
+ "FALSE": {
+  "score": 3.09,
+  "confidence": 0.26
+ },
+ "ADD": {
+  "score": 3.49,
+  "confidence": 0.15
+ },
+ "MERGE": {
+  "score": 2.23,
+  "confidence": 0.62
+ },
+ "RETURNING": {
+  "score": 2.03,
+  "confidence": 0.66
+ },
+ "PARTITION BY": {
+  "score": 1.97,
+  "confidence": 0.66
+ },
+ "ILIKE": {
+  "score": 1.88,
+  "confidence": 0.53
+ },
+ "ROW": {
+  "score": 2.74,
+  "confidence": 0.38
+ },
+ "ROWS": {
+  "score": 2.5,
+  "confidence": 0.48
+ },
+ "PRECEDING": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "FOLLOWING": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "CUBE": {
+  "score": 1.62,
+  "confidence": 0.59
+ },
+ "ROLLUP": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "GROUPING SETS": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "CONFLICT": {
+  "score": 1.11,
+  "confidence": 0.63
+ },
+ "MATERIALIZED": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "REINDEX": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "RESTRICT": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "DEFERRABLE": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "INITIALLY": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "DEFERRED": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "SERIALIZABLE": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "UNCOMMITTED": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "PREPARE": {
+  "score": 1.84,
+  "confidence": 0.53
+ },
+ "EXECUTE": {
+  "score": 2.69,
+  "confidence": 0.5
+ },
+ "DEALLOCATE": {
+  "score": 1.18,
+  "confidence": 0.75
+ },
+ "LISTEN": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "NOTIFY": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "UNLISTEN": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "TABLESPACE": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "AFTER": {
+  "score": 2.17,
+  "confidence": 0.55
+ },
+ "BEFORE": {
+  "score": 1.16,
+  "confidence": 0.59
+ },
+ "INSTEAD OF": {
+  "score": 1.1,
+  "confidence": 0.72
+ },
+ "EACH": {
+  "score": 1.08,
+  "confidence": 0.47
+ },
+ "REFERENCING": {
+  "score": 1.06,
+  "confidence": 0.73
+ },
+ "OLD": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "RETURN": {
+  "score": 2.6,
+  "confidence": 0.17
+ },
+ "RETURNS": {
+  "score": 2.39,
+  "confidence": 0.5
+ },
+ "LANGUAGE": {
+  "score": 1.08,
+  "confidence": 0.62
+ },
+ "GLOBAL": {
+  "score": 1.37,
+  "confidence": 0.58
+ },
+ "SESSION": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "START": {
+  "score": 1.77,
+  "confidence": 0.5
+ },
+ "LAST": {
+  "score": 1.58,
+  "confidence": 0.48
+ },
+ "PRIOR": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "RELATIVE": {
+  "score": 0.76,
+  "confidence": 0.6
+ },
+ "SCROLL": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "MOVE": {
+  "score": 1.31,
+  "confidence": 0.56
+ },
+ "INOUT": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "COLLATE": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "ESCAPE": {
+  "score": 1.73,
+  "confidence": 0.6
+ },
+ "ISNULL": {
+  "score": 2.9,
+  "confidence": 0.45
+ },
+ "NOTNULL": {
+  "score": 2.06,
+  "confidence": 0.38
+ },
+ "SYMMETRIC": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "ASYMMETRIC": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "GENERATED": {
+  "score": 1.7,
+  "confidence": 0.54
+ },
+ "IDENTITY": {
+  "score": 2.37,
+  "confidence": 0.62
+ },
+ "VIRTUAL": {
+  "score": 1.58,
+  "confidence": 0.49
+ },
+ "MINVALUE": {
+  "score": 1.21,
+  "confidence": 0.62
+ },
+ "MAXVALUE": {
+  "score": 1.55,
+  "confidence": 0.58
+ },
+ "RESTART": {
+  "score": 1.41,
+  "confidence": 0.6
+ },
+ "OWNED BY": {
+  "score": 1.08,
+  "confidence": 0.66
+ },
+ "UNLOGGED": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "ASSERTION": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "LEADING": {
+  "score": 0.94,
+  "confidence": 0.68
+ },
+ "TRAILING": {
+  "score": 1.08,
+  "confidence": 0.64
+ },
+ "DEPTH": {
+  "score": 0.84,
+  "confidence": 0.54
+ },
+ "NOWAIT": {
+  "score": 1.24,
+  "confidence": 0.67
+ },
+ "MODE": {
+  "score": 1.76,
+  "confidence": 0.45
+ },
+ "IMMUTABLE": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "VOLATILE": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "STRICT": {
+  "score": 0.91,
+  "confidence": 0.7
+ },
+ "VERBOSE": {
+  "score": 1.25,
+  "confidence": 0.64
+ },
+ "DISABLE": {
+  "score": 1.38,
+  "confidence": 0.6
+ },
+ "ATTACH": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "DETACH": {
+  "score": 1.1,
+  "confidence": 0.63
+ },
+ "OPTION": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "ADMIN": {
+  "score": 1.02,
+  "confidence": 0.63
+ },
+ "WRAPPER": {
+  "score": 0.57,
+  "confidence": 0.75
+ },
+ "PUBLICATION": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "SUBSCRIPTION": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "TABLESAMPLE": {
+  "score": 1.06,
+  "confidence": 0.72
+ },
+ "PASSING": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "KEEP": {
+  "score": 1.13,
+  "confidence": 0.45
+ },
+ "ENFORCED": {
+  "score": 1.16,
+  "confidence": 0.44
+ },
+ "RESPECT": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "ABORT": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ "DELIMITER": {
+  "score": 1.37,
+  "confidence": 0.65
+ },
+ "FREEZE": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "TRUSTED": {
+  "score": 0.56,
+  "confidence": 0.76
+ },
+ "UNKNOWN": {
+  "score": 1.51,
+  "confidence": 0.56
+ },
+ "CHARACTERISTICS": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "COLLATION": {
+  "score": 1.32,
+  "confidence": 0.72
+ },
+ "SYSTEM": {
+  "score": 1.3,
+  "confidence": 0.62
+ },
+ "EXTERNAL": {
+  "score": 1.15,
+  "confidence": 0.66
+ },
+ "VARYING": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "CATALOG": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "CONNECTION": {
+  "score": 1.49,
+  "confidence": 0.61
+ },
+ "DATA": {
+  "score": 2.01,
+  "confidence": 0.38
+ },
+ "LARGE OBJECT": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "LOAD": {
+  "score": 1.9,
+  "confidence": 0.48
+ },
+ "LOCATION": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "RESET": {
+  "score": 1.59,
+  "confidence": 0.55
+ },
+ "FORMAT": {
+  "score": 2.19,
+  "confidence": 0.54
+ },
+ "OTHERS": {
+  "score": 1.43,
+  "confidence": 0.29
+ },
+ "NAMES": {
+  "score": 1.68,
+  "confidence": 0.15
+ },
+ "FAMILY": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "ZONE": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "IF": {
+  "score": 3.96,
+  "confidence": 0.25
+ },
+ "REPLACE": {
+  "score": 3.51,
+  "confidence": 0.17
+ },
+ "ARRAY": {
+  "score": 2.01,
+  "confidence": 0.46
+ },
+ "CONCURRENTLY": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "PASSWORD": {
+  "score": 1.46,
+  "confidence": 0.52
+ },
+ "FINALIZE": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "CSV": {
+  "score": 1.32,
+  "confidence": 0.6
+ },
+ "COMPRESSION": {
+  "score": 0.83,
+  "confidence": 0.56
+ },
+ "IMPLICIT": {
+  "score": 1.04,
+  "confidence": 0.66
+ },
+ "PREPARED": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "NAME": {
+  "score": 2.7,
+  "confidence": 0.08
+ },
+ "SESSION_USER": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "ENUM": {
+  "score": 2.32,
+  "confidence": 0.56
+ },
+ "TREAT": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "REPLICA": {
+  "score": 1.61,
+  "confidence": 0.58
+ },
+ "OPTIONS": {
+  "score": 1.21,
+  "confidence": 0.6
+ },
+ "WAIT": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "LATERAL": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "UNBOUNDED": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "NOTHING": {
+  "score": 1.54,
+  "confidence": 0.47
+ },
+ "REFRESH": {
+  "score": 1.79,
+  "confidence": 0.54
+ },
+ "IMMEDIATE": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "REPEATABLE": {
+  "score": 1.29,
+  "confidence": 0.62
+ },
+ "COMMITTED": {
+  "score": 2.7,
+  "confidence": 0.48
+ },
+ "DISCARD": {
+  "score": 0.9,
+  "confidence": 0.58
+ },
+ "CHECKPOINT": {
+  "score": 1.46,
+  "confidence": 0.61
+ },
+ "COMMENT": {
+  "score": 2.64,
+  "confidence": 0.5
+ },
+ "ABSOLUTE": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "HOLD": {
+  "score": 1.11,
+  "confidence": 0.44
+ },
+ "OVERLAPS": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "ALWAYS": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "CYCLE": {
+  "score": 1.12,
+  "confidence": 0.65
+ },
+ "INHERITS": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "EXCLUDE": {
+  "score": 1.4,
+  "confidence": 0.64
+ },
+ "TIES": {
+  "score": 1.38,
+  "confidence": 0.62
+ },
+ "BREADTH": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "SKIP LOCKED": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "EXCLUSIVE": {
+  "score": 1.31,
+  "confidence": 0.54
+ },
+ "INVOKER": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "STABLE": {
+  "score": 1.03,
+  "confidence": 0.62
+ },
+ "FORCE": {
+  "score": 1.36,
+  "confidence": 0.57
+ },
+ "PRIVILEGES": {
+  "score": 2.1,
+  "confidence": 0.42
+ },
+ "OWNER": {
+  "score": 1.02,
+  "confidence": 0.66
+ },
+ "ROUTINE": {
+  "score": 1.11,
+  "confidence": 0.65
+ },
+ "SNAPSHOT": {
+  "score": 1.58,
+  "confidence": 0.57
+ },
+ "ORDINALITY": {
+  "score": 1.07,
+  "confidence": 0.75
+ },
+ "NESTED": {
+  "score": 1.57,
+  "confidence": 0.54
+ },
+ "EMPTY": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "CONDITIONAL": {
+  "score": 1.1,
+  "confidence": 0.64
+ },
+ "UNCONDITIONAL": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "OMIT": {
+  "score": 0.95,
+  "confidence": 0.49
+ },
+ "UESCAPE": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ASENSITIVE": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "INSENSITIVE": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "OIDS": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "SETOF": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "VARIADIC": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "PERIOD": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "IGNORE": {
+  "score": 1.37,
+  "confidence": 0.63
+ },
+ "ATOMIC": {
+  "score": 1.94,
+  "confidence": 0.42
+ },
+ "STDIN": {
+  "score": 1.06,
+  "confidence": 0.47
+ },
+ "STDOUT": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "PROCEDURAL": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "HANDLER": {
+  "score": 0.87,
+  "confidence": 0.6
+ },
+ "VALIDATOR": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "ENCRYPTED": {
+  "score": 1.52,
+  "confidence": 0.65
+ },
+ "REASSIGN": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "OVERRIDING": {
+  "score": 0.79,
+  "confidence": 0.7
+ },
+ "PLACING": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "CALLED ON NULL INPUT": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "BACKWARD": {
+  "score": 0.76,
+  "confidence": 0.58
+ },
+ "FORWARD": {
+  "score": 1.09,
+  "confidence": 0.45
+ },
+ "DICTIONARY": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "PARSER": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "CONFIGURATION": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "CONVERSION": {
+  "score": 1.26,
+  "confidence": 0.57
+ },
+ "MAPPING": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "LOGGED": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "EXCLUDING": {
+  "score": 1.28,
+  "confidence": 0.58
+ },
+ "INCLUDING": {
+  "score": 1.48,
+  "confidence": 0.57
+ },
+ "DEFAULTS": {
+  "score": 1.15,
+  "confidence": 0.59
+ },
+ "ASSIGNMENT": {
+  "score": 0.81,
+  "confidence": 0.59
+ },
+ "SCALAR": {
+  "score": 1.44,
+  "confidence": 0.61
+ },
+ "PRESERVE": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "NONE": {
+  "score": 1.75,
+  "confidence": 0.45
+ },
+ "QUOTES": {
+  "score": 1.25,
+  "confidence": 0.36
+ },
+ "SYSID": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "NFC": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "NFD": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "NFKC": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "NFKD": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "STANDALONE": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "WHITESPACE": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "STRIP": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "REPACK": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "ABSENT": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "HEADER": {
+  "score": 0.87,
+  "confidence": 0.55
+ },
+ "INLINE": {
+  "score": 1.25,
+  "confidence": 0.63
+ },
+ "SUPPORT": {
+  "score": 1.19,
+  "confidence": 0.58
+ },
+ "UNENCRYPTED": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "UNTIL": {
+  "score": 1.23,
+  "confidence": 0.41
+ },
+ "DEPENDS ON": {
+  "score": 0.73,
+  "confidence": 0.66
+ },
+ "DOCUMENT": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "CONTENT": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "NATIONAL": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "TARGET": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "SOURCE": {
+  "score": 1.39,
+  "confidence": 0.58
+ },
+ "EXPRESSION": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "INDENT": {
+  "score": 0.67,
+  "confidence": 0.65
+ },
+ "VERSION": {
+  "score": 1.27,
+  "confidence": 0.58
+ },
+ "METHOD": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "SYSTEM_USER": {
+  "score": 1.22,
+  "confidence": 0.7
+ },
+ "MONTH": {
+  "score": 2.79,
+  "confidence": 0.38
+ },
+ "DAY": {
+  "score": 2.26,
+  "confidence": 0.34
+ },
+ "HOUR": {
+  "score": 1.84,
+  "confidence": 0.46
+ },
+ "MINUTE": {
+  "score": 1.9,
+  "confidence": 0.43
+ },
+ "YES": {
+  "score": 1.77,
+  "confidence": 0.12
+ },
+ "ALSO": {
+  "score": 1.12,
+  "confidence": 0.42
+ },
+ "PROGRAM": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "REF": {
+  "score": 1.4,
+  "confidence": 0.57
+ }
+}

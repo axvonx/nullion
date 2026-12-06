@@ -1,0 +1,204 @@
+[
+ {
+  "name": "fmt",
+  "aliases": [
+   "format package"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "os",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "io",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "strings",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "errors",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "time",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "sync",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "context",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "sort",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "bytes",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "math",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "net",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "bufio",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "regexp",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "flag",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "log",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "runtime",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "reflect",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "testing",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "strconv",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "unicode",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "slices",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "maps",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "unsafe",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "net/http",
+  "aliases": [
+   "http"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "encoding/json",
+  "aliases": [
+   "json"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "path/filepath",
+  "aliases": [
+   "filepath"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "os/exec",
+  "aliases": [
+   "exec"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "log/slog",
+  "aliases": [
+   "slog"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sync/atomic",
+  "aliases": [
+   "atomic"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "text/template",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "math/big",
+  "aliases": [
+   "big"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "database/sql",
+  "aliases": [
+   "sql"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "unicode/utf8",
+  "aliases": [
+   "utf8"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "io/ioutil",
+  "aliases": [
+   "ioutil"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "math/rand",
+  "aliases": [],
+  "tier": "npe"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Invoke-RestMethod",
+  "a": {
+   "name": "Invoke-RestMethod",
+   "aliases": [
+    "irm"
+   ],
+   "judge": "npe",
+   "evidence": "Invoke-RestMethod (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  "b": {
+   "name": "Invoke-RestMethod",
+   "aliases": [
+    "irm"
+   ],
+   "judge": "race",
+   "evidence": "Invoke-RestMethod (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Clear-Variable",
+  "a": {
+   "name": "Clear-Variable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Clear-Variable (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConvertFrom-SddlString",
+  "a": null,
+  "b": {
+   "name": "ConvertFrom-SddlString",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConvertFrom-SddlString (MicrosoftDocs/PowerShell-Docs/reference/5.1/Microsoft.PowerShell.Utility (file names))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

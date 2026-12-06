@@ -1,0 +1,382 @@
+{
+ "probability-distribution": [
+  {
+   "name": "triangular",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named family in Distributions.jl"
+  },
+  {
+   "name": "Kolmogorov distribution",
+   "aliases": [
+    "Kolmogorov–Smirnov distribution",
+    "kolmogorov_smirnov"
+   ],
+   "judge": "heisenbug",
+   "why": "Boost.Math distribution"
+  },
+  {
+   "name": "Birnbaum–Saunders",
+   "aliases": [
+    "Birnbaum-Saunders",
+    "Birnbaum–Saunders distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "named lifetime distribution"
+  },
+  {
+   "name": "Conway–Maxwell–binomial",
+   "aliases": [
+    "Conway-Maxwell-binomial",
+    "Conway–Maxwell–binomial distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "named discrete family"
+  },
+  {
+   "name": "noncentral hypergeometric",
+   "aliases": [
+    "Fisher's noncentral hypergeometric"
+   ],
+   "judge": "heisenbug",
+   "why": "named hypergeometric variant"
+  },
+  {
+   "name": "Flory–Schulz",
+   "aliases": [
+    "Flory-Schulz",
+    "Flory–Schulz distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "named discrete law"
+  },
+  {
+   "name": "Gauss–Kuzmin",
+   "aliases": [
+    "Gauss-Kuzmin",
+    "Gauss–Kuzmin distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "named discrete law"
+  },
+  {
+   "name": "Irwin–Hall",
+   "aliases": [
+    "Irwin-Hall",
+    "Irwin–Hall distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "sum-of-uniforms law"
+  },
+  {
+   "name": "Marchenko–Pastur",
+   "aliases": [
+    "Marchenko-Pastur",
+    "Marchenko–Pastur distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "named spectral distribution"
+  },
+  {
+   "name": "Marshall–Olkin exponential",
+   "aliases": [
+    "Marshall-Olkin exponential",
+    "Marshall–Olkin exponential distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "named multivariate exponential"
+  },
+  {
+   "name": "relativistic Breit–Wigner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "distinct from Cauchy"
+  },
+  {
+   "name": "soliton",
+   "aliases": [
+    "soliton distribution",
+    "ideal soliton distribution",
+    "robust soliton distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "fountain-code degree distribution"
+  },
+  {
+   "name": "Tracy–Widom",
+   "aliases": [
+    "Tracy-Widom",
+    "Tracy–Widom distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "named random-matrix law"
+  },
+  {
+   "name": "Yule–Simon",
+   "aliases": [
+    "Yule-Simon"
+   ],
+   "judge": "heisenbug",
+   "why": "named discrete law"
+  },
+  {
+   "name": "Zipf–Mandelbrot",
+   "aliases": [
+    "Zipf-Mandelbrot"
+   ],
+   "judge": "heisenbug",
+   "why": "named Zipf generalization"
+  },
+  {
+   "name": "Hardy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure golf-score law, ambiguous name"
+  },
+  {
+   "name": "reciprocal",
+   "aliases": [
+    "log-uniform"
+   ],
+   "judge": "heisenbug",
+   "why": "scipy reciprocal distribution"
+  },
+  {
+   "name": "von Mises–Fisher",
+   "aliases": [
+    "von Mises-Fisher"
+   ],
+   "judge": "heisenbug",
+   "why": "directional distribution"
+  },
+  {
+   "name": "exponential",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "canonical family"
+  },
+  {
+   "name": "gamma",
+   "aliases": [],
+   "judge": "npe",
+   "why": "canonical family"
+  },
+  {
+   "name": "Hartman–Watson",
+   "aliases": [
+    "Hartman-Watson"
+   ],
+   "judge": "heisenbug",
+   "why": "named distribution"
+  },
+  {
+   "name": "Behrens–Fisher",
+   "aliases": [
+    "Behrens-Fisher"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence names problem, distribution exists"
+  },
+  {
+   "name": "hyperbolic",
+   "aliases": [
+    "hyperbolic distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "named generalised-hyperbolic case"
+  },
+  {
+   "name": "Chen",
+   "aliases": [
+    "Chen distribution"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure lifetime law"
+  },
+  {
+   "name": "Balding–Nichols",
+   "aliases": [
+    "Balding-Nichols"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "model, beta reparametrization"
+  },
+  {
+   "name": "Epanechnikov distribution",
+   "aliases": [
+    "epanechnikov"
+   ],
+   "judge": "heisenbug",
+   "why": "Distributions.jl named family"
+  },
+  {
+   "name": "biweight distribution",
+   "aliases": [
+    "biweight"
+   ],
+   "judge": "heisenbug",
+   "why": "Distributions.jl named family"
+  },
+  {
+   "name": "triweight distribution",
+   "aliases": [
+    "triweight"
+   ],
+   "judge": "heisenbug",
+   "why": "Distributions.jl named family"
+  },
+  {
+   "name": "Kaniadakis distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named Wikipedia distribution"
+  },
+  {
+   "name": "Cauchy",
+   "aliases": [
+    "Lorentz distribution",
+    "Lorentzian",
+    "Breit-Wigner distribution"
+   ],
+   "judge": "leak",
+   "why": "canonical family"
+  },
+  {
+   "name": "Tracy-Widom",
+   "aliases": [
+    "Tracy–Widom distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Named random-matrix law"
+  },
+  {
+   "name": "type-2 Gumbel",
+   "aliases": [
+    "Type-2 Gumbel distribution"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Fréchet under another name"
+  },
+  {
+   "name": "Yule-Simon",
+   "aliases": [
+    "Yule–Simon distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Named discrete law"
+  },
+  {
+   "name": "Taleb distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure, Wikipedia-listed only"
+  },
+  {
+   "name": "Zipf-Mandelbrot",
+   "aliases": [
+    "Zipf–Mandelbrot law",
+    "Zipf–Mandelbrot distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Discrete power-law generalization of Zipf"
+  },
+  {
+   "name": "Zipf",
+   "aliases": [
+    "Zipf distribution",
+    "Zipf's law"
+   ],
+   "judge": "race",
+   "why": "Named discrete law"
+  },
+  {
+   "name": "Maxwell-Boltzmann",
+   "aliases": [
+    "Maxwell–Boltzmann distribution",
+    "Maxwell distribution"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Real, but no batch line"
+  },
+  {
+   "name": "discrete compound Poisson",
+   "aliases": [
+    "The discrete compound Poisson distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Named compound family"
+  },
+  {
+   "name": "Hardy distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure golf-score law"
+  },
+  {
+   "name": "von Mises-Fisher",
+   "aliases": [
+    "von Mises–Fisher distribution",
+    "vMF"
+   ],
+   "judge": "heisenbug",
+   "why": "Named directional distribution"
+  },
+  {
+   "name": "reciprocal distribution",
+   "aliases": [
+    "log-uniform",
+    "loguniform"
+   ],
+   "judge": "heisenbug",
+   "why": "scipy reciprocal, log-uniform"
+  },
+  {
+   "name": "Hartman-Watson",
+   "aliases": [
+    "Hartman–Watson distribution"
+   ],
+   "judge": "heisenbug",
+   "why": "Named distribution"
+  },
+  {
+   "name": "Behrens-Fisher",
+   "aliases": [
+    "Behrens–Fisher distribution"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence names a problem"
+  },
+  {
+   "name": "hyperbolic distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Evidence is generalised hyperbolic"
+  },
+  {
+   "name": "Chen distribution",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure lifetime distribution"
+  },
+  {
+   "name": "Balding-Nichols",
+   "aliases": [
+    "Balding–Nichols model"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Beta reparametrization, named model"
+  }
+ ]
+}

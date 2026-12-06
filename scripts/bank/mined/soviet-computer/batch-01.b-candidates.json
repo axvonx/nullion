@@ -1,0 +1,53 @@
+{
+ "soviet-computer": [
+  {
+   "name": "MESM",
+   "aliases": [
+    "Small Electronic Calculating Machine"
+   ],
+   "judge": "heisenbug",
+   "evidence": "November 1950 &ndash; MESM, the first universally programmable electronic computer in the Soviet Union, becomes operational. (Wikipedia page: History of computing in the Soviet Union (list entries))"
+  },
+  {
+   "name": "M-1",
+   "aliases": [
+    "Automatic Digital Computer M-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "1951 &ndash; Automatic Digital Computer M-1 was completed. (Wikipedia page: History of computing in the Soviet Union (list entries))"
+  },
+  {
+   "name": "Setun",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "1959 &ndash; Setun, an experimental ternary computer, is designed and manufactured. (Wikipedia page: History of computing in the Soviet Union (list entries))"
+  },
+  {
+   "name": "ES EVM",
+   "aliases": [
+    "EC EVM",
+    "Unified System of Computers"
+   ],
+   "judge": "off-by-one",
+   "evidence": "1971 &ndash; the ES EVM mainframe, based on the IBM/360 system, is launched. (Wikipedia page: History of computing in the Soviet Union (list entries))"
+  },
+  {
+   "name": "Robotron",
+   "aliases": [
+    "VEB Robotron"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Robotron: 2084, an arcade video game (1982) (Wikipedia page: Robotron (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "Setun",
+  "MESM",
+  "ES EVM"
+ ],
+ "bitflip_candidates": [
+  "M-1",
+  "MESM",
+  "Robotron"
+ ]
+}

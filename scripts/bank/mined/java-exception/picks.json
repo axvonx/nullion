@@ -1,0 +1,19 @@
+{
+ "womm_candidates": [
+  "ThreadDeath",
+  "VerifyError",
+  "IllegalMonitorStateException",
+  "ArrayStoreException",
+  "CloneNotSupportedException"
+ ],
+ "bitflip_candidates": [
+  "TooManyListenersException",
+  "UnknownError",
+  "ClassCircularityError",
+  "IllformedLocaleException",
+  "WrongThreadException",
+  "StructureViolationException",
+  "FormatterClosedException",
+  "IdentityException"
+ ]
+}

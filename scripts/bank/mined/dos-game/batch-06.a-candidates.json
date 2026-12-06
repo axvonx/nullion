@@ -1,0 +1,729 @@
+{
+ "dos-game": [
+  {
+   "name": "Tetris",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Tetris (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Prince of Persia",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Prince of Persia (1989 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "SimCity",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "SimCity (1989 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Pac-Man",
+   "aliases": [
+    "Pacman"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Ms. Pac-Man (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Lemmings",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lemmings (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Rogue",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rogue (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Arkanoid (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Ms. Pac-Man",
+   "aliases": [
+    "Ms Pac-Man"
+   ],
+   "judge": "leak",
+   "evidence": "Ms. Pac-Man (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Lode Runner",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lode Runner (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gauntlet (1985 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Gauntlet II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gauntlet II (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Golden Axe (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Double Dragon",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Double Dragon (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Double Dragon II: The Revenge",
+   "aliases": [
+    "Double Dragon II"
+   ],
+   "judge": "race",
+   "evidence": "Double Dragon II: The Revenge (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Double Dragon 3: The Rosetta Stone",
+   "aliases": [
+    "Double Dragon 3",
+    "Double Dragon III"
+   ],
+   "judge": "race",
+   "evidence": "Double Dragon 3: The Rosetta Stone (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "RoboCop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RoboCop (1988 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "RoboCop 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RoboCop 2 (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "RoboCop 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RoboCop 3 (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Street Fighter II (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Bubble Bobble",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Bubble Bobble (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Paperboy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Paperboy (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Marble Madness",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Marble Madness (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Karateka",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Karateka (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Klax",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Klax (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Pipe Mania",
+   "aliases": [
+    "Pipe Dream"
+   ],
+   "judge": "race",
+   "evidence": "Pipe Mania (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Welltris",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Welltris (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "R-Type",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "R-Type (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Out Run",
+   "aliases": [
+    "OutRun"
+   ],
+   "judge": "leak",
+   "evidence": "Out Run (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Turbo OutRun",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Turbo OutRun (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "After Burner (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Altered Beast",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Altered Beast (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Alien Syndrome",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alien Syndrome (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Archon: The Light and the Dark",
+   "aliases": [
+    "Archon"
+   ],
+   "judge": "race",
+   "evidence": "Archon II: Adept (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Airborne Ranger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Airborne Ranger (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Barbarian",
+   "aliases": [
+    "Barbarian: The Ultimate Warrior"
+   ],
+   "judge": "race",
+   "evidence": "Barbarian (1987 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Barbarian II: The Dungeon of Drax",
+   "aliases": [
+    "Barbarian II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Barbarian II: The Dungeon of Drax (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Batman: The Caped Crusader",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Batman: The Caped Crusader (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Batman",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Batman (1986 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Bionic Commando",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Bionic Commando (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Bloodwych",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bloodwych (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Boulder Dash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Boulder Dash (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Boulder Dash Construction Kit",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Boulder Dash Construction Kit (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Budokan: The Martial Spirit",
+   "aliases": [
+    "Budokan"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Budokan: The Martial Spirit (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Buggy Boy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Buggy Boy (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "California Games",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "California Games (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Captain Blood",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Captain Blood (1988 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Carrier Command",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Carrier Command (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Castle Master",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Castle Master (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Chase H.Q.",
+   "aliases": [
+    "Chase HQ"
+   ],
+   "judge": "race",
+   "evidence": "Chase H.Q. (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Chessmaster 2000",
+   "aliases": [
+    "Chessmaster"
+   ],
+   "judge": "race",
+   "evidence": "Chessmaster 2000 (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Chuck Yeager's Advanced Flight Trainer",
+   "aliases": [
+    "Chuck Yeager's Air Combat"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chuck Yeager's Advanced Flight Trainer (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Days of Thunder",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Days of Thunder (1990 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Defender of the Crown",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Defender of the Crown (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Dragon's Lair",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dragon's Lair (1983 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Dragons of Flame",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dragons of Flame (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Advanced Dungeons & Dragons: Heroes of the Lance",
+   "aliases": [
+    "Heroes of the Lance"
+   ],
+   "judge": "race",
+   "evidence": "Advanced Dungeons & Dragons: Heroes of the Lance (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Driller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Driller (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Elite",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Elite (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "F-15 Strike Eagle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "F-15 Strike Eagle (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "F-16 Combat Pilot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "F-16 Combat Pilot (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Ghostbusters",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ghostbusters (1984 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Gunship",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gunship (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "HardBall!",
+   "aliases": [
+    "Hardball"
+   ],
+   "judge": "race",
+   "evidence": "HardBall! (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Hard Drivin'",
+   "aliases": [
+    "Hard Drivin"
+   ],
+   "judge": "race",
+   "evidence": "Hard Drivin' (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "HeroQuest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HeroQuest (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Impossible Mission",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Impossible Mission (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Impossible Mission II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Impossible Mission II (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Indiana Jones and the Last Crusade: The Action Game",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Indiana Jones and the Last Crusade: The Action Game (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Iron Lord",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Iron Lord (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Kick Off",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Kick Off (series) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Leader Board",
+   "aliases": [
+    "Leaderboard"
+   ],
+   "judge": "race",
+   "evidence": "Leader Board (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "World Class Leader Board",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "World Class Leader Board (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "MicroProse Soccer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MicroProse Soccer (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "MiG-29: Soviet Fighter",
+   "aliases": [
+    "MiG-29"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MiG-29: Soviet Fighter (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Michael Jackson's Moonwalker",
+   "aliases": [
+    "Moonwalker"
+   ],
+   "judge": "race",
+   "evidence": "Michael Jackson's Moonwalker (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Pit-Fighter",
+   "aliases": [
+    "Pit Fighter"
+   ],
+   "judge": "race",
+   "evidence": "Pit-Fighter (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Project Stealth Fighter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Project Stealth Fighter (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Rick Dangerous",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rick Dangerous (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Rick Dangerous 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rick Dangerous 2 (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Shufflepuck Café",
+   "aliases": [
+    "Shufflepuck Cafe"
+   ],
+   "judge": "race",
+   "evidence": "Shufflepuck Café (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Silent Service",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Silent Service (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Skate or Die!",
+   "aliases": [
+    "Skate or Die"
+   ],
+   "judge": "race",
+   "evidence": "Skate or Die! (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Space Crusade",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Space Crusade (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Star Control",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Star Control (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Stunt Car Racer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Stunt Car Racer (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Summer Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Summer Games (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Summer Games II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Summer Games II (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Winter Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Winter Games (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "World Games",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Alternative World Games (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Super Off Road",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Off Road (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "The Bard's Tale",
+   "aliases": [
+    "Bard's Tale"
+   ],
+   "judge": "leak",
+   "evidence": "The Bard's Tale (1985 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "The Duel: Test Drive II",
+   "aliases": [
+    "Test Drive II"
+   ],
+   "judge": "race",
+   "evidence": "The Duel: Test Drive II (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "The Hunt for Red October",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Hunt for Red October (1987 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "The Light Corridor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Light Corridor (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Times of Lore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Times of Lore (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Top Gun",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Top Gun (1986 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Wasteland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wasteland (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "War in Middle Earth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "War in Middle Earth (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Operation Wolf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Operation Wolf (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "North & South",
+   "aliases": [
+    "North and South"
+   ],
+   "judge": "race",
+   "evidence": "North & South (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "The Simpsons: Bart vs. the Space Mutants",
+   "aliases": [
+    "Bart vs. the Space Mutants"
+   ],
+   "judge": "race",
+   "evidence": "The Simpsons: Bart vs. the Space Mutants (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Dick Tracy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dick Tracy (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "The Guild of Thieves",
+   "aliases": [
+    "Guild of Thieves"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Guild of Thieves (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "The Pawn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Pawn (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Jinxter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jinxter (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Corruption",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Corruption (1988 video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Fish!",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fish! (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Adventureland",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Adventureland (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Pirate Adventure",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pirate Adventure (Wikipedia Category:ZX Spectrum games (article titles))"
+  },
+  {
+   "name": "Mindshadow",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mindshadow (video game) (Wikipedia Category:ZX Spectrum games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Rogue",
+  "Rick Dangerous",
+  "Impossible Mission"
+ ],
+ "bitflip_candidates": [
+  "Shufflepuck Café",
+  "Barbarian II: The Dungeon of Drax",
+  "Bloodwych"
+ ]
+}

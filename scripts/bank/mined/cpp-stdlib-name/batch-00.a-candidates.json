@@ -1,0 +1,1342 @@
+{
+ "cpp-stdlib-name": [
+  {
+   "name": "string",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "string (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "map",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "flat_map (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "sort",
+   "aliases": [
+    "ranges::sort"
+   ],
+   "judge": "off-by-one",
+   "evidence": "partial_sort (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "list",
+   "aliases": [
+    "List (abstract data type)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "forward_list (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "set",
+   "aliases": [
+    "Set (abstract data type)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "flat_set (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "array",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "array (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "pair",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "compressed_pair (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "tuple",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tuple (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "optional",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "optional (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "thread",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "thread (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "mutex",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "mutex (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "function",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "binary_function (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "queue",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "queue (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "stack",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "stack (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "deque",
+   "aliases": [
+    "Double-ended queue"
+   ],
+   "judge": "npe",
+   "evidence": "deque (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "unique_ptr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unique_ptr (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "shared_ptr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "shared_ptr (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "unordered_map",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unordered_map (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "unordered_set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "unordered_set (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "exception",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "exception (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "iostream",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iostream (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "find",
+   "aliases": [
+    "ranges::find"
+   ],
+   "judge": "npe",
+   "evidence": "adjacent_find (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "move",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "copy_move_common (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "swap",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iter_swap (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "reverse",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ranges_reverse (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "min",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "min (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "max",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "max (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "copy",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "copy (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "transform",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ranges_transform (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "vector",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "vector (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "bind",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bind (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "forward",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "forward_list (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "any",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "any (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "variant",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "variant (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "atomic",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "atomic (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "condition_variable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "condition_variable (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "future",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "future (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "string_view",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "string_view (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "span",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "span (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "bitset",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bitset (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "complex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "complex (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "regex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "regex (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "iterator",
+   "aliases": [
+    "Iterator"
+   ],
+   "judge": "leak",
+   "evidence": "iterator (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "forward_list",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "forward_list (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "multimap",
+   "aliases": [
+    "Multimap"
+   ],
+   "judge": "leak",
+   "evidence": "Multimap (Wikipedia Category:Abstract data types (article titles))"
+  },
+  {
+   "name": "priority_queue",
+   "aliases": [
+    "Priority queue"
+   ],
+   "judge": "leak",
+   "evidence": "Double-ended priority queue (Wikipedia Category:Abstract data types (article titles))"
+  },
+  {
+   "name": "allocator",
+   "aliases": [
+    "Allocator (C++)"
+   ],
+   "judge": "leak",
+   "evidence": "scoped_allocator (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "auto_ptr",
+   "aliases": [
+    "Auto ptr"
+   ],
+   "judge": "leak",
+   "evidence": "auto_ptr (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "hash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "__hash_table (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "reference_wrapper",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "reference_wrapper (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "mem_fn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mem_fn (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "invoke",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "invoke (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "for_each",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "for_each (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "count",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "count (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "count_if",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "count_if (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "find_if",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "find_if (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "fill",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fill (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "unique",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ranges_unique (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "remove",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ranges_remove (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "remove_if",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ranges_remove_if (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "replace",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ranges_replace (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "stable_sort",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ranges_stable_sort (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "binary_search",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "binary_search (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "lower_bound",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "lower_bound (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "upper_bound",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ranges_upper_bound (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "all_of",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "all_of (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "any_of",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "any_of (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "none_of",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "none_of (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "clamp",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "clamp (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "shuffle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ranges_shuffle (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "merge",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "inplace_merge (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "rotate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ranges_rotate (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "distance",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "distance (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "advance",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "advance (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "next",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "next_permutation (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "prev",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "prev_permutation (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "exchange",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "exchange (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  {
+   "name": "shared_mutex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "shared_mutex (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "latch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "latch (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "barrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "barrier (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "expected",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "expected (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "flat_map",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "flat_map (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "flat_set",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "flat_set (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "mdspan",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mdspan (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "valarray",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "valarray (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "initializer_list",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "initializer_list (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "format",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "format (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "print",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "print (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "source_location",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "source_location (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "stop_token",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "stop_token (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "text_encoding",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "text_encoding (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "streambuf",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "streambuf (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "istream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "istream (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "ostream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ostream (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "fstream",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "fstream (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "ios",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ios (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "locale",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "locale (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "codecvt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "codecvt (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "ratio",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ratio (llvm/llvm-project/libcxx/include (file names))"
+  },
+  {
+   "name": "allocator_traits",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "allocator_traits (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "allocator_arg_t",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "allocator_arg_t (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "allocate_at_least",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "allocate_at_least (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "assume_aligned",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "assume_aligned (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "construct_at",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "construct_at (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "destroy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "destroy (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "inout_ptr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "inout_ptr (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "out_ptr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "out_ptr (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "pointer_traits",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pointer_traits (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "raw_storage_iterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "raw_storage_iterator (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "uses_allocator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "uses_allocator (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "addressof",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "addressof (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "align",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "align (llvm/llvm-project/libcxx/include/__memory (file names))"
+  },
+  {
+   "name": "binary_function",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "binary_function (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "unary_function",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pointer_to_unary_function (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "binary_negate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "binary_negate (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "unary_negate",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unary_negate (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "bind_back",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "bind_back (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "bind_front",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "bind_front (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "binder1st",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "binder1st (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "binder2nd",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "binder2nd (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "boyer_moore_searcher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "boyer_moore_searcher (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "default_searcher",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "default_searcher (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "function_ref",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "function_ref (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "identity",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "identity (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "mem_fun_ref",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "mem_fun_ref (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "not_fn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "not_fn (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "pointer_to_binary_function",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pointer_to_binary_function (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "pointer_to_unary_function",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "pointer_to_unary_function (llvm/llvm-project/libcxx/include/__functional (file names))"
+  },
+  {
+   "name": "back_insert_iterator",
+   "aliases": [
+    "back_inserter"
+   ],
+   "judge": "race",
+   "evidence": "back_insert_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "front_insert_iterator",
+   "aliases": [
+    "front_inserter"
+   ],
+   "judge": "race",
+   "evidence": "front_insert_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "insert_iterator",
+   "aliases": [
+    "inserter"
+   ],
+   "judge": "race",
+   "evidence": "back_insert_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "common_iterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "common_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "counted_iterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "counted_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "default_sentinel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "default_sentinel (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "istream_iterator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "istream_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "istreambuf_iterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "istreambuf_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "ostream_iterator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ostream_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "ostreambuf_iterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ostreambuf_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "iter_move",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iter_move (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "iter_swap",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "iter_swap (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "iterator_traits",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "iterator_traits (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "move_iterator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "move_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "move_sentinel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "move_sentinel (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "reverse_iterator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "reverse_iterator (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "make_reverse_iterator",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "3  make_reverse_iterator (src/llvm (head nouns: allocator, iterator, exception, error, stream, ptr))"
+  },
+  {
+   "name": "unreachable_sentinel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unreachable_sentinel (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "data",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "data (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "empty",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "empty (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "size",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "size (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "as_const",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "as_const (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  {
+   "name": "declval",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "declval (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  {
+   "name": "forward_like",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "forward_like (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  {
+   "name": "in_place",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "in_place (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  {
+   "name": "integer_sequence",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "integer_sequence (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  {
+   "name": "piecewise_construct",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "piecewise_construct (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  {
+   "name": "to_underlying",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "to_underlying (llvm/llvm-project/libcxx/include/__utility (file names))"
+  },
+  {
+   "name": "unreachable",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "unreachable_sentinel (llvm/llvm-project/libcxx/include/__iterator (file names))"
+  },
+  {
+   "name": "adjacent_find",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "adjacent_find (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "copy_backward",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "copy_backward (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "copy_if",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "copy_if (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "copy_n",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "copy_n (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "equal",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "equal (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "equal_range",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "equal_range (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "fill_n",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "fill_n (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "find_end",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "find_end (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "find_first_of",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "find_first_of (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "find_if_not",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "find_if_not (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "for_each_n",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "for_each_n (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "generate",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "generate (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "generate_n",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "generate_n (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "includes",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "includes (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "inplace_merge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "inplace_merge (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "is_heap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is_heap (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "is_heap_until",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "is_heap_until (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "is_partitioned",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is_partitioned (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "is_permutation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is_permutation (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "is_sorted",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "is_sorted (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "is_sorted_until",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "is_sorted_until (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "lexicographical_compare",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "lexicographical_compare (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "lexicographical_compare_three_way",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "lexicographical_compare_three_way (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "make_heap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "make_heap (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "max_element",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "max_element (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "min_element",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "min_element (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "minmax",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "minmax (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "minmax_element",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "minmax_element (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "mismatch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mismatch (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "move_backward",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "move_backward (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "next_permutation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "next_permutation (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "nth_element",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "nth_element (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "partial_sort",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "partial_sort (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "partial_sort_copy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "partial_sort_copy (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "partition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "partition (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "partition_copy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "partition_copy (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "partition_point",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "partition_point (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "pop_heap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "pop_heap (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "prev_permutation",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "prev_permutation (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "push_heap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "push_heap (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "remove_copy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_remove_copy (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "remove_copy_if",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_remove_copy_if (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "replace_copy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_replace_copy (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "replace_copy_if",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ranges_replace_copy_if (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "replace_if",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_replace_if (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "reverse_copy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_reverse_copy (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "rotate_copy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_rotate_copy (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "sample",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_sample (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "search",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "binary_search (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "search_n",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ranges_search_n (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "set_difference",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_set_difference (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "set_intersection",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_set_intersection (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "set_symmetric_difference",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ranges_set_symmetric_difference (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "set_union",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_set_union (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "shift_left",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ranges_shift_left (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "shift_right",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ranges_shift_right (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "sort_heap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_sort_heap (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "stable_partition",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_stable_partition (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "swap_ranges",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_swap_ranges (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  },
+  {
+   "name": "unique_copy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ranges_unique_copy (llvm/llvm-project/libcxx/include/__algorithm (file names))"
+  }
+ ],
+ "womm_candidates": [
+  "valarray",
+  "auto_ptr",
+  "bitset"
+ ],
+ "bitflip_candidates": [
+  "boyer_moore_searcher",
+  "piecewise_construct",
+  "pointer_to_binary_function"
+ ]
+}

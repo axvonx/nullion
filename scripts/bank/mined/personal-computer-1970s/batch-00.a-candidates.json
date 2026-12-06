@@ -1,0 +1,493 @@
+{
+ "personal-computer-1970s": [
+  {
+   "name": "Altair 8800",
+   "aliases": [
+    "MITS Altair 8800",
+    "Altair"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Altair 8800 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [
+    "Apple 1"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple I (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Apple II",
+   "aliases": [
+    "Apple 2",
+    "Apple II Plus",
+    "Apple II (original)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Apple II (Wikipedia Category:Computer-related introductions in 1977 (article titles))"
+  },
+  {
+   "name": "Commodore PET",
+   "aliases": [
+    "PET 2001"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Commodore PET (Wikipedia Category:Computer-related introductions in 1977 (article titles))"
+  },
+  {
+   "name": "TRS-80",
+   "aliases": [
+    "TRS-80 Model I",
+    "Radio Shack TRS-80"
+   ],
+   "judge": "off-by-one",
+   "evidence": "TRS-80 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "IMSAI 8080",
+   "aliases": [
+    "IMSAI"
+   ],
+   "judge": "npe",
+   "evidence": "IMSAI 8080 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "KIM-1",
+   "aliases": [
+    "MOS Technology KIM-1"
+   ],
+   "judge": "npe",
+   "evidence": "KIM-1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Sol-20",
+   "aliases": [
+    "SOL-20",
+    "Processor Technology Sol-20"
+   ],
+   "judge": "npe",
+   "evidence": "Sol-20 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Atari 800",
+   "aliases": [
+    "Atari 8-bit"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Atari 400",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Cromemco Z-1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Cromemco Z-2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cromemco Z-2 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Sharp MZ-80K",
+   "aliases": [
+    "Sharp MZ"
+   ],
+   "judge": "leak",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Sinclair MK14",
+   "aliases": [
+    "MK14",
+    "Science of Cambridge MK14"
+   ],
+   "judge": "leak",
+   "evidence": "MK14 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Kenbak-1",
+   "aliases": [
+    "Kenbak 1"
+   ],
+   "judge": "leak",
+   "evidence": "Kenbak-1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Acorn System 1",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Acorn System 1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Ohio Scientific Challenger",
+   "aliases": [
+    "Ohio Scientific",
+    "Ohio Scientific Model 500"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Heathkit H8",
+   "aliases": [
+    "Heath H8"
+   ],
+   "judge": "race",
+   "evidence": "Heathkit H8 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Heathkit H11",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Heathkit H11 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Exidy Sorcerer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Exidy Sorcerer (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Compucolor II",
+   "aliases": [
+    "Compucolor"
+   ],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "Mark-8",
+   "aliases": [
+    "Mark 8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mark-8 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "SWTPC 6800",
+   "aliases": [
+    "SWTPC",
+    "Southwest Technical Products 6800"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SWTPC (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Nascom 1",
+   "aliases": [
+    "Nascom"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nascom (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Nascom 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nascom 2 (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  {
+   "name": "Elektor Junior Computer",
+   "aliases": [
+    "Elektor Junior"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Elektor Junior Computer (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Tangerine Microtan 65",
+   "aliases": [
+    "Microtan 65"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Tangerine Microtan 65 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "AIM-65",
+   "aliases": [
+    "Rockwell AIM-65",
+    "AIM 65"
+   ],
+   "judge": "race",
+   "evidence": "AIM-65 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "SYM-1",
+   "aliases": [
+    "Synertek SYM-1"
+   ],
+   "judge": "race",
+   "evidence": "SYM-1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "COSMAC VIP",
+   "aliases": [
+    "RCA COSMAC VIP"
+   ],
+   "judge": "race",
+   "evidence": "COSMAC VIP (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "COSMAC Elf",
+   "aliases": [
+    "Elf"
+   ],
+   "judge": "race",
+   "evidence": "COSMAC Elf (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "ELF II",
+   "aliases": [
+    "Netronics ELF II"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ELF II (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Quest SuperELF",
+   "aliases": [
+    "SuperELF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Quest SuperELF (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  {
+   "name": "Compukit UK101",
+   "aliases": [
+    "UK101"
+   ],
+   "judge": "race",
+   "evidence": "Compukit UK101 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Explorer/85",
+   "aliases": [
+    "Explorer 85"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Explorer/85 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Research Machines 380Z",
+   "aliases": [
+    "RM 380Z",
+    "380Z"
+   ],
+   "judge": "race",
+   "evidence": "Research Machines 380Z (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "ITT 2020",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ITT 2020 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "MCM/70",
+   "aliases": [
+    "MCM70"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MCM/70 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "MEK6800D2",
+   "aliases": [
+    "Motorola MEK6800D2"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MEK6800D2 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Micral N",
+   "aliases": [
+    "Micral"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micral (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "EDUC-8",
+   "aliases": [
+    "EDUC 8"
+   ],
+   "judge": "heisenbug",
+   "evidence": "EDUC-8 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "SCELBI",
+   "aliases": [
+    "Scelbi-8H"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SCELBI (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Micro 440",
+   "aliases": [
+    "Comp-Sultants Micro 440"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Micro 440 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Newbear 77-68",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Newbear 77-68 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Telmac 1800",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Telmac 1800 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Transam Triton",
+   "aliases": [
+    "Triton"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Transam Triton (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "RGS-008",
+   "aliases": [
+    "RGS 008"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RGS-008 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Q1",
+   "aliases": [
+    "Q1 Corp Q1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Q1 Corporation (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Sphere 1",
+   "aliases": [
+    "Sphere"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sphere 1 (Wikipedia Category:Personal computers (article titles))"
+  },
+  {
+   "name": "The Digital Group",
+   "aliases": [
+    "Digital Group"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Digital Group (Wikipedia Category:Z80-based home computers (article titles))"
+  },
+  {
+   "name": "PSI Comp 80",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PSI Comp 80 (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "System 68",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "System 68 (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  {
+   "name": "Elektor TV Games Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elektor TV Games Computer (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  {
+   "name": "MYCRO-1",
+   "aliases": [
+    "Mycron MYCRO-1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MYCRO-1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "TK-80",
+   "aliases": [
+    "NEC TK-80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "TK-80 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Intel SDK-85",
+   "aliases": [
+    "SDK-85"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Intel SDK-85 (Wikipedia page: List of early microcomputers (list entries))"
+  },
+  {
+   "name": "North Star Horizon",
+   "aliases": [
+    "Horizon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "North Star Horizon (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "VideoBrain Family Computer",
+   "aliases": [
+    "VideoBrain"
+   ],
+   "judge": "race",
+   "evidence": "VideoBrain Family Computer (Wikipedia Category:Computer-related introductions in 1977 (article titles))"
+  },
+  {
+   "name": "APF Imagination Machine",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "APF Imagination Machine (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "Interact Home Computer",
+   "aliases": [
+    "Interact"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Interact Home Computer (Wikipedia Category:Home computers (article titles))"
+  },
+  {
+   "name": "ABC 80",
+   "aliases": [
+    "Luxor ABC 80"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ABC 80 (Wikipedia Category:Z80-based home computers (article titles))"
+  },
+  {
+   "name": "Zenith Z-89",
+   "aliases": [
+    "Heathkit H89",
+    "Z-89"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zenith Z-89 (Wikipedia Category:Personal computers (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Kenbak-1",
+  "Mark-8",
+  "Acorn System 1"
+ ],
+ "bitflip_candidates": [
+  "Micral N",
+  "EDUC-8",
+  "Telmac 1800"
+ ]
+}

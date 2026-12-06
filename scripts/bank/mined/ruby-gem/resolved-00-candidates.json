@@ -1,0 +1,246 @@
+{
+ "ruby-gem": [
+  {
+   "name": "rdoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Scope lists rdoc"
+  },
+  {
+   "name": "bindata",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download parsing gem"
+  },
+  {
+   "name": "useragent",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Download cap uncertain"
+  },
+  {
+   "name": "launchy",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download gem"
+  },
+  {
+   "name": "colored2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Download cap uncertain"
+  },
+  {
+   "name": "bcrypt",
+   "aliases": [
+    "bcrypt-ruby"
+   ],
+   "judge": "npe",
+   "why": "Scope lists bcrypt"
+  },
+  {
+   "name": "test-unit",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Bundled gem, high downloads"
+  },
+  {
+   "name": "binding_of_caller",
+   "aliases": [],
+   "judge": "race",
+   "why": "better_errors dependency, high downloads"
+  },
+  {
+   "name": "sass-rails",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails default gem, high downloads"
+  },
+  {
+   "name": "coffee-script",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download gem"
+  },
+  {
+   "name": "coffee-rails",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails default gem, high downloads"
+  },
+  {
+   "name": "jquery-rails",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download Rails gem"
+  },
+  {
+   "name": "importmap-rails",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails default gem"
+  },
+  {
+   "name": "web-console",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails default gem"
+  },
+  {
+   "name": "spring",
+   "aliases": [],
+   "judge": "race",
+   "why": "Rails preloader, high downloads"
+  },
+  {
+   "name": "slim",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Popular template gem"
+  },
+  {
+   "name": "kramdown-parser-gfm",
+   "aliases": [],
+   "judge": "race",
+   "why": "Jekyll dependency, high downloads"
+  },
+  {
+   "name": "commonmarker",
+   "aliases": [],
+   "judge": "race",
+   "why": "Popular markdown gem"
+  },
+  {
+   "name": "jekyll-sitemap",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Download cap uncertain"
+  },
+  {
+   "name": "em-websocket",
+   "aliases": [],
+   "judge": "race",
+   "why": "Jekyll dependency, high downloads"
+  },
+  {
+   "name": "rack-attack",
+   "aliases": [],
+   "judge": "race",
+   "why": "Popular middleware gem"
+  },
+  {
+   "name": "rack-cache",
+   "aliases": [],
+   "judge": "race",
+   "why": "Popular middleware gem"
+  },
+  {
+   "name": "httpclient",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download HTTP gem"
+  },
+  {
+   "name": "http",
+   "aliases": [],
+   "judge": "race",
+   "why": "http.rb, high downloads"
+  },
+  {
+   "name": "http-accept",
+   "aliases": [],
+   "judge": "race",
+   "why": "rest-client dependency, high downloads"
+  },
+  {
+   "name": "http-form_data",
+   "aliases": [],
+   "judge": "race",
+   "why": "http gem dependency"
+  },
+  {
+   "name": "http_parser.rb",
+   "aliases": [
+    "http_parser_rb"
+   ],
+   "judge": "race",
+   "why": "High-download parser gem"
+  },
+  {
+   "name": "net-http-persistent",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download gem"
+  },
+  {
+   "name": "faraday-multipart",
+   "aliases": [],
+   "judge": "race",
+   "why": "Faraday dependency, high downloads"
+  },
+  {
+   "name": "faraday-retry",
+   "aliases": [],
+   "judge": "race",
+   "why": "Faraday dependency, high downloads"
+  },
+  {
+   "name": "faraday_middleware",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download Faraday gem"
+  },
+  {
+   "name": "unf",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download unicode gem"
+  },
+  {
+   "name": "unf_ext",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download unicode gem"
+  },
+  {
+   "name": "simpleidn",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "High-download dependency gem"
+  },
+  {
+   "name": "mini_magick",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Popular image gem"
+  },
+  {
+   "name": "rmagick",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Popular image gem"
+  },
+  {
+   "name": "image_processing",
+   "aliases": [],
+   "judge": "race",
+   "why": "ActiveStorage dependency, high downloads"
+  },
+  {
+   "name": "ruby-vips",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Download cap uncertain"
+  },
+  {
+   "name": "chunky_png",
+   "aliases": [],
+   "judge": "race",
+   "why": "High-download PNG gem"
+  }
+ ]
+}

@@ -1,0 +1,5293 @@
+{
+ "well-known-port": [
+  {
+   "name": "7",
+   "aliases": [
+    "Echo protocol",
+    "Echo"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "9",
+   "aliases": [
+    "Discard"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "13",
+   "aliases": [
+    "Daytime"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "17",
+   "aliases": [
+    "QOTD",
+    "Quote of the Day"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "19",
+   "aliases": [
+    "Chargen",
+    "Character Generator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "20",
+   "aliases": [
+    "FTP data"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "21",
+   "aliases": [
+    "FTP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "22",
+   "aliases": [
+    "SSH",
+    "SFTP",
+    "SCP",
+    "115",
+    "Simple File Transfer Protocol"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "23",
+   "aliases": [
+    "Telnet"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "25",
+   "aliases": [
+    "SMTP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "37",
+   "aliases": [
+    "Time protocol",
+    "Time"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "43",
+   "aliases": [
+    "WHOIS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "53",
+   "aliases": [
+    "DNS",
+    "domain name system",
+    "domain"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "67",
+   "aliases": [
+    "DHCP server",
+    "BOOTP server",
+    "DHCP",
+    "dhcps",
+    "BOOTP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "68",
+   "aliases": [
+    "DHCP client",
+    "BOOTP client",
+    "dhcpc"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "69",
+   "aliases": [
+    "TFTP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "79",
+   "aliases": [
+    "Finger",
+    "finger protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "80",
+   "aliases": [
+    "HTTP"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "88",
+   "aliases": [
+    "Kerberos",
+    "kerberos-sec",
+    "750",
+    "kerberos-iv"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "110",
+   "aliases": [
+    "POP3"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "111",
+   "aliases": [
+    "rpcbind",
+    "portmapper",
+    "Sun RPC"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "113",
+   "aliases": [
+    "ident",
+    "auth",
+    "Identification Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "119",
+   "aliases": [
+    "NNTP",
+    "Usenet"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "123",
+   "aliases": [
+    "NTP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "135",
+   "aliases": [
+    "MS RPC",
+    "DCE RPC endpoint mapper",
+    "DCE endpoint mapper",
+    "DCE RPC",
+    "epmap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "137",
+   "aliases": [
+    "NetBIOS Name Service",
+    "netbios-ns"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "138",
+   "aliases": [
+    "NetBIOS Datagram Service",
+    "NetBIOS datagram",
+    "netbios-dgm"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "139",
+   "aliases": [
+    "NetBIOS Session Service",
+    "NetBIOS-SSN",
+    "NetBIOS session",
+    "SMB over NetBIOS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "143",
+   "aliases": [
+    "IMAP"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "161",
+   "aliases": [
+    "SNMP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "162",
+   "aliases": [
+    "SNMP trap"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "179",
+   "aliases": [
+    "BGP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "194",
+   "aliases": [
+    "IRC",
+    "Internet Relay Chat"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "389",
+   "aliases": [
+    "LDAP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "443",
+   "aliases": [
+    "HTTPS"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "445",
+   "aliases": [
+    "SMB",
+    "Microsoft-DS",
+    "CIFS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "464",
+   "aliases": [
+    "kpasswd",
+    "Kerberos change password",
+    "kpasswd5",
+    "761"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "465",
+   "aliases": [
+    "SMTPS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "500",
+   "aliases": [
+    "ISAKMP",
+    "IKE"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "513",
+   "aliases": [
+    "rlogin",
+    "who",
+    "login"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "514",
+   "aliases": [
+    "syslog",
+    "rsh",
+    "shell"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "515",
+   "aliases": [
+    "LPD",
+    "line printer daemon",
+    "printer",
+    "lpr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "520",
+   "aliases": [
+    "RIP",
+    "efs",
+    "route"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "543",
+   "aliases": [
+    "klogin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "548",
+   "aliases": [
+    "AFP",
+    "Apple Filing Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "554",
+   "aliases": [
+    "RTSP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "587",
+   "aliases": [
+    "SMTP submission",
+    "submission"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "631",
+   "aliases": [
+    "IPP",
+    "CUPS",
+    "Internet Printing Protocol"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "636",
+   "aliases": [
+    "LDAPS",
+    "ldapssl"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "853",
+   "aliases": [
+    "DNS over TLS",
+    "DoT",
+    "domain-s"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "873",
+   "aliases": [
+    "rsync"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "993",
+   "aliases": [
+    "IMAPS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "995",
+   "aliases": [
+    "POP3S"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1433",
+   "aliases": [
+    "MS SQL Server",
+    "MSSQL",
+    "ms-sql-s"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "1521",
+   "aliases": [
+    "Oracle listener",
+    "Oracle Database",
+    "oracle",
+    "TNS listener"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "1723",
+   "aliases": [
+    "PPTP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1883",
+   "aliases": [
+    "MQTT"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "2049",
+   "aliases": [
+    "NFS"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "3128",
+   "aliases": [
+    "Squid proxy",
+    "Squid",
+    "squid-http"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3306",
+   "aliases": [
+    "MySQL"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "3389",
+   "aliases": [
+    "RDP",
+    "Remote Desktop",
+    "ms-wbt-server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5060",
+   "aliases": [
+    "SIP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "5432",
+   "aliases": [
+    "PostgreSQL",
+    "Postgres"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "5672",
+   "aliases": [
+    "AMQP",
+    "RabbitMQ"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "5900",
+   "aliases": [
+    "VNC",
+    "RFB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "6379",
+   "aliases": [
+    "Redis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "8080",
+   "aliases": [
+    "HTTP alternate",
+    "HTTP proxy",
+    "http-alt",
+    "8008"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "8443",
+   "aliases": [
+    "HTTPS alternate",
+    "https-alt"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "9200",
+   "aliases": [
+    "Elasticsearch",
+    "wap-wsp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "11211",
+   "aliases": [
+    "memcached"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "27017",
+   "aliases": [
+    "MongoDB"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "25565",
+   "aliases": [
+    "Minecraft"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "31337",
+   "aliases": [
+    "Back Orifice",
+    "eleet port",
+    "elite"
+   ],
+   "judge": "leak",
+   "pin": "womm"
+  },
+  {
+   "name": "51820",
+   "aliases": [
+    "WireGuard"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "33434",
+   "aliases": [
+    "traceroute"
+   ],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "2",
+   "aliases": [
+    "compressnet",
+    "3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "48",
+   "aliases": [
+    "auditd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "62",
+   "aliases": [
+    "acas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "64",
+   "aliases": [
+    "covia"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "76",
+   "aliases": [
+    "deos"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "84",
+   "aliases": [
+    "ctf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "90",
+   "aliases": [
+    "dnsix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "93",
+   "aliases": [
+    "dcp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "96",
+   "aliases": [
+    "dixie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "104",
+   "aliases": [
+    "acr-nema",
+    "DICOM"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "105",
+   "aliases": [
+    "csnet-ns"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "106",
+   "aliases": [
+    "3com-tsmux",
+    "poppassd",
+    "pop3pw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "114",
+   "aliases": [
+    "audionews"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "116",
+   "aliases": [
+    "ansanotify"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "120",
+   "aliases": [
+    "cfdptkt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "124",
+   "aliases": [
+    "ansatrader"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "130",
+   "aliases": [
+    "cisco-fna"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "131",
+   "aliases": [
+    "cisco-tna"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "132",
+   "aliases": [
+    "cisco-sys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "142",
+   "aliases": [
+    "bl-idm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "148",
+   "aliases": [
+    "cronus"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "149",
+   "aliases": [
+    "aed-512"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "152",
+   "aliases": [
+    "bftp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "163",
+   "aliases": [
+    "cmip-man"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "164",
+   "aliases": [
+    "cmip-agent",
+    "smip-agent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "172",
+   "aliases": [
+    "cl-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "182",
+   "aliases": [
+    "audit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "187",
+   "aliases": [
+    "aci"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "190",
+   "aliases": [
+    "cacp",
+    "gacp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "195",
+   "aliases": [
+    "dn6-nlm-aud"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "196",
+   "aliases": [
+    "dn6-smm-red"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "197",
+   "aliases": [
+    "dls"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "198",
+   "aliases": [
+    "dls-mon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "201",
+   "aliases": [
+    "at-rtmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "202",
+   "aliases": [
+    "at-nbp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "203",
+   "aliases": [
+    "at-3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "204",
+   "aliases": [
+    "at-echo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "205",
+   "aliases": [
+    "at-5"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "206",
+   "aliases": [
+    "at-zis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "207",
+   "aliases": [
+    "at-7"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "208",
+   "aliases": [
+    "at-8"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "211",
+   "aliases": [
+    "914c-g"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "212",
+   "aliases": [
+    "anet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "216",
+   "aliases": [
+    "atls"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "217",
+   "aliases": [
+    "dbase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "223",
+   "aliases": [
+    "cdc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "242",
+   "aliases": [
+    "direct"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "244",
+   "aliases": [
+    "dayna"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "248",
+   "aliases": [
+    "bhfhs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "262",
+   "aliases": [
+    "arcisdms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "264",
+   "aliases": [
+    "bgmp",
+    "fw1-or-bgmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "282",
+   "aliases": [
+    "cableport-ax"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "284",
+   "aliases": [
+    "corerjd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "310",
+   "aliases": [
+    "bhmds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "311",
+   "aliases": [
+    "asip-webadmin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "316",
+   "aliases": [
+    "decauth"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "348",
+   "aliases": [
+    "csi-sgwp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "354",
+   "aliases": [
+    "bh611"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "355",
+   "aliases": [
+    "datex-asn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "356",
+   "aliases": [
+    "cloanto-net-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "357",
+   "aliases": [
+    "bhevent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "364",
+   "aliases": [
+    "aurora-cmgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "370",
+   "aliases": [
+    "codaauth2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "371",
+   "aliases": [
+    "clearcase"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "384",
+   "aliases": [
+    "arns"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "386",
+   "aliases": [
+    "asa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "387",
+   "aliases": [
+    "aurp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "403",
+   "aliases": [
+    "decap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "410",
+   "aliases": [
+    "decladebug"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "415",
+   "aliases": [
+    "bnet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "419",
+   "aliases": [
+    "ariel1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "421",
+   "aliases": [
+    "ariel2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "422",
+   "aliases": [
+    "ariel3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "436",
+   "aliases": [
+    "dna-cml"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "439",
+   "aliases": [
+    "dasp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "441",
+   "aliases": [
+    "decvms-sysmgt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "442",
+   "aliases": [
+    "cvc_hostd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "446",
+   "aliases": [
+    "ddm-rdb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "447",
+   "aliases": [
+    "ddm-dfm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "448",
+   "aliases": [
+    "ddm-ssl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "449",
+   "aliases": [
+    "as-servermap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "453",
+   "aliases": [
+    "creativeserver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "454",
+   "aliases": [
+    "contentserver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "455",
+   "aliases": [
+    "creativepartnr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "458",
+   "aliases": [
+    "appleqtc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "459",
+   "aliases": [
+    "ampr-rcmd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "461",
+   "aliases": [
+    "datasurfsrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "462",
+   "aliases": [
+    "datasurfsrvsec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "463",
+   "aliases": [
+    "alpes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "482",
+   "aliases": [
+    "bgs-nsi",
+    "xlog"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "507",
+   "aliases": [
+    "crs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "512",
+   "aliases": [
+    "biff",
+    "comsat",
+    "exec",
+    "rexec"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "528",
+   "aliases": [
+    "custix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "539",
+   "aliases": [
+    "apertus-ldp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "545",
+   "aliases": [
+    "appleqtcsrvr",
+    "ekshell"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "546",
+   "aliases": [
+    "DHCPv6 client"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "547",
+   "aliases": [
+    "DHCPv6 server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "551",
+   "aliases": [
+    "cybercash"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "552",
+   "aliases": [
+    "deviceshare"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "562",
+   "aliases": [
+    "chshell"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "564",
+   "aliases": [
+    "9pfs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "567",
+   "aliases": [
+    "banyan-rpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "573",
+   "aliases": [
+    "banyan-vip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "579",
+   "aliases": [
+    "decbsrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "581",
+   "aliases": [
+    "bdp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "595",
+   "aliases": [
+    "cab-protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "599",
+   "aliases": [
+    "acp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "618",
+   "aliases": [
+    "dei-icda"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "622",
+   "aliases": [
+    "collaborator"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "623",
+   "aliases": [
+    "asf-rmcp",
+    "RMCP",
+    "IPMI",
+    "oob-ws-http"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "624",
+   "aliases": [
+    "cryptoadmin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "625",
+   "aliases": [
+    "apple-xsrvr-admin",
+    "dec_dlm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "626",
+   "aliases": [
+    "apple-imap-admin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "629",
+   "aliases": [
+    "3com-amp3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "632",
+   "aliases": [
+    "bmpp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "647",
+   "aliases": [
+    "dhcp-failover"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "649",
+   "aliases": [
+    "cadview-3d"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "650",
+   "aliases": [
+    "bwnfs",
+    "obex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "654",
+   "aliases": [
+    "aodv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "666",
+   "aliases": [
+    "doom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "667",
+   "aliases": [
+    "disclose"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "673",
+   "aliases": [
+    "cimplex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "674",
+   "aliases": [
+    "acap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "675",
+   "aliases": [
+    "dctp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "683",
+   "aliases": [
+    "corba-iiop",
+    "IIOP",
+    "535"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "684",
+   "aliases": [
+    "corba-iiop-ssl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "687",
+   "aliases": [
+    "asipregistry"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "693",
+   "aliases": [
+    "connendp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "705",
+   "aliases": [
+    "agentx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "707",
+   "aliases": [
+    "borland-dsj"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "759",
+   "aliases": [
+    "con"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "763",
+   "aliases": [
+    "cycleserv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "770",
+   "aliases": [
+    "cadlock"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "772",
+   "aliases": [
+    "cycleserv2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "786",
+   "aliases": [
+    "concert"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "801",
+   "aliases": [
+    "device"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "888",
+   "aliases": [
+    "accessbuilder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "912",
+   "aliases": [
+    "apex-mesh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "913",
+   "aliases": [
+    "apex-edge"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "999",
+   "aliases": [
+    "applix",
+    "garcon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2375",
+   "aliases": [
+    "docker",
+    "Docker daemon"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "2376",
+   "aliases": [
+    "Docker TLS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3689",
+   "aliases": [
+    "daap",
+    "rendezvous"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3868",
+   "aliases": [
+    "diameter"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5190",
+   "aliases": [
+    "aol",
+    "AIM",
+    "ICQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5671",
+   "aliases": [
+    "amqps"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5683",
+   "aliases": [
+    "coap"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5984",
+   "aliases": [
+    "couchdb"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "6000",
+   "aliases": [
+    "X11",
+    "X Window System"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "6881",
+   "aliases": [
+    "bittorrent-tracker",
+    "BitTorrent"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "7000",
+   "aliases": [
+    "afs3-fileserver",
+    "AFS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "7687",
+   "aliases": [
+    "bolt",
+    "Neo4j Bolt",
+    "Neo4j",
+    "7474"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "8009",
+   "aliases": [
+    "ajp13",
+    "AJP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "8333",
+   "aliases": [
+    "bitcoin"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "33",
+   "aliases": [
+    "dsp",
+    "Display Support Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "41",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "51",
+   "aliases": [
+    "la-maint"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "55",
+   "aliases": [
+    "isi-gl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "70",
+   "aliases": [
+    "gopher"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "81",
+   "aliases": [
+    "hosts2-ns"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "98",
+   "aliases": [
+    "linuxconf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "101",
+   "aliases": [
+    "hostname",
+    "NIC Host Name Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "102",
+   "aliases": [
+    "iso-tsap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "103",
+   "aliases": [
+    "gppitnp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "121",
+   "aliases": [
+    "erpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "125",
+   "aliases": [
+    "locus-map"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "127",
+   "aliases": [
+    "locus-con"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "128",
+   "aliases": [
+    "gss-xlicen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "134",
+   "aliases": [
+    "ingres-net"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "140",
+   "aliases": [
+    "emfis-data"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "141",
+   "aliases": [
+    "emfis-cntl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "146",
+   "aliases": [
+    "iso-tp0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "147",
+   "aliases": [
+    "iso-ip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "151",
+   "aliases": [
+    "hems"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "157",
+   "aliases": [
+    "knet-cmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "176",
+   "aliases": [
+    "genrad-mux"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "186",
+   "aliases": [
+    "kis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "213",
+   "aliases": [
+    "ipx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "220",
+   "aliases": [
+    "imap3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "221",
+   "aliases": [
+    "fln-spx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "245",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "246",
+   "aliases": [
+    "dsp3270"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "256",
+   "aliases": [
+    "fw1-secureremote"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "257",
+   "aliases": [
+    "fw1-mc-fwmodule",
+    "Secure Electronic Transaction"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "258",
+   "aliases": [
+    "fw1-mc-gui",
+    "yak-chat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "259",
+   "aliases": [
+    "esro-gen",
+    "firewall1-rdp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "263",
+   "aliases": [
+    "hdap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "270",
+   "aliases": [
+    "gist"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "280",
+   "aliases": [
+    "http-mgmt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "286",
+   "aliases": [
+    "fxp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "287",
+   "aliases": [
+    "k-block"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "309",
+   "aliases": [
+    "entrusttime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "315",
+   "aliases": [
+    "dpsi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "352",
+   "aliases": [
+    "dtag-ste-sb"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "365",
+   "aliases": [
+    "dtk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "378",
+   "aliases": [
+    "dsETOS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "379",
+   "aliases": [
+    "is99c"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "380",
+   "aliases": [
+    "is99s"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "381",
+   "aliases": [
+    "hp-collector",
+    "781",
+    "hp-collector-udp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "382",
+   "aliases": [
+    "hp-managed-node",
+    "782",
+    "hp-managed-node-udp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "383",
+   "aliases": [
+    "hp-alarm-mgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "385",
+   "aliases": [
+    "ibm-app"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "394",
+   "aliases": [
+    "embl-ndt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "398",
+   "aliases": [
+    "kryptolan"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "399",
+   "aliases": [
+    "iso-tsap-c2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "402",
+   "aliases": [
+    "genie"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "406",
+   "aliases": [
+    "imsp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "414",
+   "aliases": [
+    "infoseek"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "418",
+   "aliases": [
+    "hyper-g"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "425",
+   "aliases": [
+    "icad-el"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "432",
+   "aliases": [
+    "iasd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "438",
+   "aliases": [
+    "dsfgw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "472",
+   "aliases": [
+    "ljk-login"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "473",
+   "aliases": [
+    "hybrid-pop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "479",
+   "aliases": [
+    "iafserver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "480",
+   "aliases": [
+    "iafdbase",
+    "loadsrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "481",
+   "aliases": [
+    "dvs",
+    "CSO phonebook"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "484",
+   "aliases": [
+    "integra-sme"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "488",
+   "aliases": [
+    "gss-http"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "491",
+   "aliases": [
+    "go-login"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "495",
+   "aliases": [
+    "intecourier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "499",
+   "aliases": [
+    "iso-ill"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "503",
+   "aliases": [
+    "intrinsa"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "510",
+   "aliases": [
+    "fcp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "523",
+   "aliases": [
+    "ibm-db2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "529",
+   "aliases": [
+    "irc-serv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "538",
+   "aliases": [
+    "gdomap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "544",
+   "aliases": [
+    "kshell"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "549",
+   "aliases": [
+    "idfp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "555",
+   "aliases": [
+    "dsf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "574",
+   "aliases": [
+    "ftp-agent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "576",
+   "aliases": [
+    "ipcd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "578",
+   "aliases": [
+    "ipdd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "584",
+   "aliases": [
+    "keyserver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "585",
+   "aliases": [
+    "imap4-ssl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "591",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "592",
+   "aliases": [
+    "eudora-set"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "593",
+   "aliases": [
+    "http-rpc-epmap",
+    "RPC over HTTP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "600",
+   "aliases": [
+    "ipcserver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "603",
+   "aliases": [
+    "idxp",
+    "mnotes"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "612",
+   "aliases": [
+    "hmmp-ind"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "613",
+   "aliases": [
+    "hmmp-op"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "634",
+   "aliases": [
+    "ginad"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "637",
+   "aliases": [
+    "lanserver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "640",
+   "aliases": [
+    "entrust-sps",
+    "pcnfs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "644",
+   "aliases": [
+    "dwr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "646",
+   "aliases": [
+    "ldp",
+    "Label Distribution Protocol"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "651",
+   "aliases": [
+    "ieee-mms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "652",
+   "aliases": [
+    "hello-port"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "661",
+   "aliases": [
+    "hap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "678",
+   "aliases": [
+    "ggf-ncp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "680",
+   "aliases": [
+    "entrust-aaas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "681",
+   "aliases": [
+    "entrust-aams"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "692",
+   "aliases": [
+    "hyperwave-isp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "694",
+   "aliases": [
+    "ha-cluster"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "695",
+   "aliases": [
+    "ieee-mms-ssl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "700",
+   "aliases": [
+    "epp",
+    "Extensible Provisioning Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "701",
+   "aliases": [
+    "lmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "702",
+   "aliases": [
+    "iris-beep"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "704",
+   "aliases": [
+    "elcsd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "709",
+   "aliases": [
+    "entrustmanager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "710",
+   "aliases": [
+    "entrust-ash"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "713",
+   "aliases": [
+    "iris-xpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "714",
+   "aliases": [
+    "iris-xpcs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "715",
+   "aliases": [
+    "iris-lwz"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "744",
+   "aliases": [
+    "flexlm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "747",
+   "aliases": [
+    "fujitsu-dev"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "749",
+   "aliases": [
+    "kerberos-adm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "751",
+   "aliases": [
+    "kadmin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "754",
+   "aliases": [
+    "krb_prop"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "760",
+   "aliases": [
+    "krbupdate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "775",
+   "aliases": [
+    "entomb",
+    "acmaint_transd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "810",
+   "aliases": [
+    "fcp-udp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "828",
+   "aliases": [
+    "itm-mcell-s"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "848",
+   "aliases": [
+    "gdoi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "860",
+   "aliases": [
+    "iscsi",
+    "3260",
+    "iscsi-target"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "886",
+   "aliases": [
+    "iclcnet-locate"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "887",
+   "aliases": [
+    "iclcnet_svinfo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "989",
+   "aliases": [
+    "ftps-data"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "990",
+   "aliases": [
+    "ftps"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "994",
+   "aliases": [
+    "ircs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1021",
+   "aliases": [
+    "exp1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1022",
+   "aliases": [
+    "exp2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2379",
+   "aliases": [
+    "etcd-client",
+    "etcd"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "6667",
+   "aliases": [
+    "ircu"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "9100",
+   "aliases": [
+    "jetdirect",
+    "hp-pdl-datastr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "109",
+   "aliases": [
+    "pop2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1434",
+   "aliases": [
+    "ms-sql-m",
+    "SQL Server Browser"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1194",
+   "aliases": [
+    "openvpn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5353",
+   "aliases": [
+    "mdns",
+    "Bonjour",
+    "zeroconf"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1812",
+   "aliases": [
+    "radius"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "1813",
+   "aliases": [
+    "radius-acct",
+    "radacct",
+    "RADIUS accounting"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "4500",
+   "aliases": [
+    "nat-t-ike",
+    "IPsec NAT-T",
+    "sae-urn"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5666",
+   "aliases": [
+    "nrpe",
+    "Nagios NRPE"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "8140",
+   "aliases": [
+    "puppet",
+    "Puppet master"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "502",
+   "aliases": [
+    "mbap",
+    "Modbus"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "830",
+   "aliases": [
+    "netconf-ssh",
+    "NETCONF over SSH"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "4317",
+   "aliases": [
+    "opentelemetry",
+    "OTLP gRPC"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "4949",
+   "aliases": [
+    "munin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3268",
+   "aliases": [
+    "msft-gc",
+    "Global Catalog",
+    "globalcatLDAP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3269",
+   "aliases": [
+    "msft-gc-ssl",
+    "Global Catalog SSL",
+    "globalcatLDAPssl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1863",
+   "aliases": [
+    "msnp",
+    "MSN Messenger"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "15",
+   "aliases": [
+    "netstat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "18",
+   "aliases": [
+    "msp",
+    "Message Send Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "518",
+   "aliases": [
+    "ntalk",
+    "talk",
+    "517"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "532",
+   "aliases": [
+    "netnews"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "533",
+   "aliases": [
+    "netwall"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "524",
+   "aliases": [
+    "ncp",
+    "NetWare Core Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "433",
+   "aliases": [
+    "nnsp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "174",
+   "aliases": [
+    "mailq"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "112",
+   "aliases": [
+    "mcidas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "99",
+   "aliases": [
+    "metagram"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "86",
+   "aliases": [
+    "mfcobol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "91",
+   "aliases": [
+    "mit-dov"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "42",
+   "aliases": [
+    "nameserver",
+    "WINS",
+    "1512"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "218",
+   "aliases": [
+    "mpp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "397",
+   "aliases": [
+    "mptn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "31",
+   "aliases": [
+    "msg-auth"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "29",
+   "aliases": [
+    "msg-icp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "27",
+   "aliases": [
+    "nsw-fe"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "47",
+   "aliases": [
+    "ni-ftp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "61",
+   "aliases": [
+    "ni-mail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "92",
+   "aliases": [
+    "npp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "94",
+   "aliases": [
+    "objcall"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "100",
+   "aliases": [
+    "newacct"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "758",
+   "aliases": [
+    "nlogin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "773",
+   "aliases": [
+    "notify"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "607",
+   "aliases": [
+    "nqs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "991",
+   "aliases": [
+    "nas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "698",
+   "aliases": [
+    "olsr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "468",
+   "aliases": [
+    "photuris"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "496",
+   "aliases": [
+    "pim-rp-disc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "494",
+   "aliases": [
+    "pov-ray"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "170",
+   "aliases": [
+    "print-srv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "136",
+   "aliases": [
+    "profile"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "191",
+   "aliases": [
+    "prospero"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "129",
+   "aliases": [
+    "pwdgen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "628",
+   "aliases": [
+    "qmqp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "189",
+   "aliases": [
+    "qft"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "762",
+   "aliases": [
+    "quotad"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "689",
+   "aliases": [
+    "nmap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "639",
+   "aliases": [
+    "msdp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "561",
+   "aliases": [
+    "monitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "570",
+   "aliases": [
+    "meter"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "511",
+   "aliases": [
+    "passgo"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "586",
+   "aliases": [
+    "password-chg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "662",
+   "aliases": [
+    "pftp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "192",
+   "aliases": [
+    "osu-nms"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "188",
+   "aliases": [
+    "mumps"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "178",
+   "aliases": [
+    "nextstep"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "171",
+   "aliases": [
+    "multiplex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "167",
+   "aliases": [
+    "namp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "159",
+   "aliases": [
+    "nss-routing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "158",
+   "aliases": [
+    "pcmail-srv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "318",
+   "aliases": [
+    "pkix-timestamp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "319",
+   "aliases": [
+    "ptp-event",
+    "PTP",
+    "320",
+    "ptp-general"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "861",
+   "aliases": [
+    "owamp-control",
+    "OWAMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "271",
+   "aliases": [
+    "pt-tls"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "260",
+   "aliases": [
+    "openport"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "45",
+   "aliases": [
+    "mpm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "71",
+   "aliases": [
+    "netrjs-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "5061",
+   "aliases": [
+    "SIP-TLS",
+    "sips"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1080",
+   "aliases": [
+    "SOCKS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "992",
+   "aliases": [
+    "telnets",
+    "Telnet over TLS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3690",
+   "aliases": [
+    "svn",
+    "Subversion"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3478",
+   "aliases": [
+    "STUN"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5349",
+   "aliases": [
+    "STUNS",
+    "STUN over TLS",
+    "stun tls"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "6343",
+   "aliases": [
+    "sFlow"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "8883",
+   "aliases": [
+    "secure-mqtt",
+    "MQTT over TLS",
+    "mqtts"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "2377",
+   "aliases": [
+    "Docker swarm",
+    "swarm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "6514",
+   "aliases": [
+    "syslog-tls",
+    "syslog over TLS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "4190",
+   "aliases": [
+    "sieve",
+    "ManageSieve"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "9050",
+   "aliases": [
+    "tor-socks"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1935",
+   "aliases": [
+    "RTMP"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "953",
+   "aliases": [
+    "rndc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "521",
+   "aliases": [
+    "RIPng"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "525",
+   "aliases": [
+    "timed"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "563",
+   "aliases": [
+    "snews",
+    "NNTPS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "5",
+   "aliases": [
+    "rje"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1",
+   "aliases": [
+    "tcpmux"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "11",
+   "aliases": [
+    "systat"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "49",
+   "aliases": [
+    "TACACS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "107",
+   "aliases": [
+    "rtelnet",
+    "Remote Telnet Service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "39",
+   "aliases": [
+    "rlp",
+    "Resource Location Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "95",
+   "aliases": [
+    "supdup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "323",
+   "aliases": [
+    "rpki-rtr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "411",
+   "aliases": [
+    "rmt"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "427",
+   "aliases": [
+    "svrloc",
+    "SLP",
+    "Service Location Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "444",
+   "aliases": [
+    "snpp",
+    "Simple Network Paging Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "469",
+   "aliases": [
+    "rcp",
+    "Radio Control Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "604",
+   "aliases": [
+    "tunnel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "614",
+   "aliases": [
+    "sshell",
+    "SSLshell"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "862",
+   "aliases": [
+    "twamp-control",
+    "TWAMP"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1900",
+   "aliases": [
+    "SSDP",
+    "UPnP"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "540",
+   "aliases": [
+    "UUCP",
+    "uucpd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "541",
+   "aliases": [
+    "uucp-rlogin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "117",
+   "aliases": [
+    "uucp-path",
+    "UUCP path service"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "519",
+   "aliases": [
+    "utime",
+    "unixtime"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "516",
+   "aliases": [
+    "videotex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "401",
+   "aliases": [
+    "ups",
+    "Uninterruptible Power Supply"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "430",
+   "aliases": [
+    "utmpsd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "431",
+   "aliases": [
+    "utmpcd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "63",
+   "aliases": [
+    "via-ftp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "78",
+   "aliases": [
+    "vettcp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "769",
+   "aliases": [
+    "vid"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "606",
+   "aliases": [
+    "urm",
+    "Cray Unified Resource Manager"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "575",
+   "aliases": [
+    "vemmi"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "697",
+   "aliases": [
+    "uuidgen"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "690",
+   "aliases": [
+    "vatp",
+    "Velazquez Application Transfer Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "670",
+   "aliases": [
+    "vacdsm-sws"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "671",
+   "aliases": [
+    "vacdsm-app"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "177",
+   "aliases": [
+    "xdmcp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5222",
+   "aliases": [
+    "xmpp-client",
+    "xmpp"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5269",
+   "aliases": [
+    "xmpp-server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "5985",
+   "aliases": [
+    "wsman",
+    "winrm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "5986",
+   "aliases": [
+    "wsmans"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "4789",
+   "aliases": [
+    "vxlan"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "210",
+   "aliases": [
+    "z39.50"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "565",
+   "aliases": [
+    "whoami"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "602",
+   "aliases": [
+    "xmlrpc-beep"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "52",
+   "aliases": [
+    "xns-time"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "54",
+   "aliases": [
+    "xns-ch"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "56",
+   "aliases": [
+    "xns-auth"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "58",
+   "aliases": [
+    "xns-mail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "82",
+   "aliases": [
+    "xfer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "165",
+   "aliases": [
+    "xns-courier"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "173",
+   "aliases": [
+    "xyplex-mux"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "175",
+   "aliases": [
+    "vmnet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "346",
+   "aliases": [
+    "zserv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "765",
+   "aliases": [
+    "webster"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "776",
+   "aliases": [
+    "wpages"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "3074",
+   "aliases": [
+    "xbox"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "9092",
+   "aliases": [
+    "Kafka"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "47808",
+   "aliases": [
+    "BACnet"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "393",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "530",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "531",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "542",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "588",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "998",
+   "aliases": [
+    "busboy"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "2000",
+   "aliases": [
+    "cisco-sccp",
+    "SCCP",
+    "Skinny"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "2401",
+   "aliases": [
+    "cvspserver"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "2628",
+   "aliases": [
+    "DICT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "3632",
+   "aliases": [
+    "distcc",
+    "distccd"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "437",
+   "aliases": [
+    "comscm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "466",
+   "aliases": [
+    "digital-vrc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "619",
+   "aliases": [
+    "compaq-evm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "699",
+   "aliases": [
+    "accessnetwork"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "711",
+   "aliases": [
+    "cisco-tdp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "774",
+   "aliases": [
+    "acmaint_dbd",
+    "rpasswd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "799",
+   "aliases": [
+    "controlit"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "847",
+   "aliases": [
+    "dhcp-failover2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "854",
+   "aliases": [
+    "dlep"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1701",
+   "aliases": [
+    "L2TP",
+    "l2f"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3300",
+   "aliases": [
+    "ceph"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "375",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "589",
+   "aliases": [
+    "eyelink"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "621",
+   "aliases": [
+    "escp-ip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "642",
+   "aliases": [
+    "esro-emsdp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "910",
+   "aliases": [
+    "kink",
+    "Kerberized Internet Negotiation of Keys"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "347",
+   "aliases": [
+    "fatserv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "373",
+   "aliases": [
+    "legent-1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "374",
+   "aliases": [
+    "legent-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "686",
+   "aliases": [
+    "hcp-wismar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "902",
+   "aliases": [
+    "ideafarm-door",
+    "iss-realsecure"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "903",
+   "aliases": [
+    "ideafarm-panic",
+    "iss-console-mgr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "635",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "660",
+   "aliases": [
+    "mac-srvr-admin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "456",
+   "aliases": [
+    "macon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "313",
+   "aliases": [
+    "magenta-logic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1414",
+   "aliases": [
+    "ibm-mqseries",
+    "IBM MQ"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1720",
+   "aliases": [
+    "h323hostcall",
+    "H.323"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "2380",
+   "aliases": [
+    "etcd-server"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3050",
+   "aliases": [
+    "gds_db",
+    "Firebird"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "4369",
+   "aliases": [
+    "epmd",
+    "Erlang Port Mapper"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "4569",
+   "aliases": [
+    "iax",
+    "IAX2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "4739",
+   "aliases": [
+    "ipfix"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "5355",
+   "aliases": [
+    "llmnr"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "6697",
+   "aliases": [
+    "ircs-u",
+    "IRC over TLS"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "9418",
+   "aliases": [
+    "git"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "1719",
+   "aliases": [
+    "h323gatestat"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "2404",
+   "aliases": [
+    "iec-104"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "4840",
+   "aliases": [
+    "opcua-tcp",
+    "OPC UA"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "4420",
+   "aliases": [
+    "nvm-express",
+    "NVMe-oF"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "6432",
+   "aliases": [
+    "pgbouncer"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "6653",
+   "aliases": [
+    "openflow"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "6640",
+   "aliases": [
+    "ovsdb"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "3493",
+   "aliases": [
+    "NUT",
+    "Network UPS Tools"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "505",
+   "aliases": [
+    "mailbox-lm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "269",
+   "aliases": [
+    "manet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "224",
+   "aliases": [
+    "masqdialer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "350",
+   "aliases": [
+    "matip-type-a"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "351",
+   "aliases": [
+    "matip-type-b"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "265",
+   "aliases": [
+    "maybe-fw1",
+    "x-bone-ctl"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "802",
+   "aliases": [
+    "mbap-s",
+    "Modbus secure"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "638",
+   "aliases": [
+    "mcns-sec"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "800",
+   "aliases": [
+    "mdbs_daemon"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "685",
+   "aliases": [
+    "mdc-portmapper"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "668",
+   "aliases": [
+    "mecomm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "669",
+   "aliases": [
+    "meregister"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "349",
+   "aliases": [
+    "mftp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "83",
+   "aliases": [
+    "mit-ml-dev",
+    "85"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "534",
+   "aliases": [
+    "mm-admin"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "434",
+   "aliases": [
+    "mobileip-agent"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "435",
+   "aliases": [
+    "mobilip-mn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "471",
+   "aliases": [
+    "mondex"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "44",
+   "aliases": [
+    "mpm-flags"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "46",
+   "aliases": [
+    "mpm-snd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "679",
+   "aliases": [
+    "mrm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "569",
+   "aliases": [
+    "ms-rome"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "568",
+   "aliases": [
+    "ms-shuttle"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "691",
+   "aliases": [
+    "msexch-routing"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "5351",
+   "aliases": [
+    "NAT-PMP"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "404",
+   "aliases": [
+    "nced"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "405",
+   "aliases": [
+    "ncld"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "353",
+   "aliases": [
+    "ndsauth"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "489",
+   "aliases": [
+    "nest-protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "831",
+   "aliases": [
+    "netconf-beep"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "832",
+   "aliases": [
+    "netconfsoaphttp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "833",
+   "aliases": [
+    "netconfsoapbeep"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "395",
+   "aliases": [
+    "netcp",
+    "740"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "741",
+   "aliases": [
+    "netgw"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "742",
+   "aliases": [
+    "netrcs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "72",
+   "aliases": [
+    "netrjs-2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "73",
+   "aliases": [
+    "netrjs-3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "74",
+   "aliases": [
+    "netrjs-4"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "155",
+   "aliases": [
+    "netsc-dev"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "154",
+   "aliases": [
+    "netsc-prod"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "729",
+   "aliases": [
+    "netviewdm1"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "730",
+   "aliases": [
+    "netviewdm2"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "731",
+   "aliases": [
+    "netviewdm3"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "396",
+   "aliases": [
+    "netware-ip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "550",
+   "aliases": [
+    "new-rwho"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "144",
+   "aliases": [
+    "NeWS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "376",
+   "aliases": [
+    "nip"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "308",
+   "aliases": [
+    "novastorbakcup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "609",
+   "aliases": [
+    "npmp-trap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "610",
+   "aliases": [
+    "npmp-local"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "611",
+   "aliases": [
+    "npmp-gui"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "261",
+   "aliases": [
+    "nsiiops"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "183",
+   "aliases": [
+    "ocbinder"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "184",
+   "aliases": [
+    "ocserver"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "429",
+   "aliases": [
+    "ocs_amu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "428",
+   "aliases": [
+    "ocs_cmu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "366",
+   "aliases": [
+    "odmr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "506",
+   "aliases": [
+    "ohimsrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "723",
+   "aliases": [
+    "omfs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "764",
+   "aliases": [
+    "omserv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "417",
+   "aliases": [
+    "onmux"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "536",
+   "aliases": [
+    "opalis-rdv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "314",
+   "aliases": [
+    "opalis-robot"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "423",
+   "aliases": [
+    "opc-job-start"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "424",
+   "aliases": [
+    "opc-job-track"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "557",
+   "aliases": [
+    "openvms-sysipc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "900",
+   "aliases": [
+    "omginitialrefs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "950",
+   "aliases": [
+    "oftep-rpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "716",
+   "aliases": [
+    "pana"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "627",
+   "aliases": [
+    "passgo-tivoli"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "345",
+   "aliases": [
+    "pawserv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "344",
+   "aliases": [
+    "pdap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "583",
+   "aliases": [
+    "philips-vc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "553",
+   "aliases": [
+    "pirp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "829",
+   "aliases": [
+    "pkix-3-ca-ra"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "485",
+   "aliases": [
+    "powerburst"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "75",
+   "aliases": [
+    "priv-dial"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "59",
+   "aliases": [
+    "priv-file"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "24",
+   "aliases": [
+    "priv-mail"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "35",
+   "aliases": [
+    "priv-print"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "77",
+   "aliases": [
+    "priv-rje"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "57",
+   "aliases": [
+    "priv-term"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "87",
+   "aliases": [
+    "priv-term-l"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "752",
+   "aliases": [
+    "qrh"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "787",
+   "aliases": [
+    "qsc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "5631",
+   "aliases": [
+    "pcanywheredata",
+    "pcAnywhere"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "5632",
+   "aliases": [
+    "pcanywherestat"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "8554",
+   "aliases": [
+    "rtsp-alt"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "9001",
+   "aliases": [
+    "tor-orport"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "901",
+   "aliases": [
+    "samba-swat",
+    "SWAT"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "26",
+   "aliases": [
+    "rsftp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "38",
+   "aliases": [
+    "Route Access Protocol",
+    "rap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "50",
+   "aliases": [
+    "re-mail-ck"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "66",
+   "aliases": [
+    "sqlnet",
+    "Oracle SQL*NET",
+    "150"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "65",
+   "aliases": [
+    "tacacs-ds"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "89",
+   "aliases": [
+    "su-mit-tg"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "97",
+   "aliases": [
+    "swift-rvf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "108",
+   "aliases": [
+    "snagas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "118",
+   "aliases": [
+    "sqlserv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "122",
+   "aliases": [
+    "smakynet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "126",
+   "aliases": [
+    "unitary"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "133",
+   "aliases": [
+    "statsrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "145",
+   "aliases": [
+    "uaac"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "153",
+   "aliases": [
+    "sgmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "156",
+   "aliases": [
+    "sqlsrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "160",
+   "aliases": [
+    "sgmp-traps"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "166",
+   "aliases": [
+    "s-net"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "168",
+   "aliases": [
+    "rsvd"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "180",
+   "aliases": [
+    "ris"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "185",
+   "aliases": [
+    "remote-kis"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "193",
+   "aliases": [
+    "srmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "199",
+   "aliases": [
+    "smux",
+    "SNMP Unix Multiplexer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "200",
+   "aliases": [
+    "src"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "215",
+   "aliases": [
+    "softpc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "219",
+   "aliases": [
+    "uarps"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "222",
+   "aliases": [
+    "rsh-spx"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "243",
+   "aliases": [
+    "sur-meas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "247",
+   "aliases": [
+    "subntbcst_tftp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "266",
+   "aliases": [
+    "sst",
+    "SCSI on ST"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "300",
+   "aliases": [
+    "tacacss"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "322",
+   "aliases": [
+    "rtsps"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "324",
+   "aliases": [
+    "rpki-rtr-tls"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "333",
+   "aliases": [
+    "texar"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "363",
+   "aliases": [
+    "rsvp_tunnel"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "369",
+   "aliases": [
+    "rpc2portmap"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "388",
+   "aliases": [
+    "unidata-ldm"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "407",
+   "aliases": [
+    "timbuktu"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "420",
+   "aliases": [
+    "smpte"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "440",
+   "aliases": [
+    "sgcp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "487",
+   "aliases": [
+    "saft",
+    "Simple Asynchronous File Transfer"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "497",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "509",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "526",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "558",
+   "aliases": [
+    "sdnskmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "560",
+   "aliases": [
+    "rmonitor"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "566",
+   "aliases": [
+    "streettalk"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "601",
+   "aliases": [
+    "syslog-conn"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "630",
+   "aliases": [
+    "rda",
+    "Remote Data Access"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "648",
+   "aliases": [
+    "rrp",
+    "Registry Registrar Protocol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "655",
+   "aliases": [
+    "tinc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "706",
+   "aliases": [
+    "silc"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "712",
+   "aliases": [
+    "tbrpf"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "871",
+   "aliases": [
+    "supfilesrv"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "898",
+   "aliases": [
+    "sun-manageconsole"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "1099",
+   "aliases": [
+    "rmiregistry",
+    "java rmi registry"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "3301",
+   "aliases": [
+    "tarantool"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "508",
+   "aliases": [
+    "xvttp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "682",
+   "aliases": [
+    "xfr"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "677",
+   "aliases": [
+    "vpp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "672",
+   "aliases": [
+    "vpps-qua"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "676",
+   "aliases": [
+    "vpps-via"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "214",
+   "aliases": [
+    "vmpwscs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "312",
+   "aliases": [
+    "vslmp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "317",
+   "aliases": [
+    "zannet"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "400",
+   "aliases": [
+    "work-sol"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "577",
+   "aliases": [
+    "vnas"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "780",
+   "aliases": [
+    "wpgs"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "911",
+   "aliases": [
+    "xact-backup"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "996",
+   "aliases": [
+    "vsinet",
+    "xtreelic"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "9090",
+   "aliases": [
+    "websm",
+    "zeus-admin"
+   ],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ },
+ "_context": {
+  "well-known-port": [
+   "port",
+   "TCP",
+   "UDP"
+  ]
+ }
+}

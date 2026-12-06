@@ -1,0 +1,659 @@
+{
+ "subkinds": [
+  {
+   "name": "Classic Mac OS, System Software",
+   "answers": [
+    {
+     "name": "System 7",
+     "aliases": [
+      "Mac OS 7",
+      "System Seven",
+      "System 7.0"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "System 6",
+     "aliases": [
+      "System Software 6",
+      "Mac OS 6",
+      "System Six"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System 7.5",
+     "aliases": [
+      "Mac OS 7.5",
+      "System 7.5.0",
+      "Mac OS 7.5.0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "System 1",
+     "aliases": [
+      "System 1.0",
+      "System Software 1",
+      "Macintosh System Software 1.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System 2",
+     "aliases": [
+      "System 2.0",
+      "System Software 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System 3",
+     "aliases": [
+      "System 3.0",
+      "System Software 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System 4",
+     "aliases": [
+      "System 4.0",
+      "System Software 4"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System 5",
+     "aliases": [
+      "System 5.0",
+      "System Software 5"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System 7.5.3",
+     "aliases": [
+      "Mac OS 7.5.3",
+      "7.5.3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System 7.5.5",
+     "aliases": [
+      "Mac OS 7.5.5",
+      "7.5.5"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS",
+     "why": "classic Mac OS articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/System_Software",
+     "why": "System 1 to 7 release overview"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+     "why": "classic release list"
+    }
+   ]
+  },
+  {
+   "name": "Classic Mac OS, Mac OS 7.6 to 9",
+   "answers": [
+    {
+     "name": "Mac OS 9",
+     "aliases": [
+      "Mac OS 9.0",
+      "OS 9",
+      "Mac OS Nine"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mac OS 8",
+     "aliases": [
+      "Mac OS 8.0",
+      "OS 8",
+      "Mac OS Eight"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mac OS 9.2",
+     "aliases": [
+      "Mac OS 9.2.1",
+      "OS 9.2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mac OS 8.5",
+     "aliases": [
+      "OS 8.5",
+      "Mac OS 8.5.1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mac OS 7.6",
+     "aliases": [
+      "System 7.6",
+      "OS 7.6",
+      "Mac OS 7.6.1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mac OS 8.1",
+     "aliases": [
+      "OS 8.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac OS 8.6",
+     "aliases": [
+      "OS 8.6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac OS 9.1",
+     "aliases": [
+      "OS 9.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac OS 8.0",
+     "aliases": [
+      "OS 8.0"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mac_OS_9",
+     "why": "Mac OS 9 release history"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mac_OS_8",
+     "why": "Mac OS 8 release history"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Classic Mac OS",
+     "why": "classic Mac OS articles"
+    }
+   ]
+  },
+  {
+   "name": "Mac OS X cats",
+   "answers": [
+    {
+     "name": "Snow Leopard",
+     "aliases": [
+      "Mac OS X Snow Leopard",
+      "OS X Snow Leopard",
+      "Mac OS X 10.6"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Tiger",
+     "aliases": [
+      "Mac OS X Tiger",
+      "OS X Tiger",
+      "Mac OS X 10.4"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Leopard",
+     "aliases": [
+      "Mac OS X Leopard",
+      "OS X Leopard",
+      "Mac OS X 10.5"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cheetah",
+     "aliases": [
+      "Mac OS X Cheetah",
+      "Mac OS X 10.0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Puma",
+     "aliases": [
+      "Mac OS X Puma",
+      "Mac OS X 10.1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jaguar",
+     "aliases": [
+      "Mac OS X Jaguar",
+      "Mac OS X 10.2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Panther",
+     "aliases": [
+      "Mac OS X Panther",
+      "Mac OS X 10.3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mac OS X Public Beta",
+     "aliases": [
+      "Public Beta",
+      "Kodiak",
+      "OS X Public Beta"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS versions",
+     "why": "macOS version articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MacOS_version_history",
+     "why": "version history table with cat names"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Mac_OS_X_10.0",
+     "why": "Cheetah article"
+    }
+   ]
+  },
+  {
+   "name": "Mac OS X and OS X, later named releases",
+   "answers": [
+    {
+     "name": "Lion",
+     "aliases": [
+      "Mac OS X Lion",
+      "OS X Lion",
+      "OS X 10.7"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mavericks",
+     "aliases": [
+      "OS X Mavericks",
+      "OS X 10.9"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mountain Lion",
+     "aliases": [
+      "OS X Mountain Lion",
+      "OS X 10.8"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yosemite",
+     "aliases": [
+      "OS X Yosemite",
+      "OS X 10.10"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "El Capitan",
+     "aliases": [
+      "OS X El Capitan",
+      "OS X 10.11",
+      "El Cap"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS versions",
+     "why": "macOS version articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MacOS_version_history",
+     "why": "version history table"
+    }
+   ]
+  },
+  {
+   "name": "macOS, named releases",
+   "answers": [
+    {
+     "name": "Catalina",
+     "aliases": [
+      "macOS Catalina",
+      "macOS 10.15"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mojave",
+     "aliases": [
+      "macOS Mojave",
+      "macOS 10.14"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Big Sur",
+     "aliases": [
+      "macOS Big Sur",
+      "macOS 11"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sonoma",
+     "aliases": [
+      "macOS Sonoma",
+      "macOS 14"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sequoia",
+     "aliases": [
+      "macOS Sequoia",
+      "macOS 15"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sierra",
+     "aliases": [
+      "macOS Sierra",
+      "macOS 10.12"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "High Sierra",
+     "aliases": [
+      "macOS High Sierra",
+      "macOS 10.13"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Monterey",
+     "aliases": [
+      "macOS Monterey",
+      "macOS 12"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ventura",
+     "aliases": [
+      "macOS Ventura",
+      "macOS 13"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tahoe",
+     "aliases": [
+      "macOS Tahoe",
+      "macOS 26"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS versions",
+     "why": "macOS version articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MacOS_version_history",
+     "why": "version history table"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS",
+     "why": "macOS articles"
+    }
+   ]
+  },
+  {
+   "name": "Version-number aliases",
+   "answers": [
+    {
+     "name": "10.15",
+     "aliases": [
+      "macOS 10.15",
+      "OS X 10.15"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "10.4",
+     "aliases": [
+      "Mac OS X 10.4",
+      "OS X 10.4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "10.6.8",
+     "aliases": [
+      "Mac OS X 10.6.8",
+      "Snow Leopard 10.6.8"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "macOS 12",
+     "aliases": [
+      "macOS 12.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "macOS 26",
+     "aliases": [
+      "macOS 26.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "System 7.1",
+     "aliases": [
+      "Mac OS 7.1",
+      "7.1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac OS 9.2.2",
+     "aliases": [
+      "OS 9.2.2",
+      "9.2.2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "10.9",
+     "aliases": [
+      "OS X 10.9",
+      "Mac OS X 10.9"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac OS X 10.3.9",
+     "aliases": [
+      "Panther 10.3.9",
+      "10.3.9"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MacOS_version_history",
+     "why": "version numbers by release"
+    },
+    {
+     "kind": "wikilist",
+     "ref": "MacOS version history",
+     "why": "numbered release table"
+    }
+   ]
+  },
+  {
+   "name": "Cancelled or unshipped releases",
+   "answers": [
+    {
+     "name": "Copland",
+     "aliases": [
+      "Mac OS 8 Copland",
+      "Project Copland"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rhapsody",
+     "aliases": [
+      "Mac OS X Rhapsody",
+      "Rhapsody DR2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gershwin",
+     "aliases": [
+      "Project Gershwin",
+      "Mac OS Gershwin"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Copland_(operating_system)",
+     "why": "Copland article"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Rhapsody_(operating_system)",
+     "why": "Rhapsody article"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+     "why": "history mentions Gershwin and Copland"
+    }
+   ]
+  },
+  {
+   "name": "Server and developer editions as base release",
+   "answers": [
+    {
+     "name": "Mac OS X Server 1.0",
+     "aliases": [
+      "Mac OS X Server 1",
+      "Rhapsody Server",
+      "OS X Server 1.0"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tiger Server",
+     "aliases": [
+      "Mac OS X Server 10.4",
+      "Mac OS X Server Tiger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "macOS Server",
+     "aliases": [
+      "OS X Server",
+      "Mac OS X Server"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snow Leopard Server",
+     "aliases": [
+      "Mac OS X Server 10.6",
+      "Mac OS X Server Snow Leopard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Leopard Server",
+     "aliases": [
+      "Mac OS X Server 10.5",
+      "Mac OS X Server Leopard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac OS X Developer Preview",
+     "aliases": [
+      "Developer Preview",
+      "Mac OS X DP4"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:MacOS Server",
+     "why": "macOS Server articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/MacOS_Server",
+     "why": "server version history"
+    },
+    {
+     "kind": "wikilist",
+     "ref": "MacOS version history",
+     "why": "includes server and preview releases"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

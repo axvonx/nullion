@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Micral N",
+  "why": "first: The Computer History Museum recognises the 1973 Micral N as the earliest commercial non-kit personal computer based on a microprocessor."
+ },
+ "womm": [],
+ "womm_none": "No candidate is typed as a deliberate in-joke or shibboleth: Kenbak-1 and IMSAI 8080 are sincere textbook answers, and Mark-8, Acorn System 1 and Sol-20 are historical deep cuts without a nameable signalling reputation.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "MCM/70",
+    "why": "first: Micro Computer Machines' MCM/70 (Toronto, 1974) had APL built into ROM, with its own keyboard, one-line display and cassette storage, making it one of the earliest complete personal computers."
+   },
+   {
+    "name": "Mark-8",
+    "why": "first: The Mark-8 was a construction project on the July 1974 cover of Radio-Electronics, six months before the Altair 8800 made the cover of Popular Electronics."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "An Intel 8008-based assembled microcomputer sold from 1973 by the French firm R2E, within the date rule and accepted by the scope's non-US clause. Strongest case against: it was first sold for process control (an INRA agronomy contract), not marketed to hobbyists or home users. But it was a self-contained single-user microcomputer, and the Computer History Museum credits it as the earliest commercial non-kit microprocessor-based personal computer, so it counts the way Kenbak-1 does.",
+   "verdict": "pass",
+   "kind": "first",
+   "famous_for": "The Micral N (R2E, France, 1973), built by François Gernelle for André Truong Trong Thi, is recognised by the Computer History Museum as the earliest commercial, non-kit personal computer based on a microprocessor.",
+   "why": "Players reach for US machines like Altair, Apple and PET. A French 8008 machine from 1973 is almost never typed, yet its first-PC claim lands well once revealed."
+  },
+  "contenders": [
+   {
+    "name": "Micral N",
+    "member": true,
+    "member_why": "A 1973 assembled microprocessor-based personal computer from France.",
+    "kind": "first",
+    "famous_for": "The Computer History Museum recognises the 1973 Micral N as the earliest commercial non-kit personal computer based on a microprocessor.",
+    "why": "Non-US and pre-Altair, it is absent from the popular US-centric PC narrative."
+   },
+   {
+    "name": "MCM/70",
+    "member": true,
+    "member_why": "A 1974 Canadian Intel 8008-based single-user microcomputer sold as a personal machine.",
+    "kind": "first",
+    "famous_for": "Micro Computer Machines' MCM/70 (Toronto, 1974) had APL built into ROM, with its own keyboard, one-line display and cassette storage, making it one of the earliest complete personal computers.",
+    "why": "A Canadian APL machine is far outside what ordinary players remember; only computing historians name it."
+   },
+   {
+    "name": "Mark-8",
+    "member": true,
+    "member_why": "A 1974 Intel 8008 hobbyist kit computer.",
+    "kind": "first",
+    "famous_for": "The Mark-8 was a construction project on the July 1974 cover of Radio-Electronics, six months before the Altair 8800 made the cover of Popular Electronics.",
+    "why": "Overshadowed entirely by the Altair, which most players treat as the first hobbyist kit."
+   }
+  ],
+  "recommended": "Micral N",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

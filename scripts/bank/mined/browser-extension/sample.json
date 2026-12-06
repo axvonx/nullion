@@ -1,0 +1,117 @@
+[
+ {
+  "name": "Greasemonkey",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Dark Reader",
+  "aliases": [
+   "dark mode reader"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AdNauseam",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Firebug",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Adblock Plus",
+  "aliases": [
+   "ABP"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Flashblock",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tab Mix Plus",
+  "aliases": [
+   "TMP"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tampermonkey",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AdBlock",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Ghostery",
+  "aliases": [
+   "ghostery tracker blocker"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "iMacros",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ColorZilla",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Trust Wallet",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "AdGuard",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "IE Tab",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "HTTPS Everywhere",
+  "aliases": [
+   "EFF HTTPS Everywhere"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "VidIQ",
+  "aliases": [
+   "vidIQ Vision"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Privacy Badger",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mailvelope",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Evernote Web Clipper",
+  "aliases": [
+   "evernote clipper",
+   "evernote"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

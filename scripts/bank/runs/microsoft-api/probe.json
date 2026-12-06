@@ -1,0 +1,848 @@
+[
+ {
+  "name": "Win32",
+  "aliases": [
+   "WinAPI",
+   "Win32 API",
+   "Windows API",
+   "Win32 API"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "common"
+ },
+ {
+  "name": "WinRT",
+  "aliases": [
+   "Windows Runtime"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "common"
+ },
+ {
+  "name": "UWP",
+  "aliases": [
+   "Universal Windows Platform"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "common"
+ },
+ {
+  "name": "GDI",
+  "aliases": [
+   "Graphics Device Interface"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "common"
+ },
+ {
+  "name": "WinUI",
+  "aliases": [
+   "WinUI 3",
+   "Windows UI Library"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "common"
+ },
+ {
+  "name": "GDI+",
+  "aliases": [
+   "GDIPlus",
+   "GDI plus"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "mid"
+ },
+ {
+  "name": "Winsock",
+  "aliases": [
+   "Windows Sockets",
+   "WinSock2"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "mid"
+ },
+ {
+  "name": "WASAPI",
+  "aliases": [
+   "Windows Audio Session API"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "mid"
+ },
+ {
+  "name": "Media Foundation",
+  "aliases": [
+   "Windows Media Foundation",
+   "MediaFoundation"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "mid"
+ },
+ {
+  "name": "WMI",
+  "aliases": [
+   "Windows Management Instrumentation"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "mid"
+ },
+ {
+  "name": "CryptoAPI",
+  "aliases": [
+   "Microsoft CryptoAPI",
+   "CAPI"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "deep"
+ },
+ {
+  "name": "CNG",
+  "aliases": [
+   "Cryptography API: Next Generation",
+   "Cryptography Next Generation"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "deep"
+ },
+ {
+  "name": "UI Automation",
+  "aliases": [
+   "Microsoft UI Automation",
+   "UIA"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "deep"
+ },
+ {
+  "name": "ETW",
+  "aliases": [
+   "Event Tracing for Windows"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "deep"
+ },
+ {
+  "name": "ConPTY",
+  "aliases": [
+   "Windows Pseudo Console",
+   "Pseudo Console API"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "deep"
+ },
+ {
+  "name": "Windows Filtering Platform",
+  "aliases": [
+   "WFP"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "deep"
+ },
+ {
+  "name": "MAPI",
+  "aliases": [
+   "Messaging Application Programming Interface",
+   "Messaging API"
+  ],
+  "sub_kind": "Windows platform APIs",
+  "depth": "deep"
+ },
+ {
+  "name": ".NET",
+  "aliases": [
+   "dotnet",
+   "DotNet",
+   ".NET Core",
+   "dot net"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "WPF",
+  "aliases": [
+   "Windows Presentation Foundation"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "ASP.NET",
+  "aliases": [
+   "ASP.NET Core",
+   "ASPNET",
+   "ASP NET"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "LINQ",
+  "aliases": [
+   "Language Integrated Query",
+   "Language-Integrated Query"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "WinForms",
+  "aliases": [
+   "Windows Forms",
+   "Windows Forms App"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "Entity Framework",
+  "aliases": [
+   "EF Core",
+   "Entity Framework Core",
+   "EF6"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": ".NET Framework",
+  "aliases": [
+   "dotnet framework",
+   "DotNet Framework"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "Blazor",
+  "aliases": [
+   "Blazor WebAssembly",
+   "Blazor Server"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "WCF",
+  "aliases": [
+   "Windows Communication Foundation"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "Xamarin",
+  "aliases": [
+   "Xamarin Forms",
+   "Xamarin.Forms"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": ".NET MAUI",
+  "aliases": [
+   "MAUI",
+   "Multi-platform App UI"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "common"
+ },
+ {
+  "name": "ASP.NET MVC",
+  "aliases": [
+   "ASP.NET Web API",
+   "ASP.NET Web Forms"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "mid"
+ },
+ {
+  "name": "SignalR",
+  "aliases": [
+   "ASP.NET SignalR"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "mid"
+ },
+ {
+  "name": ".NET Standard",
+  "aliases": [
+   "NetStandard",
+   "dotnet standard"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "mid"
+ },
+ {
+  "name": "ML.NET",
+  "aliases": [
+   "MLNET",
+   "ML dot net"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "mid"
+ },
+ {
+  "name": "Task Parallel Library",
+  "aliases": [
+   "TPL"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "mid"
+ },
+ {
+  "name": "Windows Workflow Foundation",
+  "aliases": [
+   "WF",
+   "Workflow Foundation"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "deep"
+ },
+ {
+  "name": "Managed Extensibility Framework",
+  "aliases": [
+   "MEF"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "deep"
+ },
+ {
+  "name": ".NET Remoting",
+  "aliases": [
+   "dotnet remoting",
+   "NET Remoting"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "deep"
+ },
+ {
+  "name": "Reactive Extensions",
+  "aliases": [
+   "Rx.NET",
+   "Rx NET"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "deep"
+ },
+ {
+  "name": ".NET Compact Framework",
+  "aliases": [
+   "Compact Framework",
+   "NETCF"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "deep"
+ },
+ {
+  "name": "Orleans",
+  "aliases": [
+   "Microsoft Orleans",
+   "Orleans framework"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "deep"
+ },
+ {
+  "name": ".NET Compiler Platform",
+  "aliases": [
+   "Roslyn",
+   "Roslyn API"
+  ],
+  "sub_kind": ".NET family",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectX",
+  "aliases": [
+   "Direct X",
+   "DX",
+   "MS DirectX"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "common"
+ },
+ {
+  "name": "Direct3D",
+  "aliases": [
+   "D3D",
+   "Direct 3D",
+   "Direct3D 11",
+   "Direct3D 12",
+   "D3D12"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "common"
+ },
+ {
+  "name": "DirectInput",
+  "aliases": [
+   "Direct Input"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "common"
+ },
+ {
+  "name": "XInput",
+  "aliases": [
+   "X Input"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "common"
+ },
+ {
+  "name": "DirectShow",
+  "aliases": [
+   "Direct Show",
+   "ActiveMovie"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "common"
+ },
+ {
+  "name": "DirectSound",
+  "aliases": [
+   "Direct Sound"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "common"
+ },
+ {
+  "name": "Direct2D",
+  "aliases": [
+   "D2D",
+   "Direct 2D"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "mid"
+ },
+ {
+  "name": "DirectWrite",
+  "aliases": [
+   "Direct Write",
+   "DWrite"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "mid"
+ },
+ {
+  "name": "DirectML",
+  "aliases": [
+   "Direct ML",
+   "DirectX Machine Learning"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "mid"
+ },
+ {
+  "name": "DirectDraw",
+  "aliases": [
+   "Direct Draw"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "mid"
+ },
+ {
+  "name": "DirectStorage",
+  "aliases": [
+   "Direct Storage"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "mid"
+ },
+ {
+  "name": "DXGI",
+  "aliases": [
+   "DirectX Graphics Infrastructure"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectCompute",
+  "aliases": [
+   "Direct Compute",
+   "Compute Shader"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectPlay",
+  "aliases": [
+   "Direct Play"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectMusic",
+  "aliases": [
+   "Direct Music"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "XAudio2",
+  "aliases": [
+   "XAudio",
+   "X Audio 2"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectXMath",
+  "aliases": [
+   "XNAMath",
+   "DirectX Math"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectX Raytracing",
+  "aliases": [
+   "DXR",
+   "DirectX Ray Tracing"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "DirectComposition",
+  "aliases": [
+   "Direct Composition",
+   "DComp"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "DXVA",
+  "aliases": [
+   "DirectX Video Acceleration"
+  ],
+  "sub_kind": "DirectX family",
+  "depth": "deep"
+ },
+ {
+  "name": "COM",
+  "aliases": [
+   "Component Object Model"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "MFC",
+  "aliases": [
+   "Microsoft Foundation Class",
+   "Microsoft Foundation Classes"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "ActiveX",
+  "aliases": [
+   "Active X",
+   "ActiveX control",
+   "OCX"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "Silverlight",
+  "aliases": [
+   "Microsoft Silverlight"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "XNA",
+  "aliases": [
+   "XNA Game Studio",
+   "XNA Framework"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "OLE",
+  "aliases": [
+   "Object Linking and Embedding"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "common"
+ },
+ {
+  "name": "DCOM",
+  "aliases": [
+   "Distributed COM",
+   "Distributed Component Object Model"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "ATL",
+  "aliases": [
+   "Active Template Library"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "COM+",
+  "aliases": [
+   "COM plus",
+   "Component Services"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "WTL",
+  "aliases": [
+   "Windows Template Library"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "DDE",
+  "aliases": [
+   "Dynamic Data Exchange"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Transaction Server",
+  "aliases": [
+   "MTS"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "MSXML",
+  "aliases": [
+   "Microsoft XML Core Services"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Classic ASP",
+  "aliases": [
+   "Active Server Pages",
+   "ASP classic"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "WinJS",
+  "aliases": [
+   "Windows Library for JavaScript"
+  ],
+  "sub_kind": "Component and legacy frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "ODBC",
+  "aliases": [
+   "Open Database Connectivity"
+  ],
+  "sub_kind": "Data access",
+  "depth": "common"
+ },
+ {
+  "name": "ADO.NET",
+  "aliases": [
+   "ADO NET",
+   "ADO dot net"
+  ],
+  "sub_kind": "Data access",
+  "depth": "common"
+ },
+ {
+  "name": "OLE DB",
+  "aliases": [
+   "OLEDB",
+   "Object Linking and Embedding Database"
+  ],
+  "sub_kind": "Data access",
+  "depth": "mid"
+ },
+ {
+  "name": "ADO",
+  "aliases": [
+   "ActiveX Data Objects"
+  ],
+  "sub_kind": "Data access",
+  "depth": "mid"
+ },
+ {
+  "name": "DAO",
+  "aliases": [
+   "Data Access Objects"
+  ],
+  "sub_kind": "Data access",
+  "depth": "mid"
+ },
+ {
+  "name": "LINQ to SQL",
+  "aliases": [
+   "DLinq",
+   "LINQ2SQL"
+  ],
+  "sub_kind": "Data access",
+  "depth": "mid"
+ },
+ {
+  "name": "RDO",
+  "aliases": [
+   "Remote Data Objects"
+  ],
+  "sub_kind": "Data access",
+  "depth": "deep"
+ },
+ {
+  "name": "MDAC",
+  "aliases": [
+   "Microsoft Data Access Components",
+   "Windows DAC"
+  ],
+  "sub_kind": "Data access",
+  "depth": "deep"
+ },
+ {
+  "name": "SQL Server Native Client",
+  "aliases": [
+   "SNAC",
+   "SQL Native Client"
+  ],
+  "sub_kind": "Data access",
+  "depth": "deep"
+ },
+ {
+  "name": "DB-Library",
+  "aliases": [
+   "DBLIB",
+   "DB Library"
+  ],
+  "sub_kind": "Data access",
+  "depth": "deep"
+ },
+ {
+  "name": "ADOX",
+  "aliases": [
+   "ADO Extensions for DDL and Security"
+  ],
+  "sub_kind": "Data access",
+  "depth": "deep"
+ },
+ {
+  "name": "WDF",
+  "aliases": [
+   "Windows Driver Foundation",
+   "Windows Driver Framework"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "KMDF",
+  "aliases": [
+   "Kernel-Mode Driver Framework",
+   "Kernel Mode Driver Framework"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "UMDF",
+  "aliases": [
+   "User-Mode Driver Framework",
+   "User Mode Driver Framework"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "WDM",
+  "aliases": [
+   "Windows Driver Model"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "mid"
+ },
+ {
+  "name": "NDIS",
+  "aliases": [
+   "Network Driver Interface Specification"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "WDDM",
+  "aliases": [
+   "Windows Display Driver Model"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Storport",
+  "aliases": [
+   "Storport driver model",
+   "Storage Port driver"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "AVStream",
+  "aliases": [
+   "Kernel Streaming",
+   "KS minidriver"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Filter Manager",
+  "aliases": [
+   "minifilter",
+   "FltMgr",
+   "Minifilter framework"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "Virtual HID Framework",
+  "aliases": [
+   "VHF"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "deep"
+ },
+ {
+  "name": "NetAdapterCx",
+  "aliases": [
+   "NetAdapter",
+   "Network Adapter WDF Class Extension"
+  ],
+  "sub_kind": "Driver frameworks",
+  "depth": "deep"
+ }
+]

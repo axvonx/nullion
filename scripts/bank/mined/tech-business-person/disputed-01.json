@@ -1,0 +1,476 @@
+[
+ {
+  "name": "Aron Ain",
+  "a": null,
+  "b": {
+   "name": "Aron Ain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Aron Ain (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Barry Diller",
+  "a": null,
+  "b": {
+   "name": "Barry Diller",
+   "aliases": [
+    "Diller"
+   ],
+   "judge": "race",
+   "evidence": "Barry Diller (Wikipedia Category:21st-century American philanthropists (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Samir Arora",
+  "a": null,
+  "b": {
+   "name": "Samir Arora",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Samir Arora (Wikipedia Category:Internet pioneers (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Rich Miner",
+  "a": null,
+  "b": {
+   "name": "Rich Miner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rich Miner (Wikipedia Category:Google employees (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Nick Frosst",
+  "a": null,
+  "b": {
+   "name": "Nick Frosst",
+   "aliases": [
+    "Frosst"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Nick Frosst (Wikipedia Category:Google employees (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Ray Kurzweil",
+  "a": null,
+  "b": {
+   "name": "Ray Kurzweil",
+   "aliases": [
+    "Kurzweil"
+   ],
+   "judge": "leak",
+   "evidence": "Ray Kurzweil (Wikipedia Category:Google employees (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Astro Teller",
+  "a": null,
+  "b": {
+   "name": "Astro Teller",
+   "aliases": [
+    "Teller"
+   ],
+   "judge": "race",
+   "evidence": "Astro Teller (Wikipedia Category:Google employees (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Mike Cassidy",
+  "a": null,
+  "b": {
+   "name": "Mike Cassidy",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mike Cassidy (entrepreneur) (Wikipedia Category:Google employees (article titles))"
+  },
+  "batch": "batch-02.txt"
+ },
+ {
+  "name": "Victor Grinich",
+  "a": {
+   "name": "Victor Grinich",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Victor Grinich (Wikipedia Category:Scientists at Shockley Semiconductor Laboratory (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Sheldon Roberts",
+  "a": {
+   "name": "Sheldon Roberts",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sheldon Roberts (Wikipedia Category:Scientists at Shockley Semiconductor Laboratory (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Guglielmo Marconi",
+  "a": {
+   "name": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi"
+   ],
+   "judge": "race",
+   "evidence": "Guglielmo Marconi (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  "b": {
+   "name": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi"
+   ],
+   "judge": "npe",
+   "evidence": "Guglielmo Marconi (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Ravi Kumar Singisetti",
+  "a": {
+   "name": "Ravi Kumar Singisetti",
+   "aliases": [
+    "Ravi Kumar S"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ravi Kumar Singisetti (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Sumit Jain",
+  "a": {
+   "name": "Sumit Jain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sumit Jain (Wikipedia Category:Indian chief executives in technology (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Deng Zhonghan",
+  "a": {
+   "name": "Deng Zhonghan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Deng Zhonghan (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Duan Yongping",
+  "a": {
+   "name": "Duan Yongping",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Duan Yongping (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Gary Wang",
+  "a": {
+   "name": "Gary Wang",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gary Wang (Chinese businessman) (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jack Ma",
+  "a": {
+   "name": "Jack Ma",
+   "aliases": [
+    "Ma Yun"
+   ],
+   "judge": "race",
+   "evidence": "Jack Ma (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "b": {
+   "name": "Jack Ma",
+   "aliases": [
+    "Ma Yun"
+   ],
+   "judge": "npe",
+   "evidence": "Jack Ma (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jason Jiang",
+  "a": {
+   "name": "Jason Jiang",
+   "aliases": [
+    "Jiang Nanchun"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Jason Jiang (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Liu Ruopeng",
+  "a": {
+   "name": "Liu Ruopeng",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Liu Ruopeng (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Yi He",
+  "a": {
+   "name": "Yi He",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yi He (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Zhou Yahui",
+  "a": {
+   "name": "Zhou Yahui",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zhou Yahui (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Peggy Yu",
+  "a": {
+   "name": "Peggy Yu",
+   "aliases": [
+    "Peggy Yu Yu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Peggy Yu (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Jane Sun",
+  "a": {
+   "name": "Jane Sun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Jane Sun (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Wang Xingxing",
+  "a": {
+   "name": "Wang Xingxing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wang Xingxing (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Dai Wei",
+  "a": {
+   "name": "Dai Wei",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Dai Wei (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Chen Yidan",
+  "a": {
+   "name": "Chen Yidan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chen Yidan (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Luo Yonghao",
+  "a": {
+   "name": "Luo Yonghao",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Luo Yonghao (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Clara Shih",
+  "a": {
+   "name": "Clara Shih",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Clara Shih (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Robin Khuda",
+  "a": {
+   "name": "Robin Khuda",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Robin Khuda (Wikipedia Category:Australian company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Steve Baxter",
+  "a": {
+   "name": "Steve Baxter",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Steve Baxter (entrepreneur) (Wikipedia Category:Australian company founders (article titles))"
+  },
+  "b": null,
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Arnold Beckman",
+  "a": null,
+  "b": {
+   "name": "Arnold Beckman",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arnold Beckman (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Edwin H. Land",
+  "a": null,
+  "b": {
+   "name": "Edwin H. Land",
+   "aliases": [
+    "Edwin Land"
+   ],
+   "judge": "leak",
+   "evidence": "Edwin H. Land (Wikipedia Category:National Medal of Technology recipients (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Lee de Forest",
+  "a": null,
+  "b": {
+   "name": "Lee de Forest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lee de Forest (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Edward Ginzton",
+  "a": null,
+  "b": {
+   "name": "Edward Ginzton",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Edward Ginzton (Wikipedia Category:IEEE Medal of Honor recipients (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Diane Wang",
+  "a": null,
+  "b": {
+   "name": "Diane Wang",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Diane Wang (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Justin Sun",
+  "a": null,
+  "b": {
+   "name": "Justin Sun",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Justin Sun (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Lin Bin",
+  "a": null,
+  "b": {
+   "name": "Lin Bin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Lin Bin (Wikipedia Category:21st-century Chinese businesspeople (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Micree Zhan",
+  "a": null,
+  "b": {
+   "name": "Micree Zhan",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micree Zhan (Wikipedia Category:Chinese technology company founders (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Cliff Obrecht",
+  "a": null,
+  "b": {
+   "name": "Cliff Obrecht",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cliff Obrecht (Wikipedia Category:Australian company founders (article titles))"
+  },
+  "batch": "batch-03.txt"
+ },
+ {
+  "name": "Anthony Eisen",
+  "a": null,
+  "b": {
+   "name": "Anthony Eisen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Anthony Eisen (Wikipedia Category:Australian company founders (article titles))"
+  },
+  "batch": "batch-03.txt"
+ }
+]

@@ -1,0 +1,684 @@
+[
+ {
+  "name": "Intel",
+  "aliases": [
+   "Intel Corporation",
+   "Intel Corp"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "common"
+ },
+ {
+  "name": "Samsung",
+  "aliases": [
+   "Samsung Electronics",
+   "Samsung Semiconductor"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "common"
+ },
+ {
+  "name": "Texas Instruments",
+  "aliases": [
+   "TI",
+   "TI Inc"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "common"
+ },
+ {
+  "name": "Infineon",
+  "aliases": [
+   "Infineon Technologies"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "common"
+ },
+ {
+  "name": "STMicroelectronics",
+  "aliases": [
+   "ST",
+   "STMicro",
+   "ST Micro"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "common"
+ },
+ {
+  "name": "Toshiba",
+  "aliases": [
+   "Toshiba Electronic Devices",
+   "Toshiba Semiconductor"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "common"
+ },
+ {
+  "name": "Sony Semiconductor Solutions",
+  "aliases": [
+   "Sony",
+   "Sony Semiconductor"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "mid"
+ },
+ {
+  "name": "ROHM",
+  "aliases": [
+   "Rohm Semiconductor"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "mid"
+ },
+ {
+  "name": "Nexperia",
+  "aliases": [
+   "Nexperia BV"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "mid"
+ },
+ {
+  "name": "Elmos Semiconductor",
+  "aliases": [
+   "Elmos"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sanken Electric",
+  "aliases": [
+   "Sanken"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "deep"
+ },
+ {
+  "name": "Shindengen",
+  "aliases": [
+   "Shindengen Electric"
+  ],
+  "sub_kind": "integrated device manufacturers",
+  "depth": "deep"
+ },
+ {
+  "name": "AMD",
+  "aliases": [
+   "Advanced Micro Devices"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "NVIDIA",
+  "aliases": [
+   "Nvidia Corporation",
+   "Nvidia Corp"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "Qualcomm",
+  "aliases": [
+   "Qualcomm Technologies"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "Broadcom",
+  "aliases": [
+   "Broadcom Inc",
+   "Broadcom Corporation"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "MediaTek",
+  "aliases": [
+   "Media Tek"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "Marvell",
+  "aliases": [
+   "Marvell Technology",
+   "Marvell Semiconductor"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "Realtek",
+  "aliases": [
+   "Realtek Semiconductor"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "Lattice Semiconductor",
+  "aliases": [
+   "Lattice"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "Cirrus Logic",
+  "aliases": [
+   "Cirrus"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "common"
+ },
+ {
+  "name": "HiSilicon",
+  "aliases": [
+   "Hisilicon",
+   "Huawei HiSilicon"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "mid"
+ },
+ {
+  "name": "Novatek",
+  "aliases": [
+   "Novatek Microelectronics"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "mid"
+ },
+ {
+  "name": "Cerebras",
+  "aliases": [
+   "Cerebras Systems"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "mid"
+ },
+ {
+  "name": "Altera",
+  "aliases": [
+   "Altera Corporation"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "mid"
+ },
+ {
+  "name": "Allwinner",
+  "aliases": [
+   "Allwinner Technology"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "deep"
+ },
+ {
+  "name": "Rockchip",
+  "aliases": [
+   "Rockchip Electronics",
+   "Fuzhou Rockchip"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "deep"
+ },
+ {
+  "name": "Amlogic",
+  "aliases": [
+   "Amlogic Inc"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "deep"
+ },
+ {
+  "name": "Unisoc",
+  "aliases": [
+   "Spreadtrum",
+   "UNISOC Technologies"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "deep"
+ },
+ {
+  "name": "Phison",
+  "aliases": [
+   "Phison Electronics"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "deep"
+ },
+ {
+  "name": "Tenstorrent",
+  "aliases": [
+   "Tenstorrent Inc"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "deep"
+ },
+ {
+  "name": "Himax",
+  "aliases": [
+   "Himax Technologies"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "deep"
+ },
+ {
+  "name": "Silicon Motion",
+  "aliases": [
+   "Silicon Motion Technology",
+   "SMI"
+  ],
+  "sub_kind": "fabless designers",
+  "depth": "deep"
+ },
+ {
+  "name": "TSMC",
+  "aliases": [
+   "Taiwan Semiconductor Manufacturing Company",
+   "Taiwan Semiconductor Manufacturing"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "common"
+ },
+ {
+  "name": "GlobalFoundries",
+  "aliases": [
+   "GlobalFoundries Inc",
+   "Global Foundries",
+   "GloFo"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "common"
+ },
+ {
+  "name": "UMC",
+  "aliases": [
+   "United Microelectronics Corporation",
+   "United Microelectronics"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "common"
+ },
+ {
+  "name": "SMIC",
+  "aliases": [
+   "Semiconductor Manufacturing International Corporation",
+   "Semiconductor Manufacturing International"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "common"
+ },
+ {
+  "name": "Hua Hong Semiconductor",
+  "aliases": [
+   "Hua Hong",
+   "Huahong"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "mid"
+ },
+ {
+  "name": "Tower Semiconductor",
+  "aliases": [
+   "Tower Semi",
+   "TowerJazz"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "mid"
+ },
+ {
+  "name": "SkyWater Technology",
+  "aliases": [
+   "SkyWater",
+   "Skywater Technology Foundry"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "mid"
+ },
+ {
+  "name": "X-FAB",
+  "aliases": [
+   "X-FAB Silicon Foundries",
+   "XFAB"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "deep"
+ },
+ {
+  "name": "Rapidus",
+  "aliases": [
+   "Rapidus Corporation"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "deep"
+ },
+ {
+  "name": "Powerchip Semiconductor Manufacturing",
+  "aliases": [
+   "PSMC",
+   "Powerchip"
+  ],
+  "sub_kind": "pure-play foundries",
+  "depth": "deep"
+ },
+ {
+  "name": "NXP",
+  "aliases": [
+   "NXP Semiconductors",
+   "Freescale"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "Renesas",
+  "aliases": [
+   "Renesas Electronics"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "Microchip",
+  "aliases": [
+   "Microchip Technology",
+   "Atmel"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "Silicon Labs",
+  "aliases": [
+   "Silicon Laboratories"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Nordic Semiconductor",
+  "aliases": [
+   "Nordic",
+   "Nordic Semi"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Espressif",
+  "aliases": [
+   "Espressif Systems"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Nuvoton",
+  "aliases": [
+   "Nuvoton Technology"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Padauk",
+  "aliases": [
+   "Padauk Technology"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Holtek",
+  "aliases": [
+   "Holtek Semiconductor"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "GigaDevice",
+  "aliases": [
+   "GigaDevice Semiconductor"
+  ],
+  "sub_kind": "microcontroller and embedded chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Analog Devices",
+  "aliases": [
+   "ADI",
+   "Analog Devices Inc"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "ON Semiconductor",
+  "aliases": [
+   "onsemi",
+   "ON Semi"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "Skyworks",
+  "aliases": [
+   "Skyworks Solutions"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "Qorvo",
+  "aliases": [
+   "Qorvo Inc"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "Wolfspeed",
+  "aliases": [
+   "Cree"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Vishay",
+  "aliases": [
+   "Vishay Intertechnology"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Diodes Incorporated",
+  "aliases": [
+   "Diodes Inc",
+   "Diodes"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Monolithic Power Systems",
+  "aliases": [
+   "MPS",
+   "Monolithic Power"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Allegro MicroSystems",
+  "aliases": [
+   "Allegro Micro",
+   "Allegro"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Melexis",
+  "aliases": [
+   "Melexis NV"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Efficient Power Conversion",
+  "aliases": [
+   "EPC",
+   "EPC Co"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Alpha and Omega Semiconductor",
+  "aliases": [
+   "AOS",
+   "Alpha Omega Semiconductor"
+  ],
+  "sub_kind": "analog, power and RF chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Micron",
+  "aliases": [
+   "Micron Technology",
+   "Crucial"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "SK hynix",
+  "aliases": [
+   "Hynix",
+   "SK Hynix Inc"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "Kioxia",
+  "aliases": [
+   "Toshiba Memory"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "common"
+ },
+ {
+  "name": "Winbond",
+  "aliases": [
+   "Winbond Electronics"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Nanya Technology",
+  "aliases": [
+   "Nanya"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "SanDisk",
+  "aliases": [
+   "Sandisk Corporation"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "mid"
+ },
+ {
+  "name": "Macronix",
+  "aliases": [
+   "Macronix International",
+   "MXIC"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "YMTC",
+  "aliases": [
+   "Yangtze Memory Technologies",
+   "Yangtze Memory"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "CXMT",
+  "aliases": [
+   "ChangXin Memory Technologies",
+   "ChangXin Memory"
+  ],
+  "sub_kind": "memory and storage chipmakers",
+  "depth": "deep"
+ },
+ {
+  "name": "Arm",
+  "aliases": [
+   "ARM Holdings",
+   "Arm Holdings",
+   "Advanced RISC Machines"
+  ],
+  "sub_kind": "IP-core and chip-architecture designers",
+  "depth": "common"
+ },
+ {
+  "name": "Imagination Technologies",
+  "aliases": [
+   "Imagination",
+   "PowerVR"
+  ],
+  "sub_kind": "IP-core and chip-architecture designers",
+  "depth": "mid"
+ },
+ {
+  "name": "Rambus",
+  "aliases": [
+   "Rambus Inc"
+  ],
+  "sub_kind": "IP-core and chip-architecture designers",
+  "depth": "mid"
+ },
+ {
+  "name": "SiFive",
+  "aliases": [
+   "SiFive Inc"
+  ],
+  "sub_kind": "IP-core and chip-architecture designers",
+  "depth": "deep"
+ },
+ {
+  "name": "Andes Technology",
+  "aliases": [
+   "Andes"
+  ],
+  "sub_kind": "IP-core and chip-architecture designers",
+  "depth": "deep"
+ },
+ {
+  "name": "CEVA",
+  "aliases": [
+   "Ceva Inc"
+  ],
+  "sub_kind": "IP-core and chip-architecture designers",
+  "depth": "deep"
+ }
+]

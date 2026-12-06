@@ -1,0 +1,123 @@
+[
+ {
+  "name": "LanguageTool",
+  "a": {
+   "name": "LanguageTool",
+   "aliases": [
+    "Language Tool"
+   ],
+   "judge": "npe",
+   "evidence": "LanguageTool (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": {
+   "name": "LanguageTool",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LanguageTool (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Toolbar",
+  "a": {
+   "name": "Google Toolbar",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Google Toolbar (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FireFTP",
+  "a": {
+   "name": "FireFTP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FireFTP (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Copyfish",
+  "a": {
+   "name": "Copyfish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Copyfish (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BeeLine Reader",
+  "a": {
+   "name": "BeeLine Reader",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BeeLine Reader (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cooliris",
+  "a": {
+   "name": "Cooliris",
+   "aliases": [
+    "PicLens"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cooliris (plugin) (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Yahoo Axis",
+  "a": {
+   "name": "Yahoo Axis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Yahoo Axis (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Google Sidewiki",
+  "a": {
+   "name": "Google Sidewiki",
+   "aliases": [
+    "Sidewiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Google Sidewiki (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mozilla Archive Format",
+  "a": {
+   "name": "Mozilla Archive Format",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mozilla Archive Format (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chrome Remote Desktop",
+  "a": null,
+  "b": {
+   "name": "Chrome Remote Desktop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chrome Remote Desktop (Wikipedia Category:Browser extensions (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

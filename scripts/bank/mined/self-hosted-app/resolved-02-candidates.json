@@ -1,0 +1,107 @@
+{
+ "self-hosted-app": [
+  {
+   "name": "Gerrit",
+   "aliases": [],
+   "judge": "race",
+   "why": "awesome-selfhosted code review"
+  },
+  {
+   "name": "Phorge",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted forge"
+  },
+  {
+   "name": "BTCPay Server",
+   "aliases": [
+    "btcpay-server"
+   ],
+   "judge": "race",
+   "why": "awesome-selfhosted payment processor"
+  },
+  {
+   "name": "Poste.io",
+   "aliases": [
+    "poste.io"
+   ],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted mail server"
+  },
+  {
+   "name": "Vaultwarden",
+   "aliases": [],
+   "judge": "npe",
+   "why": "named In by scope"
+  },
+  {
+   "name": "Hyphanet",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted listed"
+  },
+  {
+   "name": "GNUnet",
+   "aliases": [
+    "gnunet"
+   ],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted listed"
+  },
+  {
+   "name": "OnionShare",
+   "aliases": [
+    "onionshare"
+   ],
+   "judge": "heisenbug",
+   "why": "awesome-selfhosted file sharing"
+  },
+  {
+   "name": "Taiga",
+   "aliases": [],
+   "judge": "race",
+   "why": "awesome-selfhosted project management"
+  },
+  {
+   "name": "Anubis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "listed, but infrastructure-like"
+  },
+  {
+   "name": "Navidrome",
+   "aliases": [],
+   "judge": "race",
+   "why": "named media server in scope"
+  },
+  {
+   "name": "Zarafa",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "defunct groupware, not listed"
+  },
+  {
+   "name": "phpGroupWare",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "old groupware, not listed"
+  },
+  {
+   "name": "Gitorious",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "defunct git hosting software"
+  },
+  {
+   "name": "OpenDesk",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "self-hostable suite, name ambiguous"
+  }
+ ]
+}

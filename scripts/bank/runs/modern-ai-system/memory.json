@@ -1,0 +1,763 @@
+{
+ "subkinds": [
+  {
+   "name": "LLM chatbots and model families",
+   "answers": [
+    {
+     "name": "ChatGPT",
+     "aliases": [
+      "chat gpt",
+      "chatgpt"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Claude",
+     "aliases": [
+      "claude ai",
+      "anthropic claude"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Gemini",
+     "aliases": [
+      "google gemini",
+      "gemini ai"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Copilot",
+     "aliases": [
+      "microsoft copilot",
+      "github copilot",
+      "bing chat"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GPT-4",
+     "aliases": [
+      "gpt4",
+      "gpt 4"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Grok",
+     "aliases": [
+      "xai grok"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Llama",
+     "aliases": [
+      "llama 2",
+      "llama 3",
+      "meta llama",
+      "llama2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DeepSeek",
+     "aliases": [
+      "deepseek r1",
+      "deepseek-r1"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GPT-3",
+     "aliases": [
+      "gpt3",
+      "gpt 3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bard",
+     "aliases": [
+      "google bard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Mistral",
+     "aliases": [
+      "mistral 7b",
+      "mixtral"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Perplexity",
+     "aliases": [
+      "perplexity ai"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Qwen",
+     "aliases": [
+      "tongyi qianwen",
+      "alibaba qwen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PaLM",
+     "aliases": [
+      "palm 2",
+      "pathways language model"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LaMDA",
+     "aliases": [
+      "lamda"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Ernie Bot",
+     "aliases": [
+      "ernie",
+      "baidu ernie"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GPT-4o",
+     "aliases": [
+      "gpt4o",
+      "gpt-4 omni"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OpenAI o1",
+     "aliases": [
+      "o1",
+      "o1-preview"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gemma",
+     "aliases": [
+      "google gemma"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BLOOM",
+     "aliases": [
+      "bigscience bloom"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gopher",
+     "aliases": [
+      "deepmind gopher"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Chinchilla",
+     "aliases": [
+      "deepmind chinchilla"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Galactica",
+     "aliases": [
+      "meta galactica"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Megatron-Turing NLG",
+     "aliases": [
+      "megatron turing",
+      "mt-nlg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GPT-J",
+     "aliases": [
+      "gptj",
+      "gpt j"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Large language models",
+     "why": "LLM articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Generative pre-trained transformers",
+     "why": "GPT-family models"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_large_language_models",
+     "why": "enumerates LLMs"
+    }
+   ]
+  },
+  {
+   "name": "Voice and virtual assistants",
+   "answers": [
+    {
+     "name": "Alexa",
+     "aliases": [
+      "amazon alexa"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Assistant",
+     "aliases": [
+      "hey google",
+      "ok google"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cortana",
+     "aliases": [
+      "microsoft cortana"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bixby",
+     "aliases": [
+      "samsung bixby"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Xiaoice",
+     "aliases": [
+      "xiaoice",
+      "microsoft xiaoice"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alice",
+     "aliases": [
+      "yandex alice",
+      "alisa"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Now",
+     "aliases": [
+      "googlenow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mycroft",
+     "aliases": [
+      "mycroft ai"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Duplex",
+     "aliases": [
+      "duplex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "S Voice",
+     "aliases": [
+      "samsung s voice",
+      "svoice"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DuerOS",
+     "aliases": [
+      "baidu dueros"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Watson Assistant",
+     "aliases": [
+      "ibm watson assistant"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Virtual assistants",
+     "why": "assistant articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Chatbots",
+     "why": "overlapping conversational agents"
+    }
+   ]
+  },
+  {
+   "name": "Generative image, video and audio models",
+   "answers": [
+    {
+     "name": "DALL-E",
+     "aliases": [
+      "dall-e 2",
+      "dall-e 3",
+      "dalle",
+      "dall e"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Midjourney",
+     "aliases": [
+      "mid journey"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Stable Diffusion",
+     "aliases": [
+      "stablediffusion",
+      "stability ai diffusion"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sora",
+     "aliases": [
+      "openai sora"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Adobe Firefly",
+     "aliases": [
+      "firefly"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Whisper",
+     "aliases": [
+      "openai whisper"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WaveNet",
+     "aliases": [
+      "wavenet",
+      "wave net"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Imagen",
+     "aliases": [
+      "google imagen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Veo",
+     "aliases": [
+      "google veo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Suno",
+     "aliases": [
+      "suno ai"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DeepDream",
+     "aliases": [
+      "deep dream",
+      "google deepdream"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Udio",
+     "aliases": [
+      "udio ai"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MuseNet",
+     "aliases": [
+      "muse net",
+      "openai musenet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Craiyon",
+     "aliases": [
+      "dall-e mini",
+      "dalle mini"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Text-to-image generation",
+     "why": "image generators"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Generative AI",
+     "why": "generative systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:AI art",
+     "why": "AI art tools"
+    }
+   ]
+  },
+  {
+   "name": "Game-playing and science systems",
+   "answers": [
+    {
+     "name": "AlphaGo",
+     "aliases": [
+      "alpha go"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "AlphaFold",
+     "aliases": [
+      "alpha fold",
+      "alphafold 2",
+      "alphafold2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AlphaZero",
+     "aliases": [
+      "alpha zero"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "OpenAI Five",
+     "aliases": [
+      "openai 5",
+      "dota openai"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Libratus",
+     "aliases": [
+      "libratus poker"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AlphaStar",
+     "aliases": [
+      "alpha star"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MuZero",
+     "aliases": [
+      "mu zero"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Watson Health",
+     "aliases": [
+      "ibm watson health"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pluribus",
+     "aliases": [
+      "pluribus poker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AlphaGeometry",
+     "aliases": [
+      "alpha geometry"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AlphaDev",
+     "aliases": [
+      "alpha dev"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Leela Chess Zero",
+     "aliases": [
+      "lc0",
+      "leela zero"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:AlphaGo",
+     "why": "AlphaGo family"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Applied machine learning",
+     "why": "science and applied systems"
+    }
+   ]
+  },
+  {
+   "name": "Landmark deep learning models",
+   "answers": [
+    {
+     "name": "AlexNet",
+     "aliases": [
+      "alex net"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ResNet",
+     "aliases": [
+      "residual network",
+      "res net"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BERT",
+     "aliases": [
+      "google bert"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GPT-2",
+     "aliases": [
+      "gpt2",
+      "gpt 2"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "VGG",
+     "aliases": [
+      "vggnet",
+      "vgg16",
+      "vgg-16"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "YOLO",
+     "aliases": [
+      "you only look once"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CLIP",
+     "aliases": [
+      "openai clip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GoogLeNet",
+     "aliases": [
+      "inception",
+      "inception v1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "U-Net",
+     "aliases": [
+      "unet",
+      "u net"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Word2vec",
+     "aliases": [
+      "word2vec",
+      "word to vec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ELMo",
+     "aliases": [
+      "elmo embeddings"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "T5",
+     "aliases": [
+      "text-to-text transfer transformer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RoBERTa",
+     "aliases": [
+      "roberta"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Neural network architectures",
+     "why": "named architectures"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Deep learning software applications",
+     "why": "deep learning applications"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Natural language processing software",
+     "why": "NLP models"
+    }
+   ]
+  },
+  {
+   "name": "Named chatbots and conversational agents",
+   "answers": [
+    {
+     "name": "Tay",
+     "aliases": [
+      "microsoft tay",
+      "tay bot"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Replika",
+     "aliases": [
+      "replika ai"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Character.ai",
+     "aliases": [
+      "character ai",
+      "characterai"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Eugene Goostman",
+     "aliases": [
+      "goostman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mitsuku",
+     "aliases": [
+      "kuki",
+      "kuki ai"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zo",
+     "aliases": [
+      "microsoft zo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Meena",
+     "aliases": [
+      "google meena"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BlenderBot",
+     "aliases": [
+      "blender bot",
+      "meta blenderbot"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Woebot",
+     "aliases": [
+      "woe bot"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Chatbots",
+     "why": "chatbot articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_chatbots",
+     "why": "enumerates chatbots"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

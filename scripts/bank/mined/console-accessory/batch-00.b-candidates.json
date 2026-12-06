@@ -1,0 +1,166 @@
+{
+ "console-accessory": [
+  {
+   "name": "Subor Keyboard",
+   "aliases": [
+    "suborkey"
+   ],
+   "judge": "heisenbug",
+   "evidence": "suborkey (mamedev/mame/src/devices/bus/nes_ctrl (file names))"
+  },
+  {
+   "name": "SNES Mouse",
+   "aliases": [
+    "Nintendo Mouse",
+    "Super NES Mouse"
+   ],
+   "judge": "race",
+   "evidence": "mouse (mamedev/mame/src/devices/bus/snes_ctrl (file names))"
+  },
+  {
+   "name": "Joybooster",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "joybooster (mamedev/mame/src/devices/bus/vcs_ctrl (file names))"
+  },
+  {
+   "name": "Panther XL",
+   "aliases": [
+    "Madcatz Panther XL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Panther XL (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "Gravis GrIP",
+   "aliases": [
+    "grip_mp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "grip_mp (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "Gravis Stinger",
+   "aliases": [
+    "stinger"
+   ],
+   "judge": "heisenbug",
+   "evidence": "stinger (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "Logitech WingMan Warrior",
+   "aliases": [
+    "warrior"
+   ],
+   "judge": "heisenbug",
+   "evidence": "warrior (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "ThrustMaster DirectConnect",
+   "aliases": [
+    "tmdc"
+   ],
+   "judge": "heisenbug",
+   "evidence": "tmdc (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "Genius Flight 2000",
+   "aliases": [
+    "gf2k"
+   ],
+   "judge": "heisenbug",
+   "evidence": "gf2k (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "Spaceball",
+   "aliases": [
+    "Spaceball 4000 FLX"
+   ],
+   "judge": "heisenbug",
+   "evidence": "spaceball (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "Creative Blaster GamePad Cobra",
+   "aliases": [
+    "cobra"
+   ],
+   "judge": "heisenbug",
+   "evidence": "cobra (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "InterAct HammerHead",
+   "aliases": [
+    "interact"
+   ],
+   "judge": "heisenbug",
+   "evidence": "interact (torvalds/linux/drivers/input/joystick (file names))"
+  },
+  {
+   "name": "Nostromo",
+   "aliases": [
+    "Razer Nostromo"
+   ],
+   "judge": "race",
+   "evidence": "Nostromo (game controller) (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "RedOctane X-Plorer Controller",
+   "aliases": [
+    "X-Plorer"
+   ],
+   "judge": "heisenbug",
+   "evidence": "RedOctane X-Plorer Controller (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "Gran Turismo official steering wheel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gran Turismo official steering wheel (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "Batter Up",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Batter Up (game controller) (Wikipedia Category:Game controllers (article titles))"
+  },
+  {
+   "name": "Dreamcast light gun",
+   "aliases": [
+    "Dreamcast light guns"
+   ],
+   "judge": "race",
+   "evidence": "Dreamcast light guns (Wikipedia Category:Game controllers (article titles))"
+  },
+  {
+   "name": "Steam Controller",
+   "aliases": [
+    "Steam Controller (1st generation)",
+    "Steam Controller (2026)"
+   ],
+   "judge": "leak",
+   "evidence": "Steam Controller (1st generation) (Wikipedia Category:Game controllers (article titles))"
+  },
+  {
+   "name": "Oculus Rift",
+   "aliases": [
+    "Oculus Rift CV1"
+   ],
+   "judge": "leak",
+   "evidence": "Oculus Rift CV1 (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "Oculus Rift S",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Oculus Rift S (Wikipedia Category:Video game accessories (article titles))"
+  },
+  {
+   "name": "VFX1 Headgear",
+   "aliases": [
+    "VFX1"
+   ],
+   "judge": "heisenbug",
+   "evidence": "VFX1 Headgear (Wikipedia Category:Video game accessories (article titles))"
+  }
+ ]
+}

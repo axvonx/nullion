@@ -1,0 +1,537 @@
+[
+ {
+  "name": "cron",
+  "aliases": [
+   "crond",
+   "vixie cron"
+  ],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "Windows Task Scheduler",
+  "aliases": [
+   "Task Scheduler",
+   "Windows Scheduled Tasks",
+   "Scheduled Tasks"
+  ],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "at",
+  "aliases": [
+   "atd"
+  ],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "anacron",
+  "aliases": [],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "systemd timers",
+  "aliases": [
+   "systemd",
+   "systemd timer",
+   "systemd.timer"
+  ],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "launchd",
+  "aliases": [
+   "launch daemon"
+  ],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "mid"
+ },
+ {
+  "name": "fcron",
+  "aliases": [],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "cronie",
+  "aliases": [],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "dcron",
+  "aliases": [
+   "Dillon's cron",
+   "dillon cron"
+  ],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Vixie cron",
+  "aliases": [
+   "ISC cron",
+   "Paul Vixie cron"
+  ],
+  "sub_kind": "OS-level timers and schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Slurm",
+  "aliases": [
+   "SLURM",
+   "Slurm Workload Manager",
+   "Simple Linux Utility for Resource Management"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "PBS",
+  "aliases": [
+   "Portable Batch System",
+   "PBS Pro",
+   "OpenPBS",
+   "PBS Professional"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "LSF",
+  "aliases": [
+   "IBM Spectrum LSF",
+   "Load Sharing Facility",
+   "Platform LSF"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "HTCondor",
+  "aliases": [
+   "Condor"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "common"
+ },
+ {
+  "name": "Grid Engine",
+  "aliases": [
+   "SGE",
+   "Sun Grid Engine",
+   "Oracle Grid Engine",
+   "Univa Grid Engine",
+   "Son of Grid Engine"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "mid"
+ },
+ {
+  "name": "TORQUE",
+  "aliases": [
+   "Terascale Open-source Resource and QUEue Manager"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Maui",
+  "aliases": [
+   "Maui Cluster Scheduler"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Moab",
+  "aliases": [
+   "Moab Workload Manager",
+   "Moab Cluster Suite"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "LoadLeveler",
+  "aliases": [
+   "IBM LoadLeveler"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenLava",
+  "aliases": [],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Open Grid Scheduler",
+  "aliases": [
+   "OGS"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "OAR",
+  "aliases": [
+   "OAR batch scheduler"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Flux",
+  "aliases": [
+   "Flux Framework",
+   "flux-core"
+  ],
+  "sub_kind": "HPC and cluster batch schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Kubernetes CronJob",
+  "aliases": [
+   "Kubernetes",
+   "k8s",
+   "CronJob",
+   "Kubernetes Jobs",
+   "K8s CronJob"
+  ],
+  "sub_kind": "Cluster resource managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Nomad",
+  "aliases": [
+   "HashiCorp Nomad"
+  ],
+  "sub_kind": "Cluster resource managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Apache Mesos",
+  "aliases": [
+   "Mesos"
+  ],
+  "sub_kind": "Cluster resource managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Hadoop YARN",
+  "aliases": [
+   "YARN",
+   "Apache Hadoop YARN",
+   "Yet Another Resource Negotiator"
+  ],
+  "sub_kind": "Cluster resource managers",
+  "depth": "mid"
+ },
+ {
+  "name": "Chronos",
+  "aliases": [
+   "Mesos Chronos"
+  ],
+  "sub_kind": "Cluster resource managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Apache Aurora",
+  "aliases": [
+   "Aurora"
+  ],
+  "sub_kind": "Cluster resource managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Dkron",
+  "aliases": [],
+  "sub_kind": "Cluster resource managers",
+  "depth": "deep"
+ },
+ {
+  "name": "Control-M",
+  "aliases": [
+   "BMC Control-M",
+   "ControlM"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "common"
+ },
+ {
+  "name": "AutoSys",
+  "aliases": [
+   "CA AutoSys",
+   "Autosys Workload Automation",
+   "CA Workload Automation AE"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "mid"
+ },
+ {
+  "name": "Tivoli Workload Scheduler",
+  "aliases": [
+   "IBM Workload Scheduler",
+   "TWS",
+   "IBM Tivoli Workload Scheduler"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "mid"
+ },
+ {
+  "name": "Rundeck",
+  "aliases": [
+   "PagerDuty Process Automation"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "mid"
+ },
+ {
+  "name": "JCL",
+  "aliases": [
+   "Job Control Language"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "deep"
+ },
+ {
+  "name": "Automic",
+  "aliases": [
+   "Automic Automation",
+   "UC4",
+   "Broadcom Automic"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "deep"
+ },
+ {
+  "name": "ActiveBatch",
+  "aliases": [
+   "Redwood ActiveBatch"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "deep"
+ },
+ {
+  "name": "Stonebranch",
+  "aliases": [
+   "Universal Automation Center"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "deep"
+ },
+ {
+  "name": "Dollar Universe",
+  "aliases": [
+   "Automic Dollar Universe"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "deep"
+ },
+ {
+  "name": "JS7 JobScheduler",
+  "aliases": [
+   "JobScheduler",
+   "SOS JobScheduler",
+   "JS7"
+  ],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "deep"
+ },
+ {
+  "name": "Cronicle",
+  "aliases": [],
+  "sub_kind": "Mainframe and enterprise batch",
+  "depth": "deep"
+ },
+ {
+  "name": "Airflow",
+  "aliases": [
+   "Apache Airflow"
+  ],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "common"
+ },
+ {
+  "name": "Luigi",
+  "aliases": [
+   "Spotify Luigi"
+  ],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "mid"
+ },
+ {
+  "name": "Dagster",
+  "aliases": [],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "mid"
+ },
+ {
+  "name": "Prefect",
+  "aliases": [],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "mid"
+ },
+ {
+  "name": "Oozie",
+  "aliases": [
+   "Apache Oozie"
+  ],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "mid"
+ },
+ {
+  "name": "Argo Workflows",
+  "aliases": [
+   "Argo",
+   "Argo CronWorkflow"
+  ],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "mid"
+ },
+ {
+  "name": "Kestra",
+  "aliases": [],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "mid"
+ },
+ {
+  "name": "Azkaban",
+  "aliases": [
+   "LinkedIn Azkaban"
+  ],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "deep"
+ },
+ {
+  "name": "Apache DolphinScheduler",
+  "aliases": [
+   "DolphinScheduler"
+  ],
+  "sub_kind": "Workflow orchestrators with a scheduling core",
+  "depth": "deep"
+ },
+ {
+  "name": "Quartz",
+  "aliases": [
+   "Quartz Scheduler",
+   "Quartz Job Scheduler"
+  ],
+  "sub_kind": "Library and application schedulers",
+  "depth": "mid"
+ },
+ {
+  "name": "Celery beat",
+  "aliases": [
+   "Celery",
+   "celerybeat"
+  ],
+  "sub_kind": "Library and application schedulers",
+  "depth": "mid"
+ },
+ {
+  "name": "APScheduler",
+  "aliases": [
+   "Advanced Python Scheduler"
+  ],
+  "sub_kind": "Library and application schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Hangfire",
+  "aliases": [],
+  "sub_kind": "Library and application schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Quartz.NET",
+  "aliases": [
+   "Quartz NET"
+  ],
+  "sub_kind": "Library and application schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "Rufus-scheduler",
+  "aliases": [
+   "rufus scheduler"
+  ],
+  "sub_kind": "Library and application schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "node-cron",
+  "aliases": [
+   "node cron"
+  ],
+  "sub_kind": "Library and application schedulers",
+  "depth": "deep"
+ },
+ {
+  "name": "AWS Batch",
+  "aliases": [
+   "Amazon Batch",
+   "Amazon Web Services Batch"
+  ],
+  "sub_kind": "Managed cloud batch and schedule services",
+  "depth": "deep"
+ },
+ {
+  "name": "EventBridge Scheduler",
+  "aliases": [
+   "Amazon EventBridge Scheduler",
+   "AWS EventBridge Scheduler",
+   "CloudWatch Events"
+  ],
+  "sub_kind": "Managed cloud batch and schedule services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Cloud Scheduler",
+  "aliases": [
+   "Cloud Scheduler",
+   "GCP Cloud Scheduler"
+  ],
+  "sub_kind": "Managed cloud batch and schedule services",
+  "depth": "mid"
+ },
+ {
+  "name": "Azure Batch",
+  "aliases": [
+   "Microsoft Azure Batch"
+  ],
+  "sub_kind": "Managed cloud batch and schedule services",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Cloud Batch",
+  "aliases": [
+   "GCP Batch"
+  ],
+  "sub_kind": "Managed cloud batch and schedule services",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon MWAA",
+  "aliases": [
+   "Managed Workflows for Apache Airflow",
+   "AWS MWAA"
+  ],
+  "sub_kind": "Managed cloud batch and schedule services",
+  "depth": "deep"
+ },
+ {
+  "name": "Cloud Composer",
+  "aliases": [
+   "Google Cloud Composer"
+  ],
+  "sub_kind": "Managed cloud batch and schedule services",
+  "depth": "deep"
+ }
+]

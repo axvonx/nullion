@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "Revolv",
+  "why": "cautionary: Google's Nest deliberately shut down Revolv's servers in May 2016, bricking every hub buyers had paid for, about 18 months after acquiring the company."
+ },
+ "womm": [],
+ "womm_none": "No candidate passes all three tests: the in-joke picks like X10, Insteon, KNX, Tasmota, ESPHome, Thread and EnOcean are either sincere answers for a tech-literate player or textbook protocols, with no in-joke reputation of their own.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Insteon",
+    "why": "cautionary: In April 2022 Insteon abruptly shut down its servers without warning, and a group of its own users then bought the assets and revived the service."
+   },
+   {
+    "name": "Butler in a Box",
+    "why": "first: Mastervoice's Butler in a Box was a 1980s voice-recognition home controller that let owners operate lights and appliances by spoken command, decades before Alexa."
+   }
+  ],
+  "womm": []
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Revolv was a branded smart home hub, a multi-protocol home-automation controller sold for the home.",
+   "verdict": "pass",
+   "kind": "cautionary",
+   "famous_for": "After Nest (Google) bought Revolv in 2014, it shut down the cloud service in May 2016, turning the $300 hubs into dead hardware; it became the standard cautionary tale about cloud-dependent devices.",
+   "why": "Strongest case against: it is merely defunct, and it is listed in the scope's heisenbug examples. But it was a short-lived hub that few players would recall unprompted, and its bricking story is widely retold, so it is rare and notable."
+  },
+  "contenders": [
+   {
+    "name": "Revolv",
+    "member": true,
+    "member_why": "Smart home hub (hubs and bridges / defunct).",
+    "kind": "cautionary",
+    "famous_for": "Google's Nest deliberately shut down Revolv's servers in May 2016, bricking every hub buyers had paid for, about 18 months after acquiring the company.",
+    "why": "A defunct hub sold for about two years; almost nobody types it, but tech-literate players recognise the bricking story."
+   },
+   {
+    "name": "Insteon",
+    "member": true,
+    "member_why": "Home-automation protocol and device ecosystem (defunct and historical).",
+    "kind": "cautionary",
+    "famous_for": "In April 2022 Insteon abruptly shut down its servers without warning, and a group of its own users then bought the assets and revived the service.",
+    "why": "A niche legacy protocol overshadowed by Zigbee and Z-Wave, though enthusiasts do sometimes type it."
+   },
+   {
+    "name": "Butler in a Box",
+    "member": true,
+    "member_why": "Voice-controlled home-automation controller sold for the home (historical device).",
+    "kind": "first",
+    "famous_for": "Mastervoice's Butler in a Box was a 1980s voice-recognition home controller that let owners operate lights and appliances by spoken command, decades before Alexa.",
+    "why": "A forgotten 1980s product that essentially no player would type."
+   }
+  ],
+  "recommended": "Revolv",
+  "tricky": false
+ },
+ "womm_dropped": []
+}

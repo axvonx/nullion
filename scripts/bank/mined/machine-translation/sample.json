@@ -1,0 +1,135 @@
+[
+ {
+  "name": "NLLB",
+  "aliases": [
+   "No Language Left Behind"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Verbmobil",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Phraselator",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "iTranslate",
+  "aliases": [
+   "iTranslate Translator",
+   "iTranslate Voice"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Talkman",
+  "aliases": [
+   "Talkman (Sony)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Marian",
+  "aliases": [
+   "Marian NMT"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "METAL MT",
+  "aliases": [
+   "METAL"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Weidner Multi-Lingual Word Processing System",
+  "aliases": [
+   "Weidner"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Apertium",
+  "aliases": [
+   "Apertium MT"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MedSLT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Baidu Fanyi",
+  "aliases": [
+   "Baidu Translate"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SYSTRAN",
+  "aliases": [
+   "Systran Translate"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Adi Vaani",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Naver Papago",
+  "aliases": [
+   "Papago"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DeepL Translator",
+  "aliases": [
+   "DeepL",
+   "DeepL Translate"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Georgetown–IBM experiment",
+  "aliases": [
+   "Georgetown-IBM experiment"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Distributed Language Translation",
+  "aliases": [
+   "DLT"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PROMT",
+  "aliases": [
+   "PROMT Translator"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "OpenNMT",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Yandex Translate",
+  "aliases": [
+   "Yandex.Translate",
+   "Yandex Translator"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

@@ -1,0 +1,148 @@
+[
+ {
+  "name": "scroll bar",
+  "aliases": [
+   "scroll thumb"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "text field",
+  "aliases": [
+   "text box",
+   "edit field",
+   "input field",
+   "text input",
+   "edit box"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "wheel picker",
+  "aliases": [
+   "picker wheel",
+   "picker"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "timeline",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "bottom navigation",
+  "aliases": [
+   "bottom navigation bar",
+   "bottom tab bar"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "breadcrumb",
+  "aliases": [
+   "breadcrumbs",
+   "breadcrumb navigation"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "navigation bar",
+  "aliases": [
+   "navbar"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "password field",
+  "aliases": [
+   "password input",
+   "password box",
+   "secure text field"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "cascader",
+  "aliases": [
+   "cascading select"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "label",
+  "aliases": [
+   "static text",
+   "text label",
+   "caption"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "address bar",
+  "aliases": [
+   "url bar",
+   "location bar"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "heads-up display",
+  "aliases": [
+   "hud"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "refresh indicator",
+  "aliases": [
+   "pull to refresh"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "icon",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "gauge",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "command palette",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "minimap",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "radio button",
+  "aliases": [
+   "option button",
+   "radio"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "toolbar",
+  "aliases": [
+   "button bar",
+   "tool strip"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "accordion",
+  "aliases": [
+   "expansion panel",
+   "collapsible panel",
+   "expansion tile"
+  ],
+  "tier": "Race condition"
+ }
+]

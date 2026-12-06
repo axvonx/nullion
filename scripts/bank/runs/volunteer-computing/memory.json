@@ -1,0 +1,767 @@
+{
+ "subkinds": [
+  {
+   "name": "BOINC platform",
+   "answers": [
+    {
+     "name": "BOINC",
+     "aliases": [
+      "Berkeley Open Infrastructure for Network Computing",
+      "BOINC client",
+      "boinc.berkeley.edu"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BOINC Manager",
+     "aliases": [
+      "BOINC Client Manager",
+      "boincmgr"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Science United",
+     "aliases": [
+      "ScienceUnited",
+      "science-united.org"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://boinc.berkeley.edu/projects.php",
+     "why": "BOINC's official list of projects"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Berkeley Open Infrastructure for Network Computing projects",
+     "why": "BOINC-based projects and platform pages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Volunteer computing",
+     "why": "Volunteer computing platforms"
+    }
+   ]
+  },
+  {
+   "name": "BOINC-based science projects",
+   "answers": [
+    {
+     "name": "SETI@home",
+     "aliases": [
+      "SETI",
+      "SETI at home",
+      "Search for Extraterrestrial Intelligence at home",
+      "seti@home classic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Einstein@Home",
+     "aliases": [
+      "Einstein@home",
+      "Einstein at home",
+      "E@H"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Rosetta@home",
+     "aliases": [
+      "Rosetta@Home",
+      "Rosetta at home",
+      "Rosetta"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "World Community Grid",
+     "aliases": [
+      "WCG",
+      "IBM World Community Grid",
+      "worldcommunitygrid.org"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Climateprediction.net",
+     "aliases": [
+      "climateprediction",
+      "CPDN",
+      "climate prediction.net"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LHC@home",
+     "aliases": [
+      "LHC@Home",
+      "LHC at home",
+      "LHCathome"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MilkyWay@home",
+     "aliases": [
+      "MilkyWay@Home",
+      "Milky Way at home",
+      "Milkyway"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Asteroids@home",
+     "aliases": [
+      "Asteroids@Home",
+      "Asteroids at home"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PrimeGrid",
+     "aliases": [
+      "Prime Grid",
+      "primegrid.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "GPUGRID",
+     "aliases": [
+      "GPUGRID.net",
+      "GPU Grid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cosmology@Home",
+     "aliases": [
+      "Cosmology@home",
+      "Cosmology at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Collatz Conjecture",
+     "aliases": [
+      "Collatz@home",
+      "Collatz Conjecture BOINC"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Enigma@Home",
+     "aliases": [
+      "Enigma@home",
+      "Enigma at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Yoyo@home",
+     "aliases": [
+      "yoyo@Home",
+      "Yoyo at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "QMC@home",
+     "aliases": [
+      "QMC@Home",
+      "Quantum Monte Carlo at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NFS@Home",
+     "aliases": [
+      "NFS@home",
+      "NFS at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Universe@Home",
+     "aliases": [
+      "Universe@home",
+      "Universe at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Quake-Catcher Network",
+     "aliases": [
+      "QCN",
+      "Quake Catcher Network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Clean Energy Project",
+     "aliases": [
+      "CEP",
+      "Harvard Clean Energy Project"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Test4Theory",
+     "aliases": [
+      "Test4Theory@home",
+      "vLHCathome"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Africa@home",
+     "aliases": [
+      "Africa@Home",
+      "Africa at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rake Search",
+     "aliases": [
+      "RakeSearch",
+      "RakeSearch@home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SubsetSum@home",
+     "aliases": [
+      "SubsetSum@Home",
+      "Subset Sum at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Moo! Wrapper",
+     "aliases": [
+      "Moo Wrapper",
+      "Moo!Wrapper",
+      "moowrap"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spinhenge@home",
+     "aliases": [
+      "Spinhenge@Home",
+      "Spinhenge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "POEM@Home",
+     "aliases": [
+      "Poem@Home",
+      "Poem@home",
+      "Protein Optimization with Energy Methods"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Docking@Home",
+     "aliases": [
+      "Docking@home",
+      "Docking at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ibercivis",
+     "aliases": [
+      "Ibercivis@home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Malariacontrol.net",
+     "aliases": [
+      "MalariaControl",
+      "malariacontrol"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SZTAKI Desktop Grid",
+     "aliases": [
+      "SZDG",
+      "SZTAKI Grid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Leiden Classical",
+     "aliases": [
+      "Leiden Classical@home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DistrRTgen",
+     "aliases": [
+      "Distributed Rainbow Table Generator",
+      "DistrRTgen@home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amicable Numbers",
+     "aliases": [
+      "Amicable Numbers@home",
+      "Amicable@home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TN-Grid",
+     "aliases": [
+      "TN Grid",
+      "TNGrid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ABC@home",
+     "aliases": [
+      "ABC@Home",
+      "abc conjecture at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WUProp@Home",
+     "aliases": [
+      "WUProp@home",
+      "WUProp",
+      "Work Unit Properties"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BURP",
+     "aliases": [
+      "Big and Ugly Rendering Project",
+      "burp.renderfarming.net"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RNA World",
+     "aliases": [
+      "RNA World@home",
+      "rnaworld"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "The Lattice Project",
+     "aliases": [
+      "Lattice Project",
+      "Lattice"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SIMAP",
+     "aliases": [
+      "Similarity Matrix of Proteins",
+      "SIMAP@home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NumberFields@home",
+     "aliases": [
+      "NumberFields@Home",
+      "Number Fields at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SRBase",
+     "aliases": [
+      "Seventeen or Bust BOINC",
+      "SRBase@home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Radioactive@Home",
+     "aliases": [
+      "Radioactive@home",
+      "Radioactive at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Superlink@Technion",
+     "aliases": [
+      "Superlink Online",
+      "Superlink"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Climate@Home",
+     "aliases": [
+      "Climate at home",
+      "ClimateHome"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Skynet POGS",
+     "aliases": [
+      "POGS",
+      "Skynet@home",
+      "Perth Obvservatory GPU"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AQUA@home",
+     "aliases": [
+      "AQUA@Home",
+      "Aqua at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Orbit@home",
+     "aliases": [
+      "Orbit@Home",
+      "Orbit at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mind Modeling@Home",
+     "aliases": [
+      "Mind Modeling at home",
+      "MindModeling"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gerasim@home",
+     "aliases": [
+      "Gerasim@Home",
+      "Gerasim"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Primaboinca",
+     "aliases": [
+      "PrimaBOINCa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OProject@Home",
+     "aliases": [
+      "OProject@home",
+      "OProject"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Magnetism@home",
+     "aliases": [
+      "Magnetism@Home",
+      "Magnetism at home"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Berkeley Open Infrastructure for Network Computing projects",
+     "why": "BOINC-based projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://boinc.berkeley.edu/projects.php",
+     "why": "Official BOINC project list"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Volunteer computing projects",
+     "why": "Volunteer computing project pages"
+    }
+   ]
+  },
+  {
+   "name": "Standalone projects with their own client",
+   "answers": [
+    {
+     "name": "Folding@home",
+     "aliases": [
+      "Folding@Home",
+      "Folding at home",
+      "FAH",
+      "F@H",
+      "Folding"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GIMPS",
+     "aliases": [
+      "Great Internet Mersenne Prime Search",
+      "PrimeNet",
+      "Prime95",
+      "mprime",
+      "Mersenne Prime Search"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "distributed.net",
+     "aliases": [
+      "Distributed.net",
+      "distributed net",
+      "dnet",
+      "Distributed Net"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Electric Sheep",
+     "aliases": [
+      "electricsheep",
+      "Electric Sheep screensaver"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Distributed Folding",
+     "aliases": [
+      "Distributed Folding project",
+      "distributedfolding"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Seventeen or Bust",
+     "aliases": [
+      "17 or Bust",
+      "Seventeen or Bust project"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Parabon Compute Against Cancer",
+     "aliases": [
+      "Compute Against Cancer",
+      "Parabon",
+      "Parabon Frontier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mersenne.ru",
+     "aliases": [
+      "mersenne.ru",
+      "Mersenne Russia"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Renderfarm.fi",
+     "aliases": [
+      "Renderfarm fi",
+      "Renderfarm.fi Finland"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_distributed_computing_projects",
+     "why": "Wikipedia list including standalone projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.mersenne.org/",
+     "why": "GIMPS/PrimeNet official site"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed computing projects",
+     "why": "Distributed computing project pages"
+    }
+   ]
+  },
+  {
+   "name": "Ended or hibernated projects",
+   "answers": [
+    {
+     "name": "Predictor@home",
+     "aliases": [
+      "Predictor@Home",
+      "Predictor at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cosm",
+     "aliases": [
+      "Cosm project",
+      "Mithral Cosm"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Genome@home",
+     "aliases": [
+      "Genome@Home",
+      "Genome at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FightAIDS@Home",
+     "aliases": [
+      "FightAIDS@home",
+      "Fight AIDS at home"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RC5-64",
+     "aliases": [
+      "RC5-64 challenge",
+      "RC5 64",
+      "distributed.net RC5-64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "XPulsar@home",
+     "aliases": [
+      "XPulsar@Home",
+      "XPulsar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Evolution@home",
+     "aliases": [
+      "Evolution@Home",
+      "Evolution at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Find-a-Drug",
+     "aliases": [
+      "Find a Drug",
+      "FaD",
+      "Find-a-Drug@home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Progress Thru Processors",
+     "aliases": [
+      "Progress thru Processors",
+      "Intel Philanthropic Peer-to-Peer Program"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Smallpox Research Grid",
+     "aliases": [
+      "Smallpox Grid",
+      "Smallpox Research Project"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Help Conquer Cancer",
+     "aliases": [
+      "HCC",
+      "HCC World Community Grid"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Entropia",
+     "aliases": [
+      "Entropia PC Grid",
+      "Entropia Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DNA@Home",
+     "aliases": [
+      "DNA@home",
+      "DNA at home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hydrogen@home",
+     "aliases": [
+      "Hydrogen@Home",
+      "Hydrogen at home"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Volunteer computing projects",
+     "why": "Includes defunct projects"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_distributed_computing_projects",
+     "why": "Lists projects with status incl. defunct"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Distributed computing projects",
+     "why": "Includes ended projects"
+    }
+   ]
+  },
+  {
+   "name": "Platform-linked entries",
+   "answers": [
+    {
+     "name": "Gridcoin",
+     "aliases": [
+      "GRC",
+      "Gridcoin Research",
+      "gridcoin.us"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Volunteer computing",
+     "why": "Platform-linked volunteer computing pages"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

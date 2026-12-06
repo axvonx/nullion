@@ -1,0 +1,332 @@
+{
+ "device-jailbreak": [
+  {
+   "name": "checkm8",
+   "aliases": [
+    "Checkm8"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Checkm8 (Wikipedia Category:IOS jailbreaking (article titles))"
+  },
+  {
+   "name": "blackra1n",
+   "aliases": [
+    "Blackra1n"
+   ],
+   "judge": "race",
+   "evidence": "Blackra1n (Wikipedia Category:IOS jailbreaking (article titles))"
+  },
+  {
+   "name": "purplera1n",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "purplera1n & blackra1n (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "evasi0n",
+   "aliases": [
+    "Evasi0n"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Evasi0n (Wikipedia Category:IOS jailbreaking (article titles))"
+  },
+  {
+   "name": "evasi0n7",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "evasi0n7 (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Greenpois0n",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Greenpois0n (Wikipedia Category:IOS jailbreaking (article titles))"
+  },
+  {
+   "name": "JailbreakMe",
+   "aliases": [
+    "JailbreakMe 3.0"
+   ],
+   "judge": "npe",
+   "evidence": "JailbreakMe (Wikipedia Category:IOS jailbreaking (article titles))"
+  },
+  {
+   "name": "PPJailbreak",
+   "aliases": [
+    "PP Jailbreak"
+   ],
+   "judge": "race",
+   "evidence": "PP Jailbreak (Wikipedia Category:IOS jailbreaking (article titles))"
+  },
+  {
+   "name": "Pangu",
+   "aliases": [
+    "Pangu Team"
+   ],
+   "judge": "npe",
+   "evidence": "Pangu Team (Wikipedia Category:IOS jailbreaking (article titles))"
+  },
+  {
+   "name": "Pangu8",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pangu8 (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Pangu9",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pangu9 (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "ZiPhone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ZiPhone (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "AppSnapp",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "JailbreakMe and AppSnapp (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "PwnageTool",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PwnageTool (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "QuickPwn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "QuickPwn (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "redsn0w",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "redsn0w (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "limera1n",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "limera1n (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Spirit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spirit and JailbreakMe (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Absinthe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Absinthe (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "TaiG",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TaiG (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Seas0nPass",
+   "aliases": [
+    "Seas0npass"
+   ],
+   "judge": "race",
+   "evidence": "Seas0npass (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "p0sixspwn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "p0sixspwn (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "LiberTV",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LiberTV (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "mach_portal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "mach_portal + Yalu (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Yalu",
+   "aliases": [
+    "yalu102"
+   ],
+   "judge": "leak",
+   "evidence": "mach_portal + Yalu (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Phœnix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Phœnix (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Etason",
+   "aliases": [
+    "EtasonATV"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Etason (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Saïgon",
+   "aliases": [
+    "Saigon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Saïgon (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "h3lix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "h3lix (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Meridian",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Meridian (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "g0blin",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "g0blin (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "LiberiOS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LiberiOS (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Electra",
+   "aliases": [
+    "Electra1112",
+    "Electra1131",
+    "ElectraTV"
+   ],
+   "judge": "leak",
+   "evidence": "Electra1112 (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "unc0ver",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "unc0ver (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Chimera",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Chimera (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "checkra1n",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "checkra1n (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Fugu",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fugu (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Odyssey",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Odyssey (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Taurine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Taurine (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Fugu14",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fugu14 (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "p0laris",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "p0laris (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "openpwnage",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "openpwnage (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Blizzard Jailbreak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Blizzard Jailbreak (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "palera1n",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "palera1n (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "XinaA15",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "XinaA15 (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Socket",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Socket (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Dopamine",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dopamine (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "nathanlr",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "nathanlr (Wikipedia page: IOS jailbreaking (list entries))"
+  },
+  {
+   "name": "Amethyst",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Amethyst (Wikipedia page: IOS jailbreaking (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "checkra1n",
+  "Greenpois0n",
+  "redsn0w"
+ ],
+ "bitflip_candidates": [
+  "LiberTV",
+  "p0laris",
+  "Saïgon"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "archive-file-format": [
+  {
+   "name": "StuffIt X",
+   "aliases": [
+    "SITX"
+   ],
+   "judge": "race",
+   "why": "distinct .sitx format, listed"
+  },
+  {
+   "name": "Compact Pro",
+   "aliases": [],
+   "judge": "race",
+   "why": "classic Mac archiver format"
+  },
+  {
+   "name": "PackIt",
+   "aliases": [],
+   "judge": "race",
+   "why": "classic Mac archive format"
+  },
+  {
+   "name": "DiskDoubler",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named in scope"
+  },
+  {
+   "name": "Quadruple D",
+   "aliases": [
+    "QDA"
+   ],
+   "judge": "heisenbug",
+   "why": "listed archive format .qda"
+  },
+  {
+   "name": "qpress",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real archive format, .qp"
+  },
+  {
+   "name": "KGB",
+   "aliases": [
+    "KGB Archiver"
+   ],
+   "judge": "heisenbug",
+   "why": "named by best-known tool"
+  },
+  {
+   "name": "RPA",
+   "aliases": [
+    "Ren'Py archive"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "real, but no evidence line"
+  },
+  {
+   "name": "MAR",
+   "aliases": [
+    "Mozilla Archive"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "evidence package may differ"
+  },
+  {
+   "name": "MPQ",
+   "aliases": [
+    "Mo'PaQ"
+   ],
+   "judge": "heisenbug",
+   "why": "Blizzard game archive format"
+  },
+  {
+   "name": "ZArchive",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "real compressed archive format"
+  },
+  {
+   "name": "asar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Electron tar-like archive"
+  },
+  {
+   "name": "Vimball",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Vim file-bundling archive"
+  },
+  {
+   "name": "InstallShield CAB",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named in scope"
+  }
+ ]
+}

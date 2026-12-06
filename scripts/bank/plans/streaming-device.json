@@ -1,0 +1,78 @@
+{
+ "listings": [
+  {
+   "repo": "torvalds/linux",
+   "path": "arch/arm64/boot/dts/amlogic",
+   "type": "file"
+  }
+ ],
+ "heads": [
+  "Chromecast",
+  "Fire TV",
+  "Apple TV",
+  "Roku",
+  "TiVo",
+  "Shield",
+  "Mi Box"
+ ],
+ "trees": [
+  "kernel",
+  "src/linux",
+  "src/xnu"
+ ],
+ "wiki": [
+  "Category:Streaming media systems",
+  "Category:Digital media players",
+  "Category:Microconsoles",
+  "Category:Google hardware"
+ ],
+ "context": [
+  "streaming",
+  "set-top box",
+  "TV box",
+  "media player",
+  "Android TV",
+  "Google TV"
+ ],
+ "covers": {
+  "streaming sticks and dongles": [
+   "Category:Streaming media systems",
+   "Category:Digital media players",
+   "Category:Google hardware",
+   "kernel",
+   "src/linux"
+  ],
+  "streaming set-top boxes": [
+   "Category:Streaming media systems",
+   "Category:Digital media players",
+   "Category:Microconsoles",
+   "src/xnu",
+   "src/linux"
+  ],
+  "commercially sold Android TV and Google TV boxes": [
+   "Category:Streaming media systems",
+   "Category:Digital media players",
+   "Category:Google hardware",
+   "torvalds/linux/arch/arm64/boot/dts/amlogic",
+   "src/linux"
+  ],
+  "DVRs and recorder boxes": [
+   "Category:Streaming media systems",
+   "Category:Digital media players",
+   "kernel",
+   "src/linux"
+  ],
+  "place-shifting and home media-server appliances": [
+   "Category:Streaming media systems",
+   "Category:Digital media players",
+   "kernel",
+   "src/linux"
+  ],
+  "early and defunct network media players": [
+   "Category:Digital media players",
+   "Category:Streaming media systems",
+   "Category:Microconsoles",
+   "src/linux"
+  ]
+ }
+}

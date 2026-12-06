@@ -1,0 +1,687 @@
+{
+ "subkinds": [
+  {
+   "name": "hosted consumer and business storage",
+   "answers": [
+    {
+     "name": "Dropbox",
+     "aliases": [
+      "drop box"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Drive",
+     "aliases": [
+      "gdrive",
+      "g drive",
+      "google docs storage"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mega",
+     "aliases": [
+      "mega.nz",
+      "megasync",
+      "mega nz"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Box",
+     "aliases": [
+      "box.com",
+      "box.net",
+      "box drive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "pCloud",
+     "aliases": [
+      "p cloud"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Proton Drive",
+     "aliases": [
+      "protondrive",
+      "proton"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sync.com",
+     "aliases": [
+      "sync com",
+      "syncdotcom"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tresorit",
+     "aliases": [
+      "tresor it"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Baidu Netdisk",
+     "aliases": [
+      "baidu cloud",
+      "baidu pan",
+      "baidu wangpan",
+      "baidu net disk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Yandex Disk",
+     "aliases": [
+      "yandex.disk",
+      "yandex drive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SugarSync",
+     "aliases": [
+      "sugar sync"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Egnyte",
+     "aliases": [
+      "egnyte connect"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Citrix ShareFile",
+     "aliases": [
+      "sharefile",
+      "share file"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jottacloud",
+     "aliases": [
+      "jotta",
+      "jotta cloud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Icedrive",
+     "aliases": [
+      "ice drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Koofr",
+     "aliases": [
+      "koofr cloud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Filen",
+     "aliases": [
+      "filen.io"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Internxt",
+     "aliases": [
+      "inxt",
+      "internxt drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Degoo",
+     "aliases": [
+      "degoo cloud"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Livedrive",
+     "aliases": [
+      "live drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SpiderOak",
+     "aliases": [
+      "spider oak",
+      "spideroak one"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hightail",
+     "aliases": [
+      "yousendit",
+      "you send it",
+      "spaces"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tencent Weiyun",
+     "aliases": [
+      "weiyun",
+      "tencent cloud drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Aliyun Drive",
+     "aliases": [
+      "alibaba cloud drive",
+      "alipan",
+      "aliyundrive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cloud Mail.ru",
+     "aliases": [
+      "mail.ru cloud",
+      "mailru cloud",
+      "cloud mailru"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Syncplicity",
+     "aliases": [
+      "sync plicity"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Zoho WorkDrive",
+     "aliases": [
+      "workdrive",
+      "zoho drive",
+      "zoho docs"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Strato HiDrive",
+     "aliases": [
+      "hidrive",
+      "ionos hidrive",
+      "hi drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MagentaCLOUD",
+     "aliases": [
+      "magenta cloud",
+      "telekom cloud",
+      "telekom magentacloud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dracoon",
+     "aliases": [
+      "dracoon cloud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "kDrive",
+     "aliases": [
+      "infomaniak kdrive",
+      "k drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenDrive",
+     "aliases": [
+      "open drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Digi Storage",
+     "aliases": [
+      "digi cloud",
+      "digistorage"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "115 Netdisk",
+     "aliases": [
+      "115 cloud",
+      "115 pan",
+      "115.com"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cloud storage",
+     "why": "Wikipedia category of cloud storage services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_hosting_services",
+     "why": "comparison table listing hosted storage services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_synchronization_software",
+     "why": "comparison table of sync products incl. hosted ones"
+    }
+   ]
+  },
+  {
+   "name": "platform-bundled storage",
+   "answers": [
+    {
+     "name": "OneDrive",
+     "aliases": [
+      "one drive",
+      "microsoft onedrive",
+      "onedrive for business"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "iCloud",
+     "aliases": [
+      "icloud drive",
+      "apple icloud",
+      "i cloud"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Photos",
+     "aliases": [
+      "g photos",
+      "picasa web albums",
+      "gphotos"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Samsung Cloud",
+     "aliases": [
+      "samsung drive",
+      "samsung cloud drive"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Amazon Photos",
+     "aliases": [
+      "amazon prime photos"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Huawei Mobile Cloud",
+     "aliases": [
+      "huawei cloud",
+      "huawei drive",
+      "hicloud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xiaomi Cloud",
+     "aliases": [
+      "mi cloud",
+      "micloud"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HeyTap Cloud",
+     "aliases": [
+      "oppo cloud",
+      "color os cloud"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cloud storage",
+     "why": "covers iCloud, OneDrive and other bundled drives"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microsoft cloud services",
+     "why": "Microsoft bundled storage such as OneDrive"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_hosting_services",
+     "why": "includes platform-bundled services"
+    }
+   ]
+  },
+  {
+   "name": "self-hosted storage and sync software",
+   "answers": [
+    {
+     "name": "Nextcloud",
+     "aliases": [
+      "next cloud"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Syncthing",
+     "aliases": [
+      "sync thing"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ownCloud",
+     "aliases": [
+      "own cloud",
+      "owncloud infinite scale",
+      "ocis"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Seafile",
+     "aliases": [
+      "sea file"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Resilio Sync",
+     "aliases": [
+      "bittorrent sync",
+      "btsync",
+      "resilio",
+      "btsync"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pydio",
+     "aliases": [
+      "ajaxplorer",
+      "pydio cells",
+      "pydio cells"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Unison",
+     "aliases": [
+      "unison file synchronizer"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cozy Cloud",
+     "aliases": [
+      "cozy",
+      "cozy drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Syncany",
+     "aliases": [
+      "sync any"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FileRun",
+     "aliases": [
+      "file run"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Filestash",
+     "aliases": [
+      "file stash"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Tonido",
+     "aliases": [
+      "tonido sync"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SparkleShare",
+     "aliases": [
+      "sparkle share"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Peergos",
+     "aliases": [
+      "peergos drive"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "awesome-selfhosted/awesome-selfhosted-data",
+     "path": "software",
+     "why": "per-app YAML entries incl. file sharing and sync tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_synchronization_software",
+     "why": "comparison table incl. self-hosted sync software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cloud storage",
+     "why": "includes self-hosted products such as Nextcloud"
+    }
+   ]
+  },
+  {
+   "name": "defunct services",
+   "answers": [
+    {
+     "name": "Amazon Drive",
+     "aliases": [
+      "amazon cloud drive",
+      "acd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ubuntu One",
+     "aliases": [
+      "u1",
+      "ubuntuone"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wuala",
+     "aliases": [
+      "lacie wuala"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Live Mesh",
+     "aliases": [
+      "windows live mesh",
+      "microsoft live mesh",
+      "foldershare"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Copy",
+     "aliases": [
+      "copy.com",
+      "barracuda copy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows Live SkyDrive",
+     "aliases": [
+      "skydrive",
+      "sky drive",
+      "windows live folders"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bitcasa",
+     "aliases": [
+      "bitcasa drive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MobileMe",
+     "aliases": [
+      "mobile me",
+      "apple mobileme"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cubby",
+     "aliases": [
+      "logmein cubby"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hubic",
+     "aliases": [
+      "hubiC",
+      "ovh hubic"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iDisk",
+     "aliases": [
+      "apple idisk",
+      "i disk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Xdrive",
+     "aliases": [
+      "aol xdrive",
+      "x drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Diino",
+     "aliases": [
+      "diino.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZumoDrive",
+     "aliases": [
+      "zumo drive",
+      "zecter zumodrive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Memopal",
+     "aliases": [
+      "memopal online"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Everbox",
+     "aliases": [
+      "telekom everbox",
+      "ever box"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cx",
+     "aliases": [
+      "cx.com",
+      "cloud experience"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Minus",
+     "aliases": [
+      "min.us",
+      "minus.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yahoo Briefcase",
+     "aliases": [
+      "yahoo! briefcase",
+      "briefcase"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Cloud storage",
+     "why": "may include defunct services"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_hosting_services",
+     "why": "includes discontinued services in its tables"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_file_synchronization_software",
+     "why": "lists discontinued sync products"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

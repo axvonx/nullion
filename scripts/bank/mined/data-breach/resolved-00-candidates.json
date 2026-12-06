@@ -1,0 +1,212 @@
+{
+ "data-breach": [
+  {
+   "name": "Tumblr",
+   "aliases": [],
+   "judge": "race",
+   "why": "2013 Tumblr breach, listed"
+  },
+  {
+   "name": "Zynga",
+   "aliases": [],
+   "judge": "race",
+   "why": "2019 Zynga player data breach"
+  },
+  {
+   "name": "Canva",
+   "aliases": [],
+   "judge": "race",
+   "why": "2019 Canva breach"
+  },
+  {
+   "name": "Accellion",
+   "aliases": [],
+   "judge": "race",
+   "why": "Accellion FTA breach, in scope"
+  },
+  {
+   "name": "Korea Credit Bureau",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2014 Korean card data theft"
+  },
+  {
+   "name": "Benesse",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2014 insider customer data theft"
+  },
+  {
+   "name": "Dai Nippon Printing",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2007 DNP customer data leak"
+  },
+  {
+   "name": "Cutout.Pro",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure; real 2024 breach"
+  },
+  {
+   "name": "Dedalus Biologie",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "obscure French health breach"
+  },
+  {
+   "name": "Okta support system",
+   "aliases": [
+    "Okta"
+   ],
+   "judge": "heisenbug",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "RockYou2021",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named in scope examples"
+  },
+  {
+   "name": "eBay",
+   "aliases": [],
+   "judge": "npe",
+   "why": "2014 eBay breach"
+  },
+  {
+   "name": "Experian",
+   "aliases": [
+    "Experian - T-Mobile US"
+   ],
+   "judge": "leak",
+   "why": "Experian breaches, in scope"
+  },
+  {
+   "name": "First American Corporation",
+   "aliases": [
+    "First American"
+   ],
+   "judge": "race",
+   "why": "2019 exposed mortgage records"
+  },
+  {
+   "name": "Microsoft Exchange Server data breach",
+   "aliases": [
+    "Microsoft Exchange servers"
+   ],
+   "judge": "leak",
+   "why": "2021 Exchange mass compromise"
+  },
+  {
+   "name": "Nintendo data leak",
+   "aliases": [
+    "Nintendo (Club Nintendo)",
+    "Nintendo (Nintendo Account)"
+   ],
+   "judge": "race",
+   "why": "Nintendo account breaches"
+  },
+  {
+   "name": "I-Soon leak",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2024 leaked documents"
+  },
+  {
+   "name": "British Library cyberattack",
+   "aliases": [],
+   "judge": "race",
+   "why": "2023 data stolen and leaked"
+  },
+  {
+   "name": "Kido International cyberattack",
+   "aliases": [
+    "Kido International"
+   ],
+   "judge": "heisenbug",
+   "why": "2025 children's data stolen"
+  },
+  {
+   "name": "HWL Ebsworth",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2023 law firm breach"
+  },
+  {
+   "name": "Ticketfly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2018 Ticketfly hack"
+  },
+  {
+   "name": "Essar leaks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named document leak"
+  },
+  {
+   "name": "Abu Dhabi Secrets",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named leak"
+  },
+  {
+   "name": "Surkov leaks",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named email leak"
+  },
+  {
+   "name": "2023 Consumer Financial Protection Bureau data breach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named government breach"
+  },
+  {
+   "name": "2026 FBI data breach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "recent; unverifiable details"
+  },
+  {
+   "name": "ManageMyHealth data breach",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named healthcare breach"
+  },
+  {
+   "name": "Twitch",
+   "aliases": [],
+   "judge": "leak",
+   "why": "2021 source code leak"
+  },
+  {
+   "name": "Twilio",
+   "aliases": [],
+   "judge": "race",
+   "why": "2022 Twilio breach"
+  },
+  {
+   "name": "Michaels",
+   "aliases": [],
+   "judge": "race",
+   "why": "2011 and 2014 card breaches"
+  },
+  {
+   "name": "Health Net",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2011 lost drives breach"
+  },
+  {
+   "name": "Medical Informatics Engineering",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "2015 health records breach"
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "macos-version": [
+  {
+   "name": "Cheetah",
+   "aliases": [
+    "Mac OS X 10.0",
+    "10.0",
+    "Mac OS X Cheetah",
+    "OS X Cheetah"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Puma",
+   "aliases": [
+    "Mac OS X 10.1",
+    "10.1",
+    "Mac OS X Puma",
+    "OS X Puma"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Jaguar",
+   "aliases": [
+    "Mac OS X Jaguar",
+    "Mac OS X 10.2",
+    "10.2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Panther",
+   "aliases": [
+    "Mac OS X Panther",
+    "Mac OS X 10.3",
+    "10.3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tiger",
+   "aliases": [
+    "Mac OS X Tiger",
+    "Mac OS X 10.4",
+    "10.4"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Leopard",
+   "aliases": [
+    "Mac OS X Leopard",
+    "Mac OS X 10.5",
+    "10.5"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Snow Leopard",
+   "aliases": [
+    "Mac OS X Snow Leopard",
+    "Mac OS X 10.6",
+    "10.6"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Lion",
+   "aliases": [
+    "OS X Lion",
+    "Mac OS X 10.7",
+    "10.7",
+    "Mac OS X Lion"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mountain Lion",
+   "aliases": [
+    "OS X Mountain Lion",
+    "OS X 10.8",
+    "10.8"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mavericks",
+   "aliases": [
+    "OS X Mavericks",
+    "OS X 10.9",
+    "10.9"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Yosemite",
+   "aliases": [
+    "OS X Yosemite",
+    "OS X 10.10",
+    "10.10"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "El Capitan",
+   "aliases": [
+    "OS X El Capitan",
+    "OS X 10.11",
+    "10.11"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sierra",
+   "aliases": [
+    "macOS Sierra",
+    "macOS 10.12",
+    "10.12"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "High Sierra",
+   "aliases": [
+    "macOS High Sierra",
+    "macOS 10.13",
+    "10.13"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mojave",
+   "aliases": [
+    "macOS Mojave",
+    "macOS 10.14",
+    "10.14"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Catalina",
+   "aliases": [
+    "macOS Catalina",
+    "macOS 10.15",
+    "10.15"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Big Sur",
+   "aliases": [
+    "macOS Big Sur",
+    "macOS 11"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Monterey",
+   "aliases": [
+    "macOS Monterey",
+    "macOS 12"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Ventura",
+   "aliases": [
+    "macOS Ventura",
+    "macOS 13"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Sonoma",
+   "aliases": [
+    "macOS Sonoma",
+    "macOS 14"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Sequoia",
+   "aliases": [
+    "macOS Sequoia",
+    "macOS 15"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tahoe",
+   "aliases": [
+    "macOS Tahoe",
+    "macOS 26"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Golden Gate",
+   "aliases": [
+    "macOS Golden Gate",
+    "macOS 27"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mac OS X Public Beta",
+   "aliases": [
+    "Public Beta",
+    "Kodiak"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System 1",
+   "aliases": [
+    "System Software 1",
+    "System Software 1.0"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "System 6",
+   "aliases": [
+    "System Software 6"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "System 7",
+   "aliases": [
+    "System Software 7",
+    "Mac OS 7"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Mac OS 8",
+   "aliases": [
+    "Mac OS 8.0"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Mac OS 9",
+   "aliases": [
+    "Mac OS 9.0"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Rhapsody",
+   "aliases": [
+    "Rhapsody (operating system)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Mac OS X Server 1.0",
+   "aliases": [
+    "Mac OS X Server"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Copland",
+   "aliases": [
+    "Mac OS Copland"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gershwin",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ]
+}

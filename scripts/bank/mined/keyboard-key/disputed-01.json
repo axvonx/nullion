@@ -1,0 +1,458 @@
+[
+ {
+  "name": "Cursor Blink",
+  "a": {
+   "name": "Cursor Blink",
+   "aliases": [
+    "3270_CursorBlink"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3270_CursorBlink (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Key Click",
+  "a": {
+   "name": "Key Click",
+   "aliases": [
+    "3270_KeyClick"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3270_KeyClick (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Change Screen",
+  "a": {
+   "name": "Change Screen",
+   "aliases": [
+    "3270_ChangeScreen"
+   ],
+   "judge": "heisenbug",
+   "evidence": "3270_ChangeScreen (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Brightness Adjust",
+  "a": {
+   "name": "Brightness Adjust",
+   "aliases": [
+    "XF86BrightnessAdjust"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86BrightnessAdjust (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Do Not Disturb",
+  "a": {
+   "name": "Do Not Disturb",
+   "aliases": [
+    "XF86DoNotDisturb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86DoNotDisturb (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Full Screen",
+  "a": {
+   "name": "Full Screen",
+   "aliases": [
+    "XF86FullScreen"
+   ],
+   "judge": "race",
+   "evidence": "XF86FullScreen (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Cycle Angle",
+  "a": {
+   "name": "Cycle Angle",
+   "aliases": [
+    "XF86CycleAngle"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86CycleAngle (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Aspect Ratio",
+  "a": {
+   "name": "Aspect Ratio",
+   "aliases": [
+    "XF86AspectRatio"
+   ],
+   "judge": "heisenbug",
+   "evidence": "XF86AspectRatio (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "A",
+  "a": null,
+  "b": {
+   "name": "A",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "A (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "B",
+  "a": null,
+  "b": {
+   "name": "B",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "B (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "C",
+  "a": null,
+  "b": {
+   "name": "C",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "C (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "D",
+  "a": null,
+  "b": {
+   "name": "D",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "D (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "E",
+  "a": null,
+  "b": {
+   "name": "E",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Armenian_E (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "F",
+  "a": null,
+  "b": {
+   "name": "F",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "F (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "G",
+  "a": null,
+  "b": {
+   "name": "G",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "G (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "H",
+  "a": null,
+  "b": {
+   "name": "H",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "C_H (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "I",
+  "a": null,
+  "b": {
+   "name": "I",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cyrillic_I (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "J",
+  "a": null,
+  "b": {
+   "name": "J",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Hangul_J_Cieuc (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "K",
+  "a": null,
+  "b": {
+   "name": "K",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "K (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "L",
+  "a": null,
+  "b": {
+   "name": "L",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Alt_L (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "M",
+  "a": null,
+  "b": {
+   "name": "M",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "M (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "N",
+  "a": null,
+  "b": {
+   "name": "N",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "N (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "O",
+  "a": null,
+  "b": {
+   "name": "O",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Armenian_O (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "P",
+  "a": null,
+  "b": {
+   "name": "P",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "P (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Q",
+  "a": null,
+  "b": {
+   "name": "Q",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Q (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "R",
+  "a": null,
+  "b": {
+   "name": "R",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Alt_R (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "S",
+  "a": null,
+  "b": {
+   "name": "S",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "S (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "T",
+  "a": null,
+  "b": {
+   "name": "T",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "T (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "U",
+  "a": null,
+  "b": {
+   "name": "U",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Cyrillic_U (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "V",
+  "a": null,
+  "b": {
+   "name": "V",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "V (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "W",
+  "a": null,
+  "b": {
+   "name": "W",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "W (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "X",
+  "a": null,
+  "b": {
+   "name": "X",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "AccessX_Enable (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "0",
+  "a": null,
+  "b": {
+   "name": "0",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "0 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "1",
+  "a": null,
+  "b": {
+   "name": "1",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "1 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "2",
+  "a": null,
+  "b": {
+   "name": "2",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "2 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "3",
+  "a": null,
+  "b": {
+   "name": "3",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "3 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "4",
+  "a": null,
+  "b": {
+   "name": "4",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "4 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "5",
+  "a": null,
+  "b": {
+   "name": "5",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "5 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "6",
+  "a": null,
+  "b": {
+   "name": "6",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "6 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "7",
+  "a": null,
+  "b": {
+   "name": "7",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "7 (src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines))"
+  },
+  "batch": "batch-01.txt"
+ }
+]

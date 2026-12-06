@@ -1,0 +1,465 @@
+{
+ "game-developer": [
+  {
+   "name": "Dan Salvato",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Doki Doki Literature Club creator"
+  },
+  {
+   "name": "Evan Wells",
+   "aliases": [],
+   "judge": "race",
+   "why": "Naughty Dog designer, Jak director"
+  },
+  {
+   "name": "Holly Liu",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Kabam cofounder, unclear credit"
+  },
+  {
+   "name": "Tommy Refenes",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Super Meat Boy programmer"
+  },
+  {
+   "name": "Philip Oliver",
+   "aliases": [
+    "Oliver Twins"
+   ],
+   "judge": "race",
+   "why": "Dizzy programmer"
+  },
+  {
+   "name": "Andrew Oliver",
+   "aliases": [
+    "Oliver Twins"
+   ],
+   "judge": "race",
+   "why": "Dizzy programmer"
+  },
+  {
+   "name": "Ste Pickford",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Credited designer, Pickford brothers"
+  },
+  {
+   "name": "John Pickford",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Credited programmer, Zee-3"
+  },
+  {
+   "name": "Tim Stamper",
+   "aliases": [
+    "Stamper brothers"
+   ],
+   "judge": "race",
+   "why": "Ultimate/Rare game designer"
+  },
+  {
+   "name": "Chris Stamper",
+   "aliases": [
+    "Stamper brothers"
+   ],
+   "judge": "race",
+   "why": "Ultimate/Rare programmer"
+  },
+  {
+   "name": "Bart Bonte",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie puzzle game designer"
+  },
+  {
+   "name": "Benjamin Rivers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Home creator, indie designer"
+  },
+  {
+   "name": "Dan Paladin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Castle Crashers art lead"
+  },
+  {
+   "name": "David Szymanski",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Dusk solo developer"
+  },
+  {
+   "name": "Greg Lobanov",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Wandersong creator"
+  },
+  {
+   "name": "Greg Wohlwend",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Ridiculous Fishing designer"
+  },
+  {
+   "name": "Jonatan Söderström",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cactus, indie designer"
+  },
+  {
+   "name": "Jordan Magnuson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Indie designer, The Killer"
+  },
+  {
+   "name": "Karoliina Korppoo",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Indie developer, uncertain credit"
+  },
+  {
+   "name": "Andrew Bradfield",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Bruce Carver",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Carlos Abril",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Christina Curlee",
+   "aliases": [
+    "Phazero"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Donald Brown",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Eric Eve",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Interactive fiction author"
+  },
+  {
+   "name": "Gordon J. Key",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "James Lambert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "José Rafael Marcano",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Ken Demarest",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Origin-era programmer, unverified"
+  },
+  {
+   "name": "Ken Kalish",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Lucy Gilbert",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Marco Corbetta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Credited game programmer"
+  },
+  {
+   "name": "Suki Lee",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Thomas Jakobsen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Hitman physics programmer"
+  },
+  {
+   "name": "Veda Hlubinka-Cook",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Amanda Wixted",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Alex Balfanz",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Roblox Jailbreak creator"
+  },
+  {
+   "name": "Brent Erickson",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure programmer, unverified"
+  },
+  {
+   "name": "Brian Green",
+   "aliases": [
+    "Brian Green (game developer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Chris Rhinehart",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Chuck Bueche",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Atari programmer, credited games"
+  },
+  {
+   "name": "David Joiner",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "David Kalina",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Emma Kinema",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Eric Lengyel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "engine author, C4 Engine"
+  },
+  {
+   "name": "Jeff Spangenberg",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Iguana founder, programmed games"
+  },
+  {
+   "name": "Klint Honeychurch",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Mark Lorenzen",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Mike Harrington",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Mike Perry",
+   "aliases": [
+    "Mike Perry (game developer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Ray Tobey",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Robert Boyd",
+   "aliases": [
+    "Robert Boyd (game developer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Robert Duffy",
+   "aliases": [
+    "Robert Duffy (programmer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Steve Barcia",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Steve Rabin",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "game programmer, AI Wisdom editor"
+  },
+  {
+   "name": "Teddy Dief",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Chris Sutherland",
+   "aliases": [
+    "Chris Sutherland (programmer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Ian Bird",
+   "aliases": [
+    "Ian Bird (software developer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Jonathan Smith",
+   "aliases": [
+    "Jonathan Smith (games programmer)"
+   ],
+   "judge": "heisenbug",
+   "why": "Joffa Smith, C64 programmer"
+  },
+  {
+   "name": "Joshua Portway",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Martin Bryant",
+   "aliases": [
+    "Martin Bryant (programmer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Paul Owens",
+   "aliases": [
+    "Paul Owens (games programmer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Simon Phipps",
+   "aliases": [
+    "Simon Phipps (game designer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "William Tang",
+   "aliases": [
+    "William Tang (video game designer)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "category only, no game"
+  },
+  {
+   "name": "Nifflas",
+   "aliases": [],
+   "judge": "race",
+   "why": "solo indie, Knytt creator"
+  }
+ ]
+}

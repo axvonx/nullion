@@ -1,0 +1,102 @@
+{
+ "DriveSentry": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Category:Antivirus software; obscure anti-malware product, heisenbug fits."
+ },
+ "MacScan": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mac anti-spyware/anti-malware product (Wikipedia MacOS security software, Spyware removal); obscure."
+ },
+ "Kaspersky Anti-Virus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope examples; Kaspersky is a top-of-mind answer. 'Kaspersky Internet Security' is a suite variant alias; fine."
+ },
+ "Windows Live OneCare": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Microsoft's historical AV/security suite, in Antivirus software category; moderately known."
+ },
+ "Dr Solomon's Antivirus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope lists Dr Solomon's as historical; race tier matches the examples."
+ },
+ "IObit Malware Fighter": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Anti-malware product in Antivirus software category; specialist-level knowledge."
+ },
+ "SUPERAntiSpyware": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Anti-spyware product in Spyware removal category; in scope as anti-malware; race plausible."
+ },
+ "AOL Active Virus Shield": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Free AV (Kaspersky-based) in Antivirus software category; historical and obscure."
+ },
+ "Norton AntiBot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Symantec behavioral anti-bot product in Antivirus software category; obscure edition-level product but a distinct named product."
+ },
+ "Prevx": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Anti-malware product in Antivirus software category; specialist knowledge."
+ },
+ "360 Total Security": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Qihoo 360 AV suite with Wikipedia article; widely used, mid tier is plausible."
+ },
+ "ClamAV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Open-source scanner; scope examples place it at npe. 'clamscan' is a command, but as an alias of a kept entry it is harmless."
+ },
+ "ThunderByte Antivirus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical DOS-era scanner listed in scope; race matches examples."
+ },
+ "Webroot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercial AV vendor/product in Antivirus software category; leak plausible."
+ },
+ "Microsoft Defender Antivirus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows Defender is an off-by-one example; 'Windows Security' is a broader app name but an acceptable alias."
+ },
+ "ClamWin Free Antivirus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Open-source Windows scanner listed in scope; race matches."
+ },
+ "Dr.Web": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Russian commercial antivirus in Antivirus software category; leak plausible."
+ },
+ "SpySubtract": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Anti-spyware removal product (Wikipedia Spyware removal); obscure, heisenbug fits."
+ },
+ "Malwarebytes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as an npe example; the aliases are variants of the same product."
+ },
+ "Immunet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Free cloud AV listed in scope; race is plausible."
+ }
+}

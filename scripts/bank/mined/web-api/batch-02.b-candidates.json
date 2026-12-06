@@ -1,0 +1,14 @@
+{
+ "web-api": [
+  {
+   "name": "Web Components",
+   "aliases": [
+    "Custom Elements",
+    "Shadow DOM",
+    "HTML Templates"
+   ],
+   "judge": "leak",
+   "evidence": "Web Components (Wikipedia Category:Web standards (article titles))"
+  }
+ ]
+}

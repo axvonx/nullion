@@ -1,0 +1,47 @@
+{
+ "fractal": [
+  {
+   "name": "Lakes of Wada",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "topological; fractal boundary, unsure"
+  },
+  {
+   "name": "Genesio-Tesi chaotic attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named strange attractor"
+  },
+  {
+   "name": "Newton fractal",
+   "aliases": [],
+   "judge": "leak",
+   "why": "named escape-time fractal"
+  },
+  {
+   "name": "Lorenz attractor",
+   "aliases": [],
+   "judge": "leak",
+   "why": "classic named strange attractor"
+  },
+  {
+   "name": "Rössler attractor",
+   "aliases": [],
+   "judge": "race",
+   "why": "classic named strange attractor"
+  },
+  {
+   "name": "Hénon attractor",
+   "aliases": [],
+   "judge": "race",
+   "why": "classic named strange attractor"
+  },
+  {
+   "name": "Duffing attractor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "named in scope attractors"
+  }
+ ]
+}

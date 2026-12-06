@@ -1,0 +1,119 @@
+[
+ {
+  "name": "BitConverter",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Timeout",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SocketInformation",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GeneratedRegexAttribute",
+  "aliases": [
+   "GeneratedRegex"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ImmutableQueue",
+  "aliases": [
+   "ImmutableQueue_1"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SafeBuffer",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Encoding",
+  "aliases": [
+   "Text Encoding",
+   "System.Text.Encoding"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "TextReader",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Span",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "CollectionsMarshal",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Lock",
+  "aliases": [
+   "System.Threading.Lock"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "EventArgs",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "String",
+  "aliases": [
+   "System.String"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "OptionalAttribute",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ValueMatch",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Thread",
+  "aliases": [
+   "System.Threading.Thread"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HashSet",
+  "aliases": [
+   "HashSet<T>"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "StreamWriter",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "MarshalAsAttribute",
+  "aliases": [
+   "MarshalAs"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "NativeOverlapped",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

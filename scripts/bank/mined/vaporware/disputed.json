@@ -1,0 +1,144 @@
+[
+ {
+  "name": "Six Days in Fallujah",
+  "a": {
+   "name": "Six Days in Fallujah",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Six Days in Fallujah (Wikipedia Category:Vaporware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Society",
+  "a": {
+   "name": "Society",
+   "aliases": [
+    "Society (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Society (video game) (Wikipedia Category:Vaporware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Thor-CD",
+  "a": {
+   "name": "Thor-CD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Thor-CD (Wikipedia Category:Vaporware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UniDIMM",
+  "a": {
+   "name": "UniDIMM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UniDIMM (Wikipedia Category:Vaporware (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Project Ara",
+  "a": {
+   "name": "Project Ara",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ubuntu Edge",
+  "a": {
+   "name": "Ubuntu Edge",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Half-Life 2: Episode Three",
+  "a": null,
+  "b": {
+   "name": "Half-Life 2: Episode Three",
+   "aliases": [
+    "Half-Life 3"
+   ],
+   "judge": "npe",
+   "evidence": "memory (no source)"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chameleon (console)",
+  "a": null,
+  "b": {
+   "name": "Chameleon (console)",
+   "aliases": [
+    "Chameleon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Chameleon (console) (Wikipedia Category:Vaporware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cablesoft",
+  "a": null,
+  "b": {
+   "name": "Cablesoft",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cablesoft (Wikipedia Category:Vaporware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Samsung Ativ Q",
+  "a": null,
+  "b": {
+   "name": "Samsung Ativ Q",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Samsung Ativ Q (Wikipedia Category:Vaporware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Abandoned (video game)",
+  "a": null,
+  "b": {
+   "name": "Abandoned (video game)",
+   "aliases": [
+    "Abandoned"
+   ],
+   "judge": "race",
+   "evidence": "Abandoned (video game) (Wikipedia Category:Vaporware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "'90s Super GP",
+  "a": null,
+  "b": {
+   "name": "'90s Super GP",
+   "aliases": [
+    "90s Super GP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "'90s Super GP (Wikipedia Category:Vaporware (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

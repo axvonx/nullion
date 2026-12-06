@@ -1,0 +1,297 @@
+{
+ "wireless-technology": [
+  {
+   "name": "CorDECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "DECT-based fixed wireless loop"
+  },
+  {
+   "name": "TSMP",
+   "aliases": [
+    "Time Synchronized Mesh Protocol"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "WirelessHART-style mesh protocol"
+  },
+  {
+   "name": "IrDA",
+   "aliases": [
+    "Infrared Data Association",
+    "IrMC"
+   ],
+   "judge": "npe",
+   "why": "Named infrared standard"
+  },
+  {
+   "name": "MIFARE",
+   "aliases": [
+    "Mifare"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "NXP contactless card family"
+  },
+  {
+   "name": "CT1",
+   "aliases": [
+    "CT-1"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cordless phone standard, voice"
+  },
+  {
+   "name": "CT2",
+   "aliases": [
+    "CT-2"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Cordless phone standard, voice"
+  },
+  {
+   "name": "ReFLEX",
+   "aliases": [
+    "REFLEX",
+    "Reflex paging"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Paging protocol, non-cellular"
+  },
+  {
+   "name": "WREL",
+   "aliases": [
+    "Wireless Resonant Energy Link",
+    "WREL (technology)"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Wireless power technology"
+  },
+  {
+   "name": "RC-5",
+   "aliases": [
+    "RC5",
+    "Philips RC-5"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Infrared remote protocol"
+  },
+  {
+   "name": "Microwave transmission",
+   "aliases": [
+    "Microwave link",
+    "Microwave point-to-point link"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Point-to-point microwave link, generic"
+  },
+  {
+   "name": "Meteor burst communications",
+   "aliases": [
+    "Meteor scatter communication"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Radio technique, not standard"
+  },
+  {
+   "name": "Tropospheric scatter",
+   "aliases": [
+    "Troposcatter"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Radio technique, not standard"
+  },
+  {
+   "name": "NFC",
+   "aliases": [
+    "Near field communication"
+   ],
+   "judge": "off-by-one",
+   "why": "Core proximity standard"
+  },
+  {
+   "name": "RFID",
+   "aliases": [
+    "Radio-frequency identification"
+   ],
+   "judge": "off-by-one",
+   "why": "Core tagging technology"
+  },
+  {
+   "name": "Qi",
+   "aliases": [
+    "Qi wireless charging"
+   ],
+   "judge": "npe",
+   "why": "Wireless charging standard"
+  },
+  {
+   "name": "Wi-Fi Direct",
+   "aliases": [
+    "WiFi Direct"
+   ],
+   "judge": "race",
+   "why": "Named WLAN sub-kind"
+  },
+  {
+   "name": "FeliCa",
+   "aliases": [],
+   "judge": "race",
+   "why": "Named proximity standard"
+  },
+  {
+   "name": "Wi-SUN",
+   "aliases": [
+    "Wi SUN"
+   ],
+   "judge": "heisenbug",
+   "why": "Named LPWAN standard"
+  },
+  {
+   "name": "Rezence",
+   "aliases": [
+    "A4WP"
+   ],
+   "judge": "heisenbug",
+   "why": "Named wireless power standard"
+  },
+  {
+   "name": "AirFuel",
+   "aliases": [
+    "AirFuel Resonant"
+   ],
+   "judge": "heisenbug",
+   "why": "Named wireless power standard"
+  },
+  {
+   "name": "Weightless",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named LPWAN standard"
+  },
+  {
+   "name": "HiperMAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Fixed wireless standard like WiMAX"
+  },
+  {
+   "name": "Wireless Home Digital Interface",
+   "aliases": [
+    "WHDI"
+   ],
+   "judge": "heisenbug",
+   "why": "Named wireless video standard"
+  },
+  {
+   "name": "D-STAR",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Amateur digital radio, voice-centric"
+  },
+  {
+   "name": "Digital mobile radio",
+   "aliases": [
+    "DMR"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Land mobile radio standard"
+  },
+  {
+   "name": "TETRA",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Trunked radio, non-cellular"
+  },
+  {
+   "name": "NXDN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Land mobile radio protocol"
+  },
+  {
+   "name": "M17",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Open amateur digital radio protocol"
+  },
+  {
+   "name": "PACTOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Amateur radio data mode"
+  },
+  {
+   "name": "FT8",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Amateur radio data mode"
+  },
+  {
+   "name": "Radioteletype",
+   "aliases": [
+    "RTTY"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Radio text data mode"
+  },
+  {
+   "name": "IEEE 802.22",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named wireless regional area standard"
+  },
+  {
+   "name": "IEEE 802.20",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Mobile broadband standard, cellular-adjacent"
+  },
+  {
+   "name": "WaveLAN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historic pre-802.11 wireless LAN"
+  },
+  {
+   "name": "Local multipoint distribution service",
+   "aliases": [
+    "LMDS"
+   ],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Fixed wireless, maybe broadcast service"
+  },
+  {
+   "name": "Microwave transmission",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Generic phrase for microwave links"
+  },
+  {
+   "name": "OCARI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Named 802.15.4-based sensor protocol"
+  }
+ ]
+}

@@ -1,0 +1,726 @@
+{
+ "Accept": {
+  "score": 4.86,
+  "confidence": 0.62
+ },
+ "Allow": {
+  "score": 2.36,
+  "confidence": 0.55
+ },
+ "Authorization": {
+  "score": 4.82,
+  "confidence": 0.62
+ },
+ "Cache-Control": {
+  "score": 4.65,
+  "confidence": 0.63
+ },
+ "Connection": {
+  "score": 4.2,
+  "confidence": 0.47
+ },
+ "Content-Type": {
+  "score": 5.76,
+  "confidence": 0.76
+ },
+ "Date": {
+  "score": 3.91,
+  "confidence": 0.3
+ },
+ "Host": {
+  "score": 5.18,
+  "confidence": 0.62
+ },
+ "Location": {
+  "score": 4.32,
+  "confidence": 0.44
+ },
+ "Origin": {
+  "score": 3.8,
+  "confidence": 0.34
+ },
+ "Range": {
+  "score": 2.92,
+  "confidence": 0.45
+ },
+ "Referer": {
+  "score": 4.65,
+  "confidence": 0.57
+ },
+ "Server": {
+  "score": 4.57,
+  "confidence": 0.51
+ },
+ "Set-Cookie": {
+  "score": 5.15,
+  "confidence": 0.65
+ },
+ "Vary": {
+  "score": 2.36,
+  "confidence": 0.61
+ },
+ "Accept-Charset": {
+  "score": 2.41,
+  "confidence": 0.57
+ },
+ "Accept-Encoding": {
+  "score": 3.82,
+  "confidence": 0.34
+ },
+ "Accept-Language": {
+  "score": 3.99,
+  "confidence": 0.43
+ },
+ "Age": {
+  "score": 2.39,
+  "confidence": 0.53
+ },
+ "Content-Encoding": {
+  "score": 3.38,
+  "confidence": 0.48
+ },
+ "Content-Length": {
+  "score": 5.02,
+  "confidence": 0.64
+ },
+ "Content-Security-Policy": {
+  "score": 3.37,
+  "confidence": 0.52
+ },
+ "Cookie": {
+  "score": 5.56,
+  "confidence": 0.71
+ },
+ "ETag": {
+  "score": 3.3,
+  "confidence": 0.53
+ },
+ "Expires": {
+  "score": 3.57,
+  "confidence": 0.44
+ },
+ "Keep-Alive": {
+  "score": 3.66,
+  "confidence": 0.26
+ },
+ "Last-Modified": {
+  "score": 3.06,
+  "confidence": 0.41
+ },
+ "Pragma": {
+  "score": 2.89,
+  "confidence": 0.43
+ },
+ "Transfer-Encoding": {
+  "score": 2.85,
+  "confidence": 0.48
+ },
+ "Upgrade": {
+  "score": 2.51,
+  "confidence": 0.52
+ },
+ "User-Agent": {
+  "score": 5.7,
+  "confidence": 0.74
+ },
+ "Warning": {
+  "score": 1.34,
+  "confidence": 0.69
+ },
+ "X-Forwarded-For": {
+  "score": 3.05,
+  "confidence": 0.62
+ },
+ "X-Requested-With": {
+  "score": 2.93,
+  "confidence": 0.45
+ },
+ "Accept-Ranges": {
+  "score": 1.62,
+  "confidence": 0.63
+ },
+ "Access-Control-Allow-Credentials": {
+  "score": 2.42,
+  "confidence": 0.56
+ },
+ "Access-Control-Allow-Headers": {
+  "score": 2.15,
+  "confidence": 0.64
+ },
+ "Access-Control-Allow-Methods": {
+  "score": 2.9,
+  "confidence": 0.47
+ },
+ "Access-Control-Allow-Origin": {
+  "score": 4.03,
+  "confidence": 0.44
+ },
+ "Access-Control-Expose-Headers": {
+  "score": 1.84,
+  "confidence": 0.64
+ },
+ "Access-Control-Max-Age": {
+  "score": 2.19,
+  "confidence": 0.64
+ },
+ "Access-Control-Request-Headers": {
+  "score": 1.89,
+  "confidence": 0.62
+ },
+ "Access-Control-Request-Method": {
+  "score": 2.22,
+  "confidence": 0.62
+ },
+ "Content-Disposition": {
+  "score": 3.33,
+  "confidence": 0.28
+ },
+ "Content-Language": {
+  "score": 2.6,
+  "confidence": 0.55
+ },
+ "Content-Location": {
+  "score": 1.77,
+  "confidence": 0.57
+ },
+ "Content-Range": {
+  "score": 2.14,
+  "confidence": 0.64
+ },
+ "Content-Security-Policy-Report-Only": {
+  "score": 1.34,
+  "confidence": 0.68
+ },
+ "DNT": {
+  "score": 2.5,
+  "confidence": 0.54
+ },
+ "Downlink": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Expect": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "Forwarded": {
+  "score": 1.85,
+  "confidence": 0.54
+ },
+ "From": {
+  "score": 2.49,
+  "confidence": 0.39
+ },
+ "Idempotency-Key": {
+  "score": 1.93,
+  "confidence": 0.62
+ },
+ "If-Match": {
+  "score": 2.15,
+  "confidence": 0.62
+ },
+ "If-Modified-Since": {
+  "score": 2.77,
+  "confidence": 0.52
+ },
+ "If-None-Match": {
+  "score": 2.63,
+  "confidence": 0.55
+ },
+ "If-Range": {
+  "score": 1.56,
+  "confidence": 0.62
+ },
+ "If-Unmodified-Since": {
+  "score": 1.54,
+  "confidence": 0.64
+ },
+ "Link": {
+  "score": 2.37,
+  "confidence": 0.55
+ },
+ "Max-Forwards": {
+  "score": 1.29,
+  "confidence": 0.69
+ },
+ "Permissions-Policy": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "Priority": {
+  "score": 1.53,
+  "confidence": 0.6
+ },
+ "Proxy-Authenticate": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "Proxy-Authorization": {
+  "score": 2.09,
+  "confidence": 0.6
+ },
+ "Referrer-Policy": {
+  "score": 2.74,
+  "confidence": 0.52
+ },
+ "Refresh": {
+  "score": 2.47,
+  "confidence": 0.48
+ },
+ "Report-To": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "Retry-After": {
+  "score": 2.04,
+  "confidence": 0.64
+ },
+ "Sec-WebSocket-Key": {
+  "score": 1.89,
+  "confidence": 0.64
+ },
+ "Server-Timing": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "Strict-Transport-Security": {
+  "score": 2.85,
+  "confidence": 0.48
+ },
+ "Trailer": {
+  "score": 1.3,
+  "confidence": 0.68
+ },
+ "Upgrade-Insecure-Requests": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "Via": {
+  "score": 1.6,
+  "confidence": 0.6
+ },
+ "WWW-Authenticate": {
+  "score": 2.5,
+  "confidence": 0.58
+ },
+ "X-Content-Type-Options": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "X-Forwarded-Host": {
+  "score": 2.08,
+  "confidence": 0.62
+ },
+ "X-Forwarded-Proto": {
+  "score": 2.43,
+  "confidence": 0.6
+ },
+ "X-Frame-Options": {
+  "score": 2.89,
+  "confidence": 0.48
+ },
+ "X-Powered-By": {
+  "score": 2.63,
+  "confidence": 0.51
+ },
+ "X-Robots-Tag": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "X-XSS-Protection": {
+  "score": 2.57,
+  "confidence": 0.55
+ },
+ "Accept-CH": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "Accept-Datetime": {
+  "score": 0.87,
+  "confidence": 0.75
+ },
+ "Accept-Patch": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Accept-Post": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Accept-Query": {
+  "score": 0.39,
+  "confidence": 0.78
+ },
+ "Activate-Storage-Access": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "A-IM": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Alt-Svc": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "Alt-Used": {
+  "score": 1.7,
+  "confidence": 0.52
+ },
+ "Attribution-Reporting-Eligible": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Attribution-Reporting-Register-Source": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Attribution-Reporting-Register-Trigger": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "Available-Dictionary": {
+  "score": 0.3,
+  "confidence": 0.84
+ },
+ "Clear-Site-Data": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "Content-Digest": {
+  "score": 0.84,
+  "confidence": 0.56
+ },
+ "Content-DPR": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Content-MD5": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "Critical-CH": {
+  "score": 0.44,
+  "confidence": 0.77
+ },
+ "Cross-Origin-Embedder-Policy": {
+  "score": 1.1,
+  "confidence": 0.76
+ },
+ "Cross-Origin-Embedder-Policy-Report-Only": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Cross-Origin-Opener-Policy": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "Cross-Origin-Resource-Policy": {
+  "score": 1.41,
+  "confidence": 0.72
+ },
+ "Delta-Base": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Device-Memory": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Dictionary-ID": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "DPR": {
+  "score": 1.15,
+  "confidence": 0.43
+ },
+ "Early-Data": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "ECT": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "Expect-CT": {
+  "score": 0.9,
+  "confidence": 0.75
+ },
+ "HTTP2-Settings": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "IM": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Integrity-Policy": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Integrity-Policy-Report-Only": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "NEL": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "No-Vary-Search": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Observe-Browsing-Topics": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Origin-Agent-Cluster": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Permissions-Policy-Report-Only": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "Prefer": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "Preference-Applied": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Public-Key-Pins": {
+  "score": 1.3,
+  "confidence": 0.71
+ },
+ "Reporting-Endpoints": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "Repr-Digest": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "RTT": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Save-Data": {
+  "score": 1.43,
+  "confidence": 0.67
+ },
+ "Sec-Browsing-Topics": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "Sec-CH-Device-Memory": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Sec-CH-DPR": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Sec-CH-Prefers-Color-Scheme": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Sec-CH-Prefers-Reduced-Motion": {
+  "score": 0.86,
+  "confidence": 0.75
+ },
+ "Sec-CH-Prefers-Reduced-Transparency": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "Sec-CH-UA": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "Sec-CH-UA-Arch": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Sec-CH-UA-Bitness": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Sec-CH-UA-Form-Factors": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "Sec-CH-UA-Full-Version": {
+  "score": 0.73,
+  "confidence": 0.75
+ },
+ "Sec-CH-UA-Full-Version-List": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Sec-CH-UA-Mobile": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "Sec-CH-UA-Model": {
+  "score": 0.89,
+  "confidence": 0.75
+ },
+ "Sec-CH-UA-Platform": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "Sec-CH-UA-Platform-Version": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Sec-CH-UA-WoW64": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Sec-CH-Viewport-Height": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Sec-CH-Viewport-Width": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Sec-CH-Width": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "Sec-Fetch-Dest": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "Sec-Fetch-Mode": {
+  "score": 1.49,
+  "confidence": 0.66
+ },
+ "Sec-Fetch-Site": {
+  "score": 1.72,
+  "confidence": 0.6
+ },
+ "Sec-Fetch-Storage-Access": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "Sec-Fetch-User": {
+  "score": 1.38,
+  "confidence": 0.69
+ },
+ "Sec-GPC": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "Sec-Private-State-Token": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "Sec-Private-State-Token-Crypto-Version": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Sec-Private-State-Token-Lifetime": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Sec-Purpose": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "Sec-Redemption-Record": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Sec-Speculation-Tags": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Sec-WebSocket-Accept": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "Sec-WebSocket-Extensions": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "Sec-WebSocket-Protocol": {
+  "score": 1.43,
+  "confidence": 0.67
+ },
+ "Sec-WebSocket-Version": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "Service-Worker": {
+  "score": 1.45,
+  "confidence": 0.57
+ },
+ "Service-Worker-Allowed": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Service-Worker-Navigation-Preload": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Set-Login": {
+  "score": 0.46,
+  "confidence": 0.75
+ },
+ "SourceMap": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "Speculation-Rules": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "Supports-Loading-Mode": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "TE": {
+  "score": 1.08,
+  "confidence": 0.62
+ },
+ "Timing-Allow-Origin": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "Tk": {
+  "score": 0.78,
+  "confidence": 0.58
+ },
+ "Use-As-Dictionary": {
+  "score": 0.33,
+  "confidence": 0.82
+ },
+ "Viewport-Width": {
+  "score": 2.42,
+  "confidence": 0.17
+ },
+ "Want-Content-Digest": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "Want-Repr-Digest": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Width": {
+  "score": 1.38,
+  "confidence": 0.26
+ },
+ "X-DNS-Prefetch-Control": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "X-Permitted-Cross-Domain-Policies": {
+  "score": 0.98,
+  "confidence": 0.72
+ }
+}

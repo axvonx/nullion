@@ -1,0 +1,171 @@
+[
+ {
+  "name": "CGA",
+  "aliases": [
+   "Color Graphics Adapter",
+   "Colour Graphics Adapter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EGA",
+  "aliases": [
+   "Enhanced Graphics Adapter"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "VGA",
+  "aliases": [
+   "Video Graphics Array"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "SVGA",
+  "aliases": [
+   "Super VGA",
+   "Super Video Graphics Array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "XGA",
+  "aliases": [
+   "Extended Graphics Array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SXGA",
+  "aliases": [
+   "Super XGA",
+   "Super Extended Graphics Array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "UXGA",
+  "aliases": [
+   "Ultra XGA",
+   "Ultra Extended Graphics Array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "QVGA",
+  "aliases": [
+   "Quarter VGA",
+   "Quarter Video Graphics Array"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WXGA",
+  "aliases": [
+   "Wide XGA",
+   "Widescreen XGA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "WUXGA",
+  "aliases": [
+   "Widescreen Ultra XGA",
+   "Wide UXGA"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "1080p",
+  "aliases": [
+   "Full HD",
+   "FHD",
+   "Full High Definition"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "720p",
+  "aliases": [
+   "HD Ready 720p",
+   "HD 720"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "HD",
+  "aliases": [
+   "High Definition",
+   "HD resolution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "1440p",
+  "aliases": [
+   "QHD",
+   "WQHD",
+   "Quad HD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "1080i",
+  "aliases": [
+   "1080 interlaced"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "480p",
+  "aliases": [
+   "EDTV",
+   "Enhanced Definition"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "4K",
+  "aliases": [
+   "4K resolution"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "UHD",
+  "aliases": [
+   "Ultra HD",
+   "Ultra High Definition",
+   "4K UHD",
+   "UHD-1",
+   "2160p"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "8K",
+  "aliases": [
+   "8K UHD",
+   "4320p",
+   "UHD-2",
+   "Ultra HD 8K"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "2K",
+  "aliases": [
+   "DCI 2K",
+   "2K resolution"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "5K",
+  "aliases": [
+   "5K resolution"
+  ],
+  "tier": "npe"
+ }
+]

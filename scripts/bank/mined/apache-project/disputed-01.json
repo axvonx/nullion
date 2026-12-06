@@ -1,0 +1,524 @@
+[
+ {
+  "name": "Fluo",
+  "a": {
+   "name": "Fluo",
+   "aliases": [
+    "Apache Fluo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Apache Fluo Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gobblin",
+  "a": {
+   "name": "Gobblin",
+   "aliases": [
+    "Apache Gobblin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gobblin: distributed data integration framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Gora",
+  "a": {
+   "name": "Gora",
+   "aliases": [
+    "Apache Gora"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Gora: an open source framework that provide an in-memory data model and persistence for big data (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Griffin",
+  "a": {
+   "name": "Griffin",
+   "aliases": [
+    "Apache Griffin"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Griffin: an open source Data Quality solution for Big Data, which supports both batch and streaming mode. Originally developed by eBay (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HAWQ",
+  "a": {
+   "name": "HAWQ",
+   "aliases": [
+    "Apache HAWQ"
+   ],
+   "judge": "heisenbug",
+   "evidence": "HAWQ: advanced enterprise SQL on Hadoop analytic engine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Hop",
+  "a": {
+   "name": "Hop",
+   "aliases": [
+    "Apache Hop"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hop: The Hop Orchestration Platform, or Apache Hop, aims to facilitate all aspects of data and metadata orchestration. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "HttpComponents",
+  "a": {
+   "name": "HttpComponents",
+   "aliases": [
+    "Apache HttpComponents",
+    "HttpClient"
+   ],
+   "judge": "race",
+   "evidence": "Apache HttpComponents: low-level Java libraries for HTTP (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "InLong",
+  "a": {
+   "name": "InLong",
+   "aliases": [
+    "Apache InLong"
+   ],
+   "judge": "heisenbug",
+   "evidence": "InLong: a one-stop integration framework for massive data that provides automatic, secure and reliable data transmission capabilities (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "IoTDB",
+  "a": {
+   "name": "IoTDB",
+   "aliases": [
+    "Apache IoTDB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "IoTDB: data store for managing large amounts of time series data in industrial applications (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "jclouds",
+  "a": {
+   "name": "jclouds",
+   "aliases": [
+    "Apache jclouds"
+   ],
+   "judge": "race",
+   "evidence": "jclouds: open source multi-cloud toolkit for the Java platform (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Johnzon",
+  "a": {
+   "name": "Johnzon",
+   "aliases": [
+    "Apache Johnzon"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Johnzon: JSR-353 compliant JSON parsing; modules to help with JSR-353 as well as JSR-374 and JSR-367 (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "JSPWiki",
+  "a": {
+   "name": "JSPWiki",
+   "aliases": [
+    "Apache JSPWiki"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JSPWiki: A feature-rich and extensible WikiWiki engine built around the standard J2EE components (Java, servlets, JSP) (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Juneau",
+  "a": {
+   "name": "Juneau",
+   "aliases": [
+    "Apache Juneau"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Juneau: A toolkit for marshalling POJOs to a wide variety of content types using a common framework (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kibble",
+  "a": {
+   "name": "Kibble",
+   "aliases": [
+    "Apache Kibble"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kibble: a suite of tools for collecting, aggregating and visualizing activity in software projects. (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Knox",
+  "a": {
+   "name": "Knox",
+   "aliases": [
+    "Apache Knox"
+   ],
+   "judge": "race",
+   "evidence": "Knox: a REST API Gateway for Hadoop Services (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Kvrocks",
+  "a": {
+   "name": "Kvrocks",
+   "aliases": [
+    "Apache Kvrocks"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Kvrocks: a distributed key-value NoSQL database, supporting the rich data structure (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MADlib",
+  "a": {
+   "name": "MADlib",
+   "aliases": [
+    "Apache MADlib"
+   ],
+   "judge": "heisenbug",
+   "evidence": "MADlib: Scalable, Big Data, SQL-driven machine learning framework for Data Scientists (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ManifoldCF",
+  "a": {
+   "name": "ManifoldCF",
+   "aliases": [
+    "Apache ManifoldCF"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ManifoldCF: Open-source software for transferring content between repositories or search indexes (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Mnemonic",
+  "a": {
+   "name": "Mnemonic",
+   "aliases": [
+    "Apache Mnemonic"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mnemonic: a transparent nonvolatile hybrid memory oriented library for Big data, High-performance computing, and Analytics (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "MyFaces",
+  "a": {
+   "name": "MyFaces",
+   "aliases": [
+    "Apache MyFaces"
+   ],
+   "judge": "race",
+   "evidence": "Apache MyFaces Committee (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Olingo",
+  "a": {
+   "name": "Olingo",
+   "aliases": [
+    "Apache Olingo"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Olingo: Client and Server for OData (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenJPA",
+  "a": {
+   "name": "OpenJPA",
+   "aliases": [
+    "Apache OpenJPA"
+   ],
+   "judge": "race",
+   "evidence": "OpenJPA: Java Persistence API Implementation (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "OpenWebBeans",
+  "a": {
+   "name": "OpenWebBeans",
+   "aliases": [
+    "Apache OpenWebBeans"
+   ],
+   "judge": "heisenbug",
+   "evidence": "OpenWebBeans: Dependency Injection Platform (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pekko",
+  "a": {
+   "name": "Pekko",
+   "aliases": [
+    "Apache Pekko"
+   ],
+   "judge": "race",
+   "evidence": "Pekko: toolkit and an ecosystem for building highly concurrent, distributed, reactive and resilient applications for Java and Scala (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Pivot",
+  "a": {
+   "name": "Pivot",
+   "aliases": [
+    "Apache Pivot"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Pivot: a platform for building rich internet applications in Java (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "PLC4X",
+  "a": {
+   "name": "PLC4X",
+   "aliases": [
+    "Apache PLC4X"
+   ],
+   "judge": "heisenbug",
+   "evidence": "PLC4X: Universal API for communicating with programmable logic controllers (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Portals",
+  "a": {
+   "name": "Portals",
+   "aliases": [
+    "Apache Portals"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Portals: web portal related software (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Ratis",
+  "a": {
+   "name": "Ratis",
+   "aliases": [
+    "Apache Ratis"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ratis: Java implementation for RAFT consensus protocol (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Roller",
+  "a": {
+   "name": "Roller",
+   "aliases": [
+    "Apache Roller"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Roller: a full-featured, multi-user and group blog server suitable for both small and large blog sites (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Royale",
+  "a": {
+   "name": "Royale",
+   "aliases": [
+    "Apache Royale"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Royale: improving developer productivity in creating applications for wherever JavaScript runs (and other runtimes) (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Rya",
+  "a": {
+   "name": "Rya",
+   "aliases": [
+    "Apache Rya"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rya: cloud-based RDF triple store that supports SPARQL queries (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Santuario",
+  "a": {
+   "name": "Santuario",
+   "aliases": [
+    "Apache Santuario"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Santuario: XML Security in Java and C++ (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SDAP",
+  "a": {
+   "name": "SDAP",
+   "aliases": [
+    "Apache SDAP"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SDAP: integrated data analytic center for Big Science problems (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Sedona",
+  "a": {
+   "name": "Sedona",
+   "aliases": [
+    "Apache Sedona"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Sedona: big geospatial data processing engine (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "Serf",
+  "a": {
+   "name": "Serf",
+   "aliases": [
+    "Apache Serf"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Serf: high performance C-based HTTP client library built upon the Apache Portable Runtime (APR) library (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ServiceComb",
+  "a": {
+   "name": "ServiceComb",
+   "aliases": [
+    "Apache ServiceComb"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ServiceComb: microservice framework that provides a set of tools and components to make development and deployment of cloud applications easier (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ServiceMix",
+  "a": {
+   "name": "ServiceMix",
+   "aliases": [
+    "Apache ServiceMix"
+   ],
+   "judge": "race",
+   "evidence": "ServiceMix: enterprise service bus that supports JBI and OSGi (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "ShenYu",
+  "a": {
+   "name": "ShenYu",
+   "aliases": [
+    "Apache ShenYu"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ShenYu: Java native API Gateway for service proxy, protocol conversion and API governance (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SINGA",
+  "a": {
+   "name": "SINGA",
+   "aliases": [
+    "Apache SINGA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SINGA: a distributed deep learning library (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ },
+ {
+  "name": "SIS",
+  "a": {
+   "name": "SIS",
+   "aliases": [
+    "Spatial Information System",
+    "Apache SIS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Spatial Information System (SIS): A library for developing geospatial applications (Wikipedia page: List of Apache Software Foundation projects (list entries))"
+  },
+  "b": null,
+  "batch": "batch-01.txt"
+ }
+]

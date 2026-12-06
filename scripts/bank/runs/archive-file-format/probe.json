@@ -1,0 +1,629 @@
+[
+ {
+  "name": "ZIP",
+  "aliases": [
+   "PKZIP",
+   "zip file",
+   ".zip",
+   "WinZip"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "common"
+ },
+ {
+  "name": "RAR",
+  "aliases": [
+   "WinRAR",
+   ".rar",
+   "Roshal Archive"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "common"
+ },
+ {
+  "name": "7z",
+  "aliases": [
+   "7-Zip",
+   "7zip",
+   ".7z"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "common"
+ },
+ {
+  "name": "CAB",
+  "aliases": [
+   "Cabinet",
+   "cabinet file",
+   ".cab"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "common"
+ },
+ {
+  "name": "ARJ",
+  "aliases": [
+   ".arj",
+   "Archived by Robert Jung"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "common"
+ },
+ {
+  "name": "LHA",
+  "aliases": [
+   "LZH",
+   ".lzh",
+   "LHarc",
+   "LHZ"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "common"
+ },
+ {
+  "name": "ZOO",
+  "aliases": [
+   ".zoo",
+   "Zoo archive"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "common"
+ },
+ {
+  "name": "ARC",
+  "aliases": [
+   ".arc",
+   "SEA ARC"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "common"
+ },
+ {
+  "name": "ACE",
+  "aliases": [
+   ".ace",
+   "WinACE"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "mid"
+ },
+ {
+  "name": "UC2",
+  "aliases": [
+   "UltraCompressor II",
+   "UltraCompressor"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "mid"
+ },
+ {
+  "name": "ZIPX",
+  "aliases": [
+   "WinZip extended zip",
+   ".zipx"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "mid"
+ },
+ {
+  "name": "PAK",
+  "aliases": [
+   ".pak",
+   "PAK archive"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "deep"
+ },
+ {
+  "name": "ALZ",
+  "aliases": [
+   ".alz",
+   "ALZip"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "deep"
+ },
+ {
+  "name": "EGG",
+  "aliases": [
+   ".egg",
+   "ALZip EGG"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "deep"
+ },
+ {
+  "name": "PEA",
+  "aliases": [
+   "Pea archive",
+   "PeaZip format"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "deep"
+ },
+ {
+  "name": "UHARC",
+  "aliases": [
+   ".uha",
+   "UltraHigh Archiver"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "deep"
+ },
+ {
+  "name": "SQX",
+  "aliases": [
+   ".sqx",
+   "SQX archive"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "deep"
+ },
+ {
+  "name": "HA",
+  "aliases": [
+   "HA archive",
+   "Harri Hirvola archiver"
+  ],
+  "sub_kind": "archive-and-compress containers",
+  "depth": "deep"
+ },
+ {
+  "name": "tar",
+  "aliases": [
+   "tarball",
+   "Tape Archive",
+   ".tar"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "common"
+ },
+ {
+  "name": "tar.gz",
+  "aliases": [
+   "tgz",
+   ".tar.gz",
+   "gzipped tar",
+   "targz"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "common"
+ },
+ {
+  "name": "tar.xz",
+  "aliases": [
+   "txz",
+   ".tar.xz",
+   "xz tarball"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "common"
+ },
+ {
+  "name": "tar.bz2",
+  "aliases": [
+   "tbz2",
+   ".tar.bz2",
+   "tbz",
+   "bzip2 tarball"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "common"
+ },
+ {
+  "name": "cpio",
+  "aliases": [
+   ".cpio",
+   "copy in copy out"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "common"
+ },
+ {
+  "name": "ar",
+  "aliases": [
+   ".a archive",
+   "Unix ar archive",
+   "static library archive"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "common"
+ },
+ {
+  "name": "pax",
+  "aliases": [
+   "POSIX pax",
+   "pax archive",
+   "pax interchange format"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "mid"
+ },
+ {
+  "name": "tar.zst",
+  "aliases": [
+   "tzst",
+   ".tar.zst",
+   "zstd tarball"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "mid"
+ },
+ {
+  "name": "GNU tar",
+  "aliases": [
+   "GNU tar format",
+   "gnutar"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "mid"
+ },
+ {
+  "name": "ustar",
+  "aliases": [
+   "POSIX ustar",
+   "POSIX tar",
+   "ustar format"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "deep"
+ },
+ {
+  "name": "V7 tar",
+  "aliases": [
+   "old tar",
+   "v7 tar format",
+   "Unix V7 tar"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "deep"
+ },
+ {
+  "name": "afio",
+  "aliases": [
+   "afio archive"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "deep"
+ },
+ {
+  "name": "cpio odc",
+  "aliases": [
+   "odc",
+   "portable ASCII cpio",
+   "POSIX cpio"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "deep"
+ },
+ {
+  "name": "cpio newc",
+  "aliases": [
+   "newc",
+   "SVR4 cpio",
+   "new ASCII cpio"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "deep"
+ },
+ {
+  "name": "tar.Z",
+  "aliases": [
+   "taz",
+   ".tar.Z",
+   "compressed tar"
+  ],
+  "sub_kind": "bundling-only archives",
+  "depth": "deep"
+ },
+ {
+  "name": "JAR",
+  "aliases": [
+   "Java archive",
+   ".jar"
+  ],
+  "sub_kind": "Unix and package-style archives",
+  "depth": "common"
+ },
+ {
+  "name": "deb",
+  "aliases": [
+   "Debian package",
+   ".deb"
+  ],
+  "sub_kind": "Unix and package-style archives",
+  "depth": "common"
+ },
+ {
+  "name": "RPM",
+  "aliases": [
+   "RPM package",
+   ".rpm",
+   "Red Hat package"
+  ],
+  "sub_kind": "Unix and package-style archives",
+  "depth": "common"
+ },
+ {
+  "name": "WAR",
+  "aliases": [
+   "Web archive",
+   ".war",
+   "web application archive"
+  ],
+  "sub_kind": "Unix and package-style archives",
+  "depth": "mid"
+ },
+ {
+  "name": "EAR",
+  "aliases": [
+   "Enterprise archive",
+   ".ear"
+  ],
+  "sub_kind": "Unix and package-style archives",
+  "depth": "mid"
+ },
+ {
+  "name": "xar",
+  "aliases": [
+   "eXtensible ARchive",
+   ".xar"
+  ],
+  "sub_kind": "Unix and package-style archives",
+  "depth": "mid"
+ },
+ {
+  "name": "IPK",
+  "aliases": [
+   ".ipk",
+   "opkg package",
+   "ipkg"
+  ],
+  "sub_kind": "Unix and package-style archives",
+  "depth": "deep"
+ },
+ {
+  "name": "Solaris package datastream",
+  "aliases": [
+   "pkg datastream",
+   "SVR4 datastream",
+   "pkgadd datastream"
+  ],
+  "sub_kind": "Unix and package-style archives",
+  "depth": "deep"
+ },
+ {
+  "name": "StuffIt",
+  "aliases": [
+   "Stuffit",
+   ".sit",
+   "SIT",
+   "StuffIt archive"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "common"
+ },
+ {
+  "name": "Compact Pro",
+  "aliases": [
+   "CompactPro",
+   ".cpt",
+   "Compactor"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "PackIt",
+  "aliases": [
+   ".pit",
+   "PackIt archive"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "StuffIt X",
+  "aliases": [
+   ".sitx",
+   "SITX",
+   "StuffIt 5"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "LZX",
+  "aliases": [
+   "Amiga LZX",
+   ".lzx"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "ShrinkIt",
+  "aliases": [
+   "NuFX",
+   ".shk",
+   "Apple II ShrinkIt"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "DiskDoubler",
+  "aliases": [
+   "Disk Doubler"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "deep"
+ },
+ {
+  "name": "Squeeze",
+  "aliases": [
+   "SQ archive",
+   "Squeeze archive",
+   "Disk Squeeze"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "deep"
+ },
+ {
+  "name": "LBR",
+  "aliases": [
+   "CP/M library",
+   ".lbr",
+   "LU library"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "deep"
+ },
+ {
+  "name": "Binary II",
+  "aliases": [
+   ".bny",
+   "BNY",
+   "Binary 2"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "deep"
+ },
+ {
+  "name": "PMA",
+  "aliases": [
+   ".pma",
+   "PMarc",
+   "PMarc archive"
+  ],
+  "sub_kind": "classic Mac and microcomputer archives",
+  "depth": "deep"
+ },
+ {
+  "name": "SFX",
+  "aliases": [
+   "self-extracting archive",
+   "self extracting archive",
+   "sfx archive"
+  ],
+  "sub_kind": "self-extracting and installer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "shar",
+  "aliases": [
+   "shell archive",
+   "shell archive format",
+   ".shar"
+  ],
+  "sub_kind": "self-extracting and installer archives",
+  "depth": "common"
+ },
+ {
+  "name": "InstallShield CAB",
+  "aliases": [
+   "InstallShield cabinet",
+   "InstallShield archive",
+   "ISCab"
+  ],
+  "sub_kind": "self-extracting and installer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "SEA",
+  "aliases": [
+   "Self-Extracting Archive Mac",
+   "sea archive",
+   ".sea"
+  ],
+  "sub_kind": "self-extracting and installer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "makeself",
+  "aliases": [
+   "makeself archive",
+   "makeself .run"
+  ],
+  "sub_kind": "self-extracting and installer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "zipapp",
+  "aliases": [
+   "Python zipapp",
+   ".pyz",
+   "pyz archive"
+  ],
+  "sub_kind": "self-extracting and installer archives",
+  "depth": "mid"
+ },
+ {
+  "name": "WIM",
+  "aliases": [
+   "Windows Imaging Format",
+   ".wim",
+   "Windows Imaging"
+  ],
+  "sub_kind": "modern and solid archives",
+  "depth": "mid"
+ },
+ {
+  "name": "SquashFS archive",
+  "aliases": [
+   "squashfs",
+   ".squashfs",
+   "SquashFS"
+  ],
+  "sub_kind": "modern and solid archives",
+  "depth": "mid"
+ },
+ {
+  "name": "ZPAQ",
+  "aliases": [
+   ".zpaq",
+   "zpaq archive"
+  ],
+  "sub_kind": "modern and solid archives",
+  "depth": "deep"
+ },
+ {
+  "name": "ESD",
+  "aliases": [
+   "Electronic Software Download",
+   ".esd",
+   "Windows ESD"
+  ],
+  "sub_kind": "modern and solid archives",
+  "depth": "deep"
+ },
+ {
+  "name": "DAR",
+  "aliases": [
+   "Disk ARchive",
+   ".dar",
+   "dar archive"
+  ],
+  "sub_kind": "modern and solid archives",
+  "depth": "deep"
+ },
+ {
+  "name": "FreeArc",
+  "aliases": [
+   "FreeArc archive",
+   "Arc format"
+  ],
+  "sub_kind": "modern and solid archives",
+  "depth": "deep"
+ },
+ {
+  "name": "B1",
+  "aliases": [
+   "B1 archive",
+   ".b1",
+   "B1 Free Archiver"
+  ],
+  "sub_kind": "modern and solid archives",
+  "depth": "deep"
+ }
+]
